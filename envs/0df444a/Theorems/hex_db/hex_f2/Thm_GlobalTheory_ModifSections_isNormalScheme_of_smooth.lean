@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f2.Thm_GlobalTheory_ModifSections_isNormalScheme_of_smooth
 -- name    : GlobalTheory.ModifSections.isNormalScheme_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:41:38.686215+00:00
 -- url     : https://prove2.me/theorems/dbf24eb3-498e-5d4f-b7fa-14eb6282970c

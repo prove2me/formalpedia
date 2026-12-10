@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_11.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_inLow_B
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.inLow_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:49:34.051783+00:00
 -- url     : https://prove2.me/theorems/6e11fffc-d3e4-52e7-b3b7-49df0c20d957

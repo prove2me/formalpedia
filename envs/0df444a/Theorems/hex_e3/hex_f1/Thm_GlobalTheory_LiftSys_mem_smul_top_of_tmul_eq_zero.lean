@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f1.Thm_GlobalTheory_LiftSys_mem_smul_top_of_tmul_eq_zero
 -- name    : GlobalTheory.LiftSys.mem_smul_top_of_tmul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:07:56.552684+00:00
 -- url     : https://prove2.me/theorems/e3f165f1-81c2-5015-a733-99559b95159c

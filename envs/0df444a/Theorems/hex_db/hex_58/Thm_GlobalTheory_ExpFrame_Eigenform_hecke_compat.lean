@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_58.Thm_GlobalTheory_ExpFrame_Eigenform_hecke_compat
 -- name    : GlobalTheory.ExpFrame.Eigenform.hecke_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:05:13.429498+00:00
 -- url     : https://prove2.me/theorems/db58e961-42af-595e-8229-56adf56f7f99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d5.Thm_GlobalTheory_FlatEval_ev_theta
 -- name    : GlobalTheory.FlatEval.ev_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:40:12.826021+00:00
 -- url     : https://prove2.me/theorems/68d550ed-63ab-56cb-b4e7-73b3f38593bd

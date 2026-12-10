@@ -6856,7 +6856,7 @@
 {"parent": "GlobalTheory.OneMapRefCompare.nonempty_data", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelActionMemCuspForms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRefCompare.nonempty_data", "child": "Development_AbelianVarietyTheory_BlockTheory_RationalLaws_RationalAdjointLaw", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRefCompare.nonempty_data", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EquivAtRecordOfEquivRow", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.OneMapRefCompare.nonempty_data", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
+{"parent": "GlobalTheory.OneMapRefCompare.nonempty_data", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRefCompare.nonempty_data", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsCovPinNotIsXiDet", "via": ["solution", "statement"]}
 {"parent": "OAI.Computability.NearSquareRoot.InterchangeROMStage.step_q684", "child": "OAIQ684E000", "via": ["solution", "statement"]}
 {"parent": "OAI.Computability.NearSquareRoot.InterchangeROMStage.step_q684", "child": "OAIQ684N024", "via": ["solution", "statement"]}
@@ -33656,18 +33656,18 @@
 {"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsAlgebraMapOfSigRFixed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_WeightedPrimeSumBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TwistTrivialOnRational", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "GlobalTheory.AddLaw.Proportional.symm", "via": ["statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "GlobalTheory.AddLaw.Proportional.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_WeightOnDatum", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "GlobalTheory.RepUniq.Same.symm", "via": ["statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "GlobalTheory.RepUniq.Same.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ThetaSeriesTies", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsDetOfMemSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "Development_AbelianVarietyTheory_Counterexamples_JetSurvey_OrientationExclusive", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "GlobalTheory.TUniq.GeoGood.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "GlobalTheory.TUniq.GeoGood.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TraceLattice.trace_mem_thetaEig", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_LeafDataOfOnTieOfIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HeckeSmooth.exists_open_unit_subgroup_ker", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_DeRhamJacobian_IsdRJ", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HeckeSmooth.exists_open_unit_subgroup_ker", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsOpenUnitSubgroupKer", "via": ["solution", "statement"]}
@@ -37238,8 +37238,8 @@
 {"parent": "GlobalTheory.FormTies.levAct_theta", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ThetaRuleMemSec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FormTies.levAct_theta", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_WeightedPrimeSumBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FormTies.levAct_theta", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ThetaStableOfAlgHom", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FormTies.levAct_theta", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["statement"]}
-{"parent": "GlobalTheory.FormTies.levAct_theta", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["statement"]}
+{"parent": "GlobalTheory.FormTies.levAct_theta", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormTies.levAct_theta", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FormTies.levAct_theta", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FormTies.levAct_theta", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsLevelChangeActionOnCuspFormsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FormTies.levAct_theta", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
@@ -97259,22 +97259,22 @@
 {"parent": "GlobalTheory.VB.IsVB.of_iso", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LineBundleGlobalSectionsDimCongrPicardClass", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VB.IsVB.of_iso", "child": "GlobalTheory.Cartier.resG_self", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VB.IsVB.of_iso", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_IsFiniteLengthOfIsArtinianRingAnnihilator", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsAlgebraMapOfSigRFixed", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_WeightedPrimeSumBound", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TwistTrivialOnRational", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "GlobalTheory.AddLaw.Proportional.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_WeightOnDatum", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "GlobalTheory.RepUniq.Same.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ThetaSeriesTies", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsDetOfMemSt", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "Development_AbelianVarietyTheory_Counterexamples_JetSurvey_OrientationExclusive", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "GlobalTheory.TUniq.GeoGood.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_LeafDataOfOnTieOfIntegral", "via": ["statement"]}
+{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsAlgebraMapOfSigRFixed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_WeightedPrimeSumBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TwistTrivialOnRational", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "GlobalTheory.AddLaw.Proportional.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_WeightOnDatum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "GlobalTheory.RepUniq.Same.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ThetaSeriesTies", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsDetOfMemSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "Development_AbelianVarietyTheory_Counterexamples_JetSurvey_OrientationExclusive", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "GlobalTheory.TUniq.GeoGood.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.thetaEig_le_eig", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_LeafDataOfOnTieOfIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.local_galois_rep_induced_matches", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DeRhamPotSemistable_a8a97212175ac1d0", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.local_galois_rep_induced_matches", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LocalGaloisRepInducedMatchesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.local_galois_rep_induced_matches", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FiniteDimensionalWdSpace", "via": ["solution", "statement"]}

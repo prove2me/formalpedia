@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_07.Thm_GlobalTheory_LevCusp_mem_dom_isom
 -- name    : GlobalTheory.LevCusp.mem_dom_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:26:05.660367+00:00
 -- url     : https://prove2.me/theorems/870714b6-6e36-538b-9d2c-7942f0082672

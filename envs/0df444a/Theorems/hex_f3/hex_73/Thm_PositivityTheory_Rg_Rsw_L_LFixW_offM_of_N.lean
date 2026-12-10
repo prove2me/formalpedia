@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_73.Thm_PositivityTheory_Rg_Rsw_L_LFixW_offM_of_N
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.offM_of_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:41:55.194476+00:00
 -- url     : https://prove2.me/theorems/f373065a-1a9b-5c5c-96da-41c0c665b1c4

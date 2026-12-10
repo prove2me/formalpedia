@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_73.Thm_Formalism_MainNotions_PairMembershipBlocks_Lk_multideg_add
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Lk.multideg_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:47:27.598567+00:00
 -- url     : https://prove2.me/theorems/0673c0de-742a-50c1-8e97-0c4cb5ad3020

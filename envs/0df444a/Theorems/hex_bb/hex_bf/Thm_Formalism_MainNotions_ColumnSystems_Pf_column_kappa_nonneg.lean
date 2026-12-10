@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_bf.Thm_Formalism_MainNotions_ColumnSystems_Pf_column_kappa_nonneg
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.column_kappa_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:35:43.124468+00:00
 -- url     : https://prove2.me/theorems/bbbff4c2-d3ac-5b2b-8bc7-26fdef60e444

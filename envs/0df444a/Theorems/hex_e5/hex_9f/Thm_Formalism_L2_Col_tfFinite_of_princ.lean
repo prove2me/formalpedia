@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9f.Thm_Formalism_L2_Col_tfFinite_of_princ
 -- name    : Formalism.L2.Col.tfFinite_of_princ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:09:41.432084+00:00
 -- url     : https://prove2.me/theorems/e59fbb89-c343-5cdc-9372-e0611e20536b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_33.Thm_GlobalTheory_FlatEval_sFinite_haar
 -- name    : GlobalTheory.FlatEval.sFinite_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:18:05.184361+00:00
 -- url     : https://prove2.me/theorems/45331e31-da25-55dc-a3f9-ea94eebf076e

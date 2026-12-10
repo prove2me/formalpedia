@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_59.Thm_GlobalTheory_ProdGlue_colim_of_pullbacks
 -- name    : GlobalTheory.ProdGlue.colim_of_pullbacks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:11:22.186028+00:00
 -- url     : https://prove2.me/theorems/8c596343-40e7-552c-9bf8-4157c3dd966b

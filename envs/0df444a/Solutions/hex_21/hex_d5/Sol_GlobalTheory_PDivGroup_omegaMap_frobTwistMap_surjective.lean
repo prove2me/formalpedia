@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for GlobalTheory.PDivGroup.omegaMap_frobTwistMap_surjective
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-10T11:49:01.527486+00:00
+-- url     : https://prove2.me/submissions/79c399c3-4704-4c2f-94ea-18510fc86941
+
+import Mathlib
+import Definitions.hex_f6.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrobTwistBaseChangeHomApp
+import Definitions.hex_0b.hex_46.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RigOfOmegaInjectiveOfEqZero
+import Definitions.hex_39.hex_e4.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsUniquePairsToTower_c0fcb6aee1943f7a
+import Definitions.hex_d8.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RigExtMapRelFrobCompRigOfOmega
+import Definitions.hex_a1.hex_6e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DieudonneRanksFieldCharPStatement
+import Definitions.hex_a3.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VectorExtensionSurjectiveField
+import Theorems.hex_68.hex_11.Thm_GlobalTheory_PDivGroup_omegaMap_baseChangeMap_surjective
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open TensorProduct Coalgebra Bialgebra WithConv CategoryTheory
+open GlobalTheory
+open GlobalTheory.PDivGroup
+open PDiv
+variable {p : ℕ} [hp : Fact p.Prime] {K : Type} [Field K] (h : (p : K) = 0) {G H : PDivGroup p K}
+  (f : G ⟶ H)
+include h
+namespace GlobalTheory.PDivGroup
+theorem _root_.solution (hf : Function.Surjective (omegaMap G H f)) :
+    Function.Surjective (omegaMap _ _ (frobTwistMap h f)) :=
+  letI := (frobRing h).toAlgebra
+  omegaMap_baseChangeMap_surjective h f K hf
+end GlobalTheory.PDivGroup

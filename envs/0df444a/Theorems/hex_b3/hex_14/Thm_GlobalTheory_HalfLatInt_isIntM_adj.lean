@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_14.Thm_GlobalTheory_HalfLatInt_isIntM_adj
 -- name    : GlobalTheory.HalfLatInt.isIntM_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:52:58.11221+00:00
 -- url     : https://prove2.me/theorems/b314f33b-e33e-531b-acf9-8b0b5e717422

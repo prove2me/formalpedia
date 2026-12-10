@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2f.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_exists_at_d8d539fe623e
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_exists_at_d8d539fe623e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:36:21.953626+00:00
 -- url     : https://prove2.me/theorems/942f6144-fa9e-56d5-8baa-f03dd6728a52

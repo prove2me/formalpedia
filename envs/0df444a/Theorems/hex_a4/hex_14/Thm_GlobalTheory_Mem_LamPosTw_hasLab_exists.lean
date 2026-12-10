@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_14.Thm_GlobalTheory_Mem_LamPosTw_hasLab_exists
 -- name    : GlobalTheory.Mem.LamPosTw.hasLab_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:50:35.141369+00:00
 -- url     : https://prove2.me/theorems/a414979e-5ecd-5605-9b9b-5c078bc205b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_bb.Thm_Formalism_MainNotions_ColumnSystems_Pf_softKSP
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.softKSP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:09:10.182706+00:00
 -- url     : https://prove2.me/theorems/59bbdf70-3696-51d2-88d7-ed0b6f3368a7

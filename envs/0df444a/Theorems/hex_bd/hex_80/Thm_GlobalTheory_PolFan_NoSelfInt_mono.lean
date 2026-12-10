@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_80.Thm_GlobalTheory_PolFan_NoSelfInt_mono
 -- name    : GlobalTheory.PolFan.NoSelfInt.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:43:24.421913+00:00
 -- url     : https://prove2.me/theorems/bd806c93-1eda-5b6a-becd-1b41c3d3172c

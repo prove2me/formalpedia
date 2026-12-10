@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_e0.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_arithmetic_hermitian_form
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.arithmetic_hermitian_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:05:14.933729+00:00
 -- url     : https://prove2.me/theorems/dbe0bb90-8eea-5002-bb34-3dd1ca58742f

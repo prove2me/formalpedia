@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a5.Thm_Formalism_MainNotions_Proposition5Numerics_four_N_a
 -- name    : Formalism.MainNotions.Proposition5Numerics.four_N_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:31:18.591486+00:00
 -- url     : https://prove2.me/theorems/1ca52e98-9347-562c-8ef6-de38ab89eead

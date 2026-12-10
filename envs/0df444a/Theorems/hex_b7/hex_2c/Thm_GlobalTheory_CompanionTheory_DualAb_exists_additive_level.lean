@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2c.Thm_GlobalTheory_CompanionTheory_DualAb_exists_additive_level
 -- name    : GlobalTheory.CompanionTheory.DualAb.exists_additive_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:00:58.531678+00:00
 -- url     : https://prove2.me/theorems/b72ce2ea-d5b0-540c-a617-c14828c3e4bc

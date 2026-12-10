@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_fc.Thm_GlobalTheory_KeepOrth_pet_eq_zero_of_orthogonal
 -- name    : GlobalTheory.KeepOrth.pet_eq_zero_of_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:04:35.489759+00:00
 -- url     : https://prove2.me/theorems/11fc30ae-bf75-5d8a-bd56-a86d505b5a27

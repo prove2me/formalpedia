@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_39.Thm_GlobalTheory_TorRef_mem_support_iff_of_idlAlong
 -- name    : GlobalTheory.TorRef.mem_support_iff_of_idlAlong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:24:02.945979+00:00
 -- url     : https://prove2.me/theorems/79393c64-b014-5954-8fe2-4b8562bf633b

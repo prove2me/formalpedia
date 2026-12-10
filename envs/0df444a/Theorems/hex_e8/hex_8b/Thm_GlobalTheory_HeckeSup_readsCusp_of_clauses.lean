@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8b.Thm_GlobalTheory_HeckeSup_readsCusp_of_clauses
 -- name    : GlobalTheory.HeckeSup.readsCusp_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:45:08.80199+00:00
 -- url     : https://prove2.me/theorems/e88ba295-4c9d-531d-8daa-f9b008b1d244

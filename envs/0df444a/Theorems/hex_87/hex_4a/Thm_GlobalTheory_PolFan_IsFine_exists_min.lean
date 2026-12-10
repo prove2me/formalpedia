@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_4a.Thm_GlobalTheory_PolFan_IsFine_exists_min
 -- name    : GlobalTheory.PolFan.IsFine.exists_min
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:52:49.970689+00:00
 -- url     : https://prove2.me/theorems/874a1ebf-935e-5a99-bb63-9c3072ceba74

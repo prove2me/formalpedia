@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_fb.Thm_GlobalTheory_FlatEval_norm_jacT
 -- name    : GlobalTheory.FlatEval.norm_jacT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:17:05.752966+00:00
 -- url     : https://prove2.me/theorems/31fb6994-10aa-527d-9fe8-12c794324035

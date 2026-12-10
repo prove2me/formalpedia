@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_7e.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_fourier_transform_vanishes_on_fibre
 -- name    : PositivityTheory.RgUd.T.Nil.Four.Phi2.fourier_transform_vanishes_on_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:19:56.042892+00:00
 -- url     : https://prove2.me/theorems/857e9aed-a91f-5120-ab02-9d7f80a1768f

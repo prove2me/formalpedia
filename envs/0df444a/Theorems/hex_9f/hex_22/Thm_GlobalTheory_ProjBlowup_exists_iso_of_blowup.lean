@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_22.Thm_GlobalTheory_ProjBlowup_exists_iso_of_blowup
 -- name    : GlobalTheory.ProjBlowup.exists_iso_of_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:48:47.07737+00:00
 -- url     : https://prove2.me/theorems/9f223ba5-c19f-5b44-b6da-fe94f6f499c8

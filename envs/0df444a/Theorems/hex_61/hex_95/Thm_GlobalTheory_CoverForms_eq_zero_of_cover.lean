@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_95.Thm_GlobalTheory_CoverForms_eq_zero_of_cover
 -- name    : GlobalTheory.CoverForms.eq_zero_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:48:25.323067+00:00
 -- url     : https://prove2.me/theorems/6195114a-bf0e-56cc-a91d-ff0f31cc493d

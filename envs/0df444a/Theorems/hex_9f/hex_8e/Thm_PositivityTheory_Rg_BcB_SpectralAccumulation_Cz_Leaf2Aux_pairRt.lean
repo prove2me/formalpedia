@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8e.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_Leaf2Aux_pairRt
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.pairRt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:34:40.064546+00:00
 -- url     : https://prove2.me/theorems/9f8e68a7-8f1d-5471-af44-382b3f29a343

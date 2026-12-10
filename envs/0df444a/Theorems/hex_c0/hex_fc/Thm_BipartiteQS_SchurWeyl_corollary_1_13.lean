@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_fc.Thm_BipartiteQS_SchurWeyl_corollary_1_13
 -- name    : BipartiteQS.SchurWeyl.corollary_1_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:04:07.827481+00:00
 -- url     : https://prove2.me/theorems/c0fca62f-2482-5712-aa10-d6845802b30e

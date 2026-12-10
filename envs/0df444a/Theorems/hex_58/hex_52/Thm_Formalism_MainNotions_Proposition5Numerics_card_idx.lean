@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_52.Thm_Formalism_MainNotions_Proposition5Numerics_card_idx
 -- name    : Formalism.MainNotions.Proposition5Numerics.card_idx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:28:47.982518+00:00
 -- url     : https://prove2.me/theorems/585293ad-e882-504e-b81c-3331ecfe0ec3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e8.Thm_PositivityTheory_Rg_BcB_F_Rd_B_kTypes_insert
 -- name    : PositivityTheory.Rg.BcB.F.Rd.B.kTypes_insert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:23:33.222187+00:00
 -- url     : https://prove2.me/theorems/ffe8d0ae-5ae9-561e-86d0-2a59873e7c76

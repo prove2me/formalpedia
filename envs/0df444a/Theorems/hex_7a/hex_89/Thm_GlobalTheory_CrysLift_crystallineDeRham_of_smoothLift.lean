@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_89.Thm_GlobalTheory_CrysLift_crystallineDeRham_of_smoothLift
 -- name    : GlobalTheory.CrysLift.crystallineDeRham_of_smoothLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:12:40.935483+00:00
 -- url     : https://prove2.me/theorems/7a8917f7-a29a-55fa-bcb7-84cc7db33f63

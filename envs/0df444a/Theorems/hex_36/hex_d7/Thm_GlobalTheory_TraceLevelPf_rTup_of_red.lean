@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d7.Thm_GlobalTheory_TraceLevelPf_rTup_of_red
 -- name    : GlobalTheory.TraceLevelPf.rTup_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:15:26.967008+00:00
 -- url     : https://prove2.me/theorems/36d7cbe5-6144-5792-bb56-67ba08bcce52

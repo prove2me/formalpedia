@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_df.Thm_GlobalTheory_FlatLawsDuality_flatAt_iso
 -- name    : GlobalTheory.FlatLawsDuality.flatAt_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:45:14.07667+00:00
 -- url     : https://prove2.me/theorems/dfdf11ee-5d2c-58d4-b780-56f25aaf0e9e

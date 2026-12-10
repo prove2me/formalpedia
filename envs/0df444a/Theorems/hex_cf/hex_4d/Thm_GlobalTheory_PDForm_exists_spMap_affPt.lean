@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_4d.Thm_GlobalTheory_PDForm_exists_spMap_affPt
 -- name    : GlobalTheory.PDForm.exists_spMap_affPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:10:59.504609+00:00
 -- url     : https://prove2.me/theorems/cf4d8008-796e-5d0e-9c5b-6dcf05159fbe

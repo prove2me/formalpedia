@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_2e.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_trace_conjTranspose_mul_self
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.trace_conjTranspose_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:32:09.441456+00:00
 -- url     : https://prove2.me/theorems/dd2ed632-d838-5a5c-bac0-ce59d2e37914

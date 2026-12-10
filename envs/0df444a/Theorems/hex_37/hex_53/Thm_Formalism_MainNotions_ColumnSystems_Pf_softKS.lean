@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_53.Thm_Formalism_MainNotions_ColumnSystems_Pf_softKS
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.softKS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:45:47.297572+00:00
 -- url     : https://prove2.me/theorems/3753eadf-8331-5bac-8640-8ce9ea14c80d

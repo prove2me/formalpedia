@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1a.Thm_GlobalTheory_Obs_BC_tensHom_bijective
 -- name    : GlobalTheory.Obs.BC.tensHom_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:54:09.041019+00:00
 -- url     : https://prove2.me/theorems/341ac2d5-5142-5140-b06f-151e941d2ec2

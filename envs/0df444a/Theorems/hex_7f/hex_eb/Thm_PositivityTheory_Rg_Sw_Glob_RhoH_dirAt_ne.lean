@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_eb.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_dirAt_ne
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.dirAt_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:30:07.802252+00:00
 -- url     : https://prove2.me/theorems/7feba340-0e5c-5ca2-9f3f-4907a65c2a17

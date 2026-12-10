@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e3.Thm_GlobalTheory_ExpFrame_Eigenform_loc_subsingleton
 -- name    : GlobalTheory.ExpFrame.Eigenform.loc_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:10:08.780828+00:00
 -- url     : https://prove2.me/theorems/59e3cef4-05ae-589b-9311-f2c99665ba00

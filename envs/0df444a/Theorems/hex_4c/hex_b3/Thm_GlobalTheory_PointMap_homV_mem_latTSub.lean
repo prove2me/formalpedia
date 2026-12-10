@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b3.Thm_GlobalTheory_PointMap_homV_mem_latTSub
 -- name    : GlobalTheory.PointMap.homV_mem_latTSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:30:48.311477+00:00
 -- url     : https://prove2.me/theorems/4cb3c3d2-fe0e-5f85-8873-42a22c30ecfc

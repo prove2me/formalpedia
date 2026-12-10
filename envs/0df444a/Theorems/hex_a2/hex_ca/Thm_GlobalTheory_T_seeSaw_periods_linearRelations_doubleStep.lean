@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ca.Thm_GlobalTheory_T_seeSaw_periods_linearRelations_doubleStep
 -- name    : GlobalTheory.T.seeSaw_periods_linearRelations_doubleStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:06:26.148356+00:00
 -- url     : https://prove2.me/theorems/a2cafd66-2cc1-50b5-97f7-97de92a2688c

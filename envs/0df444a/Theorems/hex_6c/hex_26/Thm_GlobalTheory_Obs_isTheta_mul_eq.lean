@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_26.Thm_GlobalTheory_Obs_isTheta_mul_eq
 -- name    : GlobalTheory.Obs.isTheta_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:46:21.770032+00:00
 -- url     : https://prove2.me/theorems/6c2623a0-8c6b-558c-a5a2-cfabff6da766

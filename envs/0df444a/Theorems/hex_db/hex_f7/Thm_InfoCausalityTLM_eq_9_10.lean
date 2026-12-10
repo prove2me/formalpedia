@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f7.Thm_InfoCausalityTLM_eq_9_10
 -- name    : InfoCausalityTLM.eq_9_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:14:50.580532+00:00
 -- url     : https://prove2.me/theorems/dbf73912-3d18-51e4-b867-fb154ef16622

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b2.Thm_GlobalTheory_CompanionTheory_DualUniv_isIso_of_closedImmersion
 -- name    : GlobalTheory.CompanionTheory.DualUniv.isIso_of_closedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:01:07.240864+00:00
 -- url     : https://prove2.me/theorems/deb2698a-07cd-5de9-9ee6-a0c7fc87c452

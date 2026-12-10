@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c1.Thm_GlobalTheory_HSApp_HasGram_eq_zero
 -- name    : GlobalTheory.HSApp.HasGram_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:46:12.239484+00:00
 -- url     : https://prove2.me/theorems/6bc1f79e-3716-5be9-aa18-b382c56071f2

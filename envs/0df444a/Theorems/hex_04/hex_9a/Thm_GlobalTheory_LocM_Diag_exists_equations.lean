@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_9a.Thm_GlobalTheory_LocM_Diag_exists_equations
 -- name    : GlobalTheory.LocM.Diag.exists_equations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:44:14.67317+00:00
 -- url     : https://prove2.me/theorems/049ad4b5-2e52-538a-9d43-97436036cbc1

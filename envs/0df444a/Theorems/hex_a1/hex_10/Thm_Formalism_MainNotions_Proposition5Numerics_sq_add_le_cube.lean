@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_10.Thm_Formalism_MainNotions_Proposition5Numerics_sq_add_le_cube
 -- name    : Formalism.MainNotions.Proposition5Numerics.sq_add_le_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:31:30.837399+00:00
 -- url     : https://prove2.me/theorems/a110c5ce-ec2f-531c-bd45-013911cde272

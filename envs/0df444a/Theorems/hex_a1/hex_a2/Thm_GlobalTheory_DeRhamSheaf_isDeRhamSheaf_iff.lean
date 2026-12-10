@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a2.Thm_GlobalTheory_DeRhamSheaf_isDeRhamSheaf_iff
 -- name    : GlobalTheory.DeRhamSheaf.isDeRhamSheaf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:40:25.465473+00:00
 -- url     : https://prove2.me/theorems/a1a2bac5-7c58-5989-9c01-244cb9e93ff9

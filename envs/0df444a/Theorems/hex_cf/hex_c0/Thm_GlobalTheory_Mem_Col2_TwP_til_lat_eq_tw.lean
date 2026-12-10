@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c0.Thm_GlobalTheory_Mem_Col2_TwP_til_lat_eq_tw
 -- name    : GlobalTheory.Mem.Col2.TwP.til_lat_eq_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:08:57.611457+00:00
 -- url     : https://prove2.me/theorems/cfc01de8-6412-5fc3-ac54-b91f7280f272

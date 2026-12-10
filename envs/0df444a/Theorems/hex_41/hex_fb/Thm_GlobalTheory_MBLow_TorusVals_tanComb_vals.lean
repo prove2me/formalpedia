@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fb.Thm_GlobalTheory_MBLow_TorusVals_tanComb_vals
 -- name    : GlobalTheory.MBLow.TorusVals.tanComb_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:16:36.303992+00:00
 -- url     : https://prove2.me/theorems/41fb0828-e5b1-57a3-8de0-e4b076937997

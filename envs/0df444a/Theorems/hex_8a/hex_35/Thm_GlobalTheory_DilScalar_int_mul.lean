@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_35.Thm_GlobalTheory_DilScalar_int_mul
 -- name    : GlobalTheory.DilScalar.int_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:52:56.000805+00:00
 -- url     : https://prove2.me/theorems/8a356601-b5a0-56fe-816a-4d5985b6c8eb

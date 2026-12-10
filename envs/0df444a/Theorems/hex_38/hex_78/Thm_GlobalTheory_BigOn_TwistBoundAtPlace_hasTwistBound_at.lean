@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_78.Thm_GlobalTheory_BigOn_TwistBoundAtPlace_hasTwistBound_at
 -- name    : GlobalTheory.BigOn.TwistBoundAtPlace.hasTwistBound_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:15:40.634609+00:00
 -- url     : https://prove2.me/theorems/38789e5e-3e02-5838-ba34-99563dcd21f4

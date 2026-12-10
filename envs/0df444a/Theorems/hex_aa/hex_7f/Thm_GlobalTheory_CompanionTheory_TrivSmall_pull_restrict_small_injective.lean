@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_7f.Thm_GlobalTheory_CompanionTheory_TrivSmall_pull_restrict_small_injective
 -- name    : GlobalTheory.CompanionTheory.TrivSmall.pull_restrict_small_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:41:48.132771+00:00
 -- url     : https://prove2.me/theorems/aa7f0e96-a12e-5c0a-9b88-6ed0ff0c07f2

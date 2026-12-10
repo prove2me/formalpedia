@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_31.Thm_GlobalTheory_T_hermitianUpMove_at_levelPrime_place
 -- name    : GlobalTheory.T.hermitianUpMove_at_levelPrime_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:20:10.355201+00:00
 -- url     : https://prove2.me/theorems/85319d83-c4e5-57cb-ab4d-b2bf12e3f622

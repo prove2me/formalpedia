@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_8b.Thm_PositivityTheory_Rg_Sw_Glob_LocCell_int_gauss_ne
 -- name    : PositivityTheory.Rg.Sw.Glob.LocCell.int_gauss_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:29:12.673201+00:00
 -- url     : https://prove2.me/theorems/dc8b96d9-3ccc-5bb7-8b74-4fa6f5183073

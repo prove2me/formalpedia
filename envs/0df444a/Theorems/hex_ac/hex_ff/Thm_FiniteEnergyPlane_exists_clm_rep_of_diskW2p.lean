@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_ff.Thm_FiniteEnergyPlane_exists_clm_rep_of_diskW2p
 -- name    : FiniteEnergyPlane.exists_clm_rep_of_diskW2p
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-08T16:39:34.975639+00:00
 -- url     : https://prove2.me/theorems/acffcb69-8131-578f-a6e7-b971c1806eb1

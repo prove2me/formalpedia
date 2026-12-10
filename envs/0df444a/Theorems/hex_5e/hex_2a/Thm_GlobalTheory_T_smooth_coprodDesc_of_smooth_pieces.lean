@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_2a.Thm_GlobalTheory_T_smooth_coprodDesc_of_smooth_pieces
 -- name    : GlobalTheory.T.smooth_coprodDesc_of_smooth_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:24:42.751306+00:00
 -- url     : https://prove2.me/theorems/5e2a7004-3023-5e66-a89f-4005f67c8b9c

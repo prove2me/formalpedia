@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8d.Thm_GlobalTheory_T_seeSawDoubleLiftCombination_of_laws
 -- name    : GlobalTheory.T.seeSawDoubleLiftCombination_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:35:54.425853+00:00
 -- url     : https://prove2.me/theorems/9f8d29aa-cb72-545b-ae79-f777a80eb2ed

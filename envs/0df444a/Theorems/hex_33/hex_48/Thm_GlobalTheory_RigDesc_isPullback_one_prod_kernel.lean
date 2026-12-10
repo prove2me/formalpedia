@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_48.Thm_GlobalTheory_RigDesc_isPullback_one_prod_kernel
 -- name    : GlobalTheory.RigDesc.isPullback_one_prod_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:12:18.244894+00:00
 -- url     : https://prove2.me/theorems/334818dc-35f8-5739-9483-f9f647f7cf28

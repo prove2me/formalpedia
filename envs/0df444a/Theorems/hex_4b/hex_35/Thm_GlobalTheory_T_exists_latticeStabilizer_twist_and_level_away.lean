@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_35.Thm_GlobalTheory_T_exists_latticeStabilizer_twist_and_level_away
 -- name    : GlobalTheory.T.exists_latticeStabilizer_twist_and_level_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:22:04.615471+00:00
 -- url     : https://prove2.me/theorems/4b353f4c-02ed-56b0-8da6-f662dac7a0d3

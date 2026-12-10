@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_fb.Thm_GlobalTheory_TraceLattice_trace_gen_mem
 -- name    : GlobalTheory.TraceLattice.trace_gen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:44:40.771501+00:00
 -- url     : https://prove2.me/theorems/5bfbaebe-32ad-50bb-a324-e3659b70bb7b

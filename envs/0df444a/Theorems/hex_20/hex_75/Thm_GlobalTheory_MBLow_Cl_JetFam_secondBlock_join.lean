@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_75.Thm_GlobalTheory_MBLow_Cl_JetFam_secondBlock_join
 -- name    : GlobalTheory.MBLow.Cl.JetFam.secondBlock_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:14:29.449931+00:00
 -- url     : https://prove2.me/theorems/20759465-a5e3-5897-977f-bb11f67fe390

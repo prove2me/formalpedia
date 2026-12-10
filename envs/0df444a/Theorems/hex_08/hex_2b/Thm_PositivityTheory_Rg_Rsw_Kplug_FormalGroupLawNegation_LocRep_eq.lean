@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2b.Thm_PositivityTheory_Rg_Rsw_Kplug_FormalGroupLawNegation_LocRep_eq
 -- name    : PositivityTheory.Rg.Rsw.Kplug.FormalGroupLawNegation.LocRep.eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:37:05.601383+00:00
 -- url     : https://prove2.me/theorems/082b21a3-0be1-5dc3-b708-9dc7e68a2f85

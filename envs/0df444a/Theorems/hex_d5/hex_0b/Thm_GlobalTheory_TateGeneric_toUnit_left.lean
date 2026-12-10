@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_0b.Thm_GlobalTheory_TateGeneric_toUnit_left
 -- name    : GlobalTheory.TateGeneric.toUnit_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:21:40.814429+00:00
 -- url     : https://prove2.me/theorems/d50b1e1c-8ca1-5106-bd6c-b22c1ee6b876

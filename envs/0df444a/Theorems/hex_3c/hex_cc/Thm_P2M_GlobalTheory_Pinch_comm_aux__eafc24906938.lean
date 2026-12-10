@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_cc.Thm_P2M_GlobalTheory_Pinch_comm_aux__eafc24906938
 -- name    : P2M_GlobalTheory_Pinch_comm_aux__eafc24906938
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:12:09.920051+00:00
 -- url     : https://prove2.me/theorems/3ccc1fe4-1cf5-5f10-b2df-820124027336

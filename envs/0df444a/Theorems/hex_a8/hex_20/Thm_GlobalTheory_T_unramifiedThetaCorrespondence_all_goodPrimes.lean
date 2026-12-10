@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_20.Thm_GlobalTheory_T_unramifiedThetaCorrespondence_all_goodPrimes
 -- name    : GlobalTheory.T.unramifiedThetaCorrespondence_all_goodPrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:09:46.200125+00:00
 -- url     : https://prove2.me/theorems/a820c51b-9462-50a8-9ea3-0436c34a5467

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_9a.Thm_GlobalTheory_DilScalar_incA_int
 -- name    : GlobalTheory.DilScalar.incA_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:40:53.736678+00:00
 -- url     : https://prove2.me/theorems/309a5964-807f-59c6-9440-a6c16de9106f

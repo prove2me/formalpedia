@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_50.Thm_GlobalTheory_T_descentDatum_frame_cocycle_unit
 -- name    : GlobalTheory.T.descentDatum_frame_cocycle_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:27:23.952736+00:00
 -- url     : https://prove2.me/theorems/aa50b7ee-d74a-50ea-b52d-459733e1da28

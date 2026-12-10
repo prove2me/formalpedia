@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_23.Thm_GlobalTheory_CompanionTheory_TrivFlat_triv_pull_iff
 -- name    : GlobalTheory.CompanionTheory.TrivFlat.triv_pull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:09:07.611887+00:00
 -- url     : https://prove2.me/theorems/2d2311a9-741c-518a-8637-61fb47302784

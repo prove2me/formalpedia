@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_36.Thm_GlobalTheory_BigOn_Exp_readInj
 -- name    : GlobalTheory.BigOn.Exp.readInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:44:18.245119+00:00
 -- url     : https://prove2.me/theorems/fb366ebf-3044-59a4-8107-65cc49060912

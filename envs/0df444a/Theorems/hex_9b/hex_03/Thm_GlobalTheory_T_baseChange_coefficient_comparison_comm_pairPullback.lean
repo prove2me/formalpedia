@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_03.Thm_GlobalTheory_T_baseChange_coefficient_comparison_comm_pairPullback
 -- name    : GlobalTheory.T.baseChange_coefficient_comparison_comm_pairPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:22:24.001398+00:00
 -- url     : https://prove2.me/theorems/9b03babc-22c1-5258-ada0-447468380e2a

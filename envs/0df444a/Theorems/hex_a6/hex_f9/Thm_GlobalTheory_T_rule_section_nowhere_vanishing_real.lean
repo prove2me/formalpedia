@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f9.Thm_GlobalTheory_T_rule_section_nowhere_vanishing_real
 -- name    : GlobalTheory.T.rule_section_nowhere_vanishing_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:26:10.870358+00:00
 -- url     : https://prove2.me/theorems/a6f95ab5-12e4-5fc2-bad3-78f4a2f6a776

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_34.Thm_PositivityTheory_Xgp_c_bm_exists_period_eig_coords
 -- name    : PositivityTheory.Xgp.c_bm_exists_period.eig_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:18:59.904668+00:00
 -- url     : https://prove2.me/theorems/69343a47-164f-5e97-80c9-809683fa90b3

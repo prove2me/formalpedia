@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_a4.Thm_GlobalTheory_PDiv_flat_frobRing
 -- name    : GlobalTheory.PDiv.flat_frobRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:19:17.981682+00:00
 -- url     : https://prove2.me/theorems/31a4310d-4382-559f-a32f-272956998b2f

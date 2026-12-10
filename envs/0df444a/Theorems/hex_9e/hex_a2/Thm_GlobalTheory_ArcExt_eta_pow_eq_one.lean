@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a2.Thm_GlobalTheory_ArcExt_eta_pow_eq_one
 -- name    : GlobalTheory.ArcExt.eta_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:47:41.488342+00:00
 -- url     : https://prove2.me/theorems/9ea24a64-e470-5614-9221-8fa18d8610df

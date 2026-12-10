@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_90.Thm_GlobalTheory_Core_Rk_IP_thetaMean_eq_eis_of_weil
 -- name    : GlobalTheory.Core.Rk.IP.thetaMean_eq_eis_of_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:48:38.027947+00:00
 -- url     : https://prove2.me/theorems/799089c5-01d4-534b-b01d-25aa94684e93

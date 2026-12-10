@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_aa.Thm_GlobalTheory_Mem_Col2_FullDt_normOneFiniteAdeleDetClass_surjective
 -- name    : GlobalTheory.Mem.Col2.FullDt.normOneFiniteAdeleDetClass_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:10:48.94787+00:00
 -- url     : https://prove2.me/theorems/47aa30fd-ced0-54af-bb4d-12620cabad48

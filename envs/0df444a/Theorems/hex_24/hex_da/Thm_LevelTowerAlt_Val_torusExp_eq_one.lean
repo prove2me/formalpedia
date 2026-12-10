@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_da.Thm_LevelTowerAlt_Val_torusExp_eq_one
 -- name    : LevelTowerAlt.Val.torusExp_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:10:53.866029+00:00
 -- url     : https://prove2.me/theorems/24dadf1c-d0e2-556b-b196-924e8444d38f

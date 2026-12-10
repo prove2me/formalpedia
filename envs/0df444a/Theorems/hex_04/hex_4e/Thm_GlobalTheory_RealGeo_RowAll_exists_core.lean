@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_4e.Thm_GlobalTheory_RealGeo_RowAll_exists_core
 -- name    : GlobalTheory.RealGeo.RowAll.exists_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:21:14.150485+00:00
 -- url     : https://prove2.me/theorems/044ef5b8-9bf4-5b33-85fa-0d54197817b1

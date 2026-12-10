@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_bb.Thm_MainStatements_WeightKernel_PArchZero_update_mem
 -- name    : MainStatements.WeightKernel.PArchZero.update_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:21:02.701273+00:00
 -- url     : https://prove2.me/theorems/fdbbba1e-e8db-5094-b405-a2b55f698d7b

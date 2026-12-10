@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2a.Thm_GlobalTheory_KExpLine_sub_mem_of_hasDerivAt
 -- name    : GlobalTheory.KExpLine.sub_mem_of_hasDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:40:20.902779+00:00
 -- url     : https://prove2.me/theorems/b72a09ea-dd3e-5156-9bfb-e10b01ad2556

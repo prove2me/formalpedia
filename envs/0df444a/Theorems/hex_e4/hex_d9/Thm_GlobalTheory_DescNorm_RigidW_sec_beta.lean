@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d9.Thm_GlobalTheory_DescNorm_RigidW_sec_beta
 -- name    : GlobalTheory.DescNorm.RigidW.sec_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:35:14.156034+00:00
 -- url     : https://prove2.me/theorems/e4d95663-8bc8-5360-8498-cf84c6be7710

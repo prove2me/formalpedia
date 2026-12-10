@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_4e.Thm_GlobalTheory_Obs_Axes_injective_of_section
 -- name    : GlobalTheory.Obs.Axes.injective_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:37:17.950101+00:00
 -- url     : https://prove2.me/theorems/484e2617-45ed-5bbf-a961-ed0052312bcb

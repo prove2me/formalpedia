@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_eb.Thm_GlobalTheory_Chain_IoLift_ioPair_onObjects
 -- name    : GlobalTheory.Chain.IoLift.ioPair_onObjects
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:40:26.798472+00:00
 -- url     : https://prove2.me/theorems/47eb390e-a636-5872-bcb0-f3851903e640

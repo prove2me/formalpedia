@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_9a.Thm_Formalism_L2_Ker_md_muAtT_mul
 -- name    : Formalism.L2.Ker.md_muAtT_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:04:52.020495+00:00
 -- url     : https://prove2.me/theorems/3d9a2c6d-363a-558d-aed3-12cd705db9ae

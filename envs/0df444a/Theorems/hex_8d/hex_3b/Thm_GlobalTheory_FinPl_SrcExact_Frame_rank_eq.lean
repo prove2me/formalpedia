@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_3b.Thm_GlobalTheory_FinPl_SrcExact_Frame_rank_eq
 -- name    : GlobalTheory.FinPl.SrcExact.Frame.rank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:11:31.947759+00:00
 -- url     : https://prove2.me/theorems/8d3b69b6-76f3-5a9f-82c7-d56b5e93b589

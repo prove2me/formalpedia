@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_56.Thm_GlobalTheory_Proof_AbelianDeRhamFreeOfHodge_free_of
 -- name    : GlobalTheory.Proof.AbelianDeRhamFreeOfHodge.free_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:15:26.695483+00:00
 -- url     : https://prove2.me/theorems/ab56e19b-0f75-5171-bae7-98c3df630731

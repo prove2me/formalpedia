@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_85.Thm_GlobalTheory_T_symmetric_two_cocycle_sum_pow_mul
 -- name    : GlobalTheory.T.symmetric_two_cocycle_sum_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:19:45.907084+00:00
 -- url     : https://prove2.me/theorems/058526df-ba82-51a9-a28a-fbd582e32aaf

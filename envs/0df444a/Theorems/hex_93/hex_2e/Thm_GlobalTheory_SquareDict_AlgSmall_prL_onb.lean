@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_2e.Thm_GlobalTheory_SquareDict_AlgSmall_prL_onb
 -- name    : GlobalTheory.SquareDict.AlgSmall.prL_onb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:22:31.108077+00:00
 -- url     : https://prove2.me/theorems/932e0c4b-e0a7-5000-8f44-6c36bd6181e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_5d.Thm_GlobalTheory_TwistFlat_cmpInv_fst
 -- name    : GlobalTheory.TwistFlat.cmpInv_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:30:55.141192+00:00
 -- url     : https://prove2.me/theorems/f25dec28-9283-5b0d-adda-7007093ef8c4

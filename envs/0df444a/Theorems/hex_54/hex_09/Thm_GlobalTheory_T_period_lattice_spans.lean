@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_09.Thm_GlobalTheory_T_period_lattice_spans
 -- name    : GlobalTheory.T.period_lattice_spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:44:11.288367+00:00
 -- url     : https://prove2.me/theorems/5409dd26-f9e5-582c-b6f1-c049d99583f0

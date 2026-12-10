@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e6.Thm_GlobalTheory_Obs_sig_inj_of_flat
 -- name    : GlobalTheory.Obs.sig_inj_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:50:17.576482+00:00
 -- url     : https://prove2.me/theorems/8ce6295c-ac53-5747-a2b4-ee5e788ddd6f

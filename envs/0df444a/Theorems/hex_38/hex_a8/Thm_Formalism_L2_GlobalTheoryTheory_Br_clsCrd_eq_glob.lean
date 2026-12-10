@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a8.Thm_Formalism_L2_GlobalTheoryTheory_Br_clsCrd_eq_glob
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.clsCrd_eq_glob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:41:54.551542+00:00
 -- url     : https://prove2.me/theorems/38a885fd-4a65-5bd2-8f55-dd7d31fb29a4

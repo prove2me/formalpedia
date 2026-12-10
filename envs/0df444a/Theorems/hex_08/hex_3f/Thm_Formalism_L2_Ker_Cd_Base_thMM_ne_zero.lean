@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_3f.Thm_Formalism_L2_Ker_Cd_Base_thMM_ne_zero
 -- name    : Formalism.L2.Ker.Cd.Base.thMM_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:50:04.576104+00:00
 -- url     : https://prove2.me/theorems/083fe883-90d2-5019-9803-396e7b313622

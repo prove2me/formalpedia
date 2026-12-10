@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b4.Thm_GlobalTheory_T_exists_tensorSquare_equiv_fibreSquare_sections
 -- name    : GlobalTheory.T.exists_tensorSquare_equiv_fibreSquare_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:27:46.066068+00:00
 -- url     : https://prove2.me/theorems/3ab441f6-7f9f-51cf-8e2c-3276935632e1

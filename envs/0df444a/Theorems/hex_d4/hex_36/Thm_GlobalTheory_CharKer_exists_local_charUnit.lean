@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_36.Thm_GlobalTheory_CharKer_exists_local_charUnit
 -- name    : GlobalTheory.CharKer.exists_local_charUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:41:40.061729+00:00
 -- url     : https://prove2.me/theorems/d43691a6-93a2-5755-9c3b-fac311f6266c

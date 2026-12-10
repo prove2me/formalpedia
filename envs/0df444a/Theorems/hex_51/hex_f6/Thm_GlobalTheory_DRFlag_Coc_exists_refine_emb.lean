@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_f6.Thm_GlobalTheory_DRFlag_Coc_exists_refine_emb
 -- name    : GlobalTheory.DRFlag.Coc.exists_refine_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:14:21.768417+00:00
 -- url     : https://prove2.me/theorems/51f658ac-eaf3-5f7c-9b8d-aefbd99e3661

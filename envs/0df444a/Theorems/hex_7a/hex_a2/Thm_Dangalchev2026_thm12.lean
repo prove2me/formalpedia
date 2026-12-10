@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a2.Thm_Dangalchev2026_thm12
 -- name    : Dangalchev2026.thm12
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:39:07.254514+00:00
 -- url     : https://prove2.me/theorems/7aa2f91e-1642-53b3-9f9b-3de2aa0e54a5

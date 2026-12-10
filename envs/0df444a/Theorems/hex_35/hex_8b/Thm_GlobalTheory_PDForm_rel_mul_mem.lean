@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8b.Thm_GlobalTheory_PDForm_rel_mul_mem
 -- name    : GlobalTheory.PDForm.rel_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:13:43.883573+00:00
 -- url     : https://prove2.me/theorems/358b01cc-9fce-5c59-b564-87c18ed42bc2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d4.Thm_GlobalTheory_CapelliLink_dvd_of_smul_eq_zero
 -- name    : GlobalTheory.CapelliLink.dvd_of_smul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:00:28.489188+00:00
 -- url     : https://prove2.me/theorems/0bd436b0-2620-5688-bf51-61f903041ec8

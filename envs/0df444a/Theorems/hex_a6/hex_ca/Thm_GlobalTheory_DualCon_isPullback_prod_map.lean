@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ca.Thm_GlobalTheory_DualCon_isPullback_prod_map
 -- name    : GlobalTheory.DualCon.isPullback_prod_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:07:16.004869+00:00
 -- url     : https://prove2.me/theorems/a6ca390d-4c7f-5a64-b09f-8a9c9e90906b

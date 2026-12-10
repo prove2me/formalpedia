@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f9.Thm_Formalism_MainNotions_LetterSubstitution_liftMon_phExp
 -- name    : Formalism.MainNotions.LetterSubstitution.liftMon_phExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:47:19.33248+00:00
 -- url     : https://prove2.me/theorems/31f935c8-3d92-506e-917a-54cef505a4ff

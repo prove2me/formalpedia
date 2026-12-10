@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_51.Thm_GlobalTheory_HeisTranslSum_half_duality
 -- name    : GlobalTheory.HeisTranslSum.half_duality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:06:08.15291+00:00
 -- url     : https://prove2.me/theorems/9e51187b-96ef-5102-a0f4-6a28b7865aa1

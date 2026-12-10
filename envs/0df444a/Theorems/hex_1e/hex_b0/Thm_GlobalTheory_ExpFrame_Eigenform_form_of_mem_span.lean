@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b0.Thm_GlobalTheory_ExpFrame_Eigenform_form_of_mem_span
 -- name    : GlobalTheory.ExpFrame.Eigenform.form_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:13:06.431471+00:00
 -- url     : https://prove2.me/theorems/1eb0f19f-79d0-5a6b-90bc-a3bc153f7ed4

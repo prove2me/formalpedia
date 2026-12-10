@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_be.Thm_GlobalTheory_DegVal_exists_realValuation_of_discreteValuationSubring
 -- name    : GlobalTheory.DegVal.exists_realValuation_of_discreteValuationSubring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:14:38.883926+00:00
 -- url     : https://prove2.me/theorems/55be57aa-8a1e-5fba-ac06-b9b51dc68881

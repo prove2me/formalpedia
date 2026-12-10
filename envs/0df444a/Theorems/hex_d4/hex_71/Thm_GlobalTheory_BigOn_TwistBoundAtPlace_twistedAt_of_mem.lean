@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_71.Thm_GlobalTheory_BigOn_TwistBoundAtPlace_twistedAt_of_mem
 -- name    : GlobalTheory.BigOn.TwistBoundAtPlace.twistedAt_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:44:37.112066+00:00
 -- url     : https://prove2.me/theorems/d4713d6f-c703-55c6-88ca-e26d25443d64

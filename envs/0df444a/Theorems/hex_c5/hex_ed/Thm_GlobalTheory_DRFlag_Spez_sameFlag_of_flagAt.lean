@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ed.Thm_GlobalTheory_DRFlag_Spez_sameFlag_of_flagAt
 -- name    : GlobalTheory.DRFlag.Spez.sameFlag_of_flagAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:37:30.33219+00:00
 -- url     : https://prove2.me/theorems/c5ed586a-079f-523e-bcfd-a97e24f4f418

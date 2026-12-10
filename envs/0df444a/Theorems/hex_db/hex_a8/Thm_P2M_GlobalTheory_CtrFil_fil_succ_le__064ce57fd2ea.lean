@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a8.Thm_P2M_GlobalTheory_CtrFil_fil_succ_le__064ce57fd2ea
 -- name    : P2M_GlobalTheory_CtrFil_fil_succ_le__064ce57fd2ea
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:28:54.055847+00:00
 -- url     : https://prove2.me/theorems/dba862af-280b-5812-9f45-382d7dd05d63

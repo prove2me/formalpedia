@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e1.Thm_GlobalTheory_EvalAbs_measurable_maj
 -- name    : GlobalTheory.EvalAbs.measurable_maj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:34:48.16969+00:00
 -- url     : https://prove2.me/theorems/fce1b34f-e472-58d9-8bd0-9e38b444f768

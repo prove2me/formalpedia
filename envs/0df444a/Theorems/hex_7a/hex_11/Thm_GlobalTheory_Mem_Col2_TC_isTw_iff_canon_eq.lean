@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_11.Thm_GlobalTheory_Mem_Col2_TC_isTw_iff_canon_eq
 -- name    : GlobalTheory.Mem.Col2.TC.isTw_iff_canon_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:43:20.27536+00:00
 -- url     : https://prove2.me/theorems/7a118541-d938-50a9-ae9a-eeb3d00b78bb

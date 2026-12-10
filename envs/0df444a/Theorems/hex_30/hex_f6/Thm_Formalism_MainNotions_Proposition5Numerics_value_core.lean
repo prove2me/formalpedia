@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f6.Thm_Formalism_MainNotions_Proposition5Numerics_value_core
 -- name    : Formalism.MainNotions.Proposition5Numerics.value_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:31:35.91469+00:00
 -- url     : https://prove2.me/theorems/30f657b2-fe47-5d74-beb4-a7b86dabba08

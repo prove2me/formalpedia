@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_9b.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_Leaf2Aux_Pair_continuous_supP
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Pair.continuous_supP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:34:17.664473+00:00
 -- url     : https://prove2.me/theorems/689b63c3-0d44-5e20-b327-48c0950c3396

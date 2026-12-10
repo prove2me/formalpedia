@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_b0.Thm_GlobalTheory_PDForm_Inhab_rel_dual_ne_bot
 -- name    : GlobalTheory.PDForm.Inhab.rel_dual_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:26:39.56885+00:00
 -- url     : https://prove2.me/theorems/ceb04590-54ff-57e1-aada-4a5a56466844

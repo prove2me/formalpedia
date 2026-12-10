@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_05.Thm_GlobalTheory_TwistFinPart_eq_one_of_finPart_eq_one
 -- name    : GlobalTheory.TwistFinPart.eq_one_of_finPart_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:22:36.178478+00:00
 -- url     : https://prove2.me/theorems/0305f40a-7bc6-5f5f-a08c-32be151eb9c4

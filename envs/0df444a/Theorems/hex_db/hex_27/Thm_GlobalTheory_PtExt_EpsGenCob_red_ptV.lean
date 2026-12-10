@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_27.Thm_GlobalTheory_PtExt_EpsGenCob_red_ptV
 -- name    : GlobalTheory.PtExt.EpsGenCob.red_ptV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:43:59.631574+00:00
 -- url     : https://prove2.me/theorems/db276831-4533-5e88-9052-ece170e9f658

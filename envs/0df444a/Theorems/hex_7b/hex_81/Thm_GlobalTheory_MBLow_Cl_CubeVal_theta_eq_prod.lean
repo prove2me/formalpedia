@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_81.Thm_GlobalTheory_MBLow_Cl_CubeVal_theta_eq_prod
 -- name    : GlobalTheory.MBLow.Cl.CubeVal.theta_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:05:08.963087+00:00
 -- url     : https://prove2.me/theorems/7b8156d3-aacf-5c30-abe9-16d25b98bd1b

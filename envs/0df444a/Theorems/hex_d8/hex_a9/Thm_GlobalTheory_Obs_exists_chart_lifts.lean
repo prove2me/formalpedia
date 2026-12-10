@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a9.Thm_GlobalTheory_Obs_exists_chart_lifts
 -- name    : GlobalTheory.Obs.exists_chart_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:12:47.212883+00:00
 -- url     : https://prove2.me/theorems/d8a91dd5-f683-54b8-8992-c04a34dc8f97

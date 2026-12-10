@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_26.Thm_GlobalTheory_T_isotropicUnipotentRadical_covered_by_levi_conjugates
 -- name    : GlobalTheory.T.isotropicUnipotentRadical_covered_by_levi_conjugates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:33:34.11993+00:00
 -- url     : https://prove2.me/theorems/9226ef6d-ef3a-5b56-9356-4c6a8a12ec3a

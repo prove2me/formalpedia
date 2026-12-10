@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_2e.Thm_GlobalTheory_FockDiag_tens_inj
 -- name    : GlobalTheory.FockDiag.tens_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:47:39.893433+00:00
 -- url     : https://prove2.me/theorems/7d2e20a2-1d1b-570c-984f-11e48d7a438b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_97.Thm_GlobalTheory_ExpFrame_Eigenform_quot_ker_stable
 -- name    : GlobalTheory.ExpFrame.Eigenform.quot_ker_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:06:11.78256+00:00
 -- url     : https://prove2.me/theorems/759731f6-9d5c-5fa4-91a1-1fb8aa814a9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e6.Thm_GlobalTheory_T_config_b_eigen_stabilizer_integral
 -- name    : GlobalTheory.T.config_b_eigen_stabilizer_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:49:05.898652+00:00
 -- url     : https://prove2.me/theorems/9ce6e999-d3e1-5462-8195-babd97cded79

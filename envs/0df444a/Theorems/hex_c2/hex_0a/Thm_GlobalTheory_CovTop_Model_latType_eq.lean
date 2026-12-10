@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_0a.Thm_GlobalTheory_CovTop_Model_latType_eq
 -- name    : GlobalTheory.CovTop.Model.latType_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:14:48.094956+00:00
 -- url     : https://prove2.me/theorems/c20ae1f7-a620-58bc-ba63-80c776f293d1

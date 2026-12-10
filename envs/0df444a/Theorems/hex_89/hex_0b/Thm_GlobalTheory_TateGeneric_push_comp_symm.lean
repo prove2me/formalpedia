@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_0b.Thm_GlobalTheory_TateGeneric_push_comp_symm
 -- name    : GlobalTheory.TateGeneric.push_comp_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:14:22.089158+00:00
 -- url     : https://prove2.me/theorems/890b6e30-7904-597b-87fe-07b8887b8883

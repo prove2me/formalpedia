@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ba.Thm_GlobalTheory_T_unfoldedTerm_basePoint_eq_flatMap_pairing
 -- name    : GlobalTheory.T.unfoldedTerm_basePoint_eq_flatMap_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:47:17.562613+00:00
 -- url     : https://prove2.me/theorems/3ebac13c-c4c7-5700-ab14-40fbf3962288

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b0.Thm_GlobalTheory_DRFlag_StepLift_exists_int_frame
 -- name    : GlobalTheory.DRFlag.StepLift.exists_int_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:48:03.73247+00:00
 -- url     : https://prove2.me/theorems/ddb0c671-ce42-558c-9cc5-d2c14f6f7e95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_eb.Thm_GlobalTheory_Unf_transv_trivial_after_Nfix
 -- name    : GlobalTheory.Unf.transv_trivial_after_Nfix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:34:28.37787+00:00
 -- url     : https://prove2.me/theorems/5deb8c93-52b0-5a99-8bd7-d7ee7006e762

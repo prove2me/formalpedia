@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_9b.Thm_GlobalTheory_PinchLift_lift_section_of_closedImm
 -- name    : GlobalTheory.PinchLift.lift_section_of_closedImm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:09:47.621288+00:00
 -- url     : https://prove2.me/theorems/b99b33f3-4a5e-55e3-9876-d71e0150f02f

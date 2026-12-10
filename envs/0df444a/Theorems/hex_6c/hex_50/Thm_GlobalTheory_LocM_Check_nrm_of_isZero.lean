@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_50.Thm_GlobalTheory_LocM_Check_nrm_of_isZero
 -- name    : GlobalTheory.LocM.Check.nrm_of_isZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:48:28.50567+00:00
 -- url     : https://prove2.me/theorems/6c500be8-d2ac-5329-a41d-b087249f173c

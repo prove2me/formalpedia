@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_14.Thm_GlobalTheory_CompanionTheory_RigDesc_isPullback_snd_lift_fst_snd_comp
 -- name    : GlobalTheory.CompanionTheory.RigDesc.isPullback_snd_lift_fst_snd_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:32:32.192908+00:00
 -- url     : https://prove2.me/theorems/091491f6-8bfe-5d96-8a72-ef02872763d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e4.Thm_GlobalTheory_Unf_FB_BesselIntegrand_handFB_smul_om
 -- name    : GlobalTheory.Unf.FB.BesselIntegrand.handFB_smul_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:14:30.75072+00:00
 -- url     : https://prove2.me/theorems/4ee4a076-d12c-5760-81d1-4d50300a9002

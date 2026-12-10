@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_64.Thm_GlobalTheory_PDForm_Pr_lineModFour_ideal
 -- name    : GlobalTheory.PDForm.Pr.lineModFour_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:22:51.069177+00:00
 -- url     : https://prove2.me/theorems/a5640741-9d69-5472-8a50-6b2c97dfdff6

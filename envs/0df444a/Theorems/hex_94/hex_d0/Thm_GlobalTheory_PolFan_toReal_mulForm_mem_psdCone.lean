@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_d0.Thm_GlobalTheory_PolFan_toReal_mulForm_mem_psdCone
 -- name    : GlobalTheory.PolFan.toReal_mulForm_mem_psdCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:23:50.456522+00:00
 -- url     : https://prove2.me/theorems/94d03685-46c0-5707-a661-1f70236cf34d

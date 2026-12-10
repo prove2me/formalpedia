@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_21.Thm_Formalism_L2_GlobalTheoryTheory_Br_locDual
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.locDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:39:42.976224+00:00
 -- url     : https://prove2.me/theorems/86213243-a73f-5394-a985-7816c4326056

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_55.Thm_GlobalTheory_T_familyMember_tangentValue_eq_firstJet
 -- name    : GlobalTheory.T.familyMember_tangentValue_eq_firstJet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:16:16.041738+00:00
 -- url     : https://prove2.me/theorems/1155c0d5-9293-5309-be69-12e4736378dd

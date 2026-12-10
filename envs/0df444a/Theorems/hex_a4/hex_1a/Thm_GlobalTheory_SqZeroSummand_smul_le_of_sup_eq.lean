@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_1a.Thm_GlobalTheory_SqZeroSummand_smul_le_of_sup_eq
 -- name    : GlobalTheory.SqZeroSummand.smul_le_of_sup_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:17:51.918975+00:00
 -- url     : https://prove2.me/theorems/a41ab22c-3f6b-56ef-aab8-ccd062132a59

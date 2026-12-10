@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_a8.Thm_GlobalTheory_PtExt_isCoc_cocOf
 -- name    : GlobalTheory.PtExt.isCoc_cocOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:24:25.980549+00:00
 -- url     : https://prove2.me/theorems/ffa88fcb-babd-55a0-b693-b4b0aac1751f

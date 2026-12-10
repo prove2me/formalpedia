@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_25.Thm_GlobalTheory_T_torusExtensionTangent_pullback_complexDualNumbers
 -- name    : GlobalTheory.T.torusExtensionTangent_pullback_complexDualNumbers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:17:05.926934+00:00
 -- url     : https://prove2.me/theorems/242526bd-d815-57bc-a48c-b9d33806eb79

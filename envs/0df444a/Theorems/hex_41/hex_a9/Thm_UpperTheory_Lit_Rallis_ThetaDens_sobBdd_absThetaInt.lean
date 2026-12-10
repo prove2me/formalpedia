@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a9.Thm_UpperTheory_Lit_Rallis_ThetaDens_sobBdd_absThetaInt
 -- name    : UpperTheory.Lit.Rallis.ThetaDens.sobBdd_absThetaInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:51:29.127352+00:00
 -- url     : https://prove2.me/theorems/41a9047e-118f-5488-9378-26492e8a5e74

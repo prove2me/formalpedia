@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_01.Thm_GlobalTheory_T_weil_schwartz_parabolic_equivariant
 -- name    : GlobalTheory.T.weil_schwartz_parabolic_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:19:29.805125+00:00
 -- url     : https://prove2.me/theorems/da01394d-a42e-531d-9630-768cd0fb4bd4

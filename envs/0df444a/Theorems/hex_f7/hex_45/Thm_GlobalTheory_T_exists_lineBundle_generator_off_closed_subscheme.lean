@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_45.Thm_GlobalTheory_T_exists_lineBundle_generator_off_closed_subscheme
 -- name    : GlobalTheory.T.exists_lineBundle_generator_off_closed_subscheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:14:22.716538+00:00
 -- url     : https://prove2.me/theorems/f7450aa6-dfd4-5dfe-8286-2f659e32a687

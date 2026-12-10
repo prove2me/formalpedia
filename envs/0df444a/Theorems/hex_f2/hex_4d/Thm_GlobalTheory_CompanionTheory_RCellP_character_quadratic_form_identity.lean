@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_4d.Thm_GlobalTheory_CompanionTheory_RCellP_character_quadratic_form_identity
 -- name    : GlobalTheory.CompanionTheory.RCellP.character_quadratic_form_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:41:20.942211+00:00
 -- url     : https://prove2.me/theorems/f24d96e0-88d2-5c44-9d4a-9ee8ae0c953b

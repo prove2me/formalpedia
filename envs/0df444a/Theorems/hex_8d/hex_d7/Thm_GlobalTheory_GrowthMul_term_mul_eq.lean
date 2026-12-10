@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d7.Thm_GlobalTheory_GrowthMul_term_mul_eq
 -- name    : GlobalTheory.GrowthMul.term_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:20:48.026428+00:00
 -- url     : https://prove2.me/theorems/8dd7005a-2278-5967-b540-af4abd9e0545

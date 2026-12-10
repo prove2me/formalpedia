@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_32.Thm_GlobalTheory_GlobalLocalRange_mem_range_generic
 -- name    : GlobalTheory.GlobalLocalRange.mem_range_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:08:10.517978+00:00
 -- url     : https://prove2.me/theorems/6232cf83-afc8-588a-8c29-5d981447d172

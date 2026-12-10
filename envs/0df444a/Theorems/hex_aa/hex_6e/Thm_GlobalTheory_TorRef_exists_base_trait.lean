@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_6e.Thm_GlobalTheory_TorRef_exists_base_trait
 -- name    : GlobalTheory.TorRef.exists_base_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:19:45.70429+00:00
 -- url     : https://prove2.me/theorems/aa6eb097-5d93-51cf-90ac-76eef30faa4d

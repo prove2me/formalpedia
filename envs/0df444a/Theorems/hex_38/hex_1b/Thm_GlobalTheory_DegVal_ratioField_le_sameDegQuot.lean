@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_1b.Thm_GlobalTheory_DegVal_ratioField_le_sameDegQuot
 -- name    : GlobalTheory.DegVal.ratioField_le_sameDegQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:36:44.922862+00:00
 -- url     : https://prove2.me/theorems/381b5476-15f6-585b-ba86-1b6d419e54df

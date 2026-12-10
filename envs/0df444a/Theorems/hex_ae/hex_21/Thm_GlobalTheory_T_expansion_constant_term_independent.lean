@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_21.Thm_GlobalTheory_T_expansion_constant_term_independent
 -- name    : GlobalTheory.T.expansion_constant_term_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:32:04.146689+00:00
 -- url     : https://prove2.me/theorems/ae218885-6777-5b31-ac42-3cbf62fbe603

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_64.Thm_GlobalTheory_Unf_sum_term_bound
 -- name    : GlobalTheory.Unf.sum_term_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:34:11.16431+00:00
 -- url     : https://prove2.me/theorems/89647cd8-2f5f-5ee6-b87d-34b138e0efab

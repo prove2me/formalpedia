@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_46.Thm_GlobalTheory_ResidueFourier_dite_prod
 -- name    : GlobalTheory.ResidueFourier.dite_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:17:10.231752+00:00
 -- url     : https://prove2.me/theorems/2a46f0f6-8612-542e-a0c3-e2c03af3e10c

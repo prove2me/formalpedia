@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_39.Thm_GlobalTheory_T_adelicLift_classSum_all_tuples_chainless
 -- name    : GlobalTheory.T.adelicLift_classSum_all_tuples_chainless
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:30:14.601836+00:00
 -- url     : https://prove2.me/theorems/db39c893-ec55-5fc2-ac24-b9f908dcb724

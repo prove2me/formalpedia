@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_85.Thm_Formalism_MainNotions_LetterSubstitution_multideg_phExp
 -- name    : Formalism.MainNotions.LetterSubstitution.multideg_phExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:41:16.209761+00:00
 -- url     : https://prove2.me/theorems/41852834-e980-533b-9b75-87a7f8698541

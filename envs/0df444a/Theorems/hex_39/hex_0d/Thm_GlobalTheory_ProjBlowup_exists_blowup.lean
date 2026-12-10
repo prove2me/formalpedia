@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0d.Thm_GlobalTheory_ProjBlowup_exists_blowup
 -- name    : GlobalTheory.ProjBlowup.exists_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:23:19.796785+00:00
 -- url     : https://prove2.me/theorems/390d4384-df3c-5f0e-9ac0-228487c40acb

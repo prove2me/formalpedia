@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_45.Thm_GlobalTheory_CompanionTheory_DualUniv_exists_point_fibre
 -- name    : GlobalTheory.CompanionTheory.DualUniv.exists_point_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:00:50.230704+00:00
 -- url     : https://prove2.me/theorems/e545dd8a-9c95-5b03-92a9-a29a79df9510

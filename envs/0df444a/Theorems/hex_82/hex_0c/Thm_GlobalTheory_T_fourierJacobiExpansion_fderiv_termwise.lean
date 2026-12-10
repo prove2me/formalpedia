@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_0c.Thm_GlobalTheory_T_fourierJacobiExpansion_fderiv_termwise
 -- name    : GlobalTheory.T.fourierJacobiExpansion_fderiv_termwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:25:04.971082+00:00
 -- url     : https://prove2.me/theorems/820c42b6-281d-5a3a-9046-bc450bb2e530

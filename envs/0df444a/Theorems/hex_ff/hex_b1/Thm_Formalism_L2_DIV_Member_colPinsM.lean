@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b1.Thm_Formalism_L2_DIV_Member_colPinsM
 -- name    : Formalism.L2.DIV.Member.colPinsM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:10:45.201311+00:00
 -- url     : https://prove2.me/theorems/ffb1fa12-0721-50ba-b9b1-3450eb77ce90

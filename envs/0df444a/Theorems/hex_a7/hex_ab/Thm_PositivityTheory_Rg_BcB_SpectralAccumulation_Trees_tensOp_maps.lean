@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ab.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_tensOp_maps
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Trees.tensOp_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:09:06.71703+00:00
 -- url     : https://prove2.me/theorems/a7abcf72-34ea-530b-a1ec-41d2a883f428

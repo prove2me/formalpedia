@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_0e.Thm_Formalism_L2_Col_twTt_open
 -- name    : Formalism.L2.Col.twTt_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:39:25.966571+00:00
 -- url     : https://prove2.me/theorems/9a0e90d1-5418-5ff9-846c-c0c3dfe5fa18

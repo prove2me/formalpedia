@@ -5574,7 +5574,7 @@
 {"parent": "GlobalTheory.ConjNorm.det_dvd_det", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_LtChar", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConjNorm.det_dvd_det", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsUnramifiedPeriodAinfUnit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConjNorm.det_dvd_det", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjCongr", "via": ["solution", "statement"]}
-{"parent": "GeneralQPA.lemma_S5_23", "child": "GeneralQPA_GYD", "via": ["statement"]}
+{"parent": "GeneralQPA.lemma_S5_23", "child": "GeneralQPA_GYD", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k2616", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "QCatCVQC.theorem_17", "child": "QCatCVQC_RealEnc_Defs", "via": ["statement"]}
 {"parent": "GlobalTheory.FockInclK.line_one_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeakExponentialActionOnFockVectors", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_5a.Thm_GlobalTheory_CompanionTheory_CgMod_absA_det_ad_inv
 -- name    : GlobalTheory.CompanionTheory.CgMod.absA_det_ad_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:37:47.009955+00:00
 -- url     : https://prove2.me/theorems/bd5ab0eb-0d5b-559a-9831-5dd8c54a7777

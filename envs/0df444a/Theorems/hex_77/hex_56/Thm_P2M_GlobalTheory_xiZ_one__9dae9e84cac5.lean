@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_56.Thm_P2M_GlobalTheory_xiZ_one__9dae9e84cac5
 -- name    : P2M_GlobalTheory_xiZ_one__9dae9e84cac5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:11:19.483296+00:00
 -- url     : https://prove2.me/theorems/77562518-8445-5091-ad48-90b6063940c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_4b.Thm_Formalism_L2_GlobalTheoryTheory_Br_conj_step
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.conj_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:36:43.671858+00:00
 -- url     : https://prove2.me/theorems/8d4b4f18-408c-57ae-ae5f-09fd0a1e6d11

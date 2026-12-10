@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_86.Thm_GlobalTheory_LocM_Curve_exists_iso
 -- name    : GlobalTheory.LocM.Curve.exists_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:46:21.876029+00:00
 -- url     : https://prove2.me/theorems/63869dcb-8b74-5fd5-95d3-217ddc949a88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_df.Thm_GlobalTheory_CompanionTheory_IwaAd_trace_beta
 -- name    : GlobalTheory.CompanionTheory.IwaAd.trace_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:11:15.683098+00:00
 -- url     : https://prove2.me/theorems/82dff3f3-6dd4-567a-b02a-c07c8856edc5

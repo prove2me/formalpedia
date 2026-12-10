@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a4.Thm_GlobalTheory_TwistKerFinite_add_inv_eq_of_same
 -- name    : GlobalTheory.TwistKerFinite.add_inv_eq_of_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:25:21.338744+00:00
 -- url     : https://prove2.me/theorems/f1a4c904-087e-5d0d-9ad4-5fb833f1d061

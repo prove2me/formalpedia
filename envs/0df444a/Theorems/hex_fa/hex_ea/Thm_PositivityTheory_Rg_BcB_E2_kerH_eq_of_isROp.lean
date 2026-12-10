@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ea.Thm_PositivityTheory_Rg_BcB_E2_kerH_eq_of_isROp
 -- name    : PositivityTheory.Rg.BcB.E2.kerH_eq_of_isROp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:36:44.71556+00:00
 -- url     : https://prove2.me/theorems/faeac36a-95bb-52d4-80e1-c6e3f6e68fab

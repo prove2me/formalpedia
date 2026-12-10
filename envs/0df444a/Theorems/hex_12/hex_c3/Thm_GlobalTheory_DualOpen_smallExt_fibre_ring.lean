@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c3.Thm_GlobalTheory_DualOpen_smallExt_fibre_ring
 -- name    : GlobalTheory.DualOpen.smallExt_fibre_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:29:00.454965+00:00
 -- url     : https://prove2.me/theorems/12c33319-0276-5a7c-a4f8-c799fe5be073

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b4.Thm_UpperTheory_Lit_Rallis_T_weighted_integral_mem_span_of_finiteDimensional_orbit
 -- name    : UpperTheory.Lit.Rallis.T.weighted_integral_mem_span_of_finiteDimensional_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:36:06.085972+00:00
 -- url     : https://prove2.me/theorems/34b4190a-cc2d-5330-a791-1c8e4a2fd84f

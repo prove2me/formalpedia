@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_45.Thm_GlobalTheory_MBLow_BaseChRig_valR_powIso
 -- name    : GlobalTheory.MBLow.BaseChRig.valR_powIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:06:00.48962+00:00
 -- url     : https://prove2.me/theorems/ce452217-9e6a-517b-86a0-4f0a4317863e

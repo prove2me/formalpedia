@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_dc.Thm_GlobalTheory_T_diamondOperator_hermitian_side_levelPrime
 -- name    : GlobalTheory.T.diamondOperator_hermitian_side_levelPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:16:42.66541+00:00
 -- url     : https://prove2.me/theorems/e1dced60-7928-53f6-a66b-a4bcb9af6c40

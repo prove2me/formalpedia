@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_42.Thm_GlobalTheory_CompanionTheory_CgMod_lr_herm_symm
 -- name    : GlobalTheory.CompanionTheory.CgMod.lr_herm_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:30:25.822117+00:00
 -- url     : https://prove2.me/theorems/8e42900c-36ef-5031-837e-fafa8e0231d7

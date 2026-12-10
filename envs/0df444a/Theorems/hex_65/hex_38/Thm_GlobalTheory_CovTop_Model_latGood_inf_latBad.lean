@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_38.Thm_GlobalTheory_CovTop_Model_latGood_inf_latBad
 -- name    : GlobalTheory.CovTop.Model.latGood_inf_latBad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:15:08.443617+00:00
 -- url     : https://prove2.me/theorems/65386f70-2bd5-59ca-b0ec-25ea9675550a

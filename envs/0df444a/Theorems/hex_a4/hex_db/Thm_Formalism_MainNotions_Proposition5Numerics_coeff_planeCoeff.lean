@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_db.Thm_Formalism_MainNotions_Proposition5Numerics_coeff_planeCoeff
 -- name    : Formalism.MainNotions.Proposition5Numerics.coeff_planeCoeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:28:00.486451+00:00
 -- url     : https://prove2.me/theorems/a4db6a8f-ae56-5bf9-bfd5-c18fd4f01752

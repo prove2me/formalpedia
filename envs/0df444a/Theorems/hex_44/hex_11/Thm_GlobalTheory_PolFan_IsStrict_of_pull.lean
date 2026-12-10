@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_11.Thm_GlobalTheory_PolFan_IsStrict_of_pull
 -- name    : GlobalTheory.PolFan.IsStrict.of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:43:10.148154+00:00
 -- url     : https://prove2.me/theorems/4411d7c6-4b9e-5c32-aa38-aba6d87fbefd

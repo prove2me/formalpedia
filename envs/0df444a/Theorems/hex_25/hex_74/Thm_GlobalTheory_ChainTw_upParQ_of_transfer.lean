@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_74.Thm_GlobalTheory_ChainTw_upParQ_of_transfer
 -- name    : GlobalTheory.ChainTw.upParQ_of_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:14:30.760786+00:00
 -- url     : https://prove2.me/theorems/2574921e-cab6-5a7c-b1cb-21367c271bc5

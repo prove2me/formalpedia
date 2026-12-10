@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ed.Thm_GlobalTheory_TanLinComb_dg_prod
 -- name    : GlobalTheory.TanLinComb.dg_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:39:06.649593+00:00
 -- url     : https://prove2.me/theorems/3eed1adf-f348-540d-a7e6-1af9615c334d

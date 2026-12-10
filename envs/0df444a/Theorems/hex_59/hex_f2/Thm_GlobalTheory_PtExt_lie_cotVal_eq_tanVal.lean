@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f2.Thm_GlobalTheory_PtExt_lie_cotVal_eq_tanVal
 -- name    : GlobalTheory.PtExt.lie_cotVal_eq_tanVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:38:22.046396+00:00
 -- url     : https://prove2.me/theorems/59f29e63-a673-5995-8591-69837192f46f

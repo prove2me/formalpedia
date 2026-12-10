@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_24.Thm_GlobalTheory_LieMetConj_exists_conj_family
 -- name    : GlobalTheory.LieMetConj.exists_conj_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:17:47.627677+00:00
 -- url     : https://prove2.me/theorems/3b24777b-12ed-50b0-8322-c16b3a582b34

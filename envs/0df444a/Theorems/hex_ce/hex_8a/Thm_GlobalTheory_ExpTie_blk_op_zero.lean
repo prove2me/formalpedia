@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_8a.Thm_GlobalTheory_ExpTie_blk_op_zero
 -- name    : GlobalTheory.ExpTie.blk_op_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:25:40.478494+00:00
 -- url     : https://prove2.me/theorems/ce8a7c53-d901-5fd3-a1f3-33f6bee96317

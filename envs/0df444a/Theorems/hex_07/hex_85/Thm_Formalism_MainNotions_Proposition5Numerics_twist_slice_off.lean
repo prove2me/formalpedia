@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_85.Thm_Formalism_MainNotions_Proposition5Numerics_twist_slice_off
 -- name    : Formalism.MainNotions.Proposition5Numerics.twist_slice_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:54:15.864303+00:00
 -- url     : https://prove2.me/theorems/07856c9c-9c48-5088-9004-65454fe02525

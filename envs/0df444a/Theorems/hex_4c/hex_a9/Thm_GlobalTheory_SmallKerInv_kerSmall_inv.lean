@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a9.Thm_GlobalTheory_SmallKerInv_kerSmall_inv
 -- name    : GlobalTheory.SmallKerInv.kerSmall_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:46:18.634177+00:00
 -- url     : https://prove2.me/theorems/4ca9423d-3560-5321-8de0-08a225e225d6

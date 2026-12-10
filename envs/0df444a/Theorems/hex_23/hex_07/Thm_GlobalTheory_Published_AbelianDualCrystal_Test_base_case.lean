@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_07.Thm_GlobalTheory_Published_AbelianDualCrystal_Test_base_case
 -- name    : GlobalTheory.Published.AbelianDualCrystal.Test.base_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:32:31.481677+00:00
 -- url     : https://prove2.me/theorems/2307a679-02ce-59b1-b855-6dac696a8d42

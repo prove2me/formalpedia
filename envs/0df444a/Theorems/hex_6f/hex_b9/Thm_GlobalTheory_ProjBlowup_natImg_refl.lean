@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b9.Thm_GlobalTheory_ProjBlowup_natImg_refl
 -- name    : GlobalTheory.ProjBlowup.natImg_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:23:50.601325+00:00
 -- url     : https://prove2.me/theorems/6fb91001-bfd2-5ed7-8500-339f07d357ae

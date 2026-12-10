@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_53.Thm_GlobalTheory_KerTypeVec_typeVec_fixed
 -- name    : GlobalTheory.KerTypeVec.typeVec_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:30:18.793895+00:00
 -- url     : https://prove2.me/theorems/cf531c67-8ad2-5ae5-9e02-d7d73820e788

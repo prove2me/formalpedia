@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f8.Thm_GenSort_corollary_3_7
 -- name    : GenSort.corollary_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T03:30:17.421461+00:00
 -- url     : https://prove2.me/theorems/14f84da1-eb3b-4392-9a1d-4455170c61ef

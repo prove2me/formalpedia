@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d7.Thm_GlobalTheory_CechDR_SemiHom_exists_mDR_eq
 -- name    : GlobalTheory.CechDR.SemiHom.exists_mDR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:40:19.282315+00:00
 -- url     : https://prove2.me/theorems/67d75bfd-aeef-5771-8189-7c2395d9856b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_50.Thm_GlobalTheory_NabBC_map_smul_int
 -- name    : GlobalTheory.NabBC.map_smul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:43:43.06071+00:00
 -- url     : https://prove2.me/theorems/be506b3b-3765-5b36-8551-486589c1d950

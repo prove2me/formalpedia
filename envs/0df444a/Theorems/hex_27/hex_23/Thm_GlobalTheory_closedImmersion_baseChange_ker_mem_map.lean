@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_23.Thm_GlobalTheory_closedImmersion_baseChange_ker_mem_map
 -- name    : GlobalTheory.closedImmersion_baseChange_ker_mem_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:23:45.113158+00:00
 -- url     : https://prove2.me/theorems/2723d50c-c67b-53ac-b517-5fa6a06caa4e

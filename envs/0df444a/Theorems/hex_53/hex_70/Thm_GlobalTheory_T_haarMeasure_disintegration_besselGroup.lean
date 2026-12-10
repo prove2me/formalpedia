@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_70.Thm_GlobalTheory_T_haarMeasure_disintegration_besselGroup
 -- name    : GlobalTheory.T.haarMeasure_disintegration_besselGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:35:45.137342+00:00
 -- url     : https://prove2.me/theorems/5370c74e-9f33-5d39-bcc0-08ff42a67458

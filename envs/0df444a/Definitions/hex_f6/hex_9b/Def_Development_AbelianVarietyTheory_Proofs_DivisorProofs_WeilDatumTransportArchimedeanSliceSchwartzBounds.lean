@@ -1,0 +1,38 @@
+-- Prove2me | Definitions.hex_f6.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilDatumTransportArchimedeanSliceSchwartzBounds
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilDatumTransportArchimedeanSliceSchwartzBounds
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-12-10T11:05:14.166284+00:00
+-- url     : https://prove2.me/theorems/f69b7ec2-eeed-5dca-b4a3-9f3a595b728a
+-- title:
+--   Weil Datum Transport Archimedean Slice Schwartz Bounds
+-- statement:
+--   Definitions and structural lemmas for Weil Datum Transport Archimedean Slice Schwartz Bounds, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WeilDatumTransportArchimedeanSliceSchwartzBounds.lean
+
+import Mathlib
+import Definitions.hex_24.hex_b3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTransportF
+import Definitions.hex_ac.hex_3f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsContOnOfLocal
+import Definitions.hex_fc.hex_42.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TransportedWeilDatumCMPreservesSchwartzHeisenberStatement
+import Definitions.hex_44.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchwartzSeminormL2BoundStatement
+import Definitions.hex_51.hex_19.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilTransportArchimedeanSliceSobolevBounds
+import Definitions.hex_18.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLocalFiniteDimensionalFinitePartsWeilTransStatement
+import Definitions.hex_8b.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsUnitaryOnWeilDatumTransportAdelicSchwartzStatement
+import Definitions.hex_78.hex_78.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsStandardArchimedeanAddCharOfIsStandardTraceAdeStatement
+import Definitions.hex_47.hex_12.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilRepresentationL2IsometryStatement
+import Definitions.hex_a8.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilRepresentationDarbouxCoordinatesStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct Matrix
+open NumberField IsDedekindDomain Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels
+open scoped Classical
+
+

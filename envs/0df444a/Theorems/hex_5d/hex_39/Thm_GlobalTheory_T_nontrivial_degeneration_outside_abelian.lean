@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_39.Thm_GlobalTheory_T_nontrivial_degeneration_outside_abelian
 -- name    : GlobalTheory.T.nontrivial_degeneration_outside_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:17:48.432458+00:00
 -- url     : https://prove2.me/theorems/5d39ff7d-b8bb-5b58-9fe7-08635889a834

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9e.Thm_GlobalTheory_T_automorphicForm_eq_own_realLieSmoothing
 -- name    : GlobalTheory.T.automorphicForm_eq_own_realLieSmoothing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:18:14.067059+00:00
 -- url     : https://prove2.me/theorems/e99eead5-acac-55ac-8d72-d87d6d825f92

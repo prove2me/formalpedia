@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ce.Thm_GlobalTheory_nef_big_of_cls_eq_smul_add_smul
 -- name    : GlobalTheory.nef_big_of_cls_eq_smul_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:45:05.070411+00:00
 -- url     : https://prove2.me/theorems/b0ce7d18-31c5-580e-ad29-4035f7795d8b

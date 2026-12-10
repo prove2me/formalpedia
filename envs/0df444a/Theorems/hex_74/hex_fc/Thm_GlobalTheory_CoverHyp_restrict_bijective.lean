@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_fc.Thm_GlobalTheory_CoverHyp_restrict_bijective
 -- name    : GlobalTheory.CoverHyp.restrict_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:12:27.074212+00:00
 -- url     : https://prove2.me/theorems/74fc2b90-36e7-52f3-82db-88cee1fe97ee

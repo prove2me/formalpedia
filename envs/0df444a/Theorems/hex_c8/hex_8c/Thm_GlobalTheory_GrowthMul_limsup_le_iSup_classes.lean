@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_8c.Thm_GlobalTheory_GrowthMul_limsup_le_iSup_classes
 -- name    : GlobalTheory.GrowthMul.limsup_le_iSup_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:10:27.603557+00:00
 -- url     : https://prove2.me/theorems/c88cd97a-9bdd-5c38-b409-0eec9f0616e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3e.Thm_Formalism_MainNotions_Proposition5Numerics_coeff_diagK
 -- name    : Formalism.MainNotions.Proposition5Numerics.coeff_diagK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:25:58.592284+00:00
 -- url     : https://prove2.me/theorems/603e1e5f-a4e6-5158-940a-6e25a13e715e

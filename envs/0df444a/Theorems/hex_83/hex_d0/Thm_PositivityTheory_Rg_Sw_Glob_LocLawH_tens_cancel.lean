@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d0.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_tens_cancel
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.tens_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:13:15.669221+00:00
 -- url     : https://prove2.me/theorems/83d0d20f-f433-51e7-96a6-1d5ff41a22ea

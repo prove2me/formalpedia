@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_33.Thm_GlobalTheory_CovTop_Model_exp_unique
 -- name    : GlobalTheory.CovTop.Model.exp_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:15:41.669279+00:00
 -- url     : https://prove2.me/theorems/8b339491-1db2-51cc-891e-619e850bc1a1

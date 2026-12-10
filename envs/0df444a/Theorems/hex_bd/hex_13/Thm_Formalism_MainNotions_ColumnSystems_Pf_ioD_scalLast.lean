@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_13.Thm_Formalism_MainNotions_ColumnSystems_Pf_ioD_scalLast
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ioD_scalLast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:39:29.454804+00:00
 -- url     : https://prove2.me/theorems/bd13b653-3164-5c76-8aa9-5c91314dde72

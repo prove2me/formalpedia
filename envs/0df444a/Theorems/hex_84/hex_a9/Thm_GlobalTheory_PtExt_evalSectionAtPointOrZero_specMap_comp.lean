@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a9.Thm_GlobalTheory_PtExt_evalSectionAtPointOrZero_specMap_comp
 -- name    : GlobalTheory.PtExt.evalSectionAtPointOrZero_specMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:52:20.859922+00:00
 -- url     : https://prove2.me/theorems/84a9965e-fdcd-5fc4-8b29-7122830d3d29

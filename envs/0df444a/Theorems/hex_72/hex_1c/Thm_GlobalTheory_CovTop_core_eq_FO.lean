@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_1c.Thm_GlobalTheory_CovTop_core_eq_FO
 -- name    : GlobalTheory.CovTop.core_eq_FO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:13:24.906784+00:00
 -- url     : https://prove2.me/theorems/721c2aca-f478-5e61-ab6a-b3d75558d38b

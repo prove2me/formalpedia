@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_40.Thm_GlobalTheory_PtExt_isTorsChar_zero
 -- name    : GlobalTheory.PtExt.isTorsChar_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:09:02.23993+00:00
 -- url     : https://prove2.me/theorems/7740ae7f-6f92-5cf0-8279-c45f30ccb1d9

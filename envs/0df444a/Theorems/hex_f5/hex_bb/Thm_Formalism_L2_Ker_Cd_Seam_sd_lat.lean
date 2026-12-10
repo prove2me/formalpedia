@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_bb.Thm_Formalism_L2_Ker_Cd_Seam_sd_lat
 -- name    : Formalism.L2.Ker.Cd.Seam.sd_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:17:13.162944+00:00
 -- url     : https://prove2.me/theorems/f5bb68bc-a9f2-556e-80b7-69f03c723280

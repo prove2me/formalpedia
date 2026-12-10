@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_18.Thm_GlobalTheory_EvalAbs_yZero_mem
 -- name    : GlobalTheory.EvalAbs.yZero_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:37:26.81689+00:00
 -- url     : https://prove2.me/theorems/2618c1bd-d3ae-5982-ae1d-7b7de2ea6c87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b5.Thm_GlobalTheory_PtExt_cotVal_smul_apply
 -- name    : GlobalTheory.PtExt.cotVal_smul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:20:10.745146+00:00
 -- url     : https://prove2.me/theorems/31b5db95-208a-5a95-98e4-147f8201a99e

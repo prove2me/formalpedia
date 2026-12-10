@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_15.Thm_GlobalTheory_Pinch_isPullback_snd_whiskerLeft
 -- name    : GlobalTheory.Pinch.isPullback_snd_whiskerLeft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:07:58.454488+00:00
 -- url     : https://prove2.me/theorems/8f152d54-a486-5577-839a-f85c2a31fa9d

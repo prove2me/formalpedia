@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_08.Thm_GlobalTheory_BigOn_SplitRows_base_links_of_split_data
 -- name    : GlobalTheory.BigOn.SplitRows.base_links_of_split_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:37:07.645843+00:00
 -- url     : https://prove2.me/theorems/10086a56-4f97-535d-82b9-4460324495db

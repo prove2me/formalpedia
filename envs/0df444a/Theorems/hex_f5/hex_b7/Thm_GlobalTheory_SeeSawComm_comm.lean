@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b7.Thm_GlobalTheory_SeeSawComm_comm
 -- name    : GlobalTheory.SeeSawComm.comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:07:49.786171+00:00
 -- url     : https://prove2.me/theorems/f5b73ce3-5fa0-5d1d-bde6-640a4906ce4d

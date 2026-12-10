@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_38.Thm_GlobalTheory_RayEv_mapLinear_coe
 -- name    : GlobalTheory.RayEv.mapLinear_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:15:42.742402+00:00
 -- url     : https://prove2.me/theorems/3d386afb-fb35-5d53-9b69-2dd663b7e519

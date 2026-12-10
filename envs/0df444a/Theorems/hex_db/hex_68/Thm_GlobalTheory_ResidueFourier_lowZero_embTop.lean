@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_68.Thm_GlobalTheory_ResidueFourier_lowZero_embTop
 -- name    : GlobalTheory.ResidueFourier.lowZero_embTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:10:44.62299+00:00
 -- url     : https://prove2.me/theorems/db689f95-80d9-5265-a048-fd3df9f1c4a2

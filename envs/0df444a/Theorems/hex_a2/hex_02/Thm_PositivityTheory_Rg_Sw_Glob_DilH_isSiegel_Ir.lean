@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_02.Thm_PositivityTheory_Rg_Sw_Glob_DilH_isSiegel_Ir
 -- name    : PositivityTheory.Rg.Sw.Glob.DilH.isSiegel_Ir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:16:53.514147+00:00
 -- url     : https://prove2.me/theorems/a202f689-1cf4-5c38-82f7-9a5608108bda

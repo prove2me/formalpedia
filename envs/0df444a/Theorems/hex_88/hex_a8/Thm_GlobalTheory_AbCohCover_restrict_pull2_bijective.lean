@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a8.Thm_GlobalTheory_AbCohCover_restrict_pull2_bijective
 -- name    : GlobalTheory.AbCohCover.restrict_pull2_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:49:29.090854+00:00
 -- url     : https://prove2.me/theorems/88a8f7bd-add4-5395-893b-eaa562c716a7

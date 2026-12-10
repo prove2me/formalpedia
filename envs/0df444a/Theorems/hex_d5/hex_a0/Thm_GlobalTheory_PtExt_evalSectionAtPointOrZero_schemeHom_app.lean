@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a0.Thm_GlobalTheory_PtExt_evalSectionAtPointOrZero_schemeHom_app
 -- name    : GlobalTheory.PtExt.evalSectionAtPointOrZero_schemeHom_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:12:14.618802+00:00
 -- url     : https://prove2.me/theorems/d5a031b9-cbf1-537e-9483-c6c717ae6342

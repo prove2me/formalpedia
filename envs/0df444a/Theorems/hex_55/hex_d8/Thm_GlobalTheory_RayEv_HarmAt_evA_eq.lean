@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d8.Thm_GlobalTheory_RayEv_HarmAt_evA_eq
 -- name    : GlobalTheory.RayEv.HarmAt.evA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:04:00.354167+00:00
 -- url     : https://prove2.me/theorems/55d8ed3e-fd72-5dc6-9148-4121d8a7defb

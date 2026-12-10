@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_71.Thm_GlobalTheory_TopXiInvQ_xiTop_invQ
 -- name    : GlobalTheory.TopXiInvQ.xiTop_invQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:27:23.983292+00:00
 -- url     : https://prove2.me/theorems/87711254-d02c-51dd-b2ab-3964aead93ed

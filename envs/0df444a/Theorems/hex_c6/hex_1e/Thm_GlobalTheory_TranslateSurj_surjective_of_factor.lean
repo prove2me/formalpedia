@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_1e.Thm_GlobalTheory_TranslateSurj_surjective_of_factor
 -- name    : GlobalTheory.TranslateSurj.surjective_of_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:19:51.00132+00:00
 -- url     : https://prove2.me/theorems/c61e556d-e924-5b0b-8c01-3e853892da15

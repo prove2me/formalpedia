@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_92.Thm_UnitalMIP_povm_outcome_re_sum
 -- name    : UnitalMIP.povm_outcome_re_sum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T09:34:21.498739+00:00
 -- url     : https://prove2.me/theorems/c792fb0c-a9ff-5b16-810a-ea68892a84a6

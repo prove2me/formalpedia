@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3f.Thm_GlobalTheory_T_factors_fibreOverPoint_iff_factors_product
 -- name    : GlobalTheory.T.factors_fibreOverPoint_iff_factors_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:08:29.975015+00:00
 -- url     : https://prove2.me/theorems/e33f48d3-ea7e-5953-a45d-25efb92e2db7

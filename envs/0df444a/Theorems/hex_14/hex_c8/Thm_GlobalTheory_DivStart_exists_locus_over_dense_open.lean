@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c8.Thm_GlobalTheory_DivStart_exists_locus_over_dense_open
 -- name    : GlobalTheory.DivStart.exists_locus_over_dense_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:59:11.61841+00:00
 -- url     : https://prove2.me/theorems/14c8e1df-df0b-5dfc-b06a-48a41f6bde1b

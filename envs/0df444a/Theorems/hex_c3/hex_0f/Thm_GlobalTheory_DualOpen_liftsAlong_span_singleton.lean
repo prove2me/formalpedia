@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0f.Thm_GlobalTheory_DualOpen_liftsAlong_span_singleton
 -- name    : GlobalTheory.DualOpen.liftsAlong_span_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:35:51.755786+00:00
 -- url     : https://prove2.me/theorems/c30f07db-e200-50c5-9176-a7b75f50598d

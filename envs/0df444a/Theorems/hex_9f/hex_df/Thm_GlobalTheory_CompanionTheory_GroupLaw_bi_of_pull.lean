@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_df.Thm_GlobalTheory_CompanionTheory_GroupLaw_bi_of_pull
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.bi_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:16:47.104053+00:00
 -- url     : https://prove2.me/theorems/9fdf4fe6-4541-502a-85b8-658ab716d3a6

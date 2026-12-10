@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_39.Thm_GlobalTheory_FinalJoin_Cover_exists_cover_of_fieldOK
 -- name    : GlobalTheory.FinalJoin.Cover.exists_cover_of_fieldOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:06:11.351461+00:00
 -- url     : https://prove2.me/theorems/77396917-dc84-5661-92e3-3c5e569f15c5

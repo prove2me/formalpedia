@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_40.Thm_GlobalTheory_T_finiteSetsInAffineOpen_finite_coproduct
 -- name    : GlobalTheory.T.finiteSetsInAffineOpen_finite_coproduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:27:03.811476+00:00
 -- url     : https://prove2.me/theorems/5c40490e-88b4-5155-a2f4-85901e4d9660

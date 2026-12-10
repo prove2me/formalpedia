@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_fd.Thm_GlobalTheory_ConjSeq_frobR_apply
 -- name    : GlobalTheory.ConjSeq.frobR_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:48:22.718457+00:00
 -- url     : https://prove2.me/theorems/2dfdb3dc-404e-5230-a2d6-e996243189d3

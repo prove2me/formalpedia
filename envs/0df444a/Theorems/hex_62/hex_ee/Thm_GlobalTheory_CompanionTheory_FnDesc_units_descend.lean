@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ee.Thm_GlobalTheory_CompanionTheory_FnDesc_units_descend
 -- name    : GlobalTheory.CompanionTheory.FnDesc.units_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:11:33.350737+00:00
 -- url     : https://prove2.me/theorems/62ee1c86-6af7-565d-9dad-47bb88e03a79

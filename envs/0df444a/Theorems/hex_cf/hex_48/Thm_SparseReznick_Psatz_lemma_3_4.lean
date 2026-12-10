@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_48.Thm_SparseReznick_Psatz_lemma_3_4
 -- name    : SparseReznick.Psatz.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:47:50.591005+00:00
 -- url     : https://prove2.me/theorems/cf48e67e-18cf-4c7c-acfc-b73b94fa9062

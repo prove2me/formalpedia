@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_69.Thm_GlobalTheory_TanVanish_snd_val_affine
 -- name    : GlobalTheory.TanVanish.snd_val_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:16:14.715379+00:00
 -- url     : https://prove2.me/theorems/5f699888-8e97-5ac1-a037-4d36e673f481

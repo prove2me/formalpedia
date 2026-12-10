@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_35.Thm_GlobalTheory_Unf_FB_TFlatFam_tFlat_eq_int
 -- name    : GlobalTheory.Unf.FB.TFlatFam.tFlat_eq_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:31:04.143736+00:00
 -- url     : https://prove2.me/theorems/f435ed73-55cc-51e8-96c7-e48b4a249060

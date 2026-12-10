@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_69.Thm_GlobalTheory_AutGrowth_lie_growth_of_finite
 -- name    : GlobalTheory.AutGrowth.lie_growth_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:44:31.793534+00:00
 -- url     : https://prove2.me/theorems/3c69e40d-469f-5c33-85d8-d0ae9e89bd12

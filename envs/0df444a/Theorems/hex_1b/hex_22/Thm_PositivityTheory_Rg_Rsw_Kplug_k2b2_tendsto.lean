@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_22.Thm_PositivityTheory_Rg_Rsw_Kplug_k2b2_tendsto
 -- name    : PositivityTheory.Rg.Rsw.Kplug.k2b2_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:14:51.984956+00:00
 -- url     : https://prove2.me/theorems/1b22fdf2-d8a3-5b5c-8d10-9057175bc9a9

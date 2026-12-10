@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ca.Thm_GlobalTheory_Obs_PairExt_cechTripleRestrict_comp_pairRestrict
 -- name    : GlobalTheory.Obs.PairExt.cechTripleRestrict_comp_pairRestrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:45:54.800523+00:00
 -- url     : https://prove2.me/theorems/07ca954a-914a-57b6-abcf-4af8b1fc4602

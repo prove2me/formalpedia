@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_f6.Thm_GlobalTheory_FinSepChar_finite_chars_separate
 -- name    : GlobalTheory.FinSepChar.finite_chars_separate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:48:13.583538+00:00
 -- url     : https://prove2.me/theorems/bff693f5-96fe-5651-ab50-1c9ad01c6dfb

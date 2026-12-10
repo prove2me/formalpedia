@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_0f.Thm_GlobalTheory_Published_PoincareDeRhamDuality_Test_exists_hyp
 -- name    : GlobalTheory.Published.PoincareDeRhamDuality.Test.exists_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:00:55.091122+00:00
 -- url     : https://prove2.me/theorems/a70f4ac1-2068-5e2d-a79e-7f006a9bf356

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_30.Thm_GlobalTheory_LowJoin_exists_bij
 -- name    : GlobalTheory.LowJoin.exists_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:17:54.017121+00:00
 -- url     : https://prove2.me/theorems/dc30b4df-724c-5f9e-8857-49ec8c1693cd

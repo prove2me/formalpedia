@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c4.Thm_GlobalTheory_PDForm_red_over
 -- name    : GlobalTheory.PDForm.red_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:05:40.767345+00:00
 -- url     : https://prove2.me/theorems/fec421ea-cde3-5f5d-b041-cbbaf4cf4db3

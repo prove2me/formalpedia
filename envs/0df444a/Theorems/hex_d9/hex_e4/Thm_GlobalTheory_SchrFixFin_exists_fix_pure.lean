@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e4.Thm_GlobalTheory_SchrFixFin_exists_fix_pure
 -- name    : GlobalTheory.SchrFixFin.exists_fix_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:12:27.560076+00:00
 -- url     : https://prove2.me/theorems/d9e41780-f8c3-5fde-b7a0-f21d8b75a7d6

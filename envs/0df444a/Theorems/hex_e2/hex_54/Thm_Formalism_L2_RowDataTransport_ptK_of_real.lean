@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_54.Thm_Formalism_L2_RowDataTransport_ptK_of_real
 -- name    : Formalism.L2.RowDataTransport.ptK_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:18:37.053003+00:00
 -- url     : https://prove2.me/theorems/e2548f66-41ff-5b5a-bd92-dea550d8a42d

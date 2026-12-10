@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_17.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__WeilU_blk4_map_alt_d6a2ade1f965
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__WeilU_blk4_map_alt_d6a2ade1f965
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:41:58.946598+00:00
 -- url     : https://prove2.me/theorems/3e17a3a7-3352-5e1f-9891-e7617ffea551

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_9a.Thm_GlobalTheory_SmoothLift_LiftEx_isDPMorphism_algHom
 -- name    : GlobalTheory.SmoothLift.LiftEx.isDPMorphism_algHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:16:48.104651+00:00
 -- url     : https://prove2.me/theorems/b69a404c-6fbc-5926-9552-9780705bd8cb

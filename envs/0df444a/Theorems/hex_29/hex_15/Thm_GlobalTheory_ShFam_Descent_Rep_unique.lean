@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_15.Thm_GlobalTheory_ShFam_Descent_Rep_unique
 -- name    : GlobalTheory.ShFam.Descent.Rep.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:52:10.731566+00:00
 -- url     : https://prove2.me/theorems/2915e581-d9e9-50a3-a526-871793d1b797

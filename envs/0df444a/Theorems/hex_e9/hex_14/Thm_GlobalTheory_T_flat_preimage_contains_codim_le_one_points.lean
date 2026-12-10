@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_14.Thm_GlobalTheory_T_flat_preimage_contains_codim_le_one_points
 -- name    : GlobalTheory.T.flat_preimage_contains_codim_le_one_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:27:54.732936+00:00
 -- url     : https://prove2.me/theorems/e914e6cc-cf48-5b2b-b52b-32ee721700cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_4a.Thm_GlobalTheory_IdemIntegral_toEAf_mem_of_finPart_mem
 -- name    : GlobalTheory.IdemIntegral.toEAf_mem_of_finPart_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:45:52.593493+00:00
 -- url     : https://prove2.me/theorems/704a43de-d893-5fda-9ffd-c57a52a5508f

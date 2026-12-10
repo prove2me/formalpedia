@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a9.Thm_GlobalTheory_ScalarReps_int_at
 -- name    : GlobalTheory.ScalarReps.int_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:06:28.848731+00:00
 -- url     : https://prove2.me/theorems/19a92274-a496-5346-9be5-d526f1f2003e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_39.Thm_GlobalTheory_EvalAbs_sFinite_of_haar
 -- name    : GlobalTheory.EvalAbs.sFinite_of_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:35:24.100654+00:00
 -- url     : https://prove2.me/theorems/233983e1-702d-5144-983c-ab1d9a08da54

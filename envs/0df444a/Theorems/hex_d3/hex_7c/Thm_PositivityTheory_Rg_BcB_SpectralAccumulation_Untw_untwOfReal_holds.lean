@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_7c.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Untw_untwOfReal_holds
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Untw.untwOfReal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:44:52.050149+00:00
 -- url     : https://prove2.me/theorems/d37c203f-480d-5c5d-ab07-8595435dfa6f

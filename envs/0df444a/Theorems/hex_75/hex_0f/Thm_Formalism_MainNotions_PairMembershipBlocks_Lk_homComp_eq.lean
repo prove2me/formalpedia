@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0f.Thm_Formalism_MainNotions_PairMembershipBlocks_Lk_homComp_eq
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Lk.homComp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:44:39.615891+00:00
 -- url     : https://prove2.me/theorems/750f9f92-4f5b-5ad9-abad-592489f84269

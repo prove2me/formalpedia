@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_9f.Thm_GlobalTheory_CapelliLink_pure_step
 -- name    : GlobalTheory.CapelliLink.pure_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:07:28.859783+00:00
 -- url     : https://prove2.me/theorems/809f6690-494d-5f8a-bf65-86aa1d51391f

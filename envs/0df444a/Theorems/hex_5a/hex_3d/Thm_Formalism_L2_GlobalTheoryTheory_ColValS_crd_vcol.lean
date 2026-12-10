@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_3d.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_crd_vcol
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.crd_vcol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:10:18.696357+00:00
 -- url     : https://prove2.me/theorems/5a3dea33-28c7-562f-a437-81b7e705fbab

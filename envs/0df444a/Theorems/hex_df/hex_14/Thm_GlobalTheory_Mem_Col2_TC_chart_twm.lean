@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_14.Thm_GlobalTheory_Mem_Col2_TC_chart_twm
 -- name    : GlobalTheory.Mem.Col2.TC.chart_twm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:43:21.524838+00:00
 -- url     : https://prove2.me/theorems/df14e844-d083-5127-a271-eb98befad107

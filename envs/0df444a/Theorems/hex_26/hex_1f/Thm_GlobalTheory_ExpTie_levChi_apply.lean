@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_1f.Thm_GlobalTheory_ExpTie_levChi_apply
 -- name    : GlobalTheory.ExpTie.levChi_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:26:37.414011+00:00
 -- url     : https://prove2.me/theorems/261f2e3b-2fdc-5887-84b7-0bc9b06023e7

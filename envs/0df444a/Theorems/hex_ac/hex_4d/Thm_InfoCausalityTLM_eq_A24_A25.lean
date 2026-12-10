@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_4d.Thm_InfoCausalityTLM_eq_A24_A25
 -- name    : InfoCausalityTLM.eq_A24_A25
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:12:30.304959+00:00
 -- url     : https://prove2.me/theorems/ac4d51c6-634e-5d0b-928c-b8dad6d9bf11

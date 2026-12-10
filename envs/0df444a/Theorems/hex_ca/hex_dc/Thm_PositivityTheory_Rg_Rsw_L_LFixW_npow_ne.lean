@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_dc.Thm_PositivityTheory_Rg_Rsw_L_LFixW_npow_ne
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.npow_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:23:34.592487+00:00
 -- url     : https://prove2.me/theorems/cadc42a0-d5e6-5eec-8a82-3cdcaf795587

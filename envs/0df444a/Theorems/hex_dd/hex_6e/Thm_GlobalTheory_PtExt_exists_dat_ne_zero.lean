@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_6e.Thm_GlobalTheory_PtExt_exists_dat_ne_zero
 -- name    : GlobalTheory.PtExt.exists_dat_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:33:13.059662+00:00
 -- url     : https://prove2.me/theorems/dd6e2cd1-0426-5dc7-a85b-9aadd02c54e8

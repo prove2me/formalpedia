@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e0.Thm_UpperTheory_ConvolutionTheory_R_expRight
 -- name    : UpperTheory.ConvolutionTheory.R.expRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:45:15.95591+00:00
 -- url     : https://prove2.me/theorems/6ee0d8e9-14f4-5612-a34e-6e50c948de33

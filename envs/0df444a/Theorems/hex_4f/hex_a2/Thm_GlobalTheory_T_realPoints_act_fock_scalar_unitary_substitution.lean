@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a2.Thm_GlobalTheory_T_realPoints_act_fock_scalar_unitary_substitution
 -- name    : GlobalTheory.T.realPoints_act_fock_scalar_unitary_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:16:54.582001+00:00
 -- url     : https://prove2.me/theorems/4fa2356c-8921-5b42-b923-a9b8a2c3b77d

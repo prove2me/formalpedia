@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3a.Thm_GlobalTheory_ShFam_exists_isDivNorm_family
 -- name    : GlobalTheory.ShFam.exists_isDivNorm_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:38:29.951581+00:00
 -- url     : https://prove2.me/theorems/273ac1d6-227e-5e97-b095-e84b53e43c20

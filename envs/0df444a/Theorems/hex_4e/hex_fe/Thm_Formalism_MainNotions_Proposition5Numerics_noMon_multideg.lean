@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_fe.Thm_Formalism_MainNotions_Proposition5Numerics_noMon_multideg
 -- name    : Formalism.MainNotions.Proposition5Numerics.noMon_multideg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:09:22.34703+00:00
 -- url     : https://prove2.me/theorems/4efee19e-834b-533f-97d9-cbacf6c9c356

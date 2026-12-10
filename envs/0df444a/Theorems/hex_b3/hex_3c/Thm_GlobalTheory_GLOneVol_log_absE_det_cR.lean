@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3c.Thm_GlobalTheory_GLOneVol_log_absE_det_cR
 -- name    : GlobalTheory.GLOneVol.log_absE_det_cR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:44:09.806128+00:00
 -- url     : https://prove2.me/theorems/b33cdc42-c69d-517d-bdf5-73c6cb8579fd

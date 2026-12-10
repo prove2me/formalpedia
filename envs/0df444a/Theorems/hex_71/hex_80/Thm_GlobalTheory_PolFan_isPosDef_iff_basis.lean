@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_80.Thm_GlobalTheory_PolFan_isPosDef_iff_basis
 -- name    : GlobalTheory.PolFan.isPosDef_iff_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:50:50.612093+00:00
 -- url     : https://prove2.me/theorems/71807210-f51e-5958-ad79-b1b9197fa7c6

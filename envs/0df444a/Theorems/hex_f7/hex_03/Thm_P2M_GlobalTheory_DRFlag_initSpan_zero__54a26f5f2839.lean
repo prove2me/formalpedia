@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_03.Thm_P2M_GlobalTheory_DRFlag_initSpan_zero__54a26f5f2839
 -- name    : P2M_GlobalTheory_DRFlag_initSpan_zero__54a26f5f2839
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:24:51.638364+00:00
 -- url     : https://prove2.me/theorems/f7030358-f38f-58a4-9a9b-cfb37cfcf8d6

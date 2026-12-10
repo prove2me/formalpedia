@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_97.Thm_GlobalTheory_T_liftBaseChange_prod_bijective_semilinear
 -- name    : GlobalTheory.T.liftBaseChange_prod_bijective_semilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:29:46.813085+00:00
 -- url     : https://prove2.me/theorems/33977522-7c72-5dbf-80d0-6dfa69ea22a5

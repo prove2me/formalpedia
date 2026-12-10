@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b5.Thm_Formalism_MainNotions_PairMembershipBlocks_Lk_supported_of_support
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Lk.supported_of_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:42:22.324909+00:00
 -- url     : https://prove2.me/theorems/56b5d3ba-03c3-5d69-ac04-79180c361b5a

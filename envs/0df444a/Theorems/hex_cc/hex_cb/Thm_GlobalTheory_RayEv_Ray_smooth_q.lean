@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_cb.Thm_GlobalTheory_RayEv_Ray_smooth_q
 -- name    : GlobalTheory.RayEv.Ray.smooth_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:08:16.202702+00:00
 -- url     : https://prove2.me/theorems/cccbaaa1-0869-5044-ac95-e5ae2a6b79db

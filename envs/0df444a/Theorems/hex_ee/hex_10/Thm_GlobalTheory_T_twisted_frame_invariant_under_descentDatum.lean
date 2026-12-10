@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_10.Thm_GlobalTheory_T_twisted_frame_invariant_under_descentDatum
 -- name    : GlobalTheory.T.twisted_frame_invariant_under_descentDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:21:43.759555+00:00
 -- url     : https://prove2.me/theorems/ee1099df-b177-525a-a6fc-a15f54ef88af

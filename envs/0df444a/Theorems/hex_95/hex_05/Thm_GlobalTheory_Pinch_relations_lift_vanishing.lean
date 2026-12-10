@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_05.Thm_GlobalTheory_Pinch_relations_lift_vanishing
 -- name    : GlobalTheory.Pinch.relations_lift_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:31:57.349531+00:00
 -- url     : https://prove2.me/theorems/9505b90a-5600-583c-827d-f1b9e1350ae0

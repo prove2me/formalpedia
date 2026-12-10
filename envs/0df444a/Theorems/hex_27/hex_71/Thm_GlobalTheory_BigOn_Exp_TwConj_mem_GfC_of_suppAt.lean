@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_71.Thm_GlobalTheory_BigOn_Exp_TwConj_mem_GfC_of_suppAt
 -- name    : GlobalTheory.BigOn.Exp.TwConj.mem_GfC_of_suppAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:50:25.569916+00:00
 -- url     : https://prove2.me/theorems/27711f56-1133-5002-a7b0-9e02e91e978b

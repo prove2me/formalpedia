@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a6.Thm_GlobalTheory_T_moduliLaws_of_principalLevel_fieldOfDefinition
 -- name    : GlobalTheory.T.moduliLaws_of_principalLevel_fieldOfDefinition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:21:24.573587+00:00
 -- url     : https://prove2.me/theorems/fda6d20c-430e-56dd-9209-fa9d411814ad

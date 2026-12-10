@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e0.Thm_GlobalTheory_T_exists_finite_local_support_exchangeData_twistPlaces
 -- name    : GlobalTheory.T.exists_finite_local_support_exchangeData_twistPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:20:48.740913+00:00
 -- url     : https://prove2.me/theorems/bbe0104f-155e-5fc1-9a3a-8df9a428eb5b

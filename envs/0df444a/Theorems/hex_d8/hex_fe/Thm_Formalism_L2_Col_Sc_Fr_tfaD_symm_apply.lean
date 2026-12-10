@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_fe.Thm_Formalism_L2_Col_Sc_Fr_tfaD_symm_apply
 -- name    : Formalism.L2.Col.Sc.Fr.tfaD_symm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:34:28.958979+00:00
 -- url     : https://prove2.me/theorems/d8fe242c-b611-5b6d-9301-953db9b6eb06

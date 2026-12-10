@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_95.Thm_GlobalTheory_CovTop_Model_anchor_big
 -- name    : GlobalTheory.CovTop.Model.anchor_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:15:36.121882+00:00
 -- url     : https://prove2.me/theorems/73951bf5-720f-54ac-934a-42001e7a30c3

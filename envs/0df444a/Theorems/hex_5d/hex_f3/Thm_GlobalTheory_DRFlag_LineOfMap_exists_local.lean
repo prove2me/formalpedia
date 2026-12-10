@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f3.Thm_GlobalTheory_DRFlag_LineOfMap_exists_local
 -- name    : GlobalTheory.DRFlag.LineOfMap.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:13:32.398593+00:00
 -- url     : https://prove2.me/theorems/5df300bf-1e13-5957-8e5e-b9c22dcf1e3c

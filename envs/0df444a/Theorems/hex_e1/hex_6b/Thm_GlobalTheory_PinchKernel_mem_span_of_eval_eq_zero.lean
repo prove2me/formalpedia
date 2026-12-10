@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_6b.Thm_GlobalTheory_PinchKernel_mem_span_of_eval_eq_zero
 -- name    : GlobalTheory.PinchKernel.mem_span_of_eval_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:22:36.185732+00:00
 -- url     : https://prove2.me/theorems/e16b5fe5-ca25-5900-93b2-6c4dcf15be29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_0d.Thm_GlobalTheory_Pinch_localization_baseChange_ext
 -- name    : GlobalTheory.Pinch.localization_baseChange_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:20:35.196014+00:00
 -- url     : https://prove2.me/theorems/c70d249d-ecb3-5303-ac9b-2b6dccf93acd

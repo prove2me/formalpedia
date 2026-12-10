@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for GlobalTheory.FrameAut.wtOp_apply
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-10T09:48:19.314552+00:00
+-- url     : https://prove2.me/submissions/b3dc635b-643b-42d3-bfd2-80679ca5eacc
+
+import Mathlib
+import Definitions.hex_47.hex_c3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_LiftFrameEmbeddingBase
+import Definitions.hex_d9.hex_47.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ContinuousMapPFin
+import Definitions.hex_cc.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsStableComplBot
+import Definitions.hex_c8.hex_01.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam
+import Definitions.hex_d7.hex_33.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsSystemOf
+import Theorems.hex_97.hex_de.Thm_GlobalTheory_IsLogBounded_det
+import Theorems.hex_fe.hex_fb.Thm_GlobalTheory_LocalQuad_HermClass_Congr_det
+import Theorems.hex_55.hex_bd.Thm_UpperTheory_MUQ_mu
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.FrameAut
+open Formalism.CohomologicalDescent.DepthNonnegative GlobalTheory.ExpFrame
+variable (K : Type) [CommRing K] (n : ℕ) {ι : Type} [Fintype ι] [DecidableEq ι] (mu : ι → ℕ → ℕ) (sh : ι → ℤ)
+namespace GlobalTheory.FrameAut
+theorem _root_.solution (g : ι → GL (Fin n) K) (u : NablaT K n mu) :
+    wtOp K n mu sh g u = ((∏ τ, Matrix.GeneralLinearGroup.det (g τ) ^ (-sh τ) : Kˣ) : K) • grp K n mu g u := rfl
+end GlobalTheory.FrameAut

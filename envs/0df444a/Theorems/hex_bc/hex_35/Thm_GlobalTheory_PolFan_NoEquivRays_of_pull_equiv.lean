@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_35.Thm_GlobalTheory_PolFan_NoEquivRays_of_pull_equiv
 -- name    : GlobalTheory.PolFan.NoEquivRays.of_pull_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:12:38.329729+00:00
 -- url     : https://prove2.me/theorems/bc359aab-8414-59c5-82c3-4784c9deb8f9

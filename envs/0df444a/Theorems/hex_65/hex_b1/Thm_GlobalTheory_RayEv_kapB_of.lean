@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b1.Thm_GlobalTheory_RayEv_kapB_of
 -- name    : GlobalTheory.RayEv.kapB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:12:09.556314+00:00
 -- url     : https://prove2.me/theorems/65b1bb43-3ed1-59bc-8906-dd6d4e71d244

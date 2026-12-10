@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_43.Thm_GlobalTheory_DualCon_BaseChange_rep_down
 -- name    : GlobalTheory.DualCon.BaseChange.rep_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:42:05.975392+00:00
 -- url     : https://prove2.me/theorems/75433fb1-2bd6-5aa2-9fb9-3b23d152f998

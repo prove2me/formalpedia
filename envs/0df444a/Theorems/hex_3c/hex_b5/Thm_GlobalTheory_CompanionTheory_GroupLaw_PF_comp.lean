@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b5.Thm_GlobalTheory_CompanionTheory_GroupLaw_PF_comp
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.PF_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:07:17.181616+00:00
 -- url     : https://prove2.me/theorems/3cb5c1aa-8ee2-5740-a4d9-e56d0e139386

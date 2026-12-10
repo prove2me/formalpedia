@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_95.Thm_GlobalTheory_CompanionTheory_StableMod_lieD_left
 -- name    : GlobalTheory.CompanionTheory.StableMod.lieD_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:58:27.887869+00:00
 -- url     : https://prove2.me/theorems/1c954e16-dc75-5a4c-8c4a-57f1843af502

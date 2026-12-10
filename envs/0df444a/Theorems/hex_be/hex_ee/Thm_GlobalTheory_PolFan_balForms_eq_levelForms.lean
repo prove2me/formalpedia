@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ee.Thm_GlobalTheory_PolFan_balForms_eq_levelForms
 -- name    : GlobalTheory.PolFan.balForms_eq_levelForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:43:12.51249+00:00
 -- url     : https://prove2.me/theorems/beee45ef-b84e-5063-a46e-8c99e97d8605

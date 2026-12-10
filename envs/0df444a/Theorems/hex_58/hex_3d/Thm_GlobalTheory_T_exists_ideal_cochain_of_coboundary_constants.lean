@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_3d.Thm_GlobalTheory_T_exists_ideal_cochain_of_coboundary_constants
 -- name    : GlobalTheory.T.exists_ideal_cochain_of_coboundary_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:25:47.085865+00:00
 -- url     : https://prove2.me/theorems/583d9f79-e14e-52ba-8433-d14276c4ddfa

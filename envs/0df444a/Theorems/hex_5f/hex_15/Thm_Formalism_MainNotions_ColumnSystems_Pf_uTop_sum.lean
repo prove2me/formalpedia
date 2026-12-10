@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_15.Thm_Formalism_MainNotions_ColumnSystems_Pf_uTop_sum
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.uTop_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:40:55.843416+00:00
 -- url     : https://prove2.me/theorems/5f1578f2-8f24-52c7-83d8-6316afb91add

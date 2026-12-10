@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_9e.Thm_GlobalTheory_SpanFamily_holSub0_le_span_cuspA_of_lastPos
 -- name    : GlobalTheory.SpanFamily.holSub0_le_span_cuspA_of_lastPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:11:41.863628+00:00
 -- url     : https://prove2.me/theorems/d99e8277-a3f9-5ca4-add6-782aae72d511

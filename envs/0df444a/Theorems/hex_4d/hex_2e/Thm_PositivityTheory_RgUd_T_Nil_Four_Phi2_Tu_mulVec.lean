@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_2e.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_Tu_mulVec
 -- name    : PositivityTheory.RgUd.T.Nil.Four.Phi2.Tu_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:20:28.626209+00:00
 -- url     : https://prove2.me/theorems/4d2ed50b-b716-5035-bee0-66757ad20109

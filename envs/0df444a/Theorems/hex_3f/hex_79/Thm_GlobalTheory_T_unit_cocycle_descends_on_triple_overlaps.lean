@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_79.Thm_GlobalTheory_T_unit_cocycle_descends_on_triple_overlaps
 -- name    : GlobalTheory.T.unit_cocycle_descends_on_triple_overlaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:20:33.878277+00:00
 -- url     : https://prove2.me/theorems/3f79bef8-0115-5951-ba64-413980b9e40d

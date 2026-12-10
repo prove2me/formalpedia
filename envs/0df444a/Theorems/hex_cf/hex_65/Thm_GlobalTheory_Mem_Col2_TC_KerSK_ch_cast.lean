@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_65.Thm_GlobalTheory_Mem_Col2_TC_KerSK_ch_cast
 -- name    : GlobalTheory.Mem.Col2.TC.KerSK.ch_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:29:12.725236+00:00
 -- url     : https://prove2.me/theorems/cf655793-51d9-5849-bf3f-2a1cd8587e72

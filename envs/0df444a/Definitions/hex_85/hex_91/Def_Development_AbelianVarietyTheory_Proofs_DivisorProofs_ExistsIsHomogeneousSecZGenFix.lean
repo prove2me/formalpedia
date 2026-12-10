@@ -1,0 +1,38 @@
+-- Prove2me | Definitions.hex_85.hex_91.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsHomogeneousSecZGenFix
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsHomogeneousSecZGenFix
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-12-10T12:52:24.965359+00:00
+-- url     : https://prove2.me/theorems/859195e3-8b8e-5777-9f76-c7548caf36fe
+-- title:
+--   Exists Is Homogeneous Sec ZGen Fix
+-- statement:
+--   Definitions and structural lemmas for Exists Is Homogeneous Sec ZGen Fix, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsIsHomogeneousSecZGenFix.lean
+
+import Mathlib
+import Definitions.hex_3a.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeightedSectionExponentShift
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace Limits NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.GeometryOfNumbersTheory Formalism.L2.Pj Formalism.BasicNotions
+open ReciprocityTheory.ChartRestriction.G.Out (nonzeroLocus)
+open GlobalTheory GlobalTheory.CechPic GlobalTheory.Vanishing GlobalTheory.HermTools GlobalTheory.Adelic GlobalTheory.CompHS GlobalTheory.CovTop
+open GlobalTheory.AllWt (Psi wtOf cuspOn latOn normOn petOn GoodOn GoodW bergOn framesOn)
+open GlobalTheory.FlagMod (FlagCover)
+open GlobalTheory.FlagTan (dimFlag)
+open GlobalTheory.HSApp
+set_option synthInstance.maxHeartbeats 400000
+open GlobalTheory.LamT (CMPt)
+namespace GlobalTheory.FieldPolyZ
+open GlobalTheory.CM GlobalTheory.Frames GlobalTheory.LamT Formalism.L2.LamCM GlobalTheory.LamT.FieldPoly
+end GlobalTheory.FieldPolyZ
+
+

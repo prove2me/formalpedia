@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_fc.Thm_GlobalTheory_T_exists_noetherianLocal_of_orderFunction
 -- name    : GlobalTheory.T.exists_noetherianLocal_of_orderFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:16:16.599196+00:00
 -- url     : https://prove2.me/theorems/51fc4b84-14c8-5d39-9dcf-4c0f74a8b564

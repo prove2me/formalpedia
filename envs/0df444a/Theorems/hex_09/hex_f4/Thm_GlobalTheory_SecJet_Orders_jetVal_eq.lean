@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f4.Thm_GlobalTheory_SecJet_Orders_jetVal_eq
 -- name    : GlobalTheory.SecJet.Orders.jetVal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:20:41.720222+00:00
 -- url     : https://prove2.me/theorems/09f4b4d5-6a08-564b-8b05-917c47f216d0

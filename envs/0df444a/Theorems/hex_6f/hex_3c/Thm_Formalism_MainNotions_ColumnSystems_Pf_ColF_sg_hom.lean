@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_3c.Thm_Formalism_MainNotions_ColumnSystems_Pf_ColF_sg_hom
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ColF.sg_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:17:24.365337+00:00
 -- url     : https://prove2.me/theorems/6f3c97c5-2967-578c-9471-b66c2bc31a65

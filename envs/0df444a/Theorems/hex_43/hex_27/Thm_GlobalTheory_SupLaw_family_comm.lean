@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_27.Thm_GlobalTheory_SupLaw_family_comm
 -- name    : GlobalTheory.SupLaw.family_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:11:18.332362+00:00
 -- url     : https://prove2.me/theorems/43270677-edb1-50ab-b18e-a6e5415a0950

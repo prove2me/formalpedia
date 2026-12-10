@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_6c.Thm_GlobalTheory_ArcBaseFactor_exists_extend
 -- name    : GlobalTheory.ArcBaseFactor.exists_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:43:56.327419+00:00
 -- url     : https://prove2.me/theorems/146cbb23-ffe5-5751-ae55-ea7b549d5551

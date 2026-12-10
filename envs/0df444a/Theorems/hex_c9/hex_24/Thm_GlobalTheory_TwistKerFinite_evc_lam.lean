@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_24.Thm_GlobalTheory_TwistKerFinite_evc_lam
 -- name    : GlobalTheory.TwistKerFinite.evc_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:27:56.470413+00:00
 -- url     : https://prove2.me/theorems/c92466c8-3a4d-5c9d-9f44-c4c0cb243f20

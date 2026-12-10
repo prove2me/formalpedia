@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_61.Thm_GlobalTheory_EisConvGrowth_eis_modGrowth
 -- name    : GlobalTheory.EisConvGrowth.eis_modGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:42:52.24354+00:00
 -- url     : https://prove2.me/theorems/20617bd3-a3c0-5715-85fd-21a8f813a4f4

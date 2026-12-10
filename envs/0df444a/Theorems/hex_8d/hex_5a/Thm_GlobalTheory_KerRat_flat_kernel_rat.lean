@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_5a.Thm_GlobalTheory_KerRat_flat_kernel_rat
 -- name    : GlobalTheory.KerRat.flat_kernel_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:10:47.520308+00:00
 -- url     : https://prove2.me/theorems/8d5ad0f8-e4f8-5a3f-8193-f9f9d004fb88

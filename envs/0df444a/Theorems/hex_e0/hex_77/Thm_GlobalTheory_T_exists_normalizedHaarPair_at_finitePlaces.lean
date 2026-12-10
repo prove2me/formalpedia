@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_77.Thm_GlobalTheory_T_exists_normalizedHaarPair_at_finitePlaces
 -- name    : GlobalTheory.T.exists_normalizedHaarPair_at_finitePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:22:47.229911+00:00
 -- url     : https://prove2.me/theorems/e077af66-795d-5fba-9bdc-305710df926c

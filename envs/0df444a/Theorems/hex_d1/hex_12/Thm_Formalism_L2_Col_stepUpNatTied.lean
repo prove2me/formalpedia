@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_12.Thm_Formalism_L2_Col_stepUpNatTied
 -- name    : Formalism.L2.Col.stepUpNatTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:50:04.972292+00:00
 -- url     : https://prove2.me/theorems/d112d03f-8afb-58bc-9160-e4bd76ce8060

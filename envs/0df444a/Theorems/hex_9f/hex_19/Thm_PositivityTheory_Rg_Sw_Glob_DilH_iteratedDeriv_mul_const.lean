@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_19.Thm_PositivityTheory_Rg_Sw_Glob_DilH_iteratedDeriv_mul_const
 -- name    : PositivityTheory.Rg.Sw.Glob.DilH.iteratedDeriv_mul_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:24:07.286097+00:00
 -- url     : https://prove2.me/theorems/9f19c69c-8cfa-5284-bce7-7111d551ccd8

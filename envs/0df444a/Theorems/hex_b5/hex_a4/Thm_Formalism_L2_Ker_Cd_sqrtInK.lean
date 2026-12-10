@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a4.Thm_Formalism_L2_Ker_Cd_sqrtInK
 -- name    : Formalism.L2.Ker.Cd.sqrtInK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:51:47.363013+00:00
 -- url     : https://prove2.me/theorems/b5a4d795-f3b3-5946-963a-29c3b2b76ae6

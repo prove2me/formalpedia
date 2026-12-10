@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_55.Thm_GlobalTheory_T_affinePairLifts_glue_to_morphism_of_lifts
 -- name    : GlobalTheory.T.affinePairLifts_glue_to_morphism_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:13:39.216426+00:00
 -- url     : https://prove2.me/theorems/c755d8db-002e-5992-9da6-d2327197b29a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_d1.Thm_GlobalTheory_SiegelThetaBound_theta_le_torus_height
 -- name    : GlobalTheory.SiegelThetaBound.theta_le_torus_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:27:51.300091+00:00
 -- url     : https://prove2.me/theorems/ddd1af25-ddec-5d35-8a96-673665eaf650

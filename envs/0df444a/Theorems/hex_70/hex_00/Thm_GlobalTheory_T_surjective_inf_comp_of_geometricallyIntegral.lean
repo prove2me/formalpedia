@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_00.Thm_GlobalTheory_T_surjective_inf_comp_of_geometricallyIntegral
 -- name    : GlobalTheory.T.surjective_inf_comp_of_geometricallyIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:21:00.870233+00:00
 -- url     : https://prove2.me/theorems/70003663-368c-572e-8b5a-c2e66d3e1542

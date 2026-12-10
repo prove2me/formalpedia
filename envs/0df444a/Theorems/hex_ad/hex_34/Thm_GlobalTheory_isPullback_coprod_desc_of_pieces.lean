@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_34.Thm_GlobalTheory_isPullback_coprod_desc_of_pieces
 -- name    : GlobalTheory.isPullback_coprod_desc_of_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:25:55.360323+00:00
 -- url     : https://prove2.me/theorems/ad3425b2-285b-5704-804d-74c423918e5b

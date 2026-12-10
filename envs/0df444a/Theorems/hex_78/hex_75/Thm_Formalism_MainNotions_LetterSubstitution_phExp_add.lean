@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_75.Thm_Formalism_MainNotions_LetterSubstitution_phExp_add
 -- name    : Formalism.MainNotions.LetterSubstitution.phExp_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:45:16.721911+00:00
 -- url     : https://prove2.me/theorems/7875be4b-6b3b-5581-9de5-f8c2db0ad089

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_23.Thm_GlobalTheory_LevelSeries_PinBase_exists_phase
 -- name    : GlobalTheory.LevelSeries.PinBase.exists_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:50:17.157815+00:00
 -- url     : https://prove2.me/theorems/3c23c8e8-4ff2-5a63-b006-7d5829073386

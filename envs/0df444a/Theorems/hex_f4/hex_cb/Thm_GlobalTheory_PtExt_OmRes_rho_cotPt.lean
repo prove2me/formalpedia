@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_cb.Thm_GlobalTheory_PtExt_OmRes_rho_cotPt
 -- name    : GlobalTheory.PtExt.OmRes.rho_cotPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:06:28.227015+00:00
 -- url     : https://prove2.me/theorems/f4cb3987-464c-5c12-8a1f-d7fc7289ad79

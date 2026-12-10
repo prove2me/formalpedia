@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f9.Thm_GlobalTheory_T_exists_closed_parabolic_subgroups
 -- name    : GlobalTheory.T.exists_closed_parabolic_subgroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:17:50.561245+00:00
 -- url     : https://prove2.me/theorems/98f9eb7a-ed97-5788-8ea9-ae55aebb92d0

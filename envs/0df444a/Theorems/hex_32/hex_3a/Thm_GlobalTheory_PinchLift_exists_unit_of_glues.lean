@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_3a.Thm_GlobalTheory_PinchLift_exists_unit_of_glues
 -- name    : GlobalTheory.PinchLift.exists_unit_of_glues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:11:03.447586+00:00
 -- url     : https://prove2.me/theorems/323a7734-980d-51f7-911d-f5c558049902

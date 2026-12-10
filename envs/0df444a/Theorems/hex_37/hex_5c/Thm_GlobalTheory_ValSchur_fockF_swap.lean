@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_5c.Thm_GlobalTheory_ValSchur_fockF_swap
 -- name    : GlobalTheory.ValSchur.fockF_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:24:27.248895+00:00
 -- url     : https://prove2.me/theorems/375c9029-0479-5717-9681-606d7c9bfbff

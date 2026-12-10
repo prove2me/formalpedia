@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_84.Thm_GlobalTheory_BigOn_Check_tupLevel_ne
 -- name    : GlobalTheory.BigOn.Check.tupLevel_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:32:07.008573+00:00
 -- url     : https://prove2.me/theorems/71844a4f-9a3d-5955-8a72-ea591cdf737e

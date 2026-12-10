@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e4.Thm_GlobalTheory_T_isDifferenceDerivationOfLifts_comp
 -- name    : GlobalTheory.T.isDifferenceDerivationOfLifts_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:25:24.132846+00:00
 -- url     : https://prove2.me/theorems/3ce481c5-3439-5a15-9007-71c8ac4b0396

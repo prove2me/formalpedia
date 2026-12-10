@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_b3.Thm_GlobalTheory_T_latticePairingTrivialMatrices_sub_mem
 -- name    : GlobalTheory.T.latticePairingTrivialMatrices_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:34:49.600177+00:00
 -- url     : https://prove2.me/theorems/4bb3225a-089f-511f-b21a-396039ea5844

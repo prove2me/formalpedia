@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_5f.Thm_Formalism_MainNotions_Proposition5Numerics_degIn_le_sum
 -- name    : Formalism.MainNotions.Proposition5Numerics.degIn_le_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:32:59.033593+00:00
 -- url     : https://prove2.me/theorems/cc5f5f22-faf0-5c4a-a9d6-6c0c82f5d236

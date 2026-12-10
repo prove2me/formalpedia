@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_0f.Thm_GlobalTheory_PullModelLaw_om_apply_eq_smul_pull
 -- name    : GlobalTheory.PullModelLaw.om_apply_eq_smul_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:16:31.252308+00:00
 -- url     : https://prove2.me/theorems/d50fc426-2e34-502f-8bf3-888531233a50

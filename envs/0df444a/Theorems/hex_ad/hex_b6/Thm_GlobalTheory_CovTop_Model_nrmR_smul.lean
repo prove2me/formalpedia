@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b6.Thm_GlobalTheory_CovTop_Model_nrmR_smul
 -- name    : GlobalTheory.CovTop.Model.nrmR_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:08:05.793276+00:00
 -- url     : https://prove2.me/theorems/adb66eab-3ab6-5f74-aeb3-a56923f0b30f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d8.Thm_GlobalTheory_PDivGroup_finrank_generic_le_special_and_free
 -- name    : GlobalTheory.PDivGroup.finrank_generic_le_special_and_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:22:12.304639+00:00
 -- url     : https://prove2.me/theorems/15d809fc-54a2-5092-b34d-fea9816e2f10

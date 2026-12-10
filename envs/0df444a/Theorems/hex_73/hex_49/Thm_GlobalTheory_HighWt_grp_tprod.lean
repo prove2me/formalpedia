@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_49.Thm_GlobalTheory_HighWt_grp_tprod
 -- name    : GlobalTheory.HighWt.grp_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:42:59.887195+00:00
 -- url     : https://prove2.me/theorems/7349a6f1-3bda-5117-a28a-5caaff690ff4

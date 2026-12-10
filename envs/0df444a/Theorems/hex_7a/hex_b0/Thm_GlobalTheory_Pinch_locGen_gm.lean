@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_b0.Thm_GlobalTheory_Pinch_locGen_gm
 -- name    : GlobalTheory.Pinch.locGen_gm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:11:01.70649+00:00
 -- url     : https://prove2.me/theorems/7ab00da6-f98b-5e18-9dc8-d66847d6793e

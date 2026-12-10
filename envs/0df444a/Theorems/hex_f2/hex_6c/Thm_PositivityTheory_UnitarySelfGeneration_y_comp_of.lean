@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_6c.Thm_PositivityTheory_UnitarySelfGeneration_y_comp_of
 -- name    : PositivityTheory.UnitarySelfGeneration.y_comp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:44:42.414997+00:00
 -- url     : https://prove2.me/theorems/f26c197a-23c8-5c77-bd44-3a0da5f36914

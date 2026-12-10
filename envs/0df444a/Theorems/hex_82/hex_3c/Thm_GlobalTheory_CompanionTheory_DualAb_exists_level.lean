@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_3c.Thm_GlobalTheory_CompanionTheory_DualAb_exists_level
 -- name    : GlobalTheory.CompanionTheory.DualAb.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:01:33.986235+00:00
 -- url     : https://prove2.me/theorems/823c9aca-ebfa-58f4-b97d-01b3958a0863

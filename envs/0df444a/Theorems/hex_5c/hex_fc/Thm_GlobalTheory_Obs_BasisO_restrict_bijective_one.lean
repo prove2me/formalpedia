@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_fc.Thm_GlobalTheory_Obs_BasisO_restrict_bijective_one
 -- name    : GlobalTheory.Obs.BasisO.restrict_bijective_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:45:31.299612+00:00
 -- url     : https://prove2.me/theorems/5cfc6687-c799-57d6-b5a2-5898bda829f5

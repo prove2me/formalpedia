@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_fc.Thm_GlobalTheory_SqLift_liftObj_sq
 -- name    : GlobalTheory.SqLift.liftObj_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:24:08.786279+00:00
 -- url     : https://prove2.me/theorems/0dfca42c-b074-5d7d-819c-2aa598d3e000

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_84.Thm_GlobalTheory_MBLow_Cl_sE_fam_eq_jet
 -- name    : GlobalTheory.MBLow.Cl.sE_fam_eq_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:11:25.590714+00:00
 -- url     : https://prove2.me/theorems/c384d4ee-4b91-567d-a0bd-8eecba28b8bf

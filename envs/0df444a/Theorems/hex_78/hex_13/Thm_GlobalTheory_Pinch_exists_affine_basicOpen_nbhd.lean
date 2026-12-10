@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_13.Thm_GlobalTheory_Pinch_exists_affine_basicOpen_nbhd
 -- name    : GlobalTheory.Pinch.exists_affine_basicOpen_nbhd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:31:51.017672+00:00
 -- url     : https://prove2.me/theorems/7813f4e7-cbcf-5a6c-9127-6c9066ccce37

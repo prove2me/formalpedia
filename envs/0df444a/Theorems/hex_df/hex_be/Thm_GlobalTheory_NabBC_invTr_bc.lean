@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_be.Thm_GlobalTheory_NabBC_invTr_bc
 -- name    : GlobalTheory.NabBC.invTr_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:04:48.855757+00:00
 -- url     : https://prove2.me/theorems/dfbe42bf-5706-5e42-bc5a-497522e033e6

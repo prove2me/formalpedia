@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_40.Thm_P2M_GlobalTheory_Pinch_appTop___comp_eq_6af702b8a4ab
 -- name    : P2M_GlobalTheory_Pinch_appTop___comp_eq_6af702b8a4ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:12:18.769495+00:00
 -- url     : https://prove2.me/theorems/dc40d44b-b895-5c3f-996a-dd7e9d33e5a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_e3.Thm_GlobalTheory_LiftSys_Coh_W_le_snd
 -- name    : GlobalTheory.LiftSys.Coh.W_le_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:46:45.096169+00:00
 -- url     : https://prove2.me/theorems/35e345b8-ab9b-5510-a883-29f5c6f02163

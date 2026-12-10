@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b1.Thm_PositivityTheory_Rg_BcB_F_Ell_ker_bound
 -- name    : PositivityTheory.Rg.BcB.F.Ell.ker_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:43:17.510922+00:00
 -- url     : https://prove2.me/theorems/39b1921f-259f-54c6-919a-6a229dd5485d

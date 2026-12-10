@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ba.Thm_GlobalTheory_Obs_triResO_injective
 -- name    : GlobalTheory.Obs.triResO_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:45:13.218144+00:00
 -- url     : https://prove2.me/theorems/60ba99d0-f6ad-5223-888f-e3fce4a933a9

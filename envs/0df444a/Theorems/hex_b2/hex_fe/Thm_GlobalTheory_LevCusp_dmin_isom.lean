@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_fe.Thm_GlobalTheory_LevCusp_dmin_isom
 -- name    : GlobalTheory.LevCusp.dmin_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:26:02.709556+00:00
 -- url     : https://prove2.me/theorems/b2fe7b45-7ffe-54f6-a0de-149d0591e225

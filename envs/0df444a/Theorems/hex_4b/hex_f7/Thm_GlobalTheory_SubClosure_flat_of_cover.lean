@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f7.Thm_GlobalTheory_SubClosure_flat_of_cover
 -- name    : GlobalTheory.SubClosure.flat_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:23:11.328523+00:00
 -- url     : https://prove2.me/theorems/4bf7ebc2-fe08-5a65-97a9-f4efb37a4b5c

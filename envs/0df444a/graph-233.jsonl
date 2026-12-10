@@ -14667,7 +14667,7 @@
 {"parent": "GlobalTheory.CompactOpenIntegers.exists_proj", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompactOpenIntegers.exists_proj", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompactOpenIntegers.exists_proj", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
-{"parent": "Dangalchev2026.thm1", "child": "Dangalchev2026_Defs", "via": ["statement"]}
+{"parent": "Dangalchev2026.thm1", "child": "Dangalchev2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2063", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AutGrowth.continuousOn_toL_inv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RealLieSmoothingMemSlowlyIncreasing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AutGrowth.continuousOn_toL_inv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SelfMemSpanK", "via": ["solution", "statement"]}

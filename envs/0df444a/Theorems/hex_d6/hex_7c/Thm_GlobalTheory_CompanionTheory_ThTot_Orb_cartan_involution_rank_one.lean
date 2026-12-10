@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_7c.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_cartan_involution_rank_one
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.cartan_involution_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:41:45.657202+00:00
 -- url     : https://prove2.me/theorems/d67c7616-6840-53b1-a544-f357fdc74d74

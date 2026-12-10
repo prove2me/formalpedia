@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_65.Thm_GlobalTheory_FinPl_HandInvPf_per_flag
 -- name    : GlobalTheory.FinPl.HandInvPf.per_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:47:13.470623+00:00
 -- url     : https://prove2.me/theorems/296505c7-29c4-5709-b950-4d6b3f8dea34

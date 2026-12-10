@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_20.Thm_GlobalTheory_PolFan_IsCone_evalZ_smul
 -- name    : GlobalTheory.PolFan.IsCone.evalZ_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:42:14.584626+00:00
 -- url     : https://prove2.me/theorems/f120df22-1b23-59c1-bb3c-92edd58522ca

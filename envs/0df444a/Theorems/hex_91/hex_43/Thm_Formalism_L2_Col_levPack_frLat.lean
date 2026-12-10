@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_43.Thm_Formalism_L2_Col_levPack_frLat
 -- name    : Formalism.L2.Col.levPack_frLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:34:37.511482+00:00
 -- url     : https://prove2.me/theorems/9143972f-629f-58f0-9be8-9fe9c435c777

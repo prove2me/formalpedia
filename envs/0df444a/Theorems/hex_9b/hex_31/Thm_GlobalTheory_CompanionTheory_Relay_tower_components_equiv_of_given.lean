@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_31.Thm_GlobalTheory_CompanionTheory_Relay_tower_components_equiv_of_given
 -- name    : GlobalTheory.CompanionTheory.Relay.tower_components_equiv_of_given
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:11:15.079281+00:00
 -- url     : https://prove2.me/theorems/9b31e56e-f5b3-5654-af01-443dc7ccc630

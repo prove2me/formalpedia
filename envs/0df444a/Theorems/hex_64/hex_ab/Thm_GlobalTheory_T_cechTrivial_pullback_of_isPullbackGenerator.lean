@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ab.Thm_GlobalTheory_T_cechTrivial_pullback_of_isPullbackGenerator
 -- name    : GlobalTheory.T.cechTrivial_pullback_of_isPullbackGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:27:52.199385+00:00
 -- url     : https://prove2.me/theorems/64ab96ae-75c4-54e5-ba23-b0b0cfe6f547

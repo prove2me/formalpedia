@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_63.Thm_GlobalTheory_FinPl_SrcExact_fn_surjective
 -- name    : GlobalTheory.FinPl.SrcExact.fn_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:12:35.900457+00:00
 -- url     : https://prove2.me/theorems/7b635018-bcc9-5421-bfb3-498491453544

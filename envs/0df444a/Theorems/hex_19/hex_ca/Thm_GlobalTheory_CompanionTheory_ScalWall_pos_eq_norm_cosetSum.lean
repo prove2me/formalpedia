@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ca.Thm_GlobalTheory_CompanionTheory_ScalWall_pos_eq_norm_cosetSum
 -- name    : GlobalTheory.CompanionTheory.ScalWall.pos_eq_norm_cosetSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:46:58.427404+00:00
 -- url     : https://prove2.me/theorems/19cafc93-4dcc-5b98-a30d-4b8334cbe32b

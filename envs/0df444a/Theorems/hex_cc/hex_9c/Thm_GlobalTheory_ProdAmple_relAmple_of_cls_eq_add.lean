@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_9c.Thm_GlobalTheory_ProdAmple_relAmple_of_cls_eq_add
 -- name    : GlobalTheory.ProdAmple.relAmple_of_cls_eq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:19:04.366609+00:00
 -- url     : https://prove2.me/theorems/cc9c2add-9c13-52b4-b7cb-6a02a1bbfe2d

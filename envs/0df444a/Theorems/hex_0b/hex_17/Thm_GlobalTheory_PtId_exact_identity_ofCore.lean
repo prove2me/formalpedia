@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_17.Thm_GlobalTheory_PtId_exact_identity_ofCore
 -- name    : GlobalTheory.PtId.exact_identity_ofCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:14:27.16657+00:00
 -- url     : https://prove2.me/theorems/0b17a80e-2474-5ccc-aef2-dee6bcae4c43

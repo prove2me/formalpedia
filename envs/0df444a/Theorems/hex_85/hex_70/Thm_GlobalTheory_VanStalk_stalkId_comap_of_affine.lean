@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_70.Thm_GlobalTheory_VanStalk_stalkId_comap_of_affine
 -- name    : GlobalTheory.VanStalk.stalkId_comap_of_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:31:08.844774+00:00
 -- url     : https://prove2.me/theorems/8570864b-c502-5944-a9c5-40e36476e5b3

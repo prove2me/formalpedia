@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_86.Thm_GlobalTheory_T_weilRep_orthogonal_sum_eq_unit_smul_product
 -- name    : GlobalTheory.T.weilRep_orthogonal_sum_eq_unit_smul_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:47:56.496607+00:00
 -- url     : https://prove2.me/theorems/fd8664c2-3f21-5571-8625-3e2856027678

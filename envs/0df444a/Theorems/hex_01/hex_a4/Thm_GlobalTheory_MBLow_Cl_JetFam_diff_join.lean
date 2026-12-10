@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a4.Thm_GlobalTheory_MBLow_Cl_JetFam_diff_join
 -- name    : GlobalTheory.MBLow.Cl.JetFam.diff_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:20:40.445247+00:00
 -- url     : https://prove2.me/theorems/01a48dc6-c8f0-51c0-96f9-2355ee9fcf89

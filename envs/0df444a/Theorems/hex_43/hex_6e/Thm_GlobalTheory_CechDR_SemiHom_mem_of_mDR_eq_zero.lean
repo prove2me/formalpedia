@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_6e.Thm_GlobalTheory_CechDR_SemiHom_mem_of_mDR_eq_zero
 -- name    : GlobalTheory.CechDR.SemiHom.mem_of_mDR_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:50:59.006797+00:00
 -- url     : https://prove2.me/theorems/436e708d-edb1-57b7-bf4f-33a3b3feeb8e

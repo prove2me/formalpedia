@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b6.Thm_GlobalTheory_Pinch_FlatSq_ker_le_of_isPushout
 -- name    : GlobalTheory.Pinch.FlatSq.ker_le_of_isPushout
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:19:43.563857+00:00
 -- url     : https://prove2.me/theorems/83b60a37-851e-5e70-a734-21046de9e40f

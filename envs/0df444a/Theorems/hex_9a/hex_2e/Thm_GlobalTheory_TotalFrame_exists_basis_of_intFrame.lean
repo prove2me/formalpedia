@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_2e.Thm_GlobalTheory_TotalFrame_exists_basis_of_intFrame
 -- name    : GlobalTheory.TotalFrame.exists_basis_of_intFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:35:35.988027+00:00
 -- url     : https://prove2.me/theorems/9a2e150b-9d97-5aa5-beee-3fa56f38f223

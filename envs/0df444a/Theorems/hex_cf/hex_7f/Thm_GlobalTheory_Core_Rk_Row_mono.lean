@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_7f.Thm_GlobalTheory_Core_Rk_Row_mono
 -- name    : GlobalTheory.Core.Rk.Row.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:30:04.551434+00:00
 -- url     : https://prove2.me/theorems/cf7fa65d-b5fd-5c6e-818c-1df1c0c46651

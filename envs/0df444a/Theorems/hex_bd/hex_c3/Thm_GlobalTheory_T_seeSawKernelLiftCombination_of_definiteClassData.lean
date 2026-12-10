@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c3.Thm_GlobalTheory_T_seeSawKernelLiftCombination_of_definiteClassData
 -- name    : GlobalTheory.T.seeSawKernelLiftCombination_of_definiteClassData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:31:50.042709+00:00
 -- url     : https://prove2.me/theorems/bdc39873-03bb-598c-a259-79f1609a7785

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_4a.Thm_GlobalTheory_AvgLevel_levChi_W_one
 -- name    : GlobalTheory.AvgLevel.levChi_W_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:44:47.713481+00:00
 -- url     : https://prove2.me/theorems/8d4a872b-cb9e-5220-ad52-b33148f62013

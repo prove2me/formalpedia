@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_6f.Thm_GlobalTheory_StageConv_rank_lt
 -- name    : GlobalTheory.StageConv.rank_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:42:21.691934+00:00
 -- url     : https://prove2.me/theorems/346f14dd-d85d-5cc8-a46c-2df908de0464

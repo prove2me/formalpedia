@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_40.Thm_GlobalTheory_FlatEval_setIntegral_mul_right
 -- name    : GlobalTheory.FlatEval.setIntegral_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:12:48.798585+00:00
 -- url     : https://prove2.me/theorems/ca408a9e-a6e0-5196-a7d6-025e2ca952a9

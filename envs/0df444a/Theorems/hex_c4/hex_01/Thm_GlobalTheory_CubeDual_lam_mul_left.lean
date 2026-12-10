@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_01.Thm_GlobalTheory_CubeDual_lam_mul_left
 -- name    : GlobalTheory.CubeDual.lam_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:39:17.273779+00:00
 -- url     : https://prove2.me/theorems/c4017443-fef3-5241-887b-bf0cfbbcc046

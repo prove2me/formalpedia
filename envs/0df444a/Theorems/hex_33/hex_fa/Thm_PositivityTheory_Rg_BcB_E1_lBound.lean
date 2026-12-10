@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_fa.Thm_PositivityTheory_Rg_BcB_E1_lBound
 -- name    : PositivityTheory.Rg.BcB.E1.lBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:27:13.502537+00:00
 -- url     : https://prove2.me/theorems/33fa334e-e91a-5a04-8c58-023b0129d517

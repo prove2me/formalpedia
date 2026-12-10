@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ff.Thm_Formalism_L2_DIV_linkDIVt_closedK
 -- name    : Formalism.L2.DIV.linkDIVt_closedK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:33:36.339895+00:00
 -- url     : https://prove2.me/theorems/99ffbe84-52df-58cf-ab95-7ba340f26480

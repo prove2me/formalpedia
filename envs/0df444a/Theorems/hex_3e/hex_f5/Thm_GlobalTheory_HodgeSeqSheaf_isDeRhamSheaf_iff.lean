@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f5.Thm_GlobalTheory_HodgeSeqSheaf_isDeRhamSheaf_iff
 -- name    : GlobalTheory.HodgeSeqSheaf.isDeRhamSheaf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:47:35.158488+00:00
 -- url     : https://prove2.me/theorems/3ef533be-1ce3-5e17-9c7f-84e5a1040934

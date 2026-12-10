@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_31.Thm_GlobalTheory_CovTop_Inhab_exists_good_of_cover
 -- name    : GlobalTheory.CovTop.Inhab.exists_good_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:25:19.979876+00:00
 -- url     : https://prove2.me/theorems/b2312a91-dc26-5f23-b699-81c361e22cb2

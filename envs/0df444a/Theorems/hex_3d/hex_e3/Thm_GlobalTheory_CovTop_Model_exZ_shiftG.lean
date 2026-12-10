@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e3.Thm_GlobalTheory_CovTop_Model_exZ_shiftG
 -- name    : GlobalTheory.CovTop.Model.exZ_shiftG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:44:06.796484+00:00
 -- url     : https://prove2.me/theorems/3de33d82-9a88-5bb6-8f40-e0d1f4997386

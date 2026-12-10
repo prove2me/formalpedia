@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_80.Thm_GlobalTheory_BigOn_Check_ownAt_ne
 -- name    : GlobalTheory.BigOn.Check.ownAt_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:24:04.560695+00:00
 -- url     : https://prove2.me/theorems/0280cceb-ec18-548e-9bce-70d6d007bcc8

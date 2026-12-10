@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_65.Thm_PositivityTheory_Rg_BcB_F_Rd_B_convMulSt_holds
 -- name    : PositivityTheory.Rg.BcB.F.Rd.B.convMulSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:29:04.053126+00:00
 -- url     : https://prove2.me/theorems/b365d306-5355-590f-8eda-17fcf6882f51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_94.Thm_GlobalTheory_Pinch_commGroup_mul_eq_mul_mul_div
 -- name    : GlobalTheory.Pinch.commGroup_mul_eq_mul_mul_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:12:06.983621+00:00
 -- url     : https://prove2.me/theorems/6194c441-b13f-566e-ba73-8fcd819f53f3

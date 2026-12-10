@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_06.Thm_GlobalTheory_SmoothLift_Data_smooth_mono_inf
 -- name    : GlobalTheory.SmoothLift.Data.smooth_mono_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:23:49.203357+00:00
 -- url     : https://prove2.me/theorems/2c06eb41-5ef4-5c78-a0de-22b64ffabc2a

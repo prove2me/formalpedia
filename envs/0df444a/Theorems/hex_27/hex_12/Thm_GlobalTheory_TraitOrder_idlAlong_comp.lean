@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_12.Thm_GlobalTheory_TraitOrder_idlAlong_comp
 -- name    : GlobalTheory.TraitOrder.idlAlong_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:47:26.395397+00:00
 -- url     : https://prove2.me/theorems/27123a8f-e88b-5d6f-8cd6-4b256fcf164a

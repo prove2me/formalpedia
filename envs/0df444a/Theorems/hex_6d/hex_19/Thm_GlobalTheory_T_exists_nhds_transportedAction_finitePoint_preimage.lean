@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_19.Thm_GlobalTheory_T_exists_nhds_transportedAction_finitePoint_preimage
 -- name    : GlobalTheory.T.exists_nhds_transportedAction_finitePoint_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:07:42.987597+00:00
 -- url     : https://prove2.me/theorems/6d193dad-108e-5a15-a236-d9b107985fb8

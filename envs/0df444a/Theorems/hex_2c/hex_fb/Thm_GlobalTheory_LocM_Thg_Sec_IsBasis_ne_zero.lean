@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_fb.Thm_GlobalTheory_LocM_Thg_Sec_IsBasis_ne_zero
 -- name    : GlobalTheory.LocM.Thg.Sec.IsBasis.ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:40:02.817524+00:00
 -- url     : https://prove2.me/theorems/2cfb9b78-6bac-52c5-ad33-095d7add1ccd

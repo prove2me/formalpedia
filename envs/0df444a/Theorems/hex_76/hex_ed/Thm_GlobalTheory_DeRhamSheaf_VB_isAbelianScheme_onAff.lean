@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ed.Thm_GlobalTheory_DeRhamSheaf_VB_isAbelianScheme_onAff
 -- name    : GlobalTheory.DeRhamSheaf.VB.isAbelianScheme_onAff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:43:09.815639+00:00
 -- url     : https://prove2.me/theorems/76ed95b0-55d3-5299-afe4-78aaeece7c74

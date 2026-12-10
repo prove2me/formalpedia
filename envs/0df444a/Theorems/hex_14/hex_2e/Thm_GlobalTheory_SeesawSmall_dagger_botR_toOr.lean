@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_2e.Thm_GlobalTheory_SeesawSmall_dagger_botR_toOr
 -- name    : GlobalTheory.SeesawSmall.dagger_botR_toOr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:15:41.893494+00:00
 -- url     : https://prove2.me/theorems/142e85c9-5b61-5463-986b-ef6e67774e24

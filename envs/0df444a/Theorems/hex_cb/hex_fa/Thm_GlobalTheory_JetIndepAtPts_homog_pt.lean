@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_fa.Thm_GlobalTheory_JetIndepAtPts_homog_pt
 -- name    : GlobalTheory.JetIndepAtPts.homog_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:46:16.989679+00:00
 -- url     : https://prove2.me/theorems/cbfa9e53-26cc-5253-8322-166769783475

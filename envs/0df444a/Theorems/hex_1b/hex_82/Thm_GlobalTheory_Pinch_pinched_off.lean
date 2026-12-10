@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_82.Thm_GlobalTheory_Pinch_pinched_off
 -- name    : GlobalTheory.Pinch.pinched_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:39:16.92348+00:00
 -- url     : https://prove2.me/theorems/1b82e231-6df9-543d-a8e0-28526d56f1d5

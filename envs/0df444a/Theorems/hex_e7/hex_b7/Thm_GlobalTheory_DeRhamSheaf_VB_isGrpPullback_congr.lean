@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b7.Thm_GlobalTheory_DeRhamSheaf_VB_isGrpPullback_congr
 -- name    : GlobalTheory.DeRhamSheaf.VB.isGrpPullback_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:11:26.949585+00:00
 -- url     : https://prove2.me/theorems/e7b7eeb4-9d90-5af8-8968-3db8f4df2475

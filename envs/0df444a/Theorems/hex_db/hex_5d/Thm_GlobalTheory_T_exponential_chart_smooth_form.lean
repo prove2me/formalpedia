@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_5d.Thm_GlobalTheory_T_exponential_chart_smooth_form
 -- name    : GlobalTheory.T.exponential_chart_smooth_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:10:39.540778+00:00
 -- url     : https://prove2.me/theorems/db5d65d4-c74a-5265-9a4b-bee19df957ba

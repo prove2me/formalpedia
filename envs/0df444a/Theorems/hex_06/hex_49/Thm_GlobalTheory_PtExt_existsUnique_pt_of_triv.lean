@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_49.Thm_GlobalTheory_PtExt_existsUnique_pt_of_triv
 -- name    : GlobalTheory.PtExt.existsUnique_pt_of_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:13:52.733845+00:00
 -- url     : https://prove2.me/theorems/0649e3e8-8a43-57f8-8933-9e8fc3877b91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_4b.Thm_GlobalTheory_UPel_HT_MoritaChar0_tensor_order_algEquiv_matrix
 -- name    : GlobalTheory.UPel.HT.MoritaChar0.tensor_order_algEquiv_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:15:17.550383+00:00
 -- url     : https://prove2.me/theorems/b64b61bf-cca8-570f-af53-68d71be25275

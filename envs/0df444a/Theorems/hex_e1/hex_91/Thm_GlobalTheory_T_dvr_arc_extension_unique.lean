@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_91.Thm_GlobalTheory_T_dvr_arc_extension_unique
 -- name    : GlobalTheory.T.dvr_arc_extension_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:16:24.840413+00:00
 -- url     : https://prove2.me/theorems/e191c848-2178-56e8-9ddd-b79f4c8ab81b

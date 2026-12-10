@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_89.Thm_GlobalTheory_TwistFlat_cmpInv_hom
 -- name    : GlobalTheory.TwistFlat.cmpInv_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:24:42.896853+00:00
 -- url     : https://prove2.me/theorems/6f89c0ec-e3cd-510c-b6e0-a31c251740a5

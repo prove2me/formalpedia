@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_c5.Thm_GlobalTheory_FinPl_ExtAllPf_pres_of_allComb
 -- name    : GlobalTheory.FinPl.ExtAllPf.pres_of_allComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:41:57.757598+00:00
 -- url     : https://prove2.me/theorems/49c52e23-acb4-558b-9ff0-22c3270b3abd

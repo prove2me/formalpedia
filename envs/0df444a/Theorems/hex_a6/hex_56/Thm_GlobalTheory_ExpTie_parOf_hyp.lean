@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_56.Thm_GlobalTheory_ExpTie_parOf_hyp
 -- name    : GlobalTheory.ExpTie.parOf_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:37:28.888451+00:00
 -- url     : https://prove2.me/theorems/a6562850-db43-54d3-80d7-b47339a6e120

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_60.Thm_GlobalTheory_measure_fundamentalDomain_prod_lt_top
 -- name    : GlobalTheory.measure_fundamentalDomain_prod_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:22:03.375257+00:00
 -- url     : https://prove2.me/theorems/20601176-4cf4-5b8b-9915-2ad4206f9657

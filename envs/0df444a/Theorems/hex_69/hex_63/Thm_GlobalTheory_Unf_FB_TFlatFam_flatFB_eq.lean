@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_63.Thm_GlobalTheory_Unf_FB_TFlatFam_flatFB_eq
 -- name    : GlobalTheory.Unf.FB.TFlatFam.flatFB_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:28:35.471903+00:00
 -- url     : https://prove2.me/theorems/6963b159-3ddd-5a09-bbd9-dc23a521c3b4

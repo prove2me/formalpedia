@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_fc.Thm_GlobalTheory_LiftSys_algHom_apply_mem_map
 -- name    : GlobalTheory.LiftSys.algHom_apply_mem_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:36:44.967532+00:00
 -- url     : https://prove2.me/theorems/1afcb019-cb74-5489-ae57-69709316341c

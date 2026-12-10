@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_65.Thm_GlobalTheory_CovTop_Inhab_exists_half
 -- name    : GlobalTheory.CovTop.Inhab.exists_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:20:48.225801+00:00
 -- url     : https://prove2.me/theorems/bc650141-504a-5226-ad32-14d45cfea98b

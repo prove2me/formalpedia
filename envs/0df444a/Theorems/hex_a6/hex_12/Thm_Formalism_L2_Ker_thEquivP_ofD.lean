@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_12.Thm_Formalism_L2_Ker_thEquivP_ofD
 -- name    : Formalism.L2.Ker.thEquivP_ofD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:53:40.928155+00:00
 -- url     : https://prove2.me/theorems/a6128cf5-d745-53d6-b2d7-e4df4edf35cd

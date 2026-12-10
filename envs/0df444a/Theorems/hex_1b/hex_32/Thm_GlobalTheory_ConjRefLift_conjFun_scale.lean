@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_32.Thm_GlobalTheory_ConjRefLift_conjFun_scale
 -- name    : GlobalTheory.ConjRefLift.conjFun_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:32:12.495888+00:00
 -- url     : https://prove2.me/theorems/1b3212a9-900b-52cd-86c5-5d2b7f954f73

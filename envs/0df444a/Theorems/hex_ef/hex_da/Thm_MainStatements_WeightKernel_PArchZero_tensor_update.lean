@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_da.Thm_MainStatements_WeightKernel_PArchZero_tensor_update
 -- name    : MainStatements.WeightKernel.PArchZero.tensor_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:15:14.253843+00:00
 -- url     : https://prove2.me/theorems/efda2fb8-66a0-5f18-8e8e-94cb8cb729cd

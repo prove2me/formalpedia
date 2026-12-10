@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_15.Thm_GlobalTheory_CoverDesc_exists_good_cover
 -- name    : GlobalTheory.CoverDesc.exists_good_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:08:57.505105+00:00
 -- url     : https://prove2.me/theorems/7f151d1d-7ef9-538f-bd03-6d8529dda7cd

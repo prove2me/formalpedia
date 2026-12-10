@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_08.Thm_PositivityTheory_S2_Clozel_clozelPurity_of_bounded
 -- name    : PositivityTheory.S2.Clozel.clozelPurity_of_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:21:08.611314+00:00
 -- url     : https://prove2.me/theorems/ba08e7ba-c7a8-5e85-9700-9144eafadc45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0f.Thm_GlobalTheory_SubClosure_exists_isUnit_col
 -- name    : GlobalTheory.SubClosure.exists_isUnit_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:22:56.940715+00:00
 -- url     : https://prove2.me/theorems/040f3112-c28a-5079-a404-605669793799

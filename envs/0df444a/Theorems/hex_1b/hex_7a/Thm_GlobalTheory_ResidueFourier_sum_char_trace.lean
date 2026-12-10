@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_7a.Thm_GlobalTheory_ResidueFourier_sum_char_trace
 -- name    : GlobalTheory.ResidueFourier.sum_char_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:15:07.741726+00:00
 -- url     : https://prove2.me/theorems/1b7a16c3-3e9b-5765-af5c-23a5073599f3

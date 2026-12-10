@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_45.Thm_GlobalTheory_PtExt_surjective_spMap_of_sq
 -- name    : GlobalTheory.PtExt.surjective_spMap_of_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:16:53.568499+00:00
 -- url     : https://prove2.me/theorems/154582cb-f8b5-5bbd-a7c9-af5fa7cc4bfc

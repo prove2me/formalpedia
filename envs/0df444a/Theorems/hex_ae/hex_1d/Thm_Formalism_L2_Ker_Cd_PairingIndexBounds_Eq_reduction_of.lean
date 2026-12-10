@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_1d.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_reduction_of
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.reduction_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:19:49.82629+00:00
 -- url     : https://prove2.me/theorems/ae1ddcea-a57f-56b8-b405-ab46715dcb95

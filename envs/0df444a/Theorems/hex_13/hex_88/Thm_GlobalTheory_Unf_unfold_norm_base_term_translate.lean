@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_88.Thm_GlobalTheory_Unf_unfold_norm_base_term_translate
 -- name    : GlobalTheory.Unf.unfold_norm_base_term_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:35:18.607044+00:00
 -- url     : https://prove2.me/theorems/13882db4-ded8-5179-b623-84761b6a0a6b

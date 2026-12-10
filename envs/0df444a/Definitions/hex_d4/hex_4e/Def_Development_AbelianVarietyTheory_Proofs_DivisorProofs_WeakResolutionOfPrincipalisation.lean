@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_d4.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeakResolutionOfPrincipalisation
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeakResolutionOfPrincipalisation
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-10T10:55:09.075043+00:00
+-- url     : https://prove2.me/theorems/d44e17e0-f254-58bf-8a44-e2fa6834e0b4
+-- title:
+--   Weak Resolution Of Principalisation
+-- statement:
+--   Definitions and structural lemmas for Weak Resolution Of Principalisation, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/WeakResolutionOfPrincipalisation.lean
+
+import Mathlib
+import Definitions.hex_c5.hex_36.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GapGeSubKapBase
+import Definitions.hex_a4.hex_56.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e
+import Definitions.hex_64.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsClosedImmersionBlowupGeneratingSections
+import Definitions.hex_72.hex_1b.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SmoothOfRelativeDimensionPspace
+import Definitions.hex_60.hex_3d.Def_Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IsProjOverOfIsPullback
+import Definitions.hex_da.hex_da.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLinearClosedImmersionProjectiveSpaceCodimTStatement
+import Definitions.hex_10.hex_22.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_KerNeBotAndNotEffCartierStatement
+import Definitions.hex_29.hex_64.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EffCartierComapOfIsIsoRestrictOpenStatement
+import Definitions.hex_c4.hex_62.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsIsoNearOrCentreMeetsStatement
+import Definitions.hex_0c.hex_b3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsClopenIntegralOfSmoothOverFieldStatement
+import Definitions.hex_dd.hex_32.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftOfReducedOfSupportStatement
+import Definitions.hex_02.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsIsoRestrictOfClosedImmersionNearGenericStatement
+import Definitions.hex_89.hex_40.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothOfRelativeDimensionOfIntegralKrullDimEqStatement
+import Definitions.hex_0c.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TopologicalKrullDimEqOfIsIsoRestrictStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory AlgebraicGeometry TopologicalSpace Limits
+open ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.AnForm.R
+namespace GlobalTheory.WeakRes
+end GlobalTheory.WeakRes
+
+

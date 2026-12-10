@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_cf.Thm_GlobalTheory_CompanionTheory_SkewMod_lr_skew_symm
 -- name    : GlobalTheory.CompanionTheory.SkewMod.lr_skew_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:47:29.572897+00:00
 -- url     : https://prove2.me/theorems/68cf84d4-2efd-5180-bc58-903bc0e33cbb

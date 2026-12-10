@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_0f.Thm_GlobalTheory_AvgLevel_levFn_flag
 -- name    : GlobalTheory.AvgLevel.levFn_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:43:04.533565+00:00
 -- url     : https://prove2.me/theorems/140f921f-7db5-5aa3-a360-30070ca529f8

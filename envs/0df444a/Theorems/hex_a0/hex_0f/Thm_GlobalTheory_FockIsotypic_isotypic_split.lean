@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_0f.Thm_GlobalTheory_FockIsotypic_isotypic_split
 -- name    : GlobalTheory.FockIsotypic.isotypic_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:09:22.453168+00:00
 -- url     : https://prove2.me/theorems/a00f052a-62cd-5c61-8184-53363234f7ab

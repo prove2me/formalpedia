@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_90.Thm_GlobalTheory_T_downLift_upLift_positiveScalar_usedTuples
 -- name    : GlobalTheory.T.downLift_upLift_positiveScalar_usedTuples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:03:25.613841+00:00
 -- url     : https://prove2.me/theorems/0790a143-97b8-516a-9969-30a9f67ce26f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_73.Thm_GlobalTheory_SchSchwartzAll_schSchwartz
 -- name    : GlobalTheory.SchSchwartzAll.schSchwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:44:05.461703+00:00
 -- url     : https://prove2.me/theorems/e5732edd-7700-5c7a-b060-8b7e5424de45

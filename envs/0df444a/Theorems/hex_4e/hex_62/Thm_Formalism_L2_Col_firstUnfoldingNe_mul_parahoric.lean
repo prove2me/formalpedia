@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_62.Thm_Formalism_L2_Col_firstUnfoldingNe_mul_parahoric
 -- name    : Formalism.L2.Col.firstUnfoldingNe_mul_parahoric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:41:21.041016+00:00
 -- url     : https://prove2.me/theorems/4e628fe2-7f91-596f-9fe4-7d8270cbca5e

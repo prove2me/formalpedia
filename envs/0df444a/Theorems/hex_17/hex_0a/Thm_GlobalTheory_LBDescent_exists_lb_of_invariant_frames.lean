@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_0a.Thm_GlobalTheory_LBDescent_exists_lb_of_invariant_frames
 -- name    : GlobalTheory.LBDescent.exists_lb_of_invariant_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:53:12.924487+00:00
 -- url     : https://prove2.me/theorems/170a292c-01a3-512a-93c3-141eca81686c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6c.Thm_GlobalTheory_PtExt_diagSum_tmul
 -- name    : GlobalTheory.PtExt.diagSum_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:44:47.89474+00:00
 -- url     : https://prove2.me/theorems/626cd398-1047-527e-ba09-50c82cc0f952

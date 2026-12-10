@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c6.Thm_GlobalTheory_LiftSys_connForm_sub_eq
 -- name    : GlobalTheory.LiftSys.connForm_sub_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:07:37.661408+00:00
 -- url     : https://prove2.me/theorems/1fc686c1-a592-5e9f-8f36-9b5fd9835c53

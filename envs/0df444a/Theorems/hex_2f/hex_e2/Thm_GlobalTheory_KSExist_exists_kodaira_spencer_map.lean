@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e2.Thm_GlobalTheory_KSExist_exists_kodaira_spencer_map
 -- name    : GlobalTheory.KSExist.exists_kodaira_spencer_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:50:39.544385+00:00
 -- url     : https://prove2.me/theorems/2fe2d19c-cddf-5e70-ab88-866b6def6368

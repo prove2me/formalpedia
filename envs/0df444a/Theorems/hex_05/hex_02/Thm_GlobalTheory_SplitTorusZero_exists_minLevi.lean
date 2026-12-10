@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_02.Thm_GlobalTheory_SplitTorusZero_exists_minLevi
 -- name    : GlobalTheory.SplitTorusZero.exists_minLevi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:23:58.770485+00:00
 -- url     : https://prove2.me/theorems/05027749-3efb-5488-bbbe-e6407ff768e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4b.Thm_Formalism_L2_Col_clXQ_phiQ_tgt
 -- name    : Formalism.L2.Col.clXQ_phiQ_tgt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:49:05.735427+00:00
 -- url     : https://prove2.me/theorems/a94b0548-c71c-5090-b323-91289429e80c

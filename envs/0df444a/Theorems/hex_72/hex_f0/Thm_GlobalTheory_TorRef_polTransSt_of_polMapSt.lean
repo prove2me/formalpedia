@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f0.Thm_GlobalTheory_TorRef_polTransSt_of_polMapSt
 -- name    : GlobalTheory.TorRef.polTransSt_of_polMapSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:26:25.573983+00:00
 -- url     : https://prove2.me/theorems/72f05f5c-b2db-59bb-bfa1-2deda83f362f

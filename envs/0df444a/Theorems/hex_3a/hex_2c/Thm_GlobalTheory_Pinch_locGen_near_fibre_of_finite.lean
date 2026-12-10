@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_2c.Thm_GlobalTheory_Pinch_locGen_near_fibre_of_finite
 -- name    : GlobalTheory.Pinch.locGen_near_fibre_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:20:50.209188+00:00
 -- url     : https://prove2.me/theorems/3a2cfc18-bebe-52cc-b4dc-a9eda0b4d2bc

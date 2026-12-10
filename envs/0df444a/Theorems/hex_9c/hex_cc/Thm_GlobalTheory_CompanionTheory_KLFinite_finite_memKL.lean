@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_cc.Thm_GlobalTheory_CompanionTheory_KLFinite_finite_memKL
 -- name    : GlobalTheory.CompanionTheory.KLFinite.finite_memKL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:06:27.765122+00:00
 -- url     : https://prove2.me/theorems/9cccb77d-677c-5cf9-b18a-0dfeb76ff04c

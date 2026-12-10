@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_2d.Thm_GlobalTheory_T_sectionValue_linComb_change_of_charts
 -- name    : GlobalTheory.T.sectionValue_linComb_change_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:29:14.140493+00:00
 -- url     : https://prove2.me/theorems/a92d4f26-7852-51a6-9332-966445fbf058

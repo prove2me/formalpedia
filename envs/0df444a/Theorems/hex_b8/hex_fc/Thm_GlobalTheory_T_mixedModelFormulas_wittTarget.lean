@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_fc.Thm_GlobalTheory_T_mixedModelFormulas_wittTarget
 -- name    : GlobalTheory.T.mixedModelFormulas_wittTarget
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:49:53.257619+00:00
 -- url     : https://prove2.me/theorems/b8fc1ecc-6d0f-5d31-ba62-ae8c45f790b8

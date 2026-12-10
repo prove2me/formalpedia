@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_7b.Thm_Formalism_MainNotions_ColumnSystems_Pf_ioBlock_ne_zero
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ioBlock_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:42:31.281339+00:00
 -- url     : https://prove2.me/theorems/cc7b36c6-6424-5f39-a9ba-df070808d5bd

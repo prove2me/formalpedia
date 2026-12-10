@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_5f.Thm_Dangalchev2026_thm1
 -- name    : Dangalchev2026.thm1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-08T03:31:45.49777+00:00
 -- url     : https://prove2.me/theorems/cd5fecd4-ca51-5ef3-a688-096d04d86112

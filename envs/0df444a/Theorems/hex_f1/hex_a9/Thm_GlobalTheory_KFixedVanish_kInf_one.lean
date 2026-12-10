@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a9.Thm_GlobalTheory_KFixedVanish_kInf_one
 -- name    : GlobalTheory.KFixedVanish.kInf_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:28:09.911348+00:00
 -- url     : https://prove2.me/theorems/f1a9fe00-8d39-54bc-9858-89b2b6ce7962

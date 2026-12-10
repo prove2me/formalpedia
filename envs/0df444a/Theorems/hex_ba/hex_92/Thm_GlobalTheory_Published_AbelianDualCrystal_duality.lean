@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_92.Thm_GlobalTheory_Published_AbelianDualCrystal_duality
 -- name    : GlobalTheory.Published.AbelianDualCrystal.duality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:06:46.291953+00:00
 -- url     : https://prove2.me/theorems/ba923d52-81a2-5707-85ab-18eaed683465

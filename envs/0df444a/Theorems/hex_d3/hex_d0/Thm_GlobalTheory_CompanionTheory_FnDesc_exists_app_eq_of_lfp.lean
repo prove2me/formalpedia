@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d0.Thm_GlobalTheory_CompanionTheory_FnDesc_exists_app_eq_of_lfp
 -- name    : GlobalTheory.CompanionTheory.FnDesc.exists_app_eq_of_lfp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:02:11.259913+00:00
 -- url     : https://prove2.me/theorems/d3d098a1-e4c0-50b8-8301-5d32b53d3954

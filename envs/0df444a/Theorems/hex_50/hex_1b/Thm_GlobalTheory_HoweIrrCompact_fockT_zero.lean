@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_1b.Thm_GlobalTheory_HoweIrrCompact_fockT_zero
 -- name    : GlobalTheory.HoweIrrCompact.fockT_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:16:24.93602+00:00
 -- url     : https://prove2.me/theorems/501bf37c-f85b-5838-89e6-d4e983d8990a

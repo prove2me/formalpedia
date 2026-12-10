@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b3.Thm_GlobalTheory_NabBC_nabStd_le_span_map
 -- name    : GlobalTheory.NabBC.nabStd_le_span_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:09:54.294572+00:00
 -- url     : https://prove2.me/theorems/87b3176b-ea15-5c6c-97a0-52a21d59df19

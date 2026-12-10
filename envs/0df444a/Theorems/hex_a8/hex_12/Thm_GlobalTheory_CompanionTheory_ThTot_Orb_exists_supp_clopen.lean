@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_12.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_exists_supp_clopen
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.exists_supp_clopen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:40:39.996377+00:00
 -- url     : https://prove2.me/theorems/a812dfcc-58a7-539a-9114-2a4ee7f19500

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_01.Thm_PositivityTheory_RdEc_translate_mem
 -- name    : PositivityTheory.RdEc.translate_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:30:54.510164+00:00
 -- url     : https://prove2.me/theorems/ba012ee7-299a-5e18-8290-25c9ccc8f0c3

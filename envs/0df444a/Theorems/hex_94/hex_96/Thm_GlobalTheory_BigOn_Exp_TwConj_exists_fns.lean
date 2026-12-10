@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_96.Thm_GlobalTheory_BigOn_Exp_TwConj_exists_fns
 -- name    : GlobalTheory.BigOn.Exp.TwConj.exists_fns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:46:46.981043+00:00
 -- url     : https://prove2.me/theorems/94965927-1eec-58e9-8fc7-5b08a95ff631

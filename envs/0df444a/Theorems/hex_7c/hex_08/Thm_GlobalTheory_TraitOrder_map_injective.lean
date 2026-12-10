@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_08.Thm_GlobalTheory_TraitOrder_map_injective
 -- name    : GlobalTheory.TraitOrder.map_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:39:59.45627+00:00
 -- url     : https://prove2.me/theorems/7c08bd28-b6d6-590b-91a7-873d27a4615e

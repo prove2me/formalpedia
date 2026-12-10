@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_fc.Thm_GlobalTheory_T_eisenstein_holomorphy_of_heights
 -- name    : GlobalTheory.T.eisenstein_holomorphy_of_heights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:17:46.660166+00:00
 -- url     : https://prove2.me/theorems/1dfc0e12-2617-5d86-bb51-bd81d07821d2

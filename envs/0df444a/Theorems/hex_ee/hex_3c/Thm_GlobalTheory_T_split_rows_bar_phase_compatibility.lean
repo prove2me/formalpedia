@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_3c.Thm_GlobalTheory_T_split_rows_bar_phase_compatibility
 -- name    : GlobalTheory.T.split_rows_bar_phase_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:26:01.216196+00:00
 -- url     : https://prove2.me/theorems/ee3c1272-94f1-545c-b387-21b8dd31f6de

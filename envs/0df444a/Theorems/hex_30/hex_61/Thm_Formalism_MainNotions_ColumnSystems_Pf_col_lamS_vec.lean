@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_61.Thm_Formalism_MainNotions_ColumnSystems_Pf_col_lamS_vec
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.col_lamS_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:35:40.219439+00:00
 -- url     : https://prove2.me/theorems/306197cf-8f2b-5bcb-b623-10590f5e1317

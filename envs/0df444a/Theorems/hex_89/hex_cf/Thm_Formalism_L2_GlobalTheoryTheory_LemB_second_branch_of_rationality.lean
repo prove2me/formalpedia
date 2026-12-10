@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_cf.Thm_Formalism_L2_GlobalTheoryTheory_LemB_second_branch_of_rationality
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.second_branch_of_rationality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:20:27.89583+00:00
 -- url     : https://prove2.me/theorems/89cf462e-f4d6-5add-a67d-a0c10a9d4727

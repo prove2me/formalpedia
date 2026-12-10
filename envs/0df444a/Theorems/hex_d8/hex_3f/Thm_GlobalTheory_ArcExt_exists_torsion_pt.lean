@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3f.Thm_GlobalTheory_ArcExt_exists_torsion_pt
 -- name    : GlobalTheory.ArcExt.exists_torsion_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:44:33.775929+00:00
 -- url     : https://prove2.me/theorems/d83f83e7-92b1-5ef8-acdc-6c53cd076e0d

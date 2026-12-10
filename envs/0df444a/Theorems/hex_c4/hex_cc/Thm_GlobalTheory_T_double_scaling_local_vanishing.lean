@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_cc.Thm_GlobalTheory_T_double_scaling_local_vanishing
 -- name    : GlobalTheory.T.double_scaling_local_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:19:50.727338+00:00
 -- url     : https://prove2.me/theorems/c4cc4832-117d-58f6-8672-e48ad3d3d956

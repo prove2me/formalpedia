@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_4a.Thm_GlobalTheory_MBLow_Cl_JetFam_tL_apply
 -- name    : GlobalTheory.MBLow.Cl.JetFam.tL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:06:16.974389+00:00
 -- url     : https://prove2.me/theorems/284a7511-5705-599f-ad13-2bb5f1ba6e9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_87.Thm_GlobalTheory_T_selfAdjointFactorIdempotent_orthogonal_splitting_rank
 -- name    : GlobalTheory.T.selfAdjointFactorIdempotent_orthogonal_splitting_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:16:10.511956+00:00
 -- url     : https://prove2.me/theorems/6a8774be-760f-5dca-a537-fbb8d1c05f01

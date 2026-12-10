@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f0.Thm_GlobalTheory_PDForm_filSpan_smul_mem
 -- name    : GlobalTheory.PDForm.filSpan_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:50:09.330071+00:00
 -- url     : https://prove2.me/theorems/9cf08b8a-4558-5b3a-87a9-b959b13b3eff

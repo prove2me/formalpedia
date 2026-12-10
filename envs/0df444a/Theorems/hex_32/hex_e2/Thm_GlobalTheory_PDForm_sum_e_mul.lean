@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_e2.Thm_GlobalTheory_PDForm_sum_e_mul
 -- name    : GlobalTheory.PDForm.sum_e_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:11:52.989413+00:00
 -- url     : https://prove2.me/theorems/32e21cd3-1380-5f4e-b1f6-c6a01f6925cb

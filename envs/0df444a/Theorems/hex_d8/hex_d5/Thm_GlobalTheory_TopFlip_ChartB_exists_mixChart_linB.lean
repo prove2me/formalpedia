@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d5.Thm_GlobalTheory_TopFlip_ChartB_exists_mixChart_linB
 -- name    : GlobalTheory.TopFlip.ChartB.exists_mixChart_linB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:19:11.968722+00:00
 -- url     : https://prove2.me/theorems/d8d5ed11-9554-5e9b-bb48-22c2ac546273

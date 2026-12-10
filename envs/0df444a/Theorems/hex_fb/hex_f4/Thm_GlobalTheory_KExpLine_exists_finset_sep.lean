@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f4.Thm_GlobalTheory_KExpLine_exists_finset_sep
 -- name    : GlobalTheory.KExpLine.exists_finset_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:14:20.317489+00:00
 -- url     : https://prove2.me/theorems/fbf40a1d-c053-5e6f-ac8b-588d01f25f6b

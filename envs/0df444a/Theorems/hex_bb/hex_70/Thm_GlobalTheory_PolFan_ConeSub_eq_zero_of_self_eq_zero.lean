@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_70.Thm_GlobalTheory_PolFan_ConeSub_eq_zero_of_self_eq_zero
 -- name    : GlobalTheory.PolFan.ConeSub.eq_zero_of_self_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:43:47.610557+00:00
 -- url     : https://prove2.me/theorems/bb706bb3-cb66-53d0-954e-baa50604bd2d

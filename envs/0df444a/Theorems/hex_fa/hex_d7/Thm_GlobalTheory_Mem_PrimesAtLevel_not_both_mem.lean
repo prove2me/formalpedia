@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d7.Thm_GlobalTheory_Mem_PrimesAtLevel_not_both_mem
 -- name    : GlobalTheory.Mem.PrimesAtLevel.not_both_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:18:10.412267+00:00
 -- url     : https://prove2.me/theorems/fad76f8d-742e-579c-ba49-5218628af696

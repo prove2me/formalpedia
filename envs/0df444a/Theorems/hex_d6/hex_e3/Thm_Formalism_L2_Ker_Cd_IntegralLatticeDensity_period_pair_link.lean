@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e3.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_period_pair_link
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.period_pair_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:17:32.840022+00:00
 -- url     : https://prove2.me/theorems/d6e3a5fb-646d-5b92-b13d-9e224fec0b54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_32.Thm_GlobalTheory_FlatEval_psiFlag_levi
 -- name    : GlobalTheory.FlatEval.psiFlag_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:36:33.694432+00:00
 -- url     : https://prove2.me/theorems/c73262f2-d2dd-5b83-a598-538917544872

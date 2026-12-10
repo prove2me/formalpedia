@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_0d.Thm_GlobalTheory_T_realPoints_act_fock_scalar_linear_substitution
 -- name    : GlobalTheory.T.realPoints_act_fock_scalar_linear_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:15:42.923097+00:00
 -- url     : https://prove2.me/theorems/1b0d8129-dafa-582e-a7f0-eb75862ed84d

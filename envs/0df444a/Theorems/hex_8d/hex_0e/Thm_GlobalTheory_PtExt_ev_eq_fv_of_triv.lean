@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_0e.Thm_GlobalTheory_PtExt_ev_eq_fv_of_triv
 -- name    : GlobalTheory.PtExt.ev_eq_fv_of_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:22:03.370769+00:00
 -- url     : https://prove2.me/theorems/8d0e19ed-a890-55b2-a633-65a935649e06

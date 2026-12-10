@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_88.Thm_GlobalTheory_CovTop_CovolX_covol
 -- name    : GlobalTheory.CovTop.CovolX.covol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:12:02.505301+00:00
 -- url     : https://prove2.me/theorems/6788c819-9716-50a4-bea3-15de11a7e7e0

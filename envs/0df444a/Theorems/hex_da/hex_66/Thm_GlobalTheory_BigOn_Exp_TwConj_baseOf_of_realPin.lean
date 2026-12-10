@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_66.Thm_GlobalTheory_BigOn_Exp_TwConj_baseOf_of_realPin
 -- name    : GlobalTheory.BigOn.Exp.TwConj.baseOf_of_realPin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:53:07.556486+00:00
 -- url     : https://prove2.me/theorems/da66e0ea-304f-5785-b74d-896707fb3978

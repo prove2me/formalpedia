@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f6.Thm_GlobalTheory_Mem_R3_LabProof_L0_hasLab_exists
 -- name    : GlobalTheory.Mem.R3.LabProof.L0.hasLab_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:40:44.929385+00:00
 -- url     : https://prove2.me/theorems/e8f65b03-0504-5024-8967-c677fe6a53ba

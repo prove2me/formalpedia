@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_3e.Thm_GlobalTheory_GaussUnit_card_dvd_pow
 -- name    : GlobalTheory.GaussUnit.card_dvd_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:11:39.841842+00:00
 -- url     : https://prove2.me/theorems/943eb18c-f81f-5879-bcd9-27851c58c365

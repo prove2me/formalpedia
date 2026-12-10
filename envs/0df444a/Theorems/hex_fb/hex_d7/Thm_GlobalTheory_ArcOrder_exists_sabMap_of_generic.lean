@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d7.Thm_GlobalTheory_ArcOrder_exists_sabMap_of_generic
 -- name    : GlobalTheory.ArcOrder.exists_sabMap_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:41:35.547368+00:00
 -- url     : https://prove2.me/theorems/fbd7fc4e-b8bf-5661-a613-f3e0e38dd68e

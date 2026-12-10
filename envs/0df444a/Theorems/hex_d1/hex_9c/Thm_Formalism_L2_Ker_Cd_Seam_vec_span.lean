@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_9c.Thm_Formalism_L2_Ker_Cd_Seam_vec_span
 -- name    : Formalism.L2.Ker.Cd.Seam.vec_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:17:48.765546+00:00
 -- url     : https://prove2.me/theorems/d19c9b22-f211-59f7-9725-77137f53a840

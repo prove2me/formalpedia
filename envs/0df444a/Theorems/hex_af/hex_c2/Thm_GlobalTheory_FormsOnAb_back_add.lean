@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c2.Thm_GlobalTheory_FormsOnAb_back_add
 -- name    : GlobalTheory.FormsOnAb.back_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:10:31.431301+00:00
 -- url     : https://prove2.me/theorems/afc20490-333f-5943-9e60-2ca3f4512ab3

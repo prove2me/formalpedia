@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_23.Thm_GlobalTheory_T_character_eq_one_of_descended_lineBundle_trivial
 -- name    : GlobalTheory.T.character_eq_one_of_descended_lineBundle_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:23:27.190526+00:00
 -- url     : https://prove2.me/theorems/c32381ea-4f0d-5eac-b209-355a98f30163

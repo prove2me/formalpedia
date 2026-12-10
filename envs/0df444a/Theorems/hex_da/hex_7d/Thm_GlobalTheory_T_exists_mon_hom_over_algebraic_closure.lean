@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_7d.Thm_GlobalTheory_T_exists_mon_hom_over_algebraic_closure
 -- name    : GlobalTheory.T.exists_mon_hom_over_algebraic_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:05:02.677462+00:00
 -- url     : https://prove2.me/theorems/da7d085f-247b-575d-8f85-41c526c9d813

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f8.Thm_Formalism_MainNotions_Proposition5Numerics_ph_coefGe
 -- name    : Formalism.MainNotions.Proposition5Numerics.ph_coefGe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:09:47.078168+00:00
 -- url     : https://prove2.me/theorems/4af8d5e2-d7e1-5f66-90f6-92bdfb2f5f70

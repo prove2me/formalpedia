@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_41.Thm_Formalism_L2_DIV_Member_kerTieM
 -- name    : Formalism.L2.DIV.Member.kerTieM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:09:51.916343+00:00
 -- url     : https://prove2.me/theorems/30412930-02d5-5501-a595-98fc57de104a

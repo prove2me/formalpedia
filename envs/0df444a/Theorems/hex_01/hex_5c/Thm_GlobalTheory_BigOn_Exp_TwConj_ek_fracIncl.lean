@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5c.Thm_GlobalTheory_BigOn_Exp_TwConj_ek_fracIncl
 -- name    : GlobalTheory.BigOn.Exp.TwConj.ek_fracIncl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:44:00.112699+00:00
 -- url     : https://prove2.me/theorems/015cde8d-d977-5359-9834-9180469e4839

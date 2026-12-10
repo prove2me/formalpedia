@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e2.Thm_GlobalTheory_T_seeSawTuple_kernelBack_of_classKernelData
 -- name    : GlobalTheory.T.seeSawTuple_kernelBack_of_classKernelData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:35:41.889674+00:00
 -- url     : https://prove2.me/theorems/dae216bf-1c55-53f3-9dd0-162aad4c5c26

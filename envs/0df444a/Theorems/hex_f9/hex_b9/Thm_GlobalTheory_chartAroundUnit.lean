@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b9.Thm_GlobalTheory_chartAroundUnit
 -- name    : GlobalTheory.chartAroundUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:32:54.907825+00:00
 -- url     : https://prove2.me/theorems/f9b9ca2c-6f4f-5313-ac22-3b1ff3be70a5

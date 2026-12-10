@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a6.Thm_GlobalTheory_MBLow_exists_thJet_local
 -- name    : GlobalTheory.MBLow.exists_thJet_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:15:35.728258+00:00
 -- url     : https://prove2.me/theorems/99a6aef4-46cc-5c44-a826-1e16f7ec5c0a

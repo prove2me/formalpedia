@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_54.Thm_GlobalTheory_PtExt_NatConst_const_of_natural
 -- name    : GlobalTheory.PtExt.NatConst.const_of_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:15:14.982795+00:00
 -- url     : https://prove2.me/theorems/ce549d47-c25e-59c9-8fe0-6e0e34e770e2

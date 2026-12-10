@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c1.Thm_GlobalTheory_Mem_Col2_TC_tiedSK_of_std
 -- name    : GlobalTheory.Mem.Col2.TC.tiedSK_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:29:13.997982+00:00
 -- url     : https://prove2.me/theorems/b8c1c619-b04f-50a7-8a55-a75eb7e2bfce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_9e.Thm_GlobalTheory_RealTwistKer_exists_isDetRoot_pow
 -- name    : GlobalTheory.RealTwistKer.exists_isDetRoot_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:22:00.798803+00:00
 -- url     : https://prove2.me/theorems/be9e6d29-fcba-550f-bef6-979a91a55cce

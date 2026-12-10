@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_3f.Thm_GlobalTheory_T_kernelAction_isPullback_prodMap_torsor
 -- name    : GlobalTheory.T.kernelAction_isPullback_prodMap_torsor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:26:15.799364+00:00
 -- url     : https://prove2.me/theorems/b83f6bb0-2d76-5482-a19a-98167b3738a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1d.Thm_Formalism_MainNotions_PairMembershipBlocks_rest5aMono_of_cut
 -- name    : Formalism.MainNotions.PairMembershipBlocks.rest5aMono_of_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T04:51:10.028763+00:00
 -- url     : https://prove2.me/theorems/481d57a9-5f21-5418-88bb-1bf7b2ea638d

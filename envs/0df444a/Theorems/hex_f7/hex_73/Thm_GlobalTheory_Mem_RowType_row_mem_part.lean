@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_73.Thm_GlobalTheory_Mem_RowType_row_mem_part
 -- name    : GlobalTheory.Mem.RowType.row_mem_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:36:37.92431+00:00
 -- url     : https://prove2.me/theorems/f7733f3e-d3e4-5d45-81f5-b6ec14ebf868

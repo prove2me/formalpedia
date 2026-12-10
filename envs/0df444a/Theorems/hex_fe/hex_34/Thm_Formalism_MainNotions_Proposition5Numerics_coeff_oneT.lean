@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_34.Thm_Formalism_MainNotions_Proposition5Numerics_coeff_oneT
 -- name    : Formalism.MainNotions.Proposition5Numerics.coeff_oneT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:30:42.634967+00:00
 -- url     : https://prove2.me/theorems/fe34ace4-7366-5410-94ad-87d5ad2840b4

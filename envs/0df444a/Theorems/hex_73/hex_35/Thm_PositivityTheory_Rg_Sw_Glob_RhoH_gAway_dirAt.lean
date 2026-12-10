@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_35.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_gAway_dirAt
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.gAway_dirAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:31:59.033857+00:00
 -- url     : https://prove2.me/theorems/7335d626-dafa-5729-a4fe-8ecd241c0c83

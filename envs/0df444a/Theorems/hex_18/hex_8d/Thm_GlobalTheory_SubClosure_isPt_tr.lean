@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_8d.Thm_GlobalTheory_SubClosure_isPt_tr
 -- name    : GlobalTheory.SubClosure.isPt_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:22:32.639198+00:00
 -- url     : https://prove2.me/theorems/188daa51-a737-58b6-aadd-4dd5de1056b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_07.Thm_GlobalTheory_HSApp_GapGe_mono
 -- name    : GlobalTheory.HSApp.GapGe.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:39:57.194592+00:00
 -- url     : https://prove2.me/theorems/e6075ca2-fd4d-5a8f-b90f-674920417537

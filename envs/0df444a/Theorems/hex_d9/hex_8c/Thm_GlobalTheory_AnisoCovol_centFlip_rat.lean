@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_8c.Thm_GlobalTheory_AnisoCovol_centFlip_rat
 -- name    : GlobalTheory.AnisoCovol.centFlip_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:52:47.921565+00:00
 -- url     : https://prove2.me/theorems/d98ce5cb-20df-5b8e-8da2-561cd61405bf

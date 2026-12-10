@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_53.Thm_GlobalTheory_HSApp_GapArith_gap_add
 -- name    : GlobalTheory.HSApp.GapArith.gap_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:43:04.299149+00:00
 -- url     : https://prove2.me/theorems/4a53634d-40c4-5ffd-9457-0b5425d964ea

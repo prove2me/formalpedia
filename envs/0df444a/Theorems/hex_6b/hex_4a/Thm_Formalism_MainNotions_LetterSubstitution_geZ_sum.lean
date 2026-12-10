@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_4a.Thm_Formalism_MainNotions_LetterSubstitution_geZ_sum
 -- name    : Formalism.MainNotions.LetterSubstitution.geZ_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:31:16.974852+00:00
 -- url     : https://prove2.me/theorems/6b4a6589-9045-5b4a-90ed-b67b66ea58ca

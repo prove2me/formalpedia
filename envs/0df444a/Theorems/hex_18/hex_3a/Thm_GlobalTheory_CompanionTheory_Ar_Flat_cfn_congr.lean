@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_3a.Thm_GlobalTheory_CompanionTheory_Ar_Flat_cfn_congr
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.cfn_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:01:56.952479+00:00
 -- url     : https://prove2.me/theorems/183a4237-3ce9-536d-82e2-f400ab2725ba

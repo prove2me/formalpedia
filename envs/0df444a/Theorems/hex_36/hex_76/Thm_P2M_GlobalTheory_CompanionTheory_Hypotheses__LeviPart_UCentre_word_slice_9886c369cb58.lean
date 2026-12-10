@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_76.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_word_slice_9886c369cb58
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCentre_word_slice_9886c369cb58
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:34:38.804371+00:00
 -- url     : https://prove2.me/theorems/3676a6d2-9ba2-5e6b-8df9-88653b757104

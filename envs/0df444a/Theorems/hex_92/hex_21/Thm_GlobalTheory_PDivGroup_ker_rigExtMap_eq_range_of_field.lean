@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_21.Thm_GlobalTheory_PDivGroup_ker_rigExtMap_eq_range_of_field
 -- name    : GlobalTheory.PDivGroup.ker_rigExtMap_eq_range_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:11:23.386873+00:00
 -- url     : https://prove2.me/theorems/92218054-04a7-538e-9cef-c5bc6325b5a6

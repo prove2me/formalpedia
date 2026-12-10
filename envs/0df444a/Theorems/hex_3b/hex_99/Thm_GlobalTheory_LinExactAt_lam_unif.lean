@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_99.Thm_GlobalTheory_LinExactAt_lam_unif
 -- name    : GlobalTheory.LinExactAt.lam_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:03:20.549642+00:00
 -- url     : https://prove2.me/theorems/3b99d363-8616-5e38-b42a-f5125fc3507c

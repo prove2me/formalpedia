@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f7.Thm_GlobalTheory_CovTop_Inhab_exists_good_pin
 -- name    : GlobalTheory.CovTop.Inhab.exists_good_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:21:38.313311+00:00
 -- url     : https://prove2.me/theorems/33f7e3ce-7fe9-5178-94d8-a79c54762926

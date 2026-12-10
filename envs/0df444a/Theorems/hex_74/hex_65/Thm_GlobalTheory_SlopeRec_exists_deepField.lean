@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_65.Thm_GlobalTheory_SlopeRec_exists_deepField
 -- name    : GlobalTheory.SlopeRec.exists_deepField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:06:50.089656+00:00
 -- url     : https://prove2.me/theorems/7465701c-c686-5f28-bcd7-850cc87f4e04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_3f.Thm_GlobalTheory_PDForm_kwedge_swap
 -- name    : GlobalTheory.PDForm.kwedge_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:13:16.241704+00:00
 -- url     : https://prove2.me/theorems/6c3fa3fc-6017-5675-8261-e32bfd929ff2

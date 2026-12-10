@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_48.Thm_GlobalTheory_PolFan_linearOn_pull_iff
 -- name    : GlobalTheory.PolFan.linearOn_pull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:42:57.393651+00:00
 -- url     : https://prove2.me/theorems/02488fc9-a30b-5d22-b709-ebb5ac9bce37

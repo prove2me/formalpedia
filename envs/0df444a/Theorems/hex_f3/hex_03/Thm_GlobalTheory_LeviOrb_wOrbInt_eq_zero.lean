@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_03.Thm_GlobalTheory_LeviOrb_wOrbInt_eq_zero
 -- name    : GlobalTheory.LeviOrb.wOrbInt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:09:32.904476+00:00
 -- url     : https://prove2.me/theorems/f30338ab-8404-522a-9177-fcbf7a67ea9b

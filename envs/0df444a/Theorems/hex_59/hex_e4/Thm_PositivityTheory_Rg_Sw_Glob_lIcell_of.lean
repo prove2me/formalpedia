@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e4.Thm_PositivityTheory_Rg_Sw_Glob_lIcell_of
 -- name    : PositivityTheory.Rg.Sw.Glob.lIcell_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:22:45.563289+00:00
 -- url     : https://prove2.me/theorems/59e408f5-105e-5119-b531-8e43c2dddb82

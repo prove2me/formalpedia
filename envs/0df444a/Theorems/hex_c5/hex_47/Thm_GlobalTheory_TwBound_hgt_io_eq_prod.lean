@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_47.Thm_GlobalTheory_TwBound_hgt_io_eq_prod
 -- name    : GlobalTheory.TwBound.hgt_io_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:25:37.554435+00:00
 -- url     : https://prove2.me/theorems/c547629e-4265-590f-826e-85318469e437

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_46.Thm_GlobalTheory_SectionsFieldChange_ofSec_smul
 -- name    : GlobalTheory.SectionsFieldChange.ofSec_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:45:02.652846+00:00
 -- url     : https://prove2.me/theorems/c546e501-674a-521d-b8ad-3f219b56c0cb

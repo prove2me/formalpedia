@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_dd.Thm_GlobalTheory_CompanionTheory_GroupLaw_isPullO_comp
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.isPullO_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:16:18.042403+00:00
 -- url     : https://prove2.me/theorems/0eddc4b0-6ff0-5ce1-89b7-2065c4bcd082

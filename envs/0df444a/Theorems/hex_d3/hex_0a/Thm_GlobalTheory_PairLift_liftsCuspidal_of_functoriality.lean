@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_0a.Thm_GlobalTheory_PairLift_liftsCuspidal_of_functoriality
 -- name    : GlobalTheory.PairLift.liftsCuspidal_of_functoriality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:41:48.407718+00:00
 -- url     : https://prove2.me/theorems/d30a5ac8-d06a-5950-997e-4fd6685a28b1

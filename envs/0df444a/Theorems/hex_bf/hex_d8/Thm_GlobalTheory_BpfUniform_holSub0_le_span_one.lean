@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d8.Thm_GlobalTheory_BpfUniform_holSub0_le_span_one
 -- name    : GlobalTheory.BpfUniform.holSub0_le_span_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:29:22.314365+00:00
 -- url     : https://prove2.me/theorems/bfd82ac3-838c-5799-8d2b-12a0031f468f

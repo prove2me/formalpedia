@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_79.Thm_PositivityTheory_Rg_Sw_Glob_WEq_wittLBeq
 -- name    : PositivityTheory.Rg.Sw.Glob.WEq.wittLBeq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:09:41.915602+00:00
 -- url     : https://prove2.me/theorems/e9793b65-735b-5707-a555-061711230426

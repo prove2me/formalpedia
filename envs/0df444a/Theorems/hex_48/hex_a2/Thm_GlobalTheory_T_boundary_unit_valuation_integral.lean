@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a2.Thm_GlobalTheory_T_boundary_unit_valuation_integral
 -- name    : GlobalTheory.T.boundary_unit_valuation_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:15:19.825803+00:00
 -- url     : https://prove2.me/theorems/48a236e4-9808-5935-9721-f0f4d902df75

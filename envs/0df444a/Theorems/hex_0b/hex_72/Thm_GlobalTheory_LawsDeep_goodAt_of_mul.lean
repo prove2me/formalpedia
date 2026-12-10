@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_72.Thm_GlobalTheory_LawsDeep_goodAt_of_mul
 -- name    : GlobalTheory.LawsDeep.goodAt_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:43:14.875121+00:00
 -- url     : https://prove2.me/theorems/0b728cae-14e1-55ca-8549-4a29b96ad407

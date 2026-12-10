@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_41.Thm_GlobalTheory_DualCon_BaseChange_fam_toBase
 -- name    : GlobalTheory.DualCon.BaseChange.fam_toBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:54:42.456305+00:00
 -- url     : https://prove2.me/theorems/9141a7dc-163a-5379-b6cc-3d423b751a99

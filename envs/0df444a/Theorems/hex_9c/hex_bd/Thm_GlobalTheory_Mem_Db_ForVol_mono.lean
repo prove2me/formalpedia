@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_bd.Thm_GlobalTheory_Mem_Db_ForVol_mono
 -- name    : GlobalTheory.Mem.Db.ForVol.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:46:05.575563+00:00
 -- url     : https://prove2.me/theorems/9cbdde6c-7fc7-5cdc-b44b-ed9eb138d8c0

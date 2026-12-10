@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_44.Thm_GlobalTheory_T_period_linear_relation_density_of_unfolding_steps
 -- name    : GlobalTheory.T.period_linear_relation_density_of_unfolding_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:41:19.723435+00:00
 -- url     : https://prove2.me/theorems/e04442d8-e8ac-54e0-8242-76583c5db395

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_72.Thm_GlobalTheory_PolFan_mem_balForms
 -- name    : GlobalTheory.PolFan.mem_balForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:45:53.104696+00:00
 -- url     : https://prove2.me/theorems/56729f38-fa2e-5113-ad18-f5d5f8614e25

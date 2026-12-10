@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_60.Thm_GlobalTheory_T_flatThetaMaps_converge_thetaFunctions
 -- name    : GlobalTheory.T.flatThetaMaps_converge_thetaFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:44:24.043025+00:00
 -- url     : https://prove2.me/theorems/28605aa7-1eda-5614-9047-11782a3b075b

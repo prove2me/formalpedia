@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_13.Thm_PositivityTheory_Rg_BcB_E2_orthogonal_keeping_holds
 -- name    : PositivityTheory.Rg.BcB.E2.orthogonal_keeping_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:44:04.039866+00:00
 -- url     : https://prove2.me/theorems/0b1389e2-8652-57a6-93a3-f8fee273c706

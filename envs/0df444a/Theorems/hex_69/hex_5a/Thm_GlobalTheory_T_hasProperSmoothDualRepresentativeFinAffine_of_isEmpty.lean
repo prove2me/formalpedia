@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_5a.Thm_GlobalTheory_T_hasProperSmoothDualRepresentativeFinAffine_of_isEmpty
 -- name    : GlobalTheory.T.hasProperSmoothDualRepresentativeFinAffine_of_isEmpty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:18:22.907564+00:00
 -- url     : https://prove2.me/theorems/695a23bb-5fde-57e2-9189-9ccff8aba76d

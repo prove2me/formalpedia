@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c1.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_betaStd
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.betaStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:28:50.89528+00:00
 -- url     : https://prove2.me/theorems/19c1bd52-c266-5eea-bb3f-0c111f660b14

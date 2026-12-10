@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a7.Thm_GlobalTheory_Unf_FB_TFlatFam_star_psi_mul
 -- name    : GlobalTheory.Unf.FB.TFlatFam.star_psi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:29:44.628431+00:00
 -- url     : https://prove2.me/theorems/d7a7c1f3-9ced-57ec-aa7b-c7dd335f841e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_bb.Thm_GlobalTheory_Pinch_mem_map_mul_ker_of_flat
 -- name    : GlobalTheory.Pinch.mem_map_mul_ker_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:15:42.03643+00:00
 -- url     : https://prove2.me/theorems/a1bb6997-a6f5-5e4e-b266-072ac6d15ff4

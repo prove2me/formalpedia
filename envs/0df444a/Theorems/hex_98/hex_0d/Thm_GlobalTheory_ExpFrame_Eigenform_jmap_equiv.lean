@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_0d.Thm_GlobalTheory_ExpFrame_Eigenform_jmap_equiv
 -- name    : GlobalTheory.ExpFrame.Eigenform.jmap_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:10:25.675801+00:00
 -- url     : https://prove2.me/theorems/980d8986-2c27-5e19-8fcf-b1951754fd77

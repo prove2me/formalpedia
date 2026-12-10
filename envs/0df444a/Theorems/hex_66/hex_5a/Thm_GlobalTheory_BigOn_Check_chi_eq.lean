@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_5a.Thm_GlobalTheory_BigOn_Check_chi_eq
 -- name    : GlobalTheory.BigOn.Check.chi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:25:09.665856+00:00
 -- url     : https://prove2.me/theorems/665ab273-1823-5693-9c39-9ea655d6da83

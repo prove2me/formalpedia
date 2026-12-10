@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ab.Thm_GlobalTheory_ArcBaseFactor_ringOfIntegers_mem
 -- name    : GlobalTheory.ArcBaseFactor.ringOfIntegers_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:43:07.521283+00:00
 -- url     : https://prove2.me/theorems/deabda91-1ccb-5a3d-827e-bbe06e87f100

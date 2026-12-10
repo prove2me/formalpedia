@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_c2.Thm_GlobalTheory_T_weilDatum_doubled_target_restricts_to_pair
 -- name    : GlobalTheory.T.weilDatum_doubled_target_restricts_to_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:16:27.622485+00:00
 -- url     : https://prove2.me/theorems/49c25776-6576-5d4b-b6c4-b7376c5779ad

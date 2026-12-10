@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c2.Thm_GlobalTheory_MapLoc_isFractionRing_residue
 -- name    : GlobalTheory.MapLoc.isFractionRing_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:09:40.057484+00:00
 -- url     : https://prove2.me/theorems/1ec242d7-bb34-5342-97da-31266e499d36

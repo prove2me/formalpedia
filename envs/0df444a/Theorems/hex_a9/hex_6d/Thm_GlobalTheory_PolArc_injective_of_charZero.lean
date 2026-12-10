@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6d.Thm_GlobalTheory_PolArc_injective_of_charZero
 -- name    : GlobalTheory.PolArc.injective_of_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:39:01.643664+00:00
 -- url     : https://prove2.me/theorems/a96d667b-fc7a-580c-b3ea-9a91670c7e8f

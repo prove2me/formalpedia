@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_24.Thm_GlobalTheory_DualOpen_isPullback_whiskerLeft_left
 -- name    : GlobalTheory.DualOpen.isPullback_whiskerLeft_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:17:03.609955+00:00
 -- url     : https://prove2.me/theorems/b024af36-873f-59a4-94a4-ec40399afb28

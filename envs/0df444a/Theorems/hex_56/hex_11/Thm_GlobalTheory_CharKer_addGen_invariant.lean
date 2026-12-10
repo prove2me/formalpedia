@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_11.Thm_GlobalTheory_CharKer_addGen_invariant
 -- name    : GlobalTheory.CharKer.addGen_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:46:10.854999+00:00
 -- url     : https://prove2.me/theorems/56117345-bafa-5c06-a1fa-35e1ba4c9366

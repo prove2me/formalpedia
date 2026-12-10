@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_72.Thm_GlobalTheory_MBLow_TanPull_main
 -- name    : GlobalTheory.MBLow.TanPull.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:43:58.298416+00:00
 -- url     : https://prove2.me/theorems/39727f72-206a-56f6-bb0b-0e2ab79642a6

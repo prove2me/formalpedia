@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_35.Thm_GlobalTheory_MBLow_Cl_torsion_eq_periods_mod
 -- name    : GlobalTheory.MBLow.Cl.torsion_eq_periods_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:08:20.606367+00:00
 -- url     : https://prove2.me/theorems/04356f31-f3ff-57f2-85af-938e6e67cdae

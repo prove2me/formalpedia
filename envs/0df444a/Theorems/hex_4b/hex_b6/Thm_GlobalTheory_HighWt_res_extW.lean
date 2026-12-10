@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_b6.Thm_GlobalTheory_HighWt_res_extW
 -- name    : GlobalTheory.HighWt.res_extW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:43:42.802698+00:00
 -- url     : https://prove2.me/theorems/4bb68dd1-dc59-5e8a-84e6-a6f46fb84f91

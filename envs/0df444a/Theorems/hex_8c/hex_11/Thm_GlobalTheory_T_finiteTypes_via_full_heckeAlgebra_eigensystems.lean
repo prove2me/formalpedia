@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_11.Thm_GlobalTheory_T_finiteTypes_via_full_heckeAlgebra_eigensystems
 -- name    : GlobalTheory.T.finiteTypes_via_full_heckeAlgebra_eigensystems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:29:40.757827+00:00
 -- url     : https://prove2.me/theorems/8c1191f8-62a1-59ca-b437-6f646f0b3f3e

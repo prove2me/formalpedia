@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_4e.Thm_GlobalTheory_T_conj_mem_standardLevi_wittFrame
 -- name    : GlobalTheory.T.conj_mem_standardLevi_wittFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:16:47.176471+00:00
 -- url     : https://prove2.me/theorems/184e6162-441e-52a3-ba05-7e95956c05ac

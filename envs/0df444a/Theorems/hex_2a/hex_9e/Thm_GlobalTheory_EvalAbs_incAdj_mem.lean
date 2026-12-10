@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_9e.Thm_GlobalTheory_EvalAbs_incAdj_mem
 -- name    : GlobalTheory.EvalAbs.incAdj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:31:18.356853+00:00
 -- url     : https://prove2.me/theorems/2a9e446a-512a-5087-9738-18061d1d3ab6

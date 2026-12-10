@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_10.Thm_GlobalTheory_liftSemi_pullTot1_bijective
 -- name    : GlobalTheory.liftSemi_pullTot1_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:21:56.240251+00:00
 -- url     : https://prove2.me/theorems/af10b780-d42c-5ba6-8699-348738ae0273

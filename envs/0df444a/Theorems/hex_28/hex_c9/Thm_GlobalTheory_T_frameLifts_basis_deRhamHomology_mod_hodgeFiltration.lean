@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c9.Thm_GlobalTheory_T_frameLifts_basis_deRhamHomology_mod_hodgeFiltration
 -- name    : GlobalTheory.T.frameLifts_basis_deRhamHomology_mod_hodgeFiltration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:48:27.193716+00:00
 -- url     : https://prove2.me/theorems/28c9c72b-fb6a-51c0-99fe-d592305e330a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f3.Thm_GlobalTheory_Tube_exists_affine_preimage_le
 -- name    : GlobalTheory.Tube.exists_affine_preimage_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:23:04.444703+00:00
 -- url     : https://prove2.me/theorems/8af3d430-1b0b-5fc6-92de-ba4b4d0ebc52

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_0a.Thm_GlobalTheory_LiftSys_eq_of_sub_mem_map
 -- name    : GlobalTheory.LiftSys.eq_of_sub_mem_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:07:54.61945+00:00
 -- url     : https://prove2.me/theorems/800ad3e1-1a88-5510-9eb0-f96e2ab6ad4c

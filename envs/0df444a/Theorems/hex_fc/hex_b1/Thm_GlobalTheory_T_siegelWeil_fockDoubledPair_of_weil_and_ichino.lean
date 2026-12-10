@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b1.Thm_GlobalTheory_T_siegelWeil_fockDoubledPair_of_weil_and_ichino
 -- name    : GlobalTheory.T.siegelWeil_fockDoubledPair_of_weil_and_ichino
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:22:40.832884+00:00
 -- url     : https://prove2.me/theorems/fcb1a1df-0976-50f0-8186-d7221db14deb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_62.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_partial_fourier_first_coordinates
 -- name    : PositivityTheory.RgUd.T.Nil.Four.Phi2.partial_fourier_first_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:24:27.017353+00:00
 -- url     : https://prove2.me/theorems/23626bb9-6bb1-512f-847f-3a885e57da5d

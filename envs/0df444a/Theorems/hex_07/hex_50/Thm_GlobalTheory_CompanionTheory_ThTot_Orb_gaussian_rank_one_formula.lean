@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_50.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_gaussian_rank_one_formula
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.gaussian_rank_one_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:47:43.44037+00:00
 -- url     : https://prove2.me/theorems/075082d2-6c8c-5205-a9a3-2449fccb192b

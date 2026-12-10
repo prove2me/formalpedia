@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_fb.Thm_GlobalTheory_PDForm_crystallineCompatibleFormsComplex_twoFormMap_smul
 -- name    : GlobalTheory.PDForm.crystallineCompatibleFormsComplex_twoFormMap_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:51:41.940962+00:00
 -- url     : https://prove2.me/theorems/a2fbbd57-807c-5610-b11c-ce34cff2f497

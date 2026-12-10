@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_4d.Thm_GlobalTheory_BigOn_Check_ray_zero
 -- name    : GlobalTheory.BigOn.Check.ray_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:24:26.20308+00:00
 -- url     : https://prove2.me/theorems/5d4d280f-fe7d-57c1-9072-363a745d9b5a

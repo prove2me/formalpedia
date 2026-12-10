@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_52.Thm_GlobalTheory_MBLow_Cl_Ev_mulq_fr
 -- name    : GlobalTheory.MBLow.Cl.Ev.mulq_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:43:57.071001+00:00
 -- url     : https://prove2.me/theorems/db522d90-2136-5f22-b9e9-cb730da4c8ae

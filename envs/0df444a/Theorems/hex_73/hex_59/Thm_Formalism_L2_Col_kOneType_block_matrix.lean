@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_59.Thm_Formalism_L2_Col_kOneType_block_matrix
 -- name    : Formalism.L2.Col.kOneType_block_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:18:45.722847+00:00
 -- url     : https://prove2.me/theorems/7359c4ae-7502-54c7-ac1d-997e8f01d97e

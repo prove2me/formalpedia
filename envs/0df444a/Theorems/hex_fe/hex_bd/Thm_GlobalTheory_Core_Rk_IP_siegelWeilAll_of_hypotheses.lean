@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_bd.Thm_GlobalTheory_Core_Rk_IP_siegelWeilAll_of_hypotheses
 -- name    : GlobalTheory.Core.Rk.IP.siegelWeilAll_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:34:37.247624+00:00
 -- url     : https://prove2.me/theorems/febda442-f6aa-5c54-9af7-597bd68a8718

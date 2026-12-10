@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a9.Thm_GlobalTheory_MBLow_Cl_differentiable_trF
 -- name    : GlobalTheory.MBLow.Cl.differentiable_trF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:16:18.402325+00:00
 -- url     : https://prove2.me/theorems/5ca9904b-cb91-56f0-a682-197ad7e7e360

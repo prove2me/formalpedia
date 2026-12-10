@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_13.Thm_GlobalTheory_T_flatMap_productDatum_eq_unitriangularIntegral_bump
 -- name    : GlobalTheory.T.flatMap_productDatum_eq_unitriangularIntegral_bump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:16:48.552892+00:00
 -- url     : https://prove2.me/theorems/bc1340be-6125-5faf-acb5-08279e205c3c

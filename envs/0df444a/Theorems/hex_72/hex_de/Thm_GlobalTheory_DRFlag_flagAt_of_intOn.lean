@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_de.Thm_GlobalTheory_DRFlag_flagAt_of_intOn
 -- name    : GlobalTheory.DRFlag.flagAt_of_intOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:37:30.20017+00:00
 -- url     : https://prove2.me/theorems/72dea781-85af-58b8-a56d-0bcaf782c1af

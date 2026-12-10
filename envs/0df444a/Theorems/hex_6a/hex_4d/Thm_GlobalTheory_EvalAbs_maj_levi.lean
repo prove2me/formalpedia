@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_4d.Thm_GlobalTheory_EvalAbs_maj_levi
 -- name    : GlobalTheory.EvalAbs.maj_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:36:04.162312+00:00
 -- url     : https://prove2.me/theorems/6a4dd940-0aae-51c7-bada-6820d35df3e4

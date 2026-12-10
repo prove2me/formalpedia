@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d0.Thm_GlobalTheory_HalfLatInt_toEAf_idem_mul_mem
 -- name    : GlobalTheory.HalfLatInt.toEAf_idem_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:05:15.974653+00:00
 -- url     : https://prove2.me/theorems/7cd00e66-c1bb-5186-a822-dc87b441c47a

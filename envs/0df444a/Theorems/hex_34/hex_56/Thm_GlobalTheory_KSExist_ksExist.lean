@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_56.Thm_GlobalTheory_KSExist_ksExist
 -- name    : GlobalTheory.KSExist.ksExist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:14:35.726805+00:00
 -- url     : https://prove2.me/theorems/3456a480-8b5b-5cdd-b653-79ea8baff8d3

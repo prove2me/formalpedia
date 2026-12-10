@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_3a.Thm_GlobalTheory_T_weil_pair_global_intertwiner
 -- name    : GlobalTheory.T.weil_pair_global_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:19:09.109005+00:00
 -- url     : https://prove2.me/theorems/203a6ae4-d3aa-5f82-a7e4-71d1cdb2a930

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_1c.Thm_GlobalTheory_Obs_extHom_coefHom_restrict
 -- name    : GlobalTheory.Obs.extHom_coefHom_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:22:04.351714+00:00
 -- url     : https://prove2.me/theorems/1a1ce9f8-45c7-5593-91f0-4e48e43e2559

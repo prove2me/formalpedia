@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_45.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_vol_unit
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.vol_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:37:34.116086+00:00
 -- url     : https://prove2.me/theorems/ef456d14-ce57-5ab1-95e0-86848535d973

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_6b.Thm_GlobalTheory_T_liftBaseChange_bijective_linearEquiv_square_univ
 -- name    : GlobalTheory.T.liftBaseChange_bijective_linearEquiv_square_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:24:08.455502+00:00
 -- url     : https://prove2.me/theorems/556bc489-700e-518c-aaae-22278ec8d077

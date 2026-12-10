@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ba.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_up
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:08:55.086838+00:00
 -- url     : https://prove2.me/theorems/e8bab7ae-cf30-599d-9983-92c0080a930a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_df.Thm_GlobalTheory_CharKer_tri_isPullback_over
 -- name    : GlobalTheory.CharKer.tri_isPullback_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:51:31.131494+00:00
 -- url     : https://prove2.me/theorems/c4df8bd1-03b5-5b28-ac65-67cc369021d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_de.Thm_GlobalTheory_SubClosure_exists_cellVec
 -- name    : GlobalTheory.SubClosure.exists_cellVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:24:55.593624+00:00
 -- url     : https://prove2.me/theorems/10de5dbd-2eff-552d-80d3-620ffd7edaab

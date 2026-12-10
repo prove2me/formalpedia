@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c7.Thm_GlobalTheory_HSApp_GapArith_gap_nsmul
 -- name    : GlobalTheory.HSApp.GapArith.gap_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:46:26.399391+00:00
 -- url     : https://prove2.me/theorems/bcc72d63-df7f-5ef0-94ca-84c7379c8471

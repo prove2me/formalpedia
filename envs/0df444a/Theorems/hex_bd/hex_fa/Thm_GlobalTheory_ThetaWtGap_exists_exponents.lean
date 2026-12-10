@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_fa.Thm_GlobalTheory_ThetaWtGap_exists_exponents
 -- name    : GlobalTheory.ThetaWtGap.exists_exponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:34:15.068482+00:00
 -- url     : https://prove2.me/theorems/bdfaf740-4fcd-5055-bba6-ff3ed8ad8ea0

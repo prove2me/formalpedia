@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_73.Thm_GlobalTheory_FibreCover_cover_geometric_fibre
 -- name    : GlobalTheory.FibreCover.cover_geometric_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:18:45.479716+00:00
 -- url     : https://prove2.me/theorems/32731aee-e96a-52c3-b2aa-aaf81e6107b3

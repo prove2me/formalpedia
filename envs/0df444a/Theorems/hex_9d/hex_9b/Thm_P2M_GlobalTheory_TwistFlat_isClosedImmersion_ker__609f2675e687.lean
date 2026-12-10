@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_9b.Thm_P2M_GlobalTheory_TwistFlat_isClosedImmersion_ker__609f2675e687
 -- name    : P2M_GlobalTheory_TwistFlat_isClosedImmersion_ker__609f2675e687
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:25:21.036372+00:00
 -- url     : https://prove2.me/theorems/9d9bb290-5bbb-5717-b922-9a9c2265b4f5

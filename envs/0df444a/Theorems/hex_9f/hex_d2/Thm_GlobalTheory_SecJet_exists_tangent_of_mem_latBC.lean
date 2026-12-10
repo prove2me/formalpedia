@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d2.Thm_GlobalTheory_SecJet_exists_tangent_of_mem_latBC
 -- name    : GlobalTheory.SecJet.exists_tangent_of_mem_latBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:11:49.680392+00:00
 -- url     : https://prove2.me/theorems/9fd2e684-701b-5c04-bcb5-85ac728afe61

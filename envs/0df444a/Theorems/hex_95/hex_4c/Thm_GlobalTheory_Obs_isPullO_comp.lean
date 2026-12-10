@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_4c.Thm_GlobalTheory_Obs_isPullO_comp
 -- name    : GlobalTheory.Obs.isPullO_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:48:38.719193+00:00
 -- url     : https://prove2.me/theorems/954cf955-89bb-5f6a-96fd-7fe3d7f6dee5

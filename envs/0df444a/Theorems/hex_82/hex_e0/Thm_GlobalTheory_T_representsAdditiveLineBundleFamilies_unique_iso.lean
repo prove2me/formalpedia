@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e0.Thm_GlobalTheory_T_representsAdditiveLineBundleFamilies_unique_iso
 -- name    : GlobalTheory.T.representsAdditiveLineBundleFamilies_unique_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:19:06.767967+00:00
 -- url     : https://prove2.me/theorems/82e08e9f-f903-53ed-b1d5-16b76af5ffe3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_14.Thm_GlobalTheory_LinBarVacZero_isLinBar_std
 -- name    : GlobalTheory.LinBarVacZero.isLinBar_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:52:43.178011+00:00
 -- url     : https://prove2.me/theorems/e414a545-48f4-5b8f-8107-401e79e45dba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6a.Thm_Formalism_L2_DIV_FunSharpTop_muMax_heq
 -- name    : Formalism.L2.DIV.FunSharpTop.muMax_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:28:26.218588+00:00
 -- url     : https://prove2.me/theorems/e26a04eb-5f08-5f1b-9da9-44850766423c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f6.Thm_GlobalTheory_T_cechPicard_extend_of_locally_trivial_normal_codimTwo
 -- name    : GlobalTheory.T.cechPicard_extend_of_locally_trivial_normal_codimTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:23:13.600579+00:00
 -- url     : https://prove2.me/theorems/aff664b1-65c9-5a78-91f1-8535f969544d

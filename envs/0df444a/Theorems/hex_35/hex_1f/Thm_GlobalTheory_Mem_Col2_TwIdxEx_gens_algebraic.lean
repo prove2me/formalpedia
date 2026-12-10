@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_1f.Thm_GlobalTheory_Mem_Col2_TwIdxEx_gens_algebraic
 -- name    : GlobalTheory.Mem.Col2.TwIdxEx.gens_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:40:18.352142+00:00
 -- url     : https://prove2.me/theorems/351ffed0-f662-5f83-b7ad-d70769fc3fc3

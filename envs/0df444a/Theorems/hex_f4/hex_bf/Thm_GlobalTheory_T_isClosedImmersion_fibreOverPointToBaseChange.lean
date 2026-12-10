@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_bf.Thm_GlobalTheory_T_isClosedImmersion_fibreOverPointToBaseChange
 -- name    : GlobalTheory.T.isClosedImmersion_fibreOverPointToBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:13:03.745426+00:00
 -- url     : https://prove2.me/theorems/f4bf03c9-fcf7-5cb7-9359-66f8938550ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_91.Thm_GlobalTheory_T_mem_span_thetaSeries_of_boundedHolomorphic
 -- name    : GlobalTheory.T.mem_span_thetaSeries_of_boundedHolomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:21.689598+00:00
 -- url     : https://prove2.me/theorems/0b911608-1d8b-578b-8066-99016592f490

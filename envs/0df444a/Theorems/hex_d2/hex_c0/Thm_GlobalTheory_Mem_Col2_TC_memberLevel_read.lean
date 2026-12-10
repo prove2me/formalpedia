@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c0.Thm_GlobalTheory_Mem_Col2_TC_memberLevel_read
 -- name    : GlobalTheory.Mem.Col2.TC.memberLevel_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:10:47.924597+00:00
 -- url     : https://prove2.me/theorems/d2c0f24d-7374-5897-a6f0-d81b747a185d

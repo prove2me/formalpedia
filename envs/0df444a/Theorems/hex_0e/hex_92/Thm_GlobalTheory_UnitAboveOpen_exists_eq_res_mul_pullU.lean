@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_92.Thm_GlobalTheory_UnitAboveOpen_exists_eq_res_mul_pullU
 -- name    : GlobalTheory.UnitAboveOpen.exists_eq_res_mul_pullU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:28:06.480484+00:00
 -- url     : https://prove2.me/theorems/0e928800-fcee-5098-a31e-6208d4375a90

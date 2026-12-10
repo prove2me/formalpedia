@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_bf.Thm_GlobalTheory_CompHS_glue_field_cover
 -- name    : GlobalTheory.CompHS.glue_field_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:10:55.746913+00:00
 -- url     : https://prove2.me/theorems/0bbf4a2a-4544-5bff-ac0b-119bf32ebae1

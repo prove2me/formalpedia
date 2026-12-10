@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c4.Thm_Formalism_MainNotions_PairMembershipBlocks_Fdig_mono
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Fdig_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:10:11.000437+00:00
 -- url     : https://prove2.me/theorems/9bc4b05d-a3ae-5625-bb50-1e4b9ebcff0a

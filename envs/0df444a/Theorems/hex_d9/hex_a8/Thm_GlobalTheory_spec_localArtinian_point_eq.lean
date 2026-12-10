@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a8.Thm_GlobalTheory_spec_localArtinian_point_eq
 -- name    : GlobalTheory.spec_localArtinian_point_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:22:51.470711+00:00
 -- url     : https://prove2.me/theorems/d9a8468f-514b-535f-9dbf-c524894e35f0

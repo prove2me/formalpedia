@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_4a.Thm_GlobalTheory_MapLoc_spMap_cancel
 -- name    : GlobalTheory.MapLoc.spMap_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:10:16.244358+00:00
 -- url     : https://prove2.me/theorems/804ab84e-36f1-5954-acd3-0b71243fc07f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_be.Thm_GlobalTheory_EvalAbs_norm_theta_add
 -- name    : GlobalTheory.EvalAbs.norm_theta_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:31:01.629509+00:00
 -- url     : https://prove2.me/theorems/a4be605c-cf76-5538-9292-32fe1a0cd528

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ec.Thm_Formalism_L2_Col_tfRoot_of_princ
 -- name    : Formalism.L2.Col.tfRoot_of_princ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:12:44.613851+00:00
 -- url     : https://prove2.me/theorems/4eec07da-536f-568b-90b8-57be70c65281

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d0.Thm_Formalism_MainNotions_LetterSubstitution_liftMon_notin
 -- name    : Formalism.MainNotions.LetterSubstitution.liftMon_notin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:48:45.083551+00:00
 -- url     : https://prove2.me/theorems/2bd043c3-a665-5d8a-8321-f0cd05b174e1

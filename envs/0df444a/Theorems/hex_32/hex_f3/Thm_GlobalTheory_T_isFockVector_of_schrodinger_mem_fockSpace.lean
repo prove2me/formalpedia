@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f3.Thm_GlobalTheory_T_isFockVector_of_schrodinger_mem_fockSpace
 -- name    : GlobalTheory.T.isFockVector_of_schrodinger_mem_fockSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T04:51:55.080956+00:00
 -- url     : https://prove2.me/theorems/32f35763-fc47-5210-9aa7-054483d83e1f

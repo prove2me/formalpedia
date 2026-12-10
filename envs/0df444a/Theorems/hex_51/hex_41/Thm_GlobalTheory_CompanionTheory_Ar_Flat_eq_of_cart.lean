@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_41.Thm_GlobalTheory_CompanionTheory_Ar_Flat_eq_of_cart
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.eq_of_cart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:08:34.198766+00:00
 -- url     : https://prove2.me/theorems/51410028-3533-59ec-b934-748a985465d1

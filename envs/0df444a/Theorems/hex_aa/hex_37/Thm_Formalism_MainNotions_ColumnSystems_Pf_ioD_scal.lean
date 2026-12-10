@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_37.Thm_Formalism_MainNotions_ColumnSystems_Pf_ioD_scal
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ioD_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:45:54.782076+00:00
 -- url     : https://prove2.me/theorems/aa37d817-2690-5f33-b97f-84d47bc6d5a3

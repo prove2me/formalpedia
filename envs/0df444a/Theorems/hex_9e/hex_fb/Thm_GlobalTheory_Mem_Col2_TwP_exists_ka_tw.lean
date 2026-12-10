@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_fb.Thm_GlobalTheory_Mem_Col2_TwP_exists_ka_tw
 -- name    : GlobalTheory.Mem.Col2.TwP.exists_ka_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:07:11.721979+00:00
 -- url     : https://prove2.me/theorems/9efb835b-a517-526b-8659-5f64d6acef38

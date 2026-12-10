@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_6a.Thm_GlobalTheory_T_top_separation
 -- name    : GlobalTheory.T.top_separation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:19:43.149773+00:00
 -- url     : https://prove2.me/theorems/416abe3d-a842-5981-8111-5b327def1b69

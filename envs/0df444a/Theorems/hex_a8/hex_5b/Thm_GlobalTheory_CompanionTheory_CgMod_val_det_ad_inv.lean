@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_5b.Thm_GlobalTheory_CompanionTheory_CgMod_val_det_ad_inv
 -- name    : GlobalTheory.CompanionTheory.CgMod.val_det_ad_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:38:45.25254+00:00
 -- url     : https://prove2.me/theorems/a85b46d9-2e3f-5d16-9fa9-8e65acffb92d

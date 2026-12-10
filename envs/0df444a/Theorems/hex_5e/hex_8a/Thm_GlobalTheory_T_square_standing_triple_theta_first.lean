@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8a.Thm_GlobalTheory_T_square_standing_triple_theta_first
 -- name    : GlobalTheory.T.square_standing_triple_theta_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:09:42.06003+00:00
 -- url     : https://prove2.me/theorems/5e8a246d-1ec7-5019-bac3-80f5b57d35db

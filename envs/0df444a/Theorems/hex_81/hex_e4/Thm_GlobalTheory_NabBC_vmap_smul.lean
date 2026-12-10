@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_e4.Thm_GlobalTheory_NabBC_vmap_smul
 -- name    : GlobalTheory.NabBC.vmap_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:38:20.6399+00:00
 -- url     : https://prove2.me/theorems/81e443d7-bc6c-59c1-89a0-f15bad967a74

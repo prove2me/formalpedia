@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_57.Thm_Formalism_MainNotions_Proposition5Numerics_asm_add_right
 -- name    : Formalism.MainNotions.Proposition5Numerics.asm_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:45:56.903035+00:00
 -- url     : https://prove2.me/theorems/3857900a-bfa1-5c1e-ac50-8ac6e2df6396

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_7b.Thm_GlobalTheory_CompanionTheory_CoverPoints_exists_affine_cover_finite_closed_points
 -- name    : GlobalTheory.CompanionTheory.CoverPoints.exists_affine_cover_finite_closed_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:01:06.274834+00:00
 -- url     : https://prove2.me/theorems/df7b9c8d-3660-586c-b688-73b48b86215c

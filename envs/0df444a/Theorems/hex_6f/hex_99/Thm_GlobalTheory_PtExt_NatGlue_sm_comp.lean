@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_99.Thm_GlobalTheory_PtExt_NatGlue_sm_comp
 -- name    : GlobalTheory.PtExt.NatGlue.sm_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:38:43.139168+00:00
 -- url     : https://prove2.me/theorems/6f991fff-c1ad-556d-a49f-bc84a764fa32

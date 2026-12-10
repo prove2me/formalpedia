@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ba.Thm_PositivityTheory_PfSWUS_SwMatch_psiPlaces
 -- name    : PositivityTheory.PfSWUS.SwMatch.psiPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:37:47.684797+00:00
 -- url     : https://prove2.me/theorems/6aba1443-3cf6-5279-8580-db7fc708c267

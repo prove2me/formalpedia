@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_88.Thm_GlobalTheory_CompanionTheory_TrivFlat_ker_le_prime
 -- name    : GlobalTheory.CompanionTheory.TrivFlat.ker_le_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:09:45.066128+00:00
 -- url     : https://prove2.me/theorems/18889c81-d2d1-5ada-baab-6528d176e755

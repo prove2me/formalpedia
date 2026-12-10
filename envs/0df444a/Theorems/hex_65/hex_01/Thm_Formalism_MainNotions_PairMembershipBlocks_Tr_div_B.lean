@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_01.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_div_B
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.div_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:49:13.997381+00:00
 -- url     : https://prove2.me/theorems/65011e21-4b47-5079-83b8-1ffa3fa9fb11

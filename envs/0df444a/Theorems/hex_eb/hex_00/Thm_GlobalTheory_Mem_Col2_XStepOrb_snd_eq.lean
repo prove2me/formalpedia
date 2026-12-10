@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_00.Thm_GlobalTheory_Mem_Col2_XStepOrb_snd_eq
 -- name    : GlobalTheory.Mem.Col2.XStepOrb.snd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:16:08.698204+00:00
 -- url     : https://prove2.me/theorems/eb001329-ce5e-58a0-a34b-beeb3799350c

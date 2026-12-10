@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_36.Thm_Formalism_MainNotions_ColumnSystems_Pf_IsMono_prod
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.IsMono.prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:38:25.269814+00:00
 -- url     : https://prove2.me/theorems/283682b7-53d0-5a8c-8300-6fe6f494432a

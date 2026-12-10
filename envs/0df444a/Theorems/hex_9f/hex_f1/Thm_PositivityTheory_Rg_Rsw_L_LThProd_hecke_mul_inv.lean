@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f1.Thm_PositivityTheory_Rg_Rsw_L_LThProd_hecke_mul_inv
 -- name    : PositivityTheory.Rg.Rsw.L.LThProd.hecke_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:25:15.835885+00:00
 -- url     : https://prove2.me/theorems/9ff11d92-c281-5234-a6b4-3d90a6cea878

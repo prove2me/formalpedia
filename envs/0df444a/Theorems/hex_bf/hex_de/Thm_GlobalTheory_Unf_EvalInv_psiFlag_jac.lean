@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_de.Thm_GlobalTheory_Unf_EvalInv_psiFlag_jac
 -- name    : GlobalTheory.Unf.EvalInv.psiFlag_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:22:13.856882+00:00
 -- url     : https://prove2.me/theorems/bfde4706-5097-5e71-a2e5-8b21fa27c545

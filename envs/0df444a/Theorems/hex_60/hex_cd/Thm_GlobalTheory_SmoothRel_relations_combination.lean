@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_cd.Thm_GlobalTheory_SmoothRel_relations_combination
 -- name    : GlobalTheory.SmoothRel.relations_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:19:20.146001+00:00
 -- url     : https://prove2.me/theorems/60cdafac-730d-5e49-a40f-fcdb3fb14d2c

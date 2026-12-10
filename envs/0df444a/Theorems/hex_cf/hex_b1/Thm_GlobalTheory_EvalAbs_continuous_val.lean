@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b1.Thm_GlobalTheory_EvalAbs_continuous_val
 -- name    : GlobalTheory.EvalAbs.continuous_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:30:37.254029+00:00
 -- url     : https://prove2.me/theorems/cfb16f26-24a1-56f9-8a15-3bba07d60937

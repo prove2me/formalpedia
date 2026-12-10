@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_03.Thm_GlobalTheory_T_eigenPart_le_typePart_of_passage
 -- name    : GlobalTheory.T.eigenPart_le_typePart_of_passage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:22:33.016481+00:00
 -- url     : https://prove2.me/theorems/46039bb4-3212-546c-8789-9d42e4a98adf

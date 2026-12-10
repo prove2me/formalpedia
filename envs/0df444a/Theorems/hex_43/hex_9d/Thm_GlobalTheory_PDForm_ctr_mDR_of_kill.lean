@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_9d.Thm_GlobalTheory_PDForm_ctr_mDR_of_kill
 -- name    : GlobalTheory.PDForm.ctr_mDR_of_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:23:58.252932+00:00
 -- url     : https://prove2.me/theorems/439d886f-a1cf-5ef8-9009-4622c6e1d6cb

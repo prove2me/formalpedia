@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f1.Thm_GlobalTheory_Pinch_FlatSq_ideal_mul_of_isPushout
 -- name    : GlobalTheory.Pinch.FlatSq.ideal_mul_of_isPushout
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:08:41.552617+00:00
 -- url     : https://prove2.me/theorems/52f147f6-e7bf-524e-b90e-0ad42bc591f6

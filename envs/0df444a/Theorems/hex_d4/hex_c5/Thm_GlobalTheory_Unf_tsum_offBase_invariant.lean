@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c5.Thm_GlobalTheory_Unf_tsum_offBase_invariant
 -- name    : GlobalTheory.Unf.tsum_offBase_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:34:06.149483+00:00
 -- url     : https://prove2.me/theorems/d4c53747-64ff-552a-afa5-8dc8224bbadf

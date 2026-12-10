@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_8e.Thm_Formalism_MainNotions_Proposition5Numerics_noVar_eq
 -- name    : Formalism.MainNotions.Proposition5Numerics.noVar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:46:07.922438+00:00
 -- url     : https://prove2.me/theorems/4c8e99d3-15b8-5fac-834a-ff2c856f0287

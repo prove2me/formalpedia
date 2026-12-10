@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_36.Thm_GlobalTheory_LBLift_lift_of_isObU_zero
 -- name    : GlobalTheory.LBLift.lift_of_isObU_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:48:39.416779+00:00
 -- url     : https://prove2.me/theorems/c3363d5d-4326-5548-b361-c388019a39a1

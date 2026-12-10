@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f6.Thm_GlobalTheory_T_chernConnection_curvature_polyRep_eval
 -- name    : GlobalTheory.T.chernConnection_curvature_polyRep_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:44:16.167794+00:00
 -- url     : https://prove2.me/theorems/84f6d8d4-b409-56cf-85b6-4fd5805e04f0

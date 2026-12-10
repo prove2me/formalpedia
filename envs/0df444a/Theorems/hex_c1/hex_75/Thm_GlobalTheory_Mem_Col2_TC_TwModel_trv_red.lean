@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_75.Thm_GlobalTheory_Mem_Col2_TC_TwModel_trv_red
 -- name    : GlobalTheory.Mem.Col2.TC.TwModel.trv_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:31:05.895011+00:00
 -- url     : https://prove2.me/theorems/c17525d4-a090-5a52-afce-2b7b92e2e1a9

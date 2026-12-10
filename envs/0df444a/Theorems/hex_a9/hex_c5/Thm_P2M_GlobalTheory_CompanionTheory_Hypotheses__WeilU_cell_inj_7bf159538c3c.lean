@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c5.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__WeilU_cell_inj_7bf159538c3c
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__WeilU_cell_inj_7bf159538c3c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:42:41.999281+00:00
 -- url     : https://prove2.me/theorems/a9c5880f-3678-5f57-bbe8-1afda75c22f2

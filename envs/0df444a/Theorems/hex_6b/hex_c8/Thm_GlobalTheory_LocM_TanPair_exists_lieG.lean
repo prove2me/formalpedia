@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c8.Thm_GlobalTheory_LocM_TanPair_exists_lieG
 -- name    : GlobalTheory.LocM.TanPair.exists_lieG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:52:39.263885+00:00
 -- url     : https://prove2.me/theorems/6bc80084-cfa9-5b57-a7a2-f0b07b651087

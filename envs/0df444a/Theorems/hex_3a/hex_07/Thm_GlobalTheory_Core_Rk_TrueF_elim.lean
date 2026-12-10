@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_07.Thm_GlobalTheory_Core_Rk_TrueF_elim
 -- name    : GlobalTheory.Core.Rk.TrueF.elim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:33:54.861459+00:00
 -- url     : https://prove2.me/theorems/3a0732dd-b0e4-5378-a8f3-429b4ec4c075

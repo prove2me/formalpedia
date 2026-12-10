@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_2b.Thm_GlobalTheory_PDForm_ctr_mem
 -- name    : GlobalTheory.PDForm.ctr_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:18:18.404664+00:00
 -- url     : https://prove2.me/theorems/5d2b0a3f-d347-594c-b1ff-a5d98e783d21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_5d.Thm_Formalism_MainNotions_Proposition5Numerics_fockR_sum
 -- name    : Formalism.MainNotions.Proposition5Numerics.fockR_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:46:38.026749+00:00
 -- url     : https://prove2.me/theorems/d35dedd5-b2c6-5a27-b8d4-7b2bd7f0d5bb

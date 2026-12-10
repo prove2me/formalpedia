@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_49.Thm_GlobalTheory_T_exists_quotient_nilCrystallineThickening_of_subDPIdeal
 -- name    : GlobalTheory.T.exists_quotient_nilCrystallineThickening_of_subDPIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:22:51.648488+00:00
 -- url     : https://prove2.me/theorems/fc499353-4a54-5141-8483-d4b447ddb066

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_73.Thm_GlobalTheory_T_sectionValue_linear_relation_linComb
 -- name    : GlobalTheory.T.sectionValue_linear_relation_linComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:15:56.261401+00:00
 -- url     : https://prove2.me/theorems/83734334-5af2-52d6-b763-9aa950949cda

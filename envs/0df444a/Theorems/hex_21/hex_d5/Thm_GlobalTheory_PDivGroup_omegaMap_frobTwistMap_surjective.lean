@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d5.Thm_GlobalTheory_PDivGroup_omegaMap_frobTwistMap_surjective
 -- name    : GlobalTheory.PDivGroup.omegaMap_frobTwistMap_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:10:31.027611+00:00
 -- url     : https://prove2.me/theorems/21d55de9-7271-59a9-bdb2-5219d3c28836

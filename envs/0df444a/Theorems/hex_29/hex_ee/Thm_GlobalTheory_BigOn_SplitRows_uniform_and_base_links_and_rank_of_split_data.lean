@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ee.Thm_GlobalTheory_BigOn_SplitRows_uniform_and_base_links_and_rank_of_split_data
 -- name    : GlobalTheory.BigOn.SplitRows.uniform_and_base_links_and_rank_of_split_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:41:50.65928+00:00
 -- url     : https://prove2.me/theorems/29ee9cfb-db18-52d4-be77-95be031ff95c

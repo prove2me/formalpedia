@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d8.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_GP_int_mul_mem
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.GP.int_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:47:29.757351+00:00
 -- url     : https://prove2.me/theorems/66d8ed2a-3934-5313-a622-51a1557b0360

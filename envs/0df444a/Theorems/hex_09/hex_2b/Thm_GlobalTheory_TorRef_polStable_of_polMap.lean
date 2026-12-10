@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_2b.Thm_GlobalTheory_TorRef_polStable_of_polMap
 -- name    : GlobalTheory.TorRef.polStable_of_polMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:24:36.621471+00:00
 -- url     : https://prove2.me/theorems/092bb688-c119-5828-b5b4-8de2fd783c57

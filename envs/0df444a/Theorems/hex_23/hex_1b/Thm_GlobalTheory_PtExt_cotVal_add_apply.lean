@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_1b.Thm_GlobalTheory_PtExt_cotVal_add_apply
 -- name    : GlobalTheory.PtExt.cotVal_add_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:19:35.024169+00:00
 -- url     : https://prove2.me/theorems/231be023-d7e7-5cb7-a198-89aee1066594

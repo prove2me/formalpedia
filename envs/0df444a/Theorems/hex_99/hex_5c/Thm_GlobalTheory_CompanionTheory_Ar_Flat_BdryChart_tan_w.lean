@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_5c.Thm_GlobalTheory_CompanionTheory_Ar_Flat_BdryChart_tan_w
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.BdryChart.tan_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:12:57.998112+00:00
 -- url     : https://prove2.me/theorems/995cdc11-7332-5608-a85b-f6bc61f16888

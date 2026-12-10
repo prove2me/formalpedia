@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_d6.Thm_GlobalTheory_SmoothLift_LiftEx_isPDNilpotent_map
 -- name    : GlobalTheory.SmoothLift.LiftEx.isPDNilpotent_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:17:48.299478+00:00
 -- url     : https://prove2.me/theorems/9cd6306f-86dd-5818-8425-8e52e7e35659

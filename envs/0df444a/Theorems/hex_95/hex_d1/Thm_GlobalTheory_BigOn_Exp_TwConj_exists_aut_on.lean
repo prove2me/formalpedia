@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d1.Thm_GlobalTheory_BigOn_Exp_TwConj_exists_aut_on
 -- name    : GlobalTheory.BigOn.Exp.TwConj.exists_aut_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:50:35.405134+00:00
 -- url     : https://prove2.me/theorems/95d1c79c-eb07-5aad-ad31-7a2ad67a0afb

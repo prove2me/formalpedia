@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7a.Thm_GlobalTheory_CechPic_Glue_exists_pic_glue
 -- name    : GlobalTheory.CechPic.Glue.exists_pic_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:41:06.980132+00:00
 -- url     : https://prove2.me/theorems/387ac3c7-080a-5d24-8142-a19b02dc8ce2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_da.Thm_GlobalTheory_LevCusp_nfac_isom
 -- name    : GlobalTheory.LevCusp.nfac_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:53:26.431486+00:00
 -- url     : https://prove2.me/theorems/edda701f-367a-5a4f-99b2-a8328df52176

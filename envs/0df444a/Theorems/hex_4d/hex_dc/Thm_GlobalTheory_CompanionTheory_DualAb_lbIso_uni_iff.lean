@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_dc.Thm_GlobalTheory_CompanionTheory_DualAb_lbIso_uni_iff
 -- name    : GlobalTheory.CompanionTheory.DualAb.lbIso_uni_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:09:04.636681+00:00
 -- url     : https://prove2.me/theorems/4ddc89fd-5f94-50d7-8d50-a42bba0ca0e3

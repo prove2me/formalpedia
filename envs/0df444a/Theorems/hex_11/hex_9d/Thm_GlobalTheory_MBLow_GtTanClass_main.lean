@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_9d.Thm_GlobalTheory_MBLow_GtTanClass_main
 -- name    : GlobalTheory.MBLow.GtTanClass.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:49:21.809365+00:00
 -- url     : https://prove2.me/theorems/119d6da8-a744-52dc-a901-3bdf1349340f

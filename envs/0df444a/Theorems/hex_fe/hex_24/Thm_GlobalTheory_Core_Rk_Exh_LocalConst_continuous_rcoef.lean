@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_24.Thm_GlobalTheory_Core_Rk_Exh_LocalConst_continuous_rcoef
 -- name    : GlobalTheory.Core.Rk.Exh.LocalConst.continuous_rcoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:02:00.01685+00:00
 -- url     : https://prove2.me/theorems/fe24dfbf-3add-54f5-bd9e-28c6e7726a6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_41.Thm_GlobalTheory_Core_Rk_Exh_LocalConst_continuous_wcoef
 -- name    : GlobalTheory.Core.Rk.Exh.LocalConst.continuous_wcoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:05:03.86873+00:00
 -- url     : https://prove2.me/theorems/a241b31c-4713-5cdf-8b80-bd01e6e3e55d

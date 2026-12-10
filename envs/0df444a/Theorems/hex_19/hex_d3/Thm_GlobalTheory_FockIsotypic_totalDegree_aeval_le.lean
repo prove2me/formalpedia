@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d3.Thm_GlobalTheory_FockIsotypic_totalDegree_aeval_le
 -- name    : GlobalTheory.FockIsotypic.totalDegree_aeval_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:12:44.050752+00:00
 -- url     : https://prove2.me/theorems/19d3ac62-bf0a-5dc4-bcb0-1dd31fa54678

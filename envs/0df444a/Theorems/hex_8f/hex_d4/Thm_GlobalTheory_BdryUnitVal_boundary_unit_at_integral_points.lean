@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d4.Thm_GlobalTheory_BdryUnitVal_boundary_unit_at_integral_points
 -- name    : GlobalTheory.BdryUnitVal.boundary_unit_at_integral_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:42:24.079562+00:00
 -- url     : https://prove2.me/theorems/8fd4fc69-eda2-5cd5-a19e-ae5b46cbebb2

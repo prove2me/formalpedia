@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_39.Thm_GlobalTheory_SumAffine_isIso_shear
 -- name    : GlobalTheory.SumAffine.isIso_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:23:30.651141+00:00
 -- url     : https://prove2.me/theorems/10392c72-075a-595b-b82e-b3c6676f2b07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a9.Thm_GlobalTheory_T_transportedWeilDatum_CM_preserves_schwartz_heisenberg
 -- name    : GlobalTheory.T.transportedWeilDatum_CM_preserves_schwartz_heisenberg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:49:13.095554+00:00
 -- url     : https://prove2.me/theorems/8ba9a3f4-ff1e-5476-adfd-f1e225ba477e

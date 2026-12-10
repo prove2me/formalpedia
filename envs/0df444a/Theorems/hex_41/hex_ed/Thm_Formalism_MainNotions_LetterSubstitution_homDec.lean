@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ed.Thm_Formalism_MainNotions_LetterSubstitution_homDec
 -- name    : Formalism.MainNotions.LetterSubstitution.homDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:38:50.61622+00:00
 -- url     : https://prove2.me/theorems/41eded51-8e4f-5f2d-b9d8-a4a7b57b724e

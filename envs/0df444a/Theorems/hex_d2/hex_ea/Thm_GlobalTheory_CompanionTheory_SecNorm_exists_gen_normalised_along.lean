@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ea.Thm_GlobalTheory_CompanionTheory_SecNorm_exists_gen_normalised_along
 -- name    : GlobalTheory.CompanionTheory.SecNorm.exists_gen_normalised_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:02:33.931488+00:00
 -- url     : https://prove2.me/theorems/d2ea8862-de01-5424-bc79-c3a37e2babc4

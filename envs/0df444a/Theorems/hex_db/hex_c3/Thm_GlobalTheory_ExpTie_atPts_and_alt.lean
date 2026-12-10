@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c3.Thm_GlobalTheory_ExpTie_atPts_and_alt
 -- name    : GlobalTheory.ExpTie.atPts_and_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:31:36.787241+00:00
 -- url     : https://prove2.me/theorems/dbc36404-d8b9-52f3-9362-ff447d933a1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6b.Thm_GlobalTheory_CovTop_Model_expL_le
 -- name    : GlobalTheory.CovTop.Model.expL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:14:25.673683+00:00
 -- url     : https://prove2.me/theorems/1f6b2812-26d6-5b4b-8f0a-c6e216648c7e

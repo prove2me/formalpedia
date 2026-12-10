@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_33.Thm_GlobalTheory_WeilTransNbhdD_exists_nhds_finite_preimage_D
 -- name    : GlobalTheory.WeilTransNbhdD.exists_nhds_finite_preimage_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:34:26.561588+00:00
 -- url     : https://prove2.me/theorems/ee333208-7bad-5ec9-9a48-702d8fdb80bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_cd.Thm_GlobalTheory_T_unfoldedBaseTerm_eq_flatMap_lineContraction
 -- name    : GlobalTheory.T.unfoldedBaseTerm_eq_flatMap_lineContraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:24:28.574679+00:00
 -- url     : https://prove2.me/theorems/96cd5260-5b34-5d16-99f4-6c4de0ac9a18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4f.Thm_UpperTheory_Lit_Cusp_decays_of_decayAt
 -- name    : UpperTheory.Lit.Cusp.decays_of_decayAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:24:16.905684+00:00
 -- url     : https://prove2.me/theorems/a94f3fcb-c341-52f8-b948-396995a42803

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_42.Thm_UpperTheory_ConvolutionTheory_R_absCount2
 -- name    : UpperTheory.ConvolutionTheory.R.absCount2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:39:26.681656+00:00
 -- url     : https://prove2.me/theorems/ef425311-87ad-5237-b76c-e528cb2ba7bf

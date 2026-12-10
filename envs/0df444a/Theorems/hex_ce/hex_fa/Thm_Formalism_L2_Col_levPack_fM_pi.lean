@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_fa.Thm_Formalism_L2_Col_levPack_fM_pi
 -- name    : Formalism.L2.Col.levPack_fM_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:34:37.609617+00:00
 -- url     : https://prove2.me/theorems/cefa39e0-2f8d-5e01-b99e-7d8f9533fb10

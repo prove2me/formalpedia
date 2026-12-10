@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_db.Thm_GlobalTheory_ScalarReps_actO_half
 -- name    : GlobalTheory.ScalarReps.actO_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:13:23.325648+00:00
 -- url     : https://prove2.me/theorems/30db1d77-7757-542c-b324-14314a18502e

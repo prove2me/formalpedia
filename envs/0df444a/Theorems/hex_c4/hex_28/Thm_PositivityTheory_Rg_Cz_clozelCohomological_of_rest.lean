@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_28.Thm_PositivityTheory_Rg_Cz_clozelCohomological_of_rest
 -- name    : PositivityTheory.Rg.Cz.clozelCohomological_of_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:37:21.482829+00:00
 -- url     : https://prove2.me/theorems/c4285722-2350-514b-9d69-ba64bd253d51

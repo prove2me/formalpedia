@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d6.Thm_GlobalTheory_SplitTorusZero_zeroClause_of_conj
 -- name    : GlobalTheory.SplitTorusZero.zeroClause_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:28:21.169806+00:00
 -- url     : https://prove2.me/theorems/fed61be4-c225-5b85-9caa-a4b2187d9617

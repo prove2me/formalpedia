@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_3b.Thm_GlobalTheory_UPel_HT_MoritaChar0_algebraMap_injective_of_charZero
 -- name    : GlobalTheory.UPel.HT.MoritaChar0.algebraMap_injective_of_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:30:23.456627+00:00
 -- url     : https://prove2.me/theorems/833b0122-7fc8-5052-bc46-8b2987c02628

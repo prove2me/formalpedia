@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e8.Thm_GlobalTheory_SlopeRec_exists_unif
 -- name    : GlobalTheory.SlopeRec.exists_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:36:38.192489+00:00
 -- url     : https://prove2.me/theorems/85e82274-c173-5215-8fad-d7ae0e4687b0

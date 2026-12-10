@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f6.Thm_GlobalTheory_GramAt_homT_inverse
 -- name    : GlobalTheory.GramAt.homT_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:12:35.718994+00:00
 -- url     : https://prove2.me/theorems/03f6afde-5b45-54df-a6eb-1b97b7b33b49

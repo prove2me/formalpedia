@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_be.Thm_GlobalTheory_TotTwoBaseChange_piSL_bijective
 -- name    : GlobalTheory.TotTwoBaseChange.piSL_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:20:14.331639+00:00
 -- url     : https://prove2.me/theorems/fbbee5b6-63f2-532e-8a0e-0c85ec0d3812

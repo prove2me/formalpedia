@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_41.Thm_Formalism_L2_Col_Sc_Fr_tfaZ_conj
 -- name    : Formalism.L2.Col.Sc.Fr.tfaZ_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:30:17.859615+00:00
 -- url     : https://prove2.me/theorems/64411361-6c5d-575f-ab35-2a95d1ed6e7b

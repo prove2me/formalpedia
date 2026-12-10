@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_77.Thm_Formalism_L2_GlobalTheoryTheory_Br_bc_incl_w
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.bc_incl_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:37:17.214459+00:00
 -- url     : https://prove2.me/theorems/2c775f0a-bdae-5708-9911-00e119bad8b7

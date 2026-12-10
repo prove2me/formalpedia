@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_3d.Thm_GlobalTheory_ExpTie_Lift_U_last
 -- name    : GlobalTheory.ExpTie.Lift.U_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:37:05.617764+00:00
 -- url     : https://prove2.me/theorems/9e3d609f-51ab-531a-a444-10d7f21d33bf

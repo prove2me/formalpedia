@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_00.Thm_Formalism_MainNotions_LetterSubstitution_digOK_phExp
 -- name    : Formalism.MainNotions.LetterSubstitution.digOK_phExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:48:16.853541+00:00
 -- url     : https://prove2.me/theorems/a2001b89-26e1-5382-95ab-ddbcc88363c1

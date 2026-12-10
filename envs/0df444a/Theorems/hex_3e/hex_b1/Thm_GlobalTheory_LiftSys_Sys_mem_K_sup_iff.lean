@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b1.Thm_GlobalTheory_LiftSys_Sys_mem_K_sup_iff
 -- name    : GlobalTheory.LiftSys.Sys.mem_K_sup_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:57:37.382985+00:00
 -- url     : https://prove2.me/theorems/3eb14bbd-851a-587f-b858-7fa25ea9607d

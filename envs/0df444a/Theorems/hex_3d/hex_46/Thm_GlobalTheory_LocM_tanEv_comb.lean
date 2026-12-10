@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_46.Thm_GlobalTheory_LocM_tanEv_comb
 -- name    : GlobalTheory.LocM.tanEv_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:53:07.501976+00:00
 -- url     : https://prove2.me/theorems/3d46d2ef-c23d-5d48-bfdd-df9e2280450f

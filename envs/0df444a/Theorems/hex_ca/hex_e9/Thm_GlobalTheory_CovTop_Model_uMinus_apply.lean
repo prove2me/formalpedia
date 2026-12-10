@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e9.Thm_GlobalTheory_CovTop_Model_uMinus_apply
 -- name    : GlobalTheory.CovTop.Model.uMinus_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:11:04.772571+00:00
 -- url     : https://prove2.me/theorems/cae9f0c7-e227-593a-9a7d-54be2fc250a8

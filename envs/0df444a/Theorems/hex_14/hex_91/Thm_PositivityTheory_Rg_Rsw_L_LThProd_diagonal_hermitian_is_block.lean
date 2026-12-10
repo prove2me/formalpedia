@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_91.Thm_PositivityTheory_Rg_Rsw_L_LThProd_diagonal_hermitian_is_block
 -- name    : PositivityTheory.Rg.Rsw.L.LThProd.diagonal_hermitian_is_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:25:30.231635+00:00
 -- url     : https://prove2.me/theorems/1491e5c8-6e94-5dfa-bdc9-e5ba62f433cf

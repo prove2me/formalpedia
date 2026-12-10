@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f2.Thm_GlobalTheory_Mem_Col2_XStepOrb_orbit_surj
 -- name    : GlobalTheory.Mem.Col2.XStepOrb.orbit_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:10:03.20392+00:00
 -- url     : https://prove2.me/theorems/adf21f87-27fc-56ff-92b1-60aeb7426b6c

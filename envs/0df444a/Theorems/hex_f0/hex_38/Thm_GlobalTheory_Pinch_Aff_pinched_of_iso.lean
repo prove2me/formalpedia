@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_38.Thm_GlobalTheory_Pinch_Aff_pinched_of_iso
 -- name    : GlobalTheory.Pinch.Aff.pinched_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:15:21.257697+00:00
 -- url     : https://prove2.me/theorems/f038ac6a-97c9-5fc7-9719-509a0f7cc26c

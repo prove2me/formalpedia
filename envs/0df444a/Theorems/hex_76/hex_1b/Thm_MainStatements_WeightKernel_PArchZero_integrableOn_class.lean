@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_1b.Thm_MainStatements_WeightKernel_PArchZero_integrableOn_class
 -- name    : MainStatements.WeightKernel.PArchZero.integrableOn_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:47:30.051263+00:00
 -- url     : https://prove2.me/theorems/761ba482-9f78-50cf-969d-55c822d41e96

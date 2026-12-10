@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_5f.Thm_GlobalTheory_T_const_deformation_obj_eq
 -- name    : GlobalTheory.T.const_deformation_obj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:30:49.877553+00:00
 -- url     : https://prove2.me/theorems/ff5f5368-1b29-574d-b437-148af26a34ad

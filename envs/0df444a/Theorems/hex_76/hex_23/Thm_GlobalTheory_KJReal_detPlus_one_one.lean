@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_23.Thm_GlobalTheory_KJReal_detPlus_one_one
 -- name    : GlobalTheory.KJReal.detPlus_one_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:40:02.583238+00:00
 -- url     : https://prove2.me/theorems/762343ec-c27a-516c-b3b1-f1dfe5df3d8d

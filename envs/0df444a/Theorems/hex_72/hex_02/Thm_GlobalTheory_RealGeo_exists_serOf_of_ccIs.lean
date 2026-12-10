@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_02.Thm_GlobalTheory_RealGeo_exists_serOf_of_ccIs
 -- name    : GlobalTheory.RealGeo.exists_serOf_of_ccIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:14:22.825613+00:00
 -- url     : https://prove2.me/theorems/72023528-a50c-5a9b-977c-7167e6dbcfe1

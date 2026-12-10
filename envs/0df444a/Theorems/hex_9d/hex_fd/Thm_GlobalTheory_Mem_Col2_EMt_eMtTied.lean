@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_fd.Thm_GlobalTheory_Mem_Col2_EMt_eMtTied
 -- name    : GlobalTheory.Mem.Col2.EMt.eMtTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:24:08.793326+00:00
 -- url     : https://prove2.me/theorems/9dfd5384-bbd7-5cdc-a190-74cf33f74b16

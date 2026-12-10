@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_97.Thm_GlobalTheory_ModifRefl_exists_sec_canon_tens_pull_id
 -- name    : GlobalTheory.ModifRefl.exists_sec_canon_tens_pull_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:47:33.823783+00:00
 -- url     : https://prove2.me/theorems/9d97dabe-6acc-568f-8c40-d8393e79370d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_11.Thm_GlobalTheory_Obs_Axes_isPullO_zero_iff
 -- name    : GlobalTheory.Obs.Axes.isPullO_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:09:53.900663+00:00
 -- url     : https://prove2.me/theorems/3f113f63-8646-5660-99cc-3849b1259fb9

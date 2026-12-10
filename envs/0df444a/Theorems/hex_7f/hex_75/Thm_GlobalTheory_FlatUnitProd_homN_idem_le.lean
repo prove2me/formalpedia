@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_75.Thm_GlobalTheory_FlatUnitProd_homN_idem_le
 -- name    : GlobalTheory.FlatUnitProd.homN_idem_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:46:59.611774+00:00
 -- url     : https://prove2.me/theorems/7f75e4cc-5ef1-5749-a2a0-1682fb0c8853

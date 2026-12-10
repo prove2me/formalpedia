@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e7.Thm_P2M_GlobalTheory_OrbitSep_j____40f30bf05569
 -- name    : P2M_GlobalTheory_OrbitSep_j____40f30bf05569
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:44:27.39834+00:00
 -- url     : https://prove2.me/theorems/60e7db10-9f3a-5ecf-92b6-84cda5f882a5

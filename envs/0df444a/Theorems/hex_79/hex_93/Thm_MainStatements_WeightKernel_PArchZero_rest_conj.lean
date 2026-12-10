@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_93.Thm_MainStatements_WeightKernel_PArchZero_rest_conj
 -- name    : MainStatements.WeightKernel.PArchZero.rest_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:15:06.50443+00:00
 -- url     : https://prove2.me/theorems/79939b40-dc42-5d69-bba1-1da24e63ae30

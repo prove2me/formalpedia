@@ -1,0 +1,983 @@
+-- Prove2me | solution 1 for EisertEntQIT.SchmidtMeasure.proposition_2_17
+-- status  : ACCEPTED   (prove)
+-- author  : @Max Petersen
+-- created : 2026-12-10T11:23:40.29564+00:00
+-- url     : https://prove2.me/submissions/6e8b0f46-9bfe-4f85-89e0-3963dcb2c690
+
+/- Copyright (c) 2026 Max Petersen (@mvp593). Released under Apache 2.0 license. -/
+import Mathlib
+import Definitions.hex_e2.hex_1c.Def_EisertEntQIT_SchmidtMeasure_Basic
+
+open Matrix
+open scoped ComplexOrder MatrixOrder
+
+namespace EisertEntQIT.SchmidtMeasure
+
+variable {N : ℕ} {ι : Fin N → Type*} [∀ k, Fintype (ι k)] [∀ k, DecidableEq (ι k)]
+
+omit [∀ k, Fintype (ι k)] [∀ k, DecidableEq (ι k)] in
+theorem normSq_smul_apply (c : ℂ) (ψ : Vec ι) (x : Config ι) :
+    Complex.normSq ((c • ψ) x) = Complex.normSq c * Complex.normSq (ψ x) := by
+  simp [Pi.smul_apply, smul_eq_mul, Complex.normSq_mul]
+
+theorem normSq_real_inv_sqrt_mul {r : ℝ} (hr : 0 < r) :
+    Complex.normSq (((Real.sqrt r)⁻¹ : ℂ)) * r = 1 := by
+  rw [Complex.normSq_inv, Complex.normSq_ofReal, Real.mul_self_sqrt hr.le]
+  simp [hr.ne']
+
+theorem isUnitVec_scaled {r : ℝ} (hr : 0 < r) (ψ : Vec ι)
+    (hψ : ∑ x, Complex.normSq (ψ x) = r) :
+    IsUnitVec (((Real.sqrt r)⁻¹ : ℂ) • ψ) := by
+  unfold IsUnitVec
+  calc ∑ x, Complex.normSq ((((Real.sqrt r)⁻¹ : ℂ) • ψ) x)
+      = ∑ x, Complex.normSq (((Real.sqrt r)⁻¹ : ℂ)) * Complex.normSq (ψ x) := by
+        congr 1; ext x; exact normSq_smul_apply _ _ _
+    _ = Complex.normSq (((Real.sqrt r)⁻¹ : ℂ)) * r := by rw [← Finset.mul_sum, hψ]
+    _ = 1 := normSq_real_inv_sqrt_mul hr
+
+theorem scaled_proj {r : ℝ} (hr : 0 < r) (ψ : Vec ι) :
+    (r⁻¹ : ℂ) • proj ψ = proj (((Real.sqrt r)⁻¹ : ℂ) • ψ) := by
+  have hrr : (r : ℂ)⁻¹ = ((Real.sqrt r)⁻¹ : ℂ) * ((Real.sqrt r)⁻¹ : ℂ) := by
+    have h : (r : ℂ) = ((Real.sqrt r : ℂ)) * ((Real.sqrt r : ℂ)) := by
+      rw [← Complex.ofReal_mul, Real.mul_self_sqrt hr.le]
+    rw [h, mul_inv]
+  rw [hrr]
+  ext x y
+  simp [proj, vecMulVec, Pi.smul_apply, smul_eq_mul, Matrix.smul_apply, mul_assoc, mul_comm, mul_left_comm]
+
+theorem schmidtMeasurePure_nonneg (ψ : Vec ι) : 0 ≤ schmidtMeasurePure ψ := by
+  unfold schmidtMeasurePure
+  by_cases h0 : tensorRank ψ = 0
+  · rw [h0]; simp [Real.logb_zero]
+  · have h1 : 1 ≤ tensorRank ψ := by omega
+    have : (1 : ℝ) ≤ (tensorRank ψ : ℝ) := by exact_mod_cast h1
+    exact Real.logb_nonneg (by norm_num) this
+
+theorem tensorRank_zero_of_product (ψ : Vec ι) (hψ : IsProductVec ψ) (hψ0 : ψ ≠ 0) :
+    tensorRank ψ = 1 := by
+  obtain ⟨φ, rfl⟩ := hψ
+  have hmem1 : HasProductDecomp (productVec φ) 1 := by
+    refine ⟨fun _ => 1, fun _ => φ, ?_⟩
+    simp [productVec]
+  have hle1 : tensorRank (productVec φ) ≤ 1 := Nat.sInf_le hmem1
+  have hne : (1 : ℕ) ≤ tensorRank (productVec φ) := by
+    by_contra h
+    push Not at h
+    have h0 : tensorRank (productVec φ) = 0 := by omega
+    have hmem : HasProductDecomp (productVec φ) 0 := by
+      have hmem' := Nat.sInf_mem (s := {R : ℕ | HasProductDecomp (productVec φ) R}) ⟨1, hmem1⟩
+      unfold tensorRank at h0
+      rw [h0] at hmem'; exact hmem'
+    obtain ⟨α, φ', hφ'⟩ := hmem
+    simp at hφ'
+    apply hψ0; rw [hφ']
+  omega
+
+theorem vec_ne_zero_of_unit (ψ : Vec ι) (hψ : IsUnitVec ψ) : ψ ≠ 0 := by
+  intro h
+  unfold IsUnitVec at hψ
+  rw [h] at hψ
+  simp at hψ
+
+theorem productVec_ne_zero_of_unit (ψ : Vec ι) (hψ : IsUnitVec ψ) (hprod : IsProductVec ψ) :
+    True := trivial
+
+theorem schmidtMeasurePure_of_product (ψ : Vec ι) (hψ : IsUnitVec ψ) (hprod : IsProductVec ψ) :
+    schmidtMeasurePure ψ = 0 := by
+  unfold schmidtMeasurePure
+  rw [tensorRank_zero_of_product ψ hprod (vec_ne_zero_of_unit ψ hψ)]
+  simp
+
+def valueSet (σ : Op ι) : Set ℝ :=
+  {e : ℝ | ∃ (m : ℕ) (p : Fin m → ℝ) (φ : Fin m → Vec ι),
+    IsPureDecomp σ p φ ∧ e = ∑ j, p j * schmidtMeasurePure (φ j)}
+
+theorem schmidtMeasure_eq_sInf (σ : Op ι) : schmidtMeasure σ = sInf (valueSet σ) := rfl
+
+theorem valueSet_nonneg (σ : Op ι) : ∀ e ∈ valueSet σ, 0 ≤ e := by
+  rintro e ⟨m, p, φ, ⟨hp0, -, -, -⟩, rfl⟩
+  exact Finset.sum_nonneg fun j _ => mul_nonneg (hp0 j) (schmidtMeasurePure_nonneg _)
+
+theorem valueSet_bddBelow (σ : Op ι) : BddBelow (valueSet σ) :=
+  ⟨0, fun e he => valueSet_nonneg σ e he⟩
+
+theorem basisVec_unit (x0 : Config ι) : IsUnitVec (fun x => if x = x0 then (1:ℂ) else 0) := by
+  unfold IsUnitVec
+  simp [Finset.sum_eq_single x0]
+
+theorem exists_pureDecomp_of_density (σ : Op ι) (hσ : IsDensity σ) :
+    ∃ (m : ℕ) (p : Fin m → ℝ) (φ : Fin m → Vec ι), IsPureDecomp σ p φ := by
+  classical
+  obtain ⟨hpsd, htr⟩ := hσ
+  set B := CFC.sqrt σ with hBdef
+  have hBself : IsSelfAdjoint B := (CFC.sqrt_nonneg σ).isSelfAdjoint
+  have hBsq : B * B = σ := CFC.sqrt_mul_sqrt_self σ hpsd.nonneg
+  have hBherm : Bᴴ = B := by
+    have h := hBself.star_eq
+    rw [star_eq_conjTranspose] at h
+    exact h
+  have hBapply : ∀ x y : Config ι, B y x = starRingEnd ℂ (B x y) := by
+    intro x y
+    have h := congrFun (congrFun hBherm x) y
+    simp only [conjTranspose_apply] at h
+    have h2 : starRingEnd ℂ (B y x) = B x y := h
+    have h3 := congrArg (starRingEnd ℂ) h2
+    simp at h3
+    exact h3
+  have hne : Nonempty (Config ι) := by
+    by_contra hne
+    rw [not_nonempty_iff] at hne
+    have h0 : σ.trace = 0 := by
+      simp [Matrix.trace]
+    rw [h0] at htr
+    exact one_ne_zero htr.symm
+  obtain ⟨x0⟩ := hne
+  let e := Fintype.equivFin (Config ι)
+  let m := Fintype.card (Config ι)
+  let r : Fin m → ℝ := fun j => ∑ x, Complex.normSq (B x (e.symm j))
+  let col : Fin m → Vec ι := fun j => fun x => B x (e.symm j)
+  let φ : Fin m → Vec ι := fun j => if r j = 0 then (fun x => if x = x0 then (1:ℂ) else 0)
+    else ((Real.sqrt (r j))⁻¹ : ℂ) • col j
+  have hr_nonneg : ∀ j, 0 ≤ r j := fun j => Finset.sum_nonneg fun x _ => Complex.normSq_nonneg _
+  have hsum_r : ∑ j, r j = 1 := by
+    have htraceC : ((∑ y, ∑ x, Complex.normSq (B x y) : ℝ) : ℂ) = 1 := by
+      have h1 : (σ.trace : ℂ) = 1 := by rw [htr]
+      rw [← hBsq] at h1
+      have hdiag : ∀ x, ((B * B) x x) = ((∑ y, Complex.normSq (B x y) : ℝ) : ℂ) := by
+        intro x
+        simp only [Matrix.mul_apply]
+        rw [Complex.ofReal_sum]
+        refine Finset.sum_congr rfl fun y _ => ?_
+        rw [hBapply x y, Complex.normSq_eq_conj_mul_self]
+        ring
+      have h2 : (B * B).trace = ((∑ x, ∑ y, Complex.normSq (B x y) : ℝ) : ℂ) := by
+        simp only [Matrix.trace, Matrix.diag]
+        rw [Complex.ofReal_sum]
+        refine Finset.sum_congr rfl fun x _ => ?_
+        rw [hdiag x, Complex.ofReal_sum]
+      rw [h2] at h1
+      rw [Finset.sum_comm] at h1
+      exact h1
+    have h2 : ∑ j, r j = ∑ y, ∑ x, Complex.normSq (B x y) := by
+      simp only [r]
+      rw [Equiv.sum_comp e.symm (fun y => ∑ x, Complex.normSq (B x y))]
+    rw [h2]
+    exact_mod_cast htraceC
+  refine ⟨m, r, φ, ?_, ?_, ?_, ?_⟩
+  · intro j; exact hr_nonneg j
+  · exact hsum_r
+  · intro j
+    by_cases hj : r j = 0
+    · simp only [φ, hj, if_true]
+      exact basisVec_unit x0
+    · have hjpos : 0 < r j := lt_of_le_of_ne (hr_nonneg j) (Ne.symm hj)
+      simp only [φ, hj, if_false]
+      exact isUnitVec_scaled hjpos (col j) rfl
+  · -- matrix equality
+    have hterm : ∀ j, ((r j : ℂ) • proj (φ j)) = proj (col j) := by
+      intro j
+      by_cases hj : r j = 0
+      · have hcol0 : col j = 0 := by
+          funext x
+          have hx : Complex.normSq (B x (e.symm j)) = 0 := by
+            have h := (Finset.sum_eq_zero_iff_of_nonneg (fun x _ => Complex.normSq_nonneg (B x (e.symm j)))).mp hj x (Finset.mem_univ x)
+            exact h
+          have : B x (e.symm j) = 0 := Complex.normSq_eq_zero.mp hx
+          simp [col, this]
+        simp [hj, hcol0, proj, vecMulVec]
+        ext a b; simp
+      · have hjpos : 0 < r j := lt_of_le_of_ne (hr_nonneg j) (Ne.symm hj)
+        have hφj : φ j = ((Real.sqrt (r j))⁻¹ : ℂ) • col j := by simp [φ, hj]
+        rw [hφj, ← scaled_proj hjpos (col j), smul_smul]
+        have hc : ((r j : ℂ)) * ((r j : ℂ))⁻¹ = 1 := mul_inv_cancel₀ (by exact_mod_cast hj)
+        rw [hc, one_smul]
+    have hsum_eq : σ = ∑ j, proj (col j) := by
+      ext x x'
+      have hσentry : σ x x' = ∑ y, B x y * starRingEnd ℂ (B x' y) := by
+        have h := congrFun (congrFun hBsq x) x'
+        simp only [Matrix.mul_apply] at h
+        rw [← h]
+        refine Finset.sum_congr rfl fun y _ => ?_
+        rw [hBapply x' y]
+      rw [hσentry, Matrix.sum_apply]
+      have hreindex : (∑ y, B x y * starRingEnd ℂ (B x' y)) = ∑ j, proj (col j) x x' := by
+        have hcomp := Equiv.sum_comp e.symm (fun y => B x y * starRingEnd ℂ (B x' y))
+        rw [← hcomp]
+        refine Finset.sum_congr rfl fun j _ => ?_
+        simp only [proj, vecMulVec, Matrix.of_apply, Pi.star_apply, col]
+        rw [starRingEnd_apply]
+      exact hreindex
+    rw [hsum_eq]
+    exact Finset.sum_congr rfl fun j _ => (hterm j).symm
+
+theorem trace_proj_unit (ψ : Vec ι) (hψ : IsUnitVec ψ) : (proj ψ).trace = 1 := by
+  unfold proj
+  rw [trace_vecMulVec]
+  unfold IsUnitVec at hψ
+  have h : ((∑ x, Complex.normSq (ψ x) : ℝ) : ℂ) = 1 := by exact_mod_cast hψ
+  rw [Complex.ofReal_sum] at h
+  rw [← h]
+  refine Finset.sum_congr rfl fun x _ => ?_
+  simp only [dotProduct, Pi.star_apply]
+  show ψ x * star (ψ x) = _
+  rw [show star (ψ x) = starRingEnd ℂ (ψ x) from rfl, mul_comm, Complex.normSq_eq_conj_mul_self]
+
+theorem isDensity_proj (ψ : Vec ι) (hψ : IsUnitVec ψ) : IsDensity (proj ψ) := by
+  refine ⟨?_, trace_proj_unit ψ hψ⟩
+  unfold proj
+  exact posSemidef_vecMulVec_self_star ψ
+
+theorem schmidtMeasure_nonneg_of_density (σ : Op ι) (hσ : IsDensity σ) :
+    0 ≤ schmidtMeasure σ := by
+  obtain ⟨m, p, φ, hdec⟩ := exists_pureDecomp_of_density σ hσ
+  have hmem : (∑ j, p j * schmidtMeasurePure (φ j)) ∈ valueSet σ := ⟨m, p, φ, hdec, rfl⟩
+  have hne : (valueSet σ).Nonempty := ⟨_, hmem⟩
+  unfold schmidtMeasure
+  apply le_csInf hne
+  intro e he
+  exact valueSet_nonneg σ e he
+
+theorem isDensity_of_pureDecomp (σ : Op ι) {m : ℕ} (p : Fin m → ℝ) (φ : Fin m → Vec ι)
+    (hdec : IsPureDecomp σ p φ) : IsDensity σ := by
+  obtain ⟨hp0, hpsum, hunit, hσeq⟩ := hdec
+  refine ⟨?_, ?_⟩
+  · rw [hσeq]
+    exact posSemidef_sum Finset.univ (fun j _ => by
+      have h1 : ((p j : ℂ) • proj (φ j)).PosSemidef := by
+        have hpsd : (proj (φ j)).PosSemidef := by
+          unfold proj; exact posSemidef_vecMulVec_self_star _
+        have := hpsd.smul (a := ((p j : ℝ) : ℂ)) (by
+          rw [Complex.le_def]; simp [hp0 j]) 
+        simpa using this
+      exact h1)
+  · rw [hσeq, trace_sum]
+    simp only [trace_smul, smul_eq_mul]
+    have ht : ∀ j, (proj (φ j)).trace = 1 := fun j => trace_proj_unit (φ j) (hunit j)
+    simp [ht, ← Complex.ofReal_sum, hpsum]
+
+theorem schmidtMeasure_of_fullySeparable (σ : Op ι) (hσ : IsFullySeparable σ) :
+    schmidtMeasure σ = 0 := by
+  obtain ⟨m, p, φ, hdec, hprod⟩ := hσ
+  have hval : (∑ j, p j * schmidtMeasurePure (φ j)) = 0 := by
+    refine Finset.sum_eq_zero fun j _ => ?_
+    rw [schmidtMeasurePure_of_product (φ j) (hdec.2.2.1 j) (hprod j), mul_zero]
+  have hmem : (0:ℝ) ∈ valueSet σ := ⟨m, p, φ, hdec, hval.symm⟩
+  have hle : schmidtMeasure σ ≤ 0 := by
+    unfold schmidtMeasure
+    exact csInf_le (valueSet_bddBelow σ) hmem
+  have hnn : 0 ≤ schmidtMeasure σ :=
+    schmidtMeasure_nonneg_of_density σ (isDensity_of_pureDecomp σ p φ hdec)
+  exact le_antisymm hle hnn
+
+
+theorem valueSet_nonempty_of_density (σ : Op ι) (hσ : IsDensity σ) : (valueSet σ).Nonempty := by
+  obtain ⟨m, p, φ, hdec⟩ := exists_pureDecomp_of_density σ hσ
+  exact ⟨∑ j, p j * schmidtMeasurePure (φ j), m, p, φ, hdec, rfl⟩
+
+theorem exists_near_optimal (σ : Op ι) (hσ : IsDensity σ) {ε : ℝ} (hε : 0 < ε) :
+    ∃ (m : ℕ) (p : Fin m → ℝ) (φ : Fin m → Vec ι), IsPureDecomp σ p φ ∧
+      (∑ j, p j * schmidtMeasurePure (φ j)) < schmidtMeasure σ + ε := by
+  have hne := valueSet_nonempty_of_density σ hσ
+  have hlt : sInf (valueSet σ) < schmidtMeasure σ + ε := by
+    have : schmidtMeasure σ = sInf (valueSet σ) := rfl
+    rw [← this]; linarith
+  obtain ⟨e, he, hlt_e⟩ := exists_lt_of_csInf_lt hne hlt
+  obtain ⟨m, p, φ, hdec, rfl⟩ := he
+  exact ⟨m, p, φ, hdec, hlt_e⟩
+
+theorem schmidtMeasure_le_of_decomp (σ : Op ι) {m : ℕ} (p : Fin m → ℝ) (φ : Fin m → Vec ι)
+    (hdec : IsPureDecomp σ p φ) :
+    schmidtMeasure σ ≤ ∑ j, p j * schmidtMeasurePure (φ j) := by
+  unfold schmidtMeasure
+  exact csInf_le (valueSet_bddBelow σ) ⟨m, p, φ, hdec, rfl⟩
+
+theorem schmidtMeasure_convex {n : ℕ} (p : Fin n → ℝ) (σ : Fin n → Op ι)
+    (hp0 : ∀ i, 0 ≤ p i) (hpsum : ∑ i, p i = 1) (hσdens : ∀ i, IsDensity (σ i)) :
+    schmidtMeasure (∑ i, ((p i : ℂ)) • σ i) ≤ ∑ i, p i * schmidtMeasure (σ i) := by
+  classical
+  apply le_of_forall_pos_le_add
+  intro ε hε
+  have hex : ∀ i, ∃ (m : ℕ) (p' : Fin m → ℝ) (φ : Fin m → Vec ι), IsPureDecomp (σ i) p' φ ∧
+      (∑ j, p' j * schmidtMeasurePure (φ j)) < schmidtMeasure (σ i) + ε := fun i =>
+    exists_near_optimal (σ i) (hσdens i) hε
+  choose mm pp φφ hdec hnear using hex
+  let M := ∑ i, mm i
+  let e := finSigmaFinEquiv (n := mm)
+  let P : Fin M → ℝ := fun a => p (e.symm a).1 * pp (e.symm a).1 (e.symm a).2
+  let Φ : Fin M → Vec ι := fun a => φφ (e.symm a).1 (e.symm a).2
+  have hP0 : ∀ a, 0 ≤ P a := fun a => mul_nonneg (hp0 _) ((hdec _).1 _)
+  have hPsum : ∑ a, P a = 1 := by
+    have h1 : ∑ a, P a = ∑ a : Sigma (fun i : Fin n => Fin (mm i)), p a.1 * pp a.1 a.2 := by
+      have h := Equiv.sum_comp e.symm (fun a : Sigma (fun i : Fin n => Fin (mm i)) => p a.1 * pp a.1 a.2)
+      exact h
+    rw [h1, Fintype.sum_sigma' (fun i j => p i * pp i j)]
+    calc (∑ i, ∑ j, p i * pp i j) = ∑ i, p i * (∑ j, pp i j) := by
+          congr 1; ext i; rw [Finset.mul_sum]
+      _ = ∑ i, p i * 1 := by congr 1; ext i; rw [(hdec i).2.1]
+      _ = 1 := by simpa using hpsum
+  have hΦunit : ∀ a, IsUnitVec (Φ a) := fun a => (hdec _).2.2.1 _
+  have hdecomp : IsPureDecomp (∑ i, ((p i : ℂ)) • σ i) P Φ := by
+    refine ⟨hP0, hPsum, hΦunit, ?_⟩
+    have hσeq : ∀ i, σ i = ∑ j, ((pp i j : ℂ)) • proj (φφ i j) := fun i => (hdec i).2.2.2
+    -- LHS expand
+    have hexpand : (∑ i, ((p i : ℂ)) • σ i) = ∑ i, ∑ j, ((p i * pp i j : ℝ) : ℂ) • proj (φφ i j) := by
+      refine Finset.sum_congr rfl fun i _ => ?_
+      rw [hσeq i, Finset.smul_sum]
+      refine Finset.sum_congr rfl fun j _ => ?_
+      rw [smul_smul]
+      congr 1
+      push_cast; ring
+    have hRHS : (∑ a, ((P a : ℂ)) • proj (Φ a)) = ∑ i, ∑ j, ((p i * pp i j : ℝ) : ℂ) • proj (φφ i j) := by
+      have h1 : (∑ a, ((P a : ℂ)) • proj (Φ a)) =
+          ∑ a : Sigma (fun i : Fin n => Fin (mm i)), ((p a.1 * pp a.1 a.2 : ℝ) : ℂ) • proj (φφ a.1 a.2) := by
+        have h := Equiv.sum_comp e.symm (fun a : Sigma (fun i : Fin n => Fin (mm i)) => ((p a.1 * pp a.1 a.2 : ℝ) : ℂ) • proj (φφ a.1 a.2))
+        exact h
+      rw [h1, Fintype.sum_sigma' (fun i j => ((p i * pp i j : ℝ) : ℂ) • proj (φφ i j))]
+    rw [hexpand, hRHS]
+  have hle := schmidtMeasure_le_of_decomp _ P Φ hdecomp
+  have hval : (∑ a, P a * schmidtMeasurePure (Φ a)) =
+      ∑ i, p i * (∑ j, pp i j * schmidtMeasurePure (φφ i j)) := by
+    have h1 : (∑ a, P a * schmidtMeasurePure (Φ a)) =
+        ∑ a : Sigma (fun i : Fin n => Fin (mm i)), (p a.1 * pp a.1 a.2) * schmidtMeasurePure (φφ a.1 a.2) := by
+      have h := Equiv.sum_comp e.symm (fun a : Sigma (fun i : Fin n => Fin (mm i)) => (p a.1 * pp a.1 a.2) * schmidtMeasurePure (φφ a.1 a.2))
+      exact h
+    rw [h1, Fintype.sum_sigma' (fun i j => (p i * pp i j) * schmidtMeasurePure (φφ i j))]
+    refine Finset.sum_congr rfl fun i _ => ?_
+    rw [Finset.mul_sum]
+    refine Finset.sum_congr rfl fun j _ => ?_
+    ring
+  rw [hval] at hle
+  refine hle.trans ?_
+  have hbound : ∀ i, p i * (∑ j, pp i j * schmidtMeasurePure (φφ i j)) ≤
+      p i * schmidtMeasure (σ i) + p i * ε := by
+    intro i
+    have := mul_le_mul_of_nonneg_left (hnear i).le (hp0 i)
+    calc p i * (∑ j, pp i j * schmidtMeasurePure (φφ i j))
+        ≤ p i * (schmidtMeasure (σ i) + ε) := this
+      _ = p i * schmidtMeasure (σ i) + p i * ε := by ring
+  calc (∑ i, p i * (∑ j, pp i j * schmidtMeasurePure (φφ i j)))
+      ≤ ∑ i, (p i * schmidtMeasure (σ i) + p i * ε) := Finset.sum_le_sum fun i _ => hbound i
+    _ = (∑ i, p i * schmidtMeasure (σ i)) + ε := by
+        rw [Finset.sum_add_distrib, ← Finset.sum_mul, hpsum, one_mul]
+
+theorem fiber_sum_local (k : Fin N) (x : Config ι) (g : ι k → ℂ) :
+    (∑ i : Config ι, if ∀ l, l ≠ k → x l = i l then g (i k) else 0) = ∑ z : ι k, g z := by
+  classical
+  rw [← Finset.sum_fiberwise_of_maps_to (s := Finset.univ (α := Config ι)) (t := Finset.univ (α := ι k))
+    (g := fun i : Config ι => i k) (fun i _ => Finset.mem_univ (i k))]
+  refine Finset.sum_congr rfl fun z _ => ?_
+  have huniq : Finset.univ.filter (fun i : Config ι => i k = z ∧ ∀ l, l ≠ k → x l = i l) =
+      {Function.update x k z} := by
+    ext i
+    simp only [Finset.mem_filter, Finset.mem_univ, true_and, Finset.mem_singleton]
+    constructor
+    · rintro ⟨hik, hi⟩
+      funext l
+      by_cases hl : l = k
+      · subst hl; simp [hik]
+      · rw [Function.update_of_ne hl, hi l hl]
+    · intro hi
+      subst hi
+      constructor
+      · simp
+      · intro l hl; simp [Function.update_of_ne hl]
+  rw [← Finset.sum_filter]
+  rw [show (Finset.univ.filter (fun i : Config ι => i k = z)).filter (fun i => ∀ l, l ≠ k → x l = i l)
+      = Finset.univ.filter (fun i : Config ι => i k = z ∧ ∀ l, l ≠ k → x l = i l) from by ext i; simp]
+  rw [huniq]
+  simp
+
+theorem localOp_mulVec_productVec (k : Fin N) (A : Matrix (ι k) (ι k) ℂ)
+    (φ : (l : Fin N) → ι l → ℂ) :
+    localOp k A *ᵥ productVec φ =
+      productVec (Function.update φ k (fun y => ∑ z, A y z * φ k z)) := by
+  classical
+  funext x
+  have hrhs : productVec (Function.update φ k (fun y => ∑ z, A y z * φ k z)) x =
+      (∑ z, A (x k) z * φ k z) * ∏ l ∈ Finset.univ.erase k, φ l (x l) := by
+    unfold productVec
+    have h1 : (∏ l, Function.update φ k (fun y => ∑ z, A y z * φ k z) l (x l)) =
+        (Function.update φ k (fun y => ∑ z, A y z * φ k z) k (x k)) *
+          ∏ l ∈ Finset.univ.erase k, Function.update φ k (fun y => ∑ z, A y z * φ k z) l (x l) :=
+      (Finset.mul_prod_erase Finset.univ _ (Finset.mem_univ k)).symm
+    rw [h1]
+    congr 1
+    · simp
+    · refine Finset.prod_congr rfl fun l hl => ?_
+      rw [Finset.mem_erase] at hl
+      simp [Function.update_of_ne hl.1]
+  rw [hrhs]
+  simp only [mulVec, dotProduct, localOp, productVec]
+  have hterm : ∀ i : Config ι,
+      (if ∀ l, l ≠ k → x l = i l then A (x k) (i k) else 0) * ∏ l, φ l (i l) =
+      (∏ l ∈ Finset.univ.erase k, φ l (x l)) *
+        (if ∀ l, l ≠ k → x l = i l then A (x k) (i k) * φ k (i k) else 0) := by
+    intro i
+    by_cases hi : ∀ l, l ≠ k → x l = i l
+    · rw [if_pos hi, if_pos hi]
+      have h1 := (Finset.mul_prod_erase Finset.univ (fun l => φ l (i l)) (Finset.mem_univ k)).symm
+      rw [h1]
+      have hprod : (∏ l ∈ Finset.univ.erase k, φ l (i l)) = ∏ l ∈ Finset.univ.erase k, φ l (x l) := by
+        refine Finset.prod_congr rfl fun l hl => ?_
+        rw [Finset.mem_erase] at hl
+        rw [hi l hl.1]
+      rw [hprod]; ring
+    · rw [if_neg hi, if_neg hi, zero_mul, mul_zero]
+  rw [Finset.sum_congr rfl (fun i _ => hterm i), ← Finset.mul_sum, fiber_sum_local k x (fun z => A (x k) z * φ k z)]
+  rw [mul_comm]
+
+theorem hasProductDecomp_card (ψ : Vec ι) : HasProductDecomp ψ (Fintype.card (Config ι)) := by
+  classical
+  let e := Fintype.equivFin (Config ι)
+  refine ⟨fun j => ψ (e.symm j), fun j l y => if y = (e.symm j) l then 1 else 0, ?_⟩
+  funext x
+  simp only [Finset.sum_apply, Pi.smul_apply, smul_eq_mul, productVec]
+  have hcomp : (∑ j : Fin (Fintype.card (Config ι)), ψ (e.symm j) * ∏ l, (if x l = (e.symm j) l then (1:ℂ) else 0))
+      = ∑ y : Config ι, ψ y * ∏ l, (if x l = y l then (1:ℂ) else 0) := by
+    exact Equiv.sum_comp e.symm (fun y : Config ι => ψ y * ∏ l, (if x l = y l then (1:ℂ) else 0))
+  rw [hcomp]
+  rw [Finset.sum_eq_single x]
+  · simp
+  · intro y _ hyx
+    have hex : ∃ l, x l ≠ y l := by
+      by_contra h
+      push Not at h
+      exact hyx (funext fun l => (h l).symm)
+    obtain ⟨l, hl⟩ := hex
+    have hz : (if x l = y l then (1:ℂ) else 0) = 0 := by simp [hl]
+    rw [Finset.prod_eq_zero (Finset.mem_univ l) hz, mul_zero]
+  · intro hx; exact absurd (Finset.mem_univ x) hx
+
+theorem tensorRank_le_of_localOp (k : Fin N) (A : Matrix (ι k) (ι k) ℂ) (ψ : Vec ι) :
+    tensorRank (localOp k A *ᵥ ψ) ≤ tensorRank ψ := by
+  classical
+  have hmem : HasProductDecomp ψ (tensorRank ψ) := by
+    have hne : ({R : ℕ | HasProductDecomp ψ R}).Nonempty := ⟨Fintype.card (Config ι), hasProductDecomp_card ψ⟩
+    have h := Nat.sInf_mem hne
+    exact h
+  obtain ⟨α, φ, hφ⟩ := hmem
+  have hmem2 : HasProductDecomp (localOp k A *ᵥ ψ) (tensorRank ψ) := by
+    refine ⟨α, fun i => Function.update (φ i) k (fun y => ∑ z, A y z * (φ i) k z), ?_⟩
+    conv_lhs => rw [hφ]
+    rw [mulVec_sum]
+    refine Finset.sum_congr rfl fun i _ => ?_
+    rw [Matrix.mulVec_smul, localOp_mulVec_productVec]
+  exact Nat.sInf_le hmem2
+
+theorem schmidtMeasurePure_le_of_localOp (k : Fin N) (A : Matrix (ι k) (ι k) ℂ) (ψ : Vec ι) :
+    schmidtMeasurePure (localOp k A *ᵥ ψ) ≤ schmidtMeasurePure ψ := by
+  unfold schmidtMeasurePure
+  have hle := tensorRank_le_of_localOp k A ψ
+  by_cases hz : tensorRank (localOp k A *ᵥ ψ) = 0
+  · rw [hz]
+    simp only [Nat.cast_zero, Real.logb_zero]
+    by_cases h0 : tensorRank ψ = 0
+    · rw [h0]; simp
+    · have h1 : (1:ℝ) ≤ (tensorRank ψ : ℝ) := by exact_mod_cast (by omega : 1 ≤ tensorRank ψ)
+      exact Real.logb_nonneg (by norm_num) h1
+  · have hpos : (0:ℝ) < (tensorRank (localOp k A *ᵥ ψ) : ℝ) := by
+      exact_mod_cast (by omega : 1 ≤ tensorRank (localOp k A *ᵥ ψ))
+    exact Real.logb_le_logb_of_le (by norm_num) hpos (by exact_mod_cast hle)
+
+theorem localOp_add (k : Fin N) (A B : Matrix (ι k) (ι k) ℂ) :
+    localOp k (A + B) = localOp k A + localOp k B := by
+  classical
+  ext x y
+  simp only [localOp, Matrix.add_apply]
+  split_ifs <;> simp_all
+
+theorem localOp_conjTranspose (k : Fin N) (A : Matrix (ι k) (ι k) ℂ) :
+    (localOp k A)ᴴ = localOp k Aᴴ := by
+  classical
+  ext x y
+  simp only [localOp, conjTranspose_apply]
+  by_cases h : ∀ l, l ≠ k → y l = x l
+  · have h' : ∀ l, l ≠ k → x l = y l := fun l hl => (h l hl).symm
+    rw [if_pos h, if_pos h']
+  · have h' : ¬ ∀ l, l ≠ k → x l = y l := fun hh => h (fun l hl => (hh l hl).symm)
+    simp [h, h']
+
+theorem localOp_one (k : Fin N) : localOp k (1 : Matrix (ι k) (ι k) ℂ) = 1 := by
+  classical
+  ext x y
+  simp only [localOp, Matrix.one_apply]
+  by_cases hxy : x = y
+  · subst hxy; simp
+  · by_cases hlk : x k = y k
+    · have hne : ¬ ∀ l, l ≠ k → x l = y l := by
+        intro hh; apply hxy; funext l
+        by_cases hl : l = k
+        · subst hl; exact hlk
+        · exact hh l hl
+      simp [hne, hxy]
+    · simp [hlk, hxy]
+
+theorem localOp_mul (k : Fin N) (A B : Matrix (ι k) (ι k) ℂ) :
+    localOp k (A * B) = localOp k A * localOp k B := by
+  classical
+  ext x y
+  simp only [localOp, Matrix.mul_apply]
+  by_cases hxy : ∀ l, l ≠ k → x l = y l
+  · rw [if_pos hxy]
+    -- RHS: sum over intermediate configs; fiber over z = (intermediate) k with off-k = x off-k (= y off-k)
+    rw [← fiber_sum_local k x (fun z => A (x k) z * B z (y k))]
+    refine Finset.sum_congr rfl fun i _ => ?_
+    by_cases hi1 : ∀ l, l ≠ k → x l = i l
+    · rw [if_pos hi1]
+      have hi2 : ∀ l, l ≠ k → i l = y l := fun l hl => by rw [← hi1 l hl, hxy l hl]
+      rw [if_pos hi2, if_pos hi1]
+    · simp [hi1]
+  · rw [if_neg hxy]
+    symm
+    refine Finset.sum_eq_zero fun i _ => ?_
+    by_cases hi1 : ∀ l, l ≠ k → x l = i l
+    · rw [if_pos hi1]
+      have hi2 : ¬ ∀ l, l ≠ k → i l = y l := by
+        intro hh; apply hxy; intro l hl; rw [hi1 l hl, hh l hl]
+      rw [if_neg hi2, mul_zero]
+    · rw [if_neg hi1, zero_mul]
+
+theorem localOp_sum {m : Type*} [Fintype m] (k : Fin N) (A : m → Matrix (ι k) (ι k) ℂ) :
+    localOp k (∑ i, A i) = ∑ i, localOp k (A i) := by
+  classical
+  ext x y
+  simp only [localOp, Matrix.mul_apply, Matrix.sum_apply]
+  split_ifs with h
+  · refine Finset.sum_congr rfl fun i _ => ?_
+    rfl
+  · simp [h]
+
+theorem proj_localOp_mulVec (k : Fin N) (A : Matrix (ι k) (ι k) ℂ) (ψ : Vec ι) :
+    localOp k A * proj ψ * (localOp k A)ᴴ = proj (localOp k A *ᵥ ψ) := by
+  unfold proj
+  rw [mul_vecMulVec, vecMulVec_mul, (star_mulVec (localOp k A) ψ).symm]
+
+theorem conjTranspose_localOp_mul (k : Fin N) (A : Matrix (ι k) (ι k) ℂ) :
+    (localOp k A)ᴴ * localOp k A = localOp k (Aᴴ * A) := by
+  rw [localOp_conjTranspose, ← localOp_mul]
+
+theorem localOp_conjTranspose_mul_self_sum_eq_one (k : Fin N) {K J : ℕ}
+    (A : Fin K → Fin J → Matrix (ι k) (ι k) ℂ) (hA : IsLocalMeasurement A) :
+    (∑ i, ∑ j, (localOp k (A i j))ᴴ * localOp k (A i j)) = 1 := by
+  have h1 : ∀ i j, (localOp k (A i j))ᴴ * localOp k (A i j) = localOp k ((A i j)ᴴ * A i j) :=
+    fun i j => conjTranspose_localOp_mul k (A i j)
+  rw [Finset.sum_congr rfl (fun i _ => Finset.sum_congr rfl (fun j _ => h1 i j))]
+  have h2 : (∑ i, ∑ j, localOp k ((A i j)ᴴ * A i j)) = localOp k (∑ i, ∑ j, (A i j)ᴴ * A i j) := by
+    rw [localOp_sum]
+    refine Finset.sum_congr rfl fun i _ => ?_
+    rw [localOp_sum]
+  rw [h2, hA, localOp_one]
+
+theorem trace_localOp_conj_mul_proj (k : Fin N) (A : Matrix (ι k) (ι k) ℂ) (ψ : Vec ι) :
+    (localOp k A * proj ψ * (localOp k A)ᴴ).trace.re =
+      ∑ x, Complex.normSq ((localOp k A *ᵥ ψ) x) := by
+  rw [proj_localOp_mulVec]
+  have hC : (proj (localOp k A *ᵥ ψ)).trace =
+      ((∑ x, Complex.normSq ((localOp k A *ᵥ ψ) x) : ℝ) : ℂ) := by
+    unfold proj
+    rw [trace_vecMulVec, Complex.ofReal_sum]
+    refine Finset.sum_congr rfl fun x _ => ?_
+    simp only [dotProduct, Pi.star_apply]
+    show (localOp k A *ᵥ ψ) x * star ((localOp k A *ᵥ ψ) x) = _
+    rw [show star ((localOp k A *ᵥ ψ) x) = starRingEnd ℂ ((localOp k A *ᵥ ψ) x) from rfl, mul_comm, Complex.normSq_eq_conj_mul_self]
+  rw [hC, Complex.ofReal_re]
+
+theorem re_sum_complex {ι' : Type*} [Fintype ι'] (f : ι' → ℂ) :
+    (∑ i, f i).re = ∑ i, (f i).re := map_sum Complex.reAddGroupHom f Finset.univ
+
+theorem trace_sum_localOp_proj (k : Fin N) {K J : ℕ}
+    (A : Fin K → Fin J → Matrix (ι k) (ι k) ℂ) (ψ : Vec ι) :
+    (∑ i, ∑ j, localOp k (A i j) * proj ψ * (localOp k (A i j))ᴴ).trace.re =
+      ∑ i, ∑ j, ∑ x, Complex.normSq ((localOp k (A i j) *ᵥ ψ) x) := by
+  rw [trace_sum, re_sum_complex]
+  refine Finset.sum_congr rfl fun i _ => ?_
+  rw [trace_sum, re_sum_complex]
+  refine Finset.sum_congr rfl fun j _ => ?_
+  exact trace_localOp_conj_mul_proj k (A i j) ψ
+
+
+theorem sum_normSq_localOp_eq_one (k : Fin N) {K J : ℕ}
+    (A : Fin K → Fin J → Matrix (ι k) (ι k) ℂ) (hA : IsLocalMeasurement A)
+    (ψ : Vec ι) (hψ : IsUnitVec ψ) :
+    (∑ i, ∑ j, ∑ x, Complex.normSq ((localOp k (A i j) *ᵥ ψ) x)) = 1 := by
+  have hcomp := localOp_conjTranspose_mul_self_sum_eq_one k A hA
+  have htrC : ∀ i j, ((localOp k (A i j))ᴴ * localOp k (A i j) * proj ψ).trace =
+      ((∑ x, Complex.normSq ((localOp k (A i j) *ᵥ ψ) x) : ℝ) : ℂ) := by
+    intro i j
+    have hcyc : ((localOp k (A i j))ᴴ * localOp k (A i j) * proj ψ).trace =
+        (localOp k (A i j) * proj ψ * (localOp k (A i j))ᴴ).trace := by
+      have h1 : ((localOp k (A i j))ᴴ * localOp k (A i j) * proj ψ).trace =
+          (proj ψ * (localOp k (A i j))ᴴ * localOp k (A i j)).trace :=
+        trace_mul_cycle _ _ _
+      have h2 : (proj ψ * (localOp k (A i j))ᴴ * localOp k (A i j)).trace =
+          (localOp k (A i j) * proj ψ * (localOp k (A i j))ᴴ).trace := by
+        rw [trace_mul_cycle (proj ψ) ((localOp k (A i j))ᴴ) (localOp k (A i j))]
+      rw [h1, h2]
+    rw [hcyc]
+    have hC : (proj (localOp k (A i j) *ᵥ ψ)).trace =
+        ((∑ x, Complex.normSq ((localOp k (A i j) *ᵥ ψ) x) : ℝ) : ℂ) := by
+      unfold proj
+      rw [trace_vecMulVec, Complex.ofReal_sum]
+      refine Finset.sum_congr rfl fun x _ => ?_
+      simp only [dotProduct, Pi.star_apply]
+      show (localOp k (A i j) *ᵥ ψ) x * star ((localOp k (A i j) *ᵥ ψ) x) = _
+      rw [show star ((localOp k (A i j) *ᵥ ψ) x) = starRingEnd ℂ ((localOp k (A i j) *ᵥ ψ) x) from rfl, mul_comm, Complex.normSq_eq_conj_mul_self]
+    rw [← proj_localOp_mulVec] at *
+    exact hC
+  have hsumC : ((∑ i, ∑ j, ∑ x, Complex.normSq ((localOp k (A i j) *ᵥ ψ) x) : ℝ) : ℂ) = 1 := by
+    have h1 : ((∑ i, ∑ j, (localOp k (A i j))ᴴ * localOp k (A i j)) * proj ψ).trace = 1 := by
+      rw [hcomp, Matrix.one_mul]
+      exact trace_proj_unit ψ hψ
+    rw [Finset.sum_mul] at h1
+    rw [trace_sum] at h1
+    simp_rw [Finset.sum_mul, trace_sum, htrC] at h1
+    have hcast : ((∑ i, ∑ j, ∑ x, Complex.normSq ((localOp k (A i j) *ᵥ ψ) x) : ℝ) : ℂ) =
+        ∑ i, ∑ j, ((∑ x, Complex.normSq ((localOp k (A i j) *ᵥ ψ) x) : ℝ) : ℂ) := by
+      push_cast
+      rfl
+    rw [hcast]
+    exact h1
+  exact_mod_cast hsumC
+
+theorem outcomeProb_eq (k : Fin N) {K J : ℕ}
+    (A : Fin K → Fin J → Matrix (ι k) (ι k) ℂ) (σ : Op ι) {m : ℕ} (p : Fin m → ℝ) (φ : Fin m → Vec ι)
+    (hdec : IsPureDecomp σ p φ) (i : Fin K) :
+    outcomeProb k A σ i = ∑ jj, p jj * (∑ j, ∑ x, Complex.normSq ((localOp k (A i j) *ᵥ φ jj) x)) := by
+  unfold outcomeProb
+  obtain ⟨hp0, hpsum, hunit, hσeq⟩ := hdec
+  rw [hσeq]
+  have hterm : ∀ j : Fin J, ∀ jj : Fin m,
+      localOp k (A i j) * (((p jj : ℂ)) • proj (φ jj)) * (localOp k (A i j))ᴴ =
+        ((p jj : ℂ)) • (localOp k (A i j) * proj (φ jj) * (localOp k (A i j))ᴴ) := by
+    intro j jj
+    rw [Matrix.mul_smul, smul_mul]
+  simp only [Matrix.mul_sum, Matrix.sum_mul]
+  rw [Finset.sum_comm]
+  -- goal: (∑ j, ∑ jj, ...) trace .re ; push into sum
+  rw [trace_sum, re_sum_complex]
+  refine Finset.sum_congr rfl fun jj _ => ?_
+  rw [trace_sum, re_sum_complex]
+  -- per (jj,j): trace(p • ...) .re = p * normSqSum
+  have hper : ∀ j : Fin J,
+      (localOp k (A i j) * (((p jj : ℂ)) • proj (φ jj)) * (localOp k (A i j))ᴴ).trace.re =
+        p jj * (∑ x, Complex.normSq ((localOp k (A i j) *ᵥ φ jj) x)) := by
+    intro j
+    rw [hterm j jj, trace_smul]
+    simp only [smul_eq_mul, Complex.mul_re, Complex.ofReal_re, Complex.ofReal_im, mul_zero, sub_zero]
+    have hre : (localOp k (A i j) * proj (φ jj) * (localOp k (A i j))ᴴ).trace.re =
+        ∑ x, Complex.normSq ((localOp k (A i j) *ᵥ φ jj) x) := trace_localOp_conj_mul_proj k (A i j) (φ jj)
+    rw [hre]; ring
+  rw [Finset.sum_congr rfl (fun j _ => hper j), ← Finset.mul_sum]
+
+theorem outcomeProb_nonneg_of_decomp (k : Fin N) {K J : ℕ}
+    (A : Fin K → Fin J → Matrix (ι k) (ι k) ℂ) (σ : Op ι) {m : ℕ} (p : Fin m → ℝ) (φ : Fin m → Vec ι)
+    (hdec : IsPureDecomp σ p φ) (i : Fin K) :
+    0 ≤ outcomeProb k A σ i := by
+  rw [outcomeProb_eq k A σ p φ hdec i]
+  refine Finset.sum_nonneg fun jj _ => mul_nonneg (hdec.1 jj) ?_
+  exact Finset.sum_nonneg fun j _ => Finset.sum_nonneg fun x _ => Complex.normSq_nonneg _
+
+theorem postState_eq (k : Fin N) {K J : ℕ}
+    (A : Fin K → Fin J → Matrix (ι k) (ι k) ℂ) (σ : Op ι) {m : ℕ} (p : Fin m → ℝ) (φ : Fin m → Vec ι)
+    (hdec : IsPureDecomp σ p φ) (i : Fin K) :
+    postState k A σ i =
+      ((outcomeProb k A σ i : ℂ)⁻¹) • ∑ j, ∑ jj, ((p jj : ℂ)) •
+        (localOp k (A i j) * proj (φ jj) * (localOp k (A i j))ᴴ) := by
+  unfold postState
+  obtain ⟨hp0, hpsum, hunit, hσeq⟩ := hdec
+  rw [hσeq]
+  congr 1
+  simp only [Matrix.mul_sum, Matrix.sum_mul]
+  refine Finset.sum_congr rfl fun j _ => ?_
+  refine Finset.sum_congr rfl fun jj _ => ?_
+  rw [Matrix.mul_smul, smul_mul]
+
+
+
+theorem exists_unitVec (σ : Op ι) (hσ : IsDensity σ) : ∃ ψ : Vec ι, IsUnitVec ψ := by
+  classical
+  have hne : Nonempty (Config ι) := by
+    by_contra hne
+    rw [not_nonempty_iff] at hne
+    obtain ⟨hpsd, htr⟩ := hσ
+    have h0 : σ.trace = 0 := by simp [Matrix.trace]
+    rw [h0] at htr; exact one_ne_zero htr.symm
+  obtain ⟨x0⟩ := hne
+  exact ⟨fun x => if x = x0 then 1 else 0, basisVec_unit x0⟩
+
+
+theorem tensorRank_smul (c : ℂ) (hc : c ≠ 0) (ψ : Vec ι) :
+    tensorRank (c • ψ) = tensorRank ψ := by
+  classical
+  have hmem : HasProductDecomp ψ (tensorRank ψ) := by
+    have hne : ({R : ℕ | HasProductDecomp ψ R}).Nonempty := ⟨Fintype.card (Config ι), hasProductDecomp_card ψ⟩
+    exact Nat.sInf_mem hne
+  have hmem2 : HasProductDecomp (c • ψ) (tensorRank ψ) := by
+    obtain ⟨α, φ, hφ⟩ := hmem
+    refine ⟨fun i => c * α i, φ, ?_⟩
+    conv_lhs => rw [hφ]
+    rw [Finset.smul_sum]
+    refine Finset.sum_congr rfl fun i _ => ?_
+    rw [smul_smul]
+  have hmem3 : HasProductDecomp ψ (tensorRank (c • ψ)) := by
+    have hne : ({R : ℕ | HasProductDecomp (c • ψ) R}).Nonempty := ⟨Fintype.card (Config ι), hasProductDecomp_card (c • ψ)⟩
+    have h := Nat.sInf_mem hne
+    obtain ⟨α, φ, hφ⟩ := h
+    refine ⟨fun i => c⁻¹ * α i, φ, ?_⟩
+    have hψeq : ψ = c⁻¹ • (c • ψ) := by rw [smul_smul, inv_mul_cancel₀ hc, one_smul]
+    conv_lhs => rw [hψeq, hφ]
+    rw [Finset.smul_sum]
+    refine Finset.sum_congr rfl fun i _ => ?_
+    rw [smul_smul]
+  exact le_antisymm (Nat.sInf_le hmem2) (Nat.sInf_le hmem3)
+
+theorem schmidtMeasurePure_smul (c : ℂ) (hc : c ≠ 0) (ψ : Vec ι) :
+    schmidtMeasurePure (c • ψ) = schmidtMeasurePure ψ := by
+  unfold schmidtMeasurePure
+  rw [tensorRank_smul c hc ψ]
+
+theorem schmidtMeasure_measurement_of_decomp (k : Fin N) {K J : ℕ}
+    (A : Fin K → Fin J → Matrix (ι k) (ι k) ℂ) (hA : IsLocalMeasurement A)
+    (σ : Op ι) {m : ℕ} (p : Fin m → ℝ) (φ : Fin m → Vec ι) (hdec : IsPureDecomp σ p φ) :
+    (∑ i, outcomeProb k A σ i * schmidtMeasure (postState k A σ i)) ≤
+      ∑ jj, p jj * schmidtMeasurePure (φ jj) := by
+  classical
+  -- notation r i j jj and s i jj
+  set r : Fin K → Fin J → Fin m → ℝ := fun i j jj =>
+    ∑ x, Complex.normSq ((localOp k (A i j) *ᵥ φ jj) x) with hrdef
+  set s : Fin K → Fin m → ℝ := fun i jj => ∑ j, r i j jj with hsdef
+  have hr0 : ∀ i j jj, 0 ≤ r i j jj := fun i j jj =>
+    Finset.sum_nonneg fun x _ => Complex.normSq_nonneg _
+  have hs0 : ∀ i jj, 0 ≤ s i jj := fun i jj => Finset.sum_nonneg fun j _ => hr0 i j jj
+  have hcomp_jj : ∀ jj, (∑ i, s i jj) = 1 := by
+    intro jj
+    have h := sum_normSq_localOp_eq_one k A hA (φ jj) (hdec.2.2.1 jj)
+    -- h : ∑ i, ∑ j, ∑ x, normSq = 1 ; s i jj = ∑ j, r i j jj = ∑ j, ∑ x ...
+    calc (∑ i, s i jj) = ∑ i, ∑ j, ∑ x, Complex.normSq ((localOp k (A i j) *ᵥ φ jj) x) := rfl
+      _ = 1 := h
+  have hp_i : ∀ i, outcomeProb k A σ i = ∑ jj, p jj * s i jj := by
+    intro i
+    rw [outcomeProb_eq k A σ p φ hdec i]
+  have hp_nonneg_i : ∀ i, 0 ≤ outcomeProb k A σ i := fun i =>
+    outcomeProb_nonneg_of_decomp k A σ p φ hdec i
+  -- per i bound
+  have hper : ∀ i, outcomeProb k A σ i * schmidtMeasure (postState k A σ i) ≤
+      ∑ jj, p jj * s i jj * schmidtMeasurePure (φ jj) := by
+    intro i
+    by_cases hpi : outcomeProb k A σ i = 0
+    · rw [hpi, zero_mul]
+      refine Finset.sum_nonneg fun jj _ => ?_
+      exact mul_nonneg (mul_nonneg (hdec.1 jj) (hs0 i jj)) (schmidtMeasurePure_nonneg _)
+    · -- build pure decomp of postState with index Sigma (Fin J × Fin m) encoded Fin
+      have hpi_pos : outcomeProb k A σ i ≠ 0 := hpi
+      -- postState expression via postState_eq
+      have hpost := postState_eq k A σ p φ hdec i
+      -- weights on Sigma type
+      let idx := Sigma (fun j : Fin J => Fin m)
+      -- encode: use Fin (J*m) via equiv? Use finProdFinEquiv : Fin J × Fin m ≃ Fin (J*m)
+      let e2 := finProdFinEquiv (m := J) (n := m)
+      let M2 := J * m
+      let P2 : Fin M2 → ℝ := fun a =>
+        let jj := (e2.symm a).2
+        let j := (e2.symm a).1
+        (outcomeProb k A σ i)⁻¹ * (p jj * r i j jj)
+      obtain ⟨ψ0, hψ0⟩ := exists_unitVec σ (isDensity_of_pureDecomp σ p φ hdec)
+      let Φ2 : Fin M2 → Vec ι := fun a =>
+        let jj := (e2.symm a).2
+        let j := (e2.symm a).1
+        if r i j jj = 0 then ψ0
+        else ((Real.sqrt (r i j jj))⁻¹ : ℂ) • (localOp k (A i j) *ᵥ φ jj)
+      -- P2 weights sum to 1
+      have hP2_nonneg : ∀ a, 0 ≤ P2 a := by
+        intro a
+        simp only [P2]
+        exact mul_nonneg (inv_nonneg.mpr (hp_nonneg_i i)) (mul_nonneg (hdec.1 _) (hr0 i _ _))
+      have hP2_sum : ∑ a, P2 a = 1 := by
+        have h1 : (∑ a, P2 a) = ∑ a : Fin J × Fin m,
+            (outcomeProb k A σ i)⁻¹ * (p a.2 * r i a.1 a.2) := by
+          exact Equiv.sum_comp e2.symm (fun a : Fin J × Fin m => (outcomeProb k A σ i)⁻¹ * (p a.2 * r i a.1 a.2))
+        rw [h1, Fintype.sum_prod_type]
+        -- ∑ j, ∑ jj, pi⁻¹ * (p jj * r i j jj) = pi⁻¹ * ∑ jj p jj * s i jj = pi⁻¹ * pi = 1
+        have h2 : (∑ j, ∑ jj, (outcomeProb k A σ i)⁻¹ * (p jj * r i j jj)) =
+            (outcomeProb k A σ i)⁻¹ * (∑ jj, p jj * s i jj) := by
+          have step1 : (∑ j, ∑ jj, (outcomeProb k A σ i)⁻¹ * (p jj * r i j jj)) =
+              ∑ jj, ∑ j, (outcomeProb k A σ i)⁻¹ * (p jj * r i j jj) :=
+            Finset.sum_comm
+          rw [step1, Finset.mul_sum]
+          refine Finset.sum_congr rfl fun jj _ => ?_
+          have hsjj : s i jj = ∑ j, r i j jj := rfl
+          rw [hsjj, Finset.mul_sum, Finset.mul_sum]
+        rw [h2, ← hp_i i, inv_mul_cancel₀ hpi_pos]
+      have hΦ2_unit : ∀ a, IsUnitVec (Φ2 a) := by
+        intro a
+        by_cases ha : r i (e2.symm a).1 (e2.symm a).2 = 0
+        · simp only [Φ2, ha, if_true]; exact hψ0
+        · have hpos : 0 < r i (e2.symm a).1 (e2.symm a).2 :=
+            lt_of_le_of_ne (hr0 i _ _) (Ne.symm ha)
+          simp only [Φ2, ha, if_false]
+          exact isUnitVec_scaled hpos _ rfl
+      have hterm2 : ∀ a, ((P2 a : ℂ)) • proj (Φ2 a) =
+          ((outcomeProb k A σ i : ℂ)⁻¹) • (((p (e2.symm a).2 : ℂ)) •
+            proj (localOp k (A i (e2.symm a).1) *ᵥ φ (e2.symm a).2)) := by
+        intro a
+        by_cases ha : r i (e2.symm a).1 (e2.symm a).2 = 0
+        · have hr0' : r i (e2.symm a).1 (e2.symm a).2 = 0 := ha
+          have hP20 : P2 a = 0 := by simp [P2, hr0']
+          have hloc0 : localOp k (A i (e2.symm a).1) *ᵥ φ (e2.symm a).2 = 0 := by
+            funext x
+            have hx : Complex.normSq ((localOp k (A i (e2.symm a).1) *ᵥ φ (e2.symm a).2) x) = 0 := by
+              have h := (Finset.sum_eq_zero_iff_of_nonneg (fun x _ => Complex.normSq_nonneg ((localOp k (A i (e2.symm a).1) *ᵥ φ (e2.symm a).2) x))).mp hr0' x (Finset.mem_univ x)
+              exact h
+            have : (localOp k (A i (e2.symm a).1) *ᵥ φ (e2.symm a).2) x = 0 := Complex.normSq_eq_zero.mp hx
+            simpa using this
+          simp [hP20, hloc0, proj, vecMulVec]
+          ext a b; simp
+        · have hpos : 0 < r i (e2.symm a).1 (e2.symm a).2 :=
+            lt_of_le_of_ne (hr0 i _ _) (Ne.symm ha)
+          have hΦ : Φ2 a = ((Real.sqrt (r i (e2.symm a).1 (e2.symm a).2))⁻¹ : ℂ) •
+              (localOp k (A i (e2.symm a).1) *ᵥ φ (e2.symm a).2) := by simp [Φ2, ha]
+          rw [hΦ]
+          have hsc := scaled_proj hpos (localOp k (A i (e2.symm a).1) *ᵥ φ (e2.symm a).2)
+          -- P2 a = pi⁻¹ * (p * r); cast: ((P2 a:ℝ):ℂ) = pi⁻¹ * (p:ℂ) * (r:ℂ)
+          have hcast : ((P2 a : ℝ) : ℂ) = ((outcomeProb k A σ i : ℂ)⁻¹) * ((p (e2.symm a).2 : ℂ)) * ((r i (e2.symm a).1 (e2.symm a).2 : ℝ) : ℂ) := by
+            simp [P2]
+            push_cast
+            ring
+          rw [hcast, ← scaled_proj hpos (localOp k (A i (e2.symm a).1) *ᵥ φ (e2.symm a).2)]
+          rw [smul_smul, smul_smul]
+          have hrC : ((r i (e2.symm a).1 (e2.symm a).2 : ℂ)) ≠ 0 := by exact_mod_cast ha
+          have hcoeff : ((outcomeProb k A σ i : ℂ))⁻¹ * ((p (e2.symm a).2 : ℂ)) *
+              ((r i (e2.symm a).1 (e2.symm a).2 : ℂ)) * ((r i (e2.symm a).1 (e2.symm a).2 : ℂ))⁻¹ =
+              ((outcomeProb k A σ i : ℂ))⁻¹ * ((p (e2.symm a).2 : ℂ)) := by
+            have hrr : ((r i (e2.symm a).1 (e2.symm a).2 : ℂ)) * ((r i (e2.symm a).1 (e2.symm a).2 : ℂ))⁻¹ = 1 :=
+              mul_inv_cancel₀ hrC
+            calc ((outcomeProb k A σ i : ℂ))⁻¹ * ((p (e2.symm a).2 : ℂ)) *
+                ((r i (e2.symm a).1 (e2.symm a).2 : ℂ)) * ((r i (e2.symm a).1 (e2.symm a).2 : ℂ))⁻¹
+                = ((outcomeProb k A σ i : ℂ))⁻¹ * ((p (e2.symm a).2 : ℂ)) *
+                    (((r i (e2.symm a).1 (e2.symm a).2 : ℂ)) * ((r i (e2.symm a).1 (e2.symm a).2 : ℂ))⁻¹) := by ring
+              _ = ((outcomeProb k A σ i : ℂ))⁻¹ * ((p (e2.symm a).2 : ℂ)) * 1 := by rw [hrr]
+              _ = ((outcomeProb k A σ i : ℂ))⁻¹ * ((p (e2.symm a).2 : ℂ)) := by ring
+          -- goal coeff form may differ in grouping; convert via smul_smul normal form both sides already combined?
+          rw [hcoeff]
+      have hpost_decomp : IsPureDecomp (postState k A σ i) P2 Φ2 := by
+        refine ⟨hP2_nonneg, hP2_sum, hΦ2_unit, ?_⟩
+        rw [hpost]
+        rw [Finset.sum_congr rfl (fun a _ => hterm2 a)]
+        have hL : ∀ j jj, localOp k (A i j) * proj (φ jj) * (localOp k (A i j))ᴴ =
+            proj (localOp k (A i j) *ᵥ φ jj) := fun j jj => proj_localOp_mulVec k (A i j) (φ jj)
+        have hLsum : (∑ j, ∑ jj, ((p jj : ℂ)) • (localOp k (A i j) * proj (φ jj) * (localOp k (A i j))ᴴ)) =
+            ∑ j, ∑ jj, ((p jj : ℂ)) • proj (localOp k (A i j) *ᵥ φ jj) :=
+          Finset.sum_congr rfl fun j _ => Finset.sum_congr rfl fun jj _ => by rw [hL j jj]
+        have hcomp2 : (∑ a, ((outcomeProb k A σ i : ℂ)⁻¹) • (((p (e2.symm a).2 : ℂ)) •
+            proj (localOp k (A i (e2.symm a).1) *ᵥ φ (e2.symm a).2))) =
+            ∑ a : Fin J × Fin m, ((outcomeProb k A σ i : ℂ)⁻¹) • (((p a.2 : ℂ)) •
+            proj (localOp k (A i a.1) *ᵥ φ a.2)) :=
+          Equiv.sum_comp e2.symm (fun a : Fin J × Fin m => ((outcomeProb k A σ i : ℂ)⁻¹) • (((p a.2 : ℂ)) • proj (localOp k (A i a.1) *ᵥ φ a.2)))
+        calc ((outcomeProb k A σ i : ℂ)⁻¹) • (∑ j, ∑ jj, ((p jj : ℂ)) • (localOp k (A i j) * proj (φ jj) * (localOp k (A i j))ᴴ))
+            = ((outcomeProb k A σ i : ℂ)⁻¹) • (∑ j, ∑ jj, ((p jj : ℂ)) • proj (localOp k (A i j) *ᵥ φ jj)) := by rw [hLsum]
+          _ = ∑ a, ((outcomeProb k A σ i : ℂ)⁻¹) • (((p (e2.symm a).2 : ℂ)) •
+                proj (localOp k (A i (e2.symm a).1) *ᵥ φ (e2.symm a).2)) := by
+              rw [hcomp2, Fintype.sum_prod_type]
+              rw [Finset.smul_sum]
+              refine Finset.sum_congr rfl fun j _ => ?_
+              rw [Finset.smul_sum]
+      have hle2 := schmidtMeasure_le_of_decomp (postState k A σ i) P2 Φ2 hpost_decomp
+      have hval2 : outcomeProb k A σ i * (∑ a, P2 a * schmidtMeasurePure (Φ2 a)) ≤
+          ∑ jj, p jj * s i jj * schmidtMeasurePure (φ jj) := by
+        have hsumval : (∑ a, P2 a * schmidtMeasurePure (Φ2 a)) =
+            ∑ a : Fin J × Fin m, (outcomeProb k A σ i)⁻¹ * (p a.2 * r i a.1 a.2) *
+              schmidtMeasurePure (if r i a.1 a.2 = 0 then ψ0 else ((Real.sqrt (r i a.1 a.2))⁻¹ : ℂ) • (localOp k (A i a.1) *ᵥ φ a.2)) := by
+          have h := Equiv.sum_comp e2.symm (fun a : Fin J × Fin m => (outcomeProb k A σ i)⁻¹ * (p a.2 * r i a.1 a.2) *
+              schmidtMeasurePure (if r i a.1 a.2 = 0 then ψ0 else ((Real.sqrt (r i a.1 a.2))⁻¹ : ℂ) • (localOp k (A i a.1) *ᵥ φ a.2)))
+          simpa [P2, Φ2] using h
+        have hterm_le : ∀ a : Fin J × Fin m,
+            (outcomeProb k A σ i)⁻¹ * (p a.2 * r i a.1 a.2) *
+              schmidtMeasurePure (if r i a.1 a.2 = 0 then ψ0 else ((Real.sqrt (r i a.1 a.2))⁻¹ : ℂ) • (localOp k (A i a.1) *ᵥ φ a.2))
+            ≤ (outcomeProb k A σ i)⁻¹ * (p a.2 * r i a.1 a.2) * schmidtMeasurePure (φ a.2) := by
+          intro a
+          by_cases har : r i a.1 a.2 = 0
+          · simp [har]
+          · rw [if_neg har]
+            have hnonneg_coeff : 0 ≤ (outcomeProb k A σ i)⁻¹ * (p a.2 * r i a.1 a.2) :=
+              mul_nonneg (inv_nonneg.mpr (hp_nonneg_i i)) (mul_nonneg (hdec.1 _) (hr0 i _ _))
+            refine mul_le_mul_of_nonneg_left ?_ hnonneg_coeff
+            have hle_loc := schmidtMeasurePure_le_of_localOp k (A i a.1) (φ a.2)
+            have heq_scaled : schmidtMeasurePure (((Real.sqrt (r i a.1 a.2))⁻¹ : ℂ) • (localOp k (A i a.1) *ᵥ φ a.2)) =
+                schmidtMeasurePure (localOp k (A i a.1) *ᵥ φ a.2) := by
+              have hc : (((Real.sqrt (r i a.1 a.2))⁻¹ : ℂ)) ≠ 0 := by
+                have hpos : 0 < r i a.1 a.2 := lt_of_le_of_ne (hr0 i _ _) (Ne.symm har)
+                have hsqrt : Real.sqrt (r i a.1 a.2) ≠ 0 := Real.sqrt_ne_zero'.mpr hpos
+                simp [hsqrt]
+              exact schmidtMeasurePure_smul _ hc _
+            rw [heq_scaled]
+            exact hle_loc
+        have hpos_i : (0:ℝ) ≤ outcomeProb k A σ i := hp_nonneg_i i
+        have hmul_le : outcomeProb k A σ i * (∑ a, P2 a * schmidtMeasurePure (Φ2 a)) ≤
+            outcomeProb k A σ i * (∑ a : Fin J × Fin m, (outcomeProb k A σ i)⁻¹ * (p a.2 * r i a.1 a.2) * schmidtMeasurePure (φ a.2)) := by
+          rw [hsumval]
+          exact mul_le_mul_of_nonneg_left (Finset.sum_le_sum fun a _ => hterm_le a) hpos_i
+        refine hmul_le.trans ?_
+        have hcancel : outcomeProb k A σ i * (∑ a : Fin J × Fin m, (outcomeProb k A σ i)⁻¹ * (p a.2 * r i a.1 a.2) * schmidtMeasurePure (φ a.2)) =
+            ∑ a : Fin J × Fin m, (p a.2 * r i a.1 a.2) * schmidtMeasurePure (φ a.2) := by
+          rw [Finset.mul_sum]
+          refine Finset.sum_congr rfl fun a _ => ?_
+          have hpiC : outcomeProb k A σ i ≠ 0 := hpi_pos
+          field_simp
+        rw [hcancel, Fintype.sum_prod_type]
+        rw [Finset.sum_comm]
+        refine Finset.sum_le_sum fun jj _ => ?_
+        have hsjj : s i jj = ∑ j, r i j jj := rfl
+        have h1 : (∑ j, (p jj * r i j jj) * schmidtMeasurePure (φ jj)) =
+            p jj * s i jj * schmidtMeasurePure (φ jj) := by
+          rw [hsjj, Finset.mul_sum, Finset.sum_mul]
+        rw [h1]
+      calc outcomeProb k A σ i * schmidtMeasure (postState k A σ i)
+          ≤ outcomeProb k A σ i * (∑ a, P2 a * schmidtMeasurePure (Φ2 a)) :=
+            mul_le_mul_of_nonneg_left hle2 (hp_nonneg_i i)
+        _ ≤ ∑ jj, p jj * s i jj * schmidtMeasurePure (φ jj) := hval2
+  calc (∑ i, outcomeProb k A σ i * schmidtMeasure (postState k A σ i))
+      ≤ ∑ i, ∑ jj, p jj * s i jj * schmidtMeasurePure (φ jj) :=
+        Finset.sum_le_sum fun i _ => hper i
+    _ = ∑ jj, p jj * schmidtMeasurePure (φ jj) := by
+        rw [Finset.sum_comm]
+        refine Finset.sum_congr rfl fun jj _ => ?_
+        have h1 : (∑ i, p jj * s i jj * schmidtMeasurePure (φ jj)) =
+            (p jj * schmidtMeasurePure (φ jj)) * (∑ i, s i jj) := by
+          rw [Finset.mul_sum]
+          refine Finset.sum_congr rfl fun i _ => ?_
+          ring
+        rw [h1, hcomp_jj jj, mul_one]
+
+theorem schmidtMeasure_measurement (k : Fin N) {K J : ℕ}
+    (A : Fin K → Fin J → Matrix (ι k) (ι k) ℂ) (hA : IsLocalMeasurement A)
+    (σ : Op ι) (hσ : IsDensity σ) :
+    (∑ i, outcomeProb k A σ i * schmidtMeasure (postState k A σ i)) ≤ schmidtMeasure σ := by
+  apply le_of_forall_pos_le_add
+  intro ε hε
+  obtain ⟨m, p, φ, hdec, hnear⟩ := exists_near_optimal σ hσ hε
+  exact (schmidtMeasure_measurement_of_decomp k A hA σ p φ hdec).trans hnear.le
+
+
+theorem proposition_2_17_proved {N : ℕ} (ι : Fin N → Type*) [∀ k, Fintype (ι k)]
+    [∀ k, DecidableEq (ι k)] :
+    IsEntanglementMonotone (schmidtMeasure (ι := ι)) := by
+  obtain ⟨h1, h2, h3, h4⟩ := (by exact ⟨fun σ hσ => schmidtMeasure_nonneg_of_density σ hσ,
+    fun σ hσ => schmidtMeasure_of_fullySeparable σ hσ,
+    fun n p σ hp0 hpsum hσdens => schmidtMeasure_convex p σ hp0 hpsum hσdens,
+    fun k K J A hA σ hσ => schmidtMeasure_measurement k A hA σ hσ⟩ :
+    (∀ σ : Op ι, IsDensity σ → 0 ≤ schmidtMeasure σ) ∧
+    (∀ σ : Op ι, IsFullySeparable σ → schmidtMeasure σ = 0) ∧
+    (∀ (n : ℕ) (p : Fin n → ℝ) (σ : Fin n → Op ι), (∀ i, 0 ≤ p i) → ∑ i, p i = 1 →
+        (∀ i, IsDensity (σ i)) → schmidtMeasure (∑ i, (p i : ℂ) • σ i) ≤ ∑ i, p i * schmidtMeasure (σ i)) ∧
+    (∀ (k : Fin N) (K J : ℕ) (A : Fin K → Fin J → Matrix (ι k) (ι k) ℂ),
+        IsLocalMeasurement A → ∀ σ : Op ι, IsDensity σ →
+          ∑ i, outcomeProb k A σ i * schmidtMeasure (postState k A σ i) ≤ schmidtMeasure σ))
+  exact ⟨h1, h2, h3, h4⟩
+
+
+end EisertEntQIT.SchmidtMeasure
+
+theorem solution {N : ℕ} (ι : Fin N → Type*) [∀ k, Fintype (ι k)]
+    [∀ k, DecidableEq (ι k)] :
+    EisertEntQIT.SchmidtMeasure.IsEntanglementMonotone (EisertEntQIT.SchmidtMeasure.schmidtMeasure (ι := ι)) :=
+  EisertEntQIT.SchmidtMeasure.proposition_2_17_proved ι

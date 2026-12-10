@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_1a.Thm_GlobalTheory_LiftSys_mul_eq_zero_of_mem_sqMap
 -- name    : GlobalTheory.LiftSys.mul_eq_zero_of_mem_sqMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:42:39.524462+00:00
 -- url     : https://prove2.me/theorems/371ad022-0671-532c-a719-7cbe272da7ba

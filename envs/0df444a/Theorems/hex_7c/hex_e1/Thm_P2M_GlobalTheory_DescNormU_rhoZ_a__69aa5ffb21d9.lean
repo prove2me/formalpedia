@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e1.Thm_P2M_GlobalTheory_DescNormU_rhoZ_a__69aa5ffb21d9
 -- name    : P2M_GlobalTheory_DescNormU_rhoZ_a__69aa5ffb21d9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:34:10.64623+00:00
 -- url     : https://prove2.me/theorems/7ce1598c-c7d9-5473-a65e-be2d6526b5fb

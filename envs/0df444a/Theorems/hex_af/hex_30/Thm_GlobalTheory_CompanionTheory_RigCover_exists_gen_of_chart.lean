@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_30.Thm_GlobalTheory_CompanionTheory_RigCover_exists_gen_of_chart
 -- name    : GlobalTheory.CompanionTheory.RigCover.exists_gen_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:11:15.743423+00:00
 -- url     : https://prove2.me/theorems/af30132e-785e-57f9-afc9-d3873d142f4a

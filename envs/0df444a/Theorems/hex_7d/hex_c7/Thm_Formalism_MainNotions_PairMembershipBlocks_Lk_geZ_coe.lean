@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c7.Thm_Formalism_MainNotions_PairMembershipBlocks_Lk_geZ_coe
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Lk.geZ_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:47:35.488+00:00
 -- url     : https://prove2.me/theorems/7dc718a1-8111-520d-8167-ade1e143dcbc

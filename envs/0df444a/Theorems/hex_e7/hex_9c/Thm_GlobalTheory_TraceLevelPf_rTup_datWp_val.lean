@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9c.Thm_GlobalTheory_TraceLevelPf_rTup_datWp_val
 -- name    : GlobalTheory.TraceLevelPf.rTup_datWp_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:38:38.99368+00:00
 -- url     : https://prove2.me/theorems/e79cbae8-367f-5e4f-b612-1d137cbc85a7

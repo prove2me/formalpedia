@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_2c.Thm_GlobalTheory_ExpModel_exists_unif_dvd
 -- name    : GlobalTheory.ExpModel.exists_unif_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:08:38.796525+00:00
 -- url     : https://prove2.me/theorems/472c3243-f3cb-53dd-ac68-3f1f3ab36e18

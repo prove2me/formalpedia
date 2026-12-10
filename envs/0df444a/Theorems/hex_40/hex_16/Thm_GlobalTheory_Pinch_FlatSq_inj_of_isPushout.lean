@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_16.Thm_GlobalTheory_Pinch_FlatSq_inj_of_isPushout
 -- name    : GlobalTheory.Pinch.FlatSq.inj_of_isPushout
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:18:20.686559+00:00
 -- url     : https://prove2.me/theorems/40162001-89e9-5457-8772-0bea9ba30593

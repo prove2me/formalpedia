@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_50.Thm_GlobalTheory_Published_AbelianDualCrystal_Test_isDual_unit_swap
 -- name    : GlobalTheory.Published.AbelianDualCrystal.Test.isDual_unit_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:22:54.884609+00:00
 -- url     : https://prove2.me/theorems/df50b3f7-fa73-548d-9628-1cd82ff27563

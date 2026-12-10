@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_e9.Thm_GlobalTheory_Mem_Db_CoreB_over
 -- name    : GlobalTheory.Mem.Db.CoreB.over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:43:02.134723+00:00
 -- url     : https://prove2.me/theorems/8be9bea1-f29b-5ef2-a178-92d5aa547cf8

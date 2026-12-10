@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f5.Thm_Formalism_MainNotions_ColumnSystems_Pf_GenusGluing_Kprod_seg
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.Kprod_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:51:11.104027+00:00
 -- url     : https://prove2.me/theorems/5cf5d91c-ccc5-51e3-927b-fb3bced352c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_09.Thm_GlobalTheory_T_exists_abelianKeyValue_norm_one
 -- name    : GlobalTheory.T.exists_abelianKeyValue_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:48:37.145846+00:00
 -- url     : https://prove2.me/theorems/cb0908a8-031f-54ae-9d83-6902d35c0220

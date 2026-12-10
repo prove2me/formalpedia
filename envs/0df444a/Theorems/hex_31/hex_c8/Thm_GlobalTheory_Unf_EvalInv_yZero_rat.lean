@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c8.Thm_GlobalTheory_Unf_EvalInv_yZero_rat
 -- name    : GlobalTheory.Unf.EvalInv.yZero_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:27:36.52403+00:00
 -- url     : https://prove2.me/theorems/31c8acfd-dca2-59f8-bda5-9f11b9221c91

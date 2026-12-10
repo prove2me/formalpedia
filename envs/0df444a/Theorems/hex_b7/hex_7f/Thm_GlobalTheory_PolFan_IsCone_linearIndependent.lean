@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_7f.Thm_GlobalTheory_PolFan_IsCone_linearIndependent
 -- name    : GlobalTheory.PolFan.IsCone.linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:42:17.434145+00:00
 -- url     : https://prove2.me/theorems/b77feb46-167d-5eab-9d7d-d587541003a4

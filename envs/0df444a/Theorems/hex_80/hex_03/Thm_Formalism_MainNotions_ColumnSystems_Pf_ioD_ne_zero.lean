@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_03.Thm_Formalism_MainNotions_ColumnSystems_Pf_ioD_ne_zero
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ioD_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:40:36.110418+00:00
 -- url     : https://prove2.me/theorems/8003ce14-b414-5a42-b560-286d90252918

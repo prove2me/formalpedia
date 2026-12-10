@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_37.Thm_GlobalTheory_PolFan_isPolFanOn_of_subsingleton
 -- name    : GlobalTheory.PolFan.isPolFanOn_of_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:42:33.027012+00:00
 -- url     : https://prove2.me/theorems/c5376900-f4dd-5cb6-b19d-c894e18baf16

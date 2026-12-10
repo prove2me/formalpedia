@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_5b.Thm_GlobalTheory_T_chart_lastStep_twistBasePoint
 -- name    : GlobalTheory.T.chart_lastStep_twistBasePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:05:53.354146+00:00
 -- url     : https://prove2.me/theorems/1c5b7a69-fad7-57ea-90aa-cc1084292d6b

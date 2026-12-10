@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_31.Thm_GlobalTheory_IrrCountEv_countClauses_closed
 -- name    : GlobalTheory.IrrCountEv.countClauses_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:11:17.94684+00:00
 -- url     : https://prove2.me/theorems/903163e0-26b2-5a70-ae28-79aebd838104

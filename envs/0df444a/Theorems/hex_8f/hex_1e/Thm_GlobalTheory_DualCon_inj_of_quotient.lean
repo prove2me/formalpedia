@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1e.Thm_GlobalTheory_DualCon_inj_of_quotient
 -- name    : GlobalTheory.DualCon.inj_of_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:45:03.183139+00:00
 -- url     : https://prove2.me/theorems/8f1edb15-5abe-523a-bd70-5c6e307c398a

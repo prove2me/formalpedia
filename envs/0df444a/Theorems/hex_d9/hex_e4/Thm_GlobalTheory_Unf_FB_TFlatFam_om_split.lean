@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e4.Thm_GlobalTheory_Unf_FB_TFlatFam_om_split
 -- name    : GlobalTheory.Unf.FB.TFlatFam.om_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:29:49.007212+00:00
 -- url     : https://prove2.me/theorems/d9e4aca7-26ed-5190-9866-2a9640dd70d1

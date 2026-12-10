@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_62.Thm_GlobalTheory_T_compact_support_partial_fourier_integral
 -- name    : GlobalTheory.T.compact_support_partial_fourier_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:52:38.235518+00:00
 -- url     : https://prove2.me/theorems/a26277c3-a379-5c0b-a902-8c5e3d795802

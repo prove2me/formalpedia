@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_6e.Thm_GlobalTheory_SphEis_finCovol_fixG
 -- name    : GlobalTheory.SphEis.finCovol_fixG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:10:59.139195+00:00
 -- url     : https://prove2.me/theorems/b56eb84d-4aea-5d6e-9e03-68983efb012a

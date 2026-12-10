@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_78.Thm_GlobalTheory_StripBorel_strip_of_mem
 -- name    : GlobalTheory.StripBorel.strip_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:11:43.215476+00:00
 -- url     : https://prove2.me/theorems/f678d930-31ce-595a-91c5-700c6c5d1d8b

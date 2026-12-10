@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_13.Thm_GlobalTheory_T_spec_pi_disjoint_open_cover_factors
 -- name    : GlobalTheory.T.spec_pi_disjoint_open_cover_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:22:51.182815+00:00
 -- url     : https://prove2.me/theorems/e513e22e-ed80-5262-94e4-3511b9271c31

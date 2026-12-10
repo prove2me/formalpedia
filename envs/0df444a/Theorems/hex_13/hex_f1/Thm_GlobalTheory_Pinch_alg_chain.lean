@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f1.Thm_GlobalTheory_Pinch_alg_chain
 -- name    : GlobalTheory.Pinch.alg_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:11:04.645394+00:00
 -- url     : https://prove2.me/theorems/13f17f75-c529-52da-87dd-46b3772a7bcf

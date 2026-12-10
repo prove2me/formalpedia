@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_81.Thm_GlobalTheory_DualCon_ZarGlue_exists_hom_open
 -- name    : GlobalTheory.DualCon.ZarGlue.exists_hom_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:40:38.752619+00:00
 -- url     : https://prove2.me/theorems/98818b74-8991-5d64-82bb-86f635b479d3

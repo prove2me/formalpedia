@@ -9016,14 +9016,14 @@
 {"parent": "GuhaEPnI.MinOutput.g_properties", "child": "EntropyPhotonNumber", "via": ["solution", "statement"]}
 {"parent": "GuhaEPnI.MinOutput.minimum_output_entropy_conjectures", "child": "EntropyPhotonNumber", "via": ["solution", "statement"]}
 {"parent": "GuhaEPnI.MinOutput.minimum_output_entropy_conjectures", "child": "GuhaEPnI_MinOutput_States", "via": ["solution", "statement"]}
-{"parent": "GuhaEPnI.MinOutput.pure_entropy", "child": "EntropyPhotonNumber", "via": ["statement"]}
-{"parent": "GuhaEPnI.MinOutput.pure_entropy", "child": "GuhaEPnI_MinOutput_States", "via": ["statement"]}
-{"parent": "GuhaEPnI.MinOutput.thermal_entropy", "child": "EntropyPhotonNumber", "via": ["statement"]}
-{"parent": "GuhaEPnI.MinOutput.thermal_entropy", "child": "GuhaEPnI_MinOutput_States", "via": ["statement"]}
-{"parent": "GuhaEPnI.MinOutput.thermal_exists", "child": "EntropyPhotonNumber", "via": ["statement"]}
-{"parent": "GuhaEPnI.MinOutput.thermal_exists", "child": "GuhaEPnI_MinOutput_States", "via": ["statement"]}
-{"parent": "GuhaEPnI.MinOutput.vacuum_thermal_output", "child": "EntropyPhotonNumber", "via": ["statement"]}
-{"parent": "GuhaEPnI.MinOutput.vacuum_thermal_output", "child": "GuhaEPnI_MinOutput_States", "via": ["statement"]}
+{"parent": "GuhaEPnI.MinOutput.pure_entropy", "child": "EntropyPhotonNumber", "via": ["solution", "statement"]}
+{"parent": "GuhaEPnI.MinOutput.pure_entropy", "child": "GuhaEPnI_MinOutput_States", "via": ["solution", "statement"]}
+{"parent": "GuhaEPnI.MinOutput.thermal_entropy", "child": "EntropyPhotonNumber", "via": ["solution", "statement"]}
+{"parent": "GuhaEPnI.MinOutput.thermal_entropy", "child": "GuhaEPnI_MinOutput_States", "via": ["solution", "statement"]}
+{"parent": "GuhaEPnI.MinOutput.thermal_exists", "child": "EntropyPhotonNumber", "via": ["solution", "statement"]}
+{"parent": "GuhaEPnI.MinOutput.thermal_exists", "child": "GuhaEPnI_MinOutput_States", "via": ["solution", "statement"]}
+{"parent": "GuhaEPnI.MinOutput.vacuum_thermal_output", "child": "EntropyPhotonNumber", "via": ["solution", "statement"]}
+{"parent": "GuhaEPnI.MinOutput.vacuum_thermal_output", "child": "GuhaEPnI_MinOutput_States", "via": ["solution", "statement"]}
 {"parent": "GuhaEPnI_MinOutput_States", "child": "EntropyPhotonNumber", "via": ["statement"]}
 {"parent": "GuoZhaoADRC.delta_bar_bound_3_9", "child": "GuoZhaoADRC_ADRCData", "via": ["statement"]}
 {"parent": "GuoZhaoADRC.delta_bar_bound_3_9", "child": "GuoZhaoADRC_ADRCHyp", "via": ["statement"]}
@@ -25578,7 +25578,7 @@
 {"parent": "HeilmanMax3Cut_u0", "child": "HeilmanMax3Cut_nuExp", "via": ["statement"]}
 {"parent": "HeilmanMax3Cut_ust", "child": "HeilmanMax3Cut_Kst", "via": ["statement"]}
 {"parent": "HeilmanMax3Cut_ust", "child": "HeilmanMax3Cut_nuExp", "via": ["statement"]}
-{"parent": "HeilmanPropeller.case_k2_bound", "child": "GaussianPropeller", "via": ["statement"]}
+{"parent": "HeilmanPropeller.case_k2_bound", "child": "GaussianPropeller", "via": ["solution", "statement"]}
 {"parent": "HeilmanPropeller.case_k3_equality", "child": "GaussianPropeller", "via": ["statement"]}
 {"parent": "HeilmanPropeller.case_k4_strict", "child": "GaussianPropeller", "via": ["statement"]}
 {"parent": "HeilmanPropeller.case_k4_strict", "child": "OAI_Probability_GaussianPropeller_Dual", "via": ["statement"]}

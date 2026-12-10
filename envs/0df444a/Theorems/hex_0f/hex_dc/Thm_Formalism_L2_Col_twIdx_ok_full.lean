@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_dc.Thm_Formalism_L2_Col_twIdx_ok_full
 -- name    : Formalism.L2.Col.twIdx_ok_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:02:31.705454+00:00
 -- url     : https://prove2.me/theorems/0fdc5995-b35d-57d9-b7f4-0b0567614fb1

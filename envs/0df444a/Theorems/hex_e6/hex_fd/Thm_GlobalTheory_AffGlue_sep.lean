@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fd.Thm_GlobalTheory_AffGlue_sep
 -- name    : GlobalTheory.AffGlue.sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:32:29.010825+00:00
 -- url     : https://prove2.me/theorems/e6fdf855-ad43-5070-8162-a9fdf945cff7

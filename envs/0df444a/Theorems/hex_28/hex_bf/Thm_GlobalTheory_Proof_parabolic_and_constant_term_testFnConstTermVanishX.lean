@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_bf.Thm_GlobalTheory_Proof_parabolic_and_constant_term_testFnConstTermVanishX
 -- name    : GlobalTheory.Proof.parabolic_and_constant_term.testFnConstTermVanishX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:16:34.859606+00:00
 -- url     : https://prove2.me/theorems/28bf842d-e135-543f-9901-c9ee4e4176fe

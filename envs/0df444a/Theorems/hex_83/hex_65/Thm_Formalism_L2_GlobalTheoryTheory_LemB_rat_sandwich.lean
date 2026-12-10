@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_65.Thm_Formalism_L2_GlobalTheoryTheory_LemB_rat_sandwich
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.rat_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:33:05.01478+00:00
 -- url     : https://prove2.me/theorems/836568c4-5a01-5843-be28-f51c1429025f

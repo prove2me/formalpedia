@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4a.Thm_GlobalTheory_FlatCore_Model_exists_laws_of_signature
 -- name    : GlobalTheory.FlatCore.Model.exists_laws_of_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:31:18.222228+00:00
 -- url     : https://prove2.me/theorems/c64abfd0-b39c-5aa7-83d5-e36f092abfe9

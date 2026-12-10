@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_20.Thm_GlobalTheory_T_isOpenImmersion_whiskerLeft_range_preimage_snd
 -- name    : GlobalTheory.T.isOpenImmersion_whiskerLeft_range_preimage_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:26:34.244827+00:00
 -- url     : https://prove2.me/theorems/ca2079c3-9443-5166-90b9-be35d84380e2

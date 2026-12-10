@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_70.Thm_GlobalTheory_ZeroDimSystem_mem_vanishAt
 -- name    : GlobalTheory.ZeroDimSystem.mem_vanishAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:41:51.955711+00:00
 -- url     : https://prove2.me/theorems/d6701891-95af-508a-b6a2-bd2ae3173ce3

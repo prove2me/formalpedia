@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_17.Thm_GlobalTheory_PolArcData_spMap_algebraMap_eq
 -- name    : GlobalTheory.PolArcData.spMap_algebraMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:48:35.539194+00:00
 -- url     : https://prove2.me/theorems/78173cff-a0af-5a73-9540-048abcda9226

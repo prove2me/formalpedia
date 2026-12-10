@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_5e.Thm_UpperTheory_Lit_Rallis_ThetaAbsGrowth_om_real_mem_level
 -- name    : UpperTheory.Lit.Rallis.ThetaAbsGrowth.om_real_mem_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:45:31.318911+00:00
 -- url     : https://prove2.me/theorems/c85e274a-2273-5fa1-9ca8-bddfed35e960

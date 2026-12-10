@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_8e.Thm_Formalism_L2_Col_tlq_core
 -- name    : Formalism.L2.Col.tlq_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:17:26.079479+00:00
 -- url     : https://prove2.me/theorems/c98e778b-7443-5a69-a7f9-7fb922db827f

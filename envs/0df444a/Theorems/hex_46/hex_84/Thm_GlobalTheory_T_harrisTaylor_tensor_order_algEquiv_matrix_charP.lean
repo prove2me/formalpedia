@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_84.Thm_GlobalTheory_T_harrisTaylor_tensor_order_algEquiv_matrix_charP
 -- name    : GlobalTheory.T.harrisTaylor_tensor_order_algEquiv_matrix_charP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:26:11.656769+00:00
 -- url     : https://prove2.me/theorems/4684fc27-6a5c-5aaf-b75c-c74f8357c1b9

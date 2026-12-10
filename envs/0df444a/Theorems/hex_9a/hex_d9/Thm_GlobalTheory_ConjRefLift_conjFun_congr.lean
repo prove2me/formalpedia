@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_d9.Thm_GlobalTheory_ConjRefLift_conjFun_congr
 -- name    : GlobalTheory.ConjRefLift.conjFun_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:37:57.099702+00:00
 -- url     : https://prove2.me/theorems/9ad9c3aa-1147-5cde-a3d7-ef93735fd54a

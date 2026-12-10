@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ca.Thm_GlobalTheory_NabBC_localization_span_image_le
 -- name    : GlobalTheory.NabBC.localization_span_image_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:13:34.952514+00:00
 -- url     : https://prove2.me/theorems/15ca9b1b-072d-55da-baad-ea5498049fd8

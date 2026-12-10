@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_fb.Thm_GlobalTheory_Corev_LiftUp_liftUp_mult
 -- name    : GlobalTheory.Corev.LiftUp.liftUp_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:18:58.427368+00:00
 -- url     : https://prove2.me/theorems/c6fbba14-761c-518e-89cb-63b1e07b4804

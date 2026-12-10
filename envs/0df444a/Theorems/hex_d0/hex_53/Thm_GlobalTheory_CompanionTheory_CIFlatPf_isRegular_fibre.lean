@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_53.Thm_GlobalTheory_CompanionTheory_CIFlatPf_isRegular_fibre
 -- name    : GlobalTheory.CompanionTheory.CIFlatPf.isRegular_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:07:04.862055+00:00
 -- url     : https://prove2.me/theorems/d05344da-c2f1-5427-8489-a4d8fa728e75

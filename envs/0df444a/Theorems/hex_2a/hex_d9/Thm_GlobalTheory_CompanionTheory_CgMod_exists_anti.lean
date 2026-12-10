@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d9.Thm_GlobalTheory_CompanionTheory_CgMod_exists_anti
 -- name    : GlobalTheory.CompanionTheory.CgMod.exists_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:37:45.299484+00:00
 -- url     : https://prove2.me/theorems/2ad98b43-8b37-5d5d-86de-cb3cb66183fb

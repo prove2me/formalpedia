@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_21.Thm_GlobalTheory_T_splitPlace_datum_boxTensor_line_over_vacuum
 -- name    : GlobalTheory.T.splitPlace_datum_boxTensor_line_over_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:14:36.937618+00:00
 -- url     : https://prove2.me/theorems/3621ac1f-b9ae-5b4b-ae3f-a7ca45b7da73

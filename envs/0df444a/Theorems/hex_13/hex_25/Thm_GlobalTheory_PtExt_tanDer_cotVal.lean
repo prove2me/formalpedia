@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_25.Thm_GlobalTheory_PtExt_tanDer_cotVal
 -- name    : GlobalTheory.PtExt.tanDer_cotVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:10:29.956007+00:00
 -- url     : https://prove2.me/theorems/1325ea2f-a0df-5df7-91fe-bf54cfad7798

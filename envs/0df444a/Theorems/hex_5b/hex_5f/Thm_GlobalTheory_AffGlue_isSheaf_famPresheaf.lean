@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5f.Thm_GlobalTheory_AffGlue_isSheaf_famPresheaf
 -- name    : GlobalTheory.AffGlue.isSheaf_famPresheaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:38:12.124837+00:00
 -- url     : https://prove2.me/theorems/5b5f67ce-2010-5fe4-b951-1b68d6dc7b88

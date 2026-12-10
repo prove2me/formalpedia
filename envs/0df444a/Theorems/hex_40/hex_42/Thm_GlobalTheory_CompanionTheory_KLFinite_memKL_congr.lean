@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_42.Thm_GlobalTheory_CompanionTheory_KLFinite_memKL_congr
 -- name    : GlobalTheory.CompanionTheory.KLFinite.memKL_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:04:04.02486+00:00
 -- url     : https://prove2.me/theorems/4042c76a-8862-5056-997f-8f411d21234d

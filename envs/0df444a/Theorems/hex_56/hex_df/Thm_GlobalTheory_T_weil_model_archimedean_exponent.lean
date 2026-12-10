@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_df.Thm_GlobalTheory_T_weil_model_archimedean_exponent
 -- name    : GlobalTheory.T.weil_model_archimedean_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:22:39.34385+00:00
 -- url     : https://prove2.me/theorems/56df4430-9671-5820-a894-872eec9f5633

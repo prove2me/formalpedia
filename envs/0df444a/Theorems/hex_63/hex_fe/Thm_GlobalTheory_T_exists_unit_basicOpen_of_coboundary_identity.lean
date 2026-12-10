@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_fe.Thm_GlobalTheory_T_exists_unit_basicOpen_of_coboundary_identity
 -- name    : GlobalTheory.T.exists_unit_basicOpen_of_coboundary_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:20:02.274545+00:00
 -- url     : https://prove2.me/theorems/63fe3522-4384-5c16-ac7d-4a5c1845582f

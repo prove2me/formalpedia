@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_05.Thm_GlobalTheory_PDForm_filSpan_mul_mem
 -- name    : GlobalTheory.PDForm.filSpan_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:47:37.224279+00:00
 -- url     : https://prove2.me/theorems/eb052eb9-29a4-552b-97ef-7cd2a1efc4e5

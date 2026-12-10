@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_26.Thm_GlobalTheory_KeyFourth_nonempty_keySec
 -- name    : GlobalTheory.KeyFourth.nonempty_keySec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:51:24.656308+00:00
 -- url     : https://prove2.me/theorems/ea26d477-fb04-56d8-b7d8-0a75d70ee8aa

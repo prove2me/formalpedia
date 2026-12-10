@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f7.Thm_GlobalTheory_AutGrowth_uniform_growth_of_autForm
 -- name    : GlobalTheory.AutGrowth.uniform_growth_of_autForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:34:48.899375+00:00
 -- url     : https://prove2.me/theorems/79f77308-8366-5f80-92cd-48098f4f633a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_15.Thm_GlobalTheory_Mem_Col2_TC_TwModel_scal_prX
 -- name    : GlobalTheory.Mem.Col2.TC.TwModel.scal_prX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:35:43.044062+00:00
 -- url     : https://prove2.me/theorems/94155012-53bf-5e6b-89c3-ae7ac13e0d4e

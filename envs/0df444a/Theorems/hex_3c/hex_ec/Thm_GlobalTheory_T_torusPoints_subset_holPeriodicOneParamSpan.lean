@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ec.Thm_GlobalTheory_T_torusPoints_subset_holPeriodicOneParamSpan
 -- name    : GlobalTheory.T.torusPoints_subset_holPeriodicOneParamSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:25:02.698743+00:00
 -- url     : https://prove2.me/theorems/3cec603d-3895-5b43-81b3-ad719f7f0429

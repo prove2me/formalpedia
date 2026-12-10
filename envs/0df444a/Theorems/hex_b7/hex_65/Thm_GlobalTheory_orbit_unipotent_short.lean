@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_65.Thm_GlobalTheory_orbit_unipotent_short
 -- name    : GlobalTheory.orbit_unipotent_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:23:01.731198+00:00
 -- url     : https://prove2.me/theorems/b7653474-97ab-5dd0-af1e-815c5fffa3e2

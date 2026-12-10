@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_3e.Thm_GlobalTheory_LiftGlue_emb_apply
 -- name    : GlobalTheory.LiftGlue.emb_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:53:46.507831+00:00
 -- url     : https://prove2.me/theorems/fe3e24ba-3592-578f-81a5-9d57ae481ef9

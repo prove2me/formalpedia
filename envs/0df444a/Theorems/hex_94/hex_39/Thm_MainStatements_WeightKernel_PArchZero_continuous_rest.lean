@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_39.Thm_MainStatements_WeightKernel_PArchZero_continuous_rest
 -- name    : MainStatements.WeightKernel.PArchZero.continuous_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:14:50.286346+00:00
 -- url     : https://prove2.me/theorems/943980cf-336e-5b9e-96b9-04a8992db87e

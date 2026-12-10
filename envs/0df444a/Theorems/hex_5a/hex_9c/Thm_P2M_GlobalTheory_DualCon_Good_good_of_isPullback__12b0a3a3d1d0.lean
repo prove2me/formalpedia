@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9c.Thm_P2M_GlobalTheory_DualCon_Good_good_of_isPullback__12b0a3a3d1d0
 -- name    : P2M_GlobalTheory_DualCon_Good_good_of_isPullback__12b0a3a3d1d0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:26:04.267531+00:00
 -- url     : https://prove2.me/theorems/5a9ca3b7-f07d-5929-9b7c-51aa3bb25e5e

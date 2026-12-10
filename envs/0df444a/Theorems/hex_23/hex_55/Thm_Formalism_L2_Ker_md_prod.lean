@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_55.Thm_Formalism_L2_Ker_md_prod
 -- name    : Formalism.L2.Ker.md_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:08:43.724754+00:00
 -- url     : https://prove2.me/theorems/2355cf0f-a080-584c-84a2-e9bd8e62d5c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_5f.Thm_Formalism_L2_Ker_Cd_Base_thMM_spec
 -- name    : Formalism.L2.Ker.Cd.Base.thMM_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:02:07.284705+00:00
 -- url     : https://prove2.me/theorems/875f88c0-c0ec-55d0-b076-e3cd9f813f33

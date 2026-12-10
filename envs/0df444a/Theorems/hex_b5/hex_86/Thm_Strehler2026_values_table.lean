@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_86.Thm_Strehler2026_values_table
 -- name    : Strehler2026.values_table
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:41:40.165296+00:00
 -- url     : https://prove2.me/theorems/b586a7af-87e8-59cf-a332-9c6bda328b12

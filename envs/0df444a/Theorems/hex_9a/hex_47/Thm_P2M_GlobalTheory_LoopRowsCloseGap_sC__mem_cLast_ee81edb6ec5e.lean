@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_47.Thm_P2M_GlobalTheory_LoopRowsCloseGap_sC__mem_cLast_ee81edb6ec5e
 -- name    : P2M_GlobalTheory_LoopRowsCloseGap_sC__mem_cLast_ee81edb6ec5e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:20:01.430051+00:00
 -- url     : https://prove2.me/theorems/9a47b7d1-7e16-5b09-9393-63d459bd77bd

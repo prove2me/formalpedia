@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_8b.Thm_GlobalTheory_PDForm_km_kwedge
 -- name    : GlobalTheory.PDForm.km_kwedge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:51:09.574729+00:00
 -- url     : https://prove2.me/theorems/ed8b57d6-cdcb-577e-a2d8-64dd1005b0a8

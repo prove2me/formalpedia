@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_0e.Thm_GlobalTheory_TanFibre_eq_of_form_eq
 -- name    : GlobalTheory.TanFibre.eq_of_form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:29:06.811973+00:00
 -- url     : https://prove2.me/theorems/c60eaf99-c55c-5277-b1ee-3fbb059d7749

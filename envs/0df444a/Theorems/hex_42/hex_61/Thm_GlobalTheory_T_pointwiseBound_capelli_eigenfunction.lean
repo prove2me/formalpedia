@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_61.Thm_GlobalTheory_T_pointwiseBound_capelli_eigenfunction
 -- name    : GlobalTheory.T.pointwiseBound_capelli_eigenfunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:24:31.417768+00:00
 -- url     : https://prove2.me/theorems/42612c4a-5e00-5d16-bc27-e866cdb3d57f

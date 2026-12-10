@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_52.Thm_GlobalTheory_QHalfLat_placesOK_of
 -- name    : GlobalTheory.QHalfLat.placesOK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:37:41.448163+00:00
 -- url     : https://prove2.me/theorems/1a529af3-6bdd-59ab-b798-11bd11ef7ab5

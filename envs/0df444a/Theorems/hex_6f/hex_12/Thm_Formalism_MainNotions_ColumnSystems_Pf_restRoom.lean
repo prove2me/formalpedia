@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_12.Thm_Formalism_MainNotions_ColumnSystems_Pf_restRoom
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.restRoom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:44:48.885489+00:00
 -- url     : https://prove2.me/theorems/6f12dad2-64f8-5731-97fa-690d6a08e510

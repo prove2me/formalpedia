@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_8a.Thm_GlobalTheory_UPel_HT_Datum_charP_tensor_matrix
 -- name    : GlobalTheory.UPel.HT.Datum.charP_tensor_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:31:55.456285+00:00
 -- url     : https://prove2.me/theorems/538a0070-75d0-53b5-bcae-ce0b7e7b7906

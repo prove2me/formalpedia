@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_22.Thm_GlobalTheory_CompanionTheory_SiegelHt_exists_prod_le
 -- name    : GlobalTheory.CompanionTheory.SiegelHt.exists_prod_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:37:36.134992+00:00
 -- url     : https://prove2.me/theorems/87227931-8862-5815-ab66-25332baa66f7

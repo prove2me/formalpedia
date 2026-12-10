@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_61.Thm_GlobalTheory_SecJet_valR_scaleO
 -- name    : GlobalTheory.SecJet.valR_scaleO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:40:07.416012+00:00
 -- url     : https://prove2.me/theorems/a161e883-c9a5-556b-bda8-4df0ef0e07ef

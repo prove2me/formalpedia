@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_3f.Thm_GlobalTheory_SmoothRetract_sum_pderiv_mul_tang
 -- name    : GlobalTheory.SmoothRetract.sum_pderiv_mul_tang
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:09:05.256583+00:00
 -- url     : https://prove2.me/theorems/413f80d0-07bd-527e-800c-31dc98dc85c4

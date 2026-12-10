@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ce.Thm_GlobalTheory_PtExt_spOver_ptAlg
 -- name    : GlobalTheory.PtExt.spOver_ptAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:47:06.933107+00:00
 -- url     : https://prove2.me/theorems/8cce99de-ff22-560b-a171-99a07357d990

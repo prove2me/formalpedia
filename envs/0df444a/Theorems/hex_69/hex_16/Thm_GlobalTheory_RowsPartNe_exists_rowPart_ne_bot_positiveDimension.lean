@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_16.Thm_GlobalTheory_RowsPartNe_exists_rowPart_ne_bot_positiveDimension
 -- name    : GlobalTheory.RowsPartNe.exists_rowPart_ne_bot_positiveDimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:49:23.660907+00:00
 -- url     : https://prove2.me/theorems/69162cd8-ee44-53f3-8466-932bad59ae56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_80.Thm_Formalism_MainNotions_Proposition5Numerics_vBB_attained
 -- name    : Formalism.MainNotions.Proposition5Numerics.vBB_attained
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:29:56.908572+00:00
 -- url     : https://prove2.me/theorems/ee801f81-3796-569f-b5e4-62756d253887

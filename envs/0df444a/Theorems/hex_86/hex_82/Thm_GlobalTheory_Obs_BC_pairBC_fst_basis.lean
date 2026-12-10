@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_82.Thm_GlobalTheory_Obs_BC_pairBC_fst_basis
 -- name    : GlobalTheory.Obs.BC.pairBC_fst_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:53:34.27435+00:00
 -- url     : https://prove2.me/theorems/86825d5f-c7e2-57ff-b2c2-5fd31866a09d

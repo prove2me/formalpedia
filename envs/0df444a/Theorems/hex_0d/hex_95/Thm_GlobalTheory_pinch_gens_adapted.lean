@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_95.Thm_GlobalTheory_pinch_gens_adapted
 -- name    : GlobalTheory.pinch_gens_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:15:51.507182+00:00
 -- url     : https://prove2.me/theorems/0d95215f-3346-50d2-9412-b209c226b1b6

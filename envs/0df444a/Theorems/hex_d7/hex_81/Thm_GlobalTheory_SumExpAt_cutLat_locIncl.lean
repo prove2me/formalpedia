@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_81.Thm_GlobalTheory_SumExpAt_cutLat_locIncl
 -- name    : GlobalTheory.SumExpAt.cutLat_locIncl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:23:35.999487+00:00
 -- url     : https://prove2.me/theorems/d781c5c9-3c64-585d-82bd-76634d006f00

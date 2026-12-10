@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_35.Thm_GlobalTheory_SWAbsGrowth_tsum_swSec_le
 -- name    : GlobalTheory.SWAbsGrowth.tsum_swSec_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:18:02.760392+00:00
 -- url     : https://prove2.me/theorems/0835ae58-8171-5e31-a145-02a2ad2b7ed2

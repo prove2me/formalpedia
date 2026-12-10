@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_11.Thm_GlobalTheory_PDivGroup_omegaMap_baseChangeMap_surjective
 -- name    : GlobalTheory.PDivGroup.omegaMap_baseChangeMap_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:06:39.103374+00:00
 -- url     : https://prove2.me/theorems/6811d805-68d4-5db6-8e9c-6e99263ea454

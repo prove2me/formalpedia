@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ff.Thm_GlobalTheory_CharExists_bridge
 -- name    : GlobalTheory.CharExists.bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:47:36.189478+00:00
 -- url     : https://prove2.me/theorems/9effec40-a0bc-5c5b-8e73-f80c40af8874

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e2.Thm_Formalism_L2_Ker_cp2EquivOn_of_ok
 -- name    : Formalism.L2.Ker.cp2EquivOn_of_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:59:49.806397+00:00
 -- url     : https://prove2.me/theorems/56e222f5-db71-57b1-a19f-e3e7e360aaa9

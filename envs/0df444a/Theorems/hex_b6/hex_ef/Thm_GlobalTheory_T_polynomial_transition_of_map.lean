@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ef.Thm_GlobalTheory_T_polynomial_transition_of_map
 -- name    : GlobalTheory.T.polynomial_transition_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:20:11.878864+00:00
 -- url     : https://prove2.me/theorems/b6ef172c-1862-5d1b-9aea-6eaa38c27d27

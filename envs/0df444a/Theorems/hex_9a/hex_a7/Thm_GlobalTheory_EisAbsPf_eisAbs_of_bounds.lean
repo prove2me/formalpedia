@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a7.Thm_GlobalTheory_EisAbsPf_eisAbs_of_bounds
 -- name    : GlobalTheory.EisAbsPf.eisAbs_of_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:52:02.63224+00:00
 -- url     : https://prove2.me/theorems/9aa7fa60-aa50-5264-bb97-d7b768c682d1

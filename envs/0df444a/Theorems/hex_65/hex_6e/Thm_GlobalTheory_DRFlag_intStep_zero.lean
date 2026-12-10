@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6e.Thm_GlobalTheory_DRFlag_intStep_zero
 -- name    : GlobalTheory.DRFlag.intStep_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:43:49.278593+00:00
 -- url     : https://prove2.me/theorems/656ee1a5-cec3-5d13-90e1-eef7dc2b46bb

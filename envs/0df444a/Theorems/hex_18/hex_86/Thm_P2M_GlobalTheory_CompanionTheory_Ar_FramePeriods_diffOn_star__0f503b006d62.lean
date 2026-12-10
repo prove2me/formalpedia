@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_86.Thm_P2M_GlobalTheory_CompanionTheory_Ar_FramePeriods_diffOn_star__0f503b006d62
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_FramePeriods_diffOn_star__0f503b006d62
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:25:54.26982+00:00
 -- url     : https://prove2.me/theorems/1886a7da-8695-56ff-840c-298faad6eb4e

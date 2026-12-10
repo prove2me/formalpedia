@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_db.Thm_GlobalTheory_SquareDict_AlgSmall_rd_vac
 -- name    : GlobalTheory.SquareDict.AlgSmall.rd_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:19:55.701827+00:00
 -- url     : https://prove2.me/theorems/ecdbe2cb-53c3-5e03-abe5-759cd4d714c5

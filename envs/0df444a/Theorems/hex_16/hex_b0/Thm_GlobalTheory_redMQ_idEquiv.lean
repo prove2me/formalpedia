@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b0.Thm_GlobalTheory_redMQ_idEquiv
 -- name    : GlobalTheory.redMQ_idEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:05:24.722351+00:00
 -- url     : https://prove2.me/theorems/16b08593-f29b-5357-9f3d-9e59f6dc8227

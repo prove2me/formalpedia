@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_98.Thm_GlobalTheory_T_arc_data_closed_point
 -- name    : GlobalTheory.T.arc_data_closed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:19:55.074135+00:00
 -- url     : https://prove2.me/theorems/4398eded-9e29-5128-b7db-78588ffa4d17

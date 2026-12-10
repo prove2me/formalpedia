@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_2f.Thm_GlobalTheory_CompanionTheory_RCellP_core
 -- name    : GlobalTheory.CompanionTheory.RCellP.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:20:39.429584+00:00
 -- url     : https://prove2.me/theorems/632fed44-483e-59bc-add3-4e18e2ae5b26

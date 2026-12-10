@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_57.Thm_GlobalTheory_PolFan_mem_realForms
 -- name    : GlobalTheory.PolFan.mem_realForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:13:36.80763+00:00
 -- url     : https://prove2.me/theorems/c257d43b-131d-5618-a57d-6121a14cc3ca

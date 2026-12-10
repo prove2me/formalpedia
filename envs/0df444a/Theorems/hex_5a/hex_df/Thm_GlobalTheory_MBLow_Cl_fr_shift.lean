@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_df.Thm_GlobalTheory_MBLow_Cl_fr_shift
 -- name    : GlobalTheory.MBLow.Cl.fr_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:46:18.630063+00:00
 -- url     : https://prove2.me/theorems/5adf04e0-3fce-5fe7-8196-dfb94db6f942

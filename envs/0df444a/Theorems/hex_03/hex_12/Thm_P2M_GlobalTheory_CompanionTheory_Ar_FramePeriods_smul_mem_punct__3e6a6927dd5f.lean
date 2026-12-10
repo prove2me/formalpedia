@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_12.Thm_P2M_GlobalTheory_CompanionTheory_Ar_FramePeriods_smul_mem_punct__3e6a6927dd5f
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_FramePeriods_smul_mem_punct__3e6a6927dd5f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:23:06.697505+00:00
 -- url     : https://prove2.me/theorems/0312a8f6-df09-52e1-a9a9-bc262343d602

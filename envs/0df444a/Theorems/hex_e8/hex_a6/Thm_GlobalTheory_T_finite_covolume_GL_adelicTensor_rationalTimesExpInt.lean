@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a6.Thm_GlobalTheory_T_finite_covolume_GL_adelicTensor_rationalTimesExpInt
 -- name    : GlobalTheory.T.finite_covolume_GL_adelicTensor_rationalTimesExpInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:05:10.68835+00:00
 -- url     : https://prove2.me/theorems/e8a6851e-4c1f-513b-ac76-be08634d4f52

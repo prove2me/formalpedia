@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_cf.Thm_GlobalTheory_CovTop_Model_pull_add
 -- name    : GlobalTheory.CovTop.Model.pull_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:19:24.428328+00:00
 -- url     : https://prove2.me/theorems/37cfde40-d9f7-5551-aa92-e7344ad7fcb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_68.Thm_GlobalTheory_LocM_At_expo_indWt_apply
 -- name    : GlobalTheory.LocM.At.expo_indWt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:42:21.171186+00:00
 -- url     : https://prove2.me/theorems/9c68cc0e-7a10-550c-b0e5-f6592411cbf3

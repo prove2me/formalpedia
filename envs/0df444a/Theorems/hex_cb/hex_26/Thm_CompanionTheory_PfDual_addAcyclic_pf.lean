@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_26.Thm_CompanionTheory_PfDual_addAcyclic_pf
 -- name    : CompanionTheory.PfDual.addAcyclic_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:37:04.946955+00:00
 -- url     : https://prove2.me/theorems/cb26e48b-99da-5560-8e93-b43b7ac9048b

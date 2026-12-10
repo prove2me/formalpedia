@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c3.Thm_GlobalTheory_LocM_tanEv_baseChange
 -- name    : GlobalTheory.LocM.tanEv_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:51:43.918859+00:00
 -- url     : https://prove2.me/theorems/08c31cb3-1e9f-53e6-ac3c-8ba1ac156177

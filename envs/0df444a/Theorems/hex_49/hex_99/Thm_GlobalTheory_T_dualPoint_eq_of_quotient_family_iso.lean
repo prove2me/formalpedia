@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_99.Thm_GlobalTheory_T_dualPoint_eq_of_quotient_family_iso
 -- name    : GlobalTheory.T.dualPoint_eq_of_quotient_family_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:25:27.582566+00:00
 -- url     : https://prove2.me/theorems/4999f933-e30d-5399-aebd-e511258cfa0c

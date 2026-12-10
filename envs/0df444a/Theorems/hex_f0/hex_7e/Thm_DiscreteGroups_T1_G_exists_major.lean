@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_7e.Thm_DiscreteGroups_T1_G_exists_major
 -- name    : DiscreteGroups.T1.G.exists_major
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:24:45.380399+00:00
 -- url     : https://prove2.me/theorems/f07e2dcf-8ab2-5270-a519-cef20a3e434d

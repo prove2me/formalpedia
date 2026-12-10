@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_58.Thm_GlobalTheory_ScalarReps_mem_halfSub
 -- name    : GlobalTheory.ScalarReps.mem_halfSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:17:48.42948+00:00
 -- url     : https://prove2.me/theorems/e258bb19-c676-5a27-b91a-2a912a409572

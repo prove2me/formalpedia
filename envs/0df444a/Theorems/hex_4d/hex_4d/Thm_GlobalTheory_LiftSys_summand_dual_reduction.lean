@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_4d.Thm_GlobalTheory_LiftSys_summand_dual_reduction
 -- name    : GlobalTheory.LiftSys.summand_dual_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:52:20.706357+00:00
 -- url     : https://prove2.me/theorems/4d4dc073-eb54-5634-93f1-9fc744db84f9

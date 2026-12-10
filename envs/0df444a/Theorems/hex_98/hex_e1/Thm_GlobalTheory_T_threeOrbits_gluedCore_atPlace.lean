@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e1.Thm_GlobalTheory_T_threeOrbits_gluedCore_atPlace
 -- name    : GlobalTheory.T.threeOrbits_gluedCore_atPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:20:19.568984+00:00
 -- url     : https://prove2.me/theorems/98e10adb-557c-5af3-b49b-81429b2df959

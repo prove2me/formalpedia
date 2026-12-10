@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ed.Thm_GlobalTheory_PDForm_Nbhd_vAgree
 -- name    : GlobalTheory.PDForm.Nbhd.vAgree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:52:49.225936+00:00
 -- url     : https://prove2.me/theorems/a8eddc2e-4ff7-5cc9-afb8-a62eca2ff09c

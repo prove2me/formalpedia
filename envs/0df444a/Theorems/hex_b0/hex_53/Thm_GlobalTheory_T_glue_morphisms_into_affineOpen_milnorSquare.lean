@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_53.Thm_GlobalTheory_T_glue_morphisms_into_affineOpen_milnorSquare
 -- name    : GlobalTheory.T.glue_morphisms_into_affineOpen_milnorSquare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:33:26.013522+00:00
 -- url     : https://prove2.me/theorems/b053ea6b-8138-52ef-a4b6-b84778219e4a

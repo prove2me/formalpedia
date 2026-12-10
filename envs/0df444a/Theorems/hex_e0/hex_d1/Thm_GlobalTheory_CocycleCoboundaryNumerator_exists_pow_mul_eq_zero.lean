@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d1.Thm_GlobalTheory_CocycleCoboundaryNumerator_exists_pow_mul_eq_zero
 -- name    : GlobalTheory.CocycleCoboundaryNumerator.exists_pow_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:01:46.850276+00:00
 -- url     : https://prove2.me/theorems/e0d1ad32-e627-515d-ae2e-ac2eced63e1b

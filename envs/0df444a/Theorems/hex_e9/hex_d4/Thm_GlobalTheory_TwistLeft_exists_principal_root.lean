@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d4.Thm_GlobalTheory_TwistLeft_exists_principal_root
 -- name    : GlobalTheory.TwistLeft.exists_principal_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:26:23.479029+00:00
 -- url     : https://prove2.me/theorems/e9d46b85-e523-5275-a36f-acb35daa51ad

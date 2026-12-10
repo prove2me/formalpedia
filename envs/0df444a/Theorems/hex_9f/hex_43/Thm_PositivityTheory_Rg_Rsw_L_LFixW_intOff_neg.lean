@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_43.Thm_PositivityTheory_Rg_Rsw_L_LFixW_intOff_neg
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.intOff_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:30:49.274299+00:00
 -- url     : https://prove2.me/theorems/9f43cc78-d7d0-5eea-a2dd-e58b184ce701

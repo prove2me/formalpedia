@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_66.Thm_GlobalTheory_spec_pullback_localArtinian_glue_existsUnique
 -- name    : GlobalTheory.spec_pullback_localArtinian_glue_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:31:07.735424+00:00
 -- url     : https://prove2.me/theorems/2d664280-6f8d-5baf-9689-5c791d6b34b9

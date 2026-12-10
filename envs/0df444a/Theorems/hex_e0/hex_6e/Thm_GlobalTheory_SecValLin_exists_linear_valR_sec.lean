@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_6e.Thm_GlobalTheory_SecValLin_exists_linear_valR_sec
 -- name    : GlobalTheory.SecValLin.exists_linear_valR_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:19:14.775268+00:00
 -- url     : https://prove2.me/theorems/e06e56fb-c5bf-545e-9fb7-f78781d6b5b6

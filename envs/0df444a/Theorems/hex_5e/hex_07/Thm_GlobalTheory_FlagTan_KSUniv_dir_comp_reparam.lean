@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_07.Thm_GlobalTheory_FlagTan_KSUniv_dir_comp_reparam
 -- name    : GlobalTheory.FlagTan.KSUniv.dir_comp_reparam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:45:03.242121+00:00
 -- url     : https://prove2.me/theorems/5e07c1ec-3c92-5173-8586-e6e63dc741ce

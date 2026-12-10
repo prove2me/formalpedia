@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_5d.Thm_GlobalTheory_EvenOnto_LiftUp_liftUp_stage_span
 -- name    : GlobalTheory.EvenOnto.LiftUp.liftUp_stage_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:16:07.303491+00:00
 -- url     : https://prove2.me/theorems/e35dd859-0151-5c5b-bea0-b5d9bf1b6c94

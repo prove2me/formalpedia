@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_80.Thm_P2M_Formalism_L2_Col_mhl_split_bij__a79e6f895d5e
 -- name    : P2M_Formalism_L2_Col_mhl_split_bij__a79e6f895d5e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:04:14.652372+00:00
 -- url     : https://prove2.me/theorems/4e801251-b5e9-5e83-bbb7-f014989cc911

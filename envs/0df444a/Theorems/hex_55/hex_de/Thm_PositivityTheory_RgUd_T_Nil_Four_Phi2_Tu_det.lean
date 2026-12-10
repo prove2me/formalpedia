@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_de.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_Tu_det
 -- name    : PositivityTheory.RgUd.T.Nil.Four.Phi2.Tu_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:14:07.87962+00:00
 -- url     : https://prove2.me/theorems/55dec1fa-90aa-5d9e-92ae-e8f25a226d32

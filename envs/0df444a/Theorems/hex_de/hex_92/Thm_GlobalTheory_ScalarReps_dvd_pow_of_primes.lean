@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_92.Thm_GlobalTheory_ScalarReps_dvd_pow_of_primes
 -- name    : GlobalTheory.ScalarReps.dvd_pow_of_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:14:50.907045+00:00
 -- url     : https://prove2.me/theorems/de92a0ce-bb32-5498-b0b0-0c03fd842ca6

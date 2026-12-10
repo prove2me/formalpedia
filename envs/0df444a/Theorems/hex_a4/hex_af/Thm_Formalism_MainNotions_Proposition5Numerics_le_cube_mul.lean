@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_af.Thm_Formalism_MainNotions_Proposition5Numerics_le_cube_mul
 -- name    : Formalism.MainNotions.Proposition5Numerics.le_cube_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:45:56.857291+00:00
 -- url     : https://prove2.me/theorems/a4af722c-b08f-5fc5-99f4-35437fb91cf4

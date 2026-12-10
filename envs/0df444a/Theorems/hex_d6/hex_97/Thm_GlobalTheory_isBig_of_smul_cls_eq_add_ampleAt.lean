@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_97.Thm_GlobalTheory_isBig_of_smul_cls_eq_add_ampleAt
 -- name    : GlobalTheory.isBig_of_smul_cls_eq_add_ampleAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:44:52.452332+00:00
 -- url     : https://prove2.me/theorems/d697217d-e18f-5e7c-bb29-67a3a152c0ce

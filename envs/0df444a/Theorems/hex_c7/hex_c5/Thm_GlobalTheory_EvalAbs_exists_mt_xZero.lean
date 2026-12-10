@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c5.Thm_GlobalTheory_EvalAbs_exists_mt_xZero
 -- name    : GlobalTheory.EvalAbs.exists_mt_xZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:35:27.690672+00:00
 -- url     : https://prove2.me/theorems/c7c5a2f3-5988-591b-a725-2a65ba5d5761

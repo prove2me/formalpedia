@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_7d.Thm_GlobalTheory_DualCon_good_of_isPullback_finite_surjective
 -- name    : GlobalTheory.DualCon.good_of_isPullback_finite_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:42:02.444409+00:00
 -- url     : https://prove2.me/theorems/3d7d801c-743d-5170-89af-40fb047181fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_bd.Thm_GlobalTheory_PDForm_divPowerCompatOneFormDerivative_smul_eq_wedge_add
 -- name    : GlobalTheory.PDForm.divPowerCompatOneFormDerivative_smul_eq_wedge_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:44:47.841294+00:00
 -- url     : https://prove2.me/theorems/49bda46c-582a-550d-80f0-4c2d4ee31d35

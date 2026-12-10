@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_cb.Thm_GlobalTheory_ExpFrame_subQ_red
 -- name    : GlobalTheory.ExpFrame.subQ_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:24:11.18277+00:00
 -- url     : https://prove2.me/theorems/65cbb9e0-e094-5ef7-aa31-7b6d8d5651b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_49.Thm_GlobalTheory_BlowSurf_exists_isProjSurface_effCartier
 -- name    : GlobalTheory.BlowSurf.exists_isProjSurface_effCartier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:37:33.971019+00:00
 -- url     : https://prove2.me/theorems/85497634-7a9d-51eb-96d6-4745d0bd2122

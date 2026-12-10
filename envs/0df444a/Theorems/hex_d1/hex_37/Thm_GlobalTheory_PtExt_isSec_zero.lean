@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_37.Thm_GlobalTheory_PtExt_isSec_zero
 -- name    : GlobalTheory.PtExt.isSec_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:14:13.724811+00:00
 -- url     : https://prove2.me/theorems/d1374fb6-b721-565b-9ac9-424d1fc3e102

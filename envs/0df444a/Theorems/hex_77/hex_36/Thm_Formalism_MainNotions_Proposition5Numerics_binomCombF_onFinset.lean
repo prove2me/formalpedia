@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_36.Thm_Formalism_MainNotions_Proposition5Numerics_binomCombF_onFinset
 -- name    : Formalism.MainNotions.Proposition5Numerics.binomCombF_onFinset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:46:06.752604+00:00
 -- url     : https://prove2.me/theorems/77363f74-8ba6-5bdf-98b8-39c2580eac84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_68.Thm_GlobalTheory_TrEllSum_ellipticPartX
 -- name    : GlobalTheory.TrEllSum.ellipticPartX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:15:42.367204+00:00
 -- url     : https://prove2.me/theorems/c06877b8-6404-55bf-9eb5-aa4b89a3b680

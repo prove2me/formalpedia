@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5e.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_natInv_mem_intW
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.natInv_mem_intW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:36:10.135488+00:00
 -- url     : https://prove2.me/theorems/955e5a42-1e93-57f4-81d0-666dd549668f

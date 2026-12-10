@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1f.Thm_GlobalTheory_PolFan_IsPosDef_mem_psdCone
 -- name    : GlobalTheory.PolFan.IsPosDef.mem_psdCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:45:32.979557+00:00
 -- url     : https://prove2.me/theorems/641ff089-c8a4-561b-a111-0f54c252df49

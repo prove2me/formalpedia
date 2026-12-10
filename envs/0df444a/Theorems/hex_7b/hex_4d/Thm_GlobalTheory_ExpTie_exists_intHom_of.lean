@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_4d.Thm_GlobalTheory_ExpTie_exists_intHom_of
 -- name    : GlobalTheory.ExpTie.exists_intHom_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:44:37.38222+00:00
 -- url     : https://prove2.me/theorems/7b4d12ef-e9a6-53b7-8dde-41d556e725d2

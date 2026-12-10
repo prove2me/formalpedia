@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_82.Thm_GlobalTheory_CompanionTheory_HeightNu_levi_unip_blocks
 -- name    : GlobalTheory.CompanionTheory.HeightNu.levi_unip_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:08:18.993982+00:00
 -- url     : https://prove2.me/theorems/bf82fd47-5385-5c65-b65a-406de8a7f1cd

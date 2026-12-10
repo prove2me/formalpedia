@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_fa.Thm_GlobalTheory_BigOn_Exp_TwAdmProof_d_not_mem
 -- name    : GlobalTheory.BigOn.Exp.TwAdmProof.d_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:42:39.45952+00:00
 -- url     : https://prove2.me/theorems/b6fa0ace-4ac8-5b66-8de4-02b236ba4d4d

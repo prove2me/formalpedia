@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_bf.Thm_GlobalTheory_MBLow_Cl_Ev_isPt_pow
 -- name    : GlobalTheory.MBLow.Cl.Ev.isPt_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:06:28.295491+00:00
 -- url     : https://prove2.me/theorems/7dbffacf-14d6-56af-9ac4-eadf0e239f5b

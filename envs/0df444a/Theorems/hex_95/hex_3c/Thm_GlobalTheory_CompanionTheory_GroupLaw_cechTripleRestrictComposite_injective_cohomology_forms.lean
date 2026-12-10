@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3c.Thm_GlobalTheory_CompanionTheory_GroupLaw_cechTripleRestrictComposite_injective_cohomology_forms
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.cechTripleRestrictComposite_injective_cohomology_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:18:06.527969+00:00
 -- url     : https://prove2.me/theorems/953cc798-c425-56a6-8adb-c2506460f3ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_a4.Thm_GlobalTheory_CompanionTheory_TrivFlat_triv_pull_pull
 -- name    : GlobalTheory.CompanionTheory.TrivFlat.triv_pull_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:05:15.152843+00:00
 -- url     : https://prove2.me/theorems/cfa4ff42-eabf-5e09-83c9-4a7ad5a10160

@@ -34023,8 +34023,8 @@
 {"parent": "SparseReznick.Psatz.corollary_2_1", "child": "SparseReznick_Psatz_Model", "via": ["statement"]}
 {"parent": "SparseReznick.Psatz.lemma_3_1", "child": "SparseReznick_Psatz_Preordering", "via": ["statement"]}
 {"parent": "SparseReznick.Psatz.lemma_3_2", "child": "SparseReznick_Psatz_Model", "via": ["solution", "statement"]}
-{"parent": "SparseReznick.Psatz.lemma_3_4", "child": "SparseReznick_Psatz_Model", "via": ["statement"]}
-{"parent": "SparseReznick.Psatz.lemma_3_5", "child": "SparseReznick_Psatz_Model", "via": ["statement"]}
+{"parent": "SparseReznick.Psatz.lemma_3_4", "child": "SparseReznick_Psatz_Model", "via": ["solution", "statement"]}
+{"parent": "SparseReznick.Psatz.lemma_3_5", "child": "SparseReznick_Psatz_Model", "via": ["solution", "statement"]}
 {"parent": "SparseReznick.Psatz.lemma_3_6", "child": "SparseReznick_Psatz_Model", "via": ["statement"]}
 {"parent": "SparseReznick.Psatz.theorem_2_1", "child": "SparseReznick_Psatz_Model", "via": ["statement"]}
 {"parent": "SparseSDP.TwoSided.Supplement.theorem_5_1", "child": "SparseSDP_TwoSided_Supplement_alg5", "via": ["statement"]}

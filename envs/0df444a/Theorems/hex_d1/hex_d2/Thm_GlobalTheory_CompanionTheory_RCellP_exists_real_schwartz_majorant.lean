@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d2.Thm_GlobalTheory_CompanionTheory_RCellP_exists_real_schwartz_majorant
 -- name    : GlobalTheory.CompanionTheory.RCellP.exists_real_schwartz_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:40:15.880874+00:00
 -- url     : https://prove2.me/theorems/d1d2d6b3-17b4-59d5-9c96-f38fe4f4383f

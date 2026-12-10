@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_b7.Thm_GlobalTheory_PtExt_ptAlg_comp
 -- name    : GlobalTheory.PtExt.ptAlg_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:47:44.058836+00:00
 -- url     : https://prove2.me/theorems/38b78dde-2729-5571-add7-2cb98a1a3d00

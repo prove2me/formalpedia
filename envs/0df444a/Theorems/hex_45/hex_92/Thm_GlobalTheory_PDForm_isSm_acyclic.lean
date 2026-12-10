@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_92.Thm_GlobalTheory_PDForm_isSm_acyclic
 -- name    : GlobalTheory.PDForm.isSm_acyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:55:54.420003+00:00
 -- url     : https://prove2.me/theorems/4592f8a8-151e-55da-9501-1ee041d374ce

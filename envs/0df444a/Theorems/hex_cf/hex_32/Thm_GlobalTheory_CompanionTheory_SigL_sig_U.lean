@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_32.Thm_GlobalTheory_CompanionTheory_SigL_sig_U
 -- name    : GlobalTheory.CompanionTheory.SigL.sig_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:16:38.453915+00:00
 -- url     : https://prove2.me/theorems/cf32cc58-94d3-5620-ab18-a450d286a46f

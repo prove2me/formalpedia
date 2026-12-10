@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_fe.Thm_GlobalTheory_PDiv_valZero_pullTwo
 -- name    : GlobalTheory.PDiv.valZero_pullTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:19:23.682506+00:00
 -- url     : https://prove2.me/theorems/87fe4e30-7e3b-59eb-8601-7624c4231343

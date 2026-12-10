@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_36.Thm_GlobalTheory_T_integral_definiteUnitaryQuotient_eq_classSum
 -- name    : GlobalTheory.T.integral_definiteUnitaryQuotient_eq_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:07:08.91007+00:00
 -- url     : https://prove2.me/theorems/db36d6dd-159d-578a-baf3-3780cca3bf92

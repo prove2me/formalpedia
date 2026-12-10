@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_34.Thm_PositivityTheory_Rg_Rsw_L_LFixW_adj_neg_one
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.adj_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:32:09.130948+00:00
 -- url     : https://prove2.me/theorems/7d34c37a-dbd3-50db-939b-6c4a0b35aae1

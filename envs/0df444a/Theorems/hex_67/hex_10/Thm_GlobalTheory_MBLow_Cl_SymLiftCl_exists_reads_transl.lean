@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_10.Thm_GlobalTheory_MBLow_Cl_SymLiftCl_exists_reads_transl
 -- name    : GlobalTheory.MBLow.Cl.SymLiftCl.exists_reads_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:56:36.280481+00:00
 -- url     : https://prove2.me/theorems/6710e274-1565-58dc-845c-971ec57502f2

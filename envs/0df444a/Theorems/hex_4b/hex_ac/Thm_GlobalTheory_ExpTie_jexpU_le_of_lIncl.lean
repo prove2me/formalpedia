@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ac.Thm_GlobalTheory_ExpTie_jexpU_le_of_lIncl
 -- name    : GlobalTheory.ExpTie.jexpU_le_of_lIncl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:55:46.940339+00:00
 -- url     : https://prove2.me/theorems/4bac1a50-4b39-5eff-ac1f-60d8f32d7d41

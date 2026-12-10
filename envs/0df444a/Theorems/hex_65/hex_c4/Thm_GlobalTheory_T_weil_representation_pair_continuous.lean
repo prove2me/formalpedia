@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c4.Thm_GlobalTheory_T_weil_representation_pair_continuous
 -- name    : GlobalTheory.T.weil_representation_pair_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:46:02.925097+00:00
 -- url     : https://prove2.me/theorems/65c4f063-df3f-5b07-97da-7d534f307d7d

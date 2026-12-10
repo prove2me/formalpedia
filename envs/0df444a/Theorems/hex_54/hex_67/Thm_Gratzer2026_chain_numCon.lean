@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_67.Thm_Gratzer2026_chain_numCon
 -- name    : Gratzer2026.chain_numCon
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-08T08:35:02.378341+00:00
 -- url     : https://prove2.me/theorems/5467e235-ebb4-57e7-b899-77f21db76c73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_40.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_unitaryFinitePointsToGLFiniteAdeles_isUnitary
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.unitaryFinitePointsToGLFiniteAdeles_isUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:11:20.736945+00:00
 -- url     : https://prove2.me/theorems/0440ff46-950f-57d9-b793-4f3b4ba1195c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c2.Thm_GlobalTheory_PolFan_evalZ_pull
 -- name    : GlobalTheory.PolFan.evalZ_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:43:30.121889+00:00
 -- url     : https://prove2.me/theorems/4dc2efbf-3cef-5409-954f-c0b461681b2c

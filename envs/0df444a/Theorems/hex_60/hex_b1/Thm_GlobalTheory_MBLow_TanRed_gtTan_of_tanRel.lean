@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b1.Thm_GlobalTheory_MBLow_TanRed_gtTan_of_tanRel
 -- name    : GlobalTheory.MBLow.TanRed.gtTan_of_tanRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:06:38.789364+00:00
 -- url     : https://prove2.me/theorems/60b15584-d3c2-5ca9-8415-f3d9d66cbd03

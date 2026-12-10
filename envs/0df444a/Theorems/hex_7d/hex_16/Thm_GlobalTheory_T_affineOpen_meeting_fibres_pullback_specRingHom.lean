@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_16.Thm_GlobalTheory_T_affineOpen_meeting_fibres_pullback_specRingHom
 -- name    : GlobalTheory.T.affineOpen_meeting_fibres_pullback_specRingHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:25:33.873587+00:00
 -- url     : https://prove2.me/theorems/7d16eb20-817f-5a70-ad97-ebe89d322779

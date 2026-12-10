@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e3.Thm_GlobalTheory_Pinch_ratio_unit
 -- name    : GlobalTheory.Pinch.ratio_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:12:38.148231+00:00
 -- url     : https://prove2.me/theorems/0ae31e62-20b0-516f-9bfc-b3116906b68b

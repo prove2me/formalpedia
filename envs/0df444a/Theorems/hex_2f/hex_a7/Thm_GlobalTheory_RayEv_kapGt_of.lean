@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a7.Thm_GlobalTheory_RayEv_kapGt_of
 -- name    : GlobalTheory.RayEv.kapGt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:16:26.477877+00:00
 -- url     : https://prove2.me/theorems/2fa79726-5631-502e-9a15-bb17406750ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_fd.Thm_GlobalTheory_AbCoh_PrimForm_prim_of_axes
 -- name    : GlobalTheory.AbCoh.PrimForm.prim_of_axes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:38:53.128313+00:00
 -- url     : https://prove2.me/theorems/39fdd362-b0e8-5459-a995-caade97674c9

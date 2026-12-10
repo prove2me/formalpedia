@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_39.Thm_GlobalTheory_ExpTie_exists_levChi_pow
 -- name    : GlobalTheory.ExpTie.exists_levChi_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:53:57.230778+00:00
 -- url     : https://prove2.me/theorems/e439a76a-4d0f-57aa-8d1f-81099246dc56

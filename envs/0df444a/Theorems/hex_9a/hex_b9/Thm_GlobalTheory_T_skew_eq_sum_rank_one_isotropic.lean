@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b9.Thm_GlobalTheory_T_skew_eq_sum_rank_one_isotropic
 -- name    : GlobalTheory.T.skew_eq_sum_rank_one_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:09:53.145505+00:00
 -- url     : https://prove2.me/theorems/9ab9a9a9-feaf-5a86-a996-847d8687a593

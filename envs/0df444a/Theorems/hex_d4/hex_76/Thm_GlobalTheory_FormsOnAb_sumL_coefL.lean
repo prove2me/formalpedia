@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_76.Thm_GlobalTheory_FormsOnAb_sumL_coefL
 -- name    : GlobalTheory.FormsOnAb.sumL_coefL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:38:12.810276+00:00
 -- url     : https://prove2.me/theorems/d4761028-7d37-500f-9d7b-6ce73b43fb0d

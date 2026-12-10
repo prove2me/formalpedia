@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_d5.Thm_GlobalTheory_DblRestr_partner_dbl
 -- name    : GlobalTheory.DblRestr.partner_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:10:38.140844+00:00
 -- url     : https://prove2.me/theorems/f0d5847d-9f53-559f-b490-3fd9290e26a0

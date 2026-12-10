@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_08.Thm_GlobalTheory_T_coefLattice_indep_coefMap_proof
 -- name    : GlobalTheory.T.coefLattice_indep_coefMap_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:43:19.991244+00:00
 -- url     : https://prove2.me/theorems/8d089513-00ff-5e75-80ae-b91c7778f0b1

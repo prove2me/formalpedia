@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a2.Thm_GlobalTheory_FlatEval_yZero_mem
 -- name    : GlobalTheory.FlatEval.yZero_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:19:22.570099+00:00
 -- url     : https://prove2.me/theorems/36a250fa-627d-5a0c-ae65-3d602534fdf5

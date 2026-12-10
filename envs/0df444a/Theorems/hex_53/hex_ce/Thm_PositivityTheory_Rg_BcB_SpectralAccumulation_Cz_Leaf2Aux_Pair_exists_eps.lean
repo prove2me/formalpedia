@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ce.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_Leaf2Aux_Pair_exists_eps
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Pair.exists_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:17:48.197104+00:00
 -- url     : https://prove2.me/theorems/53cead40-a64c-5100-b09b-0f829b4fabf1

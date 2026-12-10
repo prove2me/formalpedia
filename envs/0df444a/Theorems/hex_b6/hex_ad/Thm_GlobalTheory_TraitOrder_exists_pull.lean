@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ad.Thm_GlobalTheory_TraitOrder_exists_pull
 -- name    : GlobalTheory.TraitOrder.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:45:29.490331+00:00
 -- url     : https://prove2.me/theorems/b6ad29ed-1ce7-5c22-8500-14abb319cbb9

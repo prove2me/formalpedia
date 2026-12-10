@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_5e.Thm_GlobalTheory_TwistFlat_pull_cls_twist
 -- name    : GlobalTheory.TwistFlat.pull_cls_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:25:52.136269+00:00
 -- url     : https://prove2.me/theorems/cf5e2215-4552-5d03-a925-056c01e05eb8

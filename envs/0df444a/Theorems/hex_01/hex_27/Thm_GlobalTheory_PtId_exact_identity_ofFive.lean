@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_27.Thm_GlobalTheory_PtId_exact_identity_ofFive
 -- name    : GlobalTheory.PtId.exact_identity_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:14:32.86257+00:00
 -- url     : https://prove2.me/theorems/0127ea88-b4fe-5ca5-b3f9-665faa6bf3b2

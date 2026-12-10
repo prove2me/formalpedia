@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ac.Thm_GlobalTheory_ExpModel_exists_simpMod
 -- name    : GlobalTheory.ExpModel.exists_simpMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:15:52.80999+00:00
 -- url     : https://prove2.me/theorems/42ac7a5c-e5b6-5469-9734-f5d2876eac7f

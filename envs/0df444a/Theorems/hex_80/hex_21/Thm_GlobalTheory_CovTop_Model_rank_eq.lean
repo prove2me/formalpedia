@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_21.Thm_GlobalTheory_CovTop_Model_rank_eq
 -- name    : GlobalTheory.CovTop.Model.rank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:19:12.88726+00:00
 -- url     : https://prove2.me/theorems/80218955-c6c7-53f9-94d6-5bcaa028dd21

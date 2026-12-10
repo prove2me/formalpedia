@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_6e.Thm_GlobalTheory_CompanionTheory_PointSurjectivity_not_acyclic_cechLB_of_triv
 -- name    : GlobalTheory.CompanionTheory.PointSurjectivity.not_acyclic_cechLB_of_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:32:29.537672+00:00
 -- url     : https://prove2.me/theorems/2d6e0765-7eb3-50c6-b356-6ef454737543

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_be.Thm_DynApproxIdx_Main_physical_fixed_workload_parse_depth
 -- name    : DynApproxIdx.Main.physical_fixed_workload_parse_depth
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T10:30:53.195126+00:00
 -- url     : https://prove2.me/theorems/37be99e5-a815-598f-877f-461b0ed7faff

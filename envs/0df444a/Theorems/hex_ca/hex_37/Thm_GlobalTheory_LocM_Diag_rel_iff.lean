@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_37.Thm_GlobalTheory_LocM_Diag_rel_iff
 -- name    : GlobalTheory.LocM.Diag.rel_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:13:51.793831+00:00
 -- url     : https://prove2.me/theorems/ca373c00-2137-5163-bbd8-ff1015a1daa9

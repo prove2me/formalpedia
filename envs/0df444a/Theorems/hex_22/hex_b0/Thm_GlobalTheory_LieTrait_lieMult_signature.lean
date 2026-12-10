@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b0.Thm_GlobalTheory_LieTrait_lieMult_signature
 -- name    : GlobalTheory.LieTrait.lieMult_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:19:18.67593+00:00
 -- url     : https://prove2.me/theorems/22b0a1c7-7b6d-5ead-be8e-7eac45fb00ce

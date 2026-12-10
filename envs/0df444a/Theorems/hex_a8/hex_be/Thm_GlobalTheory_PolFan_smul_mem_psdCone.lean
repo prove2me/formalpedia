@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_be.Thm_GlobalTheory_PolFan_smul_mem_psdCone
 -- name    : GlobalTheory.PolFan.smul_mem_psdCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:48:40.188868+00:00
 -- url     : https://prove2.me/theorems/a8bea6a1-78b6-53c3-8701-fdab7c6b2f77

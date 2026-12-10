@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_15.Thm_GlobalTheory_HTRho_span_one_tmul
 -- name    : GlobalTheory.HTRho.span_one_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:05:07.715455+00:00
 -- url     : https://prove2.me/theorems/f51526f7-e2be-5029-9adb-4889723d8932

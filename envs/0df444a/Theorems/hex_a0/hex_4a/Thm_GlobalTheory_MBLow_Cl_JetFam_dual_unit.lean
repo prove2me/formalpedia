@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_4a.Thm_GlobalTheory_MBLow_Cl_JetFam_dual_unit
 -- name    : GlobalTheory.MBLow.Cl.JetFam.dual_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:40:54.778184+00:00
 -- url     : https://prove2.me/theorems/a04a493f-ec41-527e-a78d-efe79f898ee1

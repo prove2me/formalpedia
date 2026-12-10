@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_bd.Thm_Formalism_L2_Col_levPack_sameCar
 -- name    : Formalism.L2.Col.levPack_sameCar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:08:18.313455+00:00
 -- url     : https://prove2.me/theorems/eebd9628-f24e-5201-a225-c2f1314e4611

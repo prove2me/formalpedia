@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_05.Thm_GlobalTheory_FlatEval_integral_triple
 -- name    : GlobalTheory.FlatEval.integral_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:11:45.684938+00:00
 -- url     : https://prove2.me/theorems/2a05f1d8-e747-5db6-888c-2068d03e3972

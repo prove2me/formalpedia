@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_63.Thm_PositivityTheory_Rg_Sw_Glob_LocCell_trivInv
 -- name    : PositivityTheory.Rg.Sw.Glob.LocCell.trivInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:30:33.239543+00:00
 -- url     : https://prove2.me/theorems/88638154-0999-5bc1-b92d-b4ca625d8665

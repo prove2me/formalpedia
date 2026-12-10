@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1f.Thm_GlobalTheory_FinPl_OverProof_latInd_mem_SB
 -- name    : GlobalTheory.FinPl.OverProof.latInd_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:14:12.04219+00:00
 -- url     : https://prove2.me/theorems/c91f4ede-760e-5f1b-810d-836d75b8049c

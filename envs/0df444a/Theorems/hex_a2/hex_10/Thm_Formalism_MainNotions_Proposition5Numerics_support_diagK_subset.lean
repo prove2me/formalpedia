@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_10.Thm_Formalism_MainNotions_Proposition5Numerics_support_diagK_subset
 -- name    : Formalism.MainNotions.Proposition5Numerics.support_diagK_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:46:02.949604+00:00
 -- url     : https://prove2.me/theorems/a210ad84-a196-552e-9078-c1e9fa508e6a

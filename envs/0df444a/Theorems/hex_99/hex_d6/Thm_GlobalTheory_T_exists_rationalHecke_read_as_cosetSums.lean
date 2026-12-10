@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d6.Thm_GlobalTheory_T_exists_rationalHecke_read_as_cosetSums
 -- name    : GlobalTheory.T.exists_rationalHecke_read_as_cosetSums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:01:06.016289+00:00
 -- url     : https://prove2.me/theorems/99d6e0d9-0a47-5aed-852d-ba598282532c

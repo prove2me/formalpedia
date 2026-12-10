@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_6f.Thm_GlobalTheory_CompanionTheory_HermSum_summable_height_rpow
 -- name    : GlobalTheory.CompanionTheory.HermSum.summable_height_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:48:07.677494+00:00
 -- url     : https://prove2.me/theorems/436f132e-5f99-57d0-b41e-f6752ae6eb59

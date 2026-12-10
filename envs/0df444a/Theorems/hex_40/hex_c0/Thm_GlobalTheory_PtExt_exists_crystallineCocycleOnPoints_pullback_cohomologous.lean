@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c0.Thm_GlobalTheory_PtExt_exists_crystallineCocycleOnPoints_pullback_cohomologous
 -- name    : GlobalTheory.PtExt.exists_crystallineCocycleOnPoints_pullback_cohomologous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:16:36.962402+00:00
 -- url     : https://prove2.me/theorems/40c04005-86b1-5e19-8035-6f6d0180effb

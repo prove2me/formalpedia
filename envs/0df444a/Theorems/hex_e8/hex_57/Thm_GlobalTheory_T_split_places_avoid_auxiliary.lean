@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_57.Thm_GlobalTheory_T_split_places_avoid_auxiliary
 -- name    : GlobalTheory.T.split_places_avoid_auxiliary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:19:06.845491+00:00
 -- url     : https://prove2.me/theorems/e8575192-e6f4-5216-9782-9a19eaef2b4d

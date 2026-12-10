@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_3f.Thm_GlobalTheory_extend_class_of_locally_trivial
 -- name    : GlobalTheory.extend_class_of_locally_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:32:15.841522+00:00
 -- url     : https://prove2.me/theorems/503fdd99-cfee-52c1-bbb4-5d2e4a06d25e

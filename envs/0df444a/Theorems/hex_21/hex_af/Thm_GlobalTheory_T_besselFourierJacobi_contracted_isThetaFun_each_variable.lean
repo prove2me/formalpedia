@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_af.Thm_GlobalTheory_T_besselFourierJacobi_contracted_isThetaFun_each_variable
 -- name    : GlobalTheory.T.besselFourierJacobi_contracted_isThetaFun_each_variable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:49:08.925727+00:00
 -- url     : https://prove2.me/theorems/21afbf71-4c63-5074-b325-f769e2aa23b6

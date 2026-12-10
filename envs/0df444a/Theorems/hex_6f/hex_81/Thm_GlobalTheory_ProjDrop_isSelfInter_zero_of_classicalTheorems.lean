@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_81.Thm_GlobalTheory_ProjDrop_isSelfInter_zero_of_classicalTheorems
 -- name    : GlobalTheory.ProjDrop.isSelfInter_zero_of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T18:15:54.375432+00:00
 -- url     : https://prove2.me/theorems/6f816a43-48ec-5d85-baaa-7d8b1b12fb38

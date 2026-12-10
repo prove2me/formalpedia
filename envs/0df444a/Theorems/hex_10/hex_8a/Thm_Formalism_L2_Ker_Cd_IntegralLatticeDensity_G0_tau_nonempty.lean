@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_8a.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_G0_tau_nonempty
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.G0.tau_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:30:07.56114+00:00
 -- url     : https://prove2.me/theorems/108a5c97-6681-5313-bc19-0227e0f566f0

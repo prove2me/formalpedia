@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_5e.Thm_DynApproxIdx_Main_native_exact_short_window_reporting
 -- name    : DynApproxIdx.Main.native_exact_short_window_reporting
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T10:36:09.184121+00:00
 -- url     : https://prove2.me/theorems/125e906e-135d-57ee-8aa5-07c64a48dd55

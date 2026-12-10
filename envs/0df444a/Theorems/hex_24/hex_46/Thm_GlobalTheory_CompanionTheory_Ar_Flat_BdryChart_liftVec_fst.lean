@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_46.Thm_GlobalTheory_CompanionTheory_Ar_Flat_BdryChart_liftVec_fst
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.BdryChart.liftVec_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:01:54.90188+00:00
 -- url     : https://prove2.me/theorems/24465d43-6b99-5cb4-9524-076b032cfd10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_33.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_lev_mul
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.lev_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:35:49.925493+00:00
 -- url     : https://prove2.me/theorems/a533c645-d6af-550c-b9c3-eb01a92ffb23

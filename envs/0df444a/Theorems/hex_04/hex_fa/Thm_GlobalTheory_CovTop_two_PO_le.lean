@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_fa.Thm_GlobalTheory_CovTop_two_PO_le
 -- name    : GlobalTheory.CovTop.two_PO_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:06:10.339435+00:00
 -- url     : https://prove2.me/theorems/04fa4374-7a93-552e-84ec-ee8989e13750

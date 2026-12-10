@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_7b.Thm_GlobalTheory_T_siegel_set_compact_reduction
 -- name    : GlobalTheory.T.siegel_set_compact_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:09:25.212233+00:00
 -- url     : https://prove2.me/theorems/127b9cf9-5795-52c0-8add-2e6b27b21732

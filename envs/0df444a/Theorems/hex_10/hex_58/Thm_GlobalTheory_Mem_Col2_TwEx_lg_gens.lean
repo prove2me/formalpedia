@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_58.Thm_GlobalTheory_Mem_Col2_TwEx_lg_gens
 -- name    : GlobalTheory.Mem.Col2.TwEx.lg_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:04:40.55846+00:00
 -- url     : https://prove2.me/theorems/1058ee0a-5254-5fc7-85c0-6563ffa16a4f

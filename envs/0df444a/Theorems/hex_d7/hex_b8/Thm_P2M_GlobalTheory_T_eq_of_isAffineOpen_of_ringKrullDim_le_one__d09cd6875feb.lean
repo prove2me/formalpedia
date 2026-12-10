@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b8.Thm_P2M_GlobalTheory_T_eq_of_isAffineOpen_of_ringKrullDim_le_one__d09cd6875feb
 -- name    : P2M_GlobalTheory_T_eq_of_isAffineOpen_of_ringKrullDim_le_one__d09cd6875feb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:29:55.303635+00:00
 -- url     : https://prove2.me/theorems/d7b87bbe-33a2-5de8-a45f-e792285575ef

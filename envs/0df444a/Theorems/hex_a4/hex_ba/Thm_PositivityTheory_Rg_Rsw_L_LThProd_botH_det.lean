@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ba.Thm_PositivityTheory_Rg_Rsw_L_LThProd_botH_det
 -- name    : PositivityTheory.Rg.Rsw.L.LThProd.botH_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:23:39.876534+00:00
 -- url     : https://prove2.me/theorems/a4ba0f80-d88c-5e1d-a5a5-ec694b24bc24

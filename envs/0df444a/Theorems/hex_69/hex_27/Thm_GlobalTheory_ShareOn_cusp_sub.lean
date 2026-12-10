@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_27.Thm_GlobalTheory_ShareOn_cusp_sub
 -- name    : GlobalTheory.ShareOn.cusp_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:05:52.83165+00:00
 -- url     : https://prove2.me/theorems/6927e447-e393-5a35-9923-58ba367be819

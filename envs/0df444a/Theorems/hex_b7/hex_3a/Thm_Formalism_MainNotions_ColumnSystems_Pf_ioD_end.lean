@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_3a.Thm_Formalism_MainNotions_ColumnSystems_Pf_ioD_end
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ioD_end
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:40:50.412785+00:00
 -- url     : https://prove2.me/theorems/b73a0fe2-5388-5099-8c1a-0c2959cbaac5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e7.Thm_GlobalTheory_DegVal_om_fg
 -- name    : GlobalTheory.DegVal.om_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:20:50.023844+00:00
 -- url     : https://prove2.me/theorems/8ce776d5-b09b-5e78-807b-e54423194951

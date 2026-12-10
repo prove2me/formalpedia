@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f6.Thm_GlobalTheory_FinPl_SrcExact_chrPow_neg_one_mul
 -- name    : GlobalTheory.FinPl.SrcExact.chrPow_neg_one_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:12:20.781482+00:00
 -- url     : https://prove2.me/theorems/8ef657ef-be2e-5a93-89b4-f80460ed3a8f

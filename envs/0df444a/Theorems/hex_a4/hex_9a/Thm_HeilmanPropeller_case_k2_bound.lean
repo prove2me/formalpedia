@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_9a.Thm_HeilmanPropeller_case_k2_bound
 -- name    : HeilmanPropeller.case_k2_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T06:35:26.574615+00:00
 -- url     : https://prove2.me/theorems/a49ab297-d656-48c6-89c4-debd0bf8c31d

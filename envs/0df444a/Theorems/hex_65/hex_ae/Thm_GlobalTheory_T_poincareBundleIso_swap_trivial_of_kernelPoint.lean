@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ae.Thm_GlobalTheory_T_poincareBundleIso_swap_trivial_of_kernelPoint
 -- name    : GlobalTheory.T.poincareBundleIso_swap_trivial_of_kernelPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:24:16.57293+00:00
 -- url     : https://prove2.me/theorems/65ae46bc-052c-5597-96ef-13519d1d1aa0

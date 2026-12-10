@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_7b.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_MuPsh_gram_det_pos
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.MuPsh.gram_det_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:07:59.651651+00:00
 -- url     : https://prove2.me/theorems/fc7b734e-5cf4-54b4-9071-178de5b0b0e7

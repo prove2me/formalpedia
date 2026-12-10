@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_1d.Thm_GlobalTheory_MBLow_Cl_JetFam_leftComponent_join
 -- name    : GlobalTheory.MBLow.Cl.JetFam.leftComponent_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:15:36.192065+00:00
 -- url     : https://prove2.me/theorems/261da6c0-44fe-59fa-9c0a-ccfc299a8587

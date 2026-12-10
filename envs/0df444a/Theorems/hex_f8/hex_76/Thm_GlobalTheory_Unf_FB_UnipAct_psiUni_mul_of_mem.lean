@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_76.Thm_GlobalTheory_Unf_FB_UnipAct_psiUni_mul_of_mem
 -- name    : GlobalTheory.Unf.FB.UnipAct.psiUni_mul_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:18:49.911177+00:00
 -- url     : https://prove2.me/theorems/f876c729-fedb-57ba-b145-027967584a0d

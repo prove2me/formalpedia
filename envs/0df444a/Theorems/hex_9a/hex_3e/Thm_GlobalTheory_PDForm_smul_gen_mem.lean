@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_3e.Thm_GlobalTheory_PDForm_smul_gen_mem
 -- name    : GlobalTheory.PDForm.smul_gen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:22:38.100981+00:00
 -- url     : https://prove2.me/theorems/9a3e49ac-eba4-509c-8202-02b5106125c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e9.Thm_GlobalTheory_EvalAbs_exists_domain
 -- name    : GlobalTheory.EvalAbs.exists_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:37:57.226471+00:00
 -- url     : https://prove2.me/theorems/42e9aaef-9046-5242-848d-8fbd66f415b3

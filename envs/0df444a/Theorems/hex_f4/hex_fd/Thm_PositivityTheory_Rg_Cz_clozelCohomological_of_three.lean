@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_fd.Thm_PositivityTheory_Rg_Cz_clozelCohomological_of_three
 -- name    : PositivityTheory.Rg.Cz.clozelCohomological_of_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:44:01.680782+00:00
 -- url     : https://prove2.me/theorems/f4fdb272-a577-5beb-9f1a-b9c9130ea03b

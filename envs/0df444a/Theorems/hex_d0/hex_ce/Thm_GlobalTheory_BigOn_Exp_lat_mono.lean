@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ce.Thm_GlobalTheory_BigOn_Exp_lat_mono
 -- name    : GlobalTheory.BigOn.Exp.lat_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:25:47.700948+00:00
 -- url     : https://prove2.me/theorems/d0ce1b41-5a29-5e4f-b51e-43e72890cd1c

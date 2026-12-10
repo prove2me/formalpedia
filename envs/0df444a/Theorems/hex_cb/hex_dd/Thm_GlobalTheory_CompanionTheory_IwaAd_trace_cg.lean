@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_dd.Thm_GlobalTheory_CompanionTheory_IwaAd_trace_cg
 -- name    : GlobalTheory.CompanionTheory.IwaAd.trace_cg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:06:27.015855+00:00
 -- url     : https://prove2.me/theorems/cbdd3e12-ffa1-53c4-868d-0e4ef1232e68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_9c.Thm_GlobalTheory_T_rationality_of_twist_row
 -- name    : GlobalTheory.T.rationality_of_twist_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:38:24.478971+00:00
 -- url     : https://prove2.me/theorems/3b9c8bdc-7a9d-53f7-9870-5e9de76ae778

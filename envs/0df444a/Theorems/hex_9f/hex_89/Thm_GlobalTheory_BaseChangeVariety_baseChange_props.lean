@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_89.Thm_GlobalTheory_BaseChangeVariety_baseChange_props
 -- name    : GlobalTheory.BaseChangeVariety.baseChange_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:44:40.940203+00:00
 -- url     : https://prove2.me/theorems/9f8959e2-aca5-5b58-a684-7df74fe80f1a

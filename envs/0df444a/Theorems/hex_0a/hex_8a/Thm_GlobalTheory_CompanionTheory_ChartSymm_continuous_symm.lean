@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_8a.Thm_GlobalTheory_CompanionTheory_ChartSymm_continuous_symm
 -- name    : GlobalTheory.CompanionTheory.ChartSymm.continuous_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:22:19.315179+00:00
 -- url     : https://prove2.me/theorems/0a8af682-89ca-501c-8920-3f778494e166

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_12.Thm_P2M_GlobalTheory_CharKer_appLE_eq_of_eq__4a1fe5437c19
 -- name    : P2M_GlobalTheory_CharKer_appLE_eq_of_eq__4a1fe5437c19
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:25:01.071411+00:00
 -- url     : https://prove2.me/theorems/f6129a0a-16b2-57b6-9710-131938bc6d82

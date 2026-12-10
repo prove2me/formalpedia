@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f9.Thm_Formalism_L2_Col_characters_level_zero_agree
 -- name    : Formalism.L2.Col.characters_level_zero_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:10:34.882412+00:00
 -- url     : https://prove2.me/theorems/7ff91d08-5ef8-50c5-af23-341a4ada7582

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_2c.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_MuPsh_hodgeInnerProduct_of_fibreLatticeVector
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.MuPsh.hodgeInnerProduct_of_fibreLatticeVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:49:01.901179+00:00
 -- url     : https://prove2.me/theorems/192c5e93-56c3-5245-bbba-2bfc91b75ab5

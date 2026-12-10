@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ea.Thm_GlobalTheory_FlatEqui_psiUni_mul
 -- name    : GlobalTheory.FlatEqui.psiUni_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:25:22.598745+00:00
 -- url     : https://prove2.me/theorems/22ea61ec-3ee1-57cf-a30c-e138c12fccd8

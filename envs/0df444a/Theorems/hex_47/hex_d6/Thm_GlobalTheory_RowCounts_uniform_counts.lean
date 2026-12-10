@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d6.Thm_GlobalTheory_RowCounts_uniform_counts
 -- name    : GlobalTheory.RowCounts.uniform_counts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:33:17.31863+00:00
 -- url     : https://prove2.me/theorems/47d6f4fa-3ed7-5f71-9816-7b972eb5965c

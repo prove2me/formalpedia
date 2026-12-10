@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_dc.Thm_GlobalTheory_T_continuous_symm_unitary_chart
 -- name    : GlobalTheory.T.continuous_symm_unitary_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:08:00.634472+00:00
 -- url     : https://prove2.me/theorems/f5dc8405-51de-57d0-9bc2-01f9b629deab

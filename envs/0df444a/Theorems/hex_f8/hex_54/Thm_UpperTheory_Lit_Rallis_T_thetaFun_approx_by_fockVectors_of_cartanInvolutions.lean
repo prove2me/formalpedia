@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_54.Thm_UpperTheory_Lit_Rallis_T_thetaFun_approx_by_fockVectors_of_cartanInvolutions
 -- name    : UpperTheory.Lit.Rallis.T.thetaFun_approx_by_fockVectors_of_cartanInvolutions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:34:44.605758+00:00
 -- url     : https://prove2.me/theorems/f85458e6-0e30-5287-87fb-b4e0f65fd0f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_8b.Thm_GlobalTheory_SquareDict_AlgSmall_aPlus_rd
 -- name    : GlobalTheory.SquareDict.AlgSmall.aPlus_rd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:20:48.041343+00:00
 -- url     : https://prove2.me/theorems/c58bfd39-7b7f-58c7-83b0-0f7b4e485054

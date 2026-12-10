@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_85.Thm_GlobalTheory_ValSchur_unit_of_unitary
 -- name    : GlobalTheory.ValSchur.unit_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:22:14.860399+00:00
 -- url     : https://prove2.me/theorems/e1855d22-f96d-575b-9474-12d9d7fe4e9f

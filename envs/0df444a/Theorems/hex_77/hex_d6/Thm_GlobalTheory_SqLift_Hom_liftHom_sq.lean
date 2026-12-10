@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d6.Thm_GlobalTheory_SqLift_Hom_liftHom_sq
 -- name    : GlobalTheory.SqLift.Hom.liftHom_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:14:06.936101+00:00
 -- url     : https://prove2.me/theorems/77d67bd2-9a17-5afc-a563-e0061df95b3a

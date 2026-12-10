@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d0.Thm_GlobalTheory_MBLow_JetGeo_jet_geo
 -- name    : GlobalTheory.MBLow.JetGeo.jet_geo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:27:48.511214+00:00
 -- url     : https://prove2.me/theorems/bfd061dd-c00d-5d81-a062-43a41022b4d0

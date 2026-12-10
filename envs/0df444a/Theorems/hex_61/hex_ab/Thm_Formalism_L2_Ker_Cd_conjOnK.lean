@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_ab.Thm_Formalism_L2_Ker_Cd_conjOnK
 -- name    : Formalism.L2.Ker.Cd.conjOnK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T04:50:09.60257+00:00
 -- url     : https://prove2.me/theorems/61ab72df-da25-5622-96c1-5f35658bd524

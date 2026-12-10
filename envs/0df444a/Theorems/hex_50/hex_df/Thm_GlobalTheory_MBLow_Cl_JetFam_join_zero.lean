@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_df.Thm_GlobalTheory_MBLow_Cl_JetFam_join_zero
 -- name    : GlobalTheory.MBLow.Cl.JetFam.join_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:13:29.475805+00:00
 -- url     : https://prove2.me/theorems/50df3170-ce92-51ff-be58-9ad7f8530186

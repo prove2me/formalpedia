@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f2.Thm_GlobalTheory_CompanionTheory_Ar_Flat_isOpen_punct_set
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.isOpen_punct_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:07:44.405752+00:00
 -- url     : https://prove2.me/theorems/29f2d8d5-ca01-5aeb-a013-4656db25b323

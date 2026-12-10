@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c2.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_gaussian_mem_schwartz_bruhat
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.gaussian_mem_schwartz_bruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:25:07.020003+00:00
 -- url     : https://prove2.me/theorems/f5c21356-81b8-5d13-9b27-7f4dc899742e

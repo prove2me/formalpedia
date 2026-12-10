@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_2e.Thm_GlobalTheory_TwistFinPart_eq_of_finHom_of_triv
 -- name    : GlobalTheory.TwistFinPart.eq_of_finHom_of_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:22:06.300911+00:00
 -- url     : https://prove2.me/theorems/4b2ec7dc-25c0-5a6a-b9a1-8c9c423ca6d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_55.Thm_GlobalTheory_GenericDescent_exists_generic_descent
 -- name    : GlobalTheory.GenericDescent.exists_generic_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:55:56.654606+00:00
 -- url     : https://prove2.me/theorems/aa552388-ac58-52f3-aa8d-b43178aa0996

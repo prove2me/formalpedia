@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0b.Thm_GlobalTheory_EquivCoef_isAutFormU_coef
 -- name    : GlobalTheory.EquivCoef.isAutFormU_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:43:06.249052+00:00
 -- url     : https://prove2.me/theorems/090b78b5-e49e-5740-9f74-3e1d8d22cf78

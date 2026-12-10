@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_bc.Thm_GlobalTheory_ScalarReps_natCast_smul_cancel
 -- name    : GlobalTheory.ScalarReps.natCast_smul_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:07:20.321346+00:00
 -- url     : https://prove2.me/theorems/d6bcbf3c-be5b-59bb-a554-e71a290dceb3

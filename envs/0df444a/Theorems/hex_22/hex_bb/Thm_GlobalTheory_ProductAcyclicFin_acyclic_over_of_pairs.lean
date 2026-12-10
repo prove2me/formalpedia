@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_bb.Thm_GlobalTheory_ProductAcyclicFin_acyclic_over_of_pairs
 -- name    : GlobalTheory.ProductAcyclicFin.acyclic_over_of_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:16:18.993588+00:00
 -- url     : https://prove2.me/theorems/22bbdc6b-53bd-5f1e-8832-ee6edcfeae2f

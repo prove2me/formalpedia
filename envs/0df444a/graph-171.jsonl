@@ -41436,10 +41436,10 @@
 {"parent": "Cmp6.cA_map_gal", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_AinfMapSurjective", "via": ["solution", "statement"]}
 {"parent": "Cmp6.cA_map_gal", "child": "Development_WeilBound_CoreStatements_PeriodRingComparison_CrystallinePeriodRings_AcrisNAlgebraMapAinf", "via": ["solution", "statement"]}
 {"parent": "Cmp6.cA_map_gal", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_UniformContinuousConstSMulOfIsIsometricSMul", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.mem_span_thetaSeries_of_boundedHolomorphic", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemSpanThetaSeriesOfBoundedHolomorphic", "via": ["statement"]}
-{"parent": "GlobalTheory.T.mem_span_thetaSeries_of_boundedHolomorphic", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemSpanThetaSeriesOfBoundedHolomorphicStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.mem_span_thetaSeries_of_boundedHolomorphic", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RevPosRevPos", "via": ["statement"]}
-{"parent": "GlobalTheory.T.mem_span_thetaSeries_of_boundedHolomorphic", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
+{"parent": "GlobalTheory.T.mem_span_thetaSeries_of_boundedHolomorphic", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemSpanThetaSeriesOfBoundedHolomorphic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.mem_span_thetaSeries_of_boundedHolomorphic", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemSpanThetaSeriesOfBoundedHolomorphicStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.mem_span_thetaSeries_of_boundedHolomorphic", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RevPosRevPos", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.mem_span_thetaSeries_of_boundedHolomorphic", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKH.Evl.isEvAt_iff", "child": "GlobalTheory.LatVac.evFin_liftV", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKH.Evl.isEvAt_iff", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKH.Evl.isEvAt_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLocallyConstantFinprodSchwartzBruhatFiniteAdel", "via": ["solution", "statement"]}
@@ -79442,14 +79442,14 @@
 {"parent": "GlobalTheory.MinorFrame.exists_mem_inv_eq_of_twisted", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFinPt", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k0169", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LawsCore.laws_core", "child": "GlobalTheory.LevGeo.laws_core", "via": ["statement"]}
-{"parent": "GlobalTheory.LawsCore.laws_core", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HtValOnSubset", "via": ["statement"]}
-{"parent": "GlobalTheory.LawsCore.laws_core", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWTie", "via": ["statement"]}
-{"parent": "GlobalTheory.LawsCore.laws_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LawsCore", "via": ["statement"]}
-{"parent": "GlobalTheory.LawsCore.laws_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModuliLawsOfPrincipalLevelFieldOfDefinition", "via": ["statement"]}
-{"parent": "GlobalTheory.LawsCore.laws_core", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RealPtMain", "via": ["statement"]}
-{"parent": "GlobalTheory.LawsCore.laws_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalLevelLiftModuliLawsOfCore", "via": ["statement"]}
-{"parent": "GlobalTheory.LawsCore.laws_core", "child": "Development_AbelianVarietyTheory_Counterexamples_ModuliSurvey_W0EqOfRtEq", "via": ["statement"]}
-{"parent": "GlobalTheory.LawsCore.laws_core", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FamilyUniformisationBasePointOrthogonalBis", "via": ["statement"]}
+{"parent": "GlobalTheory.LawsCore.laws_core", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HtValOnSubset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LawsCore.laws_core", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWTie", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LawsCore.laws_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LawsCore", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LawsCore.laws_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModuliLawsOfPrincipalLevelFieldOfDefinition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LawsCore.laws_core", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RealPtMain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LawsCore.laws_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalLevelLiftModuliLawsOfCore", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LawsCore.laws_core", "child": "Development_AbelianVarietyTheory_Counterexamples_ModuliSurvey_W0EqOfRtEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LawsCore.laws_core", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FamilyUniformisationBasePointOrthogonalBis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchFourier.traceDot_nondeg", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_FourierInversionHaarSymmForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchFourier.traceDot_nondeg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsArchimedeanSchwartzTraceFourierBijective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchFourier.traceDot_nondeg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ActFromBlocks", "via": ["solution", "statement"]}

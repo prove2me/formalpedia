@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e1.Thm_GlobalTheory_T_exists_quotient_abelianScheme_finiteFlat_subgroup
 -- name    : GlobalTheory.T.exists_quotient_abelianScheme_finiteFlat_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:30:41.69183+00:00
 -- url     : https://prove2.me/theorems/d8e14982-5e91-5338-8969-631ad49605f0

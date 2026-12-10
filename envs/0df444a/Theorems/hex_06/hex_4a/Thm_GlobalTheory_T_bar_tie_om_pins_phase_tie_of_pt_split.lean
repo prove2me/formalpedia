@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_4a.Thm_GlobalTheory_T_bar_tie_om_pins_phase_tie_of_pt_split
 -- name    : GlobalTheory.T.bar_tie_om_pins_phase_tie_of_pt_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:28:35.664842+00:00
 -- url     : https://prove2.me/theorems/064aa617-0a6f-50dd-b6e2-e8f1a5eddd33

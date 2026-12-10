@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_5b.Thm_PositivityTheory_Rg_Sw_Glob_LocCell_exists_away
 -- name    : PositivityTheory.Rg.Sw.Glob.LocCell.exists_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:28:29.018275+00:00
 -- url     : https://prove2.me/theorems/ed5b6b20-cbad-5648-9fb3-c43f2d5e7206

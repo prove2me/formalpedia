@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ff.Thm_GlobalTheory_PinchLift_unit_eq_of_germs_glues
 -- name    : GlobalTheory.PinchLift.unit_eq_of_germs_glues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:20:57.403513+00:00
 -- url     : https://prove2.me/theorems/b0ffbf85-2d06-504c-ac4a-8cd00cb49b0c

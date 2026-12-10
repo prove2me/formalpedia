@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_11.Thm_GlobalTheory_ExpTie_Lift_U_nonneg
 -- name    : GlobalTheory.ExpTie.Lift.U_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:43:30.166477+00:00
 -- url     : https://prove2.me/theorems/ad116656-96c5-53dc-a2f7-981bbb122445

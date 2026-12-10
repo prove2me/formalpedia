@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d9.Thm_GlobalTheory_LawsCore_laws_core
 -- name    : GlobalTheory.LawsCore.laws_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:21:34.817744+00:00
 -- url     : https://prove2.me/theorems/7ad97d76-2926-580f-ab81-2d9895b4f053

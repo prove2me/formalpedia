@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e6.Thm_GlobalTheory_DeRham_exists_isFilLift_dir
 -- name    : GlobalTheory.DeRham.exists_isFilLift_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:27:22.789802+00:00
 -- url     : https://prove2.me/theorems/9ce6d185-8ff2-5d47-b6c2-244b1e76999c

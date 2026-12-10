@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ed.Thm_GlobalTheory_T_isCompact_finiteAdeleAnnihilator_stdChar
 -- name    : GlobalTheory.T.isCompact_finiteAdeleAnnihilator_stdChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:20:50.442615+00:00
 -- url     : https://prove2.me/theorems/53ed8033-58c5-53c9-8947-561bf6e4f1b5

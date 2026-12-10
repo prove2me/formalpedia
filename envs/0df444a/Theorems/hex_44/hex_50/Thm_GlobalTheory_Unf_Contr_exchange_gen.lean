@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_50.Thm_GlobalTheory_Unf_Contr_exchange_gen
 -- name    : GlobalTheory.Unf.Contr.exchange_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:12:22.653473+00:00
 -- url     : https://prove2.me/theorems/4450c6c2-64aa-58e5-a173-407d266c9bb6

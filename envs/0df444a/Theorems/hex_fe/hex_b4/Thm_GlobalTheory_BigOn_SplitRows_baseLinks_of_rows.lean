@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b4.Thm_GlobalTheory_BigOn_SplitRows_baseLinks_of_rows
 -- name    : GlobalTheory.BigOn.SplitRows.baseLinks_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:35:48.854784+00:00
 -- url     : https://prove2.me/theorems/feb41674-c2fc-5084-bc9a-b3c1d739000f

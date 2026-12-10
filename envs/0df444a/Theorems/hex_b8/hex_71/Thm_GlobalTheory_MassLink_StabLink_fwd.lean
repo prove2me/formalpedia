@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_71.Thm_GlobalTheory_MassLink_StabLink_fwd
 -- name    : GlobalTheory.MassLink.StabLink.fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:13:38.341395+00:00
 -- url     : https://prove2.me/theorems/b87182e9-2a71-5f95-88e8-d60aefb6631f

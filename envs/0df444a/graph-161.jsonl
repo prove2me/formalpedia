@@ -41075,15 +41075,15 @@
 {"parent": "GlobalTheory.ThK.TorusCentre.main", "child": "UpperTheory.Reformulated.B.SelectionLemmas.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ThK.TorusCentre.main", "child": "Formalism.BranchingDeterminantCap.OrthogonalSumAlt.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ThK.TorusCentre.main", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetNeZeroOfIsSkew", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LevelMoveShort.isShortRule_mv", "child": "ReciprocityTheory.L2DbarEstimates.mv", "via": ["statement"]}
+{"parent": "GlobalTheory.LevelMoveShort.isShortRule_mv", "child": "ReciprocityTheory.L2DbarEstimates.mv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelMoveShort.isShortRule_mv", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelMoveShort.isShortRule_mv", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_KerDatTuple", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LevelMoveShort.isShortRule_mv", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
+{"parent": "GlobalTheory.LevelMoveShort.isShortRule_mv", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelMoveShort.isShortRule_mv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelMoveShort.isShortRule_mv", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelMoveShort.isShortRule_mv", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_HeckeTransferRankOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelMoveShort.isShortRule_mv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ShortTranslate", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LevelMoveShort.isShortRule_mv", "child": "ReciprocityTheory.L2DbarEstimates.C.mv", "via": ["statement"]}
+{"parent": "GlobalTheory.LevelMoveShort.isShortRule_mv", "child": "ReciprocityTheory.L2DbarEstimates.C.mv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelMoveShort.isShortRule_mv", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelMoveShort.isShortRule_mv", "child": "Formalism_LocalToGlobal_IndefiniteReal_RhoGeo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelMoveShort.isShortRule_mv", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_LeafDataOfOnTieOfIntegral", "via": ["solution", "statement"]}
@@ -94925,7 +94925,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Relay.polarized_abelian_part_principal", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_PpicDvr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Relay.polarized_abelian_part_principal", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_ClopenCondOnto", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Relay.polarized_abelian_part_principal", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_PointEqOfSubsingleton", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.polarized_abelian_part_principal", "child": "GlobalTheory.IsoDesc.Eqns.ker", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.polarized_abelian_part_principal", "child": "GlobalTheory.IsoDesc.Eqns.ker", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Relay.polarized_abelian_part_principal", "child": "Development_AbelianVarietyTheory_PublishedTheorems_SemiabelianTori_GeometricallyConnectedSplitTorusAff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Relay.polarized_abelian_part_principal", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Relay.polarized_abelian_part_principal", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_SlopeBoundSt", "via": ["solution", "statement"]}

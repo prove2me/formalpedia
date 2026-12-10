@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_4c.Thm_Formalism_MainNotions_Proposition5Numerics_valComp
 -- name    : Formalism.MainNotions.Proposition5Numerics.valComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:42:55.135808+00:00
 -- url     : https://prove2.me/theorems/5d4c594a-d8cc-5595-918a-c4ff6a846ce4

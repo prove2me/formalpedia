@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_be.Thm_UnitalMIP_tensorPow_transpose
 -- name    : UnitalMIP.tensorPow_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T09:35:05.677006+00:00
 -- url     : https://prove2.me/theorems/febedd87-6175-52ce-836b-d28f71a7be57

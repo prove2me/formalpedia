@@ -33949,27 +33949,27 @@
 {"parent": "GlobalTheory.WeilSchrodinger.DblTarget.actB_reindex", "child": "GlobalTheory.QuadSymbol.NormIndex.Nm.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WeilSchrodinger.DblTarget.actB_reindex", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WeilSchrodinger.DblTarget.actB_reindex", "child": "GlobalTheory.IsSymplecticBasis.reindex", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_OrthonormalFlagTranslateHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_EvaluationLawsGenericFramesAtlasHold", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_FramedPointEvalNaturalWeightScaling", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FundamentalDomainExtension_PointAssembly_Frames", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsWeightOfPointwise", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_OrthonormalFramesBoundedOfDefinite", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_BddSecCuspCongr", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_SiegelSpaceAlgebraHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_CuspAndSupCLeOfBounded", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NumericalConsequencesOfPins", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolomorphicCuspSectionsLeSpanAlgebraicCuspForms", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_MemHolSubIff", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_SupAtUnit", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsEvenSecEvRNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThProps", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFormsFiniteDimensionalOf", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsGlobalModelGoodLevelAllPrimes", "via": ["statement"]}
-{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsFiniteIntegralChartCoverFlagSpace", "via": ["statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_OrthonormalFlagTranslateHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_EvaluationLawsGenericFramesAtlasHold", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_FramedPointEvalNaturalWeightScaling", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FundamentalDomainExtension_PointAssembly_Frames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsWeightOfPointwise", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_OrthonormalFramesBoundedOfDefinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_BddSecCuspCongr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_SiegelSpaceAlgebraHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_CuspAndSupCLeOfBounded", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NumericalConsequencesOfPins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolomorphicCuspSectionsLeSpanAlgebraicCuspForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_MemHolSubIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_SupAtUnit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsEvenSecEvRNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThProps", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFormsFiniteDimensionalOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsGlobalModelGoodLevelAllPrimes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BpfUniform.holSub0_le_span_one", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsFiniteIntegralChartCoverFlagSpace", "via": ["solution", "statement"]}
 {"parent": "Tile_Simulation_CanonicalTarget_part2", "child": "Tile_Simulation_CanonicalTarget", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k1760", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.framedFCrystal_exists_coords_every_prism", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeIntegral_d879f240b77b1e29", "via": ["solution", "statement"]}

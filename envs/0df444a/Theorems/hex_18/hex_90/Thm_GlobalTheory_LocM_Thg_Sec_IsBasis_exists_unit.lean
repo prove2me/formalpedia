@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_90.Thm_GlobalTheory_LocM_Thg_Sec_IsBasis_exists_unit
 -- name    : GlobalTheory.LocM.Thg.Sec.IsBasis.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:42:49.962482+00:00
 -- url     : https://prove2.me/theorems/1890d106-2189-53fa-b6f7-4dd5f27a6280

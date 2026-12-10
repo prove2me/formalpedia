@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_af.Thm_GlobalTheory_PinchLift_whiskerLeft_isPullback_affine_closed
 -- name    : GlobalTheory.PinchLift.whiskerLeft_isPullback_affine_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:16:02.747028+00:00
 -- url     : https://prove2.me/theorems/8eaf7b0d-403f-54e2-b0bc-ce60096ce898

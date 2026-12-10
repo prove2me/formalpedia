@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_db.Thm_GlobalTheory_CompanionTheory_TrivFlat_flat_piece
 -- name    : GlobalTheory.CompanionTheory.TrivFlat.flat_piece
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:05:14.306185+00:00
 -- url     : https://prove2.me/theorems/39db41d8-02ca-5651-ab78-71d44e68aa78

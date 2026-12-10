@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_62.Thm_GlobalTheory_CompanionTheory_ClozelPurity_purity
 -- name    : GlobalTheory.CompanionTheory.ClozelPurity.purity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:38:31.797617+00:00
 -- url     : https://prove2.me/theorems/5a626a2a-b74a-5830-ad33-6e129d294d8b

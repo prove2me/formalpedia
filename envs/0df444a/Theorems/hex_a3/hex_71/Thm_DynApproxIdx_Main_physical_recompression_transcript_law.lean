@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_71.Thm_DynApproxIdx_Main_physical_recompression_transcript_law
 -- name    : DynApproxIdx.Main.physical_recompression_transcript_law
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T10:14:57.6796+00:00
 -- url     : https://prove2.me/theorems/a3714596-3fe1-59f5-a42f-14aebd0a9fe6

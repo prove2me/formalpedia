@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_68.Thm_GlobalTheory_PtExt_hasRoots_one
 -- name    : GlobalTheory.PtExt.hasRoots_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:16:05.231387+00:00
 -- url     : https://prove2.me/theorems/cf68e491-6c41-5c18-80f1-466a640b2b39

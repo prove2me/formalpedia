@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_78.Thm_DiscreteGroups_T1_G_ldet_expGL
 -- name    : DiscreteGroups.T1.G.ldet_expGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:22:50.945123+00:00
 -- url     : https://prove2.me/theorems/6c7849bf-9f07-5545-9f73-1f6a4487ffa2

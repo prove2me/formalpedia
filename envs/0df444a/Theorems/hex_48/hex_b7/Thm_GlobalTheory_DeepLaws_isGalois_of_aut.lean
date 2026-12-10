@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b7.Thm_GlobalTheory_DeepLaws_isGalois_of_aut
 -- name    : GlobalTheory.DeepLaws.isGalois_of_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:05:18.122778+00:00
 -- url     : https://prove2.me/theorems/48b7d149-55cb-51db-8c95-0e2ee44be54a

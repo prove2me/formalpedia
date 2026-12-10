@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_9f.Thm_GlobalTheory_T_exists_isotropic_idempotent_of_split_factor
 -- name    : GlobalTheory.T.exists_isotropic_idempotent_of_split_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:14:46.96639+00:00
 -- url     : https://prove2.me/theorems/849f9971-80e8-5ce0-a40c-64455939b0b3

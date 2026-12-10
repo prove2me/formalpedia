@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_de.Thm_GlobalTheory_PicGlue_glue
 -- name    : GlobalTheory.PicGlue.glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:51:39.892699+00:00
 -- url     : https://prove2.me/theorems/35de0042-8a20-5e42-b1e0-8473c84b9f3e

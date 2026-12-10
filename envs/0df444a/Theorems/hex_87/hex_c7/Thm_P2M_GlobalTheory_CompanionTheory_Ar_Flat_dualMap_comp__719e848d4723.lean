@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c7.Thm_P2M_GlobalTheory_CompanionTheory_Ar_Flat_dualMap_comp__719e848d4723
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_Flat_dualMap_comp__719e848d4723
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:15:58.868947+00:00
 -- url     : https://prove2.me/theorems/87c74cfa-f438-5c70-92f1-92d50a362166

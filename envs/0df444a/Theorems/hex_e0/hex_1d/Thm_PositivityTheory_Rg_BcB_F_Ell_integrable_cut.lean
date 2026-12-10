@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1d.Thm_PositivityTheory_Rg_BcB_F_Ell_integrable_cut
 -- name    : PositivityTheory.Rg.BcB.F.Ell.integrable_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:42:41.682324+00:00
 -- url     : https://prove2.me/theorems/e01dea23-5534-520e-bf55-5ed17a318988

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_d1.Thm_GlobalTheory_SquareAlg_exists_aPlus_ptF
 -- name    : GlobalTheory.SquareAlg.exists_aPlus_ptF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:22:44.23394+00:00
 -- url     : https://prove2.me/theorems/08d1a8f1-5f64-5fb1-996a-ac5444d48715

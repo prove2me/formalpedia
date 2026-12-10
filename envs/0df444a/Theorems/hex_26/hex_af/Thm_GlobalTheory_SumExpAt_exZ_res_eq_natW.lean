@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_af.Thm_GlobalTheory_SumExpAt_exZ_res_eq_natW
 -- name    : GlobalTheory.SumExpAt.exZ_res_eq_natW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:24:30.776477+00:00
 -- url     : https://prove2.me/theorems/26af11bd-fd0c-59b7-b4b7-0e0376747965

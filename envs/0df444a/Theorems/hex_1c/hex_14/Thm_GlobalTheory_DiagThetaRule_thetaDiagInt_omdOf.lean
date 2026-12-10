@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_14.Thm_GlobalTheory_DiagThetaRule_thetaDiagInt_omdOf
 -- name    : GlobalTheory.DiagThetaRule.thetaDiagInt_omdOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:41:34.100872+00:00
 -- url     : https://prove2.me/theorems/1c143a67-1483-567f-8ee8-1be4cefcc910

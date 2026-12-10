@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_54.Thm_GlobalTheory_T_geometricallyIntegral_comp_of_isOpenImmersion_surjective
 -- name    : GlobalTheory.T.geometricallyIntegral_comp_of_isOpenImmersion_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:32:02.887694+00:00
 -- url     : https://prove2.me/theorems/0054951c-164d-50ec-ba6b-2336c3290056

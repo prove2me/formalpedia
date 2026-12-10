@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_73.Thm_GlobalTheory_OrbitSep_gapGe_hodgeWt
 -- name    : GlobalTheory.OrbitSep.gapGe_hodgeWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:42:39.011279+00:00
 -- url     : https://prove2.me/theorems/92735d7c-faeb-5da1-b8cb-47dc3cd9b715

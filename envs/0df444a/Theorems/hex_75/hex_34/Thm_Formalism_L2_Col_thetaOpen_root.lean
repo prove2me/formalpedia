@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_34.Thm_Formalism_L2_Col_thetaOpen_root
 -- name    : Formalism.L2.Col.thetaOpen_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:10:09.057476+00:00
 -- url     : https://prove2.me/theorems/7534883d-8eaa-5989-915a-07cac63d7bd1

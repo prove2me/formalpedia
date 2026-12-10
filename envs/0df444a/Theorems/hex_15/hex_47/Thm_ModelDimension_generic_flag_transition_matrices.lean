@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_47.Thm_ModelDimension_generic_flag_transition_matrices
 -- name    : ModelDimension.generic_flag_transition_matrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:20:29.194066+00:00
 -- url     : https://prove2.me/theorems/1547ef17-fe16-5057-8c63-dff64c62ab12

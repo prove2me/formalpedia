@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_af.Thm_GlobalTheory_PDiv_map_multDiag
 -- name    : GlobalTheory.PDiv.map_multDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:10:28.045428+00:00
 -- url     : https://prove2.me/theorems/ffaf8b5b-b00c-5560-b42d-cee461e95655

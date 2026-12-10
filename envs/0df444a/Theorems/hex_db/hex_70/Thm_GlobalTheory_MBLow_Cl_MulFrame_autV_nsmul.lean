@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_70.Thm_GlobalTheory_MBLow_Cl_MulFrame_autV_nsmul
 -- name    : GlobalTheory.MBLow.Cl.MulFrame.autV_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:50:56.342739+00:00
 -- url     : https://prove2.me/theorems/db70d3c9-199f-5202-9299-ce23ba339a14

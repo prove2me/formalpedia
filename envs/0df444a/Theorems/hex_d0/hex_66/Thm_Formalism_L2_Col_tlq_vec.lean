@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_66.Thm_Formalism_L2_Col_tlq_vec
 -- name    : Formalism.L2.Col.tlq_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:19:05.991172+00:00
 -- url     : https://prove2.me/theorems/d066a423-c468-5ea3-8863-fca8b70426a1

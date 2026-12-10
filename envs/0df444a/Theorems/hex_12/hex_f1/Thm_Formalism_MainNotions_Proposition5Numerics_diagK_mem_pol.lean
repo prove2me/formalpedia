@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f1.Thm_Formalism_MainNotions_Proposition5Numerics_diagK_mem_pol
 -- name    : Formalism.MainNotions.Proposition5Numerics.diagK_mem_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:28:01.169493+00:00
 -- url     : https://prove2.me/theorems/12f1c43e-9db9-563f-a9ea-8907bc9cb001

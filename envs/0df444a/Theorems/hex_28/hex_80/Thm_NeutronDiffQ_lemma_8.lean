@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_80.Thm_NeutronDiffQ_lemma_8
 -- name    : NeutronDiffQ.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:16:56.556745+00:00
 -- url     : https://prove2.me/theorems/288077ba-1813-52c7-a157-59d6979f449e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_52.Thm_GlobalTheory_T_exists_key_section_unif
 -- name    : GlobalTheory.T.exists_key_section_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:46:18.202387+00:00
 -- url     : https://prove2.me/theorems/7f5254a6-76cf-597f-9184-9055abc3c2f1

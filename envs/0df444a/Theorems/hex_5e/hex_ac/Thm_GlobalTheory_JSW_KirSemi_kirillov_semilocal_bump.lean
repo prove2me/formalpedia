@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ac.Thm_GlobalTheory_JSW_KirSemi_kirillov_semilocal_bump
 -- name    : GlobalTheory.JSW.KirSemi.kirillov_semilocal_bump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:01:30.768838+00:00
 -- url     : https://prove2.me/theorems/5eac3e3d-1ab5-55d4-b49d-b2c09ce6eb9d

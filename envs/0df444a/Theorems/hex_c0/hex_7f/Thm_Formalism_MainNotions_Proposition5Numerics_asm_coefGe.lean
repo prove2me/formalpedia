@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_7f.Thm_Formalism_MainNotions_Proposition5Numerics_asm_coefGe
 -- name    : Formalism.MainNotions.Proposition5Numerics.asm_coefGe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:05:44.426047+00:00
 -- url     : https://prove2.me/theorems/c07fb68d-5814-511b-9902-5b0c4bcb31ad

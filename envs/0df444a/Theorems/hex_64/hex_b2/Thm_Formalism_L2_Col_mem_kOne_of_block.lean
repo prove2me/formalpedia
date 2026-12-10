@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b2.Thm_Formalism_L2_Col_mem_kOne_of_block
 -- name    : Formalism.L2.Col.mem_kOne_of_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:21:37.458506+00:00
 -- url     : https://prove2.me/theorems/64b215ba-5db4-563d-b30d-03a4d7205b83

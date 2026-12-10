@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e4.Thm_GlobalTheory_KaehlerFamily_exists_kaehlerFamily
 -- name    : GlobalTheory.KaehlerFamily.exists_kaehlerFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:17:13.217452+00:00
 -- url     : https://prove2.me/theorems/36e44880-45b6-5308-b813-2f5281a2d591

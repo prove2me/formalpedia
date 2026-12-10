@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_06.Thm_UpperTheory_Lit_Rallis_FockDensCart_fockDense_cart
 -- name    : UpperTheory.Lit.Rallis.FockDensCart.fockDense_cart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:32:33.753291+00:00
 -- url     : https://prove2.me/theorems/1806200b-4f6d-5b6a-9d8d-9ab0eb2aae19

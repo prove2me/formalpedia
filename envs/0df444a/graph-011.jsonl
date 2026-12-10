@@ -45473,11 +45473,11 @@
 {"parent": "GenPayoffSG_Solvable_OneShot", "child": "GenPayoffSG_Solvable_Game", "via": ["statement"]}
 {"parent": "GenPayoffSG_Solvable_OneShot", "child": "agt_games", "via": ["statement"]}
 {"parent": "GenPayoffSG_Solvable_ReachQ", "child": "GenPayoffSG_Solvable_Game", "via": ["statement"]}
-{"parent": "GenSort.claim_3_1", "child": "GenSort_AgreesOn", "via": ["statement"]}
-{"parent": "GenSort.claim_3_1", "child": "GenSort_CoarseGood", "via": ["statement"]}
-{"parent": "GenSort.claim_3_1", "child": "GenSort_distOrd", "via": ["statement"]}
-{"parent": "GenSort.claim_3_1", "child": "GenSort_k0", "via": ["statement"]}
-{"parent": "GenSort.claim_3_1", "child": "PunctSketch_coinProb", "via": ["statement"]}
+{"parent": "GenSort.claim_3_1", "child": "GenSort_AgreesOn", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_1", "child": "GenSort_CoarseGood", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_1", "child": "GenSort_distOrd", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_1", "child": "GenSort_k0", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_1", "child": "PunctSketch_coinProb", "via": ["solution", "statement"]}
 {"parent": "GenSort.claim_3_10", "child": "GenSort_AgreesOn", "via": ["statement"]}
 {"parent": "GenSort.claim_3_10", "child": "GenSort_Split", "via": ["statement"]}
 {"parent": "GenSort.claim_3_10", "child": "GenSort_TieRules", "via": ["statement"]}
@@ -45496,44 +45496,44 @@
 {"parent": "GenSort.claim_3_11", "child": "GenSort_phasePMF", "via": ["statement"]}
 {"parent": "GenSort.claim_3_11", "child": "GenSort_sPar", "via": ["statement"]}
 {"parent": "GenSort.claim_3_11", "child": "GenSort_tPar", "via": ["statement"]}
-{"parent": "GenSort.claim_3_2", "child": "GenSort_Hedges", "via": ["statement"]}
-{"parent": "GenSort.claim_3_2", "child": "GenSort_Split", "via": ["statement"]}
-{"parent": "GenSort.claim_3_2", "child": "GenSort_copyVerts", "via": ["statement"]}
-{"parent": "GenSort.claim_3_2", "child": "GenSort_dPar", "via": ["statement"]}
-{"parent": "GenSort.claim_3_2", "child": "GenSort_orient", "via": ["statement"]}
-{"parent": "GenSort.claim_3_3", "child": "GenSort_FlagGood", "via": ["statement"]}
-{"parent": "GenSort.claim_3_3", "child": "GenSort_Hedges", "via": ["statement"]}
-{"parent": "GenSort.claim_3_3", "child": "GenSort_Split", "via": ["statement"]}
-{"parent": "GenSort.claim_3_3", "child": "GenSort_dPar", "via": ["statement"]}
-{"parent": "GenSort.claim_3_3", "child": "GenSort_flagged", "via": ["statement"]}
-{"parent": "GenSort.claim_3_3", "child": "GenSort_k0", "via": ["statement"]}
-{"parent": "GenSort.claim_3_3", "child": "PunctSketch_coinProb", "via": ["statement"]}
-{"parent": "GenSort.claim_3_4", "child": "GenSort_CoarseGood", "via": ["statement"]}
-{"parent": "GenSort.claim_3_4", "child": "GenSort_FlagGood", "via": ["statement"]}
-{"parent": "GenSort.claim_3_4", "child": "GenSort_Hedges", "via": ["statement"]}
-{"parent": "GenSort.claim_3_4", "child": "GenSort_Split", "via": ["statement"]}
-{"parent": "GenSort.claim_3_4", "child": "GenSort_dPar", "via": ["statement"]}
-{"parent": "GenSort.claim_3_4", "child": "GenSort_flagged", "via": ["statement"]}
-{"parent": "GenSort.claim_3_4", "child": "GenSort_k0", "via": ["statement"]}
-{"parent": "GenSort.claim_3_6", "child": "GenSort_badEdges", "via": ["statement"]}
-{"parent": "GenSort.claim_3_6", "child": "GenSort_mPar", "via": ["statement"]}
-{"parent": "GenSort.claim_3_6", "child": "GenSort_passSamples", "via": ["statement"]}
-{"parent": "GenSort.claim_3_6", "child": "GenSort_sPar", "via": ["statement"]}
-{"parent": "GenSort.claim_3_6", "child": "PunctSketch_coinProb", "via": ["statement"]}
+{"parent": "GenSort.claim_3_2", "child": "GenSort_Hedges", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_2", "child": "GenSort_Split", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_2", "child": "GenSort_copyVerts", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_2", "child": "GenSort_dPar", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_2", "child": "GenSort_orient", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_3", "child": "GenSort_FlagGood", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_3", "child": "GenSort_Hedges", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_3", "child": "GenSort_Split", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_3", "child": "GenSort_dPar", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_3", "child": "GenSort_flagged", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_3", "child": "GenSort_k0", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_3", "child": "PunctSketch_coinProb", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_4", "child": "GenSort_CoarseGood", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_4", "child": "GenSort_FlagGood", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_4", "child": "GenSort_Hedges", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_4", "child": "GenSort_Split", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_4", "child": "GenSort_dPar", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_4", "child": "GenSort_flagged", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_4", "child": "GenSort_k0", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_6", "child": "GenSort_badEdges", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_6", "child": "GenSort_mPar", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_6", "child": "GenSort_passSamples", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_6", "child": "GenSort_sPar", "via": ["solution", "statement"]}
+{"parent": "GenSort.claim_3_6", "child": "PunctSketch_coinProb", "via": ["solution", "statement"]}
 {"parent": "GenSort.claim_3_8", "child": "GenSort_TieRules", "via": ["statement"]}
 {"parent": "GenSort.claim_3_8", "child": "GenSort_TieRules_Valid", "via": ["statement"]}
 {"parent": "GenSort.claim_3_8", "child": "GenSort_badEdges", "via": ["statement"]}
 {"parent": "GenSort.claim_3_8", "child": "GenSort_passPMF", "via": ["statement"]}
 {"parent": "GenSort.claim_3_8", "child": "GenSort_sPar", "via": ["statement"]}
 {"parent": "GenSort.claim_3_8", "child": "GenSort_tPar", "via": ["statement"]}
-{"parent": "GenSort.corollary_3_7", "child": "GenSort_IsTopSelection", "via": ["statement"]}
-{"parent": "GenSort.corollary_3_7", "child": "GenSort_IsTrueOrder", "via": ["statement"]}
-{"parent": "GenSort.corollary_3_7", "child": "GenSort_badEdges", "via": ["statement"]}
-{"parent": "GenSort.corollary_3_7", "child": "GenSort_removalSet", "via": ["statement"]}
-{"parent": "GenSort.corollary_3_7", "child": "GenSort_sPar", "via": ["statement"]}
-{"parent": "GenSort.corollary_3_7", "child": "GenSort_sampleExp", "via": ["statement"]}
-{"parent": "GenSort.corollary_3_7", "child": "GenSort_score", "via": ["statement"]}
-{"parent": "GenSort.corollary_3_7", "child": "GenSort_tPar", "via": ["statement"]}
+{"parent": "GenSort.corollary_3_7", "child": "GenSort_IsTopSelection", "via": ["solution", "statement"]}
+{"parent": "GenSort.corollary_3_7", "child": "GenSort_IsTrueOrder", "via": ["solution", "statement"]}
+{"parent": "GenSort.corollary_3_7", "child": "GenSort_badEdges", "via": ["solution", "statement"]}
+{"parent": "GenSort.corollary_3_7", "child": "GenSort_removalSet", "via": ["solution", "statement"]}
+{"parent": "GenSort.corollary_3_7", "child": "GenSort_sPar", "via": ["solution", "statement"]}
+{"parent": "GenSort.corollary_3_7", "child": "GenSort_sampleExp", "via": ["solution", "statement"]}
+{"parent": "GenSort.corollary_3_7", "child": "GenSort_score", "via": ["solution", "statement"]}
+{"parent": "GenSort.corollary_3_7", "child": "GenSort_tPar", "via": ["solution", "statement"]}
 {"parent": "GenSort.lemma_2_2", "child": "GenSort_Prediction", "via": ["statement"]}
 {"parent": "GenSort.lemma_2_2", "child": "GenSort_answers", "via": ["statement"]}
 {"parent": "GenSort.lemma_2_2", "child": "GenSort_distPred", "via": ["statement"]}
@@ -45545,12 +45545,12 @@
 {"parent": "GenSort.lemma_2_3", "child": "GenSort_edgeFin", "via": ["statement"]}
 {"parent": "GenSort.lemma_2_3", "child": "NoPerfectRandComp_expCost", "via": ["statement"]}
 {"parent": "GenSort.lemma_2_3", "child": "QAlgorithms_Defs_Classical", "via": ["statement"]}
-{"parent": "GenSort.lemma_3_5", "child": "GenSort_IsTopSelection", "via": ["statement"]}
-{"parent": "GenSort.lemma_3_5", "child": "GenSort_IsTrueOrder", "via": ["statement"]}
-{"parent": "GenSort.lemma_3_5", "child": "GenSort_badEdges", "via": ["statement"]}
-{"parent": "GenSort.lemma_3_5", "child": "GenSort_removalSet", "via": ["statement"]}
-{"parent": "GenSort.lemma_3_5", "child": "GenSort_sampleExp", "via": ["statement"]}
-{"parent": "GenSort.lemma_3_5", "child": "GenSort_score", "via": ["statement"]}
+{"parent": "GenSort.lemma_3_5", "child": "GenSort_IsTopSelection", "via": ["solution", "statement"]}
+{"parent": "GenSort.lemma_3_5", "child": "GenSort_IsTrueOrder", "via": ["solution", "statement"]}
+{"parent": "GenSort.lemma_3_5", "child": "GenSort_badEdges", "via": ["solution", "statement"]}
+{"parent": "GenSort.lemma_3_5", "child": "GenSort_removalSet", "via": ["solution", "statement"]}
+{"parent": "GenSort.lemma_3_5", "child": "GenSort_sampleExp", "via": ["solution", "statement"]}
+{"parent": "GenSort.lemma_3_5", "child": "GenSort_score", "via": ["solution", "statement"]}
 {"parent": "GenSort.lemma_3_9", "child": "GenSort_TieRules", "via": ["statement"]}
 {"parent": "GenSort.lemma_3_9", "child": "GenSort_TieRules_Valid", "via": ["statement"]}
 {"parent": "GenSort.lemma_3_9", "child": "GenSort_badEdges", "via": ["statement"]}

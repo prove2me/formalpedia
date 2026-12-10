@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_db.Thm_GlobalTheory_EisRes_eisCore_of_kazhdanPatterson
 -- name    : GlobalTheory.EisRes.eisCore_of_kazhdanPatterson
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:21:06.30218+00:00
 -- url     : https://prove2.me/theorems/29db6455-8198-5999-bc4e-a16c6f26f632

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5e.Thm_GlobalTheory_CapelliLink_int_dvd_of
 -- name    : GlobalTheory.CapelliLink.int_dvd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:04:40.661595+00:00
 -- url     : https://prove2.me/theorems/795e60d4-dc2c-5e90-8097-ce029c2cb083

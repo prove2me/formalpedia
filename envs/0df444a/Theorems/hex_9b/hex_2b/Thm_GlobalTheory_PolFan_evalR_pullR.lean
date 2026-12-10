@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2b.Thm_GlobalTheory_PolFan_evalR_pullR
 -- name    : GlobalTheory.PolFan.evalR_pullR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:36:50.802565+00:00
 -- url     : https://prove2.me/theorems/9b2b0c0a-3602-5457-b76a-a09db626d84f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e4.Thm_GlobalTheory_HSApp_sum_norm_sq_eq
 -- name    : GlobalTheory.HSApp.sum_norm_sq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:43:54.54533+00:00
 -- url     : https://prove2.me/theorems/1de40069-0126-5f67-bc1c-835d1e97ab78

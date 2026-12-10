@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_f8.Thm_GlobalTheory_PtExt_NatConst_exists_section
 -- name    : GlobalTheory.PtExt.NatConst.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:39:37.26408+00:00
 -- url     : https://prove2.me/theorems/35f8512e-1274-591b-b4c6-5014008d8479

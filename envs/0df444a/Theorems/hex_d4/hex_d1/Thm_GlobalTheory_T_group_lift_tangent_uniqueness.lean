@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d1.Thm_GlobalTheory_T_group_lift_tangent_uniqueness
 -- name    : GlobalTheory.T.group_lift_tangent_uniqueness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:24:48.212463+00:00
 -- url     : https://prove2.me/theorems/d4d1a239-c442-5b84-9687-7d3050494a76

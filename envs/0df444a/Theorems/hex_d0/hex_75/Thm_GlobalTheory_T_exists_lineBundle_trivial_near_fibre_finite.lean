@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_75.Thm_GlobalTheory_T_exists_lineBundle_trivial_near_fibre_finite
 -- name    : GlobalTheory.T.exists_lineBundle_trivial_near_fibre_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:18:10.663639+00:00
 -- url     : https://prove2.me/theorems/d075b54a-ed08-567d-bf65-cae4a1e72922

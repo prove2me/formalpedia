@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_76.Thm_GlobalTheory_T_hasProperSmoothDualRepresentativeFinAffine_of_iso
 -- name    : GlobalTheory.T.hasProperSmoothDualRepresentativeFinAffine_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:24:48.01464+00:00
 -- url     : https://prove2.me/theorems/c6761516-cec6-56cb-b3e4-27ab121f7220

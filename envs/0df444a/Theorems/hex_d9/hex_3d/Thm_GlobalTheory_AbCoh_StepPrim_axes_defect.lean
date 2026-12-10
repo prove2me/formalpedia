@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_3d.Thm_GlobalTheory_AbCoh_StepPrim_axes_defect
 -- name    : GlobalTheory.AbCoh.StepPrim.axes_defect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:48:11.486102+00:00
 -- url     : https://prove2.me/theorems/d93d5db9-5597-59bc-8ccd-d60735ea3c91

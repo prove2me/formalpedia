@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_96.Thm_GlobalTheory_CompanionTheory_TrivFlat_SpecMap_app_fromSpec
 -- name    : GlobalTheory.CompanionTheory.TrivFlat.SpecMap_app_fromSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:07:30.072318+00:00
 -- url     : https://prove2.me/theorems/e49675d3-004c-5e3e-86c5-243c28f34b97

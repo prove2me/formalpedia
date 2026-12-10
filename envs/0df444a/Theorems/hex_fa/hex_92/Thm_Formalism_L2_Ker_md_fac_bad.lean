@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_92.Thm_Formalism_L2_Ker_md_fac_bad
 -- name    : Formalism.L2.Ker.md_fac_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:05:15.884852+00:00
 -- url     : https://prove2.me/theorems/fa92d192-1afc-5d5d-9865-8b3de34f3ff4

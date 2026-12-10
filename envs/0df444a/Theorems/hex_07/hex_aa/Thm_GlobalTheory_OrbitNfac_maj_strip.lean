@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_aa.Thm_GlobalTheory_OrbitNfac_maj_strip
 -- name    : GlobalTheory.OrbitNfac.maj_strip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T17:49:42.505069+00:00
 -- url     : https://prove2.me/theorems/07aa9dfe-6736-55ab-8d04-fa993bbd2aa1

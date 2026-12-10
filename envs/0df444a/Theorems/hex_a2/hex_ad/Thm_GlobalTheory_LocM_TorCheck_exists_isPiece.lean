@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ad.Thm_GlobalTheory_LocM_TorCheck_exists_isPiece
 -- name    : GlobalTheory.LocM.TorCheck.exists_isPiece
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:25:28.322385+00:00
 -- url     : https://prove2.me/theorems/a2ad0468-a8c2-5245-96f3-6674ef059198

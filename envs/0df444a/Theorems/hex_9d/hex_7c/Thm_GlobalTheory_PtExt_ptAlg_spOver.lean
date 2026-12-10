@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_7c.Thm_GlobalTheory_PtExt_ptAlg_spOver
 -- name    : GlobalTheory.PtExt.ptAlg_spOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:41:04.900556+00:00
 -- url     : https://prove2.me/theorems/9d7c1b2a-927a-5c73-ad04-943842c1c65b

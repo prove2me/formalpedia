@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_76.Thm_GlobalTheory_PDiv_pullTwo_mulBy_eq
 -- name    : GlobalTheory.PDiv.pullTwo_mulBy_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:47:41.669648+00:00
 -- url     : https://prove2.me/theorems/0976ee7c-8cab-5375-ae2e-436a17a5f85a

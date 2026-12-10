@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_29.Thm_Formalism_MainNotions_PairMembershipBlocks_sum_fiber_multideg
 -- name    : Formalism.MainNotions.PairMembershipBlocks.sum_fiber_multideg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:41:13.323125+00:00
 -- url     : https://prove2.me/theorems/cf291b4a-eb11-55b0-a79e-c5e0ebd63a9d

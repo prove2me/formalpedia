@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_86.Thm_GlobalTheory_Kunneth_cup_tmul_injective
 -- name    : GlobalTheory.Kunneth.cup_tmul_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:55:30.993318+00:00
 -- url     : https://prove2.me/theorems/1e864543-da0c-572e-87b5-1be861c98963

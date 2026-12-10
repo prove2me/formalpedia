@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_40.Thm_GlobalTheory_T_exists_rational_double_coset_representative_bounds
 -- name    : GlobalTheory.T.exists_rational_double_coset_representative_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:24:12.040384+00:00
 -- url     : https://prove2.me/theorems/20403ed3-85e9-542d-be3a-15c2cd89381e

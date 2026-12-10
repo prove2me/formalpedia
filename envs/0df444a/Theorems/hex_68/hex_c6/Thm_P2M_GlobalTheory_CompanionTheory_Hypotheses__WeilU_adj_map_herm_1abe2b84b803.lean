@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c6.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__WeilU_adj_map_herm_1abe2b84b803
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__WeilU_adj_map_herm_1abe2b84b803
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:42:04.251875+00:00
 -- url     : https://prove2.me/theorems/68c6f59a-31e7-5303-b80a-696b297a8141

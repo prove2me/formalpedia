@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_62.Thm_DynApproxIdx_Main_native_fixed_scale_dual_fringe_buffers
 -- name    : DynApproxIdx.Main.native_fixed_scale_dual_fringe_buffers
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T10:34:52.160575+00:00
 -- url     : https://prove2.me/theorems/c4621f7b-4758-5bd1-b4f1-48ffb4a8a0c2

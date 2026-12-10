@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_7a.Thm_GlobalTheory_etale_of_formallyUnramified_of_relDim
 -- name    : GlobalTheory.etale_of_formallyUnramified_of_relDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:25:32.13677+00:00
 -- url     : https://prove2.me/theorems/d57a7dfc-0bfd-54e9-9afd-87d5559e03d4

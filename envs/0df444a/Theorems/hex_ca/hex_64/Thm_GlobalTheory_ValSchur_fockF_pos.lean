@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_64.Thm_GlobalTheory_ValSchur_fockF_pos
 -- name    : GlobalTheory.ValSchur.fockF_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:24:04.909728+00:00
 -- url     : https://prove2.me/theorems/ca64d4f5-edfc-59eb-a20c-18c3d4e3b77b

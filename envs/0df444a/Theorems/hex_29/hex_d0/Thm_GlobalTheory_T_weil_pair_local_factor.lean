@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d0.Thm_GlobalTheory_T_weil_pair_local_factor
 -- name    : GlobalTheory.T.weil_pair_local_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:26:55.859976+00:00
 -- url     : https://prove2.me/theorems/29d07797-8e12-518c-af1a-803aa8cb514b

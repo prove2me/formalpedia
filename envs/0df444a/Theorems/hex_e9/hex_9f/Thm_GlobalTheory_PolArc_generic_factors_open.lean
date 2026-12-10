@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9f.Thm_GlobalTheory_PolArc_generic_factors_open
 -- name    : GlobalTheory.PolArc.generic_factors_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:37:21.736943+00:00
 -- url     : https://prove2.me/theorems/e99fa49c-9229-51e5-b875-febe5a524f87

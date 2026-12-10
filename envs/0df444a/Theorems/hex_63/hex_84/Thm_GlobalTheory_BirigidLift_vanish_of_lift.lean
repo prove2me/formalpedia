@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_84.Thm_GlobalTheory_BirigidLift_vanish_of_lift
 -- name    : GlobalTheory.BirigidLift.vanish_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:11:30.334287+00:00
 -- url     : https://prove2.me/theorems/6384b2b7-284f-52a1-81ee-d6e739f485e9

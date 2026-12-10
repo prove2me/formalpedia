@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ab.Thm_GlobalTheory_BigOn_SplitRows_unif_baseLinks_rankRows
 -- name    : GlobalTheory.BigOn.SplitRows.unif_baseLinks_rankRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:48:20.338419+00:00
 -- url     : https://prove2.me/theorems/d8abdba6-0064-5f08-a376-75194adbe41d

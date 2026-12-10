@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_06.Thm_Formalism_MainNotions_Proposition5Numerics_prod_split
 -- name    : Formalism.MainNotions.Proposition5Numerics.prod_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:15:39.065062+00:00
 -- url     : https://prove2.me/theorems/4f06e1a3-bf77-53d5-b817-75727b7ef5a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_d9.Thm_GlobalTheory_CompanionTheory_Ar_Flat_BdryChart_hodgeGram_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.BdryChart.hodgeGram_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:10:13.259277+00:00
 -- url     : https://prove2.me/theorems/e1d992f6-b8d0-587a-a4b0-68060cb8554a

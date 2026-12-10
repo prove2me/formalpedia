@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_2b.Thm_GlobalTheory_LiftSys_SqZeroDiff_isTheta_theta
 -- name    : GlobalTheory.LiftSys.SqZeroDiff.isTheta_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:57:18.788725+00:00
 -- url     : https://prove2.me/theorems/a12b0948-5c09-5fdd-af62-ca56ffef050a

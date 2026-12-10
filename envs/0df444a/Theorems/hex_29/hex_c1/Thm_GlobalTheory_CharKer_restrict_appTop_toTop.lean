@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c1.Thm_GlobalTheory_CharKer_restrict_appTop_toTop
 -- name    : GlobalTheory.CharKer.restrict_appTop_toTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:40:40.565599+00:00
 -- url     : https://prove2.me/theorems/29c139e1-5bbe-54e1-b7a9-c06b7d7a20ad

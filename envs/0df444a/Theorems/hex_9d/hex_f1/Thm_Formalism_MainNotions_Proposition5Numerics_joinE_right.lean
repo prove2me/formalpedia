@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f1.Thm_Formalism_MainNotions_Proposition5Numerics_joinE_right
 -- name    : Formalism.MainNotions.Proposition5Numerics.joinE_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:41:45.463302+00:00
 -- url     : https://prove2.me/theorems/9df12c1e-335f-5cc3-a6d6-bf776d9ab47a

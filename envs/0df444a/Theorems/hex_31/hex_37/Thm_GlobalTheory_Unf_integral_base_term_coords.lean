@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_37.Thm_GlobalTheory_Unf_integral_base_term_coords
 -- name    : GlobalTheory.Unf.integral_base_term_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:37:07.250293+00:00
 -- url     : https://prove2.me/theorems/3137a971-5517-5e80-878d-979c360a9c56

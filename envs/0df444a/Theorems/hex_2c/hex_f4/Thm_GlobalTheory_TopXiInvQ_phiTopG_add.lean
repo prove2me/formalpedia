@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f4.Thm_GlobalTheory_TopXiInvQ_phiTopG_add
 -- name    : GlobalTheory.TopXiInvQ.phiTopG_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:27:18.530072+00:00
 -- url     : https://prove2.me/theorems/2cf41fff-93a9-5aaa-99e5-be2f19ec5c0f

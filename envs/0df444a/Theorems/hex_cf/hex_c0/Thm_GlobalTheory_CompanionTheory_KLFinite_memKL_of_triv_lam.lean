@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c0.Thm_GlobalTheory_CompanionTheory_KLFinite_memKL_of_triv_lam
 -- name    : GlobalTheory.CompanionTheory.KLFinite.memKL_of_triv_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:07:23.048017+00:00
 -- url     : https://prove2.me/theorems/cfc0a59b-055c-5ef4-a201-3b22807bc3c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ee.Thm_Formalism_L2_SG_Pf_CarrierXAll_xLeafAt_of_pins
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.xLeafAt_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:20:38.784211+00:00
 -- url     : https://prove2.me/theorems/b7eeba96-fecf-5efb-88b4-f7d596b5544c

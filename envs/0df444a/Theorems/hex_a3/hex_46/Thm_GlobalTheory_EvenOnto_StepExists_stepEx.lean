@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_46.Thm_GlobalTheory_EvenOnto_StepExists_stepEx
 -- name    : GlobalTheory.EvenOnto.StepExists.stepEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:31:35.4585+00:00
 -- url     : https://prove2.me/theorems/a346468e-4447-5a05-b664-d042365336f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c8.Thm_GlobalTheory_GtBasis_isTangent_tanComb
 -- name    : GlobalTheory.GtBasis.isTangent_tanComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:34:46.197293+00:00
 -- url     : https://prove2.me/theorems/3dc82650-4f57-56cb-a194-2f684c040299

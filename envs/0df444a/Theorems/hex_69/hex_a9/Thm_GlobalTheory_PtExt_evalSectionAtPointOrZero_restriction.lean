@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a9.Thm_GlobalTheory_PtExt_evalSectionAtPointOrZero_restriction
 -- name    : GlobalTheory.PtExt.evalSectionAtPointOrZero_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:45:00.914071+00:00
 -- url     : https://prove2.me/theorems/69a9b92e-33f5-5518-a0cb-04b360d7b74d

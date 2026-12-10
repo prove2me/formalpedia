@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a9.Thm_GlobalTheory_EvalAbs_val_theta
 -- name    : GlobalTheory.EvalAbs.val_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:29:20.844321+00:00
 -- url     : https://prove2.me/theorems/43a9d4ce-06bc-52fb-9c40-20ddc665f3c1

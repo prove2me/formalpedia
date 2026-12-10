@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_04.Thm_GlobalTheory_GlueLie_tanCast_left
 -- name    : GlobalTheory.GlueLie.tanCast_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:06:08.486034+00:00
 -- url     : https://prove2.me/theorems/5e041ee9-ccb1-5f97-95ac-10fe69213d22

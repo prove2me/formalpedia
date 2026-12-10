@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_61.Thm_GlobalTheory_FockKFinX_polData_kfinX
 -- name    : GlobalTheory.FockKFinX.polData_kfinX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:06:01.155804+00:00
 -- url     : https://prove2.me/theorems/2c614cd5-9aa4-5673-bc39-d34da717b47e

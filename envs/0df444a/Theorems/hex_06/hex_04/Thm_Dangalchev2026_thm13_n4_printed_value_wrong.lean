@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_04.Thm_Dangalchev2026_thm13_n4_printed_value_wrong
 -- name    : Dangalchev2026.thm13_n4_printed_value_wrong
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:41:08.118375+00:00
 -- url     : https://prove2.me/theorems/0604d331-4e97-5ea6-b255-1740a978abc7

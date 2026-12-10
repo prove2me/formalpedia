@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ba.Thm_GlobalTheory_FinPl_SrcExact_length_residue
 -- name    : GlobalTheory.FinPl.SrcExact.length_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:22:13.551094+00:00
 -- url     : https://prove2.me/theorems/bdbaa880-4942-5eb1-8ad8-a1adeeac5ee8

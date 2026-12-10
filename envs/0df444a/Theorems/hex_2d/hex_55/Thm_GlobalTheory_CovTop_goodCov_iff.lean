@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_55.Thm_GlobalTheory_CovTop_goodCov_iff
 -- name    : GlobalTheory.CovTop.goodCov_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:41:51.731968+00:00
 -- url     : https://prove2.me/theorems/2d55501e-6727-5d8f-b27b-849a3a0ad00e

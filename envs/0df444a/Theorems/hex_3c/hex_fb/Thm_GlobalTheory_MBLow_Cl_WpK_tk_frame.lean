@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_fb.Thm_GlobalTheory_MBLow_Cl_WpK_tk_frame
 -- name    : GlobalTheory.MBLow.Cl.WpK.tk_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:11:29.289713+00:00
 -- url     : https://prove2.me/theorems/3cfb97b9-982f-53d7-889f-1ce9516980d1

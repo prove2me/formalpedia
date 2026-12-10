@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_08.Thm_GlobalTheory_Unf_base_term_norm_coords
 -- name    : GlobalTheory.Unf.base_term_norm_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:41:45.807203+00:00
 -- url     : https://prove2.me/theorems/eb08ee60-a4e4-5452-bf12-562df4a35d98

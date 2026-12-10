@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e1.Thm_GlobalTheory_Unf_Contr_bdd_om_core
 -- name    : GlobalTheory.Unf.Contr.bdd_om_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:13:38.245054+00:00
 -- url     : https://prove2.me/theorems/6ae1d99b-a710-5f39-8c4c-9a24df267a31

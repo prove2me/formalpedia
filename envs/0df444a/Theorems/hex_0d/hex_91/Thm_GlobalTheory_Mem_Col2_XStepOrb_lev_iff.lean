@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_91.Thm_GlobalTheory_Mem_Col2_XStepOrb_lev_iff
 -- name    : GlobalTheory.Mem.Col2.XStepOrb.lev_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:35:12.270934+00:00
 -- url     : https://prove2.me/theorems/0d91d016-4e46-5c60-9a81-35ce06d92fa8

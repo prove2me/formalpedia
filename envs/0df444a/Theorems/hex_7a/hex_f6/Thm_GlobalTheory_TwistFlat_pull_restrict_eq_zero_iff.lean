@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f6.Thm_GlobalTheory_TwistFlat_pull_restrict_eq_zero_iff
 -- name    : GlobalTheory.TwistFlat.pull_restrict_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:26:13.358203+00:00
 -- url     : https://prove2.me/theorems/7af6808f-b89c-518a-8417-f69d7804547d

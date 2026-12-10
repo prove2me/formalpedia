@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_17.Thm_GlobalTheory_ThickQuot_exists_quotient
 -- name    : GlobalTheory.ThickQuot.exists_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:23:28.377854+00:00
 -- url     : https://prove2.me/theorems/e917d55d-21bd-5f3e-b863-03a34c32daf6

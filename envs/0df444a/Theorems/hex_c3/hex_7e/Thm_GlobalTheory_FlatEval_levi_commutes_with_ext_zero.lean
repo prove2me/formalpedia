@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7e.Thm_GlobalTheory_FlatEval_levi_commutes_with_ext_zero
 -- name    : GlobalTheory.FlatEval.levi_commutes_with_ext_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:15:44.443833+00:00
 -- url     : https://prove2.me/theorems/c37eb183-4b61-54a9-b581-e5722983a49d

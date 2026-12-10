@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_e9.Thm_GlobalTheory_ThetaSumDescent_value_descends
 -- name    : GlobalTheory.ThetaSumDescent.value_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:21:14.788801+00:00
 -- url     : https://prove2.me/theorems/c6e93bed-1f4b-58c8-bfda-0351b4f7e869

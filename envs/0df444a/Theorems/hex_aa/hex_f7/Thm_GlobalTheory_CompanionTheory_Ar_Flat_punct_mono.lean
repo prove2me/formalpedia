@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f7.Thm_GlobalTheory_CompanionTheory_Ar_Flat_punct_mono
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.punct_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:02:08.404176+00:00
 -- url     : https://prove2.me/theorems/aaf7d8e2-f56e-5e0f-a68c-496a1f9c7ed9

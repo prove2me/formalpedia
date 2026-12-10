@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e3.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_node_space
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Trees.node_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:08:25.702743+00:00
 -- url     : https://prove2.me/theorems/29e3adf7-ab3a-5ea9-87d4-0a34d563c346

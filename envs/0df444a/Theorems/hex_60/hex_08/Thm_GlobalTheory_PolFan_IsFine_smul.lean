@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_08.Thm_GlobalTheory_PolFan_IsFine_smul
 -- name    : GlobalTheory.PolFan.IsFine.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:38:12.442858+00:00
 -- url     : https://prove2.me/theorems/60080c99-1a4b-5a22-b72a-19fb8795274a

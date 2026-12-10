@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_23.Thm_GlobalTheory_PolFan_IsCone_injective
 -- name    : GlobalTheory.PolFan.IsCone.injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:46:52.839457+00:00
 -- url     : https://prove2.me/theorems/0323da6e-b656-5835-979b-155d37b44f66

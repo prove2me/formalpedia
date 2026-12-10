@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_02.Thm_GlobalTheory_TateGeneric_weil_iff
 -- name    : GlobalTheory.TateGeneric.weil_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:22:58.992167+00:00
 -- url     : https://prove2.me/theorems/3c0229b6-4034-5257-b8c2-81b051e5fac7

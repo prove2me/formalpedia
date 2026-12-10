@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b9.Thm_GlobalTheory_vector_moved_by_K1Depth_twiceM_integrality
 -- name    : GlobalTheory.vector_moved_by_K1Depth_twiceM_integrality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:11:58.929926+00:00
 -- url     : https://prove2.me/theorems/e0b97a71-3508-5780-8cbb-8579aebe593e

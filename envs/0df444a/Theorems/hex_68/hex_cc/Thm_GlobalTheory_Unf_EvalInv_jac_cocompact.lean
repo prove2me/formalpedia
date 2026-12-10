@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_cc.Thm_GlobalTheory_Unf_EvalInv_jac_cocompact
 -- name    : GlobalTheory.Unf.EvalInv.jac_cocompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:23:17.509184+00:00
 -- url     : https://prove2.me/theorems/68cc454a-0f8b-501b-bc32-35d7e36f7809

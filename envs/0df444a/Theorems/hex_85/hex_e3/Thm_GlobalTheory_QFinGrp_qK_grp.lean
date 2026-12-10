@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e3.Thm_GlobalTheory_QFinGrp_qK_grp
 -- name    : GlobalTheory.QFinGrp.qK_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:13:01.180406+00:00
 -- url     : https://prove2.me/theorems/85e3ea57-0ae0-5b94-80df-695651d6584e

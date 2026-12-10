@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_85.Thm_GlobalTheory_T_exists_extension_of_arc_vanishing_smooth_chart
 -- name    : GlobalTheory.T.exists_extension_of_arc_vanishing_smooth_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:26:06.555102+00:00
 -- url     : https://prove2.me/theorems/7b85fa2a-0c00-579e-a160-47aee1604b55

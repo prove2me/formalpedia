@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_89.Thm_GlobalTheory_ShFam_Descent_exists_rep_valuationRing
 -- name    : GlobalTheory.ShFam.Descent.exists_rep_valuationRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:27:24.319173+00:00
 -- url     : https://prove2.me/theorems/5289ceff-f418-5f97-ba0b-8e7f952ea712

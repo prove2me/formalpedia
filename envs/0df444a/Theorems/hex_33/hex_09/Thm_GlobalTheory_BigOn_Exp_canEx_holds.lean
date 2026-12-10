@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_09.Thm_GlobalTheory_BigOn_Exp_canEx_holds
 -- name    : GlobalTheory.BigOn.Exp.canEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:48:28.037393+00:00
 -- url     : https://prove2.me/theorems/33092362-15b5-59cd-945d-0d4f6421e09c

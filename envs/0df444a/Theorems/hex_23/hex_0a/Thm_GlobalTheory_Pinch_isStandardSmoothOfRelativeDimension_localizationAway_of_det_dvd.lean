@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_0a.Thm_GlobalTheory_Pinch_isStandardSmoothOfRelativeDimension_localizationAway_of_det_dvd
 -- name    : GlobalTheory.Pinch.isStandardSmoothOfRelativeDimension_localizationAway_of_det_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:20:48.078594+00:00
 -- url     : https://prove2.me/theorems/230a0064-a943-5cda-8288-4df0219aa672

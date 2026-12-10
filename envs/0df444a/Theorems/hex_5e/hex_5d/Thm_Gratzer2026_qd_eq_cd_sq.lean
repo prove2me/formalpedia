@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5d.Thm_Gratzer2026_qd_eq_cd_sq
 -- name    : Gratzer2026.qd_eq_cd_sq
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-08T07:52:05.798238+00:00
 -- url     : https://prove2.me/theorems/5e5d4e6b-304e-5fe6-ab39-9a315f474af9

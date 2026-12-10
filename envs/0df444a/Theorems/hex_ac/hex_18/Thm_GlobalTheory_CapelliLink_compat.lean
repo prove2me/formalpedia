@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_18.Thm_GlobalTheory_CapelliLink_compat
 -- name    : GlobalTheory.CapelliLink.compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:51:13.222601+00:00
 -- url     : https://prove2.me/theorems/ac18133a-fbf3-5592-8060-9a987d32e216

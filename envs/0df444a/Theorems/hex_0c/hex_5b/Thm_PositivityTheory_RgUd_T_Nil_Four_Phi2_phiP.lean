@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_0c.hex_5b.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_phiP
+-- name    : PositivityTheory.RgUd.T.Nil.Four.Phi2.phiP
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-10T12:56:58.08611+00:00
+-- url     : https://prove2.me/theorems/0c5b3683-3f33-5b61-8aad-1c7824675611
+-- title:
+--   Phi2: phi P
+-- statement:
+--   The Phi2 construction uses the phi P property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/UnitaryDualProof/CompactOrbits/NilpotentOrbits/FourierTransforms/ReflH.lean#L57-L151
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/UnitaryDualProof/CompactOrbits/NilpotentOrbits/FourierTransforms/ReflH.lean#L57-L151
+
+import Definitions.hex_11.hex_58.Def_Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_CompactOrbits_NilpotentOrbits_FourierTransforms_FourierTransformInvolution
+import Definitions.hex_a0.hex_2c.Def_Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_CompactOrbits_NilpotentOrbits_FourierTransforms_TraceEqZeroOfQZ
+import Definitions.hex_f1.hex_db.Def_GroundTheory_GlobalFields_SUnits
+import Definitions.hex_b7.hex_cb.Def_Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_CompactOrbits_NilpotentOrbits_FourierTransforms_ReflH
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix MeasureTheory GroundTheory.Automorphic.Whittaker GlobalTheory.SplitWeil ValuativeRel
+open PositivityTheory PositivityTheory.RgUd PositivityTheory.RgUd.T PositivityTheory.RgUd.T.Nil PositivityTheory.RgUd.T.Nil.Four PositivityTheory.RgUd.T.Nil.Four.Phi2
+open PositivityTheory.RgUd.T PositivityTheory.RgUd.T.Nil
+variable {k : Type} [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k] {n : ℕ}
+  {Z : Subalgebra k (Matrix (Fin n) (Fin n) k)}
+
+theorem PositivityTheory.RgUd.T.Nil.Four.Phi2.phiP [CharZero k] : PhiP (k := k) := by sorry

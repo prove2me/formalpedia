@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_df.Thm_GlobalTheory_PolFan_mem_realForms_iff_symB
 -- name    : GlobalTheory.PolFan.mem_realForms_iff_symB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:14:04.102092+00:00
 -- url     : https://prove2.me/theorems/b3df50dc-c0a3-5c20-87f8-ee4a1a0cd3a5

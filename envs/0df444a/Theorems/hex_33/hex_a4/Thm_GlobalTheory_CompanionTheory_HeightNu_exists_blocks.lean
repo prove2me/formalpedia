@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a4.Thm_GlobalTheory_CompanionTheory_HeightNu_exists_blocks
 -- name    : GlobalTheory.CompanionTheory.HeightNu.exists_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:06:21.051199+00:00
 -- url     : https://prove2.me/theorems/33a4d009-5fb7-5618-926b-fab95ff3bd36

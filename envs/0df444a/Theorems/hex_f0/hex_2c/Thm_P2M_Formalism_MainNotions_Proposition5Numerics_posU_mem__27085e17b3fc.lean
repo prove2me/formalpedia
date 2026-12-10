@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2c.Thm_P2M_Formalism_MainNotions_Proposition5Numerics_posU_mem__27085e17b3fc
 -- name    : P2M_Formalism_MainNotions_Proposition5Numerics_posU_mem__27085e17b3fc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:44:46.869764+00:00
 -- url     : https://prove2.me/theorems/f02cff3c-464a-5f45-9ba6-b67bccd4cf1c

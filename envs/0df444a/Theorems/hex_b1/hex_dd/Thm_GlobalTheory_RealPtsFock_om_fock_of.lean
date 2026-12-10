@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_dd.Thm_GlobalTheory_RealPtsFock_om_fock_of
 -- name    : GlobalTheory.RealPtsFock.om_fock_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:20:17.176596+00:00
 -- url     : https://prove2.me/theorems/b1ddb5bf-84bd-5341-90de-946180aa8dae

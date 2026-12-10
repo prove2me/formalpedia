@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_d1.Thm_DynApproxIdx_Main_native_interval_seed_probe
 -- name    : DynApproxIdx.Main.native_interval_seed_probe
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T10:34:06.149477+00:00
 -- url     : https://prove2.me/theorems/63d1c455-80a3-56a3-bd9e-1b2b676a1f99

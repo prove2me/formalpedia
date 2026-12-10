@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_9a.Thm_GlobalTheory_EvenOnto_upPar_of_transfer
 -- name    : GlobalTheory.EvenOnto.upPar_of_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:12:16.117749+00:00
 -- url     : https://prove2.me/theorems/819aa271-61e7-5344-8342-324cc37ac4a8

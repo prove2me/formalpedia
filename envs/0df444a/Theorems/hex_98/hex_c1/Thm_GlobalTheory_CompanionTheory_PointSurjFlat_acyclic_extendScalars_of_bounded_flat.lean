@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c1.Thm_GlobalTheory_CompanionTheory_PointSurjFlat_acyclic_extendScalars_of_bounded_flat
 -- name    : GlobalTheory.CompanionTheory.PointSurjFlat.acyclic_extendScalars_of_bounded_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:07:35.641982+00:00
 -- url     : https://prove2.me/theorems/98c12b13-89de-5fcd-be02-250051e6b6ea

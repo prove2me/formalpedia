@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_fa.Thm_GlobalTheory_EigenDescent_topIso_inv_appTop
 -- name    : GlobalTheory.EigenDescent.topIso_inv_appTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:25:33.391481+00:00
 -- url     : https://prove2.me/theorems/bdfad6a8-fe46-5663-86db-b72eba0ec590

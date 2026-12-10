@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_93.Thm_GlobalTheory_LiftSys_Taylor_ev_sub_ev_eq
 -- name    : GlobalTheory.LiftSys.Taylor.ev_sub_ev_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:44:23.951956+00:00
 -- url     : https://prove2.me/theorems/9693ac09-9261-5ef5-a69f-4fac1a6d7a72

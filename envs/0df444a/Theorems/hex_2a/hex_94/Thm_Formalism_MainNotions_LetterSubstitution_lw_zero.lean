@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_94.Thm_Formalism_MainNotions_LetterSubstitution_lw_zero
 -- name    : Formalism.MainNotions.LetterSubstitution.lw_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:41:14.153597+00:00
 -- url     : https://prove2.me/theorems/2a94ab14-776d-58d3-853b-ec5eee2635fd

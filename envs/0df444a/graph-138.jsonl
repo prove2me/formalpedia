@@ -72861,12 +72861,12 @@
 {"parent": "GlobalTheory.RatAut.kronecker_unitary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralGaussianRealIsometryNoFixedStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RatAut.kronecker_unitary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalIsometryVacuumScalarGaussSumIntegralStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_section_oneClass_series_descends", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsSectionOneClassSeriesDescends", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_section_oneClass_series_descends", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_section_oneClass_series_descends", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_section_oneClass_series_descends", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_section_oneClass_series_descends", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_section_oneClass_series_descends", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsSectionOneClassSeriesDescendsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_section_oneClass_series_descends", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_section_oneClass_series_descends", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_DatEqZero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_section_oneClass_series_descends", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_section_oneClass_series_descends", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_section_oneClass_series_descends", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFree", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.volume_unitaryMaximalCompact_eq_prod", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_VolumeUnitaryMaximalCompactEqProdStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.volume_unitaryMaximalCompact_eq_prod", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_VolumeUnitaryMaximalCompactEqProd", "via": ["solution", "statement"]}
@@ -90632,7 +90632,7 @@
 {"parent": "GlobalTheory.TermCoset.trG_inv", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_RightInvOfLattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaBound.Prep.exists_unif_of_split", "child": "Development_AbelianVarietyTheory_Definitions_PlaceAdaptation_AdaptStd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaBound.Prep.exists_unif_of_split", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SemiabelianSchemes_Biextensions_CubicalExtendsSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaBound.Prep.exists_unif_of_split", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaBound.Prep.exists_unif_of_split", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaBound.Prep.exists_unif_of_split", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_TorsionRationalOverFiniteExtensionLevelStructureStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaBound.Prep.exists_unif_of_split", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsPChartOfFramedPoint", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaBound.Prep.exists_unif_of_split", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsOpenOfRangeGenericSubset", "via": ["solution", "statement"]}
@@ -92337,7 +92337,7 @@
 {"parent": "GlobalTheory.ConjValChar.exists_conj_valChar", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeCharFiniteOrderUnitIdele", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConjValChar.exists_conj_valChar", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isProper_semiAbelian_triple_of_abelianLocus_eq_univ", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.isProper_semiAbelian_triple_of_abelianLocus_eq_univ", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.T.isProper_semiAbelian_triple_of_abelianLocus_eq_univ", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isProper_semiAbelian_triple_of_abelianLocus_eq_univ", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_IsFramedPointChangedByLetters", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isProper_semiAbelian_triple_of_abelianLocus_eq_univ", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsProperSemiAbelianTripleOfAbelianLocusEqUnivStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isProper_semiAbelian_triple_of_abelianLocus_eq_univ", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExtIn", "via": ["solution", "statement"]}

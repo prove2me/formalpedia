@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_4a.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_eqv_apply
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.eqv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:41:40.210631+00:00
 -- url     : https://prove2.me/theorems/fa4aa634-315a-560c-9e9b-d82d6ca350cb

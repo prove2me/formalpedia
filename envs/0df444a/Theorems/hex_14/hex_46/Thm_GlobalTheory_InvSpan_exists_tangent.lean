@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_46.Thm_GlobalTheory_InvSpan_exists_tangent
 -- name    : GlobalTheory.InvSpan.exists_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:52:38.633622+00:00
 -- url     : https://prove2.me/theorems/14461390-0da8-50f0-8d8a-d70fd37f7900

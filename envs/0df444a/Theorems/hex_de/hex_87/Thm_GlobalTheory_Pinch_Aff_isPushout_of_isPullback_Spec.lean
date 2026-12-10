@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_87.Thm_GlobalTheory_Pinch_Aff_isPushout_of_isPullback_Spec
 -- name    : GlobalTheory.Pinch.Aff.isPushout_of_isPullback_Spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:13:50.17808+00:00
 -- url     : https://prove2.me/theorems/de876a6c-a52c-53e2-af8f-5dc8da6b3f88

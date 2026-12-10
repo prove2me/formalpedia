@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ec.Thm_GlobalTheory_DualCon_ZarGlue_good_iso_comp
 -- name    : GlobalTheory.DualCon.ZarGlue.good_iso_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:13:21.981107+00:00
 -- url     : https://prove2.me/theorems/12ec9abd-b78e-51f5-9120-32f767dde7a6

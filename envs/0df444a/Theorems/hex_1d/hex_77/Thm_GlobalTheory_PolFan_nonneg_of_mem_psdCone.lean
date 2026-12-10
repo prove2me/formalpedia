@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_77.Thm_GlobalTheory_PolFan_nonneg_of_mem_psdCone
 -- name    : GlobalTheory.PolFan.nonneg_of_mem_psdCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:48:49.534331+00:00
 -- url     : https://prove2.me/theorems/1d77d2e4-8f16-5b58-acb9-ec57df3cdf38

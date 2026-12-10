@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_7e.Thm_GlobalTheory_JetIndepAtPts_coeff_zero
 -- name    : GlobalTheory.JetIndepAtPts.coeff_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:47:10.121802+00:00
 -- url     : https://prove2.me/theorems/557efb52-41fe-5404-9469-c09da005922b

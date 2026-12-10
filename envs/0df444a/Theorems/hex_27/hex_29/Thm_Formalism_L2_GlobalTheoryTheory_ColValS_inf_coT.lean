@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_29.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_inf_coT
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.inf_coT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:36:00.112483+00:00
 -- url     : https://prove2.me/theorems/27292534-ed29-5add-85e0-1b3a12115b24

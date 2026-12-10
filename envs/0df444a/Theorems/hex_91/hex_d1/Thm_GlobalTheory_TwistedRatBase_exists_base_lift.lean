@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d1.Thm_GlobalTheory_TwistedRatBase_exists_base_lift
 -- name    : GlobalTheory.TwistedRatBase.exists_base_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:25:16.389624+00:00
 -- url     : https://prove2.me/theorems/91d1d5b1-f866-5211-920f-920d3f156d22

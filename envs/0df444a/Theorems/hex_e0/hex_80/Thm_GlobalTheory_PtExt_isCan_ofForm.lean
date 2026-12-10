@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_80.Thm_GlobalTheory_PtExt_isCan_ofForm
 -- name    : GlobalTheory.PtExt.isCan_ofForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:24:57.429997+00:00
 -- url     : https://prove2.me/theorems/e080f315-d55f-5b7f-b984-c41e97e98ce9

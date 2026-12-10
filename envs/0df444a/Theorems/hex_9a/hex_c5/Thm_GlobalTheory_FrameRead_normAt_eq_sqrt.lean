@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c5.Thm_GlobalTheory_FrameRead_normAt_eq_sqrt
 -- name    : GlobalTheory.FrameRead.normAt_eq_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:13:54.389198+00:00
 -- url     : https://prove2.me/theorems/9ac5237e-aa1d-5925-9cbf-e0feb72e04b1

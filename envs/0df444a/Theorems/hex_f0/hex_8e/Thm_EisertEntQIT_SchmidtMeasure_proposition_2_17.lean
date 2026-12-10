@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_8e.Thm_EisertEntQIT_SchmidtMeasure_proposition_2_17
 -- name    : EisertEntQIT.SchmidtMeasure.proposition_2_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:06:24.123491+00:00
 -- url     : https://prove2.me/theorems/f08e2001-9816-5f74-b387-589b48ee45fc

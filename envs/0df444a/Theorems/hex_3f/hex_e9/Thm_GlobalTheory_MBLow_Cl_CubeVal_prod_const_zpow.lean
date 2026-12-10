@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e9.Thm_GlobalTheory_MBLow_Cl_CubeVal_prod_const_zpow
 -- name    : GlobalTheory.MBLow.Cl.CubeVal.prod_const_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:08:25.509416+00:00
 -- url     : https://prove2.me/theorems/3fe9366b-fee3-5225-9322-bd9754c5a967

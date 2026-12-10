@@ -4483,7 +4483,7 @@
 {"parent": "GlobalTheory.OneMapRefCompare.firstRow_iff", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelActionMemCuspForms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRefCompare.firstRow_iff", "child": "Development_AbelianVarietyTheory_BlockTheory_RationalLaws_RationalAdjointLaw", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRefCompare.firstRow_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EquivAtRecordOfEquivRow", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.OneMapRefCompare.firstRow_iff", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
+{"parent": "GlobalTheory.OneMapRefCompare.firstRow_iff", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRefCompare.firstRow_iff", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsCovPinNotIsXiDet", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.zariskiDense_rationalPoints_definiteUnitary_charZero", "child": "GlobalTheory.SmGL.IsSmoothChar.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.zariskiDense_rationalPoints_definiteUnitary_charZero", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ZariskiDenseRationalPointsDefiniteUnitaryCharZerStatement", "via": ["solution", "statement"]}
@@ -89165,23 +89165,23 @@
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_CarrierTCoef", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_CarrierTCoef", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FrobeniusCoefficientMemLp_BetaCut", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_CarrierTCoef", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsAlgebraMapOfSigRFixed", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_WeightedPrimeSumBound", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TwistTrivialOnRational", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "GlobalTheory.AddLaw.Proportional.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_WeightOnDatum", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "GlobalTheory.RepUniq.Same.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ThetaSeriesTies", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsDetOfMemSt", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Development_AbelianVarietyTheory_Counterexamples_JetSurvey_OrientationExclusive", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "GlobalTheory.TUniq.GeoGood.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Formalism.MainNotions.ModuliIntegralCharts.H1.FBIdAd.hF", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_LeafDataOfOnTieOfIntegral", "via": ["statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsAlgebraMapOfSigRFixed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_WeightedPrimeSumBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TwistTrivialOnRational", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "GlobalTheory.AddLaw.Proportional.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_WeightOnDatum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "GlobalTheory.RepUniq.Same.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ThetaSeriesTies", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsDetOfMemSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Development_AbelianVarietyTheory_Counterexamples_JetSurvey_OrientationExclusive", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "GlobalTheory.TUniq.GeoGood.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Formalism.MainNotions.ModuliIntegralCharts.H1.FBIdAd.hF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.trace_gen_mem", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_LeafDataOfOnTieOfIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeightCounting.FormsSpan.opL_eL", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GoodTwistSideFormsLeSpanGoodLiftForms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeightCounting.FormsSpan.opL_eL", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsCentralGroupAlgebraIdempotentUniversal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeightCounting.FormsSpan.opL_eL", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExponentAndTwistData", "via": ["solution", "statement"]}

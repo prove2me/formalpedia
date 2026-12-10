@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_77.Thm_Formalism_L2_KerInert_KG_first_kernel_law_global
 -- name    : Formalism.L2.KerInert.KG.first_kernel_law_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:32:54.800512+00:00
 -- url     : https://prove2.me/theorems/5a77ec30-0533-5c47-8621-5a667f83a787

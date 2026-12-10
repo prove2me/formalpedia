@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_89.Thm_GlobalTheory_LocM_mult_conj_embOf
 -- name    : GlobalTheory.LocM.mult_conj_embOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:43:57.956683+00:00
 -- url     : https://prove2.me/theorems/f6890ee1-feff-5e03-8891-c34e3968776d

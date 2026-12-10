@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_51.Thm_GlobalTheory_tensor_eq_zero_of_forall_dual_pairing
 -- name    : GlobalTheory.tensor_eq_zero_of_forall_dual_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:10:25.40731+00:00
 -- url     : https://prove2.me/theorems/31514e1e-9ecd-5934-bc36-96817f793408

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_6d.Thm_GlobalTheory_T_exists_basicOpen_affineOpen_meeting_fibres_grpScheme
 -- name    : GlobalTheory.T.exists_basicOpen_affineOpen_meeting_fibres_grpScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:15:12.4066+00:00
 -- url     : https://prove2.me/theorems/c56deab1-ce01-53da-af29-08dc52a80bca

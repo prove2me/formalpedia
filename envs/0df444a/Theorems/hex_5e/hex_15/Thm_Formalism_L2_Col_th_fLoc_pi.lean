@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_15.Thm_Formalism_L2_Col_th_fLoc_pi
 -- name    : Formalism.L2.Col.th_fLoc_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:43:15.210701+00:00
 -- url     : https://prove2.me/theorems/5e156e07-1737-54d7-a3f3-1c0a84db9eb6

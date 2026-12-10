@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_64.Thm_GlobalTheory_CovTop_Deep_Good_deg
 -- name    : GlobalTheory.CovTop.Deep.Good.deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:21:10.637959+00:00
 -- url     : https://prove2.me/theorems/b5648d5b-0547-56b9-bafd-d1f59473b52d

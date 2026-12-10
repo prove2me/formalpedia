@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_22.Thm_GlobalTheory_TateGeneric_lbIso_sab
 -- name    : GlobalTheory.TateGeneric.lbIso_sab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:14:05.23322+00:00
 -- url     : https://prove2.me/theorems/8e229b08-3982-592b-9763-0ea193fef43c

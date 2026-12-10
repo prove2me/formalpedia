@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ae.Thm_GlobalTheory_PtExt_cotSnd_cotPt_eq_dUnit
 -- name    : GlobalTheory.PtExt.cotSnd_cotPt_eq_dUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:18:13.8648+00:00
 -- url     : https://prove2.me/theorems/2bae6a3c-b643-563a-9aa6-770e81950687

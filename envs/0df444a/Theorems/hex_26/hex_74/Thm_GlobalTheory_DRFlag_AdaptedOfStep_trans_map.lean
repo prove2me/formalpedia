@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_74.Thm_GlobalTheory_DRFlag_AdaptedOfStep_trans_map
 -- name    : GlobalTheory.DRFlag.AdaptedOfStep.trans_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:14:49.442653+00:00
 -- url     : https://prove2.me/theorems/267495e8-69da-569d-83c0-60c208eee8c6

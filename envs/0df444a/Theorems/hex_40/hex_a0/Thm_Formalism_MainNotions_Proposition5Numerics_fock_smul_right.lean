@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_a0.Thm_Formalism_MainNotions_Proposition5Numerics_fock_smul_right
 -- name    : Formalism.MainNotions.Proposition5Numerics.fock_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:29:52.478656+00:00
 -- url     : https://prove2.me/theorems/40a0f4a4-1c4a-5a82-b93f-339b1e2aa967

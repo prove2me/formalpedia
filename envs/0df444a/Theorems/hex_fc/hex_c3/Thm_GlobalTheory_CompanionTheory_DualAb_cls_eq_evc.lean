@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c3.Thm_GlobalTheory_CompanionTheory_DualAb_cls_eq_evc
 -- name    : GlobalTheory.CompanionTheory.DualAb.cls_eq_evc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:50:33.502885+00:00
 -- url     : https://prove2.me/theorems/fcc3af90-7574-539d-9141-34461480d2a2

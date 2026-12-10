@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_cc.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_half
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:28:50.844126+00:00
 -- url     : https://prove2.me/theorems/22cc7667-b455-557b-a8f0-76f3c1dbcda2

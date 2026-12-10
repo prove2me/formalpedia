@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_67.Thm_GlobalTheory_TwistFlat_upa_one
 -- name    : GlobalTheory.TwistFlat.upa_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:17:45.172886+00:00
 -- url     : https://prove2.me/theorems/a56777fd-f89b-50e0-b546-4745cbd1ad40

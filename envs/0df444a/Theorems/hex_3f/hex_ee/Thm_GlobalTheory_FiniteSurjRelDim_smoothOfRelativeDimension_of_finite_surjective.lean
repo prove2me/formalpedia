@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ee.Thm_GlobalTheory_FiniteSurjRelDim_smoothOfRelativeDimension_of_finite_surjective
 -- name    : GlobalTheory.FiniteSurjRelDim.smoothOfRelativeDimension_of_finite_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:52:55.23308+00:00
 -- url     : https://prove2.me/theorems/3feea8e7-b6bc-542d-ad62-31a7b4067221

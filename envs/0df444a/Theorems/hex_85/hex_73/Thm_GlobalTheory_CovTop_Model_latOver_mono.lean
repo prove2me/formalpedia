@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_73.Thm_GlobalTheory_CovTop_Model_latOver_mono
 -- name    : GlobalTheory.CovTop.Model.latOver_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:16:32.747508+00:00
 -- url     : https://prove2.me/theorems/85739c7b-3c26-5882-a043-0cdfd3f57f76

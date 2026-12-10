@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_bb.Thm_GlobalTheory_PolArcData_eq_comp_of_comp
 -- name    : GlobalTheory.PolArcData.eq_comp_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:14:30.805601+00:00
 -- url     : https://prove2.me/theorems/54bb9d87-443d-56f4-ba04-4ef03e9d4d9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_85.Thm_P2M_GlobalTheory_CharKer_triM___prMap_db7642388d5b
 -- name    : P2M_GlobalTheory_CharKer_triM___prMap_db7642388d5b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:23:32.002782+00:00
 -- url     : https://prove2.me/theorems/ab85b12d-00f3-5307-a5a0-cf803e6b73f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_72.Thm_GlobalTheory_T_constant_term_restrict_smooth_moderate
 -- name    : GlobalTheory.T.constant_term_restrict_smooth_moderate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:10:05.391922+00:00
 -- url     : https://prove2.me/theorems/70727e75-dbb0-5950-8447-720fa9035e5f

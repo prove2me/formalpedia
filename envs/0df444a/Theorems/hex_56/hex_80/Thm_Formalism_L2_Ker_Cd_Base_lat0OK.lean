@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_80.Thm_Formalism_L2_Ker_Cd_Base_lat0OK
 -- name    : Formalism.L2.Ker.Cd.Base.lat0OK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:49:58.836794+00:00
 -- url     : https://prove2.me/theorems/56803185-b51e-5ff8-8061-39c0208e0780

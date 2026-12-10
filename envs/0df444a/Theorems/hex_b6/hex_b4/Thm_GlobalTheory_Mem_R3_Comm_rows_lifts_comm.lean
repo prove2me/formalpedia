@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b4.Thm_GlobalTheory_Mem_R3_Comm_rows_lifts_comm
 -- name    : GlobalTheory.Mem.R3.Comm.rows_lifts_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:13:07.563626+00:00
 -- url     : https://prove2.me/theorems/b6b4d278-666f-58e7-a9c6-b8fe206d77f4

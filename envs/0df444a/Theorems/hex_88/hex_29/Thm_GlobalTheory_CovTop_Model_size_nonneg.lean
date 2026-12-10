@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_29.Thm_GlobalTheory_CovTop_Model_size_nonneg
 -- name    : GlobalTheory.CovTop.Model.size_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:18:11.485323+00:00
 -- url     : https://prove2.me/theorems/8829b046-7754-5adb-999b-da5a323a6812

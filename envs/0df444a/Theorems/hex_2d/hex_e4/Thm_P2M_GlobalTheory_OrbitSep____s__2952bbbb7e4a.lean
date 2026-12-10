@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e4.Thm_P2M_GlobalTheory_OrbitSep____s__2952bbbb7e4a
 -- name    : P2M_GlobalTheory_OrbitSep____s__2952bbbb7e4a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:45:57.575234+00:00
 -- url     : https://prove2.me/theorems/2de45df0-841d-519f-8120-c12b28e8207b

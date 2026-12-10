@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_83.Thm_GlobalTheory_FormsOnAb_globalFunctionsConstant_of_constant_after_baseChange
 -- name    : GlobalTheory.FormsOnAb.globalFunctionsConstant_of_constant_after_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:07:04.121582+00:00
 -- url     : https://prove2.me/theorems/ac83ea3e-26be-5a1c-8f36-4d460c657ed7

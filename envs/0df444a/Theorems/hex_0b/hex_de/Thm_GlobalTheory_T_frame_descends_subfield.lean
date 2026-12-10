@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_de.Thm_GlobalTheory_T_frame_descends_subfield
 -- name    : GlobalTheory.T.frame_descends_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:26:55.888501+00:00
 -- url     : https://prove2.me/theorems/0bde0518-0274-5950-b889-115d2754e140

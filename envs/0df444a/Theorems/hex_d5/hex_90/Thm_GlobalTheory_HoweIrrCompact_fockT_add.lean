@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_90.Thm_GlobalTheory_HoweIrrCompact_fockT_add
 -- name    : GlobalTheory.HoweIrrCompact.fockT_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:16:31.189937+00:00
 -- url     : https://prove2.me/theorems/d5903c07-0aa9-5212-af04-5eec6c01c143

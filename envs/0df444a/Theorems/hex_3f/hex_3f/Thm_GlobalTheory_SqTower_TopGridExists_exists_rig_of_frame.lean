@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_3f.Thm_GlobalTheory_SqTower_TopGridExists_exists_rig_of_frame
 -- name    : GlobalTheory.SqTower.TopGridExists.exists_rig_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:18:37.811725+00:00
 -- url     : https://prove2.me/theorems/3f3fcd45-60ae-552a-a480-ff1f4b0f8dad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_da.Thm_Formalism_MainNotions_PairMembershipBlocks_lkW
 -- name    : Formalism.MainNotions.PairMembershipBlocks.lkW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:43:04.128092+00:00
 -- url     : https://prove2.me/theorems/10daa35d-3328-53ed-b24f-927559d9c8fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d8.Thm_GlobalTheory_LBLift_exists_chart_lift
 -- name    : GlobalTheory.LBLift.exists_chart_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:46:35.474553+00:00
 -- url     : https://prove2.me/theorems/77d862b0-aa3a-5313-acdd-73ba781aa50f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_d4.Thm_Formalism_MainNotions_LetterSubstitution_compD_sum
 -- name    : Formalism.MainNotions.LetterSubstitution.compD_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:48:02.883307+00:00
 -- url     : https://prove2.me/theorems/0ed476af-b533-54b5-94b5-74ce6b26024d

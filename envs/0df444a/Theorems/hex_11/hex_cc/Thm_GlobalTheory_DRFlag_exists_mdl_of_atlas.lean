@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_cc.Thm_GlobalTheory_DRFlag_exists_mdl_of_atlas
 -- name    : GlobalTheory.DRFlag.exists_mdl_of_atlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:45:44.46855+00:00
 -- url     : https://prove2.me/theorems/11cc38b3-5f45-5b5b-9cde-2004bfa3b750

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f0.Thm_GlobalTheory_PtExt_dualNumberAlgHomMap_fst_snd_logDerivative
 -- name    : GlobalTheory.PtExt.dualNumberAlgHomMap_fst_snd_logDerivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:45:16.935833+00:00
 -- url     : https://prove2.me/theorems/39f07a25-fe0b-5dab-a967-f3720b5765e7

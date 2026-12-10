@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_cb.Thm_GlobalTheory_CovTop_Model_chi_eq_one
 -- name    : GlobalTheory.CovTop.Model.chi_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:45:53.293505+00:00
 -- url     : https://prove2.me/theorems/57cb3145-19b8-58b7-85c7-161687c4f18a

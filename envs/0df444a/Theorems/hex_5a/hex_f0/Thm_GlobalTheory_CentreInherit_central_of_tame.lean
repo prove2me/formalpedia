@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f0.Thm_GlobalTheory_CentreInherit_central_of_tame
 -- name    : GlobalTheory.CentreInherit.central_of_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:40:37.564295+00:00
 -- url     : https://prove2.me/theorems/5af05dce-ddf6-5957-9271-9179cce312e1

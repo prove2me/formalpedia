@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_13.Thm_GlobalTheory_Mem_Db_CoreB_isB
 -- name    : GlobalTheory.Mem.Db.CoreB.isB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:45:06.320656+00:00
 -- url     : https://prove2.me/theorems/7613943c-7b4d-59f8-a023-6b426c91ec93

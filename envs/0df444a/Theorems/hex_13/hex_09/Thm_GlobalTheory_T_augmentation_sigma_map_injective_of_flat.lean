@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_09.Thm_GlobalTheory_T_augmentation_sigma_map_injective_of_flat
 -- name    : GlobalTheory.T.augmentation_sigma_map_injective_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:20:59.563608+00:00
 -- url     : https://prove2.me/theorems/13091200-c94f-5b20-8df7-dd9b9ddd906b

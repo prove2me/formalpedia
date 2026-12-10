@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_9e.Thm_GlobalTheory_Pinch_alg_swap
 -- name    : GlobalTheory.Pinch.alg_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:21:55.827267+00:00
 -- url     : https://prove2.me/theorems/269e0fdb-7a5d-5be4-9ed0-bb03767fbb08

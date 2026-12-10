@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_fa.Thm_GlobalTheory_ShareOn_ranks_zero
 -- name    : GlobalTheory.ShareOn.ranks_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:06:36.43919+00:00
 -- url     : https://prove2.me/theorems/45fa9057-0c5d-5aa0-ae98-18c8047200d4

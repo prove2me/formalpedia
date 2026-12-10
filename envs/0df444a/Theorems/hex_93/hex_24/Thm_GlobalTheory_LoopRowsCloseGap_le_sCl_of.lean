@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_24.Thm_GlobalTheory_LoopRowsCloseGap_le_sCl_of
 -- name    : GlobalTheory.LoopRowsCloseGap.le_sCl_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:14:30.788417+00:00
 -- url     : https://prove2.me/theorems/9324f0a7-4b6c-5550-884d-72b9fe27bf42

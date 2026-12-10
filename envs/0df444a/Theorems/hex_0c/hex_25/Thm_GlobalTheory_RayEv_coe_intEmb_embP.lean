@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_25.Thm_GlobalTheory_RayEv_coe_intEmb_embP
 -- name    : GlobalTheory.RayEv.coe_intEmb_embP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:11:39.498585+00:00
 -- url     : https://prove2.me/theorems/0c2546b0-8f04-5cde-95b9-78bd5f51bccc

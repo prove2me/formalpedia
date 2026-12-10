@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_a3.Thm_GlobalTheory_Mem_Col2_TwP_eWt_apply
 -- name    : GlobalTheory.Mem.Col2.TwP.eWt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:05:48.439235+00:00
 -- url     : https://prove2.me/theorems/c8a396d8-ac09-59af-afae-784295a082b1

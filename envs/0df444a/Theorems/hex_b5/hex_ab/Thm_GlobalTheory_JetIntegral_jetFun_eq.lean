@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ab.Thm_GlobalTheory_JetIntegral_jetFun_eq
 -- name    : GlobalTheory.JetIntegral.jetFun_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:10:05.248006+00:00
 -- url     : https://prove2.me/theorems/b5ab5401-2ac6-5ce5-a899-560450df6e42

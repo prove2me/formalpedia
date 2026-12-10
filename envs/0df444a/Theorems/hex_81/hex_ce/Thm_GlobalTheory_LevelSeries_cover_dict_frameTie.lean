@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ce.Thm_GlobalTheory_LevelSeries_cover_dict_frameTie
 -- name    : GlobalTheory.LevelSeries.cover_dict_frameTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:47:46.518484+00:00
 -- url     : https://prove2.me/theorems/81ceffd3-a737-5190-8479-a6ec55488698

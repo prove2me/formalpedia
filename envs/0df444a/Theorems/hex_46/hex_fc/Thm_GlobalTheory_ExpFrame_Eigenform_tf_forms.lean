@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_fc.Thm_GlobalTheory_ExpFrame_Eigenform_tf_forms
 -- name    : GlobalTheory.ExpFrame.Eigenform.tf_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:06:51.686659+00:00
 -- url     : https://prove2.me/theorems/46fc8bef-d6ba-5123-a07b-9849d0242e3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_90.Thm_GlobalTheory_Mem_Col2_FullDt_exists_of_idele
 -- name    : GlobalTheory.Mem.Col2.FullDt.exists_of_idele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:41:16.679692+00:00
 -- url     : https://prove2.me/theorems/0990237a-3a73-5081-ac62-4af99228e0f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_18.Thm_P2M_GlobalTheory_CuspStabFin_isCuspForm_act__3cc2086f1ef1
 -- name    : P2M_GlobalTheory_CuspStabFin_isCuspForm_act__3cc2086f1ef1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:35:20.141218+00:00
 -- url     : https://prove2.me/theorems/97189139-0ce9-5fb1-92ac-84138233e3bd

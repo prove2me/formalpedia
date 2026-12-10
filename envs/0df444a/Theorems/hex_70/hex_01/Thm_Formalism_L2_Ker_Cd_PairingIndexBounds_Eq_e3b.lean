@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_01.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_e3b
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.e3b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:17:18.853199+00:00
 -- url     : https://prove2.me/theorems/70019118-8b65-59a0-9b69-655353d1bd55

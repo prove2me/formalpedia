@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_04.Thm_GlobalTheory_T_rankCondition_of_columns_equal_symmetricLevel
 -- name    : GlobalTheory.T.rankCondition_of_columns_equal_symmetricLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:07:22.648352+00:00
 -- url     : https://prove2.me/theorems/90042c67-0b64-5eb7-8baa-79bb53f75332

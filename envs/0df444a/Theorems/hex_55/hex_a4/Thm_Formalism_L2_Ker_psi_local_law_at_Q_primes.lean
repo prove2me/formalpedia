@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a4.Thm_Formalism_L2_Ker_psi_local_law_at_Q_primes
 -- name    : Formalism.L2.Ker.psi_local_law_at_Q_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:06:58.634419+00:00
 -- url     : https://prove2.me/theorems/55a41c95-389a-5ab3-b80d-f6a81eb7cba8

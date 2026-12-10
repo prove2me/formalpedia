@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b5.Thm_PositivityTheory_Rg_Rsw_L_thBdd
 -- name    : PositivityTheory.Rg.Rsw.L.thBdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:12:32.858355+00:00
 -- url     : https://prove2.me/theorems/b1b512e6-4f26-50c1-873c-11e13dbbb078

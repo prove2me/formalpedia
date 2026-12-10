@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_90.Thm_GlobalTheory_LocusPull_locus_pull
 -- name    : GlobalTheory.LocusPull.locus_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:47:16.174735+00:00
 -- url     : https://prove2.me/theorems/ab9043a5-07e4-576c-979f-f9e0fb952c9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_4f.Thm_GlobalTheory_ArcOrder_q_eq
 -- name    : GlobalTheory.ArcOrder.q_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:45:58.956694+00:00
 -- url     : https://prove2.me/theorems/dd4f04f0-1a37-5a9a-8dcf-5e0688775aeb

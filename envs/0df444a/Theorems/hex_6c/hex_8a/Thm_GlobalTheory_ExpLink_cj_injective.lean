@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_8a.Thm_GlobalTheory_ExpLink_cj_injective
 -- name    : GlobalTheory.ExpLink.cj_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:53:34.431986+00:00
 -- url     : https://prove2.me/theorems/6c8a3b8a-3ff8-5bfc-9b79-b3344ef2417e

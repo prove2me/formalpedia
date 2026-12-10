@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_1f.Thm_GlobalTheory_PtExt_Dat_coc_sum
 -- name    : GlobalTheory.PtExt.Dat.coc_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:14:22.562609+00:00
 -- url     : https://prove2.me/theorems/0c1f3d2e-557c-575c-b844-07ac2cb054db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c4.Thm_GlobalTheory_T_baseChangeSectionsComparisonHom_bijective
 -- name    : GlobalTheory.T.baseChangeSectionsComparisonHom_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:39:08.687476+00:00
 -- url     : https://prove2.me/theorems/b4c4090e-5540-582c-9c19-c6c991424288

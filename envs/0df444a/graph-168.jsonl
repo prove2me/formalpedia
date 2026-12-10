@@ -9095,7 +9095,7 @@
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelCharacterTrivialOnSubgroupStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseDictionaryExistsGoodEmbeddingStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
+{"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolomorphicExtremalNegativeFirstStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AdelicLinearIndependent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AntiholomorphicExtremalNegativeFirstStatement", "via": ["solution", "statement"]}
@@ -9103,17 +9103,17 @@
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodEmbeddingLabelIffStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContDiffDerivSnoc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelCharacterTrivialOnLevelStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
+{"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CuspFDOfCuspFiniteClaim", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothReal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UnfoldingConstantTermsAgreeAtGoodEmbeddings", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LastWeightPositiveStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
+{"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_GamAtOfLawsJ", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_BddSecCuspCongr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ChartIndependenceUnconditional", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharacterExpansionWeightCompatStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
+{"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeightLabelAtUnfoldingStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolRead.card_le_finrank_cusp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchimedeanCharacterDetPowerStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchSch.trAE_eq_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinRel", "via": ["solution", "statement"]}
@@ -63540,59 +63540,59 @@
 {"parent": "GlobalTheory.WtClass.trGL_mul", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FrameEquivApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WtClass.trGL_mul", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_SubsetTwistExceptionalPlaces", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k0112", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolomorphicExtremalNegativeFirstStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadingsIndependentAndSpan", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContDiffDerivSnoc", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelCharacterTrivialOnLevelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothReal", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UnfoldingConstantTermsAgreeAtGoodEmbeddings", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.ZM.TMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_BddSecCuspCongr", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ChartIndependenceUnconditional", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharacterExpansionWeightCompatStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeightLabelAtUnfoldingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelCharacterTrivialOnSubgroupStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AdelicLinearIndependent", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AntiholomorphicExtremalNegativeFirstStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodEmbeddingLabelIffStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CuspFDOfCuspFiniteClaim", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LastWeightPositiveStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_GamAtOfLawsJ", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseDictionaryExistsGoodEmbeddingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchimedeanCharacterDetPowerStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolomorphicExtremalNegativeFirstStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadingsIndependentAndSpan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContDiffDerivSnoc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelCharacterTrivialOnLevelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothReal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UnfoldingConstantTermsAgreeAtGoodEmbeddings", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_BddSecCuspCongr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ChartIndependenceUnconditional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharacterExpansionWeightCompatStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeightLabelAtUnfoldingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelCharacterTrivialOnSubgroupStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AdelicLinearIndependent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AntiholomorphicExtremalNegativeFirstStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodEmbeddingLabelIffStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CuspFDOfCuspFiniteClaim", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LastWeightPositiveStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_GamAtOfLawsJ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseDictionaryExistsGoodEmbeddingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchimedeanCharacterDetPowerStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolRead.adel_mem_span", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmallFConjProductMemFullRankStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmallFConjProductMemFullRank", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmallFConjProductMemFullRankStatement", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmallFConjProductMemFullRankStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DiffsZeroOfLev", "via": ["statement"]}

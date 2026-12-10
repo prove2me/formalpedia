@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_60.Thm_GlobalTheory_CompanionTheory_PointSurjectivity_isZero_homology_supp_singleton
 -- name    : GlobalTheory.CompanionTheory.PointSurjectivity.isZero_homology_supp_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:01:08.5651+00:00
 -- url     : https://prove2.me/theorems/286021ad-f462-5eeb-9d94-c96303a0faea

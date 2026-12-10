@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0c.Thm_GlobalTheory_CovTop_Model_abs_laOf
 -- name    : GlobalTheory.CovTop.Model.abs_laOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:17:24.208893+00:00
 -- url     : https://prove2.me/theorems/540c39b6-06f6-5efe-b01e-03570abf82d1

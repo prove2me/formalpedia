@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_2a.Thm_GlobalTheory_TwistLeft_muVal_left
 -- name    : GlobalTheory.TwistLeft.muVal_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:27:00.417986+00:00
 -- url     : https://prove2.me/theorems/c22a5f10-1539-52e0-a63a-c4e7f789db59

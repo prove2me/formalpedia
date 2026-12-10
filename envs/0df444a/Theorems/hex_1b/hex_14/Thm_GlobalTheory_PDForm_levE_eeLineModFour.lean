@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_14.Thm_GlobalTheory_PDForm_levE_eeLineModFour
 -- name    : GlobalTheory.PDForm.levE_eeLineModFour
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:28:36.00484+00:00
 -- url     : https://prove2.me/theorems/1b14a626-37e6-5fce-8d58-de768ce4ca15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_2e.Thm_GlobalTheory_BigOn_Exp_TwConj_isAlgebraic_of_root
 -- name    : GlobalTheory.BigOn.Exp.TwConj.isAlgebraic_of_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:46:51.567067+00:00
 -- url     : https://prove2.me/theorems/552e9436-a749-55a6-9326-34d3e9e7c9e2

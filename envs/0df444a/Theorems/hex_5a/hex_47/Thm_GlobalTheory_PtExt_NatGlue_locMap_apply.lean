@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_47.Thm_GlobalTheory_PtExt_NatGlue_locMap_apply
 -- name    : GlobalTheory.PtExt.NatGlue.locMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:53:57.804372+00:00
 -- url     : https://prove2.me/theorems/5a47c363-1323-5e0d-b219-73b5e672225d

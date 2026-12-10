@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_26.Thm_GlobalTheory_Mem_Col2_TC_TwModel_exists_deep
 -- name    : GlobalTheory.Mem.Col2.TC.TwModel.exists_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:39:14.657059+00:00
 -- url     : https://prove2.me/theorems/e3264396-fc8e-5b9b-a11d-42cb81d50988

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ae.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_detSmul
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.detSmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:37:17.044825+00:00
 -- url     : https://prove2.me/theorems/8dae371d-c38a-5320-942e-4a34128bd74d

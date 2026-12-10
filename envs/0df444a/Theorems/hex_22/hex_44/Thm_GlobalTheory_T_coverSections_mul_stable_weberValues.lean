@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_44.Thm_GlobalTheory_T_coverSections_mul_stable_weberValues
 -- name    : GlobalTheory.T.coverSections_mul_stable_weberValues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:23:42.803603+00:00
 -- url     : https://prove2.me/theorems/22446931-7aa1-5d3e-9021-4972bf49a1d2

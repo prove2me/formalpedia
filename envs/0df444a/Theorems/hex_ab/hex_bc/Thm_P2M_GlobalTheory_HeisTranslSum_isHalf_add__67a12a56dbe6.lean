@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_bc.Thm_P2M_GlobalTheory_HeisTranslSum_isHalf_add__67a12a56dbe6
 -- name    : P2M_GlobalTheory_HeisTranslSum_isHalf_add__67a12a56dbe6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:09:39.076865+00:00
 -- url     : https://prove2.me/theorems/abbc58af-9916-582a-8f10-a3e2f3ed3490

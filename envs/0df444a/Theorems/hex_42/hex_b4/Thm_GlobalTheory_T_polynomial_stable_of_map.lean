@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b4.Thm_GlobalTheory_T_polynomial_stable_of_map
 -- name    : GlobalTheory.T.polynomial_stable_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:28:30.297162+00:00
 -- url     : https://prove2.me/theorems/42b46c14-03fb-5211-abf1-0685827379df

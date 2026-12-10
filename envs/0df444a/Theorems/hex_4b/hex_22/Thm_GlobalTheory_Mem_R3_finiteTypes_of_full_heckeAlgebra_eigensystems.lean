@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_22.Thm_GlobalTheory_Mem_R3_finiteTypes_of_full_heckeAlgebra_eigensystems
 -- name    : GlobalTheory.Mem.R3.finiteTypes_of_full_heckeAlgebra_eigensystems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:26:10.808036+00:00
 -- url     : https://prove2.me/theorems/4b22a041-4259-53c3-b610-1b603d070d7b

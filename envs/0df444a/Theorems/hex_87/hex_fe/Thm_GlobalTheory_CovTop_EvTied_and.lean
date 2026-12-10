@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_fe.Thm_GlobalTheory_CovTop_EvTied_and
 -- name    : GlobalTheory.CovTop.EvTied.and
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:38:37.862209+00:00
 -- url     : https://prove2.me/theorems/87feba73-1e1a-5290-ab11-3cfb01d443c2

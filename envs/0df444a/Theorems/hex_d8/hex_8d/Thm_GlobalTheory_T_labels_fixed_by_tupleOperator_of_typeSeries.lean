@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8d.Thm_GlobalTheory_T_labels_fixed_by_tupleOperator_of_typeSeries
 -- name    : GlobalTheory.T.labels_fixed_by_tupleOperator_of_typeSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:55:35.74046+00:00
 -- url     : https://prove2.me/theorems/d88d154a-58c6-5d57-9e96-b83c5118f658

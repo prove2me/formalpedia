@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_8a.Thm_GlobalTheory_HoweIrrCompact_fockT_smul
 -- name    : GlobalTheory.HoweIrrCompact.fockT_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:07:56.734536+00:00
 -- url     : https://prove2.me/theorems/b88a89bc-3f7c-53e2-8b96-543d12452559

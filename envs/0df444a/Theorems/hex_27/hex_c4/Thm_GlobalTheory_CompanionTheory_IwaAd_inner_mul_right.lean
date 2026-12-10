@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c4.Thm_GlobalTheory_CompanionTheory_IwaAd_inner_mul_right
 -- name    : GlobalTheory.CompanionTheory.IwaAd.inner_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:48:46.063487+00:00
 -- url     : https://prove2.me/theorems/27c4536f-fe75-5bc5-964e-68eefb67fa2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_15.Thm_GlobalTheory_CompanionTheory_DualAb_isAdditive_ev
 -- name    : GlobalTheory.CompanionTheory.DualAb.isAdditive_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:50:57.558865+00:00
 -- url     : https://prove2.me/theorems/621533c0-1479-539a-bc23-d7e06b87a1ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e9.Thm_GlobalTheory_PDivGroup_finrank_omega_add_finrank_dual_omega
 -- name    : GlobalTheory.PDivGroup.finrank_omega_add_finrank_dual_omega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:11:26.401793+00:00
 -- url     : https://prove2.me/theorems/ede912a1-bb1c-5111-9435-b81d96d4e944

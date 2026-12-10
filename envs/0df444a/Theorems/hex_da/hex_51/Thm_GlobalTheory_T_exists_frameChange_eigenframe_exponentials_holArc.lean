@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_51.Thm_GlobalTheory_T_exists_frameChange_eigenframe_exponentials_holArc
 -- name    : GlobalTheory.T.exists_frameChange_eigenframe_exponentials_holArc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:21:31.799477+00:00
 -- url     : https://prove2.me/theorems/da510c97-1007-55a0-a4ea-b4efbf5031ff

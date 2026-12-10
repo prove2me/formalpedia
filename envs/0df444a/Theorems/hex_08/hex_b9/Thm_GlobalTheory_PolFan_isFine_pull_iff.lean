@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b9.Thm_GlobalTheory_PolFan_isFine_pull_iff
 -- name    : GlobalTheory.PolFan.isFine_pull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:19:40.801476+00:00
 -- url     : https://prove2.me/theorems/08b9c004-91d6-5a61-b8a8-76c4ec2250a9

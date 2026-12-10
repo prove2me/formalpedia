@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_da.Thm_GlobalTheory_CompanionTheory_CIFlatPf_isArtinianRing_fibre_quotient
 -- name    : GlobalTheory.CompanionTheory.CIFlatPf.isArtinianRing_fibre_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:01:10.877016+00:00
 -- url     : https://prove2.me/theorems/38da1676-b201-54f3-9c1d-c16e621a970e

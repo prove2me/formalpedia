@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b0.Thm_GlobalTheory_T_uniformization_linear_equiv_unique
 -- name    : GlobalTheory.T.uniformization_linear_equiv_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:28:46.839745+00:00
 -- url     : https://prove2.me/theorems/a7b0c9b2-fbe1-5432-8ae9-673c8f640a20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_01.Thm_GlobalTheory_PolArcData_mono_spMap_incl
 -- name    : GlobalTheory.PolArcData.mono_spMap_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:46:12.499932+00:00
 -- url     : https://prove2.me/theorems/8f0171b1-bcb5-5cbd-b5b8-415545677a5b

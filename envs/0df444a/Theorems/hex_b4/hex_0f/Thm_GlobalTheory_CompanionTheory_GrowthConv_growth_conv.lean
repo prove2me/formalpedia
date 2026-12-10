@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_0f.Thm_GlobalTheory_CompanionTheory_GrowthConv_growth_conv
 -- name    : GlobalTheory.CompanionTheory.GrowthConv.growth_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:40:04.119228+00:00
 -- url     : https://prove2.me/theorems/b40ff9d6-8d9b-5624-9a4b-cfb6c14829e5

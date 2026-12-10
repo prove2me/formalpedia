@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ef.Thm_GlobalTheory_T_exists_cechCocycle_one_on_thickening
 -- name    : GlobalTheory.T.exists_cechCocycle_one_on_thickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:15:57.527494+00:00
 -- url     : https://prove2.me/theorems/52ef1b60-40ad-5b16-9b9d-87fe80976e2c

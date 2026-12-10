@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c7.Thm_GlobalTheory_TwistChr_chrEq_charOf
 -- name    : GlobalTheory.TwistChr.chrEq_charOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:26:55.305768+00:00
 -- url     : https://prove2.me/theorems/bac76daa-fa08-5ac7-84a0-411ce44be3f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_84.Thm_GlobalTheory_ColEvNorm_rowCast_injective
 -- name    : GlobalTheory.ColEvNorm.rowCast_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:05:59.073843+00:00
 -- url     : https://prove2.me/theorems/a1845848-dbe4-5f76-aecc-20805787f818

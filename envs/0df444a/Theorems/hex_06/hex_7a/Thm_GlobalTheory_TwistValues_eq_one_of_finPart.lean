@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_7a.Thm_GlobalTheory_TwistValues_eq_one_of_finPart
 -- name    : GlobalTheory.TwistValues.eq_one_of_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:19:57.166018+00:00
 -- url     : https://prove2.me/theorems/067a25b4-e170-57a8-afef-33abeb8883fd

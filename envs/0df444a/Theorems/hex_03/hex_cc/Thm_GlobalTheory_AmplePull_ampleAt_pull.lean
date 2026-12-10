@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_cc.Thm_GlobalTheory_AmplePull_ampleAt_pull
 -- name    : GlobalTheory.AmplePull.ampleAt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:41:53.795224+00:00
 -- url     : https://prove2.me/theorems/03cc775f-cb13-5381-84e1-dee945c15a24

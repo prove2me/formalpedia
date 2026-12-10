@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_56.Thm_GlobalTheory_CompanionTheory_CgMod_hermPart_split
 -- name    : GlobalTheory.CompanionTheory.CgMod.hermPart_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:31:01.682777+00:00
 -- url     : https://prove2.me/theorems/b056a52e-c1ae-5f94-bba5-af25fe63afb9

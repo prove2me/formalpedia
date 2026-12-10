@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_3f.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_sum_trace
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.sum_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:46:03.160767+00:00
 -- url     : https://prove2.me/theorems/873fcab8-7609-5ce5-8300-ee218fd09295

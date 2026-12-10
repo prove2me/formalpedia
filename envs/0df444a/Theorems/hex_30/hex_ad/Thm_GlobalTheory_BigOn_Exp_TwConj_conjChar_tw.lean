@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ad.Thm_GlobalTheory_BigOn_Exp_TwConj_conjChar_tw
 -- name    : GlobalTheory.BigOn.Exp.TwConj.conjChar_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:50:13.993282+00:00
 -- url     : https://prove2.me/theorems/30adf366-249e-5cf6-9627-fb27004246ef

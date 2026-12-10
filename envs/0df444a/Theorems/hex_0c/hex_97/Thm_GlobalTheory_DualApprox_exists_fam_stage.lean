@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_97.Thm_GlobalTheory_DualApprox_exists_fam_stage
 -- name    : GlobalTheory.DualApprox.exists_fam_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:36:30.415438+00:00
 -- url     : https://prove2.me/theorems/0c97ea5a-34e9-5eb7-a89d-6f5a034c36fc

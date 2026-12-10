@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6c.Thm_GlobalTheory_NefFieldExt_isNef_pull
 -- name    : GlobalTheory.NefFieldExt.isNef_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:43:19.533256+00:00
 -- url     : https://prove2.me/theorems/8b6c0f15-7804-5496-a990-5e6cbdd40707

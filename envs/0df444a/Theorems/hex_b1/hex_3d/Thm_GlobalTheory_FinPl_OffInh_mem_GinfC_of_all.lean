@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3d.Thm_GlobalTheory_FinPl_OffInh_mem_GinfC_of_all
 -- name    : GlobalTheory.FinPl.OffInh.mem_GinfC_of_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:47:27.166891+00:00
 -- url     : https://prove2.me/theorems/b13d33aa-4703-51c3-8774-fc44fec9a663

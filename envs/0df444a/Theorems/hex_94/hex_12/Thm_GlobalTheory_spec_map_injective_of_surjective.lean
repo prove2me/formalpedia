@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_12.Thm_GlobalTheory_spec_map_injective_of_surjective
 -- name    : GlobalTheory.spec_map_injective_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:23:20.228182+00:00
 -- url     : https://prove2.me/theorems/94126c5d-803e-56b6-9f7e-78837e7b9eb1

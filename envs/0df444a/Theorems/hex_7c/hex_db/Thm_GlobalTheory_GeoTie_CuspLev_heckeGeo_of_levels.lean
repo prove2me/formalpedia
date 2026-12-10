@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_db.Thm_GlobalTheory_GeoTie_CuspLev_heckeGeo_of_levels
 -- name    : GlobalTheory.GeoTie.CuspLev.heckeGeo_of_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:49:20.055013+00:00
 -- url     : https://prove2.me/theorems/7cdb77c5-e6af-5879-b6de-15a08d5b67aa

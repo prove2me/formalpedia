@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_2f.Thm_GlobalTheory_Obs_Axes_isPullO_id
 -- name    : GlobalTheory.Obs.Axes.isPullO_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:17:03.657229+00:00
 -- url     : https://prove2.me/theorems/742ff77c-f1cd-5b14-8bc8-c7926a062ea4

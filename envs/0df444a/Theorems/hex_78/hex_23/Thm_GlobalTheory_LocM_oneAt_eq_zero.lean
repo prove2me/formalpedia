@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_23.Thm_GlobalTheory_LocM_oneAt_eq_zero
 -- name    : GlobalTheory.LocM.oneAt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:40:38.163052+00:00
 -- url     : https://prove2.me/theorems/78239d18-8de7-5211-af0a-9dba88029459

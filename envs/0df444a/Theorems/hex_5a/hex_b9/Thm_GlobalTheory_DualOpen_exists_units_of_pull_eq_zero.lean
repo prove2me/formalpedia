@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b9.Thm_GlobalTheory_DualOpen_exists_units_of_pull_eq_zero
 -- name    : GlobalTheory.DualOpen.exists_units_of_pull_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:08:18.104915+00:00
 -- url     : https://prove2.me/theorems/5ab972e8-1a08-5c5f-8f2a-bf75386c3e99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_1c.Thm_GlobalTheory_DRFlag_Atlas_FlagAt_initSpan_eq
 -- name    : GlobalTheory.DRFlag.Atlas.FlagAt.initSpan_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:05:39.41194+00:00
 -- url     : https://prove2.me/theorems/e11c9eb5-9270-56ef-8f54-92abffde0463

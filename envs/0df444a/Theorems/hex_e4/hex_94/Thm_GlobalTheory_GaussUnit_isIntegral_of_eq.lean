@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_94.Thm_GlobalTheory_GaussUnit_isIntegral_of_eq
 -- name    : GlobalTheory.GaussUnit.isIntegral_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:46:16.956147+00:00
 -- url     : https://prove2.me/theorems/e4941688-85cb-54f7-a50d-9bdda5bb640f

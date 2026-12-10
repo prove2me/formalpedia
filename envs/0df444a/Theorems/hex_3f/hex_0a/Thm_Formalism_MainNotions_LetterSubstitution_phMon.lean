@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_0a.Thm_Formalism_MainNotions_LetterSubstitution_phMon
 -- name    : Formalism.MainNotions.LetterSubstitution.phMon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:42:20.491914+00:00
 -- url     : https://prove2.me/theorems/3f0adcd3-9134-5754-81ee-2213966c5a92

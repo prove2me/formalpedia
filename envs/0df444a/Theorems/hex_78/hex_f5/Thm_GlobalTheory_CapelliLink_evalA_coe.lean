@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f5.Thm_GlobalTheory_CapelliLink_evalA_coe
 -- name    : GlobalTheory.CapelliLink.evalA_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:01:03.680485+00:00
 -- url     : https://prove2.me/theorems/78f5c7b7-8cf6-5cfe-b624-a1a71c957872

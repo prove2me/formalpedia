@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_0d.Thm_GlobalTheory_UnitCharCong_unitChar_eq_of_natCong
 -- name    : GlobalTheory.UnitCharCong.unitChar_eq_of_natCong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:26:01.648051+00:00
 -- url     : https://prove2.me/theorems/c50dbd7c-49a5-5a71-b873-6318514ff0b6

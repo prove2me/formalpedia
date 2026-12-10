@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_e4.Thm_GlobalTheory_specQuotIdemCoprod_bij
 -- name    : GlobalTheory.specQuotIdemCoprod_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:22:12.745945+00:00
 -- url     : https://prove2.me/theorems/95e4a9e6-95c1-5f60-9aa6-2be875faee46

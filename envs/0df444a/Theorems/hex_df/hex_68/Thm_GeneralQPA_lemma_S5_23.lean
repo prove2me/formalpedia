@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_68.Thm_GeneralQPA_lemma_S5_23
 -- name    : GeneralQPA.lemma_S5_23
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:35:01.306189+00:00
 -- url     : https://prove2.me/theorems/df68f73f-b1af-5808-a35c-9a43d94ebee5

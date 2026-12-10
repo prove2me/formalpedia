@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_dd.Thm_GlobalTheory_SplitBarVac_linBar_vac_indicator
 -- name    : GlobalTheory.SplitBarVac.linBar_vac_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:11:48.917718+00:00
 -- url     : https://prove2.me/theorems/34ddbbc6-4ba6-5c60-ae4f-43a49f49ee8b

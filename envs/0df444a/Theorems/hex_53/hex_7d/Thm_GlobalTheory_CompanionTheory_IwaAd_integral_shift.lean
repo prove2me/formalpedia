@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7d.Thm_GlobalTheory_CompanionTheory_IwaAd_integral_shift
 -- name    : GlobalTheory.CompanionTheory.IwaAd.integral_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:07:28.358501+00:00
 -- url     : https://prove2.me/theorems/537d8453-2994-54fd-bc10-4d796be414e9

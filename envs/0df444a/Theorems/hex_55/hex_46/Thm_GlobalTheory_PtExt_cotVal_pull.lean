@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_46.Thm_GlobalTheory_PtExt_cotVal_pull
 -- name    : GlobalTheory.PtExt.cotVal_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:09:23.002398+00:00
 -- url     : https://prove2.me/theorems/55465e54-1dfa-5a48-9e79-789a2035635e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_52.Thm_PositivityTheory_Rg_Rsw_L_LThBdd_theta_rat
 -- name    : PositivityTheory.Rg.Rsw.L.LThBdd.theta_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:13:45.955986+00:00
 -- url     : https://prove2.me/theorems/ab522a9b-456c-5401-a02d-00e6084e2543

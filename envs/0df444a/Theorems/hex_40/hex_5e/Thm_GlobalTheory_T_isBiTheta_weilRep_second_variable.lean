@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_5e.Thm_GlobalTheory_T_isBiTheta_weilRep_second_variable
 -- name    : GlobalTheory.T.isBiTheta_weilRep_second_variable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:14:11.469869+00:00
 -- url     : https://prove2.me/theorems/405e7c63-c5b7-5dd1-b480-a105d1e3d13f

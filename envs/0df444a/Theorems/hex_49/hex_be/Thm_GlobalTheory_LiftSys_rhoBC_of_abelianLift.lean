@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_be.Thm_GlobalTheory_LiftSys_rhoBC_of_abelianLift
 -- name    : GlobalTheory.LiftSys.rhoBC_of_abelianLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:45:17.785163+00:00
 -- url     : https://prove2.me/theorems/49be68f0-2c0c-5c32-ae40-1ecee513f496

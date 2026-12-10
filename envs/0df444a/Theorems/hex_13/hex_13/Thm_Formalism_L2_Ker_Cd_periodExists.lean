@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_13.Thm_Formalism_L2_Ker_Cd_periodExists
 -- name    : Formalism.L2.Ker.Cd.periodExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T04:50:18.718437+00:00
 -- url     : https://prove2.me/theorems/13134a6f-7e25-5914-a733-3f66e7c5bef7

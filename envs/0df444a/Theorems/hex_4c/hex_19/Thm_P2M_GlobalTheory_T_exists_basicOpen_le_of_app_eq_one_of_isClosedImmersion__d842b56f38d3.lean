@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_19.Thm_P2M_GlobalTheory_T_exists_basicOpen_le_of_app_eq_one_of_isClosedImmersion__d842b56f38d3
 -- name    : P2M_GlobalTheory_T_exists_basicOpen_le_of_app_eq_one_of_isClosedImmersion__d842b56f38d3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:13:31.879268+00:00
 -- url     : https://prove2.me/theorems/4c19dfec-932c-56d0-a394-9205ea657947

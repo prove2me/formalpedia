@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c2.Thm_GlobalTheory_LiftAway_isLocalization_away_of_flat_lift
 -- name    : GlobalTheory.LiftAway.isLocalization_away_of_flat_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:47:52.548612+00:00
 -- url     : https://prove2.me/theorems/97c2c945-dcc2-5459-9966-057b2c121c35

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f4.Thm_P2M_GlobalTheory_LocM_Thg_ptC___b67582399d38
 -- name    : P2M_GlobalTheory_LocM_Thg_ptC___b67582399d38
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:07:53.758493+00:00
 -- url     : https://prove2.me/theorems/7ef42d7b-3a51-5c30-af19-a985ed69b950

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_13.Thm_GlobalTheory_specQuotIdemCoprod
 -- name    : GlobalTheory.specQuotIdemCoprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:28:29.044323+00:00
 -- url     : https://prove2.me/theorems/eb130d31-0517-5877-8749-3de64ac023a3

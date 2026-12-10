@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_7d.Thm_GlobalTheory_SubClosure_isPt_cell
 -- name    : GlobalTheory.SubClosure.isPt_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:20:19.012217+00:00
 -- url     : https://prove2.me/theorems/ff7d923f-6f8a-5297-9d3c-f77d04d6c276

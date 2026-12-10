@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d6.Thm_GlobalTheory_MBLow_thJet_of_keyAtMap
 -- name    : GlobalTheory.MBLow.thJet_of_keyAtMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:08:36.265748+00:00
 -- url     : https://prove2.me/theorems/54d65f22-19d0-590c-a7a4-e77836375c38

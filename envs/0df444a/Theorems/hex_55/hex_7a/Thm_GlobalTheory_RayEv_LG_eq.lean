@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_7a.Thm_GlobalTheory_RayEv_LG_eq
 -- name    : GlobalTheory.RayEv.LG_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:05:03.017987+00:00
 -- url     : https://prove2.me/theorems/557a8d17-a3ce-57c6-a97d-0c27f8f0ffc4

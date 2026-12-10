@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2e.Thm_GuhaEPnI_MinOutput_thermal_entropy
 -- name    : GuhaEPnI.MinOutput.thermal_entropy
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:27:55.384307+00:00
 -- url     : https://prove2.me/theorems/042e207d-3bb5-4d16-ae1f-32bca6143ef6

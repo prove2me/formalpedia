@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_5d.Thm_GlobalTheory_DualCon_evc_eq_pull_ptCls
 -- name    : GlobalTheory.DualCon.evc_eq_pull_ptCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:04:24.306869+00:00
 -- url     : https://prove2.me/theorems/185df44f-1080-5026-b31d-4c2129ed7087

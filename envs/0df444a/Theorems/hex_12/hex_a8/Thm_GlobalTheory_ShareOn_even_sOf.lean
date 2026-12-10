@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a8.Thm_GlobalTheory_ShareOn_even_sOf
 -- name    : GlobalTheory.ShareOn.even_sOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:40:58.197432+00:00
 -- url     : https://prove2.me/theorems/12a832e2-933c-508e-8dc5-56e782617a19

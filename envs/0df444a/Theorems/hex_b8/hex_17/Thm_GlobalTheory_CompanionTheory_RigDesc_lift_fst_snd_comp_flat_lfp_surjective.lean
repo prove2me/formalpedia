@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_17.Thm_GlobalTheory_CompanionTheory_RigDesc_lift_fst_snd_comp_flat_lfp_surjective
 -- name    : GlobalTheory.CompanionTheory.RigDesc.lift_fst_snd_comp_flat_lfp_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:38:54.532297+00:00
 -- url     : https://prove2.me/theorems/b81733f4-4123-51ff-9124-e8b47e458bdd

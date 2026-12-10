@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ba.Thm_GlobalTheory_PinchLift_FlatBC_glues_affine_of_flat_baseChange
 -- name    : GlobalTheory.PinchLift.FlatBC.glues_affine_of_flat_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:11:37.447085+00:00
 -- url     : https://prove2.me/theorems/b3baeed2-2d20-565e-8ea2-9a9ca1bb3d4a

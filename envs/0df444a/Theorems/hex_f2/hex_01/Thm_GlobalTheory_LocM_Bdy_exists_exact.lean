@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_01.Thm_GlobalTheory_LocM_Bdy_exists_exact
 -- name    : GlobalTheory.LocM.Bdy.exists_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:41:41.304355+00:00
 -- url     : https://prove2.me/theorems/f201e3b7-1940-551d-bc61-460fb9ca7646

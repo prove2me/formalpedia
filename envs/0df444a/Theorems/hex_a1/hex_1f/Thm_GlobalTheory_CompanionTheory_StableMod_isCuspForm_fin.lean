@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_1f.Thm_GlobalTheory_CompanionTheory_StableMod_isCuspForm_fin
 -- name    : GlobalTheory.CompanionTheory.StableMod.isCuspForm_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:58:21.772904+00:00
 -- url     : https://prove2.me/theorems/a11f3024-2082-5b43-af1d-1b18e630cd2b

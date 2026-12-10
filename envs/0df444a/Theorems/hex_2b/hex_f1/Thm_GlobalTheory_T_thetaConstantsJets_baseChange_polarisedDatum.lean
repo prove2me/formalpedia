@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f1.Thm_GlobalTheory_T_thetaConstantsJets_baseChange_polarisedDatum
 -- name    : GlobalTheory.T.thetaConstantsJets_baseChange_polarisedDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:18:57.047347+00:00
 -- url     : https://prove2.me/theorems/2bf1347c-8b4c-5fdf-a785-4f7f658a9d9e

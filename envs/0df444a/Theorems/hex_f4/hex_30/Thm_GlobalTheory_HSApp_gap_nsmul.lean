@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_30.Thm_GlobalTheory_HSApp_gap_nsmul
 -- name    : GlobalTheory.HSApp.gap_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:46:40.242906+00:00
 -- url     : https://prove2.me/theorems/f4308e48-7f10-553f-8022-1686f0d65083

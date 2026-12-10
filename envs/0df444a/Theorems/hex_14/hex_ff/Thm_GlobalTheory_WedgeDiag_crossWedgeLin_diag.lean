@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ff.Thm_GlobalTheory_WedgeDiag_crossWedgeLin_diag
 -- name    : GlobalTheory.WedgeDiag.crossWedgeLin_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:33:03.745477+00:00
 -- url     : https://prove2.me/theorems/14ff4262-0c5d-5624-a445-378faf2ecf41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e5.Thm_P2M_GlobalTheory_HeisTranslSum_isHalf_sub__18c6ff76bc3c
 -- name    : P2M_GlobalTheory_HeisTranslSum_isHalf_sub__18c6ff76bc3c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:13:26.887814+00:00
 -- url     : https://prove2.me/theorems/3fe5937a-12f4-5dcd-9c3f-515ae5e40511

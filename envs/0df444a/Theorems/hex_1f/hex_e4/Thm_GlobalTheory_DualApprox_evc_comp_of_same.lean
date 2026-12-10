@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e4.Thm_GlobalTheory_DualApprox_evc_comp_of_same
 -- name    : GlobalTheory.DualApprox.evc_comp_of_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:19:56.401083+00:00
 -- url     : https://prove2.me/theorems/1fe4d3c2-bb79-5bf3-95f4-25ceee784628

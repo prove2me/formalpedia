@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_11.Thm_GlobalTheory_ArcExt_dvd_bOf_of_pull
 -- name    : GlobalTheory.ArcExt.dvd_bOf_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:41:40.663421+00:00
 -- url     : https://prove2.me/theorems/03117aa2-fbcc-57c8-acd2-7cdabe6b40be

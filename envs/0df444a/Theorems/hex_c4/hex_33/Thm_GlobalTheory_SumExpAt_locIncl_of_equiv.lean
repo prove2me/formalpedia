@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_33.Thm_GlobalTheory_SumExpAt_locIncl_of_equiv
 -- name    : GlobalTheory.SumExpAt.locIncl_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:25:28.042539+00:00
 -- url     : https://prove2.me/theorems/c43370c7-ee9d-5fb0-b72a-0796933f2f54

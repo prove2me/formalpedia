@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_08.Thm_Formalism_L2_Col_thetaOpen_twIdxTop
 -- name    : Formalism.L2.Col.thetaOpen_twIdxTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:33:15.001941+00:00
 -- url     : https://prove2.me/theorems/3a08c086-bea5-586e-ad8e-d8c18522cd14

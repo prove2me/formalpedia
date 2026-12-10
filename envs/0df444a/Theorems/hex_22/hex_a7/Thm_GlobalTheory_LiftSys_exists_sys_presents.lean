@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a7.Thm_GlobalTheory_LiftSys_exists_sys_presents
 -- name    : GlobalTheory.LiftSys.exists_sys_presents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:16:07.408966+00:00
 -- url     : https://prove2.me/theorems/22a78178-3873-5517-82bb-e87fe22c3544

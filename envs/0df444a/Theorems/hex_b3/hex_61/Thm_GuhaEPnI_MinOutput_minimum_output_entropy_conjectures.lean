@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_61.Thm_GuhaEPnI_MinOutput_minimum_output_entropy_conjectures
 -- name    : GuhaEPnI.MinOutput.minimum_output_entropy_conjectures
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:28:07.966158+00:00
 -- url     : https://prove2.me/theorems/b3618aeb-db97-4c49-84cd-f7a8db0970e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_8e.Thm_GlobalTheory_T_kronecker_character_frame_third
 -- name    : GlobalTheory.T.kronecker_character_frame_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:29:15.320694+00:00
 -- url     : https://prove2.me/theorems/8c8e11a5-3707-5df4-8810-644f9438a5ec

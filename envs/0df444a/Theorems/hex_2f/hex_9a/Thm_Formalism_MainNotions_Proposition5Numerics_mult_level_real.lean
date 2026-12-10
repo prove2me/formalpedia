@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_9a.Thm_Formalism_MainNotions_Proposition5Numerics_mult_level_real
 -- name    : Formalism.MainNotions.Proposition5Numerics.mult_level_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:31:26.253659+00:00
 -- url     : https://prove2.me/theorems/2f9a64ff-fb52-59ea-ac7f-6f996aa62c24

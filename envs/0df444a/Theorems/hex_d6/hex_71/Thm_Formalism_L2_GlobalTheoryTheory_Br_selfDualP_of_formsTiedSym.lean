@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_71.Thm_Formalism_L2_GlobalTheoryTheory_Br_selfDualP_of_formsTiedSym
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.selfDualP_of_formsTiedSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:21:34.07264+00:00
 -- url     : https://prove2.me/theorems/d6718c08-3093-54fa-9f8b-f9fe2620daa1

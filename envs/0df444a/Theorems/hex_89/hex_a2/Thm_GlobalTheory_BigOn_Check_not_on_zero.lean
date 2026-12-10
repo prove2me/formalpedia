@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a2.Thm_GlobalTheory_BigOn_Check_not_on_zero
 -- name    : GlobalTheory.BigOn.Check.not_on_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:25:34.925717+00:00
 -- url     : https://prove2.me/theorems/89a214de-5e2f-5302-84d3-f4f64aa9cd4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_4d.Thm_GlobalTheory_FormsOnAb_projective
 -- name    : GlobalTheory.FormsOnAb.projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:08:25.531202+00:00
 -- url     : https://prove2.me/theorems/244df380-aacf-5140-95de-c98acdebf759

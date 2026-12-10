@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_25.Thm_GlobalTheory_T_restrict_structureSheaf_affineBasis_pull2_bijective
 -- name    : GlobalTheory.T.restrict_structureSheaf_affineBasis_pull2_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:30:35.502076+00:00
 -- url     : https://prove2.me/theorems/f3254f4b-8a6a-570c-9db5-c21944304125

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b8.Thm_GlobalTheory_AbelianBaseChange_isPull1_unique
 -- name    : GlobalTheory.AbelianBaseChange.isPull1_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:51:45.374328+00:00
 -- url     : https://prove2.me/theorems/58b8fff3-2616-5247-9ef2-f48d6cb1b5cd

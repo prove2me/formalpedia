@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_23.Thm_GlobalTheory_LocM_TorCheck_ordGe_pow_iff
 -- name    : GlobalTheory.LocM.TorCheck.ordGe_pow_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:23:30.52687+00:00
 -- url     : https://prove2.me/theorems/3523916b-6bad-51fa-b5e0-b988dc7b4ae2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ee.Thm_GlobalTheory_ResidueFourier_trace_embTop
 -- name    : GlobalTheory.ResidueFourier.trace_embTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:15:13.396859+00:00
 -- url     : https://prove2.me/theorems/63eebae3-4252-5555-a11b-d86d56c64d3f

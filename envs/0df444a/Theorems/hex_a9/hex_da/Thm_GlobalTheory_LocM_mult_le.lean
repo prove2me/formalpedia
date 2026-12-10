@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_da.Thm_GlobalTheory_LocM_mult_le
 -- name    : GlobalTheory.LocM.mult_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:44:51.641137+00:00
 -- url     : https://prove2.me/theorems/a9da6e46-5729-5928-ae01-02b9b75b72bf

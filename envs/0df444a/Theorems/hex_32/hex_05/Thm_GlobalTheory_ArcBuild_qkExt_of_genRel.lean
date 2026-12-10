@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_05.Thm_GlobalTheory_ArcBuild_qkExt_of_genRel
 -- name    : GlobalTheory.ArcBuild.qkExt_of_genRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:44:54.87508+00:00
 -- url     : https://prove2.me/theorems/3205de2e-9fc1-5106-a614-46b7e349f6e1

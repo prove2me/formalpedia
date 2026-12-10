@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c1.Thm_GlobalTheory_TraitOrder_comp
 -- name    : GlobalTheory.TraitOrder.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:42:14.674743+00:00
 -- url     : https://prove2.me/theorems/20c100f3-9a9a-59d6-b9c8-6f04a6781a7b

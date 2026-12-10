@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_40.Thm_GlobalTheory_T_level_induction_from_pairs
 -- name    : GlobalTheory.T.level_induction_from_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:51:16.225823+00:00
 -- url     : https://prove2.me/theorems/08402400-d1fb-5e2a-8fdc-63726968dd20

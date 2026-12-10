@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_4a.Thm_Formalism_MainNotions_PairMembershipBlocks_val_der
 -- name    : Formalism.MainNotions.PairMembershipBlocks.val_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:24:46.154642+00:00
 -- url     : https://prove2.me/theorems/4c4a8710-34fe-56cc-9eee-aa84752b024b

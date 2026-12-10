@@ -33498,13 +33498,13 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicMatrixRealSizeLeConstMulOfCompactTranslateStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__WeilThetaConvergence_fa24687589fc1f8b", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicMatrixRealSizeLeConstMulOfCompactTranslateStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsSmoothModerateOfIsAutFunSm_10e9c0855567bdca", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicMatrixRealSizeLeConstMulOfCompactTranslateStatement", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_RealSizeNonneg", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.ThetaDens.sobBdd_absThetaInt", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SobContId", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.ThetaDens.sobBdd_absThetaInt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_RallisInnerProduct_ExistsCommonLevelSobolevBoundWeilCompact", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.ThetaDens.sobBdd_absThetaInt", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DRhoSumAndSobOLe", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.ThetaDens.sobBdd_absThetaInt", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_CovolOneIntegralAdd", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.ThetaDens.sobBdd_absThetaInt", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_EqZeroOfLintegralEqZero", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.ThetaDens.sobBdd_absThetaInt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralNormSqEqToL2", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.ThetaDens.sobBdd_absThetaInt", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaFunctionHeisenbergWordSupLeLevelPow", "via": ["statement"]}
+{"parent": "UpperTheory.Lit.Rallis.ThetaDens.sobBdd_absThetaInt", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SobContId", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.ThetaDens.sobBdd_absThetaInt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_RallisInnerProduct_ExistsCommonLevelSobolevBoundWeilCompact", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.ThetaDens.sobBdd_absThetaInt", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DRhoSumAndSobOLe", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.ThetaDens.sobBdd_absThetaInt", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_CovolOneIntegralAdd", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.ThetaDens.sobBdd_absThetaInt", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_EqZeroOfLintegralEqZero", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.ThetaDens.sobBdd_absThetaInt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralNormSqEqToL2", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.ThetaDens.sobBdd_absThetaInt", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaFunctionHeisenbergWordSupLeLevelPow", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures_TraceFormula_CorollaryUnivBaseComplement", "child": "WeilConjectures_TraceFormula_ModuleComplexes", "via": ["statement"]}
 {"parent": "WeilConjectures_TraceFormula_CorollaryUnivBaseComplement", "child": "WeilConjectures_zetaFunction", "via": ["statement"]}
 {"parent": "WeilConjectures_TraceFormula_CorollaryUnivBaseComplement", "child": "WeilConjectures_TraceFormula_CorollaryModelMat", "via": ["statement"]}
@@ -52471,10 +52471,10 @@
 {"parent": "GlobalTheory.FixedUnitNorm.Coords.coords_add", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_HermitianSpaceBaseLatticeEqFrameLattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FixedUnitNorm.Coords.coords_add", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_FiniteResidueFieldAdicCompletionIntegers", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FixedUnitNorm.Coords.coords_add", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_DisjointSpanPerpLat", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.level_induction_from_pairs", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelInductionFromPairs", "via": ["statement"]}
-{"parent": "GlobalTheory.T.level_induction_from_pairs", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelInductionFromPairsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.level_induction_from_pairs", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.T.level_induction_from_pairs", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ParRowZero", "via": ["statement"]}
+{"parent": "GlobalTheory.T.level_induction_from_pairs", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelInductionFromPairs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.level_induction_from_pairs", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelInductionFromPairsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.level_induction_from_pairs", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.level_induction_from_pairs", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ParRowZero", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCurveOfDedekind", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_FiniteDegreeMorphisms", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCurveOfDedekind", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonemptyHomologyEquiv", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCurveOfDedekind", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NefFibOfSurjectivePullback", "via": ["statement"]}
@@ -75789,13 +75789,13 @@
 {"parent": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ValueDoubleExact", "child": "Reformulated.AutPerF.BdRPlus.mapEquiv_apply", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ValueDoubleExact", "child": "GlobalTheory.Doubling.val_leviOf", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ValueDoubleExact", "child": "Formalism.L2.Pj.MuVal.norm", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.T.absThetaIntegral_le_sobolevSeminorm", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SobContId", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.T.absThetaIntegral_le_sobolevSeminorm", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_RallisInnerProduct_ExistsCommonLevelSobolevBoundWeilCompact", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.T.absThetaIntegral_le_sobolevSeminorm", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DRhoSumAndSobOLe", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.T.absThetaIntegral_le_sobolevSeminorm", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_CovolOneIntegralAdd", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.T.absThetaIntegral_le_sobolevSeminorm", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_EqZeroOfLintegralEqZero", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.T.absThetaIntegral_le_sobolevSeminorm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralNormSqEqToL2", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.T.absThetaIntegral_le_sobolevSeminorm", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaFunctionHeisenbergWordSupLeLevelPow", "via": ["statement"]}
+{"parent": "UpperTheory.Lit.Rallis.T.absThetaIntegral_le_sobolevSeminorm", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SobContId", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.T.absThetaIntegral_le_sobolevSeminorm", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_RallisInnerProduct_ExistsCommonLevelSobolevBoundWeilCompact", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.T.absThetaIntegral_le_sobolevSeminorm", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DRhoSumAndSobOLe", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.T.absThetaIntegral_le_sobolevSeminorm", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_CovolOneIntegralAdd", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.T.absThetaIntegral_le_sobolevSeminorm", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_EqZeroOfLintegralEqZero", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.T.absThetaIntegral_le_sobolevSeminorm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralNormSqEqToL2", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.T.absThetaIntegral_le_sobolevSeminorm", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaFunctionHeisenbergWordSupLeLevelPow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BiTransfer.join_symm", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ExistsGLSubmatrix", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BiTransfer.join_symm", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsBiSmooth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BiTransfer.join_symm", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}

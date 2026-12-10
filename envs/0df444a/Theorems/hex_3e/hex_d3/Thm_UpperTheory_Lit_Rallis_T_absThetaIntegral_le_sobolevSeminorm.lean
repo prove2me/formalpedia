@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d3.Thm_UpperTheory_Lit_Rallis_T_absThetaIntegral_le_sobolevSeminorm
 -- name    : UpperTheory.Lit.Rallis.T.absThetaIntegral_le_sobolevSeminorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:50:00.301625+00:00
 -- url     : https://prove2.me/theorems/3ed3bae2-5b86-5d14-9058-5750ba95d881

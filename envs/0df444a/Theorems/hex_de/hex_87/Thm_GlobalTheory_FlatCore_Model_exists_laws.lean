@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_87.Thm_GlobalTheory_FlatCore_Model_exists_laws
 -- name    : GlobalTheory.FlatCore.Model.exists_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:31:26.989708+00:00
 -- url     : https://prove2.me/theorems/de8791de-c52f-5501-9aba-749486e6f43d

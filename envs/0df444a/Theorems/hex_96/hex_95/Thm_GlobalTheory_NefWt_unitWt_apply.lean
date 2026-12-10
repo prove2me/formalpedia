@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_95.Thm_GlobalTheory_NefWt_unitWt_apply
 -- name    : GlobalTheory.NefWt.unitWt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:46:53.167356+00:00
 -- url     : https://prove2.me/theorems/9695a877-a190-5693-a102-20fec6f9d8e8

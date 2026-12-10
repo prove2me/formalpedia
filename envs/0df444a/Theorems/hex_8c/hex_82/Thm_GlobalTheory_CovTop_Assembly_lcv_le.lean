@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_82.Thm_GlobalTheory_CovTop_Assembly_lcv_le
 -- name    : GlobalTheory.CovTop.Assembly.lcv_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:42:51.698118+00:00
 -- url     : https://prove2.me/theorems/8c826d3e-2989-5ab7-9632-a773d61a7c2e

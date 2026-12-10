@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d1.Thm_Formalism_MainNotions_Proposition5Numerics_size_fin
 -- name    : Formalism.MainNotions.Proposition5Numerics.size_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:32:18.617554+00:00
 -- url     : https://prove2.me/theorems/6cd195a7-f617-5850-95d1-1dc638d374a2

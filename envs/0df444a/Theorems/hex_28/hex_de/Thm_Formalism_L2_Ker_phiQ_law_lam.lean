@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_de.Thm_Formalism_L2_Ker_phiQ_law_lam
 -- name    : Formalism.L2.Ker.phiQ_law_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:02:53.199346+00:00
 -- url     : https://prove2.me/theorems/28deff02-7c64-56ed-ad0e-528e4f80e939

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b1.Thm_GlobalTheory_PDiv_exists_retraction_of_pow_prime
 -- name    : GlobalTheory.PDiv.exists_retraction_of_pow_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:10:02.511154+00:00
 -- url     : https://prove2.me/theorems/c0b14ac1-0e87-53a5-8f1f-6cae9d10f817

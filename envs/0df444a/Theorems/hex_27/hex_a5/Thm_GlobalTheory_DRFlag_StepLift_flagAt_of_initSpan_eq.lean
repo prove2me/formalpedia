@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a5.Thm_GlobalTheory_DRFlag_StepLift_flagAt_of_initSpan_eq
 -- name    : GlobalTheory.DRFlag.StepLift.flagAt_of_initSpan_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:48:08.335899+00:00
 -- url     : https://prove2.me/theorems/27a57338-0987-51ff-ba96-5d8adcf9e501

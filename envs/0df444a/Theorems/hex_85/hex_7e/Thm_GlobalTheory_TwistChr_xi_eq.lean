@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_7e.Thm_GlobalTheory_TwistChr_xi_eq
 -- name    : GlobalTheory.TwistChr.xi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:28:02.077185+00:00
 -- url     : https://prove2.me/theorems/857e96b5-2c6b-50cc-8dcd-b9aac7d81ac5

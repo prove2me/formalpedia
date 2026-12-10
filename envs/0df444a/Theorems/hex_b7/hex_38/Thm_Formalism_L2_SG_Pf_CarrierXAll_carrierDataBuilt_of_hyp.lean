@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_38.Thm_Formalism_L2_SG_Pf_CarrierXAll_carrierDataBuilt_of_hyp
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.carrierDataBuilt_of_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:45:29.895944+00:00
 -- url     : https://prove2.me/theorems/b7388303-f8d7-5f1f-9d6c-491492e5ae0f

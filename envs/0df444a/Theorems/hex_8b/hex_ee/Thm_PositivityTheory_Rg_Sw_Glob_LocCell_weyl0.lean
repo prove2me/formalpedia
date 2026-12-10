@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ee.Thm_PositivityTheory_Rg_Sw_Glob_LocCell_weyl0
 -- name    : PositivityTheory.Rg.Sw.Glob.LocCell.weyl0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:30:08.760717+00:00
 -- url     : https://prove2.me/theorems/8bee9566-58f1-52aa-8869-e60dc359a99d

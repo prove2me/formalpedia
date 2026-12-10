@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_d4.Thm_Formalism_MainNotions_Proposition5Numerics_bigM_apply
 -- name    : Formalism.MainNotions.Proposition5Numerics.bigM_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:44:40.196699+00:00
 -- url     : https://prove2.me/theorems/94d4da89-8ccd-5187-82a1-bdceb3032b34

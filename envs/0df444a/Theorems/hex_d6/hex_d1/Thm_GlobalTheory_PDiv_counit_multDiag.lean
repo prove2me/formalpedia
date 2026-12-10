@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d1.Thm_GlobalTheory_PDiv_counit_multDiag
 -- name    : GlobalTheory.PDiv.counit_multDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:11:37.983645+00:00
 -- url     : https://prove2.me/theorems/d6d1694d-9138-51e4-8fd4-d1d07b504fca

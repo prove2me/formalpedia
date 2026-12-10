@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_f8.Thm_GlobalTheory_T_isotropicIdempotent_gives_dual_stable_subspaces
 -- name    : GlobalTheory.T.isotropicIdempotent_gives_dual_stable_subspaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:24:47.619843+00:00
 -- url     : https://prove2.me/theorems/51f85161-b8ca-500f-b8fd-a1584c0c9214

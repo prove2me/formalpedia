@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_34.Thm_UnitalMIP_val_nonneg
 -- name    : UnitalMIP.val_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T09:34:11.765005+00:00
 -- url     : https://prove2.me/theorems/0534a6fc-ba8c-5b54-acee-c7fe78820a33

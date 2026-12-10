@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_23.Thm_GlobalTheory_ChainOnto_upPar_of_transfer
 -- name    : GlobalTheory.ChainOnto.upPar_of_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:12:45.134501+00:00
 -- url     : https://prove2.me/theorems/7c2373b7-8e5c-5136-94fd-f39749f7d92e

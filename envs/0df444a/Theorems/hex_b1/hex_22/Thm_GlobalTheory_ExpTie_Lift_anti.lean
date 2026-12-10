@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_22.Thm_GlobalTheory_ExpTie_Lift_anti
 -- name    : GlobalTheory.ExpTie.Lift.anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:50:59.290734+00:00
 -- url     : https://prove2.me/theorems/b1224e25-910f-5e8a-9790-f3b9596a1995

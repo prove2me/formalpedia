@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_72.Thm_ObliviousUnambiguousHierarchy_zeros_ne_ones
 -- name    : ObliviousUnambiguousHierarchy.zeros_ne_ones
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T10:30:15.106489+00:00
 -- url     : https://prove2.me/theorems/4b72eae9-161e-5366-8356-95f9447cac6e

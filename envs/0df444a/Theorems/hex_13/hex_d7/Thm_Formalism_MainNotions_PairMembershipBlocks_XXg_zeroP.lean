@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d7.Thm_Formalism_MainNotions_PairMembershipBlocks_XXg_zeroP
 -- name    : Formalism.MainNotions.PairMembershipBlocks.XXg_zeroP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:49:01.760269+00:00
 -- url     : https://prove2.me/theorems/13d74cf3-d451-5076-aebd-1103d16045a1

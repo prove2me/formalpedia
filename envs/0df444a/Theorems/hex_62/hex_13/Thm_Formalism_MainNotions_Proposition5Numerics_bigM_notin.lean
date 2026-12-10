@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_13.Thm_Formalism_MainNotions_Proposition5Numerics_bigM_notin
 -- name    : Formalism.MainNotions.Proposition5Numerics.bigM_notin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:40:28.133066+00:00
 -- url     : https://prove2.me/theorems/62136b20-b0ca-50a9-9d5f-cbb992e1fd2d

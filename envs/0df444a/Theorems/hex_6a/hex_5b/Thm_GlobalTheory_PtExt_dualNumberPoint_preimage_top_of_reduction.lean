@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_5b.Thm_GlobalTheory_PtExt_dualNumberPoint_preimage_top_of_reduction
 -- name    : GlobalTheory.PtExt.dualNumberPoint_preimage_top_of_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:10:42.129336+00:00
 -- url     : https://prove2.me/theorems/6a5bae67-99ac-5ecb-9d1a-bcc8562cfce8

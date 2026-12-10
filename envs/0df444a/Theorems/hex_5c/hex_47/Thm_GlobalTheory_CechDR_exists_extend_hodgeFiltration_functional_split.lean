@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_47.Thm_GlobalTheory_CechDR_exists_extend_hodgeFiltration_functional_split
 -- name    : GlobalTheory.CechDR.exists_extend_hodgeFiltration_functional_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:01:09.06348+00:00
 -- url     : https://prove2.me/theorems/5c47d131-0fdb-5352-b1c9-beb6e662be87

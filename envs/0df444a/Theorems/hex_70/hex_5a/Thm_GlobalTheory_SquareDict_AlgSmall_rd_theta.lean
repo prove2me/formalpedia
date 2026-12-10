@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5a.Thm_GlobalTheory_SquareDict_AlgSmall_rd_theta
 -- name    : GlobalTheory.SquareDict.AlgSmall.rd_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:19:59.2368+00:00
 -- url     : https://prove2.me/theorems/705a7e72-6245-514d-b662-43b4f577d890

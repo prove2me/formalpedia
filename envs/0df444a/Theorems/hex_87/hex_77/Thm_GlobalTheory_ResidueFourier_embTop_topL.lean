@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_77.Thm_GlobalTheory_ResidueFourier_embTop_topL
 -- name    : GlobalTheory.ResidueFourier.embTop_topL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:10:04.300091+00:00
 -- url     : https://prove2.me/theorems/8777b406-3afe-5014-994c-4dafffc82c67

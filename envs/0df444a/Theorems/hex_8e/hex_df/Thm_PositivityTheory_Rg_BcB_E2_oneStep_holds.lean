@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_df.Thm_PositivityTheory_Rg_BcB_E2_oneStep_holds
 -- name    : PositivityTheory.Rg.BcB.E2.oneStep_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:41:49.526078+00:00
 -- url     : https://prove2.me/theorems/8edfa027-ccea-542e-b9cd-46286cb7119b

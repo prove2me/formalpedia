@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_80.Thm_GlobalTheory_BigOn_Exp_canProj
 -- name    : GlobalTheory.BigOn.Exp.canProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:46:08.083165+00:00
 -- url     : https://prove2.me/theorems/cf8080b6-bb59-577e-a6f7-b047747c8da6

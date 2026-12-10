@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_7d.Thm_GlobalTheory_MBLow_Cl_JetFam_dual_mul
 -- name    : GlobalTheory.MBLow.Cl.JetFam.dual_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:05:26.569475+00:00
 -- url     : https://prove2.me/theorems/797d9736-b712-5409-8721-7b153ac60e1c

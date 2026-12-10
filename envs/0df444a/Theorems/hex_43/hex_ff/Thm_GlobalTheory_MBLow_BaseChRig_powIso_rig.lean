@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ff.Thm_GlobalTheory_MBLow_BaseChRig_powIso_rig
 -- name    : GlobalTheory.MBLow.BaseChRig.powIso_rig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:40:18.912591+00:00
 -- url     : https://prove2.me/theorems/43ffb072-2c4c-50f4-9b37-684df009f0f0

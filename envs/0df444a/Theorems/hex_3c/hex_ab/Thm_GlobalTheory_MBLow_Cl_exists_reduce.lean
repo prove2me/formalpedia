@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ab.Thm_GlobalTheory_MBLow_Cl_exists_reduce
 -- name    : GlobalTheory.MBLow.Cl.exists_reduce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:49:21.786551+00:00
 -- url     : https://prove2.me/theorems/3cab01a6-fdb9-5f85-84dd-9a1f0098803d

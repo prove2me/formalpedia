@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_e4.Thm_Dangalchev2026_thm4_fails_at_two
 -- name    : Dangalchev2026.thm4_fails_at_two
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:34:10.98582+00:00
 -- url     : https://prove2.me/theorems/aee42e23-f8ad-5068-8952-c3d50d8d1396

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_47.Thm_GlobalTheory_Mem_Col2_HAt_dn_move_exists
 -- name    : GlobalTheory.Mem.Col2.HAt.dn_move_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:05:40.477725+00:00
 -- url     : https://prove2.me/theorems/8e47e1fc-14c9-5b3e-b245-6138378f8716

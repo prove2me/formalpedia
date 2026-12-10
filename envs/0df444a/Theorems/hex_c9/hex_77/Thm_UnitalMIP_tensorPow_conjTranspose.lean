@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_77.Thm_UnitalMIP_tensorPow_conjTranspose
 -- name    : UnitalMIP.tensorPow_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T09:35:09.630541+00:00
 -- url     : https://prove2.me/theorems/c9777db0-7ff9-5fdb-847d-7c8f56d363eb

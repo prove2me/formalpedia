@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_37.Thm_GlobalTheory_HSApp_gap_sub
 -- name    : GlobalTheory.HSApp.gap_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:41:31.139029+00:00
 -- url     : https://prove2.me/theorems/1337b79d-e548-51a2-a770-0c199a897dda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_2b.Thm_Formalism_L2_Col_isKOneType_of_mem_kOne
 -- name    : Formalism.L2.Col.isKOneType_of_mem_kOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:17:46.022258+00:00
 -- url     : https://prove2.me/theorems/e52b376a-887a-5e0c-9b46-e9bca7bf21e3

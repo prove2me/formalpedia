@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_10.Thm_PositivityTheory_Rg_Sw_Glob_FTH_integrand_eq
 -- name    : PositivityTheory.Rg.Sw.Glob.FTH.integrand_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:23:30.578636+00:00
 -- url     : https://prove2.me/theorems/f010896c-3eb3-5054-9005-538dfec446ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_3d.Thm_GlobalTheory_T_transvection_trivial_after_flagUnipotentFixing
 -- name    : GlobalTheory.T.transvection_trivial_after_flagUnipotentFixing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:21:39.909999+00:00
 -- url     : https://prove2.me/theorems/f33da26b-bea6-5a65-8fee-a14b3ab816c9

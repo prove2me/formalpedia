@@ -25578,32 +25578,32 @@
 {"parent": "Formalism.L2.G.RelativeIndexFlags.fst_latB", "child": "Formalism_SharpRestriction_GrowthBounds_IntegralWeylLatticeSpan_LatSOfLocBasis", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.RelativeIndexFlags.fst_latB", "child": "Formalism_SharpRestriction_GrowthBounds_IntegralWeylLatticeSpan_GramInvIntV", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "Formalism_LocalToGlobal_ProjectiveLattices_IntAllProofFree", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_SemiAbelianDvrExtensionsIsoCompatible", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IntChartFrTruncExists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAbelianSchemeThick", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsUniformisedChartAfterValuationRingExt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "Development_AbelianVarietyTheory_Definitions_PlaceAdaptation_AdaptStd", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsOpenOfRangeGenericSubset", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodChartExt.exists_good_chart_ext", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.CohomologicalPurity.LeafAWCut.twMul", "child": "Development_EtaleCohomology_TateTwists_EtaleSheafMonoEpiIffSectionsOfSeparation", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.CohomologicalPurity.LeafAWCut.twMul", "child": "Development_EtaleCohomology_EtaleSheaves_LeafTwTensResPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.CohomologicalPurity.LeafAWCut.twMul", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafAWCut", "via": ["solution", "statement"]}
@@ -33770,7 +33770,7 @@
 {"parent": "GlobalTheory.TupleCover.exists_covers_of_char", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_PowClassNumberIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TupleCover.exists_covers_of_char", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDeltaDatLargeCoeff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TupleCover.exists_covers_of_char", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_CharacterAtDetRootCongOneOddEqOneStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TupleCover.exists_covers_of_char", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
+{"parent": "GlobalTheory.TupleCover.exists_covers_of_char", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TupleCover.exists_covers_of_char", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TameHeckeCharTrivialOnFiniteUnitsCongOneStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TupleCover.exists_covers_of_char", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IdelicCharacterPowEqOneFiniteIdelesOfOrderDvdStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TupleCover.exists_covers_of_char", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_MemRangeOfIsAlgebraicRatFun", "via": ["solution", "statement"]}
@@ -37467,12 +37467,12 @@
 {"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LawOfSquaresSelfDualSplitLatticeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLevelPlaceDatumOverNumberFieldStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsFirstOfSecond", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["statement"]}
+{"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAdelicSideOfModelsStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["statement"]}
+{"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
+{"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCoefficientMapExtensionRationalValuesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "Formalism_LocalToGlobal_IndefiniteReal_OneMapT", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "Formalism_LocalRingCardinality_DataTies", "via": ["solution", "statement"]}
@@ -37483,7 +37483,7 @@
 {"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "Formalism_LocalToGlobal_IndefiniteReal_ConcretePkgSpec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsNumberFieldHeckeCharacterSqrtNormValuesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsIndexIdeal", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
+{"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PinnedDataGiven.exists_pins_given", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsHarmonicCoefficientMapAtWeightsStatement", "via": ["solution", "statement"]}
 {"parent": "MinDegST.Driver.check_spec", "child": "MinDegST_DriverProgram", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CoefFilt.left_expand", "child": "Formalism.DivisionValues.FinitelyNonzeroLinear.Fnl.sum", "via": ["solution", "statement"]}

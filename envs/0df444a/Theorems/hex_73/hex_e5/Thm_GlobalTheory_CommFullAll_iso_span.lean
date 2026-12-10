@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e5.Thm_GlobalTheory_CommFullAll_iso_span
 -- name    : GlobalTheory.CommFullAll.iso_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:59:01.738976+00:00
 -- url     : https://prove2.me/theorems/73e5ab3b-6bfd-50ff-b7f8-91e56dcb6108

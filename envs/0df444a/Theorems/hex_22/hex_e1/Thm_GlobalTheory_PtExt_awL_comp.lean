@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e1.Thm_GlobalTheory_PtExt_awL_comp
 -- name    : GlobalTheory.PtExt.awL_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:44:48.327758+00:00
 -- url     : https://prove2.me/theorems/22e12420-ed3d-5cb6-9cb4-3e38c3389967

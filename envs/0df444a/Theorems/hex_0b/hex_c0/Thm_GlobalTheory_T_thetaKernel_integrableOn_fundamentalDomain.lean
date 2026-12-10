@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c0.Thm_GlobalTheory_T_thetaKernel_integrableOn_fundamentalDomain
 -- name    : GlobalTheory.T.thetaKernel_integrableOn_fundamentalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:50:10.057158+00:00
 -- url     : https://prove2.me/theorems/0bc0b3db-5cda-56dd-92f1-0b80930711b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9e.Thm_Formalism_L2_Ker_Cd_host_selfDual
 -- name    : Formalism.L2.Ker.Cd.host_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:50:44.343184+00:00
 -- url     : https://prove2.me/theorems/109e1220-763c-5051-bf81-5aa0e486319e

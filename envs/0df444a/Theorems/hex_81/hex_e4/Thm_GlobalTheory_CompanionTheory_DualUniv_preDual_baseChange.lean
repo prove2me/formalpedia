@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_e4.Thm_GlobalTheory_CompanionTheory_DualUniv_preDual_baseChange
 -- name    : GlobalTheory.CompanionTheory.DualUniv.preDual_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:40:48.540484+00:00
 -- url     : https://prove2.me/theorems/81e47a3e-ec59-59eb-8ae9-bc77f9d96782

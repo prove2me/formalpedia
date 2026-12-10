@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_68.Thm_GlobalTheory_AffGlue_glue
 -- name    : GlobalTheory.AffGlue.glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:32:25.588722+00:00
 -- url     : https://prove2.me/theorems/6b6856d5-1d3a-59a8-b5e4-2ca33b6ea5ca

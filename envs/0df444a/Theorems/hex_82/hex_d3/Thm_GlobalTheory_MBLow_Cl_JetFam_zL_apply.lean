@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_d3.Thm_GlobalTheory_MBLow_Cl_JetFam_zL_apply
 -- name    : GlobalTheory.MBLow.Cl.JetFam.zL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:14:18.787323+00:00
 -- url     : https://prove2.me/theorems/82d3a7e1-3756-5997-900f-f3ac693f1ab7

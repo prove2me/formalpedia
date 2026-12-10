@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_53.Thm_GlobalTheory_Core_Rk_Exh_LocalConst_wcoef_mul_fix
 -- name    : GlobalTheory.Core.Rk.Exh.LocalConst.wcoef_mul_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:04:39.615715+00:00
 -- url     : https://prove2.me/theorems/c553e386-f5dd-5c93-810f-5379ef28322f

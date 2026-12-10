@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b0.Thm_GlobalTheory_CompanionTheory_IwaAd_integral_mul_right
 -- name    : GlobalTheory.CompanionTheory.IwaAd.integral_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:43:15.455933+00:00
 -- url     : https://prove2.me/theorems/b3b06e7a-d99f-526d-85e7-8eb46a474e2b

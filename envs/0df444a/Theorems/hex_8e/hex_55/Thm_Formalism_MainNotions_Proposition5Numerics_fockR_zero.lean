@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_55.Thm_Formalism_MainNotions_Proposition5Numerics_fockR_zero
 -- name    : Formalism.MainNotions.Proposition5Numerics.fockR_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:45:26.217181+00:00
 -- url     : https://prove2.me/theorems/8e55f0a6-c6db-57c1-a4f1-4b2e796b9a72

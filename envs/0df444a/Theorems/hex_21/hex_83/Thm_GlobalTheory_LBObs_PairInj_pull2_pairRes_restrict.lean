@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_83.Thm_GlobalTheory_LBObs_PairInj_pull2_pairRes_restrict
 -- name    : GlobalTheory.LBObs.PairInj.pull2_pairRes_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:20:46.929027+00:00
 -- url     : https://prove2.me/theorems/2183e889-48dd-5167-98a9-aa2d943e17e0

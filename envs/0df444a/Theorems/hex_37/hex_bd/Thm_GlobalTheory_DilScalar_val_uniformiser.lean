@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_bd.Thm_GlobalTheory_DilScalar_val_uniformiser
 -- name    : GlobalTheory.DilScalar.val_uniformiser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:12:40.812713+00:00
 -- url     : https://prove2.me/theorems/37bdd5da-0492-57f9-9302-ab9638adeba6

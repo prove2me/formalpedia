@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_2b.Thm_GlobalTheory_PtCover_exists_faithfullyFlat_pow_eq
 -- name    : GlobalTheory.PtCover.exists_faithfullyFlat_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:41:19.605704+00:00
 -- url     : https://prove2.me/theorems/c42b4de9-b4a3-563a-8bef-1817f485e5ef

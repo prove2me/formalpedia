@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_3b.Thm_GlobalTheory_HSApp_cnorm_smul
 -- name    : GlobalTheory.HSApp.cnorm_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:47:01.434299+00:00
 -- url     : https://prove2.me/theorems/bd3bca0a-d8aa-543b-821c-64d862261b5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_be.Thm_Formalism_MainNotions_Proposition5Numerics_numStep_of
 -- name    : Formalism.MainNotions.Proposition5Numerics.numStep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:02:05.812885+00:00
 -- url     : https://prove2.me/theorems/f4befda6-f0e6-5283-b847-00a7dfebf518

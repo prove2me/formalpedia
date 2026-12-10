@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d2.Thm_MainStatements_WeightKernel_PArchZero_abstract_zero
 -- name    : MainStatements.WeightKernel.PArchZero.abstract_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:16:20.57337+00:00
 -- url     : https://prove2.me/theorems/83d27372-f928-53e5-9397-99fd1dcf0302

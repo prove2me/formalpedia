@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_37.Thm_GlobalTheory_PDForm_filSpan_sgn_mem
 -- name    : GlobalTheory.PDForm.filSpan_sgn_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:49:16.717291+00:00
 -- url     : https://prove2.me/theorems/7e37d2b7-86fa-5c07-8dd4-5fdebe7687ac

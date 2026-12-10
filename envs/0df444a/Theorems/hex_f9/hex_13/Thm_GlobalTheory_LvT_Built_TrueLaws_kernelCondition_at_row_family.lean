@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_13.Thm_GlobalTheory_LvT_Built_TrueLaws_kernelCondition_at_row_family
 -- name    : GlobalTheory.LvT.Built.TrueLaws.kernelCondition_at_row_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:48:20.720679+00:00
 -- url     : https://prove2.me/theorems/f9138201-3289-50f6-b594-5ea6e0776bd5

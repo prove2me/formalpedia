@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_99.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_locBasis_gamma
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.locBasis_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:40:19.948284+00:00
 -- url     : https://prove2.me/theorems/62998170-159b-5756-b769-15c1de0a160c

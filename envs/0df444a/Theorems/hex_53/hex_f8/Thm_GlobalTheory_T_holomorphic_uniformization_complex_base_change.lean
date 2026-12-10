@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_f8.Thm_GlobalTheory_T_holomorphic_uniformization_complex_base_change
 -- name    : GlobalTheory.T.holomorphic_uniformization_complex_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:09:03.037895+00:00
 -- url     : https://prove2.me/theorems/53f85d83-83ee-5f87-890d-c33072690315

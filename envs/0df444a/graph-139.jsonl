@@ -66734,10 +66734,10 @@
 {"parent": "UpperTheory.Prune.card_jumps", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CompletionDegrees_IsEquivAdicAbvNormAbv", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Prune.card_jumps", "child": "Development_AutomorphicArithmetic_BlochKatoExtensions_CardJumps", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Prune.card_jumps", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CompletionDegrees_NormLeOneOfInteger", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FinalJoin.CondTest.exists_deltaOK", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["statement"]}
+{"parent": "GlobalTheory.FinalJoin.CondTest.exists_deltaOK", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinalJoin.CondTest.exists_deltaOK", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_IntegralOfMemIntAE", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinalJoin.CondTest.exists_deltaOK", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HermitianCodeWordStagesRingOfIntegersFull", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FinalJoin.CondTest.exists_deltaOK", "child": "GlobalTheory.FrameBiextId.hA", "via": ["statement"]}
+{"parent": "GlobalTheory.FinalJoin.CondTest.exists_deltaOK", "child": "GlobalTheory.FrameBiextId.hA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinalJoin.CondTest.exists_deltaOK", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_AdelicCompletionFractionalIdealProperties", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinalJoin.CondTest.exists_deltaOK", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HermitianCodeWordStagesHasRootOfUnity", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinalJoin.CondTest.exists_deltaOK", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsCoeffCurveOver", "via": ["solution", "statement"]}

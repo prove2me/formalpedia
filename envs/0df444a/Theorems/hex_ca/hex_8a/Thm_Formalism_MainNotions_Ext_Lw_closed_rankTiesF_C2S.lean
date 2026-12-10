@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_8a.Thm_Formalism_MainNotions_Ext_Lw_closed_rankTiesF_C2S
 -- name    : Formalism.MainNotions.Ext.Lw.closed_rankTiesF_C2S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:42:15.481843+00:00
 -- url     : https://prove2.me/theorems/ca8a16bc-99c9-59f0-ad13-87bdd3886130

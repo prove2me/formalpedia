@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_8e.Thm_GlobalTheory_T_thetaLift_carrying_of_base_tuple_rows
 -- name    : GlobalTheory.T.thetaLift_carrying_of_base_tuple_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:46:10.555486+00:00
 -- url     : https://prove2.me/theorems/ea8e7393-00a6-5e67-a467-99aaddb29a47

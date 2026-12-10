@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_80.Thm_GlobalTheory_T_eq_zero_of_liftBaseChange_derivations_eq_zero
 -- name    : GlobalTheory.T.eq_zero_of_liftBaseChange_derivations_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:21:07.425717+00:00
 -- url     : https://prove2.me/theorems/bd80aace-8c39-536f-8507-a08eea0d3951

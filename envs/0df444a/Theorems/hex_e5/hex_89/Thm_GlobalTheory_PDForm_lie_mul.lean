@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_89.Thm_GlobalTheory_PDForm_lie_mul
 -- name    : GlobalTheory.PDForm.lie_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:13:02.31623+00:00
 -- url     : https://prove2.me/theorems/e58998bf-43f8-5b94-85dc-ec4723feb15e

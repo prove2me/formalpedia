@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_50.Thm_GlobalTheory_ValSchur_tr_inv_tr
 -- name    : GlobalTheory.ValSchur.tr_inv_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:22:07.119494+00:00
 -- url     : https://prove2.me/theorems/93501f5c-27fb-5ff0-8e1e-591065b000eb

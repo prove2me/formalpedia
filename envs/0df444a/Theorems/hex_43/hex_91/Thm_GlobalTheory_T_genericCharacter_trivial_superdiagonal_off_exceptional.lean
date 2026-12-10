@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_91.Thm_GlobalTheory_T_genericCharacter_trivial_superdiagonal_off_exceptional
 -- name    : GlobalTheory.T.genericCharacter_trivial_superdiagonal_off_exceptional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:47:03.680609+00:00
 -- url     : https://prove2.me/theorems/43918372-9a81-580c-a8b8-1e1d07d98abf

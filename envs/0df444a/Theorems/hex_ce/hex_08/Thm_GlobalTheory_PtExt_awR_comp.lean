@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_08.Thm_GlobalTheory_PtExt_awR_comp
 -- name    : GlobalTheory.PtExt.awR_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:37:33.79222+00:00
 -- url     : https://prove2.me/theorems/ce08c745-4579-576e-a78e-8d71d1dfd611

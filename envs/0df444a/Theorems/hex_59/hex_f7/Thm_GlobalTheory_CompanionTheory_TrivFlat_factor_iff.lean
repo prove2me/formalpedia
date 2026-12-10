@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f7.Thm_GlobalTheory_CompanionTheory_TrivFlat_factor_iff
 -- name    : GlobalTheory.CompanionTheory.TrivFlat.factor_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:00:40.751467+00:00
 -- url     : https://prove2.me/theorems/59f72cdd-9999-54cc-8a07-129a19bdbe99

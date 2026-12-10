@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_15.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_fourier_transform_equivariant
 -- name    : PositivityTheory.RgUd.T.Nil.Four.Phi2.fourier_transform_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:24:03.543708+00:00
 -- url     : https://prove2.me/theorems/9515d05c-507d-5609-b578-9814176b41db

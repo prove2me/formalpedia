@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_3a.Thm_GlobalTheory_T_heckeQuotient_integral_framed_point_complete_field
 -- name    : GlobalTheory.T.heckeQuotient_integral_framed_point_complete_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:12:13.631816+00:00
 -- url     : https://prove2.me/theorems/1a3aed13-edf9-5999-b100-36f39406755c

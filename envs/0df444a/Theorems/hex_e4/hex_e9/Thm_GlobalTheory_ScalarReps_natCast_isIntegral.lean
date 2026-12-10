@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e9.Thm_GlobalTheory_ScalarReps_natCast_isIntegral
 -- name    : GlobalTheory.ScalarReps.natCast_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:06:51.323026+00:00
 -- url     : https://prove2.me/theorems/e4e94669-8b43-5828-b4ee-55fce25e19d8

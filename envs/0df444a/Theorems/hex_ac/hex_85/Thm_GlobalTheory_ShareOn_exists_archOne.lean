@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_85.Thm_GlobalTheory_ShareOn_exists_archOne
 -- name    : GlobalTheory.ShareOn.exists_archOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:06:13.50741+00:00
 -- url     : https://prove2.me/theorems/ac85c1bd-b95d-546f-ae53-8e1b1096332c

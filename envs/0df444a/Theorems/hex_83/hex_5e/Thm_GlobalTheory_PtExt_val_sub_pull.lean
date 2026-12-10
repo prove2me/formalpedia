@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_5e.Thm_GlobalTheory_PtExt_val_sub_pull
 -- name    : GlobalTheory.PtExt.val_sub_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:10:59.620701+00:00
 -- url     : https://prove2.me/theorems/835e99f9-e5d0-58fa-9f83-b728e7ad1cf4

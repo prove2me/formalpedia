@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_81.Thm_GlobalTheory_SubClosure_normal_sp_of_openImmersion
 -- name    : GlobalTheory.SubClosure.normal_sp_of_openImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:22:48.338985+00:00
 -- url     : https://prove2.me/theorems/5381ea0c-d6c5-5a7e-81a2-8ec3104c3d35

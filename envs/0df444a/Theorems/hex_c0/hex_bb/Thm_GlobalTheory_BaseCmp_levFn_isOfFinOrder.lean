@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_bb.Thm_GlobalTheory_BaseCmp_levFn_isOfFinOrder
 -- name    : GlobalTheory.BaseCmp.levFn_isOfFinOrder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:53:43.650141+00:00
 -- url     : https://prove2.me/theorems/c0bb2999-3c9a-5502-993b-1a154daed318

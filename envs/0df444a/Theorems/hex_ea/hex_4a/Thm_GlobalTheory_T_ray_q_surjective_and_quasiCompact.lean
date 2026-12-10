@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_4a.Thm_GlobalTheory_T_ray_q_surjective_and_quasiCompact
 -- name    : GlobalTheory.T.ray_q_surjective_and_quasiCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:24:53.275601+00:00
 -- url     : https://prove2.me/theorems/ea4a5491-4f0d-50ed-b3bb-df3bc1db8a6c

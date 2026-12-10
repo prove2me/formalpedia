@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d4.Thm_GlobalTheory_T_isJointlySmoothBiTheta_weilRep_first_variable
 -- name    : GlobalTheory.T.isJointlySmoothBiTheta_weilRep_first_variable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:53:10.624682+00:00
 -- url     : https://prove2.me/theorems/6fd44032-e7e3-59d8-992f-1093c8d557a7

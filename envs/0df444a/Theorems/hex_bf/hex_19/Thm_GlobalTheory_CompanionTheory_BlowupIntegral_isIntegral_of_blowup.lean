@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_19.Thm_GlobalTheory_CompanionTheory_BlowupIntegral_isIntegral_of_blowup
 -- name    : GlobalTheory.CompanionTheory.BlowupIntegral.isIntegral_of_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:48:20.397177+00:00
 -- url     : https://prove2.me/theorems/bf196d29-cc18-5139-bfc4-53c827e8b427

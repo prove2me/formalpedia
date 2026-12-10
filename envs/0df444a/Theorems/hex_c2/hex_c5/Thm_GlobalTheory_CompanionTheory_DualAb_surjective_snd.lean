@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c5.Thm_GlobalTheory_CompanionTheory_DualAb_surjective_snd
 -- name    : GlobalTheory.CompanionTheory.DualAb.surjective_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:05:14.07264+00:00
 -- url     : https://prove2.me/theorems/c2c53d42-6510-5a94-8fb3-12f78dda49bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7f.Thm_GlobalTheory_FinPl_HandInvPf_om_mul
 -- name    : GlobalTheory.FinPl.HandInvPf.om_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:40:53.130599+00:00
 -- url     : https://prove2.me/theorems/1a7fd7d4-9dd3-52d3-bd63-37fa3da92fa6

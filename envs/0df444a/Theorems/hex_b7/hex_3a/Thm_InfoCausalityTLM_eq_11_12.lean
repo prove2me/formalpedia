@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_3a.Thm_InfoCausalityTLM_eq_11_12
 -- name    : InfoCausalityTLM.eq_11_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:15:05.095395+00:00
 -- url     : https://prove2.me/theorems/b73ace7b-6ff0-5c3f-af41-6823b0b746f1

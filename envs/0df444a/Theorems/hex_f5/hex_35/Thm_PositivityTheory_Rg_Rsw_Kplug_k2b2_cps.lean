@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_35.Thm_PositivityTheory_Rg_Rsw_Kplug_k2b2_cps
 -- name    : PositivityTheory.Rg.Rsw.Kplug.k2b2_cps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:14:25.01125+00:00
 -- url     : https://prove2.me/theorems/f535bbdd-0fa4-55c3-91f9-a085f837d233

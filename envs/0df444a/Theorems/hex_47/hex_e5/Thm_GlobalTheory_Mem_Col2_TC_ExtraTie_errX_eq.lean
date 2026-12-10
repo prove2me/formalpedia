@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e5.Thm_GlobalTheory_Mem_Col2_TC_ExtraTie_errX_eq
 -- name    : GlobalTheory.Mem.Col2.TC.ExtraTie.errX_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:15:58.299171+00:00
 -- url     : https://prove2.me/theorems/47e51766-6071-5428-a42b-cac8f270db92

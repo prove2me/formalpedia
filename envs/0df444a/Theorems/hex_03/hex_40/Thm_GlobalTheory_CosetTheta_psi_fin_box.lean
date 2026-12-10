@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_40.Thm_GlobalTheory_CosetTheta_psi_fin_box
 -- name    : GlobalTheory.CosetTheta.psi_fin_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:44:14.83388+00:00
 -- url     : https://prove2.me/theorems/0340ff8c-4e18-5485-97f8-fd576f568833

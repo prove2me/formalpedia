@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0b.Thm_GlobalTheory_CompanionTheory_Ar_Rec_ReadEx_comb_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.ReadEx.comb_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:11:38.855477+00:00
 -- url     : https://prove2.me/theorems/3b0bebd8-ccf1-521e-9ed3-10de4e3648ab

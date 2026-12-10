@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_98.Thm_P2M_GlobalTheory_CtrFil___mem_filDR_5ff4e3970a58
 -- name    : P2M_GlobalTheory_CtrFil___mem_filDR_5ff4e3970a58
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:26:04.348566+00:00
 -- url     : https://prove2.me/theorems/1c9863c2-d1e9-5770-89b6-5f925740cea2

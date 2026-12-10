@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7c.Thm_GlobalTheory_T_finite_faithfullyFlat_algebra_over_affine_open
 -- name    : GlobalTheory.T.finite_faithfullyFlat_algebra_over_affine_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:23:14.94212+00:00
 -- url     : https://prove2.me/theorems/c37cd1c4-a452-5c61-8f73-b31ac6016e40

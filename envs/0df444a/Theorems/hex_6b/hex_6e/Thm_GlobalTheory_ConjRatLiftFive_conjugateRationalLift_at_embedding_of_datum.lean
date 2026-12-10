@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_6e.Thm_GlobalTheory_ConjRatLiftFive_conjugateRationalLift_at_embedding_of_datum
 -- name    : GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_embedding_of_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:46:23.328543+00:00
 -- url     : https://prove2.me/theorems/6b6e8cb3-77eb-5413-8763-4a0b9ab19e73

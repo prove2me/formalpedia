@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c5.Thm_GlobalTheory_ArcBuild_exists_tateIsoQ_of_torsionIso
 -- name    : GlobalTheory.ArcBuild.exists_tateIsoQ_of_torsionIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:30:01.843278+00:00
 -- url     : https://prove2.me/theorems/c6c53ee3-9942-5d9a-b359-38dc6bb750c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_5f.Thm_GlobalTheory_PreStabU_geomURat_eq_geomU
 -- name    : GlobalTheory.PreStabU.geomURat_eq_geomU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:22:08.847086+00:00
 -- url     : https://prove2.me/theorems/3e5ffbd4-87bd-53bd-ba61-c68091d23d28

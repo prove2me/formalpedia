@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c0.Thm_GlobalTheory_Obs_nonempty_sys_of_isFun
 -- name    : GlobalTheory.Obs.nonempty_sys_of_isFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:53:33.517696+00:00
 -- url     : https://prove2.me/theorems/67c05f24-5a95-56c6-9586-e9eb139ef1e2

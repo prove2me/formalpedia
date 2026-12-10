@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_40.Thm_GlobalTheory_Mem_Col2_TC_TwModel_Q_star_nonempty
 -- name    : GlobalTheory.Mem.Col2.TC.TwModel.Q_star_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:36:13.208725+00:00
 -- url     : https://prove2.me/theorems/a240fd41-20fe-5085-afad-91fbd485e07d

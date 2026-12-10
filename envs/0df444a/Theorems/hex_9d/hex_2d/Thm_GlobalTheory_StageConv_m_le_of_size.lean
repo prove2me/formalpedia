@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2d.Thm_GlobalTheory_StageConv_m_le_of_size
 -- name    : GlobalTheory.StageConv.m_le_of_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:41:42.339488+00:00
 -- url     : https://prove2.me/theorems/9d2df8e8-d156-581f-8313-011a8c16aec9

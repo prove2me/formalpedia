@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a5.Thm_GlobalTheory_SquareDict_AlgSmall_prL_cart
 -- name    : GlobalTheory.SquareDict.AlgSmall.prL_cart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:23:39.872456+00:00
 -- url     : https://prove2.me/theorems/1da559aa-2812-5663-a009-f8c5f8e6799e

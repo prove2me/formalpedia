@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_87.Thm_GlobalTheory_T_split_basis_witt_model_local
 -- name    : GlobalTheory.T.split_basis_witt_model_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:47:24.865027+00:00
 -- url     : https://prove2.me/theorems/bc876628-7c95-59df-8464-c7484a7f2f94

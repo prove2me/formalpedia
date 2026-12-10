@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_aa.Thm_P2M_FubiniStudyChowHeightFormula__Adr_acyc_NT_bd775e2075d0
 -- name    : P2M_FubiniStudyChowHeightFormula__Adr_acyc_NT_bd775e2075d0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:19:14.672964+00:00
 -- url     : https://prove2.me/theorems/59aa4a12-850b-5164-b4fe-a29a0348526e

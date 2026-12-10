@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_48.Thm_GlobalTheory_PolFan_IsStrict_reindex
 -- name    : GlobalTheory.PolFan.IsStrict.reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:49:33.372161+00:00
 -- url     : https://prove2.me/theorems/d34887a1-37ea-5726-8c37-7cbed5482765

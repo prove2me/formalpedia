@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e0.Thm_GlobalTheory_T_exists_lift_shearMap_squareZero_abelianSchemes
 -- name    : GlobalTheory.T.exists_lift_shearMap_squareZero_abelianSchemes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T04:54:04.628912+00:00
 -- url     : https://prove2.me/theorems/74e0ee30-1634-5796-bf6d-d1b1a028b7c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e6.Thm_Formalism_MainNotions_ColumnSystems_Pf_room_of_std
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.room_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:38:56.249714+00:00
 -- url     : https://prove2.me/theorems/6de63c2b-17a2-5717-8f84-d680306e036e

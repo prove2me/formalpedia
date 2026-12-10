@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_5c.Thm_GlobalTheory_ExpTie_atPts_h_lt_g
 -- name    : GlobalTheory.ExpTie.atPts_h_lt_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:09:23.273957+00:00
 -- url     : https://prove2.me/theorems/fd5c3694-1f9a-570d-843e-bb8e39f0f54b

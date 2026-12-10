@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ac.Thm_GlobalTheory_Unf_FB_fl_base_eq_tFlat
 -- name    : GlobalTheory.Unf.FB.fl_base_eq_tFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:35:35.827081+00:00
 -- url     : https://prove2.me/theorems/e4ac2a1e-4c69-5b43-9814-badb01f77325

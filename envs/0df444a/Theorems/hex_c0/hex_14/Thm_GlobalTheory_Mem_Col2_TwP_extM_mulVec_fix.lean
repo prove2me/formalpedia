@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_14.Thm_GlobalTheory_Mem_Col2_TwP_extM_mulVec_fix
 -- name    : GlobalTheory.Mem.Col2.TwP.extM_mulVec_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:36:13.687433+00:00
 -- url     : https://prove2.me/theorems/c01469ca-6248-5bea-843f-b555e2b76bda

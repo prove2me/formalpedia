@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_cf.Thm_GlobalTheory_CocycleCoboundaryNumerator_map_inverse_of_isUnit
 -- name    : GlobalTheory.CocycleCoboundaryNumerator.map_inverse_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:05:57.172838+00:00
 -- url     : https://prove2.me/theorems/60cfe56c-88d6-52b5-aef4-3fd83e9b5dbd

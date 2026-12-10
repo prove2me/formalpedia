@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_5a.Thm_GlobalTheory_FlatCont_flatAt_om_continuous
 -- name    : GlobalTheory.FlatCont.flatAt_om_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:51:07.559997+00:00
 -- url     : https://prove2.me/theorems/665a9405-abe1-5e11-b2f4-575089971278

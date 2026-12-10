@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_4f.Thm_P2M_GlobalTheory_PicGlue_bijective_appLE___7ead000ce406
 -- name    : P2M_GlobalTheory_PicGlue_bijective_appLE___7ead000ce406
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:20:51.641659+00:00
 -- url     : https://prove2.me/theorems/294f771d-a94c-5d2b-840c-e4dc2f97daa5

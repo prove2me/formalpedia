@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_13.Thm_GlobalTheory_Pinch_unit_lift_near_fibre
 -- name    : GlobalTheory.Pinch.unit_lift_near_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:22:07.312631+00:00
 -- url     : https://prove2.me/theorems/7a1359f3-8845-5782-9de5-5190ba4b2da1

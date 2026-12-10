@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_50.Thm_GlobalTheory_KFixedVanish_kInf_mul
 -- name    : GlobalTheory.KFixedVanish.kInf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:34:39.996689+00:00
 -- url     : https://prove2.me/theorems/675044a0-fa12-527a-ad69-8cefe7467273

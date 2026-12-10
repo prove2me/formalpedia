@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_67.Thm_UnitalMIP_tensorPow_isDensityMatrix
 -- name    : UnitalMIP.tensorPow_isDensityMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T09:35:09.816479+00:00
 -- url     : https://prove2.me/theorems/3d6713bc-57f9-5a85-9d63-9c8a0134ae81

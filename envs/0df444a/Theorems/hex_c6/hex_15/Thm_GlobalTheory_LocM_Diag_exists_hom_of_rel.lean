@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_15.Thm_GlobalTheory_LocM_Diag_exists_hom_of_rel
 -- name    : GlobalTheory.LocM.Diag.exists_hom_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:46:05.287613+00:00
 -- url     : https://prove2.me/theorems/c615cf76-0f01-5305-a60b-2a79befad781

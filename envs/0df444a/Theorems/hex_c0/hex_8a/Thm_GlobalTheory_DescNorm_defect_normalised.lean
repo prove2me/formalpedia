@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_8a.Thm_GlobalTheory_DescNorm_defect_normalised
 -- name    : GlobalTheory.DescNorm.defect_normalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:35:58.773515+00:00
 -- url     : https://prove2.me/theorems/c08af092-cfdf-53e3-92a2-69585c9dcbe3

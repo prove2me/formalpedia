@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ba.Thm_GlobalTheory_KSFull_kodaira_spencer_full
 -- name    : GlobalTheory.KSFull.kodaira_spencer_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:52:35.450184+00:00
 -- url     : https://prove2.me/theorems/41bac5d2-a06b-563b-9e18-db2e8eea29db

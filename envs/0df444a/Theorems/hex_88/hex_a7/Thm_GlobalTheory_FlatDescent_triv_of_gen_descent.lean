@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a7.Thm_GlobalTheory_FlatDescent_triv_of_gen_descent
 -- name    : GlobalTheory.FlatDescent.triv_of_gen_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:12:46.292739+00:00
 -- url     : https://prove2.me/theorems/88a7003b-d234-5d52-ac36-8cb8ba96ae25

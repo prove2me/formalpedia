@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_8c.Thm_Formalism_L2_Col_mhs_cosets_finite
 -- name    : Formalism.L2.Col.mhs_cosets_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:59:21.701112+00:00
 -- url     : https://prove2.me/theorems/e58c4c41-78e6-5934-b270-c20227746cbc

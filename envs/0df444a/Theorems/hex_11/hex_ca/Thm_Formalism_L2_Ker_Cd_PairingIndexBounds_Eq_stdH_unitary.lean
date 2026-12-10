@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ca.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_stdH_unitary
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.stdH_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:37:33.591957+00:00
 -- url     : https://prove2.me/theorems/11caf3de-d818-505b-b93d-244349ad8cb8

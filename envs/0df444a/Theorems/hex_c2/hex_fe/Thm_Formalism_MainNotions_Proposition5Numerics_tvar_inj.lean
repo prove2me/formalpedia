@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_fe.Thm_Formalism_MainNotions_Proposition5Numerics_tvar_inj
 -- name    : Formalism.MainNotions.Proposition5Numerics.tvar_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:40:41.812409+00:00
 -- url     : https://prove2.me/theorems/c2fe2171-0503-58c7-9ef6-11d23024fc24

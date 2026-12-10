@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ef.Thm_GlobalTheory_BigOn_RecTies_coverField
 -- name    : GlobalTheory.BigOn.RecTies.coverField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:41:58.10236+00:00
 -- url     : https://prove2.me/theorems/74ef37d2-37de-508d-9597-2c5344c0cb8f

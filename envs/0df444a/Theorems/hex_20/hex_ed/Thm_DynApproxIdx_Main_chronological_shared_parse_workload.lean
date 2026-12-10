@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ed.Thm_DynApproxIdx_Main_chronological_shared_parse_workload
 -- name    : DynApproxIdx.Main.chronological_shared_parse_workload
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T10:34:03.239496+00:00
 -- url     : https://prove2.me/theorems/20ed7b2b-3308-56fc-881b-73b656740a94

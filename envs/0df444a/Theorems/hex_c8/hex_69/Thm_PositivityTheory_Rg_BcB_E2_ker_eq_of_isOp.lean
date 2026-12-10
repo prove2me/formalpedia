@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_69.Thm_PositivityTheory_Rg_BcB_E2_ker_eq_of_isOp
 -- name    : PositivityTheory.Rg.BcB.E2.ker_eq_of_isOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:42:41.756461+00:00
 -- url     : https://prove2.me/theorems/c869a288-96f5-51fa-a2ca-bd3faf333623

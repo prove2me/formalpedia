@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_37.Thm_GlobalTheory_LiftSys_exists_twist
 -- name    : GlobalTheory.LiftSys.exists_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:16:38.055709+00:00
 -- url     : https://prove2.me/theorems/d7379b4d-94e6-5fdd-856d-5f1c0cb3c7bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a1.Thm_GlobalTheory_T_degenerationValues_transport_fieldIso
 -- name    : GlobalTheory.T.degenerationValues_transport_fieldIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:15:11.239771+00:00
 -- url     : https://prove2.me/theorems/afa14cc6-7a2e-5080-b451-5ca03b9fae68

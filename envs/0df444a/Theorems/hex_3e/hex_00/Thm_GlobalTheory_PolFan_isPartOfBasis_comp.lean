@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_00.Thm_GlobalTheory_PolFan_isPartOfBasis_comp
 -- name    : GlobalTheory.PolFan.isPartOfBasis_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:11:32.810618+00:00
 -- url     : https://prove2.me/theorems/3e00d54a-2a5a-59fc-bfac-597ead6959f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_f9.Thm_Formalism_L2_Col_phi_source_change_of_level
 -- name    : Formalism.L2.Col.phi_source_change_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:41:29.646595+00:00
 -- url     : https://prove2.me/theorems/e7f9aea9-d5a2-51b4-ac58-07c4046fd750

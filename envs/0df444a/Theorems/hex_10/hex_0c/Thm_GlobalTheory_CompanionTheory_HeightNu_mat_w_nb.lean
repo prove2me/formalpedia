@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_0c.Thm_GlobalTheory_CompanionTheory_HeightNu_mat_w_nb
 -- name    : GlobalTheory.CompanionTheory.HeightNu.mat_w_nb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:01:47.407785+00:00
 -- url     : https://prove2.me/theorems/100c5472-c845-51b0-ac9c-af3096158667

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_9d.Thm_GlobalTheory_extend_isLocus_of_big_open
 -- name    : GlobalTheory.extend_isLocus_of_big_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:22:40.875873+00:00
 -- url     : https://prove2.me/theorems/a79d7d87-ce1c-5cbf-bc04-2dc0c60a4194

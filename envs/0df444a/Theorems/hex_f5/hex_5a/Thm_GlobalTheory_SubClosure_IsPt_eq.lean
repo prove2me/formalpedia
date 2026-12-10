@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_5a.Thm_GlobalTheory_SubClosure_IsPt_eq
 -- name    : GlobalTheory.SubClosure.IsPt.eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:23:02.228768+00:00
 -- url     : https://prove2.me/theorems/f55a68bc-d890-570b-abe8-cef53a9815d5

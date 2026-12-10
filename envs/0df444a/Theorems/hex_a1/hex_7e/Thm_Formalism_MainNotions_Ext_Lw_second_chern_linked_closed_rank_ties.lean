@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_7e.Thm_Formalism_MainNotions_Ext_Lw_second_chern_linked_closed_rank_ties
 -- name    : Formalism.MainNotions.Ext.Lw.second_chern_linked_closed_rank_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T04:56:19.558681+00:00
 -- url     : https://prove2.me/theorems/a17e1cb6-850c-5ce9-b25c-307cded86d71

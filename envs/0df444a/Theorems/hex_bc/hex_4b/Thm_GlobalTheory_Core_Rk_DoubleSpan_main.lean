@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_4b.Thm_GlobalTheory_Core_Rk_DoubleSpan_main
 -- name    : GlobalTheory.Core.Rk.DoubleSpan.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:47:12.075658+00:00
 -- url     : https://prove2.me/theorems/bc4b3ae5-0276-56a0-a975-439c76ada58c

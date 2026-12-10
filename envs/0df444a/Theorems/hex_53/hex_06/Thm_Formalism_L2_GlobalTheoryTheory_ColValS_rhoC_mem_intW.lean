@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_06.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_rhoC_mem_intW
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.rhoC_mem_intW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:36:22.711079+00:00
 -- url     : https://prove2.me/theorems/53060767-5dfd-5dc4-bd51-87bec2857f79

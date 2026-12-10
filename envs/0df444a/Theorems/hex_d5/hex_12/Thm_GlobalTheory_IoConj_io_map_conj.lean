@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_12.Thm_GlobalTheory_IoConj_io_map_conj
 -- name    : GlobalTheory.IoConj.io_map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:42:29.865659+00:00
 -- url     : https://prove2.me/theorems/d512e16d-ca74-5282-bea3-1fd14995db41

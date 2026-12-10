@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_23.Thm_GlobalTheory_ArcBaseFactor_exists_fraction
 -- name    : GlobalTheory.ArcBaseFactor.exists_fraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:44:46.549304+00:00
 -- url     : https://prove2.me/theorems/c523fae8-a7ba-558d-8772-8c5308a6d426

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_98.Thm_GlobalTheory_DualCon_ZarGlue_fam_pull
 -- name    : GlobalTheory.DualCon.ZarGlue.fam_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:21:44.712941+00:00
 -- url     : https://prove2.me/theorems/3c981a9a-9b7f-5600-8cd1-74593b87b968

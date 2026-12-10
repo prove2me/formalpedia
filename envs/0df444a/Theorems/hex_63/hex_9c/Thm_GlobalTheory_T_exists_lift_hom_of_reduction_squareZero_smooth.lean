@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9c.Thm_GlobalTheory_T_exists_lift_hom_of_reduction_squareZero_smooth
 -- name    : GlobalTheory.T.exists_lift_hom_of_reduction_squareZero_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:25:41.969615+00:00
 -- url     : https://prove2.me/theorems/639c4cb9-be5f-5719-a35e-758e83d656db

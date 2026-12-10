@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GuhaEPnI.MinOutput.minimum_output_entropy_conjectures
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Max Petersen
 -- created : 2026-12-10T02:41:37.31288+00:00
 -- url     : https://prove2.me/submissions/3a36c741-9fad-464b-862e-5ce79f75d6ba
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 /- Copyright (c) 2026 Max Petersen (@mvp593). Released under Apache 2.0 license. -/
 import Mathlib

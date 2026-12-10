@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_d1.Thm_GlobalTheory_VanStalk_stalkId_comap
 -- name    : GlobalTheory.VanStalk.stalkId_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:49:49.807551+00:00
 -- url     : https://prove2.me/theorems/75d19ea5-baa8-533f-b1d3-f8ed5fd902bf

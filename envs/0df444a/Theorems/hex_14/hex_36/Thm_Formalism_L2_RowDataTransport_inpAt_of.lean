@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_36.Thm_Formalism_L2_RowDataTransport_inpAt_of
 -- name    : Formalism.L2.RowDataTransport.inpAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:37:02.151695+00:00
 -- url     : https://prove2.me/theorems/1436fd5d-981b-5ff5-bfde-2077fec62cc3

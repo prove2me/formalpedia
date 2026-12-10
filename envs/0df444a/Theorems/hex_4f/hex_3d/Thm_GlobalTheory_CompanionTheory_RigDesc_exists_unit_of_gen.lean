@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_3d.Thm_GlobalTheory_CompanionTheory_RigDesc_exists_unit_of_gen
 -- name    : GlobalTheory.CompanionTheory.RigDesc.exists_unit_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:01:53.322402+00:00
 -- url     : https://prove2.me/theorems/4f3d0637-2505-5628-ac39-d51c9fde6550

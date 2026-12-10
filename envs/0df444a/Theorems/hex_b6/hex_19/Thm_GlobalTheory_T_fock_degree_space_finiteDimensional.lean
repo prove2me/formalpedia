@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_19.Thm_GlobalTheory_T_fock_degree_space_finiteDimensional
 -- name    : GlobalTheory.T.fock_degree_space_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:13:02.031639+00:00
 -- url     : https://prove2.me/theorems/b619a73c-f3f2-5f6c-a016-657954092b9f

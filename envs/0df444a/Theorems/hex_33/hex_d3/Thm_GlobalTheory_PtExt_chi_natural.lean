@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d3.Thm_GlobalTheory_PtExt_chi_natural
 -- name    : GlobalTheory.PtExt.chi_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:38:09.498682+00:00
 -- url     : https://prove2.me/theorems/33d388f3-f774-506e-a5f2-808babb893fc

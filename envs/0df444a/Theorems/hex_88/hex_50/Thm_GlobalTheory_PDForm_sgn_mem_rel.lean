@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_50.Thm_GlobalTheory_PDForm_sgn_mem_rel
 -- name    : GlobalTheory.PDForm.sgn_mem_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:13:58.823676+00:00
 -- url     : https://prove2.me/theorems/88505156-c4b2-58a9-a293-41b753dec75c

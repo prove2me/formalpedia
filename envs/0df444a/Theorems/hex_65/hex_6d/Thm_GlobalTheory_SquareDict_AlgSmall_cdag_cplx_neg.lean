@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6d.Thm_GlobalTheory_SquareDict_AlgSmall_cdag_cplx_neg
 -- name    : GlobalTheory.SquareDict.AlgSmall.cdag_cplx_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:23:43.826759+00:00
 -- url     : https://prove2.me/theorems/656dc51d-79e1-552a-a9a9-2f0488964a08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_3e.Thm_GlobalTheory_ReadingSpan_evAt_mem_span
 -- name    : GlobalTheory.ReadingSpan.evAt_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T08:59:10.702085+00:00
 -- url     : https://prove2.me/theorems/333ebe9c-508b-579d-a8f5-13da4aaa21fd

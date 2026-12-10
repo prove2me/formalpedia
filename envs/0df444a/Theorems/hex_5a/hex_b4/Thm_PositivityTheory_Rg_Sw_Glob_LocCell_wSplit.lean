@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b4.Thm_PositivityTheory_Rg_Sw_Glob_LocCell_wSplit
 -- name    : PositivityTheory.Rg.Sw.Glob.LocCell.wSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:25:14.44007+00:00
 -- url     : https://prove2.me/theorems/5ab44c6d-540f-5942-a156-81b4ff023117

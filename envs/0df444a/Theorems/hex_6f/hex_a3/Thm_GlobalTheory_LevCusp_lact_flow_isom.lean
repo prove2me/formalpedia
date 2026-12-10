@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a3.Thm_GlobalTheory_LevCusp_lact_flow_isom
 -- name    : GlobalTheory.LevCusp.lact_flow_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:52:50.019053+00:00
 -- url     : https://prove2.me/theorems/6fa3e2ae-ba2d-5684-9aad-eb86a9d7b62d

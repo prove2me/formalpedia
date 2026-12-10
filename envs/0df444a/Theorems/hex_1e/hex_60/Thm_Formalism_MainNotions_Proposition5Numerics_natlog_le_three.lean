@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_60.Thm_Formalism_MainNotions_Proposition5Numerics_natlog_le_three
 -- name    : Formalism.MainNotions.Proposition5Numerics.natlog_le_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:28:28.905689+00:00
 -- url     : https://prove2.me/theorems/1e604b9e-bbf4-5147-9d98-5d0980f3eb31

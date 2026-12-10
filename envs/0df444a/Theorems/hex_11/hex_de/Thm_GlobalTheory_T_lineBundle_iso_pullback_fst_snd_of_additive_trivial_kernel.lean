@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_de.Thm_GlobalTheory_T_lineBundle_iso_pullback_fst_snd_of_additive_trivial_kernel
 -- name    : GlobalTheory.T.lineBundle_iso_pullback_fst_snd_of_additive_trivial_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:08:31.863899+00:00
 -- url     : https://prove2.me/theorems/11deb27d-b21e-5c9a-9a4b-2752bdfc2ee5

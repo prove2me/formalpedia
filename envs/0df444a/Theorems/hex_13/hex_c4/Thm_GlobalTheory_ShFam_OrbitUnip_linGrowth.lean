@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c4.Thm_GlobalTheory_ShFam_OrbitUnip_linGrowth
 -- name    : GlobalTheory.ShFam.OrbitUnip.linGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T17:45:35.433394+00:00
 -- url     : https://prove2.me/theorems/13c40bc2-aa85-5cb6-ac34-abf59673a680

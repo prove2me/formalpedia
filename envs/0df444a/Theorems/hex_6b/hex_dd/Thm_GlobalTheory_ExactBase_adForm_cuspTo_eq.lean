@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_dd.Thm_GlobalTheory_ExactBase_adForm_cuspTo_eq
 -- name    : GlobalTheory.ExactBase.adForm_cuspTo_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:11:27.328596+00:00
 -- url     : https://prove2.me/theorems/6bdd2c37-d42f-5b71-9b53-acaddebc6456

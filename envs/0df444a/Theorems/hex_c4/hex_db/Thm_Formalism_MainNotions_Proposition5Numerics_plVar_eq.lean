@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_db.Thm_Formalism_MainNotions_Proposition5Numerics_plVar_eq
 -- name    : Formalism.MainNotions.Proposition5Numerics.plVar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:40:51.491567+00:00
 -- url     : https://prove2.me/theorems/c4db1d8e-867a-51c5-8c2e-cca2ba109ef4

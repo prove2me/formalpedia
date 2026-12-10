@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_78.Thm_GlobalTheory_PlaneComplement_plane_split_complement
 -- name    : GlobalTheory.PlaneComplement.plane_split_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:21:27.467368+00:00
 -- url     : https://prove2.me/theorems/22788386-6a38-534e-9303-7d23255c48fd

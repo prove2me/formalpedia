@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_5e.Thm_GlobalTheory_ExpTie_atPts_mono
 -- name    : GlobalTheory.ExpTie.atPts_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:32:03.748995+00:00
 -- url     : https://prove2.me/theorems/d85efe2c-99dc-56b1-944d-a6985ba5c6cf

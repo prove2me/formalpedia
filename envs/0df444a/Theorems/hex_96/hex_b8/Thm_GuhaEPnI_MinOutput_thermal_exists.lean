@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b8.Thm_GuhaEPnI_MinOutput_thermal_exists
 -- name    : GuhaEPnI.MinOutput.thermal_exists
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:27:52.730265+00:00
 -- url     : https://prove2.me/theorems/96b8ae29-306a-43bb-91d0-3b14fa112b1b

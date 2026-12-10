@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_01.Thm_GlobalTheory_QuotBaseChange_isPullback_spMap_quot
 -- name    : GlobalTheory.QuotBaseChange.isPullback_spMap_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:18:54.789037+00:00
 -- url     : https://prove2.me/theorems/f0014047-d0c3-5eb6-aacc-c036fc1097a3

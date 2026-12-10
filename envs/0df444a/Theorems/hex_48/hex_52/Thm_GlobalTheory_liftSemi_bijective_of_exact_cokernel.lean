@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_52.Thm_GlobalTheory_liftSemi_bijective_of_exact_cokernel
 -- name    : GlobalTheory.liftSemi_bijective_of_exact_cokernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:23:01.990027+00:00
 -- url     : https://prove2.me/theorems/48527af1-21e2-5812-b796-571d1360beaa

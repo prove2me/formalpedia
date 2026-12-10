@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_73.Thm_GlobalTheory_EvalAbs_enorm_val_le
 -- name    : GlobalTheory.EvalAbs.enorm_val_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:31:45.404351+00:00
 -- url     : https://prove2.me/theorems/83730794-098e-565a-ae1a-26af91a891d5

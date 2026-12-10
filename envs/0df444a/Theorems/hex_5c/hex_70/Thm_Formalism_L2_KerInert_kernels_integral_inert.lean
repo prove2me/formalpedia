@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_70.Thm_Formalism_L2_KerInert_kernels_integral_inert
 -- name    : Formalism.L2.KerInert.kernels_integral_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:42:04.576428+00:00
 -- url     : https://prove2.me/theorems/5c70e680-fd87-58a1-bfe0-76763fcf8f12

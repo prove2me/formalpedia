@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_40.Thm_GlobalTheory_CovTop_Model_pull_mul
 -- name    : GlobalTheory.CovTop.Model.pull_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:17:27.579599+00:00
 -- url     : https://prove2.me/theorems/15403e50-62fb-5ea4-94f8-bb835db387f8

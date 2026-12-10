@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_48.Thm_GlobalTheory_HolRead_adel_mem_span
 -- name    : GlobalTheory.HolRead.adel_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:08.948486+00:00
 -- url     : https://prove2.me/theorems/fc48a4ad-8a89-5312-9c1c-8ebfe08db05f

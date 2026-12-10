@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_09.Thm_Formalism_L2_Col_Sc_Fr_tfa_spec
 -- name    : Formalism.L2.Col.Sc.Fr.tfa_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:34:20.554706+00:00
 -- url     : https://prove2.me/theorems/500945c3-fdc5-58c2-b253-2572719be04e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_40.Thm_GlobalTheory_Mem_Col2_TC_KerSK_sharp_heq
 -- name    : GlobalTheory.Mem.Col2.TC.KerSK.sharp_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:33:01.079208+00:00
 -- url     : https://prove2.me/theorems/8f401e6e-d178-51dc-91a5-4cd5f3ab62f3

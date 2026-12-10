@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_95.Thm_GlobalTheory_RealGeo_RowAll_exists_face
 -- name    : GlobalTheory.RealGeo.RowAll.exists_face
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:17:08.688634+00:00
 -- url     : https://prove2.me/theorems/39955064-bdb3-5e60-a366-9b208d93ce94

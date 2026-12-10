@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_22.Thm_GlobalTheory_PinchEnl_zeroPre_jacobian
 -- name    : GlobalTheory.PinchEnl.zeroPre_jacobian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:17:02.672256+00:00
 -- url     : https://prove2.me/theorems/06221ef7-6455-51bb-b9b6-1eec9a6d0cb4

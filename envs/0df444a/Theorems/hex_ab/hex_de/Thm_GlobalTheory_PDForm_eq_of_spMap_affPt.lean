@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_de.Thm_GlobalTheory_PDForm_eq_of_spMap_affPt
 -- name    : GlobalTheory.PDForm.eq_of_spMap_affPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:05:22.301661+00:00
 -- url     : https://prove2.me/theorems/abde7920-dba7-5148-93ce-cf2d6a597305

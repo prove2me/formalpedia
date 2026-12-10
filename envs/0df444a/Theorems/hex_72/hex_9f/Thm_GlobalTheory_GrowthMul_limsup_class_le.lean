@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_9f.Thm_GlobalTheory_GrowthMul_limsup_class_le
 -- name    : GlobalTheory.GrowthMul.limsup_class_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:17:24.091465+00:00
 -- url     : https://prove2.me/theorems/729f65e4-c63f-5529-8703-da300b4f9cbe

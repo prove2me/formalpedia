@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_67.Thm_GlobalTheory_FockDiag_mem_span_eigen
 -- name    : GlobalTheory.FockDiag.mem_span_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:48:42.441492+00:00
 -- url     : https://prove2.me/theorems/c86706bb-40de-5ebd-be9d-2c210456e650

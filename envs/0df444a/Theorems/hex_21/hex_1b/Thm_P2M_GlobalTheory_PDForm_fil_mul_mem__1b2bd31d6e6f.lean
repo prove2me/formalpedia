@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_1b.Thm_P2M_GlobalTheory_PDForm_fil_mul_mem__1b2bd31d6e6f
 -- name    : P2M_GlobalTheory_PDForm_fil_mul_mem__1b2bd31d6e6f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:25:20.307168+00:00
 -- url     : https://prove2.me/theorems/211b5b68-3ff7-549d-a901-a9d11fb381e6

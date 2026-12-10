@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f5.Thm_GlobalTheory_CompanionTheory_Ar_Flat_BdryChart_exists_away
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.BdryChart.exists_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:10:49.220317+00:00
 -- url     : https://prove2.me/theorems/32f596ca-486f-5867-a3e6-0d19621ab348

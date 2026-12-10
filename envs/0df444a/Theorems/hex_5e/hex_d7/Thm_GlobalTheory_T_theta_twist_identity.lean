@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d7.Thm_GlobalTheory_T_theta_twist_identity
 -- name    : GlobalTheory.T.theta_twist_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:48:37.498502+00:00
 -- url     : https://prove2.me/theorems/5ed7c10e-dfa9-546a-995c-f7f2c9129394

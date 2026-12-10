@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_42.Thm_GlobalTheory_MBLow_Cl_JetFam_dual_zero
 -- name    : GlobalTheory.MBLow.Cl.JetFam.dual_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:08:57.129862+00:00
 -- url     : https://prove2.me/theorems/504264b1-5672-55e2-ac6b-e98bfe91c54f

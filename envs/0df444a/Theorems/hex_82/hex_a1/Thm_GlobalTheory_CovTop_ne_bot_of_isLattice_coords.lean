@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a1.Thm_GlobalTheory_CovTop_ne_bot_of_isLattice_coords
 -- name    : GlobalTheory.CovTop.ne_bot_of_isLattice_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:46:21.379677+00:00
 -- url     : https://prove2.me/theorems/82a1873a-96c1-5403-8c08-ea199a6d4a7e

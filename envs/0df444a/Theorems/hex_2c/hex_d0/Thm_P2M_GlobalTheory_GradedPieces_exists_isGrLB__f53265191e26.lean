@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d0.Thm_P2M_GlobalTheory_GradedPieces_exists_isGrLB__f53265191e26
 -- name    : P2M_GlobalTheory_GradedPieces_exists_isGrLB__f53265191e26
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:01:53.862466+00:00
 -- url     : https://prove2.me/theorems/2cd0a4a0-5a0d-5124-bbce-ac35b332fee2

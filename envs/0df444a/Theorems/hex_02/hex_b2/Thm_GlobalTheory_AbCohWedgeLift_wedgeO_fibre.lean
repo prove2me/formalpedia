@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b2.Thm_GlobalTheory_AbCohWedgeLift_wedgeO_fibre
 -- name    : GlobalTheory.AbCohWedgeLift.wedgeO_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:49:33.634584+00:00
 -- url     : https://prove2.me/theorems/02b2054b-4387-5332-a9bb-95da9b7652b5

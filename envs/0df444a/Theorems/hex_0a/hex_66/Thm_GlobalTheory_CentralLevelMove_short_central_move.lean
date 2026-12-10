@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_66.Thm_GlobalTheory_CentralLevelMove_short_central_move
 -- name    : GlobalTheory.CentralLevelMove.short_central_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:01:29.207569+00:00
 -- url     : https://prove2.me/theorems/0a66976b-5cfa-5175-a606-ba9d9ffcc765

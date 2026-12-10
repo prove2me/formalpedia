@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_20.Thm_GlobalTheory_T_commRingCat_isPullback_flat_baseChange_surjective
 -- name    : GlobalTheory.T.commRingCat_isPullback_flat_baseChange_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:23:09.703534+00:00
 -- url     : https://prove2.me/theorems/6c202096-239a-5f0e-bcef-8847b23d65e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_84.Thm_GlobalTheory_DblFinSmooth_fst_eq_one_of_mem_UAt
 -- name    : GlobalTheory.DblFinSmooth.fst_eq_one_of_mem_UAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:32:44.742885+00:00
 -- url     : https://prove2.me/theorems/57848714-ea1b-521a-ae93-1925dccd9c38

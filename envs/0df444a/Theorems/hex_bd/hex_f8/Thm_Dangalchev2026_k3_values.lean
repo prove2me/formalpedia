@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f8.Thm_Dangalchev2026_k3_values
 -- name    : Dangalchev2026.k3_values
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:39:55.817534+00:00
 -- url     : https://prove2.me/theorems/bdf89c22-7477-5c02-adbb-5eef78d9a0cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_72.Thm_GlobalTheory_CompanionTheory_CgMod_exists_anti_units
 -- name    : GlobalTheory.CompanionTheory.CgMod.exists_anti_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:31:41.333672+00:00
 -- url     : https://prove2.me/theorems/8072a4cc-bf09-5379-b4d4-5930ccba3550

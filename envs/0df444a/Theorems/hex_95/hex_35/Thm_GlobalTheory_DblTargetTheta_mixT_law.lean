@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_35.Thm_GlobalTheory_DblTargetTheta_mixT_law
 -- name    : GlobalTheory.DblTargetTheta.mixT_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:08:55.7282+00:00
 -- url     : https://prove2.me/theorems/95357f01-4e91-5440-9983-d80adc9e4910

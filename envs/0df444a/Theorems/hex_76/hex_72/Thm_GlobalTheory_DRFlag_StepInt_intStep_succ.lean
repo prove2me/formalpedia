@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_72.Thm_GlobalTheory_DRFlag_StepInt_intStep_succ
 -- name    : GlobalTheory.DRFlag.StepInt.intStep_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:42:40.214152+00:00
 -- url     : https://prove2.me/theorems/76726d81-be32-529c-8037-86e84e94bb2d

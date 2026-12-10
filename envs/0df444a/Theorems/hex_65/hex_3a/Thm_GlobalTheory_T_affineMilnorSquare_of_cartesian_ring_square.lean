@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3a.Thm_GlobalTheory_T_affineMilnorSquare_of_cartesian_ring_square
 -- name    : GlobalTheory.T.affineMilnorSquare_of_cartesian_ring_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:25:19.472364+00:00
 -- url     : https://prove2.me/theorems/653aba94-d6cf-50c8-aa12-d63319035322

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_5a.Thm_GlobalTheory_T_cubeValue_constPoints_tangent_eq_dualFibreValue
 -- name    : GlobalTheory.T.cubeValue_constPoints_tangent_eq_dualFibreValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:15:50.01545+00:00
 -- url     : https://prove2.me/theorems/4a5a64c7-8608-58fb-96df-780dbaa6388e

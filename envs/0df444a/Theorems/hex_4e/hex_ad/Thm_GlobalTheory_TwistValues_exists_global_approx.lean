@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ad.Thm_GlobalTheory_TwistValues_exists_global_approx
 -- name    : GlobalTheory.TwistValues.exists_global_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:23:33.423411+00:00
 -- url     : https://prove2.me/theorems/4ead8285-26cf-58e7-ba92-b9250a434868

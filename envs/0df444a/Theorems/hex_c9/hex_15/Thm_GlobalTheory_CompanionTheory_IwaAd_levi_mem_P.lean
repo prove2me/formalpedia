@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_15.Thm_GlobalTheory_CompanionTheory_IwaAd_levi_mem_P
 -- name    : GlobalTheory.CompanionTheory.IwaAd.levi_mem_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:26:36.585874+00:00
 -- url     : https://prove2.me/theorems/c9150c04-5965-5fcc-b513-b67a9da0459b

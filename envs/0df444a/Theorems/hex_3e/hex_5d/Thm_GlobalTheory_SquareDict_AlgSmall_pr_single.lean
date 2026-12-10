@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_5d.Thm_GlobalTheory_SquareDict_AlgSmall_pr_single
 -- name    : GlobalTheory.SquareDict.AlgSmall.pr_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:23:58.191703+00:00
 -- url     : https://prove2.me/theorems/3e5de726-f389-54c0-8739-7d0373442af8

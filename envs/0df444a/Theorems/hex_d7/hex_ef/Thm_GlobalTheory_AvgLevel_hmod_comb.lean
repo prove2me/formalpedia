@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ef.Thm_GlobalTheory_AvgLevel_hmod_comb
 -- name    : GlobalTheory.AvgLevel.hmod_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:53:18.705995+00:00
 -- url     : https://prove2.me/theorems/d7ef5ce2-e96e-5f8c-b154-bf81d39d8035

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ff.Thm_GlobalTheory_ConjRatLiftFive_conjAt_base5
 -- name    : GlobalTheory.ConjRatLiftFive.conjAt_base5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:07:36.976475+00:00
 -- url     : https://prove2.me/theorems/58ff7387-eba4-5f3c-b246-46bb0bc331d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_45.Thm_Formalism_MainNotions_Proposition5Numerics_two_a_le_cube
 -- name    : Formalism.MainNotions.Proposition5Numerics.two_a_le_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:28:29.700787+00:00
 -- url     : https://prove2.me/theorems/7745ee54-796e-5b57-9021-b58d560d1654

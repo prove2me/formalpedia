@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f9.Thm_GlobalTheory_GlobalLocalRange_exists_generic_preimage
 -- name    : GlobalTheory.GlobalLocalRange.exists_generic_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:20:50.49127+00:00
 -- url     : https://prove2.me/theorems/e0f9dc5a-eb9b-5638-8823-61ac919eba45

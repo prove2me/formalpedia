@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_08.Thm_GlobalTheory_Mem_Col2_TwP_til_fv_eq_tw
 -- name    : GlobalTheory.Mem.Col2.TwP.til_fv_eq_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:07:40.449615+00:00
 -- url     : https://prove2.me/theorems/0908d2a9-9986-5f8f-aac3-3e3691ad0955

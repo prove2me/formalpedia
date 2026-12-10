@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_a2.Thm_GlobalTheory_BirigidLift_lift_unique_of_additive
 -- name    : GlobalTheory.BirigidLift.lift_unique_of_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:40:47.940527+00:00
 -- url     : https://prove2.me/theorems/bda20343-53a6-543c-b4d8-252b9a4101e4

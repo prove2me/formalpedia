@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.Cz.clozelCohomological_of_rest
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-10T09:21:12.443083+00:00
+-- url     : https://prove2.me/submissions/6c1fed5b-2aab-4bde-9c66-a072f9580198
+
+import Definitions.hex_e7.hex_dd.Def_Development_WeilBound_RepresentationTheoryGL_CasimirAlgebra_KugaCoordinates_IsStarRep
+import Definitions.hex_ed.hex_05.Def_Development_WeilBound_RepresentationTheoryGL_CasimirAlgebra_KugaCoordinates_CompactUnitaryGroups_IsCompactUnitaryGroup
+import Definitions.hex_85.hex_80.Def_Development_WeilBound_RepresentationTheoryGL_CasimirAlgebra_KugaCoordinates_GelfandValueOne_CasVal
+import Definitions.hex_22.hex_64.Def_Development_WeilBound_RepresentationTheoryGL_CasimirAlgebra_KugaCoordinates_TensorFormCoordinates_TensForm
+import Definitions.hex_e2.hex_f3.Def_Development_WeilBound_RepresentationTheoryGL_CasimirAlgebra_KugaCoordinates_TensorFormCoordinates_CoordConjAtEmb
+import Definitions.hex_a0.hex_24.Def_Development_WeilBound_RepresentationTheoryGL_CasimirAlgebra_KugaCoordinates_EmbeddingConjugation_CoordConjEmbedding
+import Definitions.hex_5d.hex_7a.Def_Development_WeilBound_RepresentationTheoryGL_CasimirAlgebra_KugaCoordinates_FrameExistence_FrameHolds
+import Definitions.hex_db.hex_8a.Def_Development_WeilBound_RepresentationTheoryGL_CasimirAlgebra_KugaCoordinates_UnitaryTwistCoordinates_UnitTw
+import Definitions.hex_0e.hex_f4.Def_Development_WeilBound_RepresentationTheoryGL_CasimirAlgebra_KugaCoordinates_DeterminantDerivative_BigRep
+import Definitions.hex_91.hex_8b.Def_Development_WeilBound_RepresentationTheoryGL_CasimirAlgebra_KugaCoordinates_MatrixConjugateSums_Summand
+import Definitions.hex_df.hex_af.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsFinMapEq
+import Definitions.hex_da.hex_b6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MapSingleAtEmb
+import Definitions.hex_6e.hex_c0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_Harmonic
+import Definitions.hex_ee.hex_9e.Def_Development_WeilBound_RepresentationTheoryGL_CasimirAlgebra_KugaCoordinates_ClozelCohomologicalOfRest
+import Theorems.hex_a0.hex_8f.Thm_GlobalTheory_CompanionTheory_FrameCasimir_frameCas
+import Theorems.hex_43.hex_4b.Thm_GlobalTheory_CompanionTheory_GKHarmonic_harmonic
+import Theorems.hex_13.hex_06.Thm_GlobalTheory_CompanionTheory_RgCz_charInt
+import Theorems.hex_a6.hex_9d.Thm_PositivityTheory_Rg_Cz_J_bigCx_holds
+import Theorems.hex_c3.hex_ad.Thm_PositivityTheory_Rg_Cz_J_bigRep_holds
+import Theorems.hex_eb.hex_25.Thm_PositivityTheory_Rg_Cz_J_casVal_holds
+import Theorems.hex_79.hex_cb.Thm_PositivityTheory_Rg_Cz_J_cxExpand_holds
+import Theorems.hex_5f.hex_b6.Thm_PositivityTheory_Rg_Cz_J_frame_holds
+import Theorems.hex_ea.hex_7d.Thm_PositivityTheory_Rg_Cz_J_kData_holds
+import Theorems.hex_5c.hex_c3.Thm_PositivityTheory_Rg_Cz_J_summand_holds
+import Theorems.hex_b9.hex_59.Thm_PositivityTheory_Rg_Cz_J_tensForm_holds
+import Theorems.hex_96.hex_64.Thm_PositivityTheory_Rg_Cz_J_unitTw_holds
+import Theorems.hex_d3.hex_eb.Thm_PositivityTheory_Rg_Cz_clozelCohomological_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Cz
+namespace PositivityTheory.Rg.Cz
+theorem _root_.solution (h1 : KType) (hgk : GKData) (hw : WhitLie) (hka : KugaAbs) (hkg : KugaGlue)
+    (hcg : CoefGlue) (hco : Cochain) (hcb : CasBound) : GlobalTheory.Published.ClozelCohomological :=
+  clozelCohomological_of h1 J.kData_holds hgk hw GlobalTheory.CompanionTheory.RgCz.charInt J.unitTw_holds
+    (hcg hcb J.bigRep_holds J.bigCx_holds J.summand_holds hco J.casVal_holds)
+    (hkg hka J.frame_holds GlobalTheory.CompanionTheory.FrameCasimir.frameCas J.cxExpand_holds J.tensForm_holds GlobalTheory.CompanionTheory.GKHarmonic.harmonic)
+end PositivityTheory.Rg.Cz

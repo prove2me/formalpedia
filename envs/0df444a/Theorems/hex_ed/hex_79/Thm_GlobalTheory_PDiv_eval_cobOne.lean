@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_79.Thm_GlobalTheory_PDiv_eval_cobOne
 -- name    : GlobalTheory.PDiv.eval_cobOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:16:21.57269+00:00
 -- url     : https://prove2.me/theorems/ed798aab-a967-5330-be9a-dfc8191fea03

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b2.Thm_GlobalTheory_PolFin_mixChg_map
 -- name    : GlobalTheory.PolFin.mixChg_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:09:19.466561+00:00
 -- url     : https://prove2.me/theorems/80b2e915-5710-54e7-82b4-4429873bd9f5

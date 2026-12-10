@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_4c.Thm_GlobalTheory_QHalfLat_frMapAdj_gen
 -- name    : GlobalTheory.QHalfLat.frMapAdj_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:07:50.928103+00:00
 -- url     : https://prove2.me/theorems/824c5aee-e1d0-5e04-84cf-acc7e5861ab3

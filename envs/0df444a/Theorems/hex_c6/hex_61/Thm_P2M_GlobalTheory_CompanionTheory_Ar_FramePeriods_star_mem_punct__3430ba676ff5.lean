@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_61.Thm_P2M_GlobalTheory_CompanionTheory_Ar_FramePeriods_star_mem_punct__3430ba676ff5
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_FramePeriods_star_mem_punct__3430ba676ff5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:21:47.836297+00:00
 -- url     : https://prove2.me/theorems/c661d18b-d78c-5192-a822-c4196427e387

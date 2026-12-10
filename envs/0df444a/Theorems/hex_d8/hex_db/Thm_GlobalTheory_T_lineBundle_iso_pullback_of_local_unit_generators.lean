@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_db.Thm_GlobalTheory_T_lineBundle_iso_pullback_of_local_unit_generators
 -- name    : GlobalTheory.T.lineBundle_iso_pullback_of_local_unit_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:16:41.545483+00:00
 -- url     : https://prove2.me/theorems/d8db1458-5993-50f9-a472-74e9fbdf5a4d

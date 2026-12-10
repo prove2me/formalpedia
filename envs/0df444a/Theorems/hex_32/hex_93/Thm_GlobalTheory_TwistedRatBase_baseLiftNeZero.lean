@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_93.Thm_GlobalTheory_TwistedRatBase_baseLiftNeZero
 -- name    : GlobalTheory.TwistedRatBase.baseLiftNeZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:23:01.504906+00:00
 -- url     : https://prove2.me/theorems/3293e8bf-e2c5-5410-9745-fe9cf77fe8a4

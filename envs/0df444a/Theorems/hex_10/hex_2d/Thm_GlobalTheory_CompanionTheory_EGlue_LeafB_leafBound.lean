@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_2d.Thm_GlobalTheory_CompanionTheory_EGlue_LeafB_leafBound
 -- name    : GlobalTheory.CompanionTheory.EGlue.LeafB.leafBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:07:35.264705+00:00
 -- url     : https://prove2.me/theorems/102d291c-7036-54eb-a3ae-7955f47a9ebc

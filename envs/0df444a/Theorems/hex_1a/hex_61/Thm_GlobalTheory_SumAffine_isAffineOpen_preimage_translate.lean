@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_61.Thm_GlobalTheory_SumAffine_isAffineOpen_preimage_translate
 -- name    : GlobalTheory.SumAffine.isAffineOpen_preimage_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:32:37.281904+00:00
 -- url     : https://prove2.me/theorems/1a612915-c707-5693-850a-60f3ae1dc37f

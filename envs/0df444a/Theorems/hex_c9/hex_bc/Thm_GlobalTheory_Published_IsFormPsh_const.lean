@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_bc.Thm_GlobalTheory_Published_IsFormPsh_const
 -- name    : GlobalTheory.Published.IsFormPsh.const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:18:21.93464+00:00
 -- url     : https://prove2.me/theorems/c9bc0674-6cfd-589b-8e6f-baaefd9464fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9f.Thm_GlobalTheory_Mem_Col2_TwEx_allSet_subset
 -- name    : GlobalTheory.Mem.Col2.TwEx.allSet_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:21:09.222923+00:00
 -- url     : https://prove2.me/theorems/389f7103-ceec-5a0e-be97-94d8f63e2ab0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9a.Thm_GlobalTheory_GlueLie_spMap_liftPt
 -- name    : GlobalTheory.GlueLie.spMap_liftPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:11:47.076093+00:00
 -- url     : https://prove2.me/theorems/129a3397-2dbd-5779-bf19-5e22f2219365

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_4b.Thm_GlobalTheory_PDForm_Nbhd_natAgree
 -- name    : GlobalTheory.PDForm.Nbhd.natAgree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:44:26.956393+00:00
 -- url     : https://prove2.me/theorems/174be096-3d8e-5f5b-9357-1aee2b515da7

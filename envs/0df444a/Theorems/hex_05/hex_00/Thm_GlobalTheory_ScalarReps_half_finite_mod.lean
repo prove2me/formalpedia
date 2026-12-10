@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_00.Thm_GlobalTheory_ScalarReps_half_finite_mod
 -- name    : GlobalTheory.ScalarReps.half_finite_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:16:37.707436+00:00
 -- url     : https://prove2.me/theorems/0500ef3d-5ca7-55a7-95b7-96c90db4f0af

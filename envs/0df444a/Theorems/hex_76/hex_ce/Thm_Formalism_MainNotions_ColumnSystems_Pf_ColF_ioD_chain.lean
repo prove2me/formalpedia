@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ce.Thm_Formalism_MainNotions_ColumnSystems_Pf_ColF_ioD_chain
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ColF.ioD_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:20:30.199802+00:00
 -- url     : https://prove2.me/theorems/76ce60cf-05c0-5140-9dba-73deac621609

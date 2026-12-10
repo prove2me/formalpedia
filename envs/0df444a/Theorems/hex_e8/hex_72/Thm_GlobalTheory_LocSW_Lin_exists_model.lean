@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_72.Thm_GlobalTheory_LocSW_Lin_exists_model
 -- name    : GlobalTheory.LocSW.Lin.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:09:32.23087+00:00
 -- url     : https://prove2.me/theorems/e872f12e-6ea5-52b2-ac5c-d1ee6a7b22b1

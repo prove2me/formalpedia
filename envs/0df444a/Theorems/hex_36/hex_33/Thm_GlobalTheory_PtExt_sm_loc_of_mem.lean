@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_33.Thm_GlobalTheory_PtExt_sm_loc_of_mem
 -- name    : GlobalTheory.PtExt.sm_loc_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:25:22.550039+00:00
 -- url     : https://prove2.me/theorems/3633d045-237b-57c4-b336-4a7928073418

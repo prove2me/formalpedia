@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_52.Thm_GlobalTheory_Unf_EvalInv_mean_mul_right
 -- name    : GlobalTheory.Unf.EvalInv.mean_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:26:40.980458+00:00
 -- url     : https://prove2.me/theorems/8952fa4b-a25e-59ce-b0d9-75f4f1869e1b

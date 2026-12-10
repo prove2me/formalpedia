@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_47.Thm_GlobalTheory_VanStalk_van_pre
 -- name    : GlobalTheory.VanStalk.van_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:18:16.703823+00:00
 -- url     : https://prove2.me/theorems/3f4773c3-cb3d-5bd9-9762-24ae26e490c9

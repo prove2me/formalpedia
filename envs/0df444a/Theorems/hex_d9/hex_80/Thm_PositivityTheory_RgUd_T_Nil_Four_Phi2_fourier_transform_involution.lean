@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_80.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_fourier_transform_involution
 -- name    : PositivityTheory.RgUd.T.Nil.Four.Phi2.fourier_transform_involution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:05:49.441087+00:00
 -- url     : https://prove2.me/theorems/d9808309-dc80-5e01-b9ce-6a3c7a648a83

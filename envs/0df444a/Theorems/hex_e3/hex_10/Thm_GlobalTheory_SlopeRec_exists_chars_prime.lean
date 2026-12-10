@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_10.Thm_GlobalTheory_SlopeRec_exists_chars_prime
 -- name    : GlobalTheory.SlopeRec.exists_chars_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:11:29.076697+00:00
 -- url     : https://prove2.me/theorems/e310288a-1067-5491-9633-ceff5217f475

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_cd.Thm_GlobalTheory_Obs_Axes_isPullO_congr
 -- name    : GlobalTheory.Obs.Axes.isPullO_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:51:23.919534+00:00
 -- url     : https://prove2.me/theorems/7acd8c69-2711-5f0c-b0e8-1c4655bde3ae

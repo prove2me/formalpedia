@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_8e.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__WeilU_mat_cell_57555400697e
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__WeilU_mat_cell_57555400697e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:50:31.436245+00:00
 -- url     : https://prove2.me/theorems/7b8e8bf7-e7cd-543b-ba63-921ce60421db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_cd.Thm_GlobalTheory_SqZeroSummand_sup_smul_top_eq
 -- name    : GlobalTheory.SqZeroSummand.sup_smul_top_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:26:56.140732+00:00
 -- url     : https://prove2.me/theorems/d8cd39d2-8653-54f7-907e-4eb9ece5d15d

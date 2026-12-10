@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_1e.Thm_PositivityTheory_Rg_Sw_Glob_LocCell_exists_sec
 -- name    : PositivityTheory.Rg.Sw.Glob.LocCell.exists_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:30:01.977671+00:00
 -- url     : https://prove2.me/theorems/b31e1399-fd00-5aba-ae57-3d60836a474f

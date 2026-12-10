@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_46.Thm_GlobalTheory_T_character_trivial_on_unit_transvections
 -- name    : GlobalTheory.T.character_trivial_on_unit_transvections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:27:15.207663+00:00
 -- url     : https://prove2.me/theorems/72468115-d1f1-5fcf-aa72-45a7607770df

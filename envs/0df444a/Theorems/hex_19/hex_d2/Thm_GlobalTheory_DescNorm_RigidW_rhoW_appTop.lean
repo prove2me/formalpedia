@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d2.Thm_GlobalTheory_DescNorm_RigidW_rhoW_appTop
 -- name    : GlobalTheory.DescNorm.RigidW.rhoW_appTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:47:54.593858+00:00
 -- url     : https://prove2.me/theorems/19d2bda2-0860-5c7c-b33b-cab505e75b84

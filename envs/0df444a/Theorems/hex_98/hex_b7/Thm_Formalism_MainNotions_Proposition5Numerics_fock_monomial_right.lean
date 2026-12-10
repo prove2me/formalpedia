@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_b7.Thm_Formalism_MainNotions_Proposition5Numerics_fock_monomial_right
 -- name    : Formalism.MainNotions.Proposition5Numerics.fock_monomial_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:29:04.801759+00:00
 -- url     : https://prove2.me/theorems/98b7dba3-66c0-5370-806c-cd51fe15eefc

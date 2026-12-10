@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f9.Thm_GlobalTheory_T_dualNumber_fieldHom_flat_surjective
 -- name    : GlobalTheory.T.dualNumber_fieldHom_flat_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:31:31.419056+00:00
 -- url     : https://prove2.me/theorems/3ef92ef9-502e-503f-aeec-14721fcd7cb2

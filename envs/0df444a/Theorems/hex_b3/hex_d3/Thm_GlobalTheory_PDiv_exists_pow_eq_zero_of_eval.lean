@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d3.Thm_GlobalTheory_PDiv_exists_pow_eq_zero_of_eval
 -- name    : GlobalTheory.PDiv.exists_pow_eq_zero_of_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:08:18.575206+00:00
 -- url     : https://prove2.me/theorems/b3d3b852-1d3d-5f42-b224-1f2d06f4ed69

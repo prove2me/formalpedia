@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f3.Thm_GlobalTheory_PDForm_Lift_lift_res2_cup
 -- name    : GlobalTheory.PDForm.Lift.lift_res2_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:52:21.638705+00:00
 -- url     : https://prove2.me/theorems/00f370d8-3003-5ceb-afe5-b843ffe0fe7d

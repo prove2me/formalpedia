@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_21.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_MuPsh_analyticAt_eval
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.MuPsh.analyticAt_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:09:35.562583+00:00
 -- url     : https://prove2.me/theorems/9521bfe2-3c59-5d26-9f0e-24006cec89ee

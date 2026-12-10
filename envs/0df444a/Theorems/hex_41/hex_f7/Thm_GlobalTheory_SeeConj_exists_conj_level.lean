@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f7.Thm_GlobalTheory_SeeConj_exists_conj_level
 -- name    : GlobalTheory.SeeConj.exists_conj_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:44:16.100184+00:00
 -- url     : https://prove2.me/theorems/41f7e94c-e634-5171-975a-50397a908de7

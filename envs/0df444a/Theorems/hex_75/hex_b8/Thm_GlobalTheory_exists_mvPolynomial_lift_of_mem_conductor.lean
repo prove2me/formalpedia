@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b8.Thm_GlobalTheory_exists_mvPolynomial_lift_of_mem_conductor
 -- name    : GlobalTheory.exists_mvPolynomial_lift_of_mem_conductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:24:20.811008+00:00
 -- url     : https://prove2.me/theorems/75b8a96d-dde5-5739-afd6-c9bbdc1adff6

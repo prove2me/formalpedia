@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_da.Thm_GlobalTheory_PtExt_Dat_dlog_f_ne_zero
 -- name    : GlobalTheory.PtExt.Dat.dlog_f_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:25:01.878766+00:00
 -- url     : https://prove2.me/theorems/31da8c8c-d60d-5cff-93c0-9f38bb6a4728

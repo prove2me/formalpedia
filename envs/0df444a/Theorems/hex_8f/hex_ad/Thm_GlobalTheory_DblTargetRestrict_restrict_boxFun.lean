@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ad.Thm_GlobalTheory_DblTargetRestrict_restrict_boxFun
 -- name    : GlobalTheory.DblTargetRestrict.restrict_boxFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:16:54.054744+00:00
 -- url     : https://prove2.me/theorems/8fad84e6-1844-5858-95eb-436f21e2aaeb

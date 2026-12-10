@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_22.Thm_GlobalTheory_WeilAdmCM_weilAdmissible_of_heisenberg_unitary
 -- name    : GlobalTheory.WeilAdmCM.weilAdmissible_of_heisenberg_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:08:25.831027+00:00
 -- url     : https://prove2.me/theorems/76224231-bd03-5917-b148-63829767e1ad

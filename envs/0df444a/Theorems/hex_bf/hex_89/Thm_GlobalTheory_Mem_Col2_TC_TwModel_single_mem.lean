@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_89.Thm_GlobalTheory_Mem_Col2_TC_TwModel_single_mem
 -- name    : GlobalTheory.Mem.Col2.TC.TwModel.single_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:38:57.231888+00:00
 -- url     : https://prove2.me/theorems/bf8981fa-6ffb-5424-8933-1b410404a20e

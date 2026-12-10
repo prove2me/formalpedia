@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c8.Thm_LevelTowerAlt_Val_lie_equiv
 -- name    : LevelTowerAlt.Val.lie_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:19:57.908319+00:00
 -- url     : https://prove2.me/theorems/22c8dc12-78cb-585d-b4cd-ea8843231cd0

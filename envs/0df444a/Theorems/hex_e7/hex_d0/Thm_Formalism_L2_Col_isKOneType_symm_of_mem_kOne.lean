@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d0.Thm_Formalism_L2_Col_isKOneType_symm_of_mem_kOne
 -- name    : Formalism.L2.Col.isKOneType_symm_of_mem_kOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:18:51.213255+00:00
 -- url     : https://prove2.me/theorems/e7d05ad9-b747-5f26-b532-1aecc73fc06f

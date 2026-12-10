@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_24.Thm_GlobalTheory_CharKer_germ_addGen_pullGen
 -- name    : GlobalTheory.CharKer.germ_addGen_pullGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:41:41.663787+00:00
 -- url     : https://prove2.me/theorems/1a24d28e-1d91-5f77-932e-d8f381817e0e

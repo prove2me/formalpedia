@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_56.Thm_GlobalTheory_GalEqCls_isThClsD_transfer
 -- name    : GlobalTheory.GalEqCls.isThClsD_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:21:01.401199+00:00
 -- url     : https://prove2.me/theorems/7256dda9-d30e-54bb-8535-579d3e4e0ce5

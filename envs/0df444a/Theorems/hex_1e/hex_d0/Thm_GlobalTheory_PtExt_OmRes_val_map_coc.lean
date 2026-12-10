@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_d0.Thm_GlobalTheory_PtExt_OmRes_val_map_coc
 -- name    : GlobalTheory.PtExt.OmRes.val_map_coc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:11:29.701199+00:00
 -- url     : https://prove2.me/theorems/1ed0f05a-80aa-50d2-ade1-f798f82fc0b4

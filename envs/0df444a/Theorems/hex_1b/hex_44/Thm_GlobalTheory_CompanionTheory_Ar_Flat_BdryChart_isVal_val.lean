@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_44.Thm_GlobalTheory_CompanionTheory_Ar_Flat_BdryChart_isVal_val
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.BdryChart.isVal_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:07:53.520023+00:00
 -- url     : https://prove2.me/theorems/1b44f086-5cce-5c14-b8f3-98ee24cb7e84

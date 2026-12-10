@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_51.Thm_GlobalTheory_T_exists_opens_preimage_eq_of_sqZero_augmentation
 -- name    : GlobalTheory.T.exists_opens_preimage_eq_of_sqZero_augmentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:24:41.422579+00:00
 -- url     : https://prove2.me/theorems/f1519d88-4971-54b1-887c-1b96c0d66402

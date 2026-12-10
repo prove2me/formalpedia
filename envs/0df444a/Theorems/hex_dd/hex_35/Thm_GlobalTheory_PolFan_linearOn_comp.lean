@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_35.Thm_GlobalTheory_PolFan_linearOn_comp
 -- name    : GlobalTheory.PolFan.linearOn_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:47:31.086+00:00
 -- url     : https://prove2.me/theorems/dd3575a2-4c79-5a9e-b97f-f4a71c32b663

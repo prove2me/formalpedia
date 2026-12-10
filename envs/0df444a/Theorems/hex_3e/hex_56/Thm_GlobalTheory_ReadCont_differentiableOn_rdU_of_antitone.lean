@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_56.Thm_GlobalTheory_ReadCont_differentiableOn_rdU_of_antitone
 -- name    : GlobalTheory.ReadCont.differentiableOn_rdU_of_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T17:48:19.85206+00:00
 -- url     : https://prove2.me/theorems/3e56cec1-daf1-5835-86f0-f18ebe64a553

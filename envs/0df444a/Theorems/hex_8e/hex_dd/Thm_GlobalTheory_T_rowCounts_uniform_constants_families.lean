@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_dd.Thm_GlobalTheory_T_rowCounts_uniform_constants_families
 -- name    : GlobalTheory.T.rowCounts_uniform_constants_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:22:34.646889+00:00
 -- url     : https://prove2.me/theorems/8eddee3f-6a83-58d8-9951-a8f92c6a599e

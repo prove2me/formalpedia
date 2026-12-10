@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3b.Thm_GlobalTheory_BigOn_Exp_exists_fit
 -- name    : GlobalTheory.BigOn.Exp.exists_fit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:47:03.962975+00:00
 -- url     : https://prove2.me/theorems/e33b1a34-1163-5234-8ecf-8a1600353bf9

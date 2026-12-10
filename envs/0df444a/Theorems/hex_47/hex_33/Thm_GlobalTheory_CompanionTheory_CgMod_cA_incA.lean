@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_33.Thm_GlobalTheory_CompanionTheory_CgMod_cA_incA
 -- name    : GlobalTheory.CompanionTheory.CgMod.cA_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:39:11.029595+00:00
 -- url     : https://prove2.me/theorems/4733f460-8746-5d62-982b-b5df4361032c

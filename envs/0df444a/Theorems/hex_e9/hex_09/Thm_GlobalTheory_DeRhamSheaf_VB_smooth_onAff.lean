@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_09.Thm_GlobalTheory_DeRhamSheaf_VB_smooth_onAff
 -- name    : GlobalTheory.DeRhamSheaf.VB.smooth_onAff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:51:01.536602+00:00
 -- url     : https://prove2.me/theorems/e909e8ab-5f23-5a82-949c-de68ece4f07c

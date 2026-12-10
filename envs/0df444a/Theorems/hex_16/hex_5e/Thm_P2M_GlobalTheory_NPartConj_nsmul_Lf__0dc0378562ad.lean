@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_5e.Thm_P2M_GlobalTheory_NPartConj_nsmul_Lf__0dc0378562ad
 -- name    : P2M_GlobalTheory_NPartConj_nsmul_Lf__0dc0378562ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:43:15.923234+00:00
 -- url     : https://prove2.me/theorems/165e7d61-3c5a-5617-af87-7fce4d3e5571

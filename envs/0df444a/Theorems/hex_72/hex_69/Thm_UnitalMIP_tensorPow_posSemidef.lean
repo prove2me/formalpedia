@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_69.Thm_UnitalMIP_tensorPow_posSemidef
 -- name    : UnitalMIP.tensorPow_posSemidef
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T09:31:48.879252+00:00
 -- url     : https://prove2.me/theorems/7269f99b-9bc8-5fa2-87a3-986bdac7ba31

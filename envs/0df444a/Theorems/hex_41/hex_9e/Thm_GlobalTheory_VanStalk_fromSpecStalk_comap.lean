@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_9e.Thm_GlobalTheory_VanStalk_fromSpecStalk_comap
 -- name    : GlobalTheory.VanStalk.fromSpecStalk_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:24:37.674482+00:00
 -- url     : https://prove2.me/theorems/419e47b4-0866-54fb-b7fa-0ab38b838bbb

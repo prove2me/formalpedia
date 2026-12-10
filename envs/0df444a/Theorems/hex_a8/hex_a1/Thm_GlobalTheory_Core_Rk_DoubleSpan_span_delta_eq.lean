@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a1.Thm_GlobalTheory_Core_Rk_DoubleSpan_span_delta_eq
 -- name    : GlobalTheory.Core.Rk.DoubleSpan.span_delta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:10:29.580476+00:00
 -- url     : https://prove2.me/theorems/a8a15ade-e505-5e8d-bf81-b377cfc7d2a2

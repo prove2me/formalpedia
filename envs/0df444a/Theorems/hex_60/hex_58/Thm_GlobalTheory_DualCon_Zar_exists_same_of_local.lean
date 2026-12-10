@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_58.Thm_GlobalTheory_DualCon_Zar_exists_same_of_local
 -- name    : GlobalTheory.DualCon.Zar.exists_same_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:01:32.73198+00:00
 -- url     : https://prove2.me/theorems/60582d7a-c18f-569e-9827-96bcf5424341

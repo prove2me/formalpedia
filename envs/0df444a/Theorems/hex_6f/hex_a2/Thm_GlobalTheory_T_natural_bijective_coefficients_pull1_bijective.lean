@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a2.Thm_GlobalTheory_T_natural_bijective_coefficients_pull1_bijective
 -- name    : GlobalTheory.T.natural_bijective_coefficients_pull1_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:11:17.756491+00:00
 -- url     : https://prove2.me/theorems/6fa2ccc1-55eb-529e-bbe3-7ae0f317d79c

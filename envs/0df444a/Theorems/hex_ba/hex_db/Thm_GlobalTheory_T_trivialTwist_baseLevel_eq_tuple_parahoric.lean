@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_db.Thm_GlobalTheory_T_trivialTwist_baseLevel_eq_tuple_parahoric
 -- name    : GlobalTheory.T.trivialTwist_baseLevel_eq_tuple_parahoric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:22:10.17623+00:00
 -- url     : https://prove2.me/theorems/badb4fa8-7267-5779-8a6d-02fb3b14e0f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_37.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_Leaf2Aux_Pair_descend_rmul
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Pair.descend_rmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:12:38.519485+00:00
 -- url     : https://prove2.me/theorems/94379ebf-c8e2-50e3-ba55-26ffe19c1c66

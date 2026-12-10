@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_76.Thm_GlobalTheory_CompanionTheory_PointSurjectivity_over_affineOpen_of_isPullback
 -- name    : GlobalTheory.CompanionTheory.PointSurjectivity.over_affineOpen_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:47:12.113157+00:00
 -- url     : https://prove2.me/theorems/9c76f38f-ad74-5be4-b9cf-d0da2a65d42d

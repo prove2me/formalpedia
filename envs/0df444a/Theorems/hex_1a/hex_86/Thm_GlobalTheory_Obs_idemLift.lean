@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_86.Thm_GlobalTheory_Obs_idemLift
 -- name    : GlobalTheory.Obs.idemLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:46:51.044482+00:00
 -- url     : https://prove2.me/theorems/1a86f34c-f89d-5778-a110-9d85d61f75e8

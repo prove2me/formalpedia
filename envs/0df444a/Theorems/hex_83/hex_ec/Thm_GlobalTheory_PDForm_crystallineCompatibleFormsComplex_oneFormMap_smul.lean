@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ec.Thm_GlobalTheory_PDForm_crystallineCompatibleFormsComplex_oneFormMap_smul
 -- name    : GlobalTheory.PDForm.crystallineCompatibleFormsComplex_oneFormMap_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:24:32.02206+00:00
 -- url     : https://prove2.me/theorems/83ec01ca-4364-5d02-9eb5-bece6d4f4ba6

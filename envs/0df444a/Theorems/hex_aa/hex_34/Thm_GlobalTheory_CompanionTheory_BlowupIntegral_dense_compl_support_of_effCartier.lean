@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_34.Thm_GlobalTheory_CompanionTheory_BlowupIntegral_dense_compl_support_of_effCartier
 -- name    : GlobalTheory.CompanionTheory.BlowupIntegral.dense_compl_support_of_effCartier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:42:31.372571+00:00
 -- url     : https://prove2.me/theorems/aa343b47-2739-5476-8757-4ffd73e05630

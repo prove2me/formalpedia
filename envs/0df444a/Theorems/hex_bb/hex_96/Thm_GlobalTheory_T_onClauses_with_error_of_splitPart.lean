@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_96.Thm_GlobalTheory_T_onClauses_with_error_of_splitPart
 -- name    : GlobalTheory.T.onClauses_with_error_of_splitPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:27:22.741811+00:00
 -- url     : https://prove2.me/theorems/bb968ebf-263c-53ff-9fa8-52a3eff23d7c

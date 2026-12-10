@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_71.Thm_P2M_GlobalTheory_CharKer_triM___snd_35acdd66c6e2
 -- name    : P2M_GlobalTheory_CharKer_triM___snd_35acdd66c6e2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:30:09.709292+00:00
 -- url     : https://prove2.me/theorems/7871dbab-6b9e-5f47-a6d0-20d7bd47749f

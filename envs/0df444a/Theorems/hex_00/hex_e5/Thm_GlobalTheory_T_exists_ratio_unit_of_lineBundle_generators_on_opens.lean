@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e5.Thm_GlobalTheory_T_exists_ratio_unit_of_lineBundle_generators_on_opens
 -- name    : GlobalTheory.T.exists_ratio_unit_of_lineBundle_generators_on_opens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:25:43.483506+00:00
 -- url     : https://prove2.me/theorems/00e5d01b-619d-5c8e-bff5-633ec5a55b69

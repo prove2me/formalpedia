@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_3a.Thm_GlobalTheory_LieIndex_map_idx_pat
 -- name    : GlobalTheory.LieIndex.map_idx_pat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:06:11.166991+00:00
 -- url     : https://prove2.me/theorems/713a5627-0051-51f4-8682-31651ce9e88b

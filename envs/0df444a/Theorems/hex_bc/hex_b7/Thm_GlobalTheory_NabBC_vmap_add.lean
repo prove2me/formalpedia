@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b7.Thm_GlobalTheory_NabBC_vmap_add
 -- name    : GlobalTheory.NabBC.vmap_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:14:21.721594+00:00
 -- url     : https://prove2.me/theorems/bcb7707f-752a-537b-a8dc-35a16d179134

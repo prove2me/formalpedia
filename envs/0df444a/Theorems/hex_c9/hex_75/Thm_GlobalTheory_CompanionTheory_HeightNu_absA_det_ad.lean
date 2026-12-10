@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_75.Thm_GlobalTheory_CompanionTheory_HeightNu_absA_det_ad
 -- name    : GlobalTheory.CompanionTheory.HeightNu.absA_det_ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:07:22.981862+00:00
 -- url     : https://prove2.me/theorems/c9759667-f164-5756-b077-c82f189611a4

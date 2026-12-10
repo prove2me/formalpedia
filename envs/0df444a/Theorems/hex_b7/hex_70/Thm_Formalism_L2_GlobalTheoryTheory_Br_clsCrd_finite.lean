@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_70.Thm_Formalism_L2_GlobalTheoryTheory_Br_clsCrd_finite
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.clsCrd_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:39:44.11817+00:00
 -- url     : https://prove2.me/theorems/b7702ae3-5ee2-514f-9056-3c02d2845c4b

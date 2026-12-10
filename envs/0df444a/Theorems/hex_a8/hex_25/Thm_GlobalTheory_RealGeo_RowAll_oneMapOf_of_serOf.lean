@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_25.Thm_GlobalTheory_RealGeo_RowAll_oneMapOf_of_serOf
 -- name    : GlobalTheory.RealGeo.RowAll.oneMapOf_of_serOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:26:08.903121+00:00
 -- url     : https://prove2.me/theorems/a825004c-02fa-57fb-b84c-a11ea1c45d7e

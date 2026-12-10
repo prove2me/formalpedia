@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_27.Thm_GlobalTheory_ShareOn_le_sOf
 -- name    : GlobalTheory.ShareOn.le_sOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:41:39.186767+00:00
 -- url     : https://prove2.me/theorems/02279784-f28e-5ca6-a150-6b23964a2c0a

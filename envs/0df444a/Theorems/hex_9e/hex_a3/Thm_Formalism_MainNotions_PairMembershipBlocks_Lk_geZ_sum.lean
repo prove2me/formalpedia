@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a3.Thm_Formalism_MainNotions_PairMembershipBlocks_Lk_geZ_sum
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Lk.geZ_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:43:38.547742+00:00
 -- url     : https://prove2.me/theorems/9ea361d8-cc77-5441-8e70-5c6f0f1a0265

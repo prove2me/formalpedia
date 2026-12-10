@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_cc.Thm_GlobalTheory_LinBarExist_exists_isLinBar
 -- name    : GlobalTheory.LinBarExist.exists_isLinBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:10:34.162605+00:00
 -- url     : https://prove2.me/theorems/22cc1785-a91e-54f5-8522-7bd8af581669

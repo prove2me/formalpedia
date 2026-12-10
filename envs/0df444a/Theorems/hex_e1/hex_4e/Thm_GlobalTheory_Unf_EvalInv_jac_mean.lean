@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_4e.Thm_GlobalTheory_Unf_EvalInv_jac_mean
 -- name    : GlobalTheory.Unf.EvalInv.jac_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:18:14.153005+00:00
 -- url     : https://prove2.me/theorems/e14e004e-bea9-5782-93ad-30d79dbbcccf

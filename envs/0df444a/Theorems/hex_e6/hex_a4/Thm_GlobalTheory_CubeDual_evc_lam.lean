@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a4.Thm_GlobalTheory_CubeDual_evc_lam
 -- name    : GlobalTheory.CubeDual.evc_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:45:06.662215+00:00
 -- url     : https://prove2.me/theorems/e6a4ebfe-48fb-57c2-ad9d-2c74fec6e71f

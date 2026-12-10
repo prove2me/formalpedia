@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_29.Thm_GlobalTheory_T_exists_keyDatumBaseChange_thetaJets
 -- name    : GlobalTheory.T.exists_keyDatumBaseChange_thetaJets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:49:07.343465+00:00
 -- url     : https://prove2.me/theorems/3f29f7ba-04d4-5ad3-ac8c-8dfa5808f74c

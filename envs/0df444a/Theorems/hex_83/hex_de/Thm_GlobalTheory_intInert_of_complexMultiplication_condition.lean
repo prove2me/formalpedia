@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_de.Thm_GlobalTheory_intInert_of_complexMultiplication_condition
 -- name    : GlobalTheory.intInert_of_complexMultiplication_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:32:30.465466+00:00
 -- url     : https://prove2.me/theorems/83dee811-ea1f-5a90-9a3f-086131691e99

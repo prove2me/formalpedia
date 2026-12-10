@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_de.Thm_GlobalTheory_IdemSumChar_locE_sum
 -- name    : GlobalTheory.IdemSumChar.locE_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:15:59.049524+00:00
 -- url     : https://prove2.me/theorems/6cded11b-7586-56d7-8b2c-9193481784cd

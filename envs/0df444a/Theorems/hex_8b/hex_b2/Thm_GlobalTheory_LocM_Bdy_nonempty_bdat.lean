@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b2.Thm_GlobalTheory_LocM_Bdy_nonempty_bdat
 -- name    : GlobalTheory.LocM.Bdy.nonempty_bdat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:12:23.268639+00:00
 -- url     : https://prove2.me/theorems/8bb2be12-cfae-5f34-8eed-9de359507447

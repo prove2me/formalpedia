@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a6.Thm_GlobalTheory_Pinch_FlatSq_spMap_appLE_apply
 -- name    : GlobalTheory.Pinch.FlatSq.spMap_appLE_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:14:33.026157+00:00
 -- url     : https://prove2.me/theorems/30a69ee9-ae25-58b7-9ccf-c3802e0f589b

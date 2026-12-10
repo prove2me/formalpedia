@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_89.Thm_GlobalTheory_T_isLevelLift_of_isLevelLift_realisation
 -- name    : GlobalTheory.T.isLevelLift_of_isLevelLift_realisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:29:22.776275+00:00
 -- url     : https://prove2.me/theorems/a089b4ba-aab6-5bc9-8995-c6a3b644ee18

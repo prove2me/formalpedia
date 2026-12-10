@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e8.Thm_GlobalTheory_Mem_Col2_TC_KerSK_rowSG_heq
 -- name    : GlobalTheory.Mem.Col2.TC.KerSK.rowSG_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:32:46.350908+00:00
 -- url     : https://prove2.me/theorems/dae80856-13e5-5d29-ae59-97184f9be457

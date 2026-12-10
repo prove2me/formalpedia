@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_0c.Thm_GlobalTheory_T_abelianScheme_units_lift_along_thickening
 -- name    : GlobalTheory.T.abelianScheme_units_lift_along_thickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:28:42.549597+00:00
 -- url     : https://prove2.me/theorems/410cdb9b-96d5-5ea8-bb9e-6a4ff17db141

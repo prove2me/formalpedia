@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_54.Thm_Formalism_L2_Col_unfoldingNonvanishingDoubleCoset_holds
 -- name    : Formalism.L2.Col.unfoldingNonvanishingDoubleCoset_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:09:39.531921+00:00
 -- url     : https://prove2.me/theorems/02548d7f-8cae-54fd-abd6-206226a086f1

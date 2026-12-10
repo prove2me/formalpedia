@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_32.Thm_GlobalTheory_T_root_origin_generic_frame
 -- name    : GlobalTheory.T.root_origin_generic_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:40:08.846031+00:00
 -- url     : https://prove2.me/theorems/9e3272c6-29fd-59f9-9c4f-c3ddabfce845

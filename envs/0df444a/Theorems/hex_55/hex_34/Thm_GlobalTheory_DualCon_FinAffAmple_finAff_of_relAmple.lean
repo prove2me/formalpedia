@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_34.Thm_GlobalTheory_DualCon_FinAffAmple_finAff_of_relAmple
 -- name    : GlobalTheory.DualCon.FinAffAmple.finAff_of_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:09:38.309414+00:00
 -- url     : https://prove2.me/theorems/5534c798-feb0-5b82-b8c5-f4388f35cd2e

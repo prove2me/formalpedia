@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_40.Thm_GlobalTheory_ExactBase_consts_core
 -- name    : GlobalTheory.ExactBase.consts_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:21:37.290945+00:00
 -- url     : https://prove2.me/theorems/dd407c17-fdf1-5979-b934-0bed4e1227ec

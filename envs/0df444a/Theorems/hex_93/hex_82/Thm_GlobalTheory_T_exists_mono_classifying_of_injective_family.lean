@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_82.Thm_GlobalTheory_T_exists_mono_classifying_of_injective_family
 -- name    : GlobalTheory.T.exists_mono_classifying_of_injective_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:25:42.680761+00:00
 -- url     : https://prove2.me/theorems/9382c741-1ee5-540b-8e3b-3b129ac99c31

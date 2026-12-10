@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_8a.Thm_GlobalTheory_TorRef_blowProjSt
 -- name    : GlobalTheory.TorRef.blowProjSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:19:10.727289+00:00
 -- url     : https://prove2.me/theorems/1c8a6026-7d07-58c1-ac1f-f7526cc945b5

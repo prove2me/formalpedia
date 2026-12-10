@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_06.Thm_GlobalTheory_Pinch_iso_gm
 -- name    : GlobalTheory.Pinch.iso_gm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:19:24.063145+00:00
 -- url     : https://prove2.me/theorems/21067c22-ee42-5d3e-9deb-385a68724ba1

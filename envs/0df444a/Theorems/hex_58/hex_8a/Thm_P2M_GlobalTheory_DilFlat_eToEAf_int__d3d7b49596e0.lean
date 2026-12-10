@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8a.Thm_P2M_GlobalTheory_DilFlat_eToEAf_int__d3d7b49596e0
 -- name    : P2M_GlobalTheory_DilFlat_eToEAf_int__d3d7b49596e0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:08:56.335527+00:00
 -- url     : https://prove2.me/theorems/588abc18-d144-5056-bed3-42f02bfcd5cb

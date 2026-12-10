@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d5.Thm_GlobalTheory_LiftSpanClauses_placeEx_core
 -- name    : GlobalTheory.LiftSpanClauses.placeEx_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:16:45.852478+00:00
 -- url     : https://prove2.me/theorems/5ad511ef-3ab9-5c78-a0c8-c9de49092b5e

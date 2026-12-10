@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_fd.Thm_PositivityTheory_Rg_BcB_F_Rd_B_readLimit_main
 -- name    : PositivityTheory.Rg.BcB.F.Rd.B.readLimit_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:16:15.568999+00:00
 -- url     : https://prove2.me/theorems/29fd0944-8e9b-5675-86d5-d9322c3603db

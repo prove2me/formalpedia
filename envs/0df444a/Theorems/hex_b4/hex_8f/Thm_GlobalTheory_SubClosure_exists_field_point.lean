@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_8f.Thm_GlobalTheory_SubClosure_exists_field_point
 -- name    : GlobalTheory.SubClosure.exists_field_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:26:38.233154+00:00
 -- url     : https://prove2.me/theorems/b48f5070-5534-535b-847d-b654db521ce0

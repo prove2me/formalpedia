@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_52.Thm_GlobalTheory_PDivGroup_finrank_omega_eq_of_iso
 -- name    : GlobalTheory.PDivGroup.finrank_omega_eq_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:05:34.481484+00:00
 -- url     : https://prove2.me/theorems/a452b4c8-73d6-5883-953e-0c2c0f959fae

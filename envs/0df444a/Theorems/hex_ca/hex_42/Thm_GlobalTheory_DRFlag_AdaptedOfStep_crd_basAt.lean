@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_42.Thm_GlobalTheory_DRFlag_AdaptedOfStep_crd_basAt
 -- name    : GlobalTheory.DRFlag.AdaptedOfStep.crd_basAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:14:25.641261+00:00
 -- url     : https://prove2.me/theorems/ca42e7f8-7484-5ad1-a0dc-613a24e6e64f

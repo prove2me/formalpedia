@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_72.Thm_Formalism_MainNotions_Proposition5Numerics_mult_level
 -- name    : Formalism.MainNotions.Proposition5Numerics.mult_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:28:32.859991+00:00
 -- url     : https://prove2.me/theorems/ef722ea1-66d0-50a1-a0e1-8f2e7023aace

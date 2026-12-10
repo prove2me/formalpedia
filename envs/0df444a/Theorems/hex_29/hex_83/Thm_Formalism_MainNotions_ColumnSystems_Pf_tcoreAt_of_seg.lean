@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_83.Thm_Formalism_MainNotions_ColumnSystems_Pf_tcoreAt_of_seg
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.tcoreAt_of_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:31:18.68002+00:00
 -- url     : https://prove2.me/theorems/2983fa0d-2fac-51e7-831e-ccf13e4eb86d

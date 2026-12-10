@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_67.Thm_GlobalTheory_DimSplit_exists_idempotents_smoothOfRelativeDimension
 -- name    : GlobalTheory.DimSplit.exists_idempotents_smoothOfRelativeDimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:16:48.876026+00:00
 -- url     : https://prove2.me/theorems/5a677d2d-6827-5f26-90c6-485e109b05fc

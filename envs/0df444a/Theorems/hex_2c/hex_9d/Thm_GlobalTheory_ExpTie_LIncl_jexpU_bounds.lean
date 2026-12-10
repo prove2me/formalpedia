@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_9d.Thm_GlobalTheory_ExpTie_LIncl_jexpU_bounds
 -- name    : GlobalTheory.ExpTie.LIncl.jexpU_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:56:39.10336+00:00
 -- url     : https://prove2.me/theorems/2c9d7664-6dba-5bdf-bb49-58c10ac69f2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_20.Thm_GlobalTheory_T_bijective_liftSemi_of_semilinear_hom
 -- name    : GlobalTheory.T.bijective_liftSemi_of_semilinear_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:24:45.223314+00:00
 -- url     : https://prove2.me/theorems/3f20a233-89ad-5cb1-ae4f-9d66ea14ec11

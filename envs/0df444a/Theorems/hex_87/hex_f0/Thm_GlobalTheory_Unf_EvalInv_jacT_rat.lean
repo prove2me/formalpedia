@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f0.Thm_GlobalTheory_Unf_EvalInv_jacT_rat
 -- name    : GlobalTheory.Unf.EvalInv.jacT_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:22:32.788236+00:00
 -- url     : https://prove2.me/theorems/87f0a947-b7e7-5972-b9d9-c25ecc722259

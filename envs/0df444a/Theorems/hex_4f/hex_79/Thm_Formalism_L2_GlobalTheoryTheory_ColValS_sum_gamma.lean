@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_79.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_sum_gamma
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.sum_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:42:05.597662+00:00
 -- url     : https://prove2.me/theorems/4f7974cc-f231-55b0-8273-8df448ad40d2

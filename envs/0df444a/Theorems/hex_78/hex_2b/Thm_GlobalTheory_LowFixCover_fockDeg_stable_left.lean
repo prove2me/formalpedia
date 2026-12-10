@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2b.Thm_GlobalTheory_LowFixCover_fockDeg_stable_left
 -- name    : GlobalTheory.LowFixCover.fockDeg_stable_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:40:12.942192+00:00
 -- url     : https://prove2.me/theorems/782b24b1-d1ab-5fdf-826e-d05007c81d8a

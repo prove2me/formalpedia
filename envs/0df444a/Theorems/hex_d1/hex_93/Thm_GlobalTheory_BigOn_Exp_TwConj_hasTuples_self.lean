@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_93.Thm_GlobalTheory_BigOn_Exp_TwConj_hasTuples_self
 -- name    : GlobalTheory.BigOn.Exp.TwConj.hasTuples_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:13:51.269675+00:00
 -- url     : https://prove2.me/theorems/d1933c85-9436-5d3c-a0aa-ead4e4d7e622

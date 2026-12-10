@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_5f.Thm_GlobalTheory_PtExt_exists_away_cover_sm
 -- name    : GlobalTheory.PtExt.exists_away_cover_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:16:20.785658+00:00
 -- url     : https://prove2.me/theorems/6b5f9caf-2d03-5872-8358-1714e32a69a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0e.Thm_Formalism_MainNotions_ColumnSystems_Pf_ioDXmono
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ioDXmono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:39:03.825248+00:00
 -- url     : https://prove2.me/theorems/cc0e7f74-e14e-5898-a0cd-b3c1affdbd37

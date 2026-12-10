@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c0.Thm_GlobalTheory_ValSchur_nfAll_pos
 -- name    : GlobalTheory.ValSchur.nfAll_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:24:34.477087+00:00
 -- url     : https://prove2.me/theorems/51c035ec-e434-5978-a1a1-5f6b45d03856

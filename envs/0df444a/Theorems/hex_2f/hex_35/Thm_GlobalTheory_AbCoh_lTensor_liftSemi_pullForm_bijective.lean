@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_35.Thm_GlobalTheory_AbCoh_lTensor_liftSemi_pullForm_bijective
 -- name    : GlobalTheory.AbCoh.lTensor_liftSemi_pullForm_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:47:15.006985+00:00
 -- url     : https://prove2.me/theorems/2f358d5b-f922-5508-9083-05cc7ecf794a

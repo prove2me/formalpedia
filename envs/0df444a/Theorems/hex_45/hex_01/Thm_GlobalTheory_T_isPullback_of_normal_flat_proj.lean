@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_01.Thm_GlobalTheory_T_isPullback_of_normal_flat_proj
 -- name    : GlobalTheory.T.isPullback_of_normal_flat_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:30:12.648985+00:00
 -- url     : https://prove2.me/theorems/450105e5-eea6-5777-9fa0-a277269f045b

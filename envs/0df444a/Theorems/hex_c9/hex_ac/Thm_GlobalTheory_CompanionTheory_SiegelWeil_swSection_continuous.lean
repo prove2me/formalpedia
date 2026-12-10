@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ac.Thm_GlobalTheory_CompanionTheory_SiegelWeil_swSection_continuous
 -- name    : GlobalTheory.CompanionTheory.SiegelWeil.swSection_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:15:10.335026+00:00
 -- url     : https://prove2.me/theorems/c9ac9218-83ac-55c4-984b-6952f8d6f38f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_09.Thm_GlobalTheory_ShareOn_ArchOne_upper
 -- name    : GlobalTheory.ShareOn.ArchOne.upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:44:48.382339+00:00
 -- url     : https://prove2.me/theorems/a80920bc-277b-58d2-ada3-971724d2d8a3

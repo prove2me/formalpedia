@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_12.Thm_Formalism_L2_RowDataTransport_pt_of_real
 -- name    : Formalism.L2.RowDataTransport.pt_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:19:17.564676+00:00
 -- url     : https://prove2.me/theorems/9e125f8f-9a88-53b3-8fa0-71f17c8c2381

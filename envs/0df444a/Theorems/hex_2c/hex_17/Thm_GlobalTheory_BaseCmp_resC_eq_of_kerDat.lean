@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_17.Thm_GlobalTheory_BaseCmp_resC_eq_of_kerDat
 -- name    : GlobalTheory.BaseCmp.resC_eq_of_kerDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:54:00.709666+00:00
 -- url     : https://prove2.me/theorems/2c1705d5-d61b-5f0c-8e57-1b5f9133b1fc

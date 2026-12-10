@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_31.Thm_GlobalTheory_PolFan_isFine_single
 -- name    : GlobalTheory.PolFan.isFine_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:19:39.630061+00:00
 -- url     : https://prove2.me/theorems/d831a5e2-f74a-53d8-8a82-3f145e598ee2

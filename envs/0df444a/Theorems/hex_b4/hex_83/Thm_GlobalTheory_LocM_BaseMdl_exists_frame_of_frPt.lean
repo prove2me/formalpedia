@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_83.Thm_GlobalTheory_LocM_BaseMdl_exists_frame_of_frPt
 -- name    : GlobalTheory.LocM.BaseMdl.exists_frame_of_frPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:13:11.964729+00:00
 -- url     : https://prove2.me/theorems/b48386e1-81f6-572a-b8df-f071defce43b

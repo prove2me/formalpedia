@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_35.Thm_Formalism_MainNotions_PairMembershipBlocks_pderiv_eq_zero_of_deg
 -- name    : Formalism.MainNotions.PairMembershipBlocks.pderiv_eq_zero_of_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:25:31.279489+00:00
 -- url     : https://prove2.me/theorems/6135a1cb-d98f-5f48-af97-903a0530bd1e

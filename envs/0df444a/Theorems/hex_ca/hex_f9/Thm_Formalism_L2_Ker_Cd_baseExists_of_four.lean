@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f9.Thm_Formalism_L2_Ker_Cd_baseExists_of_four
 -- name    : Formalism.L2.Ker.Cd.baseExists_of_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T04:50:30.720618+00:00
 -- url     : https://prove2.me/theorems/caf98643-2f66-5a84-a01a-b8d0940f9f83

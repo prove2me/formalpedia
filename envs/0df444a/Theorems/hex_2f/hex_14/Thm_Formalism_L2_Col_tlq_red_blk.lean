@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_14.Thm_Formalism_L2_Col_tlq_red_blk
 -- name    : Formalism.L2.Col.tlq_red_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:18:30.986398+00:00
 -- url     : https://prove2.me/theorems/2f14a76b-def9-5158-9e3e-21f00c71c7e1

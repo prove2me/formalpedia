@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_58.Thm_GlobalTheory_PolFan_isPartOfBasis_map
 -- name    : GlobalTheory.PolFan.isPartOfBasis_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:37:00.389931+00:00
 -- url     : https://prove2.me/theorems/e458f7c9-ebe0-51de-8d86-6bafc622e8f0

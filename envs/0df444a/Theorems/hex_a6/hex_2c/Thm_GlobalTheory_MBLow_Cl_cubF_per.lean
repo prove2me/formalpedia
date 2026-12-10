@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_2c.Thm_GlobalTheory_MBLow_Cl_cubF_per
 -- name    : GlobalTheory.MBLow.Cl.cubF_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:46:24.782378+00:00
 -- url     : https://prove2.me/theorems/a62c333b-56c7-5ddd-9909-9d4d79db0720

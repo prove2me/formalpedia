@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_13.Thm_GlobalTheory_PDiv_cobOne_pow_prime_pow
 -- name    : GlobalTheory.PDiv.cobOne_pow_prime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:46:38.837106+00:00
 -- url     : https://prove2.me/theorems/95139dfc-05ca-5462-b483-55da0a1e0252

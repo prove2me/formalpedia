@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_37.Thm_GlobalTheory_T_additiveLineBundleFamily_calculus_rules
 -- name    : GlobalTheory.T.additiveLineBundleFamily_calculus_rules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:50:21.303834+00:00
 -- url     : https://prove2.me/theorems/a9373dfc-3f18-5660-8768-4c0c60036330

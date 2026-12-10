@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_6c.Thm_GlobalTheory_T_weilDatum_adjoint_negSource_kernels_agree
 -- name    : GlobalTheory.T.weilDatum_adjoint_negSource_kernels_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:26:34.273416+00:00
 -- url     : https://prove2.me/theorems/b66c0634-ab62-53d3-9db7-e3e29bbaf04e

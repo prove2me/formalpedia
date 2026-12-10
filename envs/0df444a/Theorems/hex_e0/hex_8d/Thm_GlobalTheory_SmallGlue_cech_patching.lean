@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_8d.Thm_GlobalTheory_SmallGlue_cech_patching
 -- name    : GlobalTheory.SmallGlue.cech_patching
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:10:46.593662+00:00
 -- url     : https://prove2.me/theorems/e08d2826-2709-55f1-8891-482801807bfe

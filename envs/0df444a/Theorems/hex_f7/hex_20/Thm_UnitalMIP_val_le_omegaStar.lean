@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_20.Thm_UnitalMIP_val_le_omegaStar
 -- name    : UnitalMIP.val_le_omegaStar
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T09:32:25.058412+00:00
 -- url     : https://prove2.me/theorems/f72083fd-8276-5c30-851d-76eb140dcfb0

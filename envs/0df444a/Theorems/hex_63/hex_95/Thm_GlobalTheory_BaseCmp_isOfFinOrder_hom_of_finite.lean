@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_95.Thm_GlobalTheory_BaseCmp_isOfFinOrder_hom_of_finite
 -- name    : GlobalTheory.BaseCmp.isOfFinOrder_hom_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:45:46.993287+00:00
 -- url     : https://prove2.me/theorems/63957113-b3af-5d8c-8a24-47758d8eca35

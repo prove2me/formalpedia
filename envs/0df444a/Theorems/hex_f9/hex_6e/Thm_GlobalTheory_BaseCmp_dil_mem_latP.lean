@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_6e.Thm_GlobalTheory_BaseCmp_dil_mem_latP
 -- name    : GlobalTheory.BaseCmp.dil_mem_latP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:44:21.884035+00:00
 -- url     : https://prove2.me/theorems/f96e2e0f-557a-5507-b7ee-dda616018ed8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_09.Thm_GlobalTheory_T_restrict_finite_affineCover_infClosed_pull2_bijective
 -- name    : GlobalTheory.T.restrict_finite_affineCover_infClosed_pull2_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:16:20.387372+00:00
 -- url     : https://prove2.me/theorems/00090785-78d9-5c86-b2a9-8aa580058100

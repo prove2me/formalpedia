@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_21.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_hermitian_form_integral_values
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.hermitian_form_integral_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:40:30.755902+00:00
 -- url     : https://prove2.me/theorems/9b21ce03-2f67-561b-bec8-5b37674bcf3d

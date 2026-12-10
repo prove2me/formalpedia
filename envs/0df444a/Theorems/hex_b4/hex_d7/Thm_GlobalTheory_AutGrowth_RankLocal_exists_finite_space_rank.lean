@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d7.Thm_GlobalTheory_AutGrowth_RankLocal_exists_finite_space_rank
 -- name    : GlobalTheory.AutGrowth.RankLocal.exists_finite_space_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:52:01.976536+00:00
 -- url     : https://prove2.me/theorems/b4d7aca7-505e-545f-b95b-4b147847a879

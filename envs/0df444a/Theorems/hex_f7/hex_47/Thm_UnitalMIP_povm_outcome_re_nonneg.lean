@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_47.Thm_UnitalMIP_povm_outcome_re_nonneg
 -- name    : UnitalMIP.povm_outcome_re_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T09:32:24.051522+00:00
 -- url     : https://prove2.me/theorems/f7471893-9ea8-55ef-8bd9-6ca01688296f

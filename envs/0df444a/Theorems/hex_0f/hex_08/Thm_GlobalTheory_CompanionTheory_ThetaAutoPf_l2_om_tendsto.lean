@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_08.Thm_GlobalTheory_CompanionTheory_ThetaAutoPf_l2_om_tendsto
 -- name    : GlobalTheory.CompanionTheory.ThetaAutoPf.l2_om_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:40:32.990685+00:00
 -- url     : https://prove2.me/theorems/0f08c26f-7d6b-5261-b460-174c8afcc608

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d6.Thm_GlobalTheory_Mem_Db_D_setDivZ
 -- name    : GlobalTheory.Mem.Db.D_setDivZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:45:40.638564+00:00
 -- url     : https://prove2.me/theorems/13d66a87-1e4c-5849-8944-c11f17348c16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_84.Thm_GlobalTheory_PDForm_cupK_mem
 -- name    : GlobalTheory.PDForm.cupK_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:51:32.085638+00:00
 -- url     : https://prove2.me/theorems/24844c59-253b-5be2-98e8-71a43edb7477

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_2d.Thm_GlobalTheory_GrowthMul_pow_mul_mem_cuspOn
 -- name    : GlobalTheory.GrowthMul.pow_mul_mem_cuspOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:19:59.83287+00:00
 -- url     : https://prove2.me/theorems/472d7a12-ef49-5563-8ec9-4a01bbf2e240

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ca.Thm_GlobalTheory_FlatTrivSec_exists_sec_near
 -- name    : GlobalTheory.FlatTrivSec.exists_sec_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:48:20.707118+00:00
 -- url     : https://prove2.me/theorems/e4ca9bec-2b37-56f6-b67e-e144b42ca832

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_72.Thm_GlobalTheory_EvalAbs_lintegral_three_lt_top
 -- name    : GlobalTheory.EvalAbs.lintegral_three_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:36:41.129333+00:00
 -- url     : https://prove2.me/theorems/57725491-9662-51ad-8cea-524b4d58842d

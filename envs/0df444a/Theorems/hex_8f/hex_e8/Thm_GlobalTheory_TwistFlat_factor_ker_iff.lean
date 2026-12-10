@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e8.Thm_GlobalTheory_TwistFlat_factor_ker_iff
 -- name    : GlobalTheory.TwistFlat.factor_ker_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:24:38.663284+00:00
 -- url     : https://prove2.me/theorems/8fe81b07-fe9e-528d-b2c5-351285d3d7fd

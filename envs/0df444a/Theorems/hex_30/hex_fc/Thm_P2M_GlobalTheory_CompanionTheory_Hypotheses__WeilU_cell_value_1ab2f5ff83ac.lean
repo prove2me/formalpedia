@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_fc.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__WeilU_cell_value_1ab2f5ff83ac
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__WeilU_cell_value_1ab2f5ff83ac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:18:05.516176+00:00
 -- url     : https://prove2.me/theorems/30fce693-0c31-56dc-8273-4299a35e33ce

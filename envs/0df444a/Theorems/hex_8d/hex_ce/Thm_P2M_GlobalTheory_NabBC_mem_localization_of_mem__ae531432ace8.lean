@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ce.Thm_P2M_GlobalTheory_NabBC_mem_localization_of_mem__ae531432ace8
 -- name    : P2M_GlobalTheory_NabBC_mem_localization_of_mem__ae531432ace8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:44:44.240107+00:00
 -- url     : https://prove2.me/theorems/8dce33ef-78bc-5120-b487-adc19de1457b

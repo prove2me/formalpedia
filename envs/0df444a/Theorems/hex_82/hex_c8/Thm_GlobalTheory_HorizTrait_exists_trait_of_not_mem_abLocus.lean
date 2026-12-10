@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c8.Thm_GlobalTheory_HorizTrait_exists_trait_of_not_mem_abLocus
 -- name    : GlobalTheory.HorizTrait.exists_trait_of_not_mem_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:29:47.597478+00:00
 -- url     : https://prove2.me/theorems/82c81b67-0025-5453-95d9-031c394874a8

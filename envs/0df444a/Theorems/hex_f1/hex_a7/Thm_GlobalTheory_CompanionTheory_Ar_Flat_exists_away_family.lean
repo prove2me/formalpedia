@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a7.Thm_GlobalTheory_CompanionTheory_Ar_Flat_exists_away_family
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.exists_away_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:02:22.040019+00:00
 -- url     : https://prove2.me/theorems/f1a7270d-f1f2-5644-8306-a83460fe8e80

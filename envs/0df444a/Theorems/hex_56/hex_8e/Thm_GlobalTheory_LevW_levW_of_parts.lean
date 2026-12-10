@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_8e.Thm_GlobalTheory_LevW_levW_of_parts
 -- name    : GlobalTheory.LevW.levW_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:24:32.716198+00:00
 -- url     : https://prove2.me/theorems/568ed932-e738-5774-8d9e-a21918b8e864

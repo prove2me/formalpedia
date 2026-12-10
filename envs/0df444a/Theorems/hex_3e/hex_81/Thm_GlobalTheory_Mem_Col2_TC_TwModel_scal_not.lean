@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_81.Thm_GlobalTheory_Mem_Col2_TC_TwModel_scal_not
 -- name    : GlobalTheory.Mem.Col2.TC.TwModel.scal_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:38:23.735376+00:00
 -- url     : https://prove2.me/theorems/3e81b300-b6e1-56a6-95a1-f9f20e6e85fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f5.Thm_GlobalTheory_ExpTie_parOf_h_lt_g
 -- name    : GlobalTheory.ExpTie.parOf_h_lt_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:40:28.808561+00:00
 -- url     : https://prove2.me/theorems/def598ed-68c8-5a6b-82fc-0c477d84264e

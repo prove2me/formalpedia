@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_16.Thm_GlobalTheory_T_twistPlaces_group_eq_product_local_groups
 -- name    : GlobalTheory.T.twistPlaces_group_eq_product_local_groups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:26:20.107997+00:00
 -- url     : https://prove2.me/theorems/fa16526f-b0a4-5438-9b5a-2af0728e3081

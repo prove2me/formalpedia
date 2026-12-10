@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3b.Thm_GlobalTheory_T_exists_lieEigenparts_frame_family_over_variety
 -- name    : GlobalTheory.T.exists_lieEigenparts_frame_family_over_variety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:25:52.54542+00:00
 -- url     : https://prove2.me/theorems/5b3b05be-ef75-5d31-a604-743c7372fc7e

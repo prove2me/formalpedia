@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9b.Thm_Formalism_MainNotions_PairMembershipBlocks_Lk_compD_sum
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Lk.compD_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:47:40.163843+00:00
 -- url     : https://prove2.me/theorems/e79b51ac-ed56-52aa-9027-51b448593193

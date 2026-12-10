@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ed.Thm_GlobalTheory_MomFin_moments_fin
 -- name    : GlobalTheory.MomFin.moments_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:30:25.834607+00:00
 -- url     : https://prove2.me/theorems/b4ed8df1-6bad-5f21-bfdf-aa53c54644ba

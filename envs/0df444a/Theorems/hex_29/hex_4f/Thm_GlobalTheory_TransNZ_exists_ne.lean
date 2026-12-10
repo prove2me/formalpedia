@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_4f.Thm_GlobalTheory_TransNZ_exists_ne
 -- name    : GlobalTheory.TransNZ.exists_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:24:28.97347+00:00
 -- url     : https://prove2.me/theorems/294fee75-2808-5311-8894-cca52d180853

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f7.Thm_P2M_GlobalTheory_CtrFil_filDR_succ_le__f2acee963653
 -- name    : P2M_GlobalTheory_CtrFil_filDR_succ_le__f2acee963653
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:23:10.660572+00:00
 -- url     : https://prove2.me/theorems/47f71f92-37e9-5af3-af9a-faee318fce58

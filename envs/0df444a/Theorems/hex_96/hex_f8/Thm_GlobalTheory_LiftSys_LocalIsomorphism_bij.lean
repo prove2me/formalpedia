@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f8.Thm_GlobalTheory_LiftSys_LocalIsomorphism_bij
 -- name    : GlobalTheory.LiftSys.LocalIsomorphism.bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:53:40.704505+00:00
 -- url     : https://prove2.me/theorems/96f8ce26-2033-553e-be6e-34ad62a1a61b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e9.Thm_GlobalTheory_Mem_Col2_TwIdxEx_lg_gens
 -- name    : GlobalTheory.Mem.Col2.TwIdxEx.lg_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:06:10.101971+00:00
 -- url     : https://prove2.me/theorems/a6e97c1e-3c62-5639-b480-af7c66e38483

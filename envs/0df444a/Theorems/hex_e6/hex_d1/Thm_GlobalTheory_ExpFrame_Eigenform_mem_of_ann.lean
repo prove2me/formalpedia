@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d1.Thm_GlobalTheory_ExpFrame_Eigenform_mem_of_ann
 -- name    : GlobalTheory.ExpFrame.Eigenform.mem_of_ann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:10:27.957059+00:00
 -- url     : https://prove2.me/theorems/e6d191cc-c6b8-55bc-a7fa-34d1ceb88fd6

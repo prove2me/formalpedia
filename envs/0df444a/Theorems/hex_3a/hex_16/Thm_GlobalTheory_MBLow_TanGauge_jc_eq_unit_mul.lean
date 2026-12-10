@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_16.Thm_GlobalTheory_MBLow_TanGauge_jc_eq_unit_mul
 -- name    : GlobalTheory.MBLow.TanGauge.jc_eq_unit_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:47:00.308717+00:00
 -- url     : https://prove2.me/theorems/3a16445e-1f4d-560c-9ad8-27b0a7db3e06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3c.Thm_GlobalTheory_T_polarizationForm_adjoint_cmAction_moduli_point
 -- name    : GlobalTheory.T.polarizationForm_adjoint_cmAction_moduli_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:34:12.818866+00:00
 -- url     : https://prove2.me/theorems/4e3c56f3-a43b-518e-8383-70739f36d0b3

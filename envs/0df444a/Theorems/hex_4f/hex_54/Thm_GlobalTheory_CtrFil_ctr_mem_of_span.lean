@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_54.Thm_GlobalTheory_CtrFil_ctr_mem_of_span
 -- name    : GlobalTheory.CtrFil.ctr_mem_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:15:30.077264+00:00
 -- url     : https://prove2.me/theorems/4f548823-6e73-5b96-9aea-439288e681c9

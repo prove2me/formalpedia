@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_19.Thm_Formalism_MainNotions_Proposition5Numerics_J_le_card
 -- name    : Formalism.MainNotions.Proposition5Numerics.J_le_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:32:16.03248+00:00
 -- url     : https://prove2.me/theorems/41193409-e46c-5abe-8ba1-ce3ccac02d10

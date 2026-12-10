@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5b.Thm_GlobalTheory_GaussUnit_unitOff_mul
 -- name    : GlobalTheory.GaussUnit.unitOff_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:47:30.826812+00:00
 -- url     : https://prove2.me/theorems/705b4a7c-253c-5095-b39e-d50e0720e389

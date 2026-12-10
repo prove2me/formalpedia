@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_8a.Thm_GlobalTheory_PDForm_pull_isSm_bijective
 -- name    : GlobalTheory.PDForm.pull_isSm_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:10:22.411912+00:00
 -- url     : https://prove2.me/theorems/aa8af69e-e52e-5e30-ac13-a0f40c861f5c

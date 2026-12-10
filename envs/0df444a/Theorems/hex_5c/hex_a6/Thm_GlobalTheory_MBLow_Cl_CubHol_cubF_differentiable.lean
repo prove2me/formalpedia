@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a6.Thm_GlobalTheory_MBLow_Cl_CubHol_cubF_differentiable
 -- name    : GlobalTheory.MBLow.Cl.CubHol.cubF_differentiable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:52:50.457305+00:00
 -- url     : https://prove2.me/theorems/5ca67035-6e77-53a9-a3a1-02277c30fa22

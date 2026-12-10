@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ae.Thm_GlobalTheory_PDForm_Lift_isDPMorphism
 -- name    : GlobalTheory.PDForm.Lift.isDPMorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:05:02.062259+00:00
 -- url     : https://prove2.me/theorems/06ae6bcc-d78f-5d6a-a4bb-3d769f56ba05

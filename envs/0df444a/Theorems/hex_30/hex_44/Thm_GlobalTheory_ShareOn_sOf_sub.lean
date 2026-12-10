@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_44.Thm_GlobalTheory_ShareOn_sOf_sub
 -- name    : GlobalTheory.ShareOn.sOf_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:06:51.60848+00:00
 -- url     : https://prove2.me/theorems/3044be05-ddbc-5927-8760-76f7173b7c2d

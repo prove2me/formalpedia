@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_fe.Thm_GlobalTheory_KCoinvGood_kCoinv
 -- name    : GlobalTheory.KCoinvGood.kCoinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:09:20.454503+00:00
 -- url     : https://prove2.me/theorems/a5fed87d-d0e9-5a2a-ae53-4f9a011fbe2d

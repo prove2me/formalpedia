@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_57.Thm_P2M_GlobalTheory_CubeDual_mono_of_isPerfect__cdb9f39618c9
 -- name    : P2M_GlobalTheory_CubeDual_mono_of_isPerfect__cdb9f39618c9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:08:16.654733+00:00
 -- url     : https://prove2.me/theorems/3457f779-c2da-59f8-a713-9bbee6bec90e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_76.Thm_GlobalTheory_PDForm_Nbhd_uAgree
 -- name    : GlobalTheory.PDForm.Nbhd.uAgree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:51:27.428993+00:00
 -- url     : https://prove2.me/theorems/ab76a7b8-52d6-5e11-8d6e-ffc9c4abceb3

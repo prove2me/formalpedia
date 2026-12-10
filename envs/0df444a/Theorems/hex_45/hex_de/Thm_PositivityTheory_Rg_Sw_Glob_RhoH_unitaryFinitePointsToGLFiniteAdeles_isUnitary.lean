@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_de.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_unitaryFinitePointsToGLFiniteAdeles_isUnitary
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.unitaryFinitePointsToGLFiniteAdeles_isUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:20:08.579612+00:00
 -- url     : https://prove2.me/theorems/45dee047-12cb-52fb-9ff0-7f4657a52872

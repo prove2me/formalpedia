@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_6c.Thm_GlobalTheory_FinPl_ExtAllPf_chainOp_sliceT
 -- name    : GlobalTheory.FinPl.ExtAllPf.chainOp_sliceT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:43:05.803515+00:00
 -- url     : https://prove2.me/theorems/506cf6f9-09a2-5aa4-8e02-047f689e6673

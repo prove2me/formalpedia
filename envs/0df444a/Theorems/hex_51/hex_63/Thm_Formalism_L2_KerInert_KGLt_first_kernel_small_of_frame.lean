@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_63.Thm_Formalism_L2_KerInert_KGLt_first_kernel_small_of_frame
 -- name    : Formalism.L2.KerInert.KGLt.first_kernel_small_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:42:56.01247+00:00
 -- url     : https://prove2.me/theorems/51636b39-ce38-5500-824c-893071b2521b

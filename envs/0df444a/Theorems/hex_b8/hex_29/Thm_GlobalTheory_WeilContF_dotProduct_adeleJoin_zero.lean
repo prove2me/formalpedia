@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_29.Thm_GlobalTheory_WeilContF_dotProduct_adeleJoin_zero
 -- name    : GlobalTheory.WeilContF.dotProduct_adeleJoin_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:15:35.03108+00:00
 -- url     : https://prove2.me/theorems/b82954a9-d821-5f96-a59b-eae9bd120fc1

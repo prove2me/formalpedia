@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_39.Thm_Formalism_MainNotions_ColumnSystems_Pf_symNdBL
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.symNdBL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:40:32.548824+00:00
 -- url     : https://prove2.me/theorems/c23987b8-9c5d-5f84-9fc3-d2fb708b6924

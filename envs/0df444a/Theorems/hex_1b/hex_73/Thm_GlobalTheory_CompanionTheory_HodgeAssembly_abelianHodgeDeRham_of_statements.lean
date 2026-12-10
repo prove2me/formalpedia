@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_73.Thm_GlobalTheory_CompanionTheory_HodgeAssembly_abelianHodgeDeRham_of_statements
 -- name    : GlobalTheory.CompanionTheory.HodgeAssembly.abelianHodgeDeRham_of_statements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:40:31.762475+00:00
 -- url     : https://prove2.me/theorems/1b732586-788b-5bd3-ac9c-cc01bc6d02ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_16.Thm_GlobalTheory_Mem_Col2_TC_TwModel_scal_scl
 -- name    : GlobalTheory.Mem.Col2.TC.TwModel.scal_scl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:31:05.998921+00:00
 -- url     : https://prove2.me/theorems/7716b732-904b-5a06-ad0e-6c7ab521b3c5

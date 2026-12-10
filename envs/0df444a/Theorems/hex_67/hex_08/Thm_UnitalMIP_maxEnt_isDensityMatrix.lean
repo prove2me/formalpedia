@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_08.Thm_UnitalMIP_maxEnt_isDensityMatrix
 -- name    : UnitalMIP.maxEnt_isDensityMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T09:34:14.937212+00:00
 -- url     : https://prove2.me/theorems/6708e166-61b4-57e3-9195-fe218ce49df6

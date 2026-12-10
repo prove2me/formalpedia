@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_3e.Thm_LevelTowerAlt_Val_torus_deriv
 -- name    : LevelTowerAlt.Val.torus_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:20:27.112646+00:00
 -- url     : https://prove2.me/theorems/c43ec9c1-765f-5049-8b37-1b7376fdec2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_70.Thm_GlobalTheory_TraitOrder_cancel
 -- name    : GlobalTheory.TraitOrder.cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:42:25.16363+00:00
 -- url     : https://prove2.me/theorems/91704f60-a25c-5e25-9662-cfc14ec092b6

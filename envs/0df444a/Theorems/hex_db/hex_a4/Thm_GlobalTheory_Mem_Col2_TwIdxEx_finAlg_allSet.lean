@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a4.Thm_GlobalTheory_Mem_Col2_TwIdxEx_finAlg_allSet
 -- name    : GlobalTheory.Mem.Col2.TwIdxEx.finAlg_allSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:10:56.939572+00:00
 -- url     : https://prove2.me/theorems/dba45dd1-9127-572c-8d3d-c968e94f16bd

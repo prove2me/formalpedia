@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_fb.Thm_GlobalTheory_GLSlice_exists_block_poly
 -- name    : GlobalTheory.GLSlice.exists_block_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:35:46.179347+00:00
 -- url     : https://prove2.me/theorems/f7fb2d83-e36a-5899-868f-5424fde53a75

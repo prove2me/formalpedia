@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_fd.Thm_Formalism_L2_GlobalTheoryTheory_LemB_ontoAll_of
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.ontoAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:19:45.986678+00:00
 -- url     : https://prove2.me/theorems/44fd50cb-0f50-5c92-a32a-6efabdd950f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ab.Thm_GlobalTheory_DeepLaws_frPt_eq
 -- name    : GlobalTheory.DeepLaws.frPt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:11:45.953081+00:00
 -- url     : https://prove2.me/theorems/83ab8291-7bfa-522b-b6d2-844c150ef6d8

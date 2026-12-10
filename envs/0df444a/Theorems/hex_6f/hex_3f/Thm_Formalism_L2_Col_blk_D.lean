@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_3f.Thm_Formalism_L2_Col_blk_D
 -- name    : Formalism.L2.Col.blk_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:20:34.434016+00:00
 -- url     : https://prove2.me/theorems/6f3f7f3b-79c0-5741-8d2e-fe44a9730c7d

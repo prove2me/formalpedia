@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_be.Thm_P2M_GlobalTheory_CtrFil_ctr_mul__5594f55ebb71
 -- name    : P2M_GlobalTheory_CtrFil_ctr_mul__5594f55ebb71
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:22:47.679+00:00
 -- url     : https://prove2.me/theorems/62be54c1-17b5-5311-8622-88db1ef3f9dc

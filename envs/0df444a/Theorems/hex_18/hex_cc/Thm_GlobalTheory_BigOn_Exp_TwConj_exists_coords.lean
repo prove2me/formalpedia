@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_cc.Thm_GlobalTheory_BigOn_Exp_TwConj_exists_coords
 -- name    : GlobalTheory.BigOn.Exp.TwConj.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:47:16.170542+00:00
 -- url     : https://prove2.me/theorems/18cc76af-c3ba-5a3d-822e-539a99bb34a5

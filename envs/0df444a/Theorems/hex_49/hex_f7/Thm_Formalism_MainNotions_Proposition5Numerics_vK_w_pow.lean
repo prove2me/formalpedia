@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f7.Thm_Formalism_MainNotions_Proposition5Numerics_vK_w_pow
 -- name    : Formalism.MainNotions.Proposition5Numerics.vK_w_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:29:05.580083+00:00
 -- url     : https://prove2.me/theorems/49f74a12-29e7-5acb-a581-ddfee35efe84

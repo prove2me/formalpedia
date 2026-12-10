@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_78.Thm_GlobalTheory_DualOpen_isPullback_app_of_affine
 -- name    : GlobalTheory.DualOpen.isPullback_app_of_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:36:42.621581+00:00
 -- url     : https://prove2.me/theorems/f178f03d-3eb6-528f-8fa4-8255f70584f7

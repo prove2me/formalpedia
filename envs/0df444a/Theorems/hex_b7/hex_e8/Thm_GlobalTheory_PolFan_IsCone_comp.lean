@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e8.Thm_GlobalTheory_PolFan_IsCone_comp
 -- name    : GlobalTheory.PolFan.IsCone.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:40:46.656982+00:00
 -- url     : https://prove2.me/theorems/b7e8a26c-1a96-5c88-acfc-59a992d7c8cb

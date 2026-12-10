@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_58.Thm_GlobalTheory_FockIsotypic_fis_fockSubst
 -- name    : GlobalTheory.FockIsotypic.fis_fockSubst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:09:19.81721+00:00
 -- url     : https://prove2.me/theorems/c4582e06-b4f9-53b5-a5ce-555f76af4d90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_52.Thm_GlobalTheory_TotTwoBaseChange_main
 -- name    : GlobalTheory.TotTwoBaseChange.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:26:54.822371+00:00
 -- url     : https://prove2.me/theorems/1552d4c8-6afc-5a7a-beb1-f42d9cef1d4b

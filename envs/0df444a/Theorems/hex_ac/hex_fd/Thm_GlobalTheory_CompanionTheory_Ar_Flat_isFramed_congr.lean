@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fd.Thm_GlobalTheory_CompanionTheory_Ar_Flat_isFramed_congr
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.isFramed_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:12:01.41833+00:00
 -- url     : https://prove2.me/theorems/acfd7362-d057-50e2-b77a-1b43490d7672

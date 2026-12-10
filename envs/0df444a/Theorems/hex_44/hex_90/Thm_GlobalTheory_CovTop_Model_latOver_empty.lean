@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_90.Thm_GlobalTheory_CovTop_Model_latOver_empty
 -- name    : GlobalTheory.CovTop.Model.latOver_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:15:21.224671+00:00
 -- url     : https://prove2.me/theorems/4490f5fe-c136-5330-b340-81b3bc487156

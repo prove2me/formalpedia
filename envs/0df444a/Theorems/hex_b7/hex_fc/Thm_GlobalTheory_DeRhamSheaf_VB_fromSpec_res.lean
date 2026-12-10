@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_fc.Thm_GlobalTheory_DeRhamSheaf_VB_fromSpec_res
 -- name    : GlobalTheory.DeRhamSheaf.VB.fromSpec_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:45:15.746687+00:00
 -- url     : https://prove2.me/theorems/b7fc6910-c9a6-59a6-b61e-1d5c408ad3d5

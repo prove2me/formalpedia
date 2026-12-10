@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_67.Thm_GlobalTheory_affine_preimage_pullback_meets_fibres
 -- name    : GlobalTheory.affine_preimage_pullback_meets_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:23:37.754562+00:00
 -- url     : https://prove2.me/theorems/34672179-b959-5cf4-a53b-45e0a5ae774a

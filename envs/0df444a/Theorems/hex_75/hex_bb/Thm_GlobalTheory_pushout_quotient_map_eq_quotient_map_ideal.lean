@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_bb.Thm_GlobalTheory_pushout_quotient_map_eq_quotient_map_ideal
 -- name    : GlobalTheory.pushout_quotient_map_eq_quotient_map_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:16:34.076405+00:00
 -- url     : https://prove2.me/theorems/75bba5cf-fde6-5504-b40f-a2d582c04335

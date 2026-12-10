@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_1d.Thm_GlobalTheory_Mem_Col2_FullDt_exists_lift
 -- name    : GlobalTheory.Mem.Col2.FullDt.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:43:26.050735+00:00
 -- url     : https://prove2.me/theorems/4f1d45fc-da7c-51c3-95d2-b88ff2f71c14

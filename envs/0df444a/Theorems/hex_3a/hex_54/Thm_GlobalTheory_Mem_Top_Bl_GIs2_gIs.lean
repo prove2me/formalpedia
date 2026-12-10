@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_54.Thm_GlobalTheory_Mem_Top_Bl_GIs2_gIs
 -- name    : GlobalTheory.Mem.Top.Bl.GIs2.gIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:40:19.659617+00:00
 -- url     : https://prove2.me/theorems/3a54fb1e-af21-5017-99c3-685054b4dd5b

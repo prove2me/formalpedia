@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a6.Thm_GlobalTheory_ExpFrame_Eigenform_nabla_zero_of_not_antitone
 -- name    : GlobalTheory.ExpFrame.Eigenform.nabla_zero_of_not_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:10:44.483094+00:00
 -- url     : https://prove2.me/theorems/78a65d62-422c-552b-9b1e-87204b9698b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_f1.Thm_Formalism_MainNotions_PairMembershipBlocks_Lk_compD_support
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Lk.compD_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:43:30.322688+00:00
 -- url     : https://prove2.me/theorems/38f1cc7d-88da-5aeb-abdc-d25ff1b8aeb0

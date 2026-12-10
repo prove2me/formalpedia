@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_39.Thm_GlobalTheory_LiftWeightForced_wd_gap
 -- name    : GlobalTheory.LiftWeightForced.wd_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:14:40.12392+00:00
 -- url     : https://prove2.me/theorems/5a3962ff-f6af-5473-8569-120cbfa6e9c8

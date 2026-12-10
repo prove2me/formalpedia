@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_81.Thm_GlobalTheory_CompanionTheory_PicField_pic_eq_zero
 -- name    : GlobalTheory.CompanionTheory.PicField.pic_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:07:28.859008+00:00
 -- url     : https://prove2.me/theorems/6c8160da-8022-5bb5-8584-b6f3c647f444

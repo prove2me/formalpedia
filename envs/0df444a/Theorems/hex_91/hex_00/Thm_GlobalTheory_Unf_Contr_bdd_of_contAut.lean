@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_00.Thm_GlobalTheory_Unf_Contr_bdd_of_contAut
 -- name    : GlobalTheory.Unf.Contr.bdd_of_contAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:16:51.786734+00:00
 -- url     : https://prove2.me/theorems/91006e4f-c8fd-5055-be12-73c07b5a3886

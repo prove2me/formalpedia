@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_32.Thm_GlobalTheory_LiftSys_Sys_Presents_preimage_eq
 -- name    : GlobalTheory.LiftSys.Sys.Presents.preimage_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:56:56.833849+00:00
 -- url     : https://prove2.me/theorems/dd32d586-3232-5a5a-80a1-deab1e5953c2

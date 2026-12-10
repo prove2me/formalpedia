@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1f.Thm_GlobalTheory_DualCon_ZarGlue_hom_open_eq
 -- name    : GlobalTheory.DualCon.ZarGlue.hom_open_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:08:39.83749+00:00
 -- url     : https://prove2.me/theorems/461fabb6-a73d-5315-a2c5-5097b2df535a

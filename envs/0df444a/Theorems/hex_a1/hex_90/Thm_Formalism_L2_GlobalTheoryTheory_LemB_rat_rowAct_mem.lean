@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_90.Thm_Formalism_L2_GlobalTheoryTheory_LemB_rat_rowAct_mem
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.rat_rowAct_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:14:02.961651+00:00
 -- url     : https://prove2.me/theorems/a190b4ba-32c1-5abb-a4cd-fd3b78f0d0f1

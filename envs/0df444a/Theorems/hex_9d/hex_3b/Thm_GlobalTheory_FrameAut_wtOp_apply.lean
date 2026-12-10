@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_3b.Thm_GlobalTheory_FrameAut_wtOp_apply
 -- name    : GlobalTheory.FrameAut.wtOp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:43:09.561657+00:00
 -- url     : https://prove2.me/theorems/9d3bc5bc-f2c6-5b09-9545-ff7c9b293c45

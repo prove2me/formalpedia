@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_75.Thm_PositivityTheory_Rg_Sw_Glob_FTH_ftLoc_eq_ker
 -- name    : PositivityTheory.Rg.Sw.Glob.FTH.ftLoc_eq_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:24:36.887479+00:00
 -- url     : https://prove2.me/theorems/72759a60-b513-5966-a1f5-24822247534c

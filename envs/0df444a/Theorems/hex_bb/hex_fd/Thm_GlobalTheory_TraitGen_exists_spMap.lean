@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_fd.Thm_GlobalTheory_TraitGen_exists_spMap
 -- name    : GlobalTheory.TraitGen.exists_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:43:35.938699+00:00
 -- url     : https://prove2.me/theorems/bbfd8866-7eec-53e0-9757-94a38cf0f81c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_89.Thm_GlobalTheory_totalZeroCochains_finiteCategory_baseChange_bijective
 -- name    : GlobalTheory.totalZeroCochains_finiteCategory_baseChange_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:32:38.896405+00:00
 -- url     : https://prove2.me/theorems/74894aa7-285b-5359-8fad-f2006b99ba84

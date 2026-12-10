@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_12.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_smulSD
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.smulSD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:38:48.844326+00:00
 -- url     : https://prove2.me/theorems/fa122d6c-3185-5a3f-830c-e53bdb7c9eba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_f2.Thm_GlobalTheory_DescNormU_rhoZ_rhoZ_apply
 -- name    : GlobalTheory.DescNormU.rhoZ_rhoZ_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:41:41.974394+00:00
 -- url     : https://prove2.me/theorems/34f28ef8-fb58-53f9-ade6-9c2bb6b7b1bf

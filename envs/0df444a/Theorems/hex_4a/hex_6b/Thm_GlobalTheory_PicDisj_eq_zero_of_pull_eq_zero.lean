@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_6b.Thm_GlobalTheory_PicDisj_eq_zero_of_pull_eq_zero
 -- name    : GlobalTheory.PicDisj.eq_zero_of_pull_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:14:04.83678+00:00
 -- url     : https://prove2.me/theorems/4a6bfcf0-ac65-5208-9634-36c4d6918091

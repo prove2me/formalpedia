@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_df.Thm_Formalism_MainNotions_Proposition5Numerics_DnoOf_le
 -- name    : Formalism.MainNotions.Proposition5Numerics.DnoOf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:34:08.215178+00:00
 -- url     : https://prove2.me/theorems/0adf3828-277b-5e2d-9e60-e631806a4d7b

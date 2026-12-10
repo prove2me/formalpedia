@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_eb.Thm_GlobalTheory_CuspStab_lie_growth
 -- name    : GlobalTheory.CuspStab.lie_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:10:43.100486+00:00
 -- url     : https://prove2.me/theorems/3eebaacd-126d-5f49-b251-25aaaf206f53

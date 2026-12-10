@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_5b.Thm_GlobalTheory_MBLow_trVal_bounded
 -- name    : GlobalTheory.MBLow.trVal_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:14:06.829799+00:00
 -- url     : https://prove2.me/theorems/0a5be7a7-3e08-51f6-b5c9-a946c4846918

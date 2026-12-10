@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_2d.Thm_GlobalTheory_T_cechPicard_eq_zero_of_twoOpen_cover_units_split
 -- name    : GlobalTheory.T.cechPicard_eq_zero_of_twoOpen_cover_units_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:26:46.67773+00:00
 -- url     : https://prove2.me/theorems/7c2de1e0-1714-53cb-8f5f-4d3919becbc2

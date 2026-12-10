@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7c.Thm_GlobalTheory_Fam_WeilTup_hecke_inv
 -- name    : GlobalTheory.Fam.WeilTup.hecke_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:46:46.703667+00:00
 -- url     : https://prove2.me/theorems/1a7c8be1-6e74-55e2-baef-1028628debc5

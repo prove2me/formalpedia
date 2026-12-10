@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_36.Thm_GlobalTheory_T_exists_splitPlaceModel_extension_lineLattice
 -- name    : GlobalTheory.T.exists_splitPlaceModel_extension_lineLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:24:17.631922+00:00
 -- url     : https://prove2.me/theorems/aa36ea92-1723-5610-969c-5e9a85273cb7

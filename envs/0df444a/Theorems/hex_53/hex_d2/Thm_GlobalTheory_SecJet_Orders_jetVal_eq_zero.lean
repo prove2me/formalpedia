@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d2.Thm_GlobalTheory_SecJet_Orders_jetVal_eq_zero
 -- name    : GlobalTheory.SecJet.Orders.jetVal_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:16:00.633041+00:00
 -- url     : https://prove2.me/theorems/53d2fdac-9c3e-52f3-8360-c83b5e4bd22e

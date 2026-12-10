@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_85.Thm_Formalism_MainNotions_PairMembershipBlocks_thLe_ka
 -- name    : Formalism.MainNotions.PairMembershipBlocks.thLe_ka
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:09:54.988753+00:00
 -- url     : https://prove2.me/theorems/e28546d0-76cc-54b8-acb9-995290ae22e9

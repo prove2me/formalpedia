@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_83.Thm_GlobalTheory_T_exists_morphism_liftSystemPresents_of_hom
 -- name    : GlobalTheory.T.exists_morphism_liftSystemPresents_of_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:18:13.368665+00:00
 -- url     : https://prove2.me/theorems/4c83e025-63bb-5518-952f-0acaa9c59594

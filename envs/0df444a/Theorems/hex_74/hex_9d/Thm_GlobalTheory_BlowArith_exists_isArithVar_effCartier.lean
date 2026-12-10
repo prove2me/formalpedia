@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_9d.Thm_GlobalTheory_BlowArith_exists_isArithVar_effCartier
 -- name    : GlobalTheory.BlowArith.exists_isArithVar_effCartier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:29:16.424138+00:00
 -- url     : https://prove2.me/theorems/749d49d6-2f90-5f63-aae1-18524d78b82a

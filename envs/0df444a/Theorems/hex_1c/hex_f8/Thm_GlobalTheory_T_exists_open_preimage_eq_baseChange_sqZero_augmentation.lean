@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f8.Thm_GlobalTheory_T_exists_open_preimage_eq_baseChange_sqZero_augmentation
 -- name    : GlobalTheory.T.exists_open_preimage_eq_baseChange_sqZero_augmentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:38:30.483022+00:00
 -- url     : https://prove2.me/theorems/1cf8cdda-c094-5b7d-aa5c-b6be0e92ae8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_1c.Thm_GlobalTheory_PolFan_IsFine_sum
 -- name    : GlobalTheory.PolFan.IsFine.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:43:32.577483+00:00
 -- url     : https://prove2.me/theorems/8a1ce7ad-110c-5c82-95a9-fa1cf50c42b7

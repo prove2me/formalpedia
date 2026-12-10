@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_15.Thm_GlobalTheory_ValSchur_nfAll_swap
 -- name    : GlobalTheory.ValSchur.nfAll_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:25:20.061154+00:00
 -- url     : https://prove2.me/theorems/5d15d60b-2723-541c-b246-249767c3f643

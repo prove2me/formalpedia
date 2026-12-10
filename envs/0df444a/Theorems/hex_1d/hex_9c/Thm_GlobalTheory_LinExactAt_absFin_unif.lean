@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_9c.Thm_GlobalTheory_LinExactAt_absFin_unif
 -- name    : GlobalTheory.LinExactAt.absFin_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T21:10:35.877917+00:00
 -- url     : https://prove2.me/theorems/1d9c9ee5-d827-55fd-b562-91f50e7407ee

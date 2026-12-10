@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_aa.Thm_GlobalTheory_Pinch_eq_of_gm
 -- name    : GlobalTheory.Pinch.eq_of_gm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:12:51.858032+00:00
 -- url     : https://prove2.me/theorems/e0aa2105-656b-5335-9ccd-8dd0fc914fdc

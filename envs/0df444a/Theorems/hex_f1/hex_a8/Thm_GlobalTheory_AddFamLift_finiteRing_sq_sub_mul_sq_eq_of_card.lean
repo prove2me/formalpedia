@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a8.Thm_GlobalTheory_AddFamLift_finiteRing_sq_sub_mul_sq_eq_of_card
 -- name    : GlobalTheory.AddFamLift.finiteRing_sq_sub_mul_sq_eq_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:46:55.792608+00:00
 -- url     : https://prove2.me/theorems/f1a872da-f155-58e6-a9e3-d0be7a06a733

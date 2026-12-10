@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_15.Thm_GlobalTheory_DilScalar_idemAt_mul_int
 -- name    : GlobalTheory.DilScalar.idemAt_mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:09:29.721025+00:00
 -- url     : https://prove2.me/theorems/0a1520af-aa3d-5fa9-871b-ac574d3fca91

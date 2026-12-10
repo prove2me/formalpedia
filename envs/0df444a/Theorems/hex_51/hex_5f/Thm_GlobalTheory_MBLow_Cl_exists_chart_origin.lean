@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_5f.Thm_GlobalTheory_MBLow_Cl_exists_chart_origin
 -- name    : GlobalTheory.MBLow.Cl.exists_chart_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:16:22.091786+00:00
 -- url     : https://prove2.me/theorems/515f021f-7c2d-53cc-ada2-0ba5ebeed0d4

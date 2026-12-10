@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_0f.Thm_GlobalTheory_T_twisted_lattice_sums_bounded_product
 -- name    : GlobalTheory.T.twisted_lattice_sums_bounded_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:18:20.239363+00:00
 -- url     : https://prove2.me/theorems/d70f28a0-8604-5f8c-ab1d-95742b091313

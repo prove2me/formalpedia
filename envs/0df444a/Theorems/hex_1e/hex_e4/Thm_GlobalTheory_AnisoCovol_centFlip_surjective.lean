@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e4.Thm_GlobalTheory_AnisoCovol_centFlip_surjective
 -- name    : GlobalTheory.AnisoCovol.centFlip_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:54:45.626973+00:00
 -- url     : https://prove2.me/theorems/1ee4e8dd-c727-5c45-9c6c-37b0c2a945bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_37.Thm_GlobalTheory_MBLow_Cl_exp_onto_torusExt
 -- name    : GlobalTheory.MBLow.Cl.exp_onto_torusExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:56:29.24566+00:00
 -- url     : https://prove2.me/theorems/69377dff-addb-55c0-940c-7969e314d9ea

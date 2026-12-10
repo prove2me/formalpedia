@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_07.Thm_GlobalTheory_GlueLie_liftPt_comp
 -- name    : GlobalTheory.GlueLie.liftPt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:05:39.600219+00:00
 -- url     : https://prove2.me/theorems/6b076199-2bb4-585c-8eb5-ace19ab67c38

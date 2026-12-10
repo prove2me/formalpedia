@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_76.Thm_GlobalTheory_KTrivProduct_memK_comp
 -- name    : GlobalTheory.KTrivProduct.memK_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:51:08.264534+00:00
 -- url     : https://prove2.me/theorems/38762575-c1c5-5bde-81b4-b6835c183f51

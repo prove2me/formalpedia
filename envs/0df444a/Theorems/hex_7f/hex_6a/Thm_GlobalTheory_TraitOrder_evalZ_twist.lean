@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_6a.Thm_GlobalTheory_TraitOrder_evalZ_twist
 -- name    : GlobalTheory.TraitOrder.evalZ_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:07:54.366704+00:00
 -- url     : https://prove2.me/theorems/7f6a1362-aa72-55bf-8c63-8b70d15bc59c

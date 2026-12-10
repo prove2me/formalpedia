@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_14.Thm_GlobalTheory_T_exists_descentDatumCompatible_of_lineBundle_iso
 -- name    : GlobalTheory.T.exists_descentDatumCompatible_of_lineBundle_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:14:11.164274+00:00
 -- url     : https://prove2.me/theorems/9b1408e4-17c5-53bd-8c98-fbc3085a85a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_41.Thm_GlobalTheory_T_lie_derivative_convolution_kernel
 -- name    : GlobalTheory.T.lie_derivative_convolution_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:24:37.635593+00:00
 -- url     : https://prove2.me/theorems/c641b38f-37ec-5c39-a8c7-f1b44bb0756a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_0f.Thm_GlobalTheory_T_exists_squareZeroAugmentedAlgebra
 -- name    : GlobalTheory.T.exists_squareZeroAugmentedAlgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:26:37.523329+00:00
 -- url     : https://prove2.me/theorems/080f0f79-014b-5be9-af9e-3b42ef7e85a8

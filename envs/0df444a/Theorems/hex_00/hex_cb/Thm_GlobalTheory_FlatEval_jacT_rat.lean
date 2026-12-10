@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_cb.Thm_GlobalTheory_FlatEval_jacT_rat
 -- name    : GlobalTheory.FlatEval.jacT_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:06:43.301149+00:00
 -- url     : https://prove2.me/theorems/00cb58de-e88b-527d-9a58-0cef73d4b639

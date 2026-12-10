@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_43.Thm_GlobalTheory_TraceLevelPf_series_om_fin
 -- name    : GlobalTheory.TraceLevelPf.series_om_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:37:18.794596+00:00
 -- url     : https://prove2.me/theorems/1443b7ca-bab9-5853-9c75-5ca75d5169ea

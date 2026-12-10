@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_31.Thm_Formalism_MainNotions_Proposition5Numerics_labMon_eq
 -- name    : Formalism.MainNotions.Proposition5Numerics.labMon_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:40:40.282682+00:00
 -- url     : https://prove2.me/theorems/90316afb-3148-578b-9fd1-b10979cf0251

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_9e.Thm_GlobalTheory_LiftSys_exists_isCompl_ker_of_projective
 -- name    : GlobalTheory.LiftSys.exists_isCompl_ker_of_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:06:01.360834+00:00
 -- url     : https://prove2.me/theorems/089e90bb-3af1-5db1-a287-8ab8359db8d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_69.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_detMul
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.detMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:37:37.829206+00:00
 -- url     : https://prove2.me/theorems/2e6903c8-e534-519c-8b12-4c3a3dd06fc5

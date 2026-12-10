@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_5d.Thm_GlobalTheory_PtExt_NatGlue_locL_apply
 -- name    : GlobalTheory.PtExt.NatGlue.locL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:39:01.412541+00:00
 -- url     : https://prove2.me/theorems/bd5db36f-7f90-538e-a363-ce68a42ebc52

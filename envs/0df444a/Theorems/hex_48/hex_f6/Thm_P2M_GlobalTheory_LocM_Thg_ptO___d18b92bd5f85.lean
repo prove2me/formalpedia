@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f6.Thm_P2M_GlobalTheory_LocM_Thg_ptO___d18b92bd5f85
 -- name    : P2M_GlobalTheory_LocM_Thg_ptO___d18b92bd5f85
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:08:52.409996+00:00
 -- url     : https://prove2.me/theorems/48f60022-061a-5021-81c7-f1eb009ad5ed

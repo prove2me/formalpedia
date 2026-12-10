@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f0.Thm_GlobalTheory_DescDefect_defect_exists
 -- name    : GlobalTheory.DescDefect.defect_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:52:29.871222+00:00
 -- url     : https://prove2.me/theorems/6af0c9d6-f38e-5adc-83f7-3736555a4045

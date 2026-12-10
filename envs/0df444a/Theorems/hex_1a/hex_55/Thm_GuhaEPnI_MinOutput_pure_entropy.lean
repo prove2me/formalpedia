@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_55.Thm_GuhaEPnI_MinOutput_pure_entropy
 -- name    : GuhaEPnI.MinOutput.pure_entropy
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:28:00.200662+00:00
 -- url     : https://prove2.me/theorems/1a55e036-ee5d-48d4-b115-184692ca0d22

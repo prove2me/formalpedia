@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_04.Thm_GlobalTheory_KSFull_ksFull
 -- name    : GlobalTheory.KSFull.ksFull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:09:31.563262+00:00
 -- url     : https://prove2.me/theorems/5a04daa4-d0e2-5be6-8884-9245944f58c1

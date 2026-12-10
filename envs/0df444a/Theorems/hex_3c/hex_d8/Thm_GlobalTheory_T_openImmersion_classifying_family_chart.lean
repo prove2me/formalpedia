@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d8.Thm_GlobalTheory_T_openImmersion_classifying_family_chart
 -- name    : GlobalTheory.T.openImmersion_classifying_family_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:27:36.714561+00:00
 -- url     : https://prove2.me/theorems/3cd83532-80cb-58fe-a74c-7256007913f3

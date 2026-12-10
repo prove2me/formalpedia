@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_63.Thm_GlobalTheory_CompanionTheory_CIFlatPf_residueField_exists
 -- name    : GlobalTheory.CompanionTheory.CIFlatPf.residueField_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:00:38.138488+00:00
 -- url     : https://prove2.me/theorems/7f63eafe-afb5-593e-adef-ee3b95496ffb

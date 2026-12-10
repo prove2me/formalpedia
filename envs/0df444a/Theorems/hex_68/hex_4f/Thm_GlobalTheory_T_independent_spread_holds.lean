@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_4f.Thm_GlobalTheory_T_independent_spread_holds
 -- name    : GlobalTheory.T.independent_spread_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:22:24.179602+00:00
 -- url     : https://prove2.me/theorems/684f6f56-9448-5521-beff-5afaf23ca93c

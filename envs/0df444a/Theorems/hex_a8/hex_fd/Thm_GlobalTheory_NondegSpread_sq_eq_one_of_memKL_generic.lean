@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_fd.Thm_GlobalTheory_NondegSpread_sq_eq_one_of_memKL_generic
 -- name    : GlobalTheory.NondegSpread.sq_eq_one_of_memKL_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:47:06.259121+00:00
 -- url     : https://prove2.me/theorems/a8fd505d-f5db-5dff-afa8-bea91e229cfb

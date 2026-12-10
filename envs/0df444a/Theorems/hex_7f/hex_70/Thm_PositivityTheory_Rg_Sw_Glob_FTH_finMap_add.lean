@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_70.Thm_PositivityTheory_Rg_Sw_Glob_FTH_finMap_add
 -- name    : PositivityTheory.Rg.Sw.Glob.FTH.finMap_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:23:18.128742+00:00
 -- url     : https://prove2.me/theorems/7f7079e1-75bc-560e-9547-9a7ba9fb21ae

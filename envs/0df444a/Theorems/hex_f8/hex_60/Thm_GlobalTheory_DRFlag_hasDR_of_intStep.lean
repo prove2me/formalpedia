@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_60.Thm_GlobalTheory_DRFlag_hasDR_of_intStep
 -- name    : GlobalTheory.DRFlag.hasDR_of_intStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:37:42.777964+00:00
 -- url     : https://prove2.me/theorems/f8608df9-6c9d-5ce3-9cca-c08849d15480

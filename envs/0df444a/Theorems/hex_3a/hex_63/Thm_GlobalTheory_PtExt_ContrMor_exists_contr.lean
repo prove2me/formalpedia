@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_63.Thm_GlobalTheory_PtExt_ContrMor_exists_contr
 -- name    : GlobalTheory.PtExt.ContrMor.exists_contr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:41:47.394189+00:00
 -- url     : https://prove2.me/theorems/3a6340be-b468-5133-bc20-5608940f610b

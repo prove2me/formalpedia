@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_54.Thm_GlobalTheory_GaussUnit_unitOff_of_two
 -- name    : GlobalTheory.GaussUnit.unitOff_of_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:43:23.877721+00:00
 -- url     : https://prove2.me/theorems/105418d0-80ab-5d90-95d2-602c5f99143f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_74.Thm_Formalism_MainNotions_ColumnSystems_Pf_symPolBL
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.symPolBL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:41:14.480679+00:00
 -- url     : https://prove2.me/theorems/4a741b25-e9b3-53be-9f8a-aa136efcd077

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_77.Thm_GlobalTheory_DualCon_good_sigmaDesc_of_disjoint_cover
 -- name    : GlobalTheory.DualCon.good_sigmaDesc_of_disjoint_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:42:42.036017+00:00
 -- url     : https://prove2.me/theorems/cc773d45-565f-548d-b489-00e9e0cfe748

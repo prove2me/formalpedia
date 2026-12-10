@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_aa.Thm_Formalism_MainNotions_LetterSubstitution_ph_X
 -- name    : Formalism.MainNotions.LetterSubstitution.ph_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:42:19.394372+00:00
 -- url     : https://prove2.me/theorems/f0aae490-7b40-5d99-a14c-caa952da19d1

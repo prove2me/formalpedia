@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d8.Thm_Formalism_L2_Col_th_carI
 -- name    : Formalism.L2.Col.th_carI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:11:03.645475+00:00
 -- url     : https://prove2.me/theorems/03d84506-a963-5924-b848-7700d04cba26

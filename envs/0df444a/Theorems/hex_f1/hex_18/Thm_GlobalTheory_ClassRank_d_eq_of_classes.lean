@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_18.Thm_GlobalTheory_ClassRank_d_eq_of_classes
 -- name    : GlobalTheory.ClassRank.d_eq_of_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T04:52:15.931496+00:00
 -- url     : https://prove2.me/theorems/f118862a-4c83-5017-b151-91981ee4552e

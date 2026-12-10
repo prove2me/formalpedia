@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d7.Thm_GlobalTheory_TwistFlat_snd_lift_pa_pt
 -- name    : GlobalTheory.TwistFlat.snd_lift_pa_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:22:22.757479+00:00
 -- url     : https://prove2.me/theorems/c1d7b1aa-5674-5338-84ad-ac4182f27946

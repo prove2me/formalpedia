@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_88.Thm_GlobalTheory_Mem_Col2_TwP_eq_extM_of_laws
 -- name    : GlobalTheory.Mem.Col2.TwP.eq_extM_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:35:58.611273+00:00
 -- url     : https://prove2.me/theorems/8688946d-4951-5fb0-885f-1a6a880c61b8

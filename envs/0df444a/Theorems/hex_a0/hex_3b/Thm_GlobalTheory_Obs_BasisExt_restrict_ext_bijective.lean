@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_3b.Thm_GlobalTheory_Obs_BasisExt_restrict_ext_bijective
 -- name    : GlobalTheory.Obs.BasisExt.restrict_ext_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:53:58.705214+00:00
 -- url     : https://prove2.me/theorems/a03b5598-0a24-50fa-822d-6f7da86cc9d6

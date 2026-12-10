@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_05.Thm_GlobalTheory_T_cech_hyper_cohomology_cover_refinement
 -- name    : GlobalTheory.T.cech_hyper_cohomology_cover_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:21:25.969429+00:00
 -- url     : https://prove2.me/theorems/b20553dc-30c9-54c0-aee3-40694aa7721d

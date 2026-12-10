@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_56.Thm_GlobalTheory_SquareAlg_exists_boxT_ptF
 -- name    : GlobalTheory.SquareAlg.exists_boxT_ptF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:24:57.224627+00:00
 -- url     : https://prove2.me/theorems/ee56d0a6-0021-5e71-a359-0bb73582ca7f

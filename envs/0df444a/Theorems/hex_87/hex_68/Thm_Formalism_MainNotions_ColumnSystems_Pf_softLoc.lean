@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_68.Thm_Formalism_MainNotions_ColumnSystems_Pf_softLoc
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.softLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:05:43.942708+00:00
 -- url     : https://prove2.me/theorems/8768d012-888b-5666-ba07-f0ef823c21e4

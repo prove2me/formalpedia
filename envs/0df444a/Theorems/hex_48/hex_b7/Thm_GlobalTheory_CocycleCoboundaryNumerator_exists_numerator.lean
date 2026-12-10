@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b7.Thm_GlobalTheory_CocycleCoboundaryNumerator_exists_numerator
 -- name    : GlobalTheory.CocycleCoboundaryNumerator.exists_numerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:01:46.183889+00:00
 -- url     : https://prove2.me/theorems/48b7e6ee-8247-5c3d-a749-9f09c93ddbbf

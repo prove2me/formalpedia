@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ef.Thm_GlobalTheory_PDForm_crystallineCompatibleFormsComplex_functionDifferential_smul
 -- name    : GlobalTheory.PDForm.crystallineCompatibleFormsComplex_functionDifferential_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:27:05.404695+00:00
 -- url     : https://prove2.me/theorems/fdef91a2-534c-57d5-9f8d-de3a5cf4e555

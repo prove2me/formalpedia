@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_25.Thm_GlobalTheory_ArcBaseFactor_valuation_comap_lt_one
 -- name    : GlobalTheory.ArcBaseFactor.valuation_comap_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:48:22.977821+00:00
 -- url     : https://prove2.me/theorems/352580bd-1e95-5218-a4d6-d6b70f77dea0

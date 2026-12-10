@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_45.Thm_Formalism_L2_GlobalTheoryTheory_Br_isLat_dlN
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.isLat_dlN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:45:25.078682+00:00
 -- url     : https://prove2.me/theorems/a0450103-6f1a-56e0-b781-c79f4e81d304

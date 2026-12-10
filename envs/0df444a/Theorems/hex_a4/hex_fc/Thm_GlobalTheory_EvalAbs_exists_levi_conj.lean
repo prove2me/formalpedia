@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_fc.Thm_GlobalTheory_EvalAbs_exists_levi_conj
 -- name    : GlobalTheory.EvalAbs.exists_levi_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:35:53.334624+00:00
 -- url     : https://prove2.me/theorems/a4fc0455-4bb5-51e3-bd41-072f34b1cc91

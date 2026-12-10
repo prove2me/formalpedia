@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_8b.Thm_PositivityTheory_Rg_BcB_E1_kernel_diagonal_integrable_holds
 -- name    : PositivityTheory.Rg.BcB.E1.kernel_diagonal_integrable_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:18:34.566409+00:00
 -- url     : https://prove2.me/theorems/a48ba1fc-00b8-5729-bbb0-3c797c02c983

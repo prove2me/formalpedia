@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3c.Thm_GlobalTheory_GLOneVol_absE_pos
 -- name    : GlobalTheory.GLOneVol.absE_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:45:11.574704+00:00
 -- url     : https://prove2.me/theorems/b53cf630-3e7b-5ae2-a800-e6e6eece90c0

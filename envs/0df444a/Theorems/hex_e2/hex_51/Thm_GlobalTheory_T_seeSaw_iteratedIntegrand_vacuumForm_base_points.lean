@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_51.Thm_GlobalTheory_T_seeSaw_iteratedIntegrand_vacuumForm_base_points
 -- name    : GlobalTheory.T.seeSaw_iteratedIntegrand_vacuumForm_base_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:13:55.854012+00:00
 -- url     : https://prove2.me/theorems/e2515182-ed38-5c0a-997c-219e88fbc0a0

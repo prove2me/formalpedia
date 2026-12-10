@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c4.Thm_GlobalTheory_Pinch_restrict_pinched
 -- name    : GlobalTheory.Pinch.restrict_pinched
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:24:23.029945+00:00
 -- url     : https://prove2.me/theorems/2dc4159b-ff7b-5f83-aa77-f1b29072e7f7

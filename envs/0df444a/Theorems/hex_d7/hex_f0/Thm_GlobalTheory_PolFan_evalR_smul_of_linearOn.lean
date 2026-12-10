@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f0.Thm_GlobalTheory_PolFan_evalR_smul_of_linearOn
 -- name    : GlobalTheory.PolFan.evalR_smul_of_linearOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:19:42.224112+00:00
 -- url     : https://prove2.me/theorems/d7f00bd7-4ffc-5647-9626-f5fe3ab831ae

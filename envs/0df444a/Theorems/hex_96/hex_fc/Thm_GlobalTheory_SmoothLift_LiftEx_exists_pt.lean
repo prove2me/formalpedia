@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_fc.Thm_GlobalTheory_SmoothLift_LiftEx_exists_pt
 -- name    : GlobalTheory.SmoothLift.LiftEx.exists_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:17:11.558626+00:00
 -- url     : https://prove2.me/theorems/96fcf56e-4b86-549c-bc41-1a5d1560515a

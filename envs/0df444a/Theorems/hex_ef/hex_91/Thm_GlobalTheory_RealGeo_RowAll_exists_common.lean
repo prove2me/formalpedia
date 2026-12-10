@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_91.Thm_GlobalTheory_RealGeo_RowAll_exists_common
 -- name    : GlobalTheory.RealGeo.RowAll.exists_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:20:20.17461+00:00
 -- url     : https://prove2.me/theorems/ef9160d7-b3cc-5e2d-bd38-d38a996c447a

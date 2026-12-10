@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_67.Thm_P2M_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_idx__8e0dff7567b0
 -- name    : P2M_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_idx__8e0dff7567b0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:22:29.035589+00:00
 -- url     : https://prove2.me/theorems/c967e475-cf14-5a91-a48d-a70397204e53

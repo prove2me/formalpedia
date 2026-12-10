@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a7.Thm_GlobalTheory_T_weylElement_acts_on_schrodinger_by_fourier
 -- name    : GlobalTheory.T.weylElement_acts_on_schrodinger_by_fourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:36:55.455078+00:00
 -- url     : https://prove2.me/theorems/a9a7bd7b-e90b-517d-a447-779236782170

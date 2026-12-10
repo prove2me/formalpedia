@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_fe.Thm_GlobalTheory_CompanionTheory_IwaAd_halfTr_add
 -- name    : GlobalTheory.CompanionTheory.IwaAd.halfTr_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:46:29.093203+00:00
 -- url     : https://prove2.me/theorems/d1fe2556-9340-544f-896b-5a0a02348fab

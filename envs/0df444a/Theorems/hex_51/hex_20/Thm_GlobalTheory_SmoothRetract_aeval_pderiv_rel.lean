@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_20.Thm_GlobalTheory_SmoothRetract_aeval_pderiv_rel
 -- name    : GlobalTheory.SmoothRetract.aeval_pderiv_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:21:52.215122+00:00
 -- url     : https://prove2.me/theorems/5120f8c3-f6c8-517f-86df-0fe5bc5a6a7b

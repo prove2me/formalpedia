@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_60.Thm_GlobalTheory_T_smoothOfRelativeDimension_finite_surjective_abelianVariety
 -- name    : GlobalTheory.T.smoothOfRelativeDimension_finite_surjective_abelianVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:26:23.004411+00:00
 -- url     : https://prove2.me/theorems/1760c2c5-ffb3-5eef-a20e-95098893fa26

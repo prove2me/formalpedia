@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_45.Thm_P2M_GlobalTheory_DualApprox_whiskerLeft_eq_lift__85bdfcfe0033
 -- name    : P2M_GlobalTheory_DualApprox_whiskerLeft_eq_lift__85bdfcfe0033
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:25:16.323081+00:00
 -- url     : https://prove2.me/theorems/b34586e3-fc22-5b51-83f8-e965099575fc

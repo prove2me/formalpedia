@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ea.Thm_GlobalTheory_PDiv_exists_eval_eq
 -- name    : GlobalTheory.PDiv.exists_eval_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:08:09.933727+00:00
 -- url     : https://prove2.me/theorems/07eacb44-81df-5377-b160-16d0583fb9db

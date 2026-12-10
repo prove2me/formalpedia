@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_2f.Thm_GlobalTheory_PDForm_eq_of_spMap_eq
 -- name    : GlobalTheory.PDForm.eq_of_spMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:40:53.777957+00:00
 -- url     : https://prove2.me/theorems/5c2f4406-a04c-5e87-91ab-7b044bad6693

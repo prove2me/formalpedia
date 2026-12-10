@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_7f.Thm_Formalism_L2_Col_hp_baseLb_empty
 -- name    : Formalism.L2.Col.hp_baseLb_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:17:38.021966+00:00
 -- url     : https://prove2.me/theorems/147fba7c-c622-547a-8568-4590e3fe334a

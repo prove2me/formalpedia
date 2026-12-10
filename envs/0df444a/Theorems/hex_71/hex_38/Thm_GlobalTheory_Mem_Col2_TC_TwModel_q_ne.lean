@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_38.Thm_GlobalTheory_Mem_Col2_TC_TwModel_q_ne
 -- name    : GlobalTheory.Mem.Col2.TC.TwModel.q_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:31:29.785906+00:00
 -- url     : https://prove2.me/theorems/7138868e-aba0-5e7a-808f-9eb5abc982c1

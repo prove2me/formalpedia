@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_17.Thm_GlobalTheory_BigOn_Exp_Adapt_withTau_good
 -- name    : GlobalTheory.BigOn.Exp.Adapt.withTau_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:45:34.695771+00:00
 -- url     : https://prove2.me/theorems/5a1706e8-cab2-5f66-a1a6-7fe10643cb45

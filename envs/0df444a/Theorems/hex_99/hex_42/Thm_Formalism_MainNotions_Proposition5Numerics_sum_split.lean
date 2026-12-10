@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_42.Thm_Formalism_MainNotions_Proposition5Numerics_sum_split
 -- name    : Formalism.MainNotions.Proposition5Numerics.sum_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:40:58.340641+00:00
 -- url     : https://prove2.me/theorems/99428019-0b12-5d5b-ac8d-a39298fd34d9

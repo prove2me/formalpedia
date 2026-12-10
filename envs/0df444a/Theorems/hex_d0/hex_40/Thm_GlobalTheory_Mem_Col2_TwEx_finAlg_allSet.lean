@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_40.Thm_GlobalTheory_Mem_Col2_TwEx_finAlg_allSet
 -- name    : GlobalTheory.Mem.Col2.TwEx.finAlg_allSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:03:25.384359+00:00
 -- url     : https://prove2.me/theorems/d0401ca3-3d04-5e5e-9d26-b22ec20d117a

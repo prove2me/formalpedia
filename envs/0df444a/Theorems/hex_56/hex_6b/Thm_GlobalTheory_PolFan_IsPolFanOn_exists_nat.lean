@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_6b.Thm_GlobalTheory_PolFan_IsPolFanOn_exists_nat
 -- name    : GlobalTheory.PolFan.IsPolFanOn.exists_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:46:15.978852+00:00
 -- url     : https://prove2.me/theorems/566b5223-9dac-5255-bf5f-3594231aba81

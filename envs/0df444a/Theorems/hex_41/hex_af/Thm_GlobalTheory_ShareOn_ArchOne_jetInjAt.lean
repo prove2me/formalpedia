@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_af.Thm_GlobalTheory_ShareOn_ArchOne_jetInjAt
 -- name    : GlobalTheory.ShareOn.ArchOne.jetInjAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:05:21.193801+00:00
 -- url     : https://prove2.me/theorems/41afaff9-41b4-5bf5-9cba-496fcbf0b856

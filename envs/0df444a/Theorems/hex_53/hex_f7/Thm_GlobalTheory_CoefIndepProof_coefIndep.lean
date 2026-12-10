@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_f7.Thm_GlobalTheory_CoefIndepProof_coefIndep
 -- name    : GlobalTheory.CoefIndepProof.coefIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:39:55.980832+00:00
 -- url     : https://prove2.me/theorems/53f7fbac-b586-5649-a509-1b78abb8f15e

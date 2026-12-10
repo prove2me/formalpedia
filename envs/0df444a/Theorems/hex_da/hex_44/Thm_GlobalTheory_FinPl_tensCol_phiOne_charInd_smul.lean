@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_44.Thm_GlobalTheory_FinPl_tensCol_phiOne_charInd_smul
 -- name    : GlobalTheory.FinPl.tensCol_phiOne_charInd_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:47:19.035083+00:00
 -- url     : https://prove2.me/theorems/da441883-7e90-5648-9f7d-0d19ba724082

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_15.Thm_GlobalTheory_CompanionTheory_DualAb_point_ext
 -- name    : GlobalTheory.CompanionTheory.DualAb.point_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:44:32.104736+00:00
 -- url     : https://prove2.me/theorems/2d156186-83ff-5f06-a261-46247583d1b1

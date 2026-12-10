@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c6.Thm_Formalism_MainNotions_PairMembershipBlocks_eul_mono
 -- name    : Formalism.MainNotions.PairMembershipBlocks.eul_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:23:24.059217+00:00
 -- url     : https://prove2.me/theorems/29c6ebfa-a1c4-51d1-a26e-71650db9d309

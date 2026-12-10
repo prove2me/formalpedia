@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_02.Thm_GuhaEPnI_MinOutput_vacuum_thermal_output
 -- name    : GuhaEPnI.MinOutput.vacuum_thermal_output
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:28:02.999993+00:00
 -- url     : https://prove2.me/theorems/e40225c1-8aef-4e1f-b855-3206c76d47b5

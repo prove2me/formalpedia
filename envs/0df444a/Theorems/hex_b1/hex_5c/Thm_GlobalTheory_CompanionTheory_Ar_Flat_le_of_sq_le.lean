@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_5c.Thm_GlobalTheory_CompanionTheory_Ar_Flat_le_of_sq_le
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.le_of_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:01:55.511352+00:00
 -- url     : https://prove2.me/theorems/b15cf63a-584a-5457-9ed1-0d43cfaad023

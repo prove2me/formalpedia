@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e4.Thm_GlobalTheory_CompanionTheory_CgMod_hermPart_anti
 -- name    : GlobalTheory.CompanionTheory.CgMod.hermPart_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:37:46.342482+00:00
 -- url     : https://prove2.me/theorems/dce494c2-02b3-53f4-bb57-9c2efd17a513

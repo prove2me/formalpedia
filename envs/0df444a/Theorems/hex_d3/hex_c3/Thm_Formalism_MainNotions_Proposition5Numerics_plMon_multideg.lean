@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_c3.Thm_Formalism_MainNotions_Proposition5Numerics_plMon_multideg
 -- name    : Formalism.MainNotions.Proposition5Numerics.plMon_multideg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:15:08.018422+00:00
 -- url     : https://prove2.me/theorems/d3c3cb71-efba-5b9a-a8cf-bfe52bb56ddb

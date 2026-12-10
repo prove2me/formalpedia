@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_6a.Thm_UpperTheory_ConvolutionTheory_Rs_exp_re
 -- name    : UpperTheory.ConvolutionTheory.Rs.exp_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:45:54.495651+00:00
 -- url     : https://prove2.me/theorems/6c6a28c9-f1b7-5fc9-91b1-df921adba304

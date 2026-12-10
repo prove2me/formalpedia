@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_51.Thm_GlobalTheory_AbQuotientLocal_exists_local_quotient
 -- name    : GlobalTheory.AbQuotientLocal.exists_local_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:42:21.355492+00:00
 -- url     : https://prove2.me/theorems/8051c594-7614-5b0d-80b4-37245eb8ec5f

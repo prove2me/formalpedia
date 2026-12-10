@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_28.Thm_GlobalTheory_CompanionTheory_CgMod_lr_smul
 -- name    : GlobalTheory.CompanionTheory.CgMod.lr_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:36:05.491481+00:00
 -- url     : https://prove2.me/theorems/22289d59-dac4-50db-9c0f-1a88cbcb92f6

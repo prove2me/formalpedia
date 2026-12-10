@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_87.Thm_GlobalTheory_Mem_R3_LiftBrg_eta_suppAt
 -- name    : GlobalTheory.Mem.R3.LiftBrg.eta_suppAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:15:16.370435+00:00
 -- url     : https://prove2.me/theorems/7f870a09-734b-5246-b3b5-fc254ece274b

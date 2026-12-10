@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e8.Thm_GlobalTheory_DegVal_isRatio_of_genRatios
 -- name    : GlobalTheory.DegVal.isRatio_of_genRatios
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:37:17.605853+00:00
 -- url     : https://prove2.me/theorems/bfe84b7c-99fe-5220-b6c1-9c471da591b5

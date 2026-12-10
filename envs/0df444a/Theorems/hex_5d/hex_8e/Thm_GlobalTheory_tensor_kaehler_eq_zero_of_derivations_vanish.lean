@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8e.Thm_GlobalTheory_tensor_kaehler_eq_zero_of_derivations_vanish
 -- name    : GlobalTheory.tensor_kaehler_eq_zero_of_derivations_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:24:28.691721+00:00
 -- url     : https://prove2.me/theorems/5d8e5fc3-e823-56b7-a63b-c716732dc5dc

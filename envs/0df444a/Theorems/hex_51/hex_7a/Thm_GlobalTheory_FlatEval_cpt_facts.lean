@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_7a.Thm_GlobalTheory_FlatEval_cpt_facts
 -- name    : GlobalTheory.FlatEval.cpt_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:09:27.447738+00:00
 -- url     : https://prove2.me/theorems/517a54d2-1875-567d-b6c1-3bec156fa21e

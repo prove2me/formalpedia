@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_aa.Thm_GlobalTheory_T_partial_coefficient_heisenberg_expansion
 -- name    : GlobalTheory.T.partial_coefficient_heisenberg_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:37:37.308708+00:00
 -- url     : https://prove2.me/theorems/9eaae250-f580-5446-8304-0c0f385462d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_91.Thm_GlobalTheory_T_sameRigidifiedFamily_abelianScheme_of_local
 -- name    : GlobalTheory.T.sameRigidifiedFamily_abelianScheme_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:28:22.78405+00:00
 -- url     : https://prove2.me/theorems/f091e185-77ae-5b44-a17d-a11e9e2095ab

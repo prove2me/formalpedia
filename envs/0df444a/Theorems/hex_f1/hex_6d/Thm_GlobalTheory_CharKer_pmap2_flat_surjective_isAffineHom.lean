@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_6d.Thm_GlobalTheory_CharKer_pmap2_flat_surjective_isAffineHom
 -- name    : GlobalTheory.CharKer.pmap2_flat_surjective_isAffineHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:50:00.39487+00:00
 -- url     : https://prove2.me/theorems/f16d5f3b-0f59-5a82-8c70-266e4a5cd27e

@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_9d.hex_cf.Thm_GlobalTheory_Mem_Top_KerOne_splitPlaceIdempotent_cmEmbedding_compat
+-- name    : GlobalTheory.Mem.Top.KerOne.splitPlaceIdempotent_cmEmbedding_compat
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-10T11:29:01.403635+00:00
+-- url     : https://prove2.me/theorems/9dcf7201-6a0b-59ae-89a2-5057cab7fbc2
+-- title:
+--   Ker One: split Place Idempotent cm Embedding compat
+-- statement:
+--   The Ker One construction uses the split Place Idempotent cm Embedding compat property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/SplitPlaceIdempotentCmEmbeddingCompat.lean#L18-L23
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/SplitPlaceIdempotentCmEmbeddingCompat.lean#L18-L23
+
+import Mathlib
+import Definitions.hex_a1.hex_d6.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_TiedColumnData
+import Definitions.hex_d9.hex_25.Def_Formalism_SharpRestriction_GlobalSchurBounds_ThickPlacesCorollaryOfAnyTranslate
+import Definitions.hex_93.hex_e2.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FixedVectorEqOfStandardData
+import Definitions.hex_4a.hex_bf.Def_Formalism_LocalToGlobal_GroupLattices_ComparisonMaps_ComparisonZeroEmbedding
+import Definitions.hex_9a.hex_41.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SplitPlaceIdempotentCmEmbeddingCompat
+import Theorems.hex_38.hex_03.Thm_Formalism_ELL_VeluCoordinateMaps_mem
+import Theorems.hex_23.hex_af.Thm_Formalism_L2_Col_BasePi_mem
+import Theorems.hex_f6.hex_58.Thm_Formalism_MainNotions_G_KapIDef_mem
+import Theorems.hex_c8.hex_d2.Thm_Formalism_ThetaLiftIndependence_ChainScalarLemmas_mem
+import Theorems.hex_3f.hex_35.Thm_GlobalTheory_Cartier_IsRegularFn_mem
+import Theorems.hex_8b.hex_7e.Thm_GlobalTheory_FormTies_ProductsShort_mem
+import Theorems.hex_8a.hex_8d.Thm_GlobalTheory_IdemModTwo_SplitAt_mem
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.Inhab Formalism.L2.Host GlobalTheory.EX GlobalTheory.EX.OB GlobalTheory.Mem GlobalTheory.Mem.Col2 GlobalTheory.Mem.Top GlobalTheory.Mem.Top.GroupRetwisting GlobalTheory.Mem.Top.Bl NumberField IsDedekindDomain
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.Mem GlobalTheory.Mem.Top GlobalTheory.Mem.Top.KerOne
+
+theorem GlobalTheory.Mem.Top.KerOne.splitPlaceIdempotent_cmEmbedding_compat {D : D7} {H : Formalism.L2.Herm.HermColsCh D} (G : Formalism.L2.Herm.SymmetricGroupCompatibility D H) (u : D.what₂.Word) (v : D.what₂.places.Pl)
+    (hg : GIdx D.host (D.mem u).A.T (D.what₂.places.resChar v)) (q : Fin (D.gat u v hg).P.nV) (x : D.host.E) :
+    (G u v hg).eQ q _ rfl (iw0 G u v hg q x) =
+      ((G u v hg).spl _ ((G u v hg).pl q).2
+        (Formalism.UG.inclE (F := D.host.F) ((((G u v hg).pl q).1).adicCompletion D.host.F) x)).1 := by sorry

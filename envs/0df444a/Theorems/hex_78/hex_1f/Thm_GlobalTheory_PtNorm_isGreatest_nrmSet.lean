@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_1f.Thm_GlobalTheory_PtNorm_isGreatest_nrmSet
 -- name    : GlobalTheory.PtNorm.isGreatest_nrmSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:19:27.789717+00:00
 -- url     : https://prove2.me/theorems/781fb22f-be86-5a8c-8a20-158393e0fb39

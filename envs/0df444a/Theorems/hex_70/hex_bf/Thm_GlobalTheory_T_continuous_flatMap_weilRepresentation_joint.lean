@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_bf.Thm_GlobalTheory_T_continuous_flatMap_weilRepresentation_joint
 -- name    : GlobalTheory.T.continuous_flatMap_weilRepresentation_joint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:46:31.891759+00:00
 -- url     : https://prove2.me/theorems/70bf840f-9788-581e-a328-998599921389

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c7.Thm_GlobalTheory_PolFan_IsPolFan_mono
 -- name    : GlobalTheory.PolFan.IsPolFan.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:43:35.547638+00:00
 -- url     : https://prove2.me/theorems/92c7e9c5-3314-54b9-b1e5-2e929995f718

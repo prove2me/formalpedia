@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b7.Thm_GlobalTheory_T_weilRep_commutes_slice_superposition_target
 -- name    : GlobalTheory.T.weilRep_commutes_slice_superposition_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T17:46:14.433238+00:00
 -- url     : https://prove2.me/theorems/6cb7ad32-f0cb-525e-be85-86d4a0e759da

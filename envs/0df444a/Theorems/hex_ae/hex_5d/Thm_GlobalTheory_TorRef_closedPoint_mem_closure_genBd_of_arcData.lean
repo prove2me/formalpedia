@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_5d.Thm_GlobalTheory_TorRef_closedPoint_mem_closure_genBd_of_arcData
 -- name    : GlobalTheory.TorRef.closedPoint_mem_closure_genBd_of_arcData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:24:44.732324+00:00
 -- url     : https://prove2.me/theorems/ae5dbf04-afa8-5354-b795-c92080a1df00

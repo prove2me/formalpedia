@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0c.Thm_Formalism_L2_GlobalTheoryTheory_Br_isLat_dlP
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.isLat_dlP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:20:24.141853+00:00
 -- url     : https://prove2.me/theorems/040c5667-6c50-5b2e-85de-e81ae328761d

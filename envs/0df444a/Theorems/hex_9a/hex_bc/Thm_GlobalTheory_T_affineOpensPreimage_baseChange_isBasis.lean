@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_bc.Thm_GlobalTheory_T_affineOpensPreimage_baseChange_isBasis
 -- name    : GlobalTheory.T.affineOpensPreimage_baseChange_isBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:11:12.41757+00:00
 -- url     : https://prove2.me/theorems/9abc17d1-c23a-57de-9257-eb79a961ffc8

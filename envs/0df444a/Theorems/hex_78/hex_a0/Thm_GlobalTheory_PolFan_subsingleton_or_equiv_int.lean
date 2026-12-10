@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a0.Thm_GlobalTheory_PolFan_subsingleton_or_equiv_int
 -- name    : GlobalTheory.PolFan.subsingleton_or_equiv_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:39:25.716784+00:00
 -- url     : https://prove2.me/theorems/78a0c3a9-dc13-5976-b2f7-c9679eabc8cb

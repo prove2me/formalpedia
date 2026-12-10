@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_46.Thm_GlobalTheory_PtExt_Dat_coc_scale
 -- name    : GlobalTheory.PtExt.Dat.coc_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:12:47.043601+00:00
 -- url     : https://prove2.me/theorems/c6464d2f-5eec-5817-80e4-5267409d4b86

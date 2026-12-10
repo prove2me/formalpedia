@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_5a.Thm_GlobalTheory_Obs_exists_isSig
 -- name    : GlobalTheory.Obs.exists_isSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:50:01.059246+00:00
 -- url     : https://prove2.me/theorems/165a185a-687c-5743-9274-50a81a8a2daa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_7d.Thm_Formalism_L2_DIV_pkg_of_rows
 -- name    : Formalism.L2.DIV.pkg_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:34:43.565009+00:00
 -- url     : https://prove2.me/theorems/037d8e58-fb72-5cfe-b807-cbdd9b125ab4

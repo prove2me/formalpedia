@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f6.Thm_GlobalTheory_HCF_Tail_oneRoot
 -- name    : GlobalTheory.HCF.Tail.oneRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:03:28.006069+00:00
 -- url     : https://prove2.me/theorems/f4f65edc-9dac-5f1d-8887-d47d3f79ae19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_02.Thm_GlobalTheory_PolFan_IsPolFanOn_evalZ_nonneg
 -- name    : GlobalTheory.PolFan.IsPolFanOn.evalZ_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:47:59.311632+00:00
 -- url     : https://prove2.me/theorems/e3023956-7540-51dd-a833-f602beaebc8e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_e5.Thm_GlobalTheory_ResidueEisenstein_ChartU_chart
 -- name    : GlobalTheory.ResidueEisenstein.ChartU.chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:16:06.206358+00:00
 -- url     : https://prove2.me/theorems/dee5a0e3-3a7e-5f54-b701-43739b1443e8

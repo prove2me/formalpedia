@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d6.Thm_GlobalTheory_DRFlag_basAt_basAt_tau
 -- name    : GlobalTheory.DRFlag.basAt_basAt_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:34:38.436392+00:00
 -- url     : https://prove2.me/theorems/50d69f13-dcbe-5be5-87c6-45427648371f

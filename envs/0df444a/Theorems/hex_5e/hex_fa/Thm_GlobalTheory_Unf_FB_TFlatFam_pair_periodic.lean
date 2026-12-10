@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_fa.Thm_GlobalTheory_Unf_FB_TFlatFam_pair_periodic
 -- name    : GlobalTheory.Unf.FB.TFlatFam.pair_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:24:17.932383+00:00
 -- url     : https://prove2.me/theorems/5efa49a2-8634-5b2c-a382-6ea6f767f296

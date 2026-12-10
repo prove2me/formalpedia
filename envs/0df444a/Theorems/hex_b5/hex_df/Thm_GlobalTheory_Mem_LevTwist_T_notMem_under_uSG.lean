@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_df.Thm_GlobalTheory_Mem_LevTwist_T_notMem_under_uSG
 -- name    : GlobalTheory.Mem.LevTwist.T_notMem_under_uSG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:44:05.134486+00:00
 -- url     : https://prove2.me/theorems/b5dfca0d-ed50-5bc2-a5c5-f8b409ae6934

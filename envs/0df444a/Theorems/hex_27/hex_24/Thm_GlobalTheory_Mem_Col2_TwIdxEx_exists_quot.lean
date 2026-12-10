@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_24.Thm_GlobalTheory_Mem_Col2_TwIdxEx_exists_quot
 -- name    : GlobalTheory.Mem.Col2.TwIdxEx.exists_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:08:35.972218+00:00
 -- url     : https://prove2.me/theorems/27243fe5-67aa-5b96-b3a8-1d1fefe062f1

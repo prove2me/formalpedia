@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e1.Thm_GlobalTheory_ThetaWtGap_wtOf_nonneg_antitone
 -- name    : GlobalTheory.ThetaWtGap.wtOf_nonneg_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:34:25.512364+00:00
 -- url     : https://prove2.me/theorems/ede17027-5491-5cfb-a94f-ba292b5b008e

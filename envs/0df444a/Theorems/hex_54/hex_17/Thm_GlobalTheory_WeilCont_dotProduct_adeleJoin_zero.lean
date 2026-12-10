@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_17.Thm_GlobalTheory_WeilCont_dotProduct_adeleJoin_zero
 -- name    : GlobalTheory.WeilCont.dotProduct_adeleJoin_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:25:38.177058+00:00
 -- url     : https://prove2.me/theorems/5417b27d-fcb5-5f05-a5bc-33d18101b281

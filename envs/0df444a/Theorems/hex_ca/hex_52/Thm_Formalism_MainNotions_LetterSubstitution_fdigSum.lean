@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_52.Thm_Formalism_MainNotions_LetterSubstitution_fdigSum
 -- name    : Formalism.MainNotions.LetterSubstitution.fdigSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:42:42.874493+00:00
 -- url     : https://prove2.me/theorems/ca526571-511d-5605-81ca-f06607b042bb
