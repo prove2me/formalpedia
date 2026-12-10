@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f9.Thm_Kyprianou_Ch02_compensatedSmallJumpLimitStrongAdaptedVersionV1
 -- name    : Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T20:39:27.13191+00:00
 -- url     : https://prove2.me/theorems/faf9feb8-cc05-4284-b254-316cc0cb6473

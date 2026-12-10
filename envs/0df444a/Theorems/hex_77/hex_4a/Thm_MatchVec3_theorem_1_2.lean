@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_4a.Thm_MatchVec3_theorem_1_2
 -- name    : MatchVec3.theorem_1_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T10:42:32.489208+00:00
 -- url     : https://prove2.me/theorems/774a9db8-83d3-434c-990f-40e90584ef80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_88.Thm_GlobalTheory_DblSiegelScal_mul_diagCols
 -- name    : GlobalTheory.DblSiegelScal.mul_diagCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:10:53.76653+00:00
 -- url     : https://prove2.me/theorems/f288bf3d-3252-50d5-be7b-83baac5faafd

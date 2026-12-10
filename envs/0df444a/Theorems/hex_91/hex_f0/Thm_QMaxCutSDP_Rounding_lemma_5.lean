@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f0.Thm_QMaxCutSDP_Rounding_lemma_5
 -- name    : QMaxCutSDP.Rounding.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:48:02.860002+00:00
 -- url     : https://prove2.me/theorems/91f0e39e-a338-4239-aada-c35647af838c

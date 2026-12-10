@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_46.Thm_SparseReznick_Psatz_lemma_3_3
 -- name    : SparseReznick.Psatz.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:47:11.654809+00:00
 -- url     : https://prove2.me/theorems/82469b10-c922-4b95-abf3-9714c56b9e86

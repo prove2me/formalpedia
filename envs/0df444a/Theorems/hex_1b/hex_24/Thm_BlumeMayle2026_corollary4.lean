@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_24.Thm_BlumeMayle2026_corollary4
 -- name    : BlumeMayle2026.corollary4
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:28:31.24185+00:00
 -- url     : https://prove2.me/theorems/1b241e5b-f740-578b-9cad-292890888099

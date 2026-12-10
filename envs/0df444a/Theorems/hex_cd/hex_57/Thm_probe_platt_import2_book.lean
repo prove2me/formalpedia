@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_57.Thm_probe_platt_import2_book
 -- name    : probe_platt_import2_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-10T01:35:26.910264+00:00
 -- url     : https://prove2.me/theorems/cd57a60b-8537-5f65-9c8e-f4a3d47c6991

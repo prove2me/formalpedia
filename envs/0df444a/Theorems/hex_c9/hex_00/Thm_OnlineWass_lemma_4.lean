@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_00.Thm_OnlineWass_lemma_4
 -- name    : OnlineWass.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T09:18:20.319614+00:00
 -- url     : https://prove2.me/theorems/c900fa50-dd32-4bca-94f0-10d2fa3973ed

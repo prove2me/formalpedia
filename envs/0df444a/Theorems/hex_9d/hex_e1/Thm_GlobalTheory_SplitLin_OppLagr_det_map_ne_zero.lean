@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_e1.Thm_GlobalTheory_SplitLin_OppLagr_det_map_ne_zero
 -- name    : GlobalTheory.SplitLin.OppLagr.det_map_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:11:33.268812+00:00
 -- url     : https://prove2.me/theorems/9de1c99a-2fee-56fb-b33e-ab16c22cbc55

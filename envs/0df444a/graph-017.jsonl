@@ -9014,8 +9014,8 @@
 {"parent": "GuhaEPnI.MinOutput.epni_pure_lower_bound", "child": "GuhaEPnI_MinOutput_States", "via": ["statement"]}
 {"parent": "GuhaEPnI.MinOutput.gInv_properties", "child": "EntropyPhotonNumber", "via": ["solution", "statement"]}
 {"parent": "GuhaEPnI.MinOutput.g_properties", "child": "EntropyPhotonNumber", "via": ["solution", "statement"]}
-{"parent": "GuhaEPnI.MinOutput.minimum_output_entropy_conjectures", "child": "EntropyPhotonNumber", "via": ["statement"]}
-{"parent": "GuhaEPnI.MinOutput.minimum_output_entropy_conjectures", "child": "GuhaEPnI_MinOutput_States", "via": ["statement"]}
+{"parent": "GuhaEPnI.MinOutput.minimum_output_entropy_conjectures", "child": "EntropyPhotonNumber", "via": ["solution", "statement"]}
+{"parent": "GuhaEPnI.MinOutput.minimum_output_entropy_conjectures", "child": "GuhaEPnI_MinOutput_States", "via": ["solution", "statement"]}
 {"parent": "GuhaEPnI.MinOutput.pure_entropy", "child": "EntropyPhotonNumber", "via": ["statement"]}
 {"parent": "GuhaEPnI.MinOutput.pure_entropy", "child": "GuhaEPnI_MinOutput_States", "via": ["statement"]}
 {"parent": "GuhaEPnI.MinOutput.thermal_entropy", "child": "EntropyPhotonNumber", "via": ["statement"]}
@@ -12305,12 +12305,12 @@
 {"parent": "HaagerupReduction_Dyadic_Model", "child": "BoundedRecovery", "via": ["statement"]}
 {"parent": "HaahQSP.Decomp.eq_6_det_leading", "child": "HaahQSP_Decomp_Setting", "via": ["solution", "statement"]}
 {"parent": "HaahQSP.Decomp.eq_7_leading_orth", "child": "HaahQSP_Decomp_Setting", "via": ["solution", "statement"]}
-{"parent": "HaahQSP.Decomp.eq_8_reduce_degree", "child": "HaahQSP_Decomp_Setting", "via": ["statement"]}
-{"parent": "HaahQSP.Decomp.induction_step_unique", "child": "HaahQSP_Decomp_Setting", "via": ["statement"]}
+{"parent": "HaahQSP.Decomp.eq_8_reduce_degree", "child": "HaahQSP_Decomp_Setting", "via": ["solution", "statement"]}
+{"parent": "HaahQSP.Decomp.induction_step_unique", "child": "HaahQSP_Decomp_Setting", "via": ["solution", "statement"]}
 {"parent": "HaahQSP.Decomp.leading_ne_zero_iff", "child": "HaahQSP_Decomp_Setting", "via": ["solution", "statement"]}
 {"parent": "HaahQSP.Decomp.mul_dagger_inv_eq_one", "child": "HaahQSP_Decomp_Setting", "via": ["solution", "statement"]}
 {"parent": "HaahQSP.Decomp.prim_mem_E1", "child": "HaahQSP_Decomp_Setting", "via": ["solution", "statement"]}
-{"parent": "HaahQSP.Decomp.theorem_2", "child": "HaahQSP_Decomp_Setting", "via": ["statement"]}
+{"parent": "HaahQSP.Decomp.theorem_2", "child": "HaahQSP_Decomp_Setting", "via": ["solution", "statement"]}
 {"parent": "HaahQSP.Decomp.theorem_2_product_mem", "child": "HaahQSP_Decomp_Setting", "via": ["solution", "statement"]}
 {"parent": "HaarMeasure_HaarChar_AddEquiv", "child": "Mathlib_MeasureTheory_Constructions_BorelSpace_RestrictedProduct", "via": ["statement"]}
 {"parent": "HaarMeasure_HaarChar_AddEquiv", "child": "Mathlib_MeasureTheory_Group_Measure", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_00.Thm_Formalism_MainNotions_PairMembershipBlocks_restWordBound
 -- name    : Formalism.MainNotions.PairMembershipBlocks.restWordBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:43:13.992366+00:00
 -- url     : https://prove2.me/theorems/b000f207-752a-585a-836d-f99c3b619d5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_7f.Thm_OnlineWass_lemma_3
 -- name    : OnlineWass.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T09:17:45.443057+00:00
 -- url     : https://prove2.me/theorems/217fe085-f854-4792-a93f-2882a52915fe

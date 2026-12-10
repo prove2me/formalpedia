@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_9e.Thm_Formalism_MainNotions_PairMembershipBlocks_rest5aMono_of_B
 -- name    : Formalism.MainNotions.PairMembershipBlocks.rest5aMono_of_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:43:23.835403+00:00
 -- url     : https://prove2.me/theorems/239e64d2-3eb4-5790-b59c-cbcdb246a008

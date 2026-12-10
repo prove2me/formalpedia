@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_04.Thm_OnlineWass_plan_price_bound
 -- name    : OnlineWass.plan_price_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T09:17:58.436338+00:00
 -- url     : https://prove2.me/theorems/2204a117-06bb-4176-afc5-a8031ffc825d

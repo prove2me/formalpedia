@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c9.Thm_OneTwoThree_Weighting_connected_case
 -- name    : OneTwoThree.Weighting.connected_case
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T23:55:28.578224+00:00
 -- url     : https://prove2.me/theorems/02c9e139-e6b9-4660-9e4d-2016b32ca690

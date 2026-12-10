@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_08.Thm_OneTwoThree_Weighting_lemma_9
 -- name    : OneTwoThree.Weighting.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T23:55:34.102502+00:00
 -- url     : https://prove2.me/theorems/5808bb45-2962-4f1b-a71f-ef4052d1eb23

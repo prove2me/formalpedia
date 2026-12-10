@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d5.Thm_SymPolyOpt_PowerSumUB_roots_real_iff_hankel_posSemidef
 -- name    : SymPolyOpt.PowerSumUB.roots_real_iff_hankel_posSemidef
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T07:22:40.070118+00:00
 -- url     : https://prove2.me/theorems/dbd54a3f-109b-4b7d-86f8-ec9cc401963c

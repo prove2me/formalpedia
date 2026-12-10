@@ -9931,7 +9931,7 @@
 {"parent": "RamanujanLostNotebook.PartIV.eq_11_3_3", "child": "RamanujanLostNotebook_PartIV_ch11_logIntegral", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIV.eq_11_3_3", "child": "RamanujanLostNotebook_PartIV_ch11_primeTheta", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIV.eq_17_2_3", "child": "RamanujanLostNotebook_PartIV_ch17_arctanIntegral", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIV.theorem_4_5_1", "child": "RamanujanLostNotebook_PartIV_ch04_ramanujanGammaH", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartIV.theorem_4_5_1", "child": "RamanujanLostNotebook_PartIV_ch04_ramanujanGammaH", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartV.ch17_H_inversion", "child": "RamanujanLostNotebook_PartV_ch17_ch17F", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.ch17_H_inversion", "child": "RamanujanLostNotebook_PartV_ch17_ch17G", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.ch17_H_inversion", "child": "RamanujanLostNotebook_PartV_ch17_ch17GTerm", "via": ["statement"]}
@@ -9998,7 +9998,7 @@
 {"parent": "RamanujanLostNotebook.PartV.theorem_10_7_2", "child": "RamanujanLostNotebook_PartV_ch10_ch10b1", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.theorem_10_7_2", "child": "RamanujanLostNotebook_PartV_shared_mockBigX10", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.theorem_10_7_2", "child": "RamanujanLostNotebook_PartV_shared_tenthK", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.theorem_18_4_1_a", "child": "RamanujanLostNotebook_PartV_ch18_ch18GammaH", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartV.theorem_18_4_1_a", "child": "RamanujanLostNotebook_PartV_ch18_ch18GammaH", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartV.theorem_6_5_1_a", "child": "RamanujanLostNotebook_PartV_shared_mockF0", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.theorem_6_5_1_a", "child": "RamanujanLostNotebook_PartV_shared_mtcPhi", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.theorem_6_5_1_a", "child": "RamanujanLostNotebook_PartV_shared_rrG", "via": ["statement"]}

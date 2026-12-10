@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_08.Thm_QMaxCutSDP_Rounding_eq_21_24
 -- name    : QMaxCutSDP.Rounding.eq_21_24
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:48:10.783589+00:00
 -- url     : https://prove2.me/theorems/42084e05-a1e8-4c39-9d04-636a2a9f23ce

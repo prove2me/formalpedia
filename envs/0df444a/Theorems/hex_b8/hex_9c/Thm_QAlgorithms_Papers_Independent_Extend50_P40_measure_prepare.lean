@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_9c.Thm_QAlgorithms_Papers_Independent_Extend50_P40_measure_prepare
 -- name    : QAlgorithms.Papers.Independent.Extend50.P40.measure_prepare
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:57:47.015085+00:00
 -- url     : https://prove2.me/theorems/b89c20eb-340c-440a-809f-19d7c44c0068

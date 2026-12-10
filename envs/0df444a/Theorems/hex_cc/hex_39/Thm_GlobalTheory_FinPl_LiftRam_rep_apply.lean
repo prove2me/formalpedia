@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_39.Thm_GlobalTheory_FinPl_LiftRam_rep_apply
 -- name    : GlobalTheory.FinPl.LiftRam.rep_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:11:06.24552+00:00
 -- url     : https://prove2.me/theorems/cc395ff5-2dba-54e9-9363-80b24dced4c9

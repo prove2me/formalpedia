@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_1c.Thm_SymQStab_Kernel_noiseOpOne
 -- name    : SymQStab.Kernel.noiseOpOne
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:26:23.466408+00:00
 -- url     : https://prove2.me/theorems/4f1c8db6-de80-528b-8bd8-b9e967627394

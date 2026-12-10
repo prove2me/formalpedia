@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_4d.Thm_QMaxCutSDP_Rounding_lemma_6
 -- name    : QMaxCutSDP.Rounding.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:48:26.846629+00:00
 -- url     : https://prove2.me/theorems/4f4d9ee3-bd2e-4279-b67a-8c93b9e2ef6e

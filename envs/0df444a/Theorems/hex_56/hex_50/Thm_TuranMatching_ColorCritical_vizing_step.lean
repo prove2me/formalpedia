@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_50.Thm_TuranMatching_ColorCritical_vizing_step
 -- name    : TuranMatching.ColorCritical.vizing_step
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T03:33:34.226704+00:00
 -- url     : https://prove2.me/theorems/5650217f-875b-400c-8a5a-1174dddb05ee

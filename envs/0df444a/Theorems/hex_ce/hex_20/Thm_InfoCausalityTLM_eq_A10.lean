@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_20.Thm_InfoCausalityTLM_eq_A10
 -- name    : InfoCausalityTLM.eq_A10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:10:32.197126+00:00
 -- url     : https://prove2.me/theorems/ce20f1d9-a5c3-5ea2-b60b-19f7ae899606

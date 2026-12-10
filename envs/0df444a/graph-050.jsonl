@@ -69363,11 +69363,11 @@
 {"parent": "TuranMatching.ColorCritical.card_highDeg_le", "child": "TuranMatching_ColorCritical_Setting", "via": ["solution", "statement"]}
 {"parent": "TuranMatching.ColorCritical.final_count", "child": "TuranMatching_ColorCritical_Setting", "via": ["solution", "statement"]}
 {"parent": "TuranMatching.ColorCritical.low_degree_independent", "child": "TuranMatching_ColorCritical_Setting", "via": ["solution", "statement"]}
-{"parent": "TuranMatching.ColorCritical.proposition_3_1", "child": "TuranMatching_ColorCritical_Setting", "via": ["statement"]}
-{"parent": "TuranMatching.ColorCritical.simonovits", "child": "TuranMatching_ColorCritical_Setting", "via": ["statement"]}
-{"parent": "TuranMatching.ColorCritical.small_X_bound", "child": "TuranMatching_ColorCritical_Setting", "via": ["statement"]}
+{"parent": "TuranMatching.ColorCritical.proposition_3_1", "child": "TuranMatching_ColorCritical_Setting", "via": ["solution", "statement"]}
+{"parent": "TuranMatching.ColorCritical.simonovits", "child": "TuranMatching_ColorCritical_Setting", "via": ["solution", "statement"]}
+{"parent": "TuranMatching.ColorCritical.small_X_bound", "child": "TuranMatching_ColorCritical_Setting", "via": ["solution", "statement"]}
 {"parent": "TuranMatching.ColorCritical.small_X_lt_gNum", "child": "TuranMatching_ColorCritical_Setting", "via": ["solution", "statement"]}
-{"parent": "TuranMatching.ColorCritical.vizing_step", "child": "TuranMatching_ColorCritical_Setting", "via": ["statement"]}
+{"parent": "TuranMatching.ColorCritical.vizing_step", "child": "TuranMatching_ColorCritical_Setting", "via": ["solution", "statement"]}
 {"parent": "TuranMatching_ColorCritical_Setting", "child": "TuranMatching_Clique_Setting", "via": ["statement"]}
 {"parent": "Turing.MultiTapeTM.computableInPolyTime_to_tm2", "child": "Complexitylib_0ebd467_Computability_Machines_Turing_MultiTape_Internal_ResourceFacts", "via": ["solution"]}
 {"parent": "Turing.MultiTapeTM.computableInPolyTime_to_tm2", "child": "Complexitylib_0ebd467_Computability_Machines_Turing_MultiTape_PolyTime", "via": ["solution", "statement"]}

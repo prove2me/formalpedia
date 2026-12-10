@@ -75875,25 +75875,25 @@
 {"parent": "OneTrap_Core_Index", "child": "OneTrap_Core_Model", "via": ["statement"]}
 {"parent": "OneTrap_Core_Index", "child": "OneTrap_Core_Search", "via": ["statement"]}
 {"parent": "OneTrap_Core_Search", "child": "OneTrap_Core_Model", "via": ["statement"]}
-{"parent": "OneTwoThree.Weighting.connected_case", "child": "OneTwoThree_Weighting_Setting", "via": ["statement"]}
+{"parent": "OneTwoThree.Weighting.connected_case", "child": "OneTwoThree_Weighting_Setting", "via": ["solution", "statement"]}
 {"parent": "OneTwoThree.Weighting.lemma_2", "child": "OneTwoThree_Weighting_Setting", "via": ["statement"]}
-{"parent": "OneTwoThree.Weighting.lemma_3", "child": "OneTwoThree_Weighting_Setting", "via": ["statement"]}
-{"parent": "OneTwoThree.Weighting.lemma_4", "child": "OneTwoThree_Weighting_AuxNetwork", "via": ["statement"]}
-{"parent": "OneTwoThree.Weighting.lemma_4", "child": "OneTwoThree_Weighting_STFlow", "via": ["statement"]}
+{"parent": "OneTwoThree.Weighting.lemma_3", "child": "OneTwoThree_Weighting_Setting", "via": ["solution", "statement"]}
+{"parent": "OneTwoThree.Weighting.lemma_4", "child": "OneTwoThree_Weighting_AuxNetwork", "via": ["solution", "statement"]}
+{"parent": "OneTwoThree.Weighting.lemma_4", "child": "OneTwoThree_Weighting_STFlow", "via": ["solution", "statement"]}
 {"parent": "OneTwoThree.Weighting.lemma_4_mincut", "child": "OneTwoThree_Weighting_AuxNetwork", "via": ["solution", "statement"]}
 {"parent": "OneTwoThree.Weighting.lemma_4_mincut", "child": "OneTwoThree_Weighting_STFlow", "via": ["solution", "statement"]}
 {"parent": "OneTwoThree.Weighting.lemma_5", "child": "OneTwoThree_Weighting_Setting", "via": ["solution", "statement"]}
 {"parent": "OneTwoThree.Weighting.lemma_5_parity_feasibility", "child": "OneTwoThree_Weighting_Setting", "via": ["solution", "statement"]}
-{"parent": "OneTwoThree.Weighting.lemma_5_path", "child": "OneTwoThree_Weighting_Setting", "via": ["statement"]}
+{"parent": "OneTwoThree.Weighting.lemma_5_path", "child": "OneTwoThree_Weighting_Setting", "via": ["solution", "statement"]}
 {"parent": "OneTwoThree.Weighting.lemma_5_path_refinement", "child": "OneTwoThree_Weighting_Setting", "via": ["statement"]}
 {"parent": "OneTwoThree.Weighting.lemma_5_weight_reassignment", "child": "OneTwoThree_Weighting_Setting", "via": ["solution", "statement"]}
-{"parent": "OneTwoThree.Weighting.lemma_7", "child": "OneTwoThree_Weighting_Setting", "via": ["statement"]}
+{"parent": "OneTwoThree.Weighting.lemma_7", "child": "OneTwoThree_Weighting_Setting", "via": ["solution", "statement"]}
 {"parent": "OneTwoThree.Weighting.lemma_7_from_lemma5", "child": "OneTwoThree_Weighting_Setting", "via": ["solution", "statement"]}
-{"parent": "OneTwoThree.Weighting.lemma_8", "child": "OneTwoThree_Weighting_Setting", "via": ["statement"]}
+{"parent": "OneTwoThree.Weighting.lemma_8", "child": "OneTwoThree_Weighting_Setting", "via": ["solution", "statement"]}
 {"parent": "OneTwoThree.Weighting.lemma_8_v0_extension", "child": "OneTwoThree_Weighting_Setting", "via": ["statement"]}
-{"parent": "OneTwoThree.Weighting.lemma_9", "child": "OneTwoThree_Weighting_Setting", "via": ["statement"]}
+{"parent": "OneTwoThree.Weighting.lemma_9", "child": "OneTwoThree_Weighting_Setting", "via": ["solution", "statement"]}
 {"parent": "OneTwoThree.Weighting.lemma_9_conflict_repair", "child": "OneTwoThree_Weighting_Setting", "via": ["statement"]}
-{"parent": "OneTwoThree.Weighting.theorem_1", "child": "OneTwoThree_Weighting_Setting", "via": ["statement"]}
+{"parent": "OneTwoThree.Weighting.theorem_1", "child": "OneTwoThree_Weighting_Setting", "via": ["solution", "statement"]}
 {"parent": "OnlineBeckFiala.A_derivatives", "child": "OnlineBeckFiala_W", "via": ["solution", "statement"]}
 {"parent": "OnlineBeckFiala.eq_10", "child": "OnlineBeckFiala_IsBalanced", "via": ["solution", "statement"]}
 {"parent": "OnlineBeckFiala.eq_13", "child": "OnlineBeckFiala.A_derivatives", "via": ["solution"]}
@@ -77588,9 +77588,9 @@
 {"parent": "OnlineWass.display_32", "child": "OnlineWass_dual", "via": ["statement"]}
 {"parent": "OnlineWass.display_32", "child": "OnlineWass_igd", "via": ["statement"]}
 {"parent": "OnlineWass.display_32", "child": "OnlineWass_wasserstein", "via": ["statement"]}
-{"parent": "OnlineWass.display_33", "child": "OnlineWass_IsFluidPlan", "via": ["statement"]}
-{"parent": "OnlineWass.display_33", "child": "OnlineWass_Model", "via": ["statement"]}
-{"parent": "OnlineWass.display_33", "child": "OnlineWass_igd", "via": ["statement"]}
+{"parent": "OnlineWass.display_33", "child": "OnlineWass_IsFluidPlan", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.display_33", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.display_33", "child": "OnlineWass_igd", "via": ["solution", "statement"]}
 {"parent": "OnlineWass.exists_fluid_plan", "child": "OnlineWass_IsFluidPlan", "via": ["statement"]}
 {"parent": "OnlineWass.exists_fluid_plan", "child": "OnlineWass_Model", "via": ["statement"]}
 {"parent": "OnlineWass.exists_fluid_plan", "child": "OnlineWass_dual", "via": ["statement"]}
@@ -77598,37 +77598,37 @@
 {"parent": "OnlineWass.exists_tieBreak", "child": "OnlineWass_igd", "via": ["statement"]}
 {"parent": "OnlineWass.lemma_1", "child": "OnlineWass_Model", "via": ["statement"]}
 {"parent": "OnlineWass.lemma_1", "child": "OnlineWass_benchmarks", "via": ["statement"]}
-{"parent": "OnlineWass.lemma_3", "child": "OnlineWass_Model", "via": ["statement"]}
-{"parent": "OnlineWass.lemma_3", "child": "OnlineWass_dual", "via": ["statement"]}
-{"parent": "OnlineWass.lemma_3", "child": "OnlineWass_wasserstein", "via": ["statement"]}
-{"parent": "OnlineWass.lemma_4", "child": "OnlineWass_Model", "via": ["statement"]}
-{"parent": "OnlineWass.lemma_4", "child": "OnlineWass_igd", "via": ["statement"]}
-{"parent": "OnlineWass.lemma_5", "child": "OnlineWass_IsFluidPlan", "via": ["statement"]}
-{"parent": "OnlineWass.lemma_5", "child": "OnlineWass_Model", "via": ["statement"]}
-{"parent": "OnlineWass.lemma_5", "child": "OnlineWass_dual", "via": ["statement"]}
+{"parent": "OnlineWass.lemma_3", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.lemma_3", "child": "OnlineWass_dual", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.lemma_3", "child": "OnlineWass_wasserstein", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.lemma_4", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.lemma_4", "child": "OnlineWass_igd", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.lemma_5", "child": "OnlineWass_IsFluidPlan", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.lemma_5", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.lemma_5", "child": "OnlineWass_dual", "via": ["solution", "statement"]}
 {"parent": "OnlineWass.one_step_dual", "child": "OnlineWass_Model", "via": ["statement"]}
 {"parent": "OnlineWass.one_step_dual", "child": "OnlineWass_igd", "via": ["statement"]}
-{"parent": "OnlineWass.plan_price_bound", "child": "OnlineWass_IsFluidPlan", "via": ["statement"]}
-{"parent": "OnlineWass.plan_price_bound", "child": "OnlineWass_Model", "via": ["statement"]}
-{"parent": "OnlineWass.proposition_1_bound", "child": "OnlineWass_IsFluidPlan", "via": ["statement"]}
-{"parent": "OnlineWass.proposition_1_bound", "child": "OnlineWass_Model", "via": ["statement"]}
-{"parent": "OnlineWass.proposition_1_bound", "child": "OnlineWass_benchmarks", "via": ["statement"]}
-{"parent": "OnlineWass.proposition_1_bound", "child": "OnlineWass_dual", "via": ["statement"]}
-{"parent": "OnlineWass.regret_decomposition", "child": "OnlineWass_Model", "via": ["statement"]}
-{"parent": "OnlineWass.regret_decomposition", "child": "OnlineWass_benchmarks", "via": ["statement"]}
-{"parent": "OnlineWass.regret_decomposition", "child": "OnlineWass_dual", "via": ["statement"]}
-{"parent": "OnlineWass.regret_decomposition", "child": "OnlineWass_igd", "via": ["statement"]}
-{"parent": "OnlineWass.regret_wellDefined", "child": "OnlineWass_Model", "via": ["statement"]}
-{"parent": "OnlineWass.regret_wellDefined", "child": "OnlineWass_benchmarks", "via": ["statement"]}
-{"parent": "OnlineWass.regret_wellDefined", "child": "OnlineWass_igd", "via": ["statement"]}
-{"parent": "OnlineWass.reward_gap", "child": "OnlineWass_Model", "via": ["statement"]}
-{"parent": "OnlineWass.reward_gap", "child": "OnlineWass_igd", "via": ["statement"]}
-{"parent": "OnlineWass.theorem_3", "child": "OnlineWass_IsFluidPlan", "via": ["statement"]}
-{"parent": "OnlineWass.theorem_3", "child": "OnlineWass_Model", "via": ["statement"]}
-{"parent": "OnlineWass.theorem_3", "child": "OnlineWass_benchmarks", "via": ["statement"]}
-{"parent": "OnlineWass.theorem_3", "child": "OnlineWass_dual", "via": ["statement"]}
-{"parent": "OnlineWass.theorem_3", "child": "OnlineWass_igd", "via": ["statement"]}
-{"parent": "OnlineWass.theorem_3", "child": "OnlineWass_wasserstein", "via": ["statement"]}
+{"parent": "OnlineWass.plan_price_bound", "child": "OnlineWass_IsFluidPlan", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.plan_price_bound", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.proposition_1_bound", "child": "OnlineWass_IsFluidPlan", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.proposition_1_bound", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.proposition_1_bound", "child": "OnlineWass_benchmarks", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.proposition_1_bound", "child": "OnlineWass_dual", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.regret_decomposition", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.regret_decomposition", "child": "OnlineWass_benchmarks", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.regret_decomposition", "child": "OnlineWass_dual", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.regret_decomposition", "child": "OnlineWass_igd", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.regret_wellDefined", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.regret_wellDefined", "child": "OnlineWass_benchmarks", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.regret_wellDefined", "child": "OnlineWass_igd", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.reward_gap", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.reward_gap", "child": "OnlineWass_igd", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.theorem_3", "child": "OnlineWass_IsFluidPlan", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.theorem_3", "child": "OnlineWass_Model", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.theorem_3", "child": "OnlineWass_benchmarks", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.theorem_3", "child": "OnlineWass_dual", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.theorem_3", "child": "OnlineWass_igd", "via": ["solution", "statement"]}
+{"parent": "OnlineWass.theorem_3", "child": "OnlineWass_wasserstein", "via": ["solution", "statement"]}
 {"parent": "OnlineWass_IsFluidPlan", "child": "OnlineWass_Model", "via": ["statement"]}
 {"parent": "OnlineWass_benchmarks", "child": "OnlineWass_Model", "via": ["statement"]}
 {"parent": "OnlineWass_dual", "child": "OnlineWass_Model", "via": ["statement"]}

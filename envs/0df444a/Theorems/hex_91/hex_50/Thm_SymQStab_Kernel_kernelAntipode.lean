@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_50.Thm_SymQStab_Kernel_kernelAntipode
 -- name    : SymQStab.Kernel.kernelAntipode
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:32:23.641781+00:00
 -- url     : https://prove2.me/theorems/9150040d-2ac7-5688-8d65-cdfdd3c42d50

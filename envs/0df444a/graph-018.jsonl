@@ -65143,13 +65143,13 @@
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitCompletedL2VersionV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitCompletedL2VersionV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitExistsWithMartingaleV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitExistsWithMartingaleV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitExistsWithMartingaleV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitExistsWithMartingaleV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitExistsWithMartingaleV1", "child": "Kyprianou_Ch02_CompensatedSmallJumpBand", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitExistsWithMartingaleV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitExistsWithMartingaleV1", "child": "Kyprianou_Ch02_CompensatedSmallJumpBand", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitExistsWithMartingaleV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitExistsWithMartingaleV1", "child": "Kyprianou_Ch02_IndependentComponents", "via": ["statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitExistsWithMartingaleV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitExistsWithMartingaleV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitExistsWithMartingaleV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitIsLevyOfMartingaleV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitIsLevyOfMartingaleV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitIsLevyOfMartingaleV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["statement"]}
@@ -65158,14 +65158,14 @@
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitIsLevyOfMartingaleV1", "child": "Kyprianou_Ch02_IndependentComponents", "via": ["statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitIsLevyOfMartingaleV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitIsLevyOfMartingaleV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1", "child": "Kyprianou_Ch02_CompensatedSmallJumpBand", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1", "child": "Kyprianou_Ch02_IndependentComponents", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1", "child": "Kyprianou_Ch02_CompensatedSmallJumpBand", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1", "child": "Kyprianou_Ch02_IndependentComponents", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpLimitStrongAdaptedVersionV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpMartingaleModificationFromUniformV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpMartingaleModificationFromUniformV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpMartingaleModificationFromUniformV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["statement"]}
@@ -65182,14 +65182,14 @@
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "Kyprianou_Ch02_IndependentComponents", "via": ["statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "Kyprianou_Ch02_CompensatedSmallJumpBand", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "Kyprianou_Ch02_IndependentComponents", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "Kyprianou_Ch02_CompensatedSmallJumpBand", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "Kyprianou_Ch02_IndependentComponents", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpUniformLimitExistsV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpUniformLimitExistsV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpUniformLimitExistsV1", "child": "Kyprianou.Ch02.prmMarkedIntegralMeasurableAmbientV1", "via": ["solution"]}
@@ -66129,9 +66129,9 @@
 {"parent": "Kyprianou.Ch02.prmFiniteCompensatedStronglyAdaptedIntegrableV1", "child": "Kyprianou.Ch02.prmMarkedIntegralMeasurableAmbientV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.prmFiniteCompensatedStronglyAdaptedIntegrableV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.prmFiniteCompensatedStronglyAdaptedIntegrableV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch02.prmFiniteCompensatedStronglyAdaptedV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.prmFiniteCompensatedStronglyAdaptedV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.prmFiniteCompensatedStronglyAdaptedV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.prmFiniteCompensatedStronglyAdaptedV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.prmFiniteCompensatedStronglyAdaptedV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.prmFiniteCompensatedStronglyAdaptedV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.prmFiniteIntensityCountRealL2V1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.prmFiniteIntensityCountRealL2V1", "child": "LevyStochCalc_Probability_PoissonMoments_F000", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.prmFiniteIntensityWindowSimpleMarkIntegralTendstoV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}

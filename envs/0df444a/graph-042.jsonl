@@ -14862,16 +14862,16 @@
 {"parent": "QMaxCutBeyond.TwoQubit.weighted_eq_15", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["solution", "statement"]}
 {"parent": "QMaxCutBeyond.TwoQubit.weighted_eq_18_19", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["solution", "statement"]}
 {"parent": "QMaxCutSDP.Rounding.eq_19", "child": "QMaxCutSDP_Rounding_Model", "via": ["solution", "statement"]}
-{"parent": "QMaxCutSDP.Rounding.eq_21_24", "child": "QMaxCutSDP_Rounding_Model", "via": ["statement"]}
-{"parent": "QMaxCutSDP.Rounding.expected_ge_sdp", "child": "QMaxCutSDP_Rounding_Model", "via": ["statement"]}
-{"parent": "QMaxCutSDP.Rounding.final_min", "child": "QMaxCutSDP_Rounding_Model", "via": ["statement"]}
+{"parent": "QMaxCutSDP.Rounding.eq_21_24", "child": "QMaxCutSDP_Rounding_Model", "via": ["solution", "statement"]}
+{"parent": "QMaxCutSDP.Rounding.expected_ge_sdp", "child": "QMaxCutSDP_Rounding_Model", "via": ["solution", "statement"]}
+{"parent": "QMaxCutSDP.Rounding.final_min", "child": "QMaxCutSDP_Rounding_Model", "via": ["solution", "statement"]}
 {"parent": "QMaxCutSDP.Rounding.lemma_1", "child": "QMaxCutSDP_Rounding_Model", "via": ["solution", "statement"]}
 {"parent": "QMaxCutSDP.Rounding.lemma_2", "child": "QMaxCutSDP_Rounding_Model", "via": ["solution", "statement"]}
 {"parent": "QMaxCutSDP.Rounding.lemma_3", "child": "QMaxCutSDP_Rounding_Model", "via": ["solution", "statement"]}
 {"parent": "QMaxCutSDP.Rounding.lemma_4", "child": "QMaxCutSDP_Rounding_Model", "via": ["solution", "statement"]}
-{"parent": "QMaxCutSDP.Rounding.lemma_5", "child": "QMaxCutSDP_Rounding_Model", "via": ["statement"]}
-{"parent": "QMaxCutSDP.Rounding.lemma_6", "child": "QMaxCutSDP_Rounding_Model", "via": ["statement"]}
-{"parent": "QMaxCutSDP.Rounding.theorem_1", "child": "QMaxCutSDP_Rounding_Model", "via": ["statement"]}
+{"parent": "QMaxCutSDP.Rounding.lemma_5", "child": "QMaxCutSDP_Rounding_Model", "via": ["solution", "statement"]}
+{"parent": "QMaxCutSDP.Rounding.lemma_6", "child": "QMaxCutSDP_Rounding_Model", "via": ["solution", "statement"]}
+{"parent": "QMaxCutSDP.Rounding.theorem_1", "child": "QMaxCutSDP_Rounding_Model", "via": ["solution", "statement"]}
 {"parent": "QMaxCutSDP_Rounding_Model", "child": "QMaxCutSDP_Rounding_Pauli", "via": ["statement"]}
 {"parent": "QMomentMatch.FirstBound.Supplement.lemma_3_3", "child": "QMomentMatch_FirstBound_Supplement_NewtonCoeff", "via": ["statement"]}
 {"parent": "QMomentMatch.FirstBound.Supplement.lemma_3_6", "child": "QMomentMatch_FirstBound_Basic", "via": ["solution", "statement"]}

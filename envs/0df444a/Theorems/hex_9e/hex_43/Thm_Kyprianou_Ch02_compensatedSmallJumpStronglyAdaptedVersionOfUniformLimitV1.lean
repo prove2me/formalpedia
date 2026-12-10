@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_43.Thm_Kyprianou_Ch02_compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1
 -- name    : Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T20:48:11.260802+00:00
 -- url     : https://prove2.me/theorems/9e43747d-94f4-4ffd-93f6-c4a1fffa9866

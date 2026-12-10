@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a5.Thm_BlumeMayle2026_prop9
 -- name    : BlumeMayle2026.prop9
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:29:41.481281+00:00
 -- url     : https://prove2.me/theorems/d7a5f3bd-8d3c-5b68-bfbc-902eff034761

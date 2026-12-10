@@ -34022,7 +34022,7 @@
 {"parent": "SparseNLO_Partial_Method", "child": "SparseNLO_Partial_Setting", "via": ["statement"]}
 {"parent": "SparseReznick.Psatz.corollary_2_1", "child": "SparseReznick_Psatz_Model", "via": ["statement"]}
 {"parent": "SparseReznick.Psatz.lemma_3_1", "child": "SparseReznick_Psatz_Preordering", "via": ["statement"]}
-{"parent": "SparseReznick.Psatz.lemma_3_2", "child": "SparseReznick_Psatz_Model", "via": ["statement"]}
+{"parent": "SparseReznick.Psatz.lemma_3_2", "child": "SparseReznick_Psatz_Model", "via": ["solution", "statement"]}
 {"parent": "SparseReznick.Psatz.lemma_3_4", "child": "SparseReznick_Psatz_Model", "via": ["statement"]}
 {"parent": "SparseReznick.Psatz.lemma_3_5", "child": "SparseReznick_Psatz_Model", "via": ["statement"]}
 {"parent": "SparseReznick.Psatz.lemma_3_6", "child": "SparseReznick_Psatz_Model", "via": ["statement"]}
@@ -70472,7 +70472,7 @@
 {"parent": "SymPolyOpt.PowerSumUB.newtonSum_affine", "child": "SymPolyOpt_PowerSumUB_Setting", "via": ["solution", "statement"]}
 {"parent": "SymPolyOpt.PowerSumUB.newton_identities", "child": "SymPolyOpt_PowerSumUB_Setting", "via": ["solution", "statement"]}
 {"parent": "SymPolyOpt.PowerSumUB.padded_roots_feasible", "child": "SymPolyOpt_PowerSumUB_Setting", "via": ["solution", "statement"]}
-{"parent": "SymPolyOpt.PowerSumUB.roots_real_iff_hankel_posSemidef", "child": "SymPolyOpt_PowerSumUB_Setting", "via": ["statement"]}
+{"parent": "SymPolyOpt.PowerSumUB.roots_real_iff_hankel_posSemidef", "child": "SymPolyOpt_PowerSumUB_Setting", "via": ["solution", "statement"]}
 {"parent": "SymPolyOpt.PowerSumUB.theorem_6_7", "child": "SymPolyOpt_PowerSumUB_Setting", "via": ["solution", "statement"]}
 {"parent": "SymPolyOpt.Putinar.glinear_eq_average", "child": "SymPolyOpt_Putinar_Setting", "via": ["solution", "statement"]}
 {"parent": "SymPolyOpt.Putinar.if_computation", "child": "SymPolyOpt_Putinar_Setting", "via": ["solution", "statement"]}

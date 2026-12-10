@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_29.Thm_TuranMatching_ColorCritical_simonovits
 -- name    : TuranMatching.ColorCritical.simonovits
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T03:35:49.684974+00:00
 -- url     : https://prove2.me/theorems/c4290116-d8ee-4b95-8d0c-67b428720f40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a9.Thm_moore_bound_conjecture
 -- name    : moore_bound_conjecture
--- status  : Open
+-- status  : Disproved
 -- author  : @tianyipeng
 -- created : 2026-06-01T02:20:36.038006+00:00
 -- url     : https://prove2.me/theorems/77a9c415-f930-4e9a-9cf8-5597003bfd92

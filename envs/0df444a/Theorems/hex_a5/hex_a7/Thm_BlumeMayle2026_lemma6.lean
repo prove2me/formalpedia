@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a7.Thm_BlumeMayle2026_lemma6
 -- name    : BlumeMayle2026.lemma6
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:29:05.120927+00:00
 -- url     : https://prove2.me/theorems/a5a7f9a4-16e2-5874-9e74-248efa3394d0

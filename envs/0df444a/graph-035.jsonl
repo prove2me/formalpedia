@@ -97130,7 +97130,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.finite_prior", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.gaussian_fidelity", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.gaussian_noise", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P40.measure_prepare", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P40.measure_prepare", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.no_cloning", "child": "QAlgorithms.GottesmanIntro.noCloning", "via": ["solution"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.no_cloning", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.optimal_universal_fidelity", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}

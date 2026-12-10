@@ -79982,7 +79982,7 @@
 {"parent": "OracleDistill.lemma_26", "child": "OracleDistill_Constructions", "via": ["statement"]}
 {"parent": "OracleDistill.lemma_26", "child": "OracleDistill_Channels", "via": ["statement"]}
 {"parent": "BogomolovMiyaokaYau_Arithmetic_Parshin_SchemeSetting_IsModel", "child": "BogomolovMiyaokaYau_Arithmetic_Parshin_SchemeSetting_IsChart", "via": ["statement"]}
-{"parent": "EisertEntQIT.QuantumGames.example_6_4", "child": "EisertEntQIT_QuantumGames_TwoQubitGame", "via": ["statement"]}
+{"parent": "EisertEntQIT.QuantumGames.example_6_4", "child": "EisertEntQIT_QuantumGames_TwoQubitGame", "via": ["solution", "statement"]}
 {"parent": "SymBreakQGT.lemma_J_43", "child": "SymBreakQGT_Basic", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4214", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "AHU.Arith.theorem_8_17", "child": "AHU_Arith_remSeq", "via": ["statement"]}
@@ -86631,9 +86631,9 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4908", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "QROMSuccinctQMA_Oracle", "child": "QROMSuccinctQMA_CompressedOracle", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2592", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Helfgott.ramare_Gq_book", "child": "Helfgott_BookConstants", "via": ["statement"]}
-{"parent": "Helfgott.ramare_Gq_book", "child": "Helfgott_LargeSieveWeights", "via": ["statement"]}
-{"parent": "Helfgott.ramare_Gq_book", "child": "Helfgott_LSQQuot", "via": ["statement"]}
+{"parent": "Helfgott.ramare_Gq_book", "child": "Helfgott_BookConstants", "via": ["solution", "statement"]}
+{"parent": "Helfgott.ramare_Gq_book", "child": "Helfgott_LargeSieveWeights", "via": ["solution", "statement"]}
+{"parent": "Helfgott.ramare_Gq_book", "child": "Helfgott_LSQQuot", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.bold_choice_bernoulli", "child": "BOLDSelect.Balance.gammaRate_bernoulli", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.bold_choice_bernoulli", "child": "BOLDSelect.Balance.balanceSum_bernoulli", "via": ["solution", "statement"]}
 {"parent": "LoeffenRenaud2010.Bridges.actual_dyadic_term_integrability", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
@@ -87399,8 +87399,8 @@
 {"parent": "RobustLindbladLearn.corollary_3_10", "child": "RobustLindbladLearn_Protocol", "via": ["statement"]}
 {"parent": "RobustLindbladLearn.corollary_3_10", "child": "RobustLindbladLearn_Cost", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4708", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "KeylQIT.Channels.theorem_2_3_2", "child": "KeylQIT_Channels_IsCompletelyPositive", "via": ["statement"]}
-{"parent": "KeylQIT.Channels.theorem_2_3_2", "child": "KeylQIT_Channels_IsStinespringDilation", "via": ["statement"]}
+{"parent": "KeylQIT.Channels.theorem_2_3_2", "child": "KeylQIT_Channels_IsCompletelyPositive", "via": ["solution", "statement"]}
+{"parent": "KeylQIT.Channels.theorem_2_3_2", "child": "KeylQIT_Channels_IsStinespringDilation", "via": ["solution", "statement"]}
 {"parent": "RobustLindbladLearn.corollary_4_11", "child": "RobustLindbladLearn_Protocol", "via": ["statement"]}
 {"parent": "RobustLindbladLearn.corollary_4_11", "child": "RobustLindbladLearn_Cost", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2552", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -87528,7 +87528,7 @@
 {"parent": "GongMSD.construction_5_8", "child": "GongMSD_Constructions", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4566", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4628", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GongMSD.construction_4_8", "child": "GongMSD_Constructions", "via": ["statement"]}
+{"parent": "GongMSD.construction_4_8", "child": "GongMSD_Constructions", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4776", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "HarrowThesis.UnitaryGates.proposition_2_4", "child": "HarrowThesis_UnitaryGates_Capacities", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4671", "child": "GoldbachSieve", "via": ["solution", "statement"]}

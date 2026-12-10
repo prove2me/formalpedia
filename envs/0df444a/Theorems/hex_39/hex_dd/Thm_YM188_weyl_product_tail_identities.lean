@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_dd.Thm_YM188_weyl_product_tail_identities
 -- name    : YM188.weyl_product_tail_identities
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T01:38:37.452942+00:00
 -- url     : https://prove2.me/theorems/39dd2997-d977-53a1-bfa1-de867b2cdc93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_2d.Thm_YM188_d4_wv16_star_incidence_conservation
 -- name    : YM188.d4_wv16_star_incidence_conservation
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T01:37:08.015638+00:00
 -- url     : https://prove2.me/theorems/b42d6a97-d400-5f99-ae50-f58b324c3c01

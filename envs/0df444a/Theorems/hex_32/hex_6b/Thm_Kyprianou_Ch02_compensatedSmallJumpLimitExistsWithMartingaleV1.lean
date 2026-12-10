@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_6b.Thm_Kyprianou_Ch02_compensatedSmallJumpLimitExistsWithMartingaleV1
 -- name    : Kyprianou.Ch02.compensatedSmallJumpLimitExistsWithMartingaleV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T20:36:32.575707+00:00
 -- url     : https://prove2.me/theorems/326b172f-6c99-459b-9e60-47e0d692bdb4

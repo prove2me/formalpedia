@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_10.Thm_GlobalTheory_FinPl_AllCombProof_combAt_mono
 -- name    : GlobalTheory.FinPl.AllCombProof.combAt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:11:35.659036+00:00
 -- url     : https://prove2.me/theorems/501020f2-af51-59ce-b1ff-8885ce5c1e2e

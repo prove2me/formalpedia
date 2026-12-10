@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_7e.Thm_OneTwoThree_Weighting_lemma_4
 -- name    : OneTwoThree.Weighting.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T23:55:38.628428+00:00
 -- url     : https://prove2.me/theorems/df7ed484-5818-483e-9772-6f83323a4673

@@ -5400,7 +5400,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.GenEx.flag_mem", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_AdelicGLLastRowAndDetModuleUnderLeftMultiplicati", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.GenEx.flag_mem", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_LamLevel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.GenEx.flag_mem", "child": "Development_AbelianVarietyTheory_Counterexamples_HeightSurvey_ExistsNotIntegralLie", "via": ["solution", "statement"]}
-{"parent": "BlumeMayle2026.theorem3", "child": "BlumeMayle2026_Defs", "via": ["statement"]}
+{"parent": "BlumeMayle2026.theorem3", "child": "BlumeMayle2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.isUnit_div_pow_valuation", "child": "Formalism_LocalToGlobal_KernelLattices_MuProd", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.isUnit_div_pow_valuation", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_LocalProductMeasures_MlZFacSupport", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.isUnit_div_pow_valuation", "child": "Formalism_LocalToGlobal_Columns_ReductionExistsInLatticeStabilizerHolds", "via": ["solution", "statement"]}
@@ -8390,7 +8390,7 @@
 {"parent": "Formalism.L2.Col.DetChrL.muDetOfLoc_of_leaves", "child": "Formalism_LocalToGlobal_Columns_HeckeExHost", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.DetChrL.muDetOfLoc_of_leaves", "child": "Formalism_LocalToGlobal_Divisibility_TuplesLemmas", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.DetChrL.muDetOfLoc_of_leaves", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_PenultimateKernelDiamondInvariant", "via": ["statement"]}
-{"parent": "BlumeMayle2026.lemma7", "child": "BlumeMayle2026_Defs", "via": ["statement"]}
+{"parent": "BlumeMayle2026.lemma7", "child": "BlumeMayle2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.Cl.BlockPos.full_posDef", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsPolAVSectionInverseImage", "via": ["statement"]}
 {"parent": "GlobalTheory.MBLow.Cl.BlockPos.full_posDef", "child": "GlobalTheory.IsBicharacter.map", "via": ["statement"]}
 {"parent": "GlobalTheory.MBLow.Cl.BlockPos.full_posDef", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["statement"]}
@@ -8923,7 +8923,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0825", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Z2LgtCmiV2.star_plaq_shared_zero_or_two", "child": "Z2LgtCmiV2_8E49RH", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0521", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BlumeMayle2026.prop9", "child": "BlumeMayle2026_Defs", "via": ["statement"]}
+{"parent": "BlumeMayle2026.prop9", "child": "BlumeMayle2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KSSym.snd_polForm", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.pull", "via": ["statement"]}
 {"parent": "GlobalTheory.KSSym.snd_polForm", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
 {"parent": "GlobalTheory.KSSym.snd_polForm", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}

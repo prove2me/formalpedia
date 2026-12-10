@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_88.Thm_SymQStab_Kernel_kernelOne
 -- name    : SymQStab.Kernel.kernelOne
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:24:53.821297+00:00
 -- url     : https://prove2.me/theorems/0e88328e-a9e6-502d-8d01-cb4ab66b4fb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_dd.Thm_OneTwoThree_Weighting_lemma_8
 -- name    : OneTwoThree.Weighting.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T23:55:36.38885+00:00
 -- url     : https://prove2.me/theorems/aaddfc19-dcf0-41a8-8dcd-fd1d40e9970f

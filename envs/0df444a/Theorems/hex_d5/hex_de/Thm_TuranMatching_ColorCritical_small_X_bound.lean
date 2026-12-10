@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_de.Thm_TuranMatching_ColorCritical_small_X_bound
 -- name    : TuranMatching.ColorCritical.small_X_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T03:34:11.649001+00:00
 -- url     : https://prove2.me/theorems/d5dec622-8297-4f98-82e0-83cf95dc46f6

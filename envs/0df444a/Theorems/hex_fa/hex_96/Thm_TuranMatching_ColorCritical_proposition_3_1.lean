@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_96.Thm_TuranMatching_ColorCritical_proposition_3_1
 -- name    : TuranMatching.ColorCritical.proposition_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T03:33:22.779989+00:00
 -- url     : https://prove2.me/theorems/fa96b555-539f-4731-a234-0984064639c4

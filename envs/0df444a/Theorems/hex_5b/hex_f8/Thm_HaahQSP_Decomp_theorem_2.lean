@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f8.Thm_HaahQSP_Decomp_theorem_2
 -- name    : HaahQSP.Decomp.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T17:28:53.224975+00:00
 -- url     : https://prove2.me/theorems/5bf821af-8c6c-4eab-9e60-5d5c2faa16ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_8b.Thm_SymQStab_Kernel_D_eq_one_iffLarge
 -- name    : SymQStab.Kernel.D_eq_one_iffLarge
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:32:23.777303+00:00
 -- url     : https://prove2.me/theorems/d18b91ca-2230-5a73-a8ff-3900bfced276

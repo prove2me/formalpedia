@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d4.Thm_OnlineWass_display_33
 -- name    : OnlineWass.display_33
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T09:18:04.456648+00:00
 -- url     : https://prove2.me/theorems/8bd40b2c-29a6-4636-8dea-bcb6dc639504

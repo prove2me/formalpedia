@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_77.Thm_OnlineWass_reward_gap
 -- name    : OnlineWass.reward_gap
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T09:17:23.172026+00:00
 -- url     : https://prove2.me/theorems/e2771208-1f41-42d0-807d-9c193e075047

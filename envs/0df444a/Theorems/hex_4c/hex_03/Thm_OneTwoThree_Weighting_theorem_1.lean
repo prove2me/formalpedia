@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_03.Thm_OneTwoThree_Weighting_theorem_1
 -- name    : OneTwoThree.Weighting.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T23:55:47.132186+00:00
 -- url     : https://prove2.me/theorems/4c03db1f-07a9-40f5-b041-71fae701f2ab

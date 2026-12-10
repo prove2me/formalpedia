@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_2e.Thm_GlobalTheory_SplitLin_DblSiegelScal_det_of_diag
 -- name    : GlobalTheory.SplitLin.DblSiegelScal.det_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:10:28.671948+00:00
 -- url     : https://prove2.me/theorems/cf2e769e-47c3-5711-93e2-e9221babb838

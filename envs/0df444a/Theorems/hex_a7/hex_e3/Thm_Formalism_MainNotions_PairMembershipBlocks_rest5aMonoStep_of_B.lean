@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e3.Thm_Formalism_MainNotions_PairMembershipBlocks_rest5aMonoStep_of_B
 -- name    : Formalism.MainNotions.PairMembershipBlocks.rest5aMonoStep_of_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T20:43:28.240777+00:00
 -- url     : https://prove2.me/theorems/a7e3494a-74dc-595d-9937-93af4f0c618c

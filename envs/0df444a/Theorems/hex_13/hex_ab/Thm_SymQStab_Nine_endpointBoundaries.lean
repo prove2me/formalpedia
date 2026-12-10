@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ab.Thm_SymQStab_Nine_endpointBoundaries
 -- name    : SymQStab.Nine.endpointBoundaries
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:24:53.771946+00:00
 -- url     : https://prove2.me/theorems/13abac5a-86b4-5290-9886-766c1e829ab3

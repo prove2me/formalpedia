@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6e.Thm_QMaxCutSDP_Rounding_theorem_1
 -- name    : QMaxCutSDP.Rounding.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:48:11.953382+00:00
 -- url     : https://prove2.me/theorems/396ec2be-201f-4ebd-ae54-4a6bbb5f1c2c

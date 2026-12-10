@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_07.Thm_QMaxCutSDP_Rounding_expected_ge_sdp
 -- name    : QMaxCutSDP.Rounding.expected_ge_sdp
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:48:07.467882+00:00
 -- url     : https://prove2.me/theorems/b0070b9a-2f13-4be0-9652-9c26a6aee5f8

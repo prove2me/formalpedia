@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_38.Thm_QMaxCutSDP_Rounding_final_min
 -- name    : QMaxCutSDP.Rounding.final_min
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:48:11.200652+00:00
 -- url     : https://prove2.me/theorems/9638653c-1b45-4fb2-a872-43052cd49707

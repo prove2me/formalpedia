@@ -33846,8 +33846,8 @@
 {"parent": "Formalism.L2.Col.clXQ_kj_c", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_KerHypAll", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.clXQ_kj_c", "child": "Formalism_LocalToGlobal_Columns_ChainTwAn", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.clXQ_kj_c", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.PairMembershipBlocks.restLeOfG", "child": "Formalism_SharpRestriction_GrowthBounds_TwistedSubstitution_WordLossNonneg", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.PairMembershipBlocks.restLeOfG", "child": "Formalism_SharpRestriction_GrowthBounds_PlaneCoefficients_WithThModelLet", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.PairMembershipBlocks.restLeOfG", "child": "Formalism_SharpRestriction_GrowthBounds_TwistedSubstitution_WordLossNonneg", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.PairMembershipBlocks.restLeOfG", "child": "Formalism_SharpRestriction_GrowthBounds_PlaneCoefficients_WithThModelLet", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AutomorphicFormEqOwnRealLieSmoothingStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SelfMemSpanK", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AutomorphicFormEqOwnRealLieSmoothingStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AutomorphicFormEqOwnRealLieSmoothing", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AutomorphicFormEqOwnRealLieSmoothingStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57", "via": ["statement"]}

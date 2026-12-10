@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e3.Thm_ExactEmbezzlement_lemma_4_14
 -- name    : ExactEmbezzlement.lemma_4_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:23:09.433163+00:00
 -- url     : https://prove2.me/theorems/08e39b41-4c63-5e43-b3a2-14e1b8fe1dff

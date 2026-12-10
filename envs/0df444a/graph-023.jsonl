@@ -20050,7 +20050,7 @@
 {"parent": "MatchVec3.matching_number_bound", "child": "MatchVec3_fiber", "via": ["statement"]}
 {"parent": "MatchVec3.matching_number_bound", "child": "MatchVec3_matchingNumber", "via": ["statement"]}
 {"parent": "MatchVec3.support_bound", "child": "MatchVec3_minEntropy", "via": ["solution", "statement"]}
-{"parent": "MatchVec3.theorem_1_2", "child": "MatchVec3_MV", "via": ["statement"]}
+{"parent": "MatchVec3.theorem_1_2", "child": "MatchVec3_MV", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.theorem_5_2", "child": "MatchVec3_IsMVFamily", "via": ["statement"]}
 {"parent": "MatchVec3.theorem_5_2", "child": "MatchVec3_OffDiagIn", "via": ["statement"]}
 {"parent": "MatchVec3.theorem_5_2", "child": "MatchVec3_ResidueStructure", "via": ["statement"]}

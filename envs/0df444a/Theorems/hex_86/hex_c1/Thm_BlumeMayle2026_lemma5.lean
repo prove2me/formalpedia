@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c1.Thm_BlumeMayle2026_lemma5
 -- name    : BlumeMayle2026.lemma5
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:28:43.414171+00:00
 -- url     : https://prove2.me/theorems/86c15f65-1254-5825-abcd-5beeabb43e3e

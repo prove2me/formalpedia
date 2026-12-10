@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ae.Thm_SymQStab_Half_endpointOne
 -- name    : SymQStab.Half.endpointOne
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:26:25.241734+00:00
 -- url     : https://prove2.me/theorems/cdaed193-59b6-542e-bc22-9bcb144f43c5

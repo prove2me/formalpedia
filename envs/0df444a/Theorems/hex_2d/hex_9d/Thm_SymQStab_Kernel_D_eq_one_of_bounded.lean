@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_9d.Thm_SymQStab_Kernel_D_eq_one_of_bounded
 -- name    : SymQStab.Kernel.D_eq_one_of_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:32:23.558278+00:00
 -- url     : https://prove2.me/theorems/2d9d41e7-a353-58bd-91b0-7a05b97ee4fa

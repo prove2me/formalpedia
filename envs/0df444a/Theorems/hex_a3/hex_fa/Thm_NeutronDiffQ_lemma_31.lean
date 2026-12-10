@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_fa.Thm_NeutronDiffQ_lemma_31
 -- name    : NeutronDiffQ.lemma_31
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:14:22.26948+00:00
 -- url     : https://prove2.me/theorems/a3fa0284-4569-55e9-9dde-4bee46f5ae0b

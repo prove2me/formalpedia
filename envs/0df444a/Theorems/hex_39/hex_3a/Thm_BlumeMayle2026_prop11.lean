@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_3a.Thm_BlumeMayle2026_prop11
 -- name    : BlumeMayle2026.prop11
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:30:28.512264+00:00
 -- url     : https://prove2.me/theorems/393a229d-c81e-5008-8cad-bfa9714bb32a

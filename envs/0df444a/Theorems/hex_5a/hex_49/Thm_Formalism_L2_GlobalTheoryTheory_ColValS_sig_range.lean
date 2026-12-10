@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_49.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_sig_range
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.sig_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:12:14.795191+00:00
 -- url     : https://prove2.me/theorems/5a491a6c-84e9-5c98-9d6f-04109770cc92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_20.Thm_LefebvreVariations_mandelbrot_cardioid_subset
 -- name    : LefebvreVariations.mandelbrot_cardioid_subset
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T00:10:51.8377+00:00
 -- url     : https://prove2.me/theorems/6c201a2b-f294-5015-a4e7-e7ead0aea644

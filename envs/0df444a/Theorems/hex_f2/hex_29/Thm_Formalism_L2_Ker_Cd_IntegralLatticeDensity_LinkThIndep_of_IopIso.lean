@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_29.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_LinkThIndep_of_IopIso
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.LinkThIndep_of_IopIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:03:49.635395+00:00
 -- url     : https://prove2.me/theorems/f229146a-7505-5303-9743-aa40310c179c

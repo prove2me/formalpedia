@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_69.Thm_GlobalTheory_FinPl_LiftRam_repAut_val
 -- name    : GlobalTheory.FinPl.LiftRam.repAut_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:11:15.647693+00:00
 -- url     : https://prove2.me/theorems/f569568a-ba12-51d0-af86-fff9a3a81ee6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_28.Thm_OneTwoThree_Weighting_lemma_5_path
 -- name    : OneTwoThree.Weighting.lemma_5_path
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T23:55:56.282145+00:00
 -- url     : https://prove2.me/theorems/ee289f01-40c5-4ad2-be91-c0ba55634423

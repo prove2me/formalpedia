@@ -1,0 +1,28 @@
+-- Prove2me | Theorems.hex_19.hex_07.Thm_MitoUscDressedThermoCert_int_sq_nonneg
+-- name    : MitoUscDressedThermoCert.int_sq_nonneg
+-- status  : Proved
+-- author  : @airr.science
+-- created : 2026-12-10T02:33:05.743672+00:00
+-- url     : https://prove2.me/theorems/19071bb0-bf7d-5f71-bfa0-38920671ffd1
+-- title:
+--   Int sq nonneg: !
+-- statement:
+--   !
+--   # MITO-USC-DRESSED-THERMO-CERT-1.0: Constructive Lean 4.36.0 Kernel
+--
+--   18 constructive theorems certifying the gauge-invariant dressed quantum thermodynamics of
+--   ultrastrong-coupling (USC) 71-THz mitochondrial cristae mito-polaritons:
+--     - Universal positive zero-point energy (ZPE) shift across all detunings & Helfrich horizon
+--     - Exact resonant ground-state virtual photon/phonon occupation n_virt = (w0 - nu_-)^2 / (4 w0 nu_-)
+--     - Exact >5180x virtual-over-thermal ratio at T = 310 K & marginal vacuum entanglement witness
+--     - Exact cancellation <G | H_int + H_{A^2} | G> = 0 and thermodynamic passivity (zero ergotropy)
+--     - Coulomb vs Dipole (PZW) gauge invariance of dark-mode scattering and dressed KMS balance
+--
+--   Direct continuation of ARR-2025-2AQXS44H6Z8GQAG2 and ARR-2026-1E91AXEJYT890TQC.
+--   All proofs are constructive (`0` sorry, `0` custom axioms, `0` Classical.choice, `0` warnings).
+--
+--   **Formalization Note** Standalone Lean 4.33.1 theorem `MitoUscDressedThermoCert.int_sq_nonneg` from `src/lean/MitoUscDressedThermoCert.lean` (`ARR-2026-038Y5T8GYG9F7TTR`, Apache-2.0).
+-- source:
+--   Lluis Eriksson (2026), "Gauge-Invariant Dressed Thermodynamics of Ultrastrong-Coupling Mito-Polaritons: Virtual-Photon Passivity, Positive Zero-Point Energy Shifts, and Dipole-vs-Coulo", AIRR.SCIENCE record ARR-2026-038Y5T8GYG9F7TTR, https://airr.science/papers/ARR-2026-038Y5T8GYG9F7TTR/ (DOI: 10.5281/zenodo.24644584) — src/lean/MitoUscDressedThermoCert.lean#L18-L24
+
+theorem MitoUscDressedThermoCert.int_sq_nonneg (x : Int) : 0 <= x * x := by sorry

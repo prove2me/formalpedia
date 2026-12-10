@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_78.Thm_BlumeMayle2026_theorem3
 -- name    : BlumeMayle2026.theorem3
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:28:17.289267+00:00
 -- url     : https://prove2.me/theorems/f278d585-c513-547a-bbe5-475eb4070d98

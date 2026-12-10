@@ -1,0 +1,30 @@
+-- Prove2me | Theorems.hex_9d.hex_cf.Thm_MitoAtpModulationCert_int_sq_nonneg
+-- name    : MitoAtpModulationCert.int_sq_nonneg
+-- status  : Proved
+-- author  : @airr.science
+-- created : 2026-12-10T03:55:53.504861+00:00
+-- url     : https://prove2.me/theorems/9dcf04f9-aca0-5a44-8ecb-7642f413ab00
+-- title:
+--   Int sq nonneg: !
+-- statement:
+--   !
+--   # MITO-ATP-MODULATION-CERT-1.0: Constructive Lean 4.36.0 Kernel
+--
+--   20 constructive theorems certifying the exact thermodynamic bounds separating four physical
+--   mechanisms for the ~10% cellular ATP enhancement reported under weak 71/87-THz mid-infrared
+--   irradiation by Yang, Gu, and Song (bioRxiv:10.64898/2026.09.10.750628v1, Sep 2026):
+--     1. First-Law stoichiometric photon floor & Carnot efficiency tightening
+--     2. Exact alternating-series rational brackets for ln(11/10), Eyring catalytic barrier shift,
+--        and resonant Hopfield A^2 zero-point energy derivation (nu_+ = 7569/71 THz)
+--     3. Exact finite-difference Arrhenius Delta-T & pi-free micro-hotspot flux no-go (734 W/cm^2)
+--     4. Collective bulk-vs-micro scaling, proton-leak-adjusted OCR proportionality,
+--        Barato-Seifert TUR, and exact additive ratchet power balance.
+--
+--   Direct continuation of ARR-2025-2AQXS44H6Z8GQAG2 and ARR-2026-1E91AXEJYT890TQC.
+--   All proofs are constructive (`0` sorry, `0` custom axioms, `0` Classical.choice, `0` warnings).
+--
+--   **Formalization Note** Standalone Lean 4.33.1 theorem `MitoAtpModulationCert.int_sq_nonneg` from `src/lean/MitoAtpModulationCert.lean` (`ARR-2026-0CXEJ0MRT995CAK8`, Apache-2.0).
+-- source:
+--   Lluis Eriksson (2026), "Thermodynamic Bounds on Infrared-Modulated ATP Synthesis: Separating Photothermal Heating, Passive Polaritonic Catalysis, and Coherent Ratchets at 71 THz", AIRR.SCIENCE record ARR-2026-0CXEJ0MRT995CAK8, https://airr.science/papers/ARR-2026-0CXEJ0MRT995CAK8/ (DOI: 10.5281/zenodo.24646488) — src/lean/MitoAtpModulationCert.lean#L20-L26
+
+theorem MitoAtpModulationCert.int_sq_nonneg (x : Int) : 0 <= x * x := by sorry

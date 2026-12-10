@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e3.Thm_LefebvreVariations_mandelbrot_period_two_disc_subset
 -- name    : LefebvreVariations.mandelbrot_period_two_disc_subset
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T00:11:28.078688+00:00
 -- url     : https://prove2.me/theorems/b0e3446f-c5d8-4623-8723-5a418cd16238

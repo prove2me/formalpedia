@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_5f.Thm_Formalism_MainNotions_PairMembershipBlocks_wordBoundStep
 -- name    : Formalism.MainNotions.PairMembershipBlocks.wordBoundStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:03:09.12088+00:00
 -- url     : https://prove2.me/theorems/c35fd932-f626-53ff-9f04-001f8a034c5c

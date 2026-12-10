@@ -97635,11 +97635,11 @@
 {"parent": "LefebvreVariations.lonely_runner_small_coprime_no_top_gap", "child": "LonelyRunnerConjecture_Defs", "via": ["statement"]}
 {"parent": "LefebvreVariations.lonely_runner_tao_inductive_core", "child": "LonelyRunnerConjecture_Defs", "via": ["statement"]}
 {"parent": "LefebvreVariations.lonely_runner_ten_to_twelve_small_gcd_sum", "child": "LonelyRunnerConjecture_Defs", "via": ["statement"]}
-{"parent": "LefebvreVariations.mandelbrot_cardioid_subset", "child": "mandelbrot_sets", "via": ["statement"]}
+{"parent": "LefebvreVariations.mandelbrot_cardioid_subset", "child": "mandelbrot_sets", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.mandelbrot_critical_values_le_two_k_le_five", "child": "mandelbrot_sets", "via": ["statement"]}
 {"parent": "LefebvreVariations.mandelbrot_density_of_hyperbolicity_real", "child": "mandelbrot_sets", "via": ["statement"]}
 {"parent": "LefebvreVariations.mandelbrot_lemniscate_isPreconnected_k_le_six", "child": "mandelbrot_sets", "via": ["statement"]}
-{"parent": "LefebvreVariations.mandelbrot_period_two_disc_subset", "child": "mandelbrot_sets", "via": ["statement"]}
+{"parent": "LefebvreVariations.mandelbrot_period_two_disc_subset", "child": "mandelbrot_sets", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.mandelbrot_real_slice", "child": "mandelbrot_sets", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.minkowski_hlawka_dim_three", "child": "SpherePackingBeyond_D4", "via": ["statement"]}
 {"parent": "LefebvreVariations.minkowski_hlawka_dim_three", "child": "TenChallenges_SpherePacking", "via": ["solution", "statement"]}
