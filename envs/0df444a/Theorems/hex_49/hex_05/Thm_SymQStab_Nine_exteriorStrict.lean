@@ -18,8 +18,8 @@
 --   1. a **small-correlation claim**: for $0 < \rho \le 3/20$ and a non-dictator $g$;
 --   2. a **near-dictator claim**: for $3/20 \le \\rho < 1$, when $g$ is close to a dictator;
 --   3. a **low-level-one-weight claim**: for $3/20 \le \rho \le 99/100$ and $W_1(g) \le 2/5$;
---   4. a **high-correlation claim**: for $15/16 \le \rho \le 99/100$, when $g$ is close to a dictator;
---   5. a **high-correlation tail claim**: for $99/100 \le \rho < 1$, when $g$ is close to a dictator.
+--   4. a **high-correlation claim**: for $15/16 \le \rho \le 99/100$, when $g$ is bounded away from a dictator ($\delta_{dict}(g) \ge 1/32$, $\beta \le 15/16$);
+--   5. a **high-correlation tail claim**: for $99/100 \le \rho < 1$, when $g$ is bounded away from a dictator ($\delta_{dict}(g) \ge 1/32$, $\beta \le 15/16$).
 --
 --   Claims 2, 3 and 5 are the ones carrying the finite Fourier certificates: the manuscript's Lean formalisation discharges them from a mid-band Fourier cut, a high-correlation Fourier cut and a high-correlation exclusion, each certified by a finite computer check over the relevant leaf polynomials.
 --

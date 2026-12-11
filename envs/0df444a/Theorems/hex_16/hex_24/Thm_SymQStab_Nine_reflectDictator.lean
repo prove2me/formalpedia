@@ -9,7 +9,7 @@
 -- statement:
 --   ## Dictatorship is preserved under coordinate reflections
 --
---   **Mechanism lemma.** Let $m : \{-1,1\}^n 	o \{-1,1\}$ be a mask and let $g(x) = f(x \mathbin{\mathrm{xor}} m)$. If $g$ is a dictator, then so is $f$.
+--   **Mechanism lemma.** Let $m : \{-1,1\}^n \to \{-1,1\}$ be a mask and let $g(x) = f(x \mathbin{\mathrm{xor}} m)$. If $g$ is a dictator, then so is $f$.
 --
 --   This is what makes the equality case of the monotone rearrangement informative: if the rearrangement of $f$ is a dictator and the rearrangement only differs from $f$ by a reflection, then $f$ itself is a dictator, and the strict $q = 9$ inequality for non-dictators follows.
 --

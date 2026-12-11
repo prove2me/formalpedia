@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_88.Thm_MindUpload_WindowNullspace_exactCommonRollingSumNullspace
 -- name    : MindUpload.WindowNullspace.exactCommonRollingSumNullspace
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-10T20:30:12.474676+00:00
 -- url     : https://prove2.me/theorems/f0880e60-44d2-5158-a126-92d84f90cf70

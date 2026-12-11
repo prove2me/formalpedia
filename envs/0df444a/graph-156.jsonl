@@ -83112,7 +83112,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LocalFactorStableUnitaryGroupsAtPlaceStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LocalFactorStableUnitaryGroupsAtPlace", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LocalFactorStableUnitaryGroupsAtPlaceStatement", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsIntOv", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LocalFactorStableUnitaryGroupsAtPlaceStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RestrictedTensorBasePointNormSq", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.false_of_blowup_near_boundary_at_interior_scale", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.false_of_blowup_near_boundary_at_interior_scale", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k3929", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitUnitLift.liftU_piW_comp", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitUnitLift.liftU_piW_comp", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}

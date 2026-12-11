@@ -7469,7 +7469,7 @@
 {"parent": "GlobalTheory.T.ratFnFamilySmall_pullback_birationalModel", "child": "P2M_UpperTheory_Reformulated_B_Qe3b_measurePreserving_swapPi__572dad87e320", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.ratFnFamilySmall_pullback_birationalModel", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k3509", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.false_of_blowup_at_boundary_scale", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.false_of_blowup_at_boundary_scale", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwoFacCore.selfAdj_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FromBlocksMem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwoFacCore.selfAdj_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubledVacuumStabilizerGaussDecompositionBigCell", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwoFacCore.selfAdj_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTraceZeroAdeleUnitLatticeAtInertPlaceStatement", "via": ["solution", "statement"]}

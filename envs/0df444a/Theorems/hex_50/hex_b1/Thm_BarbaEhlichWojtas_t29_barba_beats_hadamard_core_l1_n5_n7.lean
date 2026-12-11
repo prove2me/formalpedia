@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_b1.Thm_BarbaEhlichWojtas_t29_barba_beats_hadamard_core_l1_n5_n7
 -- name    : BarbaEhlichWojtas.t29_barba_beats_hadamard_core_l1_n5_n7
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T07:45:02.255364+00:00
 -- url     : https://prove2.me/theorems/50b13c5e-3d38-5fd2-9c21-eaf1aff04cc2

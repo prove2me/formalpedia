@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_c5.Thm_Romaniv2026ClearRings_peirce_schur
 -- name    : Romaniv2026ClearRings.peirce_schur
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:32:37.521277+00:00
 -- url     : https://prove2.me/theorems/adc5c9ec-fee2-5da9-9d60-b88966e25ff1

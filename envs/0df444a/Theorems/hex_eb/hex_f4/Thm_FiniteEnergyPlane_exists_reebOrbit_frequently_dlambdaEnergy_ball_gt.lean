@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f4.Thm_FiniteEnergyPlane_exists_reebOrbit_frequently_dlambdaEnergy_ball_gt
 -- name    : FiniteEnergyPlane.exists_reebOrbit_frequently_dlambdaEnergy_ball_gt
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-10T22:48:15.652792+00:00
 -- url     : https://prove2.me/theorems/ebf4acf4-6cbc-5e72-a118-b5cc579d01f0

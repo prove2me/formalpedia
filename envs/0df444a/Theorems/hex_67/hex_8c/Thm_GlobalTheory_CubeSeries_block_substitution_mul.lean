@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_8c.Thm_GlobalTheory_CubeSeries_block_substitution_mul
 -- name    : GlobalTheory.CubeSeries.block_substitution_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:09:53.48056+00:00
 -- url     : https://prove2.me/theorems/678c8eb6-8f70-57f6-975d-55ba06031e49

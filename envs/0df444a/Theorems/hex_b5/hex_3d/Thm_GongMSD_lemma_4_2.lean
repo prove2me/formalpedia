@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3d.Thm_GongMSD_lemma_4_2
 -- name    : GongMSD.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:21:37.040753+00:00
 -- url     : https://prove2.me/theorems/b53de013-e0cc-5b3c-9995-596edb68c00f

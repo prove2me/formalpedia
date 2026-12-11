@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_79.Thm_FiniteEnergyPlane_exists_subseq_gradNorm_bounded_off_finite_of_isEmbeddedHoloDisk
 -- name    : FiniteEnergyPlane.exists_subseq_gradNorm_bounded_off_finite_of_isEmbeddedHoloDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-10T22:47:53.092965+00:00
 -- url     : https://prove2.me/theorems/4079dec2-b4b5-5dd2-8ade-3f34b508495b

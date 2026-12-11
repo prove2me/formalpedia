@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_35.Thm_Hsu2026_secD_equality_case
 -- name    : Hsu2026.secD_equality_case
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T16:38:49.516252+00:00
 -- url     : https://prove2.me/theorems/1835d193-2c30-5193-a200-24bfd98597b0

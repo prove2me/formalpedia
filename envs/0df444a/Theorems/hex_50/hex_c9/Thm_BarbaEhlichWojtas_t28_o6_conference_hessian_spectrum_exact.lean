@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c9.Thm_BarbaEhlichWojtas_t28_o6_conference_hessian_spectrum_exact
 -- name    : BarbaEhlichWojtas.t28_o6_conference_hessian_spectrum_exact
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T07:44:56.998624+00:00
 -- url     : https://prove2.me/theorems/50c999ca-8055-543a-bc72-ef12497c0059

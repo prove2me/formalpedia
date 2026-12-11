@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_43.Thm_WeakTree3_first_move_four_vertex_reduction
 -- name    : WeakTree3.first_move_four_vertex_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-10T15:15:17.730546+00:00
 -- url     : https://prove2.me/theorems/f343c0ea-6bf0-5298-81c4-a415b357f10c

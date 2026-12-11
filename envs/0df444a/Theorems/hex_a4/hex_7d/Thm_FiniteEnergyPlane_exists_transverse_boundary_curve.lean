@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_7d.Thm_FiniteEnergyPlane_exists_transverse_boundary_curve
 -- name    : FiniteEnergyPlane.exists_transverse_boundary_curve
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-10T22:46:13.859116+00:00
 -- url     : https://prove2.me/theorems/a47d01ef-e4fd-5716-a6b0-f949842f5db7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c8.Thm_MindUpload_StepUpEditRadius_exactStepUpDecisionEditRadius
 -- name    : MindUpload.StepUpEditRadius.exactStepUpDecisionEditRadius
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-10T17:31:44.56892+00:00
 -- url     : https://prove2.me/theorems/15c8fc4b-39d8-51e9-b459-961524e61252

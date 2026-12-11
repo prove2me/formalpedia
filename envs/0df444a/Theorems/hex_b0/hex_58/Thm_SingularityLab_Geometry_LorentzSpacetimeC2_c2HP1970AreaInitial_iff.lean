@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_58.Thm_SingularityLab_Geometry_LorentzSpacetimeC2_c2HP1970AreaInitial_iff
 -- name    : SingularityLab.Geometry.LorentzSpacetimeC2.c2HP1970AreaInitial_iff
--- status  : Open
+-- status  : Proved
 -- author  : @He Wang
 -- created : 2026-12-11T02:30:23.047981+00:00
 -- url     : https://prove2.me/theorems/b0583485-81b9-5d19-b079-21424aa15cda

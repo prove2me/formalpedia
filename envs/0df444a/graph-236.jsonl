@@ -74915,7 +74915,7 @@
 {"parent": "TCS500.Atlas.TCS7398", "child": "TCS500_D_Graphs", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3127", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "NoLowDegTest.theorem_3_2", "child": "NoLowDegTest_Basic", "via": ["statement"]}
-{"parent": "OrderTrotter.lemma_1", "child": "OrderTrotter_Pattern", "via": ["statement"]}
+{"parent": "OrderTrotter.lemma_1", "child": "OrderTrotter_Pattern", "via": ["solution", "statement"]}
 {"parent": "BeyondKappaQLS.eq_122", "child": "BeyondKappaQLS_Query", "via": ["statement"]}
 {"parent": "BeyondKappaQLS.eq_122", "child": "BeyondKappaQLS_Augmented", "via": ["statement"]}
 {"parent": "BeyondKappaQLS.eq_122", "child": "BeyondKappaQLS_Dirichlet", "via": ["statement"]}

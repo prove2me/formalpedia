@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_0f.Thm_QAlgorithms_OptimalQLSPPaper_lemma_11
 -- name    : QAlgorithms.OptimalQLSPPaper.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-10T22:47:28.264141+00:00
 -- url     : https://prove2.me/theorems/240fcfc5-927a-5581-adfe-bd0dd493ee11

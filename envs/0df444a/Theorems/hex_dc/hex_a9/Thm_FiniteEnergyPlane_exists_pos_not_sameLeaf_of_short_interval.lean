@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a9.Thm_FiniteEnergyPlane_exists_pos_not_sameLeaf_of_short_interval
 -- name    : FiniteEnergyPlane.exists_pos_not_sameLeaf_of_short_interval
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-10T22:47:45.559471+00:00
 -- url     : https://prove2.me/theorems/dca9111c-4bd3-52e4-8c16-ab7f7f18db88

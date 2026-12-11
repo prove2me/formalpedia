@@ -1,0 +1,50 @@
+-- Prove2me | solution 1 for SphericalTomaszewskiAll24.cauchy_schwarz_aux
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-11T09:55:53.253061+00:00
+-- url     : https://prove2.me/submissions/5247006e-cd26-4b1e-9248-5b48da28d6f1
+
+import Mathlib
+import Definitions.hex_cc.hex_d6.Def_SphericalTomaszewskiAll24_8BN9RJ
+
+open SphericalTomaszewskiAll24
+
+theorem solution : ∀ (as bs : List Int), as.length = bs.length →
+    dotInt as bs * dotInt as bs ≤ dotInt as as * dotInt bs bs := by
+  have nn : ∀ l : List Int, 0 ≤ dotInt l l := by
+    intro l
+    induction l with
+    | nil => simp [dotInt]
+    | cons x xs ih => simp only [dotInt]; nlinarith [mul_self_nonneg x]
+  intro as
+  induction as with
+  | nil =>
+    intro bs h
+    cases bs with
+    | nil => simp [dotInt]
+    | cons _ _ => simp at h
+  | cons a as ih =>
+    intro bs h
+    cases bs with
+    | nil => simp at h
+    | cons b bs =>
+      have h' : as.length = bs.length := by simpa using h
+      have ih' := ih bs h'
+      have hA := nn as
+      have hB := nn bs
+      simp only [dotInt]
+      generalize dotInt as bs = P at *
+      generalize dotInt as as = A at *
+      generalize dotInt bs bs = B at *
+      rcases hA.eq_or_lt with h0 | hpos
+      · subst h0
+        have : P = 0 := by nlinarith
+        subst this
+        nlinarith [mul_self_nonneg a, mul_self_nonneg b, mul_nonneg (mul_self_nonneg a) hB]
+      · have key : 0 ≤ A * (a * a * B + A * (b * b) - 2 * a * b * P) := by
+          nlinarith [sq_nonneg (a * P - A * b), mul_nonneg (mul_self_nonneg a) (sub_nonneg.2 ih')]
+        have : 0 ≤ a * a * B + A * (b * b) - 2 * a * b * P := by
+          by_contra hn
+          push_neg at hn
+          nlinarith
+        nlinarith

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b3.Thm_GlobalTheory_CubeSeries_block_substitution_zero
 -- name    : GlobalTheory.CubeSeries.block_substitution_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:13:31.272241+00:00
 -- url     : https://prove2.me/theorems/92b32b47-c389-55ac-97f6-4d714308ce98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_7d.Thm_FiniteEnergyPlane_exists_disk_of_halfPlane
 -- name    : FiniteEnergyPlane.exists_disk_of_halfPlane
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-10T22:47:48.797464+00:00
 -- url     : https://prove2.me/theorems/fc7db20e-8598-5214-bd5a-7bb85a792fae

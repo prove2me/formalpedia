@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_36.Thm_FiniteEnergyPlane_exists_halfPlane_rescaling_of_boundary_scale
 -- name    : FiniteEnergyPlane.exists_halfPlane_rescaling_of_boundary_scale
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-10T22:46:04.106997+00:00
 -- url     : https://prove2.me/theorems/1b366e8c-ee42-500e-a788-6625f25def9d

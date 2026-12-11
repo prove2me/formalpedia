@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_08.Thm_GlobalTheory_LevelSeries_ArchAct_det_pow_mem
 -- name    : GlobalTheory.LevelSeries.ArchAct.det_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:50:51.360666+00:00
 -- url     : https://prove2.me/theorems/8c08b04b-e44f-5830-8521-b2aa84c27669

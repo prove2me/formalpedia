@@ -9,13 +9,13 @@
 -- statement:
 --   ## A dictator attains the $q = 9$ potential value
 --
---   **Mechanism lemma.** For every function $f$ that is a dictator, and every $ho \in \mathbb{R}$,
+--   **Mechanism lemma.** For every function $f$ that is a dictator, and every $\rho \in \mathbb{R}$,
 --
---   $$\mathbb{E}\!\left[F_9(T_ho f)ight] = F_9(|ho|).$$
+--   $$\mathbb{E}\!\left[F_9(T_\rho f)\right] = F_9(|\rho|).$$
 --
 --   This is the sharp end of the $q = 9$ inequality: the dictator and the anti-dictator attain the bound. It is needed twice: once to close the case in which the monotone rearrangement of the previous lemma happens to be a dictator, and once to certify that the equality case of the $q = 9$ inequality is exactly the dictators.
 --
---   The upstream donor is `YuQ9.Bridge.expect_noiseOp_dictator` (`YuQ9/Bridge/Defs.lean:163`), the general statement that every even potential $\Psi$ takes the value $\Psi(|ho|)$ at a dictator; $F_9$ is even because it is a polynomial in $t^2$.
+--   The upstream donor is `YuQ9.Bridge.expect_noiseOp_dictator` (`YuQ9/Bridge/Defs.lean:163`), the general statement that every even potential $\Psi$ takes the value $\Psi(|\rho|)$ at a dictator; $F_9$ is even because it is a polynomial in $t^2$.
 -- source:
 --   https://arxiv.org/abs/2612.11578
 

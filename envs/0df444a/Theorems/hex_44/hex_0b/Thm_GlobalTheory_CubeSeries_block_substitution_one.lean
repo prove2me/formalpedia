@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_0b.Thm_GlobalTheory_CubeSeries_block_substitution_one
 -- name    : GlobalTheory.CubeSeries.block_substitution_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:09:51.160673+00:00
 -- url     : https://prove2.me/theorems/440b2673-d5df-554a-9645-d8e841182b5e

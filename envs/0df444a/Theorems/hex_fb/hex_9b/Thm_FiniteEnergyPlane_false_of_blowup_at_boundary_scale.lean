@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_9b.Thm_FiniteEnergyPlane_false_of_blowup_at_boundary_scale
 -- name    : FiniteEnergyPlane.false_of_blowup_at_boundary_scale
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T19:55:27.767247+00:00
 -- url     : https://prove2.me/theorems/fb9b3dbb-b430-530f-90ef-3f790ef14166

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b9.Thm_BarbaEhlichWojtas_t30_ew_n14_strict_bifurcation_check
 -- name    : BarbaEhlichWojtas.t30_ew_n14_strict_bifurcation_check
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T07:45:08.262766+00:00
 -- url     : https://prove2.me/theorems/b2b9fa41-016c-5b00-866b-454d9d547f6c

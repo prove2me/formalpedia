@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_db.Thm_Helfgott_Jq_bounds_book_v4
 -- name    : Helfgott.Jq_bounds_book_v4
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-11T01:25:47.994795+00:00
 -- url     : https://prove2.me/theorems/61db2314-2138-5ffb-94d9-f293d5c53126

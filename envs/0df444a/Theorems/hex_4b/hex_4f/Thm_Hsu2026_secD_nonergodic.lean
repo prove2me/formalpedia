@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4f.Thm_Hsu2026_secD_nonergodic
 -- name    : Hsu2026.secD_nonergodic
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T16:38:37.306351+00:00
 -- url     : https://prove2.me/theorems/4b4f19c5-4da1-5016-993f-4cd7bdb40ae2

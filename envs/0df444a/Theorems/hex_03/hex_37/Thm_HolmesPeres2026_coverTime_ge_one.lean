@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_37.Thm_HolmesPeres2026_coverTime_ge_one
 -- name    : HolmesPeres2026.coverTime_ge_one
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:33:13.119106+00:00
 -- url     : https://prove2.me/theorems/0337173a-4362-50a8-86a9-9ca392c3ba51

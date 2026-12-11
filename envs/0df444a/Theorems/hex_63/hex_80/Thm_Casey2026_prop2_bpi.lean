@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_80.Thm_Casey2026_prop2_bpi
 -- name    : Casey2026.prop2_bpi
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:53:01.759458+00:00
 -- url     : https://prove2.me/theorems/6380a8da-d4cd-53d6-8a89-e61c92a07582

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_5a.Thm_QAlgorithms_OptimalQLSPPaper_proposition_7
 -- name    : QAlgorithms.OptimalQLSPPaper.proposition_7
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-10T22:47:07.350657+00:00
 -- url     : https://prove2.me/theorems/c35a2d66-76eb-5b1a-82bd-dabb66b1bf55

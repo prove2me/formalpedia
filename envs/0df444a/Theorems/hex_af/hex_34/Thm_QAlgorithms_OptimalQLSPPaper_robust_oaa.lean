@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_34.Thm_QAlgorithms_OptimalQLSPPaper_robust_oaa
 -- name    : QAlgorithms.OptimalQLSPPaper.robust_oaa
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-10T23:06:22.605196+00:00
 -- url     : https://prove2.me/theorems/af34f423-710c-5367-b628-5e08f0ba88b9

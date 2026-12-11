@@ -61618,7 +61618,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1997", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1627", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "CurvedGaugeTricklingDown.curved_fixed_point_phase_transition", "child": "CurvedGaugeTricklingDown_8TSVGE", "via": ["solution", "statement"]}
-{"parent": "Romaniv2026ClearRings.peirce_schur", "child": "Romaniv2026ClearRings_Defs", "via": ["statement"]}
+{"parent": "Romaniv2026ClearRings.peirce_schur", "child": "Romaniv2026ClearRings_Defs", "via": ["solution", "statement"]}
 {"parent": "AirrF41BiluLinialAllDegree.cert_d3_m3", "child": "BiluLinialAllDegreeCore_9E28MD", "via": ["solution", "statement"]}
 {"parent": "BassanSimonSkermanSpiro2026.modConductance_values_le_half", "child": "BassanSimonSkermanSpiro2026_Defs", "via": ["solution", "statement"]}
 {"parent": "FermionicKyFanMultigraph.regime2_a2_holds", "child": "FermionicKyFanMultigraph_9178DD", "via": ["solution", "statement"]}

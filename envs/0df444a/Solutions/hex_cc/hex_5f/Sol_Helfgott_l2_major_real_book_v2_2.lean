@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for Helfgott.l2_major_real_book_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-11T02:31:06.643944+00:00
 -- url     : https://prove2.me/submissions/a5aae747-d2a9-4e2d-9e4d-9f169953a881
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_16.hex_71.Def_Helfgott_EtaSqLogCore
 import Definitions.hex_a7.hex_df.Def_Helfgott_MajorArcsBook

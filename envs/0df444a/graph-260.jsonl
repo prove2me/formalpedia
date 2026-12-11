@@ -89377,9 +89377,9 @@
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LiftPrincipalStatement", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LiftPrincipalStatement", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Mata2024.Bridges.switchAdaptedUpperBand", "child": "Mata2024_RegimeSwitching_Model", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CubeSeries.block_substitution_one", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_FormalLogEqSumOfMultiplicativeParam", "via": ["statement"]}
-{"parent": "GlobalTheory.CubeSeries.block_substitution_one", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CubeRatio", "via": ["statement"]}
-{"parent": "GlobalTheory.CubeSeries.block_substitution_one", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqOfPderivOfBlinKill", "via": ["statement"]}
+{"parent": "GlobalTheory.CubeSeries.block_substitution_one", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_FormalLogEqSumOfMultiplicativeParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CubeSeries.block_substitution_one", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CubeRatio", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CubeSeries.block_substitution_one", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqOfPderivOfBlinKill", "via": ["solution", "statement"]}
 {"parent": "Mata2024.Bridges.switchFirstHeadFiniteMass", "child": "Mata2024_RegimeSwitching_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1411", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx_Main_NativeErrataRunCatalogStack", "child": "DynApproxIdx_Main_NativeErrataTaskDispatch", "via": ["statement"]}
@@ -94142,9 +94142,9 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice0_pureA", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_RLActs", "via": ["statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice0_pureA", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LcscAdelicUnitaryGroup", "via": ["statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice0_pureA", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_ExistsSchwartzOneCpt", "via": ["statement"]}
-{"parent": "GlobalTheory.CubeSeries.blin_add", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_FormalLogEqSumOfMultiplicativeParam", "via": ["statement"]}
-{"parent": "GlobalTheory.CubeSeries.blin_add", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CubeRatio", "via": ["statement"]}
-{"parent": "GlobalTheory.CubeSeries.blin_add", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqOfPderivOfBlinKill", "via": ["statement"]}
+{"parent": "GlobalTheory.CubeSeries.blin_add", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_FormalLogEqSumOfMultiplicativeParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CubeSeries.blin_add", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CubeRatio", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CubeSeries.blin_add", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqOfPderivOfBlinKill", "via": ["solution", "statement"]}
 {"parent": "QuantumKExtendibility.depolarizing_threshold_exact_matching", "child": "QuantumKExtendibility_94EVV0", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PolDet.isLB_detOm_of_ample", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PolDet.isLB_detOm_of_ample", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationBaseChangeModels", "via": ["solution", "statement"]}

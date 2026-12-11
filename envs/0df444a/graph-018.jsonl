@@ -66336,11 +66336,11 @@
 {"parent": "Kyprianou.Ch02.prmNearOneWindowStrictMarkCapV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.prmNearOneWindowStrictMarkCapV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.prmNonnegativeIntegralMeasurableLocalEvalSigmaV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch02.prmPastLocalEvalSigmaLeCompletedFiltrationV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.prmPastLocalEvalSigmaLeCompletedFiltrationV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.prmPastLocalEvalSigmaLeCompletedFiltrationV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.prmPastWindowEvalSigmaLeCompletedPrefixCountsV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.prmPastWindowEvalSigmaLeCompletedPrefixCountsV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.prmPastLocalEvalSigmaLeCompletedFiltrationV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.prmPastLocalEvalSigmaLeCompletedFiltrationV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.prmPastLocalEvalSigmaLeCompletedFiltrationV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.prmPastWindowEvalSigmaLeCompletedPrefixCountsV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.prmPastWindowEvalSigmaLeCompletedPrefixCountsV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.prmRawPastFutureCountExpectationV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
 {"parent": "Kyprianou.Ch02.prmRawPastFutureCountExpectationV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["statement"]}
 {"parent": "Kyprianou.Ch02.prmSignedMarkIntegralMeasurableFromPosNegV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}

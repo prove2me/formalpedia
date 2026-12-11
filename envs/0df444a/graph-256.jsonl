@@ -22253,7 +22253,7 @@
 {"parent": "GlobalTheory.LatMoveStd.latO_moved_onto", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
 {"parent": "GlobalTheory.LatMoveStd.latO_moved_onto", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnitaryPairMapsCompletedHomLatticeOntoTranslate", "via": ["statement"]}
 {"parent": "GlobalTheory.LatMoveStd.latO_moved_onto", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_StrongApproximationDecomposition", "via": ["statement"]}
-{"parent": "WeakTree3.first_move_four_vertex_reduction", "child": "WeakTree3_definitions", "via": ["statement"]}
+{"parent": "WeakTree3.first_move_four_vertex_reduction", "child": "WeakTree3_definitions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RkCoef.gramQ_mul", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FourierCoefficientConjugation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RkCoef.gramQ_mul", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SectionLeftInvariantRationalParabolic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RkCoef.gramQ_mul", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_SingularNullSets_WeakApproximationFinitePlace", "via": ["solution", "statement"]}

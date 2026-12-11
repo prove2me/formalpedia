@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a4.Thm_Kyprianou_Ch02_prmPastLocalEvalSigmaLeCompletedFiltrationV1
 -- name    : Kyprianou.Ch02.prmPastLocalEvalSigmaLeCompletedFiltrationV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T19:42:17.012798+00:00
 -- url     : https://prove2.me/theorems/13a41e36-3e2c-4077-9425-c1ae680289fb

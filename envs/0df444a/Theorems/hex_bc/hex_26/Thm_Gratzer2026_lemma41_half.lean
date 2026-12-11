@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_26.Thm_Gratzer2026_lemma41_half
 -- name    : Gratzer2026.lemma41_half
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:24:15.280393+00:00
 -- url     : https://prove2.me/theorems/bc2672ec-596b-5c64-b43f-5c3ff62559eb

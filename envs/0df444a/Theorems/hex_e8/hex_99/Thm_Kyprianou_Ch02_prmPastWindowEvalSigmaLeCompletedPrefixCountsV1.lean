@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_99.Thm_Kyprianou_Ch02_prmPastWindowEvalSigmaLeCompletedPrefixCountsV1
 -- name    : Kyprianou.Ch02.prmPastWindowEvalSigmaLeCompletedPrefixCountsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T19:54:29.661175+00:00
 -- url     : https://prove2.me/theorems/e8996d1b-80f5-4f7a-9532-3062eef56af8

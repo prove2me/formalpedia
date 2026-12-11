@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a2.Thm_GongMSD_proposition_3_2
 -- name    : GongMSD.proposition_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:21:29.911594+00:00
 -- url     : https://prove2.me/theorems/5ba2e79a-c2c1-5c96-8f21-a3d52915e778

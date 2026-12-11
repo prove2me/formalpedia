@@ -29409,7 +29409,7 @@
 {"parent": "GlobalTheory.SiegelTransposeInverse.keepsDiag_and_det", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k1743", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "IlanSharonWolfson2026.cor516i_none", "child": "IlanSharonWolfson2026_Defs", "via": ["solution", "statement"]}
-{"parent": "Casey2026.prop2_bpi", "child": "Casey2026_Defs", "via": ["statement"]}
+{"parent": "Casey2026.prop2_bpi", "child": "Casey2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Cao2026.lemma32_spectrum", "child": "Cao2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DblPolArch.sd_Dm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RegFamOfContinuousAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DblPolArch.sd_Dm", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_bf.Thm_EPRPhase_claim_5_lemma_9
 -- name    : EPRPhase.claim_5_lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:19:22.870921+00:00
 -- url     : https://prove2.me/theorems/25bf7e78-8484-5673-a471-8f3179c6fc4c

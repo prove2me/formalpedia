@@ -3329,7 +3329,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrobeniusKernelPrimitiveDeRhamHodge", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ComparisonMemCechHodgeFiltration", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrobeniusKernelPrimitiveDeRhamHodge", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsDeRhamSheafIffAlt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrobeniusKernelPrimitiveDeRhamHodge", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsFinAffineCover", "via": ["statement"]}
-{"parent": "BarbaEhlichWojtas.zEval_zNorm", "child": "BarbaEhlichWojtasOrthogonal_9T1S2J", "via": ["statement"]}
+{"parent": "BarbaEhlichWojtas.zEval_zNorm", "child": "BarbaEhlichWojtasOrthogonal_9T1S2J", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotBigLevel.mem_St_of_isFinPt", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RatInOfDefinite", "via": ["statement"]}
 {"parent": "GlobalTheory.BotBigLevel.mem_St_of_isFinPt", "child": "Formalism.L2.Th1.B.Ph.hs", "via": ["statement"]}
 {"parent": "GlobalTheory.BotBigLevel.mem_St_of_isFinPt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
@@ -3400,7 +3400,7 @@
 {"parent": "GRHPack.exists_isPrimeTriangle", "child": "GRHPackT352", "via": ["solution", "statement"]}
 {"parent": "GRHPack.exists_isPrimeTriangle", "child": "GRHPackT302", "via": ["solution", "statement"]}
 {"parent": "SQChunk065g5u", "child": "SQChunk065g3u", "via": ["statement"]}
-{"parent": "BarbaEhlichWojtas.zEval_zAdd", "child": "BarbaEhlichWojtasOrthogonal_9T1S2J", "via": ["statement"]}
+{"parent": "BarbaEhlichWojtas.zEval_zAdd", "child": "BarbaEhlichWojtasOrthogonal_9T1S2J", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MatNthRoot.bnd_sub", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftsInvOne", "via": ["statement"]}
 {"parent": "GlobalTheory.MatNthRoot.bnd_sub", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneAddSmulPow", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RSecPf.conj_npow_ofReal", "child": "Formalism.FrobeniusOrbits.Final.conj", "via": ["statement"]}
@@ -4916,7 +4916,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasConesIff", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasConesIff", "child": "GlobalTheory.Specialise.Specializes.comp", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasConesIff", "child": "GlobalTheory.LevQuot.SemiTwist.comp", "via": ["statement"]}
-{"parent": "BarbaEhlichWojtas.t26_n15_beats_weighing_w15_9", "child": "BarbaEhlichWojtasOrthogonal_9T1S2J", "via": ["statement"]}
+{"parent": "BarbaEhlichWojtas.t26_n15_beats_weighing_w15_9", "child": "BarbaEhlichWojtasOrthogonal_9T1S2J", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.AdT.ReadBad.le_exp_neg_one", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdelicMatrixCongruenceBadPrimeIffCompletion", "via": ["statement"]}
 {"parent": "GlobalTheory.Mem.Col2.AdT.ReadBad.le_exp_neg_one", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LevelElementAtBadPrimesIntegralAndNear", "via": ["statement"]}
 {"parent": "GlobalTheory.Mem.Col2.AdT.ReadBad.le_exp_neg_one", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftsInvOne", "via": ["statement"]}
@@ -6921,7 +6921,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IndexZeroLevelCharacterEqBesselCharacter", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LevelZeroElementReduction", "via": ["statement"]}
 {"parent": "GRHPack.Lift.KummerChart.PairingSide.mem_liftIdeal_of_derivation", "child": "GRHPackT327", "via": ["statement"]}
 {"parent": "GRHPack.Lift.KummerChart.PairingSide.mem_liftIdeal_of_derivation", "child": "GRHPackT237", "via": ["statement"]}
-{"parent": "BarbaEhlichWojtas.t23_hadamard_core_n3_n15_n35_rationals", "child": "BarbaEhlichWojtasOrthogonal_9T1S2J", "via": ["statement"]}
+{"parent": "BarbaEhlichWojtas.t23_hadamard_core_n3_n15_n35_rationals", "child": "BarbaEhlichWojtasOrthogonal_9T1S2J", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FinDiscOrth.lie_skew_l2Map", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SquareIntegrableSmoothSubmoduleGL", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FinDiscOrth.lie_skew_l2Map", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_T2SpaceAdelicGeneralLinearGroupNumberField", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FinDiscOrth.lie_skew_l2Map", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdmissibleDiscreteSpaces", "via": ["statement"]}
@@ -11119,7 +11119,7 @@
 {"parent": "GRHPackT303", "child": "GRHPackT280", "via": ["statement"]}
 {"parent": "GRHPackT303", "child": "GRHPackT279", "via": ["statement"]}
 {"parent": "GRHPackT303", "child": "GRHPackT285", "via": ["statement"]}
-{"parent": "BarbaEhlichWojtas.zEval_zOfNat", "child": "BarbaEhlichWojtasOrthogonal_9T1S2J", "via": ["statement"]}
+{"parent": "BarbaEhlichWojtas.zEval_zOfNat", "child": "BarbaEhlichWojtasOrthogonal_9T1S2J", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DedekindDimFormula.polyEquidim", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
 {"parent": "GlobalTheory.DedekindDimFormula.polyEquidim", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeightMaximalLePrimeAddDim", "via": ["statement"]}
 {"parent": "GlobalTheory.DedekindDimFormula.polyEquidim", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosedComplementDimBound", "via": ["statement"]}
@@ -13849,7 +13849,7 @@
 {"parent": "GlobalTheory.Mem.Col2.ChEx.stM_range_tw", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
 {"parent": "GlobalTheory.Mem.Col2.ChEx.stM_range_tw", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ChartClassStabiliserRationalParts", "via": ["statement"]}
 {"parent": "GlobalTheory.Mem.Col2.ChEx.stM_range_tw", "child": "GlobalTheory.ThetaConj.GalRel.bar", "via": ["statement"]}
-{"parent": "BarbaEhlichWojtas.mul4_swap", "child": "BarbaEhlichWojtasOrthogonal_9T1S2J", "via": ["statement"]}
+{"parent": "BarbaEhlichWojtas.mul4_swap", "child": "BarbaEhlichWojtasOrthogonal_9T1S2J", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MM.KUnitary.map_mul_conjTranspose_eq_one", "child": "GlobalTheory.QNormal.IntHom.comp", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MM.KUnitary.map_mul_conjTranspose_eq_one", "child": "GlobalTheory.LastSteps.Good.comp", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MM.KUnitary.map_mul_conjTranspose_eq_one", "child": "Formalism.FourierDecayAlt.P.Qx6.HatData.Good.comp", "via": ["statement"]}

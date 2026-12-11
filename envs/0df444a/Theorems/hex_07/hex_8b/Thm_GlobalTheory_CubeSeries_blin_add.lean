@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8b.Thm_GlobalTheory_CubeSeries_blin_add
 -- name    : GlobalTheory.CubeSeries.blin_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:14:27.38601+00:00
 -- url     : https://prove2.me/theorems/078b26d9-402e-5352-a109-31d5eac51f07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_5f.Thm_Helfgott_l2_major_real_book_v2
 -- name    : Helfgott.l2_major_real_book_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-10T11:35:36.331396+00:00
 -- url     : https://prove2.me/theorems/cc5f52ba-2f67-51b1-b7e8-3b7751f37ca9

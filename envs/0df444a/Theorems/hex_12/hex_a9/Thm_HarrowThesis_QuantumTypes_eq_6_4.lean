@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a9.Thm_HarrowThesis_QuantumTypes_eq_6_4
 -- name    : HarrowThesis.QuantumTypes.eq_6_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:14:56.481395+00:00
 -- url     : https://prove2.me/theorems/12a936c1-8c04-5450-a362-13879587bad3

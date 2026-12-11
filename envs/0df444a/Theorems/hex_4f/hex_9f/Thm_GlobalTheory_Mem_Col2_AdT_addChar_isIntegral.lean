@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_9f.Thm_GlobalTheory_Mem_Col2_AdT_addChar_isIntegral
 -- name    : GlobalTheory.Mem.Col2.AdT.addChar_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:47:44.027607+00:00
 -- url     : https://prove2.me/theorems/4f9ff721-7e9f-52aa-bb07-db5f9b748d86

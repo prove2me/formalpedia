@@ -9,11 +9,11 @@
 -- statement:
 --   ## The coordinate monotone rearrangement for the $q = 9$ potential
 --
---   **Mechanism lemma.** Let $f : \{-1,1\}^n 	o \{-1,1\}$ be balanced and Boolean, and let $0 \le ho \le 1$. Then there is a balanced monotone Boolean $g$ on the same cube with
+--   **Mechanism lemma.** Let $f : \{-1,1\}^n \to \{-1,1\}$ be balanced and Boolean, and let $0 \le \rho \le 1$. Then there is a balanced monotone Boolean $g$ on the same cube with
 --
---   $$\mathbb{E}\!\left[F_9(T_ho f)ight] \;\le\; \mathbb{E}\!\left[F_9(T_ho g)ight],$$
+--   $$\mathbb{E}\!\left[F_9(T_\rho f)\right] \;\le\; \mathbb{E}\!\left[F_9(T_\rho g)\right],$$
 --
---   and, if in addition $0 < ho < 1$ and the two sides are equal, then $g$ is $f$ composed with a coordinate reflection $x \mapsto x \mathbin{\mathrm{xor}} m$, i.e. $g(x) = f(x \mathbin{\mathrm{xor}} m)$.
+--   and, if in addition $0 < \rho < 1$ and the two sides are equal, then $g$ is $f$ composed with a coordinate reflection $x \mapsto x \mathbin{\mathrm{xor}} m$, i.e. $g(x) = f(x \mathbin{\mathrm{xor}} m)$.
 --
 --   This is the monotone rearrangement of Section 4.1 specialised to the polynomial potential $F_9$, and it is the step that carries the $q = 9$ proof from monotone functions back to arbitrary Boolean ones. The direction of the inequality is the convex one: $F_9$ is strictly convex on $[-1,1]$, so the monotone rearrangement *maximises* the potential, and the conjecture needs the maximiser to be the dictator.
 --

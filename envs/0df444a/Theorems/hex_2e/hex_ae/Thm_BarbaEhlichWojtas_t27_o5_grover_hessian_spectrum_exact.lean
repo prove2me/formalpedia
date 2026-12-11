@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ae.Thm_BarbaEhlichWojtas_t27_o5_grover_hessian_spectrum_exact
 -- name    : BarbaEhlichWojtas.t27_o5_grover_hessian_spectrum_exact
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T07:44:48.601847+00:00
 -- url     : https://prove2.me/theorems/2eae18a3-548e-5182-b4b7-feaecfc04dc1

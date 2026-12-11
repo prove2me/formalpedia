@@ -33701,9 +33701,9 @@
 {"parent": "Renaud2019.Parisian.Bridges.realProjectedPaymentPaths", "child": "AvramDividend.Classical.chat04_levy_joint_time_state_measurable", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.realProjectedPaymentPaths", "child": "Renaud2019_Parisian_Model", "via": ["solution", "statement"]}
 {"parent": "FrontierF133.chebV4_pair_odd", "child": "CrownMobiusSNFCore_8X88DZ", "via": ["solution", "statement"]}
-{"parent": "Helfgott.etaTwo_first_case_core_book_v2", "child": "Helfgott_ArcCounting", "via": ["statement"]}
-{"parent": "Helfgott.etaTwo_first_case_core_book_v2", "child": "Helfgott_MinorTotalNumerics", "via": ["statement"]}
-{"parent": "Helfgott.etaTwo_first_case_core_book_v2", "child": "Helfgott_Smoothings", "via": ["statement"]}
+{"parent": "Helfgott.etaTwo_first_case_core_book_v2", "child": "Helfgott_ArcCounting", "via": ["solution", "statement"]}
+{"parent": "Helfgott.etaTwo_first_case_core_book_v2", "child": "Helfgott_MinorTotalNumerics", "via": ["solution", "statement"]}
+{"parent": "Helfgott.etaTwo_first_case_core_book_v2", "child": "Helfgott_Smoothings", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.reflectedPrefixExitWeights", "child": "Renaud2019.Parisian.Bridges.occupationDiscountOrder", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.reflectedPrefixExitWeights", "child": "Renaud2019_Parisian_Model", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.reflectedPrefixExitWeights", "child": "Renaud2019.Parisian.Bridges.reflectedPrefixComparison", "via": ["solution", "statement"]}
@@ -49024,7 +49024,7 @@
 {"parent": "DynApproxIdx.Main.prepare_static_errata_catalogs", "child": "DynApproxIdx_Main_StaticTerminalCatalogs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0393", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0179", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Hsu2026.secD_equality_case", "child": "Hsu2026_Defs", "via": ["statement"]}
+{"parent": "Hsu2026.secD_equality_case", "child": "Hsu2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0250", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SkewKasteleynCore.paley_cube_four_tier_C_sum", "child": "SkewKasteleynSNFCore_8VCTZ2", "via": ["solution", "statement"]}
 {"parent": "Noba2021.Bridges.cashGapConvergenceFromContacts", "child": "Noba2021.Bridges.commonDecreasingCashLimitZero", "via": ["solution", "statement"]}
@@ -49165,7 +49165,7 @@
 {"parent": "DynBrooks_SharedBankStorage", "child": "DynBrooks_SharedPageTournaments", "via": ["statement"]}
 {"parent": "DynBrooks_SharedBankStorage", "child": "DynBrooks_PackedBankMutators", "via": ["statement"]}
 {"parent": "DynBrooks_SharedBankStorage", "child": "DynBrooks_TournamentRepairRAM", "via": ["statement"]}
-{"parent": "Hsu2026.secD_nonergodic", "child": "Hsu2026_Defs", "via": ["statement"]}
+{"parent": "Hsu2026.secD_nonergodic", "child": "Hsu2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Noba2021.Bridges.pairExitCashImplications", "child": "Noba2021.Bridges.pairFirstExitCash", "via": ["solution", "statement"]}
 {"parent": "Noba2021.Bridges.pairExitCashImplications", "child": "Noba2021.Bridges.bandExitClassification", "via": ["solution", "statement"]}
 {"parent": "Noba2021.Bridges.pairExitCashImplications", "child": "Noba2021.Bridges.reflectionFirstExitClip", "via": ["solution", "statement"]}
@@ -56834,7 +56834,7 @@
 {"parent": "GlobalTheory.MBLow.TanLift.isLocalRing_dualNumber", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.TanLift.isLocalRing_dualNumber", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsTorusExtensionPointOfIntegralModelPoint", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.TanLift.isLocalRing_dualNumber", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TangentVectorLiftsToDegenerationPoint", "via": ["solution", "statement"]}
-{"parent": "HolmesPeres2026.coverTime_ge_one", "child": "HolmesPeres2026_Defs", "via": ["statement"]}
+{"parent": "HolmesPeres2026.coverTime_ge_one", "child": "HolmesPeres2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.AR.div_okc", "child": "Formalism.MainNotions.GL3Theta.TwistedThetaTheorem.mono", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.AR.div_okc", "child": "Formalism.MainNotions.FamP.Large.mono", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.AR.div_okc", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_SplitK", "via": ["solution", "statement"]}
@@ -97429,7 +97429,7 @@
 {"parent": "Formalism.L2.SG.ThmSOwn.theoremS_link", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_LinkSFinal", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.ThmSOwn.theoremS_link", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.ThmSOwn.theoremS_link", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
-{"parent": "Gratzer2026.lemma41_half", "child": "Gratzer2026_Defs", "via": ["statement"]}
+{"parent": "Gratzer2026.lemma41_half", "child": "Gratzer2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarizedFibreLieBasisLift", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_TorusExt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarizedFibreLieBasisLift", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsIsLieBasisBaseChange", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarizedFibreLieBasisLift", "child": "Development_AbelianVarietyTheory_Statements_PrincipalLattices_LogHermFormOfUnitDiscriminant", "via": ["statement"]}
