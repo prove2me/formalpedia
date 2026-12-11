@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f4.Thm_Formalism_MainNotions_Proposition5Numerics_DdG_eq_fr
 -- name    : Formalism.MainNotions.Proposition5Numerics.DdG.eq_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:05:29.263694+00:00
 -- url     : https://prove2.me/theorems/4cf4861b-67ab-54cc-a477-2c6c5555e9fd

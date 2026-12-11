@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_3a.Thm_PositivityTheory_Rg_Rs_satakeAscent_eventually_spherical
 -- name    : PositivityTheory.Rg.Rs.satakeAscent.eventually_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:13:03.044159+00:00
 -- url     : https://prove2.me/theorems/a53aebfa-1fbe-5143-90b7-445a839f6fdb

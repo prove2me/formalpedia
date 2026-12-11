@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_aa.Thm_GlobalTheory_Core_Mi_LatMatch_mem_idAt_of_colMul_jX
 -- name    : GlobalTheory.Core.Mi.LatMatch.mem_idAt_of_colMul_jX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:26:56.508485+00:00
 -- url     : https://prove2.me/theorems/7aaad95a-4802-5b3a-861d-32341deae69b

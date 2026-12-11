@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_02.Thm_GlobalTheory_BotSpanSnd_exists_cong_of_eventually
 -- name    : GlobalTheory.BotSpanSnd.exists_cong_of_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:07:39.279433+00:00
 -- url     : https://prove2.me/theorems/210247c8-8b96-593b-9008-a69ddb36bb0b

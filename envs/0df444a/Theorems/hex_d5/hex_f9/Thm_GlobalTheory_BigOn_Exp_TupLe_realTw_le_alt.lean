@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f9.Thm_GlobalTheory_BigOn_Exp_TupLe_realTw_le_alt
 -- name    : GlobalTheory.BigOn.Exp.TupLe.realTw_le_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:40:26.144812+00:00
 -- url     : https://prove2.me/theorems/d5f9f6d1-b2e9-50d9-be8e-242b5e5e9878

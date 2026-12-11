@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_44.Thm_GlobalTheory_AscFin_UnitaryEmbeddingLine_embedding_line_mem_lattice_iff
 -- name    : GlobalTheory.AscFin.UnitaryEmbeddingLine.embedding_line_mem_lattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:30:07.123729+00:00
 -- url     : https://prove2.me/theorems/6f44204a-bdfc-5294-ae2d-275404661c90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_7f.Thm_GlobalTheory_SiegelDataDescent_isSquare_w
 -- name    : GlobalTheory.SiegelDataDescent.isSquare_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:36:42.040376+00:00
 -- url     : https://prove2.me/theorems/0c7fe798-9069-5987-b730-e271c7e42b03

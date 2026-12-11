@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b0.Thm_CompanionTheory_D_gk_HC_skewD
 -- name    : CompanionTheory.D.gk.HC.skewD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:49:46.883478+00:00
 -- url     : https://prove2.me/theorems/42b0aa42-ceca-52ef-9822-82f4084093d1

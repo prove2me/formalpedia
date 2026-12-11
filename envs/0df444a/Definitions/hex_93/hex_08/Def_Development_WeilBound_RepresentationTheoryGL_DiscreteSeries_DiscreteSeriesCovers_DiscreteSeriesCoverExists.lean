@@ -1,0 +1,37 @@
+-- Prove2me | Definitions.hex_93.hex_08.Def_Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_DiscreteSeriesCoverExists
+-- name    : Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_DiscreteSeriesCoverExists
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-11T19:24:03.999433+00:00
+-- url     : https://prove2.me/theorems/9308cec4-3b54-5fb1-a2c4-f74020250ab0
+-- title:
+--   Discrete Series Cover Exists
+-- statement:
+--   Definitions and structural lemmas for Discrete Series Cover Exists, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/DiscreteSeries/DiscreteSeriesCovers/DiscreteSeriesCoverExists.lean
+
+import Definitions.hex_20.hex_c9.Def_Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_CoverExistsOf
+import Definitions.hex_06.hex_ee.Def_Development_WeilBound_RepresentationTheoryGL_FormalDegree_FormalDegreeHilbert_ExplicitFunctionSquareIntegrable
+import Definitions.hex_8d.hex_0e.Def_Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_EquivariantSections_KeyIdentityHolds
+import Definitions.hex_b8.hex_02.Def_Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_DiscreteSeriesHilbert_HilbertSpaceRealisationHolds
+import Definitions.hex_f3.hex_29.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TraceElementsActByGelfandValues
+import Definitions.hex_b1.hex_df.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitActGlRel
+import Definitions.hex_bd.hex_bf.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MapQdetEtr
+import Definitions.hex_4a.hex_c0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EwordCoef
+import Definitions.hex_ed.hex_26.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SumCycWordEqEtr
+import Definitions.hex_3e.hex_97.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_KFinSmoothBoth
+import Definitions.hex_3e.hex_20.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsDSSkImpUpqRep
+import Definitions.hex_26.hex_82.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CoefSmoothOnG
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace PositivityTheory.RgDs.B
+end PositivityTheory.RgDs.B
+
+

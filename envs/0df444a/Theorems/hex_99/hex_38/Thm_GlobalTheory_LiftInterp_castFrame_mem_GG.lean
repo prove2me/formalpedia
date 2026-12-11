@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_38.Thm_GlobalTheory_LiftInterp_castFrame_mem_GG
 -- name    : GlobalTheory.LiftInterp.castFrame_mem_GG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:15:14.684675+00:00
 -- url     : https://prove2.me/theorems/9938269f-f90f-5faf-90ee-55cee177177e

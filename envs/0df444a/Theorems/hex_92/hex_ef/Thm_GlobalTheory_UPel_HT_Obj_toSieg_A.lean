@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ef.Thm_GlobalTheory_UPel_HT_Obj_toSieg_A
 -- name    : GlobalTheory.UPel.HT.Obj.toSieg_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:10:23.625218+00:00
 -- url     : https://prove2.me/theorems/92ef3ff3-6148-5b90-bfc1-f5303ad38eb9

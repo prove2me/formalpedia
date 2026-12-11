@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f4.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_is_lattice_of_fourth_power
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.is_lattice_of_fourth_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:44:38.133482+00:00
 -- url     : https://prove2.me/theorems/67f4116b-ed66-5299-9f82-3fc4b7e018e2

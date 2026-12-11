@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_5e.Thm_GlobalTheory_CongFlag_resS_eq_of_flag
 -- name    : GlobalTheory.CongFlag.resS_eq_of_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:11:40.117148+00:00
 -- url     : https://prove2.me/theorems/a65e2c12-91b5-542c-9c0b-00e6e88917fa

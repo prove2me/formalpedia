@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d6.Thm_CompanionTheory_D_gk_HC_twD_kfin
 -- name    : CompanionTheory.D.gk.HC.twD_kfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:49:12.506747+00:00
 -- url     : https://prove2.me/theorems/04d69aac-d8e6-5d45-b038-0bc336d96a82

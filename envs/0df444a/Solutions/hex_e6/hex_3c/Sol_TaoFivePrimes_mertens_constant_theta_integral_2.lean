@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for TaoFivePrimes.mertens_constant_theta_integral
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @xuanji
 -- created : 2026-09-27T23:46:01.609864+00:00
 -- url     : https://prove2.me/submissions/45a4e1d8-162c-44e5-b63d-6377e3f2a908
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_50.hex_18.Thm_TaoFivePrimes_reciprocal_primes_theta_partial_summation
 import Theorems.hex_c1.hex_e0.Thm_TaoFivePrimes_dusart_theta_error_log_four

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_be.Thm_GlobalTheory_WeilRootLocal_exists_weilIs_root_local
 -- name    : GlobalTheory.WeilRootLocal.exists_weilIs_root_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:46:46.286136+00:00
 -- url     : https://prove2.me/theorems/04be931c-5e62-5f05-98cd-1e6211ab0ce7

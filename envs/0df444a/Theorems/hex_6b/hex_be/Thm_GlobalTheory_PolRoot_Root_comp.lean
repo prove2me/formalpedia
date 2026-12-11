@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_be.Thm_GlobalTheory_PolRoot_Root_comp
 -- name    : GlobalTheory.PolRoot.Root.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:05:48.034385+00:00
 -- url     : https://prove2.me/theorems/6bbea34e-8ebc-5111-8b15-6d15b9570a17

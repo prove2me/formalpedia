@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_43.Thm_GlobalTheory_KSplit_one_mem_UAt
 -- name    : GlobalTheory.KSplit.one_mem_UAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:07:48.84793+00:00
 -- url     : https://prove2.me/theorems/35439f6c-48b1-5637-8909-1f31ab10cd8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_53.Thm_GlobalTheory_Fam_IoTop_smul_const
 -- name    : GlobalTheory.Fam.IoTop.smul_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:38:51.522571+00:00
 -- url     : https://prove2.me/theorems/47536fb5-e43f-5f7b-98c7-3a55a1ed7ecb

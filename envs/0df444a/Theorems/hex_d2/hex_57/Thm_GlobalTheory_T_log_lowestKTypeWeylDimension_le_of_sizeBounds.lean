@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_57.Thm_GlobalTheory_T_log_lowestKTypeWeylDimension_le_of_sizeBounds
 -- name    : GlobalTheory.T.log_lowestKTypeWeylDimension_le_of_sizeBounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:34:46.717652+00:00
 -- url     : https://prove2.me/theorems/d2578df4-9a0e-5ade-821a-ad825943814c

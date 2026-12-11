@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_0e.Thm_WignerMomentMagic_T18_strange_state_saturation_and_strict_B4_gt_B6
 -- name    : WignerMomentMagic.T18_strange_state_saturation_and_strict_B4_gt_B6
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:48:28.832565+00:00
 -- url     : https://prove2.me/theorems/110e3664-ad53-58d1-8611-173292a762b2

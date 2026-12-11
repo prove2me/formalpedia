@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_4f.Thm_GlobalTheory_Mum_Has_labCover
 -- name    : GlobalTheory.Mum.Has.labCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:12:25.867673+00:00
 -- url     : https://prove2.me/theorems/c24fa36a-c9b8-5dfe-b26c-2d5f15eba6fd

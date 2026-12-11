@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1c.Thm_GlobalTheory_SiegelTor_exists_pow_of_isLocalRing
 -- name    : GlobalTheory.SiegelTor.exists_pow_of_isLocalRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:55:09.891861+00:00
 -- url     : https://prove2.me/theorems/641c194b-f7e3-5415-9c41-fcebff306cf2

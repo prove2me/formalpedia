@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_5f.Thm_DiscreteGroups_T1_G_lintegral_shift
 -- name    : DiscreteGroups.T1.G.lintegral_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:13:21.175628+00:00
 -- url     : https://prove2.me/theorems/be5f89e4-7721-5468-9d12-7ecfdda23c8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_cf.Thm_GlobalTheory_QResChar_single_half
 -- name    : GlobalTheory.QResChar.single_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:40:54.648336+00:00
 -- url     : https://prove2.me/theorems/3ecf0255-29b5-595b-b28b-dd20c79e0d6f

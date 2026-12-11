@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_74.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_pullIop_of
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.pullIop_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:09:57.537105+00:00
 -- url     : https://prove2.me/theorems/0374c7ba-493d-5ecc-99b9-cf907c1ded70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_49.Thm_GlobalTheory_T_fundamentalDomain_volume_ne_zero
 -- name    : GlobalTheory.T.fundamentalDomain_volume_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:58:35.432762+00:00
 -- url     : https://prove2.me/theorems/ca49670b-1c06-5b21-a2b8-7dbb86ec970e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1b.Thm_GlobalTheory_QLawPf_moves_iff_forall
 -- name    : GlobalTheory.QLawPf.moves_iff_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:27:40.975962+00:00
 -- url     : https://prove2.me/theorems/de1b414a-3734-542d-8f70-4dc997b11c80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_24.Thm_GlobalTheory_CountId_c_iota
 -- name    : GlobalTheory.CountId.c_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:22:34.286671+00:00
 -- url     : https://prove2.me/theorems/7e248d00-e546-5478-867d-36b19a4e598f

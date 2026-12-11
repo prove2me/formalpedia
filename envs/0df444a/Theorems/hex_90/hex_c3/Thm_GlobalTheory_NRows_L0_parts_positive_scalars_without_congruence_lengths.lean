@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c3.Thm_GlobalTheory_NRows_L0_parts_positive_scalars_without_congruence_lengths
 -- name    : GlobalTheory.NRows.L0.parts_positive_scalars_without_congruence_lengths
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:35:11.041809+00:00
 -- url     : https://prove2.me/theorems/90c3ff1f-a556-5746-82d4-e4493dac3cd7

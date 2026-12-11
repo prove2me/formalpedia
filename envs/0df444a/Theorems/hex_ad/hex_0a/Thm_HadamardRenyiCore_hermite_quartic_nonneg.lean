@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_0a.Thm_HadamardRenyiCore_hermite_quartic_nonneg
 -- name    : HadamardRenyiCore.hermite_quartic_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:35:17.160808+00:00
 -- url     : https://prove2.me/theorems/ad0a0c0b-9f1a-55a5-9018-3a25d5dbc86c

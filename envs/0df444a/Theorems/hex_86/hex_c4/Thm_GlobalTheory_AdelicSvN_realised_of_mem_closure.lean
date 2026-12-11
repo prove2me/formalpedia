@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c4.Thm_GlobalTheory_AdelicSvN_realised_of_mem_closure
 -- name    : GlobalTheory.AdelicSvN.realised_of_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:04:57.299918+00:00
 -- url     : https://prove2.me/theorems/86c4f21c-8f8c-5f43-b5b8-da79ebafa8fe

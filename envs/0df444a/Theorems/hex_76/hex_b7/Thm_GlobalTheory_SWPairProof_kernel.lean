@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_b7.Thm_GlobalTheory_SWPairProof_kernel
 -- name    : GlobalTheory.SWPairProof.kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:17:50.687018+00:00
 -- url     : https://prove2.me/theorems/76b7e36b-42dd-5aad-bb30-3d89738a6b2b

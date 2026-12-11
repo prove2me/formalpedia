@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f9.Thm_GlobalTheory_GoodPos_orth_line
 -- name    : GlobalTheory.GoodPos.orth_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:09:32.492239+00:00
 -- url     : https://prove2.me/theorems/daf94e24-21d0-5991-bec0-27a9bc009679

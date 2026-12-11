@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c2.Thm_CompanionTheory_D_gk_HC_eigD
 -- name    : CompanionTheory.D.gk.HC.eigD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:51:51.024092+00:00
 -- url     : https://prove2.me/theorems/32c2fe42-1add-5fda-bfb0-47c94fe2c13b

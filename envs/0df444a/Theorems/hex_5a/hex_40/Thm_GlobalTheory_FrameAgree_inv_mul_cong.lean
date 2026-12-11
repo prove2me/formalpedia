@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_40.Thm_GlobalTheory_FrameAgree_inv_mul_cong
 -- name    : GlobalTheory.FrameAgree.inv_mul_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:28:09.510075+00:00
 -- url     : https://prove2.me/theorems/5a40bfba-3980-5f9b-846c-640ece61928e

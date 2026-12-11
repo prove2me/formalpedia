@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_39.Thm_GlobalTheory_T_thetaTraceLevelCompatible_proof
 -- name    : GlobalTheory.T.thetaTraceLevelCompatible_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:35:43.549032+00:00
 -- url     : https://prove2.me/theorems/9c393773-7a40-526b-9165-d23bea60f1cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_49.Thm_GlobalTheory_ColKer_detShift_top
 -- name    : GlobalTheory.ColKer.detShift_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:15:08.435865+00:00
 -- url     : https://prove2.me/theorems/bc49c439-c04b-5842-9478-91c284425e46

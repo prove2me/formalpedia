@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_36.Thm_GlobalTheory_AscFin_UnitaryEmbeddingLine_line_gen
 -- name    : GlobalTheory.AscFin.UnitaryEmbeddingLine.line_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:44:21.741467+00:00
 -- url     : https://prove2.me/theorems/76367334-09da-5093-85b0-7adc6949f85b

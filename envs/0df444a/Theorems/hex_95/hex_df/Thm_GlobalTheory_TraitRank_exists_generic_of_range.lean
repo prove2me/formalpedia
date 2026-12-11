@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_df.Thm_GlobalTheory_TraitRank_exists_generic_of_range
 -- name    : GlobalTheory.TraitRank.exists_generic_of_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:12:31.316135+00:00
 -- url     : https://prove2.me/theorems/95dfeaac-0388-57fc-b579-bda773484e9d

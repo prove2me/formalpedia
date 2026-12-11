@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_12.Thm_GlobalTheory_T_runSizes_quotientGaps_large
 -- name    : GlobalTheory.T.runSizes_quotientGaps_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:19:30.489569+00:00
 -- url     : https://prove2.me/theorems/9712385a-e9c1-5723-ac42-190080147e85

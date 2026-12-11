@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_32.Thm_Formalism_MainNotions_ColumnSystems_Pf_top_letter_power_ne_zero
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.top_letter_power_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:46:07.085947+00:00
 -- url     : https://prove2.me/theorems/77324cd9-d8db-5253-a895-00f02f1517ab

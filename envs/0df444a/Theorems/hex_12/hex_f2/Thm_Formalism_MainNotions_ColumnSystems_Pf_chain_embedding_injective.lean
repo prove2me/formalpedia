@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f2.Thm_Formalism_MainNotions_ColumnSystems_Pf_chain_embedding_injective
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.chain_embedding_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:46:50.195478+00:00
 -- url     : https://prove2.me/theorems/12f26410-fd04-5108-8b89-5766e6c97625

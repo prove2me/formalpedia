@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_3d.Thm_GlobalTheory_MovedJet_conjT_mul_compAt
 -- name    : GlobalTheory.MovedJet.conjT_mul_compAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:07:48.03325+00:00
 -- url     : https://prove2.me/theorems/293de690-bd73-570f-8a8e-d9baa7bad5cb

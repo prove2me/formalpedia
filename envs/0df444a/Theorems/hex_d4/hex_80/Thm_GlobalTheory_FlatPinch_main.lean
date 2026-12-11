@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_80.Thm_GlobalTheory_FlatPinch_main
 -- name    : GlobalTheory.FlatPinch.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:33:47.705516+00:00
 -- url     : https://prove2.me/theorems/d4800017-2d42-5bab-95ac-1dff60bcc85b

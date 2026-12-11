@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_29.Thm_GlobalTheory_CovTop_WtShape_dat_rank
 -- name    : GlobalTheory.CovTop.WtShape.dat_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:49:37.669695+00:00
 -- url     : https://prove2.me/theorems/51292689-ed8d-5d22-9257-3fccc4eef8df

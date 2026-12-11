@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_b5.Thm_GlobalTheory_CechKS_exists_const_add_eps_const
 -- name    : GlobalTheory.CechKS.exists_const_add_eps_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:02:19.708836+00:00
 -- url     : https://prove2.me/theorems/59b5debc-a855-58b5-afe5-70fa9670c80b

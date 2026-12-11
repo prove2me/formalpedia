@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f7.Thm_QuadMatIneq_Reduced_theorem_3_4
 -- name    : QuadMatIneq.Reduced.theorem_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T20:58:56.839206+00:00
 -- url     : https://prove2.me/theorems/45f7ddd5-4ac5-4436-a203-a01cfee4b2ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_bd.Thm_GlobalTheory_DualWeylTensor_rho_cond
 -- name    : GlobalTheory.DualWeylTensor.rho_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:20:03.048667+00:00
 -- url     : https://prove2.me/theorems/4abd0c93-5566-5159-845d-a51ce575216f

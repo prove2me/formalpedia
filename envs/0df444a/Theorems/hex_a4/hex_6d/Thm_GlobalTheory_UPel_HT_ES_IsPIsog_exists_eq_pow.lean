@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_6d.Thm_GlobalTheory_UPel_HT_ES_IsPIsog_exists_eq_pow
 -- name    : GlobalTheory.UPel.HT.ES.IsPIsog.exists_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:47:14.931839+00:00
 -- url     : https://prove2.me/theorems/a46dba61-d684-5f60-86b7-0fcbe73700a3

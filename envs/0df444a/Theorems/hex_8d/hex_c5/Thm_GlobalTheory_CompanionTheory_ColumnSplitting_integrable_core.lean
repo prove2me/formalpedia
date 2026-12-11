@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c5.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_integrable_core
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.integrable_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:32:48.859568+00:00
 -- url     : https://prove2.me/theorems/8dc52a29-72de-585d-90f1-ec0484148c83

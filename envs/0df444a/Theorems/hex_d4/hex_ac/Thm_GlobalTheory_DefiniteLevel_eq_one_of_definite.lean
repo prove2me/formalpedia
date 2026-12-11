@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ac.Thm_GlobalTheory_DefiniteLevel_eq_one_of_definite
 -- name    : GlobalTheory.DefiniteLevel.eq_one_of_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:44:03.423466+00:00
 -- url     : https://prove2.me/theorems/d4ac1659-9aee-52de-b498-dbff6965b5c9

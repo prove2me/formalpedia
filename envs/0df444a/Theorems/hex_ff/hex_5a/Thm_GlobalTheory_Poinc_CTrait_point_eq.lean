@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_5a.Thm_GlobalTheory_Poinc_CTrait_point_eq
 -- name    : GlobalTheory.Poinc.CTrait.point_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:32:39.6282+00:00
 -- url     : https://prove2.me/theorems/ff5ad89a-f875-5e89-968d-292761f360d0

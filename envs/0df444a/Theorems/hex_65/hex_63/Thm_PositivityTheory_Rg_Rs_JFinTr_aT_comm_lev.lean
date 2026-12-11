@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_63.Thm_PositivityTheory_Rg_Rs_JFinTr_aT_comm_lev
 -- name    : PositivityTheory.Rg.Rs.JFinTr.aT_comm_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:11:24.904493+00:00
 -- url     : https://prove2.me/theorems/656373df-60e7-5c56-b3a4-97dd3c766dfa

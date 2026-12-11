@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f4.Thm_Formalism_MainNotions_ColumnSystems_Pf_order_total_bound
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.order_total_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:46:41.649877+00:00
 -- url     : https://prove2.me/theorems/68f4d2ee-660f-572a-941a-6eba1486eda7

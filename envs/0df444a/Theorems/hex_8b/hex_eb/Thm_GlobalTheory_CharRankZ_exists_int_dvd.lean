@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_eb.Thm_GlobalTheory_CharRankZ_exists_int_dvd
 -- name    : GlobalTheory.CharRankZ.exists_int_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:02:31.745986+00:00
 -- url     : https://prove2.me/theorems/8beb6525-d218-52ad-a45c-e9da2ef7cef7

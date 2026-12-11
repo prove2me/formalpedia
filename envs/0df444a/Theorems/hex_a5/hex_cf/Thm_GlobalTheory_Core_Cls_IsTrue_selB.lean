@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_cf.Thm_GlobalTheory_Core_Cls_IsTrue_selB
 -- name    : GlobalTheory.Core.Cls.IsTrue.selB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:59:59.6355+00:00
 -- url     : https://prove2.me/theorems/a5cfbb19-4f00-5fc4-913d-141b247eefcf

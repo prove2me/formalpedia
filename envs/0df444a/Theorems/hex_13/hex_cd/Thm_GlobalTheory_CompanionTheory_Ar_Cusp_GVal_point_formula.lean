@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_cd.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_GVal_point_formula
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.GVal.point_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:25:11.061064+00:00
 -- url     : https://prove2.me/theorems/13cd12cd-6904-5b8f-87f9-8f6af6d2b03b

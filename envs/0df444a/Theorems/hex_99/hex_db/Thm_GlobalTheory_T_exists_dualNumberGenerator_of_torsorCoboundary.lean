@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_db.Thm_GlobalTheory_T_exists_dualNumberGenerator_of_torsorCoboundary
 -- name    : GlobalTheory.T.exists_dualNumberGenerator_of_torsorCoboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:41:56.799039+00:00
 -- url     : https://prove2.me/theorems/99db9bb6-4a11-5835-bbe0-364bbc68192f

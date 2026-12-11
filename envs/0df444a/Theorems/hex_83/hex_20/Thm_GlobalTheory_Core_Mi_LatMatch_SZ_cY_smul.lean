@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_20.Thm_GlobalTheory_Core_Mi_LatMatch_SZ_cY_smul
 -- name    : GlobalTheory.Core.Mi.LatMatch.SZ.cY_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:20:50.922811+00:00
 -- url     : https://prove2.me/theorems/83202376-535c-56f4-b824-50d335375c2d

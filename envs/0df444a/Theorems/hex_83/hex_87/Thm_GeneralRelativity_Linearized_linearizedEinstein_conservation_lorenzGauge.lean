@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_87.Thm_GeneralRelativity_Linearized_linearizedEinstein_conservation_lorenzGauge
 -- name    : GeneralRelativity.Linearized.linearizedEinstein_conservation_lorenzGauge
--- status  : Open
+-- status  : Proved
 -- author  : @BishopWolf
 -- created : 2026-12-10T15:16:28.882486+00:00
 -- url     : https://prove2.me/theorems/83876500-75e2-51f6-846d-fd4561eb4aec

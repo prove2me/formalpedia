@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_bb.Thm_GlobalTheory_FinPl_PutIn_pr_of_mul_eq_zero
 -- name    : GlobalTheory.FinPl.PutIn.pr_of_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:39:21.242872+00:00
 -- url     : https://prove2.me/theorems/3abb1acf-9a59-5067-b844-15e824c921e8

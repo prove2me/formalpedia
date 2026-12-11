@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_2e.Thm_GlobalTheory_AmpleOverBase_gm_val_stalkMap
 -- name    : GlobalTheory.AmpleOverBase.gm_val_stalkMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:28:43.61295+00:00
 -- url     : https://prove2.me/theorems/af2ef12e-44d4-5ac2-af8f-3a29db6cf0b6

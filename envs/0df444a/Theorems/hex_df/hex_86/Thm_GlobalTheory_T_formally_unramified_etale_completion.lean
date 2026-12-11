@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_86.Thm_GlobalTheory_T_formally_unramified_etale_completion
 -- name    : GlobalTheory.T.formally_unramified_etale_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:43:39.368967+00:00
 -- url     : https://prove2.me/theorems/df860aa4-cd49-5cab-a926-ccb359901a5f

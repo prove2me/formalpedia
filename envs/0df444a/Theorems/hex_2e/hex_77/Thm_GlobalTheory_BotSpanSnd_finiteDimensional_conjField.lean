@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_77.Thm_GlobalTheory_BotSpanSnd_finiteDimensional_conjField
 -- name    : GlobalTheory.BotSpanSnd.finiteDimensional_conjField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:17:48.073507+00:00
 -- url     : https://prove2.me/theorems/2e777fcd-c082-5dd2-abd6-fb4ab698dd04

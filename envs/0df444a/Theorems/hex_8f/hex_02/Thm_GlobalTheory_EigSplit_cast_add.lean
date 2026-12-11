@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_02.Thm_GlobalTheory_EigSplit_cast_add
 -- name    : GlobalTheory.EigSplit.cast_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:27:12.138795+00:00
 -- url     : https://prove2.me/theorems/8f026101-56c8-5ff4-8911-acfc43f9298e

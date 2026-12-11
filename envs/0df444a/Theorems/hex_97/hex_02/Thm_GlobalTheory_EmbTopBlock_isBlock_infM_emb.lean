@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_02.Thm_GlobalTheory_EmbTopBlock_isBlock_infM_emb
 -- name    : GlobalTheory.EmbTopBlock.isBlock_infM_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:34:48.732056+00:00
 -- url     : https://prove2.me/theorems/9702820c-d54a-5135-ada2-02b6712e2da8

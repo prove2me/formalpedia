@@ -1,0 +1,102 @@
+-- Prove2me | solution 1 for GlobalTheory.WeilTwistF.heckeF_mul
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-11T18:34:10.928893+00:00
+-- url     : https://prove2.me/submissions/1bf97b8e-7476-495c-90db-5884f6c5f8fe
+
+import Mathlib
+import Definitions.hex_03.hex_e3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone
+import Definitions.hex_ad.hex_95.Def_Formalism_LocalToGlobal_IndefiniteReal_DatumF
+import Definitions.hex_5e.hex_76.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsAlgebraMapOfSigRFixed
+import Definitions.hex_2d.hex_17.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FinitePartPreservesFormDetNormOne
+import Definitions.hex_a3.hex_07.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsRootNear
+import Definitions.hex_07.hex_d6.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_Hilbert90AdeleRingTensorQuadratic
+import Definitions.hex_c8.hex_46.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsUnitaryAdelicCharOfHeckeChar
+import Definitions.hex_96.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_IntegralHilbert90FiniteIdelesTrivialWhereTrivial
+import Definitions.hex_e3.hex_74.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsConjStabilizersSelfDualLatticesUnramified
+import Definitions.hex_c4.hex_ae.Def_Formalism_LocalToGlobal_BesselHermitianTheta_LemmasWeil
+import Definitions.hex_34.hex_80.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilDatumTwistByHeckeCharactersTrivialBase
+import Theorems.hex_47.hex_8d.Thm_Formalism_ELL_FormalGroupPointsParam_Ev_mul
+import Theorems.hex_9e.hex_14.Thm_Formalism_FG_InjVAux_Good_mul
+import Theorems.hex_17.hex_2f.Thm_Formalism_FG_InjVAux_HasOrd_mul
+import Theorems.hex_b2.hex_6e.Thm_Formalism_FG_InvIntVAux_Low_mul
+import Theorems.hex_5f.hex_1e.Thm_Formalism_G_LogCR_Agree_mul
+import Theorems.hex_3d.hex_2b.Thm_Formalism_GradedWeylDivisibility_CoeffHom_mul
+import Theorems.hex_58.hex_0f.Thm_Formalism_HermitianLattices_ExpSeriesBivariate_ExpSeriesAddition_CT_mul
+import Theorems.hex_61.hex_81.Thm_Formalism_HermitianLattices_ExpSeriesBivariate_ExpSeriesAddition_Low_mul
+import Theorems.hex_94.hex_8f.Thm_Formalism_IndefR_FWT_IsModelBaseFrameFamily_mul
+import Theorems.hex_54.hex_02.Thm_Formalism_L2_Col_IntAt_mul
+import Theorems.hex_20.hex_bf.Thm_Formalism_L2_Col_MapsI_mul
+import Theorems.hex_05.hex_47.Thm_Formalism_L2_Host_HChar_IsUnitary_mul
+import Theorems.hex_2a.hex_12.Thm_Formalism_L2_Host_HChar_LevelLe_mul
+import Theorems.hex_b4.hex_c8.Thm_Formalism_L2_Host_HChar_ResEta_mul
+import Theorems.hex_a8.hex_18.Thm_Formalism_L2_Host_HChar_TrivOn_mul
+import Theorems.hex_e3.hex_0d.Thm_Formalism_L2_Host_HChar_UnrAt_mul
+import Theorems.hex_3a.hex_97.Thm_Formalism_L2_Ker_IntOff_mul
+import Theorems.hex_29.hex_1d.Thm_Formalism_L2_Ker_LLz_mul
+import Theorems.hex_54.hex_d0.Thm_Formalism_L2_Ker_SNum_mul
+import Theorems.hex_ae.hex_65.Thm_Formalism_L2_Pj_LawsCore_mul
+import Theorems.hex_7b.hex_47.Thm_Formalism_L2_Th1_C_Clo_CoeffCont_mul
+import Theorems.hex_30.hex_54.Thm_Formalism_L2_Th1_E_AnaSys_Rd_mul
+import Theorems.hex_13.hex_76.Thm_Formalism_L2_Th1_F_TaylorWp_T_mul
+import Theorems.hex_ba.hex_3d.Thm_Formalism_LT_CoeffP_Bd_mul
+import Theorems.hex_b7.hex_dd.Thm_Formalism_LT_InvIntP_Low_mul
+import Theorems.hex_88.hex_3a.Thm_Formalism_LT_LTL_Cong_mul
+import Theorems.hex_b2.hex_88.Thm_Formalism_LT_LTL_Near_mul
+import Theorems.hex_bc.hex_9a.Thm_Formalism_MainNotions_FormalGroupSystem_Pf_Rep_mul
+import Theorems.hex_70.hex_47.Thm_Formalism_MainNotions_GL3Columns_IsRatU_mul
+import Theorems.hex_08.hex_e3.Thm_Formalism_PairingDivisionLocalBalance_GeV_mul
+import Theorems.hex_0a.hex_26.Thm_GlobalTheory_CharVal_MaxV_mul
+import Theorems.hex_1e.hex_cc.Thm_GlobalTheory_ClassParam_Intw_mul
+import Theorems.hex_5b.hex_f1.Thm_GlobalTheory_ClassParam_Iso_mul
+import Theorems.hex_a7.hex_05.Thm_GlobalTheory_ConjPoint_IsConj_mul
+import Theorems.hex_30.hex_a3.Thm_GlobalTheory_DatumLaw_SuppQ_mul
+import Theorems.hex_9b.hex_6f.Thm_GlobalTheory_Grow_ModGrowthExp_mul
+import Theorems.hex_f4.hex_c0.Thm_GlobalTheory_Grow_ModGrowth_mul
+import Theorems.hex_5d.hex_fc.Thm_GlobalTheory_HasQExpansion_mul
+import Theorems.hex_d8.hex_43.Thm_GlobalTheory_HasUnitLeadingExpansion_mul
+import Theorems.hex_fc.hex_da.Thm_GlobalTheory_JetConj_JetRel_mul
+import Theorems.hex_b5.hex_55.Thm_GlobalTheory_LFun_UnrAt_mul
+import Theorems.hex_05.hex_50.Thm_GlobalTheory_LastSteps_Good_mul
+import Theorems.hex_52.hex_44.Thm_GlobalTheory_Mem_Chr_HChar_IsUnitary_mul
+import Theorems.hex_61.hex_23.Thm_GlobalTheory_Mem_Chr_HChar_LevelLe_mul
+import Theorems.hex_f8.hex_ed.Thm_GlobalTheory_Mem_Chr_HChar_ResEta_mul
+import Theorems.hex_89.hex_51.Thm_GlobalTheory_Mem_Chr_HChar_TrivOn_mul
+import Theorems.hex_ee.hex_fe.Thm_GlobalTheory_Mem_Chr_HChar_UnrAt_mul
+import Theorems.hex_16.hex_42.Thm_GlobalTheory_Mem_Col2_Reads_mul
+import Theorems.hex_f1.hex_6f.Thm_GlobalTheory_SmGL_IsSmoothChar_mul
+import Theorems.hex_24.hex_f8.Thm_GlobalTheory_SplitFlip_CondLE_mul
+import Theorems.hex_55.hex_56.Thm_GlobalTheory_SplitHecke_GInt_mul
+import Theorems.hex_ac.hex_8d.Thm_GlobalTheory_SplitHecke_IntM_mul
+import Theorems.hex_18.hex_3c.Thm_GlobalTheory_ThetaConj_CjF_mul
+import Theorems.hex_89.hex_d2.Thm_GlobalTheory_ThetaConj_Comm_mul
+import Theorems.hex_aa.hex_d0.Thm_GlobalTheory_TwU_DatLoc_mul
+import Theorems.hex_83.hex_67.Thm_ReciprocityTheory_L2DbarEstimates_CkR_mul
+import Theorems.hex_8a.hex_dd.Thm_ReciprocityTheory_L2DbarEstimates_Ck_mul
+import Theorems.hex_23.hex_0f.Thm_ReciprocityTheory_L2DbarEstimates_Holo_mul
+import Theorems.hex_d7.hex_58.Thm_ReciprocityTheory_L2DbarEstimates_SmoothR_mul
+import Theorems.hex_cd.hex_c7.Thm_ReciprocityTheory_L2DbarEstimates_Smooth_mul
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct Matrix Topology
+open NumberField IsDedekindDomain Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels
+open Formalism.IndefR.DatumF
+noncomputable section
+open GlobalTheory GlobalTheory.WeilTwistF
+open MeasureTheory
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E] {σ : E →ₐ[F] E}
+  {nS nT : ℕ} {JS : Matrix (Fin nS) (Fin nS) E} {JT : Matrix (Fin nT) (Fin nT) E}
+namespace GlobalTheory.WeilTwistF
+theorem _root_.solution {χ ν : (AEF F E)ˣ →* Circle} (hχ : IsHeckeCharF χ) (hν : IsHeckeCharF ν) :
+    IsHeckeCharF (χ * ν) :=
+  ⟨hχ.1.mul hν.1, fun x => by rw [MonoidHom.mul_apply, hχ.2, hν.2, mul_one]⟩
+end GlobalTheory.WeilTwistF

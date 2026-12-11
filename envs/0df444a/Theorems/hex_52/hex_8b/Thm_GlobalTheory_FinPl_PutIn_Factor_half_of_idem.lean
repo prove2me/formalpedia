@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_8b.Thm_GlobalTheory_FinPl_PutIn_Factor_half_of_idem
 -- name    : GlobalTheory.FinPl.PutIn.Factor.half_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:29:58.102746+00:00
 -- url     : https://prove2.me/theorems/528b7b7e-521b-532a-959b-5836acb5d3de

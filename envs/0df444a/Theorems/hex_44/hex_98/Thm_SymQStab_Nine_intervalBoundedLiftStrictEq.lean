@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_98.Thm_SymQStab_Nine_intervalBoundedLiftStrictEq
 -- name    : SymQStab.Nine.intervalBoundedLiftStrictEq
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-11T07:50:36.02907+00:00
 -- url     : https://prove2.me/theorems/44987810-9452-56d0-85ea-6671ab36685d

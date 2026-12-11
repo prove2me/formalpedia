@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ba.Thm_GlobalTheory_AdForm_DeepMove_moved_entry_le
 -- name    : GlobalTheory.AdForm.DeepMove.moved_entry_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:06:16.776218+00:00
 -- url     : https://prove2.me/theorems/6cbac9ab-21f5-50ed-9474-b62f934db96b

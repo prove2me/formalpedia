@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c5.Thm_GlobalTheory_AscFinNe_left_inv_of_li
 -- name    : GlobalTheory.AscFinNe.left_inv_of_li
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:54:28.780577+00:00
 -- url     : https://prove2.me/theorems/a7c59895-a29d-5ddf-963e-773facbcd4cb

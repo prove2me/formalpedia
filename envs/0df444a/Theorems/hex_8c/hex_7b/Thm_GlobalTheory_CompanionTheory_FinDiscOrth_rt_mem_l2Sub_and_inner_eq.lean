@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7b.Thm_GlobalTheory_CompanionTheory_FinDiscOrth_rt_mem_l2Sub_and_inner_eq
 -- name    : GlobalTheory.CompanionTheory.FinDiscOrth.rt_mem_l2Sub_and_inner_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:29:21.578953+00:00
 -- url     : https://prove2.me/theorems/8c7bd0c9-89de-5c45-81e1-e527b2ddce6e

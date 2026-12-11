@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a6.Thm_CompanionTheory_PfDual_pull_mul_evc_const
 -- name    : CompanionTheory.PfDual.pull_mul_evc_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:47:44.317892+00:00
 -- url     : https://prove2.me/theorems/95a6c9b1-3b90-5be2-9c00-b153fdea3257

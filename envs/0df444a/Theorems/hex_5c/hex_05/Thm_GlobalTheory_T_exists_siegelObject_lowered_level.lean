@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_05.Thm_GlobalTheory_T_exists_siegelObject_lowered_level
 -- name    : GlobalTheory.T.exists_siegelObject_lowered_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:28:12.868107+00:00
 -- url     : https://prove2.me/theorems/5c054b95-85a2-57cf-8328-5065faacdd9b

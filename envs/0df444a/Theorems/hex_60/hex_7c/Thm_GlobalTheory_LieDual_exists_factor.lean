@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_7c.Thm_GlobalTheory_LieDual_exists_factor
 -- name    : GlobalTheory.LieDual.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:23:18.034159+00:00
 -- url     : https://prove2.me/theorems/607c79f2-b16f-5e5c-9388-6ee4738b6044

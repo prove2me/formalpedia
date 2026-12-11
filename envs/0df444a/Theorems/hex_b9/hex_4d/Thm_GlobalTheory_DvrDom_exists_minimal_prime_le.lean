@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4d.Thm_GlobalTheory_DvrDom_exists_minimal_prime_le
 -- name    : GlobalTheory.DvrDom.exists_minimal_prime_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:18:10.336567+00:00
 -- url     : https://prove2.me/theorems/b94dd304-ae45-50b9-bdd7-664e17da9646

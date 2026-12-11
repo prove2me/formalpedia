@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_05.Thm_GlobalTheory_FinPl_SelfDualIdeal_idem_mul_incA
 -- name    : GlobalTheory.FinPl.SelfDualIdeal.idem_mul_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:37:48.43257+00:00
 -- url     : https://prove2.me/theorems/ce05ce35-f233-5162-a7c1-8eb5446fb39a

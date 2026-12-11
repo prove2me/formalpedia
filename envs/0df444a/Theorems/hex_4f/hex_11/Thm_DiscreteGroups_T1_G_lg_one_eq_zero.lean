@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_11.Thm_DiscreteGroups_T1_G_lg_one_eq_zero
 -- name    : DiscreteGroups.T1.G.lg_one_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:53:18.056669+00:00
 -- url     : https://prove2.me/theorems/4f113c66-2498-5eb9-b14e-7baea7b6e7ce

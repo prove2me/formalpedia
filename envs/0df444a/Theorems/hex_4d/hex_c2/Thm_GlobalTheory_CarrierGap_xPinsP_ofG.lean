@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c2.Thm_GlobalTheory_CarrierGap_xPinsP_ofG
 -- name    : GlobalTheory.CarrierGap.xPinsP_ofG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:11:38.599746+00:00
 -- url     : https://prove2.me/theorems/4dc2903f-c589-5f30-93b9-e4369afa2014

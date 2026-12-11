@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_3a.Thm_PositivityTheory_Rg_Sw_Glob_lIcont
 -- name    : PositivityTheory.Rg.Sw.Glob.lIcont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:22:33.525522+00:00
 -- url     : https://prove2.me/theorems/d03a6add-f38c-5744-a6ab-bc4a3f3e40aa

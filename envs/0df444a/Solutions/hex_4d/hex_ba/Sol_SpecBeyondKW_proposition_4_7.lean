@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SpecBeyondKW.proposition_4_7
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @bhiaibogf
 -- created : 2026-12-11T16:13:52.359171+00:00
 -- url     : https://prove2.me/submissions/cbec9809-d5af-411c-9931-15f88c7d2566
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_46.hex_cf.Thm_SpecBeyondKW_proposition_4_1
 import Theorems.hex_31.hex_da.Thm_HKOT23_BHH_local_haar_moments

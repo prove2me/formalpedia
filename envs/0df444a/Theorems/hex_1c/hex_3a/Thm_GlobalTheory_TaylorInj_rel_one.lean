@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_3a.Thm_GlobalTheory_TaylorInj_rel_one
 -- name    : GlobalTheory.TaylorInj.rel_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:51:13.648038+00:00
 -- url     : https://prove2.me/theorems/1c3a61e0-3a88-54cc-abcf-cae661252237

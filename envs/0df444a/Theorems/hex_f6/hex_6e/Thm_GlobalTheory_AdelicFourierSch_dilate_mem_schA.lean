@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_6e.Thm_GlobalTheory_AdelicFourierSch_dilate_mem_schA
 -- name    : GlobalTheory.AdelicFourierSch.dilate_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:46:49.613486+00:00
 -- url     : https://prove2.me/theorems/f66e0440-4bb8-5d92-8860-662f04d74202

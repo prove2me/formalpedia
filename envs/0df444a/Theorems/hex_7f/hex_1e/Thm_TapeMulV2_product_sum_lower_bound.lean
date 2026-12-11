@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_1e.Thm_TapeMulV2_product_sum_lower_bound
 -- name    : TapeMulV2.product_sum_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:00:19.562638+00:00
 -- url     : https://prove2.me/theorems/7f1e8e2e-25e7-5f00-a26a-36f809a293c6

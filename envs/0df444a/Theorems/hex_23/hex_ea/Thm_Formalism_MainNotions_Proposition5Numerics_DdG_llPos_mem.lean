@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ea.Thm_Formalism_MainNotions_Proposition5Numerics_DdG_llPos_mem
 -- name    : Formalism.MainNotions.Proposition5Numerics.DdG.llPos_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:03:57.670011+00:00
 -- url     : https://prove2.me/theorems/23eaa4ad-2b95-5f01-b37d-eaa8f7716164

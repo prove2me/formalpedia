@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8a.Thm_GlobalTheory_HSApp_wtBig_run_alt
 -- name    : GlobalTheory.HSApp.wtBig_run_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:12:35.101361+00:00
 -- url     : https://prove2.me/theorems/418ae77e-1b6d-5ed6-bdc0-754c6e4c45a4

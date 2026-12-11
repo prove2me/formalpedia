@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f8.Thm_GlobalTheory_CovTop_WtShape_size_window
 -- name    : GlobalTheory.CovTop.WtShape.size_window
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:35:19.167071+00:00
 -- url     : https://prove2.me/theorems/59f80a2c-6b0c-55de-81c6-faa78418f526

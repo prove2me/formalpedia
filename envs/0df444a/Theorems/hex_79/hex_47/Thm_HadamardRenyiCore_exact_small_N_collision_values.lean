@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_47.Thm_HadamardRenyiCore_exact_small_N_collision_values
 -- name    : HadamardRenyiCore.exact_small_N_collision_values
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:34:21.698642+00:00
 -- url     : https://prove2.me/theorems/7947bca1-18a7-58d2-92e2-ad6fe9b1cbcc

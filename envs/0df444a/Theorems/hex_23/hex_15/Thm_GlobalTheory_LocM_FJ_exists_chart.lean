@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_15.Thm_GlobalTheory_LocM_FJ_exists_chart
 -- name    : GlobalTheory.LocM.FJ.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:09:26.010576+00:00
 -- url     : https://prove2.me/theorems/2315e54d-a13b-5903-888e-10a12a8eb25e

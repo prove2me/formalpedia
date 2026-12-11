@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_0b.Thm_GlobalTheory_ExpUniqCh0_comp_one_gen
 -- name    : GlobalTheory.ExpUniqCh0.comp_one_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:13:17.086966+00:00
 -- url     : https://prove2.me/theorems/a00b7a1e-0489-57e0-b176-fd6ca6c60ae4

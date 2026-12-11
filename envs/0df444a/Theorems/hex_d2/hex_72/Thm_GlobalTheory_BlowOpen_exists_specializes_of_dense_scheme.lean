@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_72.Thm_GlobalTheory_BlowOpen_exists_specializes_of_dense_scheme
 -- name    : GlobalTheory.BlowOpen.exists_specializes_of_dense_scheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:42:36.73539+00:00
 -- url     : https://prove2.me/theorems/d272a8ee-7843-5546-94f1-a8661c5eb111

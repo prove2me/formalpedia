@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_6f.Thm_GlobalTheory_LocM_Cht_extendSt
 -- name    : GlobalTheory.LocM.Cht.extendSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:59:51.51983+00:00
 -- url     : https://prove2.me/theorems/866f2b53-a044-551d-850a-95d26b24b809

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6b.Thm_GlobalTheory_GoodPos_inU_val
 -- name    : GlobalTheory.GoodPos.inU_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:09:14.593255+00:00
 -- url     : https://prove2.me/theorems/186b77da-7343-5c6d-a3f7-518ef0db042b

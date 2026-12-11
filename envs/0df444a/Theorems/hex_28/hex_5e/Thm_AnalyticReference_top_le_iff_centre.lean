@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5e.Thm_AnalyticReference_top_le_iff_centre
 -- name    : AnalyticReference.top_le_iff_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:50:10.742389+00:00
 -- url     : https://prove2.me/theorems/285e0009-ba06-598d-a6a5-cfeba48406f3

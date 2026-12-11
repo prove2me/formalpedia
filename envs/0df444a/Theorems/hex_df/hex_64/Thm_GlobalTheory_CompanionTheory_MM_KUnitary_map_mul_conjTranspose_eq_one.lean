@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_64.Thm_GlobalTheory_CompanionTheory_MM_KUnitary_map_mul_conjTranspose_eq_one
 -- name    : GlobalTheory.CompanionTheory.MM.KUnitary.map_mul_conjTranspose_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:23:43.995449+00:00
 -- url     : https://prove2.me/theorems/df6403b2-3eef-5914-8731-e1241ff1d05e

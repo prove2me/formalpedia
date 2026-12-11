@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_3a.Thm_GlobalTheory_KTrivOfLam_pull_eq_zero_of_chart
 -- name    : GlobalTheory.KTrivOfLam.pull_eq_zero_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:34:43.914054+00:00
 -- url     : https://prove2.me/theorems/7f3a1912-2192-568a-a9d4-61aa3d160812

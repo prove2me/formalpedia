@@ -48228,7 +48228,7 @@
 {"parent": "Development_AbelianVarietyTheory_Definitions_Degenerations_CharZeroOfIsPrimitiveRoot", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Definitions_Degenerations_CharZeroOfIsPrimitiveRoot", "child": "GlobalTheory.ToricData.pullTop_unitOn", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Definitions_Degenerations_CharZeroOfIsPrimitiveRoot", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ExistsGenRosati", "via": ["statement"]}
-{"parent": "ErdosHajnal.c5", "child": "TenChallenges_ErdosHajnal", "via": ["statement"]}
+{"parent": "ErdosHajnal.c5", "child": "TenChallenges_ErdosHajnal", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.CohomologicalPurity.PurRedPf.purT_eq", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafPurPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.CohomologicalPurity.PurRedPf.purT_eq", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafPurRedPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocLanglands.InvInt.isTestFun_indicator", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasExponentZeroIff_7c7b69a025385da3", "via": ["solution", "statement"]}

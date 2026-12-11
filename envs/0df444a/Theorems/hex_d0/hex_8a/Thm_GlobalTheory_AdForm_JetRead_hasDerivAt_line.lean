@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_8a.Thm_GlobalTheory_AdForm_JetRead_hasDerivAt_line
 -- name    : GlobalTheory.AdForm.JetRead.hasDerivAt_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:10:34.079899+00:00
 -- url     : https://prove2.me/theorems/d08a9ab1-b2d3-5195-ba9e-37d566f20aa4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e1.Thm_GlobalTheory_BotCosetValue_ring_unit
 -- name    : GlobalTheory.BotCosetValue.ring_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:00:25.688031+00:00
 -- url     : https://prove2.me/theorems/2ae12746-b734-5884-9772-188aac2d359d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_98.Thm_GlobalTheory_QFinLaw_comb_aconv_cons
 -- name    : GlobalTheory.QFinLaw.comb_aconv_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:12:35.17831+00:00
 -- url     : https://prove2.me/theorems/8c98d95d-06b0-595d-a936-e123e15faab1

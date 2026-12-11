@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_9c.Thm_GlobalTheory_Mem_Col2_AdT_ReadBad_hasRes_redP
 -- name    : GlobalTheory.Mem.Col2.AdT.ReadBad.hasRes_redP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:20:42.401903+00:00
 -- url     : https://prove2.me/theorems/be9caab6-99e3-5200-b2dc-0647cd74b1cd

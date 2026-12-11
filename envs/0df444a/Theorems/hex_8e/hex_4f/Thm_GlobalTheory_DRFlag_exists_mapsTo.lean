@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4f.Thm_GlobalTheory_DRFlag_exists_mapsTo
 -- name    : GlobalTheory.DRFlag.exists_mapsTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:08:15.489648+00:00
 -- url     : https://prove2.me/theorems/8e4fae40-1be6-5b69-92bf-66115f4ae600

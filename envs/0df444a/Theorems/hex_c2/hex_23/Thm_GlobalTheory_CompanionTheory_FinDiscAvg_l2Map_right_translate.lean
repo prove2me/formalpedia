@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_23.Thm_GlobalTheory_CompanionTheory_FinDiscAvg_l2Map_right_translate
 -- name    : GlobalTheory.CompanionTheory.FinDiscAvg.l2Map_right_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:14:12.540827+00:00
 -- url     : https://prove2.me/theorems/c223e6b1-2ffa-5ccd-b5d3-09f216cfb61b

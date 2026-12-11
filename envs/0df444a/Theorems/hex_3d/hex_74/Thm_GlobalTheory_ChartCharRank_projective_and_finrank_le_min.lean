@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_74.Thm_GlobalTheory_ChartCharRank_projective_and_finrank_le_min
 -- name    : GlobalTheory.ChartCharRank.projective_and_finrank_le_min
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:08:40.760395+00:00
 -- url     : https://prove2.me/theorems/3d74a6a2-8615-5c73-bacc-ca2f2b3316d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_6d.Thm_GlobalTheory_MatNthRoot_v_coef_le_one
 -- name    : GlobalTheory.MatNthRoot.v_coef_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:42:45.071596+00:00
 -- url     : https://prove2.me/theorems/716d4535-6c51-5e06-a801-4a26898e13e9

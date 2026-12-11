@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_4b.Thm_GlobalTheory_AdForm_CocycleSS_smul_finRat_natCast
 -- name    : GlobalTheory.AdForm.CocycleSS.smul_finRat_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:05:49.976069+00:00
 -- url     : https://prove2.me/theorems/bd4b9675-ed69-5eca-9380-e1720d9dd93d

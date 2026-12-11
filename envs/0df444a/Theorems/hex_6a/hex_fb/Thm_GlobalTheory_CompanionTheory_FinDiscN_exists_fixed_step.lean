@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_fb.Thm_GlobalTheory_CompanionTheory_FinDiscN_exists_fixed_step
 -- name    : GlobalTheory.CompanionTheory.FinDiscN.exists_fixed_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:27:57.348678+00:00
 -- url     : https://prove2.me/theorems/6afb2ad6-6dc8-528e-a484-89e8a2b11c74

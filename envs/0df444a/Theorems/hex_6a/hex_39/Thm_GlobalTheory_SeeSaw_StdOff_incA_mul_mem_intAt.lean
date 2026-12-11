@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_39.Thm_GlobalTheory_SeeSaw_StdOff_incA_mul_mem_intAt
 -- name    : GlobalTheory.SeeSaw.StdOff.incA_mul_mem_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:06:36.355037+00:00
 -- url     : https://prove2.me/theorems/6a39f317-c5ec-5d03-8692-c3838c830f89

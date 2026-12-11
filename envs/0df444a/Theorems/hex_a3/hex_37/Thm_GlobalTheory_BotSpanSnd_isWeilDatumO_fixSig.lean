@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_37.Thm_GlobalTheory_BotSpanSnd_isWeilDatumO_fixSig
 -- name    : GlobalTheory.BotSpanSnd.isWeilDatumO_fixSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:14:57.969653+00:00
 -- url     : https://prove2.me/theorems/a3370318-3e1d-55d2-8d71-28f963717822

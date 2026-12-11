@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_5c.Thm_GlobalTheory_T_kodairaSpencerRow_of_kodairaSpencerValue_hodgeFil
 -- name    : GlobalTheory.T.kodairaSpencerRow_of_kodairaSpencerValue_hodgeFil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:45:52.19342+00:00
 -- url     : https://prove2.me/theorems/a95c0866-adea-5e57-948f-ac507a6457f1

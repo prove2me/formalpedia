@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b5.Thm_GlobalTheory_KSplit_isHecke_div
 -- name    : GlobalTheory.KSplit.isHecke_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:12:59.264483+00:00
 -- url     : https://prove2.me/theorems/c5b599c4-252a-599a-937b-fe70baf90371

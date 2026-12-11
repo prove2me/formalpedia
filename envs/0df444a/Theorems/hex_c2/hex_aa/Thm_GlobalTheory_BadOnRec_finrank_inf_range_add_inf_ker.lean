@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_aa.Thm_GlobalTheory_BadOnRec_finrank_inf_range_add_inf_ker
 -- name    : GlobalTheory.BadOnRec.finrank_inf_range_add_inf_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:14:40.78115+00:00
 -- url     : https://prove2.me/theorems/c2aa86c3-e25d-55ce-b120-b9b9c277f367

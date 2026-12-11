@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_0e.Thm_GlobalTheory_ColMatchFam_col_level_match_fam
 -- name    : GlobalTheory.ColMatchFam.col_level_match_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:11:26.662737+00:00
 -- url     : https://prove2.me/theorems/3f0e1817-05b1-5ffe-a53b-d70e829b7d8c

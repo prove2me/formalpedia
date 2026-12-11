@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_1d.Thm_GlobalTheory_CovTop_VolBox_meas_translate_le
 -- name    : GlobalTheory.CovTop.VolBox.meas_translate_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:30:09.2101+00:00
 -- url     : https://prove2.me/theorems/ce1db4ff-8f48-52cf-89ed-ecf1c633066a

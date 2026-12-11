@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_18.Thm_AnalyticReference_An_label_data
 -- name    : AnalyticReference.An.label_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:29:24.529864+00:00
 -- url     : https://prove2.me/theorems/981821d3-d2c8-546e-92b2-378c17613103

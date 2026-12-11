@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c7.Thm_TaoFivePrimes_dusart_theta_error_log_four_chebyshev
 -- name    : TaoFivePrimes.dusart_theta_error_log_four_chebyshev
--- status  : Open
+-- status  : Proved
 -- author  : @Creamycream
 -- created : 2026-09-29T14:13:50.49156+00:00
 -- url     : https://prove2.me/theorems/07c7db51-8952-40c4-bb60-3712b5e5ad69

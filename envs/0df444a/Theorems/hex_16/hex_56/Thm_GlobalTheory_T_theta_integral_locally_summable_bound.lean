@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_56.Thm_GlobalTheory_T_theta_integral_locally_summable_bound
 -- name    : GlobalTheory.T.theta_integral_locally_summable_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:07:54.262881+00:00
 -- url     : https://prove2.me/theorems/1656269f-cd5d-577b-a93d-c3354775eacd

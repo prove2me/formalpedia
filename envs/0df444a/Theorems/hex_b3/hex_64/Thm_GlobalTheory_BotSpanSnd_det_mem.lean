@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_64.Thm_GlobalTheory_BotSpanSnd_det_mem
 -- name    : GlobalTheory.BotSpanSnd.det_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:55:54.125077+00:00
 -- url     : https://prove2.me/theorems/b3640fb4-988a-54e1-9b75-a8976cd083f4

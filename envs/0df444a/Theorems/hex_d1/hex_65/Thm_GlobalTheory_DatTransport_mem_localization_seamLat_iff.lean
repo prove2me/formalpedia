@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_65.Thm_GlobalTheory_DatTransport_mem_localization_seamLat_iff
 -- name    : GlobalTheory.DatTransport.mem_localization_seamLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:40:03.519597+00:00
 -- url     : https://prove2.me/theorems/d165fa9c-f59e-5455-8d5d-48eed5c37065

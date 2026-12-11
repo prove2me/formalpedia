@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_17.Thm_GlobalTheory_MidVacLat_main
 -- name    : GlobalTheory.MidVacLat.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:22:10.112042+00:00
 -- url     : https://prove2.me/theorems/0f17c12b-6bf4-5b23-b86d-d26581e732f9

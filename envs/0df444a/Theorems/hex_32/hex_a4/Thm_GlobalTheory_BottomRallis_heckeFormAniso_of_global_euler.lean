@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a4.Thm_GlobalTheory_BottomRallis_heckeFormAniso_of_global_euler
 -- name    : GlobalTheory.BottomRallis.heckeFormAniso_of_global_euler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:12:34.360484+00:00
 -- url     : https://prove2.me/theorems/32a46589-eaa5-5647-a6af-9ee1847d57f3

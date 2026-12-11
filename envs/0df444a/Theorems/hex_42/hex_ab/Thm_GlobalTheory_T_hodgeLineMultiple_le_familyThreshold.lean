@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ab.Thm_GlobalTheory_T_hodgeLineMultiple_le_familyThreshold
 -- name    : GlobalTheory.T.hodgeLineMultiple_le_familyThreshold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:31:19.562874+00:00
 -- url     : https://prove2.me/theorems/42abcafa-22ed-5480-ac61-825ea393561c

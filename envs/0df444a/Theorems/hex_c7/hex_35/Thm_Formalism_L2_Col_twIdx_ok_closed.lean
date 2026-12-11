@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_35.Thm_Formalism_L2_Col_twIdx_ok_closed
 -- name    : Formalism.L2.Col.twIdx_ok_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:10:23.906706+00:00
 -- url     : https://prove2.me/theorems/c735ed70-e110-51f4-ae2b-b985d3a54760

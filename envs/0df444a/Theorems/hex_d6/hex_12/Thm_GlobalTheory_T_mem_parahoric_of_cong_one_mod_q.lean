@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_12.Thm_GlobalTheory_T_mem_parahoric_of_cong_one_mod_q
 -- name    : GlobalTheory.T.mem_parahoric_of_cong_one_mod_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:38:28.14691+00:00
 -- url     : https://prove2.me/theorems/d612212d-eb3a-5409-91cd-4a11886f0456

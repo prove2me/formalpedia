@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_6f.Thm_GlobalTheory_CompanionTheory_WSum_hasDeriv_Jt
 -- name    : GlobalTheory.CompanionTheory.WSum.hasDeriv_Jt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:33:17.480671+00:00
 -- url     : https://prove2.me/theorems/cf6febe2-d8a0-50d4-a587-0d760a2cc3d7

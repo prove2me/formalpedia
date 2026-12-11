@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_91.Thm_GlobalTheory_GoodPos_int_mul
 -- name    : GlobalTheory.GoodPos.int_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:05:28.181767+00:00
 -- url     : https://prove2.me/theorems/ec91e342-3bf5-588d-b619-d6c52e37dd8b

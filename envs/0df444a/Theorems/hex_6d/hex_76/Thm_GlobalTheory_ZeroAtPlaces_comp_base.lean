@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_76.Thm_GlobalTheory_ZeroAtPlaces_comp_base
 -- name    : GlobalTheory.ZeroAtPlaces.comp_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:43:58.848194+00:00
 -- url     : https://prove2.me/theorems/6d76b3f0-dba9-5315-857b-31125a848fa9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_15.Thm_GlobalTheory_ThetaQuasiFinite_exists_shape
 -- name    : GlobalTheory.ThetaQuasiFinite.exists_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:42:38.248249+00:00
 -- url     : https://prove2.me/theorems/da15dda2-66a5-526f-9dd0-7fb2f976f2bf

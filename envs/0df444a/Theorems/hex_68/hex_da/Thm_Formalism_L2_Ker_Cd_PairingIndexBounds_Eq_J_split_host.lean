@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_da.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_split_host
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.split_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:04:11.239403+00:00
 -- url     : https://prove2.me/theorems/68dab0f7-c280-58d1-8658-a7766d7416c9

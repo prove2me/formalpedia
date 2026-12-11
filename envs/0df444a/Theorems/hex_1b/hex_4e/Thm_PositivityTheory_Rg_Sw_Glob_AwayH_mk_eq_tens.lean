@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_4e.Thm_PositivityTheory_Rg_Sw_Glob_AwayH_mk_eq_tens
 -- name    : PositivityTheory.Rg.Sw.Glob.AwayH.mk_eq_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:59:15.079233+00:00
 -- url     : https://prove2.me/theorems/1b4ed91c-232e-5540-a289-8800b4dfc7de

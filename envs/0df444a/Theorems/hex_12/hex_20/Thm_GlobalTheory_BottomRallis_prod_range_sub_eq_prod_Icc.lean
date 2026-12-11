@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_20.Thm_GlobalTheory_BottomRallis_prod_range_sub_eq_prod_Icc
 -- name    : GlobalTheory.BottomRallis.prod_range_sub_eq_prod_Icc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:14:38.491864+00:00
 -- url     : https://prove2.me/theorems/12204abd-fc63-5d45-a2c7-bf45eb77e4dd

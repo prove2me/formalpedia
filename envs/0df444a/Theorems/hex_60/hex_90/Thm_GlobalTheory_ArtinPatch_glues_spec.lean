@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_90.Thm_GlobalTheory_ArtinPatch_glues_spec
 -- name    : GlobalTheory.ArtinPatch.glues_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:49:09.497534+00:00
 -- url     : https://prove2.me/theorems/60905a26-d1e2-504c-8103-16021b2b2a4b

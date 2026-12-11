@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e6.Thm_GlobalTheory_CountId_integrandU
 -- name    : GlobalTheory.CountId.integrandU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:19:38.233021+00:00
 -- url     : https://prove2.me/theorems/31e6648b-c8ee-5bdc-a234-7729175161a8

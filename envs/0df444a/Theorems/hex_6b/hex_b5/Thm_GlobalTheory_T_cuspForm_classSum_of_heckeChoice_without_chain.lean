@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b5.Thm_GlobalTheory_T_cuspForm_classSum_of_heckeChoice_without_chain
 -- name    : GlobalTheory.T.cuspForm_classSum_of_heckeChoice_without_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:14:05.883252+00:00
 -- url     : https://prove2.me/theorems/6bb57c1b-47a4-5ae9-ba26-e88070213a57

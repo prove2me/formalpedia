@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_19.Thm_GlobalTheory_ConjSeq_RankConj_conjDR_bc
 -- name    : GlobalTheory.ConjSeq.RankConj.conjDR_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:08:22.639245+00:00
 -- url     : https://prove2.me/theorems/a519f912-0e97-55dd-86fb-4d3640e0c528

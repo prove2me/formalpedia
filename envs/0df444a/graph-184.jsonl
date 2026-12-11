@@ -78954,9 +78954,9 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.Act.C6.W.mul_row_y_k", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Act.C6.W.mul_row_y_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Act.C6.W.mul_row_y_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_BMatK", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.theorem_1", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_1", "child": "SqueezeSense_Signal", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_1", "child": "SqueezeSense_GaussProtocol", "via": ["statement"]}
+{"parent": "SqueezeSense.theorem_1", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_1", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_1", "child": "SqueezeSense_GaussProtocol", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingModelsCompatibleEval", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodModelEigenContinuous", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingModelsCompatibleEval", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfTensEqOfNeZero", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingModelsCompatibleEval", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HaarOIsAddHaar", "via": ["statement"]}
@@ -85512,13 +85512,13 @@
 {"parent": "GlobalTheory.ThK.Dbl.Box.vac_kfin_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_ThkBaseBoxFinC", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.Dbl.Box.vac_kfin_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.Dbl.Box.vac_kfin_k", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_sixth", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_sixth", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesSixth", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_sixth", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_sixth", "child": "Formalism.IndefR.FWT.IsChosenExtremalVector.io", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_sixth", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_sixth", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_sixth", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesSixthStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_sixth", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_sixth", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesSixth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_sixth", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_sixth", "child": "Formalism.IndefR.FWT.IsChosenExtremalVector.io", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_sixth", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_sixth", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_sixth", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesSixthStatement", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKH.Locrep.idem_smul", "child": "Development_WeilBound_CoreStatements_LocalThetaKernels_LocrepAd", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKH.Locrep.idem_smul", "child": "Development_WeilBound_CoreStatements_LocalThetaKernels_LinearIndependentOfNotMem", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKH.Locrep.idem_smul", "child": "GlobalTheory.EmbChart.evFin_atPlace", "via": ["solution", "statement"]}

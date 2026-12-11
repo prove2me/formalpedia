@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_65.Thm_GlobalTheory_LevelTr_finQ_mt_of_isFinPt
 -- name    : GlobalTheory.LevelTr.finQ_mt_of_isFinPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:14:58.853773+00:00
 -- url     : https://prove2.me/theorems/9c658fc2-4549-525a-b8ac-c9366d61a503

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a3.Thm_GlobalTheory_AdForm_PlacesDistinct_prime_eq
 -- name    : GlobalTheory.AdForm.PlacesDistinct.prime_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:07:10.69258+00:00
 -- url     : https://prove2.me/theorems/f0a32ca1-dd09-5377-8252-26ba6160af1f

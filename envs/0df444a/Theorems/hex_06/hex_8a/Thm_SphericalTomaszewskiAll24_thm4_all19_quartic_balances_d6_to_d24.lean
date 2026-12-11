@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_8a.Thm_SphericalTomaszewskiAll24_thm4_all19_quartic_balances_d6_to_d24
 -- name    : SphericalTomaszewskiAll24.thm4_all19_quartic_balances_d6_to_d24
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T09:45:45.913277+00:00
 -- url     : https://prove2.me/theorems/068aab0e-c119-55a5-9ef0-5c064912d71c

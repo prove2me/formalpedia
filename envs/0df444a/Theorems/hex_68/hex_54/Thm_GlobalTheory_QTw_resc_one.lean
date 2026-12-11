@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_54.Thm_GlobalTheory_QTw_resc_one
 -- name    : GlobalTheory.QTw.resc_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:29:58.756213+00:00
 -- url     : https://prove2.me/theorems/6854a372-2c19-5861-aa64-f2b6f51519aa

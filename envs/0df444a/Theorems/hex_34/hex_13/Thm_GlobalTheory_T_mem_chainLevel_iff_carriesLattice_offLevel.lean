@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_13.Thm_GlobalTheory_T_mem_chainLevel_iff_carriesLattice_offLevel
 -- name    : GlobalTheory.T.mem_chainLevel_iff_carriesLattice_offLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:43:56.565521+00:00
 -- url     : https://prove2.me/theorems/34132591-21d2-5a0b-a1bb-6ad69a7723e2

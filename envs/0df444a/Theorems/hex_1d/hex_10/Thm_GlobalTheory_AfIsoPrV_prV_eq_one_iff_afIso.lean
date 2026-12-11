@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_10.Thm_GlobalTheory_AfIsoPrV_prV_eq_one_iff_afIso
 -- name    : GlobalTheory.AfIsoPrV.prV_eq_one_iff_afIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:48:24.224378+00:00
 -- url     : https://prove2.me/theorems/1d10604a-0495-57b8-b8c5-bb065dc71db2

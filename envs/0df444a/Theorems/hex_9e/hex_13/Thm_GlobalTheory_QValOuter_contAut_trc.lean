@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_13.Thm_GlobalTheory_QValOuter_contAut_trc
 -- name    : GlobalTheory.QValOuter.contAut_trc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:43:18.155305+00:00
 -- url     : https://prove2.me/theorems/9e136f73-c2a4-549a-8e92-1a683ad7660c

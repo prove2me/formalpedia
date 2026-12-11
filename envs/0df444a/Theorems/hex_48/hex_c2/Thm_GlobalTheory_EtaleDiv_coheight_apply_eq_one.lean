@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c2.Thm_GlobalTheory_EtaleDiv_coheight_apply_eq_one
 -- name    : GlobalTheory.EtaleDiv.coheight_apply_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:25:14.500497+00:00
 -- url     : https://prove2.me/theorems/48c27167-d293-5fcd-90f8-a4698fbc1aea

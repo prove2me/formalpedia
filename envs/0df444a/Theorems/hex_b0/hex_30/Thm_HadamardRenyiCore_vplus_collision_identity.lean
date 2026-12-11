@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_30.Thm_HadamardRenyiCore_vplus_collision_identity
 -- name    : HadamardRenyiCore.vplus_collision_identity
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:34:13.299994+00:00
 -- url     : https://prove2.me/theorems/b03074e6-3ea4-5df2-ab3d-67ee79f8b5f8

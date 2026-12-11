@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_38.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_unitaryData
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.unitaryData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:05:50.145279+00:00
 -- url     : https://prove2.me/theorems/3638906d-a02b-55c3-84ff-4242c5fd31ea

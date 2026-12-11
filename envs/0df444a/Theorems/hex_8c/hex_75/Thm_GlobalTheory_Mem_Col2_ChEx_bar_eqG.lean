@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_75.Thm_GlobalTheory_Mem_Col2_ChEx_bar_eqG
 -- name    : GlobalTheory.Mem.Col2.ChEx.bar_eqG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:22:41.961687+00:00
 -- url     : https://prove2.me/theorems/8c75cee8-7439-5086-872f-1e8c76f9f53e

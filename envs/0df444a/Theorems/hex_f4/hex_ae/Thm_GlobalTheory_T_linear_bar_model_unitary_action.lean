@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ae.Thm_GlobalTheory_T_linear_bar_model_unitary_action
 -- name    : GlobalTheory.T.linear_bar_model_unitary_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:17:09.282476+00:00
 -- url     : https://prove2.me/theorems/f4ae7fab-83dd-59af-bb5d-459e90b6ad2f

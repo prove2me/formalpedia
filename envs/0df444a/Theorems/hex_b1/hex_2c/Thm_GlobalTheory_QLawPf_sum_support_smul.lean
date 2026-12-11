@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_2c.Thm_GlobalTheory_QLawPf_sum_support_smul
 -- name    : GlobalTheory.QLawPf.sum_support_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:15:18.862855+00:00
 -- url     : https://prove2.me/theorems/b12c722f-27ac-521a-ac5e-c0e7dbb00283

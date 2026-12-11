@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_76.Thm_GlobalTheory_CompanionTheory_StdChart_tStd
 -- name    : GlobalTheory.CompanionTheory.StdChart.tStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:16:37.800738+00:00
 -- url     : https://prove2.me/theorems/7d761f4b-3e3d-511f-aeae-ebb5035c160d

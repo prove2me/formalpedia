@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d5.Thm_GlobalTheory_SeeSaw_LiftModel_idV_ne_bot
 -- name    : GlobalTheory.SeeSaw.LiftModel.idV_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:40:33.262816+00:00
 -- url     : https://prove2.me/theorems/37d5b487-6104-5bdf-a565-04899d653143

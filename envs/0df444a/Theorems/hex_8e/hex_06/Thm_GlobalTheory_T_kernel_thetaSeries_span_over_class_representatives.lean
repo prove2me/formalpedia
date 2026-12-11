@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_06.Thm_GlobalTheory_T_kernel_thetaSeries_span_over_class_representatives
 -- name    : GlobalTheory.T.kernel_thetaSeries_span_over_class_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:13:19.615636+00:00
 -- url     : https://prove2.me/theorems/8e06eb75-ec3c-57da-84b1-84dc4895216c

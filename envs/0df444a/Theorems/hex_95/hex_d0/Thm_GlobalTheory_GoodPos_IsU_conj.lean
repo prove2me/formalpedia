@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d0.Thm_GlobalTheory_GoodPos_IsU_conj
 -- name    : GlobalTheory.GoodPos.IsU.conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:11:10.924782+00:00
 -- url     : https://prove2.me/theorems/95d011ba-0001-5dd4-a0ca-b194bf2f68da

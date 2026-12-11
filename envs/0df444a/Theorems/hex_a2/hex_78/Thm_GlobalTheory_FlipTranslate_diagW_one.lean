@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_78.Thm_GlobalTheory_FlipTranslate_diagW_one
 -- name    : GlobalTheory.FlipTranslate.diagW_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:38:14.98605+00:00
 -- url     : https://prove2.me/theorems/a2788c67-5e5f-5754-9771-6b4ae8060bbe

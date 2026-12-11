@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_cb.Thm_GlobalTheory_EvExtend_exists_evOk
 -- name    : GlobalTheory.EvExtend.exists_evOk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:40:23.308192+00:00
 -- url     : https://prove2.me/theorems/26cb9799-c2bb-5538-9eb5-7f0c88483038

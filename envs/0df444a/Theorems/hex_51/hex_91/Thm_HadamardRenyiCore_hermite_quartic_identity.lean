@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_91.Thm_HadamardRenyiCore_hermite_quartic_identity
 -- name    : HadamardRenyiCore.hermite_quartic_identity
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:34:44.748412+00:00
 -- url     : https://prove2.me/theorems/51914256-6e90-594e-a81a-0b2224d0ee79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_e3.Thm_GlobalTheory_ArcReg_valR_eq_ev
 -- name    : GlobalTheory.ArcReg.valR_eq_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:51:15.698967+00:00
 -- url     : https://prove2.me/theorems/b8e39863-3d0e-544c-b19a-bedd4f8b113d

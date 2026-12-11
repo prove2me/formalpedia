@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_65.Thm_GlobalTheory_Core_Mi_LatMatch_wShape_of_mono
 -- name    : GlobalTheory.Core.Mi.LatMatch.wShape_of_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:21:24.273436+00:00
 -- url     : https://prove2.me/theorems/8065a9da-0315-51fa-bd25-b3e8d2ddd3d0

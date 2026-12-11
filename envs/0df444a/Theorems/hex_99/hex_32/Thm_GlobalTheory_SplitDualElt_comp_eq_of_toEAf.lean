@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_32.Thm_GlobalTheory_SplitDualElt_comp_eq_of_toEAf
 -- name    : GlobalTheory.SplitDualElt.comp_eq_of_toEAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:50:41.592051+00:00
 -- url     : https://prove2.me/theorems/99321aac-24df-55a2-a29e-ebb0493dbaca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6a.Thm_GlobalTheory_BotBigLevel_detIdl_inv
 -- name    : GlobalTheory.BotBigLevel.detIdl_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:49:52.284183+00:00
 -- url     : https://prove2.me/theorems/d36a094a-7644-578d-bc2c-32ca79c1b78d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_97.Thm_Formalism_MainNotions_Proposition5Numerics_llPos_lt
 -- name    : Formalism.MainNotions.Proposition5Numerics.llPos_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:04:29.304571+00:00
 -- url     : https://prove2.me/theorems/de9749f7-dad5-5b5e-b373-e093dc5cf2e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_50.Thm_GlobalTheory_EqvInterior_sec_toU
 -- name    : GlobalTheory.EqvInterior.sec_toU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:14:36.555921+00:00
 -- url     : https://prove2.me/theorems/3a507616-9c6c-5e26-9f89-0cc3c7b22382

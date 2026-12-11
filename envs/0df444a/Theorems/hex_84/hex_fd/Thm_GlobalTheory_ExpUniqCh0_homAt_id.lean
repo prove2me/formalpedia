@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_fd.Thm_GlobalTheory_ExpUniqCh0_homAt_id
 -- name    : GlobalTheory.ExpUniqCh0.homAt_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:14:19.476525+00:00
 -- url     : https://prove2.me/theorems/84fde068-62a6-51f5-ba56-9789e2ffcfe4

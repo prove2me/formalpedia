@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ae.Thm_GlobalTheory_LastRowLat_isFrame_grid
 -- name    : GlobalTheory.LastRowLat.isFrame_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:26:46.431478+00:00
 -- url     : https://prove2.me/theorems/d4ae02a8-ea7d-5d7c-a1eb-e86392747f89

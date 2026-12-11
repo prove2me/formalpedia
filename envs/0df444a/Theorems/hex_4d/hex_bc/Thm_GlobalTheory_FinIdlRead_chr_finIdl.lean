@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_bc.Thm_GlobalTheory_FinIdlRead_chr_finIdl
 -- name    : GlobalTheory.FinIdlRead.chr_finIdl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:33:30.647691+00:00
 -- url     : https://prove2.me/theorems/4dbc99fc-2312-50f3-a8f2-53cb0b29304b

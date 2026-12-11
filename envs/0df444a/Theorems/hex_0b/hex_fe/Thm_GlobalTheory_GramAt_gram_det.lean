@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_fe.Thm_GlobalTheory_GramAt_gram_det
 -- name    : GlobalTheory.GramAt.gram_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:10:25.199948+00:00
 -- url     : https://prove2.me/theorems/0bfe9849-b987-565d-b47f-4bb1acdee0ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_71.Thm_GlobalTheory_CechKS_valR_eq_ev
 -- name    : GlobalTheory.CechKS.valR_eq_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:05:16.779366+00:00
 -- url     : https://prove2.me/theorems/8b71f043-fdb7-5e49-ab7a-171e932be235

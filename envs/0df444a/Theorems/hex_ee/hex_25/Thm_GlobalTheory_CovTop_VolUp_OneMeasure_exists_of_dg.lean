@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_25.Thm_GlobalTheory_CovTop_VolUp_OneMeasure_exists_of_dg
 -- name    : GlobalTheory.CovTop.VolUp.OneMeasure.exists_of_dg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:38:57.75961+00:00
 -- url     : https://prove2.me/theorems/ee2526b9-58dd-5cef-ab10-d4a9158521e8

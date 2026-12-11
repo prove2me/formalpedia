@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c8.Thm_GlobalTheory_AdelicSvN_main
 -- name    : GlobalTheory.AdelicSvN.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:04:44.753423+00:00
 -- url     : https://prove2.me/theorems/83c84b91-6ca1-52a0-bb94-2abdac29df9b

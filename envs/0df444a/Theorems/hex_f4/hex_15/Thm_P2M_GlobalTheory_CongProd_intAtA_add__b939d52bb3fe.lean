@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_15.Thm_P2M_GlobalTheory_CongProd_intAtA_add__b939d52bb3fe
 -- name    : P2M_GlobalTheory_CongProd_intAtA_add__b939d52bb3fe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:47:19.308798+00:00
 -- url     : https://prove2.me/theorems/f41527a9-50d0-59f8-9c2f-33bc57674e62

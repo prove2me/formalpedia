@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ad.Thm_GlobalTheory_InvFieldComm_spMap_id
 -- name    : GlobalTheory.InvFieldComm.spMap_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:27:43.172858+00:00
 -- url     : https://prove2.me/theorems/62ad9ea0-9ab9-5c5f-8e50-a3ac94eb32c9

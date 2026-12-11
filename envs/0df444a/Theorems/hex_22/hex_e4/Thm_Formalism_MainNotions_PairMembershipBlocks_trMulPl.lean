@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e4.Thm_Formalism_MainNotions_PairMembershipBlocks_trMulPl
 -- name    : Formalism.MainNotions.PairMembershipBlocks.trMulPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:35:11.2481+00:00
 -- url     : https://prove2.me/theorems/22e43e1b-57b8-53eb-bd26-c17e79b5d185

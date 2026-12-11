@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_af.Thm_GlobalTheory_VacMove_moves_inv
 -- name    : GlobalTheory.VacMove.moves_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:59:40.053215+00:00
 -- url     : https://prove2.me/theorems/eeafa3e5-42ad-5733-a53b-17ec8c9f70bd

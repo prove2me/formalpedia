@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_2d.Thm_GlobalTheory_Poinc_Setup_div
 -- name    : GlobalTheory.Poinc.Setup.div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:10:08.36566+00:00
 -- url     : https://prove2.me/theorems/542df84b-6062-5e21-ae01-5fe3d98178e2

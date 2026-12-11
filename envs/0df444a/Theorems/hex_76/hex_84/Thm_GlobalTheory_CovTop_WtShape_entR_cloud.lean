@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_84.Thm_GlobalTheory_CovTop_WtShape_entR_cloud
 -- name    : GlobalTheory.CovTop.WtShape.entR_cloud
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:17:57.471866+00:00
 -- url     : https://prove2.me/theorems/7684b9af-a622-518c-8997-cbf731c5d28f

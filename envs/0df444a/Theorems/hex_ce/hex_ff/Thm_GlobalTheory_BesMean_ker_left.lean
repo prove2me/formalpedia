@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ff.Thm_GlobalTheory_BesMean_ker_left
 -- name    : GlobalTheory.BesMean.ker_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:52:34.452507+00:00
 -- url     : https://prove2.me/theorems/ceffe326-3d4c-5998-8d5e-89d7c4df4a61

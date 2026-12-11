@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e4.Thm_Formalism_L2_Ker_Cd_Base_eNat_analytic
 -- name    : Formalism.L2.Ker.Cd.Base.eNat_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:17:24.104133+00:00
 -- url     : https://prove2.me/theorems/f2e4490b-a5ef-5e46-8c64-1ede53dfdf2c

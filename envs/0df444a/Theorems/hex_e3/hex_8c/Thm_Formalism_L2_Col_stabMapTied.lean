@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8c.Thm_Formalism_L2_Col_stabMapTied
 -- name    : Formalism.L2.Col.stabMapTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:36:25.030244+00:00
 -- url     : https://prove2.me/theorems/e38c1ed4-05aa-5a72-af0c-b40d9b8025bb

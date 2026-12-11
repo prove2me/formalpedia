@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9a.Thm_Formalism_MainNotions_ColumnSystems_Pf_monomial_in_algebra
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.monomial_in_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:08:40.519855+00:00
 -- url     : https://prove2.me/theorems/ce9a18bc-b860-5d5e-ba53-ee2e918ca5e9

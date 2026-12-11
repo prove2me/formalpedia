@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_bb.Thm_GlobalTheory_BotCosetValue_inId_of
 -- name    : GlobalTheory.BotCosetValue.inId_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:54:47.837957+00:00
 -- url     : https://prove2.me/theorems/75bbcb7a-27cd-5f54-a7a3-9a8c992b9dfe

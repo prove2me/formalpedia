@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_be.Thm_RootFieldNumerics_Rig_Ev_pull
 -- name    : RootFieldNumerics.Rig.Ev.pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:48:50.808829+00:00
 -- url     : https://prove2.me/theorems/ddbe6171-df63-5b5b-989a-d45b0bc8a2d9

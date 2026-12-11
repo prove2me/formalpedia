@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_02.Thm_GlobalTheory_SquareDict_ExactBig_seesaw_exact
 -- name    : GlobalTheory.SquareDict.ExactBig.seesaw_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:15:43.284685+00:00
 -- url     : https://prove2.me/theorems/4f0229ed-3884-5f18-9b8b-82afc560fc0d

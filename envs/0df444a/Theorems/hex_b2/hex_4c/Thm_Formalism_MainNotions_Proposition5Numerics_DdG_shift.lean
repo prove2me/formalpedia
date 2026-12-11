@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_4c.Thm_Formalism_MainNotions_Proposition5Numerics_DdG_shift
 -- name    : Formalism.MainNotions.Proposition5Numerics.DdG.shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:04:23.19319+00:00
 -- url     : https://prove2.me/theorems/b24c798b-09dd-5e72-a9e4-436c68a825a3

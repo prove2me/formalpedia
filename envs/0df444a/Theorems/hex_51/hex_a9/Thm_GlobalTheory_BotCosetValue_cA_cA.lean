@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_a9.Thm_GlobalTheory_BotCosetValue_cA_cA
 -- name    : GlobalTheory.BotCosetValue.cA_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:08:03.386264+00:00
 -- url     : https://prove2.me/theorems/51a9e1de-6463-5158-8886-f15ba6db3373

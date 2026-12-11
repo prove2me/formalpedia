@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c7.Thm_GlobalTheory_ArtinPatch_spec_eq_of_artinian
 -- name    : GlobalTheory.ArtinPatch.spec_eq_of_artinian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:48:24.974801+00:00
 -- url     : https://prove2.me/theorems/fcc72e30-3150-5e67-9221-f1d941a6c832

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_93.Thm_GlobalTheory_DiagPairing_exists_theta_diag
 -- name    : GlobalTheory.DiagPairing.exists_theta_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:38:30.541127+00:00
 -- url     : https://prove2.me/theorems/fa9393ef-8a1e-5ba4-9705-ce2c9604a098

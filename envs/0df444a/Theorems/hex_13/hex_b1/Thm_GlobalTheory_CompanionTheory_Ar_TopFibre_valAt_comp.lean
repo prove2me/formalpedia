@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b1.Thm_GlobalTheory_CompanionTheory_Ar_TopFibre_valAt_comp
 -- name    : GlobalTheory.CompanionTheory.Ar.TopFibre.valAt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:26:18.842732+00:00
 -- url     : https://prove2.me/theorems/13b19a0c-e26a-5927-b0f1-749a2c2354b3

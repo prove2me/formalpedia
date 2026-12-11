@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f4.Thm_GlobalTheory_BotSpanSnd_rat_left
 -- name    : GlobalTheory.BotSpanSnd.rat_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:15:09.030065+00:00
 -- url     : https://prove2.me/theorems/81f4566b-1313-5e19-9666-99a1da763626

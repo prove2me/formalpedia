@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_04.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_AdmDiscPf_isContRep_rR
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.AdmDiscPf.isContRep_rR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:54:54.416375+00:00
 -- url     : https://prove2.me/theorems/db04196b-6c30-588c-8d18-8920c0d9ed46

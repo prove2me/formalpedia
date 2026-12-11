@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_2d.Thm_GlobalTheory_FirstCells_real_le_off
 -- name    : GlobalTheory.FirstCells.real_le_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:44:11.343593+00:00
 -- url     : https://prove2.me/theorems/da2dcb01-9797-54dc-b326-590ad1679de9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d9.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_eqP_of
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.eqP_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:50:35.737488+00:00
 -- url     : https://prove2.me/theorems/5dd9b41a-94a0-5d52-a9fd-2c08b72cbc3e

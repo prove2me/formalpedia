@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a6.Thm_GlobalTheory_BigOn_one_map_split_part
 -- name    : GlobalTheory.BigOn.one_map_split_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:15:10.962324+00:00
 -- url     : https://prove2.me/theorems/c6a6ece5-562c-5419-8468-478fd00c3e2c

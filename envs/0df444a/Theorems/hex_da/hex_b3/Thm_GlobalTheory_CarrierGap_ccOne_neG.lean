@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b3.Thm_GlobalTheory_CarrierGap_ccOne_neG
 -- name    : GlobalTheory.CarrierGap.ccOne_neG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:00:42.032822+00:00
 -- url     : https://prove2.me/theorems/dab3c737-b2fc-5c37-95ba-72d81284603a

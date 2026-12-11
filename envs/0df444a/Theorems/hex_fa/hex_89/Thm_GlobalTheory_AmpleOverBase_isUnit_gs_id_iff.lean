@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_89.Thm_GlobalTheory_AmpleOverBase_isUnit_gs_id_iff
 -- name    : GlobalTheory.AmpleOverBase.isUnit_gs_id_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:52:51.079822+00:00
 -- url     : https://prove2.me/theorems/fa89351e-dded-5d0a-9ffc-c9c6241858cc

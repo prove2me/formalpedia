@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_7e.Thm_GlobalTheory_UPel_HT_reduceMod_liftMod
 -- name    : GlobalTheory.UPel.HT.reduceMod_liftMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:10:42.268247+00:00
 -- url     : https://prove2.me/theorems/717e3188-80c1-5eb5-805a-4ad9eb39162c

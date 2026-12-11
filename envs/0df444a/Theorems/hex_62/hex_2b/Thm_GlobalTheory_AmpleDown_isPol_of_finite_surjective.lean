@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_2b.Thm_GlobalTheory_AmpleDown_isPol_of_finite_surjective
 -- name    : GlobalTheory.AmpleDown.isPol_of_finite_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:08:50.572787+00:00
 -- url     : https://prove2.me/theorems/622b3f29-08e5-549e-a36a-d8edd38c61dc

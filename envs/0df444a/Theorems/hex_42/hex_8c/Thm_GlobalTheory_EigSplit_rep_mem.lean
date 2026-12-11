@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_8c.Thm_GlobalTheory_EigSplit_rep_mem
 -- name    : GlobalTheory.EigSplit.rep_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:19:20.461945+00:00
 -- url     : https://prove2.me/theorems/428c9e3e-8bc7-5ce1-b085-bc2fd88ef6f4

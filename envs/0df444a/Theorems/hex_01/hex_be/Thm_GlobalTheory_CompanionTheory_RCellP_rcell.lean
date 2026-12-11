@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_be.Thm_GlobalTheory_CompanionTheory_RCellP_rcell
 -- name    : GlobalTheory.CompanionTheory.RCellP.rcell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:54:00.7956+00:00
 -- url     : https://prove2.me/theorems/01be3d5d-2e03-56a5-91e3-8eb7d24bb22b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b0.Thm_GlobalTheory_TwV_AwayTopG_symm_mem_stdAt
 -- name    : GlobalTheory.TwV.AwayTopG.symm_mem_stdAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:49:08.320833+00:00
 -- url     : https://prove2.me/theorems/04b0d538-4531-5ef4-a27c-e0042cff06e2

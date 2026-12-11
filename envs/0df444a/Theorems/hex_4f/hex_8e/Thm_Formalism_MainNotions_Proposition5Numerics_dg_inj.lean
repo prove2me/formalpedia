@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_8e.Thm_Formalism_MainNotions_Proposition5Numerics_dg_inj
 -- name    : Formalism.MainNotions.Proposition5Numerics.dg_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:46:43.419328+00:00
 -- url     : https://prove2.me/theorems/4f8e088f-59e7-547e-ba19-277bd4002743

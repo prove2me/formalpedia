@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e7.Thm_TapeMulV2_unpaid_entropy_pell_upper
 -- name    : TapeMulV2.unpaid_entropy_pell_upper
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:59:25.515249+00:00
 -- url     : https://prove2.me/theorems/dde75a94-7697-5fbc-9ee3-f546b23121d2

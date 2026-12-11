@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_00.Thm_GlobalTheory_VacMove_actO_mem_latO
 -- name    : GlobalTheory.VacMove.actO_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:06:23.303629+00:00
 -- url     : https://prove2.me/theorems/03007a11-5ddc-5f07-8918-3cd3cb0ad85f

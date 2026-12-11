@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ee.Thm_GlobalTheory_DualWeylTensor_sqAct_invTr
 -- name    : GlobalTheory.DualWeylTensor.sqAct_invTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:20:05.789144+00:00
 -- url     : https://prove2.me/theorems/fceeb9a0-ac29-5e79-b860-f34f6613b687

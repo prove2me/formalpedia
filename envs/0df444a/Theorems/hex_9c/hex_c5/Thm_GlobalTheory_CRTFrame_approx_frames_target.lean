@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_c5.Thm_GlobalTheory_CRTFrame_approx_frames_target
 -- name    : GlobalTheory.CRTFrame.approx_frames_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:43:33.832663+00:00
 -- url     : https://prove2.me/theorems/9cc5db72-2b56-5003-b53c-791224f15616

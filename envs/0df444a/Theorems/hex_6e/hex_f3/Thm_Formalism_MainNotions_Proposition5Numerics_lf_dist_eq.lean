@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f3.Thm_Formalism_MainNotions_Proposition5Numerics_lf_dist_eq
 -- name    : Formalism.MainNotions.Proposition5Numerics.lf_dist_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:03:15.895616+00:00
 -- url     : https://prove2.me/theorems/6ef3b979-b8f6-599c-8b78-950efb7c9daa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_70.Thm_GlobalTheory_SplitWeilChar_weil_char_conductor_one
 -- name    : GlobalTheory.SplitWeilChar.weil_char_conductor_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:39:02.549872+00:00
 -- url     : https://prove2.me/theorems/9e7026e4-af5b-57f9-9426-cdf5c8de9c8c

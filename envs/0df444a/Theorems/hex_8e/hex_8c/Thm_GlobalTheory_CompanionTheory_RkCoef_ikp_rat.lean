@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8c.Thm_GlobalTheory_CompanionTheory_RkCoef_ikp_rat
 -- name    : GlobalTheory.CompanionTheory.RkCoef.ikp_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:21:58.428888+00:00
 -- url     : https://prove2.me/theorems/8e8c7f81-c578-5381-9363-188341b2f05f

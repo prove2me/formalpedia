@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_49.Thm_GlobalTheory_UPel_HT_ES_sub_mem_uIdeal
 -- name    : GlobalTheory.UPel.HT.ES.sub_mem_uIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:11:30.732439+00:00
 -- url     : https://prove2.me/theorems/1c49b21c-41a7-5ac1-beda-5785ae680adf

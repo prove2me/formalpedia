@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d3.Thm_GlobalTheory_WeilSchUnique_scalar_of_commute
 -- name    : GlobalTheory.WeilSchUnique.scalar_of_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:08:07.735505+00:00
 -- url     : https://prove2.me/theorems/c5d3da03-5689-541e-8f7e-435d1e9bb374

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_58.Thm_GlobalTheory_BotTranslate_translate
 -- name    : GlobalTheory.BotTranslate.translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:59:19.174752+00:00
 -- url     : https://prove2.me/theorems/3d58d1cc-cd0e-527f-9710-4dafab7966fd

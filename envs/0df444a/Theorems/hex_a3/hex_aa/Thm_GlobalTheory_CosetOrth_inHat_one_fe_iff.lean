@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_aa.Thm_GlobalTheory_CosetOrth_inHat_one_fe_iff
 -- name    : GlobalTheory.CosetOrth.inHat_one_fe_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:24:16.478491+00:00
 -- url     : https://prove2.me/theorems/a3aa8188-b985-50d6-9504-c1b25107a57c

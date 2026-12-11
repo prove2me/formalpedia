@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e7.Thm_GlobalTheory_QLawPf_theta_flatFB
 -- name    : GlobalTheory.QLawPf.theta_flatFB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:39:29.2115+00:00
 -- url     : https://prove2.me/theorems/6ae79777-4ec9-5dbe-b41a-c19f1a7d79e0

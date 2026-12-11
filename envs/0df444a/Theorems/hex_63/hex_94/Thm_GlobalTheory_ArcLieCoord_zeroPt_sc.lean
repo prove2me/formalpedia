@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_94.Thm_GlobalTheory_ArcLieCoord_zeroPt_sc
 -- name    : GlobalTheory.ArcLieCoord.zeroPt_sc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:45:01.146486+00:00
 -- url     : https://prove2.me/theorems/63948713-a938-54a3-bdaa-13ec6da98700

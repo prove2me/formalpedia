@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_9f.Thm_GlobalTheory_UPel_HT_ES_pReg_of_flat
 -- name    : GlobalTheory.UPel.HT.ES.pReg_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:10:42.429827+00:00
 -- url     : https://prove2.me/theorems/959f8b47-199b-59c7-9496-9f86a59c3061

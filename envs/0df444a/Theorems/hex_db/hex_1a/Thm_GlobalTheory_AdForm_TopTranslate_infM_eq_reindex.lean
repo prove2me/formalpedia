@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_1a.Thm_GlobalTheory_AdForm_TopTranslate_infM_eq_reindex
 -- name    : GlobalTheory.AdForm.TopTranslate.infM_eq_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:57:13.636868+00:00
 -- url     : https://prove2.me/theorems/db1a6f0d-426c-5252-a533-691d5a78b8db

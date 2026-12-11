@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_da.Thm_GlobalTheory_LagrUniq_proj_zero_mem_adm
 -- name    : GlobalTheory.LagrUniq.proj_zero_mem_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:11:39.121323+00:00
 -- url     : https://prove2.me/theorems/9cda4476-76f2-59c6-a5d1-c48de7e96246

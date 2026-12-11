@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_09.Thm_GlobalTheory_BigOn_Exp_TupLe_CoefPf_coefSt
 -- name    : GlobalTheory.BigOn.Exp.TupLe.CoefPf.coefSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:18:51.48091+00:00
 -- url     : https://prove2.me/theorems/9909efc1-664e-5c1b-aa5d-dc9f9a0b84c6

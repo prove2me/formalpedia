@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_21.Thm_GlobalTheory_MovedJet_substF_one
 -- name    : GlobalTheory.MovedJet.substF_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:36:55.212863+00:00
 -- url     : https://prove2.me/theorems/d6212f42-5ebd-5a5f-b2f8-ddf708602cb7

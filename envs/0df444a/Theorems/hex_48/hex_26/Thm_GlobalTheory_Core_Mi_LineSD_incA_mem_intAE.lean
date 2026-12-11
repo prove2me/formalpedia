@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_26.Thm_GlobalTheory_Core_Mi_LineSD_incA_mem_intAE
 -- name    : GlobalTheory.Core.Mi.LineSD.incA_mem_intAE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:33:05.683364+00:00
 -- url     : https://prove2.me/theorems/4826ad54-22a7-54b7-b0d3-65fa91de9793

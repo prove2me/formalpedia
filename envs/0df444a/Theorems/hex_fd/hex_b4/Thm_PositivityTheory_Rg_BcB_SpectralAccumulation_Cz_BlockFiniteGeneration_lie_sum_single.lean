@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b4.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockFiniteGeneration_lie_sum_single
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.lie_sum_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:48:21.433982+00:00
 -- url     : https://prove2.me/theorems/fdb4527b-1baf-5a81-a46f-ba99117d296d

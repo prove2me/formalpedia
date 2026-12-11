@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5d.Thm_Formalism_MainNotions_Proposition5Numerics_posU_lt
 -- name    : Formalism.MainNotions.Proposition5Numerics.posU_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:43:54.809759+00:00
 -- url     : https://prove2.me/theorems/ac5d1313-591f-584a-b32f-33e6530e5b1c

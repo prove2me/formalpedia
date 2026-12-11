@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_63.Thm_GlobalTheory_AdForm_TopTranslate_infPt_mul_inv
 -- name    : GlobalTheory.AdForm.TopTranslate.infPt_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:53:00.62601+00:00
 -- url     : https://prove2.me/theorems/9d6325a2-21fd-5c37-b6b9-42eed594899f

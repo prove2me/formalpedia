@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_fb.Thm_GlobalTheory_TwU_funMoved_ratA_act
 -- name    : GlobalTheory.TwU.funMoved_ratA_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:47:33.363032+00:00
 -- url     : https://prove2.me/theorems/7cfb0775-024e-5f34-a7f3-4385076cdcf2

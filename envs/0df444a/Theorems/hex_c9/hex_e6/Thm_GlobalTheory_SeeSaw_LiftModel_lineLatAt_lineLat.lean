@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e6.Thm_GlobalTheory_SeeSaw_LiftModel_lineLatAt_lineLat
 -- name    : GlobalTheory.SeeSaw.LiftModel.lineLatAt_lineLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:31:21.242407+00:00
 -- url     : https://prove2.me/theorems/c9e6fc01-9061-51a8-999a-d4df17f22e5e

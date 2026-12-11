@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_48.Thm_GlobalTheory_T_rowCharacter_id_add_q_smul_latticePreserving_eq_one
 -- name    : GlobalTheory.T.rowCharacter_id_add_q_smul_latticePreserving_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:40:14.016581+00:00
 -- url     : https://prove2.me/theorems/94488504-1f81-5764-95ba-12ac8f11934d

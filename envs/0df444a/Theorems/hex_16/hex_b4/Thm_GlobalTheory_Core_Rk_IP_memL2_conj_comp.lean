@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b4.Thm_GlobalTheory_Core_Rk_IP_memL2_conj_comp
 -- name    : GlobalTheory.Core.Rk.IP.memL2_conj_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:29:10.147898+00:00
 -- url     : https://prove2.me/theorems/16b48a4c-bc75-5aec-8e54-cb5d3305e855

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c1.Thm_GlobalTheory_LevX_smul_stdLat_of_mem_KO
 -- name    : GlobalTheory.LevX.smul_stdLat_of_mem_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:22:02.691156+00:00
 -- url     : https://prove2.me/theorems/f1c116c1-ff8a-5d1e-b1eb-812759e84f50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c5.Thm_GlobalTheory_Poinc_Setup_isProper_compactificationMap
 -- name    : GlobalTheory.Poinc.Setup.isProper_compactificationMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:34:09.457286+00:00
 -- url     : https://prove2.me/theorems/eec5ba25-1208-535a-9eb6-24e5b1098b66

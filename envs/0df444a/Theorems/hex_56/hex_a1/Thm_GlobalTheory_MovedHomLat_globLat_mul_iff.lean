@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_a1.Thm_GlobalTheory_MovedHomLat_globLat_mul_iff
 -- name    : GlobalTheory.MovedHomLat.globLat_mul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:27:27.871841+00:00
 -- url     : https://prove2.me/theorems/56a1dbd6-46db-547c-8e4c-a943f792809d

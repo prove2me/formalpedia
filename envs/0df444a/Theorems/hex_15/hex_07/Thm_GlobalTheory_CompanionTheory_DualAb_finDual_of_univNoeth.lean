@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_07.Thm_GlobalTheory_CompanionTheory_DualAb_finDual_of_univNoeth
 -- name    : GlobalTheory.CompanionTheory.DualAb.finDual_of_univNoeth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:08:14.37401+00:00
 -- url     : https://prove2.me/theorems/15075048-46f8-5f9e-a23d-6f5abededc21

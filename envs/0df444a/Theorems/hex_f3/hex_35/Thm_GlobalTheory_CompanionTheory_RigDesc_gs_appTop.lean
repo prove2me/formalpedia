@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_35.Thm_GlobalTheory_CompanionTheory_RigDesc_gs_appTop
 -- name    : GlobalTheory.CompanionTheory.RigDesc.gs_appTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:27:46.284523+00:00
 -- url     : https://prove2.me/theorems/f3355f56-fdfa-593d-b881-4821caed77b3

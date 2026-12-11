@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_74.Thm_PositivityTheory_Rg_Rs_satakeAscent_spehExp_rev
 -- name    : PositivityTheory.Rg.Rs.satakeAscent.spehExp_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:12:46.007722+00:00
 -- url     : https://prove2.me/theorems/1274adb3-4cf5-5361-a879-63d8f576e0a7

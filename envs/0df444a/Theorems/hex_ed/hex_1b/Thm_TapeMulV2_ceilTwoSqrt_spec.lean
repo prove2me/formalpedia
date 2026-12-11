@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1b.Thm_TapeMulV2_ceilTwoSqrt_spec
 -- name    : TapeMulV2.ceilTwoSqrt_spec
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:00:13.480344+00:00
 -- url     : https://prove2.me/theorems/ed1b8d73-506c-5473-8e1c-b54f153e34d5

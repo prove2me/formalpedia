@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_37.Thm_GlobalTheory_BigOn_LevVal_chi_val
 -- name    : GlobalTheory.BigOn.LevVal.chi_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:49:14.939358+00:00
 -- url     : https://prove2.me/theorems/8d37b37f-7f77-55b7-abb0-8ec2b423813d

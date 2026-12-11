@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_d2.Thm_GlobalTheory_TopFrameQ_cong_symm
 -- name    : GlobalTheory.TopFrameQ.cong_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:41:22.297966+00:00
 -- url     : https://prove2.me/theorems/f0d28b9f-6bc1-5292-9733-c22963f90a55

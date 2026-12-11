@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_1e.Thm_GlobalTheory_BesMean_ker_val
 -- name    : GlobalTheory.BesMean.ker_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:58:44.695485+00:00
 -- url     : https://prove2.me/theorems/af1e5390-9884-58d5-b34f-b1e2910a2dad

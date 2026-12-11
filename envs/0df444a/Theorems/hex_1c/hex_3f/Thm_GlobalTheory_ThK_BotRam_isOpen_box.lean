@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_3f.Thm_GlobalTheory_ThK_BotRam_isOpen_box
 -- name    : GlobalTheory.ThK.BotRam.isOpen_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:47:13.544831+00:00
 -- url     : https://prove2.me/theorems/1c3fbdc3-7ce9-5568-b5ff-4679f4432c82

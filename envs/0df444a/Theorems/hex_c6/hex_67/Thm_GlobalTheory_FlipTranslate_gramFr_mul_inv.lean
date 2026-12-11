@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_67.Thm_GlobalTheory_FlipTranslate_gramFr_mul_inv
 -- name    : GlobalTheory.FlipTranslate.gramFr_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:08:28.155839+00:00
 -- url     : https://prove2.me/theorems/c6676e57-69f6-54c0-b9b7-90714f976b72

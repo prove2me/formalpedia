@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_34.Thm_GlobalTheory_CplPt_intAtA_mul
 -- name    : GlobalTheory.CplPt.intAtA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:04:35.579523+00:00
 -- url     : https://prove2.me/theorems/5934e1f3-29d8-574b-bed4-80dc10282d79

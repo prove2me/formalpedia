@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_84.Thm_GlobalTheory_QResChar_mem_int_of_mul
 -- name    : GlobalTheory.QResChar.mem_int_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:30:20.829427+00:00
 -- url     : https://prove2.me/theorems/7084016c-79a7-5140-aec0-b8b44bd8fd0e

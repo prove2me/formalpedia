@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_96.Thm_GlobalTheory_CompanionTheory_Ar_Sl_KeyDatum_mem_basicOpen_map
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.mem_basicOpen_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:13:02.378628+00:00
 -- url     : https://prove2.me/theorems/26961067-7182-584d-ae80-a59de0801039

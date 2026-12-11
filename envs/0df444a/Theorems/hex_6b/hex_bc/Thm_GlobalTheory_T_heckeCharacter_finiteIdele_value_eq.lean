@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_bc.Thm_GlobalTheory_T_heckeCharacter_finiteIdele_value_eq
 -- name    : GlobalTheory.T.heckeCharacter_finiteIdele_value_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:08:00.426618+00:00
 -- url     : https://prove2.me/theorems/6bbc576d-3e5d-552a-8643-c713480522f3

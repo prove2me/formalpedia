@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f3.Thm_GlobalTheory_ShareOn_OneFrame_natCast_M_mem
 -- name    : GlobalTheory.ShareOn.OneFrame.natCast_M_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:08:24.701476+00:00
 -- url     : https://prove2.me/theorems/fbf3fab7-3cbf-5d06-97ee-9f6f640f265c

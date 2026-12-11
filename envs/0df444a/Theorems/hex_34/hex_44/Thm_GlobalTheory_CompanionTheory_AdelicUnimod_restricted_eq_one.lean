@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_44.Thm_GlobalTheory_CompanionTheory_AdelicUnimod_restricted_eq_one
 -- name    : GlobalTheory.CompanionTheory.AdelicUnimod.restricted_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:04:35.166289+00:00
 -- url     : https://prove2.me/theorems/344466cc-89ca-51cb-b71f-d84f1429ea18

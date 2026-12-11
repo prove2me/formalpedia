@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_96.Thm_GlobalTheory_CoefDuty_OPinModel_lab_of_rows
 -- name    : GlobalTheory.CoefDuty.OPinModel.lab_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:43:44.103736+00:00
 -- url     : https://prove2.me/theorems/ca961596-d8bb-57ee-8e42-43dc9f17e794

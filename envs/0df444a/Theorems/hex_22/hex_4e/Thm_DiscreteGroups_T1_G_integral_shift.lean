@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_4e.Thm_DiscreteGroups_T1_G_integral_shift
 -- name    : DiscreteGroups.T1.G.integral_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:10:58.797593+00:00
 -- url     : https://prove2.me/theorems/224ebede-43c2-5187-9d72-9207a00687d8

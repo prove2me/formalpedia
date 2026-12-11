@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_11.Thm_GlobalTheory_CompanionTheory_FinDiscOrth_setIntegral_mul_conj_eq_inner
 -- name    : GlobalTheory.CompanionTheory.FinDiscOrth.setIntegral_mul_conj_eq_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:28:56.549957+00:00
 -- url     : https://prove2.me/theorems/831101ce-e359-5d12-b518-5dfa70b76529

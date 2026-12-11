@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_43.Thm_GlobalTheory_QValOuter_aconv_pair
 -- name    : GlobalTheory.QValOuter.aconv_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:13:01.897506+00:00
 -- url     : https://prove2.me/theorems/ae437cd0-bd3d-5944-89fc-63bd6f965a85

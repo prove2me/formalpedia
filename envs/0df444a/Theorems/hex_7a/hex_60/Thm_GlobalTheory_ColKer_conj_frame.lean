@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_60.Thm_GlobalTheory_ColKer_conj_frame
 -- name    : GlobalTheory.ColKer.conj_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:05:49.313832+00:00
 -- url     : https://prove2.me/theorems/7a60668d-08a8-5dad-af69-93476cffcb5e

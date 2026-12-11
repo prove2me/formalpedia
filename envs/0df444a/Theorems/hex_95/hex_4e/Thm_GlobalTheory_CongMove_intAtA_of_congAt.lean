@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_4e.Thm_GlobalTheory_CongMove_intAtA_of_congAt
 -- name    : GlobalTheory.CongMove.intAtA_of_congAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:05:44.384478+00:00
 -- url     : https://prove2.me/theorems/954ef0aa-4f6c-5b4d-b689-8cb3d9071c68

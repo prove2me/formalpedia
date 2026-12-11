@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_95.Thm_Formalism_L2_Ker_Cd_Base_eq_change_right
 -- name    : Formalism.L2.Ker.Cd.Base.eq_change_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:04:49.728596+00:00
 -- url     : https://prove2.me/theorems/5d95747f-158a-56b4-81c1-a6c4188c4cb1

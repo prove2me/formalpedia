@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_86.Thm_Formalism_L2_Col_characterNonvanishing_holds
 -- name    : Formalism.L2.Col.characterNonvanishing_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:50:16.32292+00:00
 -- url     : https://prove2.me/theorems/e68622cc-0222-5b45-aecf-9a3309b9a429

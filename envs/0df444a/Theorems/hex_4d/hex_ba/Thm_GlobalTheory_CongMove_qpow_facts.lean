@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ba.Thm_GlobalTheory_CongMove_qpow_facts
 -- name    : GlobalTheory.CongMove.qpow_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:22:51.276681+00:00
 -- url     : https://prove2.me/theorems/4dba9eda-0d0c-5c90-b6c6-817d3fe9ac65

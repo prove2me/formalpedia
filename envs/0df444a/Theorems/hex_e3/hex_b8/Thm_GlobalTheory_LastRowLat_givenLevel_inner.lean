@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_b8.Thm_GlobalTheory_LastRowLat_givenLevel_inner
 -- name    : GlobalTheory.LastRowLat.givenLevel_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:08:38.056504+00:00
 -- url     : https://prove2.me/theorems/e3b8316b-8a03-5fe6-8415-0ca3e83e8d46

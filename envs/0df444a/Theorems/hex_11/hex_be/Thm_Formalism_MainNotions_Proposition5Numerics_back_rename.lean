@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_be.Thm_Formalism_MainNotions_Proposition5Numerics_back_rename
 -- name    : Formalism.MainNotions.Proposition5Numerics.back_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:41:51.895766+00:00
 -- url     : https://prove2.me/theorems/11be7126-0236-5739-b7f7-b6f1c6186e02

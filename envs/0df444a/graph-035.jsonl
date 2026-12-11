@@ -23036,49 +23036,49 @@
 {"parent": "ParetoEFX296.Approx.unlucky_agents_two_goods", "child": "ParetoEFX296_Approx_Instance", "via": ["solution", "statement"]}
 {"parent": "ParetoEFX296_Approx_Instance", "child": "ParetoEFX296_Approx_Setting", "via": ["statement"]}
 {"parent": "ParetoEFX296_Approx_Supplement_Table1", "child": "ParetoEFX296_Approx_Instance", "via": ["statement"]}
-{"parent": "ParetoIneff.claim_4", "child": "ParetoIneff_IsCanonical", "via": ["statement"]}
-{"parent": "ParetoIneff.claim_4", "child": "ParetoIneff_IsDummyList", "via": ["statement"]}
-{"parent": "ParetoIneff.claim_4", "child": "ParetoIneff_IsWellBehaved", "via": ["statement"]}
-{"parent": "ParetoIneff.claim_4", "child": "ParetoIneff_Mech_HasEquilibria", "via": ["statement"]}
-{"parent": "ParetoIneff.claim_4", "child": "ParetoIneff_Mech_IsComponents", "via": ["statement"]}
-{"parent": "ParetoIneff.claim_4", "child": "ParetoIneff_Mech_PoA", "via": ["statement"]}
-{"parent": "ParetoIneff.claim_4", "child": "ParetoIneff_SingleTaskMech_IsAnonymous", "via": ["statement"]}
-{"parent": "ParetoIneff.claim_5", "child": "ParetoIneff_IsDummyList", "via": ["statement"]}
-{"parent": "ParetoIneff.claim_5", "child": "ParetoIneff_IsWellBehaved", "via": ["statement"]}
-{"parent": "ParetoIneff.claim_5", "child": "ParetoIneff_Mech_HasEquilibria", "via": ["statement"]}
-{"parent": "ParetoIneff.claim_5", "child": "ParetoIneff_Mech_IsComponents", "via": ["statement"]}
-{"parent": "ParetoIneff.claim_5", "child": "ParetoIneff_Mech_PoA", "via": ["statement"]}
-{"parent": "ParetoIneff.claim_5", "child": "ParetoIneff_SingleTaskMech_IsAnonymous", "via": ["statement"]}
+{"parent": "ParetoIneff.claim_4", "child": "ParetoIneff_IsCanonical", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.claim_4", "child": "ParetoIneff_IsDummyList", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.claim_4", "child": "ParetoIneff_IsWellBehaved", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.claim_4", "child": "ParetoIneff_Mech_HasEquilibria", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.claim_4", "child": "ParetoIneff_Mech_IsComponents", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.claim_4", "child": "ParetoIneff_Mech_PoA", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.claim_4", "child": "ParetoIneff_SingleTaskMech_IsAnonymous", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.claim_5", "child": "ParetoIneff_IsDummyList", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.claim_5", "child": "ParetoIneff_IsWellBehaved", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.claim_5", "child": "ParetoIneff_Mech_HasEquilibria", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.claim_5", "child": "ParetoIneff_Mech_IsComponents", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.claim_5", "child": "ParetoIneff_Mech_PoA", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.claim_5", "child": "ParetoIneff_SingleTaskMech_IsAnonymous", "via": ["solution", "statement"]}
 {"parent": "ParetoIneff.footnote_10", "child": "ParetoIneff_Mech_IsComponents", "via": ["solution", "statement"]}
 {"parent": "ParetoIneff.footnote_10", "child": "ParetoIneff_Mech_IsEq", "via": ["solution", "statement"]}
 {"parent": "ParetoIneff.footnote_10", "child": "ParetoIneff_SingleTaskMech_IsEq", "via": ["solution", "statement"]}
 {"parent": "ParetoIneff.lemma_2", "child": "ParetoIneff_Mech_Q", "via": ["solution", "statement"]}
 {"parent": "ParetoIneff.lemma_2", "child": "ParetoIneff_SP", "via": ["solution", "statement"]}
-{"parent": "ParetoIneff.lemma_3", "child": "ParetoIneff_Mech_Q", "via": ["statement"]}
-{"parent": "ParetoIneff.lemma_3", "child": "ParetoIneff_SP", "via": ["statement"]}
-{"parent": "ParetoIneff.no_dummy_allocation", "child": "ParetoIneff_IsCanonical", "via": ["statement"]}
-{"parent": "ParetoIneff.no_dummy_allocation", "child": "ParetoIneff_IsDummyList", "via": ["statement"]}
-{"parent": "ParetoIneff.no_dummy_allocation", "child": "ParetoIneff_Mech_HasEquilibria", "via": ["statement"]}
-{"parent": "ParetoIneff.no_dummy_allocation", "child": "ParetoIneff_Mech_IsComponents", "via": ["statement"]}
-{"parent": "ParetoIneff.no_dummy_allocation", "child": "ParetoIneff_Mech_PoA", "via": ["statement"]}
-{"parent": "ParetoIneff.no_dummy_allocation", "child": "ParetoIneff_SingleTaskMech_IsEq", "via": ["statement"]}
-{"parent": "ParetoIneff.pareto_frontier", "child": "ParetoIneff_Mech_HasEquilibria", "via": ["statement"]}
-{"parent": "ParetoIneff.pareto_frontier", "child": "ParetoIneff_Mech_PoA", "via": ["statement"]}
-{"parent": "ParetoIneff.pareto_frontier", "child": "ParetoIneff_Mech_PoS", "via": ["statement"]}
-{"parent": "ParetoIneff.pareto_frontier", "child": "ParetoIneff_Mech_TaskIndepAnon", "via": ["statement"]}
-{"parent": "ParetoIneff.pareto_frontier", "child": "ParetoIneff_SP", "via": ["statement"]}
-{"parent": "ParetoIneff.sp_in_class", "child": "ParetoIneff_Mech_HasEquilibria", "via": ["statement"]}
-{"parent": "ParetoIneff.sp_in_class", "child": "ParetoIneff_Mech_TaskIndepAnon", "via": ["statement"]}
-{"parent": "ParetoIneff.sp_in_class", "child": "ParetoIneff_SP", "via": ["statement"]}
-{"parent": "ParetoIneff.theorem_6", "child": "ParetoIneff_Mech_HasEquilibria", "via": ["statement"]}
-{"parent": "ParetoIneff.theorem_6", "child": "ParetoIneff_Mech_PoA", "via": ["statement"]}
-{"parent": "ParetoIneff.theorem_6", "child": "ParetoIneff_Mech_PoS", "via": ["statement"]}
-{"parent": "ParetoIneff.theorem_6", "child": "ParetoIneff_Mech_TaskIndepAnon", "via": ["statement"]}
-{"parent": "ParetoIneff.theorem_7", "child": "ParetoIneff_Mech_PoA", "via": ["statement"]}
-{"parent": "ParetoIneff.theorem_7", "child": "ParetoIneff_SP", "via": ["statement"]}
-{"parent": "ParetoIneff.theorem_8", "child": "ParetoIneff_Mech_HasEquilibria", "via": ["statement"]}
-{"parent": "ParetoIneff.theorem_8", "child": "ParetoIneff_Mech_PoS", "via": ["statement"]}
-{"parent": "ParetoIneff.theorem_8", "child": "ParetoIneff_SP", "via": ["statement"]}
+{"parent": "ParetoIneff.lemma_3", "child": "ParetoIneff_Mech_Q", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.lemma_3", "child": "ParetoIneff_SP", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.no_dummy_allocation", "child": "ParetoIneff_IsCanonical", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.no_dummy_allocation", "child": "ParetoIneff_IsDummyList", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.no_dummy_allocation", "child": "ParetoIneff_Mech_HasEquilibria", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.no_dummy_allocation", "child": "ParetoIneff_Mech_IsComponents", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.no_dummy_allocation", "child": "ParetoIneff_Mech_PoA", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.no_dummy_allocation", "child": "ParetoIneff_SingleTaskMech_IsEq", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.pareto_frontier", "child": "ParetoIneff_Mech_HasEquilibria", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.pareto_frontier", "child": "ParetoIneff_Mech_PoA", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.pareto_frontier", "child": "ParetoIneff_Mech_PoS", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.pareto_frontier", "child": "ParetoIneff_Mech_TaskIndepAnon", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.pareto_frontier", "child": "ParetoIneff_SP", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.sp_in_class", "child": "ParetoIneff_Mech_HasEquilibria", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.sp_in_class", "child": "ParetoIneff_Mech_TaskIndepAnon", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.sp_in_class", "child": "ParetoIneff_SP", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.theorem_6", "child": "ParetoIneff_Mech_HasEquilibria", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.theorem_6", "child": "ParetoIneff_Mech_PoA", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.theorem_6", "child": "ParetoIneff_Mech_PoS", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.theorem_6", "child": "ParetoIneff_Mech_TaskIndepAnon", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.theorem_7", "child": "ParetoIneff_Mech_PoA", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.theorem_7", "child": "ParetoIneff_SP", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.theorem_8", "child": "ParetoIneff_Mech_HasEquilibria", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.theorem_8", "child": "ParetoIneff_Mech_PoS", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.theorem_8", "child": "ParetoIneff_SP", "via": ["solution", "statement"]}
 {"parent": "ParetoIneff_IsWellBehaved", "child": "ParetoIneff_IsCanonical", "via": ["statement"]}
 {"parent": "ParetoIneff_IsWellBehaved", "child": "ParetoIneff_SingleTaskMech_IsEq", "via": ["statement"]}
 {"parent": "ParetoIneff_Mech_C", "child": "MatousekLP_Scheduling_Schedule", "via": ["statement"]}
@@ -43935,21 +43935,21 @@
 {"parent": "PooledTestingAdaptivity_Gap_Supplement_Hardness", "child": "CookPvsNP_defs", "via": ["statement"]}
 {"parent": "PooledTestingAdaptivity_Gap_Supplement_Hardness", "child": "PooledTestingAdaptivity_Gap_Supplement_Greedy", "via": ["statement"]}
 {"parent": "PopRAM.Supplement.theorem_4", "child": "PopRAM_SimProtocol", "via": ["statement"]}
-{"parent": "PopRAM.expected_time_B1", "child": "PopRAM_Protocol", "via": ["statement"]}
+{"parent": "PopRAM.expected_time_B1", "child": "PopRAM_Protocol", "via": ["solution", "statement"]}
 {"parent": "PopRAM.fact_2", "child": "PopRAM_PProgram", "via": ["solution", "statement"]}
 {"parent": "PopRAM.fact_3", "child": "PopRAM_Reductions", "via": ["statement"]}
-{"parent": "PopRAM.fact_4_meeting", "child": "PopRAM_Meeting", "via": ["statement"]}
+{"parent": "PopRAM.fact_4_meeting", "child": "PopRAM_Meeting", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_1", "child": "PopRAM_Epidemic", "via": ["statement"]}
 {"parent": "PopRAM.lemma_1", "child": "PopRAM_Protocol", "via": ["statement"]}
-{"parent": "PopRAM.lemma_10_race", "child": "PopRAM_Meeting", "via": ["statement"]}
+{"parent": "PopRAM.lemma_10_race", "child": "PopRAM_Meeting", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_11_counter", "child": "PopRAM_Countdown", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_2", "child": "PopRAM_Protocol", "via": ["statement"]}
 {"parent": "PopRAM.lemma_2", "child": "PopRAM_RegInit", "via": ["statement"]}
 {"parent": "PopRAM.lemma_3", "child": "PopRAM_Protocol", "via": ["statement"]}
 {"parent": "PopRAM.lemma_3", "child": "PopRAM_WeightCreation", "via": ["statement"]}
 {"parent": "PopRAM.lemma_6_invariant", "child": "PopRAM_Greedy", "via": ["solution", "statement"]}
-{"parent": "PopRAM.lemma_7", "child": "PopRAM_OutProtocol", "via": ["statement"]}
-{"parent": "PopRAM.lemma_7", "child": "PopRAM_Protocol", "via": ["statement"]}
+{"parent": "PopRAM.lemma_7", "child": "PopRAM_OutProtocol", "via": ["solution", "statement"]}
+{"parent": "PopRAM.lemma_7", "child": "PopRAM_Protocol", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_9", "child": "PopRAM_Duels", "via": ["statement"]}
 {"parent": "PopRAM.lemma_9", "child": "PopRAM_Protocol", "via": ["statement"]}
 {"parent": "PopRAM.theorem_1", "child": "PopRAM_SimProtocol", "via": ["statement"]}

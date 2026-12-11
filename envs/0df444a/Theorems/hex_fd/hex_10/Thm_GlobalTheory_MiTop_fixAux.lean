@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_10.Thm_GlobalTheory_MiTop_fixAux
 -- name    : GlobalTheory.MiTop.fixAux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:11:56.596906+00:00
 -- url     : https://prove2.me/theorems/fd1092c2-4fa7-528a-b23c-f0aecbfda765

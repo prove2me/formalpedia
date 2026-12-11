@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_2e.Thm_DiscreteGroups_T1_G_isDiscrete_of_norm
 -- name    : DiscreteGroups.T1.G.isDiscrete_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:57:06.255466+00:00
 -- url     : https://prove2.me/theorems/072e2c7a-dd40-5842-b7bb-e42c6933bbda

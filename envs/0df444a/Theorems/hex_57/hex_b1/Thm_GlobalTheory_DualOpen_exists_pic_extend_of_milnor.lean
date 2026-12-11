@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b1.Thm_GlobalTheory_DualOpen_exists_pic_extend_of_milnor
 -- name    : GlobalTheory.DualOpen.exists_pic_extend_of_milnor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:06:58.301945+00:00
 -- url     : https://prove2.me/theorems/57b1b5e9-46db-5cb7-a631-d35914e02b7e

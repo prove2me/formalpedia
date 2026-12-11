@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_a0.Thm_Formalism_MainNotions_Proposition5Numerics_asm_support
 -- name    : Formalism.MainNotions.Proposition5Numerics.asm_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:50:05.158891+00:00
 -- url     : https://prove2.me/theorems/40a0ded7-99b9-5e70-b86a-f64bf57006fa

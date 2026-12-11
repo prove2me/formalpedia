@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_aa.Thm_GlobalTheory_CompanionTheory_RSPlane_avg_shell
 -- name    : GlobalTheory.CompanionTheory.RSPlane.avg_shell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:58:09.403943+00:00
 -- url     : https://prove2.me/theorems/bbaa7444-5bed-5ce6-be20-212aad685fce

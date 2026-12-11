@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_7c.Thm_GlobalTheory_AvgColJet_fockIn_frC
 -- name    : GlobalTheory.AvgColJet.fockIn_frC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:09:13.204277+00:00
 -- url     : https://prove2.me/theorems/f47c01d5-2062-5c03-b206-ec33f11bb613

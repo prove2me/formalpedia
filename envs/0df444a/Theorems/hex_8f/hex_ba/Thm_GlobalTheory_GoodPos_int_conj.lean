@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ba.Thm_GlobalTheory_GoodPos_int_conj
 -- name    : GlobalTheory.GoodPos.int_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:04:39.815481+00:00
 -- url     : https://prove2.me/theorems/8fba50a8-e3ca-5411-be4b-c125b6b509c6

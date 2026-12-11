@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_17.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_isLat_powLat
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.isLat_powLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:46:10.698724+00:00
 -- url     : https://prove2.me/theorems/e717837e-badb-5394-8934-859817f87492

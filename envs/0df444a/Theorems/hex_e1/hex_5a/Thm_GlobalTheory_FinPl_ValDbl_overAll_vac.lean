@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5a.Thm_GlobalTheory_FinPl_ValDbl_overAll_vac
 -- name    : GlobalTheory.FinPl.ValDbl.overAll_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:17:33.237485+00:00
 -- url     : https://prove2.me/theorems/e15a20e5-5314-5c6f-bde7-1f51a8368782

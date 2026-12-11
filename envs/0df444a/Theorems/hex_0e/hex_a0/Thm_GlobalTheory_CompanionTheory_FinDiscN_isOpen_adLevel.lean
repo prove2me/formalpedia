@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a0.Thm_GlobalTheory_CompanionTheory_FinDiscN_isOpen_adLevel
 -- name    : GlobalTheory.CompanionTheory.FinDiscN.isOpen_adLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:21:42.165823+00:00
 -- url     : https://prove2.me/theorems/0ea01300-d31c-5795-9a95-905eaaf515d2

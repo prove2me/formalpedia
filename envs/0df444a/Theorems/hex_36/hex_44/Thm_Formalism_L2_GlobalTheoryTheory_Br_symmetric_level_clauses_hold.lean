@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_44.Thm_Formalism_L2_GlobalTheoryTheory_Br_symmetric_level_clauses_hold
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.symmetric_level_clauses_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:55:51.786716+00:00
 -- url     : https://prove2.me/theorems/36442d51-8c0a-5463-9aa1-3597912dc81e

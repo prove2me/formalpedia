@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_1b.Thm_GlobalTheory_unitary_conj_orthonormal
 -- name    : GlobalTheory.unitary_conj_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:45:59.085741+00:00
 -- url     : https://prove2.me/theorems/da1bef92-037e-5986-bec0-4d55cb0a3d33

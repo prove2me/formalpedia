@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ca.Thm_GlobalTheory_CharRankZ_finrank_int_le_mul
 -- name    : GlobalTheory.CharRankZ.finrank_int_le_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:08:23.931663+00:00
 -- url     : https://prove2.me/theorems/30caa12f-4e2f-54af-be75-c63bb49d5493

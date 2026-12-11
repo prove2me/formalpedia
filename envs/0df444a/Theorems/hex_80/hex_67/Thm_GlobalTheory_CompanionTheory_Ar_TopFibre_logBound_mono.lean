@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_67.Thm_GlobalTheory_CompanionTheory_Ar_TopFibre_logBound_mono
 -- name    : GlobalTheory.CompanionTheory.Ar.TopFibre.logBound_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:07:49.92912+00:00
 -- url     : https://prove2.me/theorems/80676efc-15b3-5b9e-9a63-d8b387af6268

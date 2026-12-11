@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c5.Thm_GlobalTheory_Fc_Ind_pt_realised_and_pb_eq
 -- name    : GlobalTheory.Fc.Ind.pt_realised_and_pb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:26:38.843103+00:00
 -- url     : https://prove2.me/theorems/ebc515f6-9b69-577b-adc2-bf7ee28bb554

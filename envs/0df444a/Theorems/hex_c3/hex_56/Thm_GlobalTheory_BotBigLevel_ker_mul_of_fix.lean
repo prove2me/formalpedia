@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_56.Thm_GlobalTheory_BotBigLevel_ker_mul_of_fix
 -- name    : GlobalTheory.BotBigLevel.ker_mul_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:15:08.989488+00:00
 -- url     : https://prove2.me/theorems/c3563016-e551-51fa-b3f6-ddf6b493d1f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_49.Thm_GlobalTheory_AscFin_CoreSum_besselCoreVertexLattice_eq_orthDecSumLattice
 -- name    : GlobalTheory.AscFin.CoreSum.besselCoreVertexLattice_eq_orthDecSumLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:45:50.501482+00:00
 -- url     : https://prove2.me/theorems/f5491b4b-07ac-5541-8806-b831c2c62f7c

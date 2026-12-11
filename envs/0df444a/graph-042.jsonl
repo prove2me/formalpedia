@@ -23892,7 +23892,7 @@
 {"parent": "QuadMatIneq.Reduced.lemma_A_1", "child": "QuadMatIneq_Reduced_QMI", "via": ["solution", "statement"]}
 {"parent": "QuadMatIneq.Reduced.lemma_A_2", "child": "QuadMatIneq_Reduced_QMI", "via": ["solution", "statement"]}
 {"parent": "QuadMatIneq.Reduced.theorem_3_3", "child": "QuadMatIneq_Reduced_QMI", "via": ["statement"]}
-{"parent": "QuadMatIneq.Reduced.theorem_3_4", "child": "QuadMatIneq_Reduced_QMI", "via": ["statement"]}
+{"parent": "QuadMatIneq.Reduced.theorem_3_4", "child": "QuadMatIneq_Reduced_QMI", "via": ["solution", "statement"]}
 {"parent": "QuadMatIneq.Reduced.theorem_3_5", "child": "QuadMatIneq_Reduced_QMI", "via": ["solution", "statement"]}
 {"parent": "QuadMatIneq.Reduced.theorem_5_1", "child": "QuadMatIneq_Reduced_Data", "via": ["solution", "statement"]}
 {"parent": "QuadMatIneq.Reduced.theorem_5_1", "child": "QuadMatIneq_Reduced_QMI", "via": ["solution", "statement"]}

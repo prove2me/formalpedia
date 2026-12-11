@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ac.Thm_GlobalTheory_CovTop_WtShape_mul_widths_le
 -- name    : GlobalTheory.CovTop.WtShape.mul_widths_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:21:29.377072+00:00
 -- url     : https://prove2.me/theorems/52ac8a6e-a382-57c0-9007-b003843975dc

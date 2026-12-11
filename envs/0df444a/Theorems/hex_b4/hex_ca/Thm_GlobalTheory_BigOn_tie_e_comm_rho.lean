@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ca.Thm_GlobalTheory_BigOn_tie_e_comm_rho
 -- name    : GlobalTheory.BigOn.tie_e_comm_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:25:38.293147+00:00
 -- url     : https://prove2.me/theorems/b4ca67f0-ed51-5744-8756-5c2f44f9d10c

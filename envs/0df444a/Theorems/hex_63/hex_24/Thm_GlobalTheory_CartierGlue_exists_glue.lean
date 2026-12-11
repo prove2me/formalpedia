@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_24.Thm_GlobalTheory_CartierGlue_exists_glue
 -- name    : GlobalTheory.CartierGlue.exists_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:24:51.889177+00:00
 -- url     : https://prove2.me/theorems/6324bb0b-d0e8-525d-a63b-89fa4037c36b

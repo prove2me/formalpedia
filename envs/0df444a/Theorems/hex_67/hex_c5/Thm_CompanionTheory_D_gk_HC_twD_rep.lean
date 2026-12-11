@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c5.Thm_CompanionTheory_D_gk_HC_twD_rep
 -- name    : CompanionTheory.D.gk.HC.twD_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:06:50.579891+00:00
 -- url     : https://prove2.me/theorems/67c50a7b-d4bd-540a-910b-d4f81eb54fd0

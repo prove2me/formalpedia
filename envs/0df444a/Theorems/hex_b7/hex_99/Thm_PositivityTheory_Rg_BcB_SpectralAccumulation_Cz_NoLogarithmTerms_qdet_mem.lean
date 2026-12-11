@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_99.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_NoLogarithmTerms_qdet_mem
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.NoLogarithmTerms.qdet_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:46:33.143558+00:00
 -- url     : https://prove2.me/theorems/b799d3b3-b159-5ed8-bf18-1b71c0081b01

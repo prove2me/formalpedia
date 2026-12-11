@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_4f.Thm_GlobalTheory_UPel_HT_ES_p_mem_uIdeal
 -- name    : GlobalTheory.UPel.HT.ES.p_mem_uIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:06:53.337479+00:00
 -- url     : https://prove2.me/theorems/dd4fa860-f497-52ab-a669-62a1976e146d

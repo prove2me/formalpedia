@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_1c.Thm_GlobalTheory_BotSpanSnd_coeff_substF_mem
 -- name    : GlobalTheory.BotSpanSnd.coeff_substF_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:03:08.524524+00:00
 -- url     : https://prove2.me/theorems/2a1c2a33-1179-5e9e-a064-599e5e6b13eb

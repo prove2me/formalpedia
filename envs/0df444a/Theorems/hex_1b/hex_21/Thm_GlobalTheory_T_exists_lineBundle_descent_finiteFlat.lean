@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_21.Thm_GlobalTheory_T_exists_lineBundle_descent_finiteFlat
 -- name    : GlobalTheory.T.exists_lineBundle_descent_finiteFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:18:30.767866+00:00
 -- url     : https://prove2.me/theorems/1b21b264-da2b-5cbf-a6af-9bfa5267b287

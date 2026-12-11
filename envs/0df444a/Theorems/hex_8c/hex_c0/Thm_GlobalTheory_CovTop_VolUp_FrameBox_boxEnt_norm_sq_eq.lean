@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c0.Thm_GlobalTheory_CovTop_VolUp_FrameBox_boxEnt_norm_sq_eq
 -- name    : GlobalTheory.CovTop.VolUp.FrameBox.boxEnt_norm_sq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:22:40.706531+00:00
 -- url     : https://prove2.me/theorems/8cc0d0ab-e3cc-5a50-b6b8-a8897f3c5ab4

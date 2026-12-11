@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_eb.Thm_GlobalTheory_BCT_finite_ratFinU_inf_conj_globLev
 -- name    : GlobalTheory.BCT.finite_ratFinU_inf_conj_globLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:19:36.894662+00:00
 -- url     : https://prove2.me/theorems/2aeb2e17-82a4-5888-a3fa-1ad8ddb71e2d

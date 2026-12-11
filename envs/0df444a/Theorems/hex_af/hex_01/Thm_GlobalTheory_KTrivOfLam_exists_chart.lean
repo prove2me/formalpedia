@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_01.Thm_GlobalTheory_KTrivOfLam_exists_chart
 -- name    : GlobalTheory.KTrivOfLam.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:31:20.778629+00:00
 -- url     : https://prove2.me/theorems/af01e0ac-e7e4-53c9-b96f-616e8ecd89d3

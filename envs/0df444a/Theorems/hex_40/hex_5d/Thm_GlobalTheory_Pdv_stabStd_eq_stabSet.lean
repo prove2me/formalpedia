@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_5d.Thm_GlobalTheory_Pdv_stabStd_eq_stabSet
 -- name    : GlobalTheory.Pdv.stabStd_eq_stabSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:33:23.082723+00:00
 -- url     : https://prove2.me/theorems/405d0028-5701-5364-acd6-5e32021e7df7

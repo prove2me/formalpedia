@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b4.Thm_GlobalTheory_Published_ToroidalChartsForFan_exists_model
 -- name    : GlobalTheory.Published.ToroidalChartsForFan.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:10:08.167699+00:00
 -- url     : https://prove2.me/theorems/88b47c0d-6983-5471-b049-0d85661cbc63

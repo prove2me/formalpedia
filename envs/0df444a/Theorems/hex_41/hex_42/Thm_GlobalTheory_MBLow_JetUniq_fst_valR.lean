@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_42.Thm_GlobalTheory_MBLow_JetUniq_fst_valR
 -- name    : GlobalTheory.MBLow.JetUniq.fst_valR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:14:37.8876+00:00
 -- url     : https://prove2.me/theorems/41422253-736d-53b0-bcff-b525e5275b73

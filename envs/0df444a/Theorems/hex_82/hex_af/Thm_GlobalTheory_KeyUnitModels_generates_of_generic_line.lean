@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_af.Thm_GlobalTheory_KeyUnitModels_generates_of_generic_line
 -- name    : GlobalTheory.KeyUnitModels.generates_of_generic_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:12:11.915808+00:00
 -- url     : https://prove2.me/theorems/82af297e-7ff7-55f5-813d-f856c20e3629

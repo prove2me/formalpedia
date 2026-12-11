@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_47.Thm_Formalism_MainNotions_PairMembershipBlocks_trMulNo
 -- name    : Formalism.MainNotions.PairMembershipBlocks.trMulNo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:34:19.001923+00:00
 -- url     : https://prove2.me/theorems/1c47d47d-48a1-58be-8b20-b64e9f039395

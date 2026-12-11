@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ec.Thm_GlobalTheory_FrameAut_VecProj_form_inv
 -- name    : GlobalTheory.FrameAut.VecProj.form_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:07:59.516622+00:00
 -- url     : https://prove2.me/theorems/94ecd3a0-7628-5487-ac19-10b7340b01ed

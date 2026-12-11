@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a3.Thm_GlobalTheory_BigOn_Exp_ratHyp0_at_point
 -- name    : GlobalTheory.BigOn.Exp.ratHyp0_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:09:27.814435+00:00
 -- url     : https://prove2.me/theorems/72a36cb5-c269-5877-a7ff-55d1c58d3763

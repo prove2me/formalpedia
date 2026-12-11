@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9e.Thm_GlobalTheory_CechKS_eps_eq
 -- name    : GlobalTheory.CechKS.eps_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:02:11.259244+00:00
 -- url     : https://prove2.me/theorems/529ed43b-d27b-5c27-bdf4-453d8d23ae29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_47.Thm_Formalism_L2_Ker_Cd_Base_vec_parts
 -- name    : Formalism.L2.Ker.Cd.Base.vec_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:04:20.288983+00:00
 -- url     : https://prove2.me/theorems/4d47f215-7c1d-5419-9817-5758f930e886

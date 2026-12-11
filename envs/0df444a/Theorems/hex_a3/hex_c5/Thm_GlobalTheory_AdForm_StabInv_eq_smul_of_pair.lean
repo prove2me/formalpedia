@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c5.Thm_GlobalTheory_AdForm_StabInv_eq_smul_of_pair
 -- name    : GlobalTheory.AdForm.StabInv.eq_smul_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:12:53.517062+00:00
 -- url     : https://prove2.me/theorems/a3c5b497-4e2d-5401-ac62-59be47b7cea5

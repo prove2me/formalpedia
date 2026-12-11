@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_41.Thm_GlobalTheory_ClassPtReps_hasMat_iff
 -- name    : GlobalTheory.ClassPtReps.hasMat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:02:55.29873+00:00
 -- url     : https://prove2.me/theorems/e341d70c-ccec-5eb8-b14d-ea2050d6aea1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e6.Thm_GlobalTheory_QTw_StepChar_res_eq
 -- name    : GlobalTheory.QTw.StepChar.res_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:30:14.021314+00:00
 -- url     : https://prove2.me/theorems/b3e6fd99-e903-59f1-9b74-e7ae36a4485f

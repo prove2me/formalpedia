@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_82.Thm_Formalism_MainNotions_Proposition5Numerics_membership_of_four_parts
 -- name    : Formalism.MainNotions.Proposition5Numerics.membership_of_four_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:35:23.804486+00:00
 -- url     : https://prove2.me/theorems/5982d452-011a-5674-b7ed-01b250cbe260

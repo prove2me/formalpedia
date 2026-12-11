@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_78.Thm_GlobalTheory_AdelicSvN_inv_sum
 -- name    : GlobalTheory.AdelicSvN.inv_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:08:22.6495+00:00
 -- url     : https://prove2.me/theorems/c1783ee1-27e3-53e1-936f-f00fd6478c09

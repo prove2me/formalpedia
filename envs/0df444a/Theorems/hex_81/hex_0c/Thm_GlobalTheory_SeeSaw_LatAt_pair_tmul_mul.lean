@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_0c.Thm_GlobalTheory_SeeSaw_LatAt_pair_tmul_mul
 -- name    : GlobalTheory.SeeSaw.LatAt.pair_tmul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:11:45.91604+00:00
 -- url     : https://prove2.me/theorems/810c105c-b24f-5c33-98b4-6f758c723ffb

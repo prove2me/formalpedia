@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_54.Thm_GlobalTheory_DepthRowLem_latRow_mulVec
 -- name    : GlobalTheory.DepthRowLem.latRow_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:35:48.816551+00:00
 -- url     : https://prove2.me/theorems/ae54bf61-b4bb-5cb9-8c0b-97b1b75cad5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_3d.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibCompact_col_uM_levi_mul
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibCompact.col_uM_levi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:15:07.920642+00:00
 -- url     : https://prove2.me/theorems/053d000e-1942-579e-b1d1-0873213b54e8

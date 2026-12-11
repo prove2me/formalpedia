@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_c8.Thm_GlobalTheory_CompanionTheory_FinDiscN_isCompact_locLevel
 -- name    : GlobalTheory.CompanionTheory.FinDiscN.isCompact_locLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:21:54.893299+00:00
 -- url     : https://prove2.me/theorems/6dc859d5-cec5-52ad-aee9-eabef1bbb1b9

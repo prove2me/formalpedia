@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_cd.Thm_P2M_GlobalTheory_EqvInterior_hom_ext__c276b38b9630
 -- name    : P2M_GlobalTheory_EqvInterior_hom_ext__c276b38b9630
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:08:24.357674+00:00
 -- url     : https://prove2.me/theorems/43cde8a1-160e-535c-ada6-d4b5e21aaa2f

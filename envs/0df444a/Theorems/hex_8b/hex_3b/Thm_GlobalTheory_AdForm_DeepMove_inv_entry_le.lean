@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3b.Thm_GlobalTheory_AdForm_DeepMove_inv_entry_le
 -- name    : GlobalTheory.AdForm.DeepMove.inv_entry_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:11:10.378481+00:00
 -- url     : https://prove2.me/theorems/8b3ba2b1-41b4-54ec-ac11-6ffcabbe59cf

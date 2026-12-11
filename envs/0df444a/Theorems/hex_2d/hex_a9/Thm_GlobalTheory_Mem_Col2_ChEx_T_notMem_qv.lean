@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_a9.Thm_GlobalTheory_Mem_Col2_ChEx_T_notMem_qv
 -- name    : GlobalTheory.Mem.Col2.ChEx.T_notMem_qv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:09:15.583084+00:00
 -- url     : https://prove2.me/theorems/2da916a7-c86d-5fdf-9d12-126bd29fd47f

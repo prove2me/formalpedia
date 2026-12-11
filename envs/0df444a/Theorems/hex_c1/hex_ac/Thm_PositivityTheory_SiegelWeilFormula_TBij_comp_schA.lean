@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ac.Thm_PositivityTheory_SiegelWeilFormula_TBij_comp_schA
 -- name    : PositivityTheory.SiegelWeilFormula.TBij.comp_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:43:24.503715+00:00
 -- url     : https://prove2.me/theorems/c1ac4974-bab0-5ca5-883d-e9239369b94e

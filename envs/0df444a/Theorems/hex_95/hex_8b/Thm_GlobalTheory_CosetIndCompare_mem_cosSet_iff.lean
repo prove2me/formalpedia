@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_8b.Thm_GlobalTheory_CosetIndCompare_mem_cosSet_iff
 -- name    : GlobalTheory.CosetIndCompare.mem_cosSet_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:40:59.678455+00:00
 -- url     : https://prove2.me/theorems/958bede9-c384-5e2e-b894-eb340a875889

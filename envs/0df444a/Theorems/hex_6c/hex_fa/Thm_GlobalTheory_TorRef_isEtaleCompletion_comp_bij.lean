@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_fa.Thm_GlobalTheory_TorRef_isEtaleCompletion_comp_bij
 -- name    : GlobalTheory.TorRef.isEtaleCompletion_comp_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:23:43.48487+00:00
 -- url     : https://prove2.me/theorems/6cfa7974-166d-5e76-8a9c-d38b781afd1a

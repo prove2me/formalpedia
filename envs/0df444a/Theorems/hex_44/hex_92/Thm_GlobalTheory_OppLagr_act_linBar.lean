@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_92.Thm_GlobalTheory_OppLagr_act_linBar
 -- name    : GlobalTheory.OppLagr.act_linBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:12:18.698682+00:00
 -- url     : https://prove2.me/theorems/4492db58-e30c-560a-bb47-9d3745e9e031

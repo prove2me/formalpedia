@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d7.Thm_GlobalTheory_CechKS_PrismDlog_dl_inl
 -- name    : GlobalTheory.CechKS.PrismDlog.dl_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:07:17.90369+00:00
 -- url     : https://prove2.me/theorems/7ad7c2d7-8b0a-5209-b078-9d382b6d5113

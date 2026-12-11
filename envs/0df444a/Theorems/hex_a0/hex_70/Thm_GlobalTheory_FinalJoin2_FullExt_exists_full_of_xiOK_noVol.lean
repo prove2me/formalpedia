@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_70.Thm_GlobalTheory_FinalJoin2_FullExt_exists_full_of_xiOK_noVol
 -- name    : GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiOK_noVol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:12:24.297519+00:00
 -- url     : https://prove2.me/theorems/a07097d7-b894-5afd-982d-9f96307bd376

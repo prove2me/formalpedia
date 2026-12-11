@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b9.Thm_GlobalTheory_CountId_c_mem
 -- name    : GlobalTheory.CountId.c_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:20:25.486779+00:00
 -- url     : https://prove2.me/theorems/81b93026-abd8-5a36-a6a8-43c967514e63

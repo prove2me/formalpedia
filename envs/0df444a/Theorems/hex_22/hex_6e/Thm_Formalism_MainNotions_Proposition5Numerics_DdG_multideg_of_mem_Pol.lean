@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_6e.Thm_Formalism_MainNotions_Proposition5Numerics_DdG_multideg_of_mem_Pol
 -- name    : Formalism.MainNotions.Proposition5Numerics.DdG.multideg_of_mem_Pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:45:08.124674+00:00
 -- url     : https://prove2.me/theorems/226e8728-cb7a-501e-a071-9f94d1aa8506

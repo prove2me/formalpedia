@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_52.Thm_GlobalTheory_T_finiteDatum_level_pos_badPrimes_no_conjugate_pair
 -- name    : GlobalTheory.T.finiteDatum_level_pos_badPrimes_no_conjugate_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:46:01.060088+00:00
 -- url     : https://prove2.me/theorems/47522929-261f-5633-a697-fa5d5dddf933

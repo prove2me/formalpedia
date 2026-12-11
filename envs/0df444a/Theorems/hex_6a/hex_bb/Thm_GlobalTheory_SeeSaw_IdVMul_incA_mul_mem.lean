@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_bb.Thm_GlobalTheory_SeeSaw_IdVMul_incA_mul_mem
 -- name    : GlobalTheory.SeeSaw.IdVMul.incA_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:36:36.147642+00:00
 -- url     : https://prove2.me/theorems/6abbc99f-08f7-53e6-b0dd-a812291f1022

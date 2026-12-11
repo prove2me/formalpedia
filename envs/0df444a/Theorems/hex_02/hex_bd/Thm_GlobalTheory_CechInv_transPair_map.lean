@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_bd.Thm_GlobalTheory_CechInv_transPair_map
 -- name    : GlobalTheory.CechInv.transPair_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:09:00.064249+00:00
 -- url     : https://prove2.me/theorems/02bdeba2-31c9-5796-9a23-21d8c4b1b5a2

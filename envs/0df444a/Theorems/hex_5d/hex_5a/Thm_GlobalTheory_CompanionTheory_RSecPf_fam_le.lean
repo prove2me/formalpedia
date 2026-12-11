@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5a.Thm_GlobalTheory_CompanionTheory_RSecPf_fam_le
 -- name    : GlobalTheory.CompanionTheory.RSecPf.fam_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:26:09.680143+00:00
 -- url     : https://prove2.me/theorems/5d5a6f86-960a-5eca-acdf-b100c1ce2272

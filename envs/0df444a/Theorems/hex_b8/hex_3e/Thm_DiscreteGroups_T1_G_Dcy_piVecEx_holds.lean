@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_3e.Thm_DiscreteGroups_T1_G_Dcy_piVecEx_holds
 -- name    : DiscreteGroups.T1.G.Dcy.piVecEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:12:00.22148+00:00
 -- url     : https://prove2.me/theorems/b83e715b-c0eb-5cb4-a035-c8510ef12687

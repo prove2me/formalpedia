@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_51.Thm_GlobalTheory_PhiOneVal_mem_prime_iff_pr_inv_notMem
 -- name    : GlobalTheory.PhiOneVal.mem_prime_iff_pr_inv_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:35:17.466324+00:00
 -- url     : https://prove2.me/theorems/c451b87f-3b8e-5e40-be2f-6765e67e6d2c

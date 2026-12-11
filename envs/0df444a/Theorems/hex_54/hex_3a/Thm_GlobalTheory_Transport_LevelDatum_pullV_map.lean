@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_3a.Thm_GlobalTheory_Transport_LevelDatum_pullV_map
 -- name    : GlobalTheory.Transport.LevelDatum.pullV_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:46:29.67108+00:00
 -- url     : https://prove2.me/theorems/543a39a2-cc19-5621-b8a4-32bfb4b54cd7

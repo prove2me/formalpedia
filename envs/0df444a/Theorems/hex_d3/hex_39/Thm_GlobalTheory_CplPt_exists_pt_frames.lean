@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_39.Thm_GlobalTheory_CplPt_exists_pt_frames
 -- name    : GlobalTheory.CplPt.exists_pt_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:06:15.671031+00:00
 -- url     : https://prove2.me/theorems/d3399db7-22e1-53ce-ba34-ca18f68f1599

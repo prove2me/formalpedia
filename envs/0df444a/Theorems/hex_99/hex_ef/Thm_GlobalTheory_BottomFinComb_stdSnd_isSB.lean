@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ef.Thm_GlobalTheory_BottomFinComb_stdSnd_isSB
 -- name    : GlobalTheory.BottomFinComb.stdSnd_isSB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:19:20.620803+00:00
 -- url     : https://prove2.me/theorems/99ef8b97-632e-5e45-a656-68bc8c557dbf

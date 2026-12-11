@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_0b.Thm_GlobalTheory_Mem_Col2_AdT_CosShape_core
 -- name    : GlobalTheory.Mem.Col2.AdT.CosShape.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:08:05.971486+00:00
 -- url     : https://prove2.me/theorems/020ba8f8-f7aa-5824-9488-d989bbfeeea7

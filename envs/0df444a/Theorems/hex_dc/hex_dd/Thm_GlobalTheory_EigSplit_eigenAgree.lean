@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_dd.Thm_GlobalTheory_EigSplit_eigenAgree
 -- name    : GlobalTheory.EigSplit.eigenAgree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:21:11.186237+00:00
 -- url     : https://prove2.me/theorems/dcdd4ae7-31bb-5d12-97aa-2599965f4c74

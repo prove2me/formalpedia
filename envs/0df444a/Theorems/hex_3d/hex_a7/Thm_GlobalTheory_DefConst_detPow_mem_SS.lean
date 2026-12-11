@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a7.Thm_GlobalTheory_DefConst_detPow_mem_SS
 -- name    : GlobalTheory.DefConst.detPow_mem_SS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:24:35.758843+00:00
 -- url     : https://prove2.me/theorems/3da74912-56e4-5b60-ab57-f6ad9c721e32

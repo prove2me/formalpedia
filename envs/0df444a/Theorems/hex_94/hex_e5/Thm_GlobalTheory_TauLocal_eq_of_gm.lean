@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e5.Thm_GlobalTheory_TauLocal_eq_of_gm
 -- name    : GlobalTheory.TauLocal.eq_of_gm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:13:41.471292+00:00
 -- url     : https://prove2.me/theorems/94e5d5d0-7a63-5d31-9d11-d60bce92ef7b

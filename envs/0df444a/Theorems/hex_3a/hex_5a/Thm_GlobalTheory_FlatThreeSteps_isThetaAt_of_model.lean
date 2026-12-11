@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_5a.Thm_GlobalTheory_FlatThreeSteps_isThetaAt_of_model
 -- name    : GlobalTheory.FlatThreeSteps.isThetaAt_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:29:33.741856+00:00
 -- url     : https://prove2.me/theorems/3a5aa1b0-a2b0-58b1-be26-5580be67b6cd

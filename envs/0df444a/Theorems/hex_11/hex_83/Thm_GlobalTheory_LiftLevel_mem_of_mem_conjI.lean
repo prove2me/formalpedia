@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_83.Thm_GlobalTheory_LiftLevel_mem_of_mem_conjI
 -- name    : GlobalTheory.LiftLevel.mem_of_mem_conjI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:13:23.954786+00:00
 -- url     : https://prove2.me/theorems/1183391c-6f49-5c55-8d93-fe20ec88451c

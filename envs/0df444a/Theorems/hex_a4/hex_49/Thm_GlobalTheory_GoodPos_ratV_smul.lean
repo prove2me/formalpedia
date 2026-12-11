@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_49.Thm_GlobalTheory_GoodPos_ratV_smul
 -- name    : GlobalTheory.GoodPos.ratV_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:06:19.539608+00:00
 -- url     : https://prove2.me/theorems/a449a0ac-284a-5957-8e3f-606a65218f8f

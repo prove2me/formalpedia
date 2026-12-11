@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_32.Thm_Formalism_L2_GlobalTheoryTheory_Br_norm_bound_holds
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.norm_bound_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:46:09.927992+00:00
 -- url     : https://prove2.me/theorems/6732afca-003d-561b-a36e-f9a8d0ff8775

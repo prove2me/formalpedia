@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_aa.Thm_GlobalTheory_CompanionTheory_RSecPf_differentiable_fam
 -- name    : GlobalTheory.CompanionTheory.RSecPf.differentiable_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:20:26.113612+00:00
 -- url     : https://prove2.me/theorems/25aaff0d-7f01-5d8c-9ce9-f0ee82524772

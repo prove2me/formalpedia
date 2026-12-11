@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a5.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Sq_splitTri_of
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Sq.splitTri_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:48:28.215828+00:00
 -- url     : https://prove2.me/theorems/13a515a7-52da-510c-bcdd-6f39a0ed8228

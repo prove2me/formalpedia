@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_28.Thm_GlobalTheory_ArcIntegral_exists_away_lift
 -- name    : GlobalTheory.ArcIntegral.exists_away_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:08:14.950958+00:00
 -- url     : https://prove2.me/theorems/d72898ee-030f-56bb-826b-becdd7f069c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_28.Thm_GlobalTheory_Core_Rk_SumSplit_orthAt_sumLatO
 -- name    : GlobalTheory.Core.Rk.SumSplit.orthAt_sumLatO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:11:18.555828+00:00
 -- url     : https://prove2.me/theorems/a7282d2a-59a5-5e0c-9c24-d875ff86ab6c

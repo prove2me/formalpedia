@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_7a.Thm_TapeMulV2_theta_sqrt_log_beats_nlogn
 -- name    : TapeMulV2.theta_sqrt_log_beats_nlogn
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:00:37.574729+00:00
 -- url     : https://prove2.me/theorems/da7a5202-57b9-59fb-81d8-4a4316b78e23

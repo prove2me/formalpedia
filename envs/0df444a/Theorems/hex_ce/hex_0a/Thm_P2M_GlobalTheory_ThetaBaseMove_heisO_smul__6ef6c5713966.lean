@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_0a.Thm_P2M_GlobalTheory_ThetaBaseMove_heisO_smul__6ef6c5713966
 -- name    : P2M_GlobalTheory_ThetaBaseMove_heisO_smul__6ef6c5713966
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:57:06.560467+00:00
 -- url     : https://prove2.me/theorems/ce0acd42-34a8-5238-8b48-88ba059cc8da

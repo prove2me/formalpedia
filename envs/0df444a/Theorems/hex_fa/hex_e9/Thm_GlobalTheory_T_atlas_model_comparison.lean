@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e9.Thm_GlobalTheory_T_atlas_model_comparison
 -- name    : GlobalTheory.T.atlas_model_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:41:05.105882+00:00
 -- url     : https://prove2.me/theorems/fae93014-9058-5497-b357-dd51bca42d82

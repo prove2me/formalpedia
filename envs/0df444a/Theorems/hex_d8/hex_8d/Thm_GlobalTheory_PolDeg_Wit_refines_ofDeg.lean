@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8d.Thm_GlobalTheory_PolDeg_Wit_refines_ofDeg
 -- name    : GlobalTheory.PolDeg.Wit.refines_ofDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:14:22.686553+00:00
 -- url     : https://prove2.me/theorems/d88def3a-c28b-53a8-bfcf-2a8d167f72f1

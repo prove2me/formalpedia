@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e0.Thm_GlobalTheory_T_exists_flagDomain_orthonormalFrame_identification
 -- name    : GlobalTheory.T.exists_flagDomain_orthonormalFrame_identification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:24:53.350511+00:00
 -- url     : https://prove2.me/theorems/3ee0184c-011d-5324-b93c-132382333232

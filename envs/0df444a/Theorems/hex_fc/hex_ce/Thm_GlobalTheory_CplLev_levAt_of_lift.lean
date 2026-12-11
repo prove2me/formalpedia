@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ce.Thm_GlobalTheory_CplLev_levAt_of_lift
 -- name    : GlobalTheory.CplLev.levAt_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:04:57.706398+00:00
 -- url     : https://prove2.me/theorems/fccea2c9-ef0d-5504-af52-7c55cf0c3d19

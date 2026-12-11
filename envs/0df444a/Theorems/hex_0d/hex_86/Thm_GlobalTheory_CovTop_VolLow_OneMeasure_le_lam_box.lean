@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_86.Thm_GlobalTheory_CovTop_VolLow_OneMeasure_le_lam_box
 -- name    : GlobalTheory.CovTop.VolLow.OneMeasure.le_lam_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:24:25.373721+00:00
 -- url     : https://prove2.me/theorems/0d86fa62-37be-5f4d-82cb-847ae36c3625

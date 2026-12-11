@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_a5.Thm_GlobalTheory_T_host_bound_holds
 -- name    : GlobalTheory.T.host_bound_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:59:49.198769+00:00
 -- url     : https://prove2.me/theorems/d0a5273b-470e-596b-8c63-6e1e51531194

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_da.Thm_GlobalTheory_CovTop_WtShape_entR_step
 -- name    : GlobalTheory.CovTop.WtShape.entR_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:17:59.661944+00:00
 -- url     : https://prove2.me/theorems/c0da35b8-9869-5de0-99d2-53c20e202a6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_1f.Thm_GlobalTheory_BaseChain_stepY_isIo
 -- name    : GlobalTheory.BaseChain.stepY_isIo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:39:01.53027+00:00
 -- url     : https://prove2.me/theorems/731f705b-ea0a-58aa-b5f7-592c2085de19

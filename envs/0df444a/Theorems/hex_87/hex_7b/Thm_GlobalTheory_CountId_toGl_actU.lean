@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7b.Thm_GlobalTheory_CountId_toGl_actU
 -- name    : GlobalTheory.CountId.toGl_actU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:27:47.132805+00:00
 -- url     : https://prove2.me/theorems/877b25f9-e3ad-5fb3-847d-5ae37f5c036e

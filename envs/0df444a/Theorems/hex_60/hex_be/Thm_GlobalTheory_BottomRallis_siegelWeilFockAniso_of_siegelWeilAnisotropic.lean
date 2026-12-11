@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_be.Thm_GlobalTheory_BottomRallis_siegelWeilFockAniso_of_siegelWeilAnisotropic
 -- name    : GlobalTheory.BottomRallis.siegelWeilFockAniso_of_siegelWeilAnisotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:14:39.388168+00:00
 -- url     : https://prove2.me/theorems/60bec786-5326-5c0b-ac7c-7940f90d692f

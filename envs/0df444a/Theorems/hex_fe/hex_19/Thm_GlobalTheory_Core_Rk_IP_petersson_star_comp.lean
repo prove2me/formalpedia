@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_19.Thm_GlobalTheory_Core_Rk_IP_petersson_star_comp
 -- name    : GlobalTheory.Core.Rk.IP.petersson_star_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:26:52.965114+00:00
 -- url     : https://prove2.me/theorems/fe19b476-2706-58a1-8439-3ededef13c2c

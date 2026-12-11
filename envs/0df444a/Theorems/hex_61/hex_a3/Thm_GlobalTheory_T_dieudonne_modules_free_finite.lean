@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a3.Thm_GlobalTheory_T_dieudonne_modules_free_finite
 -- name    : GlobalTheory.T.dieudonne_modules_free_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:44:45.402978+00:00
 -- url     : https://prove2.me/theorems/61a3f4c8-009c-5342-bca1-2edeb97d72d7

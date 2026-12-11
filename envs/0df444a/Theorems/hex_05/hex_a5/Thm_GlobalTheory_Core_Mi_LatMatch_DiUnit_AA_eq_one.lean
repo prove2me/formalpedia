@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a5.Thm_GlobalTheory_Core_Mi_LatMatch_DiUnit_AA_eq_one
 -- name    : GlobalTheory.Core.Mi.LatMatch.DiUnit.AA_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:14:53.557881+00:00
 -- url     : https://prove2.me/theorems/05a58f5a-91e8-59eb-9bd2-78b556b4a104

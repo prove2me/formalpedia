@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c9.Thm_Formalism_MainNotions_Proposition5Numerics_DdG_mapDomain_le
 -- name    : Formalism.MainNotions.Proposition5Numerics.DdG.mapDomain_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:49:29.817391+00:00
 -- url     : https://prove2.me/theorems/fbc9fbe1-2972-5d16-a308-84ad182e12e0

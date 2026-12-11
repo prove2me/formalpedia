@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d4.Thm_GlobalTheory_DvrCentre_exists_complete_dvr_centre
 -- name    : GlobalTheory.DvrCentre.exists_complete_dvr_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:14:07.495146+00:00
 -- url     : https://prove2.me/theorems/2ed45c01-ae92-5212-9e83-2b924c2b1ad8

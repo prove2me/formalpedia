@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_1d.Thm_GlobalTheory_ThetaQuasiFinite_tMap_of_hasTh
 -- name    : GlobalTheory.ThetaQuasiFinite.tMap_of_hasTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:50:01.366198+00:00
 -- url     : https://prove2.me/theorems/d61d8791-a081-59fa-bec4-fb45a98a1827

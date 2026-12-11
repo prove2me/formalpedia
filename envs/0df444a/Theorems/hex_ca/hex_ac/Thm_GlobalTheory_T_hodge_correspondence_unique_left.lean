@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ac.Thm_GlobalTheory_T_hodge_correspondence_unique_left
 -- name    : GlobalTheory.T.hodge_correspondence_unique_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:34:30.08032+00:00
 -- url     : https://prove2.me/theorems/caac7094-7c77-5674-9680-0d06083d9ade

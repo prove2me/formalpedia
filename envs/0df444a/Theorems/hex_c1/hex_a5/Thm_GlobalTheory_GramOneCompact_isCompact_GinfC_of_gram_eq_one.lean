@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a5.Thm_GlobalTheory_GramOneCompact_isCompact_GinfC_of_gram_eq_one
 -- name    : GlobalTheory.GramOneCompact.isCompact_GinfC_of_gram_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:39:47.126018+00:00
 -- url     : https://prove2.me/theorems/c1a583fc-e2e7-51fc-bec9-cefd38815606

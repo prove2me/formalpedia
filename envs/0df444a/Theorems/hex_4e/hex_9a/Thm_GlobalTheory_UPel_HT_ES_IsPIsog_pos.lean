@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_9a.Thm_GlobalTheory_UPel_HT_ES_IsPIsog_pos
 -- name    : GlobalTheory.UPel.HT.ES.IsPIsog.pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:05:55.861776+00:00
 -- url     : https://prove2.me/theorems/4e9a7199-573e-5fba-8f29-29601615f21d

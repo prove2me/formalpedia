@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_12.Thm_GlobalTheory_BotCosetValue_cpt_idem
 -- name    : GlobalTheory.BotCosetValue.cpt_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:11:51.236682+00:00
 -- url     : https://prove2.me/theorems/fe123b95-5509-524b-b57b-c9e030a73718

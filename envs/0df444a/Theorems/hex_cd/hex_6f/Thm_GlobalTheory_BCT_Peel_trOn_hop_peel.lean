@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_6f.Thm_GlobalTheory_BCT_Peel_trOn_hop_peel
 -- name    : GlobalTheory.BCT.Peel.trOn_hop_peel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:34:56.984775+00:00
 -- url     : https://prove2.me/theorems/cd6f8ea9-e53c-5b36-a1c3-f8467eab1a42

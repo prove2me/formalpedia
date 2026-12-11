@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_39.Thm_GlobalTheory_BigOn_Exp_TupLe_traceSt
 -- name    : GlobalTheory.BigOn.Exp.TupLe.traceSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:51:11.98615+00:00
 -- url     : https://prove2.me/theorems/f739f1f6-381a-50bd-b3c1-2cfe22010d76

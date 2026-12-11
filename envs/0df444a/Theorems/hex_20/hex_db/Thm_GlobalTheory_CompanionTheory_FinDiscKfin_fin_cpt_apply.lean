@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_db.Thm_GlobalTheory_CompanionTheory_FinDiscKfin_fin_cpt_apply
 -- name    : GlobalTheory.CompanionTheory.FinDiscKfin.fin_cpt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:06:48.762998+00:00
 -- url     : https://prove2.me/theorems/20db7711-972e-510d-b449-00525a35d8a2

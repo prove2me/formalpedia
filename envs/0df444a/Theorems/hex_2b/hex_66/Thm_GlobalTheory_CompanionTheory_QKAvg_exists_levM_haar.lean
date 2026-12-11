@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_66.Thm_GlobalTheory_CompanionTheory_QKAvg_exists_levM_haar
 -- name    : GlobalTheory.CompanionTheory.QKAvg.exists_levM_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:27:22.498196+00:00
 -- url     : https://prove2.me/theorems/2b669e90-66e4-5ec3-ac9d-5a18489bc536

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b0.Thm_GlobalTheory_EigSplit_cast_symm
 -- name    : GlobalTheory.EigSplit.cast_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:26:17.844505+00:00
 -- url     : https://prove2.me/theorems/63b0fb58-f7f2-56c3-89b6-93806a222912

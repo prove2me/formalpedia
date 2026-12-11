@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_26.Thm_GlobalTheory_InertPlace_inertQ_iff_nonSplitAt
 -- name    : GlobalTheory.InertPlace.inertQ_iff_nonSplitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:11:41.464516+00:00
 -- url     : https://prove2.me/theorems/3c268d6e-8ec6-5c60-9d1a-e922aad708d9

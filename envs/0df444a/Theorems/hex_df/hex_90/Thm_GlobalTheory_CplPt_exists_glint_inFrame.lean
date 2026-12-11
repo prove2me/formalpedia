@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_90.Thm_GlobalTheory_CplPt_exists_glint_inFrame
 -- name    : GlobalTheory.CplPt.exists_glint_inFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:16:12.493541+00:00
 -- url     : https://prove2.me/theorems/df90a051-88dd-5e0a-be01-a9b01aad1617

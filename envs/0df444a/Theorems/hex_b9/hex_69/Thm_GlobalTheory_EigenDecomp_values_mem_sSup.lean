@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_69.Thm_GlobalTheory_EigenDecomp_values_mem_sSup
 -- name    : GlobalTheory.EigenDecomp.values_mem_sSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:31:25.485398+00:00
 -- url     : https://prove2.me/theorems/b969719a-7a37-5923-9882-33837a9006b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9b.Thm_GlobalTheory_AdForm_DatumFour_onV_embH
 -- name    : GlobalTheory.AdForm.DatumFour.onV_embH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:56:57.275115+00:00
 -- url     : https://prove2.me/theorems/789b3fff-dfae-5822-b1b4-244d3452ef65

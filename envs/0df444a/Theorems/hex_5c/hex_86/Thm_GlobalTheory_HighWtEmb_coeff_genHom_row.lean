@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_86.Thm_GlobalTheory_HighWtEmb_coeff_genHom_row
 -- name    : GlobalTheory.HighWtEmb.coeff_genHom_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:10:58.364939+00:00
 -- url     : https://prove2.me/theorems/5c86a648-284c-53c2-9f85-512d0e7d77b5

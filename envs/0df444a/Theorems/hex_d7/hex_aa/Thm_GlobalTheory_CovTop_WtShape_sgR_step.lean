@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_aa.Thm_GlobalTheory_CovTop_WtShape_sgR_step
 -- name    : GlobalTheory.CovTop.WtShape.sgR_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:24:19.832098+00:00
 -- url     : https://prove2.me/theorems/d7aad209-0e8e-52ad-bc2c-ee2793205e15

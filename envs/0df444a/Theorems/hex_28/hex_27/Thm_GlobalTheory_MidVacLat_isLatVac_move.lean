@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_27.Thm_GlobalTheory_MidVacLat_isLatVac_move
 -- name    : GlobalTheory.MidVacLat.isLatVac_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:24:16.839024+00:00
 -- url     : https://prove2.me/theorems/2827ceb0-8795-5097-88ac-1491a2947fc2

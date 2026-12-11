@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_ea.hex_de.Thm_P2M_PositivityTheory_Rg_BcB_F_RS_muLoc_holds__c79c4a3a359d
+-- name    : P2M_PositivityTheory_Rg_BcB_F_RS_muLoc_holds__c79c4a3a359d
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-11T18:22:12.41749+00:00
+-- url     : https://prove2.me/theorems/eade662f-383e-5fc5-bea2-6d201c0d1cc7
+-- title:
+--   P2 M Positivity Theory Rg Bc B F RS mu Loc holds  c79c4a3a359d: P2 M Positivity Theory Rg Bc B F RS mu Loc holds  c79c4a3a359d
+-- statement:
+--   The P2 M Positivity Theory Rg Bc B F RS mu Loc holds  c79c4a3a359d construction uses the P2 M Positivity Theory Rg Bc B F RS mu Loc holds  c79c4a3a359d property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/SatakeExponents/UniformizerValuations/LocalSeparation/ReadSplitOfJoin.lean#L30-L30
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/SatakeExponents/UniformizerValuations/LocalSeparation/ReadSplitOfJoin.lean#L30-L30
+
+import Definitions.hex_ab.hex_ff.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LocalSeparation_LeafSeparation_LeafModHolds
+import Definitions.hex_55.hex_da.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LocalSeparation_PTreeModOf
+import Definitions.hex_f4.hex_f2.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LocalSeparation_PReadModOf
+import Definitions.hex_c4.hex_9c.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LocalSeparation_PTreeSatOf
+import Definitions.hex_d5.hex_1c.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LocalSeparation_PPairSat
+import Definitions.hex_81.hex_ba.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LocalSeparation_SaturationTransportPair
+import Definitions.hex_50.hex_7b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ChiDetPowSplitCentre
+import Definitions.hex_7e.hex_1e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InfOfTwPart
+import Definitions.hex_3e.hex_64.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SatVMapMulChi
+import Definitions.hex_74.hex_c1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HasInfCharGLRankZero
+import Definitions.hex_96.hex_30.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ImportsBisFurther
+import Definitions.hex_a8.hex_4d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsUnitAtOfValuation
+import Definitions.hex_54.hex_7e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SatSplit
+import Definitions.hex_95.hex_3c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousFlipGL
+import Definitions.hex_aa.hex_4e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HintZero
+import Definitions.hex_ab.hex_7f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmVecTranslate
+import Definitions.hex_0f.hex_c4.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LocalSeparation_ReadSplitOfJoin
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.F PositivityTheory.Rg.BcB.F.RS
+
+theorem P2M_PositivityTheory_Rg_BcB_F_RS_muLoc_holds__c79c4a3a359d : MuLoc := by sorry
+
+alias «PositivityTheory».«Rg».«BcB».«F».«RS».«muLoc_holds'» := P2M_PositivityTheory_Rg_BcB_F_RS_muLoc_holds__c79c4a3a359d

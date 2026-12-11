@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_21.Thm_GlobalTheory_CechKS_IsRep_sum
 -- name    : GlobalTheory.CechKS.IsRep.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:13:57.061499+00:00
 -- url     : https://prove2.me/theorems/1a21011c-9f92-5f4d-ac56-53a135b4b015

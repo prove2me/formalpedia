@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f8.Thm_GlobalTheory_Mem_R3_Brg_values
 -- name    : GlobalTheory.Mem.R3.Brg.values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:40:08.690433+00:00
 -- url     : https://prove2.me/theorems/59f87817-8eb5-5935-8cb1-3b8b3d636a3a

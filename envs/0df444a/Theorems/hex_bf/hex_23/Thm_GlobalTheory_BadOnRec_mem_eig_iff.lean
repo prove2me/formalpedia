@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_23.Thm_GlobalTheory_BadOnRec_mem_eig_iff
 -- name    : GlobalTheory.BadOnRec.mem_eig_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:16:40.497892+00:00
 -- url     : https://prove2.me/theorems/bf23cf74-cb57-5f70-8ca2-cf994d642f92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_7f.Thm_GlobalTheory_AdForm_CocycleSS_conjHalf_mem
 -- name    : GlobalTheory.AdForm.CocycleSS.conjHalf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:08:13.618925+00:00
 -- url     : https://prove2.me/theorems/cc7f1f60-2642-5b0a-a14b-e53ae23481a6

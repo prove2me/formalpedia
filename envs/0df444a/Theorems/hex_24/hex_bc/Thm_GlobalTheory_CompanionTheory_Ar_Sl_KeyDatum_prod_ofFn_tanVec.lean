@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_bc.Thm_GlobalTheory_CompanionTheory_Ar_Sl_KeyDatum_prod_ofFn_tanVec
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.prod_ofFn_tanVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:05:40.501715+00:00
 -- url     : https://prove2.me/theorems/24bc48c9-346d-5a97-be57-00bfe361b885

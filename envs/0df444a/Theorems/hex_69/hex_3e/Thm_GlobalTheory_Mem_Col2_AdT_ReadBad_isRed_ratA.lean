@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_3e.Thm_GlobalTheory_Mem_Col2_AdT_ReadBad_isRed_ratA
 -- name    : GlobalTheory.Mem.Col2.AdT.ReadBad.isRed_ratA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:21:18.248727+00:00
 -- url     : https://prove2.me/theorems/693ec108-69e9-5bcd-9166-46ce94c4b694

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a0.Thm_GlobalTheory_FrameAway_intAt_of_seamP
 -- name    : GlobalTheory.FrameAway.intAt_of_seamP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:29:30.912852+00:00
 -- url     : https://prove2.me/theorems/cda0dd0b-fb91-574e-a681-bdf8b2407d63

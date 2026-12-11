@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_eb.Thm_GlobalTheory_T_isRegularLocalRing_quotient_of_det_derivation_unit
 -- name    : GlobalTheory.T.isRegularLocalRing_quotient_of_det_derivation_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:37:55.137669+00:00
 -- url     : https://prove2.me/theorems/60eb3c23-2e7f-50c9-af2d-146ceb68f3ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_bc.Thm_GlobalTheory_GoodPos_id_conj
 -- name    : GlobalTheory.GoodPos.id_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:05:27.576627+00:00
 -- url     : https://prove2.me/theorems/9dbc9d17-b90c-5856-b791-b2a5cca77342

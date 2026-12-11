@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_45.Thm_GlobalTheory_T_shareSize_bounds_along_family
 -- name    : GlobalTheory.T.shareSize_bounds_along_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:53:58.393037+00:00
 -- url     : https://prove2.me/theorems/5f451e4a-3045-559b-9b3e-2c753f881652

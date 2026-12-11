@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b6.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockExponential_ctn_eq_ct
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.ctn_eq_ct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:54:35.242917+00:00
 -- url     : https://prove2.me/theorems/6eb61220-e54f-5c63-b40b-38bc79c21af5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_dc.Thm_GlobalTheory_CombNonzero_fold_ne_zero
 -- name    : GlobalTheory.CombNonzero.fold_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:18:00.450481+00:00
 -- url     : https://prove2.me/theorems/f9dc3452-fd1a-5085-ba14-5f8f2b4cb665

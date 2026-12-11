@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_4b.Thm_GlobalTheory_AdelicSvN_dot_smul_rat
 -- name    : GlobalTheory.AdelicSvN.dot_smul_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:43:10.149047+00:00
 -- url     : https://prove2.me/theorems/514bf432-2114-5e94-a640-5cda4a76b1b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_62.Thm_GlobalTheory_CplPt_congAt_mul
 -- name    : GlobalTheory.CplPt.congAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:04:10.750624+00:00
 -- url     : https://prove2.me/theorems/1b62cb40-af44-5eab-9a24-05383b9f5da1

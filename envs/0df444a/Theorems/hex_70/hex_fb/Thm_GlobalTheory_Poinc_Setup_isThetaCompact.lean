@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_fb.Thm_GlobalTheory_Poinc_Setup_isThetaCompact
 -- name    : GlobalTheory.Poinc.Setup.isThetaCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:33:37.334838+00:00
 -- url     : https://prove2.me/theorems/70fb6b5b-5a23-5e40-b966-bc9ec986fd66

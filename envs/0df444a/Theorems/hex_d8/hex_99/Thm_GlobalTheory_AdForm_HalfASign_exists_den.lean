@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_99.Thm_GlobalTheory_AdForm_HalfASign_exists_den
 -- name    : GlobalTheory.AdForm.HalfASign.exists_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:06:20.851534+00:00
 -- url     : https://prove2.me/theorems/d89928eb-6642-5661-93e2-014df6dc7d88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_29.Thm_GlobalTheory_DefFree_mem_smul_top_of_coprime
 -- name    : GlobalTheory.DefFree.mem_smul_top_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:14:16.422609+00:00
 -- url     : https://prove2.me/theorems/1029c885-ff00-5123-88fd-553e7829c99e

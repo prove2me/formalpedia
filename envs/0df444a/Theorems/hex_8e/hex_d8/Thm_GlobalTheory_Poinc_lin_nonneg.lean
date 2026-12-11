@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d8.Thm_GlobalTheory_Poinc_lin_nonneg
 -- name    : GlobalTheory.Poinc.lin_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:24:36.918722+00:00
 -- url     : https://prove2.me/theorems/8ed88723-2d7a-566a-9f64-680bd1a98457

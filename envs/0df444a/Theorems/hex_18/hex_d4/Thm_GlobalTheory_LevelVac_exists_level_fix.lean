@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d4.Thm_GlobalTheory_LevelVac_exists_level_fix
 -- name    : GlobalTheory.LevelVac.exists_level_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:05:27.872006+00:00
 -- url     : https://prove2.me/theorems/18d43eb0-0f20-569b-801d-ff54570da124

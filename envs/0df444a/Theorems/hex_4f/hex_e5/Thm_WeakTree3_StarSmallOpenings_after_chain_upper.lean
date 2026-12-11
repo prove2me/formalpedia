@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e5.Thm_WeakTree3_StarSmallOpenings_after_chain_upper
 -- name    : WeakTree3.StarSmallOpenings.after_chain_upper
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-11T16:30:03.65776+00:00
 -- url     : https://prove2.me/theorems/4fe504c9-fee8-5266-bdfa-7b224e19683f

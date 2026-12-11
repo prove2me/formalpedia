@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b9.Thm_GlobalTheory_SeeLastPf_seeLast
 -- name    : GlobalTheory.SeeLastPf.seeLast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:50:44.49543+00:00
 -- url     : https://prove2.me/theorems/63b9245c-71b6-55be-87d5-d8d3d569f6d2

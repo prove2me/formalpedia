@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f0.Thm_GlobalTheory_WeilSchUnique_actB_inv_actB
 -- name    : GlobalTheory.WeilSchUnique.actB_inv_actB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:09:23.787598+00:00
 -- url     : https://prove2.me/theorems/0ef093c5-8b93-5752-983c-e2bcc365ead6

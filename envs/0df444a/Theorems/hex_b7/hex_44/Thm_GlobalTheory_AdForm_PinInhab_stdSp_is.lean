@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_44.Thm_GlobalTheory_AdForm_PinInhab_stdSp_is
 -- name    : GlobalTheory.AdForm.PinInhab.stdSp_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:14:28.100787+00:00
 -- url     : https://prove2.me/theorems/b744e293-08a7-5664-9203-cc21027690bd

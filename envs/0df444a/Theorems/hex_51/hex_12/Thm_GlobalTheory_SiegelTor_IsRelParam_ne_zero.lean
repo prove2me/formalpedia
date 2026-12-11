@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_12.Thm_GlobalTheory_SiegelTor_IsRelParam_ne_zero
 -- name    : GlobalTheory.SiegelTor.IsRelParam.ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:46:29.860847+00:00
 -- url     : https://prove2.me/theorems/51128ada-8b65-52bc-a3b9-d9b4259437c6

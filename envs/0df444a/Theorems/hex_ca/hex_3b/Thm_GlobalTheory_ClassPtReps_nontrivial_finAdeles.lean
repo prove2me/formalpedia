@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_3b.Thm_GlobalTheory_ClassPtReps_nontrivial_finAdeles
 -- name    : GlobalTheory.ClassPtReps.nontrivial_finAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:08:36.314483+00:00
 -- url     : https://prove2.me/theorems/ca3bea3e-7a41-5c6d-ba2b-ab193da8611b

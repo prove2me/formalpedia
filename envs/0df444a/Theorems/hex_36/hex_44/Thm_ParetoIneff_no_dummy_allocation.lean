@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_44.Thm_ParetoIneff_no_dummy_allocation
 -- name    : ParetoIneff.no_dummy_allocation
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T11:29:40.470277+00:00
 -- url     : https://prove2.me/theorems/3644def1-27b3-410b-a3f9-43003bf85c7c

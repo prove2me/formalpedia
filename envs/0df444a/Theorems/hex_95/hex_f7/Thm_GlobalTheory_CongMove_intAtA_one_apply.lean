@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f7.Thm_GlobalTheory_CongMove_intAtA_one_apply
 -- name    : GlobalTheory.CongMove.intAtA_one_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:25:05.776588+00:00
 -- url     : https://prove2.me/theorems/95f72e6a-8801-5df1-86b9-7c54c5164c29

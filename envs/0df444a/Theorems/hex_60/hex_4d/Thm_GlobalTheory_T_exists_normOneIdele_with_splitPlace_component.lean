@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_4d.Thm_GlobalTheory_T_exists_normOneIdele_with_splitPlace_component
 -- name    : GlobalTheory.T.exists_normOneIdele_with_splitPlace_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:36:37.938091+00:00
 -- url     : https://prove2.me/theorems/604da32c-fef6-54d2-a335-5f3c806cf132

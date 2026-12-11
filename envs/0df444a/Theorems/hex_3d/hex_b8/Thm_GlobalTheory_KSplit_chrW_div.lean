@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b8.Thm_GlobalTheory_KSplit_chrW_div
 -- name    : GlobalTheory.KSplit.chrW_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:13:37.5282+00:00
 -- url     : https://prove2.me/theorems/3db83634-fac7-59f4-b1bf-262cee7f6374

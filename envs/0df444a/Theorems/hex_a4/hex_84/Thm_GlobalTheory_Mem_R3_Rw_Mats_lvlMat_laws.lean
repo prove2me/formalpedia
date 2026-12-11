@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_84.Thm_GlobalTheory_Mem_R3_Rw_Mats_lvlMat_laws
 -- name    : GlobalTheory.Mem.R3.Rw.Mats.lvlMat_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:41:30.304941+00:00
 -- url     : https://prove2.me/theorems/a4842faf-b5dc-53a1-b342-6fe03d8ec8f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_0a.Thm_GlobalTheory_Core_Rk_Top_exists_pairB_of_isJ
 -- name    : GlobalTheory.Core.Rk.Top.exists_pairB_of_isJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:24:59.41203+00:00
 -- url     : https://prove2.me/theorems/6d0ad921-5281-5ec3-a049-f20098d635aa

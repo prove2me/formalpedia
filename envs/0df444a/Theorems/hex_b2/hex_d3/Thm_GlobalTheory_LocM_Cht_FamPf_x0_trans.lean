@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_d3.Thm_GlobalTheory_LocM_Cht_FamPf_x0_trans
 -- name    : GlobalTheory.LocM.Cht.FamPf.x0_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:10:57.625808+00:00
 -- url     : https://prove2.me/theorems/b2d3cce3-a40d-5c1b-afae-7a4e51b05b99

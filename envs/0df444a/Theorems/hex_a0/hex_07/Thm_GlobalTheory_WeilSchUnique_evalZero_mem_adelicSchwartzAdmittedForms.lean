@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_07.Thm_GlobalTheory_WeilSchUnique_evalZero_mem_adelicSchwartzAdmittedForms
 -- name    : GlobalTheory.WeilSchUnique.evalZero_mem_adelicSchwartzAdmittedForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:04:38.835523+00:00
 -- url     : https://prove2.me/theorems/a007689c-f5c6-52c4-8810-dc1d3b3d2fe3

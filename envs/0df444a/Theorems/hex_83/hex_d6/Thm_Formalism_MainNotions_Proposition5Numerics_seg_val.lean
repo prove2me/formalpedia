@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d6.Thm_Formalism_MainNotions_Proposition5Numerics_seg_val
 -- name    : Formalism.MainNotions.Proposition5Numerics.seg_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:48:53.429+00:00
 -- url     : https://prove2.me/theorems/83d639d2-0888-58a7-8f51-be25fb2c39e8

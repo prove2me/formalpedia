@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_2f.Thm_GlobalTheory_CovTop_SizedCover_exists_good_sized
 -- name    : GlobalTheory.CovTop.SizedCover.exists_good_sized
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:22:58.471303+00:00
 -- url     : https://prove2.me/theorems/432f6f0e-d709-537f-bc87-b0d913cba996

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ce.Thm_GlobalTheory_BotClassDict_mem_level_iff
 -- name    : GlobalTheory.BotClassDict.mem_level_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:30:00.827776+00:00
 -- url     : https://prove2.me/theorems/05ce65dc-a45e-5d7a-bad9-cc376e1f3e99

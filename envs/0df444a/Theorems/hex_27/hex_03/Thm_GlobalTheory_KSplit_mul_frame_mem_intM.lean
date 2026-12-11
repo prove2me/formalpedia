@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_03.Thm_GlobalTheory_KSplit_mul_frame_mem_intM
 -- name    : GlobalTheory.KSplit.mul_frame_mem_intM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:31:01.072285+00:00
 -- url     : https://prove2.me/theorems/27037bb3-8782-5e30-9ff5-a4b1a07fbed0

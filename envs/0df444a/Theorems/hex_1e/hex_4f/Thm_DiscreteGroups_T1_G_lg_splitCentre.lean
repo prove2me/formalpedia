@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_4f.Thm_DiscreteGroups_T1_G_lg_splitCentre
 -- name    : DiscreteGroups.T1.G.lg_splitCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:53:45.078477+00:00
 -- url     : https://prove2.me/theorems/1e4fc357-bb93-5aa7-a1a2-0f353d20abe3

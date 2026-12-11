@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_17.Thm_GlobalTheory_Core_Mi_LatMatch_SplitOff_hermAt_smul
 -- name    : GlobalTheory.Core.Mi.LatMatch.SplitOff.hermAt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:20:06.224483+00:00
 -- url     : https://prove2.me/theorems/9a173208-abdf-5640-b133-e70b27555b05

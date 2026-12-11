@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_2e.Thm_GlobalTheory_CovTop_VolUp_FrameBox_boxCoord_boxVec
 -- name    : GlobalTheory.CovTop.VolUp.FrameBox.boxCoord_boxVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:21:39.83461+00:00
 -- url     : https://prove2.me/theorems/712e6baf-4d3f-58f5-97f4-ea57f7f4b343

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_8d.Thm_GlobalTheory_T_rowFormsMatchPeriodMap_of_furtherProperties
 -- name    : GlobalTheory.T.rowFormsMatchPeriodMap_of_furtherProperties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:15:30.549378+00:00
 -- url     : https://prove2.me/theorems/c78dffe5-c6fb-5290-900f-1ad2a65f1498

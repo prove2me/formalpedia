@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_44.Thm_GlobalTheory_CplPt_intAt_map
 -- name    : GlobalTheory.CplPt.intAt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:06:15.171858+00:00
 -- url     : https://prove2.me/theorems/bf44089a-6ddc-5691-a280-54f613cac7fd

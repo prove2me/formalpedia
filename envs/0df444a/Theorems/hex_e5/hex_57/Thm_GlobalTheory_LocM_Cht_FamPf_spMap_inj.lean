@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_57.Thm_GlobalTheory_LocM_Cht_FamPf_spMap_inj
 -- name    : GlobalTheory.LocM.Cht.FamPf.spMap_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:12:41.144503+00:00
 -- url     : https://prove2.me/theorems/e557e561-39ad-5369-bc40-4519223f4114

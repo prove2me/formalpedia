@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_76.Thm_GlobalTheory_T_level_subgroup_index_bounded
 -- name    : GlobalTheory.T.level_subgroup_index_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:42:01.845562+00:00
 -- url     : https://prove2.me/theorems/637611b5-6475-590c-aaa0-4e8c8ed9844d

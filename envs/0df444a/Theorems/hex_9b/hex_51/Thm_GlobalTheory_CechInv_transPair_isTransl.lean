@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_51.Thm_GlobalTheory_CechInv_transPair_isTransl
 -- name    : GlobalTheory.CechInv.transPair_isTransl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:02:05.216221+00:00
 -- url     : https://prove2.me/theorems/9b514deb-c557-56af-8402-b8aa4a229642

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_51.Thm_GlobalTheory_CompanionTheory_Ar_Sl_KeyDatum_dualMapR_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.dualMapR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:05:03.102651+00:00
 -- url     : https://prove2.me/theorems/e8512a54-ab6b-5a25-9f29-09a0db92a990

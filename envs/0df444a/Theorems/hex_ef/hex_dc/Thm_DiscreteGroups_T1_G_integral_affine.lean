@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_dc.Thm_DiscreteGroups_T1_G_integral_affine
 -- name    : DiscreteGroups.T1.G.integral_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:15:31.853585+00:00
 -- url     : https://prove2.me/theorems/efdcc290-4f39-5ea6-8c36-21392d3742a4

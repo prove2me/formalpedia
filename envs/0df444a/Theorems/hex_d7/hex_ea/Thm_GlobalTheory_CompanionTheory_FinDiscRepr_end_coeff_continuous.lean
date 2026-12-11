@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ea.Thm_GlobalTheory_CompanionTheory_FinDiscRepr_end_coeff_continuous
 -- name    : GlobalTheory.CompanionTheory.FinDiscRepr.end_coeff_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:27:00.576492+00:00
 -- url     : https://prove2.me/theorems/d7eae00b-3267-5ef2-8928-04224a7464ec

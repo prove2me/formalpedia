@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_10.Thm_GlobalTheory_LiftInterp_castFrame_lact
 -- name    : GlobalTheory.LiftInterp.castFrame_lact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:13:16.808885+00:00
 -- url     : https://prove2.me/theorems/ba102acf-eaac-5802-9069-e1d1769d1649

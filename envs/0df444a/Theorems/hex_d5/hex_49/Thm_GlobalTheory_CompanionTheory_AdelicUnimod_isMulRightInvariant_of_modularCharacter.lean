@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_49.Thm_GlobalTheory_CompanionTheory_AdelicUnimod_isMulRightInvariant_of_modularCharacter
 -- name    : GlobalTheory.CompanionTheory.AdelicUnimod.isMulRightInvariant_of_modularCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:05:01.057809+00:00
 -- url     : https://prove2.me/theorems/d549fcc8-fc66-5b00-8dec-d92f933b48f7

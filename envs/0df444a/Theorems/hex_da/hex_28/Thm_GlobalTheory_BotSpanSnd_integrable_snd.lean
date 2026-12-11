@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_28.Thm_GlobalTheory_BotSpanSnd_integrable_snd
 -- name    : GlobalTheory.BotSpanSnd.integrable_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:00:04.577836+00:00
 -- url     : https://prove2.me/theorems/da282471-fec0-5d71-82e6-b3c5f6150f7e

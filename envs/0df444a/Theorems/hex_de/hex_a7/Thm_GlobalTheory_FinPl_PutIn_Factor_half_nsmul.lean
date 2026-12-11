@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a7.Thm_GlobalTheory_FinPl_PutIn_Factor_half_nsmul
 -- name    : GlobalTheory.FinPl.PutIn.Factor.half_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:37:37.447702+00:00
 -- url     : https://prove2.me/theorems/dea7ba81-1477-58ea-bbf5-393e2a928f6e

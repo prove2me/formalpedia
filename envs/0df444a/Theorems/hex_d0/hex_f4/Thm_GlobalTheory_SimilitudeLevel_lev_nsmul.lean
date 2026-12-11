@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f4.Thm_GlobalTheory_SimilitudeLevel_lev_nsmul
 -- name    : GlobalTheory.SimilitudeLevel.lev_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:53:53.585012+00:00
 -- url     : https://prove2.me/theorems/d0f41676-fdcf-5b9a-9a24-4850fe865e7b

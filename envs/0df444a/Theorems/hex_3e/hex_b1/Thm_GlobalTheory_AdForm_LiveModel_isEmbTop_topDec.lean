@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b1.Thm_GlobalTheory_AdForm_LiveModel_isEmbTop_topDec
 -- name    : GlobalTheory.AdForm.LiveModel.isEmbTop_topDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:15:26.826102+00:00
 -- url     : https://prove2.me/theorems/3eb1c201-efef-5089-9bc1-d5bf941aaba0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_be.Thm_Formalism_MainNotions_Proposition5Numerics_partOf_apply_pos
 -- name    : Formalism.MainNotions.Proposition5Numerics.partOf_apply_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:41:39.056546+00:00
 -- url     : https://prove2.me/theorems/53bebb11-6fc2-5601-9555-d9fd5a8367c6

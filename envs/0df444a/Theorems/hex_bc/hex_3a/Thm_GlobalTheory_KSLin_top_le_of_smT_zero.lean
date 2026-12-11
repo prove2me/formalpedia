@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3a.Thm_GlobalTheory_KSLin_top_le_of_smT_zero
 -- name    : GlobalTheory.KSLin.top_le_of_smT_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:36:17.953904+00:00
 -- url     : https://prove2.me/theorems/bc3a7823-7f2b-5e74-b173-de25fa70b618

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_54.Thm_GlobalTheory_BigOn_maxSt_alt
 -- name    : GlobalTheory.BigOn.maxSt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:00:55.043334+00:00
 -- url     : https://prove2.me/theorems/b2549dc3-0bd9-5070-a555-df794f72eeb2

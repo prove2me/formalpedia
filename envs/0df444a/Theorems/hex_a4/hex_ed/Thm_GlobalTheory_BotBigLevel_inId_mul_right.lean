@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ed.Thm_GlobalTheory_BotBigLevel_inId_mul_right
 -- name    : GlobalTheory.BotBigLevel.inId_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:50:14.762643+00:00
 -- url     : https://prove2.me/theorems/a4ed4a1d-6bb9-5c32-a8de-69daab8445b7

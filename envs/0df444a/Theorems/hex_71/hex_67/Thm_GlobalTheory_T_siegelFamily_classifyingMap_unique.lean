@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_67.Thm_GlobalTheory_T_siegelFamily_classifyingMap_unique
 -- name    : GlobalTheory.T.siegelFamily_classifyingMap_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:33:40.367703+00:00
 -- url     : https://prove2.me/theorems/71672e0b-66a8-5a4c-aa62-b2964016e16c

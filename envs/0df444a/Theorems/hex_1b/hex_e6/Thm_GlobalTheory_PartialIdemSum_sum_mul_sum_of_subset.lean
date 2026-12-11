@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_e6.Thm_GlobalTheory_PartialIdemSum_sum_mul_sum_of_subset
 -- name    : GlobalTheory.PartialIdemSum.sum_mul_sum_of_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:45:27.959046+00:00
 -- url     : https://prove2.me/theorems/1be6b187-2049-5530-b937-a7e599cc0d29

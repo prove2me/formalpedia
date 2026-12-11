@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_56.Thm_GlobalTheory_AutRec_continuous_coord_emb
 -- name    : GlobalTheory.AutRec.continuous_coord_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:54:24.629031+00:00
 -- url     : https://prove2.me/theorems/2156dbd4-f89c-5d35-b926-27954f59a153

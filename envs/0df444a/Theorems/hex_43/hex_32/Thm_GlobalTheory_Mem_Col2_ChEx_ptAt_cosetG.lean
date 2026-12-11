@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_32.Thm_GlobalTheory_Mem_Col2_ChEx_ptAt_cosetG
 -- name    : GlobalTheory.Mem.Col2.ChEx.ptAt_cosetG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:20:23.379626+00:00
 -- url     : https://prove2.me/theorems/43327db9-9334-51e7-a644-fcd0258e3354

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_bb.Thm_GlobalTheory_T_idempotentHalf_eq_rational_add_nsmul_standardHom
 -- name    : GlobalTheory.T.idempotentHalf_eq_rational_add_nsmul_standardHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:15:26.350191+00:00
 -- url     : https://prove2.me/theorems/bfbb4bfe-18f0-5207-813f-fc575a0a8011

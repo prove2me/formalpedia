@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_51.Thm_GlobalTheory_BotSpanSnd_weil_snd
 -- name    : GlobalTheory.BotSpanSnd.weil_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:16:12.396047+00:00
 -- url     : https://prove2.me/theorems/7951251d-9b93-5735-9c85-5271dcbfe265

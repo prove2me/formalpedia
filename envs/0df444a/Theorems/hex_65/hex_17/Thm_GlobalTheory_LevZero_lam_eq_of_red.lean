@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_17.Thm_GlobalTheory_LevZero_lam_eq_of_red
 -- name    : GlobalTheory.LevZero.lam_eq_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:14:19.51375+00:00
 -- url     : https://prove2.me/theorems/6517af2d-bc0c-5386-856c-24c6c92c6554

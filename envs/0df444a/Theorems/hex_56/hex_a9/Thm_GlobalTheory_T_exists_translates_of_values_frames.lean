@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_a9.Thm_GlobalTheory_T_exists_translates_of_values_frames
 -- name    : GlobalTheory.T.exists_translates_of_values_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:37:23.77456+00:00
 -- url     : https://prove2.me/theorems/56a9e50f-d095-5efe-b4e5-6c8eb94e3f39

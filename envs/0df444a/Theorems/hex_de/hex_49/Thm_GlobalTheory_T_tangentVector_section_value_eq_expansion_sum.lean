@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_49.Thm_GlobalTheory_T_tangentVector_section_value_eq_expansion_sum
 -- name    : GlobalTheory.T.tangentVector_section_value_eq_expansion_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:46:39.752107+00:00
 -- url     : https://prove2.me/theorems/de499541-8330-56d3-97a2-5ebacb77f332

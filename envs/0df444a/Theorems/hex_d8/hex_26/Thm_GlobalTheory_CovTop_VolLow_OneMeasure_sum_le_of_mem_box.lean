@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_26.Thm_GlobalTheory_CovTop_VolLow_OneMeasure_sum_le_of_mem_box
 -- name    : GlobalTheory.CovTop.VolLow.OneMeasure.sum_le_of_mem_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:14:25.233764+00:00
 -- url     : https://prove2.me/theorems/d8262a74-58b1-5ff3-9f89-b4149192085b

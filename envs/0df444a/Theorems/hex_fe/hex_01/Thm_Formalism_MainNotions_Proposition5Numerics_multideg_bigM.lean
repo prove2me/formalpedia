@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_01.Thm_Formalism_MainNotions_Proposition5Numerics_multideg_bigM
 -- name    : Formalism.MainNotions.Proposition5Numerics.multideg_bigM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:50:09.909481+00:00
 -- url     : https://prove2.me/theorems/fe0164f4-8eae-56c4-983e-ea79f67f7d9b

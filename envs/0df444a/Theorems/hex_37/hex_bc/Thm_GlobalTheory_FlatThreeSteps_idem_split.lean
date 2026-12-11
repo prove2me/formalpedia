@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_bc.Thm_GlobalTheory_FlatThreeSteps_idem_split
 -- name    : GlobalTheory.FlatThreeSteps.idem_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:41:07.543517+00:00
 -- url     : https://prove2.me/theorems/37bc1d24-7cfc-5b78-8b9b-55ef9934f189

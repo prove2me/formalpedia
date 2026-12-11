@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_0d.Thm_GlobalTheory_StepComb_exists_comb_of_isStepVecOf
 -- name    : GlobalTheory.StepComb.exists_comb_of_isStepVecOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:18:51.079627+00:00
 -- url     : https://prove2.me/theorems/a60d1fc2-dd66-5966-bdd5-484a3411dd80

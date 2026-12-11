@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_2d.Thm_GlobalTheory_KSplit_mul_mem_intM_iff
 -- name    : GlobalTheory.KSplit.mul_mem_intM_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:24:06.542308+00:00
 -- url     : https://prove2.me/theorems/132d80e6-5c6a-5d89-b57f-1a8014983eb4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_49.Thm_PositivityTheory_Rg_Sw_Glob_SchDH_Dv_eq
 -- name    : PositivityTheory.Rg.Sw.Glob.SchDH.Dv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:51:21.734478+00:00
 -- url     : https://prove2.me/theorems/cc4987cd-efbf-541e-a4be-1c4386a52786

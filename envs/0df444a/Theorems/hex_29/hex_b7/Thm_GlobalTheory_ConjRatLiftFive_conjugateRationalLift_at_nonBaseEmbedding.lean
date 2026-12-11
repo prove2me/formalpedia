@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b7.Thm_GlobalTheory_ConjRatLiftFive_conjugateRationalLift_at_nonBaseEmbedding
 -- name    : GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:07:42.906408+00:00
 -- url     : https://prove2.me/theorems/29b7b047-2dd1-5992-b0f3-92f522cb514c

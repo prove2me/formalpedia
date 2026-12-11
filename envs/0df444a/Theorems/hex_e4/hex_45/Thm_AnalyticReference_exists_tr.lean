@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_45.Thm_AnalyticReference_exists_tr
 -- name    : AnalyticReference.exists_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:50:06.01595+00:00
 -- url     : https://prove2.me/theorems/e4454a3c-af34-5522-9a69-b29ab47fd8e2

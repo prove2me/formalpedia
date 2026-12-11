@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ba.Thm_SpecBeyondKW_proposition_4_7
 -- name    : SpecBeyondKW.proposition_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:30:35.723331+00:00
 -- url     : https://prove2.me/theorems/4dbab87b-bf23-5e1d-8fab-1aee63f25fc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_6f.Thm_GlobalTheory_CechInv_ext_of_valR
 -- name    : GlobalTheory.CechInv.ext_of_valR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:06:03.173337+00:00
 -- url     : https://prove2.me/theorems/3a6f2864-9791-5507-b341-fee422c3edf2

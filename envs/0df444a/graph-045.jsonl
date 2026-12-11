@@ -9842,8 +9842,8 @@
 {"parent": "RamanujanLostNotebook.PartII.entry_16_3_1_b", "child": "RamanujanLostNotebook_PartII_ch16_ch16STerm", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartII.entry_2_2_1", "child": "RamanujanLostNotebook_PartII_shared_qPoch", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartII.entry_2_2_1", "child": "RamanujanLostNotebook_PartII_shared_qPochInf", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_3_1_1", "child": "RamanujanLostNotebook_PartII_shared_qPochInf", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_3_1_1", "child": "RamanujanLostNotebook_PartII_shared_ramanujanTheta", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_3_1_1", "child": "RamanujanLostNotebook_PartII_shared_qPochInf", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_3_1_1", "child": "RamanujanLostNotebook_PartII_shared_ramanujanTheta", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartII.entry_4_2_3", "child": "RamanujanLostNotebook_PartII_ch04_ch04ScaledPoch", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartII.entry_4_2_3", "child": "RamanujanLostNotebook_PartII_shared_qPoch", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartII.entry_4_2_3", "child": "RamanujanLostNotebook_PartII_shared_qPochInf", "via": ["statement"]}

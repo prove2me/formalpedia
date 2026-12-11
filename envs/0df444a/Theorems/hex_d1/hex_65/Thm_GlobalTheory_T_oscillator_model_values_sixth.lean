@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_65.Thm_GlobalTheory_T_oscillator_model_values_sixth
 -- name    : GlobalTheory.T.oscillator_model_values_sixth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T16:27:18.79482+00:00
 -- url     : https://prove2.me/theorems/d16506d8-4bcc-560f-a042-0db131452d8c

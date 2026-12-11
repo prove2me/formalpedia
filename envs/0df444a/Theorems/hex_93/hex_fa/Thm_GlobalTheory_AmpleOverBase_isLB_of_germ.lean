@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_fa.Thm_GlobalTheory_AmpleOverBase_isLB_of_germ
 -- name    : GlobalTheory.AmpleOverBase.isLB_of_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:53:32.114649+00:00
 -- url     : https://prove2.me/theorems/93fa8775-32c3-51c4-9974-28b158343003

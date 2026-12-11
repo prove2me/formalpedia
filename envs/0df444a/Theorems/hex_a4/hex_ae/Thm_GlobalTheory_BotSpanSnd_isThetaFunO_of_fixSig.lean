@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ae.Thm_GlobalTheory_BotSpanSnd_isThetaFunO_of_fixSig
 -- name    : GlobalTheory.BotSpanSnd.isThetaFunO_of_fixSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:00:06.442851+00:00
 -- url     : https://prove2.me/theorems/a4ae4126-24f7-525e-874b-34b3b9da83c8

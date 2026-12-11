@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_70.Thm_GlobalTheory_DivPtLocal_isSplit_of_isIdemAt
 -- name    : GlobalTheory.DivPtLocal.isSplit_of_isIdemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:14:58.291036+00:00
 -- url     : https://prove2.me/theorems/6870ba0a-86ca-59aa-a7ce-d8302a8387a4

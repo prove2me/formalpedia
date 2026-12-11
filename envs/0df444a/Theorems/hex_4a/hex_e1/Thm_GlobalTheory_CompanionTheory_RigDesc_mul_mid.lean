@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_e1.Thm_GlobalTheory_CompanionTheory_RigDesc_mul_mid
 -- name    : GlobalTheory.CompanionTheory.RigDesc.mul_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:27:52.8479+00:00
 -- url     : https://prove2.me/theorems/4ae141a2-25d2-5f1a-a97a-4f77928e23ca

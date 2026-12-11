@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f8.Thm_GlobalTheory_CechKS_fst_comp_dualMap
 -- name    : GlobalTheory.CechKS.fst_comp_dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:08:04.248955+00:00
 -- url     : https://prove2.me/theorems/a3f8f74a-473a-5290-8206-352e6ae2f268

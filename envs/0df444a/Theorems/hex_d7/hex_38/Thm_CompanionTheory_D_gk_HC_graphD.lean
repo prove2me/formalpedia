@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_38.Thm_CompanionTheory_D_gk_HC_graphD
 -- name    : CompanionTheory.D.gk.HC.graphD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:49:26.420636+00:00
 -- url     : https://prove2.me/theorems/d73878f9-3192-5265-be73-3a9865235206

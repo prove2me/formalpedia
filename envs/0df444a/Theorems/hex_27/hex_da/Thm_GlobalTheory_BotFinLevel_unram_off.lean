@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_da.Thm_GlobalTheory_BotFinLevel_unram_off
 -- name    : GlobalTheory.BotFinLevel.unram_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:08:21.934428+00:00
 -- url     : https://prove2.me/theorems/27daaf3f-f562-5ca0-a4a5-50f07ef9aa1b

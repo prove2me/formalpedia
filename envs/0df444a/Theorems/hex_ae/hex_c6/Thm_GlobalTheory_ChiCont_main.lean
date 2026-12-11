@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c6.Thm_GlobalTheory_ChiCont_main
 -- name    : GlobalTheory.ChiCont.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:11:25.937752+00:00
 -- url     : https://prove2.me/theorems/aec681ae-fa29-5b82-afbc-38faa3b6616b

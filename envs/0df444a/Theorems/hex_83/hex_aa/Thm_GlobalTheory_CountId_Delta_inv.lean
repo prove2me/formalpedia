@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_aa.Thm_GlobalTheory_CountId_Delta_inv
 -- name    : GlobalTheory.CountId.Delta_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:28:30.9813+00:00
 -- url     : https://prove2.me/theorems/83aaf4b7-9360-52f5-8ea2-6d336f32a5d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d0.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_zero_injection_mem_fourth_power
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.zero_injection_mem_fourth_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:44:01.919345+00:00
 -- url     : https://prove2.me/theorems/d8d00469-585f-587f-82d1-a0e1d454597f

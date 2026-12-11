@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_ad.Thm_GlobalTheory_T_normOneHomothety_carries_selfDual_of_splitComponent
 -- name    : GlobalTheory.T.normOneHomothety_carries_selfDual_of_splitComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:06:50.21232+00:00
 -- url     : https://prove2.me/theorems/2dad6e25-2bc8-570e-9902-efd42d10a64d

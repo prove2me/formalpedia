@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_91.Thm_GlobalTheory_CompanionTheory_FinDiscN_isSimple_toR
 -- name    : GlobalTheory.CompanionTheory.FinDiscN.isSimple_toR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:21:17.149388+00:00
 -- url     : https://prove2.me/theorems/2d9152b6-aeb8-5244-a718-8f31841b1f9e

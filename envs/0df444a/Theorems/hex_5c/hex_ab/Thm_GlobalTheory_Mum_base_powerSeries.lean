@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ab.Thm_GlobalTheory_Mum_base_powerSeries
 -- name    : GlobalTheory.Mum.base_powerSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:10:54.02217+00:00
 -- url     : https://prove2.me/theorems/5cab3aac-d714-5694-98a7-9fc6a869873a

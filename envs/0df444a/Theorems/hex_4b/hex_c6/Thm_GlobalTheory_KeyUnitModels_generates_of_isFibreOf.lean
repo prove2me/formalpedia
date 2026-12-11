@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c6.Thm_GlobalTheory_KeyUnitModels_generates_of_isFibreOf
 -- name    : GlobalTheory.KeyUnitModels.generates_of_isFibreOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:05:05.800587+00:00
 -- url     : https://prove2.me/theorems/4bc65a74-2caf-5088-b450-afdf443d3fb0

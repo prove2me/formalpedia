@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_92.Thm_GlobalTheory_StepConst_moved_set
 -- name    : GlobalTheory.StepConst.moved_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:54:19.352522+00:00
 -- url     : https://prove2.me/theorems/7692fc82-d64a-53f1-8b3f-b122b5abd5fe

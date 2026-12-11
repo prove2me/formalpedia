@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b5.Thm_GlobalTheory_GoodPos_smul_colMul
 -- name    : GlobalTheory.GoodPos.smul_colMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:09:12.997333+00:00
 -- url     : https://prove2.me/theorems/57b5094b-37d0-5822-a861-de7ce7748c32

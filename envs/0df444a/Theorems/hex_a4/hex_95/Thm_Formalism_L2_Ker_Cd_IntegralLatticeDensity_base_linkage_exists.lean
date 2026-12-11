@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_95.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_base_linkage_exists
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.base_linkage_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:49:13.773484+00:00
 -- url     : https://prove2.me/theorems/a495cd62-582c-5676-bf59-99307afd0da9

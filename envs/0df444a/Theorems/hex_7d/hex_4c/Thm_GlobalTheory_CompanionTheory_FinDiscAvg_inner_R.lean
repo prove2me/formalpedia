@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4c.Thm_GlobalTheory_CompanionTheory_FinDiscAvg_inner_R
 -- name    : GlobalTheory.CompanionTheory.FinDiscAvg.inner_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:13:48.268615+00:00
 -- url     : https://prove2.me/theorems/7d4c214c-fc97-5649-aa91-445509e4134a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_aa.Thm_GlobalTheory_HeckeWeilValue_lbIso_mulA_diag
 -- name    : GlobalTheory.HeckeWeilValue.lbIso_mulA_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:31:07.500391+00:00
 -- url     : https://prove2.me/theorems/28aa2736-095f-52ff-a4a1-c5740672366b

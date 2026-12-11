@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c8.Thm_GlobalTheory_CechKS_fst_comp_inl
 -- name    : GlobalTheory.CechKS.fst_comp_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:02:20.524288+00:00
 -- url     : https://prove2.me/theorems/89c85bba-f5df-5c96-adb2-610d97e9db56

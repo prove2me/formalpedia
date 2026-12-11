@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_86.Thm_GlobalTheory_BCT_GlobHecke_isHecke_globFn
 -- name    : GlobalTheory.BCT.GlobHecke.isHecke_globFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:01:00.161977+00:00
 -- url     : https://prove2.me/theorems/bd8676a3-79e6-514d-82d0-2236b911d831

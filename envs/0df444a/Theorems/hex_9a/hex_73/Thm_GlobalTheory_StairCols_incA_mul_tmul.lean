@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_73.Thm_GlobalTheory_StairCols_incA_mul_tmul
 -- name    : GlobalTheory.StairCols.incA_mul_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:41:28.535396+00:00
 -- url     : https://prove2.me/theorems/9a7373c6-d04f-509c-9f54-1273ecd7f6fa

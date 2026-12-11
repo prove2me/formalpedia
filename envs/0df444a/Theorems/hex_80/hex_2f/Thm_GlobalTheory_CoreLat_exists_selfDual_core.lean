@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_2f.Thm_GlobalTheory_CoreLat_exists_selfDual_core
 -- name    : GlobalTheory.CoreLat.exists_selfDual_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:26:43.731254+00:00
 -- url     : https://prove2.me/theorems/802f680a-8d33-592f-89e6-b5f2b53a75a8

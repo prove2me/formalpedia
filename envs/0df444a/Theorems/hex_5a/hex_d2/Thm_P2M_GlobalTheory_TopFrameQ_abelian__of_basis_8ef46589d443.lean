@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d2.Thm_P2M_GlobalTheory_TopFrameQ_abelian__of_basis_8ef46589d443
 -- name    : P2M_GlobalTheory_TopFrameQ_abelian__of_basis_8ef46589d443
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:09:36.222143+00:00
 -- url     : https://prove2.me/theorems/5ad28700-1f8c-53ed-b428-3bab7fcc3ff2

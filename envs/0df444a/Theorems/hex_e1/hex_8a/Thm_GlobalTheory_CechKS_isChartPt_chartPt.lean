@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_8a.Thm_GlobalTheory_CechKS_isChartPt_chartPt
 -- name    : GlobalTheory.CechKS.isChartPt_chartPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:08:20.545198+00:00
 -- url     : https://prove2.me/theorems/e18ada38-d8d5-553d-a553-6ae550e061b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_17.Thm_GlobalTheory_BigOn_Exp_latSmallGen
 -- name    : GlobalTheory.BigOn.Exp.latSmallGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:10:49.516985+00:00
 -- url     : https://prove2.me/theorems/fa1762e8-cc5d-509b-a740-fd7b691d6f21

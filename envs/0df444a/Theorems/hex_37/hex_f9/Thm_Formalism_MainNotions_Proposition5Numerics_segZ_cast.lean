@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f9.Thm_Formalism_MainNotions_Proposition5Numerics_segZ_cast
 -- name    : Formalism.MainNotions.Proposition5Numerics.segZ_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:46:55.126567+00:00
 -- url     : https://prove2.me/theorems/37f992ad-6927-58ac-b0e4-d6327494a614

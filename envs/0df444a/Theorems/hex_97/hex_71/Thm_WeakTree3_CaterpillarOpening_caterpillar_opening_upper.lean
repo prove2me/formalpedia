@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_71.Thm_WeakTree3_CaterpillarOpening_caterpillar_opening_upper
 -- name    : WeakTree3.CaterpillarOpening.caterpillar_opening_upper
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-11T16:30:03.820621+00:00
 -- url     : https://prove2.me/theorems/977123d1-df2e-500b-a876-e42e839147c0

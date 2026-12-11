@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_aa.Thm_GlobalTheory_MovedJet_isAlgebraic_compAt_of_mem_GQ
 -- name    : GlobalTheory.MovedJet.isAlgebraic_compAt_of_mem_GQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:26:49.287934+00:00
 -- url     : https://prove2.me/theorems/abaae09b-2c6c-58bf-9070-547c83e5875a

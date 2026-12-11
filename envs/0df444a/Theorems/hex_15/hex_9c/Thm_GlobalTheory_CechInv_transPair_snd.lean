@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_9c.Thm_GlobalTheory_CechInv_transPair_snd
 -- name    : GlobalTheory.CechInv.transPair_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:08:14.2285+00:00
 -- url     : https://prove2.me/theorems/159ccd29-9835-5c03-979f-ba46541ef73f

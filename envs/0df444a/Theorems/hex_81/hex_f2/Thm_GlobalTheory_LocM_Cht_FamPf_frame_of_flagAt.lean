@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f2.Thm_GlobalTheory_LocM_Cht_FamPf_frame_of_flagAt
 -- name    : GlobalTheory.LocM.Cht.FamPf.frame_of_flagAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:25:52.213752+00:00
 -- url     : https://prove2.me/theorems/81f2477f-5b3c-5baa-bf00-86d1b1d7aa0e

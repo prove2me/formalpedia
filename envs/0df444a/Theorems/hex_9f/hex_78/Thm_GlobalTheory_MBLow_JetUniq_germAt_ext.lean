@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_78.Thm_GlobalTheory_MBLow_JetUniq_germAt_ext
 -- name    : GlobalTheory.MBLow.JetUniq.germAt_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:26:55.065916+00:00
 -- url     : https://prove2.me/theorems/9f781105-a66c-5054-af69-014cf3b2d7e2

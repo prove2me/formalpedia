@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2e.Thm_P2M_GlobalTheory_Poinc_Basic__trait_nonneg_d506b743c2ab
 -- name    : P2M_GlobalTheory_Poinc_Basic__trait_nonneg_d506b743c2ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:08:25.587162+00:00
 -- url     : https://prove2.me/theorems/122e4dd2-92b2-5d6e-95ea-a4db7d50ad56

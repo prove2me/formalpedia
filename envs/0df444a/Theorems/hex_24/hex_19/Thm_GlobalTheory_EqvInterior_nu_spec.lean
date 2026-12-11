@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_19.Thm_GlobalTheory_EqvInterior_nu_spec
 -- name    : GlobalTheory.EqvInterior.nu_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:14:01.083184+00:00
 -- url     : https://prove2.me/theorems/2419dacf-2868-5fe1-874d-c5003e75438b

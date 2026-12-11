@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a1.Thm_GlobalTheory_LevelTr_finQ_mt_inv_of_isFinPt
 -- name    : GlobalTheory.LevelTr.finQ_mt_inv_of_isFinPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:13:07.884867+00:00
 -- url     : https://prove2.me/theorems/92a12f9c-172e-54c1-90ba-dc05566b91c6

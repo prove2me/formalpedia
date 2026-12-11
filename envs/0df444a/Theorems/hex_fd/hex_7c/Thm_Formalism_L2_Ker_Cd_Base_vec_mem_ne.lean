@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_7c.Thm_Formalism_L2_Ker_Cd_Base_vec_mem_ne
 -- name    : Formalism.L2.Ker.Cd.Base.vec_mem_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:49:53.174978+00:00
 -- url     : https://prove2.me/theorems/fd7c529c-1a37-5d08-9815-c6434cfeb8ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_69.Thm_GlobalTheory_T_levelStepVector_eq_heisenbergCombination_vacuum
 -- name    : GlobalTheory.T.levelStepVector_eq_heisenbergCombination_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:49:29.788485+00:00
 -- url     : https://prove2.me/theorems/09690dfa-968a-5f48-85cb-1c8021c54958

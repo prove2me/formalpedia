@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_56.Thm_GlobalTheory_CechKS_LiftTriv_form_idLift
 -- name    : GlobalTheory.CechKS.LiftTriv.form_idLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:07:50.19239+00:00
 -- url     : https://prove2.me/theorems/5456b038-56d9-56cc-8600-0c34e387ee7b

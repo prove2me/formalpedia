@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_de.Thm_GlobalTheory_ArcIntegral_exists_lift
 -- name    : GlobalTheory.ArcIntegral.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:05:27.528308+00:00
 -- url     : https://prove2.me/theorems/5adefc1e-eb7e-5f82-bab1-eb557afab6db

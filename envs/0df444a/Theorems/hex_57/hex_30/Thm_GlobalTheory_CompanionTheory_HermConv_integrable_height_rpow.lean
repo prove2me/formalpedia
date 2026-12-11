@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_30.Thm_GlobalTheory_CompanionTheory_HermConv_integrable_height_rpow
 -- name    : GlobalTheory.CompanionTheory.HermConv.integrable_height_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:24:22.981217+00:00
 -- url     : https://prove2.me/theorems/573087be-7f56-5741-b741-000330c7e628

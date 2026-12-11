@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_07.Thm_GlobalTheory_CompanionTheory_FinDiscN_mem_adLevel
 -- name    : GlobalTheory.CompanionTheory.FinDiscN.mem_adLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:19:31.027179+00:00
 -- url     : https://prove2.me/theorems/14070192-a109-5ddc-a356-57a1dd66b83b

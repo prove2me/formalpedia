@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_63.Thm_GlobalTheory_DedekindDimFormula_isMaximal_comap_C
 -- name    : GlobalTheory.DedekindDimFormula.isMaximal_comap_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:30:15.752684+00:00
 -- url     : https://prove2.me/theorems/8e63d3da-57b6-5621-b6ef-3c5da1e139c1

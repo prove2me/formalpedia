@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_29.Thm_GlobalTheory_BotSpanSnd_theta_snd
 -- name    : GlobalTheory.BotSpanSnd.theta_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:13:48.258776+00:00
 -- url     : https://prove2.me/theorems/0d293b24-1ec2-5240-90c5-4c73c3d874d3

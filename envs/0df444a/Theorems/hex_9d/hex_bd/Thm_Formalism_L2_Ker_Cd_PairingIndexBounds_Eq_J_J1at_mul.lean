@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_bd.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_J1at_mul
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.J1at_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:09:06.63208+00:00
 -- url     : https://prove2.me/theorems/9dbd277c-804c-562d-8678-5a0765bbe3d3

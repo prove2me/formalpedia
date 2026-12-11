@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ad.Thm_GlobalTheory_AdForm_DatumFour_nsmul_mem_perO_of_halfB
 -- name    : GlobalTheory.AdForm.DatumFour.nsmul_mem_perO_of_halfB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:53:22.650464+00:00
 -- url     : https://prove2.me/theorems/72ad8cde-2d0e-55b4-a53a-977e2f664d9c

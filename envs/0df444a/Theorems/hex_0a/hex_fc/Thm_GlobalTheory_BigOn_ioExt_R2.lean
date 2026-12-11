@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_fc.Thm_GlobalTheory_BigOn_ioExt_R2
 -- name    : GlobalTheory.BigOn.ioExt_R2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:56:24.860759+00:00
 -- url     : https://prove2.me/theorems/0afc8ef1-9a6f-5aa6-83ac-6cf6d4d48596

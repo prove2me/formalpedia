@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_aa.Thm_GlobalTheory_CountId_exists_orth
 -- name    : GlobalTheory.CountId.exists_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:13:55.206022+00:00
 -- url     : https://prove2.me/theorems/39aaa0cb-1a76-5725-9937-b2678c6d6207

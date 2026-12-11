@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_25.Thm_GlobalTheory_ModelRestrict_exists_restrict
 -- name    : GlobalTheory.ModelRestrict.exists_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:32:49.066697+00:00
 -- url     : https://prove2.me/theorems/3d258063-db1e-5ff0-a614-5cf4798527b2

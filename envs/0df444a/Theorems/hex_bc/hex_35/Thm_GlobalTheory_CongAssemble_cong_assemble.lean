@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_35.Thm_GlobalTheory_CongAssemble_cong_assemble
 -- name    : GlobalTheory.CongAssemble.cong_assemble
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:34:47.95966+00:00
 -- url     : https://prove2.me/theorems/bc359566-ea2f-5ed7-a63d-6bddeda5eef9

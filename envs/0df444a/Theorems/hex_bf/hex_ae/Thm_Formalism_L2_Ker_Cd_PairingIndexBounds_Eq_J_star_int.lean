@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ae.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_star_int
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.star_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:08:19.374061+00:00
 -- url     : https://prove2.me/theorems/bfae9859-5056-5493-aee6-2f51c42bbad1

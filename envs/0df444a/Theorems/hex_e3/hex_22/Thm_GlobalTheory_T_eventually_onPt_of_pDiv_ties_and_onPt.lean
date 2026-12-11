@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_22.Thm_GlobalTheory_T_eventually_onPt_of_pDiv_ties_and_onPt
 -- name    : GlobalTheory.T.eventually_onPt_of_pDiv_ties_and_onPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:14:18.20351+00:00
 -- url     : https://prove2.me/theorems/e3224ef4-3c89-5e08-9201-950c653591a0

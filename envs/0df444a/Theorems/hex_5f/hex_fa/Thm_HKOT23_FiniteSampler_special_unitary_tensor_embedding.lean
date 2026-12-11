@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_fa.Thm_HKOT23_FiniteSampler_special_unitary_tensor_embedding
 -- name    : HKOT23.FiniteSampler.special_unitary_tensor_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-09T18:21:48.474309+00:00
 -- url     : https://prove2.me/theorems/5ffa8074-76ff-5d86-8fde-d89501a56ca2

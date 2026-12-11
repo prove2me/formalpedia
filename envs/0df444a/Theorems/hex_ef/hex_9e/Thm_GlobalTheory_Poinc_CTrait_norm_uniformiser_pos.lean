@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_9e.Thm_GlobalTheory_Poinc_CTrait_norm_uniformiser_pos
 -- name    : GlobalTheory.Poinc.CTrait.norm_uniformiser_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:33:08.280931+00:00
 -- url     : https://prove2.me/theorems/ef9ec145-01c6-5e2d-a0f0-0ce6dc20cd37

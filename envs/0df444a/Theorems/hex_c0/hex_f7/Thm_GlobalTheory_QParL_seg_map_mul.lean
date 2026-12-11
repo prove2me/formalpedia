@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f7.Thm_GlobalTheory_QParL_seg_map_mul
 -- name    : GlobalTheory.QParL.seg_map_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:37:54.670271+00:00
 -- url     : https://prove2.me/theorems/c0f7a08b-ddc5-551f-8990-e56910323660

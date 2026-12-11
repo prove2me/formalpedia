@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_1b.Thm_GlobalTheory_CosetApprox_apply_eq_sum
 -- name    : GlobalTheory.CosetApprox.apply_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:25:48.827696+00:00
 -- url     : https://prove2.me/theorems/861b3898-c952-5cce-b04a-acd2c3089820

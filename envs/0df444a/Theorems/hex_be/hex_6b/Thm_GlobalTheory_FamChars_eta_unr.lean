@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_6b.Thm_GlobalTheory_FamChars_eta_unr
 -- name    : GlobalTheory.FamChars.eta_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:20:16.550661+00:00
 -- url     : https://prove2.me/theorems/be6b9edf-bce6-588e-80e2-3712d9f2df12

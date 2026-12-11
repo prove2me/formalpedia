@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_9a.Thm_CompanionTheory_D_gk_HC_iE_memD
 -- name    : CompanionTheory.D.gk.HC.iE_memD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:49:39.800689+00:00
 -- url     : https://prove2.me/theorems/cc9ae82c-6f51-5c26-a3f8-437ca706eb12

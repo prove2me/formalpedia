@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_70.Thm_GlobalTheory_Mem_Col2_LowerTie_lowerMap_tieTw
 -- name    : GlobalTheory.Mem.Col2.LowerTie.lowerMap_tieTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:39:24.386347+00:00
 -- url     : https://prove2.me/theorems/8770596b-7472-539d-848a-54e65658f989

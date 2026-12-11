@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_53.Thm_GlobalTheory_T_gaussianTwistedRealReading_entire_and_injective
 -- name    : GlobalTheory.T.gaussianTwistedRealReading_entire_and_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:51:48.300603+00:00
 -- url     : https://prove2.me/theorems/f9531414-6944-5a10-b4dd-950eaa742f37

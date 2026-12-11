@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_58.Thm_GlobalTheory_DedekindDimFormula_isCM_localization
 -- name    : GlobalTheory.DedekindDimFormula.isCM_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:30:31.763421+00:00
 -- url     : https://prove2.me/theorems/4d584927-7f06-5f19-a182-1b30bac4e891

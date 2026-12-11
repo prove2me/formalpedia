@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_cf.Thm_GlobalTheory_JR_gl_unimodular
 -- name    : GlobalTheory.JR.gl_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:08:15.39948+00:00
 -- url     : https://prove2.me/theorems/69cf1bc2-3355-5425-bf04-d67b729e2e20

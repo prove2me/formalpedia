@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a6.Thm_GlobalTheory_GoodPos_herm_conj
 -- name    : GlobalTheory.GoodPos.herm_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:12:50.17805+00:00
 -- url     : https://prove2.me/theorems/1fa671ec-6631-52d3-81fa-69abeae535f7

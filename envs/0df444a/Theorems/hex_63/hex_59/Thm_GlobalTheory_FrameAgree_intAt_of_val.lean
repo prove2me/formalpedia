@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_59.Thm_GlobalTheory_FrameAgree_intAt_of_val
 -- name    : GlobalTheory.FrameAgree.intAt_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:34:31.629126+00:00
 -- url     : https://prove2.me/theorems/63597f3f-9d0d-5932-958a-adab1e145598

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_4b.Thm_GlobalTheory_CovTop_GramPt_hasGram_of_unif
 -- name    : GlobalTheory.CovTop.GramPt.hasGram_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:15:29.152969+00:00
 -- url     : https://prove2.me/theorems/144bd072-fc4e-527f-9a5f-270498a35470

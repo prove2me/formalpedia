@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5c.Thm_GlobalTheory_RealAvg_integral_eq_zero_of_scalar
 -- name    : GlobalTheory.RealAvg.integral_eq_zero_of_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:27:58.963459+00:00
 -- url     : https://prove2.me/theorems/ea5c698c-9db3-5761-a89a-30ac6717de92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_49.Thm_GlobalTheory_SplitProj_pr_eq_of_adAt
 -- name    : GlobalTheory.SplitProj.pr_eq_of_adAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:23:15.62798+00:00
 -- url     : https://prove2.me/theorems/ee492930-e527-5638-97ca-5e0292de4ab1

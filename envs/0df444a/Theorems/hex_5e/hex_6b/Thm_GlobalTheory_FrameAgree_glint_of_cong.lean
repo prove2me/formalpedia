@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_6b.Thm_GlobalTheory_FrameAgree_glint_of_cong
 -- name    : GlobalTheory.FrameAgree.glint_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:27:47.583167+00:00
 -- url     : https://prove2.me/theorems/5e6bb65c-a5df-588f-b46a-0f6b8f67eb90

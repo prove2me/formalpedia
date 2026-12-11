@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_7f.Thm_GlobalTheory_FamTrace_bc_prV_mem_levelVL_of_moves
 -- name    : GlobalTheory.FamTrace.bc_prV_mem_levelVL_of_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:14:49.99067+00:00
 -- url     : https://prove2.me/theorems/087f183d-b7f3-5114-9686-4f60bbc566c9

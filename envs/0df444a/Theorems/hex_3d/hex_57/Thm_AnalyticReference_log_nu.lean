@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_57.Thm_AnalyticReference_log_nu
 -- name    : AnalyticReference.log_nu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:55:36.406571+00:00
 -- url     : https://prove2.me/theorems/3d579d03-4baa-5de0-8a91-4c0953681a86

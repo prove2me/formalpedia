@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_dc.Thm_Formalism_L2_Ker_Cd_Base_eNat_zero
 -- name    : Formalism.L2.Ker.Cd.Base.eNat_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:03:44.566681+00:00
 -- url     : https://prove2.me/theorems/7bdc2c3a-4c21-592c-8002-d2b88c66e5d5

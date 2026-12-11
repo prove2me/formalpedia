@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c8.Thm_GlobalTheory_CovTop_VolUp_FrameBox_mem_comap_realLie_iff_skewCond
 -- name    : GlobalTheory.CovTop.VolUp.FrameBox.mem_comap_realLie_iff_skewCond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:20:42.489326+00:00
 -- url     : https://prove2.me/theorems/56c84ac8-8ccc-5927-af68-1ff35715081d

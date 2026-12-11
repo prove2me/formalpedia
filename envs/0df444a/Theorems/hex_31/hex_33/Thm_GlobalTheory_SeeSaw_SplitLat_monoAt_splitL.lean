@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_33.Thm_GlobalTheory_SeeSaw_SplitLat_monoAt_splitL
 -- name    : GlobalTheory.SeeSaw.SplitLat.monoAt_splitL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:36:39.779781+00:00
 -- url     : https://prove2.me/theorems/31336d25-1fc2-5d03-9cb2-72bce42ccff5

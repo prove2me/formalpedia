@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ae.Thm_GlobalTheory_SquareDescent_exists_bundle_descent
 -- name    : GlobalTheory.SquareDescent.exists_bundle_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:46:52.67519+00:00
 -- url     : https://prove2.me/theorems/d1ae95aa-67fc-53e0-8418-ba2ef18f2ec3

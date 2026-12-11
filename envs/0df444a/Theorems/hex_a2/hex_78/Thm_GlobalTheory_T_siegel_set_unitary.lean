@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_78.Thm_GlobalTheory_T_siegel_set_unitary
 -- name    : GlobalTheory.T.siegel_set_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:26:38.007518+00:00
 -- url     : https://prove2.me/theorems/a278027a-f0fe-59e9-955c-a8dbdcf40e01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e1.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_CorrBdd_logSize_le
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.CorrBdd.logSize_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:22:48.231102+00:00
 -- url     : https://prove2.me/theorems/c5e122a7-5916-5bc7-bc2a-3809f5d37e08

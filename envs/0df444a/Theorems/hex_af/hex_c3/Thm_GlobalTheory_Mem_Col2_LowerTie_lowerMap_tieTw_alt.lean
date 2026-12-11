@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c3.Thm_GlobalTheory_Mem_Col2_LowerTie_lowerMap_tieTw_alt
 -- name    : GlobalTheory.Mem.Col2.LowerTie.lowerMap_tieTw_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:44:41.079278+00:00
 -- url     : https://prove2.me/theorems/afc315db-c7e2-5314-9b73-bb6312875358

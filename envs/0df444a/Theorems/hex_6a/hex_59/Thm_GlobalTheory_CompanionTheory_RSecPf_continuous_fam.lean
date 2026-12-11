@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_59.Thm_GlobalTheory_CompanionTheory_RSecPf_continuous_fam
 -- name    : GlobalTheory.CompanionTheory.RSecPf.continuous_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:15:57.199689+00:00
 -- url     : https://prove2.me/theorems/6a595e04-a655-5091-b7eb-273099d044f2

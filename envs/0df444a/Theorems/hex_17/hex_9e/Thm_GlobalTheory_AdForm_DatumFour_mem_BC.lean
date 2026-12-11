@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_9e.Thm_GlobalTheory_AdForm_DatumFour_mem_BC
 -- name    : GlobalTheory.AdForm.DatumFour.mem_BC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:54:20.792505+00:00
 -- url     : https://prove2.me/theorems/179e6fc3-87cc-598f-af4f-80d91c0ef5b4

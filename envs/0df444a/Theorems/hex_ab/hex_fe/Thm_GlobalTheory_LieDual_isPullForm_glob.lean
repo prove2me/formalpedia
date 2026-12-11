@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fe.Thm_GlobalTheory_LieDual_isPullForm_glob
 -- name    : GlobalTheory.LieDual.isPullForm_glob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:25:22.005164+00:00
 -- url     : https://prove2.me/theorems/abfe284e-2b6a-5c52-95f9-9703cb35e6aa

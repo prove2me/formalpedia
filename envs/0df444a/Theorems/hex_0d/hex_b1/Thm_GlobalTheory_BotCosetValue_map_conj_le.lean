@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_b1.Thm_GlobalTheory_BotCosetValue_map_conj_le
 -- name    : GlobalTheory.BotCosetValue.map_conj_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:01:05.889789+00:00
 -- url     : https://prove2.me/theorems/0db14174-53bc-54c8-80ee-ac42f8d2474a

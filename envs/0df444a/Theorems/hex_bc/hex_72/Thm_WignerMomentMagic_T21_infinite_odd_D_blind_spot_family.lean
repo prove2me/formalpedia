@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_72.Thm_WignerMomentMagic_T21_infinite_odd_D_blind_spot_family
 -- name    : WignerMomentMagic.T21_infinite_odd_D_blind_spot_family
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:48:46.601899+00:00
 -- url     : https://prove2.me/theorems/bc7274cb-13e1-5a6a-bb7e-166ec21c976d

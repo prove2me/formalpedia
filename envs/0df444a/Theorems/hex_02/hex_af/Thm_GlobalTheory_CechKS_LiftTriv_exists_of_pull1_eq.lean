@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_af.Thm_GlobalTheory_CechKS_LiftTriv_exists_of_pull1_eq
 -- name    : GlobalTheory.CechKS.LiftTriv.exists_of_pull1_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:07:35.106911+00:00
 -- url     : https://prove2.me/theorems/02af4017-66a8-5a10-80d7-b5c904299dc5

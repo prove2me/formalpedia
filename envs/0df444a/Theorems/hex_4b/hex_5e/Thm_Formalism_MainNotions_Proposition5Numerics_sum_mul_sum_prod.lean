@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_5e.Thm_Formalism_MainNotions_Proposition5Numerics_sum_mul_sum_prod
 -- name    : Formalism.MainNotions.Proposition5Numerics.sum_mul_sum_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:45:54.96655+00:00
 -- url     : https://prove2.me/theorems/4b5e6728-f596-57d9-90a2-dbec6d58fa3b

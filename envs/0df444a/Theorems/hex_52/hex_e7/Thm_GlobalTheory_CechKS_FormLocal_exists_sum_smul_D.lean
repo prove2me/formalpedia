@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e7.Thm_GlobalTheory_CechKS_FormLocal_exists_sum_smul_D
 -- name    : GlobalTheory.CechKS.FormLocal.exists_sum_smul_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:07:21.280072+00:00
 -- url     : https://prove2.me/theorems/52e7d82a-8590-5cc6-9ff0-7dbe8cfcc9ef

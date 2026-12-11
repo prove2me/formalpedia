@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_3f.Thm_AnalyticReference_fibreLatVec_comp
 -- name    : AnalyticReference.fibreLatVec_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:03:51.069696+00:00
 -- url     : https://prove2.me/theorems/f93fae16-63b8-5cfe-a014-77950b1ae0cb

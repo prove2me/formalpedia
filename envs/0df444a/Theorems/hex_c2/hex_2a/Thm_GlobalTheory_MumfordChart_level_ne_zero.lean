@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_2a.Thm_GlobalTheory_MumfordChart_level_ne_zero
 -- name    : GlobalTheory.MumfordChart.level_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:11:31.398803+00:00
 -- url     : https://prove2.me/theorems/c22ad102-40f6-5985-ad38-3106edc3365e

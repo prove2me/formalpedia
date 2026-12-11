@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b0.Thm_GlobalTheory_Core_Mi_LatMatch_SplitOff_cA_incA
 -- name    : GlobalTheory.Core.Mi.LatMatch.SplitOff.cA_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:10:02.527477+00:00
 -- url     : https://prove2.me/theorems/1cb0a0b4-84ae-5a32-94fa-1035e73e8f6a

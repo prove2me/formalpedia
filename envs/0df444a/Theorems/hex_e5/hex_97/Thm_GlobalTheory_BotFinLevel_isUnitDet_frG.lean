@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_97.Thm_GlobalTheory_BotFinLevel_isUnitDet_frG
 -- name    : GlobalTheory.BotFinLevel.isUnitDet_frG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:14:18.649027+00:00
 -- url     : https://prove2.me/theorems/e5976b58-3eeb-5829-85a8-1d3f5bef71a5

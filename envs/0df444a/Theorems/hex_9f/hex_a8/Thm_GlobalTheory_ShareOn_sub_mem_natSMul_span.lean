@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a8.Thm_GlobalTheory_ShareOn_sub_mem_natSMul_span
 -- name    : GlobalTheory.ShareOn.sub_mem_natSMul_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:15:56.107024+00:00
 -- url     : https://prove2.me/theorems/9fa8e248-51a6-5fac-846b-d1d97e9651ed

@@ -80196,7 +80196,7 @@
 {"parent": "OracleDistill.lemma_18", "child": "OracleDistill_Oracles", "via": ["statement"]}
 {"parent": "OracleDistill.lemma_18", "child": "OracleDistill_Channels", "via": ["statement"]}
 {"parent": "OracleDistill.lemma_18", "child": "OracleDistill_Stage2", "via": ["statement"]}
-{"parent": "SpecBeyondKW.lemma_4_3", "child": "SpecBeyondKW_ZVariable", "via": ["statement"]}
+{"parent": "SpecBeyondKW.lemma_4_3", "child": "SpecBeyondKW_ZVariable", "via": ["solution", "statement"]}
 {"parent": "BipartiteQS_Purification_RelEnt", "child": "BipartiteQS_Purification_Basic", "via": ["statement"]}
 {"parent": "BipartiteQS_Purification_RelEnt", "child": "AntisymEnt_Basic", "via": ["statement"]}
 {"parent": "BipartiteQS_Purification_RelEnt", "child": "EntPurification_Measures", "via": ["statement"]}

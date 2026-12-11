@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7a.Thm_GlobalTheory_ArcIntegral_X_pow_dvd
 -- name    : GlobalTheory.ArcIntegral.X_pow_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:46:39.150999+00:00
 -- url     : https://prove2.me/theorems/967a9823-2a7d-5afa-8def-b11dbd704daa

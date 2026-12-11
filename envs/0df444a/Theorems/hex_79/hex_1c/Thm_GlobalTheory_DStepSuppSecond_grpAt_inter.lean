@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1c.Thm_GlobalTheory_DStepSuppSecond_grpAt_inter
 -- name    : GlobalTheory.DStepSuppSecond.grpAt_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:36:00.82076+00:00
 -- url     : https://prove2.me/theorems/791cc84a-79d9-540b-bab2-99f9c16ba556

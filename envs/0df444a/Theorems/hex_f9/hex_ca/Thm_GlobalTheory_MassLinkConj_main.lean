@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ca.Thm_GlobalTheory_MassLinkConj_main
 -- name    : GlobalTheory.MassLinkConj.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:45:56.736763+00:00
 -- url     : https://prove2.me/theorems/f9ca6f2c-6468-5975-bf54-daa8e028a5af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7e.Thm_GlobalTheory_AdForm_jOf_exists
 -- name    : GlobalTheory.AdForm.jOf_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:08:37.179651+00:00
 -- url     : https://prove2.me/theorems/927e6471-621a-5762-a55f-8c0403ce337f

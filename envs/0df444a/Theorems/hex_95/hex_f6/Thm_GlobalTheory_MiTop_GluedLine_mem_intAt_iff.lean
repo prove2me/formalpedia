@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f6.Thm_GlobalTheory_MiTop_GluedLine_mem_intAt_iff
 -- name    : GlobalTheory.MiTop.GluedLine.mem_intAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:40:32.491071+00:00
 -- url     : https://prove2.me/theorems/95f662eb-23f7-563d-86a0-dbae82ad804e

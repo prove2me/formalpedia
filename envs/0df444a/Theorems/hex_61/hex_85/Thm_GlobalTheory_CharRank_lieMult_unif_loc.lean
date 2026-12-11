@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_85.Thm_GlobalTheory_CharRank_lieMult_unif_loc
 -- name    : GlobalTheory.CharRank.lieMult_unif_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:34:17.516797+00:00
 -- url     : https://prove2.me/theorems/61854679-d539-53e8-8026-c4e2a46225be

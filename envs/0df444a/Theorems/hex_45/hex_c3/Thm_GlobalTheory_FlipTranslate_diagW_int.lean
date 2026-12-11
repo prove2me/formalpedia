@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c3.Thm_GlobalTheory_FlipTranslate_diagW_int
 -- name    : GlobalTheory.FlipTranslate.diagW_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:14:22.196245+00:00
 -- url     : https://prove2.me/theorems/45c3bc3b-2d30-5a3c-8ddc-ff364d41a18e

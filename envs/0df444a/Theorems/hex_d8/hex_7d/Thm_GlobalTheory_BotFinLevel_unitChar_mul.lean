@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_7d.Thm_GlobalTheory_BotFinLevel_unitChar_mul
 -- name    : GlobalTheory.BotFinLevel.unitChar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:09:11.486164+00:00
 -- url     : https://prove2.me/theorems/d87d3a2d-48b7-50a5-bdff-d156bf560b9d

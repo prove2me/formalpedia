@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_16.Thm_GlobalTheory_LastTAllPf_vac_foldr_off
 -- name    : GlobalTheory.LastTAllPf.vac_foldr_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:23:27.205638+00:00
 -- url     : https://prove2.me/theorems/8c16c2fc-cfc2-5abe-9299-14707a49a7e0

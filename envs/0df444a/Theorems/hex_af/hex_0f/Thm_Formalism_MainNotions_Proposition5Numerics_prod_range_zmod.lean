@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_0f.Thm_Formalism_MainNotions_Proposition5Numerics_prod_range_zmod
 -- name    : Formalism.MainNotions.Proposition5Numerics.prod_range_zmod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:45:39.497487+00:00
 -- url     : https://prove2.me/theorems/af0fa5c3-1210-5321-ac59-9b8645576f96

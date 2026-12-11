@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5a.Thm_GlobalTheory_Mem_Col2_TC_kerEntTied_true
 -- name    : GlobalTheory.Mem.Col2.TC.kerEntTied_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:20:48.584794+00:00
 -- url     : https://prove2.me/theorems/9b5af7c2-2aeb-5c59-b34c-2f1c0e86db38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d0.Thm_GlobalTheory_LevZero_exists_red_iff_isPat
 -- name    : GlobalTheory.LevZero.exists_red_iff_isPat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:07:46.595592+00:00
 -- url     : https://prove2.me/theorems/01d0fdee-9d99-522c-afc7-d93f48152fa6

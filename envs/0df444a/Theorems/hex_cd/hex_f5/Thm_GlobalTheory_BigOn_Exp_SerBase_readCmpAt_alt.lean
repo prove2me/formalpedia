@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f5.Thm_GlobalTheory_BigOn_Exp_SerBase_readCmpAt_alt
 -- name    : GlobalTheory.BigOn.Exp.SerBase.readCmpAt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:31:54.160006+00:00
 -- url     : https://prove2.me/theorems/cdf5c097-7c53-5500-928d-91c138a830cb

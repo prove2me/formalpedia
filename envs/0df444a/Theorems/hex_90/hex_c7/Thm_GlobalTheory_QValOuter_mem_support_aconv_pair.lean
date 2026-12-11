@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c7.Thm_GlobalTheory_QValOuter_mem_support_aconv_pair
 -- name    : GlobalTheory.QValOuter.mem_support_aconv_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:11:41.568523+00:00
 -- url     : https://prove2.me/theorems/90c7bc15-6a0f-56bd-a522-c2903f3893ef

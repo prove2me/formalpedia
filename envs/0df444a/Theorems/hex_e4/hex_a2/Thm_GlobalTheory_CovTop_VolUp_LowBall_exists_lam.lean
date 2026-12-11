@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a2.Thm_GlobalTheory_CovTop_VolUp_LowBall_exists_lam
 -- name    : GlobalTheory.CovTop.VolUp.LowBall.exists_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:17:42.053312+00:00
 -- url     : https://prove2.me/theorems/e4a24bf0-6d46-5fdf-aceb-57b5af02aaae

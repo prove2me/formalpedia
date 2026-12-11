@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ac.Thm_WignerMomentMagic_T15_sharma_B3_universal_ceiling_one
 -- name    : WignerMomentMagic.T15_sharma_B3_universal_ceiling_one
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:48:05.040773+00:00
 -- url     : https://prove2.me/theorems/ddac6e18-ba9a-51f4-b6c2-470d40a583ea

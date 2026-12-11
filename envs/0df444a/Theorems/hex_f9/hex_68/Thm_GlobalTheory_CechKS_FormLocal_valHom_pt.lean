@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_68.Thm_GlobalTheory_CechKS_FormLocal_valHom_pt
 -- name    : GlobalTheory.CechKS.FormLocal.valHom_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:14:30.042412+00:00
 -- url     : https://prove2.me/theorems/f9689d3a-2f86-57c0-ad82-e9fdb3943bf9

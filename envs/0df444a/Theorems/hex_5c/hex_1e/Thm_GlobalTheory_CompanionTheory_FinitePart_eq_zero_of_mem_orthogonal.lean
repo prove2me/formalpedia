@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1e.Thm_GlobalTheory_CompanionTheory_FinitePart_eq_zero_of_mem_orthogonal
 -- name    : GlobalTheory.CompanionTheory.FinitePart.eq_zero_of_mem_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:24:02.406661+00:00
 -- url     : https://prove2.me/theorems/5c1e887d-7635-55a8-9685-0a5d5a38c416

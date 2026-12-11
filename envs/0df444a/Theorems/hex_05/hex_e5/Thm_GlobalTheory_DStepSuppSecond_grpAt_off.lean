@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_e5.Thm_GlobalTheory_DStepSuppSecond_grpAt_off
 -- name    : GlobalTheory.DStepSuppSecond.grpAt_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:08:58.666586+00:00
 -- url     : https://prove2.me/theorems/05e5afd5-a442-5a11-8cba-d6dd8f9f1b4a

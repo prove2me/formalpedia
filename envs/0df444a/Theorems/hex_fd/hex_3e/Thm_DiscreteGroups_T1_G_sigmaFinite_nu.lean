@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_3e.Thm_DiscreteGroups_T1_G_sigmaFinite_nu
 -- name    : DiscreteGroups.T1.G.sigmaFinite_nu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:52:14.629382+00:00
 -- url     : https://prove2.me/theorems/fd3e7e71-3ba3-5c75-9bc3-a7eb13147ec9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_9d.Thm_GlobalTheory_CovTop_WtShape_laOf_read
 -- name    : GlobalTheory.CovTop.WtShape.laOf_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:39:36.509879+00:00
 -- url     : https://prove2.me/theorems/b49d3dec-9536-567e-adcc-2da13d7eaf53

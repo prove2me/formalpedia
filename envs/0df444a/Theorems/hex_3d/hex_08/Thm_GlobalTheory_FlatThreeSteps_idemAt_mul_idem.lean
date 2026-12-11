@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_08.Thm_GlobalTheory_FlatThreeSteps_idemAt_mul_idem
 -- name    : GlobalTheory.FlatThreeSteps.idemAt_mul_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:09:32.657575+00:00
 -- url     : https://prove2.me/theorems/3d08c8eb-eda6-58d8-841a-987d21c8ad5d

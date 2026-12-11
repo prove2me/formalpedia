@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_08.Thm_GlobalTheory_CompanionTheory_Ar_Sl_KeyDatum_exists_tanVec
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.exists_tanVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:06:03.477029+00:00
 -- url     : https://prove2.me/theorems/bd08c093-3168-58ab-abd9-1249d0fd1d01

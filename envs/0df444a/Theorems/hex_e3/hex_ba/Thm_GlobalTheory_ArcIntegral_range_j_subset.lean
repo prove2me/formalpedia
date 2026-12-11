@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ba.Thm_GlobalTheory_ArcIntegral_range_j_subset
 -- name    : GlobalTheory.ArcIntegral.range_j_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:11:09.042742+00:00
 -- url     : https://prove2.me/theorems/e3babf88-5177-56dd-8358-90e5d3aab0b0

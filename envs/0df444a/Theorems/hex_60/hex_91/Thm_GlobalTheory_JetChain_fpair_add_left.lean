@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_91.Thm_GlobalTheory_JetChain_fpair_add_left
 -- name    : GlobalTheory.JetChain.fpair_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:05:51.109412+00:00
 -- url     : https://prove2.me/theorems/60913fdf-e714-5e6c-ba85-a2c9a37bf1ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_af.Thm_GlobalTheory_FlatThreeSteps_idem_ne_zero
 -- name    : GlobalTheory.FlatThreeSteps.idem_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:39:34.209645+00:00
 -- url     : https://prove2.me/theorems/09afb43c-6124-596c-a800-2b717c67d653

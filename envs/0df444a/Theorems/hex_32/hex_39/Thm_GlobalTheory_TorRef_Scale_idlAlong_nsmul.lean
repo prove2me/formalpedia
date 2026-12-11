@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_39.Thm_GlobalTheory_TorRef_Scale_idlAlong_nsmul
 -- name    : GlobalTheory.TorRef.Scale.idlAlong_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:13:28.560023+00:00
 -- url     : https://prove2.me/theorems/32390f32-24fe-5060-b7f6-6783b1f917cc

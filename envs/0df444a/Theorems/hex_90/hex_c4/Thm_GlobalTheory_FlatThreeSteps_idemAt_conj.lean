@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c4.Thm_GlobalTheory_FlatThreeSteps_idemAt_conj
 -- name    : GlobalTheory.FlatThreeSteps.idemAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:17:50.998515+00:00
 -- url     : https://prove2.me/theorems/90c43dfb-6dcd-5b76-a787-40f7e58191e6

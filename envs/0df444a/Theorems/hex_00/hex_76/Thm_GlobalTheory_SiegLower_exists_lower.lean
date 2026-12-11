@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_76.Thm_GlobalTheory_SiegLower_exists_lower
 -- name    : GlobalTheory.SiegLower.exists_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:43:58.101009+00:00
 -- url     : https://prove2.me/theorems/007640f0-72b4-5adf-93e0-a756f0cb36ab

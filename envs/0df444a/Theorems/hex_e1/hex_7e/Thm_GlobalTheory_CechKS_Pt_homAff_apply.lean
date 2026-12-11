@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7e.Thm_GlobalTheory_CechKS_Pt_homAff_apply
 -- name    : GlobalTheory.CechKS.Pt.homAff_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:10:16.150812+00:00
 -- url     : https://prove2.me/theorems/e17e282d-6c65-5a39-8239-fc30e0973992

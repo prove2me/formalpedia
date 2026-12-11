@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_90.Thm_GlobalTheory_PhiOneVal_residue_pr_int_eq_zero_iff
 -- name    : GlobalTheory.PhiOneVal.residue_pr_int_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:12:33.329972+00:00
 -- url     : https://prove2.me/theorems/a2909d10-578f-5768-a142-cac7a46f5431

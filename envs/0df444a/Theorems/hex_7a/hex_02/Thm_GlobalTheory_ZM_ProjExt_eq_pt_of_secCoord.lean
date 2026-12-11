@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_02.Thm_GlobalTheory_ZM_ProjExt_eq_pt_of_secCoord
 -- name    : GlobalTheory.ZM.ProjExt.eq_pt_of_secCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:48:36.359903+00:00
 -- url     : https://prove2.me/theorems/7a024f6f-9a05-59a0-b71d-7134f9823cf1

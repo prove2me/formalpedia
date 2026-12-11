@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ff.Thm_GlobalTheory_GoodPos_line_vec
 -- name    : GlobalTheory.GoodPos.line_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:30:46.283388+00:00
 -- url     : https://prove2.me/theorems/10ffb348-2c7b-5be6-bd5c-ac1ca53ee45e

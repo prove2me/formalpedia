@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_05.Thm_DiscreteGroups_T1_G_CP_cp_vol
 -- name    : DiscreteGroups.T1.G.CP.cp_vol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:08:14.842078+00:00
 -- url     : https://prove2.me/theorems/d4058846-630d-533a-854e-71f24be5a91f

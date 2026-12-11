@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0b.Thm_WignerMomentMagic_T20_noisy_strange_half_exact_separation
 -- name    : WignerMomentMagic.T20_noisy_strange_half_exact_separation
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:48:40.233427+00:00
 -- url     : https://prove2.me/theorems/bd0b9d53-cb31-5322-b4f2-ff481693a3fd

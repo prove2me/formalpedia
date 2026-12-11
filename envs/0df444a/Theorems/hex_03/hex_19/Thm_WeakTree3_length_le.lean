@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_19.Thm_WeakTree3_length_le
 -- name    : WeakTree3.length_le
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-11T16:30:02.6914+00:00
 -- url     : https://prove2.me/theorems/03195419-79c3-55d4-937c-587398fd7c75

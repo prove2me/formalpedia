@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ae.Thm_GlobalTheory_InvEqn_sig_sig
 -- name    : GlobalTheory.InvEqn.sig_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:11:01.07988+00:00
 -- url     : https://prove2.me/theorems/19aee547-2e33-5813-84cb-d0c969563e8f

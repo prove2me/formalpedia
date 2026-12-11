@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_80.Thm_GlobalTheory_T_thetaExponents_dominant_lastEntry_one_degree
 -- name    : GlobalTheory.T.thetaExponents_dominant_lastEntry_one_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:24:31.380125+00:00
 -- url     : https://prove2.me/theorems/2780e6bc-2ab4-578f-8ab5-a9121bb9cb89

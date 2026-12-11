@@ -62282,8 +62282,8 @@
 {"parent": "FasterExactColoring.ThreeColor.joint_leaf_residual_dp", "child": "FasterExactColoring_ThreeColor_RuntimeBounds", "via": ["statement"]}
 {"parent": "FasterExactColoring.ThreeColor.list_coloring_path_dp", "child": "FasterExactColoring_ThreeColor_Decompositions", "via": ["statement"]}
 {"parent": "FasterExactColoring.ThreeColor.list_coloring_path_dp", "child": "FasterExactColoring_ThreeColor_RuntimeBounds", "via": ["statement"]}
-{"parent": "FasterExactColoring.ThreeColor.list_coloring_tree_dp", "child": "FasterExactColoring_ThreeColor_Decompositions", "via": ["statement"]}
-{"parent": "FasterExactColoring.ThreeColor.list_coloring_tree_dp", "child": "FasterExactColoring_ThreeColor_RuntimeBounds", "via": ["statement"]}
+{"parent": "FasterExactColoring.ThreeColor.list_coloring_tree_dp", "child": "FasterExactColoring_ThreeColor_Decompositions", "via": ["solution", "statement"]}
+{"parent": "FasterExactColoring.ThreeColor.list_coloring_tree_dp", "child": "FasterExactColoring_ThreeColor_RuntimeBounds", "via": ["solution", "statement"]}
 {"parent": "FasterExactColoring.ThreeColor.matching_residual_bounds", "child": "FasterExactColoring_ThreeColor_RuntimeBounds", "via": ["statement"]}
 {"parent": "FasterExactColoring.ThreeColor.residual_subcubic", "child": "FasterExactColoring_ThreeColor_RuntimeBounds", "via": ["statement"]}
 {"parent": "FasterExactColoring.ThreeColor.structural_constraints", "child": "FasterExactColoring_ThreeColor_RuntimeBounds", "via": ["statement"]}
@@ -66190,7 +66190,7 @@
 {"parent": "FiniteEnergyPlane.exists_unitaryXiFrame_hasXiLoopWind_succ", "child": "FiniteEnergyPlane.hasLoopWind_conj", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_unitaryXiFrame_hasXiLoopWind_succ", "child": "FiniteEnergyPlane.hasLoopWind_mul", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_unitaryXiFrame_hasXiLoopWind_succ", "child": "FiniteEnergyPlane_Winding", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.exists_xiClose_forall_not_puncturedDisk", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.exists_xiClose_forall_not_puncturedDisk", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
 {"parent": "FiniteEnergyPlane.exists_xiPart_partialS_eq_of_eigenTube", "child": "FiniteEnergyPlane.ReebOrbit.contDiff_x", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_xiPart_partialS_eq_of_eigenTube", "child": "FiniteEnergyPlane.exists_norm_le_mul_norm_of_periodic", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_xiPart_partialS_eq_of_eigenTube", "child": "FiniteEnergyPlane_Asymptotics", "via": ["solution", "statement"]}

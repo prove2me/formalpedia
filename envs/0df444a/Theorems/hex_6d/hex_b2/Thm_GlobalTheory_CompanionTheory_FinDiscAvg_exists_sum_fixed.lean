@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b2.Thm_GlobalTheory_CompanionTheory_FinDiscAvg_exists_sum_fixed
 -- name    : GlobalTheory.CompanionTheory.FinDiscAvg.exists_sum_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:13:32.167387+00:00
 -- url     : https://prove2.me/theorems/6db26a95-a5be-5dbb-82a6-62406947aafe

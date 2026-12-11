@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b5.Thm_DiscreteGroups_T1_G_ldet_rat
 -- name    : DiscreteGroups.T1.G.ldet_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:14:28.558167+00:00
 -- url     : https://prove2.me/theorems/1eb51cb9-6df3-5a99-a8cb-e66d312de3cf

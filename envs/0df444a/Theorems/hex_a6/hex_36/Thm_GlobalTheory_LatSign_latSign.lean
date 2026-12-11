@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_36.Thm_GlobalTheory_LatSign_latSign
 -- name    : GlobalTheory.LatSign.latSign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:51:28.974599+00:00
 -- url     : https://prove2.me/theorems/a636ec10-e5b7-5587-9ee6-708ff91a7f22

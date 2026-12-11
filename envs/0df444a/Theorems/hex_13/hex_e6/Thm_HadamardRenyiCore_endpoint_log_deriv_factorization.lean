@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e6.Thm_HadamardRenyiCore_endpoint_log_deriv_factorization
 -- name    : HadamardRenyiCore.endpoint_log_deriv_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:33:54.917584+00:00
 -- url     : https://prove2.me/theorems/13e61662-0b42-58d9-b491-fa1ec46c5f5c

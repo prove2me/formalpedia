@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_99.Thm_GlobalTheory_CovTop_WtShape_sgR_be
 -- name    : GlobalTheory.CovTop.WtShape.sgR_be
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:23:31.886136+00:00
 -- url     : https://prove2.me/theorems/ec99962e-aefa-5365-8a9a-25a7a379e5e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_81.Thm_GlobalTheory_DStepSupp_at_mono
 -- name    : GlobalTheory.DStepSupp.at_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:25:39.913414+00:00
 -- url     : https://prove2.me/theorems/c9811b1e-593b-5dbf-a82e-104bf01651e3

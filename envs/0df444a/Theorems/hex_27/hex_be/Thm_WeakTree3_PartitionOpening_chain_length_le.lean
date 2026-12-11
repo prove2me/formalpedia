@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_be.Thm_WeakTree3_PartitionOpening_chain_length_le
 -- name    : WeakTree3.PartitionOpening.chain_length_le
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-11T16:30:03.745785+00:00
 -- url     : https://prove2.me/theorems/27be8007-a21d-5966-8576-67bfb42cc11d

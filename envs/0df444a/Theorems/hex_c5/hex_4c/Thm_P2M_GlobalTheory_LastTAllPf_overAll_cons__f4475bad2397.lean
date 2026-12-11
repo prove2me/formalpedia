@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_4c.Thm_P2M_GlobalTheory_LastTAllPf_overAll_cons__f4475bad2397
 -- name    : P2M_GlobalTheory_LastTAllPf_overAll_cons__f4475bad2397
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:45:17.971181+00:00
 -- url     : https://prove2.me/theorems/c54c13f6-b4aa-5037-8eb5-9478507b8a48

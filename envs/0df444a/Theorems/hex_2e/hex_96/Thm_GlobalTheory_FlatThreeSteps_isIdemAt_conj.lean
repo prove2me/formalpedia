@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_96.Thm_GlobalTheory_FlatThreeSteps_isIdemAt_conj
 -- name    : GlobalTheory.FlatThreeSteps.isIdemAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:41:24.757573+00:00
 -- url     : https://prove2.me/theorems/2e96d022-fca8-546b-a0df-145213a476aa

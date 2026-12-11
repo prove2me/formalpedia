@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_95.Thm_GlobalTheory_TopFrameQ_intAt_inv_pow_le
 -- name    : GlobalTheory.TopFrameQ.intAt_inv_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:49:08.522936+00:00
 -- url     : https://prove2.me/theorems/63952710-1a5f-5606-a5c9-bca4eb483e59

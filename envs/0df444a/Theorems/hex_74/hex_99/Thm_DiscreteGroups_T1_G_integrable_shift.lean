@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_99.Thm_DiscreteGroups_T1_G_integrable_shift
 -- name    : DiscreteGroups.T1.G.integrable_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:45:45.308622+00:00
 -- url     : https://prove2.me/theorems/7499e6d7-398c-5b79-abe6-b46f72d07c37

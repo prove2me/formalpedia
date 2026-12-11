@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f5.Thm_ParetoIneff_theorem_8
 -- name    : ParetoIneff.theorem_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T11:29:55.649988+00:00
 -- url     : https://prove2.me/theorems/16f5d7b2-91cd-415f-bcd7-c6a0208103ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_10.Thm_GlobalTheory_UPel_HT_Gen_Unique_gObjMap_comp
 -- name    : GlobalTheory.UPel.HT.Gen.Unique.gObjMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:52:34.572626+00:00
 -- url     : https://prove2.me/theorems/b010a6a2-9827-523c-bfdd-2445441d00d1

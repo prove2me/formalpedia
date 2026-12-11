@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_32.Thm_Formalism_MainNotions_ColumnSystems_Pf_algebra_prod_pow_mem
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.algebra_prod_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:45:24.278479+00:00
 -- url     : https://prove2.me/theorems/8432ed7f-2c92-5a5e-bd89-5fba1c37ae34

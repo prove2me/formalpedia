@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_80.Thm_GlobalTheory_LamRowCong_lamRow_one_add_q
 -- name    : GlobalTheory.LamRowCong.lamRow_one_add_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:24:10.579601+00:00
 -- url     : https://prove2.me/theorems/038041c8-4fc3-5a59-ac54-ee4b63be8e3c

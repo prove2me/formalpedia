@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_cb.Thm_GlobalTheory_ClassPtReps_card_eq_of_lift
 -- name    : GlobalTheory.ClassPtReps.card_eq_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:02:46.827029+00:00
 -- url     : https://prove2.me/theorems/a6cbc871-72b1-57d1-937b-12052d7fe495

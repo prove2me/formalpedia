@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_69.Thm_GlobalTheory_T_exists_normalFrames_rationalDecompositions_over_local
 -- name    : GlobalTheory.T.exists_normalFrames_rationalDecompositions_over_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:32:50.11559+00:00
 -- url     : https://prove2.me/theorems/dc6989b3-d180-5e1c-ab3f-e80b13cb8b64

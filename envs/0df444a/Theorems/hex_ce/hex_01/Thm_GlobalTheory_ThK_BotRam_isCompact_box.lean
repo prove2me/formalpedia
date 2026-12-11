@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_01.Thm_GlobalTheory_ThK_BotRam_isCompact_box
 -- name    : GlobalTheory.ThK.BotRam.isCompact_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:51:51.44832+00:00
 -- url     : https://prove2.me/theorems/ce01c26b-db88-57c4-bd9c-1282ad0de732

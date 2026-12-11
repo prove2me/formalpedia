@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_54.Thm_GlobalTheory_FinPl_FlatFix_halfOff_int
 -- name    : GlobalTheory.FinPl.FlatFix.halfOff_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:39:42.954741+00:00
 -- url     : https://prove2.me/theorems/62547648-af07-5bf6-916c-eaef9a38b1dc

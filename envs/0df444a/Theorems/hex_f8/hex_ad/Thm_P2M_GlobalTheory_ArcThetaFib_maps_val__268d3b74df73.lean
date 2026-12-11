@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ad.Thm_P2M_GlobalTheory_ArcThetaFib_maps_val__268d3b74df73
 -- name    : P2M_GlobalTheory_ArcThetaFib_maps_val__268d3b74df73
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:52:39.218656+00:00
 -- url     : https://prove2.me/theorems/f8ad9cf2-179a-5f81-b9ce-374e5a959259

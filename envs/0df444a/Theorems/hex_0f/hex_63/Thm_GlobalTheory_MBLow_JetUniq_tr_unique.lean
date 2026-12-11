@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_63.Thm_GlobalTheory_MBLow_JetUniq_tr_unique
 -- name    : GlobalTheory.MBLow.JetUniq.tr_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:26:49.321943+00:00
 -- url     : https://prove2.me/theorems/0f63a51e-0841-5c39-827c-945fa3eafc07

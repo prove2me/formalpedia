@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_08.Thm_GlobalTheory_Core_Mi_LatMatch_SplitOff_eps_mem_idV
 -- name    : GlobalTheory.Core.Mi.LatMatch.SplitOff.eps_mem_idV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:23:29.791242+00:00
 -- url     : https://prove2.me/theorems/4408a651-40d2-50aa-99cf-8113261a64ef

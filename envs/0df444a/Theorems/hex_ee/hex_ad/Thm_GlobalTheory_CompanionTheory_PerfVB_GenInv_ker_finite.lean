@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ad.Thm_GlobalTheory_CompanionTheory_PerfVB_GenInv_ker_finite
 -- name    : GlobalTheory.CompanionTheory.PerfVB.GenInv.ker_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:13:13.649145+00:00
 -- url     : https://prove2.me/theorems/eeadbdca-e76e-5c47-99d0-053a825e2b62

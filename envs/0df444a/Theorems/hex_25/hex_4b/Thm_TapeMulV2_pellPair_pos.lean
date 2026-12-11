@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_4b.Thm_TapeMulV2_pellPair_pos
 -- name    : TapeMulV2.pellPair_pos
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:58:12.961562+00:00
 -- url     : https://prove2.me/theorems/254ba943-64ed-5e99-bd03-56137c827518

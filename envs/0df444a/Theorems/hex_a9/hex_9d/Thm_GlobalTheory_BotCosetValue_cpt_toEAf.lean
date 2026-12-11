@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_9d.Thm_GlobalTheory_BotCosetValue_cpt_toEAf
 -- name    : GlobalTheory.BotCosetValue.cpt_toEAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:58:27.246807+00:00
 -- url     : https://prove2.me/theorems/a99d007d-4c20-5a12-b13b-6413ad05e48e

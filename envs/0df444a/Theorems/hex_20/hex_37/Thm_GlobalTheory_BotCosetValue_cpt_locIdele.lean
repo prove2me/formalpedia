@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_37.Thm_GlobalTheory_BotCosetValue_cpt_locIdele
 -- name    : GlobalTheory.BotCosetValue.cpt_locIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:57:53.276797+00:00
 -- url     : https://prove2.me/theorems/203708f3-0638-5a1a-a299-1a51b6f15184

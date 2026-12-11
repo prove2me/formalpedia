@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b1.Thm_GlobalTheory_InvFieldComm_top_le_fromSpecStalk
 -- name    : GlobalTheory.InvFieldComm.top_le_fromSpecStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:30:48.095554+00:00
 -- url     : https://prove2.me/theorems/1cb1382d-4594-5125-bb18-2aad009cb666

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c1.Thm_GlobalTheory_GoodPos_herm_smul
 -- name    : GlobalTheory.GoodPos.herm_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:05:08.259701+00:00
 -- url     : https://prove2.me/theorems/efc1ff0e-c64f-5e1f-b88f-62e9ef8f863e

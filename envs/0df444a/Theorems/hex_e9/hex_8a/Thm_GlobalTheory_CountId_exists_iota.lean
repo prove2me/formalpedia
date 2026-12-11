@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_8a.Thm_GlobalTheory_CountId_exists_iota
 -- name    : GlobalTheory.CountId.exists_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:13:04.584117+00:00
 -- url     : https://prove2.me/theorems/e98a228c-65f1-5346-8853-9f8bf2dfa29a

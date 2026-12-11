@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_91.Thm_GlobalTheory_HodgeSub_Nat_corr_res
 -- name    : GlobalTheory.HodgeSub.Nat.corr_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:45:40.75938+00:00
 -- url     : https://prove2.me/theorems/e691c9ef-1132-52ce-8ba1-77a920a9ca38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_49.Thm_GlobalTheory_CechKS_Pt_aff_in
 -- name    : GlobalTheory.CechKS.Pt.aff_in
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:14:28.76071+00:00
 -- url     : https://prove2.me/theorems/4b49eb4b-41b3-5950-96e7-8b95fdc38e8a

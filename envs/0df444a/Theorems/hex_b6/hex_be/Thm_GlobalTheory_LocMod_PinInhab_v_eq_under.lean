@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_be.Thm_GlobalTheory_LocMod_PinInhab_v_eq_under
 -- name    : GlobalTheory.LocMod.PinInhab.v_eq_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:11:20.371812+00:00
 -- url     : https://prove2.me/theorems/b6bef2a9-339b-5379-9ce2-ed1ea5a3f1c5

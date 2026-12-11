@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_63.Thm_GlobalTheory_T_exists_square_zero_lift_local
 -- name    : GlobalTheory.T.exists_square_zero_lift_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:47:20.739508+00:00
 -- url     : https://prove2.me/theorems/64635c1e-e44c-5f7c-90a7-85015e80a337

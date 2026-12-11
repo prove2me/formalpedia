@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_02.Thm_GlobalTheory_SlopeRec_HasPhi_baseChange
 -- name    : GlobalTheory.SlopeRec.HasPhi.baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:41:30.133302+00:00
 -- url     : https://prove2.me/theorems/8502ca44-57ee-59ce-b4bf-92db70f8f42b

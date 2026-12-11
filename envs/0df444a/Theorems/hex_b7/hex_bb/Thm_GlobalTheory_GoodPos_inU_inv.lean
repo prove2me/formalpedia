@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_bb.Thm_GlobalTheory_GoodPos_inU_inv
 -- name    : GlobalTheory.GoodPos.inU_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:04:48.091877+00:00
 -- url     : https://prove2.me/theorems/b7bba082-91f5-5a56-97b5-0e731e813872

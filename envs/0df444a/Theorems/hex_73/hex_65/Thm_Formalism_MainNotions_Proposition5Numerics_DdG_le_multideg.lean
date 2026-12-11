@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_65.Thm_Formalism_MainNotions_Proposition5Numerics_DdG_le_multideg
 -- name    : Formalism.MainNotions.Proposition5Numerics.DdG.le_multideg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:45:34.484946+00:00
 -- url     : https://prove2.me/theorems/7365d62c-d748-5655-b58a-1ff64d3d8997

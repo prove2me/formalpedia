@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_b5.Thm_GlobalTheory_AdForm_DeepMove_actO_deep
 -- name    : GlobalTheory.AdForm.DeepMove.actO_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:05:46.809719+00:00
 -- url     : https://prove2.me/theorems/59b5b8b7-cfa9-5b71-bc74-b581229d4f27

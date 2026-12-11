@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_69.Thm_GlobalTheory_T_inertPrime_iff_nonSplitPlaceIdempotent
 -- name    : GlobalTheory.T.inertPrime_iff_nonSplitPlaceIdempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:07:48.845513+00:00
 -- url     : https://prove2.me/theorems/ca69135f-6002-5963-86ac-fe3cdcd0877e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_8a.Thm_ParetoIneff_claim_5
 -- name    : ParetoIneff.claim_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T11:29:23.915165+00:00
 -- url     : https://prove2.me/theorems/278ae05d-9d94-4662-8a02-886ecab67346

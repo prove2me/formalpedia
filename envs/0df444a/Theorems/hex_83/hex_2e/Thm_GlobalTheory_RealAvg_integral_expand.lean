@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_2e.Thm_GlobalTheory_RealAvg_integral_expand
 -- name    : GlobalTheory.RealAvg.integral_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:36:16.371493+00:00
 -- url     : https://prove2.me/theorems/832e2170-a0b7-59fd-830e-a9b2b5d58566

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_9c.Thm_GlobalTheory_MBLow_JetUniq_epsLift_eq
 -- name    : GlobalTheory.MBLow.JetUniq.epsLift_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:29:07.070284+00:00
 -- url     : https://prove2.me/theorems/429c6f1b-798b-5738-bb11-9ff4a1ff639d

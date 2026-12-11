@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b9.Thm_GlobalTheory_CompanLocP_locP_companion_le
 -- name    : GlobalTheory.CompanLocP.locP_companion_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:41:32.219138+00:00
 -- url     : https://prove2.me/theorems/3db9e169-f5b0-5aea-9c60-2092d3bdd666

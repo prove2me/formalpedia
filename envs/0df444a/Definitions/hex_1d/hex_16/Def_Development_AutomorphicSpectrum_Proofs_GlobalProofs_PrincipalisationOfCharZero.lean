@@ -1,0 +1,46 @@
+-- Prove2me | Definitions.hex_1d.hex_16.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_PrincipalisationOfCharZero
+-- name    : Development_AutomorphicSpectrum_Proofs_GlobalProofs_PrincipalisationOfCharZero
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-11T18:02:05.06767+00:00
+-- url     : https://prove2.me/theorems/1d165504-5b61-5118-a839-829bf2e7d722
+-- title:
+--   Principalisation Of Char Zero
+-- statement:
+--   Definitions and structural lemmas for Principalisation Of Char Zero, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/GlobalProofs/PrincipalisationOfCharZero.lean
+
+import Mathlib
+import Definitions.hex_a4.hex_56.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e
+import Definitions.hex_05.hex_79.Def_P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Geometry__NotSubsetOfDenseCompl_8b1e5979a66a1baf
+import Definitions.hex_c6.hex_3e.Def_P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Geometry__ConclusionOfSmooth_c238b0bfbadc9a67
+import Definitions.hex_c4.hex_62.Def_Development_AutomorphicSpectrum_PublishedTheorems_PublishedGlobalResults_PrincipalizationOfPrincipalisation
+import Definitions.hex_7c.hex_e9.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ResKOfResolutionPrincipalisation
+import Definitions.hex_b3.hex_c5.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_EffCartierIffForallCartAt
+import Definitions.hex_f0.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EffCartierComapOfIsIsoRestrictOpen
+import Definitions.hex_14.hex_45.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_IsIntegralBlowupOfSmoothStatement
+import Definitions.hex_c9.hex_a2.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_IsIsoRestrictOfBlowupCompStatement
+import Definitions.hex_03.hex_57.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_IsClosedCartierLocusSupportStatement
+import Definitions.hex_31.hex_6f.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_VanishingIdealSmoothAgreesOffStatement
+import Definitions.hex_3f.hex_6e.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_BlowupOfAgreeingIdealCartierStatement
+import Definitions.hex_c7.hex_bd.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_EffCartierRestrictIffCartierAtStatement
+import Definitions.hex_f6.hex_2c.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_CartierAtOfNotMemSupportStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open AlgebraicGeometry CategoryTheory Limits TopologicalSpace
+open ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.AnForm.R
+namespace GlobalTheory.CompanionTheory.Hypotheses₂.CentreOver
+open GlobalTheory.CompanionTheory.Hypotheses₂.SncBlowup GlobalTheory.CompanionTheory.Hypotheses₂.ResKSide GlobalTheory.CompanionTheory.Hypotheses₂.Resolution
+end GlobalTheory.CompanionTheory.Hypotheses₂.CentreOver
+namespace GlobalTheory.CompanionTheory.Hypotheses₂
+end GlobalTheory.CompanionTheory.Hypotheses₂
+
+

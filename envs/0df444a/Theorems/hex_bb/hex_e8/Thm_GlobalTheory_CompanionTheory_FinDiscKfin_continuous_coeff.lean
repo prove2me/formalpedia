@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e8.Thm_GlobalTheory_CompanionTheory_FinDiscKfin_continuous_coeff
 -- name    : GlobalTheory.CompanionTheory.FinDiscKfin.continuous_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:05:46.599747+00:00
 -- url     : https://prove2.me/theorems/bbe81102-e82e-5863-a779-1a711e8f9448

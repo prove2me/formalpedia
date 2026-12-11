@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_08.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_mul_integer_mem_base_lattice
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.mul_integer_mem_base_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:46:08.467511+00:00
 -- url     : https://prove2.me/theorems/a7089515-8390-580f-b4a6-cd80dabb9f15

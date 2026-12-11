@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_02.Thm_GlobalTheory_DoublingTheta_thetaClause
 -- name    : GlobalTheory.DoublingTheta.thetaClause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:03:21.803488+00:00
 -- url     : https://prove2.me/theorems/37027039-33ce-5498-af48-fa0192eee458

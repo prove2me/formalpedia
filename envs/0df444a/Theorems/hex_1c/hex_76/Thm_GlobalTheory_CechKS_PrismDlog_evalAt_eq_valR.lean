@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_76.Thm_GlobalTheory_CechKS_PrismDlog_evalAt_eq_valR
 -- name    : GlobalTheory.CechKS.PrismDlog.evalAt_eq_valR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:02:21.499741+00:00
 -- url     : https://prove2.me/theorems/1c760c85-d3f1-5f7c-ad62-e42fdf0382c2

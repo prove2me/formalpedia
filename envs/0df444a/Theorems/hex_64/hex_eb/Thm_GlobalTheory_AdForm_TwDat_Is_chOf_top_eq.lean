@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_eb.Thm_GlobalTheory_AdForm_TwDat_Is_chOf_top_eq
 -- name    : GlobalTheory.AdForm.TwDat.Is.chOf_top_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:08:00.661311+00:00
 -- url     : https://prove2.me/theorems/64eba902-a956-5eb2-909c-49997e601efe

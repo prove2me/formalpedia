@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_41.Thm_GlobalTheory_T_splitPlace_changeBaseVacuum_heisenbergCombination
 -- name    : GlobalTheory.T.splitPlace_changeBaseVacuum_heisenbergCombination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:49:01.328389+00:00
 -- url     : https://prove2.me/theorems/bc417d41-ec28-514f-8b37-ea173fa974af

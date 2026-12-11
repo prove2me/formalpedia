@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_26.Thm_GlobalTheory_Core_Mi_KTwoAwayLevel_fix_of_grpAt
 -- name    : GlobalTheory.Core.Mi.KTwoAwayLevel.fix_of_grpAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:18:12.446206+00:00
 -- url     : https://prove2.me/theorems/9826bee5-e544-540c-abab-6e25d260f9a4

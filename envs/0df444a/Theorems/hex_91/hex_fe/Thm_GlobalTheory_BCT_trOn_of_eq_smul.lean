@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_fe.Thm_GlobalTheory_BCT_trOn_of_eq_smul
 -- name    : GlobalTheory.BCT.trOn_of_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:54:15.533379+00:00
 -- url     : https://prove2.me/theorems/91fe2177-4ec2-5a32-bebd-04afcf7837ce

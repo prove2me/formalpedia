@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5b.Thm_GlobalTheory_LocM_Cht_FamPf_x0_s
 -- name    : GlobalTheory.LocM.Cht.FamPf.x0_s
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:14:32.225753+00:00
 -- url     : https://prove2.me/theorems/e15b41ca-d18f-5381-9f6a-81716f522e68

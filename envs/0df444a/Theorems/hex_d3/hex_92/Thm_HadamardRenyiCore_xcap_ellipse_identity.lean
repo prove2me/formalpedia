@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_92.Thm_HadamardRenyiCore_xcap_ellipse_identity
 -- name    : HadamardRenyiCore.xcap_ellipse_identity
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:34:59.464554+00:00
 -- url     : https://prove2.me/theorems/d392f929-ab35-5c7b-92ea-dd37562d791e

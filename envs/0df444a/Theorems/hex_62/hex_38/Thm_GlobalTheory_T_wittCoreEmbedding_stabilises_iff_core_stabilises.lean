@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_38.Thm_GlobalTheory_T_wittCoreEmbedding_stabilises_iff_core_stabilises
 -- name    : GlobalTheory.T.wittCoreEmbedding_stabilises_iff_core_stabilises
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:36:45.424362+00:00
 -- url     : https://prove2.me/theorems/623855cc-5f57-5f83-91a2-f7629cb3435f

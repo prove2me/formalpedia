@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ab.Thm_GlobalTheory_CompanionTheory_HullExp_kl_act_lo
 -- name    : GlobalTheory.CompanionTheory.HullExp.kl_act_lo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:18:39.886838+00:00
 -- url     : https://prove2.me/theorems/94ab50ac-8732-54e0-b767-bd3e21b0f006

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a8.Thm_GlobalTheory_UPel_HT_ES_KilledBy_one
 -- name    : GlobalTheory.UPel.HT.ES.KilledBy.one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:06:16.511661+00:00
 -- url     : https://prove2.me/theorems/a2a81157-5b06-5f11-b596-c6b176973a52

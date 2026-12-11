@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_51.Thm_P2M_GlobalTheory_InvFieldComm_one_left__801c5db1960d
 -- name    : P2M_GlobalTheory_InvFieldComm_one_left__801c5db1960d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:54:40.458569+00:00
 -- url     : https://prove2.me/theorems/93514a6d-7e6a-5dd0-8fda-9a5e8925aebc

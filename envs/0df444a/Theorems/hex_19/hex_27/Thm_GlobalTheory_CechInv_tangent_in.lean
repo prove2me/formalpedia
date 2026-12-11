@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_27.Thm_GlobalTheory_CechInv_tangent_in
 -- name    : GlobalTheory.CechInv.tangent_in
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:08:30.877015+00:00
 -- url     : https://prove2.me/theorems/19275395-a025-57d0-9ff5-c4a26c470e57

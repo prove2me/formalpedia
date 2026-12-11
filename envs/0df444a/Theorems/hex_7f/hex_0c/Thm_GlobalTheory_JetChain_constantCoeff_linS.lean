@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_0c.Thm_GlobalTheory_JetChain_constantCoeff_linS
 -- name    : GlobalTheory.JetChain.constantCoeff_linS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:20:44.907349+00:00
 -- url     : https://prove2.me/theorems/7f0c34a7-29f1-50b4-938f-5acd8e417b4a

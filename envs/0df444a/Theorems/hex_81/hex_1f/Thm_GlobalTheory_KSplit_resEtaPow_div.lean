@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1f.Thm_GlobalTheory_KSplit_resEtaPow_div
 -- name    : GlobalTheory.KSplit.resEtaPow_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:31:27.769488+00:00
 -- url     : https://prove2.me/theorems/811f9e6f-17b2-55da-8705-9fe3c2612e3a

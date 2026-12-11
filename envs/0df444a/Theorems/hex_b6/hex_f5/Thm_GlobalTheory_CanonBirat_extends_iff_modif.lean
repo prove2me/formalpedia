@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f5.Thm_GlobalTheory_CanonBirat_extends_iff_modif
 -- name    : GlobalTheory.CanonBirat.extends_iff_modif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:44:07.466006+00:00
 -- url     : https://prove2.me/theorems/b6f521c2-d19f-5c13-a48f-4facd2831bd5

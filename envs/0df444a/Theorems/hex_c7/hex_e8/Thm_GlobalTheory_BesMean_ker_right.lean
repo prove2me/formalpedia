@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e8.Thm_GlobalTheory_BesMean_ker_right
 -- name    : GlobalTheory.BesMean.ker_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:52:45.78815+00:00
 -- url     : https://prove2.me/theorems/c7e8f856-9071-54ee-ad7a-28ca0d454775

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ac.Thm_P2M_GlobalTheory_QValOuter_gl__comm_8f4e92807078
 -- name    : P2M_GlobalTheory_QValOuter_gl__comm_8f4e92807078
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:51:51.592058+00:00
 -- url     : https://prove2.me/theorems/70ac9a61-6040-5164-aaf9-32a24750c181

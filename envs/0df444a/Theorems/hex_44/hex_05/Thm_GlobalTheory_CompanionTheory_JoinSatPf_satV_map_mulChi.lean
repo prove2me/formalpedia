@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_05.Thm_GlobalTheory_CompanionTheory_JoinSatPf_satV_map_mulChi
 -- name    : GlobalTheory.CompanionTheory.JoinSatPf.satV_map_mulChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:29:42.760182+00:00
 -- url     : https://prove2.me/theorems/4405b596-e863-512c-a0b0-62daf490220e

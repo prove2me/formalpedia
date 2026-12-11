@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_6a.Thm_P2M_GlobalTheory_TauLocal_val_scaleGen__7c208a85bc35
 -- name    : P2M_GlobalTheory_TauLocal_val_scaleGen__7c208a85bc35
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:54:01.772963+00:00
 -- url     : https://prove2.me/theorems/826aea72-d0df-5e0d-a365-5a2656bb004c

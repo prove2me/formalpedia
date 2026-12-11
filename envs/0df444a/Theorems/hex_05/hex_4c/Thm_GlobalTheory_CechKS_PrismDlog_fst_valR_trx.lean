@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_4c.Thm_GlobalTheory_CechKS_PrismDlog_fst_valR_trx
 -- name    : GlobalTheory.CechKS.PrismDlog.fst_valR_trx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:12:58.623349+00:00
 -- url     : https://prove2.me/theorems/054ca5cd-9f9e-5282-833f-de86549376a1

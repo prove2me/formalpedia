@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_52.Thm_GlobalTheory_GoodPos_IsU_neg
 -- name    : GlobalTheory.GoodPos.IsU.neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:09:27.315948+00:00
 -- url     : https://prove2.me/theorems/3152d3e2-85a3-5259-9493-8333d5de4fe1

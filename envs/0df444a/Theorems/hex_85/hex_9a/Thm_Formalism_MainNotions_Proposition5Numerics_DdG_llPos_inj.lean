@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_9a.Thm_Formalism_MainNotions_Proposition5Numerics_DdG_llPos_inj
 -- name    : Formalism.MainNotions.Proposition5Numerics.DdG.llPos_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:05:34.990992+00:00
 -- url     : https://prove2.me/theorems/859a63c8-2ad8-5ef8-91d2-ad30ab897779

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_21.Thm_GlobalTheory_CompanionTheory_SwUnf_BigCell_bigCell
 -- name    : GlobalTheory.CompanionTheory.SwUnf.BigCell.bigCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:26:13.059379+00:00
 -- url     : https://prove2.me/theorems/f0212f87-0a59-59c2-aa6c-36f3fff0a069

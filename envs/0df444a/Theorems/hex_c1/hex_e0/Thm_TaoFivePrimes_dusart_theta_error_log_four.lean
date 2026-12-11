@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_e0.Thm_TaoFivePrimes_dusart_theta_error_log_four
 -- name    : TaoFivePrimes.dusart_theta_error_log_four
--- status  : Open
+-- status  : Proved
 -- author  : @xuanji
 -- created : 2026-09-27T23:11:56.128112+00:00
 -- url     : https://prove2.me/theorems/c1e0bf7d-a67f-4a03-830f-38b285a1f64e

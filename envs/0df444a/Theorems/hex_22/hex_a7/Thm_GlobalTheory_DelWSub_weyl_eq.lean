@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a7.Thm_GlobalTheory_DelWSub_weyl_eq
 -- name    : GlobalTheory.DelWSub.weyl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:24:54.597025+00:00
 -- url     : https://prove2.me/theorems/22a71bd4-b8d2-559d-859f-767d10edc4b9

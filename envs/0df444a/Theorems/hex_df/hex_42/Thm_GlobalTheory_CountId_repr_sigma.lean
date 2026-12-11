@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_42.Thm_GlobalTheory_CountId_repr_sigma
 -- name    : GlobalTheory.CountId.repr_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:11:31.928115+00:00
 -- url     : https://prove2.me/theorems/df422db5-312a-5f9e-b2fb-c4e76e7df0dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_d1.Thm_GlobalTheory_BotSmallTransl_mem_latO_of_int
 -- name    : GlobalTheory.BotSmallTransl.mem_latO_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:31:23.536569+00:00
 -- url     : https://prove2.me/theorems/e1d1f970-f43e-52b0-b7ae-8277790c4f66

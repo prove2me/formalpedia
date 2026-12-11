@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ec.Thm_GlobalTheory_QTw_StepChar_g_notMem
 -- name    : GlobalTheory.QTw.StepChar.g_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:28:36.41826+00:00
 -- url     : https://prove2.me/theorems/dbec3ff7-a889-532e-857b-8e07fd94e1ea

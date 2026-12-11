@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c4.Thm_GlobalTheory_GoodPos_line_coord
 -- name    : GlobalTheory.GoodPos.line_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:11:53.718092+00:00
 -- url     : https://prove2.me/theorems/a3c45439-7156-5032-a7e1-df0fc3b22d3f

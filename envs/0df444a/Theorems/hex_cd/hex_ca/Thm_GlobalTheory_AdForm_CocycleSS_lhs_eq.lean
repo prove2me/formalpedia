@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ca.Thm_GlobalTheory_AdForm_CocycleSS_lhs_eq
 -- name    : GlobalTheory.AdForm.CocycleSS.lhs_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:05:13.133349+00:00
 -- url     : https://prove2.me/theorems/cdca4309-7553-5f6b-a2a8-303612249ad8

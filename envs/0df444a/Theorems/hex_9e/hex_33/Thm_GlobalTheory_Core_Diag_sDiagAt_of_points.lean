@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_33.Thm_GlobalTheory_Core_Diag_sDiagAt_of_points
 -- name    : GlobalTheory.Core.Diag.sDiagAt_of_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:59:42.059293+00:00
 -- url     : https://prove2.me/theorems/9e3341e5-7a11-58a0-a6d7-e17447ec02b3

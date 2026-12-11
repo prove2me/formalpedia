@@ -83310,7 +83310,7 @@
 {"parent": "FourierEntropyApprox.Supplement.theorem_3_3", "child": "FourierEntropyApprox_Supplement_RPDT", "via": ["statement"]}
 {"parent": "FourierEntropyApprox.Supplement.theorem_3_3", "child": "FourierEntropyApprox_entropyFun", "via": ["statement"]}
 {"parent": "FourierEntropyApprox.Supplement.theorem_4_1", "child": "FourierEntropyApprox_fourierCoeff", "via": ["statement"]}
-{"parent": "FourierEntropyApprox.Supplement.theorem_4_2", "child": "FourierEntropyApprox_entropyFun", "via": ["statement"]}
+{"parent": "FourierEntropyApprox.Supplement.theorem_4_2", "child": "FourierEntropyApprox_entropyFun", "via": ["solution", "statement"]}
 {"parent": "FourierEntropyApprox.Supplement.theorem_4_3", "child": "FourierEntropyApprox_IsBoolean", "via": ["statement"]}
 {"parent": "FourierEntropyApprox.Supplement.theorem_4_3", "child": "FourierEntropyApprox_Supplement_aUCParity", "via": ["statement"]}
 {"parent": "FourierEntropyApprox.Supplement.theorem_4_3", "child": "FourierEntropyApprox_entropyFun", "via": ["statement"]}

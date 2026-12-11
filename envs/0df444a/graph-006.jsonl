@@ -96320,8 +96320,8 @@
 {"parent": "EulerianLE.lemma_7", "child": "EulerianLE_IsComposable", "via": ["statement"]}
 {"parent": "EulerianLE.theorem_1", "child": "EulerianLE_IsLeaderElectionFor", "via": ["statement"]}
 {"parent": "EulerianLE.theorem_12", "child": "EulerianLE_ValidConfig", "via": ["solution", "statement"]}
-{"parent": "EulerianLE.theorem_8", "child": "EulerianLE_IsComposable", "via": ["statement"]}
-{"parent": "EulerianLE.theorem_8", "child": "EulerianLE_LReach", "via": ["statement"]}
+{"parent": "EulerianLE.theorem_8", "child": "EulerianLE_IsComposable", "via": ["solution", "statement"]}
+{"parent": "EulerianLE.theorem_8", "child": "EulerianLE_LReach", "via": ["solution", "statement"]}
 {"parent": "EulerianLE_Code", "child": "EulerianLE_NodeProg", "via": ["statement"]}
 {"parent": "EulerianLE_IsComposable", "child": "EulerianLE_Run", "via": ["statement"]}
 {"parent": "EulerianLE_IsLeaderElectionFor", "child": "EulerianLE_program1", "via": ["statement"]}

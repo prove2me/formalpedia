@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_05.Thm_PositivityTheory_SiegelWeilFormula_TBij_Adp_core
 -- name    : PositivityTheory.SiegelWeilFormula.TBij.Adp.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:10:19.339948+00:00
 -- url     : https://prove2.me/theorems/2405c3c4-d537-5ac3-9aa1-48942cb0e9f3

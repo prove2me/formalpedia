@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_eb.Thm_GlobalTheory_RayRosEx_ThetaPull_val_comp_stalkMap
 -- name    : GlobalTheory.RayRosEx.ThetaPull.val_comp_stalkMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:34:57.997985+00:00
 -- url     : https://prove2.me/theorems/94eb33d3-18a5-5386-bf36-ee6da7adc04f

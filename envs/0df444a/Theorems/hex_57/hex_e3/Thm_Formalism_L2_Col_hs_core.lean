@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e3.Thm_Formalism_L2_Col_hs_core
 -- name    : Formalism.L2.Col.hs_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:36:15.569597+00:00
 -- url     : https://prove2.me/theorems/57e3370e-bfe8-5363-9bd0-8637943ecc7f

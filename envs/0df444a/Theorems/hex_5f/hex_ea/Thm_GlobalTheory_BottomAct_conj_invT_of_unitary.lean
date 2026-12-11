@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ea.Thm_GlobalTheory_BottomAct_conj_invT_of_unitary
 -- name    : GlobalTheory.BottomAct.conj_invT_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:00:07.623197+00:00
 -- url     : https://prove2.me/theorems/5fea73e7-4e4f-541b-87b4-cec8e0c42e09

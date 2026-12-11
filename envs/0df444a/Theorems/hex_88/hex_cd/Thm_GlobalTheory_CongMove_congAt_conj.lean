@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_cd.Thm_GlobalTheory_CongMove_congAt_conj
 -- name    : GlobalTheory.CongMove.congAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:30:05.052309+00:00
 -- url     : https://prove2.me/theorems/88cdfd7e-f266-5713-8856-0c9bb732639f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f2.Thm_GlobalTheory_Core_Mi_LatMatch_SplitOff_norm_factor
 -- name    : GlobalTheory.Core.Mi.LatMatch.SplitOff.norm_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:14:16.740623+00:00
 -- url     : https://prove2.me/theorems/2ff226fe-6fa5-51b8-bf09-a9d302ceebbd

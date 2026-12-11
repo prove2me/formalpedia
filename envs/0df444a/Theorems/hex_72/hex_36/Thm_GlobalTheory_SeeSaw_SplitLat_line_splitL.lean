@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_36.Thm_GlobalTheory_SeeSaw_SplitLat_line_splitL
 -- name    : GlobalTheory.SeeSaw.SplitLat.line_splitL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:33:13.191632+00:00
 -- url     : https://prove2.me/theorems/7236c033-ab93-5c2c-8964-ccaddb2cd45c

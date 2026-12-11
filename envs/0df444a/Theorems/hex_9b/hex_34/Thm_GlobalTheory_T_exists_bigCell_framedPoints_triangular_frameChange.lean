@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_34.Thm_GlobalTheory_T_exists_bigCell_framedPoints_triangular_frameChange
 -- name    : GlobalTheory.T.exists_bigCell_framedPoints_triangular_frameChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:46:08.347464+00:00
 -- url     : https://prove2.me/theorems/9b340ea7-eb10-5693-9767-df278709ce90

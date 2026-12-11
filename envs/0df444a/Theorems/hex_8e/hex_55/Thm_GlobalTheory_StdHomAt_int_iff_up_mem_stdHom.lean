@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_55.Thm_GlobalTheory_StdHomAt_int_iff_up_mem_stdHom
 -- name    : GlobalTheory.StdHomAt.int_iff_up_mem_stdHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:29:10.363481+00:00
 -- url     : https://prove2.me/theorems/8e55ef6e-63a1-5ed8-845b-59ec63101d28

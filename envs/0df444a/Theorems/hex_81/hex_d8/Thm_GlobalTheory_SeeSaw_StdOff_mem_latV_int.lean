@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d8.Thm_GlobalTheory_SeeSaw_StdOff_mem_latV_int
 -- name    : GlobalTheory.SeeSaw.StdOff.mem_latV_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:10:28.018486+00:00
 -- url     : https://prove2.me/theorems/81d80b26-ed88-561b-85aa-53fb528064bb

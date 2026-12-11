@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_46.Thm_GlobalTheory_BottomRallis_normSq_theta_modGrowth_aniso_nc
 -- name    : GlobalTheory.BottomRallis.normSq_theta_modGrowth_aniso_nc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:29:30.790192+00:00
 -- url     : https://prove2.me/theorems/e1461418-e5c3-54a7-9a83-dd6c23ddf55d

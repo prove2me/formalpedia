@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_bf.Thm_GlobalTheory_Core_Rk_IP_integrable_star_comp
 -- name    : GlobalTheory.Core.Rk.IP.integrable_star_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:17:09.239315+00:00
 -- url     : https://prove2.me/theorems/c3bfa607-68c6-514c-8b6d-b91e02f45c80

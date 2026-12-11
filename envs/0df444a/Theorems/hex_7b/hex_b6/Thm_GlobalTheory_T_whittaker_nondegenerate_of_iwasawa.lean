@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b6.Thm_GlobalTheory_T_whittaker_nondegenerate_of_iwasawa
 -- name    : GlobalTheory.T.whittaker_nondegenerate_of_iwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:42:15.122599+00:00
 -- url     : https://prove2.me/theorems/7bb64e60-02be-50e1-8bf9-d2bf7f44508a

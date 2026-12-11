@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_24.Thm_GlobalTheory_AdForm_TwDat_Is_stp_top_idx_eq
 -- name    : GlobalTheory.AdForm.TwDat.Is.stp_top_idx_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:52:23.376306+00:00
 -- url     : https://prove2.me/theorems/e524c353-3015-560b-86f2-7d275f9bc1ea

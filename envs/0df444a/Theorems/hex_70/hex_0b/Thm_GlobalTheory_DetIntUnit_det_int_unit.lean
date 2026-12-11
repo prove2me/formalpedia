@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_0b.Thm_GlobalTheory_DetIntUnit_det_int_unit
 -- name    : GlobalTheory.DetIntUnit.det_int_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:31:37.704493+00:00
 -- url     : https://prove2.me/theorems/700b9c6f-838b-574d-b5ef-4a3a6f5f65e1

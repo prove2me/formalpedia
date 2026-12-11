@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_44.Thm_GlobalTheory_CosetLoc_qOf_ne_zero
 -- name    : GlobalTheory.CosetLoc.qOf_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:22:14.402456+00:00
 -- url     : https://prove2.me/theorems/19443152-2cc3-5fda-8524-984badb225b2

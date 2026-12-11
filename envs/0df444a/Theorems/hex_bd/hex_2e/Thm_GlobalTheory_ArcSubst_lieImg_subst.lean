@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_2e.Thm_GlobalTheory_ArcSubst_lieImg_subst
 -- name    : GlobalTheory.ArcSubst.lieImg_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:47:50.815063+00:00
 -- url     : https://prove2.me/theorems/bd2e578c-b2ad-5645-b9ab-191eef570aa7

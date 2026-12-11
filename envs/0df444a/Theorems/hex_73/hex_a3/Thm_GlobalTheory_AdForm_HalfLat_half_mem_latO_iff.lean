@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a3.Thm_GlobalTheory_AdForm_HalfLat_half_mem_latO_iff
 -- name    : GlobalTheory.AdForm.HalfLat.half_mem_latO_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:30:22.239829+00:00
 -- url     : https://prove2.me/theorems/73a36c8d-6920-50d3-809b-50722ded093d

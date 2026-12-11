@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_84.Thm_GlobalTheory_TorRef_isPhiDiv_pull
 -- name    : GlobalTheory.TorRef.isPhiDiv_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:40:28.510763+00:00
 -- url     : https://prove2.me/theorems/2084ff7c-0c1e-5cdd-8134-fdc30834d665

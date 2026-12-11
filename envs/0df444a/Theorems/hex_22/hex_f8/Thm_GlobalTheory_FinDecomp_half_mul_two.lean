@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f8.Thm_GlobalTheory_FinDecomp_half_mul_two
 -- name    : GlobalTheory.FinDecomp.half_mul_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:07:39.251137+00:00
 -- url     : https://prove2.me/theorems/22f8fd76-0503-573e-8a3a-cb164b802c47

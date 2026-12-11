@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_4f.Thm_GlobalTheory_T_splitPlace_lineComponents_contraction
 -- name    : GlobalTheory.T.splitPlace_lineComponents_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:12:19.020617+00:00
 -- url     : https://prove2.me/theorems/174f1257-b8ef-5489-b52f-7f4e3557ff11

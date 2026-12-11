@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a7.Thm_GlobalTheory_LocM_Cht_FamPf_range_of_base
 -- name    : GlobalTheory.LocM.Cht.FamPf.range_of_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:27:12.98858+00:00
 -- url     : https://prove2.me/theorems/33a78250-25fe-5d64-af24-fbff36f86019

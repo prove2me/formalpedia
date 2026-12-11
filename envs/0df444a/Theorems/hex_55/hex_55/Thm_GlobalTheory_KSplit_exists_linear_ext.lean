@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_55.Thm_GlobalTheory_KSplit_exists_linear_ext
 -- name    : GlobalTheory.KSplit.exists_linear_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:23:52.746682+00:00
 -- url     : https://prove2.me/theorems/55558c92-fe11-5931-a490-f1b365679f25

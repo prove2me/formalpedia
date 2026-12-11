@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c5.Thm_GlobalTheory_T_thetaTensorRule_targetOrthogonalSum
 -- name    : GlobalTheory.T.thetaTensorRule_targetOrthogonalSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:51:12.456386+00:00
 -- url     : https://prove2.me/theorems/4ac5284a-c8f6-5fb9-ab37-148cdde9732a

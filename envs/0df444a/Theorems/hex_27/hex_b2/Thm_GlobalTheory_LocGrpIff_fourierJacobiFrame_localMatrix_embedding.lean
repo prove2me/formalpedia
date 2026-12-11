@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_b2.Thm_GlobalTheory_LocGrpIff_fourierJacobiFrame_localMatrix_embedding
 -- name    : GlobalTheory.LocGrpIff.fourierJacobiFrame_localMatrix_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:40:48.211498+00:00
 -- url     : https://prove2.me/theorems/27b2b6ca-b450-5bb6-a7ee-1479bd9895fb

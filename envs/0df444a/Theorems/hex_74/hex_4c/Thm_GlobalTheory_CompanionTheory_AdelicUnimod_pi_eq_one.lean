@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_4c.Thm_GlobalTheory_CompanionTheory_AdelicUnimod_pi_eq_one
 -- name    : GlobalTheory.CompanionTheory.AdelicUnimod.pi_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:07:19.551257+00:00
 -- url     : https://prove2.me/theorems/744cc584-8ed5-5428-8c36-c42474e0024c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2d.Thm_GlobalTheory_Poinc_CTrait_scale_pos
 -- name    : GlobalTheory.Poinc.CTrait.scale_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:10:21.408767+00:00
 -- url     : https://prove2.me/theorems/182d23cf-6757-57f9-aeb3-7833eb6a7eb6

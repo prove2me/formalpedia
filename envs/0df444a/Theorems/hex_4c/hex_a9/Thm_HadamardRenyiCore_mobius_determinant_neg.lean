@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a9.Thm_HadamardRenyiCore_mobius_determinant_neg
 -- name    : HadamardRenyiCore.mobius_determinant_neg
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:33:45.612726+00:00
 -- url     : https://prove2.me/theorems/4ca9cd22-9ef4-5aa6-8044-dcf354c6b90a

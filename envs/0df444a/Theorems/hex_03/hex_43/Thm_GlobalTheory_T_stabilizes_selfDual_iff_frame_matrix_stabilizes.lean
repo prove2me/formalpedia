@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_43.Thm_GlobalTheory_T_stabilizes_selfDual_iff_frame_matrix_stabilizes
 -- name    : GlobalTheory.T.stabilizes_selfDual_iff_frame_matrix_stabilizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:09:14.827029+00:00
 -- url     : https://prove2.me/theorems/0343df45-fdbf-587f-abf3-e1b314292282

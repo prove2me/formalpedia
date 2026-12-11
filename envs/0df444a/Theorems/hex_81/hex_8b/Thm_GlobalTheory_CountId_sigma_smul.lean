@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_8b.Thm_GlobalTheory_CountId_sigma_smul
 -- name    : GlobalTheory.CountId.sigma_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:08:03.943681+00:00
 -- url     : https://prove2.me/theorems/818b1e50-4a19-524d-9f82-0cea69b0c2e1

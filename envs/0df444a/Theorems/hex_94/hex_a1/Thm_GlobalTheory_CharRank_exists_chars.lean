@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a1.Thm_GlobalTheory_CharRank_exists_chars
 -- name    : GlobalTheory.CharRank.exists_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:40:11.980492+00:00
 -- url     : https://prove2.me/theorems/94a14c08-e973-5492-b76b-e9589ebd2195

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_74.Thm_GlobalTheory_AutRec_continuous_cEmb_emb
 -- name    : GlobalTheory.AutRec.continuous_cEmb_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:18:01.570919+00:00
 -- url     : https://prove2.me/theorems/4c742b7f-1a97-526a-be1d-dc0ba6cc775a

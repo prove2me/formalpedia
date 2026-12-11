@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d2.Thm_AnalyticReference_eventually_centre
 -- name    : AnalyticReference.eventually_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:49:57.483897+00:00
 -- url     : https://prove2.me/theorems/31d2d1e7-99e7-5b80-8244-91d7ee066e0a

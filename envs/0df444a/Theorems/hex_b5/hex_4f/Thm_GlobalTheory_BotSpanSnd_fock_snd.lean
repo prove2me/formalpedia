@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4f.Thm_GlobalTheory_BotSpanSnd_fock_snd
 -- name    : GlobalTheory.BotSpanSnd.fock_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:15:11.602481+00:00
 -- url     : https://prove2.me/theorems/b54f207c-ee81-5750-93e7-07d9848cf64f

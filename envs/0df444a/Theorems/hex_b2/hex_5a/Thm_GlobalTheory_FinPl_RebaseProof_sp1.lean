@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_5a.Thm_GlobalTheory_FinPl_RebaseProof_sp1
 -- name    : GlobalTheory.FinPl.RebaseProof.sp1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:39:55.71884+00:00
 -- url     : https://prove2.me/theorems/b25a6469-1041-5cce-ad00-9cceadf62769

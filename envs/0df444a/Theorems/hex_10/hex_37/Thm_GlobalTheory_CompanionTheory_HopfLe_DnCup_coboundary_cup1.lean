@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_37.Thm_GlobalTheory_CompanionTheory_HopfLe_DnCup_coboundary_cup1
 -- name    : GlobalTheory.CompanionTheory.HopfLe.DnCup.coboundary_cup1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:17:11.429179+00:00
 -- url     : https://prove2.me/theorems/10370abb-a3b1-56a6-ae6b-95ebdacfe6ad

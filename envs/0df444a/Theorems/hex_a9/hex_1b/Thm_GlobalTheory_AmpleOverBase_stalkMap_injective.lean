@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_1b.Thm_GlobalTheory_AmpleOverBase_stalkMap_injective
 -- name    : GlobalTheory.AmpleOverBase.stalkMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:33:52.569509+00:00
 -- url     : https://prove2.me/theorems/a91b5cf1-ab06-5561-88b5-41d21c7e41f8

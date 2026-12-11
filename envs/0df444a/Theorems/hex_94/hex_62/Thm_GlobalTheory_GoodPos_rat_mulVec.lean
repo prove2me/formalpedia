@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_62.Thm_GlobalTheory_GoodPos_rat_mulVec
 -- name    : GlobalTheory.GoodPos.rat_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:06:21.782485+00:00
 -- url     : https://prove2.me/theorems/94626df8-92f5-546d-ac99-6039091ba8d7

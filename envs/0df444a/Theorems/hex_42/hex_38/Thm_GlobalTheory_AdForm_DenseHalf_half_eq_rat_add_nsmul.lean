@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_38.Thm_GlobalTheory_AdForm_DenseHalf_half_eq_rat_add_nsmul
 -- name    : GlobalTheory.AdForm.DenseHalf.half_eq_rat_add_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:56:35.627082+00:00
 -- url     : https://prove2.me/theorems/42389ab1-9272-5beb-901d-b439fd2768de

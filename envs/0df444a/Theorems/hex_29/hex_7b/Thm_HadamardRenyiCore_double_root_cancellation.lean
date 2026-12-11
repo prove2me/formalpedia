@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_7b.Thm_HadamardRenyiCore_double_root_cancellation
 -- name    : HadamardRenyiCore.double_root_cancellation
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:34:36.05131+00:00
 -- url     : https://prove2.me/theorems/297b58c2-8d35-53c8-add7-135a5649315b

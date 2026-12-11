@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a9.Thm_GlobalTheory_TwU_Model_intAtA_sum
 -- name    : GlobalTheory.TwU.Model.intAtA_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:43:55.239977+00:00
 -- url     : https://prove2.me/theorems/54a97055-a768-57ab-97cc-7fbf3b1e7e9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_53.Thm_GlobalTheory_Fam_LiftVol_liftS_pt_eq_cI_smul_io
 -- name    : GlobalTheory.Fam.LiftVol.liftS_pt_eq_cI_smul_io
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:23:26.245494+00:00
 -- url     : https://prove2.me/theorems/435305c7-d57c-5e58-8f4a-358e2709551d

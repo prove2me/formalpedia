@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_0b.Thm_GlobalTheory_Core_Mi_LatMatch_DiUnit_eq_one_iff
 -- name    : GlobalTheory.Core.Mi.LatMatch.DiUnit.eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:09:59.34234+00:00
 -- url     : https://prove2.me/theorems/3e0b987d-361b-5658-a3f1-70add71b746f

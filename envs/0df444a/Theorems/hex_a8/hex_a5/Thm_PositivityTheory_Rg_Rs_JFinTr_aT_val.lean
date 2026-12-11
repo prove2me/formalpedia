@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a5.Thm_PositivityTheory_Rg_Rs_JFinTr_aT_val
 -- name    : PositivityTheory.Rg.Rs.JFinTr.aT_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:13:24.731217+00:00
 -- url     : https://prove2.me/theorems/a8a56c33-0664-5662-aaea-b5742ac7e222

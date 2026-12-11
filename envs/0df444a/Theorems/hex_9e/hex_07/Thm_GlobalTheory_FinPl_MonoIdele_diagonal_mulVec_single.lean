@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_07.Thm_GlobalTheory_FinPl_MonoIdele_diagonal_mulVec_single
 -- name    : GlobalTheory.FinPl.MonoIdele.diagonal_mulVec_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:37:44.963345+00:00
 -- url     : https://prove2.me/theorems/9e07f92a-1c6a-5b88-ba8c-1a82cf583c3e

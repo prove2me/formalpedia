@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b3.Thm_GlobalTheory_ColKer_realGL_infOf
 -- name    : GlobalTheory.ColKer.realGL_infOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:12:37.251049+00:00
 -- url     : https://prove2.me/theorems/43b35978-6983-5ec6-a733-d6653b8f6f51

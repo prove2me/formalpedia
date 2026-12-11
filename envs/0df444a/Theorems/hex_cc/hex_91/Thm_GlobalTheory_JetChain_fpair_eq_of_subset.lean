@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_91.Thm_GlobalTheory_JetChain_fpair_eq_of_subset
 -- name    : GlobalTheory.JetChain.fpair_eq_of_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:20:52.188981+00:00
 -- url     : https://prove2.me/theorems/cc91b4b1-f7b2-5a3c-bb6c-9dd473ae45e8

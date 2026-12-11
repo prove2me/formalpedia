@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_96.Thm_GlobalTheory_SplitDec_exists_rat_split_stab
 -- name    : GlobalTheory.SplitDec.exists_rat_split_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:40:45.678469+00:00
 -- url     : https://prove2.me/theorems/d0969c83-8bfe-53f6-aefa-bdb99806a3a8

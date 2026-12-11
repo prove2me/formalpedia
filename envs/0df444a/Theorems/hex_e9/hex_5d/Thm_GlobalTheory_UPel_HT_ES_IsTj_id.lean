@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_5d.Thm_GlobalTheory_UPel_HT_ES_IsTj_id
 -- name    : GlobalTheory.UPel.HT.ES.IsTj.id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:08:42.971077+00:00
 -- url     : https://prove2.me/theorems/e95dba04-53af-5f07-9ec5-b5f7ddef1a85

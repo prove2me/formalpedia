@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_03.Thm_Formalism_MainNotions_Proposition5Numerics_restLabG
 -- name    : Formalism.MainNotions.Proposition5Numerics.restLabG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:03:19.179727+00:00
 -- url     : https://prove2.me/theorems/c5036bc2-b7aa-57d8-87cc-f804b2725cfa

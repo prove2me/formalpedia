@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ce.Thm_GlobalTheory_EvzVal_half_mul
 -- name    : GlobalTheory.EvzVal.half_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:28:13.063803+00:00
 -- url     : https://prove2.me/theorems/24ce80fc-77c0-5c90-8ddb-a8ddb2df065c

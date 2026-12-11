@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_2a.Thm_GlobalTheory_ShareOn_OneFrame_BijMod_comp
 -- name    : GlobalTheory.ShareOn.OneFrame.BijMod.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:14:36.72864+00:00
 -- url     : https://prove2.me/theorems/922aa163-3763-57dd-b629-592042811316

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_39.Thm_GlobalTheory_FlatEval_ker_eq
 -- name    : GlobalTheory.FlatEval.ker_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:43:22.413938+00:00
 -- url     : https://prove2.me/theorems/f1398f2a-050d-523e-b70f-cb19a06ebb59

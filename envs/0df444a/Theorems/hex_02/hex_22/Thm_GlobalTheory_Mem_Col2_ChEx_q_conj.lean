@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_22.Thm_GlobalTheory_Mem_Col2_ChEx_q_conj
 -- name    : GlobalTheory.Mem.Col2.ChEx.q_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:05:10.502675+00:00
 -- url     : https://prove2.me/theorems/02228b2b-44f3-5818-972a-06c473552b74

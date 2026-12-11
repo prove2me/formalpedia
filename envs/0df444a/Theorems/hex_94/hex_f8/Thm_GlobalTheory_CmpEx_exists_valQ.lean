@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_f8.Thm_GlobalTheory_CmpEx_exists_valQ
 -- name    : GlobalTheory.CmpEx.exists_valQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:44:43.050616+00:00
 -- url     : https://prove2.me/theorems/94f870b9-a90e-5fe0-858b-57ec7f95e057

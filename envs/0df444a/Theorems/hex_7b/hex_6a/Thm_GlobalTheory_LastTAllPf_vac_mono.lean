@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6a.Thm_GlobalTheory_LastTAllPf_vac_mono
 -- name    : GlobalTheory.LastTAllPf.vac_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:15:22.314485+00:00
 -- url     : https://prove2.me/theorems/7b6aadd9-1127-5cb2-ac93-f1bcb80651b8

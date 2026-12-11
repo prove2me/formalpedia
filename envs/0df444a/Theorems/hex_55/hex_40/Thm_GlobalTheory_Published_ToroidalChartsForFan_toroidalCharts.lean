@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_40.Thm_GlobalTheory_Published_ToroidalChartsForFan_toroidalCharts
 -- name    : GlobalTheory.Published.ToroidalChartsForFan.toroidalCharts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:12:38.210488+00:00
 -- url     : https://prove2.me/theorems/5540a385-18ae-51b3-9cfb-60d868c9d0bd

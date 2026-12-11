@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_79.Thm_Formalism_MainNotions_Proposition5Numerics_ceil_le_of_geZ
 -- name    : Formalism.MainNotions.Proposition5Numerics.ceil_le_of_geZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:46:21.99231+00:00
 -- url     : https://prove2.me/theorems/7e79d82d-c6ab-5caf-9cb3-128abb2a4f14

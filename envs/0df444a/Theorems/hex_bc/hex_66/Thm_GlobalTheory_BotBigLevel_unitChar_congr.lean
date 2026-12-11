@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_66.Thm_GlobalTheory_BotBigLevel_unitChar_congr
 -- name    : GlobalTheory.BotBigLevel.unitChar_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:57:37.440306+00:00
 -- url     : https://prove2.me/theorems/bc6618c4-8e23-5fe0-a6b4-8e55bcbed9b3

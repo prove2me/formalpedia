@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c0.Thm_GlobalTheory_BotSmallTransl_heis_model
 -- name    : GlobalTheory.BotSmallTransl.heis_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:31:07.348387+00:00
 -- url     : https://prove2.me/theorems/81c09335-0e84-5ba4-8fc6-8d1017b72551

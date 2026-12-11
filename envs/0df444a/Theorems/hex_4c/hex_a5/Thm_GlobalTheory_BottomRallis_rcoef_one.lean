@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a5.Thm_GlobalTheory_BottomRallis_rcoef_one
 -- name    : GlobalTheory.BottomRallis.rcoef_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:12:21.652569+00:00
 -- url     : https://prove2.me/theorems/4ca51e45-a0a1-5e89-9fea-4569f1a16665

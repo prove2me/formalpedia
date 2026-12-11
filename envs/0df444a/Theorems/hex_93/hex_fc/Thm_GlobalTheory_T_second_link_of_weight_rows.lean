@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_fc.Thm_GlobalTheory_T_second_link_of_weight_rows
 -- name    : GlobalTheory.T.second_link_of_weight_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:38:25.268493+00:00
 -- url     : https://prove2.me/theorems/93fc43d8-15aa-5771-9381-9b235b45e08c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a5.Thm_Formalism_MainNotions_Proposition5Numerics_seg_dec
 -- name    : Formalism.MainNotions.Proposition5Numerics.seg_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:06:38.974744+00:00
 -- url     : https://prove2.me/theorems/e8a5b0d3-1deb-5bb6-9bb9-ec2aa03b0b0e

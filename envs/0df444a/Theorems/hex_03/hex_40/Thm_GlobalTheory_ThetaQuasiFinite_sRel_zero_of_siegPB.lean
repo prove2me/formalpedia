@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_40.Thm_GlobalTheory_ThetaQuasiFinite_sRel_zero_of_siegPB
 -- name    : GlobalTheory.ThetaQuasiFinite.sRel_zero_of_siegPB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:28:43.11737+00:00
 -- url     : https://prove2.me/theorems/03402049-a931-5ca4-8ef4-8243e3b49f04

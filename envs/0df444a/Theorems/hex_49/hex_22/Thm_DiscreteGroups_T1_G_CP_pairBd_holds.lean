@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_22.Thm_DiscreteGroups_T1_G_CP_pairBd_holds
 -- name    : DiscreteGroups.T1.G.CP.pairBd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:58:20.552542+00:00
 -- url     : https://prove2.me/theorems/49222c3b-4ed6-51f7-a40e-da44b3071c2a

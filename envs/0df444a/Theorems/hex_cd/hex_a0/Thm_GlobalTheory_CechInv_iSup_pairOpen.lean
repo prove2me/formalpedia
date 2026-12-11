@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a0.Thm_GlobalTheory_CechInv_iSup_pairOpen
 -- name    : GlobalTheory.CechInv.iSup_pairOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:07:50.789631+00:00
 -- url     : https://prove2.me/theorems/cda08f30-eb51-55ed-9493-d55450ab1368

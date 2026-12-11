@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f5.Thm_HadamardRenyiCore_mobius_determinant_identity
 -- name    : HadamardRenyiCore.mobius_determinant_identity
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:35:05.298083+00:00
 -- url     : https://prove2.me/theorems/12f5c24c-4875-5d91-9091-d9ba4126b88e

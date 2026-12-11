@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_60.Thm_GlobalTheory_CompanionTheory_RigGlue_lbIso_of_same_descent
 -- name    : GlobalTheory.CompanionTheory.RigGlue.lbIso_of_same_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:24:07.591167+00:00
 -- url     : https://prove2.me/theorems/4760d148-5e1c-5a7a-9967-9e1973caaf9c

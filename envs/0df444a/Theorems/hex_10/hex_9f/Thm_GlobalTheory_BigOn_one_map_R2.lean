@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9f.Thm_GlobalTheory_BigOn_one_map_R2
 -- name    : GlobalTheory.BigOn.one_map_R2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:51:36.229101+00:00
 -- url     : https://prove2.me/theorems/109fe318-a432-57e4-9a9a-ee1c1b37e1ce

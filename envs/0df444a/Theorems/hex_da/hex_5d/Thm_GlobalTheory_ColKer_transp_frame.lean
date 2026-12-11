@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_5d.Thm_GlobalTheory_ColKer_transp_frame
 -- name    : GlobalTheory.ColKer.transp_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:05:56.122107+00:00
 -- url     : https://prove2.me/theorems/da5dda41-052b-5c4f-ae29-623732732747

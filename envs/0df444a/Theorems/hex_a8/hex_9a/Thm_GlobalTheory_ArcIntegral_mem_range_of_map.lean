@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_9a.Thm_GlobalTheory_ArcIntegral_mem_range_of_map
 -- name    : GlobalTheory.ArcIntegral.mem_range_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:14:27.372285+00:00
 -- url     : https://prove2.me/theorems/a89a35a9-a701-5e45-baa5-6b7ae383e72d

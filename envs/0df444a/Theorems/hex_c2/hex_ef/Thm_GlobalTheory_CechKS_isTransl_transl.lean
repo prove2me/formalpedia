@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ef.Thm_GlobalTheory_CechKS_isTransl_transl
 -- name    : GlobalTheory.CechKS.isTransl_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:06:35.192983+00:00
 -- url     : https://prove2.me/theorems/c2ef09f8-c4a3-5ebf-b870-3de96ceb3bf8

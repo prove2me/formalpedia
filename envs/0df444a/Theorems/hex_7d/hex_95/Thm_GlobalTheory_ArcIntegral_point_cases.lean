@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_95.Thm_GlobalTheory_ArcIntegral_point_cases
 -- name    : GlobalTheory.ArcIntegral.point_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:11:17.88554+00:00
 -- url     : https://prove2.me/theorems/7d95511b-4f94-5a50-96ed-f224c800c1ba

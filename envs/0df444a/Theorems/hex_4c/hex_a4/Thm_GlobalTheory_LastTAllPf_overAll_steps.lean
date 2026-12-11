@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a4.Thm_GlobalTheory_LastTAllPf_overAll_steps
 -- name    : GlobalTheory.LastTAllPf.overAll_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:30:06.50121+00:00
 -- url     : https://prove2.me/theorems/4ca489e9-c366-5f6f-9786-c9c86a50e98b

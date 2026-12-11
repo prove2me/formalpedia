@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_38.Thm_GlobalTheory_CompanionTheory_DivMult_div_multiplier
 -- name    : GlobalTheory.CompanionTheory.DivMult.div_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:18:06.017604+00:00
 -- url     : https://prove2.me/theorems/3d38f06a-ddb6-56fa-8cc4-17eb62adc16e

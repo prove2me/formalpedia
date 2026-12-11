@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_16.Thm_GlobalTheory_CoreLat_exists_selfDual_core_alt
 -- name    : GlobalTheory.CoreLat.exists_selfDual_core_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:04:00.833806+00:00
 -- url     : https://prove2.me/theorems/50165455-93d6-519c-b2ad-5043b49ac06a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_92.Thm_GlobalTheory_AnnConjHalf_nsmul_eq_zero_WO
 -- name    : GlobalTheory.AnnConjHalf.nsmul_eq_zero_WO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:09:30.294922+00:00
 -- url     : https://prove2.me/theorems/169205dd-8dc3-5c15-abb6-5325edd78c61

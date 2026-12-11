@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_30.Thm_TapeMulV2_log2_ge_of_pow2_le
 -- name    : TapeMulV2.log2_ge_of_pow2_le
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:58:32.630551+00:00
 -- url     : https://prove2.me/theorems/4d30eedd-84f5-57ea-82f5-a7cc302941ab

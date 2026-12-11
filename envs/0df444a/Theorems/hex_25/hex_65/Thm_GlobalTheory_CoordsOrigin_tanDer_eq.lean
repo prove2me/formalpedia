@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_65.Thm_GlobalTheory_CoordsOrigin_tanDer_eq
 -- name    : GlobalTheory.CoordsOrigin.tanDer_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:07:19.667593+00:00
 -- url     : https://prove2.me/theorems/25656934-d905-5012-af04-50d0498e53d2

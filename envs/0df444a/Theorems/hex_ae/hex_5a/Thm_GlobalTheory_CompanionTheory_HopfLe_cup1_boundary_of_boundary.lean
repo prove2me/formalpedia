@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_5a.Thm_GlobalTheory_CompanionTheory_HopfLe_cup1_boundary_of_boundary
 -- name    : GlobalTheory.CompanionTheory.HopfLe.cup1_boundary_of_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:05:53.990911+00:00
 -- url     : https://prove2.me/theorems/ae5a78fb-bf21-5f0c-a8b6-8a33380bd5b4

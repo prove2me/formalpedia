@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_67.Thm_GlobalTheory_RowLevel_rTrans_lev
 -- name    : GlobalTheory.RowLevel.rTrans_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:11:02.897229+00:00
 -- url     : https://prove2.me/theorems/16671c63-c7f0-5413-9691-fec110fbc14c

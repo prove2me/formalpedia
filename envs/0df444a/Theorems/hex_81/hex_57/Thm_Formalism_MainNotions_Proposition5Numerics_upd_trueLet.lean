@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_57.Thm_Formalism_MainNotions_Proposition5Numerics_upd_trueLet
 -- name    : Formalism.MainNotions.Proposition5Numerics.upd_trueLet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:59:22.831737+00:00
 -- url     : https://prove2.me/theorems/8157c06b-2cf6-5319-8db6-09f73a3f94c5

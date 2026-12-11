@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_eb.Thm_RootFieldNumerics_Rig_spec_f
 -- name    : RootFieldNumerics.Rig.spec_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:49:10.967755+00:00
 -- url     : https://prove2.me/theorems/f9eb904f-f5cb-5c68-aa0c-3b741b5187e8

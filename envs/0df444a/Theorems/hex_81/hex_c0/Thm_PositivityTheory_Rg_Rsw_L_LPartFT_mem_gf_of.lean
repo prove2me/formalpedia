@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c0.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_mem_gf_of
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.mem_gf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:57:38.672861+00:00
 -- url     : https://prove2.me/theorems/81c06632-9445-58de-b639-8746f2d420d7

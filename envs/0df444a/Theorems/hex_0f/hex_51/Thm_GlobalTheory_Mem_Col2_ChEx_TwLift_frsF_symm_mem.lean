@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_51.Thm_GlobalTheory_Mem_Col2_ChEx_TwLift_frsF_symm_mem
 -- name    : GlobalTheory.Mem.Col2.ChEx.TwLift.frsF_symm_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:20:30.971863+00:00
 -- url     : https://prove2.me/theorems/0f510bd7-a558-509a-90fe-9bb2192dbe79

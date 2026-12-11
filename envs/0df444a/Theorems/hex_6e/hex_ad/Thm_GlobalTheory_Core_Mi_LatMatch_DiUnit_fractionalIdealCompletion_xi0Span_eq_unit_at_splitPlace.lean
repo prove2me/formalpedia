@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ad.Thm_GlobalTheory_Core_Mi_LatMatch_DiUnit_fractionalIdealCompletion_xi0Span_eq_unit_at_splitPlace
 -- name    : GlobalTheory.Core.Mi.LatMatch.DiUnit.fractionalIdealCompletion_xi0Span_eq_unit_at_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:22:04.233981+00:00
 -- url     : https://prove2.me/theorems/6eadb4f4-c452-50f9-a20b-fb1ab8848521

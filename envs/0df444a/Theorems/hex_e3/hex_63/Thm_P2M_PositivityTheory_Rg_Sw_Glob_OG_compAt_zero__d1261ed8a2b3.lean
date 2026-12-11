@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_63.Thm_P2M_PositivityTheory_Rg_Sw_Glob_OG_compAt_zero__d1261ed8a2b3
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_OG_compAt_zero__d1261ed8a2b3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:09:03.302743+00:00
 -- url     : https://prove2.me/theorems/e363b681-f9af-5b5d-bf54-c4741ba2202d

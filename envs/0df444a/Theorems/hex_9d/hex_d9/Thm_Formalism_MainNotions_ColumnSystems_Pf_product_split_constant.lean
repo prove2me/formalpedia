@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d9.Thm_Formalism_MainNotions_ColumnSystems_Pf_product_split_constant
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.product_split_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:44:53.463656+00:00
 -- url     : https://prove2.me/theorems/9dd9d8fc-5fcb-5b42-848d-7a6aab8c1d00

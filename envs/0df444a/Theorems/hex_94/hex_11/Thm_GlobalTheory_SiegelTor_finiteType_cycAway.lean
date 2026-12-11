@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_11.Thm_GlobalTheory_SiegelTor_finiteType_cycAway
 -- name    : GlobalTheory.SiegelTor.finiteType_cycAway
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:06:21.841643+00:00
 -- url     : https://prove2.me/theorems/94114fa2-6cb2-5543-bd2e-5b1030303b05

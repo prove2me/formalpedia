@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_40.Thm_P2M_GlobalTheory_FinPl_OrbitCoset_emb_mem_grpAt__d5f4099b9130
 -- name    : P2M_GlobalTheory_FinPl_OrbitCoset_emb_mem_grpAt__d5f4099b9130
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:45:25.483713+00:00
 -- url     : https://prove2.me/theorems/d2408354-0e77-569b-96ac-54e9238fcd29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f0.Thm_GlobalTheory_ThetaQuasiFinite_finite_points_cycAway
 -- name    : GlobalTheory.ThetaQuasiFinite.finite_points_cycAway
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:46:33.478674+00:00
 -- url     : https://prove2.me/theorems/3cf0f657-cd76-5921-a7c9-1ebb6a062553

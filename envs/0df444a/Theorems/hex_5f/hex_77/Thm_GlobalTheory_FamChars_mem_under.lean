@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_77.Thm_GlobalTheory_FamChars_mem_under
 -- name    : GlobalTheory.FamChars.mem_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:29:09.984735+00:00
 -- url     : https://prove2.me/theorems/5f778ec7-2c13-5e7e-ba80-9d8517b38730

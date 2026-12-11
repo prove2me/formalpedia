@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b5.Thm_GlobalTheory_Core_Rk_IP_normSq_theta_modGrowth_big
 -- name    : GlobalTheory.Core.Rk.IP.normSq_theta_modGrowth_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:36:46.763647+00:00
 -- url     : https://prove2.me/theorems/dfb5f3f1-fb9f-528d-83f1-0b6dec2f9d07

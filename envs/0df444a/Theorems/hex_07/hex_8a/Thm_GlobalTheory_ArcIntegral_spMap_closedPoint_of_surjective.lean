@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8a.Thm_GlobalTheory_ArcIntegral_spMap_closedPoint_of_surjective
 -- name    : GlobalTheory.ArcIntegral.spMap_closedPoint_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:15:29.082819+00:00
 -- url     : https://prove2.me/theorems/078a759d-2277-59aa-9cdf-a531e1ced98b

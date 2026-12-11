@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_fb.Thm_GlobalTheory_KerVal_canM_apply
 -- name    : GlobalTheory.KerVal.canM_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:26:30.512145+00:00
 -- url     : https://prove2.me/theorems/0dfbb58d-e253-5eb4-beb7-b964614dae94

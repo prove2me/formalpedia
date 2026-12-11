@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_9b.Thm_GlobalTheory_LagrUniq_incM_one
 -- name    : GlobalTheory.LagrUniq.incM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:05:09.155084+00:00
 -- url     : https://prove2.me/theorems/1e9b9bdf-d057-5c00-9e79-a9ffa5e0f258

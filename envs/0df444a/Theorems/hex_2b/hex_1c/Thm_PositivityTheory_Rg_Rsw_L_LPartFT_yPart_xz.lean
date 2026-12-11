@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_1c.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_yPart_xz
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.yPart_xz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:45:58.219204+00:00
 -- url     : https://prove2.me/theorems/2b1c98e9-4687-5dcc-a181-4c436942a1a1

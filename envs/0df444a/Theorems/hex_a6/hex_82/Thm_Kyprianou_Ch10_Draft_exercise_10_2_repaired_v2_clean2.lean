@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_82.Thm_Kyprianou_Ch10_Draft_exercise_10_2_repaired_v2_clean2
 -- name    : Kyprianou.Ch10.Draft.exercise_10_2_repaired_v2_clean2
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-11T16:31:34.095348+00:00
 -- url     : https://prove2.me/theorems/a6825f1d-3702-5893-a68a-599d241da6e5

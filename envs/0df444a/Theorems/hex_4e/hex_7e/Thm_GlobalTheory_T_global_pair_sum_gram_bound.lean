@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7e.Thm_GlobalTheory_T_global_pair_sum_gram_bound
 -- name    : GlobalTheory.T.global_pair_sum_gram_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:45:22.026576+00:00
 -- url     : https://prove2.me/theorems/4e7ef744-d66a-55fd-85fe-85af9bc5ea11

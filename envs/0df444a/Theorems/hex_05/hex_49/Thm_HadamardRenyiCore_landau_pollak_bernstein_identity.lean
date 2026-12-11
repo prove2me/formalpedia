@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_49.Thm_HadamardRenyiCore_landau_pollak_bernstein_identity
 -- name    : HadamardRenyiCore.landau_pollak_bernstein_identity
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:34:30.105691+00:00
 -- url     : https://prove2.me/theorems/0549c52e-fd0f-5e6a-bd09-d7c199739109

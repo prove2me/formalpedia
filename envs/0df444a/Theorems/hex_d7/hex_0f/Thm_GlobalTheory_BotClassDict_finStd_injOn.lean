@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_0f.Thm_GlobalTheory_BotClassDict_finStd_injOn
 -- name    : GlobalTheory.BotClassDict.finStd_injOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:35:52.424537+00:00
 -- url     : https://prove2.me/theorems/d70f6db3-f955-57e1-b001-da42717fc092

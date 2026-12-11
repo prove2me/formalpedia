@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_45.Thm_HadamardRenyiCore_tail_height_bounds
 -- name    : HadamardRenyiCore.tail_height_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:33:37.900188+00:00
 -- url     : https://prove2.me/theorems/9645a9fb-4980-5549-a383-31abac722880

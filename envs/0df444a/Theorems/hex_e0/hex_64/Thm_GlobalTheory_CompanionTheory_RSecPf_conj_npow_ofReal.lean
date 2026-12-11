@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_64.Thm_GlobalTheory_CompanionTheory_RSecPf_conj_npow_ofReal
 -- name    : GlobalTheory.CompanionTheory.RSecPf.conj_npow_ofReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:33:36.568036+00:00
 -- url     : https://prove2.me/theorems/e064e3b6-8336-5ac5-b363-10120d8fa713

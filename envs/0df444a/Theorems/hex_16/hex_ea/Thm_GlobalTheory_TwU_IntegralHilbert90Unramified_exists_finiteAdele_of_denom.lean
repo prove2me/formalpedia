@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ea.Thm_GlobalTheory_TwU_IntegralHilbert90Unramified_exists_finiteAdele_of_denom
 -- name    : GlobalTheory.TwU.IntegralHilbert90Unramified.exists_finiteAdele_of_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:46:25.158558+00:00
 -- url     : https://prove2.me/theorems/16eaadac-77df-5ab4-8731-0f835f4a414f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_81.Thm_GlobalTheory_ClassCover_exists_finset_cover
 -- name    : GlobalTheory.ClassCover.exists_finset_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:43:10.292674+00:00
 -- url     : https://prove2.me/theorems/2381aab3-076a-5ec4-ab25-027810da1a42

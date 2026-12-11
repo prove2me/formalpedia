@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_2e.Thm_GlobalTheory_Fam_IoTop_liftS_smul_domain
 -- name    : GlobalTheory.Fam.IoTop.liftS_smul_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:28:59.759682+00:00
 -- url     : https://prove2.me/theorems/7d2e3427-64f1-53de-a5f1-6bd8edd668bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_69.Thm_GlobalTheory_PolDeg_Wit_idPull_isGen
 -- name    : GlobalTheory.PolDeg.Wit.idPull_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:07:48.25842+00:00
 -- url     : https://prove2.me/theorems/d86937e7-fe3a-5ee9-91c2-8f72b2904f4e

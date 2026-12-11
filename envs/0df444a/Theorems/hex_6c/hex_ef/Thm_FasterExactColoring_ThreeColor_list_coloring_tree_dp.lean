@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ef.Thm_FasterExactColoring_ThreeColor_list_coloring_tree_dp
 -- name    : FasterExactColoring.ThreeColor.list_coloring_tree_dp
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:12:20.336888+00:00
 -- url     : https://prove2.me/theorems/6cef0723-ece3-4ee9-9790-8b9ccb4a1925

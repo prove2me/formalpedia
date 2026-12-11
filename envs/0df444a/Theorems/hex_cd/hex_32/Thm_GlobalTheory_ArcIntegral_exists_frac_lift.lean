@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_32.Thm_GlobalTheory_ArcIntegral_exists_frac_lift
 -- name    : GlobalTheory.ArcIntegral.exists_frac_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:07:48.249841+00:00
 -- url     : https://prove2.me/theorems/cd32498c-9c28-5523-b80a-ff17b249b0e1

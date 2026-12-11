@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_fa.Thm_CompanionTheory_D_gk_HC_signD
 -- name    : CompanionTheory.D.gk.HC.signD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:47:21.615475+00:00
 -- url     : https://prove2.me/theorems/96fa428c-f51c-57ca-8f86-bc20967e2549

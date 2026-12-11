@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f5.Thm_Formalism_MainNotions_Proposition5Numerics_DdG_exists_llPos
 -- name    : Formalism.MainNotions.Proposition5Numerics.DdG.exists_llPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:04:23.622649+00:00
 -- url     : https://prove2.me/theorems/8df5f5c2-6cea-5009-86a0-38d40763bcce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_1d.Thm_GlobalTheory_ConjHalfHeis_mem_localization_of_mem_halfBO
 -- name    : GlobalTheory.ConjHalfHeis.mem_localization_of_mem_halfBO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:18:48.263667+00:00
 -- url     : https://prove2.me/theorems/a51d2e27-bec1-502d-a0fd-1e34e684517c

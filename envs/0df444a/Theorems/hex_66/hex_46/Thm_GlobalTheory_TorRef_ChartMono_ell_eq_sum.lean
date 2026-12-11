@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_46.Thm_GlobalTheory_TorRef_ChartMono_ell_eq_sum
 -- name    : GlobalTheory.TorRef.ChartMono.ell_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:51:21.090764+00:00
 -- url     : https://prove2.me/theorems/6646c651-ccca-5ff0-a70e-9b559441f22e

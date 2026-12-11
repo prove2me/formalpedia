@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_94.Thm_GlobalTheory_T_interiorLevelAction_eq_restriction_levelMove_inv
 -- name    : GlobalTheory.T.interiorLevelAction_eq_restriction_levelMove_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:48:29.940478+00:00
 -- url     : https://prove2.me/theorems/ce940ceb-45d1-5c2b-b829-160352fc93e6

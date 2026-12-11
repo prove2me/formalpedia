@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_25.Thm_GlobalTheory_CycAwayReg_isDedekindDomain_cycAway_of_ne_zero
 -- name    : GlobalTheory.CycAwayReg.isDedekindDomain_cycAway_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:29:25.01869+00:00
 -- url     : https://prove2.me/theorems/a125490c-6764-58eb-b0cc-dbc0320e8782

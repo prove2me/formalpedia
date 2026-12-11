@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_68.Thm_GlobalTheory_T_contraction_lieDerivative_divPowerCompat_filtration_rules
 -- name    : GlobalTheory.T.contraction_lieDerivative_divPowerCompat_filtration_rules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:19:56.68953+00:00
 -- url     : https://prove2.me/theorems/6168502a-e81a-5775-ae1d-514605be6bde

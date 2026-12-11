@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b3.Thm_GlobalTheory_CechInv_cocycle_at
 -- name    : GlobalTheory.CechInv.cocycle_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:24:15.142809+00:00
 -- url     : https://prove2.me/theorems/3ab3878d-d6a3-525a-b76a-600cb379c844

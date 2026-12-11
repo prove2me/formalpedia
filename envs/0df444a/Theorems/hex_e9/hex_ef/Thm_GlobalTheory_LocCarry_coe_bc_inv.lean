@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ef.Thm_GlobalTheory_LocCarry_coe_bc_inv
 -- name    : GlobalTheory.LocCarry.coe_bc_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:10:53.574486+00:00
 -- url     : https://prove2.me/theorems/e9efaf54-c3eb-5c44-aab3-ff9c82114fb0

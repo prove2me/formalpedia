@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_64.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_J1at_of_ne
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.J1at_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:47:46.496762+00:00
 -- url     : https://prove2.me/theorems/fb64ec25-027f-5a4b-ba49-034a1baf5665

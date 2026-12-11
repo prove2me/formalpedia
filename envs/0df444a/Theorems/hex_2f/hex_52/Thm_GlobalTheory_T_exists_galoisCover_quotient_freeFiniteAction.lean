@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_52.Thm_GlobalTheory_T_exists_galoisCover_quotient_freeFiniteAction
 -- name    : GlobalTheory.T.exists_galoisCover_quotient_freeFiniteAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:37:24.693057+00:00
 -- url     : https://prove2.me/theorems/2f52e61e-ef20-5900-8651-7ee197d81a48

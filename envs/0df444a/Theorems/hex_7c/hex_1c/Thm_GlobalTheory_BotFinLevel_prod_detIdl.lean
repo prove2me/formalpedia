@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_1c.Thm_GlobalTheory_BotFinLevel_prod_detIdl
 -- name    : GlobalTheory.BotFinLevel.prod_detIdl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:14:56.855319+00:00
 -- url     : https://prove2.me/theorems/7c1c5784-6884-59a1-b33b-ace2df4aa15a

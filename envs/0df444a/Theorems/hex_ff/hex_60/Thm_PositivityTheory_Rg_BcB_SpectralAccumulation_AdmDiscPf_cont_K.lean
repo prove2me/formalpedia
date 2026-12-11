@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_60.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_AdmDiscPf_cont_K
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.AdmDiscPf.cont_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:44:08.936681+00:00
 -- url     : https://prove2.me/theorems/ff6037c7-4e3a-588f-bab2-4538487cb135

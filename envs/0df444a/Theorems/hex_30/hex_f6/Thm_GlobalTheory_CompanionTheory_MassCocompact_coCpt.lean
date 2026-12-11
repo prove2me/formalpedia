@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f6.Thm_GlobalTheory_CompanionTheory_MassCocompact_coCpt
 -- name    : GlobalTheory.CompanionTheory.MassCocompact.coCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:35:25.011748+00:00
 -- url     : https://prove2.me/theorems/30f61af5-dd99-520c-9603-478374ae56b8

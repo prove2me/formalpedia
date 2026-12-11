@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_22.Thm_GlobalTheory_BesMove_biLift_last
 -- name    : GlobalTheory.BesMove.biLift_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:39:53.476428+00:00
 -- url     : https://prove2.me/theorems/3922bf5e-0c2c-5bf9-b83d-a54898c042ff

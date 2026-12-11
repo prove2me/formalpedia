@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7d.Thm_GlobalTheory_BotClassDict_finStd_mem_ratG
 -- name    : GlobalTheory.BotClassDict.finStd_mem_ratG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:38:54.379378+00:00
 -- url     : https://prove2.me/theorems/4c7d475a-86a9-569a-a19f-fcc7b3326180

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f4.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockFiniteGeneration_toL_single_cc
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.toL_single_cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:51:19.683024+00:00
 -- url     : https://prove2.me/theorems/a4f41085-7f12-58f4-bb6b-f9bc9d5b350f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_5f.Thm_GlobalTheory_BCT_trOn_eq_zero_of_finrank_eq_zero
 -- name    : GlobalTheory.BCT.trOn_eq_zero_of_finrank_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:59:55.507388+00:00
 -- url     : https://prove2.me/theorems/e95f990f-4a9a-5deb-a654-9a55978bbebc

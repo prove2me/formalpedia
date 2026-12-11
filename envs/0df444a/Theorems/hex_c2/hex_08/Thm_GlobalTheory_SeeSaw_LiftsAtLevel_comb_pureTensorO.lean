@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_08.Thm_GlobalTheory_SeeSaw_LiftsAtLevel_comb_pureTensorO
 -- name    : GlobalTheory.SeeSaw.LiftsAtLevel.comb_pureTensorO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:40:34.77077+00:00
 -- url     : https://prove2.me/theorems/c20800ca-f93a-53a9-b84c-3cbcc515c90e

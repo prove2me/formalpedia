@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_17.Thm_GlobalTheory_T_measure_translateLevel_realBox_le_index_mul
 -- name    : GlobalTheory.T.measure_translateLevel_realBox_le_index_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:54:31.752882+00:00
 -- url     : https://prove2.me/theorems/c4174a0c-6b18-5a2c-987b-b3d2f8e8c9e3

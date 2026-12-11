@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_88.Thm_GlobalTheory_LevelUnip_exists_pow_cong
 -- name    : GlobalTheory.LevelUnip.exists_pow_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:37:53.898483+00:00
 -- url     : https://prove2.me/theorems/c0886527-910f-51d2-8421-5f9331e7512b

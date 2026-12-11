@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a5.Thm_GlobalTheory_MBLow_JetUniq_germAt_valR
 -- name    : GlobalTheory.MBLow.JetUniq.germAt_valR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:26:18.069326+00:00
 -- url     : https://prove2.me/theorems/d1a5c9e3-3e61-5464-b28f-28f660845f93

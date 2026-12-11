@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for TaoFivePrimes.mawia_reciprocal_sum_lower_bound_large
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @xuanji
 -- created : 2026-09-27T23:46:08.909009+00:00
 -- url     : https://prove2.me/submissions/f743167b-07a6-400c-9844-5f5e13e18f2a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_c1.hex_e0.Thm_TaoFivePrimes_dusart_theta_error_log_four
 import Theorems.hex_42.hex_cf.Thm_TaoFivePrimes_reciprocal_primes_theta_tail_identity

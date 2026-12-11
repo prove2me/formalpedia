@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d7.Thm_GlobalTheory_RowReal_cart_eq_one_of_posOnb
 -- name    : GlobalTheory.RowReal.cart_eq_one_of_posOnb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:38:14.055916+00:00
 -- url     : https://prove2.me/theorems/fdd7cb46-6069-5b6a-882c-e3c01eef3391

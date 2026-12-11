@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_09.Thm_GlobalTheory_CongFlag_resS_eq_of_flag_alt
 -- name    : GlobalTheory.CongFlag.resS_eq_of_flag_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:17:34.959512+00:00
 -- url     : https://prove2.me/theorems/98091db7-d773-57e3-b5fd-e0bb02bae10f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_bb.Thm_GlobalTheory_CompanionTheory_ThTot_weilCont
 -- name    : GlobalTheory.CompanionTheory.ThTot.weilCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:52:33.084545+00:00
 -- url     : https://prove2.me/theorems/17bbee8a-3997-5525-b496-6f34d72afa1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_73.Thm_WeakTree3_PartitionOpening_spider_length_le
 -- name    : WeakTree3.PartitionOpening.spider_length_le
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-11T16:30:02.757581+00:00
 -- url     : https://prove2.me/theorems/50733662-ce5d-543c-9bc9-eead3f98cfd0

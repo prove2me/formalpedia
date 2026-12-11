@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_7e.Thm_GlobalTheory_ScaleSelfDual_twist_ne_zero
 -- name    : GlobalTheory.ScaleSelfDual.twist_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:42:11.215749+00:00
 -- url     : https://prove2.me/theorems/ff7ee2a6-eba1-503f-bc2f-564a70276feb

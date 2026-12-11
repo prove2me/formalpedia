@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_86.Thm_GlobalTheory_CechKS_FormLocal_diagLift_diagSec
 -- name    : GlobalTheory.CechKS.FormLocal.diagLift_diagSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:01:55.379253+00:00
 -- url     : https://prove2.me/theorems/f58653c0-c363-51dc-8f03-935462a15fd4

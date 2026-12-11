@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ca.Thm_GlobalTheory_CompanionTheory_FinDiscN_isoPart_opD
 -- name    : GlobalTheory.CompanionTheory.FinDiscN.isoPart_opD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:30:38.539852+00:00
 -- url     : https://prove2.me/theorems/52ca31b8-ce48-5900-afff-1348f3f948f5

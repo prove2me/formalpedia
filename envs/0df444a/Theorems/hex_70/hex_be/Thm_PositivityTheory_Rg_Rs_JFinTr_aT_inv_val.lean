@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_be.Thm_PositivityTheory_Rg_Rs_JFinTr_aT_inv_val
 -- name    : PositivityTheory.Rg.Rs.JFinTr.aT_inv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:12:06.5339+00:00
 -- url     : https://prove2.me/theorems/70be299e-ec73-5173-8b83-a81858e2fe03

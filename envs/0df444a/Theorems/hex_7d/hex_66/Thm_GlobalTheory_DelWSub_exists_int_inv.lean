@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_66.Thm_GlobalTheory_DelWSub_exists_int_inv
 -- name    : GlobalTheory.DelWSub.exists_int_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:22:57.495663+00:00
 -- url     : https://prove2.me/theorems/7d667252-6649-56d1-97d4-b1d013d63ac2

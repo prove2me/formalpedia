@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_6f.Thm_GlobalTheory_AdForm_HalfASign_compP_mem
 -- name    : GlobalTheory.AdForm.HalfASign.compP_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:13:31.343397+00:00
 -- url     : https://prove2.me/theorems/ad6ff346-69cc-512c-9532-f1ebb24ecabb

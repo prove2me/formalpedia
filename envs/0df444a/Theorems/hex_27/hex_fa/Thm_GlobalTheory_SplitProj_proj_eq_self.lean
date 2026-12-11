@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_fa.Thm_GlobalTheory_SplitProj_proj_eq_self
 -- name    : GlobalTheory.SplitProj.proj_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:44:42.868823+00:00
 -- url     : https://prove2.me/theorems/27fa20b5-aff4-5773-b479-6cba9f4bfa08

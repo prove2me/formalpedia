@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_3d.Thm_DynApproxIdx_Main_native_parse_levels_plan_bank_ready
 -- name    : DynApproxIdx.Main.native_parse_levels_plan_bank_ready
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-11T16:41:45.299295+00:00
 -- url     : https://prove2.me/theorems/7a3def15-f6b6-55c6-bac8-7f379ed2c865

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3a.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_slice_zero_injection
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.slice_zero_injection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:05:00.368528+00:00
 -- url     : https://prove2.me/theorems/633ac124-f294-52e3-a2f3-88f02af13907

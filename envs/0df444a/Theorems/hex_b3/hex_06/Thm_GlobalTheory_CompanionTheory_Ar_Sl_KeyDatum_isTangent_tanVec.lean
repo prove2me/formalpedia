@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_06.Thm_GlobalTheory_CompanionTheory_Ar_Sl_KeyDatum_isTangent_tanVec
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.isTangent_tanVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:04:59.301775+00:00
 -- url     : https://prove2.me/theorems/b306b9b8-00c3-5ed9-bc80-9f21c3743b6a

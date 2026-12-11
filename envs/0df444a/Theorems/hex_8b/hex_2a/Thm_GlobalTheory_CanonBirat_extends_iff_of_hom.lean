@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2a.Thm_GlobalTheory_CanonBirat_extends_iff_of_hom
 -- name    : GlobalTheory.CanonBirat.extends_iff_of_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:35:22.052637+00:00
 -- url     : https://prove2.me/theorems/8b2a9c83-b899-5c36-9993-a7ca9acf4d3d

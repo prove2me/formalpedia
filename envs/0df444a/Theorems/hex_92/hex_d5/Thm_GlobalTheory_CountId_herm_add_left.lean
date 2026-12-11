@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d5.Thm_GlobalTheory_CountId_herm_add_left
 -- name    : GlobalTheory.CountId.herm_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:19:28.701898+00:00
 -- url     : https://prove2.me/theorems/92d5658f-a661-5782-8271-b01a2acd6f8a

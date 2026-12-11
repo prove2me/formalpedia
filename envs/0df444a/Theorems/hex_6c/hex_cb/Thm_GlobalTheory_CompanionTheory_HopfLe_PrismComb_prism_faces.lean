@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_cb.Thm_GlobalTheory_CompanionTheory_HopfLe_PrismComb_prism_faces
 -- name    : GlobalTheory.CompanionTheory.HopfLe.PrismComb.prism_faces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:53:15.102417+00:00
 -- url     : https://prove2.me/theorems/6ccb1d31-e977-5f59-becd-c6bdfd937bb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_76.Thm_GlobalTheory_GoodPos_herm_eq
 -- name    : GlobalTheory.GoodPos.herm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:05:54.104015+00:00
 -- url     : https://prove2.me/theorems/46767eb7-f303-5bea-9e53-69a003bc03e0

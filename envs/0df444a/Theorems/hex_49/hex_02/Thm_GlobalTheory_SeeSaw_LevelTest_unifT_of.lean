@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_02.Thm_GlobalTheory_SeeSaw_LevelTest_unifT_of
 -- name    : GlobalTheory.SeeSaw.LevelTest.unifT_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:24:12.319906+00:00
 -- url     : https://prove2.me/theorems/4902b06e-d916-5ea2-9b2a-9b2e72a22fec

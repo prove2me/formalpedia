@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_48.Thm_GlobalTheory_KSplit_mapA_ne_zero
 -- name    : GlobalTheory.KSplit.mapA_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:13:30.733778+00:00
 -- url     : https://prove2.me/theorems/d1481263-26f2-5b03-a499-a75d2c0dd0a7

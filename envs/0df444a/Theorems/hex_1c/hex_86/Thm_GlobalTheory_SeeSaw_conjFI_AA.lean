@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_86.Thm_GlobalTheory_SeeSaw_conjFI_AA
 -- name    : GlobalTheory.SeeSaw.conjFI_AA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:34:14.006563+00:00
 -- url     : https://prove2.me/theorems/1c86fb22-ce70-5ac9-b28a-5cc3acd1a640

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ff.Thm_GlobalTheory_CosetLoc_intAt_qOf_pow
 -- name    : GlobalTheory.CosetLoc.intAt_qOf_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:22:21.278167+00:00
 -- url     : https://prove2.me/theorems/f8ff47db-d3e3-5d36-9fdf-028a19179291

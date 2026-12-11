@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_8d.Thm_GlobalTheory_CompanionTheory_Ar_TopFibre_stalkSpecializes_comp_stalkClosedPointTo
 -- name    : GlobalTheory.CompanionTheory.Ar.TopFibre.stalkSpecializes_comp_stalkClosedPointTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:07:33.264497+00:00
 -- url     : https://prove2.me/theorems/c58d3c86-6275-583c-a000-c74a8c7e6b03

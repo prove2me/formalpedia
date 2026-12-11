@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_31.Thm_GlobalTheory_T_matched_polynomial_triple_product
 -- name    : GlobalTheory.T.matched_polynomial_triple_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:05:48.34849+00:00
 -- url     : https://prove2.me/theorems/ca316917-295c-5660-b838-ff7ec47ada80

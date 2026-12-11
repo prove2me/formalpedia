@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_02.Thm_GlobalTheory_ShareOn_OneFrame_map_mem_smul_top
 -- name    : GlobalTheory.ShareOn.OneFrame.map_mem_smul_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:08:01.208151+00:00
 -- url     : https://prove2.me/theorems/f3021f19-40d4-545f-80a1-9fbcea2c7bb8

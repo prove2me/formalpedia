@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_7d.Thm_GlobalTheory_KSplit_isPair_big
 -- name    : GlobalTheory.KSplit.isPair_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:14:16.403964+00:00
 -- url     : https://prove2.me/theorems/307dfaa0-29a8-547f-88e8-6454d29977b3

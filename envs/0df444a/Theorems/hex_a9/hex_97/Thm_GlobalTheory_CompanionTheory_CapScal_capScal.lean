@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_a9.hex_97.Thm_GlobalTheory_CompanionTheory_CapScal_capScal
+-- name    : GlobalTheory.CompanionTheory.CapScal.capScal
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-11T18:49:32.48683+00:00
+-- url     : https://prove2.me/theorems/a997bc2a-44a5-527d-b0df-e396a941b0c2
+-- title:
+--   Cap Scal: cap Scal
+-- statement:
+--   The Cap Scal construction uses the cap Scal property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ScalarActionFifthReal.lean#L670-L691
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ScalarActionFifthReal.lean#L670-L691
+
+import Mathlib
+import Definitions.hex_bd.hex_22.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_LeviCommutantWordReduction
+import Definitions.hex_75.hex_c3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CommutingHeckeCapelliOperators
+import Definitions.hex_e9.hex_b2.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ScalarActionFifthReal
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Finset
+open PositivityTheory.RgBcC PositivityTheory.RgBcC.Real PositivityTheory.RgBcC.RealD
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.CapScal
+open Polynomial
+variable {H : Type} [AddCommGroup H] [Module ℂ H] {n : ℕ}
+
+theorem GlobalTheory.CompanionTheory.CapScal.capScal : CapelliProductsScalar := by sorry

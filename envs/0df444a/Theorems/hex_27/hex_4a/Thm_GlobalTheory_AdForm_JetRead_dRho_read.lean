@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_4a.Thm_GlobalTheory_AdForm_JetRead_dRho_read
 -- name    : GlobalTheory.AdForm.JetRead.dRho_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:06:40.449886+00:00
 -- url     : https://prove2.me/theorems/274ac7b4-3d72-5ab7-8b92-bd49289f369a

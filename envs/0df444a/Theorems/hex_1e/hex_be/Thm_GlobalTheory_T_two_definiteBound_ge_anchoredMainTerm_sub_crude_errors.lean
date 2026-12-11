@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_be.Thm_GlobalTheory_T_two_definiteBound_ge_anchoredMainTerm_sub_crude_errors
 -- name    : GlobalTheory.T.two_definiteBound_ge_anchoredMainTerm_sub_crude_errors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:12:54.738299+00:00
 -- url     : https://prove2.me/theorems/1ebe619e-581c-5872-b267-4f929df5de16

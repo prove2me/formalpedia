@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a4.Thm_GlobalTheory_CompanionTheory_RSPlane_lintegral_avg
 -- name    : GlobalTheory.CompanionTheory.RSPlane.lintegral_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:00:36.355972+00:00
 -- url     : https://prove2.me/theorems/28a401ee-9e15-5899-9b7b-97bace84a8ee

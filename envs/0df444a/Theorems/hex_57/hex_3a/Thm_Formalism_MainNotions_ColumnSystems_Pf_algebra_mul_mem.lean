@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3a.Thm_Formalism_MainNotions_ColumnSystems_Pf_algebra_mul_mem
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.algebra_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:45:02.173343+00:00
 -- url     : https://prove2.me/theorems/573a733b-6291-5fa1-b22a-530d3e5baef6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a8.Thm_GlobalTheory_WeilSchUnique_dd_rho_diag
 -- name    : GlobalTheory.WeilSchUnique.dd_rho_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:10:26.2485+00:00
 -- url     : https://prove2.me/theorems/e5a87bba-91a9-51c6-85ca-ce6c546c3eff

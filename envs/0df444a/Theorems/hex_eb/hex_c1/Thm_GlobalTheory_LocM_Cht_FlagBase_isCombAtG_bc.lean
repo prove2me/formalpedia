@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c1.Thm_GlobalTheory_LocM_Cht_FlagBase_isCombAtG_bc
 -- name    : GlobalTheory.LocM.Cht.FlagBase.isCombAtG_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:12:47.763992+00:00
 -- url     : https://prove2.me/theorems/ebc15891-b934-5032-be9b-dd19b005c2d2

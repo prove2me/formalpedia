@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_da.Thm_GlobalTheory_KSplit_mapA_omA_left
 -- name    : GlobalTheory.KSplit.mapA_omA_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:14:39.515349+00:00
 -- url     : https://prove2.me/theorems/f9da2aff-2c12-5755-b104-a1de20a23d5c

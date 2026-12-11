@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_06.Thm_GlobalTheory_ArcIntegral_ev_factor
 -- name    : GlobalTheory.ArcIntegral.ev_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:08:07.005112+00:00
 -- url     : https://prove2.me/theorems/700683b9-922e-531d-b8ff-97e2fa0a01bd

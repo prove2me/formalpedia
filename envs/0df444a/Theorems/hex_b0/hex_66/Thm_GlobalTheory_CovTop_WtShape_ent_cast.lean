@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_66.Thm_GlobalTheory_CovTop_WtShape_ent_cast
 -- name    : GlobalTheory.CovTop.WtShape.ent_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:21:33.046768+00:00
 -- url     : https://prove2.me/theorems/b0665063-081b-5592-873b-3dd51020aacc

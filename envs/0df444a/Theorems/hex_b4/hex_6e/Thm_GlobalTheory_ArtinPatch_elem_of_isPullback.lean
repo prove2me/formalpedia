@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_6e.Thm_GlobalTheory_ArtinPatch_elem_of_isPullback
 -- name    : GlobalTheory.ArtinPatch.elem_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:14:07.066282+00:00
 -- url     : https://prove2.me/theorems/b46e65bf-1623-5eef-94e4-0c34642c326c

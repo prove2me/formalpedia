@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_09.Thm_GlobalTheory_AdForm_PinInhab_volLev_ne_zero
 -- name    : GlobalTheory.AdForm.PinInhab.volLev_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:13:20.78885+00:00
 -- url     : https://prove2.me/theorems/f709aede-a8c8-5b3d-bdb2-c2ea89849c19

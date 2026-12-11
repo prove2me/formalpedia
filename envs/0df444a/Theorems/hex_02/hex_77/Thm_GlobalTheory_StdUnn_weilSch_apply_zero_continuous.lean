@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_77.Thm_GlobalTheory_StdUnn_weilSch_apply_zero_continuous
 -- name    : GlobalTheory.StdUnn.weilSch_apply_zero_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:18:29.335596+00:00
 -- url     : https://prove2.me/theorems/02770254-1f27-54f1-a96f-245241236d36

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_eb.Thm_GlobalTheory_T_splitPlaceProjection_eq_of_primeComponent_eq
 -- name    : GlobalTheory.T.splitPlaceProjection_eq_of_primeComponent_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:30:04.410723+00:00
 -- url     : https://prove2.me/theorems/f8eb397d-745a-5028-8009-7c18dbca1cf4

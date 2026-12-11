@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_fb.Thm_GlobalTheory_CompanionTheory_AdelicUnimod_modularCharacter_eq_one_of_map
 -- name    : GlobalTheory.CompanionTheory.AdelicUnimod.modularCharacter_eq_one_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:11:20.767376+00:00
 -- url     : https://prove2.me/theorems/11fb3f4c-1121-53a6-b2ce-13fde6c8a0d0

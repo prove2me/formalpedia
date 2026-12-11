@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a7.Thm_GlobalTheory_PolDeg_Half_refines
 -- name    : GlobalTheory.PolDeg.Half.refines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:34:58.860862+00:00
 -- url     : https://prove2.me/theorems/80a79b3f-f7ac-58be-960f-ca31f092a948

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_00.Thm_GlobalTheory_PtExt_coc_mem_symCocycles
 -- name    : GlobalTheory.PtExt.coc_mem_symCocycles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:48:08.812315+00:00
 -- url     : https://prove2.me/theorems/300022ce-a4ae-56ae-9f9a-309a0eff92a6

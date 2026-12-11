@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_30.Thm_GlobalTheory_CompanionTheory_FinDiscOrth_lie_skew_l2Map
 -- name    : GlobalTheory.CompanionTheory.FinDiscOrth.lie_skew_l2Map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:26:25.211718+00:00
 -- url     : https://prove2.me/theorems/f630def9-e511-5e0a-8906-ed3717b32815

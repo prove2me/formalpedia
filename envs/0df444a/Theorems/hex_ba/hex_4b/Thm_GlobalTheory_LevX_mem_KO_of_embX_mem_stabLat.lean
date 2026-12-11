@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_4b.Thm_GlobalTheory_LevX_mem_KO_of_embX_mem_stabLat
 -- name    : GlobalTheory.LevX.mem_KO_of_embX_mem_stabLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:22:28.12893+00:00
 -- url     : https://prove2.me/theorems/ba4b8d80-226e-5169-95de-17d0d6ad96f2

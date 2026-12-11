@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_85.Thm_Formalism_MainNotions_Proposition5Numerics_DdG_multideg_mapDomain_le
 -- name    : Formalism.MainNotions.Proposition5Numerics.DdG.multideg_mapDomain_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:46:32.656386+00:00
 -- url     : https://prove2.me/theorems/21858fa3-15f5-598e-ac18-a698184ffd4c

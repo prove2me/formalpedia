@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_66.Thm_GlobalTheory_FamChars_weil_rec
 -- name    : GlobalTheory.FamChars.weil_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:30:08.278485+00:00
 -- url     : https://prove2.me/theorems/74661321-0954-5ba4-baeb-9418f6506a6e

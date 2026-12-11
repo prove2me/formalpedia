@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_4e.Thm_P2M_PositivityTheory_SiegelWeilFormula_TBij_act_one__da1e423ab571
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_TBij_act_one__da1e423ab571
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:09:49.634533+00:00
 -- url     : https://prove2.me/theorems/ef4e7635-e21a-592f-b684-5e26374f51e6

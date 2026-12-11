@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a9.Thm_GlobalTheory_CoreDesc_isDefined_of_not_functionField_algClosed
 -- name    : GlobalTheory.CoreDesc.isDefined_of_not_functionField_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:22:12.344887+00:00
 -- url     : https://prove2.me/theorems/4fa9b449-d523-545e-bae5-29d162a93915

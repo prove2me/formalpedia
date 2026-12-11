@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_38.Thm_GlobalTheory_BaseChain_chrEq_mu_base
 -- name    : GlobalTheory.BaseChain.chrEq_mu_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:50:19.325931+00:00
 -- url     : https://prove2.me/theorems/4e38c969-e79d-5991-ad7c-eb82a074fb13

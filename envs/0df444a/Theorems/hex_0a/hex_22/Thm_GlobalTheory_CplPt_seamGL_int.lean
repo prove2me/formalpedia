@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_22.Thm_GlobalTheory_CplPt_seamGL_int
 -- name    : GlobalTheory.CplPt.seamGL_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:04:49.210559+00:00
 -- url     : https://prove2.me/theorems/0a228ab7-7200-5a6a-a0ec-bad1f4bb9dbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_94.Thm_GlobalTheory_CompanionTheory_FinDiscN_mem_glSub_iff
 -- name    : GlobalTheory.CompanionTheory.FinDiscN.mem_glSub_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:13:27.893481+00:00
 -- url     : https://prove2.me/theorems/ef94bb95-19d8-5041-bef3-5fb3af2697fc

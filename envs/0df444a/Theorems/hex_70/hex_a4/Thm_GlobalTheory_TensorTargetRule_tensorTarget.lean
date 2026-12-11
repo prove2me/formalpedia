@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a4.Thm_GlobalTheory_TensorTargetRule_tensorTarget
 -- name    : GlobalTheory.TensorTargetRule.tensorTarget
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:03:40.562904+00:00
 -- url     : https://prove2.me/theorems/70a4dd0b-7604-5fc8-a482-b329207c9159

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_40.Thm_GlobalTheory_T_anchoredWeight_indefiniteLift_gaps
 -- name    : GlobalTheory.T.anchoredWeight_indefiniteLift_gaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:29:11.171697+00:00
 -- url     : https://prove2.me/theorems/40409860-cf36-5346-9888-57510e4e4454

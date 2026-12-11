@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_29.Thm_GlobalTheory_BotClassDict_mem_St_iff
 -- name    : GlobalTheory.BotClassDict.mem_St_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:42:41.915346+00:00
 -- url     : https://prove2.me/theorems/3529ac98-4cf2-5413-92f2-5e7985e17942

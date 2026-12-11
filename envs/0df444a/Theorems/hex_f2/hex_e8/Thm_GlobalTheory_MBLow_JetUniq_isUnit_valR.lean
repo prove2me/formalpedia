@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e8.Thm_GlobalTheory_MBLow_JetUniq_isUnit_valR
 -- name    : GlobalTheory.MBLow.JetUniq.isUnit_valR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:28:06.355505+00:00
 -- url     : https://prove2.me/theorems/f2e8873a-cb3d-5cf0-b952-326de5d66d44

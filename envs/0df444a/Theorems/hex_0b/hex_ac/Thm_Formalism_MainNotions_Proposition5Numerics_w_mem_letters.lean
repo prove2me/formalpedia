@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ac.Thm_Formalism_MainNotions_Proposition5Numerics_w_mem_letters
 -- name    : Formalism.MainNotions.Proposition5Numerics.w_mem_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:45:15.275585+00:00
 -- url     : https://prove2.me/theorems/0bac0b2f-12c1-50d2-9fd9-a38fd58260b3

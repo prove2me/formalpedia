@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_eb.Thm_HadamardRenyiCore_leading_term_deficit_sq
 -- name    : HadamardRenyiCore.leading_term_deficit_sq
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:34:53.527841+00:00
 -- url     : https://prove2.me/theorems/43eb3dc5-687f-5fe0-8296-2b9ed3e46a70

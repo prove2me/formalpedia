@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_96.Thm_GlobalTheory_DefiniteRealZeta_triple_fixed
 -- name    : GlobalTheory.DefiniteRealZeta.triple_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:02:51.932504+00:00
 -- url     : https://prove2.me/theorems/b996a475-d7fc-5c26-a817-90ae21a10eae

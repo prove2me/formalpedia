@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c7.Thm_GlobalTheory_Core_Mi_LatMatch_latV_normalFrame_zero
 -- name    : GlobalTheory.Core.Mi.LatMatch.latV_normalFrame_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:25:49.174314+00:00
 -- url     : https://prove2.me/theorems/5bc7ad9d-9751-55a1-9f3d-3b8dae6e9915

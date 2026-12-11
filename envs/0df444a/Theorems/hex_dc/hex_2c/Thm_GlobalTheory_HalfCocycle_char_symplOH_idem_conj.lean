@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_2c.Thm_GlobalTheory_HalfCocycle_char_symplOH_idem_conj
 -- name    : GlobalTheory.HalfCocycle.char_symplOH_idem_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:35:24.285459+00:00
 -- url     : https://prove2.me/theorems/dc2c5b77-2fa0-5fb4-927d-3cd1e3aa6583

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_83.Thm_GlobalTheory_StairLine_line_mem_iff
 -- name    : GlobalTheory.StairLine.line_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:09:44.751315+00:00
 -- url     : https://prove2.me/theorems/8d8346c6-f219-5662-bce7-f2c77877c7b5

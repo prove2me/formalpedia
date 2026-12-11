@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_89.Thm_GlobalTheory_EqvInterior_nu_mul
 -- name    : GlobalTheory.EqvInterior.nu_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:29:12.791854+00:00
 -- url     : https://prove2.me/theorems/6889773a-c0cb-5dd0-abb0-916bd09c63a9

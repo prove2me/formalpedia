@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_63.Thm_GlobalTheory_UPel_HT_ES_exists_charZero_point
 -- name    : GlobalTheory.UPel.HT.ES.exists_charZero_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:50:48.566876+00:00
 -- url     : https://prove2.me/theorems/f863e70c-f59e-5710-9e06-560026bfbee3

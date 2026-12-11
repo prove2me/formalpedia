@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_14.Thm_GlobalTheory_RowLevel_rightTranslate_level_conj_acts_by_character_finite
 -- name    : GlobalTheory.RowLevel.rightTranslate_level_conj_acts_by_character_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:29:53.707807+00:00
 -- url     : https://prove2.me/theorems/9c148ea6-0b6b-5dc4-bf6a-0931df797a65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b7.Thm_GlobalTheory_T_heisenbergCombinations_distinct_split_places_collect
 -- name    : GlobalTheory.T.heisenbergCombinations_distinct_split_places_collect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:54:25.704481+00:00
 -- url     : https://prove2.me/theorems/6eb7c697-b643-54fa-8d09-ea99a9373ea1

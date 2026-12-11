@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_80.Thm_GlobalTheory_CovolNegFrame_riemLie_neg
 -- name    : GlobalTheory.CovolNegFrame.riemLie_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:35:16.607737+00:00
 -- url     : https://prove2.me/theorems/048098fa-fc45-5a46-8f3c-5f19135a7e7f

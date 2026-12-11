@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_89.Thm_GlobalTheory_CompanionTheory_HullExp_lo_cpt
 -- name    : GlobalTheory.CompanionTheory.HullExp.lo_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:20:12.902784+00:00
 -- url     : https://prove2.me/theorems/6089a0ca-a994-5de1-b75c-a9f69263d5c8

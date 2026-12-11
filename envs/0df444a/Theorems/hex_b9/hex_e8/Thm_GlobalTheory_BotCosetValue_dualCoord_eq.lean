@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e8.Thm_GlobalTheory_BotCosetValue_dualCoord_eq
 -- name    : GlobalTheory.BotCosetValue.dualCoord_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:52:49.577351+00:00
 -- url     : https://prove2.me/theorems/b9e883c6-fcbc-5091-a891-a26046b69b75

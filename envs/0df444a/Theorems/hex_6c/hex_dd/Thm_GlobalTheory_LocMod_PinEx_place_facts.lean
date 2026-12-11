@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_dd.Thm_GlobalTheory_LocMod_PinEx_place_facts
 -- name    : GlobalTheory.LocMod.PinEx.place_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:03:18.606241+00:00
 -- url     : https://prove2.me/theorems/6cdd1f23-2901-573c-995c-324683f3ba4b

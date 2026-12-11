@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_53.Thm_GlobalTheory_AnnConjHalf_half_nsmul
 -- name    : GlobalTheory.AnnConjHalf.half_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:11:51.012644+00:00
 -- url     : https://prove2.me/theorems/25539c42-4b57-561c-aa2a-9b128c508b75

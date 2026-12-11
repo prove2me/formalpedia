@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_23.Thm_GlobalTheory_T_links2_of_single_index_twisted
 -- name    : GlobalTheory.T.links2_of_single_index_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:13:39.966066+00:00
 -- url     : https://prove2.me/theorems/ee235812-f9cd-582d-b77b-c71a65ec5a8a

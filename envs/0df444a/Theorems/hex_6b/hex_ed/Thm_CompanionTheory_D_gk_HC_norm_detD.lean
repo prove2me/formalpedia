@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ed.Thm_CompanionTheory_D_gk_HC_norm_detD
 -- name    : CompanionTheory.D.gk.HC.norm_detD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:07:25.603991+00:00
 -- url     : https://prove2.me/theorems/6bed72ec-6259-5ee3-a38d-fd89fba9559f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_38.Thm_GlobalTheory_AmpleOverBase_basicOpen_eq
 -- name    : GlobalTheory.AmpleOverBase.basicOpen_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:28:22.342252+00:00
 -- url     : https://prove2.me/theorems/09383289-4fa9-51b1-a63b-fbff4a70a83b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_12.Thm_GlobalTheory_BigOn_Exp_recSide_of_twAdm_alt
 -- name    : GlobalTheory.BigOn.Exp.recSide_of_twAdm_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:49:41.648062+00:00
 -- url     : https://prove2.me/theorems/b41219ca-b9e9-5b3e-b559-94d02657d340

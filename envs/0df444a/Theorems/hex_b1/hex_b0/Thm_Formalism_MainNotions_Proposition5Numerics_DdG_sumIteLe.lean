@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b0.Thm_Formalism_MainNotions_Proposition5Numerics_DdG_sumIteLe
 -- name    : Formalism.MainNotions.Proposition5Numerics.DdG.sumIteLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:50:04.181581+00:00
 -- url     : https://prove2.me/theorems/b1b0c604-6b83-558d-8725-c623ce4202c5

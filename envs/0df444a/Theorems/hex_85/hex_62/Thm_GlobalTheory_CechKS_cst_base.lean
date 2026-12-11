@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_62.Thm_GlobalTheory_CechKS_cst_base
 -- name    : GlobalTheory.CechKS.cst_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:02:58.253153+00:00
 -- url     : https://prove2.me/theorems/8562d930-d8f5-5cb6-a98f-34aff02af7cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_8f.Thm_Formalism_MainNotions_Proposition5Numerics_normal_hom
 -- name    : Formalism.MainNotions.Proposition5Numerics.normal_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:01:54.01635+00:00
 -- url     : https://prove2.me/theorems/c28f8b72-f9ca-5092-84c5-4eab402938fa

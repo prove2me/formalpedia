@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_d3.Thm_ParetoIneff_theorem_7
 -- name    : ParetoIneff.theorem_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T11:29:25.29452+00:00
 -- url     : https://prove2.me/theorems/3dd343af-253b-40f8-a231-5844ad1ff2d9

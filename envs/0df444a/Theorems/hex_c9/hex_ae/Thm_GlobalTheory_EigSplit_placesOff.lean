@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ae.Thm_GlobalTheory_EigSplit_placesOff
 -- name    : GlobalTheory.EigSplit.placesOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:28:42.365988+00:00
 -- url     : https://prove2.me/theorems/c9ae7c0b-0135-52de-8658-62ff5bf43d3a

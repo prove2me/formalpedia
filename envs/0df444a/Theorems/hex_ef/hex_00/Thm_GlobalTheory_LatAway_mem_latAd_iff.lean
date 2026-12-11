@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_00.Thm_GlobalTheory_LatAway_mem_latAd_iff
 -- name    : GlobalTheory.LatAway.mem_latAd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:22:08.793648+00:00
 -- url     : https://prove2.me/theorems/ef00fa12-a65b-56ed-947d-2fd271964796

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_02.Thm_GlobalTheory_HSApp_wtBig_run
 -- name    : GlobalTheory.HSApp.wtBig_run
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:29:40.514522+00:00
 -- url     : https://prove2.me/theorems/6b021888-5eb3-511c-8039-514bb54d931c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_17.Thm_GlobalTheory_BotMoveSnd_frMapAdj_move
 -- name    : GlobalTheory.BotMoveSnd.frMapAdj_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:17:24.174671+00:00
 -- url     : https://prove2.me/theorems/7a17b76a-f983-5516-859b-5b3a33930f57

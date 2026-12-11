@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c5.Thm_GlobalTheory_Transport_LevelDatum_Good_congr
 -- name    : GlobalTheory.Transport.LevelDatum.Good.congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:10:20.417155+00:00
 -- url     : https://prove2.me/theorems/b0c5442c-7585-5309-884e-11f130b9f5c4

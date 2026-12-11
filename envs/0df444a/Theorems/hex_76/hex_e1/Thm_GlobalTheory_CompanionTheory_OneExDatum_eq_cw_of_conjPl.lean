@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e1.Thm_GlobalTheory_CompanionTheory_OneExDatum_eq_cw_of_conjPl
 -- name    : GlobalTheory.CompanionTheory.OneExDatum.eq_cw_of_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:10:33.347963+00:00
 -- url     : https://prove2.me/theorems/76e14668-d4a6-5431-a000-68eea5cc83f7

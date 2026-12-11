@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_38.Thm_GlobalTheory_CovTop_VolUp_Proj_sMat_unitary
 -- name    : GlobalTheory.CovTop.VolUp.Proj.sMat_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:22:49.804871+00:00
 -- url     : https://prove2.me/theorems/6938bbb7-4347-565f-a659-14b66a4e1a4d

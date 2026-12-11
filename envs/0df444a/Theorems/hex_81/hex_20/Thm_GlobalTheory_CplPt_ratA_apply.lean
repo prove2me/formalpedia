@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_20.Thm_GlobalTheory_CplPt_ratA_apply
 -- name    : GlobalTheory.CplPt.ratA_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:04:51.581721+00:00
 -- url     : https://prove2.me/theorems/812046e8-90e7-5688-ad23-565a48e2389a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_29.Thm_GlobalTheory_T_exists_short_periodLattice_basis_balanced_slope
 -- name    : GlobalTheory.T.exists_short_periodLattice_basis_balanced_slope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:46:14.27557+00:00
 -- url     : https://prove2.me/theorems/fb29e1f1-1598-595d-ab34-1c52a08666d7

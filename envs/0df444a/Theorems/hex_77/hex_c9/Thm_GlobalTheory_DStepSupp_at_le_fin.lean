@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c9.Thm_GlobalTheory_DStepSupp_at_le_fin
 -- name    : GlobalTheory.DStepSupp.at_le_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:15:48.541396+00:00
 -- url     : https://prove2.me/theorems/77c94dd1-624c-52b4-9f14-8276763fc861

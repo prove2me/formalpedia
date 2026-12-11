@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_63.Thm_GlobalTheory_TwInputs_RealSide_space_eq
 -- name    : GlobalTheory.TwInputs.RealSide.space_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:12:17.767867+00:00
 -- url     : https://prove2.me/theorems/b263bc62-e97d-5a75-82ea-31869beecd32

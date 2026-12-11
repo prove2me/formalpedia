@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_25.Thm_GlobalTheory_BCT_finite_ratFinU_inf_conj_globLev_anyRank
 -- name    : GlobalTheory.BCT.finite_ratFinU_inf_conj_globLev_anyRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:50:22.271172+00:00
 -- url     : https://prove2.me/theorems/7a25e1ea-8b52-54e0-9b24-b326281c7fc4

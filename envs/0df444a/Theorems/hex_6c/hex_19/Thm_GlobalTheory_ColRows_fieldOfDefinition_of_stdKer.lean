@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_19.Thm_GlobalTheory_ColRows_fieldOfDefinition_of_stdKer
 -- name    : GlobalTheory.ColRows.fieldOfDefinition_of_stdKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:40:28.636308+00:00
 -- url     : https://prove2.me/theorems/6c199d6f-c36b-5e80-8672-df28d30ed0c7

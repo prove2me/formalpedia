@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d2.Thm_GlobalTheory_BotCosetValue_det_sub_mem
 -- name    : GlobalTheory.BotCosetValue.det_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:51:58.170219+00:00
 -- url     : https://prove2.me/theorems/23d26340-b558-57df-b484-1e6cc3fa4310

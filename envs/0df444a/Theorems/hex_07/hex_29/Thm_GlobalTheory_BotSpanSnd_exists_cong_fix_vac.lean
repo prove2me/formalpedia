@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_29.Thm_GlobalTheory_BotSpanSnd_exists_cong_fix_vac
 -- name    : GlobalTheory.BotSpanSnd.exists_cong_fix_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:06:43.463352+00:00
 -- url     : https://prove2.me/theorems/07291cd8-3e07-5634-b98d-84b90b94e421

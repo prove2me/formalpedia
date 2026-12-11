@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_99.Thm_GlobalTheory_CovTop_WtShape_sgR_step_low
 -- name    : GlobalTheory.CovTop.WtShape.sgR_step_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:38:15.637564+00:00
 -- url     : https://prove2.me/theorems/ab9982e1-75a1-5b0b-94dd-c680b36bdb79

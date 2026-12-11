@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_98.Thm_GlobalTheory_RowLevel_red_lam
 -- name    : GlobalTheory.RowLevel.red_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:29:07.078007+00:00
 -- url     : https://prove2.me/theorems/7c98c212-6eb8-533e-9531-013fef7b89e6

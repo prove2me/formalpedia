@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_27.Thm_GlobalTheory_Poinc_CTrait_norm_val_le
 -- name    : GlobalTheory.Poinc.CTrait.norm_val_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:12:55.646555+00:00
 -- url     : https://prove2.me/theorems/5827e948-3732-5496-94e2-bb8c46640c53

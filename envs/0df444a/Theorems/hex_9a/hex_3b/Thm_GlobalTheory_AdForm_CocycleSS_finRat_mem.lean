@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_3b.Thm_GlobalTheory_AdForm_CocycleSS_finRat_mem
 -- name    : GlobalTheory.AdForm.CocycleSS.finRat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:10:20.17732+00:00
 -- url     : https://prove2.me/theorems/9a3b1ab1-0e66-5a86-af0f-a995102e18e9

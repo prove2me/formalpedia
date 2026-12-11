@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_46.Thm_GlobalTheory_DivPtLocal_mem_latO_true_iff_at
 -- name    : GlobalTheory.DivPtLocal.mem_latO_true_iff_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:23:10.742894+00:00
 -- url     : https://prove2.me/theorems/f8463a0c-deb8-5bd3-9d12-56027efdcadd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_92.Thm_GlobalTheory_CechInv_valR_sub
 -- name    : GlobalTheory.CechInv.valR_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:10:32.815097+00:00
 -- url     : https://prove2.me/theorems/0592b909-0558-5df3-9769-7c8abdbab044

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_25.Thm_UpperTheory_Lit_siegelSetUnitary_of_core
 -- name    : UpperTheory.Lit.siegelSetUnitary_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:10:29.852287+00:00
 -- url     : https://prove2.me/theorems/1a2593da-7457-5dc9-a7df-c529549e7780

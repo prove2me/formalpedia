@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3d.Thm_GlobalTheory_CompanionTheory_Ar_Sl_KeyDatum_tanVec_left
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.tanVec_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:13:41.272657+00:00
 -- url     : https://prove2.me/theorems/613daa48-d97b-5db1-8eed-9aeaae144976

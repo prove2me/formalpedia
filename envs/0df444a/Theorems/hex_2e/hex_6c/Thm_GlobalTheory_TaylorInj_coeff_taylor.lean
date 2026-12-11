@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_6c.Thm_GlobalTheory_TaylorInj_coeff_taylor
 -- name    : GlobalTheory.TaylorInj.coeff_taylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:43:07.633808+00:00
 -- url     : https://prove2.me/theorems/2e6c8158-baf3-52f5-8e8d-0aa8cc0f762d

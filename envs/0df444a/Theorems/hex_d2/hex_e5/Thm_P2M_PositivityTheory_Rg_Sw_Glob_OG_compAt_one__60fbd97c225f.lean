@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e5.Thm_P2M_PositivityTheory_Rg_Sw_Glob_OG_compAt_one__60fbd97c225f
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_OG_compAt_one__60fbd97c225f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:55:09.651414+00:00
 -- url     : https://prove2.me/theorems/d2e5b948-f0ac-5b86-9992-0595966ca309

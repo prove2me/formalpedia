@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_31.Thm_GlobalTheory_SeeSaw_idV_cA_iff
 -- name    : GlobalTheory.SeeSaw.idV_cA_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:34:42.679388+00:00
 -- url     : https://prove2.me/theorems/bb31f9ae-bbaa-55e8-b507-0cb5889cb97a

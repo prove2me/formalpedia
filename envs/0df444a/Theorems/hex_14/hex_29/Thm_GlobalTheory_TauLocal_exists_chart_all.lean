@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_29.Thm_GlobalTheory_TauLocal_exists_chart_all
 -- name    : GlobalTheory.TauLocal.exists_chart_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:08:03.479397+00:00
 -- url     : https://prove2.me/theorems/1429d862-dd1b-57f1-8efa-ed59be1006a1

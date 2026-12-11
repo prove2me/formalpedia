@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_3e.Thm_GlobalTheory_CplPt_funMoved_mul_lev
 -- name    : GlobalTheory.CplPt.funMoved_mul_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:05:16.536347+00:00
 -- url     : https://prove2.me/theorems/8d3ecebb-b16d-5c02-9e7f-3578150cc25b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_47.Thm_GlobalTheory_BotSmallDict_CosetCong_congOne_inv
 -- name    : GlobalTheory.BotSmallDict.CosetCong.congOne_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:15:25.599854+00:00
 -- url     : https://prove2.me/theorems/5b47abb6-36aa-505c-be7b-aa7dd521fc45

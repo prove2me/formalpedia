@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c0.Thm_GlobalTheory_MovedJet_map_conj_mul_conjT
 -- name    : GlobalTheory.MovedJet.map_conj_mul_conjT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:27:21.65056+00:00
 -- url     : https://prove2.me/theorems/01c006ad-e3bd-53f0-92fa-369e148d004f

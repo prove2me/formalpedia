@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_24.Thm_GlobalTheory_Core_Mi_LatLine_smul_mem_latV
 -- name    : GlobalTheory.Core.Mi.LatLine.smul_mem_latV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:14:54.836176+00:00
 -- url     : https://prove2.me/theorems/9f241fac-dc15-5535-8f27-45276859ca8b

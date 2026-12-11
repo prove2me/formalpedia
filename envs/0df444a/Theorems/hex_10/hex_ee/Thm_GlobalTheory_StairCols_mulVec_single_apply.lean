@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ee.Thm_GlobalTheory_StairCols_mulVec_single_apply
 -- name    : GlobalTheory.StairCols.mulVec_single_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:35:17.178051+00:00
 -- url     : https://prove2.me/theorems/10ee626e-b0f4-5f3f-b125-c1d453042959

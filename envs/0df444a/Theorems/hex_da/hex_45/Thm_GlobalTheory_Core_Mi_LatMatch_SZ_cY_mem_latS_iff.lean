@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_45.Thm_GlobalTheory_Core_Mi_LatMatch_SZ_cY_mem_latS_iff
 -- name    : GlobalTheory.Core.Mi.LatMatch.SZ.cY_mem_latS_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:20:05.961639+00:00
 -- url     : https://prove2.me/theorems/da45580f-89dc-5649-9f61-09fb1a505014

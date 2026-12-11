@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b0.Thm_GlobalTheory_AmpleOverBase_exists_push
 -- name    : GlobalTheory.AmpleOverBase.exists_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:27:21.304077+00:00
 -- url     : https://prove2.me/theorems/cdb0a71d-773a-5832-851b-260000dcbe09

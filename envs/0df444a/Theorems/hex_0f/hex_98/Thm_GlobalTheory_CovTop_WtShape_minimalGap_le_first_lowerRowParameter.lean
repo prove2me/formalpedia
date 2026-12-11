@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_98.Thm_GlobalTheory_CovTop_WtShape_minimalGap_le_first_lowerRowParameter
 -- name    : GlobalTheory.CovTop.WtShape.minimalGap_le_first_lowerRowParameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:20:06.061543+00:00
 -- url     : https://prove2.me/theorems/0f984676-f311-5390-84a5-0edbbe2db6ef

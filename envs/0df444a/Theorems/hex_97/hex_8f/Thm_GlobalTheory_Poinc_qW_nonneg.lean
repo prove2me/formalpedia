@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_8f.Thm_GlobalTheory_Poinc_qW_nonneg
 -- name    : GlobalTheory.Poinc.qW_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:27:54.63265+00:00
 -- url     : https://prove2.me/theorems/978f23f9-3860-59cd-b12a-52a2124e170c

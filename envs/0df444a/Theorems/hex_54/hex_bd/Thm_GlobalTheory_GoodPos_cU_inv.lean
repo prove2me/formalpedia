@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_bd.Thm_GlobalTheory_GoodPos_cU_inv
 -- name    : GlobalTheory.GoodPos.cU_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:09:35.456707+00:00
 -- url     : https://prove2.me/theorems/54bd2fa5-f1c5-5f28-87f6-adb3eadd9550

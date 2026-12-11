@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ad.Thm_GlobalTheory_ColDepth_val_eq_of_lt_sub
 -- name    : GlobalTheory.ColDepth.val_eq_of_lt_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:06:40.247109+00:00
 -- url     : https://prove2.me/theorems/60adb601-0851-54e1-8d73-36252bb0c47a

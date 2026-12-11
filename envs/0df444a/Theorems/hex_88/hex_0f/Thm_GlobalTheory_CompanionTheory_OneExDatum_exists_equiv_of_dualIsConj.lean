@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_0f.Thm_GlobalTheory_CompanionTheory_OneExDatum_exists_equiv_of_dualIsConj
 -- name    : GlobalTheory.CompanionTheory.OneExDatum.exists_equiv_of_dualIsConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:24:19.784177+00:00
 -- url     : https://prove2.me/theorems/880fff21-8792-5558-b87b-fcdbbe68ddcf

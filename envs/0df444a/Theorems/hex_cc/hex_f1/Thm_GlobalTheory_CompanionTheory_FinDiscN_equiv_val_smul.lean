@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f1.Thm_GlobalTheory_CompanionTheory_FinDiscN_equiv_val_smul
 -- name    : GlobalTheory.CompanionTheory.FinDiscN.equiv_val_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:19:09.657418+00:00
 -- url     : https://prove2.me/theorems/ccf11ab6-64b9-598a-9b9e-d8852138b59b

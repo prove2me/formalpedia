@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_95.Thm_GlobalTheory_AmbCrd_ambEx_of_rx
 -- name    : GlobalTheory.AmbCrd.ambEx_of_rx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:23:37.069491+00:00
 -- url     : https://prove2.me/theorems/4995de90-fb21-5e14-aa1b-b738039c9e68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d5.Thm_GlobalTheory_ArcIntegral_mk_le_continuum_of_finite
 -- name    : GlobalTheory.ArcIntegral.mk_le_continuum_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:13:38.363506+00:00
 -- url     : https://prove2.me/theorems/61d59068-2335-503f-86fe-006b791cb8dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_78.Thm_GlobalTheory_TwU_Model_congAt_mul
 -- name    : GlobalTheory.TwU.Model.congAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:45:21.570336+00:00
 -- url     : https://prove2.me/theorems/0f78ae25-aab9-5760-a751-0d93a1459031

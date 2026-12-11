@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_7f.Thm_GlobalTheory_CovTop_WtShape_cZeroN_le_TO
 -- name    : GlobalTheory.CovTop.WtShape.cZeroN_le_TO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:27:45.540488+00:00
 -- url     : https://prove2.me/theorems/6b7f8a03-e77b-58e5-b2f7-fc29097df1a7

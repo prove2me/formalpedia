@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a0.Thm_GlobalTheory_MovedJet_mul_conjT_of_unitary
 -- name    : GlobalTheory.MovedJet.mul_conjT_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:32:35.129489+00:00
 -- url     : https://prove2.me/theorems/13a072c5-19c3-5800-9cf5-f4347778fc85

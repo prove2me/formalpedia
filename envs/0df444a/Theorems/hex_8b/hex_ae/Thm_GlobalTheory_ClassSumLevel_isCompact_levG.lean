@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ae.Thm_GlobalTheory_ClassSumLevel_isCompact_levG
 -- name    : GlobalTheory.ClassSumLevel.isCompact_levG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:24:17.169551+00:00
 -- url     : https://prove2.me/theorems/8bae6806-563a-5af7-9653-56aa638cb9b6

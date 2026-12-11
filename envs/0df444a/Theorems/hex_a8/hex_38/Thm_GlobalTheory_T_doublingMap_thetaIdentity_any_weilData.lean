@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_38.Thm_GlobalTheory_T_doublingMap_thetaIdentity_any_weilData
 -- name    : GlobalTheory.T.doublingMap_thetaIdentity_any_weilData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:49:23.754606+00:00
 -- url     : https://prove2.me/theorems/a838992c-df58-5639-825d-ca10d1a4fbd0

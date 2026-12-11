@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_1b.Thm_GlobalTheory_EvalAbs_exists_bound
 -- name    : GlobalTheory.EvalAbs.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:36:32.80415+00:00
 -- url     : https://prove2.me/theorems/a41be5af-a977-53ed-82bc-9ab6d1779839

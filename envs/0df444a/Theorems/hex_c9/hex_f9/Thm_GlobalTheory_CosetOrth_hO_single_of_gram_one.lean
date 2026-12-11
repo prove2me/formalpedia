@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f9.Thm_GlobalTheory_CosetOrth_hO_single_of_gram_one
 -- name    : GlobalTheory.CosetOrth.hO_single_of_gram_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:34:40.673543+00:00
 -- url     : https://prove2.me/theorems/c9f926c8-9f3e-5355-88f8-9ede70474b94

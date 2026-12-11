@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_77.Thm_GlobalTheory_CompanionTheory_ThetaAutoPf_thetaInt_auto
 -- name    : GlobalTheory.CompanionTheory.ThetaAutoPf.thetaInt_auto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:41:37.135653+00:00
 -- url     : https://prove2.me/theorems/4477580a-2127-5cf5-8ba1-03f7f01d056b

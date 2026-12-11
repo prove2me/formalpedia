@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_aa.Thm_TapeMulV2_weighted_product_sum_lower
 -- name    : TapeMulV2.weighted_product_sum_lower
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:59:37.226502+00:00
 -- url     : https://prove2.me/theorems/80aad194-065a-5ee0-8343-f82b3bfee719

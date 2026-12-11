@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_54.Thm_GlobalTheory_JetChain_fpair_monomial
 -- name    : GlobalTheory.JetChain.fpair_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:04:43.365556+00:00
 -- url     : https://prove2.me/theorems/235439d9-b882-5b26-b629-530488ff1a7e

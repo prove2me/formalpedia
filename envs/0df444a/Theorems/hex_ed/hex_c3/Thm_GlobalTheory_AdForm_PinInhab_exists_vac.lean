@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c3.Thm_GlobalTheory_AdForm_PinInhab_exists_vac
 -- name    : GlobalTheory.AdForm.PinInhab.exists_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:12:32.546984+00:00
 -- url     : https://prove2.me/theorems/edc312fe-d059-5f6a-a486-c8bbb116fd41

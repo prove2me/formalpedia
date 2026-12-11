@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_60.Thm_GlobalTheory_GoodPos_inv_same
 -- name    : GlobalTheory.GoodPos.inv_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:36:38.984855+00:00
 -- url     : https://prove2.me/theorems/54600398-3342-5fe7-9be8-1e259ecc6673

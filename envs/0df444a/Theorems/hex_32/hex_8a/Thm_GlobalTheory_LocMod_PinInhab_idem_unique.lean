@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_8a.Thm_GlobalTheory_LocMod_PinInhab_idem_unique
 -- name    : GlobalTheory.LocMod.PinInhab.idem_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:07:50.356705+00:00
 -- url     : https://prove2.me/theorems/328a02da-4ac1-5138-8cde-73b24747a5b3

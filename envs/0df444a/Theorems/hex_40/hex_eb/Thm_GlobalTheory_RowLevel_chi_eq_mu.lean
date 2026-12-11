@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_eb.Thm_GlobalTheory_RowLevel_chi_eq_mu
 -- name    : GlobalTheory.RowLevel.chi_eq_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:32:35.663752+00:00
 -- url     : https://prove2.me/theorems/40ebcc92-2c9a-5281-aabc-8e356af5ba35

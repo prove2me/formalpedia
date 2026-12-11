@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_18.Thm_GlobalTheory_PhiOneVal_phit_mem_std
 -- name    : GlobalTheory.PhiOneVal.phit_mem_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:28:53.608552+00:00
 -- url     : https://prove2.me/theorems/07186f6b-9e3d-513c-bed2-af0f5c511c83

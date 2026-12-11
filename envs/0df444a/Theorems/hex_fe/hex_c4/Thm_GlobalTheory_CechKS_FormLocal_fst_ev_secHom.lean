@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c4.Thm_GlobalTheory_CechKS_FormLocal_fst_ev_secHom
 -- name    : GlobalTheory.CechKS.FormLocal.fst_ev_secHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:07:43.125052+00:00
 -- url     : https://prove2.me/theorems/fec40871-2119-5dcf-89ef-8b3f70bfd005

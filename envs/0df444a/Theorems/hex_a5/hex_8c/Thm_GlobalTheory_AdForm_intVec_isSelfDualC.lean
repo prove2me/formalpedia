@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_8c.Thm_GlobalTheory_AdForm_intVec_isSelfDualC
 -- name    : GlobalTheory.AdForm.intVec_isSelfDualC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:13:47.956379+00:00
 -- url     : https://prove2.me/theorems/a58ccb99-3a15-507b-ac1c-350492b638e2

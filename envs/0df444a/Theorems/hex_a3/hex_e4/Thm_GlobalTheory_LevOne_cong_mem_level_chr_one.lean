@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e4.Thm_GlobalTheory_LevOne_cong_mem_level_chr_one
 -- name    : GlobalTheory.LevOne.cong_mem_level_chr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:37:11.903835+00:00
 -- url     : https://prove2.me/theorems/a3e4f6c1-ad95-5df0-8f05-5f5a4561021d

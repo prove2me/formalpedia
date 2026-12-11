@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_50.Thm_GlobalTheory_CovTop_VolUp_FrameBox_boxEnt_skew
 -- name    : GlobalTheory.CovTop.VolUp.FrameBox.boxEnt_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:22:08.821321+00:00
 -- url     : https://prove2.me/theorems/ae50a2d0-c454-56d3-adab-cd632216887d

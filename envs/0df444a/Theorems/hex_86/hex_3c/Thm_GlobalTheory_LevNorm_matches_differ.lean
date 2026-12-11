@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_3c.Thm_GlobalTheory_LevNorm_matches_differ
 -- name    : GlobalTheory.LevNorm.matches_differ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:37:38.118664+00:00
 -- url     : https://prove2.me/theorems/863c9dfb-ffc9-5285-8a34-133e253df438

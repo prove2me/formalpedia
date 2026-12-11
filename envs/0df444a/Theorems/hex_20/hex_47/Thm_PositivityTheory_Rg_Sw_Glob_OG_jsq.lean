@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_47.Thm_PositivityTheory_Rg_Sw_Glob_OG_jsq
 -- name    : PositivityTheory.Rg.Sw.Glob.OG.jsq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:53:47.60288+00:00
 -- url     : https://prove2.me/theorems/2047f8aa-42b3-5b47-8b33-9ae6e0d3fc0c

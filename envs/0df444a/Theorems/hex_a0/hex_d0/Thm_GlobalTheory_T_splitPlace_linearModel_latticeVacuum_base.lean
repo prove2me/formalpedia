@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d0.Thm_GlobalTheory_T_splitPlace_linearModel_latticeVacuum_base
 -- name    : GlobalTheory.T.splitPlace_linearModel_latticeVacuum_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:44:04.151857+00:00
 -- url     : https://prove2.me/theorems/a0d034d8-b7e0-59e6-90b9-3c024e855f95

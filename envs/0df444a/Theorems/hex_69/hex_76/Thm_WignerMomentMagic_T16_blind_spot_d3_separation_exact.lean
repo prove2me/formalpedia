@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_76.Thm_WignerMomentMagic_T16_blind_spot_d3_separation_exact
 -- name    : WignerMomentMagic.T16_blind_spot_d3_separation_exact
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:48:14.497049+00:00
 -- url     : https://prove2.me/theorems/6976320a-6659-5506-b5bd-4360cbe5080a

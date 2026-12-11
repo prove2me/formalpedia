@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_84.Thm_GlobalTheory_FrameAgree_loc_agree
 -- name    : GlobalTheory.FrameAgree.loc_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:28:30.139586+00:00
 -- url     : https://prove2.me/theorems/61842f46-d454-5d4b-a44b-2044af29bb88

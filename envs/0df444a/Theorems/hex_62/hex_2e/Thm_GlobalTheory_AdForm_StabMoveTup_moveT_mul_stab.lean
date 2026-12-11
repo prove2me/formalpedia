@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_2e.Thm_GlobalTheory_AdForm_StabMoveTup_moveT_mul_stab
 -- name    : GlobalTheory.AdForm.StabMoveTup.moveT_mul_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:04:33.129028+00:00
 -- url     : https://prove2.me/theorems/622ec4fa-5e46-5ce9-b0d8-7bef89cf4454

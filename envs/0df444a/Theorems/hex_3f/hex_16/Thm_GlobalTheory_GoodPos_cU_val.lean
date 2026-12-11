@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_16.Thm_GlobalTheory_GoodPos_cU_val
 -- name    : GlobalTheory.GoodPos.cU_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:14:48.113483+00:00
 -- url     : https://prove2.me/theorems/3f169d54-1d00-59b4-afbb-32bb65f05412

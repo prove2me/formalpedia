@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2a.Thm_GlobalTheory_TwV_AwayTopG_symm_near
 -- name    : GlobalTheory.TwV.AwayTopG.symm_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:46:13.424844+00:00
 -- url     : https://prove2.me/theorems/002a9103-00ad-5803-9193-45678a4d8238

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ea.Thm_GlobalTheory_QLawPf_isFinComb_of_half
 -- name    : GlobalTheory.QLawPf.isFinComb_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:29:07.696622+00:00
 -- url     : https://prove2.me/theorems/74eac786-ccac-5652-b613-792df3551d5f

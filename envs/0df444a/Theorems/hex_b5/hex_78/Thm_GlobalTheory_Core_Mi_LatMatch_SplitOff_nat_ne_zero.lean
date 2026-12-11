@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_78.Thm_GlobalTheory_Core_Mi_LatMatch_SplitOff_nat_ne_zero
 -- name    : GlobalTheory.Core.Mi.LatMatch.SplitOff.nat_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:13:59.923934+00:00
 -- url     : https://prove2.me/theorems/b5781214-3a68-52f6-b62e-fa3841697462

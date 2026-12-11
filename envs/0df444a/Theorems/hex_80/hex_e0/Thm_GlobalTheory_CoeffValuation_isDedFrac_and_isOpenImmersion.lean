@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e0.Thm_GlobalTheory_CoeffValuation_isDedFrac_and_isOpenImmersion
 -- name    : GlobalTheory.CoeffValuation.isDedFrac_and_isOpenImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:13:30.549976+00:00
 -- url     : https://prove2.me/theorems/80e01ef9-fc3f-5e27-8349-11edda7d1229

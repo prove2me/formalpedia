@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ab.Thm_GlobalTheory_ArcIntegral_sp_comp
 -- name    : GlobalTheory.ArcIntegral.sp_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:11:06.310678+00:00
 -- url     : https://prove2.me/theorems/d9ab41a9-e693-574d-9b68-f057a0864342

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_5f.Thm_GlobalTheory_DiagUnifFactor_main
 -- name    : GlobalTheory.DiagUnifFactor.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:39:23.41081+00:00
 -- url     : https://prove2.me/theorems/385fab2c-f33f-52d1-bbce-014d8e3d1904

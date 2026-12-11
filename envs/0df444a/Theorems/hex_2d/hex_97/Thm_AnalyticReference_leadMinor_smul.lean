@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_97.Thm_AnalyticReference_leadMinor_smul
 -- name    : AnalyticReference.leadMinor_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:46:38.58894+00:00
 -- url     : https://prove2.me/theorems/2d97173b-1ff9-5ac6-9066-f2befc71e9f3

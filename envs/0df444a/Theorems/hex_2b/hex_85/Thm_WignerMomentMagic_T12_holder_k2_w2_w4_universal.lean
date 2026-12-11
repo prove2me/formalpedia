@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_85.Thm_WignerMomentMagic_T12_holder_k2_w2_w4_universal
 -- name    : WignerMomentMagic.T12_holder_k2_w2_w4_universal
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:50:04.23748+00:00
 -- url     : https://prove2.me/theorems/2b85d3ae-4225-581d-b8a5-c97c5f8fe2fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_77.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_Cov_zp_tau
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.Cov.zp_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:26:35.56215+00:00
 -- url     : https://prove2.me/theorems/5477a103-7ae8-5446-96ad-249c8a149e62

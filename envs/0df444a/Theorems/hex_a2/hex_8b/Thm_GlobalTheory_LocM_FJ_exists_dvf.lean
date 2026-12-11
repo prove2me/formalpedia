@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_8b.Thm_GlobalTheory_LocM_FJ_exists_dvf
 -- name    : GlobalTheory.LocM.FJ.exists_dvf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:44:28.654051+00:00
 -- url     : https://prove2.me/theorems/a28be883-e696-5e1c-b33b-40e7842d53ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_32.Thm_GlobalTheory_FamChars_cu_inv
 -- name    : GlobalTheory.FamChars.cu_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:29:37.670339+00:00
 -- url     : https://prove2.me/theorems/1c32f8d4-28dd-59b0-898e-9374a1d4f25f

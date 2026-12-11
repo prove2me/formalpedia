@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_09.Thm_TapeMulV2_product_sum_exact_attainment
 -- name    : TapeMulV2.product_sum_exact_attainment
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:00:25.194674+00:00
 -- url     : https://prove2.me/theorems/9c09b76c-04b7-58a6-bff1-57d6f03ad480

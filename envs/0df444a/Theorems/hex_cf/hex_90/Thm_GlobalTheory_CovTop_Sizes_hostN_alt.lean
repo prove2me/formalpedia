@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_90.Thm_GlobalTheory_CovTop_Sizes_hostN_alt
 -- name    : GlobalTheory.CovTop.Sizes.hostN_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:12:59.36377+00:00
 -- url     : https://prove2.me/theorems/cf90a2a8-6ee7-529a-a2b5-ebc55415cc00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_7c.Thm_ErdosHajnal_c5
 -- name    : ErdosHajnal.c5
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-28T20:58:55.289691+00:00
 -- url     : https://prove2.me/theorems/fb7ccc2d-5bfd-52fd-958d-d0bb36d91f6a

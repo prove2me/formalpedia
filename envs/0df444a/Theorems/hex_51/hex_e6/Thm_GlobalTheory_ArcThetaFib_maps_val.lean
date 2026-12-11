@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e6.Thm_GlobalTheory_ArcThetaFib_maps_val
 -- name    : GlobalTheory.ArcThetaFib.maps_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:09:59.686605+00:00
 -- url     : https://prove2.me/theorems/51e6568b-e56f-5102-a9b2-ad71532a18e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a7.Thm_GlobalTheory_MovedJet_isAlgebraic_conj
 -- name    : GlobalTheory.MovedJet.isAlgebraic_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:32:23.291972+00:00
 -- url     : https://prove2.me/theorems/23a73a36-b46a-52b2-b845-1c9b349ea372

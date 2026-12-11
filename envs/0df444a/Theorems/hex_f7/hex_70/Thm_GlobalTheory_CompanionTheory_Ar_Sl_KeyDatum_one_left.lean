@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_70.Thm_GlobalTheory_CompanionTheory_Ar_Sl_KeyDatum_one_left
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:12:21.998348+00:00
 -- url     : https://prove2.me/theorems/f770ef86-290d-5284-97a8-921dd01904fd

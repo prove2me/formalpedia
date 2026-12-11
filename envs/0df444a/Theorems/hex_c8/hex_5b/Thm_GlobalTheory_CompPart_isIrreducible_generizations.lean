@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_5b.Thm_GlobalTheory_CompPart_isIrreducible_generizations
 -- name    : GlobalTheory.CompPart.isIrreducible_generizations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:13:52.831993+00:00
 -- url     : https://prove2.me/theorems/c85bdb8b-83a2-5a08-a2bd-7c1d7d86d080

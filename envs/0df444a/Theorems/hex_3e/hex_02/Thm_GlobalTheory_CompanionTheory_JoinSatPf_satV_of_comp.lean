@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_02.Thm_GlobalTheory_CompanionTheory_JoinSatPf_satV_of_comp
 -- name    : GlobalTheory.CompanionTheory.JoinSatPf.satV_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:12:40.056025+00:00
 -- url     : https://prove2.me/theorems/3e02ecd6-feb6-5c09-930f-327c03be71cd

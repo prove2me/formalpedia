@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_02.Thm_GlobalTheory_T_generalLinear_haar_isMulRightInvariant_unramified
 -- name    : GlobalTheory.T.generalLinear_haar_isMulRightInvariant_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:36:59.918561+00:00
 -- url     : https://prove2.me/theorems/1e0231d3-da48-5c85-a3a8-343077d72caa

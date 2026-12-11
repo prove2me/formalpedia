@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_50.Thm_GlobalTheory_RowLevel_mat_frame
 -- name    : GlobalTheory.RowLevel.mat_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:27:57.086609+00:00
 -- url     : https://prove2.me/theorems/5d50544a-bdb3-55bc-ba85-e07a32736d78

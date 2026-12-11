@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_b9.Thm_GlobalTheory_ShFam_existsUnique_rule_of_regular
 -- name    : GlobalTheory.ShFam.existsUnique_rule_of_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:50:25.770538+00:00
 -- url     : https://prove2.me/theorems/aeb9f10b-3858-5d52-8e3a-0fe781a2f306

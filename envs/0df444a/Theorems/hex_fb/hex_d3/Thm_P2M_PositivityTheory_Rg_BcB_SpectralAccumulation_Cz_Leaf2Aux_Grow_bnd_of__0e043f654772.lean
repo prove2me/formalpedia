@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d3.Thm_P2M_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_Leaf2Aux_Grow_bnd_of__0e043f654772
 -- name    : P2M_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_Leaf2Aux_Grow_bnd_of__0e043f654772
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:50:29.451842+00:00
 -- url     : https://prove2.me/theorems/fbd3eecf-fb86-5a99-92fb-431dc938c558

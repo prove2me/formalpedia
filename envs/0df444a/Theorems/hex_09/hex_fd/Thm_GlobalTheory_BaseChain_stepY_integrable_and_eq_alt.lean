@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_fd.Thm_GlobalTheory_BaseChain_stepY_integrable_and_eq_alt
 -- name    : GlobalTheory.BaseChain.stepY_integrable_and_eq_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:13:40.221477+00:00
 -- url     : https://prove2.me/theorems/09fd840e-bc62-5dc7-990f-f02d17df059b

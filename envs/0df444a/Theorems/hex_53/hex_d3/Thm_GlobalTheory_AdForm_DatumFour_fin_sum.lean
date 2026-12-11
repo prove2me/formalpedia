@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d3.Thm_GlobalTheory_AdForm_DatumFour_fin_sum
 -- name    : GlobalTheory.AdForm.DatumFour.fin_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:52:20.293106+00:00
 -- url     : https://prove2.me/theorems/53d34e21-f9ea-5d29-9f7d-b94b41c873f8

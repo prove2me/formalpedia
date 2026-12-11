@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c3.Thm_GlobalTheory_QParL_sum_map_mul
 -- name    : GlobalTheory.QParL.sum_map_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:39:42.742742+00:00
 -- url     : https://prove2.me/theorems/41c33881-49c6-5609-bbb0-3580e9961be5

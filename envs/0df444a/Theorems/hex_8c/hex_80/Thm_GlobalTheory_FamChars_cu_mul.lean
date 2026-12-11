@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_80.Thm_GlobalTheory_FamChars_cu_mul
 -- name    : GlobalTheory.FamChars.cu_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:28:51.762474+00:00
 -- url     : https://prove2.me/theorems/8c80c7ff-4339-5386-94b7-4a2368a5602b

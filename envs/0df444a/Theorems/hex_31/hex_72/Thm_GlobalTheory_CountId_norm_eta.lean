@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_72.Thm_GlobalTheory_CountId_norm_eta
 -- name    : GlobalTheory.CountId.norm_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:25:49.175534+00:00
 -- url     : https://prove2.me/theorems/317225e2-3440-5059-a4e7-aceafe34abab

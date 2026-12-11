@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_72.Thm_GlobalTheory_BigOn_Exp_SerBase_readCmpAt
 -- name    : GlobalTheory.BigOn.Exp.SerBase.readCmpAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:24:04.890203+00:00
 -- url     : https://prove2.me/theorems/ab722353-e653-565f-9bae-0dbd86ecf52c

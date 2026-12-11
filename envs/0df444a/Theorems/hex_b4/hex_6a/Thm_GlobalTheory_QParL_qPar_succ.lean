@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_6a.Thm_GlobalTheory_QParL_qPar_succ
 -- name    : GlobalTheory.QParL.qPar_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:38:09.102358+00:00
 -- url     : https://prove2.me/theorems/b46ae933-2fb4-53de-b61a-4f801d4c7576

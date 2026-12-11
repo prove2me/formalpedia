@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_fd.Thm_GlobalTheory_ArcIntegral_spMap_closedPoint
 -- name    : GlobalTheory.ArcIntegral.spMap_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:12:45.175067+00:00
 -- url     : https://prove2.me/theorems/49fd45eb-ba92-5a19-bfa1-daed53656ff6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_42.Thm_GlobalTheory_T_weightedLatticeQuadraticSum_ge_diagonal
 -- name    : GlobalTheory.T.weightedLatticeQuadraticSum_ge_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:19:23.559478+00:00
 -- url     : https://prove2.me/theorems/4b423ee7-72ba-5f76-8657-0091332a76e1

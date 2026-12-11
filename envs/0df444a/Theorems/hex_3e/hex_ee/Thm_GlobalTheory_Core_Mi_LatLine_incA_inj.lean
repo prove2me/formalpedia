@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ee.Thm_GlobalTheory_Core_Mi_LatLine_incA_inj
 -- name    : GlobalTheory.Core.Mi.LatLine.incA_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:18:09.38681+00:00
 -- url     : https://prove2.me/theorems/3eeef5cc-a049-5206-929b-b630a1e7da83

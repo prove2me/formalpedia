@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_18.Thm_PopRAM_lemma_10_race
 -- name    : PopRAM.lemma_10_race
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T03:26:11.070097+00:00
 -- url     : https://prove2.me/theorems/3118b427-9bc5-4ef1-8192-c71055d36664

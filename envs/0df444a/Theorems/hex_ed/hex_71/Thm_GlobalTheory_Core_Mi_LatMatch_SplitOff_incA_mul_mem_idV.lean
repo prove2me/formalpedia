@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_71.Thm_GlobalTheory_Core_Mi_LatMatch_SplitOff_incA_mul_mem_idV
 -- name    : GlobalTheory.Core.Mi.LatMatch.SplitOff.incA_mul_mem_idV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:17:52.862969+00:00
 -- url     : https://prove2.me/theorems/ed711100-6ba0-5f5d-9fc5-cbdbcfb4aae4

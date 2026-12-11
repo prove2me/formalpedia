@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c2.Thm_GlobalTheory_AdForm_LiveModel_exists_emb
 -- name    : GlobalTheory.AdForm.LiveModel.exists_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:14:19.48856+00:00
 -- url     : https://prove2.me/theorems/28c2a9ca-d8e7-597c-b177-a88c6edfba50

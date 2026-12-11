@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_3c.Thm_GlobalTheory_CountId_exists_normed
 -- name    : GlobalTheory.CountId.exists_normed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:19:23.29028+00:00
 -- url     : https://prove2.me/theorems/be3c0817-c79f-5b9f-8e6c-9ed9ab6c322a

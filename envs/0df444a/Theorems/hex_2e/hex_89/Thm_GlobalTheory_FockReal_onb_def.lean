@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_89.Thm_GlobalTheory_FockReal_onb_def
 -- name    : GlobalTheory.FockReal.onb_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:29:31.812093+00:00
 -- url     : https://prove2.me/theorems/2e89c5b4-583f-5f3c-b576-934ef493274b

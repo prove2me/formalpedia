@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_99.Thm_GlobalTheory_LieDual_glob_surjective
 -- name    : GlobalTheory.LieDual.glob_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:07:32.376573+00:00
 -- url     : https://prove2.me/theorems/9099a20b-9f24-5ac5-8c89-d86c7d7a4883

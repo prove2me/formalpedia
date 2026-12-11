@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ff.Thm_GlobalTheory_CovTop_VolPush_meas_translate_eq
 -- name    : GlobalTheory.CovTop.VolPush.meas_translate_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:14:50.982427+00:00
 -- url     : https://prove2.me/theorems/fbff505b-12eb-5d9a-b8be-8afe8b3f1214

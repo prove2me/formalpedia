@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_02.Thm_GlobalTheory_CenterScalar_cayley_unitary
 -- name    : GlobalTheory.CenterScalar.cayley_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:23:42.99647+00:00
 -- url     : https://prove2.me/theorems/8f02eb5d-2b00-58e9-97d1-092d4d2103f2

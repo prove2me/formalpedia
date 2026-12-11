@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_67.Thm_Formalism_L2_Col_clXQ_xiLawQ_holds
 -- name    : Formalism.L2.Col.clXQ_xiLawQ_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T04:52:24.405976+00:00
 -- url     : https://prove2.me/theorems/3767f3fd-3f8b-55ce-9276-9de41d9cd032

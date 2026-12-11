@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e3.Thm_GlobalTheory_Fam_LiftVol_lift_eq_cI_io
 -- name    : GlobalTheory.Fam.LiftVol.lift_eq_cI_io
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:07:24.315947+00:00
 -- url     : https://prove2.me/theorems/75e3c916-2fcb-550d-b39b-0157d9e4de1d

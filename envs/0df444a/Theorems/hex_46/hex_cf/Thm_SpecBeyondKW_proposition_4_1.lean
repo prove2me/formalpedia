@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_cf.Thm_SpecBeyondKW_proposition_4_1
 -- name    : SpecBeyondKW.proposition_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:30:25.283836+00:00
 -- url     : https://prove2.me/theorems/46cf36ff-ae11-5f84-9451-ce9ba3ab9408

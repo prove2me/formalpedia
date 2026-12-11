@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_df.Thm_GlobalTheory_CovTop_PetRep_adelMeas_one_of_good
 -- name    : GlobalTheory.CovTop.PetRep.adelMeas_one_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:26:17.530952+00:00
 -- url     : https://prove2.me/theorems/22df4725-6b63-559f-ab9d-3e44c0839506

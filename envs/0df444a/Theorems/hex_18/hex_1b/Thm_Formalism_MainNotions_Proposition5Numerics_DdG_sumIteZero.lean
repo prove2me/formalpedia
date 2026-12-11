@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_1b.Thm_Formalism_MainNotions_Proposition5Numerics_DdG_sumIteZero
 -- name    : Formalism.MainNotions.Proposition5Numerics.DdG.sumIteZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:41:43.179417+00:00
 -- url     : https://prove2.me/theorems/181ba51b-784f-5066-af1b-dd96c2a5775a

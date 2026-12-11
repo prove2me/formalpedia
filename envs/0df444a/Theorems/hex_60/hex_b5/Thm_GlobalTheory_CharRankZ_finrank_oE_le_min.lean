@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b5.Thm_GlobalTheory_CharRankZ_finrank_oE_le_min
 -- name    : GlobalTheory.CharRankZ.finrank_oE_le_min
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:08:25.893958+00:00
 -- url     : https://prove2.me/theorems/60b54fd8-6bda-5db0-a444-22581d5019b8

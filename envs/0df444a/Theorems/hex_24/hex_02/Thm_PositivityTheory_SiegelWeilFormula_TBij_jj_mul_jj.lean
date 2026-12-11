@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_02.Thm_PositivityTheory_SiegelWeilFormula_TBij_jj_mul_jj
 -- name    : PositivityTheory.SiegelWeilFormula.TBij.jj_mul_jj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:05:34.485825+00:00
 -- url     : https://prove2.me/theorems/2402bc2c-57e9-5585-8611-366e1009fb84

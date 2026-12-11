@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_92.Thm_GlobalTheory_MovedHomLat_colLat_span
 -- name    : GlobalTheory.MovedHomLat.colLat_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:10:42.324982+00:00
 -- url     : https://prove2.me/theorems/be92059d-c527-51ee-9672-1a4b225bbea4

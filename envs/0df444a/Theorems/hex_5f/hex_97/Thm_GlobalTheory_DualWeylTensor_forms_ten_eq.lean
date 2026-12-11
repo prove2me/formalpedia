@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_97.Thm_GlobalTheory_DualWeylTensor_forms_ten_eq
 -- name    : GlobalTheory.DualWeylTensor.forms_ten_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:21:48.406498+00:00
 -- url     : https://prove2.me/theorems/5f978cb9-923b-5485-8755-01ef20c41bff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d8.Thm_GlobalTheory_CechKS_FormLocal_diagLift_apply
 -- name    : GlobalTheory.CechKS.FormLocal.diagLift_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:13:48.842928+00:00
 -- url     : https://prove2.me/theorems/fad849cf-d976-5762-b2c2-6582d08fbff7

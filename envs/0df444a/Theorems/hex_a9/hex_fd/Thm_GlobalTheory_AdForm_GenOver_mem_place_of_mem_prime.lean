@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_fd.Thm_GlobalTheory_AdForm_GenOver_mem_place_of_mem_prime
 -- name    : GlobalTheory.AdForm.GenOver.mem_place_of_mem_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:51:08.433351+00:00
 -- url     : https://prove2.me/theorems/a9fdf196-4db0-5f12-b4c7-d50727ad2174

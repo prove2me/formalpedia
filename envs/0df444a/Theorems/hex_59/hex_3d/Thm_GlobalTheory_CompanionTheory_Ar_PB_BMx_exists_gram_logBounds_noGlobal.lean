@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_3d.Thm_GlobalTheory_CompanionTheory_Ar_PB_BMx_exists_gram_logBounds_noGlobal
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.BMx.exists_gram_logBounds_noGlobal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:51:25.561344+00:00
 -- url     : https://prove2.me/theorems/593ddc1b-ff04-5b5c-9034-2dfcc7531f78

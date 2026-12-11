@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_df.Thm_GlobalTheory_CechKS_cst_red
 -- name    : GlobalTheory.CechKS.cst_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:13:07.493308+00:00
 -- url     : https://prove2.me/theorems/5adffa72-570b-5634-9c51-a4b1dc127441

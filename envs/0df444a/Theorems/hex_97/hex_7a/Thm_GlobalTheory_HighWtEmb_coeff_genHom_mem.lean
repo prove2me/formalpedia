@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_7a.Thm_GlobalTheory_HighWtEmb_coeff_genHom_mem
 -- name    : GlobalTheory.HighWtEmb.coeff_genHom_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:22:24.451821+00:00
 -- url     : https://prove2.me/theorems/977ae70a-009d-511f-a57d-f45417afeca3

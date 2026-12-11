@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_41.Thm_GlobalTheory_CompanionTheory_FinDiscOrth_exists_compact_open_level_le
 -- name    : GlobalTheory.CompanionTheory.FinDiscOrth.exists_compact_open_level_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:20:11.455213+00:00
 -- url     : https://prove2.me/theorems/0c41b064-1589-56b9-a12f-16deebec98f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_62.Thm_GlobalTheory_DStepSuppSecond_moved_data
 -- name    : GlobalTheory.DStepSuppSecond.moved_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:35:28.05354+00:00
 -- url     : https://prove2.me/theorems/2a62b995-01d1-526a-9997-d6b057bdbbb4

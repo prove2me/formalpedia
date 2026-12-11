@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_cd.Thm_GlobalTheory_IndLine_lowPartInf_irred
 -- name    : GlobalTheory.IndLine.lowPartInf_irred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:35:57.994876+00:00
 -- url     : https://prove2.me/theorems/fbcd16c0-497f-5e2a-b7e9-37daf66a48ec

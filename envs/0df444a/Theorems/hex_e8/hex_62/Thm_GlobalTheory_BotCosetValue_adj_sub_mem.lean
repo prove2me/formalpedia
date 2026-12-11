@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_62.Thm_GlobalTheory_BotCosetValue_adj_sub_mem
 -- name    : GlobalTheory.BotCosetValue.adj_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:56:28.417482+00:00
 -- url     : https://prove2.me/theorems/e8625009-06be-5f1f-bcab-c3b2c8b5a45e

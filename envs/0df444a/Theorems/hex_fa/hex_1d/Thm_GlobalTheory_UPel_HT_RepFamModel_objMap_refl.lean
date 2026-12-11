@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_1d.Thm_GlobalTheory_UPel_HT_RepFamModel_objMap_refl
 -- name    : GlobalTheory.UPel.HT.RepFamModel.objMap_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:08:15.763779+00:00
 -- url     : https://prove2.me/theorems/fa1dd52a-b3e8-5b31-8a64-482e0ad11455

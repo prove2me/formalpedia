@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_da.Thm_GlobalTheory_T_height_power_integrable_weyl_orbit
 -- name    : GlobalTheory.T.height_power_integrable_weyl_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:47:20.813622+00:00
 -- url     : https://prove2.me/theorems/2ddadf98-5b8f-5ede-b3dd-03ba5851490a

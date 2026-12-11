@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8e.Thm_GlobalTheory_CosetLoc_symm_sub_one
 -- name    : GlobalTheory.CosetLoc.symm_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:24:04.380276+00:00
 -- url     : https://prove2.me/theorems/d58e6c80-91ee-5cd3-a47e-abdd6f233645

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c8.Thm_GlobalTheory_HalfDuality_exists_half_frMapO
 -- name    : GlobalTheory.HalfDuality.exists_half_frMapO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:07:31.356431+00:00
 -- url     : https://prove2.me/theorems/a1c8f221-dac9-5535-8e0e-0c2e867d45b6

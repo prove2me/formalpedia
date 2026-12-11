@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SpecBeyondKW.lemma_4_6
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @bhiaibogf
 -- created : 2026-12-11T16:28:52.443853+00:00
 -- url     : https://prove2.me/submissions/af96b334-5b3f-414e-aa22-d120d5f98939
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_a3.hex_92.Thm_SpecBeyondKW_lemma_4_3
 

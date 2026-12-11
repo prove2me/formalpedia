@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_64.Thm_GlobalTheory_T_firstIsotropicVector_coordinates_ne_zero
 -- name    : GlobalTheory.T.firstIsotropicVector_coordinates_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:37:43.848228+00:00
 -- url     : https://prove2.me/theorems/0c6462b4-668a-55e0-b81d-9e3dbe1a1f4a

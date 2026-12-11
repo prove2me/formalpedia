@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_61.Thm_GlobalTheory_IdemSumVac_heisO_idemSum_fix
 -- name    : GlobalTheory.IdemSumVac.heisO_idemSum_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:34:27.707011+00:00
 -- url     : https://prove2.me/theorems/8f61417c-25e5-5803-b62c-efebdb0f51ac

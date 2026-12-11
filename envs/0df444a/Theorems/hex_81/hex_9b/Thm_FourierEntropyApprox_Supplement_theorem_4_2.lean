@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_9b.Thm_FourierEntropyApprox_Supplement_theorem_4_2
 -- name    : FourierEntropyApprox.Supplement.theorem_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T10:06:48.57913+00:00
 -- url     : https://prove2.me/theorems/819b4890-a662-4e16-b58f-d89a86d0a5ce

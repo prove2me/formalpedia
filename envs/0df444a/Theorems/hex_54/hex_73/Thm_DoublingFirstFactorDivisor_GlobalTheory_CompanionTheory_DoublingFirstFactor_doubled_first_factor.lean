@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_73.Thm_DoublingFirstFactorDivisor_GlobalTheory_CompanionTheory_DoublingFirstFactor_doubled_first_factor
 -- name    : DoublingFirstFactorDivisor.GlobalTheory.CompanionTheory.DoublingFirstFactor.doubled_first_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:11:24.003039+00:00
 -- url     : https://prove2.me/theorems/5473c8e5-1a13-50b7-905a-79abc3ab8033

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_8a.Thm_GlobalTheory_ClassSumSpanCore_classSumsSpan_of_pins_core
 -- name    : GlobalTheory.ClassSumSpanCore.classSumsSpan_of_pins_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:50:07.254027+00:00
 -- url     : https://prove2.me/theorems/3b8ae8e3-4c92-5d9b-b971-75607a8ed66f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_3d.Thm_GlobalTheory_ColKer_det_realIn
 -- name    : GlobalTheory.ColKer.det_realIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:04:33.126931+00:00
 -- url     : https://prove2.me/theorems/1d3dc8d0-56bb-5270-93fc-10ff9805f43a

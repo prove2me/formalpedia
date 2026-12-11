@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_46.Thm_GlobalTheory_CechKS_FormLocal_ringHom_ext_affPt
 -- name    : GlobalTheory.CechKS.FormLocal.ringHom_ext_affPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:14:13.058493+00:00
 -- url     : https://prove2.me/theorems/23467cc4-50b5-59ad-ad82-511b7c4581ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_bc.Thm_WignerMomentMagic_T17_blind_spot_d5_separation_exact
 -- name    : WignerMomentMagic.T17_blind_spot_d5_separation_exact
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:48:23.070147+00:00
 -- url     : https://prove2.me/theorems/85bc3be3-82a7-520f-a6be-030d83a423a3

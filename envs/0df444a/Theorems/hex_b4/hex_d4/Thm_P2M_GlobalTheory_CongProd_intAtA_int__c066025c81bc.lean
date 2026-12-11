@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d4.Thm_P2M_GlobalTheory_CongProd_intAtA_int__c066025c81bc
 -- name    : P2M_GlobalTheory_CongProd_intAtA_int__c066025c81bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:48:13.246239+00:00
 -- url     : https://prove2.me/theorems/b4d4c240-9b7a-5811-994c-e9155fb1de5e

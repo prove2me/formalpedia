@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_3c.Thm_GlobalTheory_RowReal_mul_adaptedFrame_of_blocks
 -- name    : GlobalTheory.RowReal.mul_adaptedFrame_of_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:33:48.732533+00:00
 -- url     : https://prove2.me/theorems/bb3cc69a-92a5-5f12-8d0f-8b5e0a2d88c2

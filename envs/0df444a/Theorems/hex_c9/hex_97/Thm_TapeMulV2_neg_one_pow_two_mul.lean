@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_97.Thm_TapeMulV2_neg_one_pow_two_mul
 -- name    : TapeMulV2.neg_one_pow_two_mul
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:58:20.862865+00:00
 -- url     : https://prove2.me/theorems/c9970b3d-68fc-5c0c-ada1-652da2cafd10

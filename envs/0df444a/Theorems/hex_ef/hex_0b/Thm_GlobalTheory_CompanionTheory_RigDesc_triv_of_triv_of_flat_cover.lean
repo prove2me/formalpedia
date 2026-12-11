@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_0b.Thm_GlobalTheory_CompanionTheory_RigDesc_triv_of_triv_of_flat_cover
 -- name    : GlobalTheory.CompanionTheory.RigDesc.triv_of_triv_of_flat_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:30:41.143418+00:00
 -- url     : https://prove2.me/theorems/ef0b46f1-42e4-50cc-9a1c-986250a22c2d

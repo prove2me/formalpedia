@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_57.Thm_GlobalTheory_Mem_Col2_ChEx_cutQ_grp_le
 -- name    : GlobalTheory.Mem.Col2.ChEx.cutQ_grp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:44:20.774642+00:00
 -- url     : https://prove2.me/theorems/eb578283-1684-5583-bcf5-4ebe30a07b61

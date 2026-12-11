@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_88.Thm_GlobalTheory_CosetApprox_intAt_of_valuation_le
 -- name    : GlobalTheory.CosetApprox.intAt_of_valuation_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:27:07.923503+00:00
 -- url     : https://prove2.me/theorems/e1881c42-8d9e-5af7-b4b7-23d5e684e0bd

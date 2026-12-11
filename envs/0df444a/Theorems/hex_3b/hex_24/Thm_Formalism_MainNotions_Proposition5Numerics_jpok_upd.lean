@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_24.Thm_Formalism_MainNotions_Proposition5Numerics_jpok_upd
 -- name    : Formalism.MainNotions.Proposition5Numerics.jpok_upd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:07:19.189684+00:00
 -- url     : https://prove2.me/theorems/3b240b07-2357-536b-8fb4-83a77d721b11

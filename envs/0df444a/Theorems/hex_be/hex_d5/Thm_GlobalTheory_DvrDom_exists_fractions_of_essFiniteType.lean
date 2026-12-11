@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d5.Thm_GlobalTheory_DvrDom_exists_fractions_of_essFiniteType
 -- name    : GlobalTheory.DvrDom.exists_fractions_of_essFiniteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:21:04.959944+00:00
 -- url     : https://prove2.me/theorems/bed522f3-e17d-5fe5-bf4b-2fadb25c6c44

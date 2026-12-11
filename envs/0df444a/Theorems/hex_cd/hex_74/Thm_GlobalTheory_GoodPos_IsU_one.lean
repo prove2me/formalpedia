@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_74.Thm_GlobalTheory_GoodPos_IsU_one
 -- name    : GlobalTheory.GoodPos.IsU.one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:12:46.368906+00:00
 -- url     : https://prove2.me/theorems/cd74f3d6-96cb-5d6c-8528-85b9a827fb72

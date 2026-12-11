@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b7.Thm_GlobalTheory_CompanionTheory_AdelicUnimod_continuous_finInc
 -- name    : GlobalTheory.CompanionTheory.AdelicUnimod.continuous_finInc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:06:48.952862+00:00
 -- url     : https://prove2.me/theorems/abb728a2-e19f-54c9-a940-aec7897d506a

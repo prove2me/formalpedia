@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_3e.Thm_GlobalTheory_GoodPos_IsU_of_pres
 -- name    : GlobalTheory.GoodPos.IsU.of_pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:06:23.341202+00:00
 -- url     : https://prove2.me/theorems/703ee0ba-00d4-54d7-bdc8-7484e0ac4c8e

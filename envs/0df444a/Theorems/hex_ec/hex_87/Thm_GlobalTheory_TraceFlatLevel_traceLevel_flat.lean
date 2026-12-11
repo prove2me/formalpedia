@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_87.Thm_GlobalTheory_TraceFlatLevel_traceLevel_flat
 -- name    : GlobalTheory.TraceFlatLevel.traceLevel_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:46:01.702804+00:00
 -- url     : https://prove2.me/theorems/ec8778d3-bd22-5297-83f7-da634bd3a972

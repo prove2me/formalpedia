@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_32.Thm_GlobalTheory_BoxNonzeroClosed_main
 -- name    : GlobalTheory.BoxNonzeroClosed.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:14:40.940483+00:00
 -- url     : https://prove2.me/theorems/ef329600-aa88-5532-8f32-c8c981e07416

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e7.Thm_GlobalTheory_LevX_conj_embX_val
 -- name    : GlobalTheory.LevX.conj_embX_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:13:38.942787+00:00
 -- url     : https://prove2.me/theorems/efe75c77-7b86-57ba-ac8e-6ae771e68e32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2e.Thm_GlobalTheory_AdForm_DatumFour_embH_sub_eq
 -- name    : GlobalTheory.AdForm.DatumFour.embH_sub_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:48:58.481529+00:00
 -- url     : https://prove2.me/theorems/272e3781-9cc0-57f3-8b49-3bcd8099b4f7

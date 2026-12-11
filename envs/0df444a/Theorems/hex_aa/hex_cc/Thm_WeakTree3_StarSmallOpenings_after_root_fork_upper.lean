@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_cc.Thm_WeakTree3_StarSmallOpenings_after_root_fork_upper
 -- name    : WeakTree3.StarSmallOpenings.after_root_fork_upper
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-11T16:30:04.084968+00:00
 -- url     : https://prove2.me/theorems/aacc89ef-e00d-54af-992c-6671a6667ccf

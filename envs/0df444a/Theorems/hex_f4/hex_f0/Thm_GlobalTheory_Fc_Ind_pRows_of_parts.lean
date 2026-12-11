@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f0.Thm_GlobalTheory_Fc_Ind_pRows_of_parts
 -- name    : GlobalTheory.Fc.Ind.pRows_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:40:36.73603+00:00
 -- url     : https://prove2.me/theorems/f4f04d42-f38e-5b58-96b3-9b3fa830423d

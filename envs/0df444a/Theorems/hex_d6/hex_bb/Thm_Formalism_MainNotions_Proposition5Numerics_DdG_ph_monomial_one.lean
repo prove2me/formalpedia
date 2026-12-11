@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_bb.Thm_Formalism_MainNotions_Proposition5Numerics_DdG_ph_monomial_one
 -- name    : Formalism.MainNotions.Proposition5Numerics.DdG.ph_monomial_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:46:53.057691+00:00
 -- url     : https://prove2.me/theorems/d6bb7dbd-4900-5616-a444-8c66f6fe9301

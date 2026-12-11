@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_6e.Thm_GlobalTheory_CechKS_IsChartPt_unique
 -- name    : GlobalTheory.CechKS.IsChartPt.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:10:22.612906+00:00
 -- url     : https://prove2.me/theorems/226e060a-9e71-5816-9c04-aed56b1c65af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_94.Thm_GlobalTheory_EigSplit_cast_zero
 -- name    : GlobalTheory.EigSplit.cast_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:27:41.325684+00:00
 -- url     : https://prove2.me/theorems/56949ab1-b25f-5326-97bf-270e45a3b759

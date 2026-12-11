@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d6.Thm_GlobalTheory_DStepSupp_off_union
 -- name    : GlobalTheory.DStepSupp.off_union
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:28:02.640806+00:00
 -- url     : https://prove2.me/theorems/7ad61bdf-bd79-5b10-b9d4-c74f97a091a3

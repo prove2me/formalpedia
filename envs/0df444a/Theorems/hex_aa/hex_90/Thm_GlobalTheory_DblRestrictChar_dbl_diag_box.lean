@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_90.Thm_GlobalTheory_DblRestrictChar_dbl_diag_box
 -- name    : GlobalTheory.DblRestrictChar.dbl_diag_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:43:15.311047+00:00
 -- url     : https://prove2.me/theorems/aa90ecc5-3d23-5f8c-9fdf-6321ca24d5cf

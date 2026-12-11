@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_66.Thm_GlobalTheory_SeesawSmall_seesaw_small
 -- name    : GlobalTheory.SeesawSmall.seesaw_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:16:01.652345+00:00
 -- url     : https://prove2.me/theorems/1e6670bd-0bef-56fe-8754-f8a97baca6af

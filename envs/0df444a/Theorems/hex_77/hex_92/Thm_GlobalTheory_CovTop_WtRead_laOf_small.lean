@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_92.Thm_GlobalTheory_CovTop_WtRead_laOf_small
 -- name    : GlobalTheory.CovTop.WtRead.laOf_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:49:21.90219+00:00
 -- url     : https://prove2.me/theorems/7792b954-1d30-52a5-be7e-b5cd3acf70df

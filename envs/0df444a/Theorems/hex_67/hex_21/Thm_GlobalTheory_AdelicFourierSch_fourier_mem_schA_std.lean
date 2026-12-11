@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_21.Thm_GlobalTheory_AdelicFourierSch_fourier_mem_schA_std
 -- name    : GlobalTheory.AdelicFourierSch.fourier_mem_schA_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:47:33.845141+00:00
 -- url     : https://prove2.me/theorems/6721b801-d8fa-5c24-9b21-9d5d724523f7

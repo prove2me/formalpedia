@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_89.Thm_GlobalTheory_ConjSeq_mem_hodgeFiltrationOne_of_absoluteFrobenius_pull_zero
 -- name    : GlobalTheory.ConjSeq.mem_hodgeFiltrationOne_of_absoluteFrobenius_pull_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:36:25.25749+00:00
 -- url     : https://prove2.me/theorems/88899d30-65ae-5f04-815c-544f50a2ac6e

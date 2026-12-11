@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f3.Thm_Formalism_MainNotions_ColumnSystems_Pf_rest_assumptions_of_three_interfaces
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.rest_assumptions_of_three_interfaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:40:34.166698+00:00
 -- url     : https://prove2.me/theorems/1ef32219-76c7-5812-9f06-52b764e5a74f

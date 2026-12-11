@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0c.Thm_GlobalTheory_IdVGen_smul_inv_mem
 -- name    : GlobalTheory.IdVGen.smul_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:09:38.198482+00:00
 -- url     : https://prove2.me/theorems/730c0e2b-1b6e-56b9-b95e-1923c262257f

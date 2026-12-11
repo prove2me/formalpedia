@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_1e.Thm_DiscreteGroups_T1_G_isCsd_of_thetaFix
 -- name    : DiscreteGroups.T1.G.isCsd_of_thetaFix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:48:58.923026+00:00
 -- url     : https://prove2.me/theorems/8b1eae12-9372-5839-ad7f-a6f2d3ed8fdd

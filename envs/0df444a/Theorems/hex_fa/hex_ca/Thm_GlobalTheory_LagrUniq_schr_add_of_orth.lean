@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ca.Thm_GlobalTheory_LagrUniq_schr_add_of_orth
 -- name    : GlobalTheory.LagrUniq.schr_add_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:23:38.916216+00:00
 -- url     : https://prove2.me/theorems/facaa592-2854-5ff8-876d-1e6b04ca41e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_28.Thm_GlobalTheory_DvrCriterion_existence_of_lift_discreteValuationRing
 -- name    : GlobalTheory.DvrCriterion.existence_of_lift_discreteValuationRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:46:28.355381+00:00
 -- url     : https://prove2.me/theorems/8d2805a0-6024-5d9f-a9e2-0497245f1d88

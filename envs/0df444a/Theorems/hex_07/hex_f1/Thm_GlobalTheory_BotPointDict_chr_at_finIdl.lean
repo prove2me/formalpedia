@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f1.Thm_GlobalTheory_BotPointDict_chr_at_finIdl
 -- name    : GlobalTheory.BotPointDict.chr_at_finIdl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:02:24.730794+00:00
 -- url     : https://prove2.me/theorems/07f1fa19-88ab-5e50-8686-d516ad291648

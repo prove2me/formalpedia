@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e0.Thm_GlobalTheory_ClassSumSpanCore_classSumsSpan_core
 -- name    : GlobalTheory.ClassSumSpanCore.classSumsSpan_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:35:57.299064+00:00
 -- url     : https://prove2.me/theorems/0fe0e73b-1567-5118-ab86-d3cb9d610423

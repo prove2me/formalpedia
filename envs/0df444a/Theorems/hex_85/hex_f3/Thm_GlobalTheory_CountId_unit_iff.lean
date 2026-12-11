@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_f3.Thm_GlobalTheory_CountId_unit_iff
 -- name    : GlobalTheory.CountId.unit_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:26:33.925215+00:00
 -- url     : https://prove2.me/theorems/85f3b98b-3aa5-5cf5-a72c-7329b1ac8f9c

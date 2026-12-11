@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ca.Thm_GlobalTheory_ColKer_coe_realIn
 -- name    : GlobalTheory.ColKer.coe_realIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:06:21.475131+00:00
 -- url     : https://prove2.me/theorems/43ca9d9f-9065-58f9-888c-b6f2cff248b6

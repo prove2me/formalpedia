@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ee.Thm_DiscreteGroups_T1_G_rt_phiU_inv_mem
 -- name    : DiscreteGroups.T1.G.rt_phiU_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:58:55.89897+00:00
 -- url     : https://prove2.me/theorems/eaeec56f-b2df-516d-a0fc-c04b6cadfbe1

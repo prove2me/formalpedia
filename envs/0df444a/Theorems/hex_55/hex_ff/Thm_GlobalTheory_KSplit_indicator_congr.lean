@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ff.Thm_GlobalTheory_KSplit_indicator_congr
 -- name    : GlobalTheory.KSplit.indicator_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:23:59.855659+00:00
 -- url     : https://prove2.me/theorems/55ff548a-0cde-5926-96ff-312562848b1b

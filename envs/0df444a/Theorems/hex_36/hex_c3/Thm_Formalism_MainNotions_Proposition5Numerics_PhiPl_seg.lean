@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c3.Thm_Formalism_MainNotions_Proposition5Numerics_PhiPl_seg
 -- name    : Formalism.MainNotions.Proposition5Numerics.PhiPl_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:49:37.971943+00:00
 -- url     : https://prove2.me/theorems/36c3da07-4dce-5d9b-990e-b0dd2cb5d44f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a9.Thm_GlobalTheory_FlagTan_isTanX_dir
 -- name    : GlobalTheory.FlagTan.isTanX_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:48:18.914934+00:00
 -- url     : https://prove2.me/theorems/99a94de3-b5e4-5c8e-969a-9759062f858d

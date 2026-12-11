@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_9c.Thm_GlobalTheory_CovTop_WtShape_forty_le_PP
 -- name    : GlobalTheory.CovTop.WtShape.forty_le_PP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:08:37.326985+00:00
 -- url     : https://prove2.me/theorems/459c0530-ea75-51e8-b3de-5df2e29fe469

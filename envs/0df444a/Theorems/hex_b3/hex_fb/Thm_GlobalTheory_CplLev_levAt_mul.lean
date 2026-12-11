@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_fb.Thm_GlobalTheory_CplLev_levAt_mul
 -- name    : GlobalTheory.CplLev.levAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:13:09.736805+00:00
 -- url     : https://prove2.me/theorems/b3fb1e50-9cf4-514d-b567-16376963c781

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_7a.Thm_GlobalTheory_CompanionTheory_RSecPf_local_tau
 -- name    : GlobalTheory.CompanionTheory.RSecPf.local_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:30:01.75273+00:00
 -- url     : https://prove2.me/theorems/4b7a5d11-0abb-540a-b0dd-41c2e3664d5c

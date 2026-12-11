@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_57.Thm_GlobalTheory_AdForm_JetRead_eq_gs_xiN
 -- name    : GlobalTheory.AdForm.JetRead.eq_gs_xiN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:02:25.933925+00:00
 -- url     : https://prove2.me/theorems/195731cd-0834-5215-9ee0-09712c672303

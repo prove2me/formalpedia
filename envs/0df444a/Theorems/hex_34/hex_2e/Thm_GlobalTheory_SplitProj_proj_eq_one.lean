@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_2e.Thm_GlobalTheory_SplitProj_proj_eq_one
 -- name    : GlobalTheory.SplitProj.proj_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:44:24.680322+00:00
 -- url     : https://prove2.me/theorems/342ecd15-773e-5114-81e7-1d2fac51182c

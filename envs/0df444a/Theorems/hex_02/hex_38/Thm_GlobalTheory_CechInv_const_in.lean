@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_38.Thm_GlobalTheory_CechInv_const_in
 -- name    : GlobalTheory.CechInv.const_in
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:08:55.348606+00:00
 -- url     : https://prove2.me/theorems/02386a00-b230-5159-884a-e00843ed5cf2

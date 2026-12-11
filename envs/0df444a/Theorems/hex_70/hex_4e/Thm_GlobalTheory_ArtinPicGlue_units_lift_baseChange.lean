@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_4e.Thm_GlobalTheory_ArtinPicGlue_units_lift_baseChange
 -- name    : GlobalTheory.ArtinPicGlue.units_lift_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:16:51.940479+00:00
 -- url     : https://prove2.me/theorems/704e3401-8bed-5358-aaa8-72ffde1e41b5

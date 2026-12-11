@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_83.Thm_GlobalTheory_BotCosetValue_unitChar_eq
 -- name    : GlobalTheory.BotCosetValue.unitChar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:00:26.206779+00:00
 -- url     : https://prove2.me/theorems/38836d9a-e199-5b22-9265-5a2b8af80918

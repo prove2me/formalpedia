@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_5c.Thm_GlobalTheory_CovTop_WtShape_prod_bounds
 -- name    : GlobalTheory.CovTop.WtShape.prod_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:30:55.741267+00:00
 -- url     : https://prove2.me/theorems/405c111d-dcfe-59d6-81fc-7f80d6960801

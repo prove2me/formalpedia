@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_39.Thm_SpecBeyondKW_theorem_4_8
 -- name    : SpecBeyondKW.theorem_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:30:49.613187+00:00
 -- url     : https://prove2.me/theorems/8f390a03-a518-5045-bce7-bccbfaddbf9d

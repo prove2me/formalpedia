@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_5b.Thm_GlobalTheory_BigOn_OntoPath_onto_path
 -- name    : GlobalTheory.BigOn.OntoPath.onto_path
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:15:05.837092+00:00
 -- url     : https://prove2.me/theorems/b45b0762-639a-57a5-83d5-b092004766f5

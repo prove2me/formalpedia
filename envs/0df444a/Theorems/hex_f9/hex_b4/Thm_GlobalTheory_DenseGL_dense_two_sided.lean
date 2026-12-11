@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b4.Thm_GlobalTheory_DenseGL_dense_two_sided
 -- name    : GlobalTheory.DenseGL.dense_two_sided
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:38:48.708726+00:00
 -- url     : https://prove2.me/theorems/f9b40378-3999-5cb4-b9f1-bc4767aee2bd

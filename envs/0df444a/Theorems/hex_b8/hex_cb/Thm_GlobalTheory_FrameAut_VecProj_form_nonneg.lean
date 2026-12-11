@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_cb.Thm_GlobalTheory_FrameAut_VecProj_form_nonneg
 -- name    : GlobalTheory.FrameAut.VecProj.form_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:16:15.710274+00:00
 -- url     : https://prove2.me/theorems/b8cb3b3b-d191-5bce-8be3-5cf1d1ac3656

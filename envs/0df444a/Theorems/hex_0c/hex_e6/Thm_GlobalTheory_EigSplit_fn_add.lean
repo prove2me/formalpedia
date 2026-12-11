@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e6.Thm_GlobalTheory_EigSplit_fn_add
 -- name    : GlobalTheory.EigSplit.fn_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:20:41.328205+00:00
 -- url     : https://prove2.me/theorems/0ce6ab59-e9e1-5486-8477-a8545320bc9a

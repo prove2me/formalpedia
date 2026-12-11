@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b9.Thm_GlobalTheory_Core_Mi_LatLine_pairing_smul_ratV
 -- name    : GlobalTheory.Core.Mi.LatLine.pairing_smul_ratV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:19:07.799862+00:00
 -- url     : https://prove2.me/theorems/fdb99cc0-2864-55d5-b9aa-765cdc0879f0

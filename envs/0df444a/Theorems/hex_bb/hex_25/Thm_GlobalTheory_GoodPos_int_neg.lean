@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_25.Thm_GlobalTheory_GoodPos_int_neg
 -- name    : GlobalTheory.GoodPos.int_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:10:13.411513+00:00
 -- url     : https://prove2.me/theorems/bb25beef-2e42-5218-8503-e2d7568158d7

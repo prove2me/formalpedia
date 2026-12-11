@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a0.Thm_GlobalTheory_CechKS_PrismDlog_isUnit_valR
 -- name    : GlobalTheory.CechKS.PrismDlog.isUnit_valR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:07:36.878797+00:00
 -- url     : https://prove2.me/theorems/72a050c5-f430-5b28-91a6-f1a8b4746343

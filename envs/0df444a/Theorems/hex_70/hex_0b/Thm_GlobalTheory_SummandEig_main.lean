@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_0b.Thm_GlobalTheory_SummandEig_main
 -- name    : GlobalTheory.SummandEig.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:39:43.572703+00:00
 -- url     : https://prove2.me/theorems/700bd1ee-cc23-5b14-877a-d47e42cb9a80

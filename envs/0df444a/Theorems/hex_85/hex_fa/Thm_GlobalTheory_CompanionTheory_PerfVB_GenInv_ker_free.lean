@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fa.Thm_GlobalTheory_CompanionTheory_PerfVB_GenInv_ker_free
 -- name    : GlobalTheory.CompanionTheory.PerfVB.GenInv.ker_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:13:50.351199+00:00
 -- url     : https://prove2.me/theorems/85fa0a24-a6b5-5b3a-9b9f-dba74ad6c988

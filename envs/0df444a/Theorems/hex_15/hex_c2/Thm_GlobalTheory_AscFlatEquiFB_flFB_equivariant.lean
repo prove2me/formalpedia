@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c2.Thm_GlobalTheory_AscFlatEquiFB_flFB_equivariant
 -- name    : GlobalTheory.AscFlatEquiFB.flFB_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:11:20.705296+00:00
 -- url     : https://prove2.me/theorems/15c213a3-20fa-5eed-a723-57161915e6ec

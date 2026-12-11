@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_28.Thm_GlobalTheory_Mem_KJoinLat_core_latTie
 -- name    : GlobalTheory.Mem.KJoinLat.core_latTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:24:35.19935+00:00
 -- url     : https://prove2.me/theorems/88287310-4c8d-5ff3-8809-fd566f80eade

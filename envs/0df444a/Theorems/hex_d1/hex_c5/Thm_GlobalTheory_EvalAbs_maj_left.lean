@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c5.Thm_GlobalTheory_EvalAbs_maj_left
 -- name    : GlobalTheory.EvalAbs.maj_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:36:46.914435+00:00
 -- url     : https://prove2.me/theorems/d1c5e5fc-d916-5475-af79-c65957b5c745

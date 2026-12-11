@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_50.Thm_GlobalTheory_MovedHomLat_bwd
 -- name    : GlobalTheory.MovedHomLat.bwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:13:45.641551+00:00
 -- url     : https://prove2.me/theorems/e55090ae-e8a0-5edb-a560-8c67401be5f5

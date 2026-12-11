@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_5f.Thm_Formalism_L2_Ker_Cd_Base_thMoved_analytic
 -- name    : Formalism.L2.Ker.Cd.Base.thMoved_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:18:29.530232+00:00
 -- url     : https://prove2.me/theorems/765f8b0b-99f3-58ab-9697-cbcc85fb0c4f

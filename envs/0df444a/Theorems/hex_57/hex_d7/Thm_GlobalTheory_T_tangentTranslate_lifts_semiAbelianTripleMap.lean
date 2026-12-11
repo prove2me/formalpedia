@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_d7.Thm_GlobalTheory_T_tangentTranslate_lifts_semiAbelianTripleMap
 -- name    : GlobalTheory.T.tangentTranslate_lifts_semiAbelianTripleMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:44:45.025728+00:00
 -- url     : https://prove2.me/theorems/57d76e0f-ca2e-5a2c-bd06-15e82d8232c6

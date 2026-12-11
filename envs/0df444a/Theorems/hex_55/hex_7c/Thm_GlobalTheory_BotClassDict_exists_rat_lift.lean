@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_7c.Thm_GlobalTheory_BotClassDict_exists_rat_lift
 -- name    : GlobalTheory.BotClassDict.exists_rat_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:41:10.794739+00:00
 -- url     : https://prove2.me/theorems/557c5d25-d51d-5947-8d50-d2fd276ce117

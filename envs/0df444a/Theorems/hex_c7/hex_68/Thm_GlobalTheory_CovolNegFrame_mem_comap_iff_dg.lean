@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_68.Thm_GlobalTheory_CovolNegFrame_mem_comap_iff_dg
 -- name    : GlobalTheory.CovolNegFrame.mem_comap_iff_dg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:32:12.555485+00:00
 -- url     : https://prove2.me/theorems/c768b135-c29d-5b31-a807-6f96ba44c4fb

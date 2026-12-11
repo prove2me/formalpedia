@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_85.Thm_TapeMulV2_unpaid_entropy_pell_lower
 -- name    : TapeMulV2.unpaid_entropy_pell_lower
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:59:31.320804+00:00
 -- url     : https://prove2.me/theorems/d985b6c4-2ed5-557c-92ab-d01051eacdfd

@@ -24079,20 +24079,20 @@
 {"parent": "GlobalTheory.MBLow.Cl.Qk.eq_zero_of_perV_full", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DegenerationTorsionEqPeriodLatticeModLevel", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k2233", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k1543", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "GlobalTheory.SplitCentral.hinj", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIoConjOfFive", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FormalDegreeUpperC", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_JEvExistsAndJEvBar", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugatesOfRationalThetaLiftFromCharacterisatio", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GalLiftOfOneMap", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EvInjOfIsModelsOfTie", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefMapNormEquivariantBasisOfFive", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateLiftUniqueAndBaseDatumStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateLiftOfCharacterisationClausesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateCharactersEmbeddingsOfCharacterisationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CentralShiftPhaseConjReadingsFiveClausesStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "GlobalTheory.SplitCentral.hinj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIoConjOfFive", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FormalDegreeUpperC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_JEvExistsAndJEvBar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugatesOfRationalThetaLiftFromCharacterisatio", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GalLiftOfOneMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EvInjOfIsModelsOfTie", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefMapNormEquivariantBasisOfFive", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateLiftUniqueAndBaseDatumStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateLiftOfCharacterisationClausesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateCharactersEmbeddingsOfCharacterisationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjugateRationalLift_at_nonBaseEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CentralShiftPhaseConjReadingsFiveClausesStatement", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx_Main_NativeEditFringes", "child": "DynApproxIdx_Main_NativePatchEmission", "via": ["statement"]}
 {"parent": "DynApproxIdx_Main_NativeEditFringes", "child": "DynApproxIdx_Main_NativeContextRead", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k2714", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -28193,11 +28193,11 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k2432", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k2335", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k1763", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.splitPlace_linearModel_latticeVacuum_base", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceLinearModelLatticeVacuumBaseStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.splitPlace_linearModel_latticeVacuum_base", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsSumFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.T.splitPlace_linearModel_latticeVacuum_base", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.splitPlace_linearModel_latticeVacuum_base", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceLinearModelLatticeVacuumBase", "via": ["statement"]}
-{"parent": "GlobalTheory.T.splitPlace_linearModel_latticeVacuum_base", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
+{"parent": "GlobalTheory.T.splitPlace_linearModel_latticeVacuum_base", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceLinearModelLatticeVacuumBaseStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.splitPlace_linearModel_latticeVacuum_base", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsSumFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.splitPlace_linearModel_latticeVacuum_base", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.splitPlace_linearModel_latticeVacuum_base", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceLinearModelLatticeVacuumBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.splitPlace_linearModel_latticeVacuum_base", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "AdaptiveRefresh.Main.termination_steps_continuous", "child": "AdaptiveRefresh_Main_ContinuousTapeLaw", "via": ["statement"]}
 {"parent": "AdaptiveRefresh.Main.termination_steps_continuous", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k2244", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -35924,11 +35924,11 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilPairingDegenerationTorsionClassicalStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilPairingDegenerationTorsionClassical", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilPairingDegenerationTorsionClassicalStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k2428", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.splitPlace_changeBaseVacuum_heisenbergCombination", "child": "GlobalTheory.KerPow.LocGen.comb", "via": ["statement"]}
-{"parent": "GlobalTheory.T.splitPlace_changeBaseVacuum_heisenbergCombination", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceChangeBaseVacuumHeisenbergCombination", "via": ["statement"]}
-{"parent": "GlobalTheory.T.splitPlace_changeBaseVacuum_heisenbergCombination", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_CombAtSingleZero", "via": ["statement"]}
-{"parent": "GlobalTheory.T.splitPlace_changeBaseVacuum_heisenbergCombination", "child": "GlobalTheory.KerPow.HasGen.comb", "via": ["statement"]}
-{"parent": "GlobalTheory.T.splitPlace_changeBaseVacuum_heisenbergCombination", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceChangeBaseVacuumHeisenbergCombinationStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.splitPlace_changeBaseVacuum_heisenbergCombination", "child": "GlobalTheory.KerPow.LocGen.comb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.splitPlace_changeBaseVacuum_heisenbergCombination", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceChangeBaseVacuumHeisenbergCombination", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.splitPlace_changeBaseVacuum_heisenbergCombination", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_CombAtSingleZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.splitPlace_changeBaseVacuum_heisenbergCombination", "child": "GlobalTheory.KerPow.HasGen.comb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.splitPlace_changeBaseVacuum_heisenbergCombination", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceChangeBaseVacuumHeisenbergCombinationStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k2276", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k2967", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k1774", "child": "GoldbachSieve", "via": ["solution", "statement"]}

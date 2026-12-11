@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_12.Thm_GlobalTheory_Desc_subset_spanBy
 -- name    : GlobalTheory.Desc.subset_spanBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:10:11.180432+00:00
 -- url     : https://prove2.me/theorems/b612063a-f681-597f-ad77-14a7ef573bc3

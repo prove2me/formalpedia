@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_54.Thm_GlobalTheory_KSplit_map_eq_top
 -- name    : GlobalTheory.KSplit.map_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:15:44.084429+00:00
 -- url     : https://prove2.me/theorems/c9540603-5035-561f-9681-e39882c41088

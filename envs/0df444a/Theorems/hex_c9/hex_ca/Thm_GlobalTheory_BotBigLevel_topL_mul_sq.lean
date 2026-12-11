@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ca.Thm_GlobalTheory_BotBigLevel_topL_mul_sq
 -- name    : GlobalTheory.BotBigLevel.topL_mul_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:50:14.772739+00:00
 -- url     : https://prove2.me/theorems/c9cad310-eead-5f80-9664-7f0aa3eb5a4d

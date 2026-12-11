@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_93.Thm_GlobalTheory_T_intAt_scaled_baseCosetRep_of_adTie
 -- name    : GlobalTheory.T.intAt_scaled_baseCosetRep_of_adTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:07:31.761523+00:00
 -- url     : https://prove2.me/theorems/c593e4d0-7225-539d-9e26-ab76b62bb606

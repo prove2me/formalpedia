@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_31.Thm_GlobalTheory_BalExt_exists_linearForm_ext
 -- name    : GlobalTheory.BalExt.exists_linearForm_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:41:36.742422+00:00
 -- url     : https://prove2.me/theorems/ae31b889-7acd-5f82-8b69-d9f0cc57f4da

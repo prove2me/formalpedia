@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_f1.Thm_GlobalTheory_EigenDecomp_exists_indep
 -- name    : GlobalTheory.EigenDecomp.exists_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:43:06.960598+00:00
 -- url     : https://prove2.me/theorems/0cf1a9e3-5399-562e-a606-4c8daf0cbf73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_78.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_putL_mem
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.putL_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:47:08.723936+00:00
 -- url     : https://prove2.me/theorems/6178cef8-10e1-573a-870a-052823c46414

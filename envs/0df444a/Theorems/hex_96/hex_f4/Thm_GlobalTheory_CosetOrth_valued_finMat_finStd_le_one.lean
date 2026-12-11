@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f4.Thm_GlobalTheory_CosetOrth_valued_finMat_finStd_le_one
 -- name    : GlobalTheory.CosetOrth.valued_finMat_finStd_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:26:56.19105+00:00
 -- url     : https://prove2.me/theorems/96f4be8e-584a-50f6-9d0d-83c123055901

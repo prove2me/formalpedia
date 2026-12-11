@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_69.Thm_GlobalTheory_T_splitPlacePair_moves_latticeVacuumReading
 -- name    : GlobalTheory.T.splitPlacePair_moves_latticeVacuumReading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:39:03.373184+00:00
 -- url     : https://prove2.me/theorems/946946f3-e727-5f37-9c82-ffbe1d4e06b2

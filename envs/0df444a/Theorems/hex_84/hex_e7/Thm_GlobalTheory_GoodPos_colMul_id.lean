@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e7.Thm_GlobalTheory_GoodPos_colMul_id
 -- name    : GlobalTheory.GoodPos.colMul_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:13:48.259072+00:00
 -- url     : https://prove2.me/theorems/84e76976-f168-53b1-8911-08a7d4ad5a6c

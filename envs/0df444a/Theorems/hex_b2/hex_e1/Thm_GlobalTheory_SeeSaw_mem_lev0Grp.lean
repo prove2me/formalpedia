@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_e1.Thm_GlobalTheory_SeeSaw_mem_lev0Grp
 -- name    : GlobalTheory.SeeSaw.mem_lev0Grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:40:21.280564+00:00
 -- url     : https://prove2.me/theorems/b2e118d1-a3fb-5a76-b4fa-809b7d4bd50e

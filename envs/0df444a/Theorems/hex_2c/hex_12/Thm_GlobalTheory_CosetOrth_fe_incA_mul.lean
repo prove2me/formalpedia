@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_12.Thm_GlobalTheory_CosetOrth_fe_incA_mul
 -- name    : GlobalTheory.CosetOrth.fe_incA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:32:11.594747+00:00
 -- url     : https://prove2.me/theorems/2c122579-34a8-5f91-8b30-a32f880bc4f2

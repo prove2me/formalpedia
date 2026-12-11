@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b2.Thm_GlobalTheory_SplitMove_isThetaAt_move
 -- name    : GlobalTheory.SplitMove.isThetaAt_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:16:51.157487+00:00
 -- url     : https://prove2.me/theorems/88b2afd9-cb60-5d4c-8042-2db017838307

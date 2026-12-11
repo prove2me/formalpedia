@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_18.Thm_GlobalTheory_BoxLine_sections_line
 -- name    : GlobalTheory.BoxLine.sections_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:28:54.122004+00:00
 -- url     : https://prove2.me/theorems/bd189a3a-9b4f-5132-a3fe-0659bfa577f7

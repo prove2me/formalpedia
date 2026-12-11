@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_4e.Thm_GlobalTheory_FinPl_OrbitCoset_wittCoreEmbedding_mem_supportedSubgroup
 -- name    : GlobalTheory.FinPl.OrbitCoset.wittCoreEmbedding_mem_supportedSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:39:04.986482+00:00
 -- url     : https://prove2.me/theorems/234e9190-f505-5d3c-a8e1-a68f669428c8

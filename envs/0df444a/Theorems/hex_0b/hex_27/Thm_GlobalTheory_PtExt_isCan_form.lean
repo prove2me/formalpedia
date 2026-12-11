@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_27.Thm_GlobalTheory_PtExt_isCan_form
 -- name    : GlobalTheory.PtExt.isCan_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:46:20.762534+00:00
 -- url     : https://prove2.me/theorems/0b27aaa0-0e71-5bda-8226-c0b18c7c55c3

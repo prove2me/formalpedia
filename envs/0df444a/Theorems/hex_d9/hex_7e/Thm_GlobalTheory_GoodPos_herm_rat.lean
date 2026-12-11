@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_7e.Thm_GlobalTheory_GoodPos_herm_rat
 -- name    : GlobalTheory.GoodPos.herm_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:05:27.622621+00:00
 -- url     : https://prove2.me/theorems/d97e226a-70dc-577d-a309-62143726985f

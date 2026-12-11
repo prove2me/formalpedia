@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d4.Thm_GlobalTheory_UPel_HT_ES_IsPIsog_id
 -- name    : GlobalTheory.UPel.HT.ES.IsPIsog.id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:05:48.894093+00:00
 -- url     : https://prove2.me/theorems/68d4e0cf-f5ff-5bdd-827a-d8852e27a3eb

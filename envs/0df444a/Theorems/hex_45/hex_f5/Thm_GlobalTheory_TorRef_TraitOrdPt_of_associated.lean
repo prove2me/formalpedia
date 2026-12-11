@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f5.Thm_GlobalTheory_TorRef_TraitOrdPt_of_associated
 -- name    : GlobalTheory.TorRef.TraitOrdPt.of_associated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:49:06.274821+00:00
 -- url     : https://prove2.me/theorems/45f50a12-b432-5a2d-ad07-d3ae3f9ffac9

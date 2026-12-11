@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e6.Thm_Formalism_MainNotions_Proposition5Numerics_DdG_posOf_add_n
 -- name    : Formalism.MainNotions.Proposition5Numerics.DdG.posOf_add_n
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:06:19.358408+00:00
 -- url     : https://prove2.me/theorems/efe63305-8e19-55f6-af02-030873a2cc1d

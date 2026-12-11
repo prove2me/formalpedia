@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_29.Thm_GlobalTheory_KeyUnitModels_Generates_isUnit
 -- name    : GlobalTheory.KeyUnitModels.Generates.isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:06:42.51949+00:00
 -- url     : https://prove2.me/theorems/2429e0d6-e7b1-5e07-81cc-7f1fc6bd8bf1

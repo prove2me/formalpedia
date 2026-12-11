@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_42.Thm_GlobalTheory_DualOpen_pic_eq_zero_of_milnor
 -- name    : GlobalTheory.DualOpen.pic_eq_zero_of_milnor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:45:45.179237+00:00
 -- url     : https://prove2.me/theorems/8f4221ff-bca3-59a4-8dda-717866bc14ef

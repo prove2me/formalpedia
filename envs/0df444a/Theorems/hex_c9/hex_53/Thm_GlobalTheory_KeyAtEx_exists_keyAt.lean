@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_53.Thm_GlobalTheory_KeyAtEx_exists_keyAt
 -- name    : GlobalTheory.KeyAtEx.exists_keyAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:10:18.309489+00:00
 -- url     : https://prove2.me/theorems/c953bb00-4da9-5d7b-bda4-8c77c97ef04a

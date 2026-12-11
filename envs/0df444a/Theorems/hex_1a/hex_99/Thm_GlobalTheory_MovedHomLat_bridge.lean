@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_99.Thm_GlobalTheory_MovedHomLat_bridge
 -- name    : GlobalTheory.MovedHomLat.bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:07:31.127362+00:00
 -- url     : https://prove2.me/theorems/1a994843-5105-55be-b247-1682801b265d

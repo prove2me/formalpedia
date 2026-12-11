@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_61.Thm_GlobalTheory_LocM_Cht_FamPf_hom_ext_V
 -- name    : GlobalTheory.LocM.Cht.FamPf.hom_ext_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:26:55.79178+00:00
 -- url     : https://prove2.me/theorems/35610a9a-8c19-5443-bb0a-d62cfb424080

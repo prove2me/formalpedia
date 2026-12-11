@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1e.Thm_GlobalTheory_LastTAllPf_overAll_foldr
 -- name    : GlobalTheory.LastTAllPf.overAll_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:24:14.992304+00:00
 -- url     : https://prove2.me/theorems/e71e9506-2ed8-5455-a828-4204f5752df8

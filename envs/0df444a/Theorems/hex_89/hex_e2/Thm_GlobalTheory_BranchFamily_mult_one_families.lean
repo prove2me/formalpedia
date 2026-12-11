@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e2.Thm_GlobalTheory_BranchFamily_mult_one_families
 -- name    : GlobalTheory.BranchFamily.mult_one_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:16:41.938812+00:00
 -- url     : https://prove2.me/theorems/89e208a2-dab4-5e75-9bed-6b123c91795b

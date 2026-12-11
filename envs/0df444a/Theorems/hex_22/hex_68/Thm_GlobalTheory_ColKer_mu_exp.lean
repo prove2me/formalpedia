@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_68.Thm_GlobalTheory_ColKer_mu_exp
 -- name    : GlobalTheory.ColKer.mu_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:14:10.792058+00:00
 -- url     : https://prove2.me/theorems/226859e2-f373-559a-b9be-60e5a03b663c

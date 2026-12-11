@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f8.Thm_GlobalTheory_BesMean_ker_le
 -- name    : GlobalTheory.BesMean.ker_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:59:09.797832+00:00
 -- url     : https://prove2.me/theorems/24f8a5b8-3d49-53a2-9bd7-89210adc4e16

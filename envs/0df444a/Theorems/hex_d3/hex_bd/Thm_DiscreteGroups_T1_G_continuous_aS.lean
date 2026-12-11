@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_bd.Thm_DiscreteGroups_T1_G_continuous_aS
 -- name    : DiscreteGroups.T1.G.continuous_aS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:47:22.062327+00:00
 -- url     : https://prove2.me/theorems/d3bd42d3-504c-505a-996a-5edced68217f

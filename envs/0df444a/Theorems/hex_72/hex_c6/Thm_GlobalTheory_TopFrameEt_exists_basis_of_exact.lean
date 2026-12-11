@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c6.Thm_GlobalTheory_TopFrameEt_exists_basis_of_exact
 -- name    : GlobalTheory.TopFrameEt.exists_basis_of_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:51:59.685694+00:00
 -- url     : https://prove2.me/theorems/72c67989-564b-59d3-aad2-4f80c161f5ef

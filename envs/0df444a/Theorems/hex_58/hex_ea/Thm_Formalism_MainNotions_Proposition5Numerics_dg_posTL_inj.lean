@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ea.Thm_Formalism_MainNotions_Proposition5Numerics_dg_posTL_inj
 -- name    : Formalism.MainNotions.Proposition5Numerics.dg_posTL_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:43:07.31277+00:00
 -- url     : https://prove2.me/theorems/58ea0cf2-7f2a-5a82-8d2d-28dd3e7aa646

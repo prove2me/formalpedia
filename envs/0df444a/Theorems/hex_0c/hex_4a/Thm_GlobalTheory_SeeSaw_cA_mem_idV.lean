@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_4a.Thm_GlobalTheory_SeeSaw_cA_mem_idV
 -- name    : GlobalTheory.SeeSaw.cA_mem_idV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:33:47.648578+00:00
 -- url     : https://prove2.me/theorems/0c4a039b-77e2-5b96-aef0-47cec5395e41

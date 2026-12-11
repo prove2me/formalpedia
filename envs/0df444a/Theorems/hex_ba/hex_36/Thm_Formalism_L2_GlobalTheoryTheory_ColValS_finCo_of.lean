@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_36.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_finCo_of
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.finCo_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:38:52.233687+00:00
 -- url     : https://prove2.me/theorems/ba3657d0-9691-5581-ae99-d1c06c944827

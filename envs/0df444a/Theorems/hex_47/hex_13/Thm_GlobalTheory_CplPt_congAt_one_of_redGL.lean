@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_13.Thm_GlobalTheory_CplPt_congAt_one_of_redGL
 -- name    : GlobalTheory.CplPt.congAt_one_of_redGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:05:22.024316+00:00
 -- url     : https://prove2.me/theorems/471373df-ab74-5f75-8627-43ad482cb9a1

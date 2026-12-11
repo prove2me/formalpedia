@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_33.Thm_GlobalTheory_ArcLieCoord_isTangent_prod
 -- name    : GlobalTheory.ArcLieCoord.isTangent_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:48:16.994793+00:00
 -- url     : https://prove2.me/theorems/3e33fdf3-87c2-5f6a-89f8-b891718d6315

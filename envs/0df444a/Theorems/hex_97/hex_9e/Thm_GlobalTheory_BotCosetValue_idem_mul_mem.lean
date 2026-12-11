@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9e.Thm_GlobalTheory_BotCosetValue_idem_mul_mem
 -- name    : GlobalTheory.BotCosetValue.idem_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:03:22.97016+00:00
 -- url     : https://prove2.me/theorems/979ee8f6-481e-5e71-914f-6165422aa2f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_fe.Thm_GlobalTheory_AdForm_PlacesDistinct_conj_mem_of
 -- name    : GlobalTheory.AdForm.PlacesDistinct.conj_mem_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:06:30.568397+00:00
 -- url     : https://prove2.me/theorems/26fe4aff-5115-503b-800e-8f3ef91f9bb4

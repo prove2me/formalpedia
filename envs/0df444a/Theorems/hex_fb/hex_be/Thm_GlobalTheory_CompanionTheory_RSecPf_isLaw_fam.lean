@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_be.Thm_GlobalTheory_CompanionTheory_RSecPf_isLaw_fam
 -- name    : GlobalTheory.CompanionTheory.RSecPf.isLaw_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:20:50.801654+00:00
 -- url     : https://prove2.me/theorems/fbbee4e8-3a66-5dac-9f5a-060750154316

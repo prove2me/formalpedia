@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_45.Thm_Kyprianou_Ch10_Draft_exercise_10_2_iii_repaired_v2_clean2
 -- name    : Kyprianou.Ch10.Draft.exercise_10_2_iii_repaired_v2_clean2
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-11T16:32:15.728967+00:00
 -- url     : https://prove2.me/theorems/93459f8b-e776-5df0-8fa1-18c41341cf7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_87.Thm_GlobalTheory_CplPt_intAtA_of_intAt
 -- name    : GlobalTheory.CplPt.intAtA_of_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:05:20.670311+00:00
 -- url     : https://prove2.me/theorems/6087c73d-5a4b-5790-8bc8-3b95b18c325a

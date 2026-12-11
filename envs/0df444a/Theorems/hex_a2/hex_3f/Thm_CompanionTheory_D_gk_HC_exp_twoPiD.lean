@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_3f.Thm_CompanionTheory_D_gk_HC_exp_twoPiD
 -- name    : CompanionTheory.D.gk.HC.exp_twoPiD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:45:00.085487+00:00
 -- url     : https://prove2.me/theorems/a23f7fdf-58f1-5355-80cc-c1dbfd28df74

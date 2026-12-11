@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_6f.Thm_GlobalTheory_Mem_Col2_ChEx_q_disj
 -- name    : GlobalTheory.Mem.Col2.ChEx.q_disj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:09:00.412648+00:00
 -- url     : https://prove2.me/theorems/146f26d9-3d2b-539e-8694-915bdce0b146

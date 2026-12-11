@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f6.Thm_GlobalTheory_T_LatticeSmallGeneration
 -- name    : GlobalTheory.T.LatticeSmallGeneration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:12:52.409985+00:00
 -- url     : https://prove2.me/theorems/aaf6f1fc-7dd1-59d0-ae03-89898874f04c

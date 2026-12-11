@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_03.Thm_GlobalTheory_MumfordChart_HasChartOf_hasChart
 -- name    : GlobalTheory.MumfordChart.HasChartOf.hasChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:13:26.580418+00:00
 -- url     : https://prove2.me/theorems/31037e38-7d39-5138-af3d-0cb014ca60c7

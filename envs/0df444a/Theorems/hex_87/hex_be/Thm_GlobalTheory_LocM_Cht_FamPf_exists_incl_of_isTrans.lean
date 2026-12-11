@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_be.Thm_GlobalTheory_LocM_Cht_FamPf_exists_incl_of_isTrans
 -- name    : GlobalTheory.LocM.Cht.FamPf.exists_incl_of_isTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:26:34.832915+00:00
 -- url     : https://prove2.me/theorems/87bee543-408b-52a7-8d4b-5a367e2ffa96

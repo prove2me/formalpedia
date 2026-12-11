@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ca.Thm_Formalism_MainNotions_Proposition5Numerics_PhiNo_seg
 -- name    : Formalism.MainNotions.Proposition5Numerics.PhiNo_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:43:12.942809+00:00
 -- url     : https://prove2.me/theorems/2aca196a-f74e-50a4-95b9-5581b95a6dcb

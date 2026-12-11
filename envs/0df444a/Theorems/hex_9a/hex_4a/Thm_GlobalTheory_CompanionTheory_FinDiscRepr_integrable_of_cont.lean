@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_4a.Thm_GlobalTheory_CompanionTheory_FinDiscRepr_integrable_of_cont
 -- name    : GlobalTheory.CompanionTheory.FinDiscRepr.integrable_of_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:14:18.980823+00:00
 -- url     : https://prove2.me/theorems/9a4a3c9a-e74a-5f4c-b0c7-f21707887a4c

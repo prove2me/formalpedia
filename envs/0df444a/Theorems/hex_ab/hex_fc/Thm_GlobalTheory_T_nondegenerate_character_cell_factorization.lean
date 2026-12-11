@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fc.Thm_GlobalTheory_T_nondegenerate_character_cell_factorization
 -- name    : GlobalTheory.T.nondegenerate_character_cell_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:09:34.082621+00:00
 -- url     : https://prove2.me/theorems/abfccad9-0173-5a66-beec-8af6e5035780

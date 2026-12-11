@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8b.Thm_GlobalTheory_CompanionTheory_Ar_Sl_KeyDatum_nonzeroLocus_ofPow
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.nonzeroLocus_ofPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:05:32.508039+00:00
 -- url     : https://prove2.me/theorems/588b55b9-43e4-5a5e-909e-d76563625194

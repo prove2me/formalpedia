@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_96.Thm_GlobalTheory_AdForm_DatumFour_nsmul_toMatrix_mem_latRat
 -- name    : GlobalTheory.AdForm.DatumFour.nsmul_toMatrix_mem_latRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:48:15.751572+00:00
 -- url     : https://prove2.me/theorems/b1964cb2-619c-593c-95ad-50b21ea1cc68

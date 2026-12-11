@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_07.Thm_GlobalTheory_CountId_repr_orth
 -- name    : GlobalTheory.CountId.repr_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:24:05.570236+00:00
 -- url     : https://prove2.me/theorems/de07ddc2-560a-5db2-9079-81ecb2131e72

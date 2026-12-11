@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_40.Thm_GlobalTheory_CanonBirat_canonicalExtension_extends_iff_modification
 -- name    : GlobalTheory.CanonBirat.canonicalExtension_extends_iff_modification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:11:41.04623+00:00
 -- url     : https://prove2.me/theorems/6c400ff6-e328-5a9b-a124-b57a041276cb

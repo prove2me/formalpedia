@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_f6.Thm_GlobalTheory_CompanionTheory_RSecPf_continuous_jacobi_map_origin
 -- name    : GlobalTheory.CompanionTheory.RSecPf.continuous_jacobi_map_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:20:25.257399+00:00
 -- url     : https://prove2.me/theorems/a2f69778-90b3-541f-b558-7e6626654aeb

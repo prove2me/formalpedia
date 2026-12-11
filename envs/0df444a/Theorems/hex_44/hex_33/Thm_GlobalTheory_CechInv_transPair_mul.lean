@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_33.Thm_GlobalTheory_CechInv_transPair_mul
 -- name    : GlobalTheory.CechInv.transPair_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:12:32.339463+00:00
 -- url     : https://prove2.me/theorems/44336ddc-7c4a-5e45-84e2-d5f7d0395e14

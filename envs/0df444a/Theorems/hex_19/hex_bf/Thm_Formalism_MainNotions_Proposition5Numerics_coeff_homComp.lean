@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_bf.Thm_Formalism_MainNotions_Proposition5Numerics_coeff_homComp
 -- name    : Formalism.MainNotions.Proposition5Numerics.coeff_homComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:44:42.55135+00:00
 -- url     : https://prove2.me/theorems/19bfacb7-01f6-51d8-bad9-69b4e4b86ef0

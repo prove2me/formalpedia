@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c0.Thm_GlobalTheory_CoeffValuation_dedekind_and_away
 -- name    : GlobalTheory.CoeffValuation.dedekind_and_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:24:38.343343+00:00
 -- url     : https://prove2.me/theorems/07c0965a-3812-533c-a393-952980046589

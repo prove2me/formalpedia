@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_00.Thm_GlobalTheory_Core_Rk_ValLaw_kmap_mem_valC
 -- name    : GlobalTheory.Core.Rk.ValLaw.kmap_mem_valC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:04:55.844906+00:00
 -- url     : https://prove2.me/theorems/79008799-23e4-5baf-a874-1fe4dd0d8606

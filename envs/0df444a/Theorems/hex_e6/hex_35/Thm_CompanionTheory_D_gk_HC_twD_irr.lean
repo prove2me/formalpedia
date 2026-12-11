@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_35.Thm_CompanionTheory_D_gk_HC_twD_irr
 -- name    : CompanionTheory.D.gk.HC.twD_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:10:34.5285+00:00
 -- url     : https://prove2.me/theorems/e6353531-e805-500e-b2a8-7c1eb6c5f42f

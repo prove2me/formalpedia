@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c0.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_sum_putL
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.sum_putL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:41:59.380483+00:00
 -- url     : https://prove2.me/theorems/71c0e3cb-7aec-51c4-8416-7babca4c5126

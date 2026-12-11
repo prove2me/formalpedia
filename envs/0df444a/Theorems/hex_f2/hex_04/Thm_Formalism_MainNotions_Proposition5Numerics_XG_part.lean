@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_04.Thm_Formalism_MainNotions_Proposition5Numerics_XG_part
 -- name    : Formalism.MainNotions.Proposition5Numerics.XG_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:45:44.543724+00:00
 -- url     : https://prove2.me/theorems/f2042e0d-a7a3-5608-baeb-bf71dfc4b0bc

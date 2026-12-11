@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d8.Thm_WignerMomentMagic_T14_B4_dominates_B6_exact
 -- name    : WignerMomentMagic.T14_B4_dominates_B6_exact
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:50:10.244572+00:00
 -- url     : https://prove2.me/theorems/23d8f743-b200-5baf-ae71-71d7283395fd

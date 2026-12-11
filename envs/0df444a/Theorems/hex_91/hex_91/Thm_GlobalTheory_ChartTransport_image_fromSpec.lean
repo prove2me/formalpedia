@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_91.Thm_GlobalTheory_ChartTransport_image_fromSpec
 -- name    : GlobalTheory.ChartTransport.image_fromSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:08:02.334375+00:00
 -- url     : https://prove2.me/theorems/919169d7-4afb-5f96-a898-6147210c83f3

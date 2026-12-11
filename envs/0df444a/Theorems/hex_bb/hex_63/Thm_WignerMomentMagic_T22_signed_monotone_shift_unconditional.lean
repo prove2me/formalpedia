@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_63.Thm_WignerMomentMagic_T22_signed_monotone_shift_unconditional
 -- name    : WignerMomentMagic.T22_signed_monotone_shift_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:48:55.574917+00:00
 -- url     : https://prove2.me/theorems/bb6390ae-0652-53e4-8710-cbd72587c62b

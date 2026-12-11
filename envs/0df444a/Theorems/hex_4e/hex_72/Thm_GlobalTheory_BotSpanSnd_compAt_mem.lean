@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_72.Thm_GlobalTheory_BotSpanSnd_compAt_mem
 -- name    : GlobalTheory.BotSpanSnd.compAt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:03:18.268433+00:00
 -- url     : https://prove2.me/theorems/4e725399-5d81-5f76-9f74-64be216d8bed

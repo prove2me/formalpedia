@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_25.Thm_GlobalTheory_CompanionTheory_Ar_Sl_KeyDatum_tanVec_injective
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.tanVec_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:15:30.467241+00:00
 -- url     : https://prove2.me/theorems/68250edc-f67b-53c4-98b9-782615fbb312

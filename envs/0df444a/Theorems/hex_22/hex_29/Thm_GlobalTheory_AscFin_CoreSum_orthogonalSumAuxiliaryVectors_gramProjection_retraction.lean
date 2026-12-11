@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_29.Thm_GlobalTheory_AscFin_CoreSum_orthogonalSumAuxiliaryVectors_gramProjection_retraction
 -- name    : GlobalTheory.AscFin.CoreSum.orthogonalSumAuxiliaryVectors_gramProjection_retraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:55:19.828512+00:00
 -- url     : https://prove2.me/theorems/22290666-957d-55b8-9b7d-38f88d3ed206

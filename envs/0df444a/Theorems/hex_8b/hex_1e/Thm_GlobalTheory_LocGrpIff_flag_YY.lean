@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_1e.Thm_GlobalTheory_LocGrpIff_flag_YY
 -- name    : GlobalTheory.LocGrpIff.flag_YY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:47:23.719002+00:00
 -- url     : https://prove2.me/theorems/8b1eaa41-0d99-5019-a684-3551dfd05fa6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ab.Thm_GlobalTheory_CovTop_WtShape_log_rdE_le_L
 -- name    : GlobalTheory.CovTop.WtShape.log_rdE_le_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:39:05.271713+00:00
 -- url     : https://prove2.me/theorems/77abebed-520e-5c25-a8db-1f023e97eee6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_aa.Thm_HadamardRenyiCore_landau_pollak_bernstein_pos
 -- name    : HadamardRenyiCore.landau_pollak_bernstein_pos
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:34:01.262884+00:00
 -- url     : https://prove2.me/theorems/f2aa7341-ed6e-54ec-a449-082531791279

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1d.Thm_GlobalTheory_CovTop_GoodWCore_goodW_core
 -- name    : GlobalTheory.CovTop.GoodWCore.goodW_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:29:53.516012+00:00
 -- url     : https://prove2.me/theorems/281d3c79-43ac-5135-946f-7829b4739ceb

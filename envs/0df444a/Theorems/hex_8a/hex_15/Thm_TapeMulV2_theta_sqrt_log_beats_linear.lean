@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_15.Thm_TapeMulV2_theta_sqrt_log_beats_linear
 -- name    : TapeMulV2.theta_sqrt_log_beats_linear
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:00:31.244373+00:00
 -- url     : https://prove2.me/theorems/8a153f07-2234-5453-9003-31cd7aba8528

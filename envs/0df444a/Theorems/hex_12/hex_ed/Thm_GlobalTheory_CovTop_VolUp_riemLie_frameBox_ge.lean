@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ed.Thm_GlobalTheory_CovTop_VolUp_riemLie_frameBox_ge
 -- name    : GlobalTheory.CovTop.VolUp.riemLie_frameBox_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:28:42.450576+00:00
 -- url     : https://prove2.me/theorems/12edf184-b5a0-53bc-bfb3-061259555615

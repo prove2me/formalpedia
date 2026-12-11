@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_59.Thm_GlobalTheory_T_seeSaw_local_factor_eq_iterated_chain_datum
 -- name    : GlobalTheory.T.seeSaw_local_factor_eq_iterated_chain_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:58:56.073613+00:00
 -- url     : https://prove2.me/theorems/02590714-b08b-5ed2-9093-988e4daf2ff2

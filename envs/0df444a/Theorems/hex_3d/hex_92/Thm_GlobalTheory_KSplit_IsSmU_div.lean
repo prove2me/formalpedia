@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_92.Thm_GlobalTheory_KSplit_IsSmU_div
 -- name    : GlobalTheory.KSplit.IsSmU.div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:14:49.606731+00:00
 -- url     : https://prove2.me/theorems/3d9242a9-8a58-528b-bb56-b4c709a71a53

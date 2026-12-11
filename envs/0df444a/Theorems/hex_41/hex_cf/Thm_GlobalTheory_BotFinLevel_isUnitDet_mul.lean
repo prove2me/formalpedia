@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_cf.Thm_GlobalTheory_BotFinLevel_isUnitDet_mul
 -- name    : GlobalTheory.BotFinLevel.isUnitDet_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:13:43.478456+00:00
 -- url     : https://prove2.me/theorems/41cf6a57-3430-537b-a159-e47530cdec54

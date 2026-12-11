@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a2.Thm_GlobalTheory_LocM_Cht_FamPf_emb_agree
 -- name    : GlobalTheory.LocM.Cht.FamPf.emb_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:22:29.410771+00:00
 -- url     : https://prove2.me/theorems/36a298d2-951a-5ccc-94bf-79cce895b42e

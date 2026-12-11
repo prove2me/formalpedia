@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_54.Thm_GlobalTheory_FinPl_LocGen_exists_gen
 -- name    : GlobalTheory.FinPl.LocGen.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:10:05.506832+00:00
 -- url     : https://prove2.me/theorems/f6547f66-f15d-5bd4-becd-b22cb45d062b

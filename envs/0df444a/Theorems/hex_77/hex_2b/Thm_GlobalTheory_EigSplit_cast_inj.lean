@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_2b.Thm_GlobalTheory_EigSplit_cast_inj
 -- name    : GlobalTheory.EigSplit.cast_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:24:01.084946+00:00
 -- url     : https://prove2.me/theorems/772b3c51-5dfd-5f36-b982-f1e861a69766

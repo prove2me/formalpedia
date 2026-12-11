@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_4c.Thm_GlobalTheory_CechKS_PrismDlog_valR_cocycle
 -- name    : GlobalTheory.CechKS.PrismDlog.valR_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:13:46.128089+00:00
 -- url     : https://prove2.me/theorems/c14cab4c-ae42-5c5b-8af7-8cf1982314c9

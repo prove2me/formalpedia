@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_64.Thm_GlobalTheory_InvFieldComm_valR_eq_evHom
 -- name    : GlobalTheory.InvFieldComm.valR_eq_evHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:31:19.72095+00:00
 -- url     : https://prove2.me/theorems/16647e87-1e12-57dd-a376-d55b13b76346

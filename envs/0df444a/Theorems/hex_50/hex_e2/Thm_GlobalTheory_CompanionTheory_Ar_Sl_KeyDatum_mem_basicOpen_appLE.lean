@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e2.Thm_GlobalTheory_CompanionTheory_Ar_Sl_KeyDatum_mem_basicOpen_appLE
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.mem_basicOpen_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:14:49.410899+00:00
 -- url     : https://prove2.me/theorems/50e2e871-bbb6-575a-baad-d93271a068b1

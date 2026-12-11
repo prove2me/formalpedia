@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7c.Thm_GlobalTheory_CompanionTheory_RSPlane_lintegral_shells
 -- name    : GlobalTheory.CompanionTheory.RSPlane.lintegral_shells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:56:10.693943+00:00
 -- url     : https://prove2.me/theorems/3f7c5ca6-bbd9-5373-a852-229db434a9c9

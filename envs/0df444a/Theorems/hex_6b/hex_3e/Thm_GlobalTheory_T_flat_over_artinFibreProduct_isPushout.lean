@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_3e.Thm_GlobalTheory_T_flat_over_artinFibreProduct_isPushout
 -- name    : GlobalTheory.T.flat_over_artinFibreProduct_isPushout
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:23:50.244684+00:00
 -- url     : https://prove2.me/theorems/6b3e29e9-15f0-5cf5-839a-b19ee7c84888

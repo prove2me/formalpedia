@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_bf.Thm_GlobalTheory_FrameAgree_val_alg
 -- name    : GlobalTheory.FrameAgree.val_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:28:45.348025+00:00
 -- url     : https://prove2.me/theorems/b7bf4f2f-03a7-564b-81e6-b42e62a027b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_e4.Thm_GlobalTheory_PolFan_isPolFan_minVal_one
 -- name    : GlobalTheory.PolFan.isPolFan_minVal_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:36:55.702523+00:00
 -- url     : https://prove2.me/theorems/c6e4fd9e-2576-55c6-8944-e7d4d23c71ee

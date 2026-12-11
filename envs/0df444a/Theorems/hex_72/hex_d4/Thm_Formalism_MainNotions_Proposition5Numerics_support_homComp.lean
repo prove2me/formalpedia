@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d4.Thm_Formalism_MainNotions_Proposition5Numerics_support_homComp
 -- name    : Formalism.MainNotions.Proposition5Numerics.support_homComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:45:58.003769+00:00
 -- url     : https://prove2.me/theorems/72d45f7b-d932-58f1-ad10-6387de2191a0

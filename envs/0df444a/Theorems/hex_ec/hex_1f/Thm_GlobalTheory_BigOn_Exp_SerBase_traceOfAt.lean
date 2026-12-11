@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_1f.Thm_GlobalTheory_BigOn_Exp_SerBase_traceOfAt
 -- name    : GlobalTheory.BigOn.Exp.SerBase.traceOfAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:49:12.233252+00:00
 -- url     : https://prove2.me/theorems/ec1fe7be-a331-5434-b7dc-7833c1d40cee

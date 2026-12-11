@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ff.Thm_GlobalTheory_KSplit_isPair_small
 -- name    : GlobalTheory.KSplit.isPair_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:08:05.165705+00:00
 -- url     : https://prove2.me/theorems/4eff8e72-0cb7-54db-97a0-17875787cbe0

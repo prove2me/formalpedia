@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_25.Thm_GlobalTheory_FinPl_PutIn_Factor_isSBHalf_tens
 -- name    : GlobalTheory.FinPl.PutIn.Factor.isSBHalf_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:38:34.527285+00:00
 -- url     : https://prove2.me/theorems/8e25203b-0563-50b8-b791-f982829c0747

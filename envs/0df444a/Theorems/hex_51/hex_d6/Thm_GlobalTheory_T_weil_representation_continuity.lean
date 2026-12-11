@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d6.Thm_GlobalTheory_T_weil_representation_continuity
 -- name    : GlobalTheory.T.weil_representation_continuity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:36:50.110019+00:00
 -- url     : https://prove2.me/theorems/51d6ed34-ef49-563d-8719-adaaf2be2b6b

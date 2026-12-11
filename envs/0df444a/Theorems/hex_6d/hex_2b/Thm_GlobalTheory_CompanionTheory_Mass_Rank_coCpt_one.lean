@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2b.Thm_GlobalTheory_CompanionTheory_Mass_Rank_coCpt_one
 -- name    : GlobalTheory.CompanionTheory.Mass.Rank.coCpt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:25:25.063456+00:00
 -- url     : https://prove2.me/theorems/6d2b9116-f750-5c1a-93ce-14167f942a8e

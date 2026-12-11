@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_fe.Thm_GlobalTheory_FinPl_FlatUnitPf_idAt_mul_idOff
 -- name    : GlobalTheory.FinPl.FlatUnitPf.idAt_mul_idOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:37:29.687787+00:00
 -- url     : https://prove2.me/theorems/9bfecd5a-f661-5b1f-a401-f5709c46368b

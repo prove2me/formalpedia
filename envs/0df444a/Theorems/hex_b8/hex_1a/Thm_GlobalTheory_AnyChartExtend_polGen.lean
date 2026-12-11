@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_1a.Thm_GlobalTheory_AnyChartExtend_polGen
 -- name    : GlobalTheory.AnyChartExtend.polGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:14:50.794011+00:00
 -- url     : https://prove2.me/theorems/b81a39a9-cafe-52ee-9a79-ad63a8708f16

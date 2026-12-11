@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_56.Thm_GlobalTheory_CovTop_WtShape_dim_eq
 -- name    : GlobalTheory.CovTop.WtShape.dim_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:39:28.726849+00:00
 -- url     : https://prove2.me/theorems/2f568abe-e189-5435-aaf2-a9e2f08be852

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a2.Thm_GlobalTheory_FrameAut_VecProj_form_herm
 -- name    : GlobalTheory.FrameAut.VecProj.form_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:17:22.291869+00:00
 -- url     : https://prove2.me/theorems/50a2df48-3665-58dc-9716-f67e832abbbd

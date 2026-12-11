@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_3f.Thm_GlobalTheory_LocMod_PinInhab_mem_congGrp
 -- name    : GlobalTheory.LocMod.PinInhab.mem_congGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:23:06.306948+00:00
 -- url     : https://prove2.me/theorems/d53fb015-666d-5152-8aad-e16fedae199c

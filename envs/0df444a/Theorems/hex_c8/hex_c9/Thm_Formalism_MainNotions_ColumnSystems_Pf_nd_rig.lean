@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c9.Thm_Formalism_MainNotions_ColumnSystems_Pf_nd_rig
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.nd_rig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:43:26.49786+00:00
 -- url     : https://prove2.me/theorems/c8c97513-cb4c-5f3e-9531-f70b16921213

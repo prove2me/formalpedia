@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ff.Thm_GlobalTheory_BadOnRec_finrank_eq_of_bij
 -- name    : GlobalTheory.BadOnRec.finrank_eq_of_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:17:42.249576+00:00
 -- url     : https://prove2.me/theorems/e4ff1395-5168-5cb5-a332-b646f3d113fd

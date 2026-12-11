@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ff.Thm_GlobalTheory_DiagPairing_exists_weilIs_diag_root
 -- name    : GlobalTheory.DiagPairing.exists_weilIs_diag_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:32:05.27753+00:00
 -- url     : https://prove2.me/theorems/0cff44bd-a90e-5392-abae-acd7a4bdbefe

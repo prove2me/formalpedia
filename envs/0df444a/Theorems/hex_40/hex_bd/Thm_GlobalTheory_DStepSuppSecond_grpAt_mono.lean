@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_bd.Thm_GlobalTheory_DStepSuppSecond_grpAt_mono
 -- name    : GlobalTheory.DStepSuppSecond.grpAt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:09:00.108942+00:00
 -- url     : https://prove2.me/theorems/40bd32bc-9ae2-57d9-9518-3d7934a3eb08

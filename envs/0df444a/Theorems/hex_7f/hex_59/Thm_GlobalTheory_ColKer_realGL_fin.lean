@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_59.Thm_GlobalTheory_ColKer_realGL_fin
 -- name    : GlobalTheory.ColKer.realGL_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:05:06.852096+00:00
 -- url     : https://prove2.me/theorems/7f59a3e0-f561-5634-a9ab-e0108abcaa12

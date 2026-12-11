@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_61.Thm_HadamardRenyiCore_expand_sq_add
 -- name    : HadamardRenyiCore.expand_sq_add
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T16:33:29.405359+00:00
 -- url     : https://prove2.me/theorems/6a61717c-65fb-577f-8681-6bcc58968a69

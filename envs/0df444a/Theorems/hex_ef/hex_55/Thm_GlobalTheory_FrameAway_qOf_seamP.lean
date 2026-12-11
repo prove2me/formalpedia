@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_55.Thm_GlobalTheory_FrameAway_qOf_seamP
 -- name    : GlobalTheory.FrameAway.qOf_seamP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:29:24.95739+00:00
 -- url     : https://prove2.me/theorems/ef55b106-728a-5abe-b101-fe6b185a329b

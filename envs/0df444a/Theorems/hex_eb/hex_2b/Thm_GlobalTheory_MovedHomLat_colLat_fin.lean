@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_2b.Thm_GlobalTheory_MovedHomLat_colLat_fin
 -- name    : GlobalTheory.MovedHomLat.colLat_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:12:38.395248+00:00
 -- url     : https://prove2.me/theorems/eb2b02fc-694d-5de7-b196-bdac951bffcc

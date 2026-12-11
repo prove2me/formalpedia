@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_47.Thm_GlobalTheory_T_level_index_bound_of_classicalTheorems
 -- name    : GlobalTheory.T.level_index_bound_of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:59:55.406152+00:00
 -- url     : https://prove2.me/theorems/d5476f58-c858-5a90-87f5-33b916909252

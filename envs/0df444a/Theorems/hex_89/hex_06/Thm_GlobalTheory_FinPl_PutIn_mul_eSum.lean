@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_06.Thm_GlobalTheory_FinPl_PutIn_mul_eSum
 -- name    : GlobalTheory.FinPl.PutIn.mul_eSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:06:31.664285+00:00
 -- url     : https://prove2.me/theorems/89065f6f-ec55-5f5a-a954-c68bface1d63

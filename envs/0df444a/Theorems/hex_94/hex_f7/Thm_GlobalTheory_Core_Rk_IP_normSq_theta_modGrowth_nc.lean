@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_f7.Thm_GlobalTheory_Core_Rk_IP_normSq_theta_modGrowth_nc
 -- name    : GlobalTheory.Core.Rk.IP.normSq_theta_modGrowth_nc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:35:36.241025+00:00
 -- url     : https://prove2.me/theorems/94f77eeb-9332-5226-a6d9-a5b8364b0d83

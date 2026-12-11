@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_60.Thm_GlobalTheory_CovTop_VolUp_FrameBox_sum_boxEnt_diag
 -- name    : GlobalTheory.CovTop.VolUp.FrameBox.sum_boxEnt_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:16:59.127144+00:00
 -- url     : https://prove2.me/theorems/44603edb-a442-560a-b845-f15d25f90758

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_43.Thm_GlobalTheory_CechKS_PrismDlog_dl_mul
 -- name    : GlobalTheory.CechKS.PrismDlog.dl_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:14:28.767485+00:00
 -- url     : https://prove2.me/theorems/be43e9e4-6f13-5503-ad2c-62e4c262bc0c

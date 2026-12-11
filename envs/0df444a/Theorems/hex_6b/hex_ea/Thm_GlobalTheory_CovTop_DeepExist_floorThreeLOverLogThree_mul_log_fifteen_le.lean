@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ea.Thm_GlobalTheory_CovTop_DeepExist_floorThreeLOverLogThree_mul_log_fifteen_le
 -- name    : GlobalTheory.CovTop.DeepExist.floorThreeLOverLogThree_mul_log_fifteen_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:20:51.203829+00:00
 -- url     : https://prove2.me/theorems/6beaf136-77e3-521e-bdfd-8a9dc01d6a37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_5f.Thm_Formalism_MainNotions_Proposition5Numerics_bigM_off
 -- name    : Formalism.MainNotions.Proposition5Numerics.bigM_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:05:04.512995+00:00
 -- url     : https://prove2.me/theorems/8f5f520a-1a13-5315-b8bf-0c87cf7b12da

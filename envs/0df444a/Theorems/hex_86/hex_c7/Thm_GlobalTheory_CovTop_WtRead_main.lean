@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c7.Thm_GlobalTheory_CovTop_WtRead_main
 -- name    : GlobalTheory.CovTop.WtRead.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:32:57.297582+00:00
 -- url     : https://prove2.me/theorems/86c7f23e-b4ba-59d6-9299-7f0d29bd6c3b

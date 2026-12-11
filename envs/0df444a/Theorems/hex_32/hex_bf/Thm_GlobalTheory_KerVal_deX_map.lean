@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_bf.Thm_GlobalTheory_KerVal_deX_map
 -- name    : GlobalTheory.KerVal.deX_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:22:38.531795+00:00
 -- url     : https://prove2.me/theorems/32bf39c8-04d2-5176-8b84-3fce7c095ed4

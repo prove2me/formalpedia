@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_97.Thm_GlobalTheory_BotCosetValue_hom_prod
 -- name    : GlobalTheory.BotCosetValue.hom_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:02:59.585474+00:00
 -- url     : https://prove2.me/theorems/eb9760ac-f022-5d5b-93f5-8defa08c1e5f

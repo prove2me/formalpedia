@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a4.Thm_GlobalTheory_JetTransport_jetLin_monomial
 -- name    : GlobalTheory.JetTransport.jetLin_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:21:16.034044+00:00
 -- url     : https://prove2.me/theorems/efa46a15-8ef6-53be-9128-218b51846633

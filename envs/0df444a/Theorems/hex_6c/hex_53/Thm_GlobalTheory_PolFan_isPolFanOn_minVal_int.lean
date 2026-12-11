@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_53.Thm_GlobalTheory_PolFan_isPolFanOn_minVal_int
 -- name    : GlobalTheory.PolFan.isPolFanOn_minVal_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:44:13.664565+00:00
 -- url     : https://prove2.me/theorems/6c532889-0580-5eac-a150-34c9bb6e27df

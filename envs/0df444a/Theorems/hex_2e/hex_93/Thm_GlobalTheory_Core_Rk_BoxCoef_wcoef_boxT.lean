@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_93.Thm_GlobalTheory_Core_Rk_BoxCoef_wcoef_boxT
 -- name    : GlobalTheory.Core.Rk.BoxCoef.wcoef_boxT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:44:39.463823+00:00
 -- url     : https://prove2.me/theorems/2e93be6b-f3d7-51d9-831a-45e918c96d5b

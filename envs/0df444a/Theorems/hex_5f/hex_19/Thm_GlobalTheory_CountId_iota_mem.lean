@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_19.Thm_GlobalTheory_CountId_iota_mem
 -- name    : GlobalTheory.CountId.iota_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:11:12.056694+00:00
 -- url     : https://prove2.me/theorems/5f19158d-c04c-5a31-a836-c62f306ee782

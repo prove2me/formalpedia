@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b8.Thm_GlobalTheory_T_property_at_constructedPoints_of_trueColumnsView
 -- name    : GlobalTheory.T.property_at_constructedPoints_of_trueColumnsView
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:08:39.296003+00:00
 -- url     : https://prove2.me/theorems/57b80d6b-382b-57c5-b353-ebaaa06f6b7e

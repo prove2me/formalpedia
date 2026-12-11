@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_46.Thm_GlobalTheory_LocCarry_prV_mulVec
 -- name    : GlobalTheory.LocCarry.prV_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:06:08.795573+00:00
 -- url     : https://prove2.me/theorems/2b4640e1-2703-5904-aee2-709dff27933b

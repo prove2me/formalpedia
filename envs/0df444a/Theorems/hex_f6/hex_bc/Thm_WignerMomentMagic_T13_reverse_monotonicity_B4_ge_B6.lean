@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_bc.Thm_WignerMomentMagic_T13_reverse_monotonicity_B4_ge_B6
 -- name    : WignerMomentMagic.T13_reverse_monotonicity_B4_ge_B6
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:49:51.624961+00:00
 -- url     : https://prove2.me/theorems/f6bc4c0d-a5f2-5556-aa42-566ad1ce8cda

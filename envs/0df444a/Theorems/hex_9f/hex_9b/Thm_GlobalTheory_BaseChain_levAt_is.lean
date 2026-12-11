@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_9b.Thm_GlobalTheory_BaseChain_levAt_is
 -- name    : GlobalTheory.BaseChain.levAt_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:51:37.564103+00:00
 -- url     : https://prove2.me/theorems/9f9b7dda-3978-5be1-aac2-dbcf0927487f

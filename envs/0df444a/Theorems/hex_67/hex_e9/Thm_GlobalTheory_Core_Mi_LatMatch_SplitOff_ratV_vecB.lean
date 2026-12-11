@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_e9.Thm_GlobalTheory_Core_Mi_LatMatch_SplitOff_ratV_vecB
 -- name    : GlobalTheory.Core.Mi.LatMatch.SplitOff.ratV_vecB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:09:11.536387+00:00
 -- url     : https://prove2.me/theorems/67e9631c-b960-5288-b26f-61881fbdcfec

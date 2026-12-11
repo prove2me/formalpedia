@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_21.Thm_Formalism_MainNotions_Proposition5Numerics_DdG_real_le
 -- name    : Formalism.MainNotions.Proposition5Numerics.DdG.real_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:06:11.409282+00:00
 -- url     : https://prove2.me/theorems/b3219aac-b7d8-5d81-8ecf-680e1f4c6794

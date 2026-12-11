@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_7f.Thm_GlobalTheory_CompanionTheory_HullExp_re_le_of_mem
 -- name    : GlobalTheory.CompanionTheory.HullExp.re_le_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:27:23.425336+00:00
 -- url     : https://prove2.me/theorems/9d7fa0db-5eed-5bff-91e5-03aafbdefcf1

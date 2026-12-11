@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_7f.Thm_GlobalTheory_CechInv_axis_coboundary
 -- name    : GlobalTheory.CechInv.axis_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:20:59.878489+00:00
 -- url     : https://prove2.me/theorems/8e7ff739-4b87-517c-ae05-0689486da72e

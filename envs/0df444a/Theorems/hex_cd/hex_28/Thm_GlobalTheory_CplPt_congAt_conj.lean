@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_28.Thm_GlobalTheory_CplPt_congAt_conj
 -- name    : GlobalTheory.CplPt.congAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:04:16.07042+00:00
 -- url     : https://prove2.me/theorems/cd2875f8-2af3-531f-b965-ee312d81130a

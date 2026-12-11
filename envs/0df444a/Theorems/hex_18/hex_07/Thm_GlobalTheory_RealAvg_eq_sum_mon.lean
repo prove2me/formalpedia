@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_07.Thm_GlobalTheory_RealAvg_eq_sum_mon
 -- name    : GlobalTheory.RealAvg.eq_sum_mon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:12:18.912004+00:00
 -- url     : https://prove2.me/theorems/18076a0e-1b77-5d2f-9c1b-6cf4c812669d

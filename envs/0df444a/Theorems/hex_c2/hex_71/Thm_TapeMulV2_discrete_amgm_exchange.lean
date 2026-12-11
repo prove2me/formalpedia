@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_71.Thm_TapeMulV2_discrete_amgm_exchange
 -- name    : TapeMulV2.discrete_amgm_exchange
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:58:26.422139+00:00
 -- url     : https://prove2.me/theorems/c271509f-e0e0-56a0-864d-03138d3cc774

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_5e.Thm_GlobalTheory_RowReal_movedVec_theta_fockVac
 -- name    : GlobalTheory.RowReal.movedVec_theta_fockVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:29:45.279011+00:00
 -- url     : https://prove2.me/theorems/0b5e751e-9d8d-5df6-bbcf-a99d97a2b8d8

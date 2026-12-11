@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_bf.Thm_GlobalTheory_JetChain_hasSubst_linS
 -- name    : GlobalTheory.JetChain.hasSubst_linS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:23:03.722934+00:00
 -- url     : https://prove2.me/theorems/babf5864-7be9-544f-9f50-f6a1c71df43e

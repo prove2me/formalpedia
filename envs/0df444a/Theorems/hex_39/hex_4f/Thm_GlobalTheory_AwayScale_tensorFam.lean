@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_4f.Thm_GlobalTheory_AwayScale_tensorFam
 -- name    : GlobalTheory.AwayScale.tensorFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:40:00.622764+00:00
 -- url     : https://prove2.me/theorems/394fef5c-da48-5dfe-8688-0cfc55de7de3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_01.Thm_WignerMomentMagic_T19_stabilizer_zero_negativity_and_holder_equality
 -- name    : WignerMomentMagic.T19_stabilizer_zero_negativity_and_holder_equality
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T15:48:34.336992+00:00
 -- url     : https://prove2.me/theorems/cb010bcf-f9b4-52d2-a8b5-2aa57f496c08

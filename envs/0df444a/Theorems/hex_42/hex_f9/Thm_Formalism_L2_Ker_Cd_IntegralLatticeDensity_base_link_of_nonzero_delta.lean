@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f9.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_base_link_of_nonzero_delta
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.base_link_of_nonzero_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:34:30.306886+00:00
 -- url     : https://prove2.me/theorems/42f9b38b-7ba8-5389-9915-c603d137abc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c7.Thm_GlobalTheory_GoodPos_patch
 -- name    : GlobalTheory.GoodPos.patch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:36:55.272395+00:00
 -- url     : https://prove2.me/theorems/17c7a73d-8fa3-5f0e-b5c5-85c798b14a6d

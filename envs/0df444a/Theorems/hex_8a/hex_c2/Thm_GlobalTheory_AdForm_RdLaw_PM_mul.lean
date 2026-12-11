@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c2.Thm_GlobalTheory_AdForm_RdLaw_PM_mul
 -- name    : GlobalTheory.AdForm.RdLaw.PM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:24:20.759174+00:00
 -- url     : https://prove2.me/theorems/8ac24918-fbd4-55b7-94e1-6eb2155c01f3

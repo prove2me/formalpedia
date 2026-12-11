@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_78.Thm_GlobalTheory_LocMod_SymChainAt_place_facts
 -- name    : GlobalTheory.LocMod.SymChainAt.place_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:31:10.357791+00:00
 -- url     : https://prove2.me/theorems/7f78b8bf-aee7-5993-ac9e-d0100a033c75

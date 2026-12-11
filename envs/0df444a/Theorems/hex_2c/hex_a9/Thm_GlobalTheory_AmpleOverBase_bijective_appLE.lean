@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a9.Thm_GlobalTheory_AmpleOverBase_bijective_appLE
 -- name    : GlobalTheory.AmpleOverBase.bijective_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:51:54.521486+00:00
 -- url     : https://prove2.me/theorems/2ca9d5f7-64f1-5427-92f9-3b7f1c400abb

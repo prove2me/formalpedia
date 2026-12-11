@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_cb.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_chi_exp
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.chi_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:23:08.664317+00:00
 -- url     : https://prove2.me/theorems/70cbe25e-8066-5c9d-bdce-a6f0e7708e9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_3b.Thm_GlobalTheory_MBLow_JetUniq_epsLift_snd
 -- name    : GlobalTheory.MBLow.JetUniq.epsLift_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:28:18.529496+00:00
 -- url     : https://prove2.me/theorems/9a3bbcf7-7ae4-5910-a629-a09e6c5fad81
