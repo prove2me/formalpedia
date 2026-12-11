@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_8d.Thm_Prove2MeErdos1095_finite_witness_7_42513
 -- name    : Prove2MeErdos1095.finite_witness_7_42513
--- status  : Open
+-- status  : Proved
 -- author  : @bhiaibogf
 -- created : 2026-12-11T19:41:25.408248+00:00
 -- url     : https://prove2.me/theorems/dd8d06c5-ba9a-5819-b4d2-8391c5eaf4b6

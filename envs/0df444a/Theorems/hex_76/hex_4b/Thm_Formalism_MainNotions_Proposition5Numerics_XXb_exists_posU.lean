@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_4b.Thm_Formalism_MainNotions_Proposition5Numerics_XXb_exists_posU
 -- name    : Formalism.MainNotions.Proposition5Numerics.XXb.exists_posU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:04.579178+00:00
 -- url     : https://prove2.me/theorems/764bf56a-fd7a-5543-9b93-98cd032efd6b

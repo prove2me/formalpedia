@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_dc.Thm_MindUploadOpen_AlexanderUnion_collapse_duality
 -- name    : MindUploadOpen.AlexanderUnion.collapse_duality
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-11T09:39:18.385818+00:00
 -- url     : https://prove2.me/theorems/cbdcd627-3cea-5642-a64c-02fe7d0a2eda

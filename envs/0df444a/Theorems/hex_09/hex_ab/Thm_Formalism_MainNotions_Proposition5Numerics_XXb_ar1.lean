@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ab.Thm_Formalism_MainNotions_Proposition5Numerics_XXb_ar1
 -- name    : Formalism.MainNotions.Proposition5Numerics.XXb.ar1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:01:14.718306+00:00
 -- url     : https://prove2.me/theorems/09ab46c9-9212-5844-9fb6-c63b69baa1b5

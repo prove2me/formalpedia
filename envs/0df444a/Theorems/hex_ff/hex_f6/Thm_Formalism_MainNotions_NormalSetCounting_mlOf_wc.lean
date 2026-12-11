@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f6.Thm_Formalism_MainNotions_NormalSetCounting_mlOf_wc
 -- name    : Formalism.MainNotions.NormalSetCounting.mlOf_wc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:13.936526+00:00
 -- url     : https://prove2.me/theorems/fff6c1af-b3f9-5fba-a356-40d5787a6d17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_15.Thm_P2M_Formalism_MainNotions_Proposition5Numerics_posU_lt_iff__0098f383213b
 -- name    : P2M_Formalism_MainNotions_Proposition5Numerics_posU_lt_iff__0098f383213b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:51:16.848738+00:00
 -- url     : https://prove2.me/theorems/2c15e176-94d2-5283-8ebb-852b2dc9e0bc

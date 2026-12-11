@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_57.Thm_Formalism_MainNotions_Proposition5Numerics_XXb_th_ge_B
 -- name    : Formalism.MainNotions.Proposition5Numerics.XXb.th_ge_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:17.097697+00:00
 -- url     : https://prove2.me/theorems/9d57f256-3b07-5887-abbd-d20fea73ecc5

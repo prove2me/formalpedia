@@ -11992,8 +11992,8 @@
 {"parent": "SethiChengSS.Finite.proposition_4_1_i", "child": "SethiChengSS_Finite_KConvexity", "via": ["solution", "statement"]}
 {"parent": "SethiChengSS.Finite.proposition_4_1_ii", "child": "BertsekasKConvex", "via": ["solution", "statement"]}
 {"parent": "SethiChengSS.Finite.proposition_4_1_ii", "child": "SethiChengSS_Finite_KConvexity", "via": ["statement"]}
-{"parent": "SethiChengSS.Finite.proposition_4_1_iii", "child": "BertsekasKConvex", "via": ["statement"]}
-{"parent": "SethiChengSS.Finite.proposition_4_1_iii", "child": "SethiChengSS_Finite_KConvexity", "via": ["statement"]}
+{"parent": "SethiChengSS.Finite.proposition_4_1_iii", "child": "BertsekasKConvex", "via": ["solution", "statement"]}
+{"parent": "SethiChengSS.Finite.proposition_4_1_iii", "child": "SethiChengSS_Finite_KConvexity", "via": ["solution", "statement"]}
 {"parent": "SethiChengSS.Finite.proposition_4_1_iv", "child": "BertsekasKConvex", "via": ["solution", "statement"]}
 {"parent": "SethiChengSS.Finite.proposition_4_1_iv", "child": "SethiChengSS_Finite_KConvexity", "via": ["solution", "statement"]}
 {"parent": "SethiChengSS.Finite.proposition_4_2_i_iii", "child": "BertsekasKConvex", "via": ["statement"]}

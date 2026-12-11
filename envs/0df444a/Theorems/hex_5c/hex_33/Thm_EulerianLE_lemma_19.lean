@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_33.Thm_EulerianLE_lemma_19
 -- name    : EulerianLE.lemma_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T16:59:04.484453+00:00
 -- url     : https://prove2.me/theorems/5c33ed1f-8d89-43f9-8107-7ada4b82a89e

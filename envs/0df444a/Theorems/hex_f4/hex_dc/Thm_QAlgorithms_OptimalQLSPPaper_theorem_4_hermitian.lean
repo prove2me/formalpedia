@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_dc.Thm_QAlgorithms_OptimalQLSPPaper_theorem_4_hermitian
 -- name    : QAlgorithms.OptimalQLSPPaper.theorem_4_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-10T23:06:07.805908+00:00
 -- url     : https://prove2.me/theorems/f4dc8a1b-0c8e-5e29-888f-9938744c4395

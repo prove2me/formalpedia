@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HooftMonopole.radial_monopole_far_field
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @steinfurt
 -- created : 2026-12-11T16:02:14.999068+00:00
 -- url     : https://prove2.me/submissions/d400e0f4-134a-496e-ba90-fa6f5d39d3e8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_7c.hex_b8.Def_HooftMonopole_Defs

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_50.Thm_QAlgorithms_OptimalQLSPPaper_lemma_13
 -- name    : QAlgorithms.OptimalQLSPPaper.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-10T22:47:40.415253+00:00
 -- url     : https://prove2.me/theorems/c8505019-8c82-5449-bc42-24fc49d6a953

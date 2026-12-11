@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_3f.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Mu_swp_lt
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.swp_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:54.337086+00:00
 -- url     : https://prove2.me/theorems/d73fd4d5-28f2-5ee3-8e0d-35bacb4b8032

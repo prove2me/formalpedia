@@ -58770,7 +58770,6 @@
 {"parent": "GlobalTheory.TwistGal.galois_twist_alt", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwistGal.galois_twist_alt", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwistGal.galois_twist_alt", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DeRhamWeightTwistCharacter", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v6", "child": "Kyprianou_Ch10_Round19", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKGal.GalDescent.exists_galDesc_and_stable", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_ConductorExponents", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKGal.GalDescent.exists_galDesc_and_stable", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsGaloisDescentDatumAndStable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKGal.GalDescent.exists_galDesc_and_stable", "child": "GlobalTheory.ExpImage.Lifts.act", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b6.Thm_GlobalTheory_Mem_Col2_LevLiftPt_mul_conj
 -- name    : GlobalTheory.Mem.Col2.LevLiftPt.mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:05.553399+00:00
 -- url     : https://prove2.me/theorems/9db6e277-27dd-5489-9a8c-32bd48dede89

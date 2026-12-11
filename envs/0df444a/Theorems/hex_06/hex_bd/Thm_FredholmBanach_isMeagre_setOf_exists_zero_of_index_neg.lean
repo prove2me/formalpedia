@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_bd.Thm_FredholmBanach_isMeagre_setOf_exists_zero_of_index_neg
 -- name    : FredholmBanach.isMeagre_setOf_exists_zero_of_index_neg
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-11T17:44:15.267869+00:00
 -- url     : https://prove2.me/theorems/06bd4fe6-154e-501a-b7d5-1b2b9a2961c2

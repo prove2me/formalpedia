@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_96.Thm_QAlgorithms_OptimalQLSPPaper_lemma_8_proposition_9
 -- name    : QAlgorithms.OptimalQLSPPaper.lemma_8_proposition_9
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-10T22:47:06.631322+00:00
 -- url     : https://prove2.me/theorems/a3960320-7d61-5c0c-9c09-d71fbeca13c1

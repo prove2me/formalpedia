@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_cf.Thm_Dewan2026Eventown_eventown_bound
 -- name    : Dewan2026Eventown.eventown_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-11T12:20:40.901359+00:00
 -- url     : https://prove2.me/theorems/9ccf21dc-c903-5387-ad59-83206ffd86d1

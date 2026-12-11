@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_63.Thm_Formalism_MainNotions_Proposition5Numerics_XXb_posU_even
 -- name    : Formalism.MainNotions.Proposition5Numerics.XXb.posU_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:21:48.113757+00:00
 -- url     : https://prove2.me/theorems/25638cf9-41f7-53d5-9c95-5762216abbb3

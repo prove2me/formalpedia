@@ -57635,9 +57635,9 @@
 {"parent": "GlobalTheory.PtExt.sys_mem_eig_set_of_built", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch10.LampertiMeas.inverse_clock_measurable", "child": "Kyprianou_Ch10_Core01", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch10.LampertiMeas.inverse_clock_measurable", "child": "Kyprianou.Ch10.LampertiMeas.reciprocal_clock_measurable", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.theorem_49", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_49", "child": "SqueezeSense_Signal", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_49", "child": "SqueezeSense_GaussProtocol", "via": ["statement"]}
+{"parent": "SqueezeSense.theorem_49", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_49", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_49", "child": "SqueezeSense_GaussProtocol", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLift.Main.i_kline", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FockToSchrodingerMapExistsOfArchHeisenbergDerivaStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLift.Main.i_kline", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TensorIrreducibleModules", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLift.Main.i_kline", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasFormNegOfPairBoundsStatement", "via": ["solution", "statement"]}
@@ -79892,10 +79892,10 @@
 {"parent": "GlobalTheory.GridJoin.ArrXPar.arrowX_par", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsStepWeil", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GridJoin.ArrXPar.arrowX_par", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GridJoin.ArrXPar.arrowX_par", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksLemmas", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.theorem_15", "child": "SqueezeSense_Protocols", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_15", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_15", "child": "SqueezeSense_Signal", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_15", "child": "SqueezeSense_GaussProtocol", "via": ["statement"]}
+{"parent": "SqueezeSense.theorem_15", "child": "SqueezeSense_Protocols", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_15", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_15", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_15", "child": "SqueezeSense_GaussProtocol", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NLinkMono.main", "child": "Formalism_SharpRestriction_LevelLetterCocycles_JointConditionsZpowers_CrysOnCond", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NLinkMono.main", "child": "GlobalTheory.MemLoc.SecUniq.main", "via": ["statement"]}
 {"parent": "GlobalTheory.NLinkMono.main", "child": "GlobalTheory.MatrixEntryBound.main", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_88.Thm_KissingNumber_kissing_number_four
 -- name    : KissingNumber.kissing_number_four
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-21T21:57:59.75851+00:00
 -- url     : https://prove2.me/theorems/3c88eb59-b29a-4c8e-935a-216b3ee1ee6d

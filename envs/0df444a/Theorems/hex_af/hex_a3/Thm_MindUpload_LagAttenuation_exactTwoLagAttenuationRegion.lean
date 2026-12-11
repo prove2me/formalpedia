@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a3.Thm_MindUpload_LagAttenuation_exactTwoLagAttenuationRegion
 -- name    : MindUpload.LagAttenuation.exactTwoLagAttenuationRegion
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-11T18:59:21.271902+00:00
 -- url     : https://prove2.me/theorems/afa3f688-64a4-5c85-a179-172600e8de25

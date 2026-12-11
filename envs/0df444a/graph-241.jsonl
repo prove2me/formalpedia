@@ -48814,7 +48814,6 @@
 {"parent": "NDLSpread.diameter2_master_spread_identity", "child": "NDLSpreadAndKyFanCore_931ARP", "via": ["solution", "statement"]}
 {"parent": "DynBrooks_ChronologicalLaneRequests", "child": "DynBrooks_PartialCoinTrace", "via": ["statement"]}
 {"parent": "ProperDelayMajorization.Herm2.coupledMode_isPSD", "child": "ProperDelayMajorization_9ZSVFM", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou_Ch10_Round32", "via": ["solution", "statement"]}
 {"parent": "ProportionalBipartite.k_mul_propLower_le_eta", "child": "ProportionalBipartiteCore_96180M", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0384", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "RPLib_FX_Lisse2D_135", "child": "RPLib_FX_Lisse2D_134", "via": ["statement"]}
@@ -51549,24 +51548,6 @@
 {"parent": "Projective2DesignKyFan.residualSqList_nonneg", "child": "Projective2DesignKyFan.int_sq_nonneg", "via": ["solution"]}
 {"parent": "NDLSpread.diameter2_master_spread_identity", "child": "NDLSpread.spread_centering_parallelogram_identity", "via": ["solution"]}
 {"parent": "ProperDelayMajorization.Herm2.coupledMode_isPSD", "child": "ProperDelayMajorization.Herm2.coupledMode_det", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.Draft.result_10_1", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.Draft.result_10_14_v4", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.Draft.exercise_10_1", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.result_10_7_v3", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.Draft.result_10_9_refuted", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.result_10_12_v3", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.Draft.result_10_8_refuted", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.Round30.exercise_10_3_guarded", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.Draft.result_10_5", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.result_10_9_v2", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.Draft.result_10_8_v3", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.result_10_6_v2", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.result_10_10_v2", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.Draft.exercise_10_2_repaired_v2", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.Draft.result_10_3", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.Round21.result_10_13_v3", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.Round21.result_10_2_v2", "via": ["solution"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v10", "child": "Kyprianou.Ch10.result_10_11_v2", "via": ["solution"]}
 {"parent": "TwistedTorusDoubleLoopCore.thm3_even_q_mobius_lifting_parity", "child": "TwistedTorusDoubleLoopCore.pellLucas_odd", "via": ["solution"]}
 {"parent": "NDLSpread.kumar_patra_circle_spread_bound", "child": "NDLSpread.sq_nonneg_int", "via": ["solution"]}
 {"parent": "ProportionalBipartite.propBounds_lt_k", "child": "ProportionalBipartite.div_lt_of_lt_mul_constructive", "via": ["solution"]}

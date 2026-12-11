@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e1.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Mu_mulO_apply
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.mulO_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:26.487703+00:00
 -- url     : https://prove2.me/theorems/5de1ce03-cca0-5bf4-94e9-9f8d29dc4c6b

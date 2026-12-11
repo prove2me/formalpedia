@@ -5479,7 +5479,7 @@
 {"parent": "QAlgorithms.Papers.RoadmapA15.truncatedTaylorHamiltonianSimulation", "child": "QAlgorithms_Defs_TaylorSimulationPrograms", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.RoadmapA15.truncatedTaylorHamiltonianSimulation", "child": "QAlgorithms_Papers_RoadmapA15_Model", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.RoadmapA18.secondDiscreteAdiabaticTheorem", "child": "QAlgorithms_Defs_DiscreteAdiabaticTransport", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.RoadmapA20.optimalQLSP_queryComplexity", "child": "QAlgorithms_Defs_OptimalQLSPComplexity", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.RoadmapA20.optimalQLSP_queryComplexity", "child": "QAlgorithms_Defs_OptimalQLSPComplexity", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.RoadmapA22.monteCarlo_boundedMean", "child": "QAlgorithms_Defs_BoundedMeanEstimation", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.RoadmapA22.monteCarlo_boundedMean", "child": "QAlgorithms_Papers_RoadmapA22_Model", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.RoadmapA25.polynomialAmplitudeSampling", "child": "QAlgorithms_Defs_GroverSampling", "via": ["statement"]}

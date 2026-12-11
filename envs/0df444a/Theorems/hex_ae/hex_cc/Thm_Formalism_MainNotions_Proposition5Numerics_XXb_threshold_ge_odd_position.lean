@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_cc.Thm_Formalism_MainNotions_Proposition5Numerics_XXb_threshold_ge_odd_position
 -- name    : Formalism.MainNotions.Proposition5Numerics.XXb.threshold_ge_odd_position
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:49.338939+00:00
 -- url     : https://prove2.me/theorems/aecc61ef-fcfc-55c5-9228-962720fe149a

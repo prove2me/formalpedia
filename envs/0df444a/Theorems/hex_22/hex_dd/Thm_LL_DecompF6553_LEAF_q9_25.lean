@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_dd.Thm_LL_DecompF6553_LEAF_q9_25
 -- name    : LL_DecompF6553.LEAF_q9_25
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-08T11:46:16.580604+00:00
 -- url     : https://prove2.me/theorems/22dd207e-bf31-5f73-9be2-a9704cfe81f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_3c.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Mu_rowSw_apply
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowSw_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:24.070778+00:00
 -- url     : https://prove2.me/theorems/bf3c9a84-7e9f-5385-84ef-d60bbcd75f5d

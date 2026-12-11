@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ec.Thm_KissingNumber_kissing_number_eight
 -- name    : KissingNumber.kissing_number_eight
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-21T21:58:29.876128+00:00
 -- url     : https://prove2.me/theorems/9aec94f9-c0d9-44ea-8121-4627757b8cfa

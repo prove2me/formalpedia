@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_95.Thm_Prove2MeErdos1095_exact_exceptions
 -- name    : Prove2MeErdos1095.exact_exceptions
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T03:24:36.895111+00:00
 -- url     : https://prove2.me/theorems/55957794-a4f4-5bc9-b240-36dce0956110

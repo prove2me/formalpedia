@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_af.Thm_Formalism_MainNotions_Proposition5Numerics_XXb_deg_mul
 -- name    : Formalism.MainNotions.Proposition5Numerics.XXb.deg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:46:14.617288+00:00
 -- url     : https://prove2.me/theorems/b7aff232-f22f-51d0-85b3-05a8770a3680

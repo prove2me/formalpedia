@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_89.Thm_Formalism_MainNotions_Proposition5Numerics_XXb_int_le_val
 -- name    : Formalism.MainNotions.Proposition5Numerics.XXb.int_le_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:19.852974+00:00
 -- url     : https://prove2.me/theorems/4e8923b3-4e52-5997-a632-7fd2c97f5e4a

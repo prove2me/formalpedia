@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_67.Thm_QAlgorithms_OptimalQLSPPaper_hermitian_reduction
 -- name    : QAlgorithms.OptimalQLSPPaper.hermitian_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-10T23:06:20.250233+00:00
 -- url     : https://prove2.me/theorems/9c6712a7-e8a5-528c-885c-12a62a865924

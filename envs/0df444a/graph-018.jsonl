@@ -57970,7 +57970,7 @@
 {"parent": "KissingNumber.kissing_number_eight", "child": "LefebvreVariations.gegenbauer_positive_definite", "via": ["solution"]}
 {"parent": "KissingNumber.kissing_number_five", "child": "KissingNumber", "via": ["statement"]}
 {"parent": "KissingNumber.kissing_number_five_lower", "child": "KissingNumber", "via": ["solution", "statement"]}
-{"parent": "KissingNumber.kissing_number_four", "child": "KissingNumber", "via": ["statement"]}
+{"parent": "KissingNumber.kissing_number_four", "child": "KissingNumber", "via": ["solution", "statement"]}
 {"parent": "KissingNumber.kissing_number_one", "child": "KissingNumber", "via": ["solution", "statement"]}
 {"parent": "KissingNumber.kissing_number_three", "child": "KissingNumber", "via": ["solution", "statement"]}
 {"parent": "KissingNumber.kissing_number_twentyfour", "child": "KissingNumber", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a1.Thm_Formalism_MainNotions_Proposition5Numerics_XXb_threshold_ge_even_position
 -- name    : Formalism.MainNotions.Proposition5Numerics.XXb.threshold_ge_even_position
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:17.350322+00:00
 -- url     : https://prove2.me/theorems/6aa1fe35-a1b6-573c-ac63-2ef79aa2cab7

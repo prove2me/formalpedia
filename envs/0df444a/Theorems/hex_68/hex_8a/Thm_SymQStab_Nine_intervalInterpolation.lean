@@ -11,7 +11,7 @@
 --
 --   If the strict symmetric $q$-stability inequality holds at the sharp upper endpoint $q = 9$ for a balanced Boolean non-dictator $f$ at correlation $0 < \rho < 1$, then it holds at **every** $q$ with $1 < q \le 9$.
 --
---   This is the upper half of the manuscript's $[a, b]$ interpolation property (Section 3.3) with $(a, b) = (1/2, 9)$. The manuscript's property needs the $q = 1/2$ endpoint as well as the $q = 9$ endpoint; this card states the $q = 9$-alone form, proved upstream as `delta_neg_Ioc_one_nine_of_nine_neg` (YuQ9/Reduction/Descartes.lean). The $(1, 2]$ step is the separate card `SymQStab.Nine.intervalInterpolationLow`.
+--   This is the upper half of the manuscript's $[a, b]$ interpolation property (Section 3.3) with $(a, b) = (1/2, 9)$. The manuscript's property needs the $q = 1/2$ endpoint as well as the $q = 9$ endpoint; the $[1/2, 1)$ half is the separate proposition $QHalfToOneBounded$ (Corollary 3.6 part (1)), which this card does not derive; this card states the $q = 9$-alone form, proved upstream as `delta_neg_Ioc_one_nine_of_nine_neg` (YuQ9/Reduction/Descartes.lean). The $(1, 2]$ step is the separate card `SymQStab.Nine.intervalInterpolationLow`.
 -- source:
 --   https://arxiv.org/abs/2612.11578
 

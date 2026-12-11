@@ -37127,10 +37127,10 @@
 {"parent": "GlobalTheory.SpecTraceProof.not_isIntegralOp_zero", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ConstantTermVanishing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SpecTraceProof.not_isIntegralOp_zero", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_LanglandsClassification", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SpecTraceProof.not_isIntegralOp_zero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HasTypeVec", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.lemma_24", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_24", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_24", "child": "SqueezeSense_Signal", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_24", "child": "SqueezeSense_GaussProtocol", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_24", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_24", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_24", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_24", "child": "SqueezeSense_GaussProtocol", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.evaluation_map_adapted_plane_continuous", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EvaluationMapAdaptedPlaneContinuousStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.evaluation_map_adapted_plane_continuous", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.evaluation_map_adapted_plane_continuous", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}

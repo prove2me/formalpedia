@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_30.Thm_Airr_8DCR4W_DerandSunflowerSharp_odd_krawtchouk_dual_lp_expectation
 -- name    : Airr_8DCR4W.DerandSunflowerSharp.odd_krawtchouk_dual_lp_expectation
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T08:00:38.023625+00:00
 -- url     : https://prove2.me/theorems/67307834-ddb0-577a-a726-7e99e773585b

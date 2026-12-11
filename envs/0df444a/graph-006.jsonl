@@ -96307,8 +96307,8 @@
 {"parent": "EulerianLE.corollary_14", "child": "EulerianLE_program1", "via": ["statement"]}
 {"parent": "EulerianLE.corollary_15", "child": "EulerianLE_program1", "via": ["statement"]}
 {"parent": "EulerianLE.corollary_34", "child": "EulerianLE_relayTrail", "via": ["statement"]}
-{"parent": "EulerianLE.lemma_19", "child": "EulerianLE_LReach", "via": ["statement"]}
-{"parent": "EulerianLE.lemma_19", "child": "EulerianLE_chunkCode", "via": ["statement"]}
+{"parent": "EulerianLE.lemma_19", "child": "EulerianLE_LReach", "via": ["solution", "statement"]}
+{"parent": "EulerianLE.lemma_19", "child": "EulerianLE_chunkCode", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.lemma_22", "child": "EulerianLE_relayTrail", "via": ["statement"]}
 {"parent": "EulerianLE.lemma_25", "child": "EulerianLE_relayTrail", "via": ["statement"]}
 {"parent": "EulerianLE.lemma_29", "child": "EulerianLE_relayTrail", "via": ["statement"]}

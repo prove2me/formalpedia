@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_9e.Thm_Formalism_MainNotions_Proposition5Numerics_XXb_geR_of_ceil
 -- name    : Formalism.MainNotions.Proposition5Numerics.XXb.geR_of_ceil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:20.137296+00:00
 -- url     : https://prove2.me/theorems/859ed7c2-85e9-52d7-af0e-f9cecfc6a7a1

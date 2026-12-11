@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c4.Thm_P2M_Formalism_MainNotions_Proposition5Numerics_posU_le_iff__c87eac3a7463
 -- name    : P2M_Formalism_MainNotions_Proposition5Numerics_posU_le_iff__c87eac3a7463
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:01:41.386388+00:00
 -- url     : https://prove2.me/theorems/0ac4bb76-df3f-5e2b-b213-b3e916f19870

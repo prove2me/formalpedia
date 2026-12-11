@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7d.Thm_HooftMonopole_hedgehog_emField_dirac
 -- name    : HooftMonopole.hedgehog_emField_dirac
--- status  : Open
+-- status  : Proved
 -- author  : @steinfurt
 -- created : 2026-12-11T16:02:00.7711+00:00
 -- url     : https://prove2.me/theorems/3a7dfa5f-1e1e-5184-9772-ad9769114284

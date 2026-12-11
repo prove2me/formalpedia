@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_13.Thm_Formalism_MainNotions_Proposition5Numerics_ml_ll_lt
 -- name    : Formalism.MainNotions.Proposition5Numerics.ml_ll_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:33.351928+00:00
 -- url     : https://prove2.me/theorems/90134227-cc76-5842-94ef-8613eb280a56

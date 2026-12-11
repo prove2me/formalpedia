@@ -21,7 +21,7 @@
 --
 --   For every interior correlation $0 < |\rho| < 1$, equality holds in either endpoint inequality **if and only if** $g$ is a dictator or an anti-dictator. This is the mission goal: it resolves Conjecture 5.16 and Conjecture 1.4 of Yu, and recovers the balanced Courtade–Kumar inequality in the $q \to 1$ limit.
 --
---   *Formalization Note.* The statement is the conjunction of the ten headline propositions of the trusted specification module Definitions.Def_SymQStabSpec, which mirror Theorems 1.1, 1.2, 1.3 and Corollary 3.6 of the manuscript. The ten conjuncts are the ten theorem children of this goal card.
+--   *Formalization Note.* The statement is the conjunction of the ten headline propositions of the trusted specification module Definitions.Def_SymQStabSpec, which mirror Theorems 1.1, 1.2, 1.3 and Corollary 3.6 of the manuscript. The ten conjuncts are the ten theorem children of this goal card. At $q = 1$ the potential $S_1(t) = (1 + t)/2 + (1 - t)/2 = 1$ is identically $1$, so the inequality is trivially true there; the two non-trivial ranges are $[1/2, 1)$ (concave) and $(1, 9]$ (convex).
 -- source:
 --   Javanmard, Mirrokni and Woodruff, A Proof of the Symmetric q-Stability Conjecture for Boolean Functions on [1/2, 9], arXiv:2612.11578, Theorems 1.1, 1.2, 1.3 and Corollary 3.6
 

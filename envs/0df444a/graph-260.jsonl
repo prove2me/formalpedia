@@ -86352,7 +86352,7 @@
 {"parent": "GlobalTheory.ArcThetaFib.maps_val", "child": "GlobalTheory.WeightGen.HasGen.div", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1532", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GRHPack.isotropicFramePair_mulVec_eq_zero_iff", "child": "GRHPackT053", "via": ["statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s23", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s23", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Mata2024.Bridges.bVZeroDrawdownWindowIff", "child": "LevyExtrema_SBA_runSup", "via": ["solution", "statement"]}
 {"parent": "Mata2024.Bridges.bVZeroDrawdownWindowIff", "child": "Noba2021.Bridges.runningSupForCadlag", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CommutatorPairingHeckeTranslateEqZeta", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CompEqOneOfTransl", "via": ["statement"]}
@@ -86829,7 +86829,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DarbouxPhaseMulBoxEqHeisenbergTranslatesStatement", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DarbouxPhaseMulBoxEqHeisenbergTranslatesStatement", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["statement"]}
 {"parent": "GRHPack.labelChar_gal_map", "child": "GRHPackT028", "via": ["statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s15", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s15", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_ActsAwayNbar", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_ActsAwayNbar", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_CompAtMulOfOne", "via": ["statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_ActsAwayNbar", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["statement"]}
@@ -87655,7 +87655,7 @@
 {"parent": "DynApproxIdx.Main.native_copy_catalog_references", "child": "DynApproxIdx_Main_NativeCopyCatalogReferences", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_BaseCosetRepresentativeBoundedAtBadPrimesStatement", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_BaseCosetRepresentativeBoundedAtBadPrimesStatement", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_BaseCosetRepresentativeBoundedAtBadPrimes", "via": ["statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s25", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s25", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.cechLineBundle_pull_trivial_of_pointwiseGenerator", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_PtAlgSpOver", "via": ["statement"]}
 {"parent": "GlobalTheory.T.cechLineBundle_pull_trivial_of_pointwiseGenerator", "child": "GlobalTheory.SecRingIso.IsQuot.pull", "via": ["statement"]}
 {"parent": "GlobalTheory.T.cechLineBundle_pull_trivial_of_pointwiseGenerator", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.pull", "via": ["statement"]}
@@ -88027,7 +88027,7 @@
 {"parent": "GlobalTheory.T.measurableSet_det_im_pos_at_index", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.measurableSet_det_im_pos_at_index", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UpqLocallyCompactGroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.measurableSet_det_im_pos_at_index", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalCongruenceConjMemArithmeticGroup", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s22", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s22", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1695", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GRHPack.Filling.sum_norm_amplitudeSum_le", "child": "GRHPackT202", "via": ["statement"]}
 {"parent": "GRHPack.Filling.sum_norm_amplitudeSum_le", "child": "GRHPackT019", "via": ["statement"]}
@@ -93275,7 +93275,7 @@
 {"parent": "GlobalTheory.TrueBranch.branching_true_columns", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "GRHPack.exists_isPrimitiveMatrix_mul_fromBlocks", "child": "GRHPackT020", "via": ["statement"]}
 {"parent": "GRHPack.exists_isPrimitiveMatrix_mul_fromBlocks", "child": "GRHPackT025", "via": ["statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s24", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s24", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovTop.covering_rational_of_local_traces", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalCoverBoundStatement", "via": ["statement"]}
 {"parent": "GlobalTheory.CovTop.covering_rational_of_local_traces", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["statement"]}
 {"parent": "GlobalTheory.CovTop.covering_rational_of_local_traces", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_CoveringRationalOfLocalTraces", "via": ["statement"]}
@@ -96771,7 +96771,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IntAtAdeleMulOfPlaceComponentEqZero", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IntegralAtOfComponentZeroUnderPrime", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IntAtAdeleMulOfPlaceComponentEqZero", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IntegralExtensionFiniteAdelesBasicProperties", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IntAtAdeleMulOfPlaceComponentEqZero", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ExistsMidLevIff", "via": ["statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s17", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s17", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1477", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GRHPack.IsCentralProj.isChar", "child": "GRHPackT016", "via": ["statement"]}
 {"parent": "GRHPack.IsCentralProj.isChar", "child": "GRHPackT019", "via": ["statement"]}

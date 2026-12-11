@@ -40359,7 +40359,6 @@
 {"parent": "FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.inStrictNormalCrossingPosition_of_triple_eq", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_FaithfullyFlatDescent", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.inStrictNormalCrossingPosition_of_triple_eq", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_MarkedSequenceOfBlowups", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k0093", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10_repaired_v5", "child": "Kyprianou_Ch10_Round18Align", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodSplitPlaceTranslationActsThroughWeilStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNatMulIntegralOfIsCompact", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodSplitPlaceTranslationActsThroughWeilStatement", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodSplitPlaceTranslationActsThroughWeilStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SquareTriple", "via": ["statement"]}
@@ -62213,10 +62212,10 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ZetaIntegrandEqIteratedIntegral", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_LocalWhittakerDuality_WhittakerFunctionalEquationAdditive", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ZetaIntegrandEqIteratedIntegral", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_Th", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k2455", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.theorem_20", "child": "SqueezeSense_Protocols", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_20", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_20", "child": "SqueezeSense_Signal", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_20", "child": "SqueezeSense_GaussProtocol", "via": ["statement"]}
+{"parent": "SqueezeSense.theorem_20", "child": "SqueezeSense_Protocols", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_20", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_20", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_20", "child": "SqueezeSense_GaussProtocol", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DefLift.Gen.comm_dRho", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsWeilDatumGeneratorRealOneParamGroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DefLift.Gen.comm_dRho", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DefLift.Gen.comm_dRho", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqTopOfTranslates", "via": ["solution", "statement"]}

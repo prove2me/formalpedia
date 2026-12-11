@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_28.Thm_Formalism_MainNotions_Proposition5Numerics_tl_pre_lt
 -- name    : Formalism.MainNotions.Proposition5Numerics.tl_pre_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:43.362601+00:00
 -- url     : https://prove2.me/theorems/a228c4a8-a251-5a29-a5f7-529261d8f418

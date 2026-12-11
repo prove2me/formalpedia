@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_3e.Thm_HooftMonopole_radial_monopole_far_field
 -- name    : HooftMonopole.radial_monopole_far_field
--- status  : Open
+-- status  : Proved
 -- author  : @steinfurt
 -- created : 2026-12-11T15:24:47.382923+00:00
 -- url     : https://prove2.me/theorems/b43eb003-f8ae-5502-af93-6f68a9c6be20

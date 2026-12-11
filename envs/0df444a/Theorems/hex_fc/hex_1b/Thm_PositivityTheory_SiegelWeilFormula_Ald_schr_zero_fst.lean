@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_1b.Thm_PositivityTheory_SiegelWeilFormula_Ald_schr_zero_fst
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.schr_zero_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:55.22217+00:00
 -- url     : https://prove2.me/theorems/fc1b6eb4-6d0d-5bbe-92f8-73d6a790b43a
