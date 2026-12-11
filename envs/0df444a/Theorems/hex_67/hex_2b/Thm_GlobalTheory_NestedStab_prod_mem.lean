@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_2b.Thm_GlobalTheory_NestedStab_prod_mem
 -- name    : GlobalTheory.NestedStab.prod_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:54:33.637128+00:00
 -- url     : https://prove2.me/theorems/672bcf4e-2d61-51fb-b674-e2b74ac9290d

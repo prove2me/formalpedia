@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ea.Thm_GlobalTheory_PDForm_crystallineCohomology_computed_on_affinePairs
 -- name    : GlobalTheory.PDForm.crystallineCohomology_computed_on_affinePairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:21:33.777071+00:00
 -- url     : https://prove2.me/theorems/b1eafdc0-98db-5fd0-8a55-e908f617ccf1

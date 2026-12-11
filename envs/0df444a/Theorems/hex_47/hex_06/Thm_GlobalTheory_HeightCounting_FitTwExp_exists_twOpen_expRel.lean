@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_06.Thm_GlobalTheory_HeightCounting_FitTwExp_exists_twOpen_expRel
 -- name    : GlobalTheory.HeightCounting.FitTwExp.exists_twOpen_expRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:01:56.605591+00:00
 -- url     : https://prove2.me/theorems/47064bd2-2043-5781-a49f-6eab4a25c678

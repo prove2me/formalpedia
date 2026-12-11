@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_88.Thm_MFInterchange_proposition_3_1
 -- name    : MFInterchange.proposition_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:05:55.728512+00:00
 -- url     : https://prove2.me/theorems/a08837df-dc82-5230-bacd-2fc47aa0d5d0

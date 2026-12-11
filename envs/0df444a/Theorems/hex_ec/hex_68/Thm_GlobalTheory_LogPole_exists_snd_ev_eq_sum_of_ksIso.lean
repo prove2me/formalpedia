@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_68.Thm_GlobalTheory_LogPole_exists_snd_ev_eq_sum_of_ksIso
 -- name    : GlobalTheory.LogPole.exists_snd_ev_eq_sum_of_ksIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:11:45.017645+00:00
 -- url     : https://prove2.me/theorems/ec6858e1-b77d-52fc-9f0e-7b1ae50d55fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e7.Thm_AeadNoLeaksBoringssl_internalOk_aead_xchacha20_poly1305_openv_detached
 -- name    : AeadNoLeaksBoringssl.internalOk_aead_xchacha20_poly1305_openv_detached
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-10T17:34:04.930456+00:00
 -- url     : https://prove2.me/theorems/9be7ebe4-d9b4-5ce6-baa8-77e54ee81ead

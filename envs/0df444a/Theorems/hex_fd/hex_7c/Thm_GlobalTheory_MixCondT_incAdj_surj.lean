@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_7c.Thm_GlobalTheory_MixCondT_incAdj_surj
 -- name    : GlobalTheory.MixCondT.incAdj_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:26:38.405949+00:00
 -- url     : https://prove2.me/theorems/fd7c596a-1b2e-5d98-9af7-7e9cba0ed034

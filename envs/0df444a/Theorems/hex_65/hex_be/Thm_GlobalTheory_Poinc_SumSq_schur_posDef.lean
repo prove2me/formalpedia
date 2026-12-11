@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_be.Thm_GlobalTheory_Poinc_SumSq_schur_posDef
 -- name    : GlobalTheory.Poinc.SumSq.schur_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:26:39.515831+00:00
 -- url     : https://prove2.me/theorems/65be1bf3-8b34-5a07-93a1-ce54085d94fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f2.Thm_IlanSharonWolfson2026_thm514iii_count
 -- name    : IlanSharonWolfson2026.thm514iii_count
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:52:43.072483+00:00
 -- url     : https://prove2.me/theorems/e4f2de22-f5f7-5af8-9a48-6c93c06641f0

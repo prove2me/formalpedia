@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AeadNoLeaksBoringssl.publicOk_open_family_v2_detached_open_gather
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-10T20:50:44.993369+00:00
 -- url     : https://prove2.me/submissions/504be861-2ff2-4d25-be3d-c653df5a60fd
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_46.hex_11.Def_AeadNoLeaksBoringssl_Spec
 import Mathlib.Tactic.IntervalCases

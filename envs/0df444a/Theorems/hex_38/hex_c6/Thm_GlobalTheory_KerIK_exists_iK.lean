@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c6.Thm_GlobalTheory_KerIK_exists_iK
 -- name    : GlobalTheory.KerIK.exists_iK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:24:23.806938+00:00
 -- url     : https://prove2.me/theorems/38c65fc3-b8eb-5fdf-9606-2dd6a127c111

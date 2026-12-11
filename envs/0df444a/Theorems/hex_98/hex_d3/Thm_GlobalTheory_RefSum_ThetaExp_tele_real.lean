@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d3.Thm_GlobalTheory_RefSum_ThetaExp_tele_real
 -- name    : GlobalTheory.RefSum.ThetaExp.tele_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:10:49.061364+00:00
 -- url     : https://prove2.me/theorems/98d3b99d-a4dc-5567-99f2-497bc5e3837f

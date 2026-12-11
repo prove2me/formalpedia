@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_31.Thm_Molnar2026SmithRandomBallot_candidate_monotonicity
 -- name    : Molnar2026SmithRandomBallot.candidate_monotonicity
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:46:51.546808+00:00
 -- url     : https://prove2.me/theorems/3e314f9b-d856-5e76-8cb1-7ea14badb382

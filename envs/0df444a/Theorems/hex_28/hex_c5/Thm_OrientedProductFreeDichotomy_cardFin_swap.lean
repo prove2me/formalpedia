@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c5.Thm_OrientedProductFreeDichotomy_cardFin_swap
 -- name    : OrientedProductFreeDichotomy.cardFin_swap
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T04:46:11.136242+00:00
 -- url     : https://prove2.me/theorems/28c5f4a0-a907-53a3-9bad-f0e25fc2dd51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_0a.Thm_GlobalTheory_SubClosure_union_inter
 -- name    : GlobalTheory.SubClosure.union_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:24:35.001156+00:00
 -- url     : https://prove2.me/theorems/de0ae0fd-0c6e-5846-bbdb-bb8725b7e2ec

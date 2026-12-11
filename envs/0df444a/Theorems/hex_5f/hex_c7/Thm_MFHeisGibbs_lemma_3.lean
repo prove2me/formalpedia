@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_c7.Thm_MFHeisGibbs_lemma_3
 -- name    : MFHeisGibbs.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T10:57:26.371701+00:00
 -- url     : https://prove2.me/theorems/5fc7cde1-5ff2-47b6-8b92-320b3d7cddab

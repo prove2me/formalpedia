@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8b.Thm_Loeffen2008_Full_lemma_four
 -- name    : Loeffen2008.Full.lemma_four
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T21:58:29.978475+00:00
 -- url     : https://prove2.me/theorems/e38b7a0e-3277-598e-b8ec-5b6c9e3ef2ea

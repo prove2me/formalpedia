@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c1.Thm_SymQStab_Nine_boundedLift
 -- name    : SymQStab.Nine.boundedLift
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:24:58.459041+00:00
 -- url     : https://prove2.me/theorems/95c13ff5-013b-5b28-8b21-e2dd266c7d12

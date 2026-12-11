@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_7b.Thm_HuKim2026AlternatingSum_digits_congruence
 -- name    : HuKim2026AlternatingSum.digits_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:54:36.926509+00:00
 -- url     : https://prove2.me/theorems/307bdd6c-f493-57b0-bc99-f64e621053ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e4.Thm_LefebvreVariations_lehmer_three_coprime_fourteen
 -- name    : LefebvreVariations.lehmer_three_coprime_fourteen
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:47:14.664458+00:00
 -- url     : https://prove2.me/theorems/9be406a7-b877-4ce0-a33f-df2a57877112

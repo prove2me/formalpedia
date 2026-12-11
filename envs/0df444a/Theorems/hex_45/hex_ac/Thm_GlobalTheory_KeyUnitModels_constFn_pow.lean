@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ac.Thm_GlobalTheory_KeyUnitModels_constFn_pow
 -- name    : GlobalTheory.KeyUnitModels.constFn_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:59:36.389135+00:00
 -- url     : https://prove2.me/theorems/45ac082e-2524-557d-8165-d87bec74a2db

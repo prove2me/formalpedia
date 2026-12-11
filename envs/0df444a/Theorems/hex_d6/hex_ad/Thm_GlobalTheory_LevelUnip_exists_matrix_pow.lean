@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ad.Thm_GlobalTheory_LevelUnip_exists_matrix_pow
 -- name    : GlobalTheory.LevelUnip.exists_matrix_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:03:21.812553+00:00
 -- url     : https://prove2.me/theorems/d6ad88d3-d11c-525d-b107-fe67e44949e7

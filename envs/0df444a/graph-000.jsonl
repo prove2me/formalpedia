@@ -71480,64 +71480,64 @@
 {"parent": "ArcDeltaEpsNCount", "child": "Tablet_ShiftedBreakpointShortEdgeCount", "via": ["solution", "statement"]}
 {"parent": "ArcDeltaEpsNCount", "child": "Tablet_SplicedBreakpointShortEdgeCount", "via": ["solution", "statement"]}
 {"parent": "ArcDeltaEpsNCount", "child": "Tablet_curveArc", "via": ["solution", "statement"]}
-{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_ArcFlowFeasible", "via": ["statement"]}
-{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_FlowConservation", "via": ["statement"]}
-{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_GGFeasible", "via": ["statement"]}
-{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_IsAcyclic", "via": ["statement"]}
-{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_IsArcFlowGraph", "via": ["statement"]}
-{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_IsWalk", "via": ["statement"]}
-{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_LabelledGraph", "via": ["statement"]}
-{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_coverage", "via": ["statement"]}
-{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_labelFlow", "via": ["statement"]}
-{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_numRolls", "via": ["statement"]}
-{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_pathPatterns", "via": ["statement"]}
-{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_pattern", "via": ["statement"]}
+{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_ArcFlowFeasible", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_FlowConservation", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_GGFeasible", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_IsAcyclic", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_IsArcFlowGraph", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_IsWalk", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_LabelledGraph", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_coverage", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_labelFlow", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_numRolls", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_pathPatterns", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_pattern", "via": ["solution", "statement"]}
 {"parent": "ArcFlowBPP.exact_cover_of_cover", "child": "ArcFlowBPP_GGFeasible", "via": ["solution", "statement"]}
 {"parent": "ArcFlowBPP.exact_cover_of_cover", "child": "ArcFlowBPP_RemovalClosed", "via": ["solution", "statement"]}
 {"parent": "ArcFlowBPP.exact_cover_of_cover", "child": "ArcFlowBPP_coverage", "via": ["solution", "statement"]}
 {"parent": "ArcFlowBPP.exact_cover_of_cover", "child": "ArcFlowBPP_numRolls", "via": ["solution", "statement"]}
-{"parent": "ArcFlowBPP.flow_decomposition", "child": "ArcFlowBPP_FlowConservation", "via": ["statement"]}
-{"parent": "ArcFlowBPP.flow_decomposition", "child": "ArcFlowBPP_IsAcyclic", "via": ["statement"]}
-{"parent": "ArcFlowBPP.flow_decomposition", "child": "ArcFlowBPP_IsArcFlowGraph", "via": ["statement"]}
-{"parent": "ArcFlowBPP.flow_decomposition", "child": "ArcFlowBPP_IsWalk", "via": ["statement"]}
-{"parent": "ArcFlowBPP.flow_decomposition", "child": "ArcFlowBPP_LabelledGraph", "via": ["statement"]}
-{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_ArcFlowFeasible", "via": ["statement"]}
-{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_FlowConservation", "via": ["statement"]}
-{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_IsWalk", "via": ["statement"]}
-{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_LabelledGraph", "via": ["statement"]}
-{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_coverage", "via": ["statement"]}
-{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_labelFlow", "via": ["statement"]}
-{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_numRolls", "via": ["statement"]}
-{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_pathPatterns", "via": ["statement"]}
-{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_pattern", "via": ["statement"]}
-{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_ArcFlowFeasible", "via": ["statement"]}
-{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_FlowConservation", "via": ["statement"]}
-{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_IsAcyclic", "via": ["statement"]}
-{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_IsArcFlowGraph", "via": ["statement"]}
-{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_IsWalk", "via": ["statement"]}
-{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_LabelledGraph", "via": ["statement"]}
-{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_RemovalClosed", "via": ["statement"]}
-{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_afLP", "via": ["statement"]}
-{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_labelFlow", "via": ["statement"]}
-{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_pathPatterns", "via": ["statement"]}
-{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_pattern", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_ArcFlowFeasible", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_FlowConservation", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_GGFeasible", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_IsAcyclic", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_IsArcFlowGraph", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_IsWalk", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_LabelledGraph", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_RemovalClosed", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_afIP", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_afLP", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_coverage", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_ggIP", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_ggLP", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_labelFlow", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_numRolls", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_pathPatterns", "via": ["statement"]}
-{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_pattern", "via": ["statement"]}
+{"parent": "ArcFlowBPP.flow_decomposition", "child": "ArcFlowBPP_FlowConservation", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.flow_decomposition", "child": "ArcFlowBPP_IsAcyclic", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.flow_decomposition", "child": "ArcFlowBPP_IsArcFlowGraph", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.flow_decomposition", "child": "ArcFlowBPP_IsWalk", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.flow_decomposition", "child": "ArcFlowBPP_LabelledGraph", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_ArcFlowFeasible", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_FlowConservation", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_IsWalk", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_LabelledGraph", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_coverage", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_labelFlow", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_numRolls", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_pathPatterns", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.gg_exact_to_af", "child": "ArcFlowBPP_pattern", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_ArcFlowFeasible", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_FlowConservation", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_IsAcyclic", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_IsArcFlowGraph", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_IsWalk", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_LabelledGraph", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_RemovalClosed", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_afLP", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_labelFlow", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_pathPatterns", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.lp_bound_without_20_21", "child": "ArcFlowBPP_pattern", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_ArcFlowFeasible", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_FlowConservation", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_GGFeasible", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_IsAcyclic", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_IsArcFlowGraph", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_IsWalk", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_LabelledGraph", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_RemovalClosed", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_afIP", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_afLP", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_coverage", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_ggIP", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_ggLP", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_labelFlow", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_numRolls", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_pathPatterns", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.property_1", "child": "ArcFlowBPP_pattern", "via": ["solution", "statement"]}
 {"parent": "ArcFlowBPP_ArcFlowFeasible", "child": "ArcFlowBPP_FlowConservation", "via": ["statement"]}
 {"parent": "ArcFlowBPP_ArcFlowFeasible", "child": "ArcFlowBPP_LabelledGraph", "via": ["statement"]}
 {"parent": "ArcFlowBPP_ArcFlowFeasible", "child": "ArcFlowBPP_labelFlow", "via": ["statement"]}

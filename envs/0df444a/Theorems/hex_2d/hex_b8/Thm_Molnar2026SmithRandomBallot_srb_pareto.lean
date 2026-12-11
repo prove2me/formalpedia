@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b8.Thm_Molnar2026SmithRandomBallot_srb_pareto
 -- name    : Molnar2026SmithRandomBallot.srb_pareto
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:50:00.998286+00:00
 -- url     : https://prove2.me/theorems/2db813e1-fb93-5dd6-90c2-65254ba06fc3

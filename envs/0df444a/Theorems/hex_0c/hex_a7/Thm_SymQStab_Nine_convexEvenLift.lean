@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a7.Thm_SymQStab_Nine_convexEvenLift
 -- name    : SymQStab.Nine.convexEvenLift
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T04:28:09.458046+00:00
 -- url     : https://prove2.me/theorems/0ca7c096-f28b-5651-b9b5-4b0b5fde2dfa

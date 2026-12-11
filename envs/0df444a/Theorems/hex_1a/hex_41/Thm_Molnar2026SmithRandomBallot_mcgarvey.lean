@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_41.Thm_Molnar2026SmithRandomBallot_mcgarvey
 -- name    : Molnar2026SmithRandomBallot.mcgarvey
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:48:25.908872+00:00
 -- url     : https://prove2.me/theorems/1a41e36c-188a-56e5-bfb9-fd6dd889d9f3

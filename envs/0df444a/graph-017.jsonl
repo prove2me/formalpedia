@@ -25580,8 +25580,8 @@
 {"parent": "HeilmanMax3Cut_ust", "child": "HeilmanMax3Cut_nuExp", "via": ["statement"]}
 {"parent": "HeilmanPropeller.case_k2_bound", "child": "GaussianPropeller", "via": ["solution", "statement"]}
 {"parent": "HeilmanPropeller.case_k3_equality", "child": "GaussianPropeller", "via": ["solution", "statement"]}
-{"parent": "HeilmanPropeller.case_k4_strict", "child": "GaussianPropeller", "via": ["statement"]}
-{"parent": "HeilmanPropeller.case_k4_strict", "child": "OAI_Probability_GaussianPropeller_Dual", "via": ["statement"]}
+{"parent": "HeilmanPropeller.case_k4_strict", "child": "GaussianPropeller", "via": ["solution", "statement"]}
+{"parent": "HeilmanPropeller.case_k4_strict", "child": "OAI_Probability_GaussianPropeller_Dual", "via": ["solution", "statement"]}
 {"parent": "HeilmanPropeller.eq_6_11", "child": "GaussianPropeller", "via": ["statement"]}
 {"parent": "HeilmanPropeller.eq_6_11", "child": "HeilmanPropeller_AchievesCk", "via": ["statement"]}
 {"parent": "HeilmanPropeller.lemma_2_1", "child": "GaussianPropeller", "via": ["statement"]}
@@ -30351,7 +30351,7 @@
 {"parent": "Hilbert92_aux2", "child": "FltRegular_NumberTheory_Hilbert92", "via": ["solution", "statement"]}
 {"parent": "Hilbert92_aux2", "child": "FltRegular_NumberTheory_SystemOfUnits", "via": ["solution", "statement"]}
 {"parent": "Hilbert92_aux2", "child": "norm_eq_prod_pow_gen", "via": ["solution"]}
-{"parent": "HilbertPolya.hilbert_polya", "child": "HilbertPolya_operator", "via": ["statement"]}
+{"parent": "HilbertPolya.hilbert_polya", "child": "HilbertPolya_operator", "via": ["solution", "statement"]}
 {"parent": "HilbertSixteenth.christopher_prescribed_limit_cycles", "child": "HilbertSixteenth_PolyFields", "via": ["statement"]}
 {"parent": "HilbertSixteenth.configuration_realizable", "child": "HilbertSixteenth_Configurations", "via": ["statement"]}
 {"parent": "HilbertSixteenth.configuration_realizable_algebraic", "child": "HilbertSixteenth_Configurations", "via": ["statement"]}

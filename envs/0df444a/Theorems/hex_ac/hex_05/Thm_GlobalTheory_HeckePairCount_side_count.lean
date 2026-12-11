@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_05.Thm_GlobalTheory_HeckePairCount_side_count
 -- name    : GlobalTheory.HeckePairCount.side_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:22:08.40267+00:00
 -- url     : https://prove2.me/theorems/ac05b3c2-8c25-540c-8cd9-92cbcea1b97c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_22.Thm_WindTurbineReversalV2_partition_refinement_envelope_contraction
 -- name    : WindTurbineReversalV2.partition_refinement_envelope_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T20:03:19.408791+00:00
 -- url     : https://prove2.me/theorems/9a22e9df-5c4a-5805-816b-c66f69b72eed

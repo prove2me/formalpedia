@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_0d.Thm_Helfgott_norm_fourier_etaU_le_book
 -- name    : Helfgott.norm_fourier_etaU_le_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T14:12:22.864302+00:00
 -- url     : https://prove2.me/theorems/2e0d9a57-33ba-5708-99bb-d553ea1f32c2

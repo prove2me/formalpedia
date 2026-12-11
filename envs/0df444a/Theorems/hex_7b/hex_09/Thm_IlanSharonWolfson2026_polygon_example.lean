@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_09.Thm_IlanSharonWolfson2026_polygon_example
 -- name    : IlanSharonWolfson2026.polygon_example
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:53:31.272536+00:00
 -- url     : https://prove2.me/theorems/7b09f551-82ec-5377-8a7f-927581669a47

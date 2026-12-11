@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_52.Thm_FeldmanNissan2026_lemma_3_1
 -- name    : FeldmanNissan2026.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:46:28.792292+00:00
 -- url     : https://prove2.me/theorems/db5281aa-893a-5d9e-94fa-654c7ec0d616

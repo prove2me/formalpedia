@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_02.Thm_QAlgorithms_Papers_Independent_Intake100_P13_lemma_4_5
 -- name    : QAlgorithms.Papers.Independent.Intake100.P13.lemma_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T13:09:52.047452+00:00
 -- url     : https://prove2.me/theorems/ff0271d8-29b7-488a-b2ba-28812f2c3412

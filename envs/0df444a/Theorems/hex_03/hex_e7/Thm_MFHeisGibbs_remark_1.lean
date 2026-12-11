@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e7.Thm_MFHeisGibbs_remark_1
 -- name    : MFHeisGibbs.remark_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T10:57:23.946517+00:00
 -- url     : https://prove2.me/theorems/03e7f88f-dab5-4532-a6f7-bc559bd25b39

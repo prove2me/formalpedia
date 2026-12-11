@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_9e.Thm_GlobalTheory_PolExt_ev_twoDet
 -- name    : GlobalTheory.PolExt.ev_twoDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:06:00.706051+00:00
 -- url     : https://prove2.me/theorems/5e9ed6de-4ca3-5e22-9c50-259188f849d4

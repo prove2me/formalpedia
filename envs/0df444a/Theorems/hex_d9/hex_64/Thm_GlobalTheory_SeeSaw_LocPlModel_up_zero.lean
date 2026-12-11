@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_64.Thm_GlobalTheory_SeeSaw_LocPlModel_up_zero
 -- name    : GlobalTheory.SeeSaw.LocPlModel.up_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:47:46.801349+00:00
 -- url     : https://prove2.me/theorems/d964cf60-1395-57d5-9698-186e266f3e22

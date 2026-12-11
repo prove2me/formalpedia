@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9b.Thm_CardinCollinsNagatsu2026_bernoulli_ratio_limit
 -- name    : CardinCollinsNagatsu2026.bernoulli_ratio_limit
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:29:52.700398+00:00
 -- url     : https://prove2.me/theorems/529b0098-8938-5a9b-bbe0-3a97dcc3e296

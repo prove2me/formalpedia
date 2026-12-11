@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_03.Thm_GlobalTheory_LowMainTerm_hook_term
 -- name    : GlobalTheory.LowMainTerm.hook_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:09:56.799185+00:00
 -- url     : https://prove2.me/theorems/f20315f8-0858-5d86-87b9-4f5dde132bf6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_40.Thm_GlobalTheory_IsoFactorDepth_prodP_eq_rename_polyH
 -- name    : GlobalTheory.IsoFactorDepth.prodP_eq_rename_polyH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:30:15.450578+00:00
 -- url     : https://prove2.me/theorems/5940eb39-2541-55c0-bcc4-cf3da14f407e

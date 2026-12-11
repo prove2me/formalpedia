@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_22.Thm_ArcFlowBPP_property_1
 -- name    : ArcFlowBPP.property_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-30T18:09:01.065496+00:00
 -- url     : https://prove2.me/theorems/fd225ada-fe8a-421a-96c2-584aab266f96

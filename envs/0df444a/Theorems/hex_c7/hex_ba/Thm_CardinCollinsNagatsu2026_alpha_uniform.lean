@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ba.Thm_CardinCollinsNagatsu2026_alpha_uniform
 -- name    : CardinCollinsNagatsu2026.alpha_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:27:59.69681+00:00
 -- url     : https://prove2.me/theorems/c7ba1132-7527-5c6c-bab8-a4878c311181

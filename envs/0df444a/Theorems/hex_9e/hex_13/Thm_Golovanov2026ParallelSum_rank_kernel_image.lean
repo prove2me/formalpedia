@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_13.Thm_Golovanov2026ParallelSum_rank_kernel_image
 -- name    : Golovanov2026ParallelSum.rank_kernel_image
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:40:28.910547+00:00
 -- url     : https://prove2.me/theorems/9e13cf2e-e4bc-5766-abbd-5c700b8fd806

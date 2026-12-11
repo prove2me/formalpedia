@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e4.Thm_FeldmanNissan2026_alpha_beta_constants
 -- name    : FeldmanNissan2026.alpha_beta_constants
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:47:18.070391+00:00
 -- url     : https://prove2.me/theorems/e8e480b4-4f00-5e52-9137-9fd427d32045

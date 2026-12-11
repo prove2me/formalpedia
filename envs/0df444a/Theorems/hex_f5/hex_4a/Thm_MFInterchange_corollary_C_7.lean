@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_4a.Thm_MFInterchange_corollary_C_7
 -- name    : MFInterchange.corollary_C_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:06:59.681502+00:00
 -- url     : https://prove2.me/theorems/f54a8a1f-a4c8-586b-8368-fdaee4dea9ff

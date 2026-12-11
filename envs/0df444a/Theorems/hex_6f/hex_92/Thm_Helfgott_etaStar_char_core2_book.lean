@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_92.Thm_Helfgott_etaStar_char_core2_book
 -- name    : Helfgott.etaStar_char_core2_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T14:32:01.70954+00:00
 -- url     : https://prove2.me/theorems/6f923dae-6c26-59b5-a7b5-e76a289b7daf

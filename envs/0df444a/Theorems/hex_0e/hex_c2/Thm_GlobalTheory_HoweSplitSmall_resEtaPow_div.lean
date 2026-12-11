@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c2.Thm_GlobalTheory_HoweSplitSmall_resEtaPow_div
 -- name    : GlobalTheory.HoweSplitSmall.resEtaPow_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:13:33.921708+00:00
 -- url     : https://prove2.me/theorems/0ec2e59d-5f0d-5751-9075-6b6c3f8d4fb7

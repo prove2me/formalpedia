@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_76.Thm_MFInterchange_corollary_3_4
 -- name    : MFInterchange.corollary_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:06:40.167376+00:00
 -- url     : https://prove2.me/theorems/0376ac65-82e9-5cb8-94af-48da4dbfcbe6

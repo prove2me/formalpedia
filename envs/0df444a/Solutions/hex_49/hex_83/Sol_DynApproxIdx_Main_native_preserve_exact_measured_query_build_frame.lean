@@ -1,0 +1,198 @@
+-- Prove2me | solution 1 for DynApproxIdx.Main.native_preserve_exact_measured_query_build_frame
+-- status  : ACCEPTED   (prove)
+-- author  : @jonas
+-- created : 2026-12-11T00:54:13.950096+00:00
+-- url     : https://prove2.me/submissions/e20956d7-3116-4737-bbd3-4793c352f59e
+
+import Definitions.hex_d3.hex_cf.Def_DynApproxIdx_Main_NativeConstructQueryLayerFrame
+import Theorems.hex_d8.hex_e0.Thm_DynApproxIdx_Main_native_compiled_parse_replacement
+import Theorems.hex_3e.hex_56.Thm_DynApproxIdx_Main_native_bind_whole_parse_tree_construction
+import Theorems.hex_22.hex_ef.Thm_DynApproxIdx_Main_native_command_link
+import Theorems.hex_8c.hex_50.Thm_DynApproxIdx_Main_native_preserve_signature_heap_frame
+
+open DynBrooks DynApproxIdx.Main DynApproxIdx.Main.NativeConstructSampledLayer DynApproxIdx.Main.RangeTree.RAM
+open DynApproxIdx.Main.NativeNumericFormation (items wordsAt)
+open DynApproxIdx.Main.NativeNumericBatch (wordCharge)
+open DynApproxIdx.Main.NativeInternedParsePass (After registers)
+open DynApproxIdx.Main.NativeReplacementTree (namedRows)
+open DynApproxIdx.Main.SignatureArena (observe optionPlaced encode)
+open DynApproxIdx.Main.OrderedNameTable (Table count)
+set_option maxHeartbeats 1500000
+
+private theorem lengthCode (b : Block) (pc : ℕ) : (b.code pc).length=b.size := by
+  induction b generalizing pc <;> simp [Block.code,Block.size, *] <;> omega
+private theorem splitCode {R pc a b} (code : At R pc ((Block.seq a b).code pc)) :
+    At R pc (a.code pc) ∧ At R (pc+a.size) (b.code (pc+a.size)) := by
+  have full : At R pc (a.code pc ++ b.code (pc+a.size)) := code
+  refine ⟨?_,?_⟩
+  · intro j jl
+    rw [full j (by simp [lengthCode] at jl ⊢;omega),List.getElem?_append_left jl]
+  · intro j jr
+    have length := lengthCode a pc
+    have h := full (a.size+j) (by simp [lengthCode] at jr ⊢;omega)
+    rw [List.getElem?_append_right (by omega),length,Nat.add_sub_cancel_left,←Nat.add_assoc] at h
+    exact h
+private theorem consecutive {w} (P : Program) (η : ℕ→BitVec w) (s : Config w) (i j : ℕ) :
+    run P η s (i+j)=run P η (run P η s i) j := by
+  rw [Nat.add_comm i j,run,Function.iterate_add_apply]
+  rfl
+private theorem widen {σ bits : ℕ} (a : Cmd) (b : Cmd) (degree : a.degree ≤ b.degree)
+    (wide : (8*(b.degree+1))*Nat.clog 2 (σ+3) ≤ bits) : (8*(a.degree+1))*Nat.clog 2 (σ+3) ≤ bits := by
+  exact (Nat.mul_le_mul_right _ (by omega : 8*(a.degree+1)≤8*(b.degree+1))).trans wide
+private theorem ptrFit {R B top : ℕ} {u : NatState} {r : ℕ} {t : Table}
+    (fit : top < R) (shape : optionPlaced B R top u r t) : u.mem r < R := by
+  cases t with
+  | none => change u.mem r=0 at shape;omega
+  | some x =>
+    change SignatureArena.placed B R top u.mem (u.mem r) (encode x) at shape
+    unfold SignatureArena.placed at shape
+    have := shape.2.1
+    omega
+private theorem keptRegister (j : ℕ) (prior : j=63 ∨ 128 ≤ j) : j∉registers := by
+  simp [registers,NativeNumericBatch.fillRegs,SignatureArena.internRegs,SignatureArena.spliceRegisters,
+    SignatureArena.splitRegisters,SignatureArena.joinWorkRegs]
+  omega
+
+set_option maxHeartbeats 1500000 in
+private theorem next_cells {w : ℕ} (P : Program) (ω : ℕ → BitVec w) (s : Config w) :
+    usedCells (step P ω s) ≤ usedCells s+1 := by
+  have one (i : ℕ) (v : BitVec w) :
+      usedCells (s.assign i v) ≤ usedCells s+1 := by
+    refine le_trans (Set.encard_le_encard (show {j : ℕ | (s.assign i v).mem j≠0} ⊆ insert i {j : ℕ | s.mem j≠0} from ?_)) (Set.encard_insert_le _ _)
+    intro j h
+    by_cases e : j=i
+    · simp [e]
+    · apply Set.mem_insert_of_mem;simpa [Config.assign,Function.update_of_ne e] using h
+  have persist (t : Config w) (e : t.mem=s.mem) : usedCells t ≤ usedCells s+1 := by simp [usedCells,e]
+  cases a : P[s.pc]? with
+  | none => simpa [step,a] using persist s rfl
+  | some op =>
+    cases op <;> simp only [step,a]
+    all_goals first | apply one | apply persist _ rfl | (split <;> first | apply one | exact persist _ rfl)
+
+private theorem run_cells {w : ℕ} (P : Program) (ω : ℕ → BitVec w) (s : Config w) (i : ℕ) :
+    usedCells (run P ω s i) ≤ usedCells s+i := by
+  induction i with
+  | zero => simp [run]
+  | succ i ih =>
+    rw [consecutive]
+    change usedCells (step P ω _) ≤ _
+    exact (next_cells P ω _).trans (by simpa only [Nat.cast_succ,←add_assoc] using add_le_add_left ih 1)
+private theorem rootFloor {R B top p : ℕ} {m : ℕ→ℕ} (x : SignatureArena.Bin)
+    (placed : SignatureArena.placed B R top m p x) : ∀j∈SignatureProvenance.roots m p x,128 ≤ j := by
+  induction x generalizing p with
+  | tip k id =>
+    intro j h
+    change j∈({p} : Finset ℕ) at h
+    exact (Finset.mem_singleton.mp h).symm ▸ placed.1
+  | fork deg a b ha hb =>
+    intro j h
+    change j∈insert p (SignatureProvenance.roots m (m (p+5)) a ∪ SignatureProvenance.roots m (m (p+6)) b) at h
+    rcases Finset.mem_insert.mp h with rfl|sub
+    · exact placed.1
+    · rcases Finset.mem_union.mp sub with aa|bb
+      · exact ha placed.2.2.2.1 j aa
+      · exact hb placed.2.2.2.2 j bb
+
+theorem solution : NativeConstructQueryLayerFrame.Spec := by
+  intro σ w top q last frame bit next a width side rs t old c ready allWide P η pc entry installed tree
+  let B:=NativeBindWholeParseTree.program
+  let C:=NativeCompiledParseEdit.program next
+  obtain ⟨atB,atC⟩:=splitCode (a:=B.emit) (b:=C.emit) installed
+  have wideB := widen (σ:=σ) B (program next) (by exact le_max_left ..) allWide
+  have wideC := widen (σ:=σ) C (program next) (by exact le_max_right ..) allWide
+  let u:=observe c
+  obtain ⟨sameR,dict⟩:=ready.model
+  obtain ⟨topLow,topFit,frameRoof,floor,frameFit⟩:=ready.arena
+  obtain ⟨frameAt,startAt,endAt⟩:=ready.controls
+  obtain ⟨qFit,lastFit⟩:=ready.buffer
+  have allFit : ∀j∈[q,last,u.mem 50,bit,a.C,a.heightBound,a.jobs],j < cap σ := by
+    have dictFit := ptrFit topFit dict
+    intro j h
+    simp at h
+    rcases h with rfl|rfl|rfl|h
+    · exact qFit
+    · exact lastFit
+    · exact dictFit
+    · exact ready.values j (by simpa using h)
+  obtain ⟨v,bind,v63,vDict,vEnd,vStart,vEmpty,vCut,vRemoved,vBits,vComp,vDepth,vJob,v6,vi,vo,heap₂⟩:=
+    native_bind_whole_parse_tree_construction.1 (cap σ) frame q last (u.mem 50) bit a.C a.heightBound a.jobs u
+      floor frameFit frameAt rfl endAt startAt allFit ready.header
+  obtain ⟨t₂,t₂Bound,pc₂,match₂,early₂,peak₂⟩:=native_command_link B native_bind_whole_parse_tree_construction.2 σ w wideB u v 10 bind
+    P η pc c entry atB ⟨fun _ _=> rfl,rfl,rfl⟩
+  let s₂:=run P η c t₂
+  have assembly := ready.assemble v s₂
+    ⟨vDict,v63,⟨vEnd,vStart⟩,⟨vEmpty,vCut,vRemoved⟩,⟨vBits,vComp,vDepth,vJob⟩,v6,heap₂⟩ match₂
+  let assembled:=native_compiled_parse_replacement next a top q bit none 0 0 width side rs old
+  obtain ⟨t₃,words,done,buildCost,spaceB,oldSubset,pc₃,trueTree,di,doo,frameD,early₃,coin₃⟩:=
+    assembled.2.2.1 σ w sameR wideC P η (pc+B.emit.size) s₂ pc₂ atC assembly
+  let lastState:=run P η s₂ t₃
+  have final : run P η c (t₂+t₃)=lastState := consecutive P η c t₂ t₃
+  have capacity : top+words≤a.limit := by have cap := assembly.capacity;omega
+  obtain ⟨_,capFloor,compFloor,jobFloor,_,_⟩:=assembly.arena
+  have frameUnchanged (j : ℕ) (loc : j=63 ∨ 128≤j) (safe : j<top ∨ a.jobs+a.limit≤j) :
+      ¬NativeCompiledParseEdit.changed a (top) (top+words) j := by
+    have compBefore : top≤MeasuredSpliceCompanion.base a.C (top) := by
+      unfold MeasuredSpliceCompanion.base
+      omega
+    have compAfter : MeasuredSpliceCompanion.base a.C (top+words)≤a.jobs := by
+      unfold MeasuredSpliceCompanion.base at jobFloor ⊢
+      omega
+    have jobFrom : top≤a.jobs := by
+      unfold MeasuredSpliceCompanion.base at jobFloor
+      omega
+    simp [NativeCompiledParseEdit.changed,NativeMeasuredSplice.touched,NativeMeasuredSplice.registers,
+      NativeReplacementTree.regs,SignatureArena.spliceRegisters,SignatureArena.splitRegisters,SignatureArena.joinWorkRegs]
+    omega
+  have finalFrame : (lastState.mem 63).toNat=frame :=
+    (congrArg BitVec.toNat (frameD 63 (Or.inl (by decide)) (frameUnchanged _ (.inl rfl) (.inl (by omega))))).trans
+      ((match₂.mem _ (Or.inl (by decide))).trans v63)
+  have savedDictionary : (lastState.mem (frame+4)).toNat=u.mem 50 :=
+    (congrArg BitVec.toNat (frameD _ (Or.inr (by omega)) (frameUnchanged _ (.inr (by omega)) (.inr (by omega))))).trans
+      ((match₂.mem _ (Or.inr (by omega))).trans vDict)
+  have finalDict : optionPlaced a.B a.R (top+words) (observe lastState) (frame+4) t := by
+    have initial : optionPlaced a.B a.R (top) u 50 t := by
+      rw [sameR]
+      exact dict
+    cases named : t with
+    | none =>
+      rw [named] at initial
+      change u.mem 50=0 at initial
+      exact savedDictionary.trans initial
+    | some tree =>
+      rw [named] at initial
+      change SignatureArena.placed a.B a.R (top) u.mem (u.mem 50) (encode tree) at initial
+      have preserved (j : ℕ) (lo : 128≤j) (hi : j<top) : (observe lastState).mem j=u.mem j :=
+        (congrArg BitVec.toNat (frameD j (Or.inr lo) (frameUnchanged _ (.inr lo) (.inl hi)))).trans
+          ((match₂.mem j (Or.inr lo)).trans (heap₂ j lo (by omega)))
+      obtain ⟨interim,_⟩:=native_preserve_signature_heap_frame a.B a.R (top) 128 a.B (top+words)
+        (u.mem 50) u (observe lastState) (encode tree) initial le_rfl (by omega) (rootFloor _ initial) preserved
+      change SignatureArena.placed a.B a.R (top+words) (observe lastState).mem ((observe lastState).mem (frame+4)) (encode tree)
+      rw [show (observe lastState).mem (frame+4)=u.mem 50 from savedDictionary]
+      exact interim
+  have total : t₂+t₃≤budget next a width side rs := by
+    unfold budget
+    exact Nat.add_le_add t₂Bound buildCost
+  refine ⟨t₂+t₃,words,done,total,spaceB,oldSubset,?_,final ▸ trueTree,final ▸ finalFrame,final ▸ finalDict,?_,?_,?_,?_,?_⟩
+  · rw [final,pc₃]
+    change pc+B.emit.size+C.emit.size=pc+(B.emit.size+C.emit.size)
+    omega
+  · intro j low off apart
+    rw [final]
+    exact (frameD j (Or.inr low) apart).trans
+      (BitVec.eq_of_toNat_eq ((match₂.mem j (.inr low)).trans (heap₂ j low off)))
+  · rw [final]
+    exact di.trans (match₂.input.trans vi)
+  · rw [final]
+    exact doo.trans (match₂.output.trans vo)
+  · intro i bound
+    by_cases earlier : i < t₂
+    · exact (early₂ _ earlier).2.2
+    · rw [show i=t₂+(i-t₂) by omega,consecutive]
+      exact early₃ _ (by omega)
+  · intro i bound
+    refine ⟨?_,(run_cells P η c i).trans (add_le_add_right (ENat.natCast_le_natCast.mpr bound) _)⟩
+    by_cases earlier : i≤ t₂
+    · exact (peak₂ i earlier).1
+    · rw [show i=t₂+(i-t₂) by omega,consecutive]
+      exact (coin₃ _ (by omega)).trans (peak₂ _ le_rfl).1

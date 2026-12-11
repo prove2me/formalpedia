@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ca.Thm_GlobalTheory_Glue_exists_hom_of_affine
 -- name    : GlobalTheory.Glue.exists_hom_of_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:19:40.554297+00:00
 -- url     : https://prove2.me/theorems/14ca48b8-59d5-57f9-930c-d2580a78e000

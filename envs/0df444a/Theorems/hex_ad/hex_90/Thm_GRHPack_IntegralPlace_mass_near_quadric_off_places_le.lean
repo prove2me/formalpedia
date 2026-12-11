@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_90.Thm_GRHPack_IntegralPlace_mass_near_quadric_off_places_le
 -- name    : GRHPack.IntegralPlace.mass_near_quadric_off_places_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:57:24.527319+00:00
 -- url     : https://prove2.me/theorems/ad90c7ca-ae3a-5844-be74-363c98463e23

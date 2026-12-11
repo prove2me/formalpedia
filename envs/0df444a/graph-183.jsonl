@@ -5630,7 +5630,7 @@
 {"parent": "GlobalTheory.ArchRec.LieAtPlace.lieAt_of_vacAt", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FrameExistsSignCompat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchRec.LieAtPlace.lieAt_of_vacAt", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_BoundedCommutantVacua", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchRec.LieAtPlace.lieAt_of_vacAt", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LieActionFockOperatorsScalarsTraceStatement", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.proposition_3_19", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.proposition_3_19", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.RgGu.SRC.StageC.emb_left", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AlgebraMapIntertwiningMapBijectiveOfIsSmooth", "via": ["statement"]}
 {"parent": "CompanionTheory.RgGu.SRC.StageC.emb_left", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsEquivProdIrrTw", "via": ["statement"]}
 {"parent": "CompanionTheory.RgGu.SRC.StageC.emb_left", "child": "CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_SegmentSubquotients_SegRepOf", "via": ["statement"]}
@@ -28017,7 +28017,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_AmplitudeBoundsUniformLargeGapFamiliesStatement", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SideFam", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_AmplitudeBoundsUniformLargeGapFamiliesStatement", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_AmplitudeAndVolumeBounds", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_AmplitudeBoundsUniformLargeGapFamiliesStatement", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_PExtra", "via": ["statement"]}
-{"parent": "DaviesMFHeis.theorem_3_14", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.theorem_3_14", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.rational_fibre_projective_curve", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.rational_fibre_projective_curve", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.rational_fibre_projective_curve", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
@@ -29991,7 +29991,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsUnitCoeffWittTiltRelation", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__OneSubPhiOntoOfFilZero_780206c7eb754b4a", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsUnitCoeffWittTiltRelation", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeCrystallineLattices_f7c19956c6994ea9", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsUnitCoeffWittTiltRelation", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_ConductorExponents", "via": ["statement"]}
-{"parent": "DaviesMFHeis.corollary_A_3", "child": "DaviesMFHeis_Rep", "via": ["statement"]}
+{"parent": "DaviesMFHeis.corollary_A_3", "child": "DaviesMFHeis_Rep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviAtPlace.compFin_lift", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilRepresentationPreservesSchwartzStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviAtPlace.compFin_lift", "child": "GlobalTheory.SqZero.IsAway.lift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviAtPlace.compFin_lift", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilRepresentationLocalityUnitaryGroupVStatement", "via": ["solution", "statement"]}

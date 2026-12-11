@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_da.Thm_TaoFinitaryISP_lemma3_i
 -- name    : TaoFinitaryISP.lemma3_i
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:03:25.710869+00:00
 -- url     : https://prove2.me/theorems/3ada9ef5-6925-5459-8775-6b0964eafee4

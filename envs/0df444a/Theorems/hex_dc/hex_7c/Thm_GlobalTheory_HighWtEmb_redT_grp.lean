@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7c.Thm_GlobalTheory_HighWtEmb_redT_grp
 -- name    : GlobalTheory.HighWtEmb.redT_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:59:02.404053+00:00
 -- url     : https://prove2.me/theorems/dc7c6106-8cf1-55d5-9186-39bbde042054

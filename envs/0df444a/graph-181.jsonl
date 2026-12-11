@@ -12377,7 +12377,7 @@
 {"parent": "GlobalTheory.Cong.FixProd.rU_mul", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsSpanFormsNeBot_6dc011777b75f87a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Cong.FixProd.rU_mul", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Cong.FixProd.rU_mul", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsVectorFixedByProductLocalLevels", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.lemma_F_4", "child": "DaviesMFHeis_Tensors", "via": ["statement"]}
+{"parent": "DaviesMFHeis.lemma_F_4", "child": "DaviesMFHeis_Tensors", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.unfolding_integral_bottom_row", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnfoldingIntegralBottomRowStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.unfolding_integral_bottom_row", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnfoldingIntegralBottomRow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.unfolding_integral_bottom_row", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_VerticalStrips_UnramifiedEulerProductIntegral", "via": ["solution", "statement"]}
@@ -73285,7 +73285,7 @@
 {"parent": "GlobalTheory.CompanionTheory.BZPhiPG.xr_eq", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OpenEvaluationInducedStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZPhiPG.xr_eq", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ClosedEvaluationEquivariantStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZPhiPG.xr_eq", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AverageVanishesOpenCellStatement", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.lemma_F_17", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.lemma_F_17", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_SphericalEmbeddings_UniqSub", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_SphericalEmbeddings_IsSmoothCharUnr", "via": ["statement"]}
 {"parent": "GlobalTheory.SmallPlaces.ofMaps_smul_mem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SelfDualLocalImageLatticeSupportedAtPlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SmallPlaces.ofMaps_smul_mem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsNatDatumSquareFlip", "via": ["solution", "statement"]}
@@ -79008,7 +79008,7 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalDoubleIntegralIdentity", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GeometricSumBelowThresholdStatement", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalDoubleIntegralIdentity", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IwasawaDecompositionGlTwoHoldsStatement", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalDoubleIntegralIdentity", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerIwasawaGrowthBoundStatement", "via": ["statement"]}
-{"parent": "DaviesMFHeis.proposition_3_20", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.proposition_3_20", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsFCrystalHomOfStratifiedPhiModuleHom", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeIntegral_d879f240b77b1e29", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsFCrystalHomOfStratifiedPhiModuleHom", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsSemilinearBaseChangeExistsBasisEqImageOfBasisStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsFCrystalHomOfStratifiedPhiModuleHom", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsStratHom", "via": ["statement"]}

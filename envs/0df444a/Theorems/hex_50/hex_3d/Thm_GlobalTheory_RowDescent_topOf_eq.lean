@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_3d.Thm_GlobalTheory_RowDescent_topOf_eq
 -- name    : GlobalTheory.RowDescent.topOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:41:56.680247+00:00
 -- url     : https://prove2.me/theorems/503da0b9-1382-5ba6-828c-6440b9056d62

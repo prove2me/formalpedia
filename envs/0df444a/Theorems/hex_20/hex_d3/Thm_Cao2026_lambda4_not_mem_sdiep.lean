@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d3.Thm_Cao2026_lambda4_not_mem_sdiep
 -- name    : Cao2026.lambda4_not_mem_sdiep
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:46:02.885049+00:00
 -- url     : https://prove2.me/theorems/20d3fca4-0155-58ca-af2c-c45abcce0ecf

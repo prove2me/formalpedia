@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_73.Thm_MFInterchange_lemma_2_9
 -- name    : MFInterchange.lemma_2_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:05:47.687203+00:00
 -- url     : https://prove2.me/theorems/1b7320c4-98f9-5f1b-8304-87f84b6827a1

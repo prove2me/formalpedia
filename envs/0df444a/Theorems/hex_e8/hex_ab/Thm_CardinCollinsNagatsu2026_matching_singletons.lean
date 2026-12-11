@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ab.Thm_CardinCollinsNagatsu2026_matching_singletons
 -- name    : CardinCollinsNagatsu2026.matching_singletons
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:25:43.065227+00:00
 -- url     : https://prove2.me/theorems/e8ab27f8-a30e-5ced-a6b4-71c03d943764

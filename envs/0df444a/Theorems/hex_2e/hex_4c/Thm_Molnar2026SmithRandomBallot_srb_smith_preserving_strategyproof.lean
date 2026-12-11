@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_4c.Thm_Molnar2026SmithRandomBallot_srb_smith_preserving_strategyproof
 -- name    : Molnar2026SmithRandomBallot.srb_smith_preserving_strategyproof
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:46:15.212543+00:00
 -- url     : https://prove2.me/theorems/2e4cc4ca-9e52-5a5a-a9b3-b7090e9d63af

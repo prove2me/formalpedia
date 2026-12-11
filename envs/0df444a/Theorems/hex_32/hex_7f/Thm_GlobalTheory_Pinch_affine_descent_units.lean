@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_7f.Thm_GlobalTheory_Pinch_affine_descent_units
 -- name    : GlobalTheory.Pinch.affine_descent_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:25:29.289615+00:00
 -- url     : https://prove2.me/theorems/327f73fb-d9a5-5105-b3a3-ec8e8e5d0a76

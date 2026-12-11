@@ -29265,7 +29265,7 @@
 {"parent": "PositivityTheory.Rg.Sw.Glob.DBoundAH.posDef_unif", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_DBoundA", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.DBoundAH.posDef_unif", "child": "ReciprocityTheory.L2DbarEstimates.Ck.re", "via": ["solution", "statement"]}
 {"parent": "SscNativeTape", "child": "SscStackMovement", "via": ["statement"]}
-{"parent": "HaoNing2026.fsx_prop22", "child": "HaoNing2026_Defs", "via": ["statement"]}
+{"parent": "HaoNing2026.fsx_prop22", "child": "HaoNing2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k3919", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VB.IsTorsionFree.mono_of_injective_generic", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VB.IsTorsionFree.mono_of_injective_generic", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}

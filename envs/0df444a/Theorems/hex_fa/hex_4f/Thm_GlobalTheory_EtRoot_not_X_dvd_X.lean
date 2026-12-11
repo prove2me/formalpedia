@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_4f.Thm_GlobalTheory_EtRoot_not_X_dvd_X
 -- name    : GlobalTheory.EtRoot.not_X_dvd_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:35:27.186046+00:00
 -- url     : https://prove2.me/theorems/fa4ff58a-6cc3-5468-8978-82e9da172cfe

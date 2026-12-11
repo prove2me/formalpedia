@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_48.Thm_GlobalTheory_Poinc_SumSqFunctional_quadR_intCast
 -- name    : GlobalTheory.Poinc.SumSqFunctional.quadR_intCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:30:05.060756+00:00
 -- url     : https://prove2.me/theorems/fd481320-51ba-58da-bf63-72a526af8129

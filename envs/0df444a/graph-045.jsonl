@@ -9733,7 +9733,7 @@
 {"parent": "RamanujanLostNotebook.PartI.entry_17_2_5", "child": "RamanujanLostNotebook_PartI_ch17_ch17EtaQuotient", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_17_2_5", "child": "RamanujanLostNotebook_PartI_shared_eulerF", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_17_2_5", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_18_2_6", "child": "RamanujanLostNotebook_PartI_shared_thetaPsi", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_18_2_6", "child": "RamanujanLostNotebook_PartI_shared_thetaPsi", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_1_2_2_p03", "child": "RamanujanLostNotebook_PartI_ch01_ch1P", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_1_2_2_p03", "child": "RamanujanLostNotebook_PartI_ch01_ch1Q", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_1_2_2_p03", "child": "RamanujanLostNotebook_PartI_shared_ramanujanTheta", "via": ["solution", "statement"]}
@@ -9920,7 +9920,7 @@
 {"parent": "RamanujanLostNotebook.PartIV.entry_13_3_1_a", "child": "RamanujanLostNotebook_PartIV_ch13_digammaRemainder", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIV.entry_13_3_1_a", "child": "RamanujanLostNotebook_PartIV_shared_riemannXi", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIV.entry_13_3_1_a", "child": "RamanujanLostNotebook_PartIV_shared_riemannXiUpper", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIV.entry_14_3_1", "child": "RamanujanLostNotebook_PartIV_ch14_phiW", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartIV.entry_14_3_1", "child": "RamanujanLostNotebook_PartIV_ch14_phiW", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartIV.entry_2_1_1_iterated", "child": "RamanujanLostNotebook_PartIV_ch02_floorHalf", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIV.entry_2_1_1_iterated", "child": "RamanujanLostNotebook_PartIV_shared_besselJ", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIV.entry_3_1_1", "child": "RamanujanLostNotebook_PartIV_shared_besselKC", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_30.Thm_LiuZhangBRW_Concentration_Supplement_theorem_C_1
 -- name    : LiuZhangBRW.Concentration.Supplement.theorem_C_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T09:04:30.989856+00:00
 -- url     : https://prove2.me/theorems/4e30d274-3f04-4569-973a-68b9be850042

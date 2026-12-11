@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f2.Thm_GlobalTheory_IndLine_lowDegInf_le_fixDeg
 -- name    : GlobalTheory.IndLine.lowDegInf_le_fixDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:58:05.741472+00:00
 -- url     : https://prove2.me/theorems/7ef24e41-10a6-5eab-8d38-b1f239e173ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a8.Thm_MFInterchange_theorem_D_7
 -- name    : MFInterchange.theorem_D_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:07:25.662479+00:00
 -- url     : https://prove2.me/theorems/4da83cd1-0afc-5f32-bfb7-2488aa06ea8d

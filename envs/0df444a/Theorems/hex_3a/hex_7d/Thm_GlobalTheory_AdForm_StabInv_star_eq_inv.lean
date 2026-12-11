@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7d.Thm_GlobalTheory_AdForm_StabInv_star_eq_inv
 -- name    : GlobalTheory.AdForm.StabInv.star_eq_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:14:15.387953+00:00
 -- url     : https://prove2.me/theorems/3a7d5b0b-8e78-56c4-8412-ca0e3e83ae07

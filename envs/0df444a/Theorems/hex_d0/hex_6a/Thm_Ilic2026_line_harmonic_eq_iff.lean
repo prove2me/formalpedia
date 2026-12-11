@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_6a.Thm_Ilic2026_line_harmonic_eq_iff
 -- name    : Ilic2026.line_harmonic_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:00:29.190974+00:00
 -- url     : https://prove2.me/theorems/d06a5dcf-51e4-57a2-b361-d1ea27b303a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_ab.Thm_GlobalTheory_SeeSaw_LevRed_frGL_mul
 -- name    : GlobalTheory.SeeSaw.LevRed.frGL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:11:59.089415+00:00
 -- url     : https://prove2.me/theorems/2dabbde2-43d8-5d5d-a1be-64f2e396e698

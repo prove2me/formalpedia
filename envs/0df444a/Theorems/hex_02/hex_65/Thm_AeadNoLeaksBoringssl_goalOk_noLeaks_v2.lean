@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_65.Thm_AeadNoLeaksBoringssl_goalOk_noLeaks_v2
 -- name    : AeadNoLeaksBoringssl.goalOk_noLeaks_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-09T15:08:11.483933+00:00
 -- url     : https://prove2.me/theorems/0265f950-503f-5e42-ae35-415b53612502

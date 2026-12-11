@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_1e.Thm_RepGQML_schur_lemma
 -- name    : RepGQML.schur_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:46:17.589001+00:00
 -- url     : https://prove2.me/theorems/221e54bf-9ec8-4e66-a787-a7df275552e1

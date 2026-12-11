@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_9e.Thm_GlobalTheory_Mem_ChiDVal_ideles_finite
 -- name    : GlobalTheory.Mem.ChiDVal.ideles_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:45:55.948681+00:00
 -- url     : https://prove2.me/theorems/a79e2cae-1bf9-58ce-b884-6ba1726c643d

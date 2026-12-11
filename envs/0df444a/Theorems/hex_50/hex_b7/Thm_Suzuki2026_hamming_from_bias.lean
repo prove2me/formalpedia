@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_b7.Thm_Suzuki2026_hamming_from_bias
 -- name    : Suzuki2026.hamming_from_bias
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:01:17.634906+00:00
 -- url     : https://prove2.me/theorems/50b79345-66ff-56b7-af39-a3dad8ecca90

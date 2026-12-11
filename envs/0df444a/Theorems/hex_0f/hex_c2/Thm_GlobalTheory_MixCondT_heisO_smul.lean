@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c2.Thm_GlobalTheory_MixCondT_heisO_smul
 -- name    : GlobalTheory.MixCondT.heisO_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:20:57.658372+00:00
 -- url     : https://prove2.me/theorems/0fc2ba94-f806-534b-9f98-60d9fab36ee5

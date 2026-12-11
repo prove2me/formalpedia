@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_99.Thm_Abuhlail2026_cor_4_11
 -- name    : Abuhlail2026.cor_4_11
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:00:06.489459+00:00
 -- url     : https://prove2.me/theorems/ec997756-7176-5b52-b81e-d72ec395f290

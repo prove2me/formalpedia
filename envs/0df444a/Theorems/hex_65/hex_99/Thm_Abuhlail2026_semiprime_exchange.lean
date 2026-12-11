@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_99.Thm_Abuhlail2026_semiprime_exchange
 -- name    : Abuhlail2026.semiprime_exchange
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T16:53:34.904024+00:00
 -- url     : https://prove2.me/theorems/6599e45f-c3d3-5c9f-91dc-382f22d4f935

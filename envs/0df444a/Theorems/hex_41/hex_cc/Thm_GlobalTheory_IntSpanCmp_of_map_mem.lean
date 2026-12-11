@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_cc.Thm_GlobalTheory_IntSpanCmp_of_map_mem
 -- name    : GlobalTheory.IntSpanCmp.of_map_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:46:02.447776+00:00
 -- url     : https://prove2.me/theorems/41cc6db7-6693-5b67-9574-a26f037721f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_54.Thm_Ilic2026_counterexample_theorem
 -- name    : Ilic2026.counterexample_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:02:06.768552+00:00
 -- url     : https://prove2.me/theorems/1354c768-19c9-5f13-9360-2659d7270cf6

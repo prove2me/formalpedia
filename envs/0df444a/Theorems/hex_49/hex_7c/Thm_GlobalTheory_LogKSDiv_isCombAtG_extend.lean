@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_7c.Thm_GlobalTheory_LogKSDiv_isCombAtG_extend
 -- name    : GlobalTheory.LogKSDiv.isCombAtG_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:03:12.70799+00:00
 -- url     : https://prove2.me/theorems/497c1ae4-1c9f-5940-b72e-df67dbed55dd

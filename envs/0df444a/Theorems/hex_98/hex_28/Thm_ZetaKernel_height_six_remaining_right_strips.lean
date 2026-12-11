@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_28.Thm_ZetaKernel_height_six_remaining_right_strips
 -- name    : ZetaKernel.height_six_remaining_right_strips
--- status  : Open
+-- status  : Proved
 -- author  : @scuba8684
 -- created : 2026-11-30T01:20:17.456851+00:00
 -- url     : https://prove2.me/theorems/9828eb81-d557-5cf5-87ed-76ffac4fba28

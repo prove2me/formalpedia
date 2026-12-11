@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ba.Thm_GlobalTheory_LocM_Diag_exists_natMap
 -- name    : GlobalTheory.LocM.Diag.exists_natMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:45:29.594515+00:00
 -- url     : https://prove2.me/theorems/c3ba1d4b-0ee8-5ec1-884d-7d9e8a4260b3

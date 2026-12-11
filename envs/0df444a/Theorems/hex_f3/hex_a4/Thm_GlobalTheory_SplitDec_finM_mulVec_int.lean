@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a4.Thm_GlobalTheory_SplitDec_finM_mulVec_int
 -- name    : GlobalTheory.SplitDec.finM_mulVec_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:03:08.407056+00:00
 -- url     : https://prove2.me/theorems/f3a45150-5e71-5732-8ede-af3938844290

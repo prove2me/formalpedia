@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_4b.Thm_GlobalTheory_Pdv_colSide_of_choices
 -- name    : GlobalTheory.Pdv.colSide_of_choices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:03:51.765482+00:00
 -- url     : https://prove2.me/theorems/024beb36-56ef-5e41-bb22-88316e00b80c

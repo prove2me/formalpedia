@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_82.Thm_Casey2026_lemma3
 -- name    : Casey2026.lemma3
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:50:41.792924+00:00
 -- url     : https://prove2.me/theorems/d582e421-4923-5b5b-9a9c-bb2564c1be9b

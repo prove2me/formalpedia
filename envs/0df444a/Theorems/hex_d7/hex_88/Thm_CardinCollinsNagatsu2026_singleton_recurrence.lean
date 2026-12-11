@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_88.Thm_CardinCollinsNagatsu2026_singleton_recurrence
 -- name    : CardinCollinsNagatsu2026.singleton_recurrence
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:26:17.645017+00:00
 -- url     : https://prove2.me/theorems/d788ff99-3c6f-52d1-bf36-85a03fef9f85

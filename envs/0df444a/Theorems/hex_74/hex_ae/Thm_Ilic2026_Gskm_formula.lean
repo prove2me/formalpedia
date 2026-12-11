@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ae.Thm_Ilic2026_Gskm_formula
 -- name    : Ilic2026.Gskm_formula
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:01:43.645612+00:00
 -- url     : https://prove2.me/theorems/74ae786c-d8ae-502c-bd26-fd376dc74cd1

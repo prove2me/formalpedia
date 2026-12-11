@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_be.Thm_Molnar2026SmithRandomBallot_srb_sd_efficient
 -- name    : Molnar2026SmithRandomBallot.srb_sd_efficient
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:50:24.334019+00:00
 -- url     : https://prove2.me/theorems/e2bea7d8-aafa-51bb-a03a-037441ddc4c1

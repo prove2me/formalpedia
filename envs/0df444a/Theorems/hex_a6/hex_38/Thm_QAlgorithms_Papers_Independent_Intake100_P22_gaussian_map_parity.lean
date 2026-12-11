@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_38.Thm_QAlgorithms_Papers_Independent_Intake100_P22_gaussian_map_parity
 -- name    : QAlgorithms.Papers.Independent.Intake100.P22.gaussian_map_parity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T16:43:23.622723+00:00
 -- url     : https://prove2.me/theorems/a63868b9-32d4-41a1-9334-984e1ab7727b

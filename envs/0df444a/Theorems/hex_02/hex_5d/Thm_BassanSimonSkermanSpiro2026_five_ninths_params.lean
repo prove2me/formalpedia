@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_5d.Thm_BassanSimonSkermanSpiro2026_five_ninths_params
 -- name    : BassanSimonSkermanSpiro2026.five_ninths_params
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:42:46.739625+00:00
 -- url     : https://prove2.me/theorems/025dcd78-4c89-51bb-b753-c0d7c61a886e

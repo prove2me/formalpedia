@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_99.Thm_GlobalTheory_T_doubling_pair_unfolding_measure
 -- name    : GlobalTheory.T.doubling_pair_unfolding_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:16:17.414936+00:00
 -- url     : https://prove2.me/theorems/0099acb7-249e-53bb-95c2-74856f0761b4

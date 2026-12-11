@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_63.Thm_GlobalTheory_T_exists_mem_fiber_isAlgebraic_residueField_of_lft
 -- name    : GlobalTheory.T.exists_mem_fiber_isAlgebraic_residueField_of_lft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:18:51.703299+00:00
 -- url     : https://prove2.me/theorems/9a635438-4549-5e64-a1d0-f85396ff7fa0

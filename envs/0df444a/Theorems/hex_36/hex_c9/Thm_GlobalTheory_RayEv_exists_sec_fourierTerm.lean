@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c9.Thm_GlobalTheory_RayEv_exists_sec_fourierTerm
 -- name    : GlobalTheory.RayEv.exists_sec_fourierTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:05:53.064289+00:00
 -- url     : https://prove2.me/theorems/36c91817-8217-555d-8db6-060d18f903bf

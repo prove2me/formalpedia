@@ -98306,7 +98306,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_k1312", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.TraceFormula.Finiteness.pow_eq_zero_of_rho_eq_zero", "child": "WeilConjectures_Etale_OShMap", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.TraceFormula.Finiteness.pow_eq_zero_of_rho_eq_zero", "child": "WeilConjectures_TraceFormula_FinitenessRadicialFrob", "via": ["statement"]}
-{"parent": "Helfgott.etaPlus_sq_log_analytic_decomp_book", "child": "Helfgott_Smoothings", "via": ["statement"]}
+{"parent": "Helfgott.etaPlus_sq_log_analytic_decomp_book", "child": "Helfgott_Smoothings", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_k2031", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp12_k4763", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.HigherDirectImage.Curve.genericLift_appTop", "child": "WeilConjectures_HigherDirectImage_CurveDivGerm", "via": ["solution", "statement"]}

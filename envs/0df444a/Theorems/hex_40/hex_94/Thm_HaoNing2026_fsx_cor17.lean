@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_94.Thm_HaoNing2026_fsx_cor17
 -- name    : HaoNing2026.fsx_cor17
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:56:22.699347+00:00
 -- url     : https://prove2.me/theorems/4094d43c-d51d-5f23-bf6f-4ff6dfed2b86

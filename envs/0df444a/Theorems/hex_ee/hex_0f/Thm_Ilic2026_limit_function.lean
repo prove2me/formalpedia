@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_0f.Thm_Ilic2026_limit_function
 -- name    : Ilic2026.limit_function
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:03:09.58659+00:00
 -- url     : https://prove2.me/theorems/ee0f210e-746e-5d2d-a49f-993acfe59625

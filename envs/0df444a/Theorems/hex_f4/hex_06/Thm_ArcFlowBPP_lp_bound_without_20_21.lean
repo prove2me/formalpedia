@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_06.Thm_ArcFlowBPP_lp_bound_without_20_21
 -- name    : ArcFlowBPP.lp_bound_without_20_21
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-30T18:09:02.625999+00:00
 -- url     : https://prove2.me/theorems/f40610b9-5354-404b-a688-d3610374d663

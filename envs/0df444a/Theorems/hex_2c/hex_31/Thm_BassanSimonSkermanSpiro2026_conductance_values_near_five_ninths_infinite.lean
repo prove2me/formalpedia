@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_31.Thm_BassanSimonSkermanSpiro2026_conductance_values_near_five_ninths_infinite
 -- name    : BassanSimonSkermanSpiro2026.conductance_values_near_five_ninths_infinite
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:37:04.113021+00:00
 -- url     : https://prove2.me/theorems/2c316881-a5fc-5c14-83a8-8473d0a28761

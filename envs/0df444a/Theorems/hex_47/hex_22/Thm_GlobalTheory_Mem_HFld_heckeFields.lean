@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_22.Thm_GlobalTheory_Mem_HFld_heckeFields
 -- name    : GlobalTheory.Mem.HFld.heckeFields
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:10:54.724041+00:00
 -- url     : https://prove2.me/theorems/472217e0-b408-5cb8-a00d-0145b6ff8bf4

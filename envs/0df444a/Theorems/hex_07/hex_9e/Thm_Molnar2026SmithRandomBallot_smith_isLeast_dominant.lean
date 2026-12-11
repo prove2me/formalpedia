@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_9e.Thm_Molnar2026SmithRandomBallot_smith_isLeast_dominant
 -- name    : Molnar2026SmithRandomBallot.smith_isLeast_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:48:49.68691+00:00
 -- url     : https://prove2.me/theorems/079e227e-660e-52d0-bc1e-8748bb43ba3d

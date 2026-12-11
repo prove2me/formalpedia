@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_80.Thm_GlobalTheory_FlatRInv_orth_comp_mem
 -- name    : GlobalTheory.FlatRInv.orth_comp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:25:04.957066+00:00
 -- url     : https://prove2.me/theorems/bd80a1cd-f5f3-5742-9e22-1e575ce8aeac

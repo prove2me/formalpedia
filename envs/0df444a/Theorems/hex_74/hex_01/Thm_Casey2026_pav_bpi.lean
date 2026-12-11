@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_01.Thm_Casey2026_pav_bpi
 -- name    : Casey2026.pav_bpi
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:53:13.929527+00:00
 -- url     : https://prove2.me/theorems/74019101-5778-533c-98f5-cc4a2b6aa995

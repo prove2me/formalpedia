@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9b.Thm_GlobalTheory_SeeSaw_LevelTest_oneG_iff
 -- name    : GlobalTheory.SeeSaw.LevelTest.oneG_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:49:02.920965+00:00
 -- url     : https://prove2.me/theorems/129b44f7-20d3-50d4-a5e0-a3eb73da055c

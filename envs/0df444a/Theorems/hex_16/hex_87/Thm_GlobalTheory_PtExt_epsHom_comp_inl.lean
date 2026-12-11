@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_87.Thm_GlobalTheory_PtExt_epsHom_comp_inl
 -- name    : GlobalTheory.PtExt.epsHom_comp_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:11:15.397921+00:00
 -- url     : https://prove2.me/theorems/1687ad12-43e3-5c24-ba72-09d3068f3ff9

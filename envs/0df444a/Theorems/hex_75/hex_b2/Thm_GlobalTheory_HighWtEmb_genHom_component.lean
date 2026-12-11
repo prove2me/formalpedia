@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b2.Thm_GlobalTheory_HighWtEmb_genHom_component
 -- name    : GlobalTheory.HighWtEmb.genHom_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:25:16.555526+00:00
 -- url     : https://prove2.me/theorems/75b25867-089d-59d2-9e96-0ff584d1151e

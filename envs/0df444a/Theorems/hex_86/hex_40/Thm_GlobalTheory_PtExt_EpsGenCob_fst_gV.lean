@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_40.Thm_GlobalTheory_PtExt_EpsGenCob_fst_gV
 -- name    : GlobalTheory.PtExt.EpsGenCob.fst_gV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:01:45.893834+00:00
 -- url     : https://prove2.me/theorems/8640b098-2717-5084-8c64-b5b531cbd8f1

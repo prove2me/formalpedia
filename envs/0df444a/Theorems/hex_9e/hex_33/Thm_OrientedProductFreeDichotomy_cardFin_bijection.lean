@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_33.Thm_OrientedProductFreeDichotomy_cardFin_bijection
 -- name    : OrientedProductFreeDichotomy.cardFin_bijection
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T05:40:33.96237+00:00
 -- url     : https://prove2.me/theorems/9e33cbe9-7908-59c5-836d-50d44c0101a2

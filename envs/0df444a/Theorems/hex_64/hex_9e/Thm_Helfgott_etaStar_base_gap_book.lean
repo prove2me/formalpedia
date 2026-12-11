@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_9e.Thm_Helfgott_etaStar_base_gap_book
 -- name    : Helfgott.etaStar_base_gap_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T12:20:03.719119+00:00
 -- url     : https://prove2.me/theorems/649e6ba9-826d-5a01-8f42-40f7b56ff4aa

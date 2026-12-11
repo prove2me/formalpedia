@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_32.Thm_Abuhlail2026_ex_4_3
 -- name    : Abuhlail2026.ex_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:01:34.932239+00:00
 -- url     : https://prove2.me/theorems/df329edd-2206-56ee-be74-b75bf4d715e2

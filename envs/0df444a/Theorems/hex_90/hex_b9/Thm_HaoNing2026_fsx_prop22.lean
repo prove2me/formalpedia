@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b9.Thm_HaoNing2026_fsx_prop22
 -- name    : HaoNing2026.fsx_prop22
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-06T07:22:43.532456+00:00
 -- url     : https://prove2.me/theorems/90b935d1-dee4-51cb-a79e-15b3b3b3758f

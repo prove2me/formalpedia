@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_76.Thm_IlanSharonWolfson2026_thm514iii_equality
 -- name    : IlanSharonWolfson2026.thm514iii_equality
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:53:20.89502+00:00
 -- url     : https://prove2.me/theorems/af76c323-9340-53ce-9ad0-fb4b4ed20368

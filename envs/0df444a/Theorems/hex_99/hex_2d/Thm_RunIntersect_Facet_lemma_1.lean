@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_2d.Thm_RunIntersect_Facet_lemma_1
 -- name    : RunIntersect.Facet.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T15:35:57.100989+00:00
 -- url     : https://prove2.me/theorems/992d7081-3625-4913-86b9-d661a753415d

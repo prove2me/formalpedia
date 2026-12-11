@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_50.Thm_Abuhlail2026_lemma_3_19
 -- name    : Abuhlail2026.lemma_3_19
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T16:57:33.647407+00:00
 -- url     : https://prove2.me/theorems/1f50f362-761a-5371-bf67-3626a8198b99

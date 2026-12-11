@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_34.Thm_GlobalTheory_RefSum_facBetween_zero_boundAll
 -- name    : GlobalTheory.RefSum.facBetween_zero_boundAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:11:47.486683+00:00
 -- url     : https://prove2.me/theorems/d934edeb-2030-539b-8e79-89eef343a35c

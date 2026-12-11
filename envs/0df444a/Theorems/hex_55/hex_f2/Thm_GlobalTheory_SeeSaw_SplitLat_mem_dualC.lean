@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f2.Thm_GlobalTheory_SeeSaw_SplitLat_mem_dualC
 -- name    : GlobalTheory.SeeSaw.SplitLat.mem_dualC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:06:31.394689+00:00
 -- url     : https://prove2.me/theorems/55f20505-9d4d-5bcf-9bc6-8209287a1e0f

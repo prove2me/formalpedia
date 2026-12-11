@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_94.Thm_MFInterchange_theorem_3_7
 -- name    : MFInterchange.theorem_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:07:01.95999+00:00
 -- url     : https://prove2.me/theorems/7094e3f2-e1cd-5494-9d23-285b45e6d8cb

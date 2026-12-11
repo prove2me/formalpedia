@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_47.Thm_GlobalTheory_GenTrait_top_le_preimage_flagOpen
 -- name    : GlobalTheory.GenTrait.top_le_preimage_flagOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:59:48.357209+00:00
 -- url     : https://prove2.me/theorems/6947b951-91e2-5bec-9bbd-17fcfbce4bcb

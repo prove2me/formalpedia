@@ -17813,35 +17813,35 @@
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_SignatureIntegrality_SignatureTorusFixedPoints_BdMul", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_SignatureIntegrality_HodgeTateFromSandwich", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_SignatureIntegrality_SignatureTorusFixedPoints_BdMul", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_SignatureIntegrality_SignatureTorusFixedPoints_FactJ", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k0419", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "Development_AbelianVarietyTheory_Definitions_PlaceAdaptation_AdaptStd", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsFiniteExtIntegralChartUniformisedModel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IntChartFrTruncExists", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsExtensionAllModelsUniformizedStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceInt.exists_ext_intChart_unif", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k2626", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k2849", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Tile_Construction_Prefix_EvenLabelDataPart1_cmd0011_0017", "child": "Tile_Checker_LocatedTree", "via": ["statement"]}

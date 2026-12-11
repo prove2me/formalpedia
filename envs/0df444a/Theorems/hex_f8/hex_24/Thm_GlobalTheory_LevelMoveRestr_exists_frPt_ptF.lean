@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_24.Thm_GlobalTheory_LevelMoveRestr_exists_frPt_ptF
 -- name    : GlobalTheory.LevelMoveRestr.exists_frPt_ptF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:02:32.29699+00:00
 -- url     : https://prove2.me/theorems/f824f794-02af-5800-8006-2021a9a3f553

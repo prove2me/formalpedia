@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_dc.Thm_WindTurbineReversalV2_quadratic_moment_duality_sound
 -- name    : WindTurbineReversalV2.quadratic_moment_duality_sound
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T20:03:31.397402+00:00
 -- url     : https://prove2.me/theorems/b6dc964b-9901-5a77-8d8c-a4d96572923f

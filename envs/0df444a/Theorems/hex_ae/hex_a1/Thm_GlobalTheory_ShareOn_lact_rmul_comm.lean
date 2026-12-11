@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a1.Thm_GlobalTheory_ShareOn_lact_rmul_comm
 -- name    : GlobalTheory.ShareOn.lact_rmul_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:02:50.697077+00:00
 -- url     : https://prove2.me/theorems/aea134b0-0b9e-5e59-8074-8df6daef1684

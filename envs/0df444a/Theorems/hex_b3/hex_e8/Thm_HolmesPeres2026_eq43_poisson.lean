@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e8.Thm_HolmesPeres2026_eq43_poisson
 -- name    : HolmesPeres2026.eq43_poisson
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:34:43.54282+00:00
 -- url     : https://prove2.me/theorems/b3e81a88-b1fd-5564-a3fe-6e2087379b65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_23.Thm_GlobalTheory_LastRed_liftS_contAut
 -- name    : GlobalTheory.LastRed.liftS_contAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:44:33.38485+00:00
 -- url     : https://prove2.me/theorems/ae23d8ed-20bc-5e9d-b9ee-e649a9fcd71c

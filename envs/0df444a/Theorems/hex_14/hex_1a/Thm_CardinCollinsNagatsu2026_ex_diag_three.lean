@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_1a.Thm_CardinCollinsNagatsu2026_ex_diag_three
 -- name    : CardinCollinsNagatsu2026.ex_diag_three
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:26:53.943847+00:00
 -- url     : https://prove2.me/theorems/141a675b-73d3-56e7-aaab-1d49e2c76742

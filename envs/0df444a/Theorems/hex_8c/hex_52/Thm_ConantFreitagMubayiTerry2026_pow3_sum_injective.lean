@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_52.Thm_ConantFreitagMubayiTerry2026_pow3_sum_injective
 -- name    : ConantFreitagMubayiTerry2026.pow3_sum_injective
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:33:19.390217+00:00
 -- url     : https://prove2.me/theorems/8c522d03-7ecf-5291-b58d-aa1d25441fff

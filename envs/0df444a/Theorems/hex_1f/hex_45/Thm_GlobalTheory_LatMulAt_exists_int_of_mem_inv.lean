@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_45.Thm_GlobalTheory_LatMulAt_exists_int_of_mem_inv
 -- name    : GlobalTheory.LatMulAt.exists_int_of_mem_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:00:36.900359+00:00
 -- url     : https://prove2.me/theorems/1f45bdbb-6a30-56d5-9084-9874cecb8384

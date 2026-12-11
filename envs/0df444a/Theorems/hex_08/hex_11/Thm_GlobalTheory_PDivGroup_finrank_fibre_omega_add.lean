@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_11.Thm_GlobalTheory_PDivGroup_finrank_fibre_omega_add
 -- name    : GlobalTheory.PDivGroup.finrank_fibre_omega_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:21:50.737346+00:00
 -- url     : https://prove2.me/theorems/0811a04c-d888-5986-9c6f-25c48ecb6ad5

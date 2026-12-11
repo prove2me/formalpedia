@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b9.Thm_GlobalTheory_KFinStab_map_piInf_compArch
 -- name    : GlobalTheory.KFinStab.map_piInf_compArch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:11:42.946085+00:00
 -- url     : https://prove2.me/theorems/66b99346-2ce7-5433-a788-327f9cdef460

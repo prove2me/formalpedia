@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_bd.Thm_LefebvreVariations_kaneko_le_100000
 -- name    : LefebvreVariations.kaneko_le_100000
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:18:54.832495+00:00
 -- url     : https://prove2.me/theorems/adbd9339-1c8b-4172-9bea-57ba1aaef50e

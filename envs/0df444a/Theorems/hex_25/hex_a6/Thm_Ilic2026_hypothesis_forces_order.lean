@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a6.Thm_Ilic2026_hypothesis_forces_order
 -- name    : Ilic2026.hypothesis_forces_order
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:02:30.96512+00:00
 -- url     : https://prove2.me/theorems/25a6c067-bc81-52ca-8e85-9a0e1718cd45

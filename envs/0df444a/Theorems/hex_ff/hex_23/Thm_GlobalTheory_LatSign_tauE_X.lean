@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_23.Thm_GlobalTheory_LatSign_tauE_X
 -- name    : GlobalTheory.LatSign.tauE_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:57:22.470385+00:00
 -- url     : https://prove2.me/theorems/ff234274-e93b-5d78-9a7c-8f220c701c3f

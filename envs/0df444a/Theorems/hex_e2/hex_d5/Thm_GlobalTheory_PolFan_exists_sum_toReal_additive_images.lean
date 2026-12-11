@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d5.Thm_GlobalTheory_PolFan_exists_sum_toReal_additive_images
 -- name    : GlobalTheory.PolFan.exists_sum_toReal_additive_images
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:55:03.042243+00:00
 -- url     : https://prove2.me/theorems/e2d53ff6-367e-5a51-8728-705bf584bca7

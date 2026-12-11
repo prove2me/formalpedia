@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e5.Thm_GlobalTheory_FrobOrbit_pow_char_sqrt
 -- name    : GlobalTheory.FrobOrbit.pow_char_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:17:41.554312+00:00
 -- url     : https://prove2.me/theorems/d8e52ed4-766f-5906-bbd6-f8a0a20f8ff0

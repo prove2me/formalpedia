@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d8.Thm_GlobalTheory_LogPole_CellMono_eq_of_initSpan_eq
 -- name    : GlobalTheory.LogPole.CellMono.eq_of_initSpan_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:04:49.182161+00:00
 -- url     : https://prove2.me/theorems/62d8d458-ab31-5031-8dd5-ed4126d3933c

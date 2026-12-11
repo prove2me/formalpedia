@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_35.Thm_GlobalTheory_InvEqn_UnitAt_add_zeroAt
 -- name    : GlobalTheory.InvEqn.UnitAt.add_zeroAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:03:35.722031+00:00
 -- url     : https://prove2.me/theorems/f1359f63-0916-50c4-a61d-5faf66e431a4

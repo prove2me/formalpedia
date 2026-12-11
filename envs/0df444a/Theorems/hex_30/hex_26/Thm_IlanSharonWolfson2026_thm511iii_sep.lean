@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_26.Thm_IlanSharonWolfson2026_thm511iii_sep
 -- name    : IlanSharonWolfson2026.thm511iii_sep
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:50:54.658838+00:00
 -- url     : https://prove2.me/theorems/302681e3-c691-58c4-8d9c-8d681718a9b4

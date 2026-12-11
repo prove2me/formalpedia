@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f4.Thm_GlobalTheory_ShFam_BdArc_exists_lattice_sections
 -- name    : GlobalTheory.ShFam.BdArc.exists_lattice_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:18:00.523932+00:00
 -- url     : https://prove2.me/theorems/29f48692-5d20-5903-9993-95ff27d15c22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_74.Thm_GlobalTheory_HalfLabels_halfAt_inRange_alt
 -- name    : GlobalTheory.HalfLabels.halfAt_inRange_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:50:19.768185+00:00
 -- url     : https://prove2.me/theorems/4c744dd3-e25b-5be7-aa61-d886ff78bc8e

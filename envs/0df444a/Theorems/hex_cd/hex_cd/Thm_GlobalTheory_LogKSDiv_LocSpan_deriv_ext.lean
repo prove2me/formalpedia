@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_cd.Thm_GlobalTheory_LogKSDiv_LocSpan_deriv_ext
 -- name    : GlobalTheory.LogKSDiv.LocSpan.deriv_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:03:46.961564+00:00
 -- url     : https://prove2.me/theorems/cdcd3d2d-3545-5b76-a1cf-622e5f1811e5

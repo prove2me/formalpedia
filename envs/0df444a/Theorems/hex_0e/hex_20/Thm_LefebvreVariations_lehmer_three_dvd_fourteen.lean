@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_20.Thm_LefebvreVariations_lehmer_three_dvd_fourteen
 -- name    : LefebvreVariations.lehmer_three_dvd_fourteen
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:46:50.050906+00:00
 -- url     : https://prove2.me/theorems/0e20767c-03fb-458a-87bf-e4eba90a25f3

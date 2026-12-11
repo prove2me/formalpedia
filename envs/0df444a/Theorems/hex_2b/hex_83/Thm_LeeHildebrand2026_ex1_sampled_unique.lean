@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_83.Thm_LeeHildebrand2026_ex1_sampled_unique
 -- name    : LeeHildebrand2026.ex1_sampled_unique
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:26:41.226772+00:00
 -- url     : https://prove2.me/theorems/2b8364c3-e10e-5793-9ee9-727f965250d0

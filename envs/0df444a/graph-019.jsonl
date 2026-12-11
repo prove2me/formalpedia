@@ -97578,7 +97578,7 @@
 {"parent": "LefebvreVariations.eight_ball_obstruction_dim4", "child": "BallPacking", "via": ["statement"]}
 {"parent": "LefebvreVariations.eight_ball_obstruction_dim4", "child": "SymplecticBallPacking", "via": ["statement"]}
 {"parent": "LefebvreVariations.emcMax_one", "child": "FranklKupavskii2022_EMC_emcMax", "via": ["solution", "statement"]}
-{"parent": "LefebvreVariations.emc_five_thirds_k_three", "child": "FranklKupavskii2022_EMC_emcMax", "via": ["statement"]}
+{"parent": "LefebvreVariations.emc_five_thirds_k_three", "child": "FranklKupavskii2022_EMC_emcMax", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.emc_five_thirds_k_two", "child": "FranklKupavskii2022_EMC_emcMax", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.fano_not_gf_representable_of_odd", "child": "TenChallenges_MatroidRepresentability", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.five_ball_obstruction_dim4", "child": "BallPacking", "via": ["statement"]}

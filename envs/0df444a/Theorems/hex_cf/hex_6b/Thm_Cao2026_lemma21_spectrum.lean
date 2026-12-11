@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_6b.Thm_Cao2026_lemma21_spectrum
 -- name    : Cao2026.lemma21_spectrum
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:24:24.754317+00:00
 -- url     : https://prove2.me/theorems/cf6b7062-6a50-52f0-8a9f-1f7cba308aa4

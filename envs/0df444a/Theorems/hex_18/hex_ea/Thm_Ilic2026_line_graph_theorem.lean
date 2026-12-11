@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ea.Thm_Ilic2026_line_graph_theorem
 -- name    : Ilic2026.line_graph_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:00:40.510691+00:00
 -- url     : https://prove2.me/theorems/18ea8191-c71b-525d-b3da-f6cb69c4a6a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_5c.Thm_GlobalTheory_T_exists_fundamental_set_measure_realSU_stabilizer
 -- name    : GlobalTheory.T.exists_fundamental_set_measure_realSU_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:21:35.115099+00:00
 -- url     : https://prove2.me/theorems/985c6847-06e6-5334-86c8-7a82a26c518d

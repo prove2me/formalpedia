@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_48.Thm_HaoNing2026_const_b
 -- name    : HaoNing2026.const_b
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:25:12.901553+00:00
 -- url     : https://prove2.me/theorems/be48fb8f-1964-5bc1-a0f3-c63586f08ae1

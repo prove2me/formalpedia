@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_5b.Thm_GlobalTheory_ShareOn_UnipLevel_pow_apply_eq_zero_of_strict
 -- name    : GlobalTheory.ShareOn.UnipLevel.pow_apply_eq_zero_of_strict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:44:09.678771+00:00
 -- url     : https://prove2.me/theorems/515b609f-25be-575f-91d0-9b3ff8c8c264

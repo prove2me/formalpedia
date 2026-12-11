@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_38.Thm_New_Strip_zeroFree_five_sixths
 -- name    : New.Strip.zeroFree_five_sixths
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-05T18:03:00.797486+00:00
 -- url     : https://prove2.me/theorems/7c38839e-b4fa-532b-83d6-58badeb7324c

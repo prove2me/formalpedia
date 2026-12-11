@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_2c.Thm_GlobalTheory_T_exists_matching_lineBundle_generators_near_pinching_point
 -- name    : GlobalTheory.T.exists_matching_lineBundle_generators_near_pinching_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:15:14.57194+00:00
 -- url     : https://prove2.me/theorems/fa2cb68e-7598-5729-8595-2017a871ffaa

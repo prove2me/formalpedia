@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_04.Thm_GRH_primitive_nonprincipal_corrected_prime_ramp_upper_windows_below_verified_line
 -- name    : GRH.primitive_nonprincipal_corrected_prime_ramp_upper_windows_below_verified_line
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-11-21T04:05:34.813047+00:00
 -- url     : https://prove2.me/theorems/93049bc7-0c18-4edd-aaa6-79a7f2ef532f

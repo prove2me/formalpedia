@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d0.Thm_Lee2026_thm51b
 -- name    : Lee2026.thm51b
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:24:58.392788+00:00
 -- url     : https://prove2.me/theorems/61d03a15-0ce2-5f27-8cf9-8b035da34aac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_18.Thm_GlobalTheory_MixCondT_isHalf_of_wittHyperbolic_inclusion
 -- name    : GlobalTheory.MixCondT.isHalf_of_wittHyperbolic_inclusion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:27:01.488489+00:00
 -- url     : https://prove2.me/theorems/ef186aba-9ead-59d8-9112-7ddae66b17a2

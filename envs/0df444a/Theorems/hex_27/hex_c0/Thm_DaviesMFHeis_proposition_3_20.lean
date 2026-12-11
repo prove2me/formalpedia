@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c0.Thm_DaviesMFHeis_proposition_3_20
 -- name    : DaviesMFHeis.proposition_3_20
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:45.567917+00:00
 -- url     : https://prove2.me/theorems/27c0fac4-b012-5e4a-9694-c65276cc6547

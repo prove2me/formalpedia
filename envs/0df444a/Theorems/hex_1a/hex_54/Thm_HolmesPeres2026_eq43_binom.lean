@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_54.Thm_HolmesPeres2026_eq43_binom
 -- name    : HolmesPeres2026.eq43_binom
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:34:21.240142+00:00
 -- url     : https://prove2.me/theorems/1a5442df-4094-5267-b06d-03a26eb9455e

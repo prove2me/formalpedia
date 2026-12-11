@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b0.Thm_Suzuki2026_tight_frame
 -- name    : Suzuki2026.tight_frame
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:01:06.768425+00:00
 -- url     : https://prove2.me/theorems/adb09eb5-e77b-528f-9e07-d51b71535ac6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_1e.Thm_ConantFreitagMubayiTerry2026_order_bound
 -- name    : ConantFreitagMubayiTerry2026.order_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:33:45.96187+00:00
 -- url     : https://prove2.me/theorems/f41e3cc8-e800-5e27-a454-f8f15643da11

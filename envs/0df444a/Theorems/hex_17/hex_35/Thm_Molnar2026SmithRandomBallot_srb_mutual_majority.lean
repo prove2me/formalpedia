@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_35.Thm_Molnar2026SmithRandomBallot_srb_mutual_majority
 -- name    : Molnar2026SmithRandomBallot.srb_mutual_majority
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:49:50.855938+00:00
 -- url     : https://prove2.me/theorems/173514dd-a663-5e2c-b7ec-2c4e1affc826

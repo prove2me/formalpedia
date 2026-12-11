@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_29.Thm_GlobalTheory_GenPt_injective_of_flat
 -- name    : GlobalTheory.GenPt.injective_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:39:16.486939+00:00
 -- url     : https://prove2.me/theorems/d129469a-f33b-5d14-9ae4-44151a8831a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_51.Thm_GlobalTheory_PtExt_Descent_exists_isCob
 -- name    : GlobalTheory.PtExt.Descent.exists_isCob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:54:41.563198+00:00
 -- url     : https://prove2.me/theorems/20519227-4db2-5521-8d42-a45d343d4dbd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d1.Thm_GlobalTheory_LogPole_CellQF_locallyOfFiniteType_cell
 -- name    : GlobalTheory.LogPole.CellQF.locallyOfFiniteType_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:00:03.679509+00:00
 -- url     : https://prove2.me/theorems/1bd12ae4-6a4d-5219-87ef-6515d6d9b737

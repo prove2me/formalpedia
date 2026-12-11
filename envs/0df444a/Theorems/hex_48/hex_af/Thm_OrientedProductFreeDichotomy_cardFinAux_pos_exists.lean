@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_af.Thm_OrientedProductFreeDichotomy_cardFinAux_pos_exists
 -- name    : OrientedProductFreeDichotomy.cardFinAux_pos_exists
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T04:43:59.361114+00:00
 -- url     : https://prove2.me/theorems/48afe1af-57e5-58da-b177-1a27620fc8dc

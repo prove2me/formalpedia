@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_31.Thm_CardinCollinsNagatsu2026_bernoulli_domination
 -- name    : CardinCollinsNagatsu2026.bernoulli_domination
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:28:11.827751+00:00
 -- url     : https://prove2.me/theorems/b331a83b-20c2-543b-bf6a-d0f784f24e16

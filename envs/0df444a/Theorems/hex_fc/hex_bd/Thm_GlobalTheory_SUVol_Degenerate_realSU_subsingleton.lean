@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_bd.Thm_GlobalTheory_SUVol_Degenerate_realSU_subsingleton
 -- name    : GlobalTheory.SUVol.Degenerate.realSU_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:37:42.635854+00:00
 -- url     : https://prove2.me/theorems/fcbd826a-76d0-5c31-aaf6-44a6ba3897b4

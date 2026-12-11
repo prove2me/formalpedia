@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a0.Thm_GlobalTheory_LogKSDiv_blockRow_eq_sum
 -- name    : GlobalTheory.LogKSDiv.blockRow_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:04:46.464431+00:00
 -- url     : https://prove2.me/theorems/58a02ba5-2544-50f0-bdfc-b8ffcb68041e

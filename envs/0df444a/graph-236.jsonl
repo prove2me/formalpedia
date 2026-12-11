@@ -53392,7 +53392,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNonzeroThetaFunOrientedModelCmStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeltaTApply", "via": ["statement"]}
 {"parent": "Ym148So3DsWeylTail.thm41b_harmonic_parity_doubling_cert", "child": "So3DsWeylTailCerts_9649S2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2573", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "QDriftCompiler.lambda_le_L_mul_Lambda", "child": "QDriftCompiler_Channels", "via": ["statement"]}
+{"parent": "QDriftCompiler.lambda_le_L_mul_Lambda", "child": "QDriftCompiler_Channels", "via": ["solution", "statement"]}
 {"parent": "QSpeedupDepth.claim_A_1", "child": "QSpeedupDepth_Conjectures", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SiegelSetAdelicGLExistsCompactDecompositionStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SiegelSetAdelicGLExistsCompactDecompositionStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SiegelSetAdelicGLExistsCompactDecomposition", "via": ["statement"]}
@@ -69286,7 +69286,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3202", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchimedeanHeightDeterminantFormulaStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchimedeanHeightDeterminantFormula", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchimedeanHeightDeterminantFormulaStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdjOne", "via": ["statement"]}
-{"parent": "QDriftCompiler.eq_B1", "child": "QDriftCompiler_Channels", "via": ["statement"]}
+{"parent": "QDriftCompiler.eq_B1", "child": "QDriftCompiler_Channels", "via": ["solution", "statement"]}
 {"parent": "OneBitRenyi.corollary_2_3", "child": "OneBitRenyi_Model", "via": ["statement"]}
 {"parent": "OneBitRenyi.corollary_2_3", "child": "OneBitRenyi_Regular", "via": ["statement"]}
 {"parent": "OneBitRenyi.corollary_2_3", "child": "OneBitRenyi_Haar", "via": ["statement"]}
@@ -88813,7 +88813,7 @@
 {"parent": "Formalism.L2.Col.twSt_of_twNormAt", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.twSt_of_twNormAt", "child": "Formalism_LocalToGlobal_Columns_ChainOneOkF", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.twSt_of_twNormAt", "child": "Formalism_LocalToGlobal_Columns_ChainTwOk", "via": ["solution", "statement"]}
-{"parent": "QDriftCompiler.lambda_bounds_opNorm", "child": "QDriftCompiler_Channels", "via": ["statement"]}
+{"parent": "QDriftCompiler.lambda_bounds_opNorm", "child": "QDriftCompiler_Channels", "via": ["solution", "statement"]}
 {"parent": "Prove2MeMeylenderThalmaierTruncatedSquare.better_near_boundary", "child": "Prove2MeMeylenderThalmaierTruncatedSquare", "via": ["solution", "statement"]}
 {"parent": "GRHLean.AutChar.HasWeight.apply_det_eq_charOfTamePart", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "GRHLean.AutChar.HasWeight.apply_det_eq_charOfTamePart", "child": "GRHLeanT370", "via": ["solution", "statement"]}
@@ -92413,7 +92413,7 @@
 {"parent": "GlobalTheory.IwLineGen.fin_iwasawa", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_EisensteinMaximalParabolicIff", "via": ["solution", "statement"]}
 {"parent": "UntelegraphableEnc.lemma_1", "child": "UntelegraphableEnc_QECM", "via": ["statement"]}
 {"parent": "BoundedPrimeGap.M_50_1_25_v2", "child": "BoundedPrimeGap_definitions_v2", "via": ["statement"]}
-{"parent": "QObliqueEig.lemma_8", "child": "QObliqueEig_Core", "via": ["statement"]}
+{"parent": "QObliqueEig.lemma_8", "child": "QObliqueEig_Core", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unf.FlatForm.enorm_evalAt_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IntegrableSchwartzMajorantPullbackUnitriangularStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unf.FlatForm.enorm_evalAt_le", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unf.FlatForm.enorm_evalAt_le", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_RealSizeNonneg", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_23.Thm_BassanSimonSkermanSpiro2026_conductance_eq_one
 -- name    : BassanSimonSkermanSpiro2026.conductance_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:38:04.783747+00:00
 -- url     : https://prove2.me/theorems/4323dd00-8264-5f95-aeeb-cf2f4c869b41

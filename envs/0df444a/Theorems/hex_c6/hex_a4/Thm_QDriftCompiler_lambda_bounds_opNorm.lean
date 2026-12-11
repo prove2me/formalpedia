@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a4.Thm_QDriftCompiler_lambda_bounds_opNorm
 -- name    : QDriftCompiler.lambda_bounds_opNorm
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:26:44.434705+00:00
 -- url     : https://prove2.me/theorems/c6a45ebd-75bb-50b5-ba3a-6a3d0b6a5e27

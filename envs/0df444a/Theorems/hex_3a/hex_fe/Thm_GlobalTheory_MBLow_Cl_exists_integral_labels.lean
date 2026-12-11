@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_fe.Thm_GlobalTheory_MBLow_Cl_exists_integral_labels
 -- name    : GlobalTheory.MBLow.Cl.exists_integral_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:47:24.243488+00:00
 -- url     : https://prove2.me/theorems/3afe5105-1057-5553-ad67-b12682c7d869

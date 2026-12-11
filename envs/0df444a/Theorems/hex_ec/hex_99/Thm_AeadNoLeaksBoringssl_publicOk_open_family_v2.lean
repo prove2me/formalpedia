@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_99.Thm_AeadNoLeaksBoringssl_publicOk_open_family_v2
 -- name    : AeadNoLeaksBoringssl.publicOk_open_family_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-09T15:07:49.508176+00:00
 -- url     : https://prove2.me/theorems/ec998ea2-d73e-55ae-bb04-cdea66377ba3

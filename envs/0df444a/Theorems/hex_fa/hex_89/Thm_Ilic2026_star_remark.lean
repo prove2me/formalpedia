@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_89.Thm_Ilic2026_star_remark
 -- name    : Ilic2026.star_remark
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:01:05.339367+00:00
 -- url     : https://prove2.me/theorems/fa89613f-3c73-5447-8550-1a1bec5c2241

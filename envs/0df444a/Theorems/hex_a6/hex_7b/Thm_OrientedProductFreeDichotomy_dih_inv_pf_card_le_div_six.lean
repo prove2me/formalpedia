@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_7b.Thm_OrientedProductFreeDichotomy_dih_inv_pf_card_le_div_six
 -- name    : OrientedProductFreeDichotomy.dih_inv_pf_card_le_div_six
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T05:42:41.499576+00:00
 -- url     : https://prove2.me/theorems/a67b9a83-9dfa-5f85-8dcb-3125f4c6a066

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_61.Thm_probe_imports16
 -- name    : probe_imports16
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-09T16:44:55.15255+00:00
 -- url     : https://prove2.me/theorems/336155ad-3a02-5e08-8793-e351cb1bb120

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_3a.Thm_CardinCollinsNagatsu2026_power_reduction
 -- name    : CardinCollinsNagatsu2026.power_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:24:30.991771+00:00
 -- url     : https://prove2.me/theorems/8d3a6fd8-927f-5716-8444-b278a2035b8d

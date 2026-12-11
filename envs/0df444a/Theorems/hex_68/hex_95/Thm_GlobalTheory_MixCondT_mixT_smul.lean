@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_95.Thm_GlobalTheory_MixCondT_mixT_smul
 -- name    : GlobalTheory.MixCondT.mixT_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:21:18.666467+00:00
 -- url     : https://prove2.me/theorems/68954fe5-a0b7-5835-a05f-106c83722522

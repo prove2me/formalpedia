@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_58.Thm_OrientedProductFreeDichotomy_cardFin_succ
 -- name    : OrientedProductFreeDichotomy.cardFin_succ
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T04:45:20.070625+00:00
 -- url     : https://prove2.me/theorems/df58392b-dfb9-5609-bf42-ef05ccd737b6

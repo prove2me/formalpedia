@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b5.Thm_GlobalTheory_LogPole_sp_ext_ev
 -- name    : GlobalTheory.LogPole.sp_ext_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:04:44.002656+00:00
 -- url     : https://prove2.me/theorems/abb5e458-4176-54f8-8715-66f98ea975ee

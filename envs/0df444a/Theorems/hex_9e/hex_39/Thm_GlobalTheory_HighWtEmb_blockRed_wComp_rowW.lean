@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_39.Thm_GlobalTheory_HighWtEmb_blockRed_wComp_rowW
 -- name    : GlobalTheory.HighWtEmb.blockRed_wComp_rowW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:30:52.59872+00:00
 -- url     : https://prove2.me/theorems/9e3949be-d0bf-5fbe-b0bb-50b1b3ac1e25

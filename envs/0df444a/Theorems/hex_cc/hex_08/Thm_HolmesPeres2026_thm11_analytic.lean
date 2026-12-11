@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_08.Thm_HolmesPeres2026_thm11_analytic
 -- name    : HolmesPeres2026.thm11_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:33:39.87466+00:00
 -- url     : https://prove2.me/theorems/cc08e49c-3004-52d4-8974-2387673a5ccf

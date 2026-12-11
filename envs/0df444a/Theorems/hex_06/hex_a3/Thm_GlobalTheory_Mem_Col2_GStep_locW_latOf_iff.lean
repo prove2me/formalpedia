@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a3.Thm_GlobalTheory_Mem_Col2_GStep_locW_latOf_iff
 -- name    : GlobalTheory.Mem.Col2.GStep.locW_latOf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:52:05.732988+00:00
 -- url     : https://prove2.me/theorems/06a37c92-9c78-571a-9001-66bb7bb6b7b0

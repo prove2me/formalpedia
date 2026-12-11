@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_8f.Thm_GlobalTheory_HighWtEmb_redT_tprod
 -- name    : GlobalTheory.HighWtEmb.redT_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:26:49.994747+00:00
 -- url     : https://prove2.me/theorems/ac8f235b-25bf-54f5-81dd-9e47199b0983

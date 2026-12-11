@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e2.Thm_GlobalTheory_PDForm_LiftRes_smoothLift_degreeOneRes_totalDifferentialZero
 -- name    : GlobalTheory.PDForm.LiftRes.smoothLift_degreeOneRes_totalDifferentialZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:53:46.358001+00:00
 -- url     : https://prove2.me/theorems/21e28d24-a111-584b-8af4-569872e3b6b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_49.Thm_GlobalTheory_DepthDescent_nuLocOf_eq_nuLocX_vp
 -- name    : GlobalTheory.DepthDescent.nuLocOf_eq_nuLocX_vp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:22:58.703439+00:00
 -- url     : https://prove2.me/theorems/cb496ff0-5aeb-57f8-bfde-2452e9fca8c2

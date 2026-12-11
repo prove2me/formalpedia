@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_3e.Thm_GlobalTheory_LogPole_isCell_of_isFrameMat
 -- name    : GlobalTheory.LogPole.isCell_of_isFrameMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:02:29.3711+00:00
 -- url     : https://prove2.me/theorems/813e6c33-0d01-550c-8777-647dc7d35c8f

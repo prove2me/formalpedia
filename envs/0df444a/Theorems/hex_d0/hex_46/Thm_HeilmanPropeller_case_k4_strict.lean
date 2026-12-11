@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_46.Thm_HeilmanPropeller_case_k4_strict
 -- name    : HeilmanPropeller.case_k4_strict
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T06:35:33.1252+00:00
 -- url     : https://prove2.me/theorems/d046bb25-8e4e-4ab0-a82c-c1e9d49f3257

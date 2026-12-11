@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c0.Thm_GlobalTheory_JetBasic_isLocalRing_jet
 -- name    : GlobalTheory.JetBasic.isLocalRing_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:31:31.072136+00:00
 -- url     : https://prove2.me/theorems/27c07e5a-76d9-5444-b05b-3756e56f483a

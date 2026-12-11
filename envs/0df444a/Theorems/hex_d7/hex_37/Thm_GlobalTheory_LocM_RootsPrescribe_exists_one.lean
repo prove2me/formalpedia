@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_37.Thm_GlobalTheory_LocM_RootsPrescribe_exists_one
 -- name    : GlobalTheory.LocM.RootsPrescribe.exists_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:05:14.605082+00:00
 -- url     : https://prove2.me/theorems/d7378acb-5410-5499-a7c5-a42d2a99cd7e

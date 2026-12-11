@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_78.Thm_dirichletL_nonvanishing_right_of_half
 -- name    : dirichletL_nonvanishing_right_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @rohanarun
 -- created : 2026-12-02T04:01:10.717705+00:00
 -- url     : https://prove2.me/theorems/3b785244-c22f-58fb-9b2e-8070ebbbb40b

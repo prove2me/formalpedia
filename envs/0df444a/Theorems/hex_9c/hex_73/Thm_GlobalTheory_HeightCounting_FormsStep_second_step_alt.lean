@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_73.Thm_GlobalTheory_HeightCounting_FormsStep_second_step_alt
 -- name    : GlobalTheory.HeightCounting.FormsStep.second_step_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:58:15.87858+00:00
 -- url     : https://prove2.me/theorems/9c73828a-deda-55af-81a6-4b5236ac0304

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_5e.Thm_CardinCollinsNagatsu2026_singleton_first_correction
 -- name    : CardinCollinsNagatsu2026.singleton_first_correction
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:29:14.185066+00:00
 -- url     : https://prove2.me/theorems/215e6386-b62a-5eb7-a7e4-3f5732d151e3

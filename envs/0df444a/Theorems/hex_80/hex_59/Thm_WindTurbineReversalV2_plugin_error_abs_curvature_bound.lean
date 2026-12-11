@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_59.Thm_WindTurbineReversalV2_plugin_error_abs_curvature_bound
 -- name    : WindTurbineReversalV2.plugin_error_abs_curvature_bound
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T20:04:07.865316+00:00
 -- url     : https://prove2.me/theorems/8059cc9f-d20c-55c7-adc6-7f9d31ed799c

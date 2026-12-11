@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_2f.Thm_CardinCollinsNagatsu2026_bernoulli_ratio_uniform
 -- name    : CardinCollinsNagatsu2026.bernoulli_ratio_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:29:40.328981+00:00
 -- url     : https://prove2.me/theorems/c82f1d47-035d-5c70-96c3-79bbbb838747

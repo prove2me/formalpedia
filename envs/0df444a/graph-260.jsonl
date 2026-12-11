@@ -91072,7 +91072,7 @@
 {"parent": "GlobalTheory.LocM.FJ.charts_YY", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsUniqueH0Section", "via": ["statement"]}
 {"parent": "GlobalTheory.LocM.FJ.charts_YY", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsDiscreteValuationRingIntO", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1688", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "WindTurbineReversalV2.curvature_sign_one_sided_jensen", "child": "WindTurbineReversalV2_8K2RSY", "via": ["statement"]}
+{"parent": "WindTurbineReversalV2.curvature_sign_one_sided_jensen", "child": "WindTurbineReversalV2_8K2RSY", "via": ["solution", "statement"]}
 {"parent": "SunflowerBehrendV2.nodup_subset_length_le", "child": "SunflowerBehrendV2_96WSSE", "via": ["solution", "statement"]}
 {"parent": "SunflowerBehrendV2.abbott_hanson_supermultiplicativity", "child": "SunflowerBehrendV2_96WSSE", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotSmallDict.CosetCong.coset_iff_congOne", "child": "Formalism.FrobeniusOrbits.Final.conj", "via": ["statement"]}
@@ -99409,9 +99409,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NonemptySabMapOfCompatibleStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NonemptySabMapOfCompatible", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GenericPointInOpenOfInjective", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompFin", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GenericPointInOpenOfInjective", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasLinForms", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Proposition5Numerics.toKK_add", "child": "Formalism_SharpRestriction_GrowthBounds_DiagonalSupport_Imports", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Proposition5Numerics.toKK_add", "child": "Formalism_SharpRestriction_GrowthBounds_DiagonalSupport_MembTop", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Proposition5Numerics.toKK_add", "child": "Formalism_SharpRestriction_GrowthBounds_DiagonalSupport_MembAlgF", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.Proposition5Numerics.toKK_add", "child": "Formalism_SharpRestriction_GrowthBounds_DiagonalSupport_Imports", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Proposition5Numerics.toKK_add", "child": "Formalism_SharpRestriction_GrowthBounds_DiagonalSupport_MembTop", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Proposition5Numerics.toKK_add", "child": "Formalism_SharpRestriction_GrowthBounds_DiagonalSupport_MembAlgF", "via": ["solution", "statement"]}
 {"parent": "Mata2024.Bridges.upperOccupationLeftAtTop", "child": "Mata2024_RegimeSwitching_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GenFibre.isLocallyNoetherian_of_isPreimmersion", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
 {"parent": "GlobalTheory.GenFibre.isLocallyNoetherian_of_isPreimmersion", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}

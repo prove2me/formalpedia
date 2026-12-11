@@ -1,0 +1,52 @@
+-- Prove2me | Theorems.hex_b3.hex_bb.Thm_SingularityLab_Geometry_LorentzSpacetimeC2_c2_hp1970_compactSpacelikeHypersurface_primaryCurves
+-- name    : SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_compactSpacelikeHypersurface_primaryCurves
+-- status  : Open
+-- author  : @He Wang
+-- created : 2026-12-11T02:34:15.743058+00:00
+-- url     : https://prove2.me/theorems/b3bb1226-dfa0-5f19-aeef-344afd693ac4
+-- title:
+--   Compact spacelike hypersurface branch: a finite affine endpoint
+-- statement:
+--   Assume connectedness, dimension four, chronology in the actual primary Hawking–Penrose curve class, the original unit-timelike Ricci condition `C2HPUnitTimelikeRicci`, and actual double-antisymmetrized causal genericity `C2HPCausalGenericAntisym` along every maximal affine causal geodesic. The formal definitions retain their source sign conventions, frames and same-spacetime requirements.
+--
+--   Let the input be one actual `C2EmbeddedCompactSpacelikeHypersurface S` in that same spacetime, with the source's actual embedding, compactness and spacelike metric conditions. No separate conclusion about a chosen Cauchy surface is supplied as an interface premise.
+--
+--   The conclusion is an actual maximal affine causal geodesic $G$ on its own domain $D$ and a finite real number $T$ such that
+--   $$ (\sup D=T\;\land\;\forall t\in D,\ t<T)\quad\text{or}\quad(\inf D=T\;\land\;\forall t\in D,\ T<t). $$
+--   Thus the finite endpoint is not attained in $D$. The statement retains $D$ and both endpoint directions. It does not require $D=\mathbb R$ or assert a necessarily future endpoint.
+--
+--   The underlying carrier has the source's smooth atlas, is Hausdorff and second-countable, and is modeled on a finite-dimensional real normed space. The Lorentz metric has the actual C² regularity encoded by `LorentzSpacetimeC2`; these are not arbitrary proposition-valued replacement assumptions.
+--
+--   This platform item supplies the exact source theorem statement with its actual, separately published definition context. The original source proof is retained in the frozen project; its full platform proof transplant is separate. Open/Proved status on the platform must be read independently of statement confirmation.
+-- source:
+--   He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970PrimaryCurves.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_compactSpacelikeHypersurface_primaryCurves, lines 124–133. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L124-L133. GitHub mirror push is pending authentication. The exact source-backed statement and its genuine definition context are supplied here; the source proof remains in the frozen local snapshot and full platform proof transfer is separate.
+
+import Mathlib
+import Definitions.hex_c2.hex_04.Def_SingularityLab_C2Context_Geometry_Along
+import Definitions.hex_7c.hex_3c.Def_SingularityLab_C2Context_Geometry_C2HP1970Statement
+import Definitions.hex_cd.hex_3f.Def_SingularityLab_C2Context_Geometry_C2HPCurveEndpointDictionary
+import Definitions.hex_00.hex_f2.Def_SingularityLab_C2Context_Geometry_C2HPDefs
+import Definitions.hex_71.hex_f5.Def_SingularityLab_C2Context_Geometry_C2HPGenericAntisym
+import Definitions.hex_fd.hex_3d.Def_SingularityLab_C2Context_Geometry_C2HPUnitRicci
+import Definitions.hex_45.hex_53.Def_SingularityLab_C2Context_Geometry_C2SpacetimeDefs
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+set_option linter.unusedSectionVars false
+open Set Filter Topology
+open SingularityLab.Geometry
+open SingularityLab.Geometry.LorentzSpacetimeC2
+variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]
+variable {X : Type*} [TopologicalSpace X] [T2Space X] [SecondCountableTopology X]
+  [ChartedSpace E X]
+  [HasGroupoid X (contDiffGroupoid (⊤ : ℕ∞) (modelWithCornersSelf ℝ E))]
+variable {S : LorentzSpacetimeC2 E X}
+
+theorem SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_compactSpacelikeHypersurface_primaryCurves
+    (D : C2EmbeddedCompactSpacelikeHypersurface S)
+    (hconn : ConnectedSpace X) (hdim : Module.finrank ℝ E = 4)
+    (hchr : S.C2HPIsChronological) (hRic : S.C2HPUnitTimelikeRicci)
+    (hgen : S.C2HPCausalGenericAntisym) :
+    ∃ (G : ℝ → X) (D : Set ℝ), S.IsMaximalSpacetimeGeodesic G D ∧
+      (∀ t ∈ D, S.C2ConeAt (G t) (vel (E := E) G t)) ∧ ∃ T : ℝ,
+        (IsLUB D T ∧ ∀ t ∈ D, t < T) ∨ (IsGLB D T ∧ ∀ t ∈ D, T < t) := by sorry

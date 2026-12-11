@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_bf.Thm_GlobalTheory_HighWt_antitone_of_pot_max
 -- name    : GlobalTheory.HighWt.antitone_of_pot_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:54:19.722811+00:00
 -- url     : https://prove2.me/theorems/0dbf284b-d869-582b-b690-5edc9089da9b

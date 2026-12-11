@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c3.Thm_MFInterchange_lemma_D_6
 -- name    : MFInterchange.lemma_D_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:07:04.121184+00:00
 -- url     : https://prove2.me/theorems/96c37588-f08c-52e8-827d-6d546d21e8c6

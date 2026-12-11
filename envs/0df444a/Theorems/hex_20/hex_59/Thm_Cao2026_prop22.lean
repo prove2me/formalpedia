@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_59.Thm_Cao2026_prop22
 -- name    : Cao2026.prop22
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:45:13.848459+00:00
 -- url     : https://prove2.me/theorems/2059b627-9edd-5e67-a540-e3131f781986

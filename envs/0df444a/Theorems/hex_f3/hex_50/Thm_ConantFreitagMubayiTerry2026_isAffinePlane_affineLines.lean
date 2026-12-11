@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_50.Thm_ConantFreitagMubayiTerry2026_isAffinePlane_affineLines
 -- name    : ConantFreitagMubayiTerry2026.isAffinePlane_affineLines
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:31:50.683638+00:00
 -- url     : https://prove2.me/theorems/f35001d7-cea3-5649-b26f-49a325c8eeaa

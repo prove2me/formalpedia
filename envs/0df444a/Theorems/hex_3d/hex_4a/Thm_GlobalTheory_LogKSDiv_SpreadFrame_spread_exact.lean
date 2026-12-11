@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_4a.Thm_GlobalTheory_LogKSDiv_SpreadFrame_spread_exact
 -- name    : GlobalTheory.LogKSDiv.SpreadFrame.spread_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:28:54.770036+00:00
 -- url     : https://prove2.me/theorems/3d4a28c9-b62a-5ba2-8aab-673d937a9645

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a2.Thm_Suzuki2026_pointwise_bias
 -- name    : Suzuki2026.pointwise_bias
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:00:56.20975+00:00
 -- url     : https://prove2.me/theorems/9da23384-a8ad-5fc3-a80a-6f1179834d91

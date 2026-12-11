@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_06.Thm_MFInterchange_theorem_1_1
 -- name    : MFInterchange.theorem_1_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:07:37.181666+00:00
 -- url     : https://prove2.me/theorems/9f060f9b-f045-5732-bd35-4bb0cdf323f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_6d.Thm_GlobalTheory_LocUnifVal_valued_eq_of_unif
 -- name    : GlobalTheory.LocUnifVal.valued_eq_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:02:27.864587+00:00
 -- url     : https://prove2.me/theorems/766dc5af-fa27-54de-9d29-4dc377a5ac1a

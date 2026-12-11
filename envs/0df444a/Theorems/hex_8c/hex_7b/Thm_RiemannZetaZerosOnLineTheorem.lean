@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7b.Thm_RiemannZetaZerosOnLineTheorem
 -- name    : RiemannZetaZerosOnLineTheorem
--- status  : Open
+-- status  : Proved
 -- author  : @rohanarun
 -- created : 2026-12-02T02:46:44.142655+00:00
 -- url     : https://prove2.me/theorems/8c7bc2d5-a3b7-5bfc-a0b4-ea59ec1e1493

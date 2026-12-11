@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ae.Thm_GlobalTheory_LevLaw_omega_eq_smul
 -- name    : GlobalTheory.LevLaw.omega_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:16:21.497694+00:00
 -- url     : https://prove2.me/theorems/2aae2122-5deb-5cd1-acc0-671ecfec2112

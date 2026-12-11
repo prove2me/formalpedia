@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b3.Thm_GlobalTheory_HighWt_isProj_sum
 -- name    : GlobalTheory.HighWt.isProj_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:15:24.142065+00:00
 -- url     : https://prove2.me/theorems/51b3f5fe-b05c-56d6-bd10-48e3fc9e2b38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_85.Thm_Molnar2026SmithRandomBallot_sharp_bound_general
 -- name    : Molnar2026SmithRandomBallot.sharp_bound_general
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:48:02.6719+00:00
 -- url     : https://prove2.me/theorems/b6851a68-1775-5f83-a95f-ff760b97c98e

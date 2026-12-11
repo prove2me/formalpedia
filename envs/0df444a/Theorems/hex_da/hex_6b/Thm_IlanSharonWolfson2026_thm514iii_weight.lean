@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_6b.Thm_IlanSharonWolfson2026_thm514iii_weight
 -- name    : IlanSharonWolfson2026.thm514iii_weight
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:52:30.509532+00:00
 -- url     : https://prove2.me/theorems/da6bf753-55b6-524e-a380-3f8427230f81

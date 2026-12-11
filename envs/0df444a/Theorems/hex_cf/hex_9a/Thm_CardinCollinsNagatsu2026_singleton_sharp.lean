@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_9a.Thm_CardinCollinsNagatsu2026_singleton_sharp
 -- name    : CardinCollinsNagatsu2026.singleton_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:29:01.281501+00:00
 -- url     : https://prove2.me/theorems/cf9a3ae5-1fe1-5b5d-81ed-3af2f72b2489

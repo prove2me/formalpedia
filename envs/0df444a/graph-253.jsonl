@@ -1024,9 +1024,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsExtendMulSimplePoleOfVanishingStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CuspIso", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsExtendMulSimplePoleOfVanishingStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GrothendieckDeformation_ff6b09ea23de3379", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsExtendMulSimplePoleOfVanishingStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_WellChosen", "via": ["statement"]}
-{"parent": "GlobalTheory.HighWtEmb.genHom_rowAct", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueDualWeylWeightProjector", "via": ["statement"]}
-{"parent": "GlobalTheory.HighWtEmb.genHom_rowAct", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BlockSub", "via": ["statement"]}
-{"parent": "GlobalTheory.HighWtEmb.genHom_rowAct", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefHomGenHomMonomial", "via": ["statement"]}
+{"parent": "GlobalTheory.HighWtEmb.genHom_rowAct", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueDualWeylWeightProjector", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HighWtEmb.genHom_rowAct", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BlockSub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HighWtEmb.genHom_rowAct", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefHomGenHomMonomial", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.haar_box_prod_finite_pos", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_RatioOKOfRootOfUnity", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.haar_box_prod_finite_pos", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.haar_box_prod_finite_pos", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
@@ -2221,23 +2221,23 @@
 {"parent": "GlobalTheory.LogCanonicalReflexive.extends_vanishing_of_mul", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LogCanonicalReflexive.extends_vanishing_of_mul", "child": "GlobalTheory.Ex.TwNest.Mult.mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LogCanonicalReflexive.extends_vanishing_of_mul", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__DenseInterior_23def473f6482931", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_VolPairExAndFinVol", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_P22", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_TiedWeil", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsCoreGoodMatch", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalLevelMulArchimedeanMemNhds", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIdempotentComponentOfGroupElement", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ReadQuot", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_LocClauseOfUnifPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsLogCanonicalMultipleCanonical_ba147a4b1805030e", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ReadLeaves", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsPrincipalLevelSubgroupOpen", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_WellChosen", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CuspIso", "via": ["statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__DenseInterior_23def473f6482931", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_VolPairExAndFinVol", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_P22", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_TiedWeil", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsCoreGoodMatch", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalLevelMulArchimedeanMemNhds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIdempotentComponentOfGroupElement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ReadQuot", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_LocClauseOfUnifPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsLogCanonicalMultipleCanonical_ba147a4b1805030e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ReadLeaves", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsPrincipalLevelSubgroupOpen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_WellChosen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelNbhd.finCong_finPartG_iff", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CuspIso", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PDivGroup.mulBy_pow_zero_eq_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CocycleMemRangeCobOfPullbackMulByPow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PDivGroup.mulBy_pow_zero_eq_id", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PDivGroup.mulBy_pow_zero_eq_id", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}

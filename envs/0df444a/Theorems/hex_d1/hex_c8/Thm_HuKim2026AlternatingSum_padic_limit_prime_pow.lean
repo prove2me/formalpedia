@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c8.Thm_HuKim2026AlternatingSum_padic_limit_prime_pow
 -- name    : HuKim2026AlternatingSum.padic_limit_prime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:53:44.377295+00:00
 -- url     : https://prove2.me/theorems/d1c8a8a9-d1a4-57a5-9651-e266bfd75839

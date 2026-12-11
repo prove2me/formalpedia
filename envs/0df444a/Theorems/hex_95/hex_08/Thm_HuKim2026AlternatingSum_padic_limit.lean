@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_08.Thm_HuKim2026AlternatingSum_padic_limit
 -- name    : HuKim2026AlternatingSum.padic_limit
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:48:57.021093+00:00
 -- url     : https://prove2.me/theorems/95080dcd-46c2-566e-b31b-997e4a262b32

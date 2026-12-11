@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_94.Thm_Ilic2026_line_degree
 -- name    : Ilic2026.line_degree
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:59:55.940053+00:00
 -- url     : https://prove2.me/theorems/b7949f4f-342a-5c02-bc9c-e0c2ea6a4875

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_2f.Thm_WindTurbineReversalV2_curvature_sign_one_sided_jensen
 -- name    : WindTurbineReversalV2.curvature_sign_one_sided_jensen
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T20:04:01.83598+00:00
 -- url     : https://prove2.me/theorems/562f510a-2798-5669-a7b7-9c7bd235a977

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_72.Thm_Ning2026AFK_thm3_sizes
 -- name    : Ning2026AFK.thm3_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:18:35.776392+00:00
 -- url     : https://prove2.me/theorems/047295f6-a741-508c-af62-ae59465664f4

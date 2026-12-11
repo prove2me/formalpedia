@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_3c.Thm_GlobalTheory_KerTieServed_linAt_comp
 -- name    : GlobalTheory.KerTieServed.linAt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:26:40.947459+00:00
 -- url     : https://prove2.me/theorems/b83c73d7-c3c0-559c-a647-d972dc26727b

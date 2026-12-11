@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_5c.Thm_GlobalTheory_PerLift_conjP_notMem_of_isIdemSum
 -- name    : GlobalTheory.PerLift.conjP_notMem_of_isIdemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:09:03.377929+00:00
 -- url     : https://prove2.me/theorems/a85c660e-12e1-5298-8363-d612203ad995

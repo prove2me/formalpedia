@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_be.Thm_JezernikReineke2026_expander_iff_no_subrep
 -- name    : JezernikReineke2026.expander_iff_no_subrep
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:57:59.810417+00:00
 -- url     : https://prove2.me/theorems/bcbef936-5914-5752-865b-eff9e7b45339

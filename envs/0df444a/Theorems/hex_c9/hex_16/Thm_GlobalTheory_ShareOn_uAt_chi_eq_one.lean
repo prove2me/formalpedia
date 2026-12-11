@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_16.Thm_GlobalTheory_ShareOn_uAt_chi_eq_one
 -- name    : GlobalTheory.ShareOn.uAt_chi_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:44:39.759114+00:00
 -- url     : https://prove2.me/theorems/c9168713-04c4-513a-a0db-2555d8b3ff70

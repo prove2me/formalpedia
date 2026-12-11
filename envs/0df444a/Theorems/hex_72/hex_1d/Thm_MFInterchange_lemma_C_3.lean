@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_1d.Thm_MFInterchange_lemma_C_3
 -- name    : MFInterchange.lemma_C_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:06:42.152814+00:00
 -- url     : https://prove2.me/theorems/721d3d05-3174-54f7-96e6-26fba2795063

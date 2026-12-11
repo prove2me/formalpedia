@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_15.Thm_GlobalTheory_PolFin_isFinite_lift
 -- name    : GlobalTheory.PolFin.isFinite_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:12:10.451132+00:00
 -- url     : https://prove2.me/theorems/f5150fc1-5710-5edf-be31-02d3cde146d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_da.Thm_GlobalTheory_PtExt_isSec_sub_existsUnique
 -- name    : GlobalTheory.PtExt.isSec_sub_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:59:06.760489+00:00
 -- url     : https://prove2.me/theorems/36da8fb3-473b-5ef6-bf8e-67bf1b43c969

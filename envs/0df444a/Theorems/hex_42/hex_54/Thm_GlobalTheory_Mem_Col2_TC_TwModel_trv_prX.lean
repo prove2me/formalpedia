@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_54.Thm_GlobalTheory_Mem_Col2_TC_TwModel_trv_prX
 -- name    : GlobalTheory.Mem.Col2.TC.TwModel.trv_prX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:36:00.500573+00:00
 -- url     : https://prove2.me/theorems/425452a3-4026-5680-bcfe-052ed5f80bfb

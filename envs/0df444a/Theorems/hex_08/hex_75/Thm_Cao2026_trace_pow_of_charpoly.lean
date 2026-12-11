@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_75.Thm_Cao2026_trace_pow_of_charpoly
 -- name    : Cao2026.trace_pow_of_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:45:36.022191+00:00
 -- url     : https://prove2.me/theorems/08759e35-4f41-5306-8a8a-da1f76b68c54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_00.Thm_LefebvreVariations_curve389a1_rank_ge_one
 -- name    : LefebvreVariations.curve389a1_rank_ge_one
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:37:32.203773+00:00
 -- url     : https://prove2.me/theorems/9c005c15-b3d1-5553-ad72-c67444df53b4

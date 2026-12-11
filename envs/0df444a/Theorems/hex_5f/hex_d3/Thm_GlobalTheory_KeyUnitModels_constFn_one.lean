@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d3.Thm_GlobalTheory_KeyUnitModels_constFn_one
 -- name    : GlobalTheory.KeyUnitModels.constFn_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:59:19.833892+00:00
 -- url     : https://prove2.me/theorems/5fd35860-c93a-5af5-8d48-94ad3d82b6ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f3.Thm_KeylQIT_Channels_theorem_2_3_4
 -- name    : KeylQIT.Channels.theorem_2_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:18:58.100578+00:00
 -- url     : https://prove2.me/theorems/9af34248-298e-5931-90c4-de72711f2ac7

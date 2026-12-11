@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_bb.Thm_HolmesPeres2026_lemma41a
 -- name    : HolmesPeres2026.lemma41a
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:34:00.056906+00:00
 -- url     : https://prove2.me/theorems/acbb1765-e587-58c7-afe6-5e0e26110267

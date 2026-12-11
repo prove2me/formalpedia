@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_55.Thm_GlobalTheory_LogKSDiv_comp_list_prod
 -- name    : GlobalTheory.LogKSDiv.comp_list_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:10:51.702191+00:00
 -- url     : https://prove2.me/theorems/3a559a36-bea5-540f-9ba8-d66bd5a14a3a

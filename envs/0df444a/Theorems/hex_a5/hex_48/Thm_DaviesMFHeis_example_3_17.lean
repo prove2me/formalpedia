@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_48.Thm_DaviesMFHeis_example_3_17
 -- name    : DaviesMFHeis.example_3_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:18.617592+00:00
 -- url     : https://prove2.me/theorems/a548e233-9a5a-5a5a-88e9-acc654c9bb94

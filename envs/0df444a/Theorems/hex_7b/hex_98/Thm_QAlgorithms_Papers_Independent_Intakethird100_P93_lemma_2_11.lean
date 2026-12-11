@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_98.Thm_QAlgorithms_Papers_Independent_Intakethird100_P93_lemma_2_11
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_11
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:35:51.444772+00:00
 -- url     : https://prove2.me/theorems/7b98dfe8-5ef7-42c9-9021-f391aba1514d

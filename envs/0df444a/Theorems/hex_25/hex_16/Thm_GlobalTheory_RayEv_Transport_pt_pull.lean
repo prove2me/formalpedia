@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_16.Thm_GlobalTheory_RayEv_Transport_pt_pull
 -- name    : GlobalTheory.RayEv.Transport.pt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:18:56.387516+00:00
 -- url     : https://prove2.me/theorems/2516533b-a4ed-5100-97f9-c323b3ccdee1

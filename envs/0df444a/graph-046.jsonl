@@ -30527,18 +30527,18 @@
 {"parent": "RepGQML.commutant_structure", "child": "RepGQML_IsIrrepDecomposition", "via": ["statement"]}
 {"parent": "RepGQML.commutant_structure", "child": "RepGQML_commutant", "via": ["statement"]}
 {"parent": "RepGQML.commutant_structure", "child": "RepGQML_groupAlgebra", "via": ["statement"]}
-{"parent": "RepGQML.complete_reducibility", "child": "RepGQML_IsCompletelyReducible", "via": ["statement"]}
-{"parent": "RepGQML.complete_reducibility", "child": "RepGQML_IsUnitaryRep", "via": ["statement"]}
+{"parent": "RepGQML.complete_reducibility", "child": "RepGQML_IsCompletelyReducible", "via": ["solution", "statement"]}
+{"parent": "RepGQML.complete_reducibility", "child": "RepGQML_IsUnitaryRep", "via": ["solution", "statement"]}
 {"parent": "RepGQML.exists_irrepDecomposition", "child": "RepGQML_IsIrrepDecomposition", "via": ["statement"]}
 {"parent": "RepGQML.exists_unitary_equivalence", "child": "RepGQML_AreEquivalent", "via": ["statement"]}
 {"parent": "RepGQML.exists_unitary_equivalence", "child": "RepGQML_IsUnitaryRep", "via": ["statement"]}
 {"parent": "RepGQML.mem_commutant_groupAlgebra_iff", "child": "RepGQML_commutant", "via": ["solution", "statement"]}
 {"parent": "RepGQML.mem_commutant_groupAlgebra_iff", "child": "RepGQML_groupAlgebra", "via": ["solution", "statement"]}
 {"parent": "RepGQML.no_mixing", "child": "RepGQML_AreEquivalent", "via": ["statement"]}
-{"parent": "RepGQML.schur_lemma", "child": "RepGQML_AreEquivalent", "via": ["statement"]}
-{"parent": "RepGQML.schur_lemma", "child": "RepGQML_AreLieEquivalent", "via": ["statement"]}
-{"parent": "RepGQML.schur_lemma", "child": "RepGQML_IsLieIrreducible", "via": ["statement"]}
-{"parent": "RepGQML.schur_lemma", "child": "RepGQML_IsLieRep", "via": ["statement"]}
+{"parent": "RepGQML.schur_lemma", "child": "RepGQML_AreEquivalent", "via": ["solution", "statement"]}
+{"parent": "RepGQML.schur_lemma", "child": "RepGQML_AreLieEquivalent", "via": ["solution", "statement"]}
+{"parent": "RepGQML.schur_lemma", "child": "RepGQML_IsLieIrreducible", "via": ["solution", "statement"]}
+{"parent": "RepGQML.schur_lemma", "child": "RepGQML_IsLieRep", "via": ["solution", "statement"]}
 {"parent": "RepGQML_AreEquivalent", "child": "RepGQML_IsEquivariant", "via": ["statement"]}
 {"parent": "RepGQML_AreLieEquivalent", "child": "RepGQML_IsLieEquivariant", "via": ["statement"]}
 {"parent": "RepGQML_IsCompletelyReducible", "child": "RepGQML_IsIrreducibleSplitting", "via": ["statement"]}
@@ -38223,7 +38223,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_4_200", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_4_200_part_3", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_4_200", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_4_200_part_4", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_4_200", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_4_200_part_5", "via": ["solution"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_4_200_part_1", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_4_200_part_1", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_4_200_part_2", "child": "GoldbachSieve", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_4_200_part_3", "child": "GoldbachSieve", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_4_200_part_4", "child": "GoldbachSieve", "via": ["statement"]}
@@ -43736,7 +43736,7 @@
 {"parent": "RudnevIncidence.PointPlane.theorem_2", "child": "RudnevIncidence_PointPlane_Setting", "via": ["statement"]}
 {"parent": "RudnevIncidence.PointPlane.theorem_3", "child": "RudnevIncidence_PointPlane_Setting", "via": ["statement"]}
 {"parent": "RudnevIncidence.PointPlane.vanishing_polynomial", "child": "RudnevIncidence_PointPlane_Setting", "via": ["solution", "statement"]}
-{"parent": "RunIntersect.Facet.lemma_1", "child": "RunIntersect_Facet_Setting", "via": ["statement"]}
+{"parent": "RunIntersect.Facet.lemma_1", "child": "RunIntersect_Facet_Setting", "via": ["solution", "statement"]}
 {"parent": "RunIntersect.Facet.lemma_2", "child": "RunIntersect_Facet_Setting", "via": ["statement"]}
 {"parent": "RunIntersect.Facet.mp_full_dimensional", "child": "RunIntersect_Facet_Setting", "via": ["statement"]}
 {"parent": "RunIntersect.Facet.proposition_1", "child": "RunIntersect_Facet_Setting", "via": ["statement"]}

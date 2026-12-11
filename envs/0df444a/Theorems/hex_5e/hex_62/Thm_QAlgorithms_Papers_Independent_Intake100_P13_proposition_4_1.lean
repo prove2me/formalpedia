@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_62.Thm_QAlgorithms_Papers_Independent_Intake100_P13_proposition_4_1
 -- name    : QAlgorithms.Papers.Independent.Intake100.P13.proposition_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T13:08:56.072865+00:00
 -- url     : https://prove2.me/theorems/5e624be1-77d8-40df-94b3-c311a59a4260

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b3.Thm_GlobalTheory_RefGlob_exists_harmA_congr_polyT
 -- name    : GlobalTheory.RefGlob.exists_harmA_congr_polyT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:09:55.913887+00:00
 -- url     : https://prove2.me/theorems/96b38559-8fa3-528d-ab3b-a217ccb7fed0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_74.Thm_GlobalTheory_Mem_Top_Bl_ofRecord_Fj_succ
 -- name    : GlobalTheory.Mem.Top.Bl.ofRecord_Fj_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:53:52.254465+00:00
 -- url     : https://prove2.me/theorems/9e74f5eb-6636-5bb4-ba6d-85e3dde36ee6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8b.Thm_AHU_Sorting_lemma_3_1
 -- name    : AHU.Sorting.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:53:03.018674+00:00
 -- url     : https://prove2.me/theorems/9f8b19fe-aa4f-5274-a088-03f448e6dcab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_22.Thm_Molnar2026SmithRandomBallot_weak_contraction_consistency
 -- name    : Molnar2026SmithRandomBallot.weak_contraction_consistency
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:47:16.103411+00:00
 -- url     : https://prove2.me/theorems/5b220adc-b5bd-528d-aad3-676f3fb453b4

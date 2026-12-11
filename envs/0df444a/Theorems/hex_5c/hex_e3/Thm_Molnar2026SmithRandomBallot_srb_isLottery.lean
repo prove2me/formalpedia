@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e3.Thm_Molnar2026SmithRandomBallot_srb_isLottery
 -- name    : Molnar2026SmithRandomBallot.srb_isLottery
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:49:02.408673+00:00
 -- url     : https://prove2.me/theorems/5ce36055-5dc6-5f7c-afe6-7ec1b1e86369

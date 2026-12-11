@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_50.Thm_GlobalTheory_Mem_R3_Reads_mjRead_of_indefinite_down_join
 -- name    : GlobalTheory.Mem.R3.Reads.mjRead_of_indefinite_down_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:42:29.955486+00:00
 -- url     : https://prove2.me/theorems/4d5093c9-cab6-51c5-85de-565141e92846

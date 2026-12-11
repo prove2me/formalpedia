@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_60.Thm_DaviesMFHeis_proposition_F_7
 -- name    : DaviesMFHeis.proposition_F_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:08.18126+00:00
 -- url     : https://prove2.me/theorems/f560587e-a561-5864-bb40-085fb8f25cfa

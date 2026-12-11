@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e7.Thm_GlobalTheory_HoweSplitSmall_surj_herm
 -- name    : GlobalTheory.HoweSplitSmall.surj_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:13:34.854569+00:00
 -- url     : https://prove2.me/theorems/63e7ebf5-ea30-526a-aaa8-16e00d4645a1

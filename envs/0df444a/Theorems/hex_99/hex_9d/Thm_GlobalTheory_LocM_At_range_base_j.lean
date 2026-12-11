@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_9d.Thm_GlobalTheory_LocM_At_range_base_j
 -- name    : GlobalTheory.LocM.At.range_base_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:04:35.558309+00:00
 -- url     : https://prove2.me/theorems/999d14c4-2110-5922-87e3-52fe8db632d7

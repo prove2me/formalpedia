@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d8.Thm_DaviesMFHeis_proposition_F_14
 -- name    : DaviesMFHeis.proposition_F_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:32.793484+00:00
 -- url     : https://prove2.me/theorems/cbd8b247-87d9-5171-867e-5369590fa45a

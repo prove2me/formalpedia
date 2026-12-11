@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f1.Thm_GlobalTheory_InvEqn_regAt_map
 -- name    : GlobalTheory.InvEqn.regAt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:00:19.577576+00:00
 -- url     : https://prove2.me/theorems/4bf1a1aa-e5e6-5f87-b0e1-bc27e46c102f

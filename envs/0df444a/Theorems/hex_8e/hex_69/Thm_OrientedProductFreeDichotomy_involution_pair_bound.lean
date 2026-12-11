@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_69.Thm_OrientedProductFreeDichotomy_involution_pair_bound
 -- name    : OrientedProductFreeDichotomy.involution_pair_bound
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T05:42:21.2191+00:00
 -- url     : https://prove2.me/theorems/8e6943d1-0ed1-5076-b934-dd4b2d8eb0f5

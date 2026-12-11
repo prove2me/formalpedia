@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b4.Thm_ConantFreitagMubayiTerry2026_kantor_williams_presemifield
 -- name    : ConantFreitagMubayiTerry2026.kantor_williams_presemifield
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:31:31.719628+00:00
 -- url     : https://prove2.me/theorems/deb46cbc-6f34-59bf-ba61-f44ff467ce0c

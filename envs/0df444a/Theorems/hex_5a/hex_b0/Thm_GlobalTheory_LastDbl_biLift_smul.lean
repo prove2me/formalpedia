@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b0.Thm_GlobalTheory_LastDbl_biLift_smul
 -- name    : GlobalTheory.LastDbl.biLift_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:27:51.670025+00:00
 -- url     : https://prove2.me/theorems/5ab031e7-1016-5f1f-80e7-ce356d45334f

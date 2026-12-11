@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f7.Thm_HuKim2026AlternatingSum_abel_tail
 -- name    : HuKim2026AlternatingSum.abel_tail
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:52:31.80984+00:00
 -- url     : https://prove2.me/theorems/e5f763f7-95e0-5668-8248-f7088d63173c

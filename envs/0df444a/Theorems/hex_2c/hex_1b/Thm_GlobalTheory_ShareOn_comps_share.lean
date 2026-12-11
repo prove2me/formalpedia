@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1b.Thm_GlobalTheory_ShareOn_comps_share
 -- name    : GlobalTheory.ShareOn.comps_share
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:49:41.647937+00:00
 -- url     : https://prove2.me/theorems/2c1b77dd-6c6b-57e9-b7a0-e0634eb42c6a

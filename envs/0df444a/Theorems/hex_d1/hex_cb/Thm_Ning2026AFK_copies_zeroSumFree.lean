@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_cb.Thm_Ning2026AFK_copies_zeroSumFree
 -- name    : Ning2026AFK.copies_zeroSumFree
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:17:38.971417+00:00
 -- url     : https://prove2.me/theorems/d1cbebb7-5336-5134-8731-9f331e1e075a

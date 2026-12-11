@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f7.Thm_Casey2026_lemma1
 -- name    : Casey2026.lemma1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:49:56.280583+00:00
 -- url     : https://prove2.me/theorems/24f78a8a-dc9a-5755-a002-2dc4105531f1

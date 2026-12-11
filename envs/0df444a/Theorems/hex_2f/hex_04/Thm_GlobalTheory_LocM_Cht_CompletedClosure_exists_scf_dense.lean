@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_04.Thm_GlobalTheory_LocM_Cht_CompletedClosure_exists_scf_dense
 -- name    : GlobalTheory.LocM.Cht.CompletedClosure.exists_scf_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:00:11.249841+00:00
 -- url     : https://prove2.me/theorems/2f040fd2-a3e2-571b-b261-7d26006fc854

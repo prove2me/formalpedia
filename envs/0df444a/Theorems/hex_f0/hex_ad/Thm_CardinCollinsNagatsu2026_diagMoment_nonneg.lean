@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ad.Thm_CardinCollinsNagatsu2026_diagMoment_nonneg
 -- name    : CardinCollinsNagatsu2026.diagMoment_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:26:29.93812+00:00
 -- url     : https://prove2.me/theorems/f0adf240-dd40-5fa5-946b-65afe824f115

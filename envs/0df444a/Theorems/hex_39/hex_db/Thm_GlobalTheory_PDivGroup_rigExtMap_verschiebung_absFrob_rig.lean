@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_db.Thm_GlobalTheory_PDivGroup_rigExtMap_verschiebung_absFrob_rig
 -- name    : GlobalTheory.PDivGroup.rigExtMap_verschiebung_absFrob_rig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:56:45.019677+00:00
 -- url     : https://prove2.me/theorems/39dba71e-f77c-5a1e-ae3c-3c27942fb3e4

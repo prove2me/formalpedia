@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c2.Thm_Abuhlail2026_prop_2_4
 -- name    : Abuhlail2026.prop_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T16:54:05.819236+00:00
 -- url     : https://prove2.me/theorems/60c24c86-2ab6-55e7-9f8d-c2401e4ae92d

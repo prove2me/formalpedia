@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e8.Thm_Golovanov2026ParallelSum_nilpotent_output_index_bound
 -- name    : Golovanov2026ParallelSum.nilpotent_output_index_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:40:42.078557+00:00
 -- url     : https://prove2.me/theorems/f5e880ab-a28e-539b-91fb-ef843c87bc6d

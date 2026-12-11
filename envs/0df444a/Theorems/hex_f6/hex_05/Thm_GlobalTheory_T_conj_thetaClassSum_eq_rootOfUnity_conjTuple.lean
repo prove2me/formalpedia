@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_05.Thm_GlobalTheory_T_conj_thetaClassSum_eq_rootOfUnity_conjTuple
 -- name    : GlobalTheory.T.conj_thetaClassSum_eq_rootOfUnity_conjTuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:58:59.061676+00:00
 -- url     : https://prove2.me/theorems/f6050384-14a9-5e81-ace8-50e45719d3a0

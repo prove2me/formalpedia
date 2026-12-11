@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_1b.Thm_GlobalTheory_T_exists_adapted_embedding
 -- name    : GlobalTheory.T.exists_adapted_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:54:08.766043+00:00
 -- url     : https://prove2.me/theorems/b71bcd7a-4adb-59ba-831c-680445ed3f3b

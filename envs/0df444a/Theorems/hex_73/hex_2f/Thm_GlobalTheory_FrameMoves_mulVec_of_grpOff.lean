@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_2f.Thm_GlobalTheory_FrameMoves_mulVec_of_grpOff
 -- name    : GlobalTheory.FrameMoves.mulVec_of_grpOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:03:07.124484+00:00
 -- url     : https://prove2.me/theorems/732f989d-ab8e-57ea-9f47-2ce5d667515b

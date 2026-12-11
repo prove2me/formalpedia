@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_43.Thm_MFInterchange_theorem_3_5
 -- name    : MFInterchange.theorem_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:06:41.009591+00:00
 -- url     : https://prove2.me/theorems/d14379e3-8c66-5494-8775-d0519a2d485e

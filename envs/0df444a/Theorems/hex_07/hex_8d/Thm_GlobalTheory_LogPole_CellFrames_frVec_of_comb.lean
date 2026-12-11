@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8d.Thm_GlobalTheory_LogPole_CellFrames_frVec_of_comb
 -- name    : GlobalTheory.LogPole.CellFrames.frVec_of_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:01:10.514267+00:00
 -- url     : https://prove2.me/theorems/078df21d-7b0f-5cf6-a5b1-9d7fda3e1d83

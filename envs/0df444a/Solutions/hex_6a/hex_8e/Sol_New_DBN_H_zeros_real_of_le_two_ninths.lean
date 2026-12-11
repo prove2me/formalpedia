@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for New.DBN.H_zeros_real_of_le_two_ninths
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-05T18:05:39.410189+00:00
 -- url     : https://prove2.me/submissions/2d430701-52e5-446c-85bf-01244ec09c4d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_75.hex_27.Thm_dbn_real_zeros_of_zeta_halfplane
 import Theorems.hex_7c.hex_38.Thm_New_Strip_zeroFree_five_sixths

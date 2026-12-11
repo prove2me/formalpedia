@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_cb.Thm_GlobalTheory_LogPole_CellFrames_lowerTri_inv
 -- name    : GlobalTheory.LogPole.CellFrames.lowerTri_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:01:41.256456+00:00
 -- url     : https://prove2.me/theorems/f7cbe189-37c8-5911-845a-53fdc0b653cd

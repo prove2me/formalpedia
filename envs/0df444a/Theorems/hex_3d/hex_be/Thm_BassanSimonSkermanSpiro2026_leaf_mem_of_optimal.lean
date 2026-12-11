@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_be.Thm_BassanSimonSkermanSpiro2026_leaf_mem_of_optimal
 -- name    : BassanSimonSkermanSpiro2026.leaf_mem_of_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:38:17.776165+00:00
 -- url     : https://prove2.me/theorems/3dbe14ec-69b9-54fe-8d42-b50f04fa3a2b

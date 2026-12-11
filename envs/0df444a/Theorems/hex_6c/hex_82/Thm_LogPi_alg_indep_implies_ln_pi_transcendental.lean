@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_82.Thm_LogPi_alg_indep_implies_ln_pi_transcendental
 -- name    : LogPi.alg_indep_implies_ln_pi_transcendental
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-10T19:24:26.172327+00:00
 -- url     : https://prove2.me/theorems/6c82422b-18be-5bd7-9398-dc446c4d864c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2a.Thm_GlobalTheory_LevelVac_exists_level_frame
 -- name    : GlobalTheory.LevelVac.exists_level_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:03:14.173533+00:00
 -- url     : https://prove2.me/theorems/782a1700-0107-5755-b0d0-91d66c3c949e

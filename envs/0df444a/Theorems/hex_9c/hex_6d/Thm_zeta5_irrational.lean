@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_6d.Thm_zeta5_irrational
 -- name    : zeta5_irrational
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-06-01T02:30:55.029575+00:00
 -- url     : https://prove2.me/theorems/9c6d8d5d-393a-4be3-9ba6-112bcc51f0e3

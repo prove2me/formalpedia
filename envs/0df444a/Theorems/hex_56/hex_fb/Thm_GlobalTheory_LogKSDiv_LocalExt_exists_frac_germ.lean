@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_fb.Thm_GlobalTheory_LogKSDiv_LocalExt_exists_frac_germ
 -- name    : GlobalTheory.LogKSDiv.LocalExt.exists_frac_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:07:17.137757+00:00
 -- url     : https://prove2.me/theorems/56fbb235-efae-5ce6-964e-3ce692993284

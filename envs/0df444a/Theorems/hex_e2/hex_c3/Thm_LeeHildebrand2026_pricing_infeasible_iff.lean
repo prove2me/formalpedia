@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c3.Thm_LeeHildebrand2026_pricing_infeasible_iff
 -- name    : LeeHildebrand2026.pricing_infeasible_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:25:27.537087+00:00
 -- url     : https://prove2.me/theorems/e2c3fddc-c0a3-5ab6-803e-756767053f7d

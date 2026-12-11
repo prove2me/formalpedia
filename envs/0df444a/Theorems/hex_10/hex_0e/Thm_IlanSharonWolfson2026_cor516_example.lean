@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_0e.Thm_IlanSharonWolfson2026_cor516_example
 -- name    : IlanSharonWolfson2026.cor516_example
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:54:21.066837+00:00
 -- url     : https://prove2.me/theorems/100ef226-a314-57cf-a10f-a73fb8eeb4e4

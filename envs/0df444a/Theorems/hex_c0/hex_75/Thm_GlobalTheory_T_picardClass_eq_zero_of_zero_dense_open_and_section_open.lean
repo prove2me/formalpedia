@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_75.Thm_GlobalTheory_T_picardClass_eq_zero_of_zero_dense_open_and_section_open
 -- name    : GlobalTheory.T.picardClass_eq_zero_of_zero_dense_open_and_section_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:17:15.893735+00:00
 -- url     : https://prove2.me/theorems/c0759a9f-a789-5d9c-ad03-8a19e0380aad

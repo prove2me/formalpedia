@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_cd.Thm_QDriftCompiler_lambda_le_L_mul_Lambda
 -- name    : QDriftCompiler.lambda_le_L_mul_Lambda
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:26:47.858472+00:00
 -- url     : https://prove2.me/theorems/30cddfd5-bd25-5d22-8a06-c07123a20c66

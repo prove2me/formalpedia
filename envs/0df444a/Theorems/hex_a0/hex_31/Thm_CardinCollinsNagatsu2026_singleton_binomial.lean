@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_31.Thm_CardinCollinsNagatsu2026_singleton_binomial
 -- name    : CardinCollinsNagatsu2026.singleton_binomial
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:25:55.073132+00:00
 -- url     : https://prove2.me/theorems/a031d26b-0512-59e8-8e59-f24b185dba24

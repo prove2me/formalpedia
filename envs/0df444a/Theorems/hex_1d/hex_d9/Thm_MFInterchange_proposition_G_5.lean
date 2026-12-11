@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d9.Thm_MFInterchange_proposition_G_5
 -- name    : MFInterchange.proposition_G_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:06:39.967605+00:00
 -- url     : https://prove2.me/theorems/1dd97053-0e2f-5896-80c9-5689344007e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_3c.Thm_GlobalTheory_LogKS_FieldImage_preimage_le
 -- name    : GlobalTheory.LogKS.FieldImage.preimage_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:02:19.100523+00:00
 -- url     : https://prove2.me/theorems/4b3cef3c-8013-5477-aa41-bcb3c9532fd6

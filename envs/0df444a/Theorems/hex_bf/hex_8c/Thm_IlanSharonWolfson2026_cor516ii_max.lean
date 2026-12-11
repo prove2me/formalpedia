@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_8c.Thm_IlanSharonWolfson2026_cor516ii_max
 -- name    : IlanSharonWolfson2026.cor516ii_max
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:54:10.194639+00:00
 -- url     : https://prove2.me/theorems/bf8ca74e-b227-541e-acfb-396e36e6aa03

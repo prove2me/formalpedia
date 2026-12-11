@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_89.Thm_MFInterchange_lemma_B_3
 -- name    : MFInterchange.lemma_B_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:06:11.384525+00:00
 -- url     : https://prove2.me/theorems/448997ca-e3be-525d-a016-6eb49b645fd7

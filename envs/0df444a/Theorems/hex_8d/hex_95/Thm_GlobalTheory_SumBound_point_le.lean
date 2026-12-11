@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_95.Thm_GlobalTheory_SumBound_point_le
 -- name    : GlobalTheory.SumBound.point_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:06:59.510477+00:00
 -- url     : https://prove2.me/theorems/8d95256a-0289-5b86-89b8-e1e133ea4fba

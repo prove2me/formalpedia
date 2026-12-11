@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_39.Thm_probe_p10
 -- name    : probe_p10
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-09T16:49:38.958288+00:00
 -- url     : https://prove2.me/theorems/1639147e-85a7-5b83-b923-206246f3721c

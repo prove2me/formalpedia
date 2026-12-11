@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_9d.Thm_GlobalTheory_Poinc_Bdd_bddAct_of_isIntegral
 -- name    : GlobalTheory.Poinc.Bdd.bddAct_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:55:48.923269+00:00
 -- url     : https://prove2.me/theorems/a59d468d-0139-5d17-b8b1-4f3bad9b2977

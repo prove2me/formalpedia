@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_58.Thm_JezernikReineke2026_lemma_E
 -- name    : JezernikReineke2026.lemma_E
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:56:01.39316+00:00
 -- url     : https://prove2.me/theorems/a75819b8-9ccf-59c8-9baa-7d33ff10dddd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_3f.Thm_GlobalTheory_HighWtEmb_genHom_rowAct
 -- name    : GlobalTheory.HighWtEmb.genHom_rowAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:25:28.250993+00:00
 -- url     : https://prove2.me/theorems/dd3fcd29-7e01-51a5-bbbc-6c4a27e992db

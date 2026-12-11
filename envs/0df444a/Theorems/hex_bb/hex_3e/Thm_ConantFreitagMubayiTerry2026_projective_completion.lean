@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_3e.Thm_ConantFreitagMubayiTerry2026_projective_completion
 -- name    : ConantFreitagMubayiTerry2026.projective_completion
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:32:00.682269+00:00
 -- url     : https://prove2.me/theorems/bb3eb44f-aa86-5fa0-8e31-84450d99f216

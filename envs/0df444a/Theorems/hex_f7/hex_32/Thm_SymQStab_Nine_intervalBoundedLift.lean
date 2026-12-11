@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_32.Thm_SymQStab_Nine_intervalBoundedLift
 -- name    : SymQStab.Nine.intervalBoundedLift
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T04:27:04.203777+00:00
 -- url     : https://prove2.me/theorems/f73283d5-d7f9-5491-a411-b5e2c27ee165

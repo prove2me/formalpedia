@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_17.Thm_GlobalTheory_Mem_Col2_TC_chiRec_lat
 -- name    : GlobalTheory.Mem.Col2.TC.chiRec_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:33:37.984717+00:00
 -- url     : https://prove2.me/theorems/03173304-75e1-5ecd-846a-9009c798afde

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ee.Thm_Romaniv2026ClearRings_semilocal_clear_ursr
 -- name    : Romaniv2026ClearRings.semilocal_clear_ursr
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:31:37.099353+00:00
 -- url     : https://prove2.me/theorems/4eee1df8-f18b-5d2b-a249-8d2861561cae

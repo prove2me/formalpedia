@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2d.Thm_GlobalTheory_LocSuppTw_tri_of_mul_eq
 -- name    : GlobalTheory.LocSuppTw.tri_of_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:34:38.224854+00:00
 -- url     : https://prove2.me/theorems/782d87be-5e4c-598f-b825-b458f8248217

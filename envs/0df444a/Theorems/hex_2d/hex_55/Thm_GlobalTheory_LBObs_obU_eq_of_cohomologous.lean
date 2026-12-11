@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_55.Thm_GlobalTheory_LBObs_obU_eq_of_cohomologous
 -- name    : GlobalTheory.LBObs.obU_eq_of_cohomologous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:20:53.278478+00:00
 -- url     : https://prove2.me/theorems/2d55500a-75d9-5a9c-bb69-55c0eb458ec2

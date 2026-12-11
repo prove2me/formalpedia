@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_15.Thm_Ilic2026_index_chain
 -- name    : Ilic2026.index_chain
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:59:34.791177+00:00
 -- url     : https://prove2.me/theorems/5c155815-69ab-59cd-b973-a6469c5898fb

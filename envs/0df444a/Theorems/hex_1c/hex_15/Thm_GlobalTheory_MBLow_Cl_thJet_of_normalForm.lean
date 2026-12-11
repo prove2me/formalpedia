@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_15.Thm_GlobalTheory_MBLow_Cl_thJet_of_normalForm
 -- name    : GlobalTheory.MBLow.Cl.thJet_of_normalForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:16:50.676679+00:00
 -- url     : https://prove2.me/theorems/1c156efb-58e0-51e3-a78f-31a3568f734c

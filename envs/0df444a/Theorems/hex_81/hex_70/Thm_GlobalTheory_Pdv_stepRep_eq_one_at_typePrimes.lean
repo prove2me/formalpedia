@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_70.Thm_GlobalTheory_Pdv_stepRep_eq_one_at_typePrimes
 -- name    : GlobalTheory.Pdv.stepRep_eq_one_at_typePrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:04:36.526413+00:00
 -- url     : https://prove2.me/theorems/817003bf-5c66-5065-bfd9-c578989a4923

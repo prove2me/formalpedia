@@ -36324,7 +36324,7 @@
 {"parent": "GlobalTheory.CovolGL.finvol", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StrongApproximationUpperUnitriangularFiniteAdeleStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovolGL.finvol", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_IdeleClassFiniteness_LatticeIdealNonzero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovolGL.finvol", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IwasawaDecompositionFiniteAdelesGLStatement", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.FA.Sl.atH_loc_ne", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteLevelFacts", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.FA.Sl.atH_loc_ne", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_LocalActionPowers_FaSlot", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.FA.Sl.atH_loc_ne", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_FmTools", "via": ["solution", "statement"]}

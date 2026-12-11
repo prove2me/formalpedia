@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e3.Thm_GlobalTheory_MassLinkConj_mulVec_mem_hatL
 -- name    : GlobalTheory.MassLinkConj.mulVec_mem_hatL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:03:27.943991+00:00
 -- url     : https://prove2.me/theorems/12e3f69e-2f93-54c9-884f-fe6be819904b

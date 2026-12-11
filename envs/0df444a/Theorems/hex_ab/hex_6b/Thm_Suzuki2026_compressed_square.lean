@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_6b.Thm_Suzuki2026_compressed_square
 -- name    : Suzuki2026.compressed_square
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:59:49.392685+00:00
 -- url     : https://prove2.me/theorems/ab6bb1db-19a9-5690-994b-3d50bb5fd24d

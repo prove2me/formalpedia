@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ce.Thm_GlobalTheory_T_highest_weight_base_change
 -- name    : GlobalTheory.T.highest_weight_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:51:11.091904+00:00
 -- url     : https://prove2.me/theorems/bace22f2-54a2-59ef-a3b1-18f40b0c114c

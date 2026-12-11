@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_7a.Thm_DaviesMFHeis_theorem_3_14
 -- name    : DaviesMFHeis.theorem_3_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:58.719538+00:00
 -- url     : https://prove2.me/theorems/b37af81e-8955-5865-b89b-354794d6ff0e

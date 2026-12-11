@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_31.Thm_MFHeisGibbs_eq_25_29
 -- name    : MFHeisGibbs.eq_25_29
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T10:57:49.663344+00:00
 -- url     : https://prove2.me/theorems/4f3151ca-0c04-41a4-9f7b-3051d3f15084

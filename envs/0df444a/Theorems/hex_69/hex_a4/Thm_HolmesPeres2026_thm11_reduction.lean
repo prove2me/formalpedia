@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a4.Thm_HolmesPeres2026_thm11_reduction
 -- name    : HolmesPeres2026.thm11_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:33:26.59597+00:00
 -- url     : https://prove2.me/theorems/69a423ec-75ff-5936-8960-b1b948ed1b74

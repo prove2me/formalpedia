@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_66.Thm_Helfgott_l2_major_circle_bridge_book
 -- name    : Helfgott.l2_major_circle_bridge_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-10T11:58:52.259254+00:00
 -- url     : https://prove2.me/theorems/556654eb-279c-535a-9bb4-1ca8b5f47edb

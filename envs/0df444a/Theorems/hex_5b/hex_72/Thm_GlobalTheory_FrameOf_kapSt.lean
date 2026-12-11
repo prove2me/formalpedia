@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_72.Thm_GlobalTheory_FrameOf_kapSt
 -- name    : GlobalTheory.FrameOf.kapSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:42:55.333273+00:00
 -- url     : https://prove2.me/theorems/5b72ae2c-8cea-513b-94df-8ef5a87d9243

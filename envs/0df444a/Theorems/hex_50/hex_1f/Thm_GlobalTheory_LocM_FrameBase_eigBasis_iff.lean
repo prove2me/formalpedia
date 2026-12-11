@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_1f.Thm_GlobalTheory_LocM_FrameBase_eigBasis_iff
 -- name    : GlobalTheory.LocM.FrameBase.eigBasis_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:57:03.783677+00:00
 -- url     : https://prove2.me/theorems/501f0e73-2afa-5b2f-836c-98feec88f773

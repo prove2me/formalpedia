@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_9f.Thm_GlobalTheory_RefSum_iInf_thRule_le_nuLocOf
 -- name    : GlobalTheory.RefSum.iInf_thRule_le_nuLocOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:42:21.857846+00:00
 -- url     : https://prove2.me/theorems/9c9f4faf-4f6a-547c-833a-93750c6045d0

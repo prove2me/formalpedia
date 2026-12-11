@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_05.Thm_MFInterchange_corollary_2_10
 -- name    : MFInterchange.corollary_2_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:05:56.847197+00:00
 -- url     : https://prove2.me/theorems/c005cfce-f29a-5fc0-adf8-d5eaa8d17465

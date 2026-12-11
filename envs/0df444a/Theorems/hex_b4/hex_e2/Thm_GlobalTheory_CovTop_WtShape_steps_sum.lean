@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e2.Thm_GlobalTheory_CovTop_WtShape_steps_sum
 -- name    : GlobalTheory.CovTop.WtShape.steps_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:20:10.890701+00:00
 -- url     : https://prove2.me/theorems/b4e21bdb-f3c8-575f-94e8-db96c805a440

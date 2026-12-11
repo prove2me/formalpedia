@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_cf.Thm_Suzuki2026_clifford_relations
 -- name    : Suzuki2026.clifford_relations
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:25:56.652781+00:00
 -- url     : https://prove2.me/theorems/37cf2e3d-7a52-500f-96a6-7dd8c720d9dc

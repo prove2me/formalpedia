@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_94.Thm_GlobalTheory_HalfCocycle_half_idem_int
 -- name    : GlobalTheory.HalfCocycle.half_idem_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:06:01.183147+00:00
 -- url     : https://prove2.me/theorems/3194d3f1-6ffb-5abd-9b08-8bd861497760

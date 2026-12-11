@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_06.Thm_GlobalTheory_GenPt_mem_of_maximal
 -- name    : GlobalTheory.GenPt.mem_of_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:39:20.863045+00:00
 -- url     : https://prove2.me/theorems/a3067357-5dce-5538-8f6b-52eeca403a15

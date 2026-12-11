@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_5b.Thm_GlobalTheory_LogPole_exists_basicOpen_cell_choose
 -- name    : GlobalTheory.LogPole.exists_basicOpen_cell_choose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:10:06.397792+00:00
 -- url     : https://prove2.me/theorems/a25b207d-4a70-5329-93bd-834c4a33f49e

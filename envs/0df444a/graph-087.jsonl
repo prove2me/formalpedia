@@ -80017,9 +80017,9 @@
 {"parent": "Scott1980.Neighborhood.V_mem_iff_generatedBy", "child": "Scott1980_Neighborhood_Exercise812g4", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.V_mem_iff_generatedBy", "child": "Scott1980_Neighborhood_Exercise813a", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.V_mem_iff_generatedBy", "child": "Scott1980_Neighborhood_Exercise812", "via": ["solution", "statement"]}
-{"parent": "Loeffen2008.Full.main_results", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.main_results", "child": "AvramDividend_Classical_ScaleFunction", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.main_results", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
+{"parent": "Loeffen2008.Full.main_results", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.main_results", "child": "AvramDividend_Classical_ScaleFunction", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.main_results", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.generatedBy_affine", "child": "Scott1980_Neighborhood_Exercise812g4", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.generatedBy_affine", "child": "Scott1980_Neighborhood_Exercise813a", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.generatedBy_affine", "child": "Scott1980_Neighborhood_Exercise812", "via": ["solution", "statement"]}
@@ -80745,9 +80745,9 @@
 {"parent": "Scott1980.Neighborhood.toElementMap_swapProdT", "child": "Scott1980_Neighborhood_Exercise817", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c50", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c50", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}
-{"parent": "Loeffen2008.Full.theorem_two", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.theorem_two", "child": "AvramDividend_Classical_ScaleFunction", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.theorem_two", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
+{"parent": "Loeffen2008.Full.theorem_two", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.theorem_two", "child": "AvramDividend_Classical_ScaleFunction", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.theorem_two", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
 {"parent": "P2M_Scott1980_Neighborhood_Exercise823_iterElem_zero__b68a289e2376", "child": "Scott1980_Neighborhood_Exercise816", "via": ["solution", "statement"]}
 {"parent": "P2M_Scott1980_Neighborhood_Exercise823_iterElem_zero__b68a289e2376", "child": "Scott1980_Neighborhood_Theorem41", "via": ["solution", "statement"]}
 {"parent": "P2M_Scott1980_Neighborhood_Exercise823_iterElem_zero__b68a289e2376", "child": "Scott1980_Neighborhood_Theorem86", "via": ["solution", "statement"]}
@@ -85748,9 +85748,9 @@
 {"parent": "GlobalTheory.T.restrictScalarsResolutionMap_augmentation_spec", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c281", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c281", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}
-{"parent": "Loeffen2008.Full.theorem_three", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.theorem_three", "child": "AvramDividend_Classical_ScaleFunction", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.theorem_three", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
+{"parent": "Loeffen2008.Full.theorem_three", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.theorem_three", "child": "AvramDividend_Classical_ScaleFunction", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.theorem_three", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.FourierWhittaker.unipMatrix_mul_uMat_extLow", "child": "GroundTheory_AutomorphicForms_FourierWhittaker_IsAddFundamentalDomainShearSymm", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.FourierWhittaker.unipMatrix_mul_uMat_extLow", "child": "GroundTheory_AutomorphicForms_FourierWhittaker_Single", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FiniteAmpleFP.isAmpleLB_of_pull_fp", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSecImageNonzeroLocus", "via": ["solution", "statement"]}
@@ -87221,9 +87221,9 @@
 {"parent": "Kyprianou.Ch06.WorkerC1.regularMaximumContactsAccumulateAtZero", "child": "Kyprianou_Ch06_RegularityAtFirstEntrance", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.GeoProof.affNbhd", "child": "Development_EtaleCohomology_EtaleSheaves_BridgeYfiPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.GeoProof.affNbhd", "child": "Development_EtaleCohomology_EtaleSheaves_GeoProof", "via": ["solution", "statement"]}
-{"parent": "Loeffen2008.Full.lemma_five", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.lemma_five", "child": "AvramDividend_Classical_ScaleFunction", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.lemma_five", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
+{"parent": "Loeffen2008.Full.lemma_five", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.lemma_five", "child": "AvramDividend_Classical_ScaleFunction", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.lemma_five", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.LesChar.exact_part", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HypercohomologyPullbackPushforwardFunctorialStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.LesChar.exact_part", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HypercohomologyMappingConeSecondVariableExactStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.LesChar.exact_part", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["solution", "statement"]}
@@ -91008,9 +91008,9 @@
 {"parent": "LateralTheory.Fin.LeafThom.etale_relative_boundary_pushout_property_holds", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafImgPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.Fin.LeafThom.etale_relative_boundary_pushout_property_holds", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafWGmPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.Fin.LeafThom.etale_relative_boundary_pushout_property_holds", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafPLocPf", "via": ["solution", "statement"]}
-{"parent": "Loeffen2008.Full.lemma_four", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.lemma_four", "child": "AvramDividend_Classical_ScaleFunction", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.lemma_four", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
+{"parent": "Loeffen2008.Full.lemma_four", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.lemma_four", "child": "AvramDividend_Classical_ScaleFunction", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.lemma_four", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.FourierWhittaker.uN_mul_uN_colX", "child": "GroundTheory_AutomorphicForms_FourierWhittaker_UMatColXEqFromBlocks", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.FourierWhittaker.uN_mul_uN_colX", "child": "GroundTheory_AutomorphicForms_FourierWhittaker_IsAddFundamentalDomainImageOfMapVecLattice", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.Exercise824.fixedDomain_aStar_bStar_iso", "child": "Scott1980_Neighborhood_Exercise824", "via": ["solution", "statement"]}

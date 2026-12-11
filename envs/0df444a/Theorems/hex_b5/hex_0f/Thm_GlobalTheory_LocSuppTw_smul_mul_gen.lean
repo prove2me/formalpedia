@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0f.Thm_GlobalTheory_LocSuppTw_smul_mul_gen
 -- name    : GlobalTheory.LocSuppTw.smul_mul_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:43:59.079484+00:00
 -- url     : https://prove2.me/theorems/b50f4efc-d153-530b-9272-a96f3471787b

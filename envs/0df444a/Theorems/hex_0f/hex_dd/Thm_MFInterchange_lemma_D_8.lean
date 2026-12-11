@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_dd.Thm_MFInterchange_lemma_D_8
 -- name    : MFInterchange.lemma_D_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:07:25.526399+00:00
 -- url     : https://prove2.me/theorems/0fdd1031-df35-5aea-ae10-e80e036a51e7

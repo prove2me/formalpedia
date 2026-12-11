@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_5d.Thm_GlobalTheory_T_comparison_relations_respect_cup
 -- name    : GlobalTheory.T.comparison_relations_respect_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:28:44.689478+00:00
 -- url     : https://prove2.me/theorems/4b5d2321-4362-5349-89bf-b20fdff85c59

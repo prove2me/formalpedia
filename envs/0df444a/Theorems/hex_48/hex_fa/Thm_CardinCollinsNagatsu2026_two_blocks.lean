@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_fa.Thm_CardinCollinsNagatsu2026_two_blocks
 -- name    : CardinCollinsNagatsu2026.two_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:23:55.805232+00:00
 -- url     : https://prove2.me/theorems/48fa553e-ccc6-5388-a4bb-d761227e0ccb

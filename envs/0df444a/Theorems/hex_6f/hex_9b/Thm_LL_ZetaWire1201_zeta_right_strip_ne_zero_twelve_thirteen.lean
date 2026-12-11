@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_9b.Thm_LL_ZetaWire1201_zeta_right_strip_ne_zero_twelve_thirteen
 -- name    : LL_ZetaWire1201.zeta_right_strip_ne_zero_twelve_thirteen
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T12:38:12.838736+00:00
 -- url     : https://prove2.me/theorems/6f9bead6-77c5-5906-9731-3aaf0bc27e9c

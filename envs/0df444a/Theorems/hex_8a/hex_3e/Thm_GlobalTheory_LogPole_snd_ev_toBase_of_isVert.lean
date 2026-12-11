@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_3e.Thm_GlobalTheory_LogPole_snd_ev_toBase_of_isVert
 -- name    : GlobalTheory.LogPole.snd_ev_toBase_of_isVert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:09:25.356172+00:00
 -- url     : https://prove2.me/theorems/8a3e80a7-155f-5060-8f4c-87acbdedc25b

@@ -31540,42 +31540,42 @@
 {"parent": "MFGPlanning_Penalized_Duality", "child": "MFGPlanning_Penalized_Grid", "via": ["statement"]}
 {"parent": "MFGPlanning_Penalized_Hyp", "child": "MFGPlanning_Penalized_Grid", "via": ["statement"]}
 {"parent": "MFGPlanning_Penalized_Scheme", "child": "MFGPlanning_Penalized_Grid", "via": ["statement"]}
-{"parent": "MFHeisGibbs.Supplement.theorem_4", "child": "MFHeisGibbs_Supplement_GibbsH", "via": ["statement"]}
-{"parent": "MFHeisGibbs.Supplement.theorem_4", "child": "MFHeisGibbs_Supplement_Transfer", "via": ["statement"]}
-{"parent": "MFHeisGibbs.corollary_6", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
-{"parent": "MFHeisGibbs.corollary_6", "child": "MFHeisGibbs_KMS", "via": ["statement"]}
-{"parent": "MFHeisGibbs.eq_101_113_limits", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
-{"parent": "MFHeisGibbs.eq_25_29", "child": "MFHeisGibbs_Gap", "via": ["statement"]}
-{"parent": "MFHeisGibbs.eq_25_29", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
+{"parent": "MFHeisGibbs.Supplement.theorem_4", "child": "MFHeisGibbs_Supplement_GibbsH", "via": ["solution", "statement"]}
+{"parent": "MFHeisGibbs.Supplement.theorem_4", "child": "MFHeisGibbs_Supplement_Transfer", "via": ["solution", "statement"]}
+{"parent": "MFHeisGibbs.corollary_6", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
+{"parent": "MFHeisGibbs.corollary_6", "child": "MFHeisGibbs_KMS", "via": ["solution", "statement"]}
+{"parent": "MFHeisGibbs.eq_101_113_limits", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
+{"parent": "MFHeisGibbs.eq_25_29", "child": "MFHeisGibbs_Gap", "via": ["solution", "statement"]}
+{"parent": "MFHeisGibbs.eq_25_29", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.eq_25_29", "child": "MFHeisGibbs_KMS", "via": ["statement"]}
 {"parent": "MFHeisGibbs.eq_27", "child": "MFHeisGibbs_Gap", "via": ["statement"]}
-{"parent": "MFHeisGibbs.eq_27", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
+{"parent": "MFHeisGibbs.eq_27", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.eq_27", "child": "MFHeisGibbs_KMS", "via": ["statement"]}
-{"parent": "MFHeisGibbs.eq_27", "child": "MFHeisGibbs_Mixing", "via": ["statement"]}
-{"parent": "MFHeisGibbs.lemma_1", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
+{"parent": "MFHeisGibbs.eq_27", "child": "MFHeisGibbs_Mixing", "via": ["solution", "statement"]}
+{"parent": "MFHeisGibbs.lemma_1", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.lemma_1", "child": "MFHeisGibbs_KMS", "via": ["statement"]}
-{"parent": "MFHeisGibbs.lemma_13", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
+{"parent": "MFHeisGibbs.lemma_13", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.lemma_13", "child": "MFHeisGibbs_KMS", "via": ["statement"]}
-{"parent": "MFHeisGibbs.lemma_14", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
+{"parent": "MFHeisGibbs.lemma_14", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.lemma_14", "child": "MFHeisGibbs_KMS", "via": ["statement"]}
-{"parent": "MFHeisGibbs.lemma_20_corollary_5", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
-{"parent": "MFHeisGibbs.lemma_20_corollary_5", "child": "MFHeisGibbs_Mixing", "via": ["statement"]}
-{"parent": "MFHeisGibbs.lemma_3", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
+{"parent": "MFHeisGibbs.lemma_20_corollary_5", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
+{"parent": "MFHeisGibbs.lemma_20_corollary_5", "child": "MFHeisGibbs_Mixing", "via": ["solution", "statement"]}
+{"parent": "MFHeisGibbs.lemma_3", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.lemma_3", "child": "MFHeisGibbs_KMS", "via": ["statement"]}
-{"parent": "MFHeisGibbs.proposition_1", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
+{"parent": "MFHeisGibbs.proposition_1", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.proposition_1", "child": "MFHeisGibbs_KMS", "via": ["statement"]}
-{"parent": "MFHeisGibbs.proposition_4", "child": "MFHeisGibbs_Gap", "via": ["statement"]}
-{"parent": "MFHeisGibbs.proposition_4", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
+{"parent": "MFHeisGibbs.proposition_4", "child": "MFHeisGibbs_Gap", "via": ["solution", "statement"]}
+{"parent": "MFHeisGibbs.proposition_4", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.proposition_4", "child": "MFHeisGibbs_KMS", "via": ["statement"]}
-{"parent": "MFHeisGibbs.proposition_6", "child": "MFHeisGibbs_Gap", "via": ["statement"]}
-{"parent": "MFHeisGibbs.proposition_6", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
+{"parent": "MFHeisGibbs.proposition_6", "child": "MFHeisGibbs_Gap", "via": ["solution", "statement"]}
+{"parent": "MFHeisGibbs.proposition_6", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.proposition_6", "child": "MFHeisGibbs_KMS", "via": ["statement"]}
-{"parent": "MFHeisGibbs.remark_1", "child": "MFHeisGibbs_Gap", "via": ["statement"]}
-{"parent": "MFHeisGibbs.remark_1", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
+{"parent": "MFHeisGibbs.remark_1", "child": "MFHeisGibbs_Gap", "via": ["solution", "statement"]}
+{"parent": "MFHeisGibbs.remark_1", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.remark_1", "child": "MFHeisGibbs_KMS", "via": ["statement"]}
 {"parent": "MFHeisGibbs.theorem_1", "child": "MFHeisGibbs_Gap", "via": ["statement"]}
 {"parent": "MFHeisGibbs.theorem_1", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
-{"parent": "MFHeisGibbs.theorem_2", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
+{"parent": "MFHeisGibbs.theorem_2", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.theorem_2", "child": "MFHeisGibbs_KMS", "via": ["statement"]}
 {"parent": "MFHeisGibbs.theorem_3", "child": "MFHeisGibbs_Gap", "via": ["statement"]}
 {"parent": "MFHeisGibbs.theorem_3", "child": "MFHeisGibbs_Generators", "via": ["statement"]}

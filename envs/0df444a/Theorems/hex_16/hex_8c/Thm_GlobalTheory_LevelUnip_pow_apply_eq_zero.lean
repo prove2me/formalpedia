@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_8c.Thm_GlobalTheory_LevelUnip_pow_apply_eq_zero
 -- name    : GlobalTheory.LevelUnip.pow_apply_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:03:14.95285+00:00
 -- url     : https://prove2.me/theorems/168c70a3-5a84-548b-b933-2005de91517c

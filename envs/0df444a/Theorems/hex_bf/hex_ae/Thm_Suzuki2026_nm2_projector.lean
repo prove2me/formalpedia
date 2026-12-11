@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ae.Thm_Suzuki2026_nm2_projector
 -- name    : Suzuki2026.nm2_projector
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:02:32.374118+00:00
 -- url     : https://prove2.me/theorems/bfaed31b-7d78-5c86-b619-6ad22fede3d3

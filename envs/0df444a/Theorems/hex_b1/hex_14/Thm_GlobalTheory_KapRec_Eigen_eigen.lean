@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_14.Thm_GlobalTheory_KapRec_Eigen_eigen
 -- name    : GlobalTheory.KapRec.Eigen.eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:47:58.724484+00:00
 -- url     : https://prove2.me/theorems/b114a824-3882-5393-ba94-09a1a058c9a1

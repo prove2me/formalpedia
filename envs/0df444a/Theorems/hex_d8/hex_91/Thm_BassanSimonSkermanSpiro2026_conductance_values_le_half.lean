@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_91.Thm_BassanSimonSkermanSpiro2026_conductance_values_le_half
 -- name    : BassanSimonSkermanSpiro2026.conductance_values_le_half
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:38:29.886604+00:00
 -- url     : https://prove2.me/theorems/d8919635-3344-5470-a3bd-d18a56af1c9e

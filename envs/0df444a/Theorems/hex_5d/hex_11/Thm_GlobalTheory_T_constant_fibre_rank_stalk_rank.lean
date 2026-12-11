@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_11.Thm_GlobalTheory_T_constant_fibre_rank_stalk_rank
 -- name    : GlobalTheory.T.constant_fibre_rank_stalk_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:57:58.843989+00:00
 -- url     : https://prove2.me/theorems/5d1126fc-ce81-5a32-ac56-78abd5e3abb8

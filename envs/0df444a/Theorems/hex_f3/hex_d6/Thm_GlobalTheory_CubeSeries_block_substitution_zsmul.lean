@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d6.Thm_GlobalTheory_CubeSeries_block_substitution_zsmul
 -- name    : GlobalTheory.CubeSeries.block_substitution_zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:13:38.619196+00:00
 -- url     : https://prove2.me/theorems/f3d6a225-16f7-5c08-9dd0-8a9d0ce87fc9

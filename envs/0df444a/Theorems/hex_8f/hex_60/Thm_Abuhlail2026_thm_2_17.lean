@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_60.Thm_Abuhlail2026_thm_2_17
 -- name    : Abuhlail2026.thm_2_17
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T16:52:13.163841+00:00
 -- url     : https://prove2.me/theorems/8f600109-e9f4-5ceb-aa19-bee0638713ae

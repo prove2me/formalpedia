@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b8.Thm_CardinCollinsNagatsu2026_ex_disjoint_pair
 -- name    : CardinCollinsNagatsu2026.ex_disjoint_pair
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:27:33.392559+00:00
 -- url     : https://prove2.me/theorems/47b83d7e-424e-57ba-926b-15cf56971ed0

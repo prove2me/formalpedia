@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_7c.Thm_HuKim2026AlternatingSum_product_euler
 -- name    : HuKim2026AlternatingSum.product_euler
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:49:27.80411+00:00
 -- url     : https://prove2.me/theorems/ae7ce8c5-554b-5e62-810f-84c82263b9eb

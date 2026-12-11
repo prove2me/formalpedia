@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_0d.Thm_GlobalTheory_SeeSaw_LiftModel_lineId_of_split
 -- name    : GlobalTheory.SeeSaw.LiftModel.lineId_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:06:54.686477+00:00
 -- url     : https://prove2.me/theorems/840dc6a4-5d63-5750-8ce8-95376c115e67

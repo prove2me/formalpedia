@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_39.Thm_GlobalTheory_LogPole_frVec_of_frChg
 -- name    : GlobalTheory.LogPole.frVec_of_frChg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:12:23.450266+00:00
 -- url     : https://prove2.me/theorems/ff3958f7-7b2f-5bf2-93c7-d956dbe4c892

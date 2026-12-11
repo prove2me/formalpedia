@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_45.Thm_IlanSharonWolfson2026_thm514iii_entropy
 -- name    : IlanSharonWolfson2026.thm514iii_entropy
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:52:56.512164+00:00
 -- url     : https://prove2.me/theorems/7f458b03-3b4d-5feb-ae37-9131c18b65e0

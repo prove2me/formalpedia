@@ -24326,7 +24326,7 @@
 {"parent": "PositivityTheory.ThKW.LatC.continuous_act_right", "child": "Development_WeilBound_ThetaLifts_TowerModels_PlaneCodiff", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.LatC.continuous_act_right", "child": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_LatRepA", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.LatC.continuous_act_right", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_FinTensMemLatO", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.proposition_F_7", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.proposition_F_7", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_17_2_9", "child": "RamanujanLostNotebook_PartI_shared_eulerF", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_17_2_9", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_17_2_9", "child": "RamanujanLostNotebook_PartI_ch17_ch17EtaQuotient", "via": ["solution", "statement"]}
@@ -24783,7 +24783,7 @@
 {"parent": "GlobalTheory.SqTop.Model.base_tuple", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_NormSmall", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SqTop.Model.base_tuple", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_AuxiliaryPrimeNeTypePrime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SqTop.Model.base_tuple", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_NonemptyGridDataIff", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.example_3_18", "child": "DaviesMFHeis_Tensors", "via": ["statement"]}
+{"parent": "DaviesMFHeis.example_3_18", "child": "DaviesMFHeis_Tensors", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BottomRowCoordinates.detModulus_diag", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_VerticalStrips_UnramifiedEulerProductIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BottomRowCoordinates.detModulus_diag", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RankinSelbergUnfolding", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BottomRowCoordinates.detModulus_diag", "child": "GroundTheory_AutomorphicForms_GL2_IdeleModuleDetOfMemMaxCompact", "via": ["solution", "statement"]}
@@ -71709,7 +71709,7 @@
 {"parent": "GlobalTheory.CuspGKForms.exists_quotient_near", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CuspGKForms.exists_quotient_near", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2544", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.proposition_F_14", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.proposition_F_14", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ShellSum.lintegral_le_of_shells", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IwasawaSumMeasureEstimate", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ShellSum.lintegral_le_of_shells", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_GaugeTopology_GTorus", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HalfWeight.continuous_ee", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_StripEstimates_FaceMapCompSuccAboveCastSucc", "via": ["solution", "statement"]}

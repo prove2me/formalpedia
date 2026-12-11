@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_92.Thm_GlobalTheory_JetScaleTop_jetScale_top
 -- name    : GlobalTheory.JetScaleTop.jetScale_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:58:37.807435+00:00
 -- url     : https://prove2.me/theorems/239267cc-d796-5031-82b0-787d389249ca

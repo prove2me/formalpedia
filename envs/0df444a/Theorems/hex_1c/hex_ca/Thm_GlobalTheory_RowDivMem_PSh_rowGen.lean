@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ca.Thm_GlobalTheory_RowDivMem_PSh_rowGen
 -- name    : GlobalTheory.RowDivMem.PSh_rowGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:06:06.869431+00:00
 -- url     : https://prove2.me/theorems/1cca76e1-acdd-5f53-bbfc-735194af17dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_77.Thm_HilbertPolya_zeros_unbounded
 -- name    : HilbertPolya.zeros_unbounded
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-24T02:27:12.986922+00:00
 -- url     : https://prove2.me/theorems/f477e397-cbf3-45d3-88b9-75beb5deaf9c

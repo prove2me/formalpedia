@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_70.Thm_GlobalTheory_LocM_exists_bases
 -- name    : GlobalTheory.LocM.exists_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:15:40.020077+00:00
 -- url     : https://prove2.me/theorems/5c70f616-7795-5e61-ac9d-400c2e309c23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_6a.Thm_HilbertPolya_hilbert_polya
 -- name    : HilbertPolya.hilbert_polya
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-24T02:27:39.605241+00:00
 -- url     : https://prove2.me/theorems/ba6a9aef-abe0-4fe6-88db-a2f92c788d63

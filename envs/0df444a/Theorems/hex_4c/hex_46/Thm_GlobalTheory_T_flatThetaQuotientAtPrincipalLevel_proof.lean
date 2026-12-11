@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_46.Thm_GlobalTheory_T_flatThetaQuotientAtPrincipalLevel_proof
 -- name    : GlobalTheory.T.flatThetaQuotientAtPrincipalLevel_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:01:06.830956+00:00
 -- url     : https://prove2.me/theorems/4c46dc76-a3ee-5c7f-8b82-7b6f33b64fb8

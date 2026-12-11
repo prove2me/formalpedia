@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d1.Thm_GlobalTheory_Mem_CsumForm_cSum_toCx
 -- name    : GlobalTheory.Mem.CsumForm.cSum_toCx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:07:57.619581+00:00
 -- url     : https://prove2.me/theorems/04d1db6b-bfe1-5e61-87e7-1e7834641b6d

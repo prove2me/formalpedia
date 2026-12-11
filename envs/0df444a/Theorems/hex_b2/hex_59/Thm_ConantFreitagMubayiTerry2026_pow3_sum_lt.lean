@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_59.Thm_ConantFreitagMubayiTerry2026_pow3_sum_lt
 -- name    : ConantFreitagMubayiTerry2026.pow3_sum_lt
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:33:32.69596+00:00
 -- url     : https://prove2.me/theorems/b259ecc2-89c3-5ccf-800f-f08cb23793da

@@ -1138,7 +1138,7 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_M2ModelEstablishedStatement", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_Proportional", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_M2ModelEstablishedStatement", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_CurveSemiAbelianConjecture", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k1641", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.observation_B_5", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.observation_B_5", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ShearCompositionAdaptedPlanes", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsShear", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ShearCompositionAdaptedPlanes", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemCtIntSub", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ShearCompositionAdaptedPlanes", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharacterMultiplicativeStabilizer", "via": ["statement"]}
@@ -9703,7 +9703,7 @@
 {"parent": "UpperTheory.Gal.UnramifiedFromSplittingCriterion.layerOf", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSolvableCmExtensionSplitPlace", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.UnramifiedFromSplittingCriterion.layerOf", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSolvableCmExtensionAbelianCompletion", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.UnramifiedFromSplittingCriterion.layerOf", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_InertiaQuadraticRamification_InertiaGenAlt", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.lemma_F_3", "child": "DaviesMFHeis_Tensors", "via": ["statement"]}
+{"parent": "DaviesMFHeis.lemma_F_3", "child": "DaviesMFHeis_Tensors", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigTop.Fun.SizeProof.gap_le", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigTop.Fun.SizeProof.gap_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SizeAtHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigTop.Fun.SizeProof.gap_le", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["solution", "statement"]}
@@ -33966,7 +33966,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigAStabilizerThetaGlobal", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigAStabilizerThetaGlobal", "child": "Reformulated.AutPerF.fracWittLift_algebraMap", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigAStabilizerThetaGlobal", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsClosedAdelicLatticeClosureStatement", "via": ["statement"]}
-{"parent": "DaviesMFHeis.proposition_3_12", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.proposition_3_12", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_SquareIntegrable_Imports", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_SquareIntegrable_SSmooth", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k4223", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k0846", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -46318,7 +46318,7 @@
 {"parent": "GlobalTheory.Mem.R3.LiftPresStd.formRho_colGl", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftAdelicFormLevelTypeEqColumnLevelStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.LiftPresStd.formRho_colGl", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BrgStdR", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k0329", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.lemma_F_15", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.lemma_F_15", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k4005", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GamEquiv.addCharConductor_comp", "child": "GroundTheory.Automorphic.UnitaryRep.IsEquivalent.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GamEquiv.addCharConductor_comp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GammaFactorTransportRingEquiv", "via": ["solution", "statement"]}
@@ -56904,7 +56904,7 @@
 {"parent": "GlobalTheory.GKGlobalise.kFin_le_sm", "child": "GlobalTheory.FockCompare.Chart.sm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GKGlobalise.kFin_le_sm", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k2722", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.lemma_F_5", "child": "DaviesMFHeis_Tensors", "via": ["statement"]}
+{"parent": "DaviesMFHeis.lemma_F_5", "child": "DaviesMFHeis_Tensors", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k3401", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UseLoc.Cases.main", "child": "GlobalTheory.MemLoc.SecUniq.main", "via": ["statement"]}
 {"parent": "GlobalTheory.UseLoc.Cases.main", "child": "GlobalTheory.MatrixEntryBound.main", "via": ["statement"]}
@@ -61382,8 +61382,8 @@
 {"parent": "UpperTheory.WildA.small_set_primes_split", "child": "Formalism_LocalToGlobal_UnitaryNorms_LeastSplitAuxiliaryPrimeThetaChainSpec", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.WildA.small_set_primes_split", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HighestWeightBelow", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.WildA.small_set_primes_split", "child": "Formalism_LocalToGlobal_UnitaryNorms_CharShare", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.observation_A_5", "child": "DaviesMFHeis_Model", "via": ["statement"]}
-{"parent": "DaviesMFHeis.observation_A_5", "child": "SysBathGibbs_KMS", "via": ["statement"]}
+{"parent": "DaviesMFHeis.observation_A_5", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
+{"parent": "DaviesMFHeis.observation_A_5", "child": "SysBathGibbs_KMS", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BSP.EvalEx.hom_comp_assoc", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeIntegral_d879f240b77b1e29", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BSP.EvalEx.hom_comp_assoc", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SemilinearProjectiveModuleComposeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BSP.EvalEx.hom_comp_assoc", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_RealisesUnitPow", "via": ["solution", "statement"]}

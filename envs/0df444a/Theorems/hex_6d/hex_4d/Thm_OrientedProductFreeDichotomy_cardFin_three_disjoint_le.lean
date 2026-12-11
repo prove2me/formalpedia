@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_4d.Thm_OrientedProductFreeDichotomy_cardFin_three_disjoint_le
 -- name    : OrientedProductFreeDichotomy.cardFin_three_disjoint_le
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T04:45:38.114077+00:00
 -- url     : https://prove2.me/theorems/6d4d8cfb-5096-51f9-b859-5aff48d12dc0

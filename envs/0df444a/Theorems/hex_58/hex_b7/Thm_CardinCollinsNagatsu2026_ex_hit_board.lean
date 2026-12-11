@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b7.Thm_CardinCollinsNagatsu2026_ex_hit_board
 -- name    : CardinCollinsNagatsu2026.ex_hit_board
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:27:20.034607+00:00
 -- url     : https://prove2.me/theorems/58b74432-4573-516d-9291-0a4b02b91c69

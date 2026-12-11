@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_36.Thm_ConantFreitagMubayiTerry2026_tower_card
 -- name    : ConantFreitagMubayiTerry2026.tower_card
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:33:57.805904+00:00
 -- url     : https://prove2.me/theorems/aa368820-6e45-56c7-933a-bc65c1d1d73d

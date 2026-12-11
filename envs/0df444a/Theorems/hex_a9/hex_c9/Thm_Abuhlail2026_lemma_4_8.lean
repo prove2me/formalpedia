@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c9.Thm_Abuhlail2026_lemma_4_8
 -- name    : Abuhlail2026.lemma_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T16:59:32.707533+00:00
 -- url     : https://prove2.me/theorems/a9c92f51-0e13-5171-8733-68739ef08aae

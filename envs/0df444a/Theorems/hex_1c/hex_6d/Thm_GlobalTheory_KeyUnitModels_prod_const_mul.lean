@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_6d.Thm_GlobalTheory_KeyUnitModels_prod_const_mul
 -- name    : GlobalTheory.KeyUnitModels.prod_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:05:52.967667+00:00
 -- url     : https://prove2.me/theorems/1c6dfda1-eeba-585b-b1ec-92f8b515f10b

@@ -16062,7 +16062,7 @@
 {"parent": "SilverRateLB.lemma_3_1", "child": "SilverRateLB_arcSet", "via": ["statement"]}
 {"parent": "SilverRateLB.lemma_3_2", "child": "SilverRateLB_IsLocalHard", "via": ["statement"]}
 {"parent": "SilverRateLB.lemma_3_2", "child": "SilverRateLB_aOf", "via": ["statement"]}
-{"parent": "SilverRateLB.lemma_3_3", "child": "SilverRateLB_V", "via": ["statement"]}
+{"parent": "SilverRateLB.lemma_3_3", "child": "SilverRateLB_V", "via": ["solution", "statement"]}
 {"parent": "SilverRateLB.lemma_3_4", "child": "SilverRateLB_V", "via": ["statement"]}
 {"parent": "SilverRateLB.lemma_3_5", "child": "SilverRateLB_V", "via": ["solution", "statement"]}
 {"parent": "SilverRateLB.lemma_3_5", "child": "SilverRateLB_pSil", "via": ["solution", "statement"]}

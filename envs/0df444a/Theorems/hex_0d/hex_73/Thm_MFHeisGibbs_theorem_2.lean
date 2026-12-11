@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_73.Thm_MFHeisGibbs_theorem_2
 -- name    : MFHeisGibbs.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T10:57:20.753368+00:00
 -- url     : https://prove2.me/theorems/0d7328ba-fb87-4037-8756-4a6f4c655cd9

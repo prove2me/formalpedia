@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_97.Thm_AdaptiveRefresh_Main_Reduction_fully_dynamic_weighted_from_unweighted
 -- name    : AdaptiveRefresh.Main.Reduction.fully_dynamic_weighted_from_unweighted
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-09T23:19:30.652178+00:00
 -- url     : https://prove2.me/theorems/b597ad72-3b03-5d62-9cb8-9d1ca70efb4a

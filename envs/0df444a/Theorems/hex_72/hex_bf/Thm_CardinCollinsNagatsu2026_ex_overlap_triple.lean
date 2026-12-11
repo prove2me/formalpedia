@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_bf.Thm_CardinCollinsNagatsu2026_ex_overlap_triple
 -- name    : CardinCollinsNagatsu2026.ex_overlap_triple
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:27:07.211158+00:00
 -- url     : https://prove2.me/theorems/72bf2813-96d3-54c3-91ef-7e23668b2337

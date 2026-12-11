@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_be.Thm_Loeffen2008_Full_theorem_two
 -- name    : Loeffen2008.Full.theorem_two
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T21:59:05.195599+00:00
 -- url     : https://prove2.me/theorems/84be02f5-0586-5edf-a7f9-5c56bff58e6b

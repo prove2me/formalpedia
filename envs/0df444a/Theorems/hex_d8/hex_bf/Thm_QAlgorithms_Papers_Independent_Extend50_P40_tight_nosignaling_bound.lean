@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_bf.Thm_QAlgorithms_Papers_Independent_Extend50_P40_tight_nosignaling_bound
 -- name    : QAlgorithms.Papers.Independent.Extend50.P40.tight_nosignaling_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:56:12.109421+00:00
 -- url     : https://prove2.me/theorems/d8bfd27f-e36a-4a75-819f-38ba1302dd52

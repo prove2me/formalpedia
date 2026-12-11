@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f7.Thm_Helfgott_cor_7_1_3_book
 -- name    : Helfgott.cor_7_1_3_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T14:04:22.091026+00:00
 -- url     : https://prove2.me/theorems/b1f76d1a-f064-54bb-b445-6b2bf579b360

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_4f.Thm_ConantFreitagMubayiTerry2026_incidences_le
 -- name    : ConantFreitagMubayiTerry2026.incidences_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:33:08.917741+00:00
 -- url     : https://prove2.me/theorems/cc4f99d9-62a0-5b86-99cf-d5397a6d78c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ed.Thm_QAlgorithms_Papers_Independent_Intake100_P58_principal_left_ideal_span
 -- name    : QAlgorithms.Papers.Independent.Intake100.P58.principal_left_ideal_span
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T14:04:46.386982+00:00
 -- url     : https://prove2.me/theorems/dbedde99-f3e3-452f-8f8e-037728115bd9

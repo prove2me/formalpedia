@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_23.Thm_HuKim2026AlternatingSum_remark_4_2_two
 -- name    : HuKim2026AlternatingSum.remark_4_2_two
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:54:23.912175+00:00
 -- url     : https://prove2.me/theorems/8723234c-d7a8-5501-95d7-b8001fd5636f

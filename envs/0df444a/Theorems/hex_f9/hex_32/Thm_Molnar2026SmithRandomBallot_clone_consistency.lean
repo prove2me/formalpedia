@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_32.Thm_Molnar2026SmithRandomBallot_clone_consistency
 -- name    : Molnar2026SmithRandomBallot.clone_consistency
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:47:03.538099+00:00
 -- url     : https://prove2.me/theorems/f93244fd-9eae-593c-aaad-0ca6fc952aad

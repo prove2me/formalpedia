@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_89.Thm_GlobalTheory_PerLift_natCast_smul_inv_smul
 -- name    : GlobalTheory.PerLift.natCast_smul_inv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:10:34.465114+00:00
 -- url     : https://prove2.me/theorems/ae89ead9-f54a-5bed-8a97-779537e16346

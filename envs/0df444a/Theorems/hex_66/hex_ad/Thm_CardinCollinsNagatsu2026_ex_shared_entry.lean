@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ad.Thm_CardinCollinsNagatsu2026_ex_shared_entry
 -- name    : CardinCollinsNagatsu2026.ex_shared_entry
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:27:46.534896+00:00
 -- url     : https://prove2.me/theorems/66ad4921-bbfb-552e-bef2-ac560e63bd8f

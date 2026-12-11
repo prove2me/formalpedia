@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_47.Thm_GlobalTheory_OrbitInterpWeight_large
 -- name    : GlobalTheory.OrbitInterpWeight.large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:43:07.642488+00:00
 -- url     : https://prove2.me/theorems/9147c31e-4816-52de-979c-adb49c697f9f

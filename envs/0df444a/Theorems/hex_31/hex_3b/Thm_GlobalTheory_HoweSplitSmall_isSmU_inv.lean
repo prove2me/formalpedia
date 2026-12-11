@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_3b.Thm_GlobalTheory_HoweSplitSmall_isSmU_inv
 -- name    : GlobalTheory.HoweSplitSmall.isSmU_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:14:17.962588+00:00
 -- url     : https://prove2.me/theorems/313bc327-432f-524b-83f2-10777a20d263

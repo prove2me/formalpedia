@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_7c.Thm_LL_ZetaWire1201_zeta_right_strip_ne_zero_27_2_55_4
 -- name    : LL_ZetaWire1201.zeta_right_strip_ne_zero_27_2_55_4
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T12:38:34.267977+00:00
 -- url     : https://prove2.me/theorems/ec7ce805-c85c-5b4a-b61c-a952ec399cfe

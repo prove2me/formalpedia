@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_bd.Thm_GlobalTheory_LogKSDiv_DetChange_conj_conj_emb
 -- name    : GlobalTheory.LogKSDiv.DetChange.conj_conj_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:59:53.243623+00:00
 -- url     : https://prove2.me/theorems/43bda0cf-fbdb-5480-a25f-cb6f9bec6abd

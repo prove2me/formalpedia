@@ -309,8 +309,8 @@
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P12.single_use_transposition", "child": "QAlgorithms_Papers_Independent_Intake100_P12", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P12.transpose_learning_equivalence", "child": "QAlgorithms_Papers_Independent_Intake100_P12", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P13.corollary_8_2", "child": "QAlgorithms_Papers_Independent_Intake100_P13", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P13.lemma_4_5", "child": "QAlgorithms_Papers_Independent_Intake100_P13", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P13.proposition_4_1", "child": "QAlgorithms_Papers_Independent_Intake100_P13", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P13.lemma_4_5", "child": "QAlgorithms_Papers_Independent_Intake100_P13", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P13.proposition_4_1", "child": "QAlgorithms_Papers_Independent_Intake100_P13", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P13.proposition_4_13", "child": "QAlgorithms_Papers_Independent_Intake100_P13", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P13.proposition_4_4", "child": "QAlgorithms_Papers_Independent_Intake100_P13", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P13.proposition_8_3", "child": "QAlgorithms_Papers_Independent_Intake100_P13", "via": ["statement"]}
@@ -385,7 +385,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P22.gaussian_adjoint_action", "child": "QAlgorithms_Papers_Independent_Intake100_P22", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P22.gaussian_commutes_lambda", "child": "QAlgorithms_Papers_Independent_Intake100_P22", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P22.gaussian_map_operators", "child": "QAlgorithms_Papers_Independent_Intake100_P22", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P22.gaussian_map_parity", "child": "QAlgorithms_Papers_Independent_Intake100_P22", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P22.gaussian_map_parity", "child": "QAlgorithms_Papers_Independent_Intake100_P22", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P22.gaussian_operator_characterization", "child": "QAlgorithms_Papers_Independent_Intake100_P22", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P22.gaussian_operator_multiplication", "child": "QAlgorithms_Papers_Independent_Intake100_P22", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P22.gaussian_postselection", "child": "QAlgorithms_Papers_Independent_Intake100_P22", "via": ["statement"]}
@@ -612,7 +612,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P40.gradedCenter_murphyM_basis", "child": "QAlgorithms_Papers_Independent_Intake100_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P40.gradedCenter_orbitSum_basis", "child": "QAlgorithms_Papers_Independent_Intake100_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P40.gradedCenter_singleCycle_generators", "child": "QAlgorithms_Papers_Independent_Intake100_P40", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P40.hElement_product", "child": "QAlgorithms_Papers_Independent_Intake100_P40", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P40.hElement_product", "child": "QAlgorithms_Papers_Independent_Intake100_P40", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P40.multipartition_partition_bijection", "child": "QAlgorithms_Papers_Independent_Intake100_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P40.murphyY_power", "child": "QAlgorithms_Papers_Independent_Intake100_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P40.polynomialCentralizer_basis", "child": "QAlgorithms_Papers_Independent_Intake100_P40", "via": ["statement"]}
@@ -758,7 +758,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P58.lemma_3_4", "child": "QAlgorithms_Papers_Independent_Intake100_P58", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P58.lemma_4_1", "child": "QAlgorithms_Papers_Independent_Intake100_P58", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P58.normalized_hecke_quotient", "child": "QAlgorithms_Papers_Independent_Intake100_P58", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P58.principal_left_ideal_span", "child": "QAlgorithms_Papers_Independent_Intake100_P58", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P58.principal_left_ideal_span", "child": "QAlgorithms_Papers_Independent_Intake100_P58", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P58.reversal_anti_involution", "child": "QAlgorithms_Papers_Independent_Intake100_P58", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P58.theorem_4_2", "child": "QAlgorithms_Papers_Independent_Intake100_P58", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P58.theorem_4_3", "child": "QAlgorithms_Papers_Independent_Intake100_P58", "via": ["statement"]}
@@ -3285,13 +3285,13 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.exact_3_2", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.exact_3_3", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_10", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_11", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_11", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_12", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_3", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_7", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_9", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_7", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_9", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.local_data", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.proposition_2_6", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.proposition_2_6", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.proposition_3_10", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.proposition_3_16", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.proposition_3_3", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}

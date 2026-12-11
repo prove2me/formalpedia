@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_a2.Thm_OrientedProductFreeDichotomy_dic_inv_pf_card_le_half
 -- name    : OrientedProductFreeDichotomy.dic_inv_pf_card_le_half
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T05:42:58.575672+00:00
 -- url     : https://prove2.me/theorems/fea2927f-faff-53a8-a385-894f18b08340

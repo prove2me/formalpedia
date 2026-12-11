@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c0.Thm_MFInterchange_lemma_G_2
 -- name    : MFInterchange.lemma_G_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:06:42.14548+00:00
 -- url     : https://prove2.me/theorems/3bc023d2-2e0b-57d4-95f7-6f5a4e4af033

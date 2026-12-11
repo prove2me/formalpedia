@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_c8.Thm_HaoNing2026_dkss_le_two
 -- name    : HaoNing2026.dkss_le_two
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:55:37.656033+00:00
 -- url     : https://prove2.me/theorems/e1c8ca3d-8e4d-5d74-a0b7-6075b2c146f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_cc.Thm_Romaniv2026ClearRings_M2_int_isClearRing
 -- name    : Romaniv2026ClearRings.M2_int_isClearRing
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:33:46.861369+00:00
 -- url     : https://prove2.me/theorems/67cc80bc-96d3-5458-b796-1bffd38574ac

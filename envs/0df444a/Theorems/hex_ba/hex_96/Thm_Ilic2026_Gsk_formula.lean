@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_96.Thm_Ilic2026_Gsk_formula
 -- name    : Ilic2026.Gsk_formula
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:01:30.363481+00:00
 -- url     : https://prove2.me/theorems/ba96ed6d-3a95-5513-b2a1-7c52a0527bcc

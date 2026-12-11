@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_eb.Thm_GlobalTheory_SmallSpan_exists_harm
 -- name    : GlobalTheory.SmallSpan.exists_harm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:39:09.672365+00:00
 -- url     : https://prove2.me/theorems/23ebcfd6-a243-5266-9e05-8b0072b907a5

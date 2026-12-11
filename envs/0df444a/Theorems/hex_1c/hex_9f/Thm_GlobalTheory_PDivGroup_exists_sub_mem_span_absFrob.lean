@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_9f.Thm_GlobalTheory_PDivGroup_exists_sub_mem_span_absFrob
 -- name    : GlobalTheory.PDivGroup.exists_sub_mem_span_absFrob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:20:14.750582+00:00
 -- url     : https://prove2.me/theorems/1c9f2acf-38de-5ebd-bdc0-0289af9d0c9d

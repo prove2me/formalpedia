@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d4.Thm_Molnar2026SmithRandomBallot_srb_le_of_two_le_card_smith
 -- name    : Molnar2026SmithRandomBallot.srb_le_of_two_le_card_smith
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:50:13.763724+00:00
 -- url     : https://prove2.me/theorems/65d43f51-4ad3-5325-a907-b1f1aac034f3

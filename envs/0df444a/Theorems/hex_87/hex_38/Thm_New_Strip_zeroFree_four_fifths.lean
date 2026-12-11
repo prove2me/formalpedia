@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_38.Thm_New_Strip_zeroFree_four_fifths
 -- name    : New.Strip.zeroFree_four_fifths
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-05T18:02:59.857357+00:00
 -- url     : https://prove2.me/theorems/873846f5-e027-59e7-ad4c-fa0e9cb9d42b

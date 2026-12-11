@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b0.Thm_Lee2026_thm51a_unique
 -- name    : Lee2026.thm51a_unique
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:38:43.252743+00:00
 -- url     : https://prove2.me/theorems/13b03f8c-5d0b-5400-bae3-e7c068c324f9

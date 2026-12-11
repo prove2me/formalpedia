@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d8.Thm_MFHeisGibbs_lemma_1
 -- name    : MFHeisGibbs.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T10:56:50.873214+00:00
 -- url     : https://prove2.me/theorems/fed8df1e-93af-41bd-b82a-65cd6058788f

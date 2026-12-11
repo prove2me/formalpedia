@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_11.Thm_MFInterchange_lemma_D_4
 -- name    : MFInterchange.lemma_D_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:07:02.392245+00:00
 -- url     : https://prove2.me/theorems/8c11b5cb-d3bd-53f3-b196-dfa6585a80bb

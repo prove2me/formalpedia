@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_dc.Thm_QAlgorithms_Papers_Independent_Intakethird100_P93_proposition_2_6
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P93.proposition_2_6
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:33:30.376216+00:00
 -- url     : https://prove2.me/theorems/f1dc92dd-5cb1-4aad-8eca-cb11164ff975

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_42.Thm_Ilic2026_Gsk_structure
 -- name    : Ilic2026.Gsk_structure
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:01:17.446514+00:00
 -- url     : https://prove2.me/theorems/3d420287-79f7-5214-b239-70ef31b78247

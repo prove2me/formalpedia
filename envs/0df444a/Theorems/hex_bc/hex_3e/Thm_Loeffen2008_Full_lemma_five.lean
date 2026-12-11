@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3e.Thm_Loeffen2008_Full_lemma_five
 -- name    : Loeffen2008.Full.lemma_five
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T21:58:45.770609+00:00
 -- url     : https://prove2.me/theorems/bc3e789e-55b1-5759-a295-04e89bb6a98f

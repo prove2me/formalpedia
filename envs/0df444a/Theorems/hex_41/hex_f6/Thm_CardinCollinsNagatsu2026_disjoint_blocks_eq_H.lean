@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f6.Thm_CardinCollinsNagatsu2026_disjoint_blocks_eq_H
 -- name    : CardinCollinsNagatsu2026.disjoint_blocks_eq_H
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:24:18.611434+00:00
 -- url     : https://prove2.me/theorems/41f67437-e7c2-5f24-a50d-813d0841be47

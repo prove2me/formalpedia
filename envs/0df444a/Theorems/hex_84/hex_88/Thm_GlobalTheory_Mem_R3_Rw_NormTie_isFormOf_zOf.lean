@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_88.Thm_GlobalTheory_Mem_R3_Rw_NormTie_isFormOf_zOf
 -- name    : GlobalTheory.Mem.R3.Rw.NormTie.isFormOf_zOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:07:46.345073+00:00
 -- url     : https://prove2.me/theorems/84887228-b954-535e-b8b9-c17e7d8e589f

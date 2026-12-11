@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_0e.Thm_QAlgorithms_Papers_Independent_Intake100_P40_hElement_product
 -- name    : QAlgorithms.Papers.Independent.Intake100.P40.hElement_product
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T12:14:38.366641+00:00
 -- url     : https://prove2.me/theorems/2c0e01f9-bcf8-4e3c-9bbb-71f13fc055a8

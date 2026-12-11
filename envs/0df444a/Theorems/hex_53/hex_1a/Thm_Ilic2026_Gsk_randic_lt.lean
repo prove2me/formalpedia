@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_1a.Thm_Ilic2026_Gsk_randic_lt
 -- name    : Ilic2026.Gsk_randic_lt
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:01:54.71238+00:00
 -- url     : https://prove2.me/theorems/531a2120-5963-581f-8eec-3130ea4a2e60

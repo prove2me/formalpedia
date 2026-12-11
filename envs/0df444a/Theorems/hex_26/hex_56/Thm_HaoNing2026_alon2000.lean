@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_56.Thm_HaoNing2026_alon2000
 -- name    : HaoNing2026.alon2000
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:56:47.148711+00:00
 -- url     : https://prove2.me/theorems/26562d8e-cb61-53bb-bd0b-b54eafc14545

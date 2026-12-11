@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_67.Thm_CardinCollinsNagatsu2026_bernoulli_power
 -- name    : CardinCollinsNagatsu2026.bernoulli_power
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:24:54.057366+00:00
 -- url     : https://prove2.me/theorems/7b67009f-64c1-58a6-9df8-f65aeaf3130a

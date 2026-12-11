@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ca.Thm_GlobalTheory_HTRho_finrank_homO_morita
 -- name    : GlobalTheory.HTRho.finrank_homO_morita
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:04:00.670564+00:00
 -- url     : https://prove2.me/theorems/6bcaaa52-7905-5918-bfe4-d2b5edb77a43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_8d.Thm_Loeffen2008_Full_main_results
 -- name    : Loeffen2008.Full.main_results
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T22:00:28.166501+00:00
 -- url     : https://prove2.me/theorems/838df7f5-591a-486e-b5c6-fc7d47f9775d

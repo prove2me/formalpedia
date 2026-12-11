@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_61.Thm_CardinCollinsNagatsu2026_prop_2_1
 -- name    : CardinCollinsNagatsu2026.prop_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:23:31.630248+00:00
 -- url     : https://prove2.me/theorems/5c61b0b7-e17c-50a3-92d7-d37d38242b22

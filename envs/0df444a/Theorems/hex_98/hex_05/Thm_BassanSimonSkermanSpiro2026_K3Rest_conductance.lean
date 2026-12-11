@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_05.Thm_BassanSimonSkermanSpiro2026_K3Rest_conductance
 -- name    : BassanSimonSkermanSpiro2026.K3Rest_conductance
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:39:12.576127+00:00
 -- url     : https://prove2.me/theorems/98054eb9-77e3-5085-bdad-83871cbc07b5

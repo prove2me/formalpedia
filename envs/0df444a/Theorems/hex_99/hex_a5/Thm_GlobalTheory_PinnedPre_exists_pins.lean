@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a5.Thm_GlobalTheory_PinnedPre_exists_pins
 -- name    : GlobalTheory.PinnedPre.exists_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:32:51.633047+00:00
 -- url     : https://prove2.me/theorems/99a51663-70bd-5b87-8c13-26af5d3a7e9f

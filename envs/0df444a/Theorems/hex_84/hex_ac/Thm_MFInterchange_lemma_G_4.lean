@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ac.Thm_MFInterchange_lemma_G_4
 -- name    : MFInterchange.lemma_G_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:06:38.149723+00:00
 -- url     : https://prove2.me/theorems/84ac62d6-72c8-51a7-9242-e26595c202ad

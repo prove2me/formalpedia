@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_aa.Thm_GlobalTheory_RestrictOrd_isLocalHom_restrict
 -- name    : GlobalTheory.RestrictOrd.isLocalHom_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:18:41.017714+00:00
 -- url     : https://prove2.me/theorems/9faa79ef-bbea-5ec4-a9f0-d5e875fd507e

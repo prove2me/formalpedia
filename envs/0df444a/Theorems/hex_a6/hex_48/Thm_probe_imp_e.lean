@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_48.Thm_probe_imp_e
 -- name    : probe_imp_e
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-09T16:42:06.942527+00:00
 -- url     : https://prove2.me/theorems/a6488acf-76f0-5f2d-84d4-3bb6e4805c9a

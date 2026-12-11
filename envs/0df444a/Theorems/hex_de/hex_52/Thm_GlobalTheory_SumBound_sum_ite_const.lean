@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_52.Thm_GlobalTheory_SumBound_sum_ite_const
 -- name    : GlobalTheory.SumBound.sum_ite_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:07:23.839274+00:00
 -- url     : https://prove2.me/theorems/de5251ff-7724-516a-a9ef-a23153175afe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_41.Thm_Loeffen2008_Full_theorem_three
 -- name    : Loeffen2008.Full.theorem_three
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T21:59:26.753807+00:00
 -- url     : https://prove2.me/theorems/6d41a5f9-5672-593c-ab68-247e4cacdf4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_0e.Thm_GlobalTheory_FrameRead_DelStd_map_map_int
 -- name    : GlobalTheory.FrameRead.DelStd.map_map_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:45:21.876045+00:00
 -- url     : https://prove2.me/theorems/310e0000-14e7-5d4a-a2f7-05ef5fc5900b

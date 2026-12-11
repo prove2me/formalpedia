@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_4f.Thm_LogPi_lindemann_weierstrass
 -- name    : LogPi.lindemann_weierstrass
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-10T19:23:51.360221+00:00
 -- url     : https://prove2.me/theorems/bd4fa9e0-c0fe-5669-b2bc-d25b2c84afa2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d9.Thm_AeadNoLeaksBoringssl_publicOk_seal_family
 -- name    : AeadNoLeaksBoringssl.publicOk_seal_family
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-08T22:58:15.834618+00:00
 -- url     : https://prove2.me/theorems/76d981ed-7f2b-598a-ae21-87d3f1921bfb

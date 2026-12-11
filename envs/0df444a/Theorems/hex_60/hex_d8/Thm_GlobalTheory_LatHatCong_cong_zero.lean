@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_d8.Thm_GlobalTheory_LatHatCong_cong_zero
 -- name    : GlobalTheory.LatHatCong.cong_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:45:31.498921+00:00
 -- url     : https://prove2.me/theorems/60d885a9-d976-5155-9faa-7fcbfdcdefb0

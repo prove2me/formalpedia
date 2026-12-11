@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_99.Thm_BassanSimonSkermanSpiro2026_conductance_values_third_to_five_ninths
 -- name    : BassanSimonSkermanSpiro2026.conductance_values_third_to_five_ninths
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:38:40.981622+00:00
 -- url     : https://prove2.me/theorems/4a99402a-6438-50d0-a8dc-be22f329e895

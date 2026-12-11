@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_75.Thm_GlobalTheory_LogKSDiv_LocalExt_exists_restrict_der
 -- name    : GlobalTheory.LogKSDiv.LocalExt.exists_restrict_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:09:40.007691+00:00
 -- url     : https://prove2.me/theorems/b575219b-c02a-5f78-b926-98a68fcdd57f

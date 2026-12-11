@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_23.Thm_GlobalTheory_QPl_LastOrb_box_mulVec
 -- name    : GlobalTheory.QPl.LastOrb.box_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:09:29.648328+00:00
 -- url     : https://prove2.me/theorems/68233962-d0cb-5ae5-8d6d-a184138019a5

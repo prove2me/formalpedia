@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_42.Thm_GlobalTheory_HalfBCMul_cmul_mem_perO_of_mem_halfBO
 -- name    : GlobalTheory.HalfBCMul.cmul_mem_perO_of_mem_halfBO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:04:33.031825+00:00
 -- url     : https://prove2.me/theorems/2542d747-e0b4-585a-9578-87707e3840ac

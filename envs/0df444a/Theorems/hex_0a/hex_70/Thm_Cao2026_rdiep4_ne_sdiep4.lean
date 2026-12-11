@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_70.Thm_Cao2026_rdiep4_ne_sdiep4
 -- name    : Cao2026.rdiep4_ne_sdiep4
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:46:14.736989+00:00
 -- url     : https://prove2.me/theorems/0a703db2-27bb-5276-9b48-62c5446b3518

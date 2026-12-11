@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for ZetaKernel.rect6_riemannZeta_ne_zero_of_abs_im_le_six
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @scuba8684
 -- created : 2026-11-30T01:20:47.482159+00:00
 -- url     : https://prove2.me/submissions/1b7567ba-f777-4c9b-83e1-2123f070c3b5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_98.hex_28.Thm_ZetaKernel_height_six_remaining_right_strips
 import Theorems.hex_05.hex_be.Thm_MasulloRH_quarter_shift_conjugate_test_zero_free_through_twenty_seven_fourths

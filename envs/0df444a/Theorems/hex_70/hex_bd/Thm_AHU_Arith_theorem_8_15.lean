@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_bd.Thm_AHU_Arith_theorem_8_15
 -- name    : AHU.Arith.theorem_8_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:53:46.63858+00:00
 -- url     : https://prove2.me/theorems/70bd1f03-cf1d-5999-b028-f8132de91625

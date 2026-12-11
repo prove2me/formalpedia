@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_fd.Thm_Suzuki2026_equiv_invariance
 -- name    : Suzuki2026.equiv_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:01:43.145287+00:00
 -- url     : https://prove2.me/theorems/bdfdf2a7-5586-5056-b7c7-414ffa0a76a3

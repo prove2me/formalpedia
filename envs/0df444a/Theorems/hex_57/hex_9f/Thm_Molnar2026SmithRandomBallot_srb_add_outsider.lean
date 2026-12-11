@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_9f.Thm_Molnar2026SmithRandomBallot_srb_add_outsider
 -- name    : Molnar2026SmithRandomBallot.srb_add_outsider
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:51:03.910125+00:00
 -- url     : https://prove2.me/theorems/579f3439-d0fd-5372-a04a-eb986418cd6e

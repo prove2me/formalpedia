@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_b2.Thm_GlobalTheory_Mem_Top_Bl_TieModel_isFormOf_onto
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.isFormOf_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:49:14.160312+00:00
 -- url     : https://prove2.me/theorems/50b21781-d840-5a6f-92ee-2f50f19f923c

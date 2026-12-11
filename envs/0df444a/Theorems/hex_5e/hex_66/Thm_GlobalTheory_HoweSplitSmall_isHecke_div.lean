@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_66.Thm_GlobalTheory_HoweSplitSmall_isHecke_div
 -- name    : GlobalTheory.HoweSplitSmall.isHecke_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:13:33.386337+00:00
 -- url     : https://prove2.me/theorems/5e66a888-0994-59ed-8aaa-88e37ecf04e8

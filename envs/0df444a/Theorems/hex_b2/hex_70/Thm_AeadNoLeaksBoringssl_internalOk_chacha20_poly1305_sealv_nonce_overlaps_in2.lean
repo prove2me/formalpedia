@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_70.Thm_AeadNoLeaksBoringssl_internalOk_chacha20_poly1305_sealv_nonce_overlaps_in2
 -- name    : AeadNoLeaksBoringssl.internalOk_chacha20_poly1305_sealv_nonce_overlaps_in2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-10T17:35:35.332583+00:00
 -- url     : https://prove2.me/theorems/b270708b-bd88-5cd1-a39c-5dcd2576875f
@@ -9,7 +9,7 @@
 -- statement:
 --   `internalOk glueSealvSym` of `glueSealvSpec` with one more precondition: there are two iovecs, the second input lies inside the first output run (`in2Inside`), the nonce is read inside the buffers, and some byte of the nonce has the same address as some byte of the second input. In the mission's judgment (`internalOk`, bundle `AeadNoLeaksBoringssl_Spec`: for every CPU, environment and hooks with `EnvOk`, at any address).
 --
---   This is the part of `internalOk_chacha20_poly1305_sealv` where the nonce and the second input share memory, so they cannot be owned as two separate byte lists; it is a separate step so that the proof of the full contract can be checked in smaller pieces. The conclusion is that of `glueSealvSpec`. Or the process ends for lack of memory, only when there is no room for creating what the error state lacks.
+--   This is the part of `internalOk_chacha20_poly1305_sealv` where the nonce and the second input share memory, so they cannot be owned as two separate byte lists. The conclusion is that of `glueSealvSpec`. Or the process ends for lack of memory, only when there is no room for creating what the error state lacks.
 -- source:
 --   BoringSSL at commit 18d1ab4f10edab007a1d297deadef93d38e659b8 (https://boringssl.googlesource.com/boringssl/+/18d1ab4f10edab007a1d297deadef93d38e659b8), crypto/cipher/e_chacha20poly1305.cc: chacha20_poly1305_sealv, the shape in which the nonce overlaps the second input
 

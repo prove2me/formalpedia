@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_9c.Thm_GlobalTheory_T_tower_stage_extension_exists
 -- name    : GlobalTheory.T.tower_stage_extension_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:15:01.52962+00:00
 -- url     : https://prove2.me/theorems/269cc9db-37a2-5dbe-941b-17d5060df592

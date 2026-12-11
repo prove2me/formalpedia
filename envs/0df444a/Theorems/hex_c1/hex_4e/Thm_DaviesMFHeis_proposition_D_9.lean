@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_4e.Thm_DaviesMFHeis_proposition_D_9
 -- name    : DaviesMFHeis.proposition_D_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:43.484594+00:00
 -- url     : https://prove2.me/theorems/c14e9807-596e-55d5-92b8-26b661e9bd0d

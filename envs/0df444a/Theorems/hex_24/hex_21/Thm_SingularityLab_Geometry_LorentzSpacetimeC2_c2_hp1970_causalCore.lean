@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_24.hex_21.Thm_SingularityLab_Geometry_LorentzSpacetimeC2_c2_hp1970_causalCore
+-- name    : SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_causalCore
+-- status  : Open
+-- author  : @He Wang
+-- created : 2026-12-11T02:28:50.130284+00:00
+-- url     : https://prove2.me/theorems/2421a7ce-5364-5e36-aaa1-c18ac58244b7
+-- title:
+--   Hawking–Penrose causal core with typed future and past trapped sets
+-- statement:
+--   The exact `C2HP1970CausalCoreStatement` holds. For the same spacetime, connectedness, dimension four, chronology, conjugacy on all maximal causal geodesics, and either a future trapped set or a past trapped set give a contradiction. Each trapped-set predicate retains its nonemptiness, closedness, achronality and compact horismos conditions. Both time directions use the actual defined causal relations.
+--
+--   The underlying carrier has the source's smooth atlas, is Hausdorff and second-countable, and is modeled on a finite-dimensional real normed space. The Lorentz metric has the actual C² regularity encoded by `LorentzSpacetimeC2`; these are not arbitrary proposition-valued replacement assumptions.
+--
+--   This platform item supplies the exact source theorem statement with its actual, separately published definition context. The original source proof is retained in the frozen project; its full platform proof transplant is separate. Open/Proved status on the platform must be read independently of statement confirmation.
+-- source:
+--   He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970CausalCoreProof.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_causalCore, lines 56–63. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970CausalCoreProof.lean#L56-L63. GitHub mirror push is pending authentication. The exact source-backed statement and its genuine definition context are supplied here; the source proof remains in the frozen local snapshot and full platform proof transfer is separate.
+
+import Mathlib
+import Definitions.hex_7c.hex_3c.Def_SingularityLab_C2Context_Geometry_C2HP1970Statement
+import Definitions.hex_45.hex_53.Def_SingularityLab_C2Context_Geometry_C2SpacetimeDefs
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+set_option linter.unusedSectionVars false
+open Set Filter Topology
+open SingularityLab.Geometry
+open SingularityLab.Geometry.LorentzSpacetimeC2
+variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]
+variable {X : Type*} [TopologicalSpace X] [T2Space X] [SecondCountableTopology X]
+  [ChartedSpace E X]
+  [HasGroupoid X (contDiffGroupoid (⊤ : ℕ∞) (modelWithCornersSelf ℝ E))]
+variable {S : LorentzSpacetimeC2 E X}
+
+theorem SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_causalCore : S.C2HP1970CausalCoreStatement := by sorry

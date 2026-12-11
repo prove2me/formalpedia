@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3a.Thm_GlobalTheory_MassLinkConj_finHom_rat
 -- name    : GlobalTheory.MassLinkConj.finHom_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:01:09.322659+00:00
 -- url     : https://prove2.me/theorems/063a9ad9-7359-5895-95fc-5b265edb6277

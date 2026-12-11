@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_1c.Thm_GlobalTheory_MiTop_AtReal_mem_word
 -- name    : GlobalTheory.MiTop.AtReal.mem_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:56:50.336607+00:00
 -- url     : https://prove2.me/theorems/571ce543-67ed-51c8-bebd-ad2310e1131c

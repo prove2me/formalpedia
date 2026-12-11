@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e1.Thm_Ilic2026_line_modRandic_ge
 -- name    : Ilic2026.line_modRandic_ge
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:00:07.021974+00:00
 -- url     : https://prove2.me/theorems/76e1fad0-1260-5873-8c2c-77b99486139c

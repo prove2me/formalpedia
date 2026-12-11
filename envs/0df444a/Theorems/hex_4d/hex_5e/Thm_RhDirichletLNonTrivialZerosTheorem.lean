@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_5e.Thm_RhDirichletLNonTrivialZerosTheorem
 -- name    : RhDirichletLNonTrivialZerosTheorem
--- status  : Open
+-- status  : Proved
 -- author  : @rohanarun
 -- created : 2026-12-02T04:01:08.080157+00:00
 -- url     : https://prove2.me/theorems/4d5e5e5a-a9c5-53d5-b974-1aaf9c40cb5a

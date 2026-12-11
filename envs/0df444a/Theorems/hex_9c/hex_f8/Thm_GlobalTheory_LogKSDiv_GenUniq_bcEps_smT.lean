@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f8.Thm_GlobalTheory_LogKSDiv_GenUniq_bcEps_smT
 -- name    : GlobalTheory.LogKSDiv.GenUniq.bcEps_smT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:12:05.250563+00:00
 -- url     : https://prove2.me/theorems/9cf84f34-5346-5613-b866-e83e9a5c0f65

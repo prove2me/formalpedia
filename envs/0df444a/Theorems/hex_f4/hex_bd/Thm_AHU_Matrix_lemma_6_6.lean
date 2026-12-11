@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_bd.Thm_AHU_Matrix_lemma_6_6
 -- name    : AHU.Matrix.lemma_6_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:53:23.62948+00:00
 -- url     : https://prove2.me/theorems/f4bdfa60-87d7-529f-819c-2f4eb79a60b3

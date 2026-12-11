@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_7f.Thm_HuKim2026AlternatingSum_product_bernoulli
 -- name    : HuKim2026AlternatingSum.product_bernoulli
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:49:38.765432+00:00
 -- url     : https://prove2.me/theorems/417f6026-bcf5-5c77-90e8-b096ced06ae9

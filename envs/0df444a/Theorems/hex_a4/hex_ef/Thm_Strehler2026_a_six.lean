@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ef.Thm_Strehler2026_a_six
 -- name    : Strehler2026.a_six
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:42:14.62536+00:00
 -- url     : https://prove2.me/theorems/a4ef25bb-1458-51c5-b6e1-0ba99d1ed91d

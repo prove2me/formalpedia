@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_3a.Thm_CardinCollinsNagatsu2026_power_matching
 -- name    : CardinCollinsNagatsu2026.power_matching
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:25:15.906254+00:00
 -- url     : https://prove2.me/theorems/2e3a29a6-f82f-583d-a170-d727b521254c

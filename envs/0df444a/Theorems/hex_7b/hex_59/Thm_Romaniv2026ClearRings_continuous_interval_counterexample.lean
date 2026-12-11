@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_59.Thm_Romaniv2026ClearRings_continuous_interval_counterexample
 -- name    : Romaniv2026ClearRings.continuous_interval_counterexample
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:36:29.617478+00:00
 -- url     : https://prove2.me/theorems/7b59db4e-0b95-597c-bfdb-a0911e0c38a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b2.Thm_LefebvreVariations_cfsg_odd_order
 -- name    : LefebvreVariations.cfsg_odd_order
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T00:59:05.119743+00:00
 -- url     : https://prove2.me/theorems/4fb2829a-2c36-4ae4-8aec-e802491aaa4f

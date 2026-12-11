@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_1d.Thm_GlobalTheory_SplitDualElt_comp_lift_add
 -- name    : GlobalTheory.SplitDualElt.comp_lift_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:49:53.184408+00:00
 -- url     : https://prove2.me/theorems/fe1da661-f3da-5a8d-91cb-48fef0ab309e

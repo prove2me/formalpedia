@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_fd.Thm_Strehler2026_theorem_12
 -- name    : Strehler2026.theorem_12
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:42:36.589997+00:00
 -- url     : https://prove2.me/theorems/2dfd5b57-c399-53d2-a7a6-0a656491214b

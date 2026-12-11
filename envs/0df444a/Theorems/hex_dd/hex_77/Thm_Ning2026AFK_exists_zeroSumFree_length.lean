@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_77.Thm_Ning2026AFK_exists_zeroSumFree_length
 -- name    : Ning2026AFK.exists_zeroSumFree_length
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:17:25.241112+00:00
 -- url     : https://prove2.me/theorems/dd77c016-159f-5068-9a20-95e1913127be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_11.Thm_Abuhlail2026_thm_2_10
 -- name    : Abuhlail2026.thm_2_10
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T16:55:22.193941+00:00
 -- url     : https://prove2.me/theorems/45114c56-9424-5b97-893e-78199f8db841

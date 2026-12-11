@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_7b.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_locCQ_conj_iff_eq_one
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.locCQ_conj_iff_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:05:33.730598+00:00
 -- url     : https://prove2.me/theorems/157b1623-d49d-508d-98da-8b29a2040f9b

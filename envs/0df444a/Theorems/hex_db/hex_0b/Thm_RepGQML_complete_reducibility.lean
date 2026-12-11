@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0b.Thm_RepGQML_complete_reducibility
 -- name    : RepGQML.complete_reducibility
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:45:04.00154+00:00
 -- url     : https://prove2.me/theorems/db0b55aa-c09a-4c31-92e9-6a4cb3f72987

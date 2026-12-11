@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_41.Thm_GlobalTheory_LevelUnip_step
 -- name    : GlobalTheory.LevelUnip.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:10:21.872877+00:00
 -- url     : https://prove2.me/theorems/ce415968-f30f-5b4e-a272-20eafc09c038

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_25.Thm_Ilic2026_Gsk_other_indices
 -- name    : Ilic2026.Gsk_other_indices
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:02:56.89719+00:00
 -- url     : https://prove2.me/theorems/192572ce-031b-5831-b273-bc0429d157be

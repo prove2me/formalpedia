@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a7.Thm_CardinCollinsNagatsu2026_permExp_monomial
 -- name    : CardinCollinsNagatsu2026.permExp_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:23:07.047049+00:00
 -- url     : https://prove2.me/theorems/b5a76ada-b8a0-5cdf-bb55-6785a83b494e

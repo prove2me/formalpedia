@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_46.Thm_BassanSimonSkermanSpiro2026_hairyBipartite_conductance
 -- name    : BassanSimonSkermanSpiro2026.hairyBipartite_conductance
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:39:01.614128+00:00
 -- url     : https://prove2.me/theorems/8b4618f2-03f1-5c28-aff0-834f67133dc5

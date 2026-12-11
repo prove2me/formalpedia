@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_63.Thm_BassanSimonSkermanSpiro2026_modConductance_values_near_half_infinite
 -- name    : BassanSimonSkermanSpiro2026.modConductance_values_near_half_infinite
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:37:28.967734+00:00
 -- url     : https://prove2.me/theorems/65633368-041e-5271-82a6-4f8c4eb05c1e

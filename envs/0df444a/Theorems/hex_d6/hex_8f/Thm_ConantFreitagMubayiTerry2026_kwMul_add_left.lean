@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_8f.Thm_ConantFreitagMubayiTerry2026_kwMul_add_left
 -- name    : ConantFreitagMubayiTerry2026.kwMul_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:32:21.75434+00:00
 -- url     : https://prove2.me/theorems/d68ffe43-33f5-548b-8e23-0080b950976c

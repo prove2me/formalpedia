@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_30.Thm_HaoNing2026_fsx_prime_power_chars
 -- name    : HaoNing2026.fsx_prime_power_chars
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:56:09.362215+00:00
 -- url     : https://prove2.me/theorems/343011ba-1615-53f7-b3d2-067075e50785

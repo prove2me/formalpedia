@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b3.Thm_GlobalTheory_LogKSDiv_LocSpan_exists_unit
 -- name    : GlobalTheory.LogKSDiv.LocSpan.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:04:11.710268+00:00
 -- url     : https://prove2.me/theorems/edb3d8e2-983e-5b59-9992-2ec167d8aaaa

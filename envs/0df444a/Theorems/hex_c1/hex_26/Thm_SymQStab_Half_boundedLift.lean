@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_26.Thm_SymQStab_Half_boundedLift
 -- name    : SymQStab.Half.boundedLift
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:24:55.37948+00:00
 -- url     : https://prove2.me/theorems/c1269f04-2a44-58fc-b540-dd40f137bce3

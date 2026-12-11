@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4e.Thm_ConantFreitagMubayiTerry2026_embedding_strong
 -- name    : ConantFreitagMubayiTerry2026.embedding_strong
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:32:10.85676+00:00
 -- url     : https://prove2.me/theorems/d24e7cf9-3906-5632-9db6-3ef2149b3af0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_fd.Thm_HuKim2026AlternatingSum_euler_genfun
 -- name    : HuKim2026AlternatingSum.euler_genfun
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:51:07.273453+00:00
 -- url     : https://prove2.me/theorems/24fde482-722e-5a9c-b148-e00a61f92953

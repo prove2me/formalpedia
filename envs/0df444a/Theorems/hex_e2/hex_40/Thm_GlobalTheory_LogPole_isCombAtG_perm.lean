@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_40.Thm_GlobalTheory_LogPole_isCombAtG_perm
 -- name    : GlobalTheory.LogPole.isCombAtG_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:02:33.128277+00:00
 -- url     : https://prove2.me/theorems/e240df44-3bf9-5ef6-9a57-375ad4593de9

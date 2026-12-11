@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_87.Thm_MFInterchange_theorem_3_2
 -- name    : MFInterchange.theorem_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:06:39.50837+00:00
 -- url     : https://prove2.me/theorems/fe8702ce-9556-5cc4-953a-2530dbf7e84b

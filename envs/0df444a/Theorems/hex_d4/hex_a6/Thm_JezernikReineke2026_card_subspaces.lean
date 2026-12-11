@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a6.Thm_JezernikReineke2026_card_subspaces
 -- name    : JezernikReineke2026.card_subspaces
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T09:28:57.100613+00:00
 -- url     : https://prove2.me/theorems/d4a62f73-b6ef-5bb0-9ca5-bfd10d0724c1

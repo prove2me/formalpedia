@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_36.Thm_GlobalTheory_LogKSDiv_stalkHom_eq_stalkMap
 -- name    : GlobalTheory.LogKSDiv.stalkHom_eq_stalkMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:12:49.063485+00:00
 -- url     : https://prove2.me/theorems/0b36b002-5d7e-5594-bbab-6d194ad91d78

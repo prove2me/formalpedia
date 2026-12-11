@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_54.Thm_FeldmanNissan2026_thm_3_2
 -- name    : FeldmanNissan2026.thm_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:46:56.301454+00:00
 -- url     : https://prove2.me/theorems/f3540420-114f-5e76-bdf6-52336062cef1

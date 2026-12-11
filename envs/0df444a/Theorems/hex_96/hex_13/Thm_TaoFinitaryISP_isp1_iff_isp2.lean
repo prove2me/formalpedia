@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_13.Thm_TaoFinitaryISP_isp1_iff_isp2
 -- name    : TaoFinitaryISP.isp1_iff_isp2
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:06:29.01999+00:00
 -- url     : https://prove2.me/theorems/9613b89b-e5e9-56ba-9295-fe039c03c0c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_a8.Thm_GlobalTheory_LogKSDiv_boundary_germ_snc
 -- name    : GlobalTheory.LogKSDiv.boundary_germ_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:01:13.738889+00:00
 -- url     : https://prove2.me/theorems/40a880d8-d8fd-57b6-914f-2a7cd21c9de2

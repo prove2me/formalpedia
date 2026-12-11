@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_da.Thm_GlobalTheory_SqLift_abelianLifting_of_sqLifting
 -- name    : GlobalTheory.SqLift.abelianLifting_of_sqLifting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:07:25.049869+00:00
 -- url     : https://prove2.me/theorems/f6da07d1-6176-5a8f-bb6b-9caad43f8478

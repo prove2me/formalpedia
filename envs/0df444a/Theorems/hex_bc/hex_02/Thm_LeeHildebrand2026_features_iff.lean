@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_02.Thm_LeeHildebrand2026_features_iff
 -- name    : LeeHildebrand2026.features_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:25:50.385791+00:00
 -- url     : https://prove2.me/theorems/bc02846b-b535-590c-86fb-4174d8ed81a4

@@ -55122,7 +55122,7 @@
 {"parent": "GroundTheory.PAdicHodge.bDeRham_exists_forall_mem_fil", "child": "GroundTheory_PAdicHodge_AdmissibleField", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.bDeRham_exists_forall_mem_fil", "child": "GroundTheory_PAdicHodge_BdRInvariants", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.bDeRham_exists_forall_mem_fil", "child": "GroundTheory_PAdicHodge_ExistsGalFixCyclotomicLayerCycloCharNeOne", "via": ["solution", "statement"]}
-{"parent": "OpenProblems.QEDM037.claim", "child": "QED_M037", "via": ["statement"]}
+{"parent": "OpenProblems.QEDM037.claim", "child": "QED_M037", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocGL.deltaHalf_of_mem_leviK", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NonemptyEquivOfRangeEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocGL.deltaHalf_of_mem_leviK", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ValuationDetOfMemKO", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocGL.deltaHalf_of_mem_leviK", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsCuspidalIffCompositions", "via": ["solution", "statement"]}

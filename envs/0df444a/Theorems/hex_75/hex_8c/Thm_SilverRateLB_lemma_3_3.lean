@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_8c.Thm_SilverRateLB_lemma_3_3
 -- name    : SilverRateLB.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-05T20:22:50.540292+00:00
 -- url     : https://prove2.me/theorems/758cd921-9613-424f-b714-53b377d78992

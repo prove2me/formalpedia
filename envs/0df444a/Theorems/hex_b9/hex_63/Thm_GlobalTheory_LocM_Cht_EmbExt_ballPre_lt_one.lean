@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_63.Thm_GlobalTheory_LocM_Cht_EmbExt_ballPre_lt_one
 -- name    : GlobalTheory.LocM.Cht.EmbExt.ballPre_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:58:11.464309+00:00
 -- url     : https://prove2.me/theorems/b9639fb2-2b18-5b26-a9b5-5e3243017d94

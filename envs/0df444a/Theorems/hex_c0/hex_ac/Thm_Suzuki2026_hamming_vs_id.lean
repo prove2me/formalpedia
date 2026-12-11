@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ac.Thm_Suzuki2026_hamming_vs_id
 -- name    : Suzuki2026.hamming_vs_id
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:01:30.314681+00:00
 -- url     : https://prove2.me/theorems/c0acc0e0-00bd-5fd9-91e1-26dbf6854f46

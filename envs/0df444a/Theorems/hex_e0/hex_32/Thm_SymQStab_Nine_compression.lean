@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_32.Thm_SymQStab_Nine_compression
 -- name    : SymQStab.Nine.compression
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T04:46:18.572155+00:00
 -- url     : https://prove2.me/theorems/e032f9ac-b9bd-5593-8f86-2304e8fc15d7

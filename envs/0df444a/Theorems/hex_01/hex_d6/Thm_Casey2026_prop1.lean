@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d6.Thm_Casey2026_prop1
 -- name    : Casey2026.prop1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:52:30.944657+00:00
 -- url     : https://prove2.me/theorems/01d679b7-4e5d-56a8-b5b9-69d6c69d04e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_62.Thm_GlobalTheory_LocBasisDual_isBasisAt_tauLat
 -- name    : GlobalTheory.LocBasisDual.isBasisAt_tauLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:24:49.166458+00:00
 -- url     : https://prove2.me/theorems/c162131e-c9f6-5497-bbc1-8e41a80e696d

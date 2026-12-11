@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_bb.Thm_GlobalTheory_T_special_unitary_rational_matrix_compatible
 -- name    : GlobalTheory.T.special_unitary_rational_matrix_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:16:15.944116+00:00
 -- url     : https://prove2.me/theorems/4fbbc123-06df-53ee-ae78-264a37eea482

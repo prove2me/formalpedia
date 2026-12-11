@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_7c.Thm_QObliqueEig_lemma_8
 -- name    : QObliqueEig.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:28.057502+00:00
 -- url     : https://prove2.me/theorems/ec7c25bb-b308-5394-8746-ef88cb98250c

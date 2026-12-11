@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3c.Thm_DaviesMFHeis_lemma_F_17
 -- name    : DaviesMFHeis.lemma_F_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:31.046033+00:00
 -- url     : https://prove2.me/theorems/273ce1ce-9d6f-5262-bc90-2cf07d420b02

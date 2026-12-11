@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_db.Thm_Molnar2026SmithRandomBallot_condorcet_consistent_not_strategyproof
 -- name    : Molnar2026SmithRandomBallot.condorcet_consistent_not_strategyproof
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:46:27.996555+00:00
 -- url     : https://prove2.me/theorems/13db9c70-952d-51c7-8830-52292ffe7c59

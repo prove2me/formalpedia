@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8c.Thm_GlobalTheory_KZ_ES_CoprimeDescent_exists_invariant
 -- name    : GlobalTheory.KZ.ES.CoprimeDescent.exists_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:43:10.667677+00:00
 -- url     : https://prove2.me/theorems/988c568e-d3dc-5bce-a87d-66db06fc0d4f

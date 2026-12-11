@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_39.Thm_GlobalTheory_PtExt_exists_isPtGen_of_isEpsGen
 -- name    : GlobalTheory.PtExt.exists_isPtGen_of_isEpsGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:11:49.930766+00:00
 -- url     : https://prove2.me/theorems/4939a7e4-4fef-5b22-9864-b416e25a8cc3

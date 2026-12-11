@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_32.Thm_AHU_PathProblems_lemma_5_1
 -- name    : AHU.PathProblems.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:53:56.888934+00:00
 -- url     : https://prove2.me/theorems/f632c7a1-475f-5e36-9f82-227598b0c931

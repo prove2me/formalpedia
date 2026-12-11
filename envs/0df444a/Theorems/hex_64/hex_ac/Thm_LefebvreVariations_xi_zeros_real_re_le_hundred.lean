@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ac.Thm_LefebvreVariations_xi_zeros_real_re_le_hundred
 -- name    : LefebvreVariations.xi_zeros_real_re_le_hundred
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:20:42.005251+00:00
 -- url     : https://prove2.me/theorems/64ac5bc0-25a0-5df5-9e63-e2003e36a6b9

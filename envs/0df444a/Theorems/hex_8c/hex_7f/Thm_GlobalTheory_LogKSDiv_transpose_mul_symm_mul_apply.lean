@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7f.Thm_GlobalTheory_LogKSDiv_transpose_mul_symm_mul_apply
 -- name    : GlobalTheory.LogKSDiv.transpose_mul_symm_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:13:52.573715+00:00
 -- url     : https://prove2.me/theorems/8c7f6255-0f1c-52e2-9ef0-a40f058e1e0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_dc.Thm_SymQStab_Nine_interiorAssembly
 -- name    : SymQStab.Nine.interiorAssembly
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:24:53.787122+00:00
 -- url     : https://prove2.me/theorems/0bdcec70-ab27-53e5-8fb3-6e5a6d32a2e6

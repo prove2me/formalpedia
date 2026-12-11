@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_14.Thm_CardinCollinsNagatsu2026_shortest_words_none
 -- name    : CardinCollinsNagatsu2026.shortest_words_none
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:28:47.995303+00:00
 -- url     : https://prove2.me/theorems/1114f257-1f7e-5554-aced-2fa7b77bf560

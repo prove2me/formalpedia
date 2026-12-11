@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a0.Thm_HolmesPeres2026_ex51_nondom
 -- name    : HolmesPeres2026.ex51_nondom
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:35:04.397539+00:00
 -- url     : https://prove2.me/theorems/f9a0f824-a8c9-5cde-8b92-4a2546232c4a

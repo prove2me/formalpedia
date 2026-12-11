@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e8.Thm_TaoFinitaryISP_lemma4_i
 -- name    : TaoFinitaryISP.lemma4_i
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:05:42.730259+00:00
 -- url     : https://prove2.me/theorems/63e8b7f6-7e88-56c0-9cbe-a171cb5f154c

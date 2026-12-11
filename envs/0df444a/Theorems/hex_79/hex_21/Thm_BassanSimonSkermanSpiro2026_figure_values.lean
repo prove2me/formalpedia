@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_21.Thm_BassanSimonSkermanSpiro2026_figure_values
 -- name    : BassanSimonSkermanSpiro2026.figure_values
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:40:56.688573+00:00
 -- url     : https://prove2.me/theorems/7921bd42-90db-5583-a48a-30568e61f94c

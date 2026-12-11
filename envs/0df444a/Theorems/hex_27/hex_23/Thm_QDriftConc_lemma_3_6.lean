@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_23.Thm_QDriftConc_lemma_3_6
 -- name    : QDriftConc.lemma_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:02:06.449181+00:00
 -- url     : https://prove2.me/theorems/2723936a-e762-5bc8-91c5-74e9aea12456

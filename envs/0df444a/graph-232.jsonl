@@ -69778,9 +69778,9 @@
 {"parent": "GlobalTheory.LastBiTheta.isBiTheta_lastBi", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HermitianLinkMapAdditiveRationalEquivariant", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LastBiTheta.isBiTheta_lastBi", "child": "Formalism.FourierDecayAlt.P.CapelliTwoByTwo.gram", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LastBiTheta.isBiTheta_lastBi", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
-{"parent": "RQTClarify.eq_5_6", "child": "RQTClarify_marginal", "via": ["statement"]}
-{"parent": "RQTClarify.eq_5_6", "child": "RealQT_IsOpIndep", "via": ["statement"]}
-{"parent": "RQTClarify.eq_5_6", "child": "RQTClarify_Omega", "via": ["statement"]}
+{"parent": "RQTClarify.eq_5_6", "child": "RQTClarify_marginal", "via": ["solution", "statement"]}
+{"parent": "RQTClarify.eq_5_6", "child": "RealQT_IsOpIndep", "via": ["solution", "statement"]}
+{"parent": "RQTClarify.eq_5_6", "child": "RQTClarify_Omega", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AvgJet.evalAt_rhoK", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_EvalAtOneExtremalMul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AvgJet.evalAt_rhoK", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AvgJet.evalAt_rhoK", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_EvalAtJetMap", "via": ["solution", "statement"]}
@@ -76942,32 +76942,32 @@
 {"parent": "PositivityTheory.Rg.Rs.StrStepC.satTw_string", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Rs.StrStepC.satTw_string", "child": "GroundTheory_PAdicHodge_AInfGalois", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Rs.StrStepC.satTw_string", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PStringStepB", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.FourierDecayAlt.P.Mx6.L3.Lam3", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConclOfDownIntertwines", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.FourierDecayAlt.P.WittOrthonormalBasis.onb", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdjointCompositeLiftRowMemSpanGoodRationalFormsStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.FourierDecayAlt.P.Mx6.L3.Lam3", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConclOfDownIntertwines", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.FourierDecayAlt.P.WittOrthonormalBasis.onb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdjointCompositeLiftRowMemSpanGoodRationalFormsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.L2.AVTied.eigen", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.FourierDecayAlt.P.OneLevelCoefficients.X0", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IotaProjectionAdjointBasisRowEigenvalue", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.FourierDecayAlt.P.ChebyshevExtremalPolynomials.sharp", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.L3.Lam3", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BasisRowMemDefiniteFamilyTypePartStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CompositeIntertwinerEqThetaLiftGoodProjectorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LevelRowsReadingEmbeddingGoodRowsModelWithNorm", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GoodProjectorSmallestSpaceForms", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HilbertInnerRowFormsEqLevelClassSumStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.BranchingDeterminantCap.VacLev.sharp", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.L2.Col.LocOp.adjoint", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.FourierDecayAlt.P.OneLevelCoefficients.X0", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IotaProjectionAdjointBasisRowEigenvalue", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.FourierDecayAlt.P.ChebyshevExtremalPolynomials.sharp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.L3.Lam3", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BasisRowMemDefiniteFamilyTypePartStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CompositeIntertwinerEqThetaLiftGoodProjectorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LevelRowsReadingEmbeddingGoodRowsModelWithNorm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GoodProjectorSmallestSpaceForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HilbertInnerRowFormsEqLevelClassSumStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.BranchingDeterminantCap.VacLev.sharp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.L2.Col.LocOp.adjoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.Eigen.eigen", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.MMIsom.cl_mul", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_ReBase", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.MMIsom.cl_mul", "child": "Formalism_LocalToGlobal_InertKernelTheory_DefsMMIsom", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.MMIsom.cl_mul", "child": "Formalism.L2.Th1.H.IsQuadFn.pow4", "via": ["solution", "statement"]}

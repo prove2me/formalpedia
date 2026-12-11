@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_2c.Thm_GlobalTheory_T_existsUnique_elem_of_natural_family_openCoverPoints
 -- name    : GlobalTheory.T.existsUnique_elem_of_natural_family_openCoverPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:59:04.447708+00:00
 -- url     : https://prove2.me/theorems/a82ce477-746d-5907-b958-906f964c6d35

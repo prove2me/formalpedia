@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9a.Thm_GlobalTheory_RecGaps_smallEnt
 -- name    : GlobalTheory.RecGaps.smallEnt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:14:31.677159+00:00
 -- url     : https://prove2.me/theorems/7b9aaf5f-006c-51c7-b198-92c83adc85d0

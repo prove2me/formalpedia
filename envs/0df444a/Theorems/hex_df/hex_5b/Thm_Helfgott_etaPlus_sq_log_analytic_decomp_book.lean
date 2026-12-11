@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_5b.Thm_Helfgott_etaPlus_sq_log_analytic_decomp_book
 -- name    : Helfgott.etaPlus_sq_log_analytic_decomp_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-05T11:16:30.649332+00:00
 -- url     : https://prove2.me/theorems/df5b653d-60b4-5f99-8693-99235cfc6884

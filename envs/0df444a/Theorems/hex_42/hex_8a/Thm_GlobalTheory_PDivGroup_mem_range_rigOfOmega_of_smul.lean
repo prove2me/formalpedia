@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_8a.Thm_GlobalTheory_PDivGroup_mem_range_rigOfOmega_of_smul
 -- name    : GlobalTheory.PDivGroup.mem_range_rigOfOmega_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:11:16.447878+00:00
 -- url     : https://prove2.me/theorems/428a1c3a-61e5-51bf-82a7-edc244fbab2b

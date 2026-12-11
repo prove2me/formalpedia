@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_4d.Thm_GlobalTheory_T_dualLattice_localBasis_iff_unimodularCompanion
 -- name    : GlobalTheory.T.dualLattice_localBasis_iff_unimodularCompanion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:08:08.943766+00:00
 -- url     : https://prove2.me/theorems/dd4dca02-ff62-5b4b-8010-50334130c5dd

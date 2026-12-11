@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_81.Thm_MFInterchange_theorem_3_8
 -- name    : MFInterchange.theorem_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:07:37.1552+00:00
 -- url     : https://prove2.me/theorems/cc817d99-a244-5c7c-80c2-3185c530cf24

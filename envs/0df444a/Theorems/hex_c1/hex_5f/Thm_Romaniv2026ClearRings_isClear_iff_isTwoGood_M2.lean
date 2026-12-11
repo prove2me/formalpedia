@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_5f.Thm_Romaniv2026ClearRings_isClear_iff_isTwoGood_M2
 -- name    : Romaniv2026ClearRings.isClear_iff_isTwoGood_M2
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:32:25.607492+00:00
 -- url     : https://prove2.me/theorems/c15f87a1-a6da-5944-a11d-5cf555877c06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ec.Thm_GlobalTheory_SUVol_Degenerate_fromFrame_eq_zero
 -- name    : GlobalTheory.SUVol.Degenerate.fromFrame_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:42:05.412484+00:00
 -- url     : https://prove2.me/theorems/23ec9f12-a6a8-589d-b693-eda55a1386ed

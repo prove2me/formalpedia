@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_7f.Thm_MFInterchange_proposition_B_4
 -- name    : MFInterchange.proposition_B_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:06:37.787849+00:00
 -- url     : https://prove2.me/theorems/e97f7198-59db-5bff-9a71-b5a65ba23597

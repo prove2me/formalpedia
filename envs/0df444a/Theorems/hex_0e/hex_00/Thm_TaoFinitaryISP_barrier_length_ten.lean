@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_00.Thm_TaoFinitaryISP_barrier_length_ten
 -- name    : TaoFinitaryISP.barrier_length_ten
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:06:39.374057+00:00
 -- url     : https://prove2.me/theorems/0e00f0f3-d3e7-5432-b893-7b26f4ef3278

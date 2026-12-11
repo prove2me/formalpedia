@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f6.Thm_GlobalTheory_LocBasisInt_norm_le_one_of_isLocBasis
 -- name    : GlobalTheory.LocBasisInt.norm_le_one_of_isLocBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:37:57.328997+00:00
 -- url     : https://prove2.me/theorems/52f62c2f-b91a-50a0-90a1-21c67a6d7fb9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_1b.Thm_Ilic2026_zhang_wu_conj5
 -- name    : Ilic2026.zhang_wu_conj5
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:00:51.378947+00:00
 -- url     : https://prove2.me/theorems/cf1b04a3-b9e4-54d9-9082-3e97a66df6eb

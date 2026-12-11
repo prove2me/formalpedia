@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8e.Thm_CardinCollinsNagatsu2026_diagMoment_eq_H
 -- name    : CardinCollinsNagatsu2026.diagMoment_eq_H
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:26:06.775801+00:00
 -- url     : https://prove2.me/theorems/948ed9f4-2ecf-51e7-a959-bac79ba977be

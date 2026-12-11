@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_db.Thm_GlobalTheory_HoweSplitSmall_eq_coinv_or_eq_top
 -- name    : GlobalTheory.HoweSplitSmall.eq_coinv_or_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:22:32.417914+00:00
 -- url     : https://prove2.me/theorems/d7dbc45b-8e8a-54e6-b17f-5ee859871d7c

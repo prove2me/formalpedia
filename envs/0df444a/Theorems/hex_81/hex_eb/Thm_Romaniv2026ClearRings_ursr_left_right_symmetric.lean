@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_eb.Thm_Romaniv2026ClearRings_ursr_left_right_symmetric
 -- name    : Romaniv2026ClearRings.ursr_left_right_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:31:26.032229+00:00
 -- url     : https://prove2.me/theorems/81eb439e-5e08-5612-8200-3fffd266eded

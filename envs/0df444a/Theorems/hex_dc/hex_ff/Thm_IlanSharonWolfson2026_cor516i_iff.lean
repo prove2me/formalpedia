@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ff.Thm_IlanSharonWolfson2026_cor516i_iff
 -- name    : IlanSharonWolfson2026.cor516i_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:53:57.433564+00:00
 -- url     : https://prove2.me/theorems/dcff960b-97a0-5c81-91e2-7aa40aec96de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f4.Thm_GlobalTheory_LiftSys_exists_natLift_of_defect
 -- name    : GlobalTheory.LiftSys.exists_natLift_of_defect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:06:23.879677+00:00
 -- url     : https://prove2.me/theorems/02f41240-3617-5f2a-92bb-dd3b0a6b24c3

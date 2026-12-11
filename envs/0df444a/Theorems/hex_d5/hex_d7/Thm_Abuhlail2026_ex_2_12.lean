@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d7.Thm_Abuhlail2026_ex_2_12
 -- name    : Abuhlail2026.ex_2_12
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:00:39.259029+00:00
 -- url     : https://prove2.me/theorems/d5d71021-a094-51a6-9a95-f8805ce43e10

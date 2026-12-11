@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c0.Thm_MFHeisGibbs_proposition_6
 -- name    : MFHeisGibbs.proposition_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T10:57:26.684237+00:00
 -- url     : https://prove2.me/theorems/98c0dc01-9565-4e63-9bba-a21d5fdcc75e

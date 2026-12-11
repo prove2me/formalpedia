@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3c.Thm_GlobalTheory_LevelNbhd_finCong_finPartG_iff
 -- name    : GlobalTheory.LevelNbhd.finCong_finPartG_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:44:02.339768+00:00
 -- url     : https://prove2.me/theorems/de3c6e9a-86b4-51b5-8a7c-734bd7460b2e

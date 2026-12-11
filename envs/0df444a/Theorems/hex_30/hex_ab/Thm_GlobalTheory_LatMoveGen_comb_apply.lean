@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ab.Thm_GlobalTheory_LatMoveGen_comb_apply
 -- name    : GlobalTheory.LatMoveGen.comb_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:07:17.189798+00:00
 -- url     : https://prove2.me/theorems/30ab7ab7-02bb-53f2-98dd-be784a2d373c

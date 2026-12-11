@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_54.Thm_CardinCollinsNagatsu2026_bernoulli_ratio_tendsto_one_iff
 -- name    : CardinCollinsNagatsu2026.bernoulli_ratio_tendsto_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:30:03.553619+00:00
 -- url     : https://prove2.me/theorems/635475d1-5650-5ad3-a7c2-96f1246cb05a

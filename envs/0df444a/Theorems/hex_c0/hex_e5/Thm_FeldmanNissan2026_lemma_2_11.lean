@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e5.Thm_FeldmanNissan2026_lemma_2_11
 -- name    : FeldmanNissan2026.lemma_2_11
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:46:16.397779+00:00
 -- url     : https://prove2.me/theorems/c0e56a9d-bc25-5887-87e5-ca42eaa3dcc6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_fe.Thm_GlobalTheory_SeeSawLastValue_isReal_zero
 -- name    : GlobalTheory.SeeSawLastValue.isReal_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:10:41.34926+00:00
 -- url     : https://prove2.me/theorems/c2fe29fc-5972-5906-9403-5870ec6b3661

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8e.Thm_New_DBN_H_zeros_real_of_le_two_ninths
 -- name    : New.DBN.H_zeros_real_of_le_two_ninths
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-05T18:03:10.924759+00:00
 -- url     : https://prove2.me/theorems/6a8eb97f-99b0-5cf1-99ed-802a33002a1a

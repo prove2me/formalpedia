@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_41.Thm_GlobalTheory_RealFockVac_om_stdF_subst
 -- name    : GlobalTheory.RealFockVac.om_stdF_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:10:43.506864+00:00
 -- url     : https://prove2.me/theorems/ad419dc5-48b4-57e8-85d3-da58bb28d846

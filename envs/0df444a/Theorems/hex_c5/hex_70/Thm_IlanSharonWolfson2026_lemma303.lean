@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_70.Thm_IlanSharonWolfson2026_lemma303
 -- name    : IlanSharonWolfson2026.lemma303
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:51:20.213005+00:00
 -- url     : https://prove2.me/theorems/c570665f-78bd-595c-91b3-3f3cd4a04e8a

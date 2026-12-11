@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_70.Thm_GlobalTheory_T_admissibleBasePoint_chart_mul_twist_alt
 -- name    : GlobalTheory.T.admissibleBasePoint_chart_mul_twist_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:50:40.66563+00:00
 -- url     : https://prove2.me/theorems/bc70e88b-e289-5ca6-8ea7-b6f0706631a1

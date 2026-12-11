@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_9a.Thm_AHU_Arith_theorem_8_16
 -- name    : AHU.Arith.theorem_8_16
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:55:14.330176+00:00
 -- url     : https://prove2.me/theorems/a19a783c-74a7-55d5-8224-9688f021a687

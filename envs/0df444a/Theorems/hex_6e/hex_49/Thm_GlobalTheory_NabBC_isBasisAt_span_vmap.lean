@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_49.Thm_GlobalTheory_NabBC_isBasisAt_span_vmap
 -- name    : GlobalTheory.NabBC.isBasisAt_span_vmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:05:46.820916+00:00
 -- url     : https://prove2.me/theorems/6e494a74-9393-5786-9961-8d2c522ca769

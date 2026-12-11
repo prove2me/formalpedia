@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_13.Thm_HilbertPolya_hardy_critical_line
 -- name    : HilbertPolya.hardy_critical_line
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-24T02:27:00.803724+00:00
 -- url     : https://prove2.me/theorems/c413ad27-8a6e-4d18-b7a9-e67aa49b5eac

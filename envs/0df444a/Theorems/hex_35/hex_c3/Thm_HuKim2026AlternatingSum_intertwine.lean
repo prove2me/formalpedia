@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c3.Thm_HuKim2026AlternatingSum_intertwine
 -- name    : HuKim2026AlternatingSum.intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:57:07.940991+00:00
 -- url     : https://prove2.me/theorems/35c37bc8-4da4-54ff-9bde-22f401981a50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_23.Thm_GlobalTheory_NeatUnip_finite_order_unipotent_eq_id
 -- name    : GlobalTheory.NeatUnip.finite_order_unipotent_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:57:50.676902+00:00
 -- url     : https://prove2.me/theorems/3c23da4d-e82d-5386-a4f1-d8e409dab039

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f0.Thm_Molnar2026SmithRandomBallot_fixed_electorate_obstruction
 -- name    : Molnar2026SmithRandomBallot.fixed_electorate_obstruction
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:48:36.392674+00:00
 -- url     : https://prove2.me/theorems/55f0ce39-b7de-5a41-ac6d-bef94f60ea76

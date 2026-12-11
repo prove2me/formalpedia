@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_62.Thm_Ilic2026_max_degree_four
 -- name    : Ilic2026.max_degree_four
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:03:49.829418+00:00
 -- url     : https://prove2.me/theorems/4b623806-2c2b-5b6f-b121-a5a7812f9b01

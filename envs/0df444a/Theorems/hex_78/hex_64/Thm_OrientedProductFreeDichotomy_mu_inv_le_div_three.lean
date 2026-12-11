@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_64.Thm_OrientedProductFreeDichotomy_mu_inv_le_div_three
 -- name    : OrientedProductFreeDichotomy.mu_inv_le_div_three
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-10T05:41:57.917481+00:00
 -- url     : https://prove2.me/theorems/78641846-bb96-5d97-be6f-9b56da5e1f91

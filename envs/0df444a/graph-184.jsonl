@@ -618,7 +618,7 @@
 {"parent": "FunctorialResolution.EmbeddedResolution.MonomialChart.orderAt_boundary_eq_one", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_MarkedSequenceOfBlowups", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GL2LocalData.RealWhittakerFirst.BndFin.DInt.real_key", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LintegralKernelPowerScaling", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GL2LocalData.RealWhittakerFirst.BndFin.DInt.real_key", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MeasurableDet", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.theorem_1_1", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.theorem_1_1", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsTwistedCharacterCocycleOfTorsionLocalCocyc", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsTwistedCharacterCocycleOfTorsionLocalCocyc", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LiftQMk", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsTwistedCharacterCocycleOfTorsionLocalCocyc", "child": "GlobalTheory.SplitCentral.hinj", "via": ["statement"]}
@@ -4169,7 +4169,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k3595", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k4313", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k2078", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.lemma_F_16", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.lemma_F_16", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_ChowlaSelberg_SuperlatticeRatio_eq_of_le_of_relIndex_1b7a13f3bf1f", "child": "GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PPhScale", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_ChowlaSelberg_SuperlatticeRatio_eq_of_le_of_relIndex_1b7a13f3bf1f", "child": "GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PSuperlatticeRatio", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_ChowlaSelberg_SuperlatticeRatio_eq_of_le_of_relIndex_1b7a13f3bf1f", "child": "GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PClassMean", "via": ["solution", "statement"]}
@@ -50544,7 +50544,7 @@
 {"parent": "GlobalTheory.CompanionTheory.RSUnram.hs_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalUnramifiedDiagonalAction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RSUnram.hs_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalUnramifiedCharacterEquivariance", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RSUnram.hs_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalUnramifiedGaugeEstimate", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.lemma_F_8", "child": "DaviesMFHeis_Tensors", "via": ["statement"]}
+{"parent": "DaviesMFHeis.lemma_F_8", "child": "DaviesMFHeis_Tensors", "via": ["solution", "statement"]}
 {"parent": "PvsNP.TM2SelfFrameSplit.exact_steps_on_framed_input", "child": "PvsNP_TM2SelfFrameSplit", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKlocopRelPf", "child": "ReciprocityTheory.MultiplicativeHeights.SemiDegIdx.consZero_succ", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKlocopRelPf", "child": "GlobalTheory.GrSum.map_of", "via": ["statement"]}

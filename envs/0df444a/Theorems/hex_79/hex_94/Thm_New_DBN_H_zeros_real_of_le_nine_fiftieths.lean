@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_94.Thm_New_DBN_H_zeros_real_of_le_nine_fiftieths
 -- name    : New.DBN.H_zeros_real_of_le_nine_fiftieths
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-05T18:03:00.394231+00:00
 -- url     : https://prove2.me/theorems/7994b510-649a-5035-b3e1-de93797af524

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e7.Thm_GlobalTheory_RestrictDVR_main
 -- name    : GlobalTheory.RestrictDVR.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:51:22.94038+00:00
 -- url     : https://prove2.me/theorems/6ae77419-506e-5f7c-91a6-5b43ada676dc

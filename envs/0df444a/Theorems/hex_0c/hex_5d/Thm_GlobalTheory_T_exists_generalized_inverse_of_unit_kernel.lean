@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_5d.Thm_GlobalTheory_T_exists_generalized_inverse_of_unit_kernel
 -- name    : GlobalTheory.T.exists_generalized_inverse_of_unit_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:55:30.360616+00:00
 -- url     : https://prove2.me/theorems/0c5dc3ea-fd30-5d43-a479-8c8f98e42a30

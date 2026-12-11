@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d8.Thm_Lee2026_thm51a
 -- name    : Lee2026.thm51a
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:38:30.213302+00:00
 -- url     : https://prove2.me/theorems/73d8bfb4-9337-57e3-abee-49622bf0e7ec

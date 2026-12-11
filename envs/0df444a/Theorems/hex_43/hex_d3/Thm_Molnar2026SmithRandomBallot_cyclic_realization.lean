@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_d3.Thm_Molnar2026SmithRandomBallot_cyclic_realization
 -- name    : Molnar2026SmithRandomBallot.cyclic_realization
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:48:13.892686+00:00
 -- url     : https://prove2.me/theorems/43d31652-ac71-5e00-98f3-50f30008a204

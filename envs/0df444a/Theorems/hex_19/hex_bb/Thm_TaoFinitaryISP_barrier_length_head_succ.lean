@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_bb.Thm_TaoFinitaryISP_barrier_length_head_succ
 -- name    : TaoFinitaryISP.barrier_length_head_succ
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:07:37.748601+00:00
 -- url     : https://prove2.me/theorems/19bb137a-fd7c-5aa1-bbf0-6234960492ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_cc.Thm_GlobalTheory_LatExpand_finPart_liftFin
 -- name    : GlobalTheory.LatExpand.finPart_liftFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:05:48.52953+00:00
 -- url     : https://prove2.me/theorems/b7ccae05-8139-5223-bf6d-11dc32ce283b

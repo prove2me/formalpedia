@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_fd.Thm_GlobalTheory_LocalTriv_locally_trivial
 -- name    : GlobalTheory.LocalTriv.locally_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:14:29.828727+00:00
 -- url     : https://prove2.me/theorems/3bfd8704-44e8-53e5-aa56-8f2cb2eb6570

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_e5.Thm_GlobalTheory_LogPole_VertDet_snd_unip_mul
 -- name    : GlobalTheory.LogPole.VertDet.snd_unip_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:09:52.485938+00:00
 -- url     : https://prove2.me/theorems/81e5dc0b-9118-5d7a-a4ec-a4fc472f1635

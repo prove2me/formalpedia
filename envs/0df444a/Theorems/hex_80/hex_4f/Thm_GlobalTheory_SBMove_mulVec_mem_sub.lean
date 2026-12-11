@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_4f.Thm_GlobalTheory_SBMove_mulVec_mem_sub
 -- name    : GlobalTheory.SBMove.mulVec_mem_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:06:25.718497+00:00
 -- url     : https://prove2.me/theorems/804f839c-e2d0-5a82-b29e-290dd09d45e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b4.Thm_GlobalTheory_PolFan_ConeSpan_free_finite_int
 -- name    : GlobalTheory.PolFan.ConeSpan.free_finite_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:39:01.632489+00:00
 -- url     : https://prove2.me/theorems/b5b48692-cc4b-509d-be1c-29fc80cac7bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_a9.Thm_GlobalTheory_FlatValue_evR_mul_det_field
 -- name    : GlobalTheory.FlatValue.evR_mul_det_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:25:55.166478+00:00
 -- url     : https://prove2.me/theorems/e2a906f9-4636-58fe-a2d3-c1a61375f445

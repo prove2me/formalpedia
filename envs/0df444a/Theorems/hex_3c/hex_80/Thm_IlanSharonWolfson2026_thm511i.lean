@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_80.Thm_IlanSharonWolfson2026_thm511i
 -- name    : IlanSharonWolfson2026.thm511i
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:49:56.69861+00:00
 -- url     : https://prove2.me/theorems/3c80ba63-73ff-546d-aabc-3fc31e396eca

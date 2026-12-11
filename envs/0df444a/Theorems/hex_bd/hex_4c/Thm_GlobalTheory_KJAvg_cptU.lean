@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_4c.Thm_GlobalTheory_KJAvg_cptU
 -- name    : GlobalTheory.KJAvg.cptU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:42:25.972343+00:00
 -- url     : https://prove2.me/theorems/bd4cc10b-5f7f-5969-ae0c-54df2bf6d2da

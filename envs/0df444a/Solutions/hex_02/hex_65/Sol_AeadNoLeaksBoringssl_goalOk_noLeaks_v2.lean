@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AeadNoLeaksBoringssl.goalOk_noLeaks_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-09T15:18:11.904272+00:00
 -- url     : https://prove2.me/submissions/376a0531-5a1c-4da5-ac56-311c297fbb97
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_c2.hex_69.Thm_AeadNoLeaksBoringssl_nonVacuous_v2
 import Theorems.hex_fe.hex_15.Thm_AeadNoLeaksBoringssl_publicOkAll_ERR_get_error_clear_error_initOk

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_50.Thm_GlobalTheory_Pinch_Semiloc_exists_basicOpen_cover
 -- name    : GlobalTheory.Pinch.Semiloc.exists_basicOpen_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:53:24.697708+00:00
 -- url     : https://prove2.me/theorems/0450af2f-c0e7-568c-aafd-de119395c822

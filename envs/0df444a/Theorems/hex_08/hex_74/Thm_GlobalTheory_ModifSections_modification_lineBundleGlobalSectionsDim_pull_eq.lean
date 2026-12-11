@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_74.Thm_GlobalTheory_ModifSections_modification_lineBundleGlobalSectionsDim_pull_eq
 -- name    : GlobalTheory.ModifSections.modification_lineBundleGlobalSectionsDim_pull_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:52:07.369405+00:00
 -- url     : https://prove2.me/theorems/0874909a-8720-5e2e-8104-d7b14d1eb02a

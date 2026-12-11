@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c0.Thm_BassanSimonSkermanSpiro2026_conductance_values_le_five_ninths
 -- name    : BassanSimonSkermanSpiro2026.conductance_values_le_five_ninths
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:35:21.208581+00:00
 -- url     : https://prove2.me/theorems/fac0f1e3-8328-5315-babf-31fc303d5e0f

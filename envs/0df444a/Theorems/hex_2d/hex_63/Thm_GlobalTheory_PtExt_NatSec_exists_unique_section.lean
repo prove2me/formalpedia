@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_63.Thm_GlobalTheory_PtExt_NatSec_exists_unique_section
 -- name    : GlobalTheory.PtExt.NatSec.exists_unique_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:05:01.507017+00:00
 -- url     : https://prove2.me/theorems/2d632f14-d494-5e9a-b9f0-eb0bab4788f4
