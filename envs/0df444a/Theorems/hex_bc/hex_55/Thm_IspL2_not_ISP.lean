@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_55.Thm_IspL2_not_ISP
 -- name    : IspL2.not_ISP
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-02T21:14:52.2839+00:00
 -- url     : https://prove2.me/theorems/bc558846-d63d-5682-b21f-e48d757643b9

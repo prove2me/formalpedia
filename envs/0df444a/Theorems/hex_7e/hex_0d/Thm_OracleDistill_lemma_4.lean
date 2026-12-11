@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_0d.Thm_OracleDistill_lemma_4
 -- name    : OracleDistill.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:32:35.114724+00:00
 -- url     : https://prove2.me/theorems/7e0d24ba-e92e-5b16-91e4-cf65e5d5eeb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_76.Thm_GaussMixGated_ExactReal_sketch_small_ball
 -- name    : GaussMixGated.ExactReal.sketch_small_ball
--- status  : Open
+-- status  : Proved
 -- author  : @mathandai2026
 -- created : 2026-12-11T10:28:14.418189+00:00
 -- url     : https://prove2.me/theorems/5a764609-dd96-5ff7-a6db-a75c7fea3618

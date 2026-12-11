@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for IspL2.onL2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @LG
 -- created : 2026-12-04T19:36:56.140902+00:00
 -- url     : https://prove2.me/submissions/3f203558-b75b-4fef-9ede-b46e8d28797c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_ef.hex_47.Def_IspL2_Statement

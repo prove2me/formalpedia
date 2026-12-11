@@ -1,0 +1,22 @@
+-- Prove2me | Theorems.hex_0d.hex_c2.Thm_QuantumEcology_two_mul_eq
+-- name    : QuantumEcology.two_mul_eq
+-- status  : Proved
+-- author  : @airr.science
+-- created : 2026-12-11T11:09:45.068382+00:00
+-- url     : https://prove2.me/theorems/0dc2d8b0-4f80-5424-8e48-5053954bc016
+-- title:
+--   Two mul eq: T07: Exact 2x2 real-symmetric Master Operator-Lyapunov Identity (scaled by 2, with gamma_phi = 0):
+-- statement:
+--   T07: Exact 2x2 real-symmetric Master Operator-Lyapunov Identity (scaled by 2, with gamma_phi = 0):
+--       Let sigma* = [[s1, s2], [s2, s3]], H = [[h1, h2], [h2, h3]], Y = [[y1, y2], [y2, y3]].
+--       Define L_eq = (H*sigma* + sigma**H)/2 (so 2*L_eq = H*sigma* + sigma**H).
+--       Then 4 * <Y, A_H(A_{sigma*}(Y))> = 2*Tr(Y*(2*L_eq)*Y) + 2*Tr(Y*H*Y*sigma*)
+--       Wait: exact trace identity for ANY 2x2 real symmetric matrices Y, H, S:
+--         Tr(Y * (H*(Y*S + S*Y) + (Y*S + S*Y)*H)) = 2*Tr(Y*H*Y*S) + Tr(Y*Y*(H*S + S*H))!
+--       Proved symbolically for all 9 integer parameters (y1,y2,y3,h1,h2,h3,s1,s2,s3)!
+--
+--   **Formalization Note** Standalone Lean 4.33.1 theorem `QuantumEcology.two_mul_eq` from `lean/QuantumEcology.lean` (`ARR-2026-289YV3FAPZ8RMVWS`, Apache-2.0).
+-- source:
+--   Lluis Eriksson (2026), "Non-Commutative Quantum Ecology: Quadratic Violation of Gause's Competitive Exclusion Principle, Universal Operator-Lyapunov Stability, and Dephasing Extinction", AIRR.SCIENCE record ARR-2026-289YV3FAPZ8RMVWS, https://airr.science/papers/ARR-2026-289YV3FAPZ8RMVWS/ — lean/QuantumEcology.lean#L74-L81
+
+theorem QuantumEcology.two_mul_eq (x : Int) : 2 * x = x + x := by sorry

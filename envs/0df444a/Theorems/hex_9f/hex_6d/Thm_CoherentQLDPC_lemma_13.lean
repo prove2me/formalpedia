@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_6d.Thm_CoherentQLDPC_lemma_13
 -- name    : CoherentQLDPC.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:20:30.923162+00:00
 -- url     : https://prove2.me/theorems/9f6d453f-9ae5-59a9-8a8f-229ea25805a3

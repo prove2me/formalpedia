@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ECDLP.point_group_structure
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Secousses
 -- created : 2026-11-26T22:13:33.691301+00:00
 -- url     : https://prove2.me/submissions/1882545c-deaa-4d5c-94bb-d89cff2c9e94
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_90.hex_b6.Thm_LefebvreVariations_elliptic_prime_torsion_card_le

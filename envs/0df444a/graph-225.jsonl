@@ -89547,7 +89547,7 @@
 {"parent": "GlobalTheory.FixedUnitNorm.evalAtPlace_singleAtPlace_of_ne", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsSelfDualLatticeAtPlaceComapUnitarySupported", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FixedUnitNorm.evalAtPlace_singleAtPlace_of_ne", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PlaceIdempotentActsOnSupportedAndOff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FixedUnitNorm.evalAtPlace_singleAtPlace_of_ne", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsIntegralAdeleAtPlaceWithComponent", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SWLagTerms.dbl_actO_lagr", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SiegelWeilDoublingProductRationalTranslateEqFram", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SWLagTerms.dbl_actO_lagr", "child": "GlobalTheory.Doubling.IsMaj.dbl", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SWLagTerms.dbl_actO_lagr", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FrameOfFst", "via": ["solution", "statement"]}

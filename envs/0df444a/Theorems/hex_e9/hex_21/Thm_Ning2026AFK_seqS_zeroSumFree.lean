@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_21.Thm_Ning2026AFK_seqS_zeroSumFree
 -- name    : Ning2026AFK.seqS_zeroSumFree
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:16:35.122811+00:00
 -- url     : https://prove2.me/theorems/e9216c54-3341-50a1-86d6-4eb91b1c20de

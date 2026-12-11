@@ -59268,7 +59268,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k3270", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k1311", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k1745", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "CoherentQLDPC.lemma_13", "child": "CoherentQLDPC_Code", "via": ["statement"]}
+{"parent": "CoherentQLDPC.lemma_13", "child": "CoherentQLDPC_Code", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k2408", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_FrobeniusSemisimplificationWeilDeligneRestricts", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsWeilGroupRestrictExtensionStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_FrobeniusSemisimplificationWeilDeligneRestricts", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_RestrictsSelf", "via": ["statement"]}

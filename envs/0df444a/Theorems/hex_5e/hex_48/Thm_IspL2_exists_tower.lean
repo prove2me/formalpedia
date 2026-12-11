@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_48.Thm_IspL2_exists_tower
 -- name    : IspL2.exists_tower
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T19:36:30.118213+00:00
 -- url     : https://prove2.me/theorems/5e482b7a-39c6-5d7d-b0ca-517b3a8265a7

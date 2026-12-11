@@ -81631,8 +81631,8 @@
 {"parent": "LoeffenRenaud2010.Bridges.actual_pure_jump_ubv_scale_primitive_residual", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3904", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4535", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "FermiTrotter.lemma_1", "child": "RealTsirelson_Fermion", "via": ["statement"]}
-{"parent": "FermiTrotter.lemma_1", "child": "FermiTrotter_Basic", "via": ["statement"]}
+{"parent": "FermiTrotter.lemma_1", "child": "RealTsirelson_Fermion", "via": ["solution", "statement"]}
+{"parent": "FermiTrotter.lemma_1", "child": "FermiTrotter_Basic", "via": ["solution", "statement"]}
 {"parent": "AHU.NPComplete.theorem_10_1", "child": "AHU_NPComplete_NDTM", "via": ["statement"]}
 {"parent": "AHU.NPComplete.theorem_10_1", "child": "AHU_NPComplete_SpaceConstructible", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4278", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -82455,7 +82455,7 @@
 {"parent": "VojtaConjecture_Arithmetic_CompleteVarieties_Variety_LocalHeight", "child": "VojtaConjecture_Arithmetic_CompleteVarieties_Variety_Point", "via": ["statement"]}
 {"parent": "VojtaConjecture_Arithmetic_CompleteVarieties_Variety_LocalHeight", "child": "VojtaConjecture_Arithmetic_CompleteVarieties_Place", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4395", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "OracleDistill.lemma_4", "child": "OracleDistill_Entropy", "via": ["statement"]}
+{"parent": "OracleDistill.lemma_4", "child": "OracleDistill_Entropy", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4294", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4004", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SharpMordellConjecture_Arithmetic_SmoothCurve_WeilOfDiscs", "child": "SharpMordellConjecture_Arithmetic_SmoothCurve_Pair_DiscLe", "via": ["statement"]}

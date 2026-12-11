@@ -35959,7 +35959,7 @@
 {"parent": "GlobalTheory.HSShortDiv.replace_eq_join", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PowDvdOfSpecialisations", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HSShortDiv.replace_eq_join", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HermSysHypOneLeLambdaZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HSShortDiv.replace_eq_join", "child": "ReciprocityTheory_SemistableReduction_TorusL2CauchyInequality", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp06", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp06", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaSobolevSupBound", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaSobolevSupBound", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaSobolevSupBound", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaGrowthOfThetaSquareIntegrable", "via": ["statement"]}
@@ -40203,7 +40203,7 @@
 {"parent": "GlobalTheory.HSShort.shift_comm_single_mono", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_InclEquiv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HSShort.shift_comm_single_mono", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HilbertSamuelSectionShiftCommSingleMonomial", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HSShort.shift_comm_single_mono", "child": "GlobalTheory.IsGradedMap.shift", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EulerTwRestr.pfU_val", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocEqOneOfMemGam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EulerTwRestr.pfU_val", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SplitPlaceUnitaryLocalPointsEquivGL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EulerTwRestr.pfU_val", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_GLintEqKOAndPrincEqKOne", "via": ["solution", "statement"]}

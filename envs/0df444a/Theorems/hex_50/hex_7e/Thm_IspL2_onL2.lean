@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_7e.Thm_IspL2_onL2
 -- name    : IspL2.onL2
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-02T21:14:29.773743+00:00
 -- url     : https://prove2.me/theorems/507e8682-b249-530c-b631-93f98e66255c

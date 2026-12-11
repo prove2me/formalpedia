@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f0.Thm_IspL2_tower_no_invariant_subspace
 -- name    : IspL2.tower_no_invariant_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T19:36:40.933387+00:00
 -- url     : https://prove2.me/theorems/68f0d502-0694-5e00-a5c8-7a00f67a9973

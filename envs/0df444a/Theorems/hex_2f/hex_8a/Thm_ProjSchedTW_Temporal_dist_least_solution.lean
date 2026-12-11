@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8a.Thm_ProjSchedTW_Temporal_dist_least_solution
 -- name    : ProjSchedTW.Temporal.dist_least_solution
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T14:34:32.752007+00:00
 -- url     : https://prove2.me/theorems/2f8a7a31-ae31-4f88-89ab-b35be54549d2

@@ -42128,8 +42128,6 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FrameDescendsSubfield", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFrameBaseChangeRingHom", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FrameDescendsSubfield", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EchelonLowerTriangularOfIsUnitStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FrameDescendsSubfield", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsNatDiagIffIsDiag", "via": ["statement"]}
-{"parent": "SymQStab.mainSymmetricQStability", "child": "SymQStabStructure", "via": ["solution", "statement"]}
-{"parent": "SymQStab.mainSymmetricQStability", "child": "SymQStabSpec", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k3166", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "zetaF_Bz_facts_book", "child": "Helfgott_ZetaAPI", "via": ["solution", "statement"]}
 {"parent": "zetaF_Bz_facts_book", "child": "zetaFacts_rect_gtail_book", "via": ["solution", "statement"]}
@@ -59266,12 +59264,6 @@
 {"parent": "GRHReadable.New.Selmer.isNegligible_denominatorError", "child": "GRHReadable.New.Selmer.sum_padicValNat_mul_log_le", "via": ["solution"]}
 {"parent": "YM188.my_add_comm", "child": "YM188.my_succ_add", "via": ["solution"]}
 {"parent": "YM188.my_add_comm", "child": "YM188.my_zero_add", "via": ["solution"]}
-{"parent": "SymQStab.mainSymmetricQStability", "child": "SymQStab.Nine.q9BoundedEq", "via": ["solution"]}
-{"parent": "SymQStab.mainSymmetricQStability", "child": "SymQStab.Half.fullBoundedEq", "via": ["solution"]}
-{"parent": "SymQStab.mainSymmetricQStability", "child": "SymQStab.Nine.interval19Bounded", "via": ["solution"]}
-{"parent": "SymQStab.mainSymmetricQStability", "child": "SymQStab.Nine.interval19BoundedEq", "via": ["solution"]}
-{"parent": "SymQStab.mainSymmetricQStability", "child": "SymQStab.Half.fullBounded", "via": ["solution"]}
-{"parent": "SymQStab.mainSymmetricQStability", "child": "SymQStab.Nine.q9Bounded", "via": ["solution"]}
 {"parent": "GRHReadable.New.Selmer.exists_length_le_loss_add_crystallineSelmerLength", "child": "GRHReadable.New.Selmer.crystallineColength_le_sum_dualDefect", "via": ["solution"]}
 {"parent": "GRHReadable.New.labelChar_degree_bounds", "child": "GRHReadableT043", "via": ["solution"]}
 {"parent": "GRHReadable.New.DescentPair.normSqAt_starProjection_le", "child": "GRHReadableT139", "via": ["solution"]}
@@ -60047,7 +60039,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0630", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k2177", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0476", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Golovanov2026ParallelSum.zmod_two_rank_one_not_realizable", "child": "Golovanov2026ParallelSum_Defs", "via": ["statement"]}
+{"parent": "Golovanov2026ParallelSum.zmod_two_rank_one_not_realizable", "child": "Golovanov2026ParallelSum_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1382", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0846", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1446", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -64339,9 +64331,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_s34", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1656", "via": ["solution"]}
 {"parent": "SymQStab.Nine.interval19BoundedEq", "child": "SymQStab.Nine.sqStrictConvex", "via": ["solution"]}
 {"parent": "SymQStab.Nine.interval19BoundedEq", "child": "SymQStab.Nine.booleanStrict", "via": ["solution"]}
-{"parent": "SymQStab.Nine.interval19BoundedEq", "child": "SymQStab.Nine.f9StrictIffSq9", "via": ["solution"]}
-{"parent": "SymQStab.Nine.interval19BoundedEq", "child": "SymQStab.Nine.intervalBoundedLiftStrict", "via": ["solution"]}
-{"parent": "SymQStab.Nine.interval19BoundedEq", "child": "SymQStab.Nine.absRhoSymmetry", "via": ["solution"]}
 {"parent": "SymQStab.Nine.interval19BoundedEq", "child": "SymQStab.Nine.intervalLiftStrict", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_s30", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1466", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_s30", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1482", "via": ["solution"]}

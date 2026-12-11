@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_37.Thm_ProperHalfspace_lemma_15
 -- name    : ProperHalfspace.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T11:01:55.130809+00:00
 -- url     : https://prove2.me/theorems/3b37bdaa-2ab1-40ce-9ab5-a0ff641e2844

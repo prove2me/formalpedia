@@ -26074,9 +26074,9 @@
 {"parent": "GlobalTheory.KSExist.FrameLift.tan_iff", "child": "ReciprocityTheory.ChartRestriction.G.Chart.tan_iff", "via": ["statement"]}
 {"parent": "GlobalTheory.KSExist.FrameLift.tan_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WedgeOrdVpBaseChangeOfNeBot", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k4863", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Helfgott.etaTwo_gx_first_case_book", "child": "Helfgott_ArcCounting", "via": ["statement"]}
-{"parent": "Helfgott.etaTwo_gx_first_case_book", "child": "Helfgott_Smoothings", "via": ["statement"]}
-{"parent": "Helfgott.etaTwo_gx_first_case_book", "child": "Helfgott_MinorTotalNumerics", "via": ["statement"]}
+{"parent": "Helfgott.etaTwo_gx_first_case_book", "child": "Helfgott_ArcCounting", "via": ["solution", "statement"]}
+{"parent": "Helfgott.etaTwo_gx_first_case_book", "child": "Helfgott_Smoothings", "via": ["solution", "statement"]}
+{"parent": "Helfgott.etaTwo_gx_first_case_book", "child": "Helfgott_MinorTotalNumerics", "via": ["solution", "statement"]}
 {"parent": "PPSLattice.hill_prg_polynomial_stretch", "child": "HILL_PRG_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaLift_classSum_kernel_values_chainless", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaLift_classSum_kernel_values_chainless", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}

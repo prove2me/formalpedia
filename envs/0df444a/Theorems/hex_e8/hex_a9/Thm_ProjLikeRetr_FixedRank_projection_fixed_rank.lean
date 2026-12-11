@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a9.Thm_ProjLikeRetr_FixedRank_projection_fixed_rank
 -- name    : ProjLikeRetr.FixedRank.projection_fixed_rank
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T03:03:34.584433+00:00
 -- url     : https://prove2.me/theorems/e8a91437-4fc7-4613-9bd6-4213fee9951c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a1.Thm_Prove2MeSoukupMatchingComponents_leaf_obstruction
 -- name    : Prove2MeSoukupMatchingComponents.leaf_obstruction
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T03:55:32.509012+00:00
 -- url     : https://prove2.me/theorems/4da159f5-2ff9-537c-8ec8-be81044c1a40

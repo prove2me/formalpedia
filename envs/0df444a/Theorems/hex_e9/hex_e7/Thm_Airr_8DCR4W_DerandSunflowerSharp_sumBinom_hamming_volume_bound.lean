@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e7.Thm_Airr_8DCR4W_DerandSunflowerSharp_sumBinom_hamming_volume_bound
 -- name    : Airr_8DCR4W.DerandSunflowerSharp.sumBinom_hamming_volume_bound
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T08:00:44.514029+00:00
 -- url     : https://prove2.me/theorems/e9e706c2-ae26-5413-a128-755c7f9addbf

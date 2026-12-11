@@ -13,7 +13,7 @@
 --
 --   $$\mathbb{E}[S_q(T_\rho f)] = S_q(|\rho|) \iff f \text{ is a dictator or an anti-dictator}.$$
 --
---   Here $S_q(t) = ((1+t)/2)^q + ((1-t)/2)^q$ is the symmetric $q$-stability potential and $T_\rho$ is the Bonami–Beckner noise operator. The hypotheses are sharp: at $q = 1$ the potential is identically $1$, so equality holds for every $f$; at $|\rho| = 0$ the noise operator is constant ($T_0 f = 1/2$ for balanced $f$), and at $|\rho| = 1$ it is the identity on Boolean functions, so equality again holds for every $f$. Only in the interior $0 < |\rho| < 1$, $q < 1$ does equality single out the dictators.
+--   Here $S_q(t) = ((1+t)/2)^q + ((1-t)/2)^q$ is the symmetric $q$-stability potential and $T_\rho$ is the Bonami–Beckner noise operator. The hypotheses are sharp: at $q = 1$ the potential is identically $1$, so equality holds for every $f$; at $|\rho| = 0$ the noise operator is constant ($T_0 f = 0$ for balanced $f$, since $\sum_x f(x) = 0$), so equality holds there too; and at $|\rho| = 1$ it is the identity, so equality holds for every Boolean $f$ — but not for every bounded $f$: for $f \equiv 0$, $\mathbb{E}[S_q(T_1 f)] = S_q(0) = 2^{1-q} > 1 = S_q(1)$. Only in the interior $0 < |\rho| < 1$, $q < 1$ does equality single out the dictators.
 --
 --   *Formalization Note.* This is proposition `QHalfToOneBoundedEq` (C1e) of the trusted specification module `Definitions.Def_SymQStabSpec`, the equality companion of the concave half of Corollary 3.6 of Javanmard, Mirrokni and Woodruff.
 -- source:

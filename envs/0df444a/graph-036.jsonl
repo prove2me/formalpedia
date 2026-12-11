@@ -2063,7 +2063,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P63.symmetric_private_zero_locking_positive", "child": "QAlgorithms_Papers_Independent_Intakenext100_P63", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P63.twoBasis_capacity_separation", "child": "QAlgorithms_Papers_Independent_Intakenext100_P63", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P65.amplification_afterLoss", "child": "QAlgorithms_Papers_Independent_Intakenext100_P65", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P65.binomial_diagonalQec", "child": "QAlgorithms_Papers_Independent_Intakenext100_P65", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P65.binomial_diagonalQec", "child": "QAlgorithms_Papers_Independent_Intakenext100_P65", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P65.binomial_mean", "child": "QAlgorithms_Papers_Independent_Intakenext100_P65", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P65.binomial_smallSyndrome", "child": "QAlgorithms_Papers_Independent_Intakenext100_P65", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P65.binomial_spinEmbeddings", "child": "QAlgorithms_Papers_Independent_Intakenext100_P65", "via": ["statement"]}

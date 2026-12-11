@@ -92650,9 +92650,9 @@
 {"parent": "DualFramesAlt.eigenRingInvariants.fiber_factor", "child": "Formalism_PadicSubsetSums_StableGradedCounts_ConcreteDictionaryHolds", "via": ["solution", "statement"]}
 {"parent": "PI.LocMassTypW.smul_tup", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalMassType_IdxLin", "via": ["solution", "statement"]}
 {"parent": "PI.LocMassTypW.smul_tup", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalMassType_IdxGrp", "via": ["solution", "statement"]}
-{"parent": "HodgeComputer.PolarizedK3Remainder.normalChart_X0X3_pow_five_e2", "child": "HodgeComputerPolarizedK3Remainder", "via": ["statement"]}
-{"parent": "HodgeComputer.PolarizedK3Remainder.normalChart_X0X3_pow_five_e2", "child": "DiamondCertificate", "via": ["statement"]}
-{"parent": "HodgeComputer.PolarizedK3Remainder.normalChart_X0X3_pow_five_e2", "child": "HodgeComputerNormalChart", "via": ["statement"]}
+{"parent": "HodgeComputer.PolarizedK3Remainder.normalChart_X0X3_pow_five_e2", "child": "HodgeComputerPolarizedK3Remainder", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.PolarizedK3Remainder.normalChart_X0X3_pow_five_e2", "child": "DiamondCertificate", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.PolarizedK3Remainder.normalChart_X0X3_pow_five_e2", "child": "HodgeComputerNormalChart", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExistsRealAdelicHermitianSignatureCoordinatesStatement", "child": "Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_ActionCoordinates", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExistsRealAdelicHermitianSignatureCoordinatesStatement", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExistsRealAdelicHermitianSignatureCoordinates", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExistsRealAdelicHermitianSignatureCoordinatesStatement", "child": "Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_DualExponentDensity", "via": ["statement"]}

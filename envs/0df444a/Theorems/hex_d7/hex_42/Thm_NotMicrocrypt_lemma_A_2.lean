@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_42.Thm_NotMicrocrypt_lemma_A_2
 -- name    : NotMicrocrypt.lemma_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:24.564814+00:00
 -- url     : https://prove2.me/theorems/d742df74-fab0-59e9-bc6e-95aa94aba790

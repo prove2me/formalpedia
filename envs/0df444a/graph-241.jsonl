@@ -38498,7 +38498,7 @@
 {"parent": "Airr_8YNV8T.ym81_table1_su2_certified", "child": "PolyakovSuscCerts_8YNV8T", "via": ["solution", "statement"]}
 {"parent": "RPLib_FX_EtPD2A_006", "child": "RPLib_FX_EtPD2A_004", "via": ["statement"]}
 {"parent": "Helfgott.etaTwo_second_case_typeI1_book", "child": "Helfgott_ArcCounting", "via": ["statement"]}
-{"parent": "Helfgott.etaTwo_second_case_typeI1_book", "child": "Helfgott_MinorArcTypeSums", "via": ["statement"]}
+{"parent": "Helfgott.etaTwo_second_case_typeI1_book", "child": "Helfgott_MinorArcTypeSums", "via": ["solution", "statement"]}
 {"parent": "Helfgott.etaTwo_second_case_typeI1_book", "child": "Helfgott_MinorTotalNumerics", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0132", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0523", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -51766,7 +51766,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0788", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.JMult1.paired_of_dualSubC_iso", "child": "Development_WeilBound_CoreStatements_AbelianHeightsDuality_GelfandKazhdanDuality_GelfandKazhdanDualOfHyp", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.JMult1.paired_of_dualSubC_iso", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_MultiplicityOneRigidity_GelfandKazhdanDualOfRigidity", "via": ["solution", "statement"]}
-{"parent": "Ning2026AFK.davenport_6_15", "child": "Ning2026AFK_Defs", "via": ["statement"]}
+{"parent": "Ning2026AFK.davenport_6_15", "child": "Ning2026AFK_Defs", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFamilyLocalDomainOfTwoFibresStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFamilyLocalDomainOfTwoFibres", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFamilyLocalDomainOfTwoFibresStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFamilyLocalDomainOfTwoFibresStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["statement"]}
@@ -53549,7 +53549,7 @@
 {"parent": "Noba2021.Bridges.levyFirstPositiveClockMarkMeasurable", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Noba2021.Bridges.levyFirstPositiveClockMarkMeasurable", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "Noba2021.Bridges.levyFirstPositiveClockMarkMeasurable", "child": "Noba2021.Bridges.measurableCadlagPathEvaluation", "via": ["solution", "statement"]}
-{"parent": "Dangalchev2026.thm8", "child": "Dangalchev2026_Defs", "via": ["statement"]}
+{"parent": "Dangalchev2026.thm8", "child": "Dangalchev2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LineKillV.isDatum_list_sum", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsOneParamSubgroupTransposeGramLieAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LineKillV.isDatum_list_sum", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HypothesesAbsDet_6833bb21ab80e2a5", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LineKillV.isDatum_list_sum", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
@@ -66607,7 +66607,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GrpPullbackBasisLiftCompatibleStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_P22", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GrpPullbackBasisLiftCompatibleStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsUniqueIsTanFrameOfIsEmpty", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GrpPullbackBasisLiftCompatibleStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["statement"]}
-{"parent": "TaoFinitaryISP.isp0_imp_fisp1", "child": "TaoFinitaryISP_Defs", "via": ["statement"]}
+{"parent": "TaoFinitaryISP.isp0_imp_fisp1", "child": "TaoFinitaryISP_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitCharCong.res_idem_off", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitCharCong.res_idem_off", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_DictAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitCharCong.res_idem_off", "child": "Formalism_LocalToGlobal_Divisibility_DefGroupLemmas", "via": ["solution", "statement"]}
@@ -68266,7 +68266,7 @@
 {"parent": "P2M_Formalism_MainNotions_ColumnSystems_Pf_PreSys_prod___88e41f96b8a0", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_MonomialSumEqProdTensor", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k1098", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0979", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Dangalchev2026.thm13", "child": "Dangalchev2026_Defs", "via": ["statement"]}
+{"parent": "Dangalchev2026.thm13", "child": "Dangalchev2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviOrb.conjFn_tensor_split", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ExistsUniqueIsProdMeasureFinAway", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviOrb.conjFn_tensor_split", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_CentralizerTensorForms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviOrb.conjFn_tensor_split", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CentralizerRegularLeviCommutativeNoncompactStatement", "via": ["solution", "statement"]}
@@ -93499,7 +93499,7 @@
 {"parent": "GlobalTheory.T.torsion_dualNumber_point_eq_constant_charZero", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_MainNotions_ColumnSystems_Pf_PreSys_ord__7cfe9d2ec720", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_SumMulLe", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_MainNotions_ColumnSystems_Pf_PreSys_ord__7cfe9d2ec720", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_MonomialSumEqProdTensor", "via": ["solution", "statement"]}
-{"parent": "Dangalchev2026.thm5", "child": "Dangalchev2026_Defs", "via": ["statement"]}
+{"parent": "Dangalchev2026.thm5", "child": "Dangalchev2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsAffineEquationHolomorphicLimit", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegersAlt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsAffineEquationHolomorphicLimit", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MemRadicalOfHolomorphicRatioTendstoStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FlatKernelPairingRationalPointsInvariantStatement", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed", "via": ["statement"]}
@@ -98564,7 +98564,7 @@
 {"parent": "Formalism.L2.Ker.det_padM", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_PenultimateKernelDiamondInvariant", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.det_padM", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_LocalProductMeasures_MqRowSGUnif", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.det_padM", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_TopLawQ", "via": ["solution", "statement"]}
-{"parent": "Dangalchev2026.thm4", "child": "Dangalchev2026_Defs", "via": ["statement"]}
+{"parent": "Dangalchev2026.thm4", "child": "Dangalchev2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsRowPlacementFiniteElementMatchesLevelsStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__DiscreteSeriesClassificationIff_9075060b63dba916", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsRowPlacementFiniteElementMatchesLevelsStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsRowPlacementFiniteElementMatchesLevels", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsRowPlacementFiniteElementMatchesLevelsStatement", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowLevelMatch", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_99.Thm_QAlgorithms_Papers_Independent_Intakenext100_P65_binomial_diagonalQec
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P65.binomial_diagonalQec
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:30:57.901365+00:00
 -- url     : https://prove2.me/theorems/079928a7-c737-47e1-a325-fb8505521692

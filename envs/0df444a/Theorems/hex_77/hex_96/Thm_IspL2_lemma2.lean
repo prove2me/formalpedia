@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_96.Thm_IspL2_lemma2
 -- name    : IspL2.lemma2
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T19:36:27.678266+00:00
 -- url     : https://prove2.me/theorems/7796a732-1239-580f-97b1-67f24e4eaeb0

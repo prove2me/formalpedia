@@ -539,9 +539,9 @@
 {"parent": "GlobalTheory.FockTransl.Jet.heis_dRho_fock", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SumReImAddSmul", "via": ["statement"]}
 {"parent": "GlobalTheory.FockTransl.Jet.heis_dRho_fock", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "GlobalTheory.FockTransl.Jet.heis_dRho_fock", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.CubeSeries.linSub_eq_blin", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_FormalLogEqSumOfMultiplicativeParam", "via": ["statement"]}
-{"parent": "GlobalTheory.CubeSeries.linSub_eq_blin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CubeRatio", "via": ["statement"]}
-{"parent": "GlobalTheory.CubeSeries.linSub_eq_blin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqOfPderivOfBlinKill", "via": ["statement"]}
+{"parent": "GlobalTheory.CubeSeries.linSub_eq_blin", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_FormalLogEqSumOfMultiplicativeParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CubeSeries.linSub_eq_blin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CubeRatio", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CubeSeries.linSub_eq_blin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqOfPderivOfBlinKill", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.CocycleSS.rhs_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_StdCharSymplecticHalfPeriodLatticeEqOne", "via": ["statement"]}
 {"parent": "GlobalTheory.AdForm.CocycleSS.rhs_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_NotIsConjPlOfIdemSum", "via": ["statement"]}
 {"parent": "GlobalTheory.AdForm.CocycleSS.rhs_eq", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SelfDualLatticePairingDual", "via": ["statement"]}
@@ -1771,9 +1771,9 @@
 {"parent": "GlobalTheory.T.exists_representation_component", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsRepresentationComponentStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_representation_component", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_OExt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_representation_component", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasSupportOfIsSubquotientProdIrr", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CubeSeries.blin_blin", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_FormalLogEqSumOfMultiplicativeParam", "via": ["statement"]}
-{"parent": "GlobalTheory.CubeSeries.blin_blin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CubeRatio", "via": ["statement"]}
-{"parent": "GlobalTheory.CubeSeries.blin_blin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqOfPderivOfBlinKill", "via": ["statement"]}
+{"parent": "GlobalTheory.CubeSeries.blin_blin", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_FormalLogEqSumOfMultiplicativeParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CubeSeries.blin_blin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CubeRatio", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CubeSeries.blin_blin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqOfPderivOfBlinKill", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FibreKeyTheta.isoSymm_isGen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KeyAtIffExistsKeyAtVia", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FibreKeyTheta.isoSymm_isGen", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_IsThetaL2NormSquared", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FibreKeyTheta.isoSymm_isGen", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
@@ -4313,9 +4313,9 @@
 {"parent": "GlobalTheory.CycAwayReg.isDedekindDomain_cycAway_of_ne_zero", "child": "ReciprocityTheory_AnalyticForms_RegularLocalRings_RegDom", "via": ["statement"]}
 {"parent": "GlobalTheory.CycAwayReg.isDedekindDomain_cycAway_of_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AbProj", "via": ["statement"]}
 {"parent": "GlobalTheory.CycAwayReg.isDedekindDomain_cycAway_of_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsHasProjectiveDimensionLEOfResidueField", "via": ["statement"]}
-{"parent": "GlobalTheory.CubeSeries.block_substitution_add", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_FormalLogEqSumOfMultiplicativeParam", "via": ["statement"]}
-{"parent": "GlobalTheory.CubeSeries.block_substitution_add", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CubeRatio", "via": ["statement"]}
-{"parent": "GlobalTheory.CubeSeries.block_substitution_add", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqOfPderivOfBlinKill", "via": ["statement"]}
+{"parent": "GlobalTheory.CubeSeries.block_substitution_add", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_FormalLogEqSumOfMultiplicativeParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CubeSeries.block_substitution_add", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CubeRatio", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CubeSeries.block_substitution_add", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqOfPderivOfBlinKill", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.siegelWeil_anisotropic_global_form_of_doubling", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SiegelWeilAnisotropicGlobalFormOfDoubling", "via": ["statement"]}
 {"parent": "GlobalTheory.T.siegelWeil_anisotropic_global_form_of_doubling", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GlobalFormAniso", "via": ["statement"]}
 {"parent": "GlobalTheory.T.siegelWeil_anisotropic_global_form_of_doubling", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SiegelWeilAnisotropicGlobalFormOfDoublingStatement", "via": ["statement"]}

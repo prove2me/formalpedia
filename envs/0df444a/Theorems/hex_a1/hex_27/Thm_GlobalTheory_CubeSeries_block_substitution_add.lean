@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_27.Thm_GlobalTheory_CubeSeries_block_substitution_add
 -- name    : GlobalTheory.CubeSeries.block_substitution_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:07:55.49477+00:00
 -- url     : https://prove2.me/theorems/a12762dc-e9ea-5501-9d44-0e3a20a4e821

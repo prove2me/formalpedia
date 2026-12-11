@@ -14858,8 +14858,8 @@
 {"parent": "HodgeComputer.EightPlaneConfiguration.certificate", "child": "HodgeComputer.NormalChart.certificate_of_residue", "via": ["solution"]}
 {"parent": "HodgeComputer.EightPlaneConfiguration.certificate", "child": "HodgeComputerEightPlaneConfiguration", "via": ["solution", "statement"]}
 {"parent": "HodgeComputer.EightPlaneConfiguration.certificate", "child": "HodgeComputerNormalChart", "via": ["solution"]}
-{"parent": "HodgeComputer.EightPlaneConfiguration.normalChart_residue_solvable", "child": "HodgeComputerEightPlaneConfiguration", "via": ["statement"]}
-{"parent": "HodgeComputer.EightPlaneConfiguration.normalChart_residue_solvable", "child": "HodgeComputerNormalChart", "via": ["statement"]}
+{"parent": "HodgeComputer.EightPlaneConfiguration.normalChart_residue_solvable", "child": "HodgeComputerEightPlaneConfiguration", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.EightPlaneConfiguration.normalChart_residue_solvable", "child": "HodgeComputerNormalChart", "via": ["solution", "statement"]}
 {"parent": "HodgeComputer.EightPlaneConfiguration.normalDerivative_relPrime", "child": "HodgeComputerEightPlaneConfiguration", "via": ["solution", "statement"]}
 {"parent": "HodgeComputer.EightPlaneConfiguration.normalDerivative_relPrime", "child": "HodgeComputerNormalChart", "via": ["solution", "statement"]}
 {"parent": "HodgeComputer.Fermat.certificate", "child": "HodgeComputerFermat", "via": ["solution", "statement"]}
@@ -40161,7 +40161,7 @@
 {"parent": "InvariantSubspaceProblem.aronszajn_smith", "child": "InvariantSubspaceProblem_Defs", "via": ["solution", "statement"]}
 {"parent": "InvariantSubspaceProblem.enflo_counterexample", "child": "InvariantSubspaceProblem_Defs", "via": ["statement"]}
 {"parent": "InvariantSubspaceProblem.finite_dimensional_exists_invariant", "child": "InvariantSubspaceProblem_Defs", "via": ["solution", "statement"]}
-{"parent": "InvariantSubspaceProblem.invariant_subspace_problem", "child": "InvariantSubspaceProblem_Defs", "via": ["statement"]}
+{"parent": "InvariantSubspaceProblem.invariant_subspace_problem", "child": "InvariantSubspaceProblem_Defs", "via": ["solution", "statement"]}
 {"parent": "InvariantSubspaceProblem.lomonosov", "child": "InvariantSubspaceProblem_Defs", "via": ["solution", "statement"]}
 {"parent": "InvariantSubspaceProblem.lomonosov_hyperinvariant", "child": "InvariantSubspaceProblem_Defs", "via": ["solution", "statement"]}
 {"parent": "InvariantSubspaceProblem.nonseparable_exists_invariant", "child": "InvariantSubspaceProblem_Defs", "via": ["solution", "statement"]}

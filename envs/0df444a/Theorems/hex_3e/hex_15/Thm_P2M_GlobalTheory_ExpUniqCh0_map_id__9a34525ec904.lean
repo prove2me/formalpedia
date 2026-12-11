@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_15.Thm_P2M_GlobalTheory_ExpUniqCh0_map_id__9a34525ec904
 -- name    : P2M_GlobalTheory_ExpUniqCh0_map_id__9a34525ec904
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:13:55.038593+00:00
 -- url     : https://prove2.me/theorems/3e1583be-fbd0-5ed8-9845-e3b18590af11

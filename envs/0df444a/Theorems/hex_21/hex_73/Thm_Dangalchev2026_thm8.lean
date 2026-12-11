@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_73.Thm_Dangalchev2026_thm8
 -- name    : Dangalchev2026.thm8
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:37:00.153914+00:00
 -- url     : https://prove2.me/theorems/2173e34e-ec0e-5f49-9719-477ddbba9684

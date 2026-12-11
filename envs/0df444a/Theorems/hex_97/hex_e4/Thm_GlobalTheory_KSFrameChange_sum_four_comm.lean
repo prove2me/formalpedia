@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e4.Thm_GlobalTheory_KSFrameChange_sum_four_comm
 -- name    : GlobalTheory.KSFrameChange.sum_four_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:43:41.482577+00:00
 -- url     : https://prove2.me/theorems/97e46207-5bb4-50f2-98cc-2b720cb5516d

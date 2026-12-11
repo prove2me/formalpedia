@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_17.Thm_ChvatalOneHard398_SAT_proposition_16_exact_size
 -- name    : ChvatalOneHard398.SAT.proposition_16_exact_size
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T04:00:53.951105+00:00
 -- url     : https://prove2.me/theorems/f81712a9-a85f-45f5-9a08-f3fe9452995c

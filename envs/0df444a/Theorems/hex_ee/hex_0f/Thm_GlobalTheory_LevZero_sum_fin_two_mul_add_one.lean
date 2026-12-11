@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_0f.Thm_GlobalTheory_LevZero_sum_fin_two_mul_add_one
 -- name    : GlobalTheory.LevZero.sum_fin_two_mul_add_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:41:30.645498+00:00
 -- url     : https://prove2.me/theorems/ee0ff4ca-cdd4-557d-943c-8150db1572f6

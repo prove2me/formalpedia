@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_db.Thm_P2M_GlobalTheory_PolForm__Multi_two_swap_39870c6fa949
 -- name    : P2M_GlobalTheory_PolForm__Multi_two_swap_39870c6fa949
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:51:15.344147+00:00
 -- url     : https://prove2.me/theorems/a0db9de4-64a3-50ae-9988-233ee8f03d47

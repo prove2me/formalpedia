@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_86.Thm_WeakTree3_giroux_lower_bound
 -- name    : WeakTree3.giroux_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-10T12:59:23.596912+00:00
 -- url     : https://prove2.me/theorems/008638a4-5e8e-59cd-a013-fd081e727078

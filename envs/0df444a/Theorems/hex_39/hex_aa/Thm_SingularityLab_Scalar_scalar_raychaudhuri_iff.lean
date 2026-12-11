@@ -11,7 +11,9 @@
 --   $$\theta'(t)=-\frac{\theta(t)^2}{d}-\sigma^2-R\quad\Longleftrightarrow\quad W''(t)=-\frac{R+\sigma^2}{d}W(t).$$
 --   Here $\sigma^2$ is a variable name, not an implicit nonnegativity hypothesis. The result is an equivalence of scalar equations; it does not derive Raychaudhuri's equation from a spacetime connection or curvature tensor.
 -- source:
---   He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/ThetaBridge.lean, SingularityLab.Scalar.scalar_raychaudhuri_iff, lines 54–71. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/ThetaBridge.lean#L54-L71. GitHub mirror push is pending authentication. The exact Lean statement and proof are supplied to Prove2Me.
+--   He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/ThetaBridge.lean, SingularityLab.Scalar.scalar_raychaudhuri_iff, lines 54–71. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/ThetaBridge.lean#L54-L71. The exact Lean statement and proof are supplied to Prove2Me.
+--
+--   Published software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/ThetaBridge.lean#L54-L71 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).
 
 import Mathlib
 import Definitions.hex_0a.hex_5c.Def_SingularityLab_Scalar_ThetaExpansion

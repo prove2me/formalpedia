@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a2.Thm_Kyprianou_Ch08_StageB_p2m81_geometric_potential_from_scale_public
 -- name    : Kyprianou.Ch08.StageB.p2m81_geometric_potential_from_scale_public
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-21T18:48:36.030184+00:00
 -- url     : https://prove2.me/theorems/daa25b4f-edc3-49f1-bd17-0928e44941e8

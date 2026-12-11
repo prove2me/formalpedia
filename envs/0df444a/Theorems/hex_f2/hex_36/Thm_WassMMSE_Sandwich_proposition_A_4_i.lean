@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_36.Thm_WassMMSE_Sandwich_proposition_A_4_i
 -- name    : WassMMSE.Sandwich.proposition_A_4_i
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T18:19:23.827346+00:00
 -- url     : https://prove2.me/theorems/f23663ca-e4b3-4e00-a2c0-d13994da2143

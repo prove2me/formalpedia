@@ -70962,7 +70962,7 @@
 {"parent": "DIQKDCollective.step_3_conditional_entropy", "child": "DIQKDCollective_Bound", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3582", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SpectralAmpFQ_Hamiltonian", "child": "SpectralAmpFQ_Registers", "via": ["statement"]}
-{"parent": "RightEntanglement.sec_2_3_confusability_graph", "child": "RightEntanglement_ZeroError", "via": ["statement"]}
+{"parent": "RightEntanglement.sec_2_3_confusability_graph", "child": "RightEntanglement_ZeroError", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitTorusExtendsSemiabelian", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_GenericExistsUniqueOActOfIsGrpPullback", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitTorusExtendsSemiabelian", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormalSchemeOfSmoothOverNormal", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitTorusExtendsSemiabelian", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_LocallyOfFinitePresentationDiagMap", "via": ["statement"]}
@@ -73859,7 +73859,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGaussianDatumFlippedFiniteTensorBigRouteStatement", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGaussianDatumFlippedFiniteTensorBigRouteStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsINeZeroKind", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2165", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "NotMicrocrypt.lemma_3_5", "child": "NotMicrocrypt_Dist", "via": ["statement"]}
+{"parent": "NotMicrocrypt.lemma_3_5", "child": "NotMicrocrypt_Dist", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS6879", "child": "TCS500_C_Circuits", "via": ["statement"]}
 {"parent": "PaleyCyclotomicSNFCore.t09_p53_p61", "child": "PaleyCyclotomicSNFCore_8QASMT", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.RatioStep.upSum_transv", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles", "via": ["solution", "statement"]}
@@ -79233,7 +79233,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LintegralBesselGroupUnfoldFundamentalDomain", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_KerJoinS", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LintegralBesselGroupUnfoldFundamentalDomain", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LintegralBesselGroupUnfoldFundamentalDomain", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ChainParSucc", "via": ["statement"]}
-{"parent": "NotMicrocrypt.lemma_5_6", "child": "NotMicrocrypt_SwapMeas", "via": ["statement"]}
+{"parent": "NotMicrocrypt.lemma_5_6", "child": "NotMicrocrypt_SwapMeas", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.wittFrameUnipotentRadical_closed_fundDomain_mass_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WittFrameUnipotentRadicalClosedFundDomainMassOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.wittFrameUnipotentRadical_closed_fundDomain_mass_one", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ScalesBy", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.wittFrameUnipotentRadical_closed_fundDomain_mass_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WittFrameUnipotentRadicalClosedFundDomainMassOneStatement", "via": ["solution", "statement"]}
@@ -89066,7 +89066,7 @@
 {"parent": "GlobalTheory.LocM.Mdl.exists_chart_fac", "child": "GlobalTheory.Specialise.HasCoords.chart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.Mdl.exists_chart_fac", "child": "GlobalTheory.SS.OrdMono.chart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.Mdl.exists_chart_fac", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsDiscreteValuationRingAndFiniteResidueFieldValu", "via": ["solution", "statement"]}
-{"parent": "NotMicrocrypt.lemma_A_2", "child": "NotMicrocrypt_Posterior", "via": ["statement"]}
+{"parent": "NotMicrocrypt.lemma_A_2", "child": "NotMicrocrypt_Posterior", "via": ["solution", "statement"]}
 {"parent": "LeungSmithContinuity_Erasure", "child": "WildeQIT_QChannel", "via": ["statement"]}
 {"parent": "ZeroCapacityChannels.measure_route_q1", "child": "ZeroCapacityChannels_halfErasure", "via": ["statement"]}
 {"parent": "ZeroCapacityChannels.measure_route_q1", "child": "ZeroCapacityChannels_IsSymmetricChannel", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_fb.Thm_RightEntanglement_sec_2_3_confusability_graph
 -- name    : RightEntanglement.sec_2_3_confusability_graph
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:38:01.027411+00:00
 -- url     : https://prove2.me/theorems/71fbe054-90ec-5e6a-bbb3-58344a34acf7

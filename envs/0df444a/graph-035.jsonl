@@ -88919,9 +88919,9 @@
 {"parent": "ProjLikeRetr.FixedRank.gap_3_8", "child": "ProjLikeRetr_FixedRank_SVD", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.FixedRank.gap_3_8", "child": "ProjLikeRetr_FixedRank_rankSet", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.FixedRank.gap_3_8", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["solution", "statement"]}
-{"parent": "ProjLikeRetr.FixedRank.projection_fixed_rank", "child": "ProjLikeRetr_FixedRank_SVD", "via": ["statement"]}
-{"parent": "ProjLikeRetr.FixedRank.projection_fixed_rank", "child": "ProjLikeRetr_FixedRank_rankSet", "via": ["statement"]}
-{"parent": "ProjLikeRetr.FixedRank.projection_fixed_rank", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["statement"]}
+{"parent": "ProjLikeRetr.FixedRank.projection_fixed_rank", "child": "ProjLikeRetr_FixedRank_SVD", "via": ["solution", "statement"]}
+{"parent": "ProjLikeRetr.FixedRank.projection_fixed_rank", "child": "ProjLikeRetr_FixedRank_rankSet", "via": ["solution", "statement"]}
+{"parent": "ProjLikeRetr.FixedRank.projection_fixed_rank", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.FixedRank.sv_lipschitz", "child": "ProjLikeRetr_FixedRank_SVD", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.FixedRank.sv_lipschitz", "child": "ProjLikeRetr_FixedRank_rankSet", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.FixedRank.sv_lipschitz", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["solution", "statement"]}
@@ -89187,7 +89187,7 @@
 {"parent": "ProjSchedTW.StableSchedules.vertex_spanning_tree", "child": "ProjSchedTW_StableSchedules_Project", "via": ["statement"]}
 {"parent": "ProjSchedTW.StableSchedules.vertex_spanning_tree", "child": "ProjSchedTW_StableSchedules_Trees", "via": ["statement"]}
 {"parent": "ProjSchedTW.Temporal.baseInterval_nonempty_iff", "child": "ProjSchedTW_Temporal_TimeQuantities", "via": ["solution", "statement"]}
-{"parent": "ProjSchedTW.Temporal.dist_least_solution", "child": "ProjSchedTW_Temporal_Project", "via": ["statement"]}
+{"parent": "ProjSchedTW.Temporal.dist_least_solution", "child": "ProjSchedTW_Temporal_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.Temporal.earliest_latest_schedule", "child": "ProjSchedTW_Temporal_TimeQuantities", "via": ["statement"]}
 {"parent": "ProjSchedTW.Temporal.exists_integral_time_optimal", "child": "ProjSchedTW_Temporal_Project", "via": ["statement"]}
 {"parent": "ProjSchedTW.Temporal.time_feasible_iff_no_positive_cycle", "child": "ProjSchedTW_Temporal_Project", "via": ["solution", "statement"]}
@@ -89641,7 +89641,7 @@
 {"parent": "ProperHalfspace.corollary_20", "child": "ProperHalfspace_TopEigenspace", "via": ["statement"]}
 {"parent": "ProperHalfspace.lemma_13", "child": "ProperHalfspace_Gaussian", "via": ["statement"]}
 {"parent": "ProperHalfspace.lemma_13", "child": "ProperHalfspace_InfluencePCA", "via": ["statement"]}
-{"parent": "ProperHalfspace.lemma_15", "child": "ProperHalfspace_TopEigenspace", "via": ["statement"]}
+{"parent": "ProperHalfspace.lemma_15", "child": "ProperHalfspace_TopEigenspace", "via": ["solution", "statement"]}
 {"parent": "ProperHalfspace.lemma_17", "child": "ProperHalfspace_Halfspace", "via": ["statement"]}
 {"parent": "ProperHalfspace.lemma_17", "child": "ProperHalfspace_HeadTail", "via": ["statement"]}
 {"parent": "ProperHalfspace.lemma_17", "child": "ProperHalfspace_Regularity", "via": ["statement"]}

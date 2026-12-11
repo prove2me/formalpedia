@@ -77491,7 +77491,7 @@
 {"parent": "Hlawka310.mixed_cases_Split354B0S2_Split354B2S0", "child": "HlawkaSchatten_DiagonalConstruction_BoxConvexity", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k0850", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "CollatzFrontier.syracuse_cycle_valuation_sum_minimum_bound", "child": "syracuseStep", "via": ["solution", "statement"]}
-{"parent": "IspL2.not_ISP", "child": "IspL2_Statement", "via": ["statement"]}
+{"parent": "IspL2.not_ISP", "child": "IspL2_Statement", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.P2.term0", "child": "Development_AutomorphicArithmetic_CupPullbacks_ConstCompSingle", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.P2.term0", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_MayerVietorisConnectingExistsUniqueAdditiveExact", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.P2.term0", "child": "Development_AutomorphicArithmetic_CupPullbacks_TwoCore", "via": ["solution", "statement"]}
@@ -97010,7 +97010,7 @@
 {"parent": "Formalism.MainNotions.N.K.Sel.tieSel1_rec_loc", "child": "Formalism_AdmissibleDesigns_LengthSemilinear", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k0455", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k1061", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "IspL2.hilbert_space_form", "child": "IspL2_Statement", "via": ["statement"]}
+{"parent": "IspL2.hilbert_space_form", "child": "IspL2_Statement", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.KFin.tensM_mk", "child": "Formalism_AdmissibleDesigns_RankReductionIdempotentOne", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.KFin.tensM_mk", "child": "Formalism_AdmissibleDesigns_MemImageOfTensorSum", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.KFin.tensM_mk", "child": "Formalism_AdmissibleDesigns_FiniteClassesContinuousLattice", "via": ["solution", "statement"]}

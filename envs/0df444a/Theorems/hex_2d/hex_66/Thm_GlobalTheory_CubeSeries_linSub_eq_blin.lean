@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_66.Thm_GlobalTheory_CubeSeries_linSub_eq_blin
 -- name    : GlobalTheory.CubeSeries.linSub_eq_blin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:26:40.816389+00:00
 -- url     : https://prove2.me/theorems/2d66e295-b179-55f8-b54a-0150a0cd119e

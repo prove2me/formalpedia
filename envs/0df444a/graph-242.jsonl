@@ -11012,7 +11012,7 @@
 {"parent": "GlobalTheory.RegSchProj.projK_theta_sch", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicMatrixSchwartzMajorantMeasurableRationalSh", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RegSchProj.projK_theta_sch", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__FirstTermIdentitySchrodinger_d294fa2642a8bb3e", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RegSchProj.projK_theta_sch", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SchrodingerFunctionUnitaryLeviRadicalActions", "via": ["solution", "statement"]}
-{"parent": "Ning2026AFK.seqS_zeroSumFree", "child": "Ning2026AFK_Defs", "via": ["statement"]}
+{"parent": "Ning2026AFK.seqS_zeroSumFree", "child": "Ning2026AFK_Defs", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Proposition5Numerics.geQ_add", "child": "Formalism_SharpRestriction_GrowthBounds_DualFockLinear_ValLeOfVK", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Proposition5Numerics.geQ_add", "child": "Formalism_SharpRestriction_GrowthBounds_DiagonalSupport_TwiceValuationFactorialProduct", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Proposition5Numerics.geQ_add", "child": "Formalism_SharpRestriction_GrowthBounds_GLWeightTheory", "via": ["solution", "statement"]}

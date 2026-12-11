@@ -71666,7 +71666,7 @@
 {"parent": "GlobalTheory.XCharBF.HatCoord.ideal_smul_auxiliary_vector_mem_lattice", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CompletedDiagonalCoordinateMemCompletionConjAA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.XCharBF.HatCoord.ideal_smul_auxiliary_vector_mem_lattice", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselVertexLatticeSplitsAlongWitt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.XCharBF.HatCoord.ideal_smul_auxiliary_vector_mem_lattice", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TmulMemComplId", "via": ["solution", "statement"]}
-{"parent": "Prove2MeSoukupMatchingComponents.leaf_obstruction", "child": "Prove2MeSoukupMatchingComponents", "via": ["statement"]}
+{"parent": "Prove2MeSoukupMatchingComponents.leaf_obstruction", "child": "Prove2MeSoukupMatchingComponents", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IwaPlace.FreeAt.idem_mul_int", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualSplitComponentIsLatticeStabilizerEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IwaPlace.FreeAt.idem_mul_int", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_IsPrincipalIdealRingSemiLoc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IwaPlace.FreeAt.idem_mul_int", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsIntegralBasisOfLatticeAtPlaceStable", "via": ["solution", "statement"]}

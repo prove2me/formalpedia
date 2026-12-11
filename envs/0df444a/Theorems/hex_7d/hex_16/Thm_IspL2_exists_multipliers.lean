@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_16.Thm_IspL2_exists_multipliers
 -- name    : IspL2.exists_multipliers
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T19:36:09.433908+00:00
 -- url     : https://prove2.me/theorems/7d165a2a-5ec2-5f08-987d-56b614d1d50e

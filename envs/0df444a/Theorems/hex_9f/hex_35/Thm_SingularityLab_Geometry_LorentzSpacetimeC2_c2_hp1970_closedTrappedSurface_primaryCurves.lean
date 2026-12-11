@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_35.Thm_SingularityLab_Geometry_LorentzSpacetimeC2_c2_hp1970_closedTrappedSurface_primaryCurves
 -- name    : SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_closedTrappedSurface_primaryCurves
--- status  : Open
+-- status  : Proved
 -- author  : @He Wang
 -- created : 2026-12-11T02:32:46.640606+00:00
 -- url     : https://prove2.me/theorems/9f357f90-975b-5935-8ad2-9b5ef54ef07d
@@ -19,7 +19,9 @@
 --
 --   This platform item supplies the exact source theorem statement with its actual, separately published definition context. The original source proof is retained in the frozen project; its full platform proof transplant is separate. Open/Proved status on the platform must be read independently of statement confirmation.
 -- source:
---   He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970PrimaryCurves.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_closedTrappedSurface_primaryCurves, lines 102–111. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L102-L111. GitHub mirror push is pending authentication. The exact source-backed statement and its genuine definition context are supplied here; the source proof remains in the frozen local snapshot and full platform proof transfer is separate.
+--   He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970PrimaryCurves.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_closedTrappedSurface_primaryCurves, lines 102–111. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L102-L111. The exact source-backed statement and complete accepted proof are published on the platform.
+--
+--   Published software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L102-L111 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).
 
 import Mathlib
 import Definitions.hex_c2.hex_04.Def_SingularityLab_C2Context_Geometry_Along

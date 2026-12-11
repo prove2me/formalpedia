@@ -6468,7 +6468,7 @@
 {"parent": "GlobalTheory.CompanionTheory.LeviConj.cT_one", "child": "Formalism_GaloisIrreducibility_GaloisIrreducibilityProofs_RestrictRoots", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LeviConj.cT_one", "child": "Development_AbelianVarietyTheory_Proofs_CharacterTheory_InvariantSubspaceMobiusInverseCharpolyOfIrreduci", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LeviConj.cT_one", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RegularSemisimpleFlagStabilizer", "via": ["solution", "statement"]}
-{"parent": "IspL2.exists_tower", "child": "IspL2_Tower", "via": ["statement"]}
+{"parent": "IspL2.exists_tower", "child": "IspL2_Tower", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.StringPole.good_of_not_mem_above", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PrinInf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.StringPole.good_of_not_mem_above", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TransferOn", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.StringPole.good_of_not_mem_above", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AdjFormula", "via": ["solution", "statement"]}
@@ -25257,7 +25257,7 @@
 {"parent": "Formalism.L2.GlobalTheoryTheory.Br.sum_blkDg", "child": "Formalism.NormUnitaryCountingLemmas.Final.h1", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.Br.sum_blkDg", "child": "Formalism.NormUnitaryCountingLemmas.Final.h2", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.Br.sum_blkDg", "child": "Formalism_LocalToGlobal_GlobalTheory_BlockActions_FormsExtendHolds", "via": ["solution", "statement"]}
-{"parent": "IspL2.lemma2", "child": "IspL2_Blocks", "via": ["statement"]}
+{"parent": "IspL2.lemma2", "child": "IspL2_Blocks", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.lowest_degree_component_nonzero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LowestDegreeComponentNonzeroStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.lowest_degree_component_nonzero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TprodMemTensSpan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.lowest_degree_component_nonzero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LowestDegreeComponentNonzero", "via": ["solution", "statement"]}
@@ -29167,8 +29167,8 @@
 {"parent": "GlobalTheory.T.trace_equality_of_geom_expansion", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HasTypeVec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.trace_equality_of_geom_expansion", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TraceEqualityOfGeomExpansionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.trace_equality_of_geom_expansion", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TraceEqualityOfGeomExpansion", "via": ["solution", "statement"]}
-{"parent": "IspL2.tower_no_invariant_subspace", "child": "IspL2_Statement", "via": ["statement"]}
-{"parent": "IspL2.tower_no_invariant_subspace", "child": "IspL2_Tower", "via": ["statement"]}
+{"parent": "IspL2.tower_no_invariant_subspace", "child": "IspL2_Statement", "via": ["solution", "statement"]}
+{"parent": "IspL2.tower_no_invariant_subspace", "child": "IspL2_Tower", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InertSph.Invert.at_of_mem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsInversePreservingAdelicLatticeAtPlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InertSph.Invert.at_of_mem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InertPlaceLocalFieldDataExists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InertSph.Invert.at_of_mem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFinMapsOfForall", "via": ["solution", "statement"]}

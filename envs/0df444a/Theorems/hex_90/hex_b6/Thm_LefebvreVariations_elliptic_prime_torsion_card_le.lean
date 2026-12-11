@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b6.Thm_LefebvreVariations_elliptic_prime_torsion_card_le
 -- name    : LefebvreVariations.elliptic_prime_torsion_card_le
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T01:10:32.353917+00:00
 -- url     : https://prove2.me/theorems/90b67ad9-c731-43de-a571-cf7b2140b724

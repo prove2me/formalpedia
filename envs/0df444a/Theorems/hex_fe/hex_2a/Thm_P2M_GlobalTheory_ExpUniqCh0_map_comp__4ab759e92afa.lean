@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_2a.Thm_P2M_GlobalTheory_ExpUniqCh0_map_comp__4ab759e92afa
 -- name    : P2M_GlobalTheory_ExpUniqCh0_map_comp__4ab759e92afa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:48:12.718749+00:00
 -- url     : https://prove2.me/theorems/fe2af42b-00d6-5845-898e-f4f834175cb0

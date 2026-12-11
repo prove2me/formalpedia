@@ -13,7 +13,7 @@
 --
 --   $$\mathbb{E}\left[h_2\left(\frac{1+T_\rho f}{2}\right)\right] = h_2\left(\frac{1+|\rho|}{2}\right) \iff f \text{ is a dictator or an anti-dictator}.$$
 --
---   Here $h_2$ is the binary entropy in natural logarithms, $h_2(p) = -(p \ln p + (1-p) \ln (1-p))$, and $T_\rho$ is the Bonami–Beckner noise operator. The hypothesis $0 < |\rho| < 1$ is sharp: at $|\rho| = 0$ both sides are $h_2(1/2) = \ln 2$, and at $|\rho| = 1$ both sides are $h_2(1) = 0$, so equality holds for every $f$ at the endpoints. Only in the interior does equality single out the dictators.
+--   Here $h_2$ is the binary entropy in natural logarithms, $h_2(p) = -(p \ln p + (1-p) \ln (1-p))$, and $T_\rho$ is the Bonami–Beckner noise operator. The hypothesis $0 < |\rho| < 1$ is sharp: at $|\rho| = 0$ both sides are $h_2(1/2) = \ln 2$, so equality holds for every $f$ there; and at $|\rho| = 1$ the right-hand side is $h_2(1) = 0$, which the left-hand side attains for every Boolean $f$ — but not for every bounded $f$: for $f \equiv 0$ the left-hand side is $h_2(1/2) = \ln 2 \neq 0$. Only in the interior does equality single out the dictators.
 --
 --   *Formalization Note.* This is proposition `BalancedCKBoundedEq` (C0e) of the trusted specification module `Definitions.Def_SymQStabSpec`, the equality companion of the balanced Courtade–Kumar inequality, part (2) of Corollary 3.6 of Javanmard, Mirrokni and Woodruff.
 -- source:

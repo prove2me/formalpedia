@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_19.Thm_Ning2026AFK_davenport_6_15
 -- name    : Ning2026AFK.davenport_6_15
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:16:58.987315+00:00
 -- url     : https://prove2.me/theorems/3019dd42-b89a-54a2-b6df-aae51ee23204

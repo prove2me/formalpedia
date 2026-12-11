@@ -16875,7 +16875,7 @@
 {"parent": "GlobalTheory.PtExt.parCoc_isCoc", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbelianHodgeDeRham_0e03413a4fcf6a02", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PtExt.parCoc_isCoc", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PtExt.parCoc_isCoc", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["solution", "statement"]}
-{"parent": "WeakTree3.giroux_lower_bound", "child": "WeakTree3_definitions", "via": ["statement"]}
+{"parent": "WeakTree3.giroux_lower_bound", "child": "WeakTree3_definitions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.doubling_pair_unfolding_measure", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RegFamOfContinuousAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.doubling_pair_unfolding_measure", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.doubling_pair_unfolding_measure", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoublingPairUnfoldingMeasureStatement", "via": ["solution", "statement"]}

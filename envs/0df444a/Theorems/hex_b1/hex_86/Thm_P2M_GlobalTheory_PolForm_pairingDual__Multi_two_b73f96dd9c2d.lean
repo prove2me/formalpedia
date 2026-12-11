@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_86.Thm_P2M_GlobalTheory_PolForm_pairingDual__Multi_two_b73f96dd9c2d
 -- name    : P2M_GlobalTheory_PolForm_pairingDual__Multi_two_b73f96dd9c2d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:51:47.875352+00:00
 -- url     : https://prove2.me/theorems/b1860c2f-7287-5603-abcb-30901e599feb
