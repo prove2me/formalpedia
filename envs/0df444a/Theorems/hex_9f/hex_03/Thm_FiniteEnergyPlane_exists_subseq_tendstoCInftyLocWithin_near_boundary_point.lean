@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_03.Thm_FiniteEnergyPlane_exists_subseq_tendstoCInftyLocWithin_near_boundary_point
 -- name    : FiniteEnergyPlane.exists_subseq_tendstoCInftyLocWithin_near_boundary_point
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-11T10:04:45.439877+00:00
 -- url     : https://prove2.me/theorems/9f03363e-7fd2-54af-9b71-624484a9db47

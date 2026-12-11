@@ -41537,7 +41537,7 @@
 {"parent": "PolyTimeMBLG_Monotone_Supplement_OpenRegime", "child": "QCSepTotal_Circuit", "via": ["statement"]}
 {"parent": "PolyVoting.conditional_law_given_total", "child": "PolyVoting_Model", "via": ["statement"]}
 {"parent": "PolyVoting.dirichlet_marginal", "child": "PolyVoting_dirichletMeasure", "via": ["statement"]}
-{"parent": "PolyVoting.display_2_18", "child": "PolyVoting_Model", "via": ["statement"]}
+{"parent": "PolyVoting.display_2_18", "child": "PolyVoting_Model", "via": ["solution", "statement"]}
 {"parent": "PolyVoting.display_2_19", "child": "PolyVoting_Model", "via": ["statement"]}
 {"parent": "PolyVoting.display_2_19", "child": "WassersteinDRO_Duality_wassersteinDistance", "via": ["statement"]}
 {"parent": "PolyVoting.polya_urn_dirichlet_limit", "child": "PolyVoting_Model", "via": ["statement"]}
@@ -88913,9 +88913,9 @@
 {"parent": "ProjLikeRetr.FixedRank.eckart_young", "child": "ProjLikeRetr_FixedRank_SVD", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.FixedRank.eckart_young", "child": "ProjLikeRetr_FixedRank_rankSet", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.FixedRank.eckart_young", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["solution", "statement"]}
-{"parent": "ProjLikeRetr.FixedRank.eckart_young_unique", "child": "ProjLikeRetr_FixedRank_SVD", "via": ["statement"]}
-{"parent": "ProjLikeRetr.FixedRank.eckart_young_unique", "child": "ProjLikeRetr_FixedRank_rankSet", "via": ["statement"]}
-{"parent": "ProjLikeRetr.FixedRank.eckart_young_unique", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["statement"]}
+{"parent": "ProjLikeRetr.FixedRank.eckart_young_unique", "child": "ProjLikeRetr_FixedRank_SVD", "via": ["solution", "statement"]}
+{"parent": "ProjLikeRetr.FixedRank.eckart_young_unique", "child": "ProjLikeRetr_FixedRank_rankSet", "via": ["solution", "statement"]}
+{"parent": "ProjLikeRetr.FixedRank.eckart_young_unique", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.FixedRank.gap_3_8", "child": "ProjLikeRetr_FixedRank_SVD", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.FixedRank.gap_3_8", "child": "ProjLikeRetr_FixedRank_rankSet", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.FixedRank.gap_3_8", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["solution", "statement"]}
@@ -88959,8 +88959,8 @@
 {"parent": "ProjLikeRetr.Spectral.projection_spectral_manifold", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.Spectral.restrict_sorted_3_20", "child": "ProjLikeRetr_Spectral_SpectralSet", "via": ["statement"]}
 {"parent": "ProjLikeRetr.Stiefel.dist_sq_stiefel", "child": "ProjLikeRetr_Stiefel_stiefel", "via": ["solution", "statement"]}
-{"parent": "ProjLikeRetr.Stiefel.full_rank_near_stiefel", "child": "ProjLikeRetr_Stiefel_SVD", "via": ["statement"]}
-{"parent": "ProjLikeRetr.Stiefel.full_rank_near_stiefel", "child": "ProjLikeRetr_Stiefel_stiefel", "via": ["statement"]}
+{"parent": "ProjLikeRetr.Stiefel.full_rank_near_stiefel", "child": "ProjLikeRetr_Stiefel_SVD", "via": ["solution", "statement"]}
+{"parent": "ProjLikeRetr.Stiefel.full_rank_near_stiefel", "child": "ProjLikeRetr_Stiefel_stiefel", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.Stiefel.polar_unique", "child": "ProjLikeRetr_Stiefel_stiefel", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.Stiefel.projection_stiefel", "child": "ProjLikeRetr_Stiefel_SVD", "via": ["solution", "statement"]}
 {"parent": "ProjLikeRetr.Stiefel.projection_stiefel", "child": "ProjLikeRetr_Stiefel_stiefel", "via": ["solution", "statement"]}
@@ -95778,7 +95778,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P22.explicit_sep_gap", "child": "QAlgorithms_Papers_Independent_Dependency50_P22", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P22.fixed_round_locc_compact", "child": "QAlgorithms_Papers_Independent_Dependency50_P22", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P22.flagged_w_transformation_impossible", "child": "QAlgorithms_Papers_Independent_Dependency50_P22", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Dependency50.P22.locc_convex", "child": "QAlgorithms_Papers_Independent_Dependency50_P22", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Dependency50.P22.locc_convex", "child": "QAlgorithms_Papers_Independent_Dependency50_P22", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P22.locc_relative_interior", "child": "QAlgorithms_Papers_Independent_Dependency50_P22", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P22.mixed_w_convex_roof_monotone", "child": "QAlgorithms_Papers_Independent_Dependency50_P22", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P22.separable_stochastic_success", "child": "QAlgorithms_Papers_Independent_Dependency50_P22", "via": ["statement"]}
@@ -96332,7 +96332,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P04.optimal_exact", "child": "QAlgorithms_Papers_Independent_Extend50_P04", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P04.optimal_povm_trace", "child": "QAlgorithms_Papers_Independent_Extend50_P04", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P04.optimal_trace", "child": "QAlgorithms_Papers_Independent_Extend50_P04", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P04.qubit_overlap", "child": "QAlgorithms_Papers_Independent_Extend50_P04", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P04.qubit_overlap", "child": "QAlgorithms_Papers_Independent_Extend50_P04", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P04.qubit_principal_vector", "child": "QAlgorithms_Papers_Independent_Extend50_P04", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P04.resource_asymptotic_orthogonality", "child": "QAlgorithms_Papers_Independent_Extend50_P04", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P04.resource_overlap", "child": "QAlgorithms_Papers_Independent_Extend50_P04", "via": ["statement"]}
@@ -96633,7 +96633,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P24.qftPermMod_blockDiagonalizes", "child": "QAlgorithms_Papers_Independent_Extend50_P24", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P24.strongSchur_uniform_exists", "child": "QAlgorithms_Papers_Independent_Extend50_P24", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P24.symmetricQFT_precision", "child": "QAlgorithms_Papers_Independent_Extend50_P24", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P25.averaged_port_projector_norm", "child": "QAlgorithms_Papers_Independent_Extend50_P25", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P25.averaged_port_projector_norm", "child": "QAlgorithms_Papers_Independent_Extend50_P25", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P25.binary_root_converse", "child": "QAlgorithms_Papers_Independent_Extend50_P25", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P25.classical_communication_alphabet", "child": "QAlgorithms_Papers_Independent_Extend50_P25", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P25.dimension_achievability", "child": "QAlgorithms_Papers_Independent_Extend50_P25", "via": ["statement"]}
@@ -96987,7 +96987,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.central_character_moment_bound", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.central_character_variance", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.central_monomial_coefficient_bound", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.character_convolution_identity", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.character_convolution_identity", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.classical_lower_bound_transfers", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.diagonal_trace_distance", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.error_constants_growth", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}

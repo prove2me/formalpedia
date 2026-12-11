@@ -29025,7 +29025,7 @@
 {"parent": "RelaxedPRS.DRSSmooth.lemma_B_1", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["statement"]}
 {"parent": "RelaxedPRS.DRSSmooth.lemma_B_2", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["solution", "statement"]}
 {"parent": "RelaxedPRS.DRSSmooth.prop_B_1", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["statement"]}
-{"parent": "RelaxedPRS.DRSSmooth.prop_B_2", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["statement"]}
+{"parent": "RelaxedPRS.DRSSmooth.prop_B_2", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["solution", "statement"]}
 {"parent": "RelaxedPRS.DRSSmooth.prop_B_3", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["statement"]}
 {"parent": "RelaxedPRS.DRSSmooth.prop_B_4", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["statement"]}
 {"parent": "RelaxedPRS.DRSSmooth.theorem_3_2", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["solution", "statement"]}
@@ -29071,7 +29071,7 @@
 {"parent": "RelaxedPRS.Linear.theorem_4_3", "child": "Gradient.descent_lemma", "via": ["solution"]}
 {"parent": "RelaxedPRS.Linear.theorem_4_3", "child": "RelaxedPRS_Linear_Setting", "via": ["solution", "statement"]}
 {"parent": "RelaxedPRS.StrongCvx.eq_1_13", "child": "RelaxedPRS_StrongCvx_Setting", "via": ["statement"]}
-{"parent": "RelaxedPRS.StrongCvx.fact_1_2_part6", "child": "RelaxedPRS_StrongCvx_Setting", "via": ["statement"]}
+{"parent": "RelaxedPRS.StrongCvx.fact_1_2_part6", "child": "RelaxedPRS_StrongCvx_Setting", "via": ["solution", "statement"]}
 {"parent": "RelaxedPRS.StrongCvx.lemma_1_1", "child": "RelaxedPRS_Linear_Setting", "via": ["solution"]}
 {"parent": "RelaxedPRS.StrongCvx.lemma_1_1", "child": "RelaxedPRS_StrongCvx_Setting", "via": ["statement"]}
 {"parent": "RelaxedPRS.StrongCvx.prop_1_2", "child": "RelaxedPRS_StrongCvx_Setting", "via": ["statement"]}
@@ -39521,7 +39521,7 @@
 {"parent": "RiskExposure.RingComplete.complete_payment_equilibrium", "child": "RiskExposure_RingComplete_Model", "via": ["statement"]}
 {"parent": "RiskExposure.RingComplete.eq_I13_complete_distortion", "child": "RiskExposure_RingComplete_Model", "via": ["statement"]}
 {"parent": "RiskExposure.RingComplete.eq_I14_ring_payment_equilibrium", "child": "RiskExposure_RingComplete_Model", "via": ["statement"]}
-{"parent": "RiskExposure.RingComplete.eq_I15_ring_received_distribution", "child": "RiskExposure_RingComplete_Model", "via": ["statement"]}
+{"parent": "RiskExposure.RingComplete.eq_I15_ring_received_distribution", "child": "RiskExposure_RingComplete_Model", "via": ["solution", "statement"]}
 {"parent": "RiskExposure.RingComplete.ring_distortion_closed_form", "child": "RiskExposure_RingComplete_Model", "via": ["statement"]}
 {"parent": "RiskExposure.RingComplete.ring_distortion_le_complete", "child": "RiskExposure_RingComplete_Model", "via": ["statement"]}
 {"parent": "RiskFunctionals.AVaR.alpha_bounds_tail_probs", "child": "RiskFunctionals_AVaR_AverageValueAtRisk", "via": ["solution", "statement"]}
@@ -42555,7 +42555,7 @@
 {"parent": "RollingProbeQN.Convex.eq_68_69", "child": "RollingProbeQN_Convex_epsOutput", "via": ["statement"]}
 {"parent": "RollingProbeQN.Convex.eq_68_69", "child": "RollingProbeQN_Convex_epsReturns", "via": ["statement"]}
 {"parent": "RollingProbeQN.Convex.lemma_D_1", "child": "RollingProbeQN_Convex_IsAHPERun", "via": ["statement"]}
-{"parent": "RollingProbeQN.Convex.lemma_D_11", "child": "RollingProbeQN_Convex_hess", "via": ["statement"]}
+{"parent": "RollingProbeQN.Convex.lemma_D_11", "child": "RollingProbeQN_Convex_hess", "via": ["solution", "statement"]}
 {"parent": "RollingProbeQN.Convex.lemma_D_12", "child": "RollingProbeQN_Convex_IsStructOrthPartition", "via": ["statement"]}
 {"parent": "RollingProbeQN.Convex.lemma_D_12", "child": "RollingProbeQN_Convex_colProj", "via": ["statement"]}
 {"parent": "RollingProbeQN.Convex.lemma_D_12", "child": "RollingProbeQN_Convex_groupCard", "via": ["statement"]}
@@ -49116,7 +49116,7 @@
 {"parent": "SP4TauCeti.hasHomotopyExtensionProperty_skeletonLT", "child": "SP4TauCetiHEP", "via": ["statement"]}
 {"parent": "SP4TransportBridge", "child": "SP4PullbackCharts", "via": ["statement"]}
 {"parent": "SP4WhiteheadSketch.cellular_approximation", "child": "SP4WeakHomotopy", "via": ["statement"]}
-{"parent": "SP4WhiteheadSketch.cellular_approximation", "child": "SP4WhiteheadSketch", "via": ["statement"]}
+{"parent": "SP4WhiteheadSketch.cellular_approximation", "child": "SP4WhiteheadSketch", "via": ["solution", "statement"]}
 {"parent": "SP4WhiteheadSketch.compression_lemma", "child": "OAI.UniversalFInfinity.Cellular.contractible_of_sphereFillable", "via": ["solution"]}
 {"parent": "SP4WhiteheadSketch.compression_lemma", "child": "OAIQWUFI001", "via": ["solution"]}
 {"parent": "SP4WhiteheadSketch.compression_lemma", "child": "SP4Compression", "via": ["solution"]}
@@ -50120,7 +50120,7 @@
 {"parent": "STVFriedmann.theorem7_decay_to_minkowski", "child": "STVFriedmann_basic", "via": ["solution", "statement"]}
 {"parent": "STVFriedmann.theorem8_instability_order2", "child": "STVFriedmann_basic", "via": ["solution", "statement"]}
 {"parent": "STVFriedmann.theorem9_non_self_similar_blowup", "child": "STVFriedmann_basic", "via": ["solution", "statement"]}
-{"parent": "SU2Eposic.Extreme.corollary_2_13", "child": "SU2Eposic_Extreme_Choi", "via": ["statement"]}
+{"parent": "SU2Eposic.Extreme.corollary_2_13", "child": "SU2Eposic_Extreme_Choi", "via": ["solution", "statement"]}
 {"parent": "SU2Eposic.Extreme.corollary_3_16", "child": "SU2Eposic_Extreme_Setup", "via": ["statement"]}
 {"parent": "SU2Eposic.Extreme.corollary_3_17", "child": "SU2Eposic_Extreme_Setup", "via": ["statement"]}
 {"parent": "SU2Eposic.Extreme.lemma_2_9", "child": "SU2Eposic_Extreme_Setup", "via": ["statement"]}

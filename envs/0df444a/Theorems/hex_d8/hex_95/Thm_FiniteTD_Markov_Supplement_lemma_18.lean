@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_95.Thm_FiniteTD_Markov_Supplement_lemma_18
 -- name    : FiniteTD.Markov.Supplement.lemma_18
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-23T05:43:57.767201+00:00
 -- url     : https://prove2.me/theorems/d8951b7f-0e44-40d1-9c70-de503b16b08c

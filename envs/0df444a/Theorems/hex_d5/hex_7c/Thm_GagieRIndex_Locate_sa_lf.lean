@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_7c.Thm_GagieRIndex_Locate_sa_lf
 -- name    : GagieRIndex.Locate.sa_lf
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:20:08.153375+00:00
 -- url     : https://prove2.me/theorems/d57cfab0-a595-446b-b155-1707627bc13b

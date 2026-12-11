@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_40.Thm_FiniteEnergyPlane_abs_integral_liouville_le_mul_leafAngle
 -- name    : FiniteEnergyPlane.abs_integral_liouville_le_mul_leafAngle
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-11T10:37:43.15394+00:00
 -- url     : https://prove2.me/theorems/e340443c-1029-55af-a16a-fe0a2826acaf

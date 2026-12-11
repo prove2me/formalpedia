@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_70.Thm_KatyushaNs_lemma_2_4_variance_upper_bound
 -- name    : KatyushaNs.lemma_2_4_variance_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:49:56.935983+00:00
 -- url     : https://prove2.me/theorems/b770c9bb-af4c-4e7c-8c76-9b70fd2e6eca

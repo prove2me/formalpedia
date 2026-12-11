@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_57.Thm_UltrametricFit_lemma_12
 -- name    : UltrametricFit.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T10:46:00.929545+00:00
 -- url     : https://prove2.me/theorems/d257711d-8493-4820-8e90-b1a37522ee5e

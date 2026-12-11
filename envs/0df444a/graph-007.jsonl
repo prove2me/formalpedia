@@ -55384,7 +55384,7 @@
 {"parent": "FRBSplitting.Weak.dist_sq_converges", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["statement"]}
 {"parent": "FRBSplitting.Weak.eq_26", "child": "FRBSplitting_Weak_Setting", "via": ["statement"]}
 {"parent": "FRBSplitting.Weak.eq_26", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["statement"]}
-{"parent": "FRBSplitting.Weak.lemma_2_2", "child": "FRBSplitting_Weak_Setting", "via": ["statement"]}
+{"parent": "FRBSplitting.Weak.lemma_2_2", "child": "FRBSplitting_Weak_Setting", "via": ["solution", "statement"]}
 {"parent": "FRBSplitting.Weak.lemma_2_2", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["statement"]}
 {"parent": "FRBSplitting.Weak.lemma_2_4", "child": "FRBSplitting_Weak_Setting", "via": ["solution", "statement"]}
 {"parent": "FRBSplitting.Weak.lemma_2_4", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["solution", "statement"]}
@@ -55665,8 +55665,8 @@
 {"parent": "FRouting.lemma_5_7", "child": "FRouting_QSD", "via": ["statement"]}
 {"parent": "FRouting.lemma_5_7", "child": "FRouting_UniformStrategy", "via": ["statement"]}
 {"parent": "FRouting.theorem_1_9", "child": "FRouting_RoutingStrategy", "via": ["statement"]}
-{"parent": "FRouting.theorem_3_2", "child": "PeresTerno_kraus_basics", "via": ["statement"]}
-{"parent": "FRouting.theorem_3_2", "child": "WildeQIT_fidelity", "via": ["statement"]}
+{"parent": "FRouting.theorem_3_2", "child": "PeresTerno_kraus_basics", "via": ["solution", "statement"]}
+{"parent": "FRouting.theorem_3_2", "child": "WildeQIT_fidelity", "via": ["solution", "statement"]}
 {"parent": "FRouting.theorem_4_1", "child": "FRouting_RoutingStrategy", "via": ["statement"]}
 {"parent": "FRouting.theorem_5_2", "child": "FRouting_InQSZK", "via": ["statement"]}
 {"parent": "FRouting.theorem_5_2", "child": "FRouting_UniformStrategy", "via": ["statement"]}
@@ -61188,7 +61188,7 @@
 {"parent": "FalconerPath.density_pruning_multiplication", "child": "FalconerPath_defs", "via": ["statement"]}
 {"parent": "FalconerPath.direction_law_on_sphere", "child": "FalconerPath_defs", "via": ["statement"]}
 {"parent": "FalconerPath.finite_energy_and_projection", "child": "FalconerPath_defs", "via": ["statement"]}
-{"parent": "FalconerPath.integer_caps_and_lifting", "child": "FalconerPath_defs", "via": ["statement"]}
+{"parent": "FalconerPath.integer_caps_and_lifting", "child": "FalconerPath_defs", "via": ["solution", "statement"]}
 {"parent": "FalconerPath.middle_borel_deletions", "child": "FalconerPath_connect", "via": ["statement"]}
 {"parent": "FalconerPath.middle_heavy_cell_cover", "child": "FalconerPath_connect", "via": ["statement"]}
 {"parent": "FalconerPath.middle_scale_preparation", "child": "FalconerPath_connect", "via": ["statement"]}

@@ -281,8 +281,8 @@
 {"parent": "UltrametricFit.gamma_le", "child": "UltrametricFit_errLayer", "via": ["solution", "statement"]}
 {"parent": "UltrametricFit.integer_point", "child": "UltrametricFit_IsFeasible", "via": ["statement"]}
 {"parent": "UltrametricFit.integer_point", "child": "UltrametricFit_IsInstance", "via": ["statement"]}
-{"parent": "UltrametricFit.lemma_11", "child": "UltrametricFit_IsMergeNode", "via": ["statement"]}
-{"parent": "UltrametricFit.lemma_12", "child": "UltrametricFit_IsMergeNode", "via": ["statement"]}
+{"parent": "UltrametricFit.lemma_11", "child": "UltrametricFit_IsMergeNode", "via": ["solution", "statement"]}
+{"parent": "UltrametricFit.lemma_12", "child": "UltrametricFit_IsMergeNode", "via": ["solution", "statement"]}
 {"parent": "UltrametricFit.lemma_13", "child": "UltrametricFit_IsFeasible", "via": ["statement"]}
 {"parent": "UltrametricFit.lemma_13", "child": "UltrametricFit_IsInstance", "via": ["statement"]}
 {"parent": "UltrametricFit.lemma_13", "child": "UltrametricFit_IsRun", "via": ["statement"]}
@@ -498,7 +498,7 @@
 {"parent": "UncertainPricing.Superrep.lemma_2_10", "child": "UncertainPricing_Superrep_Setting", "via": ["statement"]}
 {"parent": "UncertainPricing.Superrep.lemma_2_14", "child": "UncertainPricing_Superrep_Setting", "via": ["statement"]}
 {"parent": "UncertainPricing.Superrep.lemma_2_15", "child": "UncertainPricing_Superrep_Setting", "via": ["statement"]}
-{"parent": "UncertainPricing.Superrep.lemma_4_3", "child": "UncertainPricing_Superrep_Setting", "via": ["statement"]}
+{"parent": "UncertainPricing.Superrep.lemma_4_3", "child": "UncertainPricing_Superrep_Setting", "via": ["solution", "statement"]}
 {"parent": "UncertainPricing.Superrep.lemma_5_3", "child": "UncertainPricing_Superrep_Compact", "via": ["statement"]}
 {"parent": "UncertainPricing.Superrep.lemma_5_3", "child": "UncertainPricing_Superrep_Setting", "via": ["statement"]}
 {"parent": "UncertainPricing.Superrep.lemma_5_4", "child": "UncertainPricing_Superrep_Compact", "via": ["solution", "statement"]}
@@ -5309,8 +5309,8 @@
 {"parent": "UnknownBudgetAdwords.corollary_1", "child": "UnknownBudgetAdwords_GPG", "via": ["statement"]}
 {"parent": "UnknownBudgetAdwords.eq_10", "child": "UnknownBudgetAdwords_Augment", "via": ["statement"]}
 {"parent": "UnknownBudgetAdwords.eq_10", "child": "UnknownBudgetAdwords_Generic", "via": ["statement"]}
-{"parent": "UnknownBudgetAdwords.eq_13", "child": "UnknownBudgetAdwords_Augment", "via": ["statement"]}
-{"parent": "UnknownBudgetAdwords.eq_13", "child": "UnknownBudgetAdwords_Generic", "via": ["statement"]}
+{"parent": "UnknownBudgetAdwords.eq_13", "child": "UnknownBudgetAdwords_Augment", "via": ["solution", "statement"]}
+{"parent": "UnknownBudgetAdwords.eq_13", "child": "UnknownBudgetAdwords_Generic", "via": ["solution", "statement"]}
 {"parent": "UnknownBudgetAdwords.lemma_1", "child": "MehtaOnlineAdAllocation_MSVV_Spend", "via": ["solution", "statement"]}
 {"parent": "UnknownBudgetAdwords.lemma_2", "child": "UnknownBudgetAdwords_FGPG", "via": ["statement"]}
 {"parent": "UnknownBudgetAdwords.lemma_3", "child": "UnknownBudgetAdwords_FGPG", "via": ["statement"]}

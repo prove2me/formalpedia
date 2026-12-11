@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_9f.Thm_AHU_Automata_theorem_9_3
 -- name    : AHU.Automata.theorem_9_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:54:12.616845+00:00
 -- url     : https://prove2.me/theorems/9c9fd38f-2d8c-541e-9c85-279a1cb40c6e

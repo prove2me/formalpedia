@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_34.Thm_LogGammaPolymer_Variance_lemma_5_1
 -- name    : LogGammaPolymer.Variance.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T14:22:25.977334+00:00
 -- url     : https://prove2.me/theorems/71348eae-d641-4254-b270-5cb937d2e9c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_33.Thm_KLTNuclear_RankRecovery_perturbation_display
 -- name    : KLTNuclear.RankRecovery.perturbation_display
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T06:48:47.973266+00:00
 -- url     : https://prove2.me/theorems/0833bc5d-b6f4-4a57-8cb0-5f5b8b6e95b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d1.Thm_QuantumStateIdentity321_Schur_Supplement_lemma_5_3
 -- name    : QuantumStateIdentity321.Schur.Supplement.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:02:14.0362+00:00
 -- url     : https://prove2.me/theorems/54d1be52-4a45-4292-adc2-16f924a9310a

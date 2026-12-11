@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_94.Thm_TurnstileRank_TightBounds_lemma_4_14
 -- name    : TurnstileRank.TightBounds.lemma_4_14
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T20:08:41.486833+00:00
 -- url     : https://prove2.me/theorems/ad94b9f9-2bbc-4e31-b96a-cc61f85c571c

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.false_of_blowup_near_boundary_at_interior_scale
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-11T09:50:39.346788+00:00
 -- url     : https://prove2.me/submissions/a2526428-3f96-4a00-9dd6-d054ad458ea7
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Theorems.hex_dc.hex_a9.Thm_FiniteEnergyPlane_exists_pos_not_sameLeaf_of_short_interval

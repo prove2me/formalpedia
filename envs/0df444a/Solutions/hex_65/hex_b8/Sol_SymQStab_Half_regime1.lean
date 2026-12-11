@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SymQStab.Half.regime1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-11T07:22:39.046669+00:00
 -- url     : https://prove2.me/submissions/4e01fe6b-b11e-4b3a-b802-671e23eeca42
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_c7.hex_6a.Def_SymQStabSpec
 import Definitions.hex_6f.hex_fc.Def_SymQStabStructure

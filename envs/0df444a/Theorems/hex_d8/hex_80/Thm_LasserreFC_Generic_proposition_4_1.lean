@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_80.Thm_LasserreFC_Generic_proposition_4_1
 -- name    : LasserreFC.Generic.proposition_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T05:31:45.327006+00:00
 -- url     : https://prove2.me/theorems/d8805dd0-4368-4fe8-bb3c-7f4cea8305c2

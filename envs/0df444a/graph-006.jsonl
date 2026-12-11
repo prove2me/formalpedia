@@ -86825,7 +86825,7 @@
 {"parent": "EquilibriumExperiment.Gradient.lemma_4", "child": "EquilibriumExperiment_Gradient_Model", "via": ["statement"]}
 {"parent": "EquilibriumExperiment.Gradient.lemma_4_muLim_hasDerivAt", "child": "EquilibriumExperiment.Gradient.lemma_2", "via": ["solution"]}
 {"parent": "EquilibriumExperiment.Gradient.lemma_4_muLim_hasDerivAt", "child": "EquilibriumExperiment_Gradient_Model", "via": ["solution", "statement"]}
-{"parent": "EquilibriumExperiment.Gradient.proposition_10", "child": "EquilibriumExperiment_Gradient_Model", "via": ["statement"]}
+{"parent": "EquilibriumExperiment.Gradient.proposition_10", "child": "EquilibriumExperiment_Gradient_Model", "via": ["solution", "statement"]}
 {"parent": "EquilibriumExperiment.Gradient.proposition_11", "child": "EquilibriumExperiment_Gradient_Model", "via": ["statement"]}
 {"parent": "EquilibriumExperiment.Gradient.proposition_12", "child": "EquilibriumExperiment.Gradient.lemma_2", "via": ["solution"]}
 {"parent": "EquilibriumExperiment.Gradient.proposition_12", "child": "EquilibriumExperiment.Gradient.lemma_4", "via": ["solution"]}
@@ -96195,8 +96195,8 @@
 {"parent": "EulerSparsify.lemma_4_2", "child": "EulerSparsify_encLevelIn", "via": ["statement"]}
 {"parent": "EulerSparsify.lemma_4_2", "child": "EulerSparsify_encVertexLists", "via": ["statement"]}
 {"parent": "EulerSparsify.lemma_4_4", "child": "EulerSparsify_IsNestedER", "via": ["solution", "statement"]}
-{"parent": "EulerSparsify.lemma_5_1", "child": "EulerSparsify_IsNestedER", "via": ["statement"]}
-{"parent": "EulerSparsify.lemma_5_1", "child": "EulerSparsify_Qmat", "via": ["statement"]}
+{"parent": "EulerSparsify.lemma_5_1", "child": "EulerSparsify_IsNestedER", "via": ["solution", "statement"]}
+{"parent": "EulerSparsify.lemma_5_1", "child": "EulerSparsify_Qmat", "via": ["solution", "statement"]}
 {"parent": "EulerSparsify.lemma_5_10", "child": "EulerSparsify_DiGraph_supp", "via": ["statement"]}
 {"parent": "EulerSparsify.lemma_5_10", "child": "EulerSparsify_HalfStepGood", "via": ["statement"]}
 {"parent": "EulerSparsify.lemma_5_10", "child": "EulerSparsify_NestedConst", "via": ["statement"]}

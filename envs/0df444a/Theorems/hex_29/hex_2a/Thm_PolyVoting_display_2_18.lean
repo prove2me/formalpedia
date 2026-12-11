@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_2a.Thm_PolyVoting_display_2_18
 -- name    : PolyVoting.display_2_18
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T02:50:13.016996+00:00
 -- url     : https://prove2.me/theorems/292a6a87-d7d4-4d73-bbfe-cadc6e9ca4fc

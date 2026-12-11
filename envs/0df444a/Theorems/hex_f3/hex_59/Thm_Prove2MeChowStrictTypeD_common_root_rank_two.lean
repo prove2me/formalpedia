@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_59.Thm_Prove2MeChowStrictTypeD_common_root_rank_two
 -- name    : Prove2MeChowStrictTypeD.common_root_rank_two
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:48:31.96788+00:00
 -- url     : https://prove2.me/theorems/f3594560-d658-5f08-9244-c6bdea4a3574

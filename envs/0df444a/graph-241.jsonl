@@ -37208,7 +37208,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0460", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Cycbp.walk_between", "child": "Cycbp_PathFn", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0818", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0436", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0436", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "KogutSusskindCerts.variational_2plus1d_su2_ok", "child": "KogutSusskindCerts_9R3TPJ", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0556", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0144", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -45662,9 +45662,9 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k3367", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k3331", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k3146", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "DupuisDecoupling.SideInfo.lemma_I_9", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "DupuisDecoupling.SideInfo.lemma_I_9", "child": "DupuisDecoupling_SideInfo_Basic", "via": ["statement"]}
-{"parent": "DupuisDecoupling.SideInfo.lemma_I_9", "child": "WildeQIT_traceNorm", "via": ["statement"]}
+{"parent": "DupuisDecoupling.SideInfo.lemma_I_9", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "DupuisDecoupling.SideInfo.lemma_I_9", "child": "DupuisDecoupling_SideInfo_Basic", "via": ["solution", "statement"]}
+{"parent": "DupuisDecoupling.SideInfo.lemma_I_9", "child": "WildeQIT_traceNorm", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k3417", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k3347", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "CutRankHarsanyiExt.spectral_p1_upper_and_quad_bound", "child": "CutRankHarsanyiExt_94TSDS", "via": ["solution", "statement"]}
@@ -58710,7 +58710,7 @@
 {"parent": "GlobalTheory.SplitScalRight.right_action_eq", "child": "GlobalTheory.HkB.LocSplit.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitScalRight.right_action_eq", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0771", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Dangalchev2026.thm14", "child": "Dangalchev2026_Defs", "via": ["statement"]}
+{"parent": "Dangalchev2026.thm14", "child": "Dangalchev2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0881", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch10.Round33.concrete_grey_tail_finite", "child": "Kyprianou_Ch10_Core02", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0839", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -64704,7 +64704,7 @@
 {"parent": "GlobalTheory.JetIntegral.valR_iso", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RigidModelSectionJetEvaluation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JetIntegral.valR_iso", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_laurent_T_neg_one_mul_T_one__cb89f582ff5e", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JetIntegral.valR_iso", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
-{"parent": "Dangalchev2026.thm7", "child": "Dangalchev2026_Defs", "via": ["statement"]}
+{"parent": "Dangalchev2026.thm7", "child": "Dangalchev2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HermLB.isometric_pull_of_eq", "child": "GlobalTheory.TwistTop.Refines.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HermLB.isometric_pull_of_eq", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HermLB.isometric_pull_of_eq", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
@@ -65861,7 +65861,7 @@
 {"parent": "GlobalTheory.RealDict.FockMap.dir_at", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchActionReadingsCompatible", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealDict.FockMap.dir_at", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsRationalDarbouxOrientedPairTransport", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealDict.FockMap.dir_at", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsPairReading", "via": ["solution", "statement"]}
-{"parent": "Dangalchev2026.thm10", "child": "Dangalchev2026_Defs", "via": ["statement"]}
+{"parent": "Dangalchev2026.thm10", "child": "Dangalchev2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixTargetProof.read_levi", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixTargetProof.read_levi", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MixedModelFormulasWittTarget", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixTargetProof.read_levi", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ConjugateAdjointDagger", "via": ["solution", "statement"]}
@@ -78055,7 +78055,7 @@
 {"parent": "Formalism.L2.SG.RowsPos.rowMainEqP_of", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "Abuhlail2026.prop_2_4", "child": "Abuhlail2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Lee2026.lemma32", "child": "Lee2026_Defs", "via": ["solution", "statement"]}
-{"parent": "TaoFinitaryISP.isp2_iff_fisp0", "child": "TaoFinitaryISP_Defs", "via": ["statement"]}
+{"parent": "TaoFinitaryISP.isp2_iff_fisp0", "child": "TaoFinitaryISP_Defs", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousFlatMapWeilRepresentationJoint", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatThetaIntegrandLocallyUniformMajorantStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousFlatMapWeilRepresentationJoint", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousFlatMapWeilRepresentationJoint", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_RealSizeNonneg", "via": ["statement"]}

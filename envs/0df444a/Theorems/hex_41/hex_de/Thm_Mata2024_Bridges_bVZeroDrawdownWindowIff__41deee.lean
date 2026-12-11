@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_de.Thm_Mata2024_Bridges_bVZeroDrawdownWindowIff__41deee
 -- name    : Mata2024.Bridges.bVZeroDrawdownWindowIff
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T20:42:17.305474+00:00
 -- url     : https://prove2.me/theorems/41deee25-e516-5d70-ae55-ab7edd3aee9f

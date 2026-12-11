@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_0b.Thm_LindbladQueryOptimal_Simulation_lemma_15
 -- name    : LindbladQueryOptimal.Simulation.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:04:03.036567+00:00
 -- url     : https://prove2.me/theorems/5a0bb3d6-f5dd-412e-86c2-d85c96504329

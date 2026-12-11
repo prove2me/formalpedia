@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_51.Thm_QAlgorithms_Papers_Independent_Dependency50_P22_locc_convex
 -- name    : QAlgorithms.Papers.Independent.Dependency50.P22.locc_convex
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T14:19:19.620377+00:00
 -- url     : https://prove2.me/theorems/bc51ae78-6c20-489f-8abf-a68b61d18aa9

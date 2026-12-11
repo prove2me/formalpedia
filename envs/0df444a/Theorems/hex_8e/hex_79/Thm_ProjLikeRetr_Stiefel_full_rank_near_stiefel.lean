@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_79.Thm_ProjLikeRetr_Stiefel_full_rank_near_stiefel
 -- name    : ProjLikeRetr.Stiefel.full_rank_near_stiefel
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T15:29:46.637486+00:00
 -- url     : https://prove2.me/theorems/8e798c06-9ef3-493a-bb58-013ab9bdeec6

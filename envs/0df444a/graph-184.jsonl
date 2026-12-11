@@ -91744,7 +91744,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigBStabilizerIntegralBoundStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocUnifSum", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigBStabilizerIntegralBoundStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigBStabilizerIntegralBound", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigBStabilizerIntegralBoundStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
-{"parent": "EinsteinFieldEquations.efe_iff_trace_reversed_of_symm", "child": "efe_geometry", "via": ["statement"]}
+{"parent": "EinsteinFieldEquations.efe_iff_trace_reversed_of_symm", "child": "efe_geometry", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZShellOpen.subsingleton_cInd", "child": "GroundTheory_AutomorphicForms_ContragredientTranspose", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZShellOpen.subsingleton_cInd", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalIsGenericStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZShellOpen.subsingleton_cInd", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ResidueSequenceHolds", "via": ["solution", "statement"]}

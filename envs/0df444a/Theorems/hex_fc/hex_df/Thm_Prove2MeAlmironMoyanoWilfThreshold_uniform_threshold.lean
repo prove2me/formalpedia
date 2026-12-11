@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_df.Thm_Prove2MeAlmironMoyanoWilfThreshold_uniform_threshold
 -- name    : Prove2MeAlmironMoyanoWilfThreshold.uniform_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:28:02.814238+00:00
 -- url     : https://prove2.me/theorems/fcdf8ecb-30d3-5f34-bb7f-3eb1e3198b30

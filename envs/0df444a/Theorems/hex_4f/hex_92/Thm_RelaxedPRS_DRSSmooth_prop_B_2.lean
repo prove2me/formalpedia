@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_92.Thm_RelaxedPRS_DRSSmooth_prop_B_2
 -- name    : RelaxedPRS.DRSSmooth.prop_B_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:22:18.114287+00:00
 -- url     : https://prove2.me/theorems/4f9292b4-5081-4a43-8d8c-b0add7b075b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9b.Thm_OfflinePolicyLearning_Trees_appF_cover_count
 -- name    : OfflinePolicyLearning.Trees.appF_cover_count
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T04:37:16.618352+00:00
 -- url     : https://prove2.me/theorems/909be43f-8fbc-4ce0-8427-d8800742f562

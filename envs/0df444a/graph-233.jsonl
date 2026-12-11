@@ -9919,7 +9919,7 @@
 {"parent": "GlobalTheory.IwDecompAdapted.iwasawa_decomp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeviStabilizerUnipotentIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IwDecompAdapted.iwasawa_decomp", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IwDecompAdapted.iwasawa_decomp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHaarOfIsCompact", "via": ["solution", "statement"]}
-{"parent": "Prove2MeSoukupMatchingComponents.matching_components", "child": "Prove2MeSoukupMatchingComponents", "via": ["statement"]}
+{"parent": "Prove2MeSoukupMatchingComponents.matching_components", "child": "Prove2MeSoukupMatchingComponents", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.SetCut.mem_idOff_iff_mul", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AdelicUnitaryTopCong", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.SetCut.mem_idOff_iff_mul", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.SetCut.mem_idOff_iff_mul", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}

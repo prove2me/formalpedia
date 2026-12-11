@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_dc.Thm_TalagrandConc_TwoPoint_cor_2_3_2_tail
 -- name    : TalagrandConc.TwoPoint.cor_2_3_2_tail
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:44:44.065043+00:00
 -- url     : https://prove2.me/theorems/8bdcec63-99cd-4713-9220-b374ab52cf56

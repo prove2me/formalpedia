@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_95.Thm_Prove2MeSoukupMatchingComponents_matching_components
 -- name    : Prove2MeSoukupMatchingComponents.matching_components
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T03:31:50.824401+00:00
 -- url     : https://prove2.me/theorems/f79596ba-5d7d-52cc-9b8f-4ba4f1f0ae36

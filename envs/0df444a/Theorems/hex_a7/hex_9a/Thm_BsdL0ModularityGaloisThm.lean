@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_9a.Thm_BsdL0ModularityGaloisThm
 -- name    : BsdL0ModularityGaloisThm
--- status  : Open
+-- status  : Proved
 -- author  : @rohanarun
 -- created : 2026-12-03T20:30:31.514446+00:00
 -- url     : https://prove2.me/theorems/a79aca38-4db3-53c3-8a2a-007f25aa9743

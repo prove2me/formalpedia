@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d0.Thm_QAlgorithms_Papers_Independent_Intakethird100_P01_samplingTailS14
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P01.samplingTailS14
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T03:44:32.996326+00:00
 -- url     : https://prove2.me/theorems/c7d092e6-d170-484a-baac-643011483b96

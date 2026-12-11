@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_56.Thm_DupuisDecoupling_SideInfo_lemma_I_9
 -- name    : DupuisDecoupling.SideInfo.lemma_I_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T12:51:59.976764+00:00
 -- url     : https://prove2.me/theorems/6056651b-a88a-5251-b1ec-e22464add66f

@@ -2963,7 +2963,7 @@
 {"parent": "GlobalTheory.IndLineGL.proportional_of_glInd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_JacquetHomEquivTransferStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IndLineGL.proportional_of_glInd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_JacquetHomLeviTgtBoundStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IndLineGL.proportional_of_glInd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CellMiddleIrreducibleStatement", "via": ["solution", "statement"]}
-{"parent": "EinsteinFieldEquations.lambda_vacuum_iff_einstein_manifold_of_symm", "child": "efe_geometry", "via": ["statement"]}
+{"parent": "EinsteinFieldEquations.lambda_vacuum_iff_einstein_manifold_of_symm", "child": "efe_geometry", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteThetaLifts_PureThetaTransfer_SchwartzR2", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteThetaLifts_PureThetaTransfer_REALTH", "via": ["statement"]}
 {"parent": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteThetaLifts_PureThetaTransfer_SchwartzR2", "child": "GroundTheory.Automorphic.UnitaryRep.IsEquivalent.symm", "via": ["statement"]}
 {"parent": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteThetaLifts_PureThetaTransfer_SchwartzR2", "child": "GroundTheory.LocalField.FormalGroup.IsTwistedLift.map", "via": ["statement"]}
@@ -60775,7 +60775,7 @@
 {"parent": "GlobalTheory.UseLoc.Cases.readC_cob", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsCoboundaryReadOfTwistedCharacterCoboundary", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UseLoc.Cases.readC_cob", "child": "GlobalTheory.NRows.Inputs.lam", "via": ["solution", "statement"]}
 {"parent": "FiniteEnergyPlane.hasLoopWind_comp_of_map_add_one", "child": "FiniteEnergyPlane_Winding", "via": ["solution", "statement"]}
-{"parent": "CoherentQLDPC.lemma_7", "child": "CoherentQLDPC_Noise", "via": ["statement"]}
+{"parent": "CoherentQLDPC.lemma_7", "child": "CoherentQLDPC_Noise", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CokerFiniteLengthOfPrimitiveDivisor", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsIntegralPowerSeriesDivisionApproxStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CokerFiniteLengthOfPrimitiveDivisor", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_ConductorExponents", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CokerFiniteLengthOfPrimitiveDivisor", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsPotential", "via": ["statement"]}

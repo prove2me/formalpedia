@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_32.Thm_QuantumStateIdentity321_Schur_Supplement_theorem_5_4
 -- name    : QuantumStateIdentity321.Schur.Supplement.theorem_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:01:42.210577+00:00
 -- url     : https://prove2.me/theorems/8e3292f9-1756-4242-a066-e82df3e211ab

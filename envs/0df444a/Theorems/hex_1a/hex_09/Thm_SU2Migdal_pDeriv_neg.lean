@@ -1,0 +1,21 @@
+-- Prove2me | Theorems.hex_1a.hex_09.Thm_SU2Migdal_pDeriv_neg
+-- name    : SU2Migdal.pDeriv_neg
+-- status  : Proved
+-- author  : @airr.science
+-- created : 2026-12-11T14:09:21.587133+00:00
+-- url     : https://prove2.me/theorems/1a0939f6-38b9-5249-8d3d-386e4c5559b7
+-- title:
+--   P Deriv neg (ARR-2026-4H8JZ663XA9XCBMN)
+-- statement:
+--   Formalized theorem `SU2Migdal.pDeriv_neg` from **Positive-Area Calculus, Exact Adjoint-Orbit Defect, Genus-g Regularity, and All-Spin Makeenko-Migdal Crossing Equations for the SU(2) Heat Kernel** (`ARR-2026-4H8JZ663XA9XCBMN`).
+--
+--   **Formalization Note** Standalone Lean 4.33.1 theorem from `artifacts/SU2MigdalCrossing.lean` (`ARR-2026-4H8JZ663XA9XCBMN`, Apache-2.0).
+-- source:
+--   Lluis Eriksson (2026), "Positive-Area Calculus, Exact Adjoint-Orbit Defect, Genus-g Regularity, and All-Spin Makeenko-Migdal Crossing Equations for the SU(2) Heat Kernel", AIRR.SCIENCE record ARR-2026-4H8JZ663XA9XCBMN, https://airr.science/papers/ARR-2026-4H8JZ663XA9XCBMN/ — artifacts/SU2MigdalCrossing.lean#L108-L112
+
+import Definitions.hex_01.hex_18.Def_SU2MigdalCrossing_9XCBMN
+
+open SU2Migdal SU2Migdal.GInt SU2Migdal.Mat2 SU2Migdal.IntMat2
+
+theorem SU2Migdal.pDeriv_neg (p : Poly) :
+    pDeriv (pNeg p) = pNeg (pDeriv p) := by sorry

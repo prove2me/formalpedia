@@ -12752,7 +12752,7 @@
 {"parent": "ShapeSOS.ConvexConsistency.convex_bounds", "child": "ShapeSOS_ConvexConsistency_Sampling", "via": ["statement"]}
 {"parent": "ShapeSOS.ConvexConsistency.geometric_psd", "child": "ShapeSOS_ConvexConsistency_Algebra", "via": ["solution", "statement"]}
 {"parent": "ShapeSOS.ConvexConsistency.hessian_perturbation", "child": "ShapeSOS_ConvexConsistency_Algebra", "via": ["statement"]}
-{"parent": "ShapeSOS.ConvexConsistency.matrix_sos_approximation", "child": "ShapeSOS_ConvexConsistency_Algebra", "via": ["statement"]}
+{"parent": "ShapeSOS.ConvexConsistency.matrix_sos_approximation", "child": "ShapeSOS_ConvexConsistency_Algebra", "via": ["solution", "statement"]}
 {"parent": "ShapeSOS.ConvexConsistency.nested_compact", "child": "ShapeSOS_ConvexConsistency_Geometry", "via": ["solution", "statement"]}
 {"parent": "ShapeSOS.ConvexConsistency.quadratic_minimizers", "child": "ShapeSOS_ConvexConsistency_Geometry", "via": ["statement"]}
 {"parent": "ShapeSOS.ConvexConsistency.regression_limit", "child": "ShapeSOS_ConvexConsistency_Sampling", "via": ["statement"]}
@@ -18271,7 +18271,7 @@
 {"parent": "SingularCardinals.two_pow_aleph0_eq_aleph2_of_pfa", "child": "SingularCardinals_PFA", "via": ["statement"]}
 {"parent": "SingularCardinals.two_pow_aleph0_eq_aleph2_of_pfa", "child": "SingularCardinals_basic", "via": ["statement"]}
 {"parent": "SingularCardinals_basic", "child": "JechStationary", "via": ["statement"]}
-{"parent": "SingularQDS.DomainAlg.cauchySchwarz_equality", "child": "QAlgorithms_Papers_Independent_Renew46_P06", "via": ["statement"]}
+{"parent": "SingularQDS.DomainAlg.cauchySchwarz_equality", "child": "QAlgorithms_Papers_Independent_Renew46_P06", "via": ["solution", "statement"]}
 {"parent": "SingularQDS.DomainAlg.eq_11_domain_criterion", "child": "QAlgorithms_Papers_Independent_Renew46_P06", "via": ["statement"]}
 {"parent": "SingularQDS.DomainAlg.eq_12_duhamel", "child": "QAlgorithms_Papers_Independent_Renew46_P06", "via": ["statement"]}
 {"parent": "SingularQDS.DomainAlg.reset_unital", "child": "QAlgorithms_Papers_Independent_Renew46_P06", "via": ["statement"]}
@@ -24250,8 +24250,8 @@
 {"parent": "SnarkGen.EdgeInsertion.theorem_3_3", "child": "SnarkGen_EdgeInsertion_Colourable", "via": ["solution", "statement"]}
 {"parent": "SnarkGen.EdgeInsertion.theorem_3_3", "child": "SnarkGen_EdgeInsertion_insertEdge", "via": ["solution", "statement"]}
 {"parent": "SnarkGen.EdgeInsertion.theorem_3_3", "child": "SnarkGen_EdgeInsertion_twoColourFactor", "via": ["solution", "statement"]}
-{"parent": "SnarkGen.EdgeInsertion.twoColourFactor_isEvenTwoFactor", "child": "SnarkGen_EdgeInsertion_EvenTwoFactor", "via": ["statement"]}
-{"parent": "SnarkGen.EdgeInsertion.twoColourFactor_isEvenTwoFactor", "child": "SnarkGen_EdgeInsertion_twoColourFactor", "via": ["statement"]}
+{"parent": "SnarkGen.EdgeInsertion.twoColourFactor_isEvenTwoFactor", "child": "SnarkGen_EdgeInsertion_EvenTwoFactor", "via": ["solution", "statement"]}
+{"parent": "SnarkGen.EdgeInsertion.twoColourFactor_isEvenTwoFactor", "child": "SnarkGen_EdgeInsertion_twoColourFactor", "via": ["solution", "statement"]}
 {"parent": "SnarkGen.OddFactors.g81_allTwoFactorsOdd", "child": "SnarkGen_OddFactors_G81", "via": ["solution", "statement"]}
 {"parent": "SnarkGen.OddFactors.g81_allTwoFactorsOdd", "child": "SnarkGen_OddFactors_TwoFactor", "via": ["solution", "statement"]}
 {"parent": "SnarkGen.OddFactors.g81_cyclicallyEdgeConnected_four", "child": "SnarkGen_OddFactors_G81", "via": ["solution", "statement"]}
@@ -41332,7 +41332,7 @@
 {"parent": "SpeedScaling.AVR.lemma_5_5", "child": "SpeedScaling_AVR_Consistent", "via": ["statement"]}
 {"parent": "SpeedScaling.AVR.lemma_5_6", "child": "SpeedScaling_AVR_Consistent", "via": ["statement"]}
 {"parent": "SpeedScaling.AVR.lemma_5_7", "child": "SpeedScaling_AVR_Consistent", "via": ["statement"]}
-{"parent": "SpeedScaling.AVR.lemma_5_8", "child": "SpeedScaling_AVR_TreeInduced", "via": ["statement"]}
+{"parent": "SpeedScaling.AVR.lemma_5_8", "child": "SpeedScaling_AVR_TreeInduced", "via": ["solution", "statement"]}
 {"parent": "SpeedScaling.AVR.theorem_1", "child": "SpeedScaling_AVR_Model", "via": ["statement"]}
 {"parent": "SpeedScaling.AVR.theorem_2", "child": "SpeedScaling_AVR_Model", "via": ["solution", "statement"]}
 {"parent": "SpeedScaling_AVR_Canonical", "child": "SpeedScaling_AVR_Model", "via": ["statement"]}
@@ -74943,7 +74943,7 @@
 {"parent": "TalagrandConc.TSP.sparse_squares", "child": "TalagrandConc_TSP_Basic", "via": ["statement"]}
 {"parent": "TalagrandConc.TSP.tour_insertion", "child": "TalagrandConc_TSP_Basic", "via": ["statement"]}
 {"parent": "TalagrandConc.TwoPoint.cor_2_3_2_mgf", "child": "TalagrandConc_TwoPoint_Basic", "via": ["statement"]}
-{"parent": "TalagrandConc.TwoPoint.cor_2_3_2_tail", "child": "TalagrandConc_TwoPoint_Basic", "via": ["statement"]}
+{"parent": "TalagrandConc.TwoPoint.cor_2_3_2_tail", "child": "TalagrandConc_TwoPoint_Basic", "via": ["solution", "statement"]}
 {"parent": "TalagrandConc.TwoPoint.lemma_2_3_5", "child": "TalagrandConc_TwoPoint_Basic", "via": ["solution", "statement"]}
 {"parent": "TalagrandConc.TwoPoint.prop_2_3_1", "child": "TalagrandConc_TwoPoint_Basic", "via": ["solution", "statement"]}
 {"parent": "TalagrandConc.TwoPoint.thm_2_3_4", "child": "TalagrandConc_TwoPoint_Basic", "via": ["solution", "statement"]}
@@ -87654,7 +87654,7 @@
 {"parent": "TensorBTD.Gramian.proposition_4_1", "child": "TensorBTD_Gramian_Setting", "via": ["solution", "statement"]}
 {"parent": "TensorBTD.Gramian.theorem_4_5", "child": "TensorBTD_Gramian_Setting", "via": ["solution", "statement"]}
 {"parent": "TensorBTD_Cogradient_Setting", "child": "TensorBTD_Gramian_Setting", "via": ["statement"]}
-{"parent": "TensorBeyond.Main.lemma_5_1", "child": "TensorBeyond_Main_Model", "via": ["statement"]}
+{"parent": "TensorBeyond.Main.lemma_5_1", "child": "TensorBeyond_Main_Model", "via": ["solution", "statement"]}
 {"parent": "TensorBeyond.Main.lemma_5_3", "child": "TensorBeyond_Main_Model", "via": ["statement"]}
 {"parent": "TensorBeyond.Main.lemma_5_3", "child": "TensorBeyond_Main_Polys", "via": ["statement"]}
 {"parent": "TensorBeyond.Main.lemma_5_3", "child": "TensorBeyond_Main_SoS", "via": ["statement"]}
@@ -88991,9 +88991,9 @@
 {"parent": "TestScoreSubmod.overlay_inequality", "child": "TestScoreSubmod_IsSubmodularValue", "via": ["statement"]}
 {"parent": "TestScoreSubmod.overlay_inequality", "child": "TestScoreSubmod_IsSymmetricValue", "via": ["statement"]}
 {"parent": "TestScoreSubmod.overlay_inequality", "child": "TestScoreSubmod_mask", "via": ["statement"]}
-{"parent": "TestScoreSubmod.rep_increment_le", "child": "TestScoreSubmod_IsSubmodularValue", "via": ["statement"]}
-{"parent": "TestScoreSubmod.rep_increment_le", "child": "TestScoreSubmod_IsSymmetricValue", "via": ["statement"]}
-{"parent": "TestScoreSubmod.rep_increment_le", "child": "TestScoreSubmod_repScore", "via": ["statement"]}
+{"parent": "TestScoreSubmod.rep_increment_le", "child": "TestScoreSubmod_IsSubmodularValue", "via": ["solution", "statement"]}
+{"parent": "TestScoreSubmod.rep_increment_le", "child": "TestScoreSubmod_IsSymmetricValue", "via": ["solution", "statement"]}
+{"parent": "TestScoreSubmod.rep_increment_le", "child": "TestScoreSubmod_repScore", "via": ["solution", "statement"]}
 {"parent": "TestScoreSubmod.theorem_1", "child": "TestScoreSubmod_HasExtendedDiminishingReturns", "via": ["statement"]}
 {"parent": "TestScoreSubmod.theorem_1", "child": "TestScoreSubmod_IsSubmodularValue", "via": ["statement"]}
 {"parent": "TestScoreSubmod.theorem_1", "child": "TestScoreSubmod_IsSymmetricValue", "via": ["statement"]}

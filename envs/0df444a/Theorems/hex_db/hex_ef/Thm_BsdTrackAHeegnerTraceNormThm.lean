@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ef.Thm_BsdTrackAHeegnerTraceNormThm
 -- name    : BsdTrackAHeegnerTraceNormThm
--- status  : Open
+-- status  : Proved
 -- author  : @rohanarun
 -- created : 2026-12-03T20:30:31.271219+00:00
 -- url     : https://prove2.me/theorems/dbef90a4-a2e1-5c4f-9bb2-4952fca67bb5

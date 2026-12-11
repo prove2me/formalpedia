@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_66.Thm_TaoFinitaryISP_isp0_iff_fisp0
 -- name    : TaoFinitaryISP.isp0_iff_fisp0
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:10:39.121152+00:00
 -- url     : https://prove2.me/theorems/4b665edc-bb55-5d76-8509-ae2df09a9a4b

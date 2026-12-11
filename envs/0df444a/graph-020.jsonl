@@ -9098,7 +9098,7 @@
 {"parent": "LindbladQueryOptimal.Simulation.lemma_11", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_13", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_14", "child": "LindbladQueryOptimal_Simulation_Histories", "via": ["statement"]}
-{"parent": "LindbladQueryOptimal.Simulation.lemma_15", "child": "LindbladQueryOptimal_Simulation_Histories", "via": ["statement"]}
+{"parent": "LindbladQueryOptimal.Simulation.lemma_15", "child": "LindbladQueryOptimal_Simulation_Histories", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_16", "child": "LindbladQueryOptimal_Simulation_Histories", "via": ["statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_18", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_20", "child": "LindbladQueryOptimal_Simulation_Combined", "via": ["statement"]}
@@ -25211,8 +25211,8 @@
 {"parent": "LogGammaPolymer.Variance.lemma_4_2", "child": "LogGammaPolymer_Variance_Paths", "via": ["statement"]}
 {"parent": "LogGammaPolymer.Variance.lemma_4_3", "child": "LogGammaPolymer_Variance_Environment", "via": ["statement"]}
 {"parent": "LogGammaPolymer.Variance.lemma_4_3", "child": "LogGammaPolymer_Variance_Paths", "via": ["statement"]}
-{"parent": "LogGammaPolymer.Variance.lemma_5_1", "child": "LogGammaPolymer_Variance_Environment", "via": ["statement"]}
-{"parent": "LogGammaPolymer.Variance.lemma_5_1", "child": "LogGammaPolymer_Variance_Paths", "via": ["statement"]}
+{"parent": "LogGammaPolymer.Variance.lemma_5_1", "child": "LogGammaPolymer_Variance_Environment", "via": ["solution", "statement"]}
+{"parent": "LogGammaPolymer.Variance.lemma_5_1", "child": "LogGammaPolymer_Variance_Paths", "via": ["solution", "statement"]}
 {"parent": "LogGammaPolymer.Variance.lemma_5_4", "child": "LogGammaPolymer_Variance_Environment", "via": ["statement"]}
 {"parent": "LogGammaPolymer.Variance.lemma_5_4", "child": "LogGammaPolymer_Variance_Paths", "via": ["statement"]}
 {"parent": "LogGammaPolymer.Variance.lemma_5_5_i", "child": "LogGammaPolymer_Variance_Environment", "via": ["statement"]}
@@ -27728,7 +27728,7 @@
 {"parent": "LowRankIncoherent.Adaptive.lemma_2_11", "child": "LowRankIncoherent_Adaptive_Algorithm", "via": ["statement"]}
 {"parent": "LowRankIncoherent.Adaptive.lemma_2_12", "child": "LowRankIncoherent_Adaptive_Algorithm", "via": ["statement"]}
 {"parent": "LowRankIncoherent.Adaptive.lemma_2_13", "child": "LowRankIncoherent_Adaptive_Algorithm", "via": ["statement"]}
-{"parent": "LowRankIncoherent.Adaptive.lemma_3_12", "child": "LowRankIncoherent_Adaptive_Algorithm", "via": ["statement"]}
+{"parent": "LowRankIncoherent.Adaptive.lemma_3_12", "child": "LowRankIncoherent_Adaptive_Algorithm", "via": ["solution", "statement"]}
 {"parent": "LowRankIncoherent.Adaptive.lemma_3_13", "child": "LowRankIncoherent_Adaptive_Algorithm", "via": ["statement"]}
 {"parent": "LowRankIncoherent.Adaptive.lemma_3_14", "child": "LowRankIncoherent_Adaptive_Algorithm", "via": ["statement"]}
 {"parent": "LowRankIncoherent.Adaptive.lemma_3_16", "child": "LowRankIncoherent_Adaptive_Algorithm", "via": ["statement"]}

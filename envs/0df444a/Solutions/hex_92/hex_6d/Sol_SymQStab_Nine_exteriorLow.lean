@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SymQStab.Nine.exteriorLow
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-11T04:54:04.742211+00:00
 -- url     : https://prove2.me/submissions/4afa68d5-e2a7-4d3a-adb5-76c631f39db9
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_c7.hex_6a.Def_SymQStabSpec
 import Definitions.hex_6f.hex_fc.Def_SymQStabStructure

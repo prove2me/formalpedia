@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_6d.Thm_SymQStab_Nine_exteriorLow
 -- name    : SymQStab.Nine.exteriorLow
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-11T04:13:28.310392+00:00
 -- url     : https://prove2.me/theorems/926d7fab-aa7c-5ce9-a958-d209e327480b

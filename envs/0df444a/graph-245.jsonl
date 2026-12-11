@@ -34674,8 +34674,8 @@
 {"parent": "GlobalTheory.DblSiegelScal.det_of_diag", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DistribHaarCharEqAddEquivAddHaarChar", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DblSiegelScal.det_of_diag", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubleScalingLocalVanishing", "via": ["solution", "statement"]}
 {"parent": "AdaptiveRefresh.Main.amplified_refresh_count_and_termination", "child": "AdaptiveRefresh_Main_BudgetRefresh", "via": ["solution", "statement"]}
-{"parent": "SymQStab.Half.regime1Eq", "child": "SymQStabStructure", "via": ["statement"]}
-{"parent": "SymQStab.Half.regime1Eq", "child": "SymQStabSpec", "via": ["statement"]}
+{"parent": "SymQStab.Half.regime1Eq", "child": "SymQStabStructure", "via": ["solution", "statement"]}
+{"parent": "SymQStab.Half.regime1Eq", "child": "SymQStabSpec", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LastSeesawPeriodNonvanishing", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsWeilDatumHermitianPair", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LastSeesawPeriodNonvanishing", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaTensorRuleTargetOrthogonalSum", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LastSeesawPeriodNonvanishing", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisenbergVacuumCommutantPreservesLatticeVacua", "via": ["statement"]}
@@ -34876,11 +34876,11 @@
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.colPsiS_X", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_MonomialSumEqProd", "via": ["solution", "statement"]}
 {"parent": "GRHReadable.New.Lift.KummerChart.PairingSide.SidePairing.isScaledCupCoboundary_of_stops_at_all_letters", "child": "GRHReadableT124", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k3863", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.DoublingTheta.thetaClause", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsConjugateWeilDatumHermitianSpaceNegStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DoublingTheta.thetaClause", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IntegrandSZero", "via": ["statement"]}
-{"parent": "GlobalTheory.DoublingTheta.thetaClause", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoublingMapThetaIdentityAnyWeilData", "via": ["statement"]}
-{"parent": "GlobalTheory.DoublingTheta.thetaClause", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsThetaFunctionDoublingSeesawOfStandardCharStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DoublingTheta.thetaClause", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaTensorRuleOrthogonalSumSourceStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.DoublingTheta.thetaClause", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsConjugateWeilDatumHermitianSpaceNegStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DoublingTheta.thetaClause", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IntegrandSZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DoublingTheta.thetaClause", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoublingMapThetaIdentityAnyWeilData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DoublingTheta.thetaClause", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsThetaFunctionDoublingSeesawOfStandardCharStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DoublingTheta.thetaClause", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaTensorRuleOrthogonalSumSourceStatement", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdditiveLineBundleFamilyCalculusRules", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdditiveLineBundleFamilyCalculusRules", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdditiveLineBundleFamilyCalculusRules", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
@@ -61004,7 +61004,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1247", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k2211", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1724", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Golovanov2026ParallelSum.cycle_inputs_general", "child": "Golovanov2026ParallelSum_Defs", "via": ["statement"]}
+{"parent": "Golovanov2026ParallelSum.cycle_inputs_general", "child": "Golovanov2026ParallelSum_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k2212", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k2133", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0492", "child": "GoldbachSieve", "via": ["solution", "statement"]}

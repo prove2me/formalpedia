@@ -75113,8 +75113,8 @@
 {"parent": "OfflinePolicyLearning.Trees.Supplement.theorem4_printed_false", "child": "OfflinePolicyLearning_Regret_Hamming", "via": ["solution", "statement"]}
 {"parent": "OfflinePolicyLearning.Trees.Supplement.theorem4_printed_false", "child": "OfflinePolicyLearning_Regret_Setting", "via": ["solution", "statement"]}
 {"parent": "OfflinePolicyLearning.Trees.Supplement.theorem4_printed_false", "child": "OfflinePolicyLearning_Trees_Supplement_Setting", "via": ["solution", "statement"]}
-{"parent": "OfflinePolicyLearning.Trees.appF_cover_count", "child": "OfflinePolicyLearning_Regret_Hamming", "via": ["statement"]}
-{"parent": "OfflinePolicyLearning.Trees.appF_cover_count", "child": "OfflinePolicyLearning_Trees_Setting", "via": ["statement"]}
+{"parent": "OfflinePolicyLearning.Trees.appF_cover_count", "child": "OfflinePolicyLearning_Regret_Hamming", "via": ["solution", "statement"]}
+{"parent": "OfflinePolicyLearning.Trees.appF_cover_count", "child": "OfflinePolicyLearning_Trees_Setting", "via": ["solution", "statement"]}
 {"parent": "OfflinePolicyLearning.Trees.appF_cover_num_le", "child": "OfflinePolicyLearning_Regret_Hamming", "via": ["statement"]}
 {"parent": "OfflinePolicyLearning.Trees.appF_cover_num_le", "child": "OfflinePolicyLearning_Trees_Setting", "via": ["statement"]}
 {"parent": "OfflinePolicyLearning.Trees.lemma4_part1_tree_covering", "child": "OfflinePolicyLearning_Regret_Hamming", "via": ["solution", "statement"]}

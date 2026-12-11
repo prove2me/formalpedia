@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_98.Thm_CarryRNG_AWC_out_eq_reversed_digits
 -- name    : CarryRNG.AWC.out_eq_reversed_digits
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T15:28:21.616984+00:00
 -- url     : https://prove2.me/theorems/63985aea-1e23-474e-a700-ae63df7b53a2

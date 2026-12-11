@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_d2.Thm_CalendarDependentRM_lemma_5_2
 -- name    : CalendarDependentRM.lemma_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T05:37:41.482863+00:00
 -- url     : https://prove2.me/theorems/0ed22be6-87b5-4e26-b7d9-647c871ffb96

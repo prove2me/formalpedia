@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_04.Thm_EinsteinFieldEquations_lambda_vacuum_iff_einstein_manifold_of_symm
 -- name    : EinsteinFieldEquations.lambda_vacuum_iff_einstein_manifold_of_symm
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-06T16:28:08.180366+00:00
 -- url     : https://prove2.me/theorems/4a04d212-f839-5b3f-9440-86b12b3c88e6

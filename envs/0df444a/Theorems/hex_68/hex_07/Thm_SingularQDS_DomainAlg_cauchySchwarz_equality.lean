@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_07.Thm_SingularQDS_DomainAlg_cauchySchwarz_equality
 -- name    : SingularQDS.DomainAlg.cauchySchwarz_equality
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:45:28.76376+00:00
 -- url     : https://prove2.me/theorems/6807fb9c-6c49-44e6-b5f4-e48bf82c60fe

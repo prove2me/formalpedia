@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2d.Thm_FiniteEnergyPlane_eventually_sameLeaf_cover_of_dlambdaEnergy_concentrates
 -- name    : FiniteEnergyPlane.eventually_sameLeaf_cover_of_dlambdaEnergy_concentrates
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-10T22:47:55.490553+00:00
 -- url     : https://prove2.me/theorems/d52ddb3a-6c6d-5533-bc25-f5c48fc9fc15

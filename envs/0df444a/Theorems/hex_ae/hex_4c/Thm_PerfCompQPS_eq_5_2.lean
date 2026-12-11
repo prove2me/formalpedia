@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_4c.Thm_PerfCompQPS_eq_5_2
 -- name    : PerfCompQPS.eq_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:37:34.396719+00:00
 -- url     : https://prove2.me/theorems/ae4c2984-1f27-5364-acf7-d8ade29bdc26

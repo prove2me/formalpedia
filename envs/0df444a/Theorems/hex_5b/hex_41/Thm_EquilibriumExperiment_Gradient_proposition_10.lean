@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_41.Thm_EquilibriumExperiment_Gradient_proposition_10
 -- name    : EquilibriumExperiment.Gradient.proposition_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T12:39:36.698106+00:00
 -- url     : https://prove2.me/theorems/5b41e2db-6149-4a75-8678-b91826ca8982

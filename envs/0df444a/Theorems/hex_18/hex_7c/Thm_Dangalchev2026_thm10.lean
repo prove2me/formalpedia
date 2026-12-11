@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_7c.Thm_Dangalchev2026_thm10
 -- name    : Dangalchev2026.thm10
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:37:37.087922+00:00
 -- url     : https://prove2.me/theorems/187c76e9-12b9-565e-936a-ea1056fe4a38

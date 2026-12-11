@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_a3.Thm_SpeedScaling_AVR_lemma_5_8
 -- name    : SpeedScaling.AVR.lemma_5_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:55:29.283638+00:00
 -- url     : https://prove2.me/theorems/eaa388c0-8599-4ead-b8f9-dced9e71fe96

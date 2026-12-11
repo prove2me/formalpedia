@@ -77564,7 +77564,7 @@
 {"parent": "BLTCounting.AccuracySpace.Supplement.claim_3_10", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["statement"]}
 {"parent": "BLTCounting.AccuracySpace.Supplement.claim_3_11", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["statement"]}
 {"parent": "BLTCounting.AccuracySpace.Supplement.claim_3_12", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["statement"]}
-{"parent": "BLTCounting.AccuracySpace.Supplement.claim_3_15", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["statement"]}
+{"parent": "BLTCounting.AccuracySpace.Supplement.claim_3_15", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["solution", "statement"]}
 {"parent": "BLTCounting.AccuracySpace.Supplement.lemma_3_1", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["statement"]}
 {"parent": "BLTCounting.AccuracySpace.Supplement.lemma_3_3", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["statement"]}
 {"parent": "BLTCounting.AccuracySpace.Supplement.lemma_3_4", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["statement"]}

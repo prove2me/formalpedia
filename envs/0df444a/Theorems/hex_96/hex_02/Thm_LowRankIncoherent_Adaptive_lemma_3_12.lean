@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_02.Thm_LowRankIncoherent_Adaptive_lemma_3_12
 -- name    : LowRankIncoherent.Adaptive.lemma_3_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T13:19:14.82296+00:00
 -- url     : https://prove2.me/theorems/9602fa5c-25df-4b5b-8961-3b22bd863b24

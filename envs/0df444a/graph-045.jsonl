@@ -9571,7 +9571,7 @@
 {"parent": "RainbowEFX.Sublinear.theorem_3", "child": "RainbowEFX_Sublinear_Setting", "via": ["solution", "statement"]}
 {"parent": "RainbowEFX_Sublinear_Setting", "child": "LittleCharity_EFX_Setting", "via": ["statement"]}
 {"parent": "RainbowEFX_Sublinear_Setting", "child": "LittleCharity_MMS_Setting", "via": ["statement"]}
-{"parent": "RainsSep.Distill.coefficient_lp_tends_to_zero", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
+{"parent": "RainsSep.Distill.coefficient_lp_tends_to_zero", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
 {"parent": "RainsSep.Distill.depolarizing_fidelity_expansion", "child": "QAlgorithms_Defs_Channel", "via": ["statement"]}
 {"parent": "RainsSep.Distill.depolarizing_fidelity_expansion", "child": "RainsSep_Distill_choiState", "via": ["statement"]}
 {"parent": "RainsSep.Distill.depolarizing_fidelity_expansion", "child": "RainsSep_Distill_depolarizing", "via": ["statement"]}
@@ -19965,7 +19965,7 @@
 {"parent": "RandAssort.theorem_1_strong_duality", "child": "RandAssort_Model", "via": ["statement"]}
 {"parent": "RandAssort.theorem_1_strong_duality", "child": "RandAssort_RevenueVectors", "via": ["statement"]}
 {"parent": "RandAssort_RevenueVectors", "child": "RandAssort_Model", "via": ["statement"]}
-{"parent": "RandDelMatroid.Indep.lemma_10", "child": "RandDelMatroid_Indep_DecompTree", "via": ["statement"]}
+{"parent": "RandDelMatroid.Indep.lemma_10", "child": "RandDelMatroid_Indep_DecompTree", "via": ["solution", "statement"]}
 {"parent": "RandDelMatroid.Indep.lemma_11", "child": "RandDelMatroid_Indep_Absorption", "via": ["statement"]}
 {"parent": "RandDelMatroid.Indep.lemma_14", "child": "RandDelMatroid_Indep_MinCircuitSize", "via": ["statement"]}
 {"parent": "RandDelMatroid.Indep.lemma_14", "child": "RandDelMatroid_Indep_Rooted", "via": ["statement"]}

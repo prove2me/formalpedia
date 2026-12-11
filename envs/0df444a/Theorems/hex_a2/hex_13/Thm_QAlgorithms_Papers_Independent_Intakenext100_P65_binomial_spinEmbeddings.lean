@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_13.Thm_QAlgorithms_Papers_Independent_Intakenext100_P65_binomial_spinEmbeddings
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P65.binomial_spinEmbeddings
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:32:16.131673+00:00
 -- url     : https://prove2.me/theorems/a2130631-0dc6-4d94-9575-76475eeace48

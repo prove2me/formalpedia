@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_fc.Thm_FiniteEnergyPlane_exists_bound_iteratedFDerivWithin_disk_inter_open_of_gradNorm_le
 -- name    : FiniteEnergyPlane.exists_bound_iteratedFDerivWithin_disk_inter_open_of_gradNorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-11T10:24:44.474627+00:00
 -- url     : https://prove2.me/theorems/fffc8cf8-8da0-511c-be2f-311f382c5ddb

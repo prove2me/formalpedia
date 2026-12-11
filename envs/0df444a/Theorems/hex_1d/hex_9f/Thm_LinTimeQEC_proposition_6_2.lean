@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_9f.Thm_LinTimeQEC_proposition_6_2
 -- name    : LinTimeQEC.proposition_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:24:38.119339+00:00
 -- url     : https://prove2.me/theorems/1d9f9e57-3b97-57df-bf85-81a173821ddc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_09.Thm_SutterCapApprox_lemma_4_7
 -- name    : SutterCapApprox.lemma_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:34:30.874969+00:00
 -- url     : https://prove2.me/theorems/6d09961d-cabd-5250-aa62-90540e3b3f14

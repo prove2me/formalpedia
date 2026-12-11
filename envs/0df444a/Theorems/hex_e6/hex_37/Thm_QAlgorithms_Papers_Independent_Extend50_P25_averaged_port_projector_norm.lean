@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_37.Thm_QAlgorithms_Papers_Independent_Extend50_P25_averaged_port_projector_norm
 -- name    : QAlgorithms.Papers.Independent.Extend50.P25.averaged_port_projector_norm
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T20:24:18.179517+00:00
 -- url     : https://prove2.me/theorems/e63742c8-8521-499a-9c3f-a4e9d031fc30

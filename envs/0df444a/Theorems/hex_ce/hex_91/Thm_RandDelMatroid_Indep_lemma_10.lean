@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_91.Thm_RandDelMatroid_Indep_lemma_10
 -- name    : RandDelMatroid.Indep.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T18:30:09.558742+00:00
 -- url     : https://prove2.me/theorems/ce91e578-05a6-4ff6-bcc5-d4d6aaed7d0b

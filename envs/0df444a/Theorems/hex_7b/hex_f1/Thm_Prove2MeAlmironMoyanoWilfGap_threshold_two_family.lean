@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f1.Thm_Prove2MeAlmironMoyanoWilfGap_threshold_two_family
 -- name    : Prove2MeAlmironMoyanoWilfGap.threshold_two_family
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:27:54.385571+00:00
 -- url     : https://prove2.me/theorems/7bf1b28d-269d-519d-9e9d-fcb71ef238a4

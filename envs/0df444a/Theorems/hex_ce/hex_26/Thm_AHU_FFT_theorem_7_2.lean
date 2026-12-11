@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_26.Thm_AHU_FFT_theorem_7_2
 -- name    : AHU.FFT.theorem_7_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:53:41.428892+00:00
 -- url     : https://prove2.me/theorems/ce269fc5-868a-5528-b471-9fdd201af6aa

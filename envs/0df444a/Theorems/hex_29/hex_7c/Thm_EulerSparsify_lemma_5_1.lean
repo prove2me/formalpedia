@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_7c.Thm_EulerSparsify_lemma_5_1
 -- name    : EulerSparsify.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T12:39:13.183213+00:00
 -- url     : https://prove2.me/theorems/297c11f8-db2b-4fed-a2a6-aea3e22e71dd

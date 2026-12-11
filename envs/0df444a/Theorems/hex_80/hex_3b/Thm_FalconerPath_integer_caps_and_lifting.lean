@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_3b.Thm_FalconerPath_integer_caps_and_lifting
 -- name    : FalconerPath.integer_caps_and_lifting
--- status  : Open
+-- status  : Proved
 -- author  : @dangnguyen
 -- created : 2026-11-03T20:20:38.061991+00:00
 -- url     : https://prove2.me/theorems/803b894b-b83a-4a3c-8ed7-78dd386fcc70

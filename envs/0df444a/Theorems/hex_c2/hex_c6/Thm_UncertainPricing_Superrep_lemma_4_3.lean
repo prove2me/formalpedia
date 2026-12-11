@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c6.Thm_UncertainPricing_Superrep_lemma_4_3
 -- name    : UncertainPricing.Superrep.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T07:49:46.664253+00:00
 -- url     : https://prove2.me/theorems/c2c625f7-cfb1-44df-ab49-69441b2c4906

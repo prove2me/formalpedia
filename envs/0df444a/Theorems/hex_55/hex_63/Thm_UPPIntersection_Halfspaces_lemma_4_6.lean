@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_63.Thm_UPPIntersection_Halfspaces_lemma_4_6
 -- name    : UPPIntersection.Halfspaces.lemma_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T16:26:55.384075+00:00
 -- url     : https://prove2.me/theorems/556366f8-bff0-495f-b9dd-4f9b0f5a338d

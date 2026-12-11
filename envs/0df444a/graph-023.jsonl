@@ -2578,7 +2578,7 @@
 {"parent": "MalleableSched.Supplement.theorem_14", "child": "MalleableSched_Model", "via": ["solution", "statement"]}
 {"parent": "MalleableSched.Supplement.theorem_14", "child": "MalleableSched_Supplement_ScaledMatroid", "via": ["solution", "statement"]}
 {"parent": "MalleableSched.lemma_4", "child": "MalleableSched_Model", "via": ["statement"]}
-{"parent": "MalleableSched.pseudoforest_orientation", "child": "MalleableSched_Pseudoforest", "via": ["statement"]}
+{"parent": "MalleableSched.pseudoforest_orientation", "child": "MalleableSched_Pseudoforest", "via": ["solution", "statement"]}
 {"parent": "MalleableSched.theorem_1", "child": "MalleableSched_Model", "via": ["solution", "statement"]}
 {"parent": "MalleableSched_Supplement_ScaledMatroid", "child": "MalleableSched_Model", "via": ["statement"]}
 {"parent": "Malliavin", "child": "Malliavin_CameronMartin", "via": ["statement"]}
@@ -25355,7 +25355,7 @@
 {"parent": "MatchingNearLinear.Glauber.field_stability_mixing", "child": "MatchingNearLinear_Glauber_SubsetLaws", "via": ["statement"]}
 {"parent": "MatchingNearLinear.Glauber.fixed_size_low_degree_approximation", "child": "MatchingNearLinear_Glauber_SubsetLaws", "via": ["statement"]}
 {"parent": "MatchingNearLinear.Glauber.low_degree_lsi_criterion", "child": "MatchingNearLinear_Glauber_FiniteAnalysis", "via": ["statement"]}
-{"parent": "MatchingNearLinear.Glauber.low_degree_norm_bound", "child": "MatchingNearLinear_Glauber_SubsetLaws", "via": ["statement"]}
+{"parent": "MatchingNearLinear.Glauber.low_degree_norm_bound", "child": "MatchingNearLinear_Glauber_SubsetLaws", "via": ["solution", "statement"]}
 {"parent": "MatchingNearLinear.Glauber.matching_lsi_and_mixing", "child": "MatchingNearLinear_Glauber_CovarianceRate", "via": ["statement"]}
 {"parent": "MatchingNearLinear.Glauber.monomer_covariance_row_sums", "child": "MatchingNearLinear_Glauber_MatchingModel", "via": ["statement"]}
 {"parent": "MatchingNearLinear.Glauber.near_linear_mixing_and_sampling", "child": "MatchingNearLinear_Glauber_Sampler", "via": ["statement"]}
@@ -55076,7 +55076,7 @@
 {"parent": "MiLAC.parallel_natAdd_natAdd", "child": "MiLAC.parallel_natAdd_castAdd", "via": ["solution"]}
 {"parent": "Micromobility.Transient.eq_3_6", "child": "Micromobility_Transient_Setting", "via": ["statement"]}
 {"parent": "Micromobility.Transient.lemma_H_7", "child": "Micromobility_Transient_Setting", "via": ["solution", "statement"]}
-{"parent": "Micromobility.Transient.lemma_H_8", "child": "Micromobility_Transient_Setting", "via": ["statement"]}
+{"parent": "Micromobility.Transient.lemma_H_8", "child": "Micromobility_Transient_Setting", "via": ["solution", "statement"]}
 {"parent": "Micromobility.Transient.lemma_H_9", "child": "Micromobility_Transient_Setting", "via": ["solution", "statement"]}
 {"parent": "Micromobility.Transient.policy_cost_eq_obj41", "child": "Micromobility_Transient_Setting", "via": ["solution", "statement"]}
 {"parent": "Micromobility.Transient.proposition_H_3", "child": "FanGlicksberg.kakutani_fan_glicksberg", "via": ["solution"]}

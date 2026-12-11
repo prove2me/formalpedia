@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7d.Thm_RainsSep_Distill_coefficient_lp_tends_to_zero
 -- name    : RainsSep.Distill.coefficient_lp_tends_to_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-30T15:56:37.012956+00:00
 -- url     : https://prove2.me/theorems/e17d3689-a756-4dad-96df-6b1009cdf951

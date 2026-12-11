@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b1.Thm_QAlgorithms_Papers_Independent_Extend50_P04_qubit_overlap
 -- name    : QAlgorithms.Papers.Independent.Extend50.P04.qubit_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T13:10:03.915921+00:00
 -- url     : https://prove2.me/theorems/efb1eaa4-f605-41fd-aea7-37766f4b2ba0

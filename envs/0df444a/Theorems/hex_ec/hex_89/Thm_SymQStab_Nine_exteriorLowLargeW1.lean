@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_89.Thm_SymQStab_Nine_exteriorLowLargeW1
 -- name    : SymQStab.Nine.exteriorLowLargeW1
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-11T04:53:24.251542+00:00
 -- url     : https://prove2.me/theorems/ec89df53-58f8-532c-902c-a51a1b08ee02

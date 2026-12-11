@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_91.Thm_FiniteEnergyPlane_integral_omega0_polarSector_le
 -- name    : FiniteEnergyPlane.integral_omega0_polarSector_le
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-11T10:37:42.190244+00:00
 -- url     : https://prove2.me/theorems/20912585-e750-5a50-91e3-3abd21c3ef20

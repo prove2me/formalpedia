@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.eventually_sameLeaf_cover_of_dlambdaEnergy_concentrates
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-11T10:06:21.93879+00:00
 -- url     : https://prove2.me/submissions/2bb0c6dc-268c-4476-96d1-db95c5aa3deb
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Theorems.hex_9f.hex_03.Thm_FiniteEnergyPlane_exists_subseq_tendstoCInftyLocWithin_near_boundary_point

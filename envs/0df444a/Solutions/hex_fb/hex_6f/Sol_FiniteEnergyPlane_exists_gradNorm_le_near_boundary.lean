@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_gradNorm_le_near_boundary
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-04T19:57:46.680623+00:00
 -- url     : https://prove2.me/submissions/9ae02011-73e9-474c-982e-cd828723a46c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Theorems.hex_36.hex_d5.Thm_FiniteEnergyPlane_exists_blowup_points_within

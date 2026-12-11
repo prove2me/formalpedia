@@ -2066,7 +2066,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P65.binomial_diagonalQec", "child": "QAlgorithms_Papers_Independent_Intakenext100_P65", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P65.binomial_mean", "child": "QAlgorithms_Papers_Independent_Intakenext100_P65", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P65.binomial_smallSyndrome", "child": "QAlgorithms_Papers_Independent_Intakenext100_P65", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P65.binomial_spinEmbeddings", "child": "QAlgorithms_Papers_Independent_Intakenext100_P65", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P65.binomial_spinEmbeddings", "child": "QAlgorithms_Papers_Independent_Intakenext100_P65", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P65.cat_checks", "child": "QAlgorithms_Papers_Independent_Intakenext100_P65", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P65.cat_diagonalQec", "child": "QAlgorithms_Papers_Independent_Intakenext100_P65", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P65.cat_firstUndetectable", "child": "QAlgorithms_Papers_Independent_Intakenext100_P65", "via": ["statement"]}
@@ -2290,7 +2290,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P98.rankOne_domination_iff_inversePairing", "child": "QAlgorithms_Papers_Independent_Intakenext100_P98", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P98.stinespring_spectralNorm_infimum", "child": "QAlgorithms_Papers_Independent_Intakenext100_P98", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P01.qubitSourcePurification", "child": "QAlgorithms_Papers_Independent_Intakethird100_P01", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P01.samplingTailS14", "child": "QAlgorithms_Papers_Independent_Intakethird100_P01", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P01.samplingTailS14", "child": "QAlgorithms_Papers_Independent_Intakethird100_P01", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P01.smoothMaxEntropyAfterPassing", "child": "QAlgorithms_Papers_Independent_Intakethird100_P01", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P02.amplifiedSplitting", "child": "QAlgorithms_Papers_Independent_Intakethird100_P02", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P02.classicalTeleportation", "child": "QAlgorithms_Papers_Independent_Intakethird100_P02", "via": ["statement"]}

@@ -2403,7 +2403,7 @@
 {"parent": "GlobalTheory.MBLow.Cl.SymFrame.const_of_periodic", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.Cl.SymFrame.const_of_periodic", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_VtfValPullGen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.Cl.SymFrame.const_of_periodic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["solution", "statement"]}
-{"parent": "Dangalchev2026.thm11", "child": "Dangalchev2026_Defs", "via": ["statement"]}
+{"parent": "Dangalchev2026.thm11", "child": "Dangalchev2026_Defs", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.native_signature_rank_split", "child": "DynApproxIdx_Main_NativeRankSplit", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.ConcNWeight.sum_wtOf", "child": "Formalism_PadicSubsetSums_StableGradedCounts_PropertyWOfEstimates", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.ConcNWeight.sum_wtOf", "child": "Formalism_PadicSubsetSums_StableGradedCounts_LocalEstimateIVOfTypeSetWeight", "via": ["solution", "statement"]}

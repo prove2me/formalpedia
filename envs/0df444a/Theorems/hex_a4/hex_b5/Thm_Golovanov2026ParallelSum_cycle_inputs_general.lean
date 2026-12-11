@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b5.Thm_Golovanov2026ParallelSum_cycle_inputs_general
 -- name    : Golovanov2026ParallelSum.cycle_inputs_general
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:41:57.253758+00:00
 -- url     : https://prove2.me/theorems/a4b52122-ca68-50a7-bb3d-bc381b9cb0e6

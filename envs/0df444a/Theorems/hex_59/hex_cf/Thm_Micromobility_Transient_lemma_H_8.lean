@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_cf.Thm_Micromobility_Transient_lemma_H_8
 -- name    : Micromobility.Transient.lemma_H_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T04:09:20.215799+00:00
 -- url     : https://prove2.me/theorems/59cfeb86-cf47-406b-ba20-0a055cf4cf48

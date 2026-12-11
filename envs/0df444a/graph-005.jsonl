@@ -31966,8 +31966,8 @@
 {"parent": "DRSub4633.boundary_33_35", "child": "DRSub4633_Ypath", "via": ["statement"]}
 {"parent": "DRSub4633.boundary_33_35", "child": "DRSub4633_nuInc", "via": ["statement"]}
 {"parent": "DRSub4633.boundary_33_35", "child": "GeomDRSub_IsDRSubmodular", "via": ["statement"]}
-{"parent": "DRSub4633.lemma_3_2_i", "child": "GeomDRSub_IsDRSubmodular", "via": ["statement"]}
-{"parent": "DRSub4633.lemma_3_2_i", "child": "GeomDRSub_gradQ", "via": ["statement"]}
+{"parent": "DRSub4633.lemma_3_2_i", "child": "GeomDRSub_IsDRSubmodular", "via": ["solution", "statement"]}
+{"parent": "DRSub4633.lemma_3_2_i", "child": "GeomDRSub_gradQ", "via": ["solution", "statement"]}
 {"parent": "DRSub4633.lemma_3_2_ii", "child": "GeomDRSub_IsDRSubmodular", "via": ["statement"]}
 {"parent": "DRSub4633.lemma_4_3", "child": "DRSub4633_affNorm", "via": ["statement"]}
 {"parent": "DRSub4633.lemma_4_3", "child": "DRSub4633_alpha0", "via": ["statement"]}
@@ -31975,7 +31975,7 @@
 {"parent": "DRSub4633.lemma_4_3", "child": "DRSub4633_mergePt", "via": ["statement"]}
 {"parent": "DRSub4633.lemma_4_3", "child": "DRSub4633_resid", "via": ["statement"]}
 {"parent": "DRSub4633.lemma_4_3", "child": "GeomDRSub_IsDRSubmodular", "via": ["statement"]}
-{"parent": "DRSub4633.lemma_4_4", "child": "GeomDRSub_IsDRSubmodular", "via": ["statement"]}
+{"parent": "DRSub4633.lemma_4_4", "child": "GeomDRSub_IsDRSubmodular", "via": ["solution", "statement"]}
 {"parent": "DRSub4633.lemma_4_5", "child": "DRSub4633_Cconst", "via": ["statement"]}
 {"parent": "DRSub4633.lemma_4_5", "child": "DRSub4633_gLarge", "via": ["statement"]}
 {"parent": "DRSub4633.lemma_4_5", "child": "GeomDRSub_IsDRSubmodular", "via": ["statement"]}
@@ -67866,7 +67866,7 @@
 {"parent": "DeletionCodeRates.Levenshtein.eq_33", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
 {"parent": "DeletionCodeRates.Levenshtein.lemma_11", "child": "DeletionCodeRates_Levenshtein_RunEnsemble", "via": ["statement"]}
 {"parent": "DeletionCodeRates.Levenshtein.lemma_11", "child": "DeletionCodeRates_Levenshtein_Witness", "via": ["statement"]}
-{"parent": "DeletionCodeRates.Levenshtein.lemma_12", "child": "DeletionCodeRates_Levenshtein_GenFun", "via": ["statement"]}
+{"parent": "DeletionCodeRates.Levenshtein.lemma_12", "child": "DeletionCodeRates_Levenshtein_GenFun", "via": ["solution", "statement"]}
 {"parent": "DeletionCodeRates.Levenshtein.lemma_8", "child": "DeletionCodeRates_Levenshtein_Sampling", "via": ["statement"]}
 {"parent": "DeletionCodeRates.Levenshtein.rho_optimization", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
 {"parent": "DeletionCodeRates.Levenshtein.theorem_1", "child": "DeletionCodeRates_Levenshtein_Codes", "via": ["statement"]}

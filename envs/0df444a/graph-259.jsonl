@@ -75180,7 +75180,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BasisTorsionOfWeilPairingField", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsClopenLocusTorsionSectionsHeckeKernel", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BasisTorsionOfWeilPairingField", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_UnitOnInjectiveOfCommRing", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BasisTorsionOfWeilPairingField", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SRelOneOneIff", "via": ["statement"]}
-{"parent": "WeakTree3.global_upper_bound", "child": "WeakTree3_definitions", "via": ["statement"]}
+{"parent": "WeakTree3.global_upper_bound", "child": "WeakTree3_definitions", "via": ["solution", "statement"]}
 {"parent": "AeadNoLeaksBoringssl.internalOk_chacha20_poly1305_openv_detached", "child": "AeadNoLeaksBoringssl_Leaves", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0181", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0019", "child": "GoldbachSieve", "via": ["solution", "statement"]}

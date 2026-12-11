@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_2f.Thm_QAlgorithms_Papers_Independent_Extend50_P34_character_convolution_identity
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.character_convolution_identity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:04:09.991346+00:00
 -- url     : https://prove2.me/theorems/582f7b9f-f4c0-4d4c-8436-d8e5989b1a4b

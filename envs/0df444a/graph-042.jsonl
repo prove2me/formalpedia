@@ -23893,7 +23893,7 @@
 {"parent": "QuadMatIneq.Reduced.lemma_A_2", "child": "QuadMatIneq_Reduced_QMI", "via": ["solution", "statement"]}
 {"parent": "QuadMatIneq.Reduced.theorem_3_3", "child": "QuadMatIneq_Reduced_QMI", "via": ["statement"]}
 {"parent": "QuadMatIneq.Reduced.theorem_3_4", "child": "QuadMatIneq_Reduced_QMI", "via": ["statement"]}
-{"parent": "QuadMatIneq.Reduced.theorem_3_5", "child": "QuadMatIneq_Reduced_QMI", "via": ["statement"]}
+{"parent": "QuadMatIneq.Reduced.theorem_3_5", "child": "QuadMatIneq_Reduced_QMI", "via": ["solution", "statement"]}
 {"parent": "QuadMatIneq.Reduced.theorem_5_1", "child": "QuadMatIneq_Reduced_Data", "via": ["solution", "statement"]}
 {"parent": "QuadMatIneq.Reduced.theorem_5_1", "child": "QuadMatIneq_Reduced_QMI", "via": ["solution", "statement"]}
 {"parent": "QuadMatIneq.Reduced.theorem_5_3", "child": "QuadMatIneq_Reduced_Data", "via": ["solution", "statement"]}
@@ -29351,14 +29351,14 @@
 {"parent": "QuantumStateIdentity321.Schur.Supplement.lemma_3_2", "child": "QuantumStateIdentity321_Schur_Supplement_SwapMatching", "via": ["statement"]}
 {"parent": "QuantumStateIdentity321.Schur.Supplement.lemma_3_3", "child": "QuantumStateIdentity321_Schur_Supplement_SwapMatching", "via": ["statement"]}
 {"parent": "QuantumStateIdentity321.Schur.Supplement.lemma_4_2", "child": "QuantumStateIdentity321_Schur_Supplement_SchurSampling", "via": ["statement"]}
-{"parent": "QuantumStateIdentity321.Schur.Supplement.lemma_5_3", "child": "QuantumStateIdentity321_Schur_Supplement_LowerBound", "via": ["statement"]}
+{"parent": "QuantumStateIdentity321.Schur.Supplement.lemma_5_3", "child": "QuantumStateIdentity321_Schur_Supplement_LowerBound", "via": ["solution", "statement"]}
 {"parent": "QuantumStateIdentity321.Schur.Supplement.theorem_3_4", "child": "QuantumStateIdentity321_Schur_Supplement_SwapMatching", "via": ["statement"]}
 {"parent": "QuantumStateIdentity321.Schur.Supplement.theorem_3_5", "child": "QuantumStateIdentity321_Schur_Supplement_SwapMatching", "via": ["statement"]}
 {"parent": "QuantumStateIdentity321.Schur.Supplement.theorem_4_3", "child": "QuantumStateIdentity321_Schur_Supplement_SchurSampling", "via": ["statement"]}
 {"parent": "QuantumStateIdentity321.Schur.Supplement.theorem_4_4", "child": "QuantumStateIdentity321_Schur_Supplement_SchurSampling", "via": ["statement"]}
 {"parent": "QuantumStateIdentity321.Schur.Supplement.theorem_5_1", "child": "QuantumStateIdentity321_Schur_Supplement_LowerBound", "via": ["statement"]}
 {"parent": "QuantumStateIdentity321.Schur.Supplement.theorem_5_2", "child": "QuantumStateIdentity321_Schur_Supplement_LowerBound", "via": ["statement"]}
-{"parent": "QuantumStateIdentity321.Schur.Supplement.theorem_5_4", "child": "QuantumStateIdentity321_Schur_Supplement_LowerBound", "via": ["statement"]}
+{"parent": "QuantumStateIdentity321.Schur.Supplement.theorem_5_4", "child": "QuantumStateIdentity321_Schur_Supplement_LowerBound", "via": ["solution", "statement"]}
 {"parent": "QuantumStateIdentity321.Schur.Supplement.theorem_5_6", "child": "QuantumStateIdentity321_Schur_Supplement_LowerBound", "via": ["statement"]}
 {"parent": "QuantumStateIdentity321.Schur.theorem_1_3", "child": "QuantumStateIdentity321_Schur_Model", "via": ["statement"]}
 {"parent": "QuantumStateIdentity321_Schur_Supplement_LowerBound", "child": "QuantumStateIdentity321_Schur_Supplement_SwapMatching", "via": ["statement"]}

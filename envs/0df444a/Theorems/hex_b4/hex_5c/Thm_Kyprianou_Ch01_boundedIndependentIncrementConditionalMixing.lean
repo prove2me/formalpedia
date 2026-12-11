@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_5c.Thm_Kyprianou_Ch01_boundedIndependentIncrementConditionalMixing
 -- name    : Kyprianou.Ch01.boundedIndependentIncrementConditionalMixing
--- status  : Open
+-- status  : Disproved
 -- author  : @WillR
 -- created : 2026-11-22T21:03:10.05563+00:00
 -- url     : https://prove2.me/theorems/b45c75f1-f650-4da3-8941-8c32d90f8f28

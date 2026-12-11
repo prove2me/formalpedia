@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f8.Thm_SnarkGen_EdgeInsertion_twoColourFactor_isEvenTwoFactor
 -- name    : SnarkGen.EdgeInsertion.twoColourFactor_isEvenTwoFactor
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T17:07:17.383977+00:00
 -- url     : https://prove2.me/theorems/0ff853b3-d41d-433d-9b0d-d33d6b827e73

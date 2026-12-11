@@ -39384,7 +39384,7 @@
 {"parent": "GagieRIndex.Locate.lemma_14", "child": "GagieRIndex_Locate_Phrases", "via": ["solution", "statement"]}
 {"parent": "GagieRIndex.Locate.lemma_3_identity", "child": "GagieRIndex_Locate_Phrases", "via": ["solution", "statement"]}
 {"parent": "GagieRIndex.Locate.run_free", "child": "GagieRIndex_Locate_Phrases", "via": ["solution", "statement"]}
-{"parent": "GagieRIndex.Locate.sa_lf", "child": "GagieRIndex_Locate_Core", "via": ["statement"]}
+{"parent": "GagieRIndex.Locate.sa_lf", "child": "GagieRIndex_Locate_Core", "via": ["solution", "statement"]}
 {"parent": "GagieRIndex.MacroScheme.bms_size", "child": "GagieRIndex_MacroScheme_Arrays", "via": ["solution", "statement"]}
 {"parent": "GagieRIndex.MacroScheme.bms_size", "child": "GagieRIndex_MacroScheme_BMS", "via": ["solution", "statement"]}
 {"parent": "GagieRIndex.MacroScheme.lemma_12", "child": "GagieRIndex_MacroScheme_Arrays", "via": ["solution", "statement"]}

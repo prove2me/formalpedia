@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_69.Thm_CoherentQLDPC_lemma_7
 -- name    : CoherentQLDPC.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:22:49.766995+00:00
 -- url     : https://prove2.me/theorems/4e69db86-af9b-5f7b-9d6f-f9b5dcd7b1c8

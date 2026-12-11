@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_42.Thm_RiskExposure_RingComplete_eq_I15_ring_received_distribution
 -- name    : RiskExposure.RingComplete.eq_I15_ring_received_distribution
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T04:12:57.791534+00:00
 -- url     : https://prove2.me/theorems/35427b0d-e449-4f2e-854e-1eb736654371

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_65.Thm_BLTCounting_AccuracySpace_Supplement_claim_3_15
 -- name    : BLTCounting.AccuracySpace.Supplement.claim_3_15
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:02:43.633766+00:00
 -- url     : https://prove2.me/theorems/16652ad7-5b63-46ff-9734-95bcdc32a4b6

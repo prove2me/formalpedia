@@ -87139,7 +87139,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k4251", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LTPer.Nonv.norm_step_le", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LubinTateIterateEventuallyZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LTPer.Nonv.norm_step_le", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EvalMod", "via": ["solution", "statement"]}
-{"parent": "EinsteinFieldEquations.vacuum_efe_iff_ricci_flat_of_symm", "child": "efe_geometry", "via": ["statement"]}
+{"parent": "EinsteinFieldEquations.vacuum_efe_iff_ricci_flat_of_symm", "child": "efe_geometry", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k2700", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SintSec.mem_zero_of_sub", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteThetaLifts_RationalPrimesBelowPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SintSec.mem_zero_of_sub", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerWellDefined", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_2b.Thm_Prove2MeHanSabagRationalTwoModeGap_open_gain_family
 -- name    : Prove2MeHanSabagRationalTwoModeGap.open_gain_family
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:40:42.682693+00:00
 -- url     : https://prove2.me/theorems/a92ba9e6-9ebb-5708-93db-104ffd3bd754

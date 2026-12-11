@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_fe.Thm_FiniteEnergyPlane_eventually_sameLeaf_cover_of_tendsto_smooth_limit
 -- name    : FiniteEnergyPlane.eventually_sameLeaf_cover_of_tendsto_smooth_limit
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-11T10:04:45.332334+00:00
 -- url     : https://prove2.me/theorems/d0fe0546-e07e-5ce5-93d7-2874556ba8bb

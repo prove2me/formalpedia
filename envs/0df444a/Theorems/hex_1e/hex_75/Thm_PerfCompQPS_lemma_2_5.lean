@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_75.Thm_PerfCompQPS_lemma_2_5
 -- name    : PerfCompQPS.lemma_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:36:25.957785+00:00
 -- url     : https://prove2.me/theorems/1e75dfa7-835d-5c8b-93ed-8340c71cb29e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4f.Thm_SymQStab_Half_regime1LargeW1
 -- name    : SymQStab.Half.regime1LargeW1
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-11T07:20:13.299354+00:00
 -- url     : https://prove2.me/theorems/ff4faa1c-8453-5ecf-be2c-a446bb555cc9

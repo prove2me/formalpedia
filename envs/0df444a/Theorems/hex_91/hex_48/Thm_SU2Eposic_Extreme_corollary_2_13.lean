@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_48.Thm_SU2Eposic_Extreme_corollary_2_13
 -- name    : SU2Eposic.Extreme.corollary_2_13
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T09:29:45.63465+00:00
 -- url     : https://prove2.me/theorems/9148ada2-e2dd-47be-b47d-819e399c0f90

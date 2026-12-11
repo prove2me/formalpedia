@@ -80606,7 +80606,7 @@
 {"parent": "LasserreFC.Generic.kkt_first_order", "child": "LasserreFC_Generic_Setting", "via": ["solution", "statement"]}
 {"parent": "LasserreFC.Generic.lemma_4_6", "child": "LasserreFC.Generic.sonc_1_6", "via": ["solution"]}
 {"parent": "LasserreFC.Generic.lemma_4_6", "child": "LasserreFC_Generic_Setting", "via": ["solution", "statement"]}
-{"parent": "LasserreFC.Generic.proposition_4_1", "child": "LasserreFC_Generic_Homog", "via": ["statement"]}
+{"parent": "LasserreFC.Generic.proposition_4_1", "child": "LasserreFC_Generic_Homog", "via": ["solution", "statement"]}
 {"parent": "LasserreFC.Generic.proposition_4_2", "child": "LasserreFC_Generic_Homog", "via": ["statement"]}
 {"parent": "LasserreFC.Generic.proposition_4_4", "child": "LasserreFC_Generic_Cond43", "via": ["solution", "statement"]}
 {"parent": "LasserreFC.Generic.proposition_4_4", "child": "LasserreFC_Generic_Homog", "via": ["solution"]}

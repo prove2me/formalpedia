@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_74.Thm_JinQLearning_Bernstein_lemma_C_3
 -- name    : JinQLearning.Bernstein.lemma_C_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T14:37:22.370655+00:00
 -- url     : https://prove2.me/theorems/1074887d-e073-473c-916c-994b12f370c2

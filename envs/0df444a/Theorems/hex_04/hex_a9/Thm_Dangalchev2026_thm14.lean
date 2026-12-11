@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a9.Thm_Dangalchev2026_thm14
 -- name    : Dangalchev2026.thm14
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:39:31.654183+00:00
 -- url     : https://prove2.me/theorems/04a91bfa-b8cd-5b7d-94a4-0be92b23568c

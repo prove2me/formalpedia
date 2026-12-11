@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_3c.Thm_ApproxIdentity_eLpNorm_haarConv_sub_lt
 -- name    : ApproxIdentity.eLpNorm_haarConv_sub_lt
--- status  : Open
+-- status  : Proved
 -- author  : @emmgaml
 -- created : 2026-11-22T18:48:50.06554+00:00
 -- url     : https://prove2.me/theorems/6f3c47f4-dc72-4da2-a6d5-c5cd994f9f6c

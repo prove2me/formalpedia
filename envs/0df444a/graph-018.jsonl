@@ -16473,7 +16473,7 @@
 {"parent": "HooftMonopole.energy_dimensionless", "child": "HooftMonopole_Defs", "via": ["solution", "statement"]}
 {"parent": "HooftMonopole.hedgehog_energyDensity", "child": "HooftMonopole_Defs", "via": ["solution", "statement"]}
 {"parent": "HooftMonopole.higgs_has_zero", "child": "HooftMonopole_Defs", "via": ["solution", "statement"]}
-{"parent": "HooftMonopole.monopole_existence", "child": "HooftMonopole_Defs", "via": ["statement"]}
+{"parent": "HooftMonopole.monopole_existence", "child": "HooftMonopole_Defs", "via": ["solution", "statement"]}
 {"parent": "HooftMonopole.monopole_flux", "child": "HooftMonopole_Defs", "via": ["solution", "statement"]}
 {"parent": "HooftMonopole.omega_adjoint_action", "child": "HooftMonopole_Defs", "via": ["solution", "statement"]}
 {"parent": "HooftMonopole.omega_unitary", "child": "HooftMonopole_Defs", "via": ["solution", "statement"]}
@@ -48050,7 +48050,7 @@
 {"parent": "JinMaoSubsetSum_Supplement_QCapCover", "child": "JinMaoSubsetSum_zonotope", "via": ["statement"]}
 {"parent": "JinQLearning.Bernstein.lemma_C_1", "child": "JinQLearning_Bernstein_Statistics", "via": ["statement"]}
 {"parent": "JinQLearning.Bernstein.lemma_C_2", "child": "JinQLearning_Bernstein_Statistics", "via": ["statement"]}
-{"parent": "JinQLearning.Bernstein.lemma_C_3", "child": "JinQLearning_Bernstein_Statistics", "via": ["statement"]}
+{"parent": "JinQLearning.Bernstein.lemma_C_3", "child": "JinQLearning_Bernstein_Statistics", "via": ["solution", "statement"]}
 {"parent": "JinQLearning.Bernstein.lemma_C_4", "child": "JinQLearning_Bernstein_Statistics", "via": ["statement"]}
 {"parent": "JinQLearning.Bernstein.lemma_C_5", "child": "JinQLearning_Bernstein_Statistics", "via": ["statement"]}
 {"parent": "JinQLearning.Bernstein.lemma_C_6", "child": "JinQLearning_Bernstein_Statistics", "via": ["statement"]}
@@ -50655,7 +50655,7 @@
 {"parent": "KLTNuclear.Oracle.theorem_1", "child": "matrix_completion_tangent", "via": ["solution"]}
 {"parent": "KLTNuclear.RankRecovery.eq_5_1", "child": "KLTNuclear_RankRecovery_Model", "via": ["statement"]}
 {"parent": "KLTNuclear.RankRecovery.eq_5_2", "child": "KLTNuclear_RankRecovery_Model", "via": ["statement"]}
-{"parent": "KLTNuclear.RankRecovery.perturbation_display", "child": "KLTNuclear_RankRecovery_Model", "via": ["statement"]}
+{"parent": "KLTNuclear.RankRecovery.perturbation_display", "child": "KLTNuclear_RankRecovery_Model", "via": ["solution", "statement"]}
 {"parent": "KLTNuclear.RankRecovery.projector_noise", "child": "KLTNuclear_RankRecovery_Model", "via": ["statement"]}
 {"parent": "KLTNuclear.RankRecovery.projector_residual", "child": "KLTNuclear_RankRecovery_Model", "via": ["statement"]}
 {"parent": "KLTNuclear.RankRecovery.rank_estimator", "child": "KLTNuclear_RankRecovery_Model", "via": ["statement"]}
@@ -55189,9 +55189,9 @@
 {"parent": "KatyushaNs.lemma_2_3_proximal_gradient_descent", "child": "KatyushaNs_IsQuadProxMin", "via": ["solution", "statement"]}
 {"parent": "KatyushaNs.lemma_2_3_proximal_gradient_descent", "child": "KatyushaNs_favg", "via": ["solution", "statement"]}
 {"parent": "KatyushaNs.lemma_2_3_proximal_gradient_descent", "child": "KatyushaNs_svrgEst", "via": ["solution", "statement"]}
-{"parent": "KatyushaNs.lemma_2_4_variance_upper_bound", "child": "KatyushaNs_IsConvexLSmooth", "via": ["statement"]}
-{"parent": "KatyushaNs.lemma_2_4_variance_upper_bound", "child": "KatyushaNs_favg", "via": ["statement"]}
-{"parent": "KatyushaNs.lemma_2_4_variance_upper_bound", "child": "KatyushaNs_svrgEst", "via": ["statement"]}
+{"parent": "KatyushaNs.lemma_2_4_variance_upper_bound", "child": "KatyushaNs_IsConvexLSmooth", "via": ["solution", "statement"]}
+{"parent": "KatyushaNs.lemma_2_4_variance_upper_bound", "child": "KatyushaNs_favg", "via": ["solution", "statement"]}
+{"parent": "KatyushaNs.lemma_2_4_variance_upper_bound", "child": "KatyushaNs_svrgEst", "via": ["solution", "statement"]}
 {"parent": "KatyushaNs.lemma_2_5_proximal_mirror_descent", "child": "KatyushaNs_IsQuadProxMin", "via": ["solution", "statement"]}
 {"parent": "KatyushaNs.lemma_2_6_coupling_step_1", "child": "KatyushaNs_Fobj", "via": ["statement"]}
 {"parent": "KatyushaNs.lemma_2_6_coupling_step_1", "child": "KatyushaNs_IsConvexLSmooth", "via": ["statement"]}

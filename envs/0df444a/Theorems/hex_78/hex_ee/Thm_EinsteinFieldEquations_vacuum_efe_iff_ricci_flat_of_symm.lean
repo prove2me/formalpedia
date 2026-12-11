@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ee.Thm_EinsteinFieldEquations_vacuum_efe_iff_ricci_flat_of_symm
 -- name    : EinsteinFieldEquations.vacuum_efe_iff_ricci_flat_of_symm
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-06T16:28:09.511706+00:00
 -- url     : https://prove2.me/theorems/78eeee68-8859-5087-b9c3-205973732118

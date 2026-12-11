@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_0c.Thm_SymQStab_Half_regime1Eq
 -- name    : SymQStab.Half.regime1Eq
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:24:55.505222+00:00
 -- url     : https://prove2.me/theorems/160cb2e5-0b50-5147-9661-33486535ae50

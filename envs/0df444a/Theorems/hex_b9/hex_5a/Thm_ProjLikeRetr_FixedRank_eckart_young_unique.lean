@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_5a.Thm_ProjLikeRetr_FixedRank_eckart_young_unique
 -- name    : ProjLikeRetr.FixedRank.eckart_young_unique
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T03:03:19.113402+00:00
 -- url     : https://prove2.me/theorems/b95a2724-3620-4df6-adcc-78e54fdc0acf

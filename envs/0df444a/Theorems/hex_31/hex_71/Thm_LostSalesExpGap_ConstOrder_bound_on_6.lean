@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_71.Thm_LostSalesExpGap_ConstOrder_bound_on_6
 -- name    : LostSalesExpGap.ConstOrder.bound_on_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T22:10:36.583026+00:00
 -- url     : https://prove2.me/theorems/3171d927-13ad-430b-bfbc-1634dd534210

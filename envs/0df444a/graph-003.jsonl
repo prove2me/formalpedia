@@ -22656,7 +22656,7 @@
 {"parent": "CalendarDependentRM.display_3", "child": "CalendarDependentRM_PolicyRun", "via": ["statement"]}
 {"parent": "CalendarDependentRM.display_4", "child": "CalendarDependentRM_PolicyRun", "via": ["statement"]}
 {"parent": "CalendarDependentRM.lemma_5_1", "child": "CalendarDependentRM_PolicyRun", "via": ["statement"]}
-{"parent": "CalendarDependentRM.lemma_5_2", "child": "CalendarDependentRM_PolicyRun", "via": ["statement"]}
+{"parent": "CalendarDependentRM.lemma_5_2", "child": "CalendarDependentRM_PolicyRun", "via": ["solution", "statement"]}
 {"parent": "CalendarDependentRM.lemma_5_3", "child": "CalendarDependentRM_PolicyRun", "via": ["statement"]}
 {"parent": "CalendarDependentRM.lemma_B_1", "child": "CalendarDependentRM_Instance_Jtilde", "via": ["solution", "statement"]}
 {"parent": "CalendarDependentRM.lemma_B_2", "child": "CalendarDependentRM_Instance_IsFeasible12", "via": ["solution", "statement"]}
@@ -24014,11 +24014,11 @@
 {"parent": "CarryRNG.AWC.expansion_period_iff", "child": "CarryRNG_AWC_digit", "via": ["solution", "statement"]}
 {"parent": "CarryRNG.AWC.expansion_period_primitive_root", "child": "CarryRNG_AWC_digit", "via": ["solution", "statement"]}
 {"parent": "CarryRNG.AWC.iterate_r_mem_periodicPts", "child": "CarryRNG_AWC_step", "via": ["solution", "statement"]}
-{"parent": "CarryRNG.AWC.out_eq_reversed_digits", "child": "CarryRNG_AWC_digit", "via": ["statement"]}
-{"parent": "CarryRNG.AWC.out_eq_reversed_digits", "child": "CarryRNG_AWC_modulus", "via": ["statement"]}
-{"parent": "CarryRNG.AWC.out_eq_reversed_digits", "child": "CarryRNG_AWC_out", "via": ["statement"]}
-{"parent": "CarryRNG.AWC.out_eq_reversed_digits", "child": "CarryRNG_AWC_topSeed", "via": ["statement"]}
-{"parent": "CarryRNG.AWC.out_eq_reversed_digits", "child": "CarryRNG_AWC_zeroSeed", "via": ["statement"]}
+{"parent": "CarryRNG.AWC.out_eq_reversed_digits", "child": "CarryRNG_AWC_digit", "via": ["solution", "statement"]}
+{"parent": "CarryRNG.AWC.out_eq_reversed_digits", "child": "CarryRNG_AWC_modulus", "via": ["solution", "statement"]}
+{"parent": "CarryRNG.AWC.out_eq_reversed_digits", "child": "CarryRNG_AWC_out", "via": ["solution", "statement"]}
+{"parent": "CarryRNG.AWC.out_eq_reversed_digits", "child": "CarryRNG_AWC_topSeed", "via": ["solution", "statement"]}
+{"parent": "CarryRNG.AWC.out_eq_reversed_digits", "child": "CarryRNG_AWC_zeroSeed", "via": ["solution", "statement"]}
 {"parent": "CarryRNG.AWC.period_eq_orderOf", "child": "CarryRNG_AWC_modulus", "via": ["solution", "statement"]}
 {"parent": "CarryRNG.AWC.period_eq_orderOf", "child": "CarryRNG_AWC_step", "via": ["solution", "statement"]}
 {"parent": "CarryRNG.AWC.period_eq_orderOf", "child": "CarryRNG_AWC_topSeed", "via": ["solution", "statement"]}

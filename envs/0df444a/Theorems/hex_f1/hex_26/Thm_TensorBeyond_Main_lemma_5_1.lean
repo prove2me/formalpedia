@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_26.Thm_TensorBeyond_Main_lemma_5_1
 -- name    : TensorBeyond.Main.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T03:14:22.795648+00:00
 -- url     : https://prove2.me/theorems/f126ffed-6423-4b66-bc47-fe2f02207367

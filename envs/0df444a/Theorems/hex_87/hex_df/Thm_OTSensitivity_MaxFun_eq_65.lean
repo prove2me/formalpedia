@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_df.Thm_OTSensitivity_MaxFun_eq_65
 -- name    : OTSensitivity.MaxFun.eq_65
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:07:34.575772+00:00
 -- url     : https://prove2.me/theorems/87df75f1-2d51-4369-8e32-42a043116380

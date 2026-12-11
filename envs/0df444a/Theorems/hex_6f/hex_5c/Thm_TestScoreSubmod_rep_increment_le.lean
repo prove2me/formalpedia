@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_5c.Thm_TestScoreSubmod_rep_increment_le
 -- name    : TestScoreSubmod.rep_increment_le
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T02:48:43.954978+00:00
 -- url     : https://prove2.me/theorems/6f5c6a55-3eeb-44ba-b176-6a1bc21b8357

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_36.Thm_FiniteEnergyPlane_false_of_blowup_near_boundary_at_interior_scale
 -- name    : FiniteEnergyPlane.false_of_blowup_near_boundary_at_interior_scale
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T19:55:27.325695+00:00
 -- url     : https://prove2.me/theorems/49367b17-5f4a-55e6-ac1c-baecae51fd53

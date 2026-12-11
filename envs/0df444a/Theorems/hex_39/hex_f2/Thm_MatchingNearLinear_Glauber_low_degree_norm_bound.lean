@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f2.Thm_MatchingNearLinear_Glauber_low_degree_norm_bound
 -- name    : MatchingNearLinear.Glauber.low_degree_norm_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T15:55:32.172535+00:00
 -- url     : https://prove2.me/theorems/39f2b926-366e-4d9e-ba18-205ad959a023

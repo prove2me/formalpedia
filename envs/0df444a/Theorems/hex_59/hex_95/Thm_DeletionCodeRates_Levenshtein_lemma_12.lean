@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_95.Thm_DeletionCodeRates_Levenshtein_lemma_12
 -- name    : DeletionCodeRates.Levenshtein.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T02:21:22.224017+00:00
 -- url     : https://prove2.me/theorems/59956a21-f289-49ef-be5d-71f66ceaf067

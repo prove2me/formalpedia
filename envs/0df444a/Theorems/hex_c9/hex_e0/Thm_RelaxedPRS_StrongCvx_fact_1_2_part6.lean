@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e0.Thm_RelaxedPRS_StrongCvx_fact_1_2_part6
 -- name    : RelaxedPRS.StrongCvx.fact_1_2_part6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T23:11:46.617877+00:00
 -- url     : https://prove2.me/theorems/c9e01cce-515b-412c-b8fc-8839a0b3857a

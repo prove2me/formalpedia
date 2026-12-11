@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_58.Thm_RollingProbeQN_Convex_lemma_D_11
 -- name    : RollingProbeQN.Convex.lemma_D_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-05T20:19:39.783318+00:00
 -- url     : https://prove2.me/theorems/1158346c-da17-4264-aa58-46a27a6626a1

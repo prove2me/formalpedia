@@ -44632,7 +44632,7 @@
 {"parent": "TightPQRepetition_Main_Reduction", "child": "TightPQRepetition_Main_Preprocess", "via": ["statement"]}
 {"parent": "TightQLB.Supplement.theorem_5_13", "child": "TightQLB_Supplement_Level", "via": ["statement"]}
 {"parent": "TightQLB.Supplement.theorem_5_15", "child": "TightQLB_Supplement_Dirichlet", "via": ["statement"]}
-{"parent": "TightQLB.Supplement.theorem_5_16", "child": "TightQLB_Supplement_Dirichlet", "via": ["statement"]}
+{"parent": "TightQLB.Supplement.theorem_5_16", "child": "TightQLB_Supplement_Dirichlet", "via": ["solution", "statement"]}
 {"parent": "TightQLB.Supplement.theorem_5_21", "child": "TightQLB_Supplement_Level", "via": ["statement"]}
 {"parent": "TightQLB.Supplement.theorem_5_25", "child": "TightQLB_Supplement_UnitaryAccess", "via": ["statement"]}
 {"parent": "TightQLB.Supplement.theorem_5_6", "child": "TightQLB_Supplement_Level", "via": ["statement"]}
@@ -69453,7 +69453,7 @@
 {"parent": "TurnstileRank.TightBounds.corollary_5_6", "child": "TurnstileRank_TightBounds_LinearSketch", "via": ["statement"]}
 {"parent": "TurnstileRank.TightBounds.lemma_4_10", "child": "TurnstileRank_TightBounds_HardInstance", "via": ["statement"]}
 {"parent": "TurnstileRank.TightBounds.lemma_4_12", "child": "TurnstileRank_TightBounds_HardInstance", "via": ["statement"]}
-{"parent": "TurnstileRank.TightBounds.lemma_4_14", "child": "TurnstileRank_TightBounds_HardInstance", "via": ["statement"]}
+{"parent": "TurnstileRank.TightBounds.lemma_4_14", "child": "TurnstileRank_TightBounds_HardInstance", "via": ["solution", "statement"]}
 {"parent": "TurnstileRank.TightBounds.lemma_4_16", "child": "TurnstileRank_TightBounds_HardInstance", "via": ["statement"]}
 {"parent": "TurnstileRank.TightBounds.lemma_5_1", "child": "TurnstileRank_TightBounds_Blocks", "via": ["statement"]}
 {"parent": "TurnstileRank.TightBounds.lemma_5_5", "child": "TurnstileRank_TightBounds_Blocks", "via": ["statement"]}
@@ -70430,7 +70430,7 @@
 {"parent": "TwoConnSS.lemma_6_4", "child": "TwoConnSS_Inst", "via": ["statement"]}
 {"parent": "TwoConnSS.lemma_6_4", "child": "TwoConnSS_IsTwoEdgeCover", "via": ["statement"]}
 {"parent": "TwoConnSS.lemma_6_4", "child": "TwoConnSS_encIn", "via": ["statement"]}
-{"parent": "TwoConnSS.lemma_7_3", "child": "TwoConnSS_HasThreeMatching", "via": ["statement"]}
+{"parent": "TwoConnSS.lemma_7_3", "child": "TwoConnSS_HasThreeMatching", "via": ["solution", "statement"]}
 {"parent": "TwoConnSS.lemma_8_11", "child": "TwoConnSS_Inst", "via": ["statement"]}
 {"parent": "TwoConnSS.lemma_8_11", "child": "TwoConnSS_IsInitialCover", "via": ["statement"]}
 {"parent": "TwoConnSS.lemma_8_11", "child": "TwoConnSS_KA", "via": ["statement"]}

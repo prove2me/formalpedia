@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_08.Thm_ShapeSOS_ConvexConsistency_matrix_sos_approximation
 -- name    : ShapeSOS.ConvexConsistency.matrix_sos_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T23:22:52.584239+00:00
 -- url     : https://prove2.me/theorems/25084ff2-6374-48aa-bf53-4e7e78c9b7ee

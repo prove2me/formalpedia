@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_8c.Thm_Prove2MeThueMorseValuation_exponent_seventeen
 -- name    : Prove2MeThueMorseValuation.exponent_seventeen
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:40:24.340082+00:00
 -- url     : https://prove2.me/theorems/ac8c35ae-6eb9-5baf-ae2e-691824d2f59f

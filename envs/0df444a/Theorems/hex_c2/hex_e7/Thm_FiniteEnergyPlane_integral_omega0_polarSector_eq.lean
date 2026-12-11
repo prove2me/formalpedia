@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e7.Thm_FiniteEnergyPlane_integral_omega0_polarSector_eq
 -- name    : FiniteEnergyPlane.integral_omega0_polarSector_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-11T10:37:42.10885+00:00
 -- url     : https://prove2.me/theorems/c2e7e27c-a32a-5b2a-97e2-47adcd3edc86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_90.Thm_EinsteinFieldEquations_efe_iff_trace_reversed_of_symm
 -- name    : EinsteinFieldEquations.efe_iff_trace_reversed_of_symm
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-06T16:28:09.689466+00:00
 -- url     : https://prove2.me/theorems/e1909bb6-364a-5e93-b948-14c8d24dcde5

@@ -68012,7 +68012,7 @@
 {"parent": "NoLowDegTest.lemma_5_11", "child": "NoLowDegTest_ReedMuller", "via": ["statement"]}
 {"parent": "DistMonogamy.eq_S1_11", "child": "DistMonogamy_Theta", "via": ["statement"]}
 {"parent": "PerfCompQPS.lemma_2_5", "child": "PerfCompQPS_Constants", "via": ["statement"]}
-{"parent": "PerfCompQPS.lemma_2_5", "child": "PerfCompQPS_Interactive", "via": ["statement"]}
+{"parent": "PerfCompQPS.lemma_2_5", "child": "PerfCompQPS_Interactive", "via": ["solution", "statement"]}
 {"parent": "BoundedPrimeGap.sieving_epsilon_simplex_v2", "child": "BoundedPrimeGap_definitions_v2", "via": ["statement"]}
 {"parent": "SparseHamSim_HardFamily", "child": "SparseHamSim_TraceDist", "via": ["statement"]}
 {"parent": "SparseHamSim_HardFamily", "child": "SparseHamSim_SparseOracle", "via": ["statement"]}
@@ -78270,7 +78270,7 @@
 {"parent": "GlobalTheory.ToricTorsionSec.main", "child": "GlobalTheory.KeyIota.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ToricTorsionSec.main", "child": "GlobalTheory.Ex.OneGen.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ToricTorsionSec.main", "child": "GlobalTheory.IntegralExpansion.main", "via": ["statement"]}
-{"parent": "Prove2MeHanSabagRationalTwoModeGap.open_gain_family", "child": "Prove2MeHanSabagRationalTwoModeGap", "via": ["statement"]}
+{"parent": "Prove2MeHanSabagRationalTwoModeGap.open_gain_family", "child": "Prove2MeHanSabagRationalTwoModeGap", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.WeierstrassScaling.isWq_scale", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_RepDict", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.WeierstrassScaling.isWq_scale", "child": "Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_BinomialSeriesCoefficients_CoeffPowEqZeroOfCc", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.WeierstrassScaling.isWq_scale", "child": "Formalism_LocalToGlobal_InertKernelTheory_DefsRepDict", "via": ["solution", "statement"]}
@@ -80238,7 +80238,7 @@
 {"parent": "BeyondKappaQLS.proposition_13", "child": "BeyondKappaQLS_Dirichlet", "via": ["statement"]}
 {"parent": "BeyondKappaQLS.proposition_13", "child": "BeyondKappaQLS_LCU", "via": ["statement"]}
 {"parent": "BeyondKappaQLS.proposition_13", "child": "BeyondKappaQLS_SVD", "via": ["statement"]}
-{"parent": "Prove2MeAlmironMoyanoWilfGap.threshold_two_family", "child": "Prove2MeAlmironMoyanoWilfGap", "via": ["statement"]}
+{"parent": "Prove2MeAlmironMoyanoWilfGap.threshold_two_family", "child": "Prove2MeAlmironMoyanoWilfGap", "via": ["solution", "statement"]}
 {"parent": "WeldedTreeLB_ColorWord", "child": "WeldedTreeLB_CompPerm", "via": ["statement"]}
 {"parent": "WeldedTreeLB_ColorWord", "child": "WeldedTreeLB_Welded", "via": ["statement"]}
 {"parent": "WeldedTreeLB_ColorWord", "child": "WeldedTreeLB_Oracle", "via": ["statement"]}
@@ -82356,7 +82356,7 @@
 {"parent": "GRHLean.Membership.mem.transpose_mem_schwartzBruhat", "child": "GRHLeanT370", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Membership.mem.transpose_mem_schwartzBruhat", "child": "GRHLeanT377", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Membership.mem.transpose_mem_schwartzBruhat", "child": "GRHLeanT366", "via": ["solution", "statement"]}
-{"parent": "Prove2MeThueMorseValuation.exponent_seventeen", "child": "Prove2MeThueMorseValuation", "via": ["statement"]}
+{"parent": "Prove2MeThueMorseValuation.exponent_seventeen", "child": "Prove2MeThueMorseValuation", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3254", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SphEis.ColImg.sigR_invol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUnitaryAdelicPointPrescribedFrameImages", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SphEis.ColImg.sigR_invol", "child": "GlobalTheory.Mem.AnisoQuotient.cT_mul", "via": ["solution", "statement"]}
@@ -83936,7 +83936,7 @@
 {"parent": "Formalism.L2.Col.updn_be_loc", "child": "Formalism_LocalToGlobal_Columns_TiedLv", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.updn_be_loc", "child": "Formalism_LocalToGlobal_Columns_TiedUpDnLoc", "via": ["solution", "statement"]}
 {"parent": "Prove2MeBursteinFerrersRefutation.all_suffixes", "child": "Prove2MeBursteinFerrersRefutation", "via": ["statement"]}
-{"parent": "PerfCompQPS.eq_5_2", "child": "PerfCompQPS_KMatrix", "via": ["statement"]}
+{"parent": "PerfCompQPS.eq_5_2", "child": "PerfCompQPS_KMatrix", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TrivialMonodromyOrbitConvergesSymmetricDomain", "child": "Reformulated.AutPerF.awayMap_algebraMap", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TrivialMonodromyOrbitConvergesSymmetricDomain", "child": "GlobalTheory.AmpleLocal.Sc.extend", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TrivialMonodromyOrbitConvergesSymmetricDomain", "child": "Reformulated.AutPerF.Bst.monodromy_algebraMap", "via": ["statement"]}
@@ -92937,7 +92937,7 @@
 {"parent": "GlobalTheory.ThetaConst.pow_mul_key_mem_secZ", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_CardLevGrpAndSpan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaConst.pow_mul_key_mem_secZ", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsShiftNullValNeZero", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3642", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Prove2MeAlmironMoyanoWilfThreshold.uniform_threshold", "child": "Prove2MeAlmironMoyanoWilfThreshold", "via": ["statement"]}
+{"parent": "Prove2MeAlmironMoyanoWilfThreshold.uniform_threshold", "child": "Prove2MeAlmironMoyanoWilfThreshold", "via": ["solution", "statement"]}
 {"parent": "SwapSchur.main_result_qpa", "child": "SwapSchur_Channels", "via": ["statement"]}
 {"parent": "TCS500.Atlas.TCS6937", "child": "TCS500_C_Word", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.ctl_lift", "child": "Formalism.L2.Th1.H.IsQuadFn.symm", "via": ["solution", "statement"]}

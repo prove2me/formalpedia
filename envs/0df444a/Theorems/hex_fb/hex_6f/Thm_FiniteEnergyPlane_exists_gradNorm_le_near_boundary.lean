@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_6f.Thm_FiniteEnergyPlane_exists_gradNorm_le_near_boundary
 -- name    : FiniteEnergyPlane.exists_gradNorm_le_near_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-11-25T20:37:39.284128+00:00
 -- url     : https://prove2.me/theorems/fb6fb450-5647-4bc7-b7c8-16b8d3065211
