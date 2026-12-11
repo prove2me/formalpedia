@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_89.Thm_GlobalTheory_T_cuspFormGrowthOnComponent_nsmul
 -- name    : GlobalTheory.T.cuspFormGrowthOnComponent_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:10:20.258087+00:00
 -- url     : https://prove2.me/theorems/318916c1-d9f1-52b2-8754-937eb57b45fb

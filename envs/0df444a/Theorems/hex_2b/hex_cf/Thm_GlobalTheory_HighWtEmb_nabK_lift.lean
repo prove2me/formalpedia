@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_cf.Thm_GlobalTheory_HighWtEmb_nabK_lift
 -- name    : GlobalTheory.HighWtEmb.nabK_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:25:20.909802+00:00
 -- url     : https://prove2.me/theorems/2bcf3710-094a-556f-974a-7af11f279c91

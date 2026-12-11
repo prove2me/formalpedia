@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_38.Thm_GlobalTheory_Pdv_UnStd_mtType_stdO
 -- name    : GlobalTheory.Pdv.UnStd.mtType_stdO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:04:23.648347+00:00
 -- url     : https://prove2.me/theorems/da3827b9-4fc0-5b15-a1f3-c95ab70d1b21

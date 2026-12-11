@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_76.Thm_GlobalTheory_AdForm_HalfASign_infPart_es
 -- name    : GlobalTheory.AdForm.HalfASign.infPart_es
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:12:25.832213+00:00
 -- url     : https://prove2.me/theorems/68765485-0248-52a0-8838-e82ca67e015b

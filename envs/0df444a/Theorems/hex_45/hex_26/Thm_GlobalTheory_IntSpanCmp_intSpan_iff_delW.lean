@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_26.Thm_GlobalTheory_IntSpanCmp_intSpan_iff_delW
 -- name    : GlobalTheory.IntSpanCmp.intSpan_iff_delW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:49:32.319065+00:00
 -- url     : https://prove2.me/theorems/4526b333-d1e1-5aca-83ce-b4a2524e935a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f0.Thm_GlobalTheory_T_covolume_from_gram_and_bounds
 -- name    : GlobalTheory.T.covolume_from_gram_and_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:15:42.857811+00:00
 -- url     : https://prove2.me/theorems/64f0a9d6-e8de-5789-a734-5802ac1ab52e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_3d.Thm_GlobalTheory_FlatValue_exists_evR_mul_det
 -- name    : GlobalTheory.FlatValue.exists_evR_mul_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:35:58.407345+00:00
 -- url     : https://prove2.me/theorems/5d3d386d-503c-5203-9873-0e8fb7f23f22

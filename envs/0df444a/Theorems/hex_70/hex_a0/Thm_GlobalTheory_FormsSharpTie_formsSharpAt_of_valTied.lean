@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a0.Thm_GlobalTheory_FormsSharpTie_formsSharpAt_of_valTied
 -- name    : GlobalTheory.FormsSharpTie.formsSharpAt_of_valTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:25:47.898691+00:00
 -- url     : https://prove2.me/theorems/70a03e9f-bdf8-5b32-b1e8-dc372acf4f61

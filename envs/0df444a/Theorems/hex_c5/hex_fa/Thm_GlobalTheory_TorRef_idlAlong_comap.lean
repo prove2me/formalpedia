@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_fa.Thm_GlobalTheory_TorRef_idlAlong_comap
 -- name    : GlobalTheory.TorRef.idlAlong_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:12:46.73194+00:00
 -- url     : https://prove2.me/theorems/c5faff30-034e-5768-acab-888b042e1cb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ce.Thm_RobustLindbladLearn_lemma_3_3
 -- name    : RobustLindbladLearn.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:40:10.67851+00:00
 -- url     : https://prove2.me/theorems/cfce3d4e-d398-585d-8857-893afe14017e

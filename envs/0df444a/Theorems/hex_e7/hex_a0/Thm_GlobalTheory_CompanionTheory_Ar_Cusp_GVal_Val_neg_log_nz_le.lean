@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a0.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_GVal_Val_neg_log_nz_le
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.GVal.Val.neg_log_nz_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:38:02.980681+00:00
 -- url     : https://prove2.me/theorems/e7a08905-0883-585c-8337-120678facbfe

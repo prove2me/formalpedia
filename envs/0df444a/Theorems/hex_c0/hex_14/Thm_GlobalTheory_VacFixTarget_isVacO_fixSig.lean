@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_14.Thm_GlobalTheory_VacFixTarget_isVacO_fixSig
 -- name    : GlobalTheory.VacFixTarget.isVacO_fixSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:05:10.521379+00:00
 -- url     : https://prove2.me/theorems/c0140101-7db0-5182-8a5d-f575a50516a4

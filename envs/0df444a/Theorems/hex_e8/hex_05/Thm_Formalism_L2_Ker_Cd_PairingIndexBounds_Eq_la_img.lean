@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_05.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_la_img
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.la_img
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:04:50.628753+00:00
 -- url     : https://prove2.me/theorems/e8055e99-bf37-51c6-a6da-7a6d4a09d8d2

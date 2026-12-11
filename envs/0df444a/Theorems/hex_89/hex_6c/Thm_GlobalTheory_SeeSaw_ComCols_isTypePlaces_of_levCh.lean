@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_6c.Thm_GlobalTheory_SeeSaw_ComCols_isTypePlaces_of_levCh
 -- name    : GlobalTheory.SeeSaw.ComCols.isTypePlaces_of_levCh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:48:12.986046+00:00
 -- url     : https://prove2.me/theorems/896c94d9-2314-5822-8a0a-2b3b99366d30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_0a.Thm_GlobalTheory_BigOn_Exp_descent_of_reading
 -- name    : GlobalTheory.BigOn.Exp.descent_of_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:29:37.813558+00:00
 -- url     : https://prove2.me/theorems/df0addaa-df6c-521c-8208-d68fbd1689f4

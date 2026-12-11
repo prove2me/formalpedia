@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_68.Thm_Formalism_MainNotions_NormalSetCounting_levN_monomial
 -- name    : Formalism.MainNotions.NormalSetCounting.levN_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:50:36.783101+00:00
 -- url     : https://prove2.me/theorems/2b68707b-75ff-5dd9-8ce8-3cb3c7479d4d

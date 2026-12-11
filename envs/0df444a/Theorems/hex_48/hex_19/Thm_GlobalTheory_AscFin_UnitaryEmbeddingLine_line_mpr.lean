@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_19.Thm_GlobalTheory_AscFin_UnitaryEmbeddingLine_line_mpr
 -- name    : GlobalTheory.AscFin.UnitaryEmbeddingLine.line_mpr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:40:56.494932+00:00
 -- url     : https://prove2.me/theorems/4819e601-4c05-5c25-a26e-6a35e207cc2d

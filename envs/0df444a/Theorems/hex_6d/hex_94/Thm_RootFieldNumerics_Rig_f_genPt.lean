@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_94.Thm_RootFieldNumerics_Rig_f_genPt
 -- name    : RootFieldNumerics.Rig.f_genPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:53:50.450232+00:00
 -- url     : https://prove2.me/theorems/6d941763-1b4c-5daf-94a7-7384f3c3d1a5

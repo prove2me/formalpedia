@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_b0.Thm_GlobalTheory_DStepSuppSecond_mem_congGrp
 -- name    : GlobalTheory.DStepSuppSecond.mem_congGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:39:01.333955+00:00
 -- url     : https://prove2.me/theorems/99b09067-4d23-5e9a-ba75-c30d5170ec4f

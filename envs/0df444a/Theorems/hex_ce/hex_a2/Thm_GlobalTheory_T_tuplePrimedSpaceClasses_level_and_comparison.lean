@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a2.Thm_GlobalTheory_T_tuplePrimedSpaceClasses_level_and_comparison
 -- name    : GlobalTheory.T.tuplePrimedSpaceClasses_level_and_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:08:13.147813+00:00
 -- url     : https://prove2.me/theorems/cea2928a-86ae-591c-b3d2-642573c4217e

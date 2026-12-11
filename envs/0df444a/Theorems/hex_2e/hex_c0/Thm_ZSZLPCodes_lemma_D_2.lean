@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c0.Thm_ZSZLPCodes_lemma_D_2
 -- name    : ZSZLPCodes.lemma_D_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:34:11.971243+00:00
 -- url     : https://prove2.me/theorems/2ec0e475-a0b0-5edb-a3e5-5c004e043911

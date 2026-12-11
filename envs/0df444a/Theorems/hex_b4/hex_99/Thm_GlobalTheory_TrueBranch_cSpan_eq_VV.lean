@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_99.Thm_GlobalTheory_TrueBranch_cSpan_eq_VV
 -- name    : GlobalTheory.TrueBranch.cSpan_eq_VV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:14:57.06011+00:00
 -- url     : https://prove2.me/theorems/b4990723-c127-55c1-9dde-45c7fb268dd9

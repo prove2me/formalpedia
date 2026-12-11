@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_79.Thm_GlobalTheory_isAdIso_eq_afIso
 -- name    : GlobalTheory.isAdIso_eq_afIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:06:42.905678+00:00
 -- url     : https://prove2.me/theorems/d77948aa-10e9-5fc7-b87c-35699fa573f4

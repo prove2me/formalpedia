@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_dd.Thm_GlobalTheory_LevVol_mul_set_eq_comap
 -- name    : GlobalTheory.LevVol.mul_set_eq_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:47:27.242673+00:00
 -- url     : https://prove2.me/theorems/06dd255b-3380-5298-a5ec-9a4840a7d6e0

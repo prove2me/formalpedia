@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_7a.Thm_GlobalTheory_CenterScalar_fixed_infinite
 -- name    : GlobalTheory.CenterScalar.fixed_infinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:28:54.697028+00:00
 -- url     : https://prove2.me/theorems/f57a6bce-4e6f-5c06-bbd1-94bdd72044ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_3a.Thm_GlobalTheory_FrameRead_DelStd_smul_mem_locP
 -- name    : GlobalTheory.FrameRead.DelStd.smul_mem_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:44:11.763086+00:00
 -- url     : https://prove2.me/theorems/0e3a7595-c94e-5c6a-b929-5f738e88037a

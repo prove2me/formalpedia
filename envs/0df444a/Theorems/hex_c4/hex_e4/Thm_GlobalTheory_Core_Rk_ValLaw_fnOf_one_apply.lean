@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e4.Thm_GlobalTheory_Core_Rk_ValLaw_fnOf_one_apply
 -- name    : GlobalTheory.Core.Rk.ValLaw.fnOf_one_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:30:26.14593+00:00
 -- url     : https://prove2.me/theorems/c4e403ff-cebb-556f-ae36-82c6e4e510c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4a.Thm_GRHPack_IntegralPlace_IsStdLevel_lintegral_shells_le
 -- name    : GRHPack.IntegralPlace.IsStdLevel.lintegral_shells_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T22:49:24.516489+00:00
 -- url     : https://prove2.me/theorems/814a2115-ada5-53b3-b4e5-b520bd6c71c0

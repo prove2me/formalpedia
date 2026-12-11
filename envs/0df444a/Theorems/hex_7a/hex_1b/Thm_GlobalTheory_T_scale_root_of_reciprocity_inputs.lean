@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_1b.Thm_GlobalTheory_T_scale_root_of_reciprocity_inputs
 -- name    : GlobalTheory.T.scale_root_of_reciprocity_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:55:43.011555+00:00
 -- url     : https://prove2.me/theorems/7a1bb4f5-4505-586c-8128-90e4c9693f7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_5b.Thm_GlobalTheory_T_chartLevel_twistTrivial_localMove
 -- name    : GlobalTheory.T.chartLevel_twistTrivial_localMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:57:58.276675+00:00
 -- url     : https://prove2.me/theorems/c95bb296-d923-53b1-b258-7048c7f110ea

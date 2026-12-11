@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_a2.Thm_GlobalTheory_CovTop_LevelIndex_indexBound
 -- name    : GlobalTheory.CovTop.LevelIndex.indexBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:34:19.79953+00:00
 -- url     : https://prove2.me/theorems/ffa259d6-f782-5126-ac01-29b048294274

@@ -15,7 +15,9 @@
 --
 --   * at $q = 1/2$ the quantity $\sqrt{T_\rho g} + \sqrt{1 - T_\rho g}$ is **minimised**, at $\sqrt{(1-\rho)/2} + \sqrt{(1+\rho)/2}$, by the dictators and anti-dictators;
 --   * at $q = 9$ the quantity $\bigl(T_\rho g\bigr)^9 + \bigl(1 - T_\rho g\bigr)^9$ is **maximised**, at $\bigl((1-\rho)/2\bigr)^9 + \bigl((1+\rho)/2\bigr)^9$, by the same functions;
---   * for every $q$ in $[1/2, 1) \cup (1, 9]$ the second (convex) inequality holds.
+--   * for every $q$ in $[1/2, 1)$ the **first (concave)** inequality is the one that holds -
+--     the potential is concave there, so the dictators minimise - and for every $q$ in $(1, 9]$ it is
+--     the **second (convex)** inequality, matching the target $Q9Interval19Bounded$ on $[1, 9]$.
 --
 --   For every interior correlation $0 < |\rho| < 1$, equality holds in either endpoint inequality **if and only if** $g$ is a dictator or an anti-dictator. This is the mission goal: it resolves Conjecture 5.16 and Conjecture 1.4 of Yu, and recovers the balanced Courtade–Kumar inequality in the $q \to 1$ limit.
 --

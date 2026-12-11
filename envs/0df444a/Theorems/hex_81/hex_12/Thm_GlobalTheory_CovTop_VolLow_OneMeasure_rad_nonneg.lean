@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_12.Thm_GlobalTheory_CovTop_VolLow_OneMeasure_rad_nonneg
 -- name    : GlobalTheory.CovTop.VolLow.OneMeasure.rad_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:27:17.335525+00:00
 -- url     : https://prove2.me/theorems/8112567f-abe0-502f-a33a-852fa3bbfb0c

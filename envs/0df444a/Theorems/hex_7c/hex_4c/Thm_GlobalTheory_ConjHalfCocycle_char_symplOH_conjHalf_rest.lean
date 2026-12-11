@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_4c.Thm_GlobalTheory_ConjHalfCocycle_char_symplOH_conjHalf_rest
 -- name    : GlobalTheory.ConjHalfCocycle.char_symplOH_conjHalf_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:45:22.354667+00:00
 -- url     : https://prove2.me/theorems/7c4c481c-d59d-5f00-a9fe-5bd5ed659ff3

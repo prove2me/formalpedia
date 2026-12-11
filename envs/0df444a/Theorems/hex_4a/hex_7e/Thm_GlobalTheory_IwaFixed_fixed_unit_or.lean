@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_7e.Thm_GlobalTheory_IwaFixed_fixed_unit_or
 -- name    : GlobalTheory.IwaFixed.fixed_unit_or
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:25:14.389824+00:00
 -- url     : https://prove2.me/theorems/4a7ed6a0-fb9a-5d2d-bc45-1e43bc46c26e

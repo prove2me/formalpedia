@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_98.Thm_GRHPack_CMLattice_exists_unit_coeff_degree_le
 -- name    : GRHPack.CMLattice.exists_unit_coeff_degree_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:47:50.888592+00:00
 -- url     : https://prove2.me/theorems/b0984973-9baf-5c46-8107-516bbff114a4

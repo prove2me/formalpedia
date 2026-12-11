@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a8.Thm_GlobalTheory_LocArc_mem_range_j_iff
 -- name    : GlobalTheory.LocArc.mem_range_j_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:47:48.537167+00:00
 -- url     : https://prove2.me/theorems/2ea8d620-5ebb-5b64-9773-13e8d1c773db

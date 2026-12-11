@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_15.Thm_Formalism_MainNotions_Proposition5Numerics_digFacts_of
 -- name    : Formalism.MainNotions.Proposition5Numerics.digFacts_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:25:01.012602+00:00
 -- url     : https://prove2.me/theorems/5e15a93c-affe-535e-8a70-9700f4fb7649

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_82.Thm_GlobalTheory_ConjSeq_RankConj_pull_frobDR
 -- name    : GlobalTheory.ConjSeq.RankConj.pull_frobDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:23:24.990097+00:00
 -- url     : https://prove2.me/theorems/cd82c324-c6a0-54bc-9d73-f112f320e60e

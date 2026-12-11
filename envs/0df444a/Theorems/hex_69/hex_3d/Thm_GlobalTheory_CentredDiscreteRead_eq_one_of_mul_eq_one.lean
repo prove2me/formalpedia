@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_3d.Thm_GlobalTheory_CentredDiscreteRead_eq_one_of_mul_eq_one
 -- name    : GlobalTheory.CentredDiscreteRead.eq_one_of_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:14:40.701878+00:00
 -- url     : https://prove2.me/theorems/693d4663-e6e2-55ee-a75a-41806868c090

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d1.Thm_CoadjointFlagSync_telescoping_sign_bilinear_3
 -- name    : CoadjointFlagSync.telescoping_sign_bilinear_3
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:54:54.978777+00:00
 -- url     : https://prove2.me/theorems/0dd1d041-4454-57e8-b8b3-03fda39aa60a

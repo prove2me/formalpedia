@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_51.Thm_P2M_GlobalTheory_FinPl_OrbitCoset_mem_congGrp_iff__54aa3f2a2805
 -- name    : P2M_GlobalTheory_FinPl_OrbitCoset_mem_congGrp_iff__54aa3f2a2805
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:45:45.634622+00:00
 -- url     : https://prove2.me/theorems/a051c95f-ba49-5f77-ba6e-452f32be2fbb

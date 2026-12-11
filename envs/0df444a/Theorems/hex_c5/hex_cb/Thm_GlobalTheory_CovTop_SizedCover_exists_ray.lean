@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_cb.Thm_GlobalTheory_CovTop_SizedCover_exists_ray
 -- name    : GlobalTheory.CovTop.SizedCover.exists_ray
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:13:51.678571+00:00
 -- url     : https://prove2.me/theorems/c5cb68aa-d757-59bb-aee0-efc550620f3e

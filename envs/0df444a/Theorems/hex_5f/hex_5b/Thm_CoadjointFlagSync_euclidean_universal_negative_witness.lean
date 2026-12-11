@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_5b.Thm_CoadjointFlagSync_euclidean_universal_negative_witness
 -- name    : CoadjointFlagSync.euclidean_universal_negative_witness
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:55:32.141566+00:00
 -- url     : https://prove2.me/theorems/5f5ba96a-bd17-5087-9a23-f3bdce257c4b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_8e.Thm_GlobalTheory_T_discreteSeriesCoef_pointwiseBound_unconditional
 -- name    : GlobalTheory.T.discreteSeriesCoef_pointwiseBound_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T05:48:14.331511+00:00
 -- url     : https://prove2.me/theorems/b38ef636-01da-51cb-a5d4-544523636dc0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_1c.Thm_RootFieldNumerics_Rig_v_of_reg
 -- name    : RootFieldNumerics.Rig.v_of_reg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:17:37.446718+00:00
 -- url     : https://prove2.me/theorems/db1c0454-443b-519d-9933-b930816ed27b

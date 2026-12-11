@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_7f.Thm_GRHPack_Filling_sum_pairWeight_le
 -- name    : GRHPack.Filling.sum_pairWeight_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:54:48.905738+00:00
 -- url     : https://prove2.me/theorems/747f8aff-6f7c-5dfc-b12c-bf967b9421fa

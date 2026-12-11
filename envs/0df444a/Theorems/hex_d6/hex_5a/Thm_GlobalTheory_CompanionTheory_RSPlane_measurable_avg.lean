@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_5a.Thm_GlobalTheory_CompanionTheory_RSPlane_measurable_avg
 -- name    : GlobalTheory.CompanionTheory.RSPlane.measurable_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:03:29.335477+00:00
 -- url     : https://prove2.me/theorems/d65a7bd3-ea46-54f7-9b0b-ff93b66bb18e

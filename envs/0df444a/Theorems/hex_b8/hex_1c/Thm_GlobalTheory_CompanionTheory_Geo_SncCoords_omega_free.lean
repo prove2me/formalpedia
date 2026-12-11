@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_1c.Thm_GlobalTheory_CompanionTheory_Geo_SncCoords_omega_free
 -- name    : GlobalTheory.CompanionTheory.Geo.SncCoords.omega_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:17:09.308846+00:00
 -- url     : https://prove2.me/theorems/b81c9725-241d-59f8-9af4-a98e11503a02

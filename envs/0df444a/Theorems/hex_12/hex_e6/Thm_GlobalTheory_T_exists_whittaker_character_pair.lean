@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e6.Thm_GlobalTheory_T_exists_whittaker_character_pair
 -- name    : GlobalTheory.T.exists_whittaker_character_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:16:58.47463+00:00
 -- url     : https://prove2.me/theorems/12e6f3c3-2f02-5f5b-86cf-d74c6d52980d

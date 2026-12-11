@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a2.Thm_GlobalTheory_LevelSeries_map_fin_eq_of_isRat
 -- name    : GlobalTheory.LevelSeries.map_fin_eq_of_isRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:49:33.197965+00:00
 -- url     : https://prove2.me/theorems/a0a2cfd2-5b68-5c2e-b0f9-d9768b1265dc

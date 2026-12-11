@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f4.Thm_GlobalTheory_QTw_ownVec_mem
 -- name    : GlobalTheory.QTw.ownVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:08:30.04015+00:00
 -- url     : https://prove2.me/theorems/28f4d0dd-0780-547c-83d0-17de05ee7541

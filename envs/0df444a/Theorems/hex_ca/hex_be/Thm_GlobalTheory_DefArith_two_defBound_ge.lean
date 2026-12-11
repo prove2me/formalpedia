@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_be.Thm_GlobalTheory_DefArith_two_defBound_ge
 -- name    : GlobalTheory.DefArith.two_defBound_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:42:24.062759+00:00
 -- url     : https://prove2.me/theorems/cabe963d-f440-5a8e-9108-c222ddf356fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_30.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_GVal_Val_torusSmul_inv
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.GVal.Val.torusSmul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:35:31.225692+00:00
 -- url     : https://prove2.me/theorems/82305454-9a6c-5b3a-a801-035d2ad0df9e

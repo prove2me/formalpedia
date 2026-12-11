@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_2e.Thm_GlobalTheory_BottomFinComb_dualCoord_add_nsmul
 -- name    : GlobalTheory.BottomFinComb.dualCoord_add_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:20:14.989241+00:00
 -- url     : https://prove2.me/theorems/172e679c-5416-533e-beb6-7d3677c53440

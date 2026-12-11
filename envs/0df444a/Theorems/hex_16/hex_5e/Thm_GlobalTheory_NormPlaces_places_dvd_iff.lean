@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_5e.Thm_GlobalTheory_NormPlaces_places_dvd_iff
 -- name    : GlobalTheory.NormPlaces.places_dvd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:46:49.374257+00:00
 -- url     : https://prove2.me/theorems/165efe52-4640-5371-a86e-5d8b22924652

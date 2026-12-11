@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_35.Thm_GlobalTheory_KJAvg_blk_last
 -- name    : GlobalTheory.KJAvg.blk_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:47:10.015949+00:00
 -- url     : https://prove2.me/theorems/06353bf0-50d9-5fb3-b8b4-cefb4b5f2029

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_94.Thm_GlobalTheory_SeeSaw_fracEquiv_conj
 -- name    : GlobalTheory.SeeSaw.fracEquiv_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:14:35.253519+00:00
 -- url     : https://prove2.me/theorems/5a9458f3-c46d-5743-8d70-4c3e9954850e

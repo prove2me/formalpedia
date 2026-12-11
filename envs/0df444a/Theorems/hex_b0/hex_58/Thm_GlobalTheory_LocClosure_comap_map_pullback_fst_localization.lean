@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_58.Thm_GlobalTheory_LocClosure_comap_map_pullback_fst_localization
 -- name    : GlobalTheory.LocClosure.comap_map_pullback_fst_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:51:54.003362+00:00
 -- url     : https://prove2.me/theorems/b058cc86-0110-5eee-a377-5c8ce95b9bbd

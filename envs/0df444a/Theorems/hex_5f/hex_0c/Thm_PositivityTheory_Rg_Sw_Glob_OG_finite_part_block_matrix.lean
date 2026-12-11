@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_0c.Thm_PositivityTheory_Rg_Sw_Glob_OG_finite_part_block_matrix
 -- name    : PositivityTheory.Rg.Sw.Glob.OG.finite_part_block_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:45:47.409713+00:00
 -- url     : https://prove2.me/theorems/5f0c211c-ed5a-58cf-aace-0503bdf96962

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a9.Thm_GlobalTheory_LogKSDiv_translate_comb
 -- name    : GlobalTheory.LogKSDiv.translate_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:03:43.87765+00:00
 -- url     : https://prove2.me/theorems/1aa932f5-c8e0-5b66-874e-7e2826ecb641

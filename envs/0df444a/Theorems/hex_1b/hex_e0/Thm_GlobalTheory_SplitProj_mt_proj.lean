@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_e0.Thm_GlobalTheory_SplitProj_mt_proj
 -- name    : GlobalTheory.SplitProj.mt_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:12:39.578983+00:00
 -- url     : https://prove2.me/theorems/1be0443d-5d75-5bdc-9f78-754b2063f034

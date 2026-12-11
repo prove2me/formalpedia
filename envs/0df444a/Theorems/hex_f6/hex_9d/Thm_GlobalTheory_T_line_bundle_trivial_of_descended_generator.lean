@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9d.Thm_GlobalTheory_T_line_bundle_trivial_of_descended_generator
 -- name    : GlobalTheory.T.line_bundle_trivial_of_descended_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:04:21.871135+00:00
 -- url     : https://prove2.me/theorems/f69d1d9b-408e-55f9-b42d-6c90e764e9ba

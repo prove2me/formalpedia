@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_54.Thm_CoadjointFlagSync_beta_flag_term_nonneg_complex
 -- name    : CoadjointFlagSync.beta_flag_term_nonneg_complex
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:55:00.682536+00:00
 -- url     : https://prove2.me/theorems/10549f62-9d37-5f59-8e5a-b2f6a3ad6a90

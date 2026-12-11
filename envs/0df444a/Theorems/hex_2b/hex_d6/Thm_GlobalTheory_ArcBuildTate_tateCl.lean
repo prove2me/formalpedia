@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d6.Thm_GlobalTheory_ArcBuildTate_tateCl
 -- name    : GlobalTheory.ArcBuildTate.tateCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:16:44.011481+00:00
 -- url     : https://prove2.me/theorems/2bd68c4f-2b76-51bf-8061-b43562bfbe4c

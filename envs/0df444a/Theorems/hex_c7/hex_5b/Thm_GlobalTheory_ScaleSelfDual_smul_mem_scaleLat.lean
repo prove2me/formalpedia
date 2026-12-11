@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_5b.Thm_GlobalTheory_ScaleSelfDual_smul_mem_scaleLat
 -- name    : GlobalTheory.ScaleSelfDual.smul_mem_scaleLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:11:34.428769+00:00
 -- url     : https://prove2.me/theorems/c75bf47d-7170-520b-9b2c-baee4c63eaa5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_4f.Thm_GlobalTheory_CompanionTheory_WSum_chi_path
 -- name    : GlobalTheory.CompanionTheory.WSum.chi_path
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:36:33.860684+00:00
 -- url     : https://prove2.me/theorems/434f6e97-05ae-5549-8dbc-2968362542a1

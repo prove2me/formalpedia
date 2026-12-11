@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_de.Thm_Formalism_MainNotions_NormalSetCounting_Psi_monomial
 -- name    : Formalism.MainNotions.NormalSetCounting.Psi_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:47:25.157777+00:00
 -- url     : https://prove2.me/theorems/70de49f9-d32d-5f35-990e-a21c20ebf6d4

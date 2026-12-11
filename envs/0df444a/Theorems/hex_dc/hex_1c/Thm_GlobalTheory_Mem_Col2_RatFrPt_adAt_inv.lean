@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_1c.Thm_GlobalTheory_Mem_Col2_RatFrPt_adAt_inv
 -- name    : GlobalTheory.Mem.Col2.RatFrPt.adAt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:43:25.248109+00:00
 -- url     : https://prove2.me/theorems/dc1c9a4f-5e45-5467-a71a-a84e38c52471

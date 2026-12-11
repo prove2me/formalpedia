@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ab.Thm_GlobalTheory_SlopeRec_LiftData_good_bad_eq
 -- name    : GlobalTheory.SlopeRec.LiftData.good_bad_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:00:23.78264+00:00
 -- url     : https://prove2.me/theorems/fcab0d25-302d-5ad1-a665-fd93a317cc1c

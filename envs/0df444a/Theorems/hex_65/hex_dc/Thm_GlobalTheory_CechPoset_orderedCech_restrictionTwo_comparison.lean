@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_dc.Thm_GlobalTheory_CechPoset_orderedCech_restrictionTwo_comparison
 -- name    : GlobalTheory.CechPoset.orderedCech_restrictionTwo_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:13:28.700198+00:00
 -- url     : https://prove2.me/theorems/65dc9af1-feba-5a51-971e-d81fc7a9d3dd

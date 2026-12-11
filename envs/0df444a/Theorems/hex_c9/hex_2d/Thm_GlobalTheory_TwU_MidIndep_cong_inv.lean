@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_2d.Thm_GlobalTheory_TwU_MidIndep_cong_inv
 -- name    : GlobalTheory.TwU.MidIndep.cong_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:51:55.406114+00:00
 -- url     : https://prove2.me/theorems/c92dc044-e091-544a-a0a7-0ee3adf484df

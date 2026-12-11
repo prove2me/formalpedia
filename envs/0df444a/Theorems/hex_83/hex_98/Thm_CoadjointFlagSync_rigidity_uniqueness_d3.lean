@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_98.Thm_CoadjointFlagSync_rigidity_uniqueness_d3
 -- name    : CoadjointFlagSync.rigidity_uniqueness_d3
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:56:39.08213+00:00
 -- url     : https://prove2.me/theorems/83980077-bf9c-59d6-a1b2-a05f1b0e2a57

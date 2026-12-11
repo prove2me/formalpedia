@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_35.Thm_GlobalTheory_CompanionTheory_RigDescLink_descent_datum
 -- name    : GlobalTheory.CompanionTheory.RigDescLink.descent_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:09:49.69606+00:00
 -- url     : https://prove2.me/theorems/e435afac-f929-57c3-8f50-13a25fc2ba0d

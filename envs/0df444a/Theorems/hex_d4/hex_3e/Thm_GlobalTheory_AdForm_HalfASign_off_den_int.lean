@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_3e.Thm_GlobalTheory_AdForm_HalfASign_off_den_int
 -- name    : GlobalTheory.AdForm.HalfASign.off_den_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:05:58.333988+00:00
 -- url     : https://prove2.me/theorems/d43e2209-7326-5c68-9e6b-f832e4505221

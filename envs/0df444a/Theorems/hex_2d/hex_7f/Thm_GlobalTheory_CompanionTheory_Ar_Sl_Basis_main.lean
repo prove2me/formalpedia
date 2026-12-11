@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7f.Thm_GlobalTheory_CompanionTheory_Ar_Sl_Basis_main
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.Basis.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:01:52.888138+00:00
 -- url     : https://prove2.me/theorems/2d7f4809-4e6b-51ca-9d59-afb67e282b49

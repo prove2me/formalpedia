@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ba.Thm_GlobalTheory_CompanionTheory_WSum_continuous_chi
 -- name    : GlobalTheory.CompanionTheory.WSum.continuous_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:33:29.414575+00:00
 -- url     : https://prove2.me/theorems/82bac619-04c9-54be-9dc4-87ae24667be7

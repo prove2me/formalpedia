@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ec.Thm_GlobalTheory_SplitDualElt_infPart_idem
 -- name    : GlobalTheory.SplitDualElt.infPart_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:50:45.148583+00:00
 -- url     : https://prove2.me/theorems/1deca28a-bef7-5671-b295-779c62ec5595

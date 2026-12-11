@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_58.Thm_GlobalTheory_AdForm_PlacesDistinct_placeIdem_unique
 -- name    : GlobalTheory.AdForm.PlacesDistinct.placeIdem_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:06:52.341765+00:00
 -- url     : https://prove2.me/theorems/d2586a6f-1126-5d7c-a2e4-18a223696939

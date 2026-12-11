@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_92.Thm_GlobalTheory_T_character_invariant_adelic_form_eq_mul_eval_zero
 -- name    : GlobalTheory.T.character_invariant_adelic_form_eq_mul_eval_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:06:17.891038+00:00
 -- url     : https://prove2.me/theorems/7e92f281-125a-5301-98c3-bcdb96869d02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f8.Thm_GlobalTheory_DatumHalves_isHalf_smul
 -- name    : GlobalTheory.DatumHalves.isHalf_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:31:13.162876+00:00
 -- url     : https://prove2.me/theorems/caf8e81b-ba60-5f3d-8015-11e654383a8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_07.Thm_GlobalTheory_SeeSaw_LevChi_val_rat_lt
 -- name    : GlobalTheory.SeeSaw.LevChi.val_rat_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:40:41.754521+00:00
 -- url     : https://prove2.me/theorems/0c075a11-2df6-50a0-a840-6fd06cbb7327

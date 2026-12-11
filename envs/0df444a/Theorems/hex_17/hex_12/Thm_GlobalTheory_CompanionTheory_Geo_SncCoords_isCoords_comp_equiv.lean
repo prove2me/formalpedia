@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_12.Thm_GlobalTheory_CompanionTheory_Geo_SncCoords_isCoords_comp_equiv
 -- name    : GlobalTheory.CompanionTheory.Geo.SncCoords.isCoords_comp_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:26:36.938588+00:00
 -- url     : https://prove2.me/theorems/17128025-85c1-5e99-8a2c-ccb3cfeebbe5

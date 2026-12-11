@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_93.Thm_GlobalTheory_EmbTopBlock_iXm_entry
 -- name    : GlobalTheory.EmbTopBlock.iXm_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:34:09.672572+00:00
 -- url     : https://prove2.me/theorems/7693cbcf-5edc-5bad-9ad4-22b361e9d3cf

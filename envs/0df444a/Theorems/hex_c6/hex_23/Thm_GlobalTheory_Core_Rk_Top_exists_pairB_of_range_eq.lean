@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_23.Thm_GlobalTheory_Core_Rk_Top_exists_pairB_of_range_eq
 -- name    : GlobalTheory.Core.Rk.Top.exists_pairB_of_range_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:26:14.391917+00:00
 -- url     : https://prove2.me/theorems/c6239c90-83a2-5f8d-a3ef-d91d33d7fd47

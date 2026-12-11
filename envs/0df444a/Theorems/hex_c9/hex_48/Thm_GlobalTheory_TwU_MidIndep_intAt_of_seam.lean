@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_48.Thm_GlobalTheory_TwU_MidIndep_intAt_of_seam
 -- name    : GlobalTheory.TwU.MidIndep.intAt_of_seam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:04:46.543324+00:00
 -- url     : https://prove2.me/theorems/c94868f1-8d4b-502e-acb7-922b77a773e6

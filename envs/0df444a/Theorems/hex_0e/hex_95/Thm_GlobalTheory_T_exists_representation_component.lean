@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_95.Thm_GlobalTheory_T_exists_representation_component
 -- name    : GlobalTheory.T.exists_representation_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:45:21.622583+00:00
 -- url     : https://prove2.me/theorems/0e95a11f-27ae-5fe2-8e5e-e029e323ebd1

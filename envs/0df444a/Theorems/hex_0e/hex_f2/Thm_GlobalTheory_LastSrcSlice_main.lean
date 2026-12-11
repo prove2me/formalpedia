@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f2.Thm_GlobalTheory_LastSrcSlice_main
 -- name    : GlobalTheory.LastSrcSlice.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:49:10.580926+00:00
 -- url     : https://prove2.me/theorems/0ef2708d-d472-5104-ab9c-271630183c41

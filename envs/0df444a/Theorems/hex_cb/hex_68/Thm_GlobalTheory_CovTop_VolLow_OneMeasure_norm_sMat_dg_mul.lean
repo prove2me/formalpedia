@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_68.Thm_GlobalTheory_CovTop_VolLow_OneMeasure_norm_sMat_dg_mul
 -- name    : GlobalTheory.CovTop.VolLow.OneMeasure.norm_sMat_dg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:26:49.652996+00:00
 -- url     : https://prove2.me/theorems/cb689a6e-8702-57df-9946-a42c5faa615d

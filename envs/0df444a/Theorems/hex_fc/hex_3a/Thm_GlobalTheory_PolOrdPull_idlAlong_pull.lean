@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3a.Thm_GlobalTheory_PolOrdPull_idlAlong_pull
 -- name    : GlobalTheory.PolOrdPull.idlAlong_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:49:01.82608+00:00
 -- url     : https://prove2.me/theorems/fc3aed09-f70d-581f-b95a-6938c2e22d34

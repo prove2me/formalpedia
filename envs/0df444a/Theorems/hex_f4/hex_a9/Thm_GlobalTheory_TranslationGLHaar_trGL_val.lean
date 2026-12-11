@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a9.Thm_GlobalTheory_TranslationGLHaar_trGL_val
 -- name    : GlobalTheory.TranslationGLHaar.trGL_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:08:23.811964+00:00
 -- url     : https://prove2.me/theorems/f4a9006e-67fa-5b41-8b7a-81051363a284

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_12.Thm_GlobalTheory_ConjSeq_range_primPull_relFrob
 -- name    : GlobalTheory.ConjSeq.range_primPull_relFrob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:16:42.300419+00:00
 -- url     : https://prove2.me/theorems/ab12e550-c48e-5069-9661-7b4026fedf41

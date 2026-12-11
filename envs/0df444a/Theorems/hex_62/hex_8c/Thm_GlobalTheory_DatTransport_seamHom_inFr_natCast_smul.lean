@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_8c.Thm_GlobalTheory_DatTransport_seamHom_inFr_natCast_smul
 -- name    : GlobalTheory.DatTransport.seamHom_inFr_natCast_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:40:38.139182+00:00
 -- url     : https://prove2.me/theorems/628c9561-4832-5ba0-816e-670041fe62be

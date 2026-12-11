@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_99.Thm_GlobalTheory_FramePerm_permAt
 -- name    : GlobalTheory.FramePerm.permAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:39:21.587411+00:00
 -- url     : https://prove2.me/theorems/a7992960-c434-593d-8cd7-b8c72470ce8d

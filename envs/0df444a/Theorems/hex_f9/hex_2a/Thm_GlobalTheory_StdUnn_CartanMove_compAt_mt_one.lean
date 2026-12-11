@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_2a.Thm_GlobalTheory_StdUnn_CartanMove_compAt_mt_one
 -- name    : GlobalTheory.StdUnn.CartanMove.compAt_mt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:12:08.557053+00:00
 -- url     : https://prove2.me/theorems/f92a98ff-a5fc-52ae-b1c7-b55115b25160

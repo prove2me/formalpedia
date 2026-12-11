@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e3.Thm_GlobalTheory_BotFinLevel_det_mem
 -- name    : GlobalTheory.BotFinLevel.det_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:21:19.117806+00:00
 -- url     : https://prove2.me/theorems/03e3a454-7d71-5793-b1d9-d72c726da368

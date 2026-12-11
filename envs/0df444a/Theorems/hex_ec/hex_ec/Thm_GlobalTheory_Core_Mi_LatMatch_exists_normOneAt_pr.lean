@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ec.Thm_GlobalTheory_Core_Mi_LatMatch_exists_normOneAt_pr
 -- name    : GlobalTheory.Core.Mi.LatMatch.exists_normOneAt_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:32:29.148127+00:00
 -- url     : https://prove2.me/theorems/ecececcd-dd52-50f1-8207-6fd8af9c4d2e

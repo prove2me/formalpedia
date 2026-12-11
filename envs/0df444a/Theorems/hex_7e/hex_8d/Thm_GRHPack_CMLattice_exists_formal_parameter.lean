@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8d.Thm_GRHPack_CMLattice_exists_formal_parameter
 -- name    : GRHPack.CMLattice.exists_formal_parameter
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:48:07.448046+00:00
 -- url     : https://prove2.me/theorems/7e8d8912-e4c1-5bd9-af3f-268d4e35ac2a

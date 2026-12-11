@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c5.Thm_GlobalTheory_Core_Mi_KsetAt_mem_Kset_iff_moves
 -- name    : GlobalTheory.Core.Mi.KsetAt.mem_Kset_iff_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:24:52.896484+00:00
 -- url     : https://prove2.me/theorems/16c5bd7a-aefe-5b4f-9676-31e4c3af07d2

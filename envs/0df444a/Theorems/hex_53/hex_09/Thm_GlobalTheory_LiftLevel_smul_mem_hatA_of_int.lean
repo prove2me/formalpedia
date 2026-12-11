@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_09.Thm_GlobalTheory_LiftLevel_smul_mem_hatA_of_int
 -- name    : GlobalTheory.LiftLevel.smul_mem_hatA_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:08:34.663127+00:00
 -- url     : https://prove2.me/theorems/53091b3d-7344-5084-b2c0-f9254089a5a0

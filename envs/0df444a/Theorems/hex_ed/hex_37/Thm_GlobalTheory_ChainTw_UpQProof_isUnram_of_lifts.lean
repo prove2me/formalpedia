@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_37.Thm_GlobalTheory_ChainTw_UpQProof_isUnram_of_lifts
 -- name    : GlobalTheory.ChainTw.UpQProof.isUnram_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:17:57.871258+00:00
 -- url     : https://prove2.me/theorems/ed374bec-3b23-5da1-bf19-be1c28509dbc

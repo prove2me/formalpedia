@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d0.Thm_GlobalTheory_Unf_EvalInv_ev_om
 -- name    : GlobalTheory.Unf.EvalInv.ev_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:51:51.559513+00:00
 -- url     : https://prove2.me/theorems/7fd02a95-9baf-5721-b913-4673220ed645

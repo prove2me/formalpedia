@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ce.Thm_GlobalTheory_RayEv_Transport_pt_unique
 -- name    : GlobalTheory.RayEv.Transport.pt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:18:16.915414+00:00
 -- url     : https://prove2.me/theorems/66ce60b8-f1f0-5293-9052-0f872edce0c8

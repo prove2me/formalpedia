@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_35.Thm_GlobalTheory_BotSmallTransl_heis_off
 -- name    : GlobalTheory.BotSmallTransl.heis_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:21:34.26195+00:00
 -- url     : https://prove2.me/theorems/53358d6e-8e4c-58ff-ae22-c3ff6af6a0bb

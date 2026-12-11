@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_35.Thm_GlobalTheory_FinPl_contraction_all
 -- name    : GlobalTheory.FinPl.contraction_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:08:34.221685+00:00
 -- url     : https://prove2.me/theorems/ed35ad0c-f80e-5fd9-93ef-c4a58fea3bf3

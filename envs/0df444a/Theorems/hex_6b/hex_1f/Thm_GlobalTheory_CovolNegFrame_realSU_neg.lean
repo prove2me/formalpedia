@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_1f.Thm_GlobalTheory_CovolNegFrame_realSU_neg
 -- name    : GlobalTheory.CovolNegFrame.realSU_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:28:10.439964+00:00
 -- url     : https://prove2.me/theorems/6b1f9840-e0d7-577c-972c-9cfc96d2c64a

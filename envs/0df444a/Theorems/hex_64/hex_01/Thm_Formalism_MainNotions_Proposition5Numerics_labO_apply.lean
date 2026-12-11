@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_01.Thm_Formalism_MainNotions_Proposition5Numerics_labO_apply
 -- name    : Formalism.MainNotions.Proposition5Numerics.labO_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:01:57.771636+00:00
 -- url     : https://prove2.me/theorems/640181f9-34c5-59c9-a8ec-ec0f39fe4af0

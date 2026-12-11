@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_4b.Thm_GlobalTheory_DefiniteRealZeta_exists_fixed
 -- name    : GlobalTheory.DefiniteRealZeta.exists_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:05:52.107184+00:00
 -- url     : https://prove2.me/theorems/f74b5bbb-4c4b-5e95-b891-d2d3e568a7dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_25.Thm_Formalism_MainNotions_NormalSetCounting_levN_add
 -- name    : Formalism.MainNotions.NormalSetCounting.levN_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:51:46.714608+00:00
 -- url     : https://prove2.me/theorems/8325debd-65eb-51cd-b702-2d5f7bf4b222

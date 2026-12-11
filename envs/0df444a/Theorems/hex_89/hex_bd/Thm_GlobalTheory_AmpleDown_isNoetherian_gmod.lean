@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_bd.Thm_GlobalTheory_AmpleDown_isNoetherian_gmod
 -- name    : GlobalTheory.AmpleDown.isNoetherian_gmod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:38:03.418276+00:00
 -- url     : https://prove2.me/theorems/89bd6eb8-6b68-59d3-9a50-18cce6ae5533

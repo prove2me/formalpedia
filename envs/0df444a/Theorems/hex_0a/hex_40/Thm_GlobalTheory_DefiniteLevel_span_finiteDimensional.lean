@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_40.Thm_GlobalTheory_DefiniteLevel_span_finiteDimensional
 -- name    : GlobalTheory.DefiniteLevel.span_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:50:13.330152+00:00
 -- url     : https://prove2.me/theorems/0a40f5a7-9081-57a4-a8f0-eb8b7301043f

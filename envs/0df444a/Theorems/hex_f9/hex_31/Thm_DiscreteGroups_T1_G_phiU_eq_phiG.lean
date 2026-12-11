@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_31.Thm_DiscreteGroups_T1_G_phiU_eq_phiG
 -- name    : DiscreteGroups.T1.G.phiU_eq_phiG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:52:12.925436+00:00
 -- url     : https://prove2.me/theorems/f931df44-8219-5d5c-81d9-a40fa3b6d40a

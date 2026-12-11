@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b1.Thm_GlobalTheory_T_liftWeightRho_thickPlace_centre_window
 -- name    : GlobalTheory.T.liftWeightRho_thickPlace_centre_window
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:09:20.032495+00:00
 -- url     : https://prove2.me/theorems/0eb16a7f-d5b9-570c-9618-5b9995ec16bf

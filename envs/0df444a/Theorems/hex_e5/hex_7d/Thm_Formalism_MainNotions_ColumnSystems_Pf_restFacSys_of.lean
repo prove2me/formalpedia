@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_7d.Thm_Formalism_MainNotions_ColumnSystems_Pf_restFacSys_of
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.restFacSys_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:40:37.366234+00:00
 -- url     : https://prove2.me/theorems/e57d4f1a-f8d5-5f6e-a422-76ef5002f5a2

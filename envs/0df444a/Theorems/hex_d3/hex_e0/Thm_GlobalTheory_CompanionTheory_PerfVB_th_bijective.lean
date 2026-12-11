@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e0.Thm_GlobalTheory_CompanionTheory_PerfVB_th_bijective
 -- name    : GlobalTheory.CompanionTheory.PerfVB.th_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:25:52.620613+00:00
 -- url     : https://prove2.me/theorems/d3e055f4-0a5c-5486-b0b4-8ec5e268554a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_3d.Thm_GlobalTheory_Core_Rk_ValLaw_jetMap_zero_mul
 -- name    : GlobalTheory.Core.Rk.ValLaw.jetMap_zero_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:22:51.298786+00:00
 -- url     : https://prove2.me/theorems/f93de351-eb71-51d0-bf40-502ca825693a

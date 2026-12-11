@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_5c.Thm_GRHPack_dvd_one_add_mul_pow_sub_one
 -- name    : GRHPack.dvd_one_add_mul_pow_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T19:57:49.54956+00:00
 -- url     : https://prove2.me/theorems/575c3a96-e26c-530d-9db0-9b53bf71f351

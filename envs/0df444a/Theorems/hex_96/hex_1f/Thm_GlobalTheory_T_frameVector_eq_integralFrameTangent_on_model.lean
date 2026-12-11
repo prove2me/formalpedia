@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_1f.Thm_GlobalTheory_T_frameVector_eq_integralFrameTangent_on_model
 -- name    : GlobalTheory.T.frameVector_eq_integralFrameTangent_on_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:42:38.517298+00:00
 -- url     : https://prove2.me/theorems/961f4bf7-d9d9-5565-938e-b6eb91234195

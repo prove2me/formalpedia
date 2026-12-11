@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_55.Thm_GlobalTheory_Mem_R3_Brg_g_notMem_of_levOff
 -- name    : GlobalTheory.Mem.R3.Brg.g_notMem_of_levOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:07:10.75955+00:00
 -- url     : https://prove2.me/theorems/c4557590-f54a-5f8a-a255-f99cad364a15

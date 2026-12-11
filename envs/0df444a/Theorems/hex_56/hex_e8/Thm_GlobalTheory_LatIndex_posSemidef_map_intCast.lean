@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e8.Thm_GlobalTheory_LatIndex_posSemidef_map_intCast
 -- name    : GlobalTheory.LatIndex.posSemidef_map_intCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:01:18.79045+00:00
 -- url     : https://prove2.me/theorems/56e848ed-fc1f-5b27-aec1-73f8c6c77a08

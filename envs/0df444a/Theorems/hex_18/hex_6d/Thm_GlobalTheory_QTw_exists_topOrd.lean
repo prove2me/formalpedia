@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6d.Thm_GlobalTheory_QTw_exists_topOrd
 -- name    : GlobalTheory.QTw.exists_topOrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:12:46.037636+00:00
 -- url     : https://prove2.me/theorems/186da25d-304d-5f97-8cf5-113e6b206ab8

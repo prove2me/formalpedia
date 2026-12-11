@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_7a.Thm_GlobalTheory_T_adelicPoint_integral_relative_localBasis
 -- name    : GlobalTheory.T.adelicPoint_integral_relative_localBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:14:12.767937+00:00
 -- url     : https://prove2.me/theorems/e67a6ea8-39d0-5961-87d4-592bff1fda41

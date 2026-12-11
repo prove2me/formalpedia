@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_94.Thm_GlobalTheory_TwU_Model_intAtA_mul
 -- name    : GlobalTheory.TwU.Model.intAtA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:05:43.382005+00:00
 -- url     : https://prove2.me/theorems/a894762b-3db0-5c63-98e2-93e83b685a47

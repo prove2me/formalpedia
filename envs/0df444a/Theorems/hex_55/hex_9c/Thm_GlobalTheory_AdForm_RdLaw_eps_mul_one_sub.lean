@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9c.Thm_GlobalTheory_AdForm_RdLaw_eps_mul_one_sub
 -- name    : GlobalTheory.AdForm.RdLaw.eps_mul_one_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:24:45.063126+00:00
 -- url     : https://prove2.me/theorems/559c4d78-bbb0-5f27-8eaf-d654d87466d2

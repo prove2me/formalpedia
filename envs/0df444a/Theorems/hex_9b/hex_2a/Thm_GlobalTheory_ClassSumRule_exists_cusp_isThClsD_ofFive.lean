@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2a.Thm_GlobalTheory_ClassSumRule_exists_cusp_isThClsD_ofFive
 -- name    : GlobalTheory.ClassSumRule.exists_cusp_isThClsD_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:10:46.135365+00:00
 -- url     : https://prove2.me/theorems/9b2acae1-a365-5273-9d99-afd8749a9f90

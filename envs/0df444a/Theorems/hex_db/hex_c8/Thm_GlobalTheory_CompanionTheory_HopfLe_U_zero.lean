@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c8.Thm_GlobalTheory_CompanionTheory_HopfLe_U_zero
 -- name    : GlobalTheory.CompanionTheory.HopfLe.U_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:23:33.622516+00:00
 -- url     : https://prove2.me/theorems/dbc8715f-323f-5770-aade-03fb871c0f17

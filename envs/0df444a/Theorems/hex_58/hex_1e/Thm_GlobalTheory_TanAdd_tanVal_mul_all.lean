@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_1e.Thm_GlobalTheory_TanAdd_tanVal_mul_all
 -- name    : GlobalTheory.TanAdd.tanVal_mul_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:19:36.138053+00:00
 -- url     : https://prove2.me/theorems/581e9412-68fc-5770-9e14-610069cbb1fa

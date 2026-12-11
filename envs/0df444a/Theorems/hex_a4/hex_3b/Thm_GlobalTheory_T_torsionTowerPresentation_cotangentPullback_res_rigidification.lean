@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_3b.Thm_GlobalTheory_T_torsionTowerPresentation_cotangentPullback_res_rigidification
 -- name    : GlobalTheory.T.torsionTowerPresentation_cotangentPullback_res_rigidification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:39:23.428174+00:00
 -- url     : https://prove2.me/theorems/a43b080c-905a-5dc5-97e5-07dea06aa7ff

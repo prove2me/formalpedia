@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_51.Thm_GlobalTheory_BigOn_Exp_InductionConditions_exportSt
 -- name    : GlobalTheory.BigOn.Exp.InductionConditions.exportSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:33:27.345014+00:00
 -- url     : https://prove2.me/theorems/db514f49-9724-5a66-9586-6c0cb32b320d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_da.Thm_CoadjointFlagSync_kahler_polar_zero_iff
 -- name    : CoadjointFlagSync.kahler_polar_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:54:37.447727+00:00
 -- url     : https://prove2.me/theorems/9eda2c94-992b-53d2-aa04-d39612b59d53

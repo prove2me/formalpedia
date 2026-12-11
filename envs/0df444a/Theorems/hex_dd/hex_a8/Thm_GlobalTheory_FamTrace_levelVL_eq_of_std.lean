@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a8.Thm_GlobalTheory_FamTrace_levelVL_eq_of_std
 -- name    : GlobalTheory.FamTrace.levelVL_eq_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:12:54.136253+00:00
 -- url     : https://prove2.me/theorems/dda8cf5b-e1a1-5ab8-a5cc-3ade7a8fce52

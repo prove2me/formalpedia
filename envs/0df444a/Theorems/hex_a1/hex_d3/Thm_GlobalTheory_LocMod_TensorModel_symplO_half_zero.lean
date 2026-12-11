@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d3.Thm_GlobalTheory_LocMod_TensorModel_symplO_half_zero
 -- name    : GlobalTheory.LocMod.TensorModel.symplO_half_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:33:58.026768+00:00
 -- url     : https://prove2.me/theorems/a1d3a433-19e4-540b-85a8-6596fec3c2e2

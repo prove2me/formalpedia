@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8d.Thm_GlobalTheory_Fc_Ind_pt_T_pb_eq_R_pb
 -- name    : GlobalTheory.Fc.Ind.pt_T_pb_eq_R_pb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:24:49.204922+00:00
 -- url     : https://prove2.me/theorems/f58d9f05-689e-54f1-a567-e2d3a1d894f8

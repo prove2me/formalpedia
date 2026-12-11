@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d7.Thm_GlobalTheory_PhiTLat_loc_mvL
 -- name    : GlobalTheory.PhiTLat.loc_mvL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:29:44.853207+00:00
 -- url     : https://prove2.me/theorems/38d7f88e-f8cd-515e-91dd-0e396658a474

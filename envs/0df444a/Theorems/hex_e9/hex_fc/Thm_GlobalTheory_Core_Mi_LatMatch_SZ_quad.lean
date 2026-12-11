@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_fc.Thm_GlobalTheory_Core_Mi_LatMatch_SZ_quad
 -- name    : GlobalTheory.Core.Mi.LatMatch.SZ.quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:22:16.601308+00:00
 -- url     : https://prove2.me/theorems/e9fceb14-bea0-5b50-9ece-a165c2ea0565

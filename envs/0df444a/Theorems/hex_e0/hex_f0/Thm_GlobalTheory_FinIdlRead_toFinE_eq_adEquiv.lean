@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f0.Thm_GlobalTheory_FinIdlRead_toFinE_eq_adEquiv
 -- name    : GlobalTheory.FinIdlRead.toFinE_eq_adEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:24:43.019061+00:00
 -- url     : https://prove2.me/theorems/e0f0d452-0bb5-5027-911f-bf316f771578

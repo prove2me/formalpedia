@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d8.Thm_GlobalTheory_SplitDec_moves_std
 -- name    : GlobalTheory.SplitDec.moves_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:34:54.428077+00:00
 -- url     : https://prove2.me/theorems/91d805d3-7761-5a08-b6c8-6b521e3c9323

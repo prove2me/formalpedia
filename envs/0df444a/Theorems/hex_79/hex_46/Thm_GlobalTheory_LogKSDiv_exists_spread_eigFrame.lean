@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_46.Thm_GlobalTheory_LogKSDiv_exists_spread_eigFrame
 -- name    : GlobalTheory.LogKSDiv.exists_spread_eigFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:29:31.404782+00:00
 -- url     : https://prove2.me/theorems/79462405-7f0b-575b-9bf7-4cbc22a983e2

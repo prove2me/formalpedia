@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_bc.Thm_GRHPack_Filling_sum_latticeDisc_inv_le
 -- name    : GRHPack.Filling.sum_latticeDisc_inv_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:52:26.009667+00:00
 -- url     : https://prove2.me/theorems/06bc53cb-5483-5858-9cf5-dc5fd5a48326

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_52.Thm_GlobalTheory_SeeSmallPf_biLift_sum
 -- name    : GlobalTheory.SeeSmallPf.biLift_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:35:29.49569+00:00
 -- url     : https://prove2.me/theorems/f35249a8-b9d7-5df4-9e46-9f3b06c7b2a2

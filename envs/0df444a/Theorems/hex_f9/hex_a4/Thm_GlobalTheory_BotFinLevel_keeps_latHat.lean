@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a4.Thm_GlobalTheory_BotFinLevel_keeps_latHat
 -- name    : GlobalTheory.BotFinLevel.keeps_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:12:25.765051+00:00
 -- url     : https://prove2.me/theorems/f9a4a742-cc94-586c-bcd4-495ad6428c90

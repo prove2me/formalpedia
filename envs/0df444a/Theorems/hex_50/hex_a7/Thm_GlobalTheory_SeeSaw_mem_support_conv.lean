@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a7.Thm_GlobalTheory_SeeSaw_mem_support_conv
 -- name    : GlobalTheory.SeeSaw.mem_support_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:11:39.834945+00:00
 -- url     : https://prove2.me/theorems/50a7a164-c61c-5316-87b4-5a87f472cfb7

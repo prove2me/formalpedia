@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ff.Thm_GlobalTheory_T_measurableSet_det_im_pos_at_index
 -- name    : GlobalTheory.T.measurableSet_det_im_pos_at_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:52:07.822603+00:00
 -- url     : https://prove2.me/theorems/32ff7926-76d8-5746-a0a9-0ec4266936d8

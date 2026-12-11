@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b4.Thm_GlobalTheory_T_selfDual_and_frame_of_pkHyp
 -- name    : GlobalTheory.T.selfDual_and_frame_of_pkHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:11:04.770813+00:00
 -- url     : https://prove2.me/theorems/45b43d27-e323-541e-a77a-0b9863e47ef9

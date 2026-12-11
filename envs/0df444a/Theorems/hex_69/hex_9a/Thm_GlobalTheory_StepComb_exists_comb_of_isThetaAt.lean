@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_9a.Thm_GlobalTheory_StepComb_exists_comb_of_isThetaAt
 -- name    : GlobalTheory.StepComb.exists_comb_of_isThetaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:49:36.236003+00:00
 -- url     : https://prove2.me/theorems/699a4511-843e-51be-91b4-81330bd66596

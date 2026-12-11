@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_26.Thm_GlobalTheory_PolDeg_IsMumfordOf_isCN
 -- name    : GlobalTheory.PolDeg.IsMumfordOf.isCN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:08:22.368368+00:00
 -- url     : https://prove2.me/theorems/6f26e779-3462-5436-9a2b-fa140d6e1b17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_44.Thm_PositivityTheory_Rg_Rs_PrAdm_exists_orth
 -- name    : PositivityTheory.Rg.Rs.PrAdm.exists_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:48:35.1863+00:00
 -- url     : https://prove2.me/theorems/73448c71-2aa4-58a2-967e-85fcd2b34c63

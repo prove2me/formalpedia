@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e6.Thm_GlobalTheory_FinPl_LocAgree_latV_le_of_int_smul_on
 -- name    : GlobalTheory.FinPl.LocAgree.latV_le_of_int_smul_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:11:43.865061+00:00
 -- url     : https://prove2.me/theorems/6ae6edde-09fd-5448-925c-71d07349f177

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_5f.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_Cov_second_columns_mul_block_diagonal
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.Cov.second_columns_mul_block_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:40:52.788573+00:00
 -- url     : https://prove2.me/theorems/075fd686-b089-57d1-aeb4-c80b3dc84d2e

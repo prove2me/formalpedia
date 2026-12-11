@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_17.Thm_GlobalTheory_TupChars_eta_charUnramAt
 -- name    : GlobalTheory.TupChars.eta_charUnramAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:07:13.328539+00:00
 -- url     : https://prove2.me/theorems/971733bc-0da5-5e9f-96a2-f33c17f26334

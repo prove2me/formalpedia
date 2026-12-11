@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_5f.Thm_GlobalTheory_Mem_R3_Rw_exists_rowsRest_muW
 -- name    : GlobalTheory.Mem.R3.Rw.exists_rowsRest_muW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:17:04.148501+00:00
 -- url     : https://prove2.me/theorems/085fd343-f0de-5d15-9618-887a53c8f41b

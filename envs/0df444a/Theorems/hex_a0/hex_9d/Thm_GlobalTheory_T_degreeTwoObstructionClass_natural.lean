@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_9d.Thm_GlobalTheory_T_degreeTwoObstructionClass_natural
 -- name    : GlobalTheory.T.degreeTwoObstructionClass_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:06:34.083635+00:00
 -- url     : https://prove2.me/theorems/a09d2191-f8ea-5693-be02-15af5ed0e933

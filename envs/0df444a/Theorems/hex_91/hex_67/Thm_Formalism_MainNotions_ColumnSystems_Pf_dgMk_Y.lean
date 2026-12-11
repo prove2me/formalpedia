@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_67.Thm_Formalism_MainNotions_ColumnSystems_Pf_dgMk_Y
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.dgMk_Y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:51:58.635401+00:00
 -- url     : https://prove2.me/theorems/9167d59e-58b6-5250-9f4b-65b68fcf92ee

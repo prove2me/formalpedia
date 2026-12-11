@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d8.Thm_GlobalTheory_Core_Mi_LineSD_mul_mem_intAt
 -- name    : GlobalTheory.Core.Mi.LineSD.mul_mem_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:19:10.139935+00:00
 -- url     : https://prove2.me/theorems/90d80469-2aec-5a54-882a-5b6aa290716c

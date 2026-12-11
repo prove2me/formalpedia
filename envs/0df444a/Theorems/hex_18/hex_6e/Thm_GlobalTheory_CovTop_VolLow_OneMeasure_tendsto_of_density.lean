@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6e.Thm_GlobalTheory_CovTop_VolLow_OneMeasure_tendsto_of_density
 -- name    : GlobalTheory.CovTop.VolLow.OneMeasure.tendsto_of_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:22:40.003432+00:00
 -- url     : https://prove2.me/theorems/186ed252-9abe-5053-b4b0-0538fac5570f

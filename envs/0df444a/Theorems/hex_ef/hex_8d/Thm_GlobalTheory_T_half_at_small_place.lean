@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8d.Thm_GlobalTheory_T_half_at_small_place
 -- name    : GlobalTheory.T.half_at_small_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:59:58.864936+00:00
 -- url     : https://prove2.me/theorems/ef8d72ab-f119-5497-acac-0426e07f7073

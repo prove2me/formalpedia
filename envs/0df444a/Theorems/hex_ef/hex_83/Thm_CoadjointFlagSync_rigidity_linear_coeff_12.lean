@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_83.Thm_CoadjointFlagSync_rigidity_linear_coeff_12
 -- name    : CoadjointFlagSync.rigidity_linear_coeff_12
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:56:27.615775+00:00
 -- url     : https://prove2.me/theorems/ef83fac1-0fd2-51db-852c-dd626073709c

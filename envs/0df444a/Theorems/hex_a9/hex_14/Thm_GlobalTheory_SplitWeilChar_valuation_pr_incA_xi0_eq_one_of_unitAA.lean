@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_14.Thm_GlobalTheory_SplitWeilChar_valuation_pr_incA_xi0_eq_one_of_unitAA
 -- name    : GlobalTheory.SplitWeilChar.valuation_pr_incA_xi0_eq_one_of_unitAA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:38:48.460811+00:00
 -- url     : https://prove2.me/theorems/a91455a7-0882-5b2c-848c-815ef0dd98f1

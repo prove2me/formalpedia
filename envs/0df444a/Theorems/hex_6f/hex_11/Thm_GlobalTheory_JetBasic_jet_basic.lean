@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_11.Thm_GlobalTheory_JetBasic_jet_basic
 -- name    : GlobalTheory.JetBasic.jet_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:24:25.711482+00:00
 -- url     : https://prove2.me/theorems/6f1117ed-2667-57f4-a22f-2bb2e9afc45a

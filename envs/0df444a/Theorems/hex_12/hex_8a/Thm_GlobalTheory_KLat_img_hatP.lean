@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_8a.Thm_GlobalTheory_KLat_img_hatP
 -- name    : GlobalTheory.KLat.img_hatP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:21:52.363599+00:00
 -- url     : https://prove2.me/theorems/128a6d11-2a48-5eb9-8ce3-ea7e97575055

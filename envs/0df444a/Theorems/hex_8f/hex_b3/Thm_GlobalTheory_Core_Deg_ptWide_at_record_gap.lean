@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b3.Thm_GlobalTheory_Core_Deg_ptWide_at_record_gap
 -- name    : GlobalTheory.Core.Deg.ptWide_at_record_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:52:01.8772+00:00
 -- url     : https://prove2.me/theorems/8fb34093-7235-56c8-ba27-b8d1aa53c97d

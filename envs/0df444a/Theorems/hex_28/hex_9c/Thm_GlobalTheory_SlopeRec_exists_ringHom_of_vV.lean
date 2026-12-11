@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_9c.Thm_GlobalTheory_SlopeRec_exists_ringHom_of_vV
 -- name    : GlobalTheory.SlopeRec.exists_ringHom_of_vV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:51:14.715796+00:00
 -- url     : https://prove2.me/theorems/289c2541-627f-5af8-aae2-51b63bad5898

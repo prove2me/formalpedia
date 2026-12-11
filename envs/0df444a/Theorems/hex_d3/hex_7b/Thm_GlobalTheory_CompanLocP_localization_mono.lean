@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_7b.Thm_GlobalTheory_CompanLocP_localization_mono
 -- name    : GlobalTheory.CompanLocP.localization_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:42:51.400322+00:00
 -- url     : https://prove2.me/theorems/d37b200b-89bb-528a-8b77-51c6f8f9260f

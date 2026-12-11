@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f7.Thm_GlobalTheory_FinPl_BasePoint_map_mt_eq_one
 -- name    : GlobalTheory.FinPl.BasePoint.map_mt_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:01:26.467618+00:00
 -- url     : https://prove2.me/theorems/42f73990-51d4-5101-a116-0a8acf2b528f

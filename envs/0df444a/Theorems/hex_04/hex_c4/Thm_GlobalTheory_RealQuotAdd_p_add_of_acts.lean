@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c4.Thm_GlobalTheory_RealQuotAdd_p_add_of_acts
 -- name    : GlobalTheory.RealQuotAdd.p_add_of_acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:10:22.211346+00:00
 -- url     : https://prove2.me/theorems/04c43a00-ba2c-5cba-8539-b6db08832440

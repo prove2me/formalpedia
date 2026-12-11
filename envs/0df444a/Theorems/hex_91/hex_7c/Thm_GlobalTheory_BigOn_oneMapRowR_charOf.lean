@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_7c.Thm_GlobalTheory_BigOn_oneMapRowR_charOf
 -- name    : GlobalTheory.BigOn.oneMapRowR_charOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:15:50.717011+00:00
 -- url     : https://prove2.me/theorems/917c195c-26fd-5338-8f15-e8c506e40d29

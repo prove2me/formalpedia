@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_91.Thm_GlobalTheory_FinPl_PutIn_tensR_apply
 -- name    : GlobalTheory.FinPl.PutIn.tensR_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:38:03.49208+00:00
 -- url     : https://prove2.me/theorems/3f916d90-a8d0-5e18-98ea-29ceedd2a904

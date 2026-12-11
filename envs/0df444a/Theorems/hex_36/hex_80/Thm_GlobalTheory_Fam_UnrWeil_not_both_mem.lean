@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_80.Thm_GlobalTheory_Fam_UnrWeil_not_both_mem
 -- name    : GlobalTheory.Fam.UnrWeil.not_both_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:42:42.360613+00:00
 -- url     : https://prove2.me/theorems/36805e59-a651-50d4-95c7-2139d0312ba6

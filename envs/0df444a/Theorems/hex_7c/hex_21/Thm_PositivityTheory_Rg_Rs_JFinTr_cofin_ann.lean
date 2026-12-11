@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_21.Thm_PositivityTheory_Rg_Rs_JFinTr_cofin_ann
 -- name    : PositivityTheory.Rg.Rs.JFinTr.cofin_ann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:15:10.827108+00:00
 -- url     : https://prove2.me/theorems/7c21df5e-823a-5152-9453-a368cd49e10a

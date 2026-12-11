@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_90.Thm_GlobalTheory_PolFan_ConeSpan_nonneg_of_near
 -- name    : GlobalTheory.PolFan.ConeSpan.nonneg_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:47:03.144602+00:00
 -- url     : https://prove2.me/theorems/4090e6ab-69fe-5ad6-bfa3-05c2e6df1f4a

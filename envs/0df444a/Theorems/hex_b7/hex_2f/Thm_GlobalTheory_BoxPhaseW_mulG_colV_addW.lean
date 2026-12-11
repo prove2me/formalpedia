@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2f.Thm_GlobalTheory_BoxPhaseW_mulG_colV_addW
 -- name    : GlobalTheory.BoxPhaseW.mulG_colV_addW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:35:22.278572+00:00
 -- url     : https://prove2.me/theorems/b72f37e6-beb4-5bd5-b58a-0fa09a94920e

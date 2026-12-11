@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ae.Thm_GlobalTheory_GenFibre_isNoetherianRing_of_isInducing
 -- name    : GlobalTheory.GenFibre.isNoetherianRing_of_isInducing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:40:31.189167+00:00
 -- url     : https://prove2.me/theorems/d7ae7d60-0e9a-5367-8f73-f2d9a6eafb90

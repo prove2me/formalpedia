@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_51.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibCompact_isLocallyConstant_uM
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibCompact.isLocallyConstant_uM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:32:36.106786+00:00
 -- url     : https://prove2.me/theorems/695185cd-4973-5626-aa40-7be8de42fee8

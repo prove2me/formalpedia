@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_44.Thm_GlobalTheory_CanonBirat_extends_iff
 -- name    : GlobalTheory.CanonBirat.extends_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:40:19.346782+00:00
 -- url     : https://prove2.me/theorems/e7445a79-4e09-5ef0-9b88-38af75ed3e16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_19.Thm_GlobalTheory_PolDeg_IsMumfordOf_isPos
 -- name    : GlobalTheory.PolDeg.IsMumfordOf.isPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:12:29.084521+00:00
 -- url     : https://prove2.me/theorems/9419f032-8ce8-5ba8-a5f3-aa24bb189b6e

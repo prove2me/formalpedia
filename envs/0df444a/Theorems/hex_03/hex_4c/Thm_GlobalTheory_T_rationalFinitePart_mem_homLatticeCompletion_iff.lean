@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_4c.Thm_GlobalTheory_T_rationalFinitePart_mem_homLatticeCompletion_iff
 -- name    : GlobalTheory.T.rationalFinitePart_mem_homLatticeCompletion_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:18:29.981365+00:00
 -- url     : https://prove2.me/theorems/034cecd0-b507-5466-b334-562b2ac7d6b1

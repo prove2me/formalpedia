@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f0.Thm_GlobalTheory_RowChain_nFlag_diag
 -- name    : GlobalTheory.RowChain.nFlag_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:18:29.196862+00:00
 -- url     : https://prove2.me/theorems/29f06de7-1d9c-5ed3-ab3c-3d2e3c03ab91

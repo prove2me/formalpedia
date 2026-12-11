@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_34.Thm_GlobalTheory_RegSch_JointCont_resEta_of_isWeilSch
 -- name    : GlobalTheory.RegSch.JointCont.resEta_of_isWeilSch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:18:59.266898+00:00
 -- url     : https://prove2.me/theorems/4434c9f6-cf7d-56c8-b093-64d7be919cf7

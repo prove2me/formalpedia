@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_75.Thm_GlobalTheory_MiTop_GluedLine_eq_sec_add
 -- name    : GlobalTheory.MiTop.GluedLine.eq_sec_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:40:21.632505+00:00
 -- url     : https://prove2.me/theorems/30759210-db46-5fac-a3e6-f7c8ea74f7c4

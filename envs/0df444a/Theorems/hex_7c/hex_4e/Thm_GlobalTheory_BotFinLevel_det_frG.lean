@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_4e.Thm_GlobalTheory_BotFinLevel_det_frG
 -- name    : GlobalTheory.BotFinLevel.det_frG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:15:34.601063+00:00
 -- url     : https://prove2.me/theorems/7c4ec254-a5b1-51df-8fc6-f94eb608cf9e

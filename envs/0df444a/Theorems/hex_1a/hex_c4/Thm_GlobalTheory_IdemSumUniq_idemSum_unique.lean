@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_c4.Thm_GlobalTheory_IdemSumUniq_idemSum_unique
 -- name    : GlobalTheory.IdemSumUniq.idemSum_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:38:25.175003+00:00
 -- url     : https://prove2.me/theorems/1ac445c7-4278-5d16-af91-a5c5f37ac083

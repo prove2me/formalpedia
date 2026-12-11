@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fb.Thm_GlobalTheory_FrameAut_VecSemis_exists_irred_le_orbSpan
 -- name    : GlobalTheory.FrameAut.VecSemis.exists_irred_le_orbSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:31:20.043994+00:00
 -- url     : https://prove2.me/theorems/0efb13d3-64c6-59bc-a4bb-19e042864697

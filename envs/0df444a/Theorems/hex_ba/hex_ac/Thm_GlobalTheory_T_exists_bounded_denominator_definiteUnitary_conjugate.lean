@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ac.Thm_GlobalTheory_T_exists_bounded_denominator_definiteUnitary_conjugate
 -- name    : GlobalTheory.T.exists_bounded_denominator_definiteUnitary_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:41:45.201973+00:00
 -- url     : https://prove2.me/theorems/baac0665-8940-5e27-834f-b8943d4f75db

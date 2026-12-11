@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_62.Thm_GlobalTheory_Core_Mi_LatMatch_hermAt_colMul_jY
 -- name    : GlobalTheory.Core.Mi.LatMatch.hermAt_colMul_jY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:18:29.187086+00:00
 -- url     : https://prove2.me/theorems/02622e12-88a6-5031-abf6-ad73f158caaf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_be.Thm_GlobalTheory_Mem_NonzeroPlacesOverPrimes_resChar_mem_f0Primes
 -- name    : GlobalTheory.Mem.NonzeroPlacesOverPrimes.resChar_mem_f0Primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:36:02.357242+00:00
 -- url     : https://prove2.me/theorems/3cbe06dc-8ca4-509e-b433-25bd0084acf2

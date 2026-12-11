@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e4.Thm_GlobalTheory_BigOn_leaves_sup_span_data
 -- name    : GlobalTheory.BigOn.leaves_sup_span_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:09:35.040343+00:00
 -- url     : https://prove2.me/theorems/2ce461dd-3ff5-54df-8a6a-853a4a304bc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_70.Thm_GlobalTheory_PsCo_Plug_ellTrace_of_middleX
 -- name    : GlobalTheory.PsCo.Plug.ellTrace_of_middleX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:10:56.904194+00:00
 -- url     : https://prove2.me/theorems/767066e5-272e-59a0-b707-01d00c3957bd

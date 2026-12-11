@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_92.Thm_GlobalTheory_LevelSeries_isThetaFunO_of_mem_trSp
 -- name    : GlobalTheory.LevelSeries.isThetaFunO_of_mem_trSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:50:12.089095+00:00
 -- url     : https://prove2.me/theorems/11922918-1332-5b86-ac8e-592e2ddf0852

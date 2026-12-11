@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f8.Thm_GlobalTheory_SeeSaw_SplitLat_e_mem
 -- name    : GlobalTheory.SeeSaw.SplitLat.e_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:29:18.941881+00:00
 -- url     : https://prove2.me/theorems/42f83b33-ffa3-5278-9017-123e7422e0f4

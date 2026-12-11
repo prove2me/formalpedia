@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_13.Thm_GlobalTheory_TwU_BaseCosetInt_baseCosetRep_integral_after_scaling_at_bad_prime
 -- name    : GlobalTheory.TwU.BaseCosetInt.baseCosetRep_integral_after_scaling_at_bad_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:42:54.34076+00:00
 -- url     : https://prove2.me/theorems/e813b78a-2add-5230-a7b2-42599ed6a1c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_70.Thm_GlobalTheory_ArcThetaFib_val_res
 -- name    : GlobalTheory.ArcThetaFib.val_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:19:35.651655+00:00
 -- url     : https://prove2.me/theorems/1a705c56-89ac-5c2f-ba13-b92c9fbed5f8

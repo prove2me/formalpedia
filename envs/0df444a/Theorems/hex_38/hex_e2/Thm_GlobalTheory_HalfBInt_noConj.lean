@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e2.Thm_GlobalTheory_HalfBInt_noConj
 -- name    : GlobalTheory.HalfBInt.noConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:47:03.769524+00:00
 -- url     : https://prove2.me/theorems/38e2a145-9aa3-5e32-bdab-0bc3bcd0f30c

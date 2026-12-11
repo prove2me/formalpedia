@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ec.Thm_GlobalTheory_PtExt_exists_isTorsChar
 -- name    : GlobalTheory.PtExt.exists_isTorsChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:22:58.246741+00:00
 -- url     : https://prove2.me/theorems/ececc0a8-f19b-5353-b137-2f46fd566c74

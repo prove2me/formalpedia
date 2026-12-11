@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_10.Thm_GlobalTheory_BotClassMeas_isFrame_one
 -- name    : GlobalTheory.BotClassMeas.isFrame_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:09:03.318411+00:00
 -- url     : https://prove2.me/theorems/60106a4d-43d1-5ab5-a4c7-36402d2f3c29

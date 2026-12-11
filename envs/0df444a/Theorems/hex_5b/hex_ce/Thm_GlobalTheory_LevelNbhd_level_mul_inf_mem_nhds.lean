@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ce.Thm_GlobalTheory_LevelNbhd_level_mul_inf_mem_nhds
 -- name    : GlobalTheory.LevelNbhd.level_mul_inf_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:26:41.682154+00:00
 -- url     : https://prove2.me/theorems/5bce97f5-ea3a-5a69-b338-ba598acfc03d

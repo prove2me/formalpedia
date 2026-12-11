@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6f.Thm_GlobalTheory_KSLin_fst_comp_of_smT_zero
 -- name    : GlobalTheory.KSLin.fst_comp_of_smT_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:36:18.025502+00:00
 -- url     : https://prove2.me/theorems/186f2096-4f3e-5771-aeef-0e26b3e86a6d

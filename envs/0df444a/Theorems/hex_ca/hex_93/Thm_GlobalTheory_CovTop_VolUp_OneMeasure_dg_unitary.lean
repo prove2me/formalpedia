@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_93.Thm_GlobalTheory_CovTop_VolUp_OneMeasure_dg_unitary
 -- name    : GlobalTheory.CovTop.VolUp.OneMeasure.dg_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:35:35.357481+00:00
 -- url     : https://prove2.me/theorems/ca93a352-ac85-5233-90c3-a448298b88cd

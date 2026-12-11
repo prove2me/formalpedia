@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_cd.Thm_GlobalTheory_CompanionTheory_QKAvg_continuous_levEquiv_symm
 -- name    : GlobalTheory.CompanionTheory.QKAvg.continuous_levEquiv_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:21:08.151942+00:00
 -- url     : https://prove2.me/theorems/cacdea2e-f373-5372-a6fe-dc2a1343352a

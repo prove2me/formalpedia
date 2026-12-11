@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_20.Thm_GRHPack_IntegralPlace_IsStdLevel_eventually_sum_packets_le_energy
 -- name    : GRHPack.IntegralPlace.IsStdLevel.eventually_sum_packets_le_energy
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T22:49:16.139709+00:00
 -- url     : https://prove2.me/theorems/732062fd-844c-546b-995b-3b948e059ed1

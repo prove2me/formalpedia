@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_39.Thm_GlobalTheory_Core_Mi_LatMatch_proj_mulVec_add
 -- name    : GlobalTheory.Core.Mi.LatMatch.proj_mulVec_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:18:38.332976+00:00
 -- url     : https://prove2.me/theorems/9d39589a-762e-5f59-a3ff-7a78851af7e3

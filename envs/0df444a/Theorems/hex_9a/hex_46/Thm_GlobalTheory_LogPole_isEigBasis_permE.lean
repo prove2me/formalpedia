@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_46.Thm_GlobalTheory_LogPole_isEigBasis_permE
 -- name    : GlobalTheory.LogPole.isEigBasis_permE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:04:12.47159+00:00
 -- url     : https://prove2.me/theorems/9a46e5df-9d96-5444-a059-a699f70cef06

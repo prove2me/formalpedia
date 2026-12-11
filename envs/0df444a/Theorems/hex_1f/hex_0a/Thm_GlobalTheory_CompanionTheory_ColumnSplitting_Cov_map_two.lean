@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_0a.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_Cov_map_two
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.Cov.map_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:23:40.283967+00:00
 -- url     : https://prove2.me/theorems/1f0a805f-c28e-567b-a6f7-3aaf86854e29

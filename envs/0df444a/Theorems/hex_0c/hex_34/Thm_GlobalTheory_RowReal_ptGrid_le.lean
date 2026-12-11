@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_34.Thm_GlobalTheory_RowReal_ptGrid_le
 -- name    : GlobalTheory.RowReal.ptGrid_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:12:41.658052+00:00
 -- url     : https://prove2.me/theorems/0c34ab60-a202-52f5-8289-81d6ecdde2f3

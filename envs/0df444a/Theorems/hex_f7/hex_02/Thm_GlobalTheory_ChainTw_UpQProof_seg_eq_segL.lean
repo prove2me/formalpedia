@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_02.Thm_GlobalTheory_ChainTw_UpQProof_seg_eq_segL
 -- name    : GlobalTheory.ChainTw.UpQProof.seg_eq_segL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:24:19.08556+00:00
 -- url     : https://prove2.me/theorems/f7020c16-a269-59fa-ab0c-55ab65a0f396

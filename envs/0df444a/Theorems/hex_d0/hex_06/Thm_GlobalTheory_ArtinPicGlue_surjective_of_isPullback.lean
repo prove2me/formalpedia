@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_06.Thm_GlobalTheory_ArtinPicGlue_surjective_of_isPullback
 -- name    : GlobalTheory.ArtinPicGlue.surjective_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:16:12.715277+00:00
 -- url     : https://prove2.me/theorems/d0068014-f425-5431-aaa3-0f7aca22ed9e

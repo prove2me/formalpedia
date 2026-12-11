@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e5.Thm_GlobalTheory_LastSeeSawDatum_comb_smul_fun
 -- name    : GlobalTheory.LastSeeSawDatum.comb_smul_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:39:15.881482+00:00
 -- url     : https://prove2.me/theorems/d4e53a8a-310a-58d4-9610-de809a9b3a44

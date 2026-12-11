@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e6.Thm_GlobalTheory_ConjExpandRational_conj_expansion_rational
 -- name    : GlobalTheory.ConjExpandRational.conj_expansion_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:01:06.583248+00:00
 -- url     : https://prove2.me/theorems/78e631d4-2a60-5dce-b2c8-c31c2eb7fe37

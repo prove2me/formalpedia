@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_00.Thm_GlobalTheory_AdForm_HalfASign_conjP_conjP_self
 -- name    : GlobalTheory.AdForm.HalfASign.conjP_conjP_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:14:20.799763+00:00
 -- url     : https://prove2.me/theorems/04002c6c-715a-540f-924c-17d997890ecd

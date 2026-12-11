@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_24.Thm_GlobalTheory_LatPair_no_pair_on_scaled_kernel
 -- name    : GlobalTheory.LatPair.no_pair_on_scaled_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:49:54.568803+00:00
 -- url     : https://prove2.me/theorems/e724ce53-40e4-504b-9d2b-2f3b4fd9e8d7

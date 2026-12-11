@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_95.Thm_GlobalTheory_AdForm_CocycleSS_symplOH_smul
 -- name    : GlobalTheory.AdForm.CocycleSS.symplOH_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:07:45.736366+00:00
 -- url     : https://prove2.me/theorems/63954b67-230b-5054-82b6-d12620fb6bc6

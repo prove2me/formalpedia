@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c2.Thm_GlobalTheory_BaseChain_stage_y_is
 -- name    : GlobalTheory.BaseChain.stage_y_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:44:10.473133+00:00
 -- url     : https://prove2.me/theorems/15c2e4e2-6045-554b-b3b5-f7f88977f66b

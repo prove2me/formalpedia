@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_2f.Thm_GlobalTheory_StepConst_mem_levG_iff_base
 -- name    : GlobalTheory.StepConst.mem_levG_iff_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:53:14.342886+00:00
 -- url     : https://prove2.me/theorems/f52f5b36-d5a3-53c6-97f7-d9c72db6bc7b

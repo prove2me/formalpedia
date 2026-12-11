@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_4c.Thm_GlobalTheory_BigOn_Exp_smallInt_isCoefRing
 -- name    : GlobalTheory.BigOn.Exp.smallInt_isCoefRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:08:40.407848+00:00
 -- url     : https://prove2.me/theorems/734c8cb5-b73d-5c38-8a90-fe598d212440

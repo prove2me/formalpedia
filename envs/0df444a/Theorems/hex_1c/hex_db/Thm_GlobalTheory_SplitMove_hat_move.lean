@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_db.Thm_GlobalTheory_SplitMove_hat_move
 -- name    : GlobalTheory.SplitMove.hat_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:21:31.205662+00:00
 -- url     : https://prove2.me/theorems/1cdb9ea4-0ea5-559a-a214-84022babce43

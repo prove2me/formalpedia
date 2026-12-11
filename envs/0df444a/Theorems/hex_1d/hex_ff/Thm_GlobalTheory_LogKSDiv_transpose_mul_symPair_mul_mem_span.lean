@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ff.Thm_GlobalTheory_LogKSDiv_transpose_mul_symPair_mul_mem_span
 -- name    : GlobalTheory.LogKSDiv.transpose_mul_symPair_mul_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:10:50.287654+00:00
 -- url     : https://prove2.me/theorems/1dff9079-5fdd-5740-b022-a111c2fe2238

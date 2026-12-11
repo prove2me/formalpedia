@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d7.Thm_GlobalTheory_FinPl_OrbitCoset_matrixTransform_wittCoreEmbedding
 -- name    : GlobalTheory.FinPl.OrbitCoset.matrixTransform_wittCoreEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:19:07.817564+00:00
 -- url     : https://prove2.me/theorems/1cd79057-4d91-5f5c-b0c1-8221e3e164eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b1.Thm_GlobalTheory_LatMoveGen_row_move
 -- name    : GlobalTheory.LatMoveGen.row_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:01:02.485749+00:00
 -- url     : https://prove2.me/theorems/e6b131b9-9a0c-5485-83b1-2f6a678f0803

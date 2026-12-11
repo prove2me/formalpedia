@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_30.Thm_GlobalTheory_Mem_Col2_ChEx_q_sub_SQ
 -- name    : GlobalTheory.Mem.Col2.ChEx.q_sub_SQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:06:10.366314+00:00
 -- url     : https://prove2.me/theorems/8c30187a-060d-55ab-9073-0e93499f24c7

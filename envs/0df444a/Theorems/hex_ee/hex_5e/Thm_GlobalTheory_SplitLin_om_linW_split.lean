@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_5e.Thm_GlobalTheory_SplitLin_om_linW_split
 -- name    : GlobalTheory.SplitLin.om_linW_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:17:13.768528+00:00
 -- url     : https://prove2.me/theorems/ee5ee067-77e2-59be-8a6f-26b10e5bd851

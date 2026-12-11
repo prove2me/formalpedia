@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_21.Thm_GlobalTheory_SplitOrth_place_mul_place
 -- name    : GlobalTheory.SplitOrth.place_mul_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:37:06.168046+00:00
 -- url     : https://prove2.me/theorems/4121b1b3-79c2-527a-a3ca-9ffe3fc4d5f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_19.Thm_GlobalTheory_T_scaleRoot_of_cuspRapidDecay_of_reciprocity_of_rayClassField
 -- name    : GlobalTheory.T.scaleRoot_of_cuspRapidDecay_of_reciprocity_of_rayClassField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:36:14.262719+00:00
 -- url     : https://prove2.me/theorems/991946ae-0e76-512b-afb3-2b4ef1085255

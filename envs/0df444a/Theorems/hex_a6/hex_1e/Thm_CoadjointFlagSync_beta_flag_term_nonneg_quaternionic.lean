@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_1e.Thm_CoadjointFlagSync_beta_flag_term_nonneg_quaternionic
 -- name    : CoadjointFlagSync.beta_flag_term_nonneg_quaternionic
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:55:06.526727+00:00
 -- url     : https://prove2.me/theorems/a61ef367-7532-5a69-920b-afdd3e7cc247

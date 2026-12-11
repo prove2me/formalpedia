@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_f8.Thm_GlobalTheory_PtExt_glue_sections
 -- name    : GlobalTheory.PtExt.glue_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:55:33.307618+00:00
 -- url     : https://prove2.me/theorems/a1f85b5b-c93f-5b92-b1c4-1b494353d6dc

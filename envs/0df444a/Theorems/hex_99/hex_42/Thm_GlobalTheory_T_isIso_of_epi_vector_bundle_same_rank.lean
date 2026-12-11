@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_42.Thm_GlobalTheory_T_isIso_of_epi_vector_bundle_same_rank
 -- name    : GlobalTheory.T.isIso_of_epi_vector_bundle_same_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:41:23.919939+00:00
 -- url     : https://prove2.me/theorems/9942c780-be7f-56bc-84fe-abd7d6f156a5

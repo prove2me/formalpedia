@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_db.Thm_GlobalTheory_LocMod_TOneModel_tensorOne_modul
 -- name    : GlobalTheory.LocMod.TOneModel.tensorOne_modul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:09:52.40992+00:00
 -- url     : https://prove2.me/theorems/b8dbbb46-154a-548c-8cc8-4b96f9a38a9e

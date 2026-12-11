@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_81.Thm_GlobalTheory_RowReal_isKMat_cast
 -- name    : GlobalTheory.RowReal.isKMat_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:40:14.907981+00:00
 -- url     : https://prove2.me/theorems/a481db8c-5aa7-5a69-9c3d-5a0cf4aed16e

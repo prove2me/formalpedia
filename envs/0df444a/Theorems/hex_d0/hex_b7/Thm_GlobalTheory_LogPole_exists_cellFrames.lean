@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b7.Thm_GlobalTheory_LogPole_exists_cellFrames
 -- name    : GlobalTheory.LogPole.exists_cellFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:02:36.613565+00:00
 -- url     : https://prove2.me/theorems/d0b77556-1c38-5e10-88c3-3c876972dd6b

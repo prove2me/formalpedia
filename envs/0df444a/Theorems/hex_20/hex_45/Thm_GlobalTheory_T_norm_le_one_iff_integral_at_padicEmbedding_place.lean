@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_45.Thm_GlobalTheory_T_norm_le_one_iff_integral_at_padicEmbedding_place
 -- name    : GlobalTheory.T.norm_le_one_iff_integral_at_padicEmbedding_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:40:26.212083+00:00
 -- url     : https://prove2.me/theorems/2045c11c-3e14-53d4-9fd8-575689f38f1b

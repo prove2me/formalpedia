@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d3.Thm_GlobalTheory_ArcUniqueGlobal_ringOfIntegers_injective
 -- name    : GlobalTheory.ArcUniqueGlobal.ringOfIntegers_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:09:15.134983+00:00
 -- url     : https://prove2.me/theorems/67d3e1c4-db61-58e5-aa5b-8636539083eb

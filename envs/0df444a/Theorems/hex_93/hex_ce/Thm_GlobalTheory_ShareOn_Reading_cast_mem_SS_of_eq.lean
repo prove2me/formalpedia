@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ce.Thm_GlobalTheory_ShareOn_Reading_cast_mem_SS_of_eq
 -- name    : GlobalTheory.ShareOn.Reading.cast_mem_SS_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:41:56.99778+00:00
 -- url     : https://prove2.me/theorems/93ce88c7-257b-5fb3-8494-a143c2e1e27e

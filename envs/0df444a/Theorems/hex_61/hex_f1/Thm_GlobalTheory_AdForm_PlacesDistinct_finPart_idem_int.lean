@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f1.Thm_GlobalTheory_AdForm_PlacesDistinct_finPart_idem_int
 -- name    : GlobalTheory.AdForm.PlacesDistinct.finPart_idem_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:12:09.303166+00:00
 -- url     : https://prove2.me/theorems/61f1de66-2c6f-554a-941d-303fb2c5bd5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_eb.Thm_GlobalTheory_CentredDiscreteRead_log_val_zpow
 -- name    : GlobalTheory.CentredDiscreteRead.log_val_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:32:11.618565+00:00
 -- url     : https://prove2.me/theorems/1eeb5b8a-db50-511f-9eba-1f7bdcb8398f

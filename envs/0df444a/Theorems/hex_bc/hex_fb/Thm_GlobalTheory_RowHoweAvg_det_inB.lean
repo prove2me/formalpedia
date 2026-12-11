@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_fb.Thm_GlobalTheory_RowHoweAvg_det_inB
 -- name    : GlobalTheory.RowHoweAvg.det_inB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:07:43.420879+00:00
 -- url     : https://prove2.me/theorems/bcfb81f3-618a-51e9-8127-86b073a05d12

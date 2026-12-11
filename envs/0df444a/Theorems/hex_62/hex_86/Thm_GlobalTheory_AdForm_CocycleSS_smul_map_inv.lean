@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_86.Thm_GlobalTheory_AdForm_CocycleSS_smul_map_inv
 -- name    : GlobalTheory.AdForm.CocycleSS.smul_map_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:12:26.644179+00:00
 -- url     : https://prove2.me/theorems/6286ddcd-0549-55bf-a63f-4a563d9ee9f9

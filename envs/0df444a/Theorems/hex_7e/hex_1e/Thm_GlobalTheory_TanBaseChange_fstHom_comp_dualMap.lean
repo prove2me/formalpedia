@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_1e.Thm_GlobalTheory_TanBaseChange_fstHom_comp_dualMap
 -- name    : GlobalTheory.TanBaseChange.fstHom_comp_dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:17:35.259494+00:00
 -- url     : https://prove2.me/theorems/7e1e18fc-3d3e-5f18-ade8-2270086a38e5

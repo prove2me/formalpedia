@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_b0.Thm_GlobalTheory_AwayScale_scalarFam
 -- name    : GlobalTheory.AwayScale.scalarFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:35:18.775229+00:00
 -- url     : https://prove2.me/theorems/f8b0afbc-737d-56f3-a67d-9fd81c4d2d77

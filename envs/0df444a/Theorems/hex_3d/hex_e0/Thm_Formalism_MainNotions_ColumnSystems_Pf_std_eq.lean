@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e0.Thm_Formalism_MainNotions_ColumnSystems_Pf_std_eq
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.std_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:45:58.379869+00:00
 -- url     : https://prove2.me/theorems/3de0ca8d-7809-510a-81c9-68efe3da1520

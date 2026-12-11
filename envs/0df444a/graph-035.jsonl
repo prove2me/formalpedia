@@ -96561,7 +96561,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P18.srm_completion", "child": "QAlgorithms_Papers_Independent_Extend50_P18", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P18.unitary_subgroup_reduction", "child": "QAlgorithms_Papers_Independent_Extend50_P18", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P18.weighted_transposition_restriction", "child": "QAlgorithms_Papers_Independent_Extend50_P18", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P18.young_projector_partial_trace", "child": "QAlgorithms_Papers_Independent_Extend50_P18", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P18.young_projector_partial_trace", "child": "QAlgorithms_Papers_Independent_Extend50_P18", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P19.fully_optimized_fidelity", "child": "QAlgorithms_Papers_Independent_Extend50_P19", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P19.generalized_inverse_lower_bound", "child": "QAlgorithms_Papers_Independent_Extend50_P19", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P19.independent_ports_pgm_optimal", "child": "QAlgorithms_Papers_Independent_Extend50_P19", "via": ["statement"]}

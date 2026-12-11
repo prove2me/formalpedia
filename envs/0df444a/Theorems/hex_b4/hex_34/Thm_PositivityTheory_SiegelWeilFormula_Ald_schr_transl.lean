@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_34.Thm_PositivityTheory_SiegelWeilFormula_Ald_schr_transl
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.schr_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:44:42.60451+00:00
 -- url     : https://prove2.me/theorems/b43463f3-9f18-5c63-b493-a820f2bc5586

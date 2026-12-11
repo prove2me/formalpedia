@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_45.Thm_GlobalTheory_T_abelianDeRham_poincareDuality_of_cube_dual
 -- name    : GlobalTheory.T.abelianDeRham_poincareDuality_of_cube_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:06:27.608997+00:00
 -- url     : https://prove2.me/theorems/0f45af03-ee9e-572d-a2ff-53a08aa2c9ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ed.Thm_GlobalTheory_SplitLatDict_cE_ccK_eq
 -- name    : GlobalTheory.SplitLatDict.cE_ccK_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:53:18.742802+00:00
 -- url     : https://prove2.me/theorems/ccedb569-33d5-5f3b-9ef3-43991b15ed9f

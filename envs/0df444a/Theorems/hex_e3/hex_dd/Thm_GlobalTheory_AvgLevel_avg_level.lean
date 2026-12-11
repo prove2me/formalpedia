@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_dd.Thm_GlobalTheory_AvgLevel_avg_level
 -- name    : GlobalTheory.AvgLevel.avg_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:43:35.829702+00:00
 -- url     : https://prove2.me/theorems/e3dd6552-538b-557b-aad0-eba06a4d5434

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_cf.Thm_GlobalTheory_CovTop_WtShape_bprime_le_half
 -- name    : GlobalTheory.CovTop.WtShape.bprime_le_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:25:21.359108+00:00
 -- url     : https://prove2.me/theorems/13cfc893-423b-5f57-ae7f-07324c957ecd

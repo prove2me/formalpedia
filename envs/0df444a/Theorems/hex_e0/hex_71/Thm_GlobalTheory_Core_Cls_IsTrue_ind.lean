@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_71.Thm_GlobalTheory_Core_Cls_IsTrue_ind
 -- name    : GlobalTheory.Core.Cls.IsTrue.ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:58:50.46243+00:00
 -- url     : https://prove2.me/theorems/e071ec0e-63ec-542d-a0e0-22b8a2b0f0bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_0a.Thm_GlobalTheory_StepConst_exists_mat
 -- name    : GlobalTheory.StepConst.exists_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:44:25.893833+00:00
 -- url     : https://prove2.me/theorems/b20ac58e-8fdb-5132-a1ac-c474008764b5

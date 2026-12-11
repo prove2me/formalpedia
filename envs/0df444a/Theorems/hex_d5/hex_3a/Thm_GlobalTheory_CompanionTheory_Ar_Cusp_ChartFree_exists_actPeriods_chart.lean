@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_3a.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_ChartFree_exists_actPeriods_chart
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.ChartFree.exists_actPeriods_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:40:43.822488+00:00
 -- url     : https://prove2.me/theorems/d53adb35-7007-539f-9df9-8d4aea60907a

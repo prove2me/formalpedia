@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_87.Thm_GlobalTheory_CovTop_VolLow_OneMeasure_num_ge
 -- name    : GlobalTheory.CovTop.VolLow.OneMeasure.num_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:29:03.503617+00:00
 -- url     : https://prove2.me/theorems/5987d85d-c04b-54e6-b4d6-54d0ae8372bb

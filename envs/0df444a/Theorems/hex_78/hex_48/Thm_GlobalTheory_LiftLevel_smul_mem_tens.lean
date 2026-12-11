@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_48.Thm_GlobalTheory_LiftLevel_smul_mem_tens
 -- name    : GlobalTheory.LiftLevel.smul_mem_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:12:18.036818+00:00
 -- url     : https://prove2.me/theorems/78483008-ecb6-50f1-a2e7-45de2f7051df

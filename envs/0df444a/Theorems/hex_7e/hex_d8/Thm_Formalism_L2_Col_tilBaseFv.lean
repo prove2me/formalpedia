@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d8.Thm_Formalism_L2_Col_tilBaseFv
 -- name    : Formalism.L2.Col.tilBaseFv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:02:53.794485+00:00
 -- url     : https://prove2.me/theorems/7ed8af51-d20d-5af6-80ca-98eb41193db7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_64.Thm_GlobalTheory_CompanionTheory_Geo_SncCoords_stalk_transfer
 -- name    : GlobalTheory.CompanionTheory.Geo.SncCoords.stalk_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:18:13.511799+00:00
 -- url     : https://prove2.me/theorems/346455b1-f271-533b-947a-bda1ddf608ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_58.Thm_GlobalTheory_ExactRatioProof_exactRatio
 -- name    : GlobalTheory.ExactRatioProof.exactRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:38:41.649172+00:00
 -- url     : https://prove2.me/theorems/6958e9e8-9ca6-5c62-87e3-85c19b455cd9

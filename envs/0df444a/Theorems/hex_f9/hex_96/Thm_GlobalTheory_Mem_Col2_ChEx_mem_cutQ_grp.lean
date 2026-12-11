@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_96.Thm_GlobalTheory_Mem_Col2_ChEx_mem_cutQ_grp
 -- name    : GlobalTheory.Mem.Col2.ChEx.mem_cutQ_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:05:30.925156+00:00
 -- url     : https://prove2.me/theorems/f9966e2a-a4a9-5fe8-b9b2-96134a208e87

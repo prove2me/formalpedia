@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_86.Thm_GlobalTheory_LinkProd_perAll_box_eq_per
 -- name    : GlobalTheory.LinkProd.perAll_box_eq_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:04:13.72378+00:00
 -- url     : https://prove2.me/theorems/4e86cf5e-6e6e-5fff-a1a0-367084e37834

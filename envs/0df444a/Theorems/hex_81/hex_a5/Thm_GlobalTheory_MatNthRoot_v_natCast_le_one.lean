@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a5.Thm_GlobalTheory_MatNthRoot_v_natCast_le_one
 -- name    : GlobalTheory.MatNthRoot.v_natCast_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:05:11.642369+00:00
 -- url     : https://prove2.me/theorems/81a5f6e4-30b2-5a0a-9aa0-b550e433b713

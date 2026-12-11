@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1a.Thm_GlobalTheory_CompanionTheory_PerfVB_GenInv_exists_form
 -- name    : GlobalTheory.CompanionTheory.PerfVB.GenInv.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:26:32.330276+00:00
 -- url     : https://prove2.me/theorems/f31a0a4e-39a8-5782-a613-3776dc83d044

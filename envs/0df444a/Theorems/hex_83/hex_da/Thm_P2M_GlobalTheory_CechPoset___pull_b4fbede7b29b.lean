@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_da.Thm_P2M_GlobalTheory_CechPoset___pull_b4fbede7b29b
 -- name    : P2M_GlobalTheory_CechPoset___pull_b4fbede7b29b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:52:01.137551+00:00
 -- url     : https://prove2.me/theorems/83da7b2d-524d-5b98-be54-525ddd18dc80

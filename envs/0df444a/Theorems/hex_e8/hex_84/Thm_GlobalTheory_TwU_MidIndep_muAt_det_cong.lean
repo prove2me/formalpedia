@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_84.Thm_GlobalTheory_TwU_MidIndep_muAt_det_cong
 -- name    : GlobalTheory.TwU.MidIndep.muAt_det_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:47:54.431297+00:00
 -- url     : https://prove2.me/theorems/e884597c-5d4a-50a4-8bc8-b2ddbfd6e1ea

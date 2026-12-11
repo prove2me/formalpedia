@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0b.Thm_Formalism_MainNotions_Proposition5Numerics_label_hom
 -- name    : Formalism.MainNotions.Proposition5Numerics.label_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:03:31.826941+00:00
 -- url     : https://prove2.me/theorems/e90b6677-963e-56b5-8ed5-23cbef3ab9f5

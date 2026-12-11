@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9f.Thm_GlobalTheory_StdHomOrth_exists_den_entries
 -- name    : GlobalTheory.StdHomOrth.exists_den_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:06:36.768145+00:00
 -- url     : https://prove2.me/theorems/099f1b58-2451-5c17-b384-e0e6fd5baaf1

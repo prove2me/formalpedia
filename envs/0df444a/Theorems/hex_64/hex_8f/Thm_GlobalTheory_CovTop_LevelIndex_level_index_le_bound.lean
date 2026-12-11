@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_8f.Thm_GlobalTheory_CovTop_LevelIndex_level_index_le_bound
 -- name    : GlobalTheory.CovTop.LevelIndex.level_index_le_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:35:03.295225+00:00
 -- url     : https://prove2.me/theorems/648fc89a-f4ce-5547-ba43-0063b7a5bcda

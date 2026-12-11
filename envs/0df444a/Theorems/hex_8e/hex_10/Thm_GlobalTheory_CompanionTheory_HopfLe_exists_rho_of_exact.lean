@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_10.Thm_GlobalTheory_CompanionTheory_HopfLe_exists_rho_of_exact
 -- name    : GlobalTheory.CompanionTheory.HopfLe.exists_rho_of_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:24:21.95027+00:00
 -- url     : https://prove2.me/theorems/8e100bb4-53d0-5520-9c1d-74a5a9b15bb9

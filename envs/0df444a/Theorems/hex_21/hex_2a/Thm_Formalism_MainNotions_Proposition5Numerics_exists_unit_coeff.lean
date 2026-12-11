@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_2a.Thm_Formalism_MainNotions_Proposition5Numerics_exists_unit_coeff
 -- name    : Formalism.MainNotions.Proposition5Numerics.exists_unit_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:02:53.88497+00:00
 -- url     : https://prove2.me/theorems/212a25ea-6742-549d-bd49-aadfa8d12ef2

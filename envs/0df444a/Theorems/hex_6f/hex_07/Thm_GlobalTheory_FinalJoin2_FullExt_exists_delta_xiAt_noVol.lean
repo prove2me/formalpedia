@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_07.Thm_GlobalTheory_FinalJoin2_FullExt_exists_delta_xiAt_noVol
 -- name    : GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:13:24.254021+00:00
 -- url     : https://prove2.me/theorems/6f074ed5-dbce-5938-8e57-c334f6863051

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a5.Thm_GlobalTheory_FinPl_VertexExactCount_card_withLat_eq
 -- name    : GlobalTheory.FinPl.VertexExactCount.card_withLat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:38:23.421083+00:00
 -- url     : https://prove2.me/theorems/11a5562d-dc80-5d41-bff4-aa913ef36922

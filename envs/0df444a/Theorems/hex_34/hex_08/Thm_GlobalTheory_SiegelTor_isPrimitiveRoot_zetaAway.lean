@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_08.Thm_GlobalTheory_SiegelTor_isPrimitiveRoot_zetaAway
 -- name    : GlobalTheory.SiegelTor.isPrimitiveRoot_zetaAway
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:33:26.003484+00:00
 -- url     : https://prove2.me/theorems/3408e66e-c35e-557f-93cb-03b5f7448837

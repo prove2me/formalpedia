@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6f.Thm_GlobalTheory_CovTop_WtShape_aMi_cast
 -- name    : GlobalTheory.CovTop.WtShape.aMi_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:43:03.340336+00:00
 -- url     : https://prove2.me/theorems/8d6fcdfe-a63b-5780-9701-24fabfc90b23

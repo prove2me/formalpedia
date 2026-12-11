@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e7.Thm_GlobalTheory_AdForm_LiveModel_pinTopL_withTop
 -- name    : GlobalTheory.AdForm.LiveModel.pinTopL_withTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:12:45.366562+00:00
 -- url     : https://prove2.me/theorems/07e7ea04-9304-54e5-add3-d6b4db4c590f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_56.Thm_GlobalTheory_TrueBranch_half_mul
 -- name    : GlobalTheory.TrueBranch.half_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:56:44.606852+00:00
 -- url     : https://prove2.me/theorems/5f5643f8-2f4a-547d-bc19-cd14bf6f61ab

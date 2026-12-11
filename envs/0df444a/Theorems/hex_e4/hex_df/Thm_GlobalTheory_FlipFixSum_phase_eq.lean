@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_df.Thm_GlobalTheory_FlipFixSum_phase_eq
 -- name    : GlobalTheory.FlipFixSum.phase_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:59:11.539138+00:00
 -- url     : https://prove2.me/theorems/e4df770b-5843-5595-b356-9c48ae925ec7

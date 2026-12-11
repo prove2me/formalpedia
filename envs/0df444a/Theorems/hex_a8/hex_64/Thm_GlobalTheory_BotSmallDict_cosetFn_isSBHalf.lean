@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_64.Thm_GlobalTheory_BotSmallDict_cosetFn_isSBHalf
 -- name    : GlobalTheory.BotSmallDict.cosetFn_isSBHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:26:35.129338+00:00
 -- url     : https://prove2.me/theorems/a864adcf-acda-5535-9acc-554c74e6a02e

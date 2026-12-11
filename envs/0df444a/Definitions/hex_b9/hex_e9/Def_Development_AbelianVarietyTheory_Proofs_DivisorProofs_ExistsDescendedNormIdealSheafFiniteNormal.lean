@@ -1,0 +1,40 @@
+-- Prove2me | Definitions.hex_b9.hex_e9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDescendedNormIdealSheafFiniteNormal
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDescendedNormIdealSheafFiniteNormal
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-11T06:01:38.781999+00:00
+-- url     : https://prove2.me/theorems/b9e98253-4179-59a7-bd23-db717641990b
+-- title:
+--   Exists Descended Norm Ideal Sheaf Finite Normal
+-- statement:
+--   Definitions and structural lemmas for Exists Descended Norm Ideal Sheaf Finite Normal, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsDescendedNormIdealSheafFiniteNormal.lean
+
+import Mathlib
+import Definitions.hex_03.hex_b4.Def_Development_AbelianVarietyTheory_Definitions_Divisors_NonUnitAt
+import Definitions.hex_ab.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationTransferModels
+import Definitions.hex_12.hex_25.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormIdeal
+import Definitions.hex_33.hex_af.Def_Development_AbelianVarietyTheory_Definitions_ShimuraVarieties_IsOpenOfMemIrreducibleComponentsOfFinite
+import Definitions.hex_59.hex_35.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FamIdeal
+import Definitions.hex_13.hex_11.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFieldStalkImageOfGenericPointStatement
+import Definitions.hex_d9.hex_04.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SectionsIsFractionRingStalkImageOfGenericPointStatement
+import Definitions.hex_64.hex_29.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteDimensionalFunctionFieldStalkImageGenericPStatement
+import Definitions.hex_15.hex_39.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharZeroStalkImageOfGenericPointStatement
+import Definitions.hex_ca.hex_54.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIdealSheafDataOfIsClopenFamilyStatement
+import Definitions.hex_d3.hex_de.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormCoeffIdealFamilyMapBasicOpenStatement
+import Definitions.hex_a0.hex_59.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormCoefficientIdealFamilyEqTopOfDisjointStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits IsLocalRing
+open ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.LocM
+namespace GlobalTheory.NormSheafDescent
+end GlobalTheory.NormSheafDescent
+
+

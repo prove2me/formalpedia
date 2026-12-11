@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_cf.Thm_GlobalTheory_AdForm_TwDat_chr_moves_eq_rho_base
 -- name    : GlobalTheory.AdForm.TwDat.chr_moves_eq_rho_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:20:15.115227+00:00
 -- url     : https://prove2.me/theorems/8bcf2f79-0170-555f-9e12-f2084683c167

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ae.Thm_GlobalTheory_LineUnit_exists_lt_nnnorm
 -- name    : GlobalTheory.LineUnit.exists_lt_nnnorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:43:34.198935+00:00
 -- url     : https://prove2.me/theorems/86aea18b-50cd-565e-909f-9df9d62a4fae

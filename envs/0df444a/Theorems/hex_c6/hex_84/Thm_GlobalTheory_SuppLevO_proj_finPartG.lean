@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_84.Thm_GlobalTheory_SuppLevO_proj_finPartG
 -- name    : GlobalTheory.SuppLevO.proj_finPartG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:52:09.027399+00:00
 -- url     : https://prove2.me/theorems/c684383b-74b6-59c8-900c-1c27919b94a5

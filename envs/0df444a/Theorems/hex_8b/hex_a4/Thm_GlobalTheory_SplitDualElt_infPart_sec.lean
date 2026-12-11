@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a4.Thm_GlobalTheory_SplitDualElt_infPart_sec
 -- name    : GlobalTheory.SplitDualElt.infPart_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:56:50.416398+00:00
 -- url     : https://prove2.me/theorems/8ba487a4-ad2b-5af0-8497-5e5485d65ada

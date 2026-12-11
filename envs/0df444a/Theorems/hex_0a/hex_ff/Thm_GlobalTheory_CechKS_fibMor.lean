@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ff.Thm_GlobalTheory_CechKS_fibMor
 -- name    : GlobalTheory.CechKS.fibMor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:12:45.286393+00:00
 -- url     : https://prove2.me/theorems/0aff6cf6-0023-5e6a-bff6-331b8fe56f2d

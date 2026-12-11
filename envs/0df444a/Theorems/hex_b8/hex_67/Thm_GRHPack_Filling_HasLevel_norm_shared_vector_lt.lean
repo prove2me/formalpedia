@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_67.Thm_GRHPack_Filling_HasLevel_norm_shared_vector_lt
 -- name    : GRHPack.Filling.HasLevel.norm_shared_vector_lt
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:46:46.939664+00:00
 -- url     : https://prove2.me/theorems/b867b5b6-878d-5288-805b-6e2675bfa328

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_59.Thm_GlobalTheory_Core_Mi_LatMatch_pX_colMul_jX
 -- name    : GlobalTheory.Core.Mi.LatMatch.pX_colMul_jX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:11:28.531746+00:00
 -- url     : https://prove2.me/theorems/f859963c-babf-5be0-bff9-37bd4d3eda6e

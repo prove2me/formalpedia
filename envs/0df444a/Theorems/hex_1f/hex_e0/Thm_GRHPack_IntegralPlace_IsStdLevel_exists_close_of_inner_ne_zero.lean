@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e0.Thm_GRHPack_IntegralPlace_IsStdLevel_exists_close_of_inner_ne_zero
 -- name    : GRHPack.IntegralPlace.IsStdLevel.exists_close_of_inner_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T22:49:17.439345+00:00
 -- url     : https://prove2.me/theorems/1fe02646-f1b7-5c77-b780-abbe709aca54

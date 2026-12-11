@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_6a.Thm_GlobalTheory_SeeSaw_inLev0_iff
 -- name    : GlobalTheory.SeeSaw.inLev0_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:31:31.10552+00:00
 -- url     : https://prove2.me/theorems/566aba54-f248-5f8a-a15b-71bf44a2e70c

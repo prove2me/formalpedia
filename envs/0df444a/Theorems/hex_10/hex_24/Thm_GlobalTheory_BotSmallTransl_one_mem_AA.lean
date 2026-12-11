@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_24.Thm_GlobalTheory_BotSmallTransl_one_mem_AA
 -- name    : GlobalTheory.BotSmallTransl.one_mem_AA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:30:44.993536+00:00
 -- url     : https://prove2.me/theorems/102422dd-dd9d-5e72-bb1c-a6c0bad12a95

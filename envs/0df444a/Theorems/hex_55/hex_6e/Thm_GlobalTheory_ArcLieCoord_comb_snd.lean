@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_6e.Thm_GlobalTheory_ArcLieCoord_comb_snd
 -- name    : GlobalTheory.ArcLieCoord.comb_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:08:26.312489+00:00
 -- url     : https://prove2.me/theorems/556ea96e-c11a-5240-97ce-f99f248da7e8

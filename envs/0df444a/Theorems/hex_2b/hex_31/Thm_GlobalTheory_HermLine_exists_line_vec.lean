@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_31.Thm_GlobalTheory_HermLine_exists_line_vec
 -- name    : GlobalTheory.HermLine.exists_line_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:01:16.015564+00:00
 -- url     : https://prove2.me/theorems/2b31605d-601e-5f25-a0ee-81b737d531a0

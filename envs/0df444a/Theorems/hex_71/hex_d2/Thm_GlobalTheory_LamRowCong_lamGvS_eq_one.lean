@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d2.Thm_GlobalTheory_LamRowCong_lamGvS_eq_one
 -- name    : GlobalTheory.LamRowCong.lamGvS_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:33:20.791892+00:00
 -- url     : https://prove2.me/theorems/71d2b217-f584-5e86-9088-7e03fce73c72

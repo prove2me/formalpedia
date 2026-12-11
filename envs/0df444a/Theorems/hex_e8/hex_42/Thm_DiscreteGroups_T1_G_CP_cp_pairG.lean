@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_42.Thm_DiscreteGroups_T1_G_CP_cp_pairG
 -- name    : DiscreteGroups.T1.G.CP.cp_pairG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:57:17.529387+00:00
 -- url     : https://prove2.me/theorems/e8422382-3220-5f6e-a045-401754ae938b

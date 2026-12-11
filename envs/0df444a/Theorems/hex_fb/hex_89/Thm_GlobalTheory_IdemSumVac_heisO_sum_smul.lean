@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_89.Thm_GlobalTheory_IdemSumVac_heisO_sum_smul
 -- name    : GlobalTheory.IdemSumVac.heisO_sum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:08:25.416064+00:00
 -- url     : https://prove2.me/theorems/fb89d11b-1a4c-5939-b0b1-fed85aba9239

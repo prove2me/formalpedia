@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_46.Thm_GlobalTheory_LocGrpIff_flag_cols
 -- name    : GlobalTheory.LocGrpIff.flag_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:23:20.565027+00:00
 -- url     : https://prove2.me/theorems/6c46a4a9-07ab-59ec-8e8e-c1f702cb35f9

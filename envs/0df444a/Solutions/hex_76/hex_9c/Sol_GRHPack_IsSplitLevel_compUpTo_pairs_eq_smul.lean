@@ -1,0 +1,710 @@
+-- Prove2me | solution 1 for GRHPack.IsSplitLevel.compUpTo_pairs_eq_smul
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-12-11T07:26:33.795116+00:00
+-- url     : https://prove2.me/submissions/bf15402b-cbb4-4b9e-8213-f5b2088f3b22
+
+import Mathlib.Algebra.AffineMonoid.Basic
+import Mathlib.Algebra.AffineMonoid.UniqueSums
+import Mathlib.Algebra.Algebra.Field
+import Mathlib.Algebra.Algebra.IsSimpleRing
+import Mathlib.Algebra.Algebra.Rat
+import Mathlib.Algebra.Algebra.Tower
+import Mathlib.Algebra.Azumaya.Basic
+import Mathlib.Algebra.BigOperators.Field
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Algebra.BigOperators.GroupWithZero.Action
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.BigOperators.Ring.Nat
+import Mathlib.Algebra.Category.Grp.AB
+import Mathlib.Algebra.Category.ModuleCat.Descent
+import Mathlib.Algebra.CharP.Basic
+import Mathlib.Algebra.CharZero.Infinite
+import Mathlib.Algebra.DirectSum.Internal
+import Mathlib.Algebra.Divisibility.Prod
+import Mathlib.Algebra.Field.ZMod
+import Mathlib.Algebra.FiniteSupport.Basic
+import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
+import Mathlib.Algebra.GradedMonoid
+import Mathlib.Algebra.Group.Action.Units
+import Mathlib.Algebra.Group.AddChar
+import Mathlib.Algebra.Group.Pi.Units
+import Mathlib.Algebra.Group.Units.Defs
+import Mathlib.Algebra.Group.Units.Hom
+import Mathlib.Algebra.GroupWithZero.Subgroup
+import Mathlib.Algebra.GroupWithZero.Submonoid.CancelMulZero
+import Mathlib.Algebra.GroupWithZero.Torsion
+import Mathlib.Algebra.GroupWithZero.Units.Fintype
+import Mathlib.Algebra.GroupWithZero.WithZero
+import Mathlib.Algebra.Homology.HomotopyCategory.HomComplexCohomology
+import Mathlib.Algebra.Lie.Basic
+import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Algebra.Lie.Weights.Linear
+import Mathlib.Algebra.LieRinehartAlgebra.Defs
+import Mathlib.Algebra.Module.BigOperators
+import Mathlib.Algebra.Module.Card
+import Mathlib.Algebra.Module.CharacterModule
+import Mathlib.Algebra.Module.Defs
+import Mathlib.Algebra.Module.LinearMap.Defs
+import Mathlib.Algebra.Module.LinearMap.End
+import Mathlib.Algebra.Module.LinearMap.Polynomial
+import Mathlib.Algebra.Module.StablyFree.Basic
+import Mathlib.Algebra.Module.Submodule.Map
+import Mathlib.Algebra.Module.Torsion.Basic
+import Mathlib.Algebra.Module.ZLattice.Basic
+import Mathlib.Algebra.Module.ZLattice.Summable
+import Mathlib.Algebra.Module.ZMod
+import Mathlib.Algebra.MvPolynomial.Funext
+import Mathlib.Algebra.MvPolynomial.Monad
+import Mathlib.Algebra.MvPolynomial.PDeriv
+import Mathlib.Algebra.MvPolynomial.Rename
+import Mathlib.Algebra.NonAssoc.LieAdmissible.Defs
+import Mathlib.Algebra.NonAssoc.PreLie.Basic
+import Mathlib.Algebra.Notation.Indicator
+import Mathlib.Algebra.Notation.Support
+import Mathlib.Algebra.Order.Archimedean.Real.Basic
+import Mathlib.Algebra.Order.Archimedean.Real.Hom
+import Mathlib.Algebra.Order.Chebyshev
+import Mathlib.Algebra.Order.Group.Cone
+import Mathlib.Algebra.Order.GroupWithZero.Canonical
+import Mathlib.Algebra.Order.Quantale
+import Mathlib.Algebra.Order.Ring.Cast
+import Mathlib.Algebra.Order.Ring.Opposite
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Algebra.Order.Star.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Algebra.Order.Sub.Prod
+import Mathlib.Algebra.Pointwise.Stabilizer
+import Mathlib.Algebra.Polynomial.Bivariate
+import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
+import Mathlib.Algebra.QuadraticAlgebra.Basic
+import Mathlib.Algebra.QuadraticAlgebra.NormDeterminant
+import Mathlib.Algebra.Ring.Action.Basic
+import Mathlib.Algebra.Ring.Action.End
+import Mathlib.Algebra.Ring.BooleanRing
+import Mathlib.Algebra.Ring.CentroidHom
+import Mathlib.Algebra.Ring.Divisibility.Lemmas
+import Mathlib.Algebra.Ring.IsFormallyReal
+import Mathlib.Algebra.Star.Pi
+import Mathlib.Algebra.Star.Subsemiring
+import Mathlib.Algebra.TrivSqZeroExt.Basic
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Analysis.Analytic.Constructions
+import Mathlib.Analysis.Analytic.IsolatedZeros
+import Mathlib.Analysis.Analytic.Polynomial
+import Mathlib.Analysis.Analytic.Uniqueness
+import Mathlib.Analysis.Asymptotics.Lemmas
+import Mathlib.Analysis.CStarAlgebra.CStarMatrix
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic
+import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
+import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
+import Mathlib.Analysis.CStarAlgebra.ContinuousMap
+import Mathlib.Analysis.CStarAlgebra.Exponential
+import Mathlib.Analysis.CStarAlgebra.Hom
+import Mathlib.Analysis.CStarAlgebra.Matrix
+import Mathlib.Analysis.CStarAlgebra.Module.Constructions
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+import Mathlib.Analysis.Calculus.ContDiff.Comp
+import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.Analysis.Calculus.ContDiff.RCLike
+import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.Analysis.Calculus.Deriv.Comp
+import Mathlib.Analysis.Calculus.Deriv.Mul
+import Mathlib.Analysis.Calculus.Deriv.Polynomial
+import Mathlib.Analysis.Calculus.Deriv.Prod
+import Mathlib.Analysis.Calculus.Deriv.Star
+import Mathlib.Analysis.Calculus.Deriv.ZPow
+import Mathlib.Analysis.Calculus.FDeriv.Analytic
+import Mathlib.Analysis.Calculus.FDeriv.Defs
+import Mathlib.Analysis.Calculus.FDeriv.Mul
+import Mathlib.Analysis.Calculus.FDeriv.Pow
+import Mathlib.Analysis.Calculus.FDeriv.Star
+import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv
+import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
+import Mathlib.Analysis.Calculus.LineDeriv.Basic
+import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.Analysis.Calculus.ParametricIntegral
+import Mathlib.Analysis.Calculus.TangentCone.Seq
+import Mathlib.Analysis.Calculus.VectorField
+import Mathlib.Analysis.Complex.Basic
+import Mathlib.Analysis.Complex.CauchyIntegral
+import Mathlib.Analysis.Complex.Circle
+import Mathlib.Analysis.Complex.CoveringMap
+import Mathlib.Analysis.Complex.Exponential
+import Mathlib.Analysis.Complex.ExponentialBounds
+import Mathlib.Analysis.Complex.HalfPlane
+import Mathlib.Analysis.Complex.MeanValue
+import Mathlib.Analysis.Complex.Norm
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.Analysis.Complex.RealDeriv
+import Mathlib.Analysis.Complex.Schwarz
+import Mathlib.Analysis.Complex.TaylorSeries
+import Mathlib.Analysis.Complex.Trigonometric
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.Analysis.Convex.Integral
+import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
+import Mathlib.Analysis.Distribution.TemperateGrowth
+import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Analysis.InnerProductSpace.Completion
+import Mathlib.Analysis.InnerProductSpace.GramMatrix
+import Mathlib.Analysis.InnerProductSpace.Positive
+import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
+import Mathlib.Analysis.InnerProductSpace.Reproducing
+import Mathlib.Analysis.InnerProductSpace.l2Space
+import Mathlib.Analysis.Matrix.Hermitian
+import Mathlib.Analysis.Matrix.Normed
+import Mathlib.Analysis.Matrix.Order
+import Mathlib.Analysis.Matrix.PosDef
+import Mathlib.Analysis.Normed.Algebra.Basic
+import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+import Mathlib.Analysis.Normed.Field.Instances
+import Mathlib.Analysis.Normed.Field.Lemmas
+import Mathlib.Analysis.Normed.Group.Completeness
+import Mathlib.Analysis.Normed.Group.Tannery
+import Mathlib.Analysis.Normed.Group.Ultra
+import Mathlib.Analysis.Normed.Module.Normalize
+import Mathlib.Analysis.Normed.Module.Ray
+import Mathlib.Analysis.Normed.Operator.Perturbation.StrictByFinite
+import Mathlib.Analysis.Normed.Ring.Lemmas
+import Mathlib.Analysis.RCLike.Inner
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
+import Mathlib.Analysis.SpecialFunctions.Complex.Arg
+import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
+import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
+import Mathlib.Analysis.SpecialFunctions.Complex.Log
+import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic
+import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Basic
+import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
+import Mathlib.Analysis.SpecialFunctions.Elliptic.Weierstrass
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.Analysis.SpecialFunctions.Exponential
+import Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup
+import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Summable
+import Mathlib.Analysis.SpecialFunctions.Pow.Complex
+import Mathlib.Analysis.SpecialFunctions.Pow.Integral
+import Mathlib.Analysis.SpecialFunctions.RegularizedHypergeometric
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.CategoryTheory.Action.Concrete
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.CategoryTheory.Countable
+import Mathlib.CategoryTheory.Elements
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.CategoryTheory.Limits.Shapes.FiniteProducts
+import Mathlib.CategoryTheory.Limits.Shapes.Products
+import Mathlib.CategoryTheory.Monoidal.Category
+import Mathlib.CategoryTheory.Monoidal.Internal.Types.Basic
+import Mathlib.CategoryTheory.Monoidal.Internal.Types.Grp
+import Mathlib.CategoryTheory.Monoidal.Mon
+import Mathlib.Combinatorics.Quiver.ReflQuiver
+import Mathlib.Data.Complex.Basic
+import Mathlib.Data.ENNReal.Inv
+import Mathlib.Data.ENNReal.Real
+import Mathlib.Data.Fin.Tuple.Sort
+import Mathlib.Data.FinEnum
+import Mathlib.Data.Finite.Defs
+import Mathlib.Data.Finset.CastCard
+import Mathlib.Data.Finsupp.Interval
+import Mathlib.Data.Finsupp.PWO
+import Mathlib.Data.Finsupp.Pointwise
+import Mathlib.Data.Fintype.Card
+import Mathlib.Data.FunLike.Fintype
+import Mathlib.Data.Int.Cast.Lemmas
+import Mathlib.Data.Int.ConditionallyCompleteOrder
+import Mathlib.Data.Int.Order.Units
+import Mathlib.Data.Int.Star
+import Mathlib.Data.Matrix.Basic
+import Mathlib.Data.Matrix.Block
+import Mathlib.Data.Matrix.ColumnRowPartitioned
+import Mathlib.Data.Matrix.Composition
+import Mathlib.Data.Matrix.Mul
+import Mathlib.Data.Nat.Factorial.BigOperators
+import Mathlib.Data.Rat.Star
+import Mathlib.Data.Set.Countable
+import Mathlib.Data.Set.Defs
+import Mathlib.Data.Set.Finite.List
+import Mathlib.Data.Set.Operations
+import Mathlib.Data.SetLike.Basic
+import Mathlib.Data.Subtype
+import Mathlib.Data.ZMod.Units
+import Mathlib.Dynamics.Ergodic.Action.Regular
+import Mathlib.Dynamics.Ergodic.MeasurePreserving
+import Mathlib.Dynamics.FixedPoints.Topology
+import Mathlib.FieldTheory.Finite.GaloisField
+import Mathlib.FieldTheory.Finiteness
+import Mathlib.FieldTheory.Galois.IsGaloisGroup
+import Mathlib.FieldTheory.Galois.Profinite
+import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.FieldTheory.IsAlgClosed.Classification
+import Mathlib.FieldTheory.IsSepClosed
+import Mathlib.FieldTheory.KrullTopology
+import Mathlib.FieldTheory.Perfect
+import Mathlib.FieldTheory.PurelyInseparable.Basic
+import Mathlib.Geometry.Manifold.PartitionOfUnity
+import Mathlib.GroupTheory.CoprodI
+import Mathlib.GroupTheory.Coset.Defs
+import Mathlib.GroupTheory.CosetCover
+import Mathlib.GroupTheory.Divisible
+import Mathlib.GroupTheory.DoubleCoset
+import Mathlib.GroupTheory.FiniteAbelian.Basic
+import Mathlib.GroupTheory.FiniteAbelian.Duality
+import Mathlib.GroupTheory.GroupAction.Defs
+import Mathlib.GroupTheory.GroupAction.FixingSubgroup
+import Mathlib.GroupTheory.GroupAction.MultipleTransitivity
+import Mathlib.GroupTheory.Index
+import Mathlib.GroupTheory.IndexNSmul
+import Mathlib.GroupTheory.IndexNormal
+import Mathlib.GroupTheory.IsPerfect
+import Mathlib.GroupTheory.QuotientGroup.Defs
+import Mathlib.GroupTheory.SpecificGroups.KleinFour
+import Mathlib.LinearAlgebra.BilinearForm.DualLattice
+import Mathlib.LinearAlgebra.Charpoly.BaseChange
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.LinearAlgebra.Determinant
+import Mathlib.LinearAlgebra.Dimension.Finite
+import Mathlib.LinearAlgebra.Dimension.Finrank
+import Mathlib.LinearAlgebra.Dimension.Free
+import Mathlib.LinearAlgebra.Dimension.OrzechProperty
+import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
+import Mathlib.LinearAlgebra.Dimension.Torsion.Basic
+import Mathlib.LinearAlgebra.Eigenspace.Basic
+import Mathlib.LinearAlgebra.Eigenspace.Minpoly
+import Mathlib.LinearAlgebra.Eigenspace.Pi
+import Mathlib.LinearAlgebra.Eigenspace.Zero
+import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+import Mathlib.LinearAlgebra.FreeModule.Finite.Quotient
+import Mathlib.LinearAlgebra.FreeModule.IdealQuotient
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+import Mathlib.LinearAlgebra.Lagrange
+import Mathlib.LinearAlgebra.Matrix.Bilinear
+import Mathlib.LinearAlgebra.Matrix.BilinearForm
+import Mathlib.LinearAlgebra.Matrix.Block
+import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
+import Mathlib.LinearAlgebra.Matrix.ConjTranspose
+import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+import Mathlib.LinearAlgebra.Matrix.DotProduct
+import Mathlib.LinearAlgebra.Matrix.Dual
+import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
+import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
+import Mathlib.LinearAlgebra.Matrix.Hermitian
+import Mathlib.LinearAlgebra.Matrix.Integer
+import Mathlib.LinearAlgebra.Matrix.Module
+import Mathlib.LinearAlgebra.Matrix.MvPolynomial
+import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+import Mathlib.LinearAlgebra.Matrix.Permutation
+import Mathlib.LinearAlgebra.Matrix.PosDef
+import Mathlib.LinearAlgebra.Matrix.Rank
+import Mathlib.LinearAlgebra.Matrix.Reindex
+import Mathlib.LinearAlgebra.Matrix.SchurComplement
+import Mathlib.LinearAlgebra.Matrix.Swap
+import Mathlib.LinearAlgebra.Matrix.ToLin
+import Mathlib.LinearAlgebra.Matrix.Unique
+import Mathlib.LinearAlgebra.Matrix.Vec
+import Mathlib.LinearAlgebra.PID
+import Mathlib.LinearAlgebra.PiTensorProduct.Generators
+import Mathlib.LinearAlgebra.Prod
+import Mathlib.LinearAlgebra.Projectivization.Action
+import Mathlib.LinearAlgebra.Projectivization.Cardinality
+import Mathlib.LinearAlgebra.QuadraticForm.Basic
+import Mathlib.LinearAlgebra.RootSystem.Defs
+import Mathlib.LinearAlgebra.TensorProduct.Finiteness
+import Mathlib.LinearAlgebra.Vandermonde
+import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+import Mathlib.MeasureTheory.Constructions.Pi
+import Mathlib.MeasureTheory.Function.ContinuousMapDense
+import Mathlib.MeasureTheory.Function.Jacobian
+import Mathlib.MeasureTheory.Function.L1Space.HasFiniteIntegral
+import Mathlib.MeasureTheory.Function.L1Space.Integrable
+import Mathlib.MeasureTheory.Function.L2Space
+import Mathlib.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.MeasureTheory.Function.LpSpace.ContinuousCompMeasurePreserving
+import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
+import Mathlib.MeasureTheory.Function.LpSpace.DomAct.Basic
+import Mathlib.MeasureTheory.Function.LpSpace.DomAct.Continuous
+import Mathlib.MeasureTheory.Function.LpSpace.InfiniteSum
+import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable
+import Mathlib.MeasureTheory.Group.Defs
+import Mathlib.MeasureTheory.Group.FundamentalDomain
+import Mathlib.MeasureTheory.Group.GeometryOfNumbers
+import Mathlib.MeasureTheory.Group.Integral
+import Mathlib.MeasureTheory.Group.Measure
+import Mathlib.MeasureTheory.Group.ModularCharacter
+import Mathlib.MeasureTheory.Integral.Average
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import Mathlib.MeasureTheory.Integral.Bochner.Set
+import Mathlib.MeasureTheory.Integral.CompactlySupported
+import Mathlib.MeasureTheory.Integral.CurveIntegral.Basic
+import Mathlib.MeasureTheory.Integral.IntegrableOn
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
+import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
+import Mathlib.MeasureTheory.Integral.Pi
+import Mathlib.MeasureTheory.Integral.Prod
+import Mathlib.MeasureTheory.MeasurableSpace.Constructions
+import Mathlib.MeasureTheory.Measure.Haar.Basic
+import Mathlib.MeasureTheory.Measure.Haar.DistribChar
+import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.MeasureTheory.Measure.Haar.Unique
+import Mathlib.MeasureTheory.Measure.HasOuterApproxClosedProd
+import Mathlib.MeasureTheory.Measure.MeasureSpaceDef
+import Mathlib.MeasureTheory.Measure.Prod
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
+import Mathlib.MeasureTheory.Measure.Typeclasses.SFinite
+import Mathlib.MeasureTheory.Measure.WithDensity
+import Mathlib.MeasureTheory.SpecificCodomains.Pi
+import Mathlib.ModelTheory.Arithmetic.Presburger.Semilinear.Defs
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
+import Mathlib.NumberTheory.DirichletCharacter.Basic
+import Mathlib.NumberTheory.Harmonic.EulerMascheroni
+import Mathlib.NumberTheory.LSeries.DirichletContinuation
+import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
+import Mathlib.NumberTheory.LegendreSymbol.Basic
+import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
+import Mathlib.NumberTheory.LegendreSymbol.QuadraticReciprocity
+import Mathlib.NumberTheory.ModularForms.LevelOne.GradedRing
+import Mathlib.NumberTheory.ModularForms.Petersson
+import Mathlib.NumberTheory.MulChar.Basic
+import Mathlib.NumberTheory.MulChar.Duality
+import Mathlib.NumberTheory.MulChar.Lemmas
+import Mathlib.NumberTheory.Multiplicity
+import Mathlib.NumberTheory.Niven
+import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.NumberField.CMField
+import Mathlib.NumberTheory.NumberField.CanonicalEmbedding.Basic
+import Mathlib.NumberTheory.NumberField.CanonicalEmbedding.NormLeOne
+import Mathlib.NumberTheory.NumberField.ClassNumber
+import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
+import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
+import Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal
+import Mathlib.NumberTheory.NumberField.DedekindZeta
+import Mathlib.NumberTheory.NumberField.DirichletDensity
+import Mathlib.NumberTheory.NumberField.Discriminant.Basic
+import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+import Mathlib.NumberTheory.NumberField.Discriminant.Different
+import Mathlib.NumberTheory.NumberField.FractionalIdeal
+import Mathlib.NumberTheory.NumberField.House
+import Mathlib.NumberTheory.NumberField.Ideal.Basic
+import Mathlib.NumberTheory.NumberField.Ideal.KummerDedekind
+import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
+import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
+import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
+import Mathlib.NumberTheory.NumberField.Norm
+import Mathlib.NumberTheory.NumberField.ProductFormula
+import Mathlib.NumberTheory.NumberField.Units.Basic
+import Mathlib.NumberTheory.Padics.Complex
+import Mathlib.NumberTheory.Padics.HeightOneSpectrum
+import Mathlib.NumberTheory.Padics.Measure.Basic
+import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.NumberTheory.Padics.RingHoms
+import Mathlib.NumberTheory.RamificationInertia.Valuation
+import Mathlib.NumberTheory.SiegelsLemma
+import Mathlib.Order.CompletePartialOrder
+import Mathlib.Order.Filter.Cofinite
+import Mathlib.Order.Filter.Defs
+import Mathlib.Order.Filter.IsBounded
+import Mathlib.Order.Filter.Tendsto
+import Mathlib.Order.Grade
+import Mathlib.Order.SetNotation
+import Mathlib.Probability.HasLaw
+import Mathlib.Probability.IdentDistrib
+import Mathlib.RepresentationTheory.Basic
+import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.RepresentationTheory.Homological.GroupCohomology.Hilbert90
+import Mathlib.RepresentationTheory.Intertwining
+import Mathlib.RepresentationTheory.Invariants
+import Mathlib.RepresentationTheory.Rep.Basic
+import Mathlib.RepresentationTheory.Subrepresentation
+import Mathlib.RingTheory.AdicCompletion.LocalRing
+import Mathlib.RingTheory.AdicCompletion.Topology
+import Mathlib.RingTheory.AdjoinRoot
+import Mathlib.RingTheory.Algebraic.Integral
+import Mathlib.RingTheory.Artinian.Defs
+import Mathlib.RingTheory.Artinian.Module
+import Mathlib.RingTheory.Bialgebra.Hom
+import Mathlib.RingTheory.ClassGroup.Basic
+import Mathlib.RingTheory.Coalgebra.Hom
+import Mathlib.RingTheory.Complex
+import Mathlib.RingTheory.DedekindDomain.AdicValuation
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.RingTheory.DedekindDomain.Different
+import Mathlib.RingTheory.DedekindDomain.Factorization
+import Mathlib.RingTheory.DedekindDomain.FiniteAdeleRing
+import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
+import Mathlib.RingTheory.DedekindDomain.IntegralClosure
+import Mathlib.RingTheory.DedekindDomain.SInteger
+import Mathlib.RingTheory.Discriminant
+import Mathlib.RingTheory.Etale.Weakly
+import Mathlib.RingTheory.Finiteness.Cardinality
+import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
+import Mathlib.RingTheory.Finiteness.Nilpotent
+import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.RingTheory.Fintype
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Henselian
+import Mathlib.RingTheory.Ideal.Defs
+import Mathlib.RingTheory.Ideal.GoingUp
+import Mathlib.RingTheory.Ideal.Int
+import Mathlib.RingTheory.Ideal.Norm.AbsNorm
+import Mathlib.RingTheory.Ideal.Operations
+import Mathlib.RingTheory.Ideal.Over
+import Mathlib.RingTheory.Ideal.Prime
+import Mathlib.RingTheory.Ideal.Quotient.ChineseRemainder
+import Mathlib.RingTheory.Ideal.Quotient.Operations
+import Mathlib.RingTheory.Ideal.Span
+import Mathlib.RingTheory.IdealFilter.Basic
+import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.RingTheory.Invariant.Profinite
+import Mathlib.RingTheory.IsGaloisGroup.Defs
+import Mathlib.RingTheory.Length
+import Mathlib.RingTheory.LittleWedderburn
+import Mathlib.RingTheory.LocalRing.LocalSubring
+import Mathlib.RingTheory.LocalRing.MaximalIdeal.Defs
+import Mathlib.RingTheory.LocalRing.Quotient
+import Mathlib.RingTheory.Localization.Cardinality
+import Mathlib.RingTheory.MvPolynomial.EulerIdentity
+import Mathlib.RingTheory.MvPolynomial.Homogeneous
+import Mathlib.RingTheory.MvPolynomial.Ideal
+import Mathlib.RingTheory.MvPolynomial.IrreducibleQuadratic
+import Mathlib.RingTheory.MvPowerSeries.Basic
+import Mathlib.RingTheory.MvPowerSeries.Derivative
+import Mathlib.RingTheory.MvPowerSeries.NoZeroDivisors
+import Mathlib.RingTheory.MvPowerSeries.Rename
+import Mathlib.RingTheory.MvPowerSeries.Substitution
+import Mathlib.RingTheory.Nilpotent.Defs
+import Mathlib.RingTheory.Norm.Defs
+import Mathlib.RingTheory.Norm.Transitivity
+import Mathlib.RingTheory.Nullstellensatz
+import Mathlib.RingTheory.Perfectoid.FontaineTheta
+import Mathlib.RingTheory.PiTensorProduct
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Polynomial.Cyclotomic.Eval
+import Mathlib.RingTheory.Polynomial.IsIntegral
+import Mathlib.RingTheory.Polynomial.UniversalFactorizationRing
+import Mathlib.RingTheory.PowerSeries.Basic
+import Mathlib.RingTheory.PowerSeries.Derivative
+import Mathlib.RingTheory.PowerSeries.Inverse
+import Mathlib.RingTheory.PowerSeries.Order
+import Mathlib.RingTheory.RamificationInertia.Inertia
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.RingTheory.RingHom.FaithfullyFlat
+import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
+import Mathlib.RingTheory.RootsOfUnity.Minpoly
+import Mathlib.RingTheory.SimpleRing.Principal
+import Mathlib.RingTheory.TotallySplit
+import Mathlib.RingTheory.UniqueFactorizationDomain.Nat
+import Mathlib.RingTheory.Valuation.Discrete.Basic
+import Mathlib.RingTheory.Valuation.Extension
+import Mathlib.RingTheory.Valuation.Integral
+import Mathlib.RingTheory.Valuation.IsTrivialOn
+import Mathlib.RingTheory.Valuation.LocalSubring
+import Mathlib.RingTheory.Valuation.ValuationSubring
+import Mathlib.RingTheory.WittVector.Basic
+import Mathlib.SetTheory.Cardinal.Finite
+import Mathlib.Tactic.Algebra.Basic
+import Mathlib.Tactic.Bound
+import Mathlib.Tactic.Cases
+import Mathlib.Tactic.Have
+import Mathlib.Tactic.Linarith.NNRealPreprocessor
+import Mathlib.Tactic.Monotonicity.Basic
+import Mathlib.Tactic.NoncommRing
+import Mathlib.Tactic.NormDet
+import Mathlib.Tactic.NormNum.BigOperators
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.Tactic.Peel
+import Mathlib.Tactic.Qify
+import Mathlib.Tactic.Replace
+import Mathlib.Tactic.Sat.FromLRAT
+import Mathlib.Topology.Algebra.ClopenNhdofOne
+import Mathlib.Topology.Algebra.ContinuousMonoidHom
+import Mathlib.Topology.Algebra.Group.Basic
+import Mathlib.Topology.Algebra.Group.Matrix
+import Mathlib.Topology.Algebra.Group.SubmonoidClosure
+import Mathlib.Topology.Algebra.Group.TopologicalAbelianization
+import Mathlib.Topology.Algebra.Group.Torsor
+import Mathlib.Topology.Algebra.Group.Units
+import Mathlib.Topology.Algebra.IntermediateField
+import Mathlib.Topology.Algebra.IsUniformGroup.Basic
+import Mathlib.Topology.Algebra.Module.ClosedSubmodule
+import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Quotient
+import Mathlib.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Topology.Algebra.Module.Multilinear.Basic
+import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
+import Mathlib.Topology.Algebra.Monoid
+import Mathlib.Topology.Algebra.MvPolynomial
+import Mathlib.Topology.Algebra.Nonarchimedean.Basic
+import Mathlib.Topology.Algebra.OpenSubgroup
+import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Topology.Algebra.ProperAction.Torsor
+import Mathlib.Topology.Algebra.ProperConstSMul
+import Mathlib.Topology.Algebra.RestrictedProduct.Units
+import Mathlib.Topology.Algebra.Ring.Compact
+import Mathlib.Topology.Algebra.Star.Unitary
+import Mathlib.Topology.Algebra.TopologicallyNilpotent
+import Mathlib.Topology.Algebra.ValuativeRel.ValuativeTopology
+import Mathlib.Topology.Algebra.Valued.LocallyCompact
+import Mathlib.Topology.Algebra.Valued.NormedValued
+import Mathlib.Topology.Algebra.Valued.ValuationTopology
+import Mathlib.Topology.Algebra.Valued.ValuedField
+import Mathlib.Topology.Algebra.Valued.WithZeroMulInt
+import Mathlib.Topology.Compactification.OnePoint.Basic
+import Mathlib.Topology.Compactness.CompactlyGeneratedSpace
+import Mathlib.Topology.Compactness.Paracompact
+import Mathlib.Topology.Connected.Separation
+import Mathlib.Topology.ContinuousMap.Algebra
+import Mathlib.Topology.ContinuousMap.CompactlySupported
+import Mathlib.Topology.ContinuousMap.Units
+import Mathlib.Topology.Defs.Filter
+import Mathlib.Topology.Germ
+import Mathlib.Topology.Instances.AddCircle.Defs
+import Mathlib.Topology.Instances.Matrix
+import Mathlib.Topology.Instances.ZMod
+import Mathlib.Topology.LocalAtTarget
+import Mathlib.Topology.LocallyConstant.Algebra
+import Mathlib.Topology.LocallyConstant.Basic
+import Mathlib.Topology.MetricSpace.Infsep
+import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Topology.MetricSpace.Ultra.Pi
+import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
+import Mathlib.Topology.Metrizable.Urysohn
+import Mathlib.Topology.NoetherianSpace
+import Mathlib.Topology.Separation.CompletelyRegular
+import Mathlib.Topology.Separation.Connected
+import Mathlib.Topology.Separation.Profinite
+import Mathlib.Topology.UniformSpace.Uniformizable
+import Mathlib.Topology.VectorBundle.Basic
+import Definitions.hex_7c.hex_db.Def_GRHPackT338
+
+set_option maxHeartbeats 4000000
+
+namespace GRHPack
+-- module Solutions.GRHPack.New.Seesaw.NamesAtSplitLevel
+attribute [-instance] _root_.GRHPack.Data.instFintypeChosenPlace _root_.GRHPack.Filling.instCountableSubtypeGeneralLinearGroupBesselIndexMemSubgroupG _root_.GRHPack.Filling.instFintypeClasses _root_.GRHPack.Filling.instFintypeGRes _root_.GRHPack.Filling.instIsHermUnitMiddleIndexLatMiddle _root_.GRHPack.Filling.instIsHermUnitMiddleIndexRatMiddle _root_.GRHPack.FrobGal.smulCommClass_gal _root_.GRHPack.Grading.instCountableQuotientSubtypeMatrix𝔸MemAddSubgroupRatMatricesNonnegMaps _root_.GRHPack.Grading.instIsClosedGCoeSubgroupRg _root_.GRHPack.Grading.instIsClosedGfCoeSubgroupBesselFin _root_.GRHPack.Grading.instIsMulRightInvariantSubtypeGMemSubgroupBesselGroupHaar _root_.GRHPack.Grading.instMulActionProdSubtypeGMemSubgroupRatBesselRatParabolicQuotientMatrix𝔸AddSubgroupRatMatricesNonnegMaps _root_.GRHPack.Grading.isFiniteMeasure_besselMeasure _root_.GRHPack.IsHermitianAction.instFintypeMulKernel _root_.GRHPack.Lift.instAlgebraWittFqAinf _root_.GRHPack.Lift.instSMulCommClassPadicIntAinfWittCFlat _root_.GRHPack.PEL.instFiniteSubtypeTor'FinRkMemAddSubgroupT _root_.GRHPack.PadicTest.algebraGenericRing _root_.GRHPack.PadicTest.instAlgebraOCProdRing _root_.GRHPack.PadicTest.instAlgebraOFlatTiltRing _root_.GRHPack.PadicTest.instIsScalarTowerOCPadicComplexGenericRing _root_.GRHPack.Parameters.instCMTypeE _root_.GRHPack.Parameters.instSMulΦFinPlaceE _root_.GRHPack.Parameters.instStablyUnramE _root_.GRHPack.Parameters.instWeilDataE _root_.GRHPack.PeriodMap.discreteTopology_latticeOver_lagrangian _root_.GRHPack.PeriodMap.isAppellHumbert_latticeOver_lagrangian _root_.GRHPack.PeriodMap.isAppellHumbert_periodLattice _root_.GRHPack.ThetaObject.smoothOfRelativeDimension _root_.GRHPack.ThetaTorus.instModuleRingOfIntegersSubtypeAdelicTorsionFinRankMemAddSubgroupT _root_.GRHPack.UniversalFamily.instHasProjEmbeddingHomSchemeWModuliPointIndex _root_.GRHPack.addCommGroupH _root_.GRHPack.fintypeLinearHom _root_.GRHPack.fintypeStableSubspace _root_.GRHPack.instAlgebraAinfCarrierOFlat _root_.GRHPack.instAlgebraAinfOC _root_.GRHPack.instAlgebraAinfOFlat _root_.GRHPack.instAlgebraPointFn _root_.GRHPack.instAlgebraSubtypeMemSubring_solutions _root_.GRHPack.instAlgebraThickening _root_.GRHPack.instCMOverSubtypeΩMemIntermediateFieldStepField _root_.GRHPack.instCoeFunFunctorForall_solutions _root_.GRHPack.instCoeFunHomFunctorForallObj_solutions _root_.GRHPack.instCoeFunSubfunctorForallSetObj_solutions _root_.GRHPack.instCommRingTrivSqZeroExtLinearMapId_solutions _root_.GRHPack.instContinuousStarLocProd _root_.GRHPack.instDiscreteTopologySubmoduleElemIntClassLatticeBotAddSubgroupAdelicTorsion _root_.GRHPack.instFactPrimeRingChar_solutions _root_.GRHPack.instFiniteComplexSubmoduleElemSubtypeVGeneralLinearGroupFinCardLocFieldLocalFormRepMemSubmoduleLevelSpaceρProIwahoriOfNatMonoidHomSubgroupSubmoduleOfCyclicSpan _root_.GRHPack.instFiniteDualNumber_solutions _root_.GRHPack.instFiniteSemidirectProduct_solutions _root_.GRHPack.instFintypeCosets _root_.GRHPack.instFintypeElemFinPlacePlacesDividing _root_.GRHPack.instFintypeElemFinsuppNatPreimageCoeAddMonoidHomDegreeSingletonSet_solutions _root_.GRHPack.instFlatFromSpecStalk_solutions _root_.GRHPack.instFlatOfIsDomainOfIsBezoutOfIsTorsionFree_solutions _root_.GRHPack.instGeometricallyReducedOfSmooth_solutions _root_.GRHPack.instHasLimitDiscreteOverScheme_solutions _root_.GRHPack.instIsAdelicLocProdO _root_.GRHPack.instIsIsoSchemeLeftOfOver_solutions _root_.GRHPack.instIsLocalRingTrivSqZeroExtLinearMapId_solutions _root_.GRHPack.instIsOpenUnitsLocProd _root_.GRHPack.instIsPrecompleteOfFinite_solutions _root_.GRHPack.instIsProperHomSchemeTensorObjOver_solutions _root_.GRHPack.instIsProperLeftSchemeDiscretePUnitOfIsSeparatedHom_solutions _root_.GRHPack.instIsScalarTowerAinfOFlatCarrier _root_.GRHPack.instIsSchemeTheoreticallyDominantOfEffectiveEpiSchemeOfQuasiCompact_solutions _root_.GRHPack.instIsSmoothRepGeneralLinearGroupFinCardLocFieldVComplexLocalFormRepρ _root_.GRHPack.instIsZLatticeRealClassLattice _root_.GRHPack.instLocallyCompactSpaceSubtypeMemAddSubgroupSkewAdjoint_solutions _root_.GRHPack.instModuleHOfCoeffAction _root_.GRHPack.instMulActionQuotientSubgroupQuotientSubtypeMem_solutions _root_.GRHPack.instNeZeroNatFactorial_solutions _root_.GRHPack.instNeZeroStar_solutions _root_.GRHPack.instNumberFieldAdjoinRoot_solutions _root_.GRHPack.instPolishSpaceSubtypeMemAddSubgroupSkewAdjoint_solutions _root_.GRHPack.instSMulCommClassFrobGalPadicBcris _root_.GRHPack.instSmoothOfRelativeDimensionSndScheme_solutions _root_.GRHPack.instStarRingLocProd _root_.GRHPack.isClosed_skewAdjoint _root_.GRHPack.isProper_pi _root_.GRHPack.not_isUnit_p
+attribute [-simp] _root_.GRHPack.AuxPair.fockDatum _root_.GRHPack.AuxPair.tensorPoly_vecMulVec _root_.GRHPack.Data.omega_eq_one_of_not_isChosen _root_.GRHPack.Filling.basisScale_ne_zero _root_.GRHPack.Filling.frameScaleSq_pos _root_.GRHPack.Filling.kappa_ne_zero _root_.GRHPack.Filling.norm_selfDualChar _root_.GRHPack.Filling.ratToFin_mem_besselU _root_.GRHPack.Filling.ratToInf_apply _root_.GRHPack.Filling.realFrameGram_ratToInf _root_.GRHPack.Filling.simpleRootSum_ratToAdelic _root_.GRHPack.Filling.unipotentChar_one _root_.GRHPack.Filling.varpi_ne_zero _root_.GRHPack.Grading.J_inv_eq_gradedGram _root_.GRHPack.Grading.gradeOf_inl _root_.GRHPack.Grading.gradeOf_inr _root_.GRHPack.Grading.gradeOf_stringReversal _root_.GRHPack.Grading.mem_unipotent _root_.GRHPack.HeckeChar.norm_atUnif _root_.GRHPack.IntegralPlace.IsStdLevel.gauge _root_.GRHPack.IntegralPlace.volume_setOf_mul_mem _root_.GRHPack.IsClassFunction _root_.GRHPack.Level.unipotentMass_ne_zero_and_ne_top _root_.GRHPack.Lift.KummerChart.JumpLattice.frobExponent _root_.GRHPack.Lift.KummerChart.JumpLattice.improvedExponent _root_.GRHPack.Parameters.mem_smul _root_.GRHPack.Parameters.norm_map_psi₀ _root_.GRHPack.Parameters.phi_algebraMap _root_.GRHPack.Parameters.star_ζ _root_.GRHPack.PeriodMap.mem_latticeOver _root_.GRHPack.PeriodMap.thetaCoord_mem_thetaSpace _root_.GRHPack.PeriodMap.torsionLift_zero _root_.GRHPack.Space.Splitting.comp_lCoord _root_.GRHPack.Space.Splitting.symm_adelic _root_.GRHPack.Space.constantCoeff_jetSeries _root_.GRHPack.TwistingData.one_add_val_sub_one_sub _root_.GRHPack.adeleOfLocal_mem_integralOff _root_.GRHPack.adicFiltration _root_.GRHPack.aeval_radical_charpoly _root_.GRHPack.algebraMap_pow_card_pred_eq_one _root_.GRHPack.arrowProduct_vacElem _root_.GRHPack.below_comap _root_.GRHPack.coe_conjForm _root_.GRHPack.coeff_one_subst _root_.GRHPack.conjAtSplit_mem_GU _root_.GRHPack.conjAtSplit_unitary _root_.GRHPack.constantCoeff_rescale _root_.GRHPack.constantCoeff_subst_eq _root_.GRHPack.constantCoeff_subst_mv _root_.GRHPack.dualComponent_conjAtSplit _root_.GRHPack.evalAt_conjAtSplit _root_.GRHPack.frameTorsionClass_ratLift _root_.GRHPack.idemAdele_cj_mul_self _root_.GRHPack.intAdeleMap_iterate _root_.GRHPack.intDiagonal _root_.GRHPack.inverse_star_unit _root_.GRHPack.iwahoriDegree _root_.GRHPack.mat_closurePart _root_.GRHPack.mul_mem_partialCosets_iff _root_.GRHPack.mv_constantCoeff_eq _root_.GRHPack.normalisedTorus_zero _root_.GRHPack.partialHecke_top_eq_zero _root_.GRHPack.polarisationForm_toRealVectors _root_.GRHPack.pow_pred_eq_one_iff _root_.GRHPack.ratCoordMatrix_flipSpace _root_.GRHPack.ratCoordMatrix_onHom _root_.GRHPack.ratCoordMatrix_stdSpace _root_.GRHPack.realVecAction_apply _root_.GRHPack.realVecAction_toRealVectors _root_.GRHPack.relEval _root_.GRHPack.rescale_smul _root_.GRHPack.star_evalPlaces _root_.GRHPack.star_idemAdele_cj _root_.GRHPack.star_mem_placesAbove _root_.GRHPack.star_mem_placesDividing _root_.GRHPack.subst_rescale_eq_subst_smul _root_.GRHPack.toRealVectors_smul _root_.GRHPack.twoPowDiagConj
+set_option maxSynthPendingDepth 3
+
+open GRHPack
+
+/-! Set-up for this proof: dictionaries between two encodings of the same objects.
+
+Part of: Trading denominators at the level prime for a column operator (see
+New.Columns.TwistedHeckeType).
+
+This file: Abstract lift laws mod N; Gauss-sum Hecke operator slides through a chain of lifts.
+Jointly invariant chain of lifts is a plain sum over tuples of classes. Translates with denominator
+N on a pair rewritten as named data modulo N. -/
+seal Finset.univ Finset.sum Finset.prod
+
+noncomputable section
+
+section
+
+open _root_.GRHPack.Matrix _root_.Matrix _root_.GRHPack.Finset _root_.Finset _root_.Function _root_.MulAction _root_.Matrix.GeneralLinearGroup _root_.GRHPack.SemilocalField _root_.Valued _root_.GRHPack.WithZero _root_.WithZero MatMul Fint
+  _root_.Ring
+variable {E n n' : Type} [Field E] [CMType E] [WeilData E] {P S :
+  Finset (FinPlace E)} {N : ℕ} [Fact N.Prime] [Fintype n] [Fintype n'] (y : P → ZMod N)
+
+namespace IsSplitLevel
+
+variable [Λ : IsSplitLevel P N] (π : Rep ℂ (GL (n ⊕ Unit) (LocProd P))) (π' :
+  Rep ℂ (GL (n' ⊕ Unit) (LocProd P)))
+
+attribute [-simp] Subtype.forall Subtype.exists
+
+seal liftIntegralFn
+
+variable {π} {π'} {φ : ↑π} {L : (Matrix (n' ⊕ Unit) (n ⊕ Unit) (LocProd P) → ℂ) →ₗ[ℂ] ↑π →ₗ[ℂ] ↑π'}
+  {γ : ℂ} (H : LiftLaw π π' L γ)
+
+attribute [local simp] Units.smul_def smul_smul lastColDatum lastRowDatum fourierOp liftFn_apply
+  mulVec_apply_eq_sum mul_apply_eq_vecMul
+
+omit [WeilData E] in
+lemma liftFn_comp_eq_sum_smul {ι} [Fintype ι] (r : _ → ι) (g : ι → ℂ) :
+    L (liftFn (g <| r ·)) φ = ∑ y, g y • L (liftFn fun T ↦ ite (r T = y) 1 0) φ := by
+  simpa [@eq_comm ι] using! (L.flip φ ∘ₗ liftFn ∘ₗ .funLeft ..).pi_apply_eq_sum_univ g
+
+include H
+
+omit [WeilData E] in
+lemma LiftLaw.eq_zero_of_smul_invariant (h : φ ∈ ramified π) w {f} (a : ∀ c : P → ZMod N,
+  (∀ t y, y w = 0 →
+  (c * t = y ↔ t = y)) → ∀ T, f (c • T) = f T) : L (liftFn f) φ = 0 := have ⟨x, e, ψ, b⟩ := h w
+  by simp [← b, ← smul_eq_mul_diagonal, ← H.integral_equivariant (scalar _ x) 1 f ψ, a _ fun t y
+    h ↦ by convert (x.isUnit.map reduction).mul_right_inj; ext v; by_cases v = w <;> aesop]
+
+omit [WeilData E] in
+lemma LiftLaw.inclGL_lastColDatum k y : π'.ρ (inclGL k) (L (lastColDatum y) φ) =
+  L (lastColDatum (reductionGL k • y)) φ := .trans (by simp [← smul_eq_mulVec, vecMul_transpose,
+  IsUnit.smul_left_cancel, -val_map_apply]) (H.integral_equivariant 1 k ..)
+
+/-- For a law L with constant γ and ramified φ: π'(u₀)L[𝐜]φ = 𝖥L[𝐛]φ = γL[𝐛]𝖥φ. Here 𝖥 =
+`IsSplitLevel.fourierOp`, u₀ = diag(1, …, 1, N⁻¹), and 𝐛, 𝐜 are `IsSplitLevel.lastColDatum`,
+`IsSplitLevel.charDatum` at the last basis vector. -/
+lemma LiftLaw.u₀_charDatum_eq_fourierOp (h :
+  φ ∈ ramified π) : let C := π'.ρ Λ.diagNInv (L (charDatum lastBasisVector) φ)
+  C = fourierOp _ (L (lastColDatum lastBasisVector) φ) ∧ C =
+    γ • L (lastColDatum lastBasisVector) (fourierOp π φ) := by
+  let g (t : P → ZMod N) := ite (IsUnit t) (psiN t) 0
+  erw [← H.diagNInv_law, liftFn_comp_eq_sum_smul, (sum_congr rfl fun t _ ↦ by simpa [g,
+    Pi.isUnit_iff] using (fun w c ↦ .inr (H.eq_zero_of_smul_invariant h w (by aesop)))).trans
+    (liftFn_comp_eq_sum_smul (· (.inr ()) (.inr ())) g : L _ φ = _).symm, liftFn_comp_eq_sum_smul
+    (·ᵀ _) (g <| · _), and_iff_right, ← liftFn_comp_eq_sum_smul, liftFn_comp_eq_sum_smul (· _)
+    (g <| · _)] <;> simp [g, H.inclGL_lastColDatum, -lastColDatum, sum_ite, surjInv_eq] <;>
+    congr! 2 with y <;>
+    (try rw [← H.integral_equivariant (liftGL (exists_GL_last_col_and_row.choose y)) 1]) <;>
+    simp_all [surjInv_eq, exists_GL_last_col_and_row.choose_spec, ← (vecMul_injective_of_isUnit
+    (exists_GL_last_col_and_row.choose y).isUnit).eq_iff (b := lastBasisVector)]
+
+omit H
+
+/-- For composable laws L_j with constants γ_j and ramified φ, the chain of the p maps d_i u₀
+∑_y L_{2i+1}[𝐜_y]L_{2i}[𝐛_y] sends φ to ∏_{i<p}(d_i o_i ∏_{l≤2i+1} γ_l) ·
+L_{2p−1}[𝐛]⋯L_0[𝐛]F^p φ, with F = `IsSplitLevel.fourierOp` and o_i the number of y non-zero at every
+w ∈ P. -/
+lemma compUpTo_pairs_eq_smul_oai {X : ℕ → _} [∀ j, Fintype (X j)] (π : ∀ j, Rep ℂ (GL (X j ⊕ _)
+  (LocProd P))) {L γ : ∀ j, _} (R : ∀ j, LiftLaw _ (π (j + 1)) (L j) (γ j)) {φ} {d : ℕ → ℂ} (h :
+  φ ∈ ramified (π 0)) p : compUpTo (M := (π <| 2 * ·)) (d · • (π _).ρ diagNInv ∘ₗ ∑ y, L _
+  (charDatum y) ∘ₗ L _ (lastColDatum y)) p φ = (∏ i ∈ range p, d i * #{y : X (2 * i + 1) ⊕ Unit →
+  P → ZMod N | ∀ w, ∃ a, IsUnit (y a w)} • ∏ l ∈ range (2 * i + 2), γ l) • compUpTo
+  (L · (lastColDatum lastBasisVector)) _ ((fourierOp _ ^ p) φ) := p.rec (by simp!) fun q ih ↦ by
+  let B q ψ j := compUpTo (L · (lastColDatum lastBasisVector)) j ((fourierOp _ ^ q) ψ)
+  have a j : B q φ j ∈ ramified _ := (h · |>.imp fun c ⟨a, ψ, r⟩ ↦ ⟨a, B q ψ j, by
+    simpa [← r, B] using j.rec congr($((by simp [commute_iff_eq, mul_sum, sum_mul, ← map_mul,
+      map_scalar, GeneralLinearGroup.scalar_commute] : Commute ((π _).ρ (inclGL (scalar _ c)))
+      (fourierOp _)).pow_right q) ψ) fun j r ↦ .trans (r ▸ by simp! [← smul_eq_diagonal_mul,
+      smul_eq_mul_diagonal]) ((R j).integral_equivariant (scalar _ c)⁻¹ (scalar _ c) ..)⟩)
+  erw [prod_range_succ, mul_smul, mul_smul, smul_assoc, LinearMap.comp_apply, ih,
+    map_smul _ _ (B ..), ← fun j ↦ (j.rec (by simp! [B, pow_succ']) fun j ih ↦ by
+    erw [((R j).u₀_charDatum_eq_fourierOp (a j)).elim (·.symm.trans ·), ih]; simp! [B,
+      prod_range_succ_comm] : fourierOp (π j) (B q φ j) = (∏ l ∈ range j, γ l) • B (q + 1) φ j),
+    ← ((R _).u₀_charDatum_eq_fourierOp (a _)).1,
+    ← sum_eq_card_nsmul fun y h ↦ .symm ?_, sum_filter_of_ne]; simp; rfl
+  · intros; by_contra; simp_all [(R _).eq_zero_of_smul_invariant (a _) ‹_›, funext_iff]
+  choose g r using (exists_GL_smul_single <| (mem_filter.1 h).2 ·)
+  have ⟨k, c⟩ := (Pi.isUnit_iff.2 (g · (.inr ()) |>.isUnit)).map piRingEquiv.symm
+  erw [show y = k • lastBasisVector by simp_all [funext_iff],
+    ← (R _).integral_equivariant (liftGL k) 1, (R _).inclGL_lastColDatum]; simp [surjInv_eq]; rfl
+
+end IsSplitLevel
+
+end
+
+end
+
+end GRHPack
+theorem solution.{u_1} : type_of% @GRHPack.IsSplitLevel.compUpTo_pairs_eq_smul_oai.{u_1} := @GRHPack.IsSplitLevel.compUpTo_pairs_eq_smul_oai.{u_1}

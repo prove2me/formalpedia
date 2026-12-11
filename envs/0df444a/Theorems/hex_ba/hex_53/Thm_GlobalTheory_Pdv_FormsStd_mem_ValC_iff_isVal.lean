@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_53.Thm_GlobalTheory_Pdv_FormsStd_mem_ValC_iff_isVal
 -- name    : GlobalTheory.Pdv.FormsStd.mem_ValC_iff_isVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:02:18.171486+00:00
 -- url     : https://prove2.me/theorems/ba5355bf-43bb-5d63-b9d5-f3c38879422b

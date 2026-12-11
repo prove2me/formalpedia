@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_35.Thm_GlobalTheory_DepthRowLem_mulVec_mem_latMul
 -- name    : GlobalTheory.DepthRowLem.mulVec_mem_latMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:35:50.58105+00:00
 -- url     : https://prove2.me/theorems/dc3538f6-0dd5-56ee-b874-04065431d754

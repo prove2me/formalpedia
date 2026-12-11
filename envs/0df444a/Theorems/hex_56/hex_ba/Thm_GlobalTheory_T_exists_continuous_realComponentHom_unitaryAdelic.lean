@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ba.Thm_GlobalTheory_T_exists_continuous_realComponentHom_unitaryAdelic
 -- name    : GlobalTheory.T.exists_continuous_realComponentHom_unitaryAdelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:10:03.956769+00:00
 -- url     : https://prove2.me/theorems/56baaa6e-a669-5b22-bd30-8770a5a8ea43

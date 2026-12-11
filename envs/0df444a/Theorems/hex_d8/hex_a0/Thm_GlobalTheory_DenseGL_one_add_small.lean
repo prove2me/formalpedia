@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a0.Thm_GlobalTheory_DenseGL_one_add_small
 -- name    : GlobalTheory.DenseGL.one_add_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:24:15.255987+00:00
 -- url     : https://prove2.me/theorems/d8a08b52-5ae9-5d4a-8a55-01d11e21fb5c

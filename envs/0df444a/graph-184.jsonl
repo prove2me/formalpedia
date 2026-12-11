@@ -67885,23 +67885,23 @@
 {"parent": "Development_WeilBound_ThetaLifts_SmallCones_KerPol", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
 {"parent": "Development_WeilBound_ThetaLifts_SmallCones_KerPol", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
 {"parent": "Development_WeilBound_ThetaLifts_SmallCones_KerPol", "child": "Development_WeilBound_ThetaLifts_SmallCones_KerGeo", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepthTie", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsSpecialPrimeLevelCoverOfFieldConditionsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Formalism.MainNotions.ModuliIntegralCharts.H1.FBIdAd.hF", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ChartIndependenceUnconditional", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "GlobalTheory.FrameBiextId.hF", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsPsiTieOfValues", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsSecCharVal", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsFullDataExtension", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_NormComparisonConstants", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsCoeffDeltaOKOfCover", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Definitions_Jets_EmbShortThLeThetaPlain", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_LawsShortOfDeltaOK", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ShortGenIndepConnection", "via": ["statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepthTie", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsSpecialPrimeLevelCoverOfFieldConditionsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Formalism.MainNotions.ModuliIntegralCharts.H1.FBIdAd.hF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ChartIndependenceUnconditional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "GlobalTheory.FrameBiextId.hF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsPsiTieOfValues", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsSecCharVal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsFullDataExtension", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_NormComparisonConstants", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsCoeffDeltaOKOfCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Definitions_Jets_EmbShortThLeThetaPlain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_LawsShortOfDeltaOK", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_delta_xiAt_noVol", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ShortGenIndepConnection", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.Trc.ratWF_eq", "child": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_HermitianFormRealCoordinateMatrixHermitianDetNeZ", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.Trc.ratWF_eq", "child": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_AutSer", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.Trc.ratWF_eq", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}

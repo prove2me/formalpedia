@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2a.Thm_GlobalTheory_BotFinLevel_detIdl_one
 -- name    : GlobalTheory.BotFinLevel.detIdl_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:16:15.18356+00:00
 -- url     : https://prove2.me/theorems/942acbfa-a3cc-5074-bc8a-ad71e343ab74

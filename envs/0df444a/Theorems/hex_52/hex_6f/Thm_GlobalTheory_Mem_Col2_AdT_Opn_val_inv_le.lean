@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_6f.Thm_GlobalTheory_Mem_Col2_AdT_Opn_val_inv_le
 -- name    : GlobalTheory.Mem.Col2.AdT.Opn.val_inv_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:42:42.144215+00:00
 -- url     : https://prove2.me/theorems/526f08e4-8a7e-5818-861d-065e72e0e7fa

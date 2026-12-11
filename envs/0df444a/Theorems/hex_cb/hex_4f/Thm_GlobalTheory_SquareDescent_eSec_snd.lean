@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4f.Thm_GlobalTheory_SquareDescent_eSec_snd
 -- name    : GlobalTheory.SquareDescent.eSec_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:37:29.640095+00:00
 -- url     : https://prove2.me/theorems/cb4f8215-fb7c-5f6a-adda-a193fc8f60d9

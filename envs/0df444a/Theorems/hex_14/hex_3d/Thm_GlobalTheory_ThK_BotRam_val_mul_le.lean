@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_3d.Thm_GlobalTheory_ThK_BotRam_val_mul_le
 -- name    : GlobalTheory.ThK.BotRam.val_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:08:15.710808+00:00
 -- url     : https://prove2.me/theorems/143d98a1-f4d0-546d-aacd-a7833f263ce2

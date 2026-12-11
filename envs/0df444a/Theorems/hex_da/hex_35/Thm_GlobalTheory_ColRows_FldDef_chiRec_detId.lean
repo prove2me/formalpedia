@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_35.Thm_GlobalTheory_ColRows_FldDef_chiRec_detId
 -- name    : GlobalTheory.ColRows.FldDef.chiRec_detId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:40:27.638473+00:00
 -- url     : https://prove2.me/theorems/da35fe1a-d997-5117-9eb6-e5fbcd3936f7

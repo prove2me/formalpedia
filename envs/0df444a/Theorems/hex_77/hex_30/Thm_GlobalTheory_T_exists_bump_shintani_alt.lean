@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_30.Thm_GlobalTheory_T_exists_bump_shintani_alt
 -- name    : GlobalTheory.T.exists_bump_shintani_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:18:46.459808+00:00
 -- url     : https://prove2.me/theorems/77305910-c634-5d86-aa25-b1f8d88dcccd

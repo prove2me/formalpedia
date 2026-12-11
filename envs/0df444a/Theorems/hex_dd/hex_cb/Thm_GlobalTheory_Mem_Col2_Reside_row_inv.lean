@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_cb.Thm_GlobalTheory_Mem_Col2_Reside_row_inv
 -- name    : GlobalTheory.Mem.Col2.Reside.row_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:18:17.55973+00:00
 -- url     : https://prove2.me/theorems/ddcbbf0e-01a7-570f-ba63-141fe9de88df

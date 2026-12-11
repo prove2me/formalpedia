@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f2.Thm_GlobalTheory_SiegLevCalc_sRel_comp
 -- name    : GlobalTheory.SiegLevCalc.sRel_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:39:24.713713+00:00
 -- url     : https://prove2.me/theorems/2ff2e616-0420-5bd2-8af8-a18eb5038562

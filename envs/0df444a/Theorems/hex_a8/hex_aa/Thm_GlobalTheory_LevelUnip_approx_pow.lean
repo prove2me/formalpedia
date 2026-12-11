@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_aa.Thm_GlobalTheory_LevelUnip_approx_pow
 -- name    : GlobalTheory.LevelUnip.approx_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:40:41.423486+00:00
 -- url     : https://prove2.me/theorems/a8aad842-5512-56bc-bfda-514809871bf2

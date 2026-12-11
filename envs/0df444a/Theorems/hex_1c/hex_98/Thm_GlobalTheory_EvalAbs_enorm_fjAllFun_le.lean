@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_98.Thm_GlobalTheory_EvalAbs_enorm_fjAllFun_le
 -- name    : GlobalTheory.EvalAbs.enorm_fjAllFun_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:31:36.528351+00:00
 -- url     : https://prove2.me/theorems/1c98d576-abba-51cb-ad18-4c9eaa57525d

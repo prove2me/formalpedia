@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d5.Thm_GRHPack_Filling_CharsAgree_exists_hasLevel
 -- name    : GRHPack.Filling.CharsAgree.exists_hasLevel
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:50:13.511744+00:00
 -- url     : https://prove2.me/theorems/e3d50269-9554-5143-8bcb-eac54cfb62d1

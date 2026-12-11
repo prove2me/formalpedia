@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_1e.Thm_GRHPack_Space_exists_trace_eq
 -- name    : GRHPack.Space.exists_trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:48:47.740186+00:00
 -- url     : https://prove2.me/theorems/231e3ea6-ef39-5847-8eb4-cb41e9d7effb

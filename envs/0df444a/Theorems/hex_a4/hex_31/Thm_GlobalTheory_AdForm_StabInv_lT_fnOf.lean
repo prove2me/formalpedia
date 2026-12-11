@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_31.Thm_GlobalTheory_AdForm_StabInv_lT_fnOf
 -- name    : GlobalTheory.AdForm.StabInv.lT_fnOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:16:25.490391+00:00
 -- url     : https://prove2.me/theorems/a431f505-0683-5a83-a85f-64c319ca37ff

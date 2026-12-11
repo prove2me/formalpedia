@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e3.Thm_GlobalTheory_Core_Mi_LineSD_cA_mem_intAt
 -- name    : GlobalTheory.Core.Mi.LineSD.cA_mem_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:31:37.601452+00:00
 -- url     : https://prove2.me/theorems/89e3fb3b-82ce-5f4e-a064-fb1a2cad5fcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_40.Thm_GlobalTheory_LieInjField_cmpForm_surjective
 -- name    : GlobalTheory.LieInjField.cmpForm_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:22:47.3353+00:00
 -- url     : https://prove2.me/theorems/bd40009f-0804-5431-8dc6-28bea11de87f

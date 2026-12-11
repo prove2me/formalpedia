@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_67.Thm_GlobalTheory_CompanionTheory_FewEq_depSt
 -- name    : GlobalTheory.CompanionTheory.FewEq.depSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:12:49.944482+00:00
 -- url     : https://prove2.me/theorems/ef675a34-1638-5524-bbcd-85f61becf804

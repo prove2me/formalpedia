@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ec.Thm_GlobalTheory_BotFinLevel_charUnram_pow
 -- name    : GlobalTheory.BotFinLevel.charUnram_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:09:23.534755+00:00
 -- url     : https://prove2.me/theorems/50eca76a-35ce-508a-b891-077b54e13514

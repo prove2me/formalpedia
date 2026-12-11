@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_09.Thm_GlobalTheory_T_base_chain_stage_X_valid
 -- name    : GlobalTheory.T.base_chain_stage_X_valid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:05:05.151468+00:00
 -- url     : https://prove2.me/theorems/4a09060a-610d-5c29-a0df-73bbb00a4ecc

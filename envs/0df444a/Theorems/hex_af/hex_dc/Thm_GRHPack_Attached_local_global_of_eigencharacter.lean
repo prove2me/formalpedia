@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_dc.Thm_GRHPack_Attached_local_global_of_eigencharacter
 -- name    : GRHPack.Attached.local_global_of_eigencharacter
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T22:49:09.646197+00:00
 -- url     : https://prove2.me/theorems/afdcd35c-945d-5cab-a9c8-3b366ca56711

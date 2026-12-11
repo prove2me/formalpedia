@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_0e.Thm_GlobalTheory_AdForm_exists_rat_half_approx
 -- name    : GlobalTheory.AdForm.exists_rat_half_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:30:14.484997+00:00
 -- url     : https://prove2.me/theorems/6b0e8c38-5548-5de3-b769-f744c520855a

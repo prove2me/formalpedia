@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_32.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_isometry_linkage_at_split_prime
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.isometry_linkage_at_split_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:46:34.131919+00:00
 -- url     : https://prove2.me/theorems/f732a7bd-b1e2-50bd-8b40-95709350fd62

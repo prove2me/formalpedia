@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_45.Thm_GlobalTheory_MiTop_PlacedP_placed
 -- name    : GlobalTheory.MiTop.PlacedP.placed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:14:39.612836+00:00
 -- url     : https://prove2.me/theorems/1545ec55-5e9c-55b9-b628-54eca9ec639c

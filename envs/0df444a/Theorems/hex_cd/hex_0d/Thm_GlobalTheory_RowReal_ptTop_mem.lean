@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_0d.Thm_GlobalTheory_RowReal_ptTop_mem
 -- name    : GlobalTheory.RowReal.ptTop_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:14:24.815697+00:00
 -- url     : https://prove2.me/theorems/cd0dd5d9-68e6-558c-87d2-58fdf73c9a76

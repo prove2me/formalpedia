@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_98.Thm_GlobalTheory_PolDet_isLB_detOm_of_ample
 -- name    : GlobalTheory.PolDet.isLB_detOm_of_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:41:06.436878+00:00
 -- url     : https://prove2.me/theorems/0798184b-af69-5ebf-9963-0da60b09cc69

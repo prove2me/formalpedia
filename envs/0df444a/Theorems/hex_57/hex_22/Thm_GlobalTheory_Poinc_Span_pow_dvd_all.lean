@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_22.Thm_GlobalTheory_Poinc_Span_pow_dvd_all
 -- name    : GlobalTheory.Poinc.Span.pow_dvd_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:00:23.068912+00:00
 -- url     : https://prove2.me/theorems/5722e96b-75d3-5a37-9bd5-175f576d94f2

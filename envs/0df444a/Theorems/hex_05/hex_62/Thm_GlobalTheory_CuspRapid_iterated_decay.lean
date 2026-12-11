@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_62.Thm_GlobalTheory_CuspRapid_iterated_decay
 -- name    : GlobalTheory.CuspRapid.iterated_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:42:26.568327+00:00
 -- url     : https://prove2.me/theorems/05622f8d-850a-58e5-a00d-bd06f5a75cce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c8.Thm_GlobalTheory_FrameAut_VecProj_form_apply
 -- name    : GlobalTheory.FrameAut.VecProj.form_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:12:44.035847+00:00
 -- url     : https://prove2.me/theorems/f3c8431e-0688-515d-ab9a-b5a0638173bb

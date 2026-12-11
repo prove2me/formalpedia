@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_cd.Thm_GlobalTheory_T_adapted_existence
 -- name    : GlobalTheory.T.adapted_existence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:18:18.895993+00:00
 -- url     : https://prove2.me/theorems/dccd6292-1165-587f-90dc-3fa24023ea9f

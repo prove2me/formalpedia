@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_36.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_right_move_triangles_of_unit
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.right_move_triangles_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:46:24.841255+00:00
 -- url     : https://prove2.me/theorems/333695b6-d594-5433-bcc4-e5562b896cb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_d3.Thm_GlobalTheory_CompanionTheory_WzLevi_wz_emb
 -- name    : GlobalTheory.CompanionTheory.WzLevi.wz_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:09:56.416316+00:00
 -- url     : https://prove2.me/theorems/9ad325f4-d1f0-5b94-875a-639fd7f4e737

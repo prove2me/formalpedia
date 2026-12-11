@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_95.Thm_GlobalTheory_CharRank_trace_of_unif_loc
 -- name    : GlobalTheory.CharRank.trace_of_unif_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:18:04.967296+00:00
 -- url     : https://prove2.me/theorems/e89566aa-645a-576f-8ce1-85533e2a8c84

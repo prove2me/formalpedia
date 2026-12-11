@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_d6.Thm_GlobalTheory_Core_Mi_LatMatch_mulVec_sec_split
 -- name    : GlobalTheory.Core.Mi.LatMatch.mulVec_sec_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:11:05.038874+00:00
 -- url     : https://prove2.me/theorems/94d6a604-8cbd-5156-b021-b27e2cf86fba

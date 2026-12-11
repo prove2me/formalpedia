@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ea.Thm_GlobalTheory_InertPlace_nonSplitAt_iff_cP
 -- name    : GlobalTheory.InertPlace.nonSplitAt_iff_cP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:45:24.893993+00:00
 -- url     : https://prove2.me/theorems/cdeaed83-3ca6-59b2-aecf-19934462b7bd

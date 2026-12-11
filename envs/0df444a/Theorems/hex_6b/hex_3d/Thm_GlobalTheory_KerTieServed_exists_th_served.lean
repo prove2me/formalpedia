@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_3d.Thm_GlobalTheory_KerTieServed_exists_th_served
 -- name    : GlobalTheory.KerTieServed.exists_th_served
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:32:42.493776+00:00
 -- url     : https://prove2.me/theorems/6b3dbc7c-a5d9-59b5-bfeb-381d3b0be5eb

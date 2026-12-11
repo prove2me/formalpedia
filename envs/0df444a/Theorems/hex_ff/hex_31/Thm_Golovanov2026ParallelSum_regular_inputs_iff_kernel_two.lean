@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_31.Thm_Golovanov2026ParallelSum_regular_inputs_iff_kernel_two
 -- name    : Golovanov2026ParallelSum.regular_inputs_iff_kernel_two
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:41:30.865471+00:00
 -- url     : https://prove2.me/theorems/ff31472f-0389-5709-b0a7-ef1ccae88658

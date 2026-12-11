@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_59.Thm_GlobalTheory_SeeSaw_DiffDual_chi_tmul
 -- name    : GlobalTheory.SeeSaw.DiffDual.chi_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:16:24.975041+00:00
 -- url     : https://prove2.me/theorems/2b59f01b-27c0-5834-bc24-a6c647a24f94

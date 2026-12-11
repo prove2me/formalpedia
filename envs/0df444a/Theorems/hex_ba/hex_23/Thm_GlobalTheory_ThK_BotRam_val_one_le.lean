@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_23.Thm_GlobalTheory_ThK_BotRam_val_one_le
 -- name    : GlobalTheory.ThK.BotRam.val_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:51:58.473114+00:00
 -- url     : https://prove2.me/theorems/ba233bdb-c978-5dd4-a7a3-f21d84a9d935

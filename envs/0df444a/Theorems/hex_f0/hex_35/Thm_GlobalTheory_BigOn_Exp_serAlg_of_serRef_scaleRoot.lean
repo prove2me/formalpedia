@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_35.Thm_GlobalTheory_BigOn_Exp_serAlg_of_serRef_scaleRoot
 -- name    : GlobalTheory.BigOn.Exp.serAlg_of_serRef_scaleRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:19:01.191385+00:00
 -- url     : https://prove2.me/theorems/f035526b-791e-52ff-ad63-d8cf9f39dd10

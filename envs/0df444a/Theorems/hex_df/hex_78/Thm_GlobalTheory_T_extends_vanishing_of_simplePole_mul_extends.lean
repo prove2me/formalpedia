@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_78.Thm_GlobalTheory_T_extends_vanishing_of_simplePole_mul_extends
 -- name    : GlobalTheory.T.extends_vanishing_of_simplePole_mul_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:21:59.992651+00:00
 -- url     : https://prove2.me/theorems/df78d6cb-c134-561b-b2ef-59ef2ed110ca

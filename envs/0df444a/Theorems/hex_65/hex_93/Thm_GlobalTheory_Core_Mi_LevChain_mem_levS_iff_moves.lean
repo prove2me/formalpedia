@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_93.Thm_GlobalTheory_Core_Mi_LevChain_mem_levS_iff_moves
 -- name    : GlobalTheory.Core.Mi.LevChain.mem_levS_iff_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:24:28.098486+00:00
 -- url     : https://prove2.me/theorems/6593176c-b317-5d48-9659-fb094e54906a

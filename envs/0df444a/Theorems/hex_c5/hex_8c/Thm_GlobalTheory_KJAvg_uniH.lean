@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_8c.Thm_GlobalTheory_KJAvg_uniH
 -- name    : GlobalTheory.KJAvg.uniH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:06:28.868756+00:00
 -- url     : https://prove2.me/theorems/c58c49a5-72aa-5a3c-a4e4-19fa456b00de

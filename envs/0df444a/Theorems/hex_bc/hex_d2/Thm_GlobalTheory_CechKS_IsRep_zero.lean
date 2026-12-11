@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_d2.Thm_GlobalTheory_CechKS_IsRep_zero
 -- name    : GlobalTheory.CechKS.IsRep.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:13:15.180769+00:00
 -- url     : https://prove2.me/theorems/bcd231e2-4d0e-5781-be2a-61f9eb954ba6

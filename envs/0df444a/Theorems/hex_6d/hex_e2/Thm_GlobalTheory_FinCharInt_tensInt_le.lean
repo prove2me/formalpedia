@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e2.Thm_GlobalTheory_FinCharInt_tensInt_le
 -- name    : GlobalTheory.FinCharInt.tensInt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:31:08.229088+00:00
 -- url     : https://prove2.me/theorems/6de22abb-f88d-54ec-859a-65ba6009912c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_7b.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_GVal_Val_inFrameDomain_torus
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.GVal.Val.inFrameDomain_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:37:44.005881+00:00
 -- url     : https://prove2.me/theorems/727bfcdb-69ef-50dd-aa8b-4be5b92729e4

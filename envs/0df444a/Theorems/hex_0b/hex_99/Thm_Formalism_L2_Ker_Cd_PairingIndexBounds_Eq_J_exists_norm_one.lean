@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_99.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_exists_norm_one
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.exists_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:03:39.355312+00:00
 -- url     : https://prove2.me/theorems/0b9929e7-ce6b-5f8a-a38f-f2488f4259d4

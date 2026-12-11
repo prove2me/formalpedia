@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_79.Thm_GlobalTheory_BigOn_Exp_TupLe_le_of_comb
 -- name    : GlobalTheory.BigOn.Exp.TupLe.le_of_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:17:30.605274+00:00
 -- url     : https://prove2.me/theorems/0c790980-06a8-5445-b93b-eb5191dcbd82

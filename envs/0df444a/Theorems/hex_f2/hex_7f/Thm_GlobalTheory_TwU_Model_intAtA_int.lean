@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7f.Thm_GlobalTheory_TwU_Model_intAtA_int
 -- name    : GlobalTheory.TwU.Model.intAtA_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:08:35.262694+00:00
 -- url     : https://prove2.me/theorems/f27f6650-0bac-5b57-8e84-b1873e3003e3

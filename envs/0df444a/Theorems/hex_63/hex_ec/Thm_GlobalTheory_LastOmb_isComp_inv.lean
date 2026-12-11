@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ec.Thm_GlobalTheory_LastOmb_isComp_inv
 -- name    : GlobalTheory.LastOmb.isComp_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:49:18.965647+00:00
 -- url     : https://prove2.me/theorems/63ec1d1c-71f8-5ed7-a659-7d70f623e5a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_99.Thm_GlobalTheory_AdForm_PinInhab_gramAt_one
 -- name    : GlobalTheory.AdForm.PinInhab.gramAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:13:39.802824+00:00
 -- url     : https://prove2.me/theorems/a399b607-d43e-5a14-b1e5-a2b4e600707e

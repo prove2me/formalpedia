@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_99.Thm_GlobalTheory_FnPull_isInvariantSection_of_fnOf
 -- name    : GlobalTheory.FnPull.isInvariantSection_of_fnOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:28:45.323704+00:00
 -- url     : https://prove2.me/theorems/8699ade5-3b2d-5f8e-aa45-7e1579afec76

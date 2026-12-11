@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_08.Thm_GlobalTheory_SquareDescent_eSec_fst
 -- name    : GlobalTheory.SquareDescent.eSec_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:38:09.12896+00:00
 -- url     : https://prove2.me/theorems/3a0853c2-0310-5389-a4ae-26ec2b1cc62c

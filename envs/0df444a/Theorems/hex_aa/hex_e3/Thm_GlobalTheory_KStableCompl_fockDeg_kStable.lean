@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e3.Thm_GlobalTheory_KStableCompl_fockDeg_kStable
 -- name    : GlobalTheory.KStableCompl.fockDeg_kStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:38:33.703099+00:00
 -- url     : https://prove2.me/theorems/aae3cb24-52de-5108-9a4b-1fcd2ee98a86

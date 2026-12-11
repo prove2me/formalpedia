@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_1f.Thm_GlobalTheory_Mem_Col2_AdT_mvL_one
 -- name    : GlobalTheory.Mem.Col2.AdT.mvL_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:43:59.619599+00:00
 -- url     : https://prove2.me/theorems/a21f9a45-3e50-56fb-96ea-95760e54339b

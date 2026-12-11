@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_30.Thm_GlobalTheory_HalfDuality_psi_trace_split
 -- name    : GlobalTheory.HalfDuality.psi_trace_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:37:14.392696+00:00
 -- url     : https://prove2.me/theorems/c4308345-ef73-5902-aa95-e33f65674428

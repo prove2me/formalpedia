@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c1.Thm_GlobalTheory_CombNonzero_comb_o_ne_zero
 -- name    : GlobalTheory.CombNonzero.comb_o_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:26:43.656762+00:00
 -- url     : https://prove2.me/theorems/b4c1045e-7bd3-55fa-bb24-7b16e9b61992

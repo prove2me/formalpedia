@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b4.Thm_GlobalTheory_TriStep_GlMid_idem_mul
 -- name    : GlobalTheory.TriStep.GlMid.idem_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:52:24.74049+00:00
 -- url     : https://prove2.me/theorems/67b46381-96cb-5e46-b8ec-3bb7eeccb1c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_15.Thm_GlobalTheory_GaloisQuotientRing_isQProjOver_of_isGaloisCover
 -- name    : GlobalTheory.GaloisQuotientRing.isQProjOver_of_isGaloisCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:45:48.240851+00:00
 -- url     : https://prove2.me/theorems/3515f795-28cf-5661-9b24-490083b6b702

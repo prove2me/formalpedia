@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_48.Thm_GlobalTheory_FinPl_LocGen_half_diff_ne_bot
 -- name    : GlobalTheory.FinPl.LocGen.half_diff_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:25:15.40883+00:00
 -- url     : https://prove2.me/theorems/7b48c560-75ea-52cb-8494-874de1bd8e45

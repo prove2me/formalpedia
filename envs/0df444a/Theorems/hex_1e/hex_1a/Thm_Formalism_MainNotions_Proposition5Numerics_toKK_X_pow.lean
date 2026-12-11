@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_1a.Thm_Formalism_MainNotions_Proposition5Numerics_toKK_X_pow
 -- name    : Formalism.MainNotions.Proposition5Numerics.toKK_X_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:04:41.832662+00:00
 -- url     : https://prove2.me/theorems/1e1ad5c5-98cc-55c8-952e-57cd41c8335d

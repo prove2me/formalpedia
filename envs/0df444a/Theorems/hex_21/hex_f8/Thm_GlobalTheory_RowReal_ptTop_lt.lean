@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f8.Thm_GlobalTheory_RowReal_ptTop_lt
 -- name    : GlobalTheory.RowReal.ptTop_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:08:24.089191+00:00
 -- url     : https://prove2.me/theorems/21f89bb9-5ec5-5ba4-8b61-32479b8ebd17

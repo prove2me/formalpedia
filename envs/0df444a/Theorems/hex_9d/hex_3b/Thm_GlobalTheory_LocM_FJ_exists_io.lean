@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_3b.Thm_GlobalTheory_LocM_FJ_exists_io
 -- name    : GlobalTheory.LocM.FJ.exists_io
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:13:38.229856+00:00
 -- url     : https://prove2.me/theorems/9d3b1a04-6622-5bb4-a2c5-e3634d862044

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_94.Thm_GlobalTheory_SpecialStalk_stalkSt
 -- name    : GlobalTheory.SpecialStalk.stalkSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:02:43.21245+00:00
 -- url     : https://prove2.me/theorems/1b94b691-0950-57fc-bb70-2761b56876f2

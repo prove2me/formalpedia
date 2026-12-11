@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_19.Thm_GlobalTheory_AdForm_PinInhab_lat_X
 -- name    : GlobalTheory.AdForm.PinInhab.lat_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:08:28.688753+00:00
 -- url     : https://prove2.me/theorems/be19f55c-0cc7-5579-92a5-c0238a98cde0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b3.Thm_CoadjointFlagSync_mul_pair_sq
 -- name    : CoadjointFlagSync.mul_pair_sq
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:54:00.123471+00:00
 -- url     : https://prove2.me/theorems/26b34019-117e-533a-8eba-50bf1aeba1df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_19.Thm_GlobalTheory_PolExt_lbIso_pull_of_traits
 -- name    : GlobalTheory.PolExt.lbIso_pull_of_traits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:00:18.544737+00:00
 -- url     : https://prove2.me/theorems/f2190238-d362-5c4e-a9c0-5d32ad0e0fc7

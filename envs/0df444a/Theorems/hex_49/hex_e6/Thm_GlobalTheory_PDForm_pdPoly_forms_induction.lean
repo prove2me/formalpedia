@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e6.Thm_GlobalTheory_PDForm_pdPoly_forms_induction
 -- name    : GlobalTheory.PDForm.pdPoly_forms_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:10:32.621589+00:00
 -- url     : https://prove2.me/theorems/49e63508-f4a1-533a-886d-1c3a65349736

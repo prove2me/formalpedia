@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_da.Thm_GlobalTheory_SmoothStalk_finitePresentation_algX
 -- name    : GlobalTheory.SmoothStalk.finitePresentation_algX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:08:12.990072+00:00
 -- url     : https://prove2.me/theorems/b4da862d-1db7-55ed-931d-dbf6b172bf72

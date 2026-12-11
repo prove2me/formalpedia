@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_52.Thm_GlobalTheory_T_exists_small_torsion_set_for_endomorphism
 -- name    : GlobalTheory.T.exists_small_torsion_set_for_endomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:21:13.329593+00:00
 -- url     : https://prove2.me/theorems/6a52a3b2-f975-5100-8b96-58a8eec0c6c6

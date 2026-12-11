@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_29.Thm_GlobalTheory_KJAvg_blk_cont
 -- name    : GlobalTheory.KJAvg.blk_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:39:48.109904+00:00
 -- url     : https://prove2.me/theorems/dc29a4d4-f89b-590a-a57f-20ed61e91b1d

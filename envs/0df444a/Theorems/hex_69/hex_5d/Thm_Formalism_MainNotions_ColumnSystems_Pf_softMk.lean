@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_5d.Thm_Formalism_MainNotions_ColumnSystems_Pf_softMk
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.softMk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:51:57.79907+00:00
 -- url     : https://prove2.me/theorems/695d56e0-1645-57a2-a6a9-8701593435c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f0.Thm_GlobalTheory_Mem_CsumForm_ipLev_zOf_eq
 -- name    : GlobalTheory.Mem.CsumForm.ipLev_zOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:02:45.827851+00:00
 -- url     : https://prove2.me/theorems/40f00848-b28f-51f5-a58d-a9b17681ce8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4f.Thm_GlobalTheory_SqZeroAdd_key
 -- name    : GlobalTheory.SqZeroAdd.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:31:44.398999+00:00
 -- url     : https://prove2.me/theorems/d24f8c18-b282-50a6-9ab7-036e45a0639f

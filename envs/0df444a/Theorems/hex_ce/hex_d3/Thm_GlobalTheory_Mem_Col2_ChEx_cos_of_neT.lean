@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d3.Thm_GlobalTheory_Mem_Col2_ChEx_cos_of_neT
 -- name    : GlobalTheory.Mem.Col2.ChEx.cos_of_neT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:06:40.759069+00:00
 -- url     : https://prove2.me/theorems/ced39d98-c380-5e25-a8b5-b46b45f6789e

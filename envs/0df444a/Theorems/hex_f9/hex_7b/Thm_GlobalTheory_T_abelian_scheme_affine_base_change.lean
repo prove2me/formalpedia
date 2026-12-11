@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_7b.Thm_GlobalTheory_T_abelian_scheme_affine_base_change
 -- name    : GlobalTheory.T.abelian_scheme_affine_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:48:02.522991+00:00
 -- url     : https://prove2.me/theorems/f97b9c64-daea-5183-becc-47e96561f71b

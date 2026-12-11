@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b2.Thm_GlobalTheory_FinPl_FlatFix_finite_two
 -- name    : GlobalTheory.FinPl.FlatFix.finite_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:35:58.660008+00:00
 -- url     : https://prove2.me/theorems/aab21c3a-79b8-59fa-954c-2f93553aa46b

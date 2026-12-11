@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a6.Thm_GlobalTheory_ZeroAtPlaces_toFinE_finQ
 -- name    : GlobalTheory.ZeroAtPlaces.toFinE_finQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:52:31.081268+00:00
 -- url     : https://prove2.me/theorems/07a66f1a-02e3-5c5a-8e05-b8498ad012b1

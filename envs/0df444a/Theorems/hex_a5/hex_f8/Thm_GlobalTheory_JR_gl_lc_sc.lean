@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f8.Thm_GlobalTheory_JR_gl_lc_sc
 -- name    : GlobalTheory.JR.gl_lc_sc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:43:46.635149+00:00
 -- url     : https://prove2.me/theorems/a5f8d960-1d67-56f3-9296-32fa21a29527

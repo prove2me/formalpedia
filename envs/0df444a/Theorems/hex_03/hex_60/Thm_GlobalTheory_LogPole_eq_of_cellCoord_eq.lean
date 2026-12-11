@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_60.Thm_GlobalTheory_LogPole_eq_of_cellCoord_eq
 -- name    : GlobalTheory.LogPole.eq_of_cellCoord_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:13:07.175775+00:00
 -- url     : https://prove2.me/theorems/0360dc61-6939-5701-b654-7a5d9c2f1adc

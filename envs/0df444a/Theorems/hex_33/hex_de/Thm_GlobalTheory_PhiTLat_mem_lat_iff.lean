@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_de.Thm_GlobalTheory_PhiTLat_mem_lat_iff
 -- name    : GlobalTheory.PhiTLat.mem_lat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:24:32.503773+00:00
 -- url     : https://prove2.me/theorems/33de1317-64c8-509d-a216-c8c9860639f5

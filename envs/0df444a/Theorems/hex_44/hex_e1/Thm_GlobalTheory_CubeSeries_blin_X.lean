@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e1.Thm_GlobalTheory_CubeSeries_blin_X
 -- name    : GlobalTheory.CubeSeries.blin_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:24:36.663191+00:00
 -- url     : https://prove2.me/theorems/44e13b83-718f-5c82-99af-75c5e5792aec

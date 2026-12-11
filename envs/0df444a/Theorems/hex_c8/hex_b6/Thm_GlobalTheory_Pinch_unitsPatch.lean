@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b6.Thm_GlobalTheory_Pinch_unitsPatch
 -- name    : GlobalTheory.Pinch.unitsPatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:35:19.836814+00:00
 -- url     : https://prove2.me/theorems/c8b620cf-ff88-540e-b246-df030b4d4f19

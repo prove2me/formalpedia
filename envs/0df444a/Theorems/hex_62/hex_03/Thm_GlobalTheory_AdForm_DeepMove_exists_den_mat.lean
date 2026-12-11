@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_03.Thm_GlobalTheory_AdForm_DeepMove_exists_den_mat
 -- name    : GlobalTheory.AdForm.DeepMove.exists_den_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:05:56.900314+00:00
 -- url     : https://prove2.me/theorems/6203ce4c-a7b7-56fb-a631-022af0d2abcc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8c.Thm_GlobalTheory_DatTransport_seamHom_inFr_sub
 -- name    : GlobalTheory.DatTransport.seamHom_inFr_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:40:11.398355+00:00
 -- url     : https://prove2.me/theorems/e38c4bc1-35f3-501d-aa74-bd63905b5d79

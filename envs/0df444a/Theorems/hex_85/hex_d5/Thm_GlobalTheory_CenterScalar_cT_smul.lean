@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d5.Thm_GlobalTheory_CenterScalar_cT_smul
 -- name    : GlobalTheory.CenterScalar.cT_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:09:18.060575+00:00
 -- url     : https://prove2.me/theorems/85d53fcb-900d-56d2-8d91-07780641e56c

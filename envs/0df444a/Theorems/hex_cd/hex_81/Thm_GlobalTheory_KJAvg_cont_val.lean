@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_81.Thm_GlobalTheory_KJAvg_cont_val
 -- name    : GlobalTheory.KJAvg.cont_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:38:18.209695+00:00
 -- url     : https://prove2.me/theorems/cd812f51-9dd6-531f-904e-c1774e30b841

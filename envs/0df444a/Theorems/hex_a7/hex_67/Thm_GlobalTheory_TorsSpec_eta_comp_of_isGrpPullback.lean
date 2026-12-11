@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_67.Thm_GlobalTheory_TorsSpec_eta_comp_of_isGrpPullback
 -- name    : GlobalTheory.TorsSpec.eta_comp_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:14:04.232398+00:00
 -- url     : https://prove2.me/theorems/a767e363-974a-5623-9a74-4de5581f5faf

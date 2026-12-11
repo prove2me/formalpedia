@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_24.Thm_GlobalTheory_LocGrpIff_transfer_back
 -- name    : GlobalTheory.LocGrpIff.transfer_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:45:16.462959+00:00
 -- url     : https://prove2.me/theorems/3f2447a1-f8e3-5814-8d5e-1c46bc22495f

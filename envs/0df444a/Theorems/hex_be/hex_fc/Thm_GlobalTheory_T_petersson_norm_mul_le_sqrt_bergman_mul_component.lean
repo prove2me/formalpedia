@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_fc.Thm_GlobalTheory_T_petersson_norm_mul_le_sqrt_bergman_mul_component
 -- name    : GlobalTheory.T.petersson_norm_mul_le_sqrt_bergman_mul_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:41:03.376183+00:00
 -- url     : https://prove2.me/theorems/befca871-639b-552c-b7cf-13d5d60f4af4

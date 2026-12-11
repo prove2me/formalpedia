@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f1.Thm_GlobalTheory_MassFullLevel_relIndex_ne_zero
 -- name    : GlobalTheory.MassFullLevel.relIndex_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:23:02.420324+00:00
 -- url     : https://prove2.me/theorems/8bf16a7f-0c30-52dc-9c12-cedaac5981cb

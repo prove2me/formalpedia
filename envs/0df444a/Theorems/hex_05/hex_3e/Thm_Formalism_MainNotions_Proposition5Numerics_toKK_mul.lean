@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_3e.Thm_Formalism_MainNotions_Proposition5Numerics_toKK_mul
 -- name    : Formalism.MainNotions.Proposition5Numerics.toKK_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:06:02.732384+00:00
 -- url     : https://prove2.me/theorems/053ea29b-a320-558c-aa7d-5f01e19513de

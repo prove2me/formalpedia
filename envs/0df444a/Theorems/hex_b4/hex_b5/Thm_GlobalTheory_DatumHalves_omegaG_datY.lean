@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b5.Thm_GlobalTheory_DatumHalves_omegaG_datY
 -- name    : GlobalTheory.DatumHalves.omegaG_datY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:32:47.460126+00:00
 -- url     : https://prove2.me/theorems/b4b55989-ad54-5628-8791-3fa57b1f564e

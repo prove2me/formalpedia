@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_71.Thm_GlobalTheory_MatNthRoot_bnd_mul
 -- name    : GlobalTheory.MatNthRoot.bnd_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:38:35.208274+00:00
 -- url     : https://prove2.me/theorems/1871669f-a5a5-58be-baf9-9a310efc583e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9a.Thm_GlobalTheory_CentredDiscreteRead_log_val_mul
 -- name    : GlobalTheory.CentredDiscreteRead.log_val_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:30:16.269829+00:00
 -- url     : https://prove2.me/theorems/099afb74-ead7-5ad5-ad31-ebfc13d6140f

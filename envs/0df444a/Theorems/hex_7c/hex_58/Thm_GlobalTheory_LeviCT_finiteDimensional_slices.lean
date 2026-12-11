@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_58.Thm_GlobalTheory_LeviCT_finiteDimensional_slices
 -- name    : GlobalTheory.LeviCT.finiteDimensional_slices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:24:04.373684+00:00
 -- url     : https://prove2.me/theorems/7c580a71-eb56-539e-a939-1c2a97c36357

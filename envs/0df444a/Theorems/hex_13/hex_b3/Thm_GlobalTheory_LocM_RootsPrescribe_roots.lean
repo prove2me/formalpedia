@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b3.Thm_GlobalTheory_LocM_RootsPrescribe_roots
 -- name    : GlobalTheory.LocM.RootsPrescribe.roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:52:24.840211+00:00
 -- url     : https://prove2.me/theorems/13b3f4bf-2c64-5f92-b681-666ab72a2512

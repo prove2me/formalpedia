@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_46.Thm_GlobalTheory_SiegLift_omegaStd_eq_dot
 -- name    : GlobalTheory.SiegLift.omegaStd_eq_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:44:40.230481+00:00
 -- url     : https://prove2.me/theorems/4b46110a-b76b-554b-9d21-1f3cfbf6de96

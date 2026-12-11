@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a7.Thm_GlobalTheory_LocMod_PinEx_pr_e_mul
 -- name    : GlobalTheory.LocMod.PinEx.pr_e_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:05:36.039529+00:00
 -- url     : https://prove2.me/theorems/4da7dc83-fcfd-58b3-aae0-944986eb184d

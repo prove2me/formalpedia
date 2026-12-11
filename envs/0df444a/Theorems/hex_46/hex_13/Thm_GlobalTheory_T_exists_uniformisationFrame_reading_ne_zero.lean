@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_13.Thm_GlobalTheory_T_exists_uniformisationFrame_reading_ne_zero
 -- name    : GlobalTheory.T.exists_uniformisationFrame_reading_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:21:44.107877+00:00
 -- url     : https://prove2.me/theorems/4613eaa4-1e5f-5810-ae86-28b7a1fa3748

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_72.Thm_GlobalTheory_FrobOrbit_orbit_of_ker
 -- name    : GlobalTheory.FrobOrbit.orbit_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:10:29.77772+00:00
 -- url     : https://prove2.me/theorems/eb72d431-45c3-5ba9-86c9-f43e0677ea74

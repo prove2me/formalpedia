@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_85.Thm_GlobalTheory_AdForm_RatMove_xiN_rat
 -- name    : GlobalTheory.AdForm.RatMove.xiN_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:39:11.384588+00:00
 -- url     : https://prove2.me/theorems/db8597ef-0ba6-5c9b-bdb4-2f52e91c8326

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a5.Thm_GlobalTheory_CombNonzero_vac_mono
 -- name    : GlobalTheory.CombNonzero.vac_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:09:44.815558+00:00
 -- url     : https://prove2.me/theorems/8ca55a3b-8286-5fa9-8fbf-1f5b2cb96afe

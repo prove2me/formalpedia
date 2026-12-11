@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ba.Thm_GlobalTheory_KStableCompl_exists_kStable_compl_fockDeg
 -- name    : GlobalTheory.KStableCompl.exists_kStable_compl_fockDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:46:23.81191+00:00
 -- url     : https://prove2.me/theorems/8eba8f1b-08bb-5fe7-8649-8640def2f8fc

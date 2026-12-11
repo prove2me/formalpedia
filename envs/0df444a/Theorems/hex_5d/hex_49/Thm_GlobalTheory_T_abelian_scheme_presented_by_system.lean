@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_49.Thm_GlobalTheory_T_abelian_scheme_presented_by_system
 -- name    : GlobalTheory.T.abelian_scheme_presented_by_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:06:29.352482+00:00
 -- url     : https://prove2.me/theorems/5d49eb6f-0d81-5acb-90cd-14ee916d0efe

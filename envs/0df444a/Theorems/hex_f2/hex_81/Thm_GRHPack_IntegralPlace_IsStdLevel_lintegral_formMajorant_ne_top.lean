@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_81.Thm_GRHPack_IntegralPlace_IsStdLevel_lintegral_formMajorant_ne_top
 -- name    : GRHPack.IntegralPlace.IsStdLevel.lintegral_formMajorant_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T22:49:49.851276+00:00
 -- url     : https://prove2.me/theorems/f281edfe-b4ac-54dc-b489-79136ac11509

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d0.Thm_GlobalTheory_FinPl_SplitPt_mem_max_iff_val_lt_one
 -- name    : GlobalTheory.FinPl.SplitPt.mem_max_iff_val_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:15:29.568471+00:00
 -- url     : https://prove2.me/theorems/d8d01e4b-638a-5feb-b597-c52d01f52f09

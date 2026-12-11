@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b0.Thm_CoadjointFlagSync_kahler_polar_nonneg
 -- name    : CoadjointFlagSync.kahler_polar_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:54:25.19284+00:00
 -- url     : https://prove2.me/theorems/54b0d28a-572f-5982-a3a8-58c2531b0634

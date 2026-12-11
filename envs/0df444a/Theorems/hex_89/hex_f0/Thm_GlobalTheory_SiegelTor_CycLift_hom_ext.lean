@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f0.Thm_GlobalTheory_SiegelTor_CycLift_hom_ext
 -- name    : GlobalTheory.SiegelTor.CycLift.hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:39:45.292926+00:00
 -- url     : https://prove2.me/theorems/89f0506f-4e39-5cbc-937b-16e221ba0bc7

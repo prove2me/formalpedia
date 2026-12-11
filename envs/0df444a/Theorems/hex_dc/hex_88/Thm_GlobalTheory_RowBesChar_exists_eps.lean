@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_88.Thm_GlobalTheory_RowBesChar_exists_eps
 -- name    : GlobalTheory.RowBesChar.exists_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:55:27.008967+00:00
 -- url     : https://prove2.me/theorems/dc88c314-dcde-5e8e-9733-ddcc23991109

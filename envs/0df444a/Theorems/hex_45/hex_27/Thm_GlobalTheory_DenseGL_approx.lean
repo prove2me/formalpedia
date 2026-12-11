@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_27.Thm_GlobalTheory_DenseGL_approx
 -- name    : GlobalTheory.DenseGL.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:11:01.097573+00:00
 -- url     : https://prove2.me/theorems/45272a73-b245-52b3-9263-65628020a576

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_30.Thm_PositivityTheory_Rg_Sw_Glob_wtc
 -- name    : PositivityTheory.Rg.Sw.Glob.wtc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:37:50.493487+00:00
 -- url     : https://prove2.me/theorems/5d302edf-1668-508d-872c-0a8038bfcc21

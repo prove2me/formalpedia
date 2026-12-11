@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f3.Thm_GlobalTheory_AdForm_CocycleSS_natCast_smul_mem_of_halfAO
 -- name    : GlobalTheory.AdForm.CocycleSS.natCast_smul_mem_of_halfAO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:05:20.837387+00:00
 -- url     : https://prove2.me/theorems/24f3a9b2-afa3-5d9e-8c91-e15a46252168

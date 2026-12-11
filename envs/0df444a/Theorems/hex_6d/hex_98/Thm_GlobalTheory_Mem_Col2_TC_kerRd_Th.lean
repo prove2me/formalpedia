@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_98.Thm_GlobalTheory_Mem_Col2_TC_kerRd_Th
 -- name    : GlobalTheory.Mem.Col2.TC.kerRd_Th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:28:04.011349+00:00
 -- url     : https://prove2.me/theorems/6d98e851-b4a7-5bee-b1c8-d543f0ed9c0b

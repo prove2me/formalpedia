@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_0b.Thm_GlobalTheory_SeeSaw_LevelTest_val_eq_unif
 -- name    : GlobalTheory.SeeSaw.LevelTest.val_eq_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:26:06.985597+00:00
 -- url     : https://prove2.me/theorems/950b3cf5-0d36-5ebb-a3aa-38dd98d329b6

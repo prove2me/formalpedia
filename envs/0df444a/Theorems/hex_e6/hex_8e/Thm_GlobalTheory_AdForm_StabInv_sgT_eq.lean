@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_8e.Thm_GlobalTheory_AdForm_StabInv_sgT_eq
 -- name    : GlobalTheory.AdForm.StabInv.sgT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:07:45.730201+00:00
 -- url     : https://prove2.me/theorems/e68ec778-8fef-504c-82ed-c69e11e0d27a

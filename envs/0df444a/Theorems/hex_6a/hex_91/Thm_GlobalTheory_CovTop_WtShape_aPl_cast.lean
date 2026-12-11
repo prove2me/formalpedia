@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_91.Thm_GlobalTheory_CovTop_WtShape_aPl_cast
 -- name    : GlobalTheory.CovTop.WtShape.aPl_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:43:01.348732+00:00
 -- url     : https://prove2.me/theorems/6a91effc-eb3e-5270-b1b4-fe06eb58fbb3

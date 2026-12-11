@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_7d.Thm_GlobalTheory_HodgeMultNum_hodgeMult_le_TO
 -- name    : GlobalTheory.HodgeMultNum.hodgeMult_le_TO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:23:11.076399+00:00
 -- url     : https://prove2.me/theorems/307d5d1d-cb4d-5a0a-8a90-93a3d0c72070

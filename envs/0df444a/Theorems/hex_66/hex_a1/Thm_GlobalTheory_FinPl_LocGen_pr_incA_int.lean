@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a1.Thm_GlobalTheory_FinPl_LocGen_pr_incA_int
 -- name    : GlobalTheory.FinPl.LocGen.pr_incA_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:25:37.206897+00:00
 -- url     : https://prove2.me/theorems/66a1cac7-42d3-536e-ad28-066ae881f9af

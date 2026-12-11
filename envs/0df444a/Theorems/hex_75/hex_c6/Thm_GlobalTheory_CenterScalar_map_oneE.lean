@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c6.Thm_GlobalTheory_CenterScalar_map_oneE
 -- name    : GlobalTheory.CenterScalar.map_oneE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:25:46.46271+00:00
 -- url     : https://prove2.me/theorems/75c6f242-7745-5713-a5df-0a3a08e6cc0d

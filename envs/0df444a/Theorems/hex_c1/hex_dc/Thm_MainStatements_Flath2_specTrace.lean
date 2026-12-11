@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_dc.Thm_MainStatements_Flath2_specTrace
 -- name    : MainStatements.Flath2.specTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:01:15.21435+00:00
 -- url     : https://prove2.me/theorems/c1dc76c3-8b6d-5449-903a-7ab1d9328361

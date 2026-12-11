@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.SiegelRed.siegelSetUnitary
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-11T04:58:03.178822+00:00
+-- url     : https://prove2.me/submissions/400d8546-4102-4112-a8b5-d06b70b01cb9
+
+import Mathlib
+import Definitions.hex_d7.hex_9c.Def_Development_WeilBound_ThetaLifts_Reductions_SiegelOfCore
+import Definitions.hex_51.hex_f7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ProjArchOfInfEmbArchPi
+import Definitions.hex_35.hex_64.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsCompactIwasawa
+import Definitions.hex_42.hex_63.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SingleMulSingle
+import Definitions.hex_4e.hex_ea.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitaryAdelicIwasawaCompactStatement
+import Definitions.hex_a5.hex_db.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitarySiegelDomainExistsStatement
+import Definitions.hex_53.hex_30.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspFormSiegelBoundStatement
+import Definitions.hex_72.hex_cc.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspFormRapidDecayStatement
+import Definitions.hex_e5.hex_5d.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_SiegelSetUnitary
+import Theorems.hex_2b.hex_5b.Thm_GlobalTheory_CompanionTheory_SiegelRed_siegelCore
+import Theorems.hex_37.hex_41.Thm_PositivityTheory_ThKR_siegel_of_core
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField MeasureTheory Matrix Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.AdelicU GlobalTheory.SiegelSet PositivityTheory.ThKR
+open Formalism.UG (cT)
+open scoped TensorProduct NNReal ENNReal
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.SiegelRed
+namespace GlobalTheory.CompanionTheory.SiegelRed
+theorem _root_.solution : GlobalTheory.Published.SiegelSetUnitary :=
+  siegel_of_core siegelCore
+end GlobalTheory.CompanionTheory.SiegelRed

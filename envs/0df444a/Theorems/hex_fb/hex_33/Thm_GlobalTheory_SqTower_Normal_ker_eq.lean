@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_33.Thm_GlobalTheory_SqTower_Normal_ker_eq
 -- name    : GlobalTheory.SqTower.Normal.ker_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:44:08.722921+00:00
 -- url     : https://prove2.me/theorems/fb3306f4-ff62-5702-97f2-15dfa6dc1a9a

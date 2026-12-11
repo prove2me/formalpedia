@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d6.Thm_GlobalTheory_PairStep_Centre_exists_isLogEqn_add
 -- name    : GlobalTheory.PairStep.Centre.exists_isLogEqn_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:10:04.354088+00:00
 -- url     : https://prove2.me/theorems/d9d6a74c-afe6-5032-b97e-a7515d8ea046

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_3b.Thm_GlobalTheory_CompanionTheory_WSum_norm_W_le
 -- name    : GlobalTheory.CompanionTheory.WSum.norm_W_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:43:02.983754+00:00
 -- url     : https://prove2.me/theorems/6a3bdbdf-04be-563a-87ee-7f9c8b7acbc9

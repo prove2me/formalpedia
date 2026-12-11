@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_99.Thm_P2M_GlobalTheory_PlaceMatch_mem_GfC_of_suppAt__eb671e95eadb
 -- name    : P2M_GlobalTheory_PlaceMatch_mem_GfC_of_suppAt__eb671e95eadb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:49:14.004294+00:00
 -- url     : https://prove2.me/theorems/6099372c-a6a4-5cad-ac1a-1391ba4a758b

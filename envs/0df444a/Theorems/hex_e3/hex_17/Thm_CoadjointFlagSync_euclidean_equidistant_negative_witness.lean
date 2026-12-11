@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_17.Thm_CoadjointFlagSync_euclidean_equidistant_negative_witness
 -- name    : CoadjointFlagSync.euclidean_equidistant_negative_witness
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:55:24.073894+00:00
 -- url     : https://prove2.me/theorems/e31767d3-3ab5-5a50-9dc5-2bec78891142

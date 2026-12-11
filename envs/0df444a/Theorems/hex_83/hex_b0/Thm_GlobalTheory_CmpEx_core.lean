@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b0.Thm_GlobalTheory_CmpEx_core
 -- name    : GlobalTheory.CmpEx.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:41:44.152839+00:00
 -- url     : https://prove2.me/theorems/83b0c8a0-546b-54db-ae66-143e0be28712

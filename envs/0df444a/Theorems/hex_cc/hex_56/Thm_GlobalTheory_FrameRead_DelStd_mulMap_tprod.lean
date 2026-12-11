@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_56.Thm_GlobalTheory_FrameRead_DelStd_mulMap_tprod
 -- name    : GlobalTheory.FrameRead.DelStd.mulMap_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:40:41.722662+00:00
 -- url     : https://prove2.me/theorems/cc56faf1-2a22-5073-9580-3f3e6d201f85

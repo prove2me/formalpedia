@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_cd.Thm_GlobalTheory_TwU_MidIndep_qOf_seamP
 -- name    : GlobalTheory.TwU.MidIndep.qOf_seamP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:05:33.574568+00:00
 -- url     : https://prove2.me/theorems/e0cd8a59-29e6-569b-8d2d-03ec6f617b73

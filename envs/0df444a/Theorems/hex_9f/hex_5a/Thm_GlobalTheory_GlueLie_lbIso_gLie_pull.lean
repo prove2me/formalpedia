@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_5a.Thm_GlobalTheory_GlueLie_lbIso_gLie_pull
 -- name    : GlobalTheory.GlueLie.lbIso_gLie_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:08:46.889498+00:00
 -- url     : https://prove2.me/theorems/9f5a24fc-a0f9-5979-af37-b5cd78c6d269

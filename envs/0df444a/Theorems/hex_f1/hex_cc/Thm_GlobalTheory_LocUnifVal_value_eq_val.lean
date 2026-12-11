@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_cc.Thm_GlobalTheory_LocUnifVal_value_eq_val
 -- name    : GlobalTheory.LocUnifVal.value_eq_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:10:04.665972+00:00
 -- url     : https://prove2.me/theorems/f1cca0f2-5399-5709-8bf0-67fcae9dc4f2

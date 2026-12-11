@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e1.Thm_GlobalTheory_DefConst_pnorm_detPow
 -- name    : GlobalTheory.DefConst.pnorm_detPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:21:10.822481+00:00
 -- url     : https://prove2.me/theorems/9fe1a974-3f77-5cbf-ad58-3f83284d6e38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e7.Thm_GlobalTheory_ClassSumRule_exists_cusp_isThClsD
 -- name    : GlobalTheory.ClassSumRule.exists_cusp_isThClsD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:07:25.55649+00:00
 -- url     : https://prove2.me/theorems/3ae7f7d4-25fa-5e83-b606-5e42cd09a6ca

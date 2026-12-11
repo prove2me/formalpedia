@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b3.Thm_GlobalTheory_FrameRead_ExPhi_ten_liftPol
 -- name    : GlobalTheory.FrameRead.ExPhi.ten_liftPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:48:00.636506+00:00
 -- url     : https://prove2.me/theorems/0eb3af00-5bf2-55c1-9674-e01707ae9afd

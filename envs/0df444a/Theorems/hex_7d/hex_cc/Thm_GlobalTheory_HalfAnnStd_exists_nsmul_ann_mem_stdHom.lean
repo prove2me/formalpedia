@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_cc.Thm_GlobalTheory_HalfAnnStd_exists_nsmul_ann_mem_stdHom
 -- name    : GlobalTheory.HalfAnnStd.exists_nsmul_ann_mem_stdHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:32:06.809849+00:00
 -- url     : https://prove2.me/theorems/7dcc671e-e731-5b0a-9077-592e9ea69b8e

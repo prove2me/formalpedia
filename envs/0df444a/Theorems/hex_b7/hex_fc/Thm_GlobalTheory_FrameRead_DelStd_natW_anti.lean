@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_fc.Thm_GlobalTheory_FrameRead_DelStd_natW_anti
 -- name    : GlobalTheory.FrameRead.DelStd.natW_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:46:36.995091+00:00
 -- url     : https://prove2.me/theorems/b7fc24f1-fcd2-5789-8d52-4503471f80f7

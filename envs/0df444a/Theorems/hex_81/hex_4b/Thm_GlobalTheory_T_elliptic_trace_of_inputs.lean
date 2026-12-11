@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4b.Thm_GlobalTheory_T_elliptic_trace_of_inputs
 -- name    : GlobalTheory.T.elliptic_trace_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:29:48.739368+00:00
 -- url     : https://prove2.me/theorems/814b9b92-1467-586d-8576-ebcc7209e65d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_c3.Thm_GlobalTheory_BoxLine_cls_pull_box
 -- name    : GlobalTheory.BoxLine.cls_pull_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:34:54.207228+00:00
 -- url     : https://prove2.me/theorems/d3c3f2d4-239f-5e0a-8cf1-7c280ff7a305

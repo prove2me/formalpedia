@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b7.Thm_GlobalTheory_QPl_LastOrb_act_biComb
 -- name    : GlobalTheory.QPl.LastOrb.act_biComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:12:34.969424+00:00
 -- url     : https://prove2.me/theorems/68b75f75-9a77-5ef8-9e1f-f202f7aa3f48

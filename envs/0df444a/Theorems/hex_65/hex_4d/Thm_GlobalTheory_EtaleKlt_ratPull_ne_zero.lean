@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_4d.Thm_GlobalTheory_EtaleKlt_ratPull_ne_zero
 -- name    : GlobalTheory.EtaleKlt.ratPull_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:19:38.560415+00:00
 -- url     : https://prove2.me/theorems/654d3a0f-3dda-5bad-8718-de1e25792dde

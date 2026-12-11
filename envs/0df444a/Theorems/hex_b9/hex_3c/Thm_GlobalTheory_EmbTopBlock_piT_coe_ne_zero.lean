@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_3c.Thm_GlobalTheory_EmbTopBlock_piT_coe_ne_zero
 -- name    : GlobalTheory.EmbTopBlock.piT_coe_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:26:23.013575+00:00
 -- url     : https://prove2.me/theorems/b93c893e-9ca2-586a-821d-8004c746c900

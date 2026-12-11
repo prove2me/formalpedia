@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_be.Thm_GlobalTheory_RefSum_ThetaExp_cloud_eq
 -- name    : GlobalTheory.RefSum.ThetaExp.cloud_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:17:47.282739+00:00
 -- url     : https://prove2.me/theorems/86becd1f-1c48-5c50-b0fa-e4e48e9644ab

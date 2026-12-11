@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_86.Thm_GlobalTheory_CovTop_VolLow_OneMeasure_rad_symm
 -- name    : GlobalTheory.CovTop.VolLow.OneMeasure.rad_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:27:23.448573+00:00
 -- url     : https://prove2.me/theorems/fb862b57-15a7-5559-b189-d9520b33889a

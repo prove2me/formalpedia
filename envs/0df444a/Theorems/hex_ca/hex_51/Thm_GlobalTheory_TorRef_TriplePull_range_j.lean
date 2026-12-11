@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_51.Thm_GlobalTheory_TorRef_TriplePull_range_j
 -- name    : GlobalTheory.TorRef.TriplePull.range_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:53:03.89248+00:00
 -- url     : https://prove2.me/theorems/ca519ad5-452c-59a7-a7b0-cddf5a26e69b

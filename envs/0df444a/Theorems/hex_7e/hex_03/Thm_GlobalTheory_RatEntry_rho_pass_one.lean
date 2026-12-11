@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_03.Thm_GlobalTheory_RatEntry_rho_pass_one
 -- name    : GlobalTheory.RatEntry.rho_pass_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:11:28.093365+00:00
 -- url     : https://prove2.me/theorems/7e03d6e6-d540-5e57-ae50-295dc8e4477e

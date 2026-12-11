@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e6.Thm_GlobalTheory_CompanionTheory_HopfLe_S_cup_L
 -- name    : GlobalTheory.CompanionTheory.HopfLe.S_cup_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:13:35.448231+00:00
 -- url     : https://prove2.me/theorems/76e6609e-bd6d-53b9-858f-99b8afbb3e40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_8a.Thm_GlobalTheory_AdForm_ellTop_apply
 -- name    : GlobalTheory.AdForm.ellTop_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:13:44.604036+00:00
 -- url     : https://prove2.me/theorems/578ae66c-06e5-5ee2-956c-ede4c83f40de

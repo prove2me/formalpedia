@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_68.Thm_GlobalTheory_T_chart_section_exists
 -- name    : GlobalTheory.T.chart_section_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:49:30.481901+00:00
 -- url     : https://prove2.me/theorems/07686dd4-3a53-57a7-b788-a5f2f8cbac25

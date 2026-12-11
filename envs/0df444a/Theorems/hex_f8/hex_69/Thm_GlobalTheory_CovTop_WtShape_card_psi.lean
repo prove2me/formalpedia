@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_69.Thm_GlobalTheory_CovTop_WtShape_card_psi
 -- name    : GlobalTheory.CovTop.WtShape.card_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:44:31.753216+00:00
 -- url     : https://prove2.me/theorems/f8697fda-68b1-5eaa-b31c-665da13ae1c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_37.Thm_GlobalTheory_CovTop_WtShape_wSz_eq
 -- name    : GlobalTheory.CovTop.WtShape.wSz_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:46:28.415823+00:00
 -- url     : https://prove2.me/theorems/cd37f4d8-6e58-5ab5-811e-9c76a4cfde0a

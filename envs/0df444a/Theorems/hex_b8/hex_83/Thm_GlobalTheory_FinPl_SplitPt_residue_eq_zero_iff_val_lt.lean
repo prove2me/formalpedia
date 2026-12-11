@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_83.Thm_GlobalTheory_FinPl_SplitPt_residue_eq_zero_iff_val_lt
 -- name    : GlobalTheory.FinPl.SplitPt.residue_eq_zero_iff_val_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:24:30.291487+00:00
 -- url     : https://prove2.me/theorems/b883fd30-386f-580c-88fb-dbe43b656625

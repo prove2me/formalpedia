@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_18.Thm_Formalism_MainNotions_ColumnSystems_Pf_sum_aMk
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.sum_aMk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:51:34.694535+00:00
 -- url     : https://prove2.me/theorems/bf18a9cd-d7e3-50d2-9e4b-360234e41c61

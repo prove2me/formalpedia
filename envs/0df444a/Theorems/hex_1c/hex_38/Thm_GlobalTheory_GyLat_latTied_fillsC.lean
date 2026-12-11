@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_38.Thm_GlobalTheory_GyLat_latTied_fillsC
 -- name    : GlobalTheory.GyLat.latTied_fillsC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:38:28.779635+00:00
 -- url     : https://prove2.me/theorems/1c387653-b008-50b3-828a-d7f93fcf6cef

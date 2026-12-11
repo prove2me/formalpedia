@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_10.Thm_GlobalTheory_MatNthRoot_bnd_smul
 -- name    : GlobalTheory.MatNthRoot.bnd_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:05:22.09525+00:00
 -- url     : https://prove2.me/theorems/551045b9-cb1d-57dc-87cc-9ce301c03d49

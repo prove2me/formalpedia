@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_dd.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_line_of_spans
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.line_of_spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:05:40.37659+00:00
 -- url     : https://prove2.me/theorems/51dd61ca-0371-5d0e-9e57-1561f15be117

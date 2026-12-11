@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_98.Thm_GlobalTheory_ArcThetaFib_val_rigPullOf
 -- name    : GlobalTheory.ArcThetaFib.val_rigPullOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:14:52.209826+00:00
 -- url     : https://prove2.me/theorems/7898e209-c6ff-5770-975c-6f363b8ad2dd

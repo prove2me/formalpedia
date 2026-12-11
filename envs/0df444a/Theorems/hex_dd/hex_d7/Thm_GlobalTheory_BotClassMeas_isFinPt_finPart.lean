@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_d7.Thm_GlobalTheory_BotClassMeas_isFinPt_finPart
 -- name    : GlobalTheory.BotClassMeas.isFinPt_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:09:32.021498+00:00
 -- url     : https://prove2.me/theorems/ddd74fd8-f2a3-54cb-b9ba-81728ad83029

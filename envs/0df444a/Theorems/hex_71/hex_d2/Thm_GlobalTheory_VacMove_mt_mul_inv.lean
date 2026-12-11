@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d2.Thm_GlobalTheory_VacMove_mt_mul_inv
 -- name    : GlobalTheory.VacMove.mt_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:20:55.011539+00:00
 -- url     : https://prove2.me/theorems/71d27506-4217-521c-8bbe-2e278f63f13b

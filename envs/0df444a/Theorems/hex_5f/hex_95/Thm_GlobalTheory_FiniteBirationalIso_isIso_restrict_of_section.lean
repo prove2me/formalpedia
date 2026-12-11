@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_95.Thm_GlobalTheory_FiniteBirationalIso_isIso_restrict_of_section
 -- name    : GlobalTheory.FiniteBirationalIso.isIso_restrict_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:25:15.370256+00:00
 -- url     : https://prove2.me/theorems/5f957995-705a-59c7-9b8e-00a202bbb934

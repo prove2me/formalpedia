@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_fd.Thm_GlobalTheory_FrobOrbit_frob_rt
 -- name    : GlobalTheory.FrobOrbit.frob_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:17:21.610824+00:00
 -- url     : https://prove2.me/theorems/88fdf229-31d8-5a6a-a3a5-4cdb8a5716b3

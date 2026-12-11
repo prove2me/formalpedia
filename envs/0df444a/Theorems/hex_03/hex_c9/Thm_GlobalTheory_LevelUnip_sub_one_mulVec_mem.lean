@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c9.Thm_GlobalTheory_LevelUnip_sub_one_mulVec_mem
 -- name    : GlobalTheory.LevelUnip.sub_one_mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:39:40.636196+00:00
 -- url     : https://prove2.me/theorems/03c9f7c5-b0a3-527e-bf21-0e736548cc9a

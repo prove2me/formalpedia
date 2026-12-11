@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d1.Thm_PositivityTheory_SiegelWeilFormula_Ald_SliceP_continuous_of_mem
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.SliceP.continuous_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:44:42.641041+00:00
 -- url     : https://prove2.me/theorems/65d14a12-3d12-560e-820b-db9e8382ef88

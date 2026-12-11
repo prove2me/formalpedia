@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_7c.Thm_GlobalTheory_Nef_interNum_det_nonpos_of_deg_nonpos
 -- name    : GlobalTheory.Nef.interNum_det_nonpos_of_deg_nonpos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:16:08.704639+00:00
 -- url     : https://prove2.me/theorems/d47ce6e5-602b-560a-bbf8-c157aa66e4dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_8d.Thm_GlobalTheory_SeamTwist_seamHom_smul_int
 -- name    : GlobalTheory.SeamTwist.seamHom_smul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:07:59.207604+00:00
 -- url     : https://prove2.me/theorems/648d8edf-8a60-5abd-9b2d-6ed917636e33

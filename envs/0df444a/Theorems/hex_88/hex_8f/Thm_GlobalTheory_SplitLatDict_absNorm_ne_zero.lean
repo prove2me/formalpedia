@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_8f.Thm_GlobalTheory_SplitLatDict_absNorm_ne_zero
 -- name    : GlobalTheory.SplitLatDict.absNorm_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:52:27.100586+00:00
 -- url     : https://prove2.me/theorems/888f95a6-b8ae-5ee8-a01b-b2f99f35dba5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_5b.Thm_GlobalTheory_FrameRead_LiftEquiv_phi_equivariant
 -- name    : GlobalTheory.FrameRead.LiftEquiv.phi_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:37:08.371846+00:00
 -- url     : https://prove2.me/theorems/375b8248-402d-5b77-8c7c-c40d0c0e3aa0

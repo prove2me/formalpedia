@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e4.Thm_GlobalTheory_AdForm_JetRead_lamU_add
 -- name    : GlobalTheory.AdForm.JetRead.lamU_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:04:41.93986+00:00
 -- url     : https://prove2.me/theorems/ade4ba43-3325-5390-bd6a-99dc5a8c994f

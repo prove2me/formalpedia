@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_36.Thm_GlobalTheory_AdForm_SplitGen_moves_reading
 -- name    : GlobalTheory.AdForm.SplitGen.moves_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:21:27.1801+00:00
 -- url     : https://prove2.me/theorems/8a36c052-5675-5aa2-b5cc-6201f9a27975

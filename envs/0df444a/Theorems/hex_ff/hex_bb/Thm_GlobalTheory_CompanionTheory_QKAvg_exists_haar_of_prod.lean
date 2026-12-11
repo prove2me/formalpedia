@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_bb.Thm_GlobalTheory_CompanionTheory_QKAvg_exists_haar_of_prod
 -- name    : GlobalTheory.CompanionTheory.QKAvg.exists_haar_of_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:29:49.093931+00:00
 -- url     : https://prove2.me/theorems/ffbb2fda-6521-59c7-af57-202e6f23fa0a

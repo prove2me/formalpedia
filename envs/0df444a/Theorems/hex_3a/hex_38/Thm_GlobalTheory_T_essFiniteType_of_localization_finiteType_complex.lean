@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_38.Thm_GlobalTheory_T_essFiniteType_of_localization_finiteType_complex
 -- name    : GlobalTheory.T.essFiniteType_of_localization_finiteType_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:07:50.667059+00:00
 -- url     : https://prove2.me/theorems/3a38dd65-8d98-5fac-a7b1-fb132fbb74b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_32.Thm_GlobalTheory_SqTop_CondExpo_levelLe_of_le
 -- name    : GlobalTheory.SqTop.CondExpo.levelLe_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:47:01.70825+00:00
 -- url     : https://prove2.me/theorems/b032d154-7a35-522b-829d-9bc10f2f6229

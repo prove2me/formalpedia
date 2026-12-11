@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_53.Thm_GlobalTheory_FinPl_IdeleChange_mul_eq_zero_of_ne
 -- name    : GlobalTheory.FinPl.IdeleChange.mul_eq_zero_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:04:16.857785+00:00
 -- url     : https://prove2.me/theorems/9853ac29-616a-5761-a106-b43114aa91ef

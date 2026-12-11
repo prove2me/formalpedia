@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e7.Thm_GlobalTheory_SiegLower_lbIso_pull_id
 -- name    : GlobalTheory.SiegLower.lbIso_pull_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:32:51.817597+00:00
 -- url     : https://prove2.me/theorems/5ae7a2d1-f426-53af-9165-975d0eaa5c0c

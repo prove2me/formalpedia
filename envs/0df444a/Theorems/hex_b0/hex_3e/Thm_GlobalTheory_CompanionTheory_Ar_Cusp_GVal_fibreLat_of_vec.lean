@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_3e.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_GVal_fibreLat_of_vec
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.GVal.fibreLat_of_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:36:06.667538+00:00
 -- url     : https://prove2.me/theorems/b03ec66d-8cdd-5775-832e-5278e1289ffa

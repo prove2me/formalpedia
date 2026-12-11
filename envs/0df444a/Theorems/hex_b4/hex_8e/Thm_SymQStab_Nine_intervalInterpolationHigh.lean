@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_8e.Thm_SymQStab_Nine_intervalInterpolationHigh
 -- name    : SymQStab.Nine.intervalInterpolationHigh
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-11T04:22:27.568957+00:00
 -- url     : https://prove2.me/theorems/b48ee348-8ce6-584d-bb13-0681e0270c5f

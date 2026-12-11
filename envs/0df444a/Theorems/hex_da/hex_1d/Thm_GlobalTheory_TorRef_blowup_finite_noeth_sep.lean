@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_1d.Thm_GlobalTheory_TorRef_blowup_finite_noeth_sep
 -- name    : GlobalTheory.TorRef.blowup_finite_noeth_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:46:03.558167+00:00
 -- url     : https://prove2.me/theorems/da1d0e2a-edda-5c62-a733-769d29df1679

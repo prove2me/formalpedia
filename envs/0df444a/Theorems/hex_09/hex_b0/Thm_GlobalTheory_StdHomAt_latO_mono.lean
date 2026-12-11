@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b0.Thm_GlobalTheory_StdHomAt_latO_mono
 -- name    : GlobalTheory.StdHomAt.latO_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:40:37.32472+00:00
 -- url     : https://prove2.me/theorems/09b0a44e-f875-5086-95c3-ed1c3fab76c4

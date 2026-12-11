@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0e.Thm_GlobalTheory_ArcLieFrame_exists_const_frame
 -- name    : GlobalTheory.ArcLieFrame.exists_const_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:14:59.901999+00:00
 -- url     : https://prove2.me/theorems/0f0e2ec1-990c-56ea-9cb4-6c61b4037f91

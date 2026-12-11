@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_dd.Thm_GlobalTheory_SeeSaw_exists_isJ_of_par
 -- name    : GlobalTheory.SeeSaw.exists_isJ_of_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:48:54.876048+00:00
 -- url     : https://prove2.me/theorems/94dd4d33-c788-5b5f-9c50-b3e980fb79e8

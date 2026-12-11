@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2c.Thm_GlobalTheory_Core_Rk_ValLaw_jetMap_mem_VV
 -- name    : GlobalTheory.Core.Rk.ValLaw.jetMap_mem_VV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:22:46.717106+00:00
 -- url     : https://prove2.me/theorems/972cb692-f9f7-5b76-8ebc-0e0e50fc8c00

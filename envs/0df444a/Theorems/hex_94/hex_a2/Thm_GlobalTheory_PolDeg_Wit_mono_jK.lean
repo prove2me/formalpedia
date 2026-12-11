@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a2.Thm_GlobalTheory_PolDeg_Wit_mono_jK
 -- name    : GlobalTheory.PolDeg.Wit.mono_jK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:14:04.418125+00:00
 -- url     : https://prove2.me/theorems/94a28cb0-36e6-5927-aa71-0cedca773f86

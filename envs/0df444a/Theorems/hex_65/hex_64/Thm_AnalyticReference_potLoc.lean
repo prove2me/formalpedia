@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_64.Thm_AnalyticReference_potLoc
 -- name    : AnalyticReference.potLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:50:32.299308+00:00
 -- url     : https://prove2.me/theorems/65646c00-dae2-5413-9a66-a9ca8bc984d4

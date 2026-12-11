@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f5.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_GVal_aff_affInv
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.GVal.aff_affInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:21:41.642356+00:00
 -- url     : https://prove2.me/theorems/baf574c4-3243-5f52-84e5-41d9a36c00b2

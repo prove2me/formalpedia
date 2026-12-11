@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_43.Thm_GlobalTheory_Mem_R3_TwistedPlaceExtensions_mem_zeroContentPlaces_iff_over_of_nonvanishing
 -- name    : GlobalTheory.Mem.R3.TwistedPlaceExtensions.mem_zeroContentPlaces_iff_over_of_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:50:09.577869+00:00
 -- url     : https://prove2.me/theorems/e643cb48-5009-5db4-956c-c8e93d9c39ba

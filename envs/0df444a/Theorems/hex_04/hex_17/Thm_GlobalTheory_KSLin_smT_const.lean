@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_17.Thm_GlobalTheory_KSLin_smT_const
 -- name    : GlobalTheory.KSLin.smT_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:45:05.843102+00:00
 -- url     : https://prove2.me/theorems/0417fbb3-cb81-51bb-a8ce-504666f7f2d4

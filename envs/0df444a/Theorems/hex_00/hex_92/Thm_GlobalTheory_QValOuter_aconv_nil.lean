@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_92.Thm_GlobalTheory_QValOuter_aconv_nil
 -- name    : GlobalTheory.QValOuter.aconv_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:07:15.08308+00:00
 -- url     : https://prove2.me/theorems/0092d35d-7a02-5a23-bf5d-5a9e7293eaac

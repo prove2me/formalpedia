@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ed.Thm_GlobalTheory_RowHoweAvg_map_conj_of_unitary
 -- name    : GlobalTheory.RowHoweAvg.map_conj_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:44:37.762639+00:00
 -- url     : https://prove2.me/theorems/7cedde0b-db9b-55bd-9f3d-202e78890e65

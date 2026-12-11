@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_24.Thm_GlobalTheory_Mem_Col2_AdT_exists_SBof_over
 -- name    : GlobalTheory.Mem.Col2.AdT.exists_SBof_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:05:44.276717+00:00
 -- url     : https://prove2.me/theorems/dd24ad45-ee05-57bd-a9d4-816a2369d82c

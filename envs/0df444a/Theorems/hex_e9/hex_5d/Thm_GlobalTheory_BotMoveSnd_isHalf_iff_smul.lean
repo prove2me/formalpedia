@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_5d.Thm_GlobalTheory_BotMoveSnd_isHalf_iff_smul
 -- name    : GlobalTheory.BotMoveSnd.isHalf_iff_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:15:00.963884+00:00
 -- url     : https://prove2.me/theorems/e95d38f8-dfe4-5594-9609-af3a4625fc31

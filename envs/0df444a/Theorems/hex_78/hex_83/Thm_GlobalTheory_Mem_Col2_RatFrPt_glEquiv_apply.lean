@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_83.Thm_GlobalTheory_Mem_Col2_RatFrPt_glEquiv_apply
 -- name    : GlobalTheory.Mem.Col2.RatFrPt.glEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:09:42.192281+00:00
 -- url     : https://prove2.me/theorems/7883ff73-0a05-57b5-b0bd-f196c3f6f299

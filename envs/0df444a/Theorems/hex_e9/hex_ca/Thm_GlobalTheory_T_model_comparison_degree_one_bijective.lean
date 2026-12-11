@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ca.Thm_GlobalTheory_T_model_comparison_degree_one_bijective
 -- name    : GlobalTheory.T.model_comparison_degree_one_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:20:15.256132+00:00
 -- url     : https://prove2.me/theorems/e9ca5efc-fa8d-5bef-8c66-dc5bb6960e61

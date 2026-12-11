@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_8d.Thm_GlobalTheory_FamTrace_prV_toEAf_eq_swap
 -- name    : GlobalTheory.FamTrace.prV_toEAf_eq_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:12:18.984229+00:00
 -- url     : https://prove2.me/theorems/d68d9d83-d5e3-5fec-bcd2-5e3c9fc2b367

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_68.Thm_GlobalTheory_CechPoset_h1_inj
 -- name    : GlobalTheory.CechPoset.h1_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:24:00.465249+00:00
 -- url     : https://prove2.me/theorems/9b68ea59-dbda-5646-9c81-928c9fa44345

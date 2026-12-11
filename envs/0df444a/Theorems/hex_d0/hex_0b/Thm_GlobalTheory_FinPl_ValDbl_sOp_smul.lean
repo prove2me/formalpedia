@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0b.Thm_GlobalTheory_FinPl_ValDbl_sOp_smul
 -- name    : GlobalTheory.FinPl.ValDbl.sOp_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:29:37.451379+00:00
 -- url     : https://prove2.me/theorems/d00b6d1d-7aba-55eb-89c0-b4f4b38809a5

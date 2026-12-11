@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c6.Thm_GlobalTheory_StepConst_under_ne
 -- name    : GlobalTheory.StepConst.under_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:45:28.008254+00:00
 -- url     : https://prove2.me/theorems/56c64761-1c70-58c6-b685-9feff406848e

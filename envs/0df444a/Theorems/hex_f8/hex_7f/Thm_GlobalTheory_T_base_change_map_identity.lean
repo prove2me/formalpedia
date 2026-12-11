@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_7f.Thm_GlobalTheory_T_base_change_map_identity
 -- name    : GlobalTheory.T.base_change_map_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:50:38.502359+00:00
 -- url     : https://prove2.me/theorems/f87f05c9-c03c-5b6b-9919-ec3ccacb4298

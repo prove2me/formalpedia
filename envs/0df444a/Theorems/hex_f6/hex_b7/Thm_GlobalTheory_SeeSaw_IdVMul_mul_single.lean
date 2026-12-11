@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b7.Thm_GlobalTheory_SeeSaw_IdVMul_mul_single
 -- name    : GlobalTheory.SeeSaw.IdVMul.mul_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:39:30.63329+00:00
 -- url     : https://prove2.me/theorems/f6b7ad3e-26b4-56ef-9e14-7215d7dfbf33

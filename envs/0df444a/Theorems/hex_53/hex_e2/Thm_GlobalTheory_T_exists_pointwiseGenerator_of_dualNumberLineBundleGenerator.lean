@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e2.Thm_GlobalTheory_T_exists_pointwiseGenerator_of_dualNumberLineBundleGenerator
 -- name    : GlobalTheory.T.exists_pointwiseGenerator_of_dualNumberLineBundleGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:00:30.724693+00:00
 -- url     : https://prove2.me/theorems/53e242e6-6cec-5d44-a60c-efe8c280dcbb

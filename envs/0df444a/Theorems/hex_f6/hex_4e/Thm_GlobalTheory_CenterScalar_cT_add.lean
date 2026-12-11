@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_4e.Thm_GlobalTheory_CenterScalar_cT_add
 -- name    : GlobalTheory.CenterScalar.cT_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:08:36.893727+00:00
 -- url     : https://prove2.me/theorems/f64eba31-9a3b-570b-8223-6d757a3a3b5f

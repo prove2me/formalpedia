@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b4.Thm_GlobalTheory_SeeSaw_XStdBy_norm
 -- name    : GlobalTheory.SeeSaw.XStdBy.norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:06:36.011549+00:00
 -- url     : https://prove2.me/theorems/5cb48ccd-1159-56f7-9af4-16da48ddac63

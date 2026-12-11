@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_b3.Thm_Formalism_MainNotions_Proposition5Numerics_jpok_iff
 -- name    : Formalism.MainNotions.Proposition5Numerics.jpok_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:59:09.216034+00:00
 -- url     : https://prove2.me/theorems/bdb31fbb-a08b-525e-9272-faffcaabfd60

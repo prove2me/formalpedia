@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c4.Thm_GlobalTheory_coord_first_isotropic_ne_zero
 -- name    : GlobalTheory.coord_first_isotropic_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:09:05.448391+00:00
 -- url     : https://prove2.me/theorems/04c4308d-31e9-5d60-b9e3-ce8152053e64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_bf.Thm_GlobalTheory_KerJ_gmap_of_fix
 -- name    : GlobalTheory.KerJ.gmap_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:40:39.388873+00:00
 -- url     : https://prove2.me/theorems/6cbfa5f1-846d-5db1-93a9-e64e8b228a34

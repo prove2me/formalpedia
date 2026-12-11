@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_d8.Thm_GlobalTheory_CompanionTheory_CTFin_Slice1_slice_mem_genSpace
 -- name    : GlobalTheory.CompanionTheory.CTFin.Slice1.slice_mem_genSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:01:47.294792+00:00
 -- url     : https://prove2.me/theorems/1fd88174-53d8-53fb-ac16-d03328421c5c

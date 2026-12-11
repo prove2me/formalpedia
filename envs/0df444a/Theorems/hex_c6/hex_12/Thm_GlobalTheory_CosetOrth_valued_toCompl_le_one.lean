@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_12.Thm_GlobalTheory_CosetOrth_valued_toCompl_le_one
 -- name    : GlobalTheory.CosetOrth.valued_toCompl_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:32:29.111502+00:00
 -- url     : https://prove2.me/theorems/c612d75c-c13f-54f9-9b0d-ed90b111c5d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e7.Thm_GlobalTheory_CompanionTheory_SwUnf_SmallCell_small_cell
 -- name    : GlobalTheory.CompanionTheory.SwUnf.SmallCell.small_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:58:39.209482+00:00
 -- url     : https://prove2.me/theorems/7fe72908-1a8b-5f2b-bf83-ed162832a7e4

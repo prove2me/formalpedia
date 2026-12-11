@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_54.Thm_GlobalTheory_RowDivMem_rowDiv_isWH
 -- name    : GlobalTheory.RowDivMem.rowDiv_isWH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:05:26.974078+00:00
 -- url     : https://prove2.me/theorems/5554b732-3f19-5008-8196-12d8fca2794b

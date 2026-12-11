@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e2.Thm_GlobalTheory_GModStalk_charZero_essFiniteType_stalk
 -- name    : GlobalTheory.GModStalk.charZero_essFiniteType_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:12:25.510431+00:00
 -- url     : https://prove2.me/theorems/08e262a8-1457-5c41-8acf-8f9ac1e45f98

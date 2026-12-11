@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_2a.Thm_GlobalTheory_CovTop_VolLow_OneMeasure_exists_exp_approx
 -- name    : GlobalTheory.CovTop.VolLow.OneMeasure.exists_exp_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:27:19.553836+00:00
 -- url     : https://prove2.me/theorems/932a53da-35f7-51b9-b75b-d002514beef2

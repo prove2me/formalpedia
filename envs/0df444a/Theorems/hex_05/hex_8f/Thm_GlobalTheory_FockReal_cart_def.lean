@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_8f.Thm_GlobalTheory_FockReal_cart_def
 -- name    : GlobalTheory.FockReal.cart_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:40:22.588842+00:00
 -- url     : https://prove2.me/theorems/058f2f33-11e4-5f08-ba5e-0e59b0871ca8

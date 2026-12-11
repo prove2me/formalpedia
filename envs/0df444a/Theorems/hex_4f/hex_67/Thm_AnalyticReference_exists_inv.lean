@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_67.Thm_AnalyticReference_exists_inv
 -- name    : AnalyticReference.exists_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:36:16.563579+00:00
 -- url     : https://prove2.me/theorems/4f6707ef-0534-545d-b899-3af222de7ca8

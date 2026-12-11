@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_66.Thm_PositivityTheory_Rg_Sw_Glob_OG_exists_slice
 -- name    : PositivityTheory.Rg.Sw.Glob.OG.exists_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:12:26.93383+00:00
 -- url     : https://prove2.me/theorems/e2661117-8b2d-56c9-893d-c74afa459daf

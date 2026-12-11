@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_35.Thm_GlobalTheory_BaseFn_fn_eq
 -- name    : GlobalTheory.BaseFn.fn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:08:22.481459+00:00
 -- url     : https://prove2.me/theorems/3d3526cc-9b40-5514-9a96-5dac3d2b74dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_00.Thm_GlobalTheory_T_cocycle_defines_descended_line_bundle
 -- name    : GlobalTheory.T.cocycle_defines_descended_line_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:02:24.759368+00:00
 -- url     : https://prove2.me/theorems/14002f85-69b2-5c36-987e-8e11fe07fe6d

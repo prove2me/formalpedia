@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_fd.Thm_GlobalTheory_CovTop_VolBox_exists_fin
 -- name    : GlobalTheory.CovTop.VolBox.exists_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:34:35.942919+00:00
 -- url     : https://prove2.me/theorems/63fdd0fd-0347-589a-963f-84b2b5b340be

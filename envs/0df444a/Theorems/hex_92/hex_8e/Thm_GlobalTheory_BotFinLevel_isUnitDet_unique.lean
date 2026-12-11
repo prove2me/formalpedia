@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_8e.Thm_GlobalTheory_BotFinLevel_isUnitDet_unique
 -- name    : GlobalTheory.BotFinLevel.isUnitDet_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:13:38.661412+00:00
 -- url     : https://prove2.me/theorems/928ef287-9eb2-5781-85dc-dabb75f7f783

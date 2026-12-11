@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_52.Thm_GlobalTheory_CechPoset_orderedCech_restrictionOne_comparison
 -- name    : GlobalTheory.CechPoset.orderedCech_restrictionOne_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:12:36.629252+00:00
 -- url     : https://prove2.me/theorems/8752689a-1e16-53f9-87a6-69ce1591b350

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_65.Thm_GlobalTheory_RefSum_ThetaExp_thA_anti
 -- name    : GlobalTheory.RefSum.ThetaExp.thA_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:04:51.647047+00:00
 -- url     : https://prove2.me/theorems/da65cea8-6956-5031-b4b5-00b066f0f07f

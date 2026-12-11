@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_46.Thm_GlobalTheory_LocMod_TensorModel_half_sum_cA
 -- name    : GlobalTheory.LocMod.TensorModel.half_sum_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:33:13.520196+00:00
 -- url     : https://prove2.me/theorems/e34628f0-8035-5c16-8dd7-3513d8bad7e3

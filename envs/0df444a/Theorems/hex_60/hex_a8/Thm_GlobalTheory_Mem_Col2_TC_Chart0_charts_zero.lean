@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a8.Thm_GlobalTheory_Mem_Col2_TC_Chart0_charts_zero
 -- name    : GlobalTheory.Mem.Col2.TC.Chart0.charts_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:50:39.573478+00:00
 -- url     : https://prove2.me/theorems/60a82c03-bfcf-5f5f-ab90-55f5ece3745c

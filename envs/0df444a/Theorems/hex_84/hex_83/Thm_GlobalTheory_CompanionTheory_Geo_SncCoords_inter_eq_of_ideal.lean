@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_83.Thm_GlobalTheory_CompanionTheory_Geo_SncCoords_inter_eq_of_ideal
 -- name    : GlobalTheory.CompanionTheory.Geo.SncCoords.inter_eq_of_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:32:19.853764+00:00
 -- url     : https://prove2.me/theorems/8483cfe8-b4d4-5e44-8a7f-058fc83838bf

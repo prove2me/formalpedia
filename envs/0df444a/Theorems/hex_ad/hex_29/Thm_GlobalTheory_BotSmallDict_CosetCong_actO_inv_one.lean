@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_29.Thm_GlobalTheory_BotSmallDict_CosetCong_actO_inv_one
 -- name    : GlobalTheory.BotSmallDict.CosetCong.actO_inv_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:11:44.317028+00:00
 -- url     : https://prove2.me/theorems/ad29d45f-d933-5968-a37a-8d9a4467731b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_72.Thm_GlobalTheory_CechPoset_orderedCechToCatCochainsOne_natural
 -- name    : GlobalTheory.CechPoset.orderedCechToCatCochainsOne_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:18:01.590486+00:00
 -- url     : https://prove2.me/theorems/ed72de11-a8e7-56f9-aa3f-22204c3f4e0f

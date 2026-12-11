@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_66.Thm_GlobalTheory_FrameCongApprox_exists_depth
 -- name    : GlobalTheory.FrameCongApprox.exists_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:55:26.60596+00:00
 -- url     : https://prove2.me/theorems/0c6629db-90be-561c-a508-b126153aec0c

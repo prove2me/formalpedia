@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_90.Thm_GlobalTheory_T_diagonal_jet_sum_scale_two
 -- name    : GlobalTheory.T.diagonal_jet_sum_scale_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:08:39.948904+00:00
 -- url     : https://prove2.me/theorems/c0900a43-15b3-53d4-9b1e-c7eaed5e1627

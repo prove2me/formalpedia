@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4f.Thm_GlobalTheory_MBLow_TanExp_value_at_tangent
 -- name    : GlobalTheory.MBLow.TanExp.value_at_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:20:57.235204+00:00
 -- url     : https://prove2.me/theorems/994f1f84-4668-54b2-a269-2927948c85f4

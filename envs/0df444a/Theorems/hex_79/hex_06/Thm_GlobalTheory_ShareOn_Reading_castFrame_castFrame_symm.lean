@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_06.Thm_GlobalTheory_ShareOn_Reading_castFrame_castFrame_symm
 -- name    : GlobalTheory.ShareOn.Reading.castFrame_castFrame_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:40:17.262484+00:00
 -- url     : https://prove2.me/theorems/79060906-13c2-5dda-aab5-5dfd1274aeb6

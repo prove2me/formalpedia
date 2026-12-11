@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_59.Thm_GlobalTheory_Core_Mi_LatMatch_TraceX_fin_mt
 -- name    : GlobalTheory.Core.Mi.LatMatch.TraceX.fin_mt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:23:30.357645+00:00
 -- url     : https://prove2.me/theorems/fd59f5c4-343d-5660-be0d-d0c698374d22

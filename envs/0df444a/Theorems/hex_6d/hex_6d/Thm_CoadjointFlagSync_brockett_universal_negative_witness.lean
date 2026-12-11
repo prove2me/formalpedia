@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6d.Thm_CoadjointFlagSync_brockett_universal_negative_witness
 -- name    : CoadjointFlagSync.brockett_universal_negative_witness
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:55:42.492516+00:00
 -- url     : https://prove2.me/theorems/6d6d2436-df7d-5f60-9a13-9506ad2314c8

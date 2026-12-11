@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_1e.Thm_GlobalTheory_FrameRead_DelStd_detPol_ne_zero
 -- name    : GlobalTheory.FrameRead.DelStd.detPol_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:42:15.082979+00:00
 -- url     : https://prove2.me/theorems/b71e5c8d-2d30-5c70-99d3-88a2e2ff4eb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_fa.Thm_GRHPack_Filling_amplitudeSum_besselS_one
 -- name    : GRHPack.Filling.amplitudeSum_besselS_one
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:48:46.517149+00:00
 -- url     : https://prove2.me/theorems/23fa653a-f0c8-59d4-98a8-1d79e345d97b

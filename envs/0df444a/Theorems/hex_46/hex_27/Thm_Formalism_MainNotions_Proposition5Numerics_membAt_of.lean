@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_27.Thm_Formalism_MainNotions_Proposition5Numerics_membAt_of
 -- name    : Formalism.MainNotions.Proposition5Numerics.membAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:35:17.390489+00:00
 -- url     : https://prove2.me/theorems/462733c5-66b4-5200-a947-318c594d6191

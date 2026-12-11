@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7e.Thm_GlobalTheory_PolDiv_idealSheaf_eq_comap
 -- name    : GlobalTheory.PolDiv.idealSheaf_eq_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:08:52.126239+00:00
 -- url     : https://prove2.me/theorems/167e6e84-707e-5697-a452-98e4e2388091

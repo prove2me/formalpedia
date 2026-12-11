@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_3e.Thm_GlobalTheory_SeeSawLastValue_trc_mapDomain
 -- name    : GlobalTheory.SeeSawLastValue.trc_mapDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:33:07.997989+00:00
 -- url     : https://prove2.me/theorems/143ef9a9-24eb-5ace-a232-ee4c9020c289

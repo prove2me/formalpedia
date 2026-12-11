@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ac.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_GVal_gram_det_pos
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.GVal.gram_det_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:23:29.739924+00:00
 -- url     : https://prove2.me/theorems/92aceecb-3b17-57b6-b815-185f2eb907fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f3.Thm_GlobalTheory_SeeSaw_DiffDual_finPart_lift
 -- name    : GlobalTheory.SeeSaw.DiffDual.finPart_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:10:48.574576+00:00
 -- url     : https://prove2.me/theorems/dbf3ad33-b2b5-5bc5-af9d-3c9034945145

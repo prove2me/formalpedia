@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_12.Thm_GlobalTheory_LiftSys_hodgeFiltration_lift_eq_comap_systemFiltration
 -- name    : GlobalTheory.LiftSys.hodgeFiltration_lift_eq_comap_systemFiltration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:07:11.962898+00:00
 -- url     : https://prove2.me/theorems/1112bd11-756f-5a44-a328-8d020788e7c6

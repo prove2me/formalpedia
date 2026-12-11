@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_b9.Thm_GlobalTheory_BigOn_goodOp_rho_comm
 -- name    : GlobalTheory.BigOn.goodOp_rho_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:14:16.357506+00:00
 -- url     : https://prove2.me/theorems/38b99cca-39fc-52f5-88fc-d84920c847d1

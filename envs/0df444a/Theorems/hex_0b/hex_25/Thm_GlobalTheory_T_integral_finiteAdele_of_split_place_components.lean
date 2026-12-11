@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_25.Thm_GlobalTheory_T_integral_finiteAdele_of_split_place_components
 -- name    : GlobalTheory.T.integral_finiteAdele_of_split_place_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:16:11.458219+00:00
 -- url     : https://prove2.me/theorems/0b256f09-6762-5601-9aad-54a2fc03376a

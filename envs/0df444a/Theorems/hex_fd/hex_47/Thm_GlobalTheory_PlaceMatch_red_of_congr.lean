@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_47.Thm_GlobalTheory_PlaceMatch_red_of_congr
 -- name    : GlobalTheory.PlaceMatch.red_of_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:12:39.265835+00:00
 -- url     : https://prove2.me/theorems/fd47923a-f25f-5188-a8c6-49f8fe96278f

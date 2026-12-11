@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_46.Thm_GlobalTheory_UPel_HT_Datum_two_le_finrank_La
 -- name    : GlobalTheory.UPel.HT.Datum.two_le_finrank_La
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:37:53.449479+00:00
 -- url     : https://prove2.me/theorems/164619f2-ef29-5855-b745-5f502f2f5bf8

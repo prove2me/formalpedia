@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_b7.Thm_GlobalTheory_FinPl_ValDbl_vac_at
 -- name    : GlobalTheory.FinPl.ValDbl.vac_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:48:55.204008+00:00
 -- url     : https://prove2.me/theorems/c9b7bc28-c3b4-5e5a-86f3-2a1925cc1937

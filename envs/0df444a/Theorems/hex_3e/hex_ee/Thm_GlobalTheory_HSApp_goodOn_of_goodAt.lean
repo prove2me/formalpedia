@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ee.Thm_GlobalTheory_HSApp_goodOn_of_goodAt
 -- name    : GlobalTheory.HSApp.goodOn_of_goodAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:51:00.117481+00:00
 -- url     : https://prove2.me/theorems/3eee09f0-a427-590a-9db4-2aeb2b39db78

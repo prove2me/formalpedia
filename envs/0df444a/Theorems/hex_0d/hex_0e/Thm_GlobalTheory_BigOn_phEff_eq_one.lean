@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_0e.Thm_GlobalTheory_BigOn_phEff_eq_one
 -- name    : GlobalTheory.BigOn.phEff_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:23:23.829367+00:00
 -- url     : https://prove2.me/theorems/0d0e9602-a1ee-5409-b72d-cb544f1197c4

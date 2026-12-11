@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_05.Thm_GlobalTheory_BotSmallDict_CosetCong_hatId_mul
 -- name    : GlobalTheory.BotSmallDict.CosetCong.hatId_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:11:51.588646+00:00
 -- url     : https://prove2.me/theorems/03050967-f3d6-59ef-9769-e49e73ecb15e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_69.Thm_GlobalTheory_HodgeSubInj_eq_of_corr
 -- name    : GlobalTheory.HodgeSubInj.eq_of_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:31:23.470906+00:00
 -- url     : https://prove2.me/theorems/50699178-235c-52c0-b4e5-ce7196811a8c

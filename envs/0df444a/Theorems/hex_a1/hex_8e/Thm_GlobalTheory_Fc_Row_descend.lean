@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8e.Thm_GlobalTheory_Fc_Row_descend
 -- name    : GlobalTheory.Fc.Row.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:28:49.923707+00:00
 -- url     : https://prove2.me/theorems/a18e1678-46eb-5544-bdbd-0d473aa45c46

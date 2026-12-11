@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_22.Thm_CompanionTheory_D_gk_HC_harishChandraThird_indefiniteUnitary
 -- name    : CompanionTheory.D.gk.HC.harishChandraThird_indefiniteUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:55:06.75202+00:00
 -- url     : https://prove2.me/theorems/cd224d67-525f-5c3e-bad7-526b55264d71

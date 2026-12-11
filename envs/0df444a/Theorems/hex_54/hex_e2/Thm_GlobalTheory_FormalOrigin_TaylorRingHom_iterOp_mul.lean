@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_e2.Thm_GlobalTheory_FormalOrigin_TaylorRingHom_iterOp_mul
 -- name    : GlobalTheory.FormalOrigin.TaylorRingHom.iterOp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:12:15.028128+00:00
 -- url     : https://prove2.me/theorems/54e2c004-9a1a-5d5d-81ae-7b4d51d447fd

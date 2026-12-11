@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_fd.Thm_GlobalTheory_FieldPair_AdjModel_formOrd_eq_zero
 -- name    : GlobalTheory.FieldPair.AdjModel.formOrd_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:13:11.911505+00:00
 -- url     : https://prove2.me/theorems/35fd6a60-3eaf-55d0-968a-232f77d8e7c9

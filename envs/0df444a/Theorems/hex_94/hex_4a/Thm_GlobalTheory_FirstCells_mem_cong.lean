@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4a.Thm_GlobalTheory_FirstCells_mem_cong
 -- name    : GlobalTheory.FirstCells.mem_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:44:10.13259+00:00
 -- url     : https://prove2.me/theorems/944ad552-d3fe-5ec0-aa9c-de83d793be3c

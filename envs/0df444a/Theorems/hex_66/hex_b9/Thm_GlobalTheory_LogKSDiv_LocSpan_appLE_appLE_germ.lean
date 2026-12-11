@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b9.Thm_GlobalTheory_LogKSDiv_LocSpan_appLE_appLE_germ
 -- name    : GlobalTheory.LogKSDiv.LocSpan.appLE_appLE_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:03:25.802455+00:00
 -- url     : https://prove2.me/theorems/66b9411b-36bb-5962-946b-b453630cdc10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_96.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_CorrBdd_exists_lift
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.CorrBdd.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:21:43.423904+00:00
 -- url     : https://prove2.me/theorems/2396c993-a5c7-5970-85f0-0d2d2862b9bd

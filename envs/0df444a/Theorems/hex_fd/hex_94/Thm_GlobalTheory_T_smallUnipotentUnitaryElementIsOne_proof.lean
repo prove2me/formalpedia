@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_94.Thm_GlobalTheory_T_smallUnipotentUnitaryElementIsOne_proof
 -- name    : GlobalTheory.T.smallUnipotentUnitaryElementIsOne_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:12:32.135207+00:00
 -- url     : https://prove2.me/theorems/fd9438ac-79a4-5e43-94d5-662aa976f386

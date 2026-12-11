@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_10.Thm_GlobalTheory_OneKernelSpan_kernelSpanOverClasses_of
 -- name    : GlobalTheory.OneKernelSpan.kernelSpanOverClasses_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:20:05.144461+00:00
 -- url     : https://prove2.me/theorems/c610cbc4-9b18-533e-a466-9476a72334bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c6.Thm_GlobalTheory_SeeSaw_LocPlModel_o_ne_zero
 -- name    : GlobalTheory.SeeSaw.LocPlModel.o_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:47:53.013373+00:00
 -- url     : https://prove2.me/theorems/34c6532b-2ba5-5759-9f33-ab272bdc48fb

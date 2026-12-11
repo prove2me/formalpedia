@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ca.Thm_Formalism_MainNotions_Proposition5Numerics_dg_posTL_mem
 -- name    : Formalism.MainNotions.Proposition5Numerics.dg_posTL_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:48:21.610806+00:00
 -- url     : https://prove2.me/theorems/82ca210f-2ca2-5e6e-8598-fd64e13c5f37

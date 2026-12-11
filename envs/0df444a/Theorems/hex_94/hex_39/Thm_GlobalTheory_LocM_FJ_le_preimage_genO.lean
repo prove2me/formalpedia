@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_39.Thm_GlobalTheory_LocM_FJ_le_preimage_genO
 -- name    : GlobalTheory.LocM.FJ.le_preimage_genO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:47:19.548005+00:00
 -- url     : https://prove2.me/theorems/94396a93-3952-509a-af52-1a512533c420

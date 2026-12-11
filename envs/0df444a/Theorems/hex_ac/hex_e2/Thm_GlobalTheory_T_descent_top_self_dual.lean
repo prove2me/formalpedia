@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e2.Thm_GlobalTheory_T_descent_top_self_dual
 -- name    : GlobalTheory.T.descent_top_self_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:52:26.291487+00:00
 -- url     : https://prove2.me/theorems/ace23c69-7a2c-5dfb-9c56-83dc05866465

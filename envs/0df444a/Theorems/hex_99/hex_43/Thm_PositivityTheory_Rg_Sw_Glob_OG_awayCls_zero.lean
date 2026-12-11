@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_43.Thm_PositivityTheory_Rg_Sw_Glob_OG_awayCls_zero
 -- name    : PositivityTheory.Rg.Sw.Glob.OG.awayCls_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:46:53.761993+00:00
 -- url     : https://prove2.me/theorems/994332df-5069-5715-8ceb-119ff9b9c38f

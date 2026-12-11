@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d2.Thm_GlobalTheory_ClassCover_eq_ratId_mul_of_classOf
 -- name    : GlobalTheory.ClassCover.eq_ratId_mul_of_classOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:48:03.088249+00:00
 -- url     : https://prove2.me/theorems/26d24b7e-d578-5969-a3bb-f52fdc9f54d2

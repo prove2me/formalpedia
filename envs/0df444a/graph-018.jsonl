@@ -78679,7 +78679,7 @@
 {"parent": "Kyprianou.Ch10.Draft.exercise_10_3_ii", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["statement"]}
 {"parent": "Kyprianou.Ch10.Draft.exercise_10_3_iii", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["statement"]}
 {"parent": "Kyprianou.Ch10.Draft.exercise_10_3_iv", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch10.Draft.main_10", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["statement"]}
+{"parent": "Kyprianou.Ch10.Draft.main_10", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch10.Draft.result_10_1", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["statement"]}
 {"parent": "Kyprianou.Ch10.Draft.result_10_10", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["statement"]}
 {"parent": "Kyprianou.Ch10.Draft.result_10_11", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["solution", "statement"]}
@@ -78689,10 +78689,10 @@
 {"parent": "Kyprianou.Ch10.Draft.result_10_2", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch10.Draft.result_10_3", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["statement"]}
 {"parent": "Kyprianou.Ch10.Draft.result_10_5", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["statement"]}
-{"parent": "Kyprianou.Ch10.Draft.result_10_6", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["statement"]}
+{"parent": "Kyprianou.Ch10.Draft.result_10_6", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch10.Draft.result_10_7", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch10.Draft.result_10_8", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["statement"]}
-{"parent": "Kyprianou.Ch10.Draft.result_10_9", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["statement"]}
+{"parent": "Kyprianou.Ch10.Draft.result_10_8", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch10.Draft.result_10_9", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.ProofPreparation.ae_poisson_prefix_real_tendsto_finite_total", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
 {"parent": "Kyprianou.ProofPreparation.ae_poisson_prefix_real_tendsto_finite_total", "child": "Kyprianou.ProofPreparation.eventually_prefix_eq_tsum_of_finite_support", "via": ["solution"]}
 {"parent": "Kyprianou.ProofPreparation.ae_poisson_prefix_real_tendsto_finite_total", "child": "Kyprianou.ProofPreparation.finite_nonzero_indices_of_finite_count_sum", "via": ["solution"]}

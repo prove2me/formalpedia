@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e4.Thm_GlobalTheory_KeyUnitModels_localisedModel_uniformisation_baseChange
 -- name    : GlobalTheory.KeyUnitModels.localisedModel_uniformisation_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:05:43.275658+00:00
 -- url     : https://prove2.me/theorems/fce41249-803f-566c-82b7-5cf88f147e56

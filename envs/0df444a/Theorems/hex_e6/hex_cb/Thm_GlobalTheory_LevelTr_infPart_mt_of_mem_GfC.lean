@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_cb.Thm_GlobalTheory_LevelTr_infPart_mt_of_mem_GfC
 -- name    : GlobalTheory.LevelTr.infPart_mt_of_mem_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:16:18.10892+00:00
 -- url     : https://prove2.me/theorems/e6cbe089-b05f-50ae-b036-d7603c5d749b

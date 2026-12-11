@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_66.Thm_GlobalTheory_ShFam_Descent_existsUnique_rule
 -- name    : GlobalTheory.ShFam.Descent.existsUnique_rule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:31:40.630637+00:00
 -- url     : https://prove2.me/theorems/4966512a-315d-5610-af51-76356ec74153

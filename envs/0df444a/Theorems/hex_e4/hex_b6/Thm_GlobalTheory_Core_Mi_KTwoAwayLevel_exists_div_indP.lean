@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b6.Thm_GlobalTheory_Core_Mi_KTwoAwayLevel_exists_div_indP
 -- name    : GlobalTheory.Core.Mi.KTwoAwayLevel.exists_div_indP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:24:36.065578+00:00
 -- url     : https://prove2.me/theorems/e4b65acc-2491-5cab-acd5-8849553109a2

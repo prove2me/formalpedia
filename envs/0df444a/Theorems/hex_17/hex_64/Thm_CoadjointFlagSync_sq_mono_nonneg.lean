@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_64.Thm_CoadjointFlagSync_sq_mono_nonneg
 -- name    : CoadjointFlagSync.sq_mono_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:54:11.47824+00:00
 -- url     : https://prove2.me/theorems/1764329d-139b-51e3-9a88-2489c934e556

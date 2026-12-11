@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_49.Thm_GRHPack_mem_openCell_and_bounds_of_near
 -- name    : GRHPack.mem_openCell_and_bounds_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:55:00.318894+00:00
 -- url     : https://prove2.me/theorems/4f49ccef-aa4a-5400-b20b-885ec59c5fa6

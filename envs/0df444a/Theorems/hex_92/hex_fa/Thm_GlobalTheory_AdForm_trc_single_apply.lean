@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_fa.Thm_GlobalTheory_AdForm_trc_single_apply
 -- name    : GlobalTheory.AdForm.trc_single_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:12:49.49258+00:00
 -- url     : https://prove2.me/theorems/92fa2bf4-0393-5dae-a26d-0a5f4c7242eb

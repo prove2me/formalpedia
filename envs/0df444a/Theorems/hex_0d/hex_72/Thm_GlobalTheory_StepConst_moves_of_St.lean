@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_72.Thm_GlobalTheory_StepConst_moves_of_St
 -- name    : GlobalTheory.StepConst.moves_of_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:47:05.855244+00:00
 -- url     : https://prove2.me/theorems/0d723135-f564-5cfb-b820-12136ee3afde

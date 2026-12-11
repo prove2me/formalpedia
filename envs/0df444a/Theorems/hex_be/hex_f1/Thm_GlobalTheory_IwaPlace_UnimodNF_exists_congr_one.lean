@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f1.Thm_GlobalTheory_IwaPlace_UnimodNF_exists_congr_one
 -- name    : GlobalTheory.IwaPlace.UnimodNF.exists_congr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:44:12.770481+00:00
 -- url     : https://prove2.me/theorems/bef17fc0-6d41-5a29-b324-aefb7e9ad408

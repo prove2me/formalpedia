@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b4.Thm_GlobalTheory_PolDeg_Wit_prod_neg_lamPts
 -- name    : GlobalTheory.PolDeg.Wit.prod_neg_lamPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:08:21.012647+00:00
 -- url     : https://prove2.me/theorems/26b4890f-8e3e-57b5-949b-1c3f25396154

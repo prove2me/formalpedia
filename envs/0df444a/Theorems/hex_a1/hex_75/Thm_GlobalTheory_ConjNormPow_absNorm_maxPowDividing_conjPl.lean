@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_75.Thm_GlobalTheory_ConjNormPow_absNorm_maxPowDividing_conjPl
 -- name    : GlobalTheory.ConjNormPow.absNorm_maxPowDividing_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:00:24.978719+00:00
 -- url     : https://prove2.me/theorems/a1759e99-de22-5bca-b2ca-9f4f1241fed4

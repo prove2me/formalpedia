@@ -31573,13 +31573,13 @@
 {"parent": "MFHeisGibbs.remark_1", "child": "MFHeisGibbs_Gap", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.remark_1", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.remark_1", "child": "MFHeisGibbs_KMS", "via": ["statement"]}
-{"parent": "MFHeisGibbs.theorem_1", "child": "MFHeisGibbs_Gap", "via": ["statement"]}
-{"parent": "MFHeisGibbs.theorem_1", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
+{"parent": "MFHeisGibbs.theorem_1", "child": "MFHeisGibbs_Gap", "via": ["solution", "statement"]}
+{"parent": "MFHeisGibbs.theorem_1", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.theorem_2", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.theorem_2", "child": "MFHeisGibbs_KMS", "via": ["statement"]}
 {"parent": "MFHeisGibbs.theorem_3", "child": "MFHeisGibbs_Gap", "via": ["statement"]}
-{"parent": "MFHeisGibbs.theorem_3", "child": "MFHeisGibbs_Generators", "via": ["statement"]}
-{"parent": "MFHeisGibbs.theorem_3", "child": "MFHeisGibbs_Mixing", "via": ["statement"]}
+{"parent": "MFHeisGibbs.theorem_3", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}
+{"parent": "MFHeisGibbs.theorem_3", "child": "MFHeisGibbs_Mixing", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs_Bohr", "child": "MFHeisGibbs_Model", "via": ["statement"]}
 {"parent": "MFHeisGibbs_Gap", "child": "MFHeisGibbs_Model", "via": ["statement"]}
 {"parent": "MFHeisGibbs_Generators", "child": "MFHeisGibbs_Bohr", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7e.Thm_GlobalTheory_BotClassDict_toAfE_int_iff
 -- name    : GlobalTheory.BotClassDict.toAfE_int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:42:21.940802+00:00
 -- url     : https://prove2.me/theorems/7f7e31c0-40ba-57f0-8a57-aab0303c0de4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_02.Thm_GlobalTheory_GenExt_extend_of_integral_at_dvr
 -- name    : GlobalTheory.GenExt.extend_of_integral_at_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:10:55.424577+00:00
 -- url     : https://prove2.me/theorems/b80295c9-bdab-5ce2-850a-514fe785077d

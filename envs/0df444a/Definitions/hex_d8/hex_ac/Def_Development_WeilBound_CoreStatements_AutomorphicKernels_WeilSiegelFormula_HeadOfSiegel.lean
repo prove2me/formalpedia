@@ -1,0 +1,54 @@
+-- Prove2me | Definitions.hex_d8.hex_ac.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_WeilSiegelFormula_HeadOfSiegel
+-- name    : Development_WeilBound_CoreStatements_AutomorphicKernels_WeilSiegelFormula_HeadOfSiegel
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-12-11T05:18:20.616349+00:00
+-- url     : https://prove2.me/theorems/d8acec8d-6cec-5817-9ad0-2f40714d6334
+-- title:
+--   Head Of Siegel
+-- statement:
+--   Definitions and structural lemmas for Head Of Siegel, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/AutomorphicKernels/WeilSiegelFormula/HeadOfSiegel.lean
+
+import Definitions.hex_c2.hex_21.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_WeilSiegelFormula_WeilSiegelSchwartz_EcHeisSch
+import Mathlib
+import Definitions.hex_23.hex_f4.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisCells
+import Definitions.hex_fb.hex_e7.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_WeilSiegelFormula_WeilSiegelSchwartz_HermitianIntegrability_SiegelND
+import Definitions.hex_52.hex_35.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PoissonHermMain
+import Definitions.hex_48.hex_39.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaConvergenceOfSiegelSet
+import Definitions.hex_e5.hex_5d.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_SiegelSetUnitary
+import Definitions.hex_85.hex_8b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilEisensteinSiegelConvergence
+import Definitions.hex_6c.hex_66.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WeilSiegelFormulaOfChaptersLI
+import Definitions.hex_e8.hex_05.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PullbackSchwartzLinearIndependent
+import Definitions.hex_13.hex_29.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SummableOfTsumEnormLtTop
+import Definitions.hex_04.hex_a3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BigCellOfPoissonSiegel
+import Definitions.hex_71.hex_e7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousHermPart
+import Definitions.hex_56.hex_fd.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeftInvSubtypeSum
+import Definitions.hex_dd.hex_d8.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinCellsDecomposition
+import Definitions.hex_da.hex_7f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinSecondTermFromParts
+import Definitions.hex_b1.hex_b7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinBruhatDecomposition
+import Definitions.hex_f3.hex_c7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinRationalPoints
+import Definitions.hex_19.hex_7f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinSiegelParabolicInvariance
+import Definitions.hex_26.hex_a6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinThetaInvariance
+import Definitions.hex_64.hex_9a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinVanishing
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace PositivityTheory.PfWsf.Top
+end PositivityTheory.PfWsf.Top
+namespace PositivityTheory.PfWsf.Top
+end PositivityTheory.PfWsf.Top
+namespace PositivityTheory.PfWsf.Top
+end PositivityTheory.PfWsf.Top
+namespace PositivityTheory.PfWsf.Top
+end PositivityTheory.PfWsf.Top
+namespace PositivityTheory.PfWsf.Top
+end PositivityTheory.PfWsf.Top
+
+

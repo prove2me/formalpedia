@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_03.Thm_Formalism_L2_Ker_Cd_Base_eNat_mem_ne
 -- name    : Formalism.L2.Ker.Cd.Base.eNat_mem_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:03:59.310397+00:00
 -- url     : https://prove2.me/theorems/0c03d1b2-81d0-508c-8123-70706f9427dd

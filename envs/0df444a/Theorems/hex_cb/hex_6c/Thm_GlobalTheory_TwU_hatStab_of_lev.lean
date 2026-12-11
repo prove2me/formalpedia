@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_6c.Thm_GlobalTheory_TwU_hatStab_of_lev
 -- name    : GlobalTheory.TwU.hatStab_of_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:07:13.881522+00:00
 -- url     : https://prove2.me/theorems/cb6c872c-5dea-54e9-b1ff-e15febbc0848

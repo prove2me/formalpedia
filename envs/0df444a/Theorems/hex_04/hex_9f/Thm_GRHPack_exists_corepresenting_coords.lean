@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_9f.Thm_GRHPack_exists_corepresenting_coords
 -- name    : GRHPack.exists_corepresenting_coords
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:44:43.266884+00:00
 -- url     : https://prove2.me/theorems/049f82df-ab07-55e9-a364-342955782f7d

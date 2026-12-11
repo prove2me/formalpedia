@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c7.Thm_GlobalTheory_CovTop_VolUp_exists_ident_frame
 -- name    : GlobalTheory.CovTop.VolUp.exists_ident_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:59:10.487291+00:00
 -- url     : https://prove2.me/theorems/56c7c2e2-8218-5cb8-9fff-e64a58ef327e

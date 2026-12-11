@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_9d.Thm_GlobalTheory_PreValForm_assoc_of_hasVal
 -- name    : GlobalTheory.PreValForm.assoc_of_hasVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:49:23.806156+00:00
 -- url     : https://prove2.me/theorems/a79dff08-3be6-5a5c-b09d-8b3606212392

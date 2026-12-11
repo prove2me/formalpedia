@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_5e.Thm_GlobalTheory_T_twoLevelCuspForms_mul_mem_add_weight
 -- name    : GlobalTheory.T.twoLevelCuspForms_mul_mem_add_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:38:12.479484+00:00
 -- url     : https://prove2.me/theorems/b75ec134-7496-57c0-96e5-b85b3495c276

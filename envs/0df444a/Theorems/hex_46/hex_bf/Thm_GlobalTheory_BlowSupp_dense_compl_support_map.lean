@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_bf.Thm_GlobalTheory_BlowSupp_dense_compl_support_map
 -- name    : GlobalTheory.BlowSupp.dense_compl_support_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:16:19.75967+00:00
 -- url     : https://prove2.me/theorems/46bf2547-1c7d-5fbb-ac06-d4b44095f989

@@ -86370,7 +86370,7 @@
 {"parent": "TomamichelThesis.AEP.lemma_B_5", "child": "TomamichelThesis_AEP_Entropies", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2571", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4827", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GongMSD.construction_4_9", "child": "GongMSD_Constructions", "via": ["statement"]}
+{"parent": "GongMSD.construction_4_9", "child": "GongMSD_Constructions", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4894", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "YardMAC_Supplementary_Entropy", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
 {"parent": "YardMAC_Supplementary_Entropy", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
@@ -87669,7 +87669,7 @@
 {"parent": "TomamichelThesis.UCR.corollary_7_4", "child": "TomamichelThesis_UCR_BasisChoice", "via": ["statement"]}
 {"parent": "TomamichelThesis.UCR.corollary_7_4", "child": "TomamichelThesis_UCR_Entropies", "via": ["statement"]}
 {"parent": "TomamichelThesis.UCR.corollary_7_4", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["statement"]}
-{"parent": "GongMSD.lemma_3_7", "child": "GongMSD_Constructions", "via": ["statement"]}
+{"parent": "GongMSD.lemma_3_7", "child": "GongMSD_Constructions", "via": ["solution", "statement"]}
 {"parent": "HarrowThesis.WignerEckart.claim_7_1", "child": "HarrowThesis_WignerEckart_Basic", "via": ["statement"]}
 {"parent": "BOLDSelect.Balance.normal_pics_optimal_allocation_unique", "child": "BOLDSelect.Balance.normal_optimal_individual_balance", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.normal_pics_optimal_allocation_unique", "child": "BOLDSelect.Balance.normal_optimal_total_balance", "via": ["solution", "statement"]}
@@ -87786,7 +87786,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4728", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4562", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "KeylQIT_EntMeasures_IsSeparable", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "RobustLindbladLearn.lemma_3_3", "child": "RobustLindbladLearn_Recovery", "via": ["statement"]}
+{"parent": "RobustLindbladLearn.lemma_3_3", "child": "RobustLindbladLearn_Recovery", "via": ["solution", "statement"]}
 {"parent": "HarrowThesis_UnitaryGates_UnitRes", "child": "HarrowThesis_UnitaryGates_AsymRes", "via": ["statement"]}
 {"parent": "HarrowThesis.Tradeoffs.theorem_4_7", "child": "HarrowThesis_Tradeoffs_Regions", "via": ["statement"]}
 {"parent": "TomamichelThesis_PurDist_IsPurification", "child": "TomamichelThesis_PurDist_partialTrace", "via": ["statement"]}

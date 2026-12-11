@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_77.Thm_GlobalTheory_SplitCharValue_inf_val
 -- name    : GlobalTheory.SplitCharValue.inf_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:04:27.774756+00:00
 -- url     : https://prove2.me/theorems/3b77deba-1654-55f9-a8cd-da0726363f03

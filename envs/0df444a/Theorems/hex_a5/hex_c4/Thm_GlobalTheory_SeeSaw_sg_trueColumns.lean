@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c4.Thm_GlobalTheory_SeeSaw_sg_trueColumns
 -- name    : GlobalTheory.SeeSaw.sg_trueColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:42:27.783666+00:00
 -- url     : https://prove2.me/theorems/a5c41534-569a-5ca1-8b05-95cd0c6e5163

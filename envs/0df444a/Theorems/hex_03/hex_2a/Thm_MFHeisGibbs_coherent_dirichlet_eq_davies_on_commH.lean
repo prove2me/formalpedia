@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2a.Thm_MFHeisGibbs_coherent_dirichlet_eq_davies_on_commH
 -- name    : MFHeisGibbs.coherent_dirichlet_eq_davies_on_commH
--- status  : Open
+-- status  : Proved
 -- author  : @joaobasso
 -- created : 2026-12-11T00:49:59.188044+00:00
 -- url     : https://prove2.me/theorems/032aa992-9ff0-5b45-a234-beeaf857f4d4

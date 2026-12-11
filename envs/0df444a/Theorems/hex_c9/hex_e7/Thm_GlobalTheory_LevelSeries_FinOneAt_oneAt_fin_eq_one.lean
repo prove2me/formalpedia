@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e7.Thm_GlobalTheory_LevelSeries_FinOneAt_oneAt_fin_eq_one
 -- name    : GlobalTheory.LevelSeries.FinOneAt.oneAt_fin_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:49:04.133715+00:00
 -- url     : https://prove2.me/theorems/c9e7b5be-2fa4-589a-83bf-e8f9315f7de0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e1.Thm_GlobalTheory_IsotSum_L0_isotInternal_of_read
 -- name    : GlobalTheory.IsotSum.L0.isotInternal_of_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:45:26.661648+00:00
 -- url     : https://prove2.me/theorems/b3e116ea-2137-5147-8de7-b5309a45d273

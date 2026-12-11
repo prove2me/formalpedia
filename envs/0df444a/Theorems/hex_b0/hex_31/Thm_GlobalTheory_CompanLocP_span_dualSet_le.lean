@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_31.Thm_GlobalTheory_CompanLocP_span_dualSet_le
 -- name    : GlobalTheory.CompanLocP.span_dualSet_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:45:00.880772+00:00
 -- url     : https://prove2.me/theorems/b031b58f-a480-59a4-8ca3-5a252a6c9d20

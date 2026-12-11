@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_0e.Thm_GlobalTheory_CompanionTheory_AdmDiscFin_continuous_slice
 -- name    : GlobalTheory.CompanionTheory.AdmDiscFin.continuous_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:12:01.120639+00:00
 -- url     : https://prove2.me/theorems/770e3329-61fe-5e9b-94b5-e26bcfd3cb6a

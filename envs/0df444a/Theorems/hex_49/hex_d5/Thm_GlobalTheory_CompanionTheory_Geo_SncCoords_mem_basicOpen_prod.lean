@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_d5.Thm_GlobalTheory_CompanionTheory_Geo_SncCoords_mem_basicOpen_prod
 -- name    : GlobalTheory.CompanionTheory.Geo.SncCoords.mem_basicOpen_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:25:59.325053+00:00
 -- url     : https://prove2.me/theorems/49d51d49-9df6-5571-ada0-f787cfdb6046

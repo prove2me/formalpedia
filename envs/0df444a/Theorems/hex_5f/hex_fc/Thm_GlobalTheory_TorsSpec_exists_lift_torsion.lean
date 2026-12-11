@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_fc.Thm_GlobalTheory_TorsSpec_exists_lift_torsion
 -- name    : GlobalTheory.TorsSpec.exists_lift_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:14:28.876754+00:00
 -- url     : https://prove2.me/theorems/5ffc6f24-7e3d-5a00-a33f-8d3893d5169a

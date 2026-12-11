@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_52.Thm_GlobalTheory_LastSeeSawDatum_comb_sum_fun
 -- name    : GlobalTheory.LastSeeSawDatum.comb_sum_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:38:45.385916+00:00
 -- url     : https://prove2.me/theorems/585287f0-8dac-57c0-ae2d-02a47a6b128e

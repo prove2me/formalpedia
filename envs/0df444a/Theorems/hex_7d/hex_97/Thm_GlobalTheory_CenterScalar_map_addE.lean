@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_97.Thm_GlobalTheory_CenterScalar_map_addE
 -- name    : GlobalTheory.CenterScalar.map_addE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:24:13.803029+00:00
 -- url     : https://prove2.me/theorems/7d9727cf-46a1-53ec-9030-675c04b05e42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_32.Thm_GlobalTheory_TwU_Rigid_exists_decomp
 -- name    : GlobalTheory.TwU.Rigid.exists_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:49:41.590098+00:00
 -- url     : https://prove2.me/theorems/1132dd5e-f8a1-589e-9251-6160fdbd5f48

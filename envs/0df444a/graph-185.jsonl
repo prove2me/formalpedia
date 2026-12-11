@@ -99386,15 +99386,15 @@
 {"parent": "Formalism.BasicNotions.CmpTie.locTied6_F", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_CrystallineComparison_LocalComparisonOfComparison", "via": ["solution", "statement"]}
 {"parent": "Formalism.BasicNotions.CmpTie.locTied6_F", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_CrystallineComparison_LocTied6OfCmp", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RootCountOfNotDvdJacobi", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_StripEstimates_FaceMapCompSuccAboveCastSucc", "via": ["statement"]}
-{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["statement"]}
-{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesSixth", "via": ["statement"]}
-{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCuspFormClassSumNormalisedData", "via": ["statement"]}
-{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "Formalism.IndefR.FWT.IsChosenExtremalVector.io", "via": ["statement"]}
-{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["statement"]}
-{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModelsAtRecordCore", "via": ["statement"]}
+{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesSixth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCuspFormClassSumNormalisedData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "Formalism.IndefR.FWT.IsChosenExtremalVector.io", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ClassSumRule.exists_cusp_isThClsD_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModelsAtRecordCore", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KAway.SDf.stepN_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KAway.SDf.stepN_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKawayFinBase", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KAway.SDf.stepN_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilDatumProperties", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_9d.Thm_GlobalTheory_QuotUnfBound_inner_inv
 -- name    : GlobalTheory.QuotUnfBound.inner_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:24:23.743857+00:00
 -- url     : https://prove2.me/theorems/eb9dd69a-b45d-5fc8-bb78-38fd4be7d7ce

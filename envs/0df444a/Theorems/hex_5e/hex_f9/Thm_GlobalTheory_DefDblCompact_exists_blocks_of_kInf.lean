@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_f9.Thm_GlobalTheory_DefDblCompact_exists_blocks_of_kInf
 -- name    : GlobalTheory.DefDblCompact.exists_blocks_of_kInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:13:48.418633+00:00
 -- url     : https://prove2.me/theorems/5ef90bed-92a4-594a-8eb7-e0a1cbc718bd

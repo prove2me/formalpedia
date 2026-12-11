@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f6.Thm_CoadjointFlagSync_kahler_polar_strict_pos
 -- name    : CoadjointFlagSync.kahler_polar_strict_pos
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:54:31.526406+00:00
 -- url     : https://prove2.me/theorems/86f6323b-eab4-5cd0-a63a-badc60187b02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_0f.Thm_GlobalTheory_Mem_R3_Reads_mt_mj_read_alt
 -- name    : GlobalTheory.Mem.R3.Reads.mt_mj_read_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:42:18.486819+00:00
 -- url     : https://prove2.me/theorems/970f4d98-4bed-5501-a9f9-879a256c87b0

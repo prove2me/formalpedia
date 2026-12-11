@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_bf.Thm_GlobalTheory_SeeSawLastValue_rTrans_trc
 -- name    : GlobalTheory.SeeSawLastValue.rTrans_trc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:13:04.684925+00:00
 -- url     : https://prove2.me/theorems/5bbf22df-6f55-5a8d-8a92-9d5f3846ca90

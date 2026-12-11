@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b5.Thm_GlobalTheory_BCT_StabFin_cLoc_finPt
 -- name    : GlobalTheory.BCT.StabFin.cLoc_finPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:36:55.398977+00:00
 -- url     : https://prove2.me/theorems/1db51d38-b5d7-539c-bfb4-68ae735e5d65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_64.Thm_GlobalTheory_FinPl_SmallAllPf_vac_at_place
 -- name    : GlobalTheory.FinPl.SmallAllPf.vac_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:24:35.364405+00:00
 -- url     : https://prove2.me/theorems/b164c1cd-d079-538f-a13e-0b89c49f77dd

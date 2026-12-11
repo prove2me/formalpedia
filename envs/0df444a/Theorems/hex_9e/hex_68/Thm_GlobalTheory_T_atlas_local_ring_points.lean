@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_68.Thm_GlobalTheory_T_atlas_local_ring_points
 -- name    : GlobalTheory.T.atlas_local_ring_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:31:11.975091+00:00
 -- url     : https://prove2.me/theorems/9e689a47-414a-5852-a9db-3c49a57223e6

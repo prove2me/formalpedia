@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a4.Thm_GlobalTheory_SeeSaw_idV_spanSingleton_mul_iff
 -- name    : GlobalTheory.SeeSaw.idV_spanSingleton_mul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:36:58.814864+00:00
 -- url     : https://prove2.me/theorems/9fa49293-5a2b-53a4-b9b5-99649c251cd3

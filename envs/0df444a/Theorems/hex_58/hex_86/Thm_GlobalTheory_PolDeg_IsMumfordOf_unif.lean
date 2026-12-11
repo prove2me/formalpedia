@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_86.Thm_GlobalTheory_PolDeg_IsMumfordOf_unif
 -- name    : GlobalTheory.PolDeg.IsMumfordOf.unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:12:36.05126+00:00
 -- url     : https://prove2.me/theorems/5886fe23-2e90-5cc1-b2af-391a0f1fb82c

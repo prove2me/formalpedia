@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_41.Thm_GlobalTheory_CoreLat_selfDualFor_sum
 -- name    : GlobalTheory.CoreLat.selfDualFor_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:13:35.368011+00:00
 -- url     : https://prove2.me/theorems/2f4194a7-bdeb-54cb-9ac4-303edd4fc7d5

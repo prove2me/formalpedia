@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_43.Thm_GlobalTheory_GenCoef_LduLead_image_monomial_lead
 -- name    : GlobalTheory.GenCoef.LduLead.image_monomial_lead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:57:01.550662+00:00
 -- url     : https://prove2.me/theorems/45433151-e470-5350-a4ed-cc2e829de36c

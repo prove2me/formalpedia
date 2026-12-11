@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a5.Thm_GlobalTheory_CompanionTheory_ThTot_OneRow_oneTotal
 -- name    : GlobalTheory.CompanionTheory.ThTot.OneRow.oneTotal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:15:35.980975+00:00
 -- url     : https://prove2.me/theorems/01a5fca4-8ef5-5bc5-a065-3e335c7e9ec2

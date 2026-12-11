@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_59.Thm_Formalism_MainNotions_NormalSetCounting_PsiP_monomial
 -- name    : Formalism.MainNotions.NormalSetCounting.PsiP_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:46:18.269249+00:00
 -- url     : https://prove2.me/theorems/5059a6ae-27d9-56a2-80b8-7a9f6cf6b82c

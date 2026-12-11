@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_e4.Thm_PositivityTheory_Prw_siegelCore_holds
 -- name    : PositivityTheory.Prw.siegelCore_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:51:06.585332+00:00
 -- url     : https://prove2.me/theorems/b2e458ee-aef8-5feb-9573-b84e7eba6a5d

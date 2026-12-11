@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ae.Thm_GlobalTheory_SlopeDesc_exists_intFr_ext
 -- name    : GlobalTheory.SlopeDesc.exists_intFr_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:48:00.489421+00:00
 -- url     : https://prove2.me/theorems/60aeb2df-ee59-538d-a4eb-8d9535991c75

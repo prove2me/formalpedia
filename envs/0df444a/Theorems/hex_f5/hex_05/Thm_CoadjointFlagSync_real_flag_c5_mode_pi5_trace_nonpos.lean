@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_05.Thm_CoadjointFlagSync_real_flag_c5_mode_pi5_trace_nonpos
 -- name    : CoadjointFlagSync.real_flag_c5_mode_pi5_trace_nonpos
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:55:58.121367+00:00
 -- url     : https://prove2.me/theorems/f505b502-4710-5459-88d3-a671d455b3f2

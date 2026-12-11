@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d8.Thm_Kyprianou_Ch10_Draft_result_10_8
 -- name    : Kyprianou.Ch10.Draft.result_10_8
--- status  : Open
+-- status  : Disproved
 -- author  : @WillR
 -- created : 2026-11-19T15:44:50.207296+00:00
 -- url     : https://prove2.me/theorems/e4d85d6b-ef64-4760-8525-ee1ee427bd2c

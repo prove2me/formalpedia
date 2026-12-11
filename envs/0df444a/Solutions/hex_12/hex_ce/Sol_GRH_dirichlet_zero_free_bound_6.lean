@@ -1,10 +1,8 @@
 -- Prove2me | solution 6 for GRH.dirichlet_zero_free_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-10T19:13:47.107789+00:00
 -- url     : https://prove2.me/submissions/b85e976f-2f4c-43fb-a49e-efd68f5e5210
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

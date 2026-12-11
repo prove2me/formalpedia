@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ec.Thm_GlobalTheory_LocBasisInt_norm_ev_latHat_le_one
 -- name    : GlobalTheory.LocBasisInt.norm_ev_latHat_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:57:21.716268+00:00
 -- url     : https://prove2.me/theorems/09ec5b0b-a539-5aa6-961c-f94d4d1651a5

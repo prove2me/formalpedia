@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b2.Thm_GlobalTheory_AdForm_CocycleSS_cA_incA_natCast
 -- name    : GlobalTheory.AdForm.CocycleSS.cA_incA_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:10:01.216887+00:00
 -- url     : https://prove2.me/theorems/feb2ecf1-51ca-57e5-8998-05715dc5ef4d

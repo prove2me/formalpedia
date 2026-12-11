@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b2.Thm_GlobalTheory_BigOn_splitPartRealisation_satisfies_qGuard
 -- name    : GlobalTheory.BigOn.splitPartRealisation_satisfies_qGuard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:23:40.850075+00:00
 -- url     : https://prove2.me/theorems/31b2e2f2-264d-5ae9-b1cb-793a3fbec884

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_fa.Thm_GlobalTheory_FinPl_ValDbl_contAut_hand0
 -- name    : GlobalTheory.FinPl.ValDbl.contAut_hand0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:48:20.386174+00:00
 -- url     : https://prove2.me/theorems/83fad1b3-456c-513a-82a7-3ae2e5ba6201

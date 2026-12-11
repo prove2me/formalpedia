@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fd.Thm_Formalism_MainNotions_Proposition5Numerics_letters_ext
 -- name    : Formalism.MainNotions.Proposition5Numerics.letters_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:59:18.122694+00:00
 -- url     : https://prove2.me/theorems/0efded05-dcf3-56a7-ae27-6b2ec043a9a5

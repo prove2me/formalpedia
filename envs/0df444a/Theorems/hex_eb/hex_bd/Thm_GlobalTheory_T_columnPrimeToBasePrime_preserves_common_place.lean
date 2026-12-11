@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_bd.Thm_GlobalTheory_T_columnPrimeToBasePrime_preserves_common_place
 -- name    : GlobalTheory.T.columnPrimeToBasePrime_preserves_common_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:02:31.110106+00:00
 -- url     : https://prove2.me/theorems/ebbdd254-1a72-56a2-ae77-fe4460c0a482

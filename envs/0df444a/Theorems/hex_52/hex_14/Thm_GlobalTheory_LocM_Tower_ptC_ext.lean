@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_14.Thm_GlobalTheory_LocM_Tower_ptC_ext
 -- name    : GlobalTheory.LocM.Tower.ptC_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:48:43.59642+00:00
 -- url     : https://prove2.me/theorems/5214758b-fdc0-5260-bb7e-3f327d0f4c98

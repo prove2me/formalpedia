@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ee.Thm_DiscreteGroups_T1_G_CP_continuous_bump
 -- name    : DiscreteGroups.T1.G.CP.continuous_bump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:50:40.853879+00:00
 -- url     : https://prove2.me/theorems/6eee7378-68ee-5d6b-bbf5-0008cb4e213e

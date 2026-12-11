@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e8.Thm_GlobalTheory_StMoves_moves_conj_iff
 -- name    : GlobalTheory.StMoves.moves_conj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:31:53.768069+00:00
 -- url     : https://prove2.me/theorems/92e820cc-18dc-5370-a90d-75dd6b2dafe8

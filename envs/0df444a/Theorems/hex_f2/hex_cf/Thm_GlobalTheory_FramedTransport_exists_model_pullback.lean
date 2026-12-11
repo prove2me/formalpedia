@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_cf.Thm_GlobalTheory_FramedTransport_exists_model_pullback
 -- name    : GlobalTheory.FramedTransport.exists_model_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:40:25.467183+00:00
 -- url     : https://prove2.me/theorems/f2cfb522-44d3-5552-84d2-fb255376eaec

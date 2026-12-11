@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c5.Thm_GlobalTheory_Core_Mi_LatMatch_SZ_smul_zu_mem_iff
 -- name    : GlobalTheory.Core.Mi.LatMatch.SZ.smul_zu_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:29:04.547486+00:00
 -- url     : https://prove2.me/theorems/64c537ea-df50-5e87-9e7e-fd090e972b35

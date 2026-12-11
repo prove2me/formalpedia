@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d1.Thm_GlobalTheory_FinPl_ExtZero_ext_zero
 -- name    : GlobalTheory.FinPl.ExtZero.ext_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:08:46.953564+00:00
 -- url     : https://prove2.me/theorems/1bd1e0ef-f5b5-55ca-bd3c-0df3d185e559

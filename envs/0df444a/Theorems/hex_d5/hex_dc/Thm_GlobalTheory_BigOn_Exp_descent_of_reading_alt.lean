@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_dc.Thm_GlobalTheory_BigOn_Exp_descent_of_reading_alt
 -- name    : GlobalTheory.BigOn.Exp.descent_of_reading_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:32:55.921644+00:00
 -- url     : https://prove2.me/theorems/d5dc9814-d2f8-54e6-85d7-bbe81898bc27

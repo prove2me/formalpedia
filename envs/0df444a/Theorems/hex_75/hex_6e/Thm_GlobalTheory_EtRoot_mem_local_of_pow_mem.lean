@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_6e.Thm_GlobalTheory_EtRoot_mem_local_of_pow_mem
 -- name    : GlobalTheory.EtRoot.mem_local_of_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:27:35.069089+00:00
 -- url     : https://prove2.me/theorems/756e992a-2410-51ec-91d7-ba40ec4b73bf

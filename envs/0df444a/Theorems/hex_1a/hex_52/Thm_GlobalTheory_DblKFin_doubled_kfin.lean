@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_52.Thm_GlobalTheory_DblKFin_doubled_kfin
 -- name    : GlobalTheory.DblKFin.doubled_kfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:49:16.669621+00:00
 -- url     : https://prove2.me/theorems/1a52a22d-2ad4-5cae-8aad-33714f890d5e

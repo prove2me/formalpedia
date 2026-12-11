@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_60.Thm_GlobalTheory_ProperOfAbelianFibres_apply_genericPoint_of_flat
 -- name    : GlobalTheory.ProperOfAbelianFibres.apply_genericPoint_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:50:32.364383+00:00
 -- url     : https://prove2.me/theorems/99601b11-d49d-5ec0-92aa-3919978c20a9

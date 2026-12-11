@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e7.Thm_GlobalTheory_FrameRead_ExPhi_linInd_map
 -- name    : GlobalTheory.FrameRead.ExPhi.linInd_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:47:03.386263+00:00
 -- url     : https://prove2.me/theorems/04e79647-b20a-5119-b78c-68ac66838bd1

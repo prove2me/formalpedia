@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ca.Thm_GlobalTheory_Div_HypFlatBaseChange_square
 -- name    : GlobalTheory.Div.HypFlatBaseChange.square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:28:30.999281+00:00
 -- url     : https://prove2.me/theorems/1bca4bf2-6596-5357-a9a7-891913b3a501

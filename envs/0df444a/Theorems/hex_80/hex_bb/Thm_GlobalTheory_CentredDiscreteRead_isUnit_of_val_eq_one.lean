@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_bb.Thm_GlobalTheory_CentredDiscreteRead_isUnit_of_val_eq_one
 -- name    : GlobalTheory.CentredDiscreteRead.isUnit_of_val_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:26:21.402281+00:00
 -- url     : https://prove2.me/theorems/80bbfbb3-8d69-5b53-bd2a-7bd14451ebcd

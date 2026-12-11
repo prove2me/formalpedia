@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_71.Thm_GlobalTheory_AdForm_CocycleSS_smul_tmul_fin
 -- name    : GlobalTheory.AdForm.CocycleSS.smul_tmul_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:13:28.773023+00:00
 -- url     : https://prove2.me/theorems/8771ee7e-954a-5a28-94eb-8ef23f2398a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_18.Thm_GlobalTheory_BlowOpen_exists_specializes_of_dense
 -- name    : GlobalTheory.BlowOpen.exists_specializes_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:09:29.501975+00:00
 -- url     : https://prove2.me/theorems/4818dc2b-0171-5594-a49c-62187ddea550

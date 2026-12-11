@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9f.Thm_Formalism_L2_SG_TheoremSConclusion_kExpTiedS_holds
 -- name    : Formalism.L2.SG.TheoremSConclusion.kExpTiedS_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:48:32.447529+00:00
 -- url     : https://prove2.me/theorems/389f9a26-04b9-57a0-8034-183779018dd9

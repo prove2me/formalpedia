@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b8.Thm_GlobalTheory_FormalOrigin_TaylorDeriv_iterOp_apply_eq_add_single
 -- name    : GlobalTheory.FormalOrigin.TaylorDeriv.iterOp_apply_eq_add_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:55:21.576147+00:00
 -- url     : https://prove2.me/theorems/77b85735-1f8d-56b1-858b-30751544362e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_31.Thm_GlobalTheory_Fc_Ind_pNmj_of_pDiv_of_classSumPin_alt
 -- name    : GlobalTheory.Fc.Ind.pNmj_of_pDiv_of_classSumPin_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:29:02.630482+00:00
 -- url     : https://prove2.me/theorems/04319396-4fe7-55ff-b2f3-364137e11fb4

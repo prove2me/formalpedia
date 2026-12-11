@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c0.Thm_GRHPack_Filling_terms_of_class_spec
 -- name    : GRHPack.Filling.terms_of_class_spec
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:48:14.229217+00:00
 -- url     : https://prove2.me/theorems/3ac0f342-cbfb-5911-8d32-2fcc10bcddb7

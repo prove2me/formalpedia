@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_40.Thm_GlobalTheory_CovTop_WtShape_sigPar_low
 -- name    : GlobalTheory.CovTop.WtShape.sigPar_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:34:24.207135+00:00
 -- url     : https://prove2.me/theorems/964035f0-b4e7-58e2-8b10-4c1b752fa5ff

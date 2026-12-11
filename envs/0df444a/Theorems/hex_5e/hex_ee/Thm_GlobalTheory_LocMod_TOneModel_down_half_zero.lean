@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ee.Thm_GlobalTheory_LocMod_TOneModel_down_half_zero
 -- name    : GlobalTheory.LocMod.TOneModel.down_half_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:59:48.667483+00:00
 -- url     : https://prove2.me/theorems/5eee5d53-98c9-5449-aaf9-559cc52109e2

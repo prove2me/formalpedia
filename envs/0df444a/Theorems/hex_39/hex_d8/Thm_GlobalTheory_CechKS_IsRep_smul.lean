@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_d8.Thm_GlobalTheory_CechKS_IsRep_smul
 -- name    : GlobalTheory.CechKS.IsRep.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:08:14.134116+00:00
 -- url     : https://prove2.me/theorems/39d8d4a7-d45f-5f97-9e74-84adb948df93

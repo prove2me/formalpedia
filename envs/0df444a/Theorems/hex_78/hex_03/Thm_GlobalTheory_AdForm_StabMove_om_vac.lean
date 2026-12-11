@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_03.Thm_GlobalTheory_AdForm_StabMove_om_vac
 -- name    : GlobalTheory.AdForm.StabMove.om_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:23:59.355491+00:00
 -- url     : https://prove2.me/theorems/78037e56-b4bd-5196-b902-705cae865ad4

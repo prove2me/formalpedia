@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_0c.Thm_GRHPack_firstMinimum_mul_le_hom
 -- name    : GRHPack.firstMinimum_mul_le_hom
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:42:57.480028+00:00
 -- url     : https://prove2.me/theorems/fe0c8671-b8c3-5fb2-ac31-0a5bce601830

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_5d.Thm_GlobalTheory_CovTop_WtShape_parameterPrecision_le_length_and_rank
 -- name    : GlobalTheory.CovTop.WtShape.parameterPrecision_le_length_and_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:30:48.59168+00:00
 -- url     : https://prove2.me/theorems/b65d5728-25a4-52b9-a490-db846529e782

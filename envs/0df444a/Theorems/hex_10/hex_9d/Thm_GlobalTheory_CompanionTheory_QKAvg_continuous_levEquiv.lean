@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9d.Thm_GlobalTheory_CompanionTheory_QKAvg_continuous_levEquiv
 -- name    : GlobalTheory.CompanionTheory.QKAvg.continuous_levEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:20:34.120293+00:00
 -- url     : https://prove2.me/theorems/109d8c98-aff0-5d0d-aa31-53df6bc22c2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c1.Thm_GlobalTheory_T_height_pullback_first_block
 -- name    : GlobalTheory.T.height_pullback_first_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:59:37.957275+00:00
 -- url     : https://prove2.me/theorems/1bc1e87b-41a4-5820-a698-73e88d9ecad6

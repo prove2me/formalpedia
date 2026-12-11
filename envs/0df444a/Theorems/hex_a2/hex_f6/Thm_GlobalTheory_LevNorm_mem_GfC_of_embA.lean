@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_f6.Thm_GlobalTheory_LevNorm_mem_GfC_of_embA
 -- name    : GlobalTheory.LevNorm.mem_GfC_of_embA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:39:18.036072+00:00
 -- url     : https://prove2.me/theorems/a2f6768d-cd81-59b7-a8de-2608b5dda471

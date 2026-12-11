@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_de.Thm_GlobalTheory_DiagPairing_pc_pow_right
 -- name    : GlobalTheory.DiagPairing.pc_pow_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:37:25.369807+00:00
 -- url     : https://prove2.me/theorems/6ede5c69-319d-5b51-8980-49144863d63e

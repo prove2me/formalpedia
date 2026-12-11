@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_0c.Thm_P2M_GlobalTheory_SiegAct_unit_left__555d65dfb098
 -- name    : P2M_GlobalTheory_SiegAct_unit_left__555d65dfb098
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:52:28.302898+00:00
 -- url     : https://prove2.me/theorems/620c5abc-dc45-5884-a1e3-f0113d0dbd3a

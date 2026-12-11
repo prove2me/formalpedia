@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_79.Thm_GlobalTheory_T_exists_specializes_dominatesStalk_of_regular
 -- name    : GlobalTheory.T.exists_specializes_dominatesStalk_of_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:06:08.168865+00:00
 -- url     : https://prove2.me/theorems/df7965fd-54dc-5bc4-a12b-375b707986e3

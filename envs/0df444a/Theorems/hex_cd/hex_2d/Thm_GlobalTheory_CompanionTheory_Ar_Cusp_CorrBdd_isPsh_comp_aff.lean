@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_2d.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_CorrBdd_isPsh_comp_aff
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.CorrBdd.isPsh_comp_aff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:22:08.022072+00:00
 -- url     : https://prove2.me/theorems/cd2db354-f166-54ee-8307-4440cc718318

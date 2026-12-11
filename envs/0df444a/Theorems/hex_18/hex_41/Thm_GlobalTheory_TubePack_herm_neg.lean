@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_41.Thm_GlobalTheory_TubePack_herm_neg
 -- name    : GlobalTheory.TubePack.herm_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:51:30.219629+00:00
 -- url     : https://prove2.me/theorems/18414b60-de30-5f09-9bf4-30db3411bc70

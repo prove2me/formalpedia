@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_94.Thm_Kyprianou_Ch10_Draft_result_10_11_marginal
 -- name    : Kyprianou.Ch10.Draft.result_10_11_marginal
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-06T05:56:35.13168+00:00
 -- url     : https://prove2.me/theorems/f29473fa-4fe8-541a-8812-6aaacbdc6beb

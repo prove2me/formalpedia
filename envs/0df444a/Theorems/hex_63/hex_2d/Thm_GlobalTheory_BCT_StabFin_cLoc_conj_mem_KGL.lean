@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_2d.Thm_GlobalTheory_BCT_StabFin_cLoc_conj_mem_KGL
 -- name    : GlobalTheory.BCT.StabFin.cLoc_conj_mem_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:41:16.826531+00:00
 -- url     : https://prove2.me/theorems/632d8cad-3179-5c18-85d9-59e0444f1e67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_a1.Thm_GlobalTheory_ExpUniqCh0_exists_factor_trivSqZeroExt
 -- name    : GlobalTheory.ExpUniqCh0.exists_factor_trivSqZeroExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:53:57.861049+00:00
 -- url     : https://prove2.me/theorems/e2a18c3c-f1c3-5d4a-8dee-225bd699c8a5

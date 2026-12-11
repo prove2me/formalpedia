@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b6.Thm_GlobalTheory_CharLogOfChar_coeff_single_subst
 -- name    : GlobalTheory.CharLogOfChar.coeff_single_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:05:09.422619+00:00
 -- url     : https://prove2.me/theorems/26b65479-06c2-5940-bba1-7086064a69f7

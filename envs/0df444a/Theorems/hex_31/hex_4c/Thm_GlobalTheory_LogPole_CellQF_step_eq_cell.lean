@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_4c.Thm_GlobalTheory_LogPole_CellQF_step_eq_cell
 -- name    : GlobalTheory.LogPole.CellQF.step_eq_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:08:31.070983+00:00
 -- url     : https://prove2.me/theorems/314c3bb5-3001-56b6-972a-b8cd1218af3e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a7.Thm_GlobalTheory_T_descent_data_step_self_dual
 -- name    : GlobalTheory.T.descent_data_step_self_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:50:32.61848+00:00
 -- url     : https://prove2.me/theorems/14a7be66-74da-52e6-a897-4c8fdc2d300a

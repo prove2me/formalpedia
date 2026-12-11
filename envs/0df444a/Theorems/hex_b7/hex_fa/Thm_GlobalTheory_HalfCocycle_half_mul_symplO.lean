@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_fa.Thm_GlobalTheory_HalfCocycle_half_mul_symplO
 -- name    : GlobalTheory.HalfCocycle.half_mul_symplO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:59:41.016992+00:00
 -- url     : https://prove2.me/theorems/b7fac16a-bf27-584b-8abd-7fcb77e86088

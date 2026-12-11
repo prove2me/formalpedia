@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_2a.Thm_CoadjointFlagSync_real_flag_c5_multiplicity_boundary
 -- name    : CoadjointFlagSync.real_flag_c5_multiplicity_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:56:03.740245+00:00
 -- url     : https://prove2.me/theorems/0c2abfbd-d130-5fff-b1de-4595f716fef1

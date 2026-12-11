@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ff.Thm_GlobalTheory_CovTop_VolUp_Proj_continuous_sMat
 -- name    : GlobalTheory.CovTop.VolUp.Proj.continuous_sMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:24:44.72951+00:00
 -- url     : https://prove2.me/theorems/1aff5e90-4afd-5a9c-8f1d-7c42b32eeb7e

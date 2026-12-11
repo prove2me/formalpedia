@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5a.Thm_GlobalTheory_BoxLine_exists_isPullback_pow
 -- name    : GlobalTheory.BoxLine.exists_isPullback_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:20:10.320764+00:00
 -- url     : https://prove2.me/theorems/285a7876-2be4-5e4b-b1d6-f07665418fe5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_5d.Thm_GlobalTheory_CompanionTheory_RSPlane_plane_measure_shell
 -- name    : GlobalTheory.CompanionTheory.RSPlane.plane_measure_shell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:56:54.950995+00:00
 -- url     : https://prove2.me/theorems/b35d89f6-c00b-5b15-a36c-5165a1f49f60

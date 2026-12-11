@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_08.Thm_GlobalTheory_Cartier_PullPres_pull_cls_toLB
 -- name    : GlobalTheory.Cartier.PullPres.pull_cls_toLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:30:08.954168+00:00
 -- url     : https://prove2.me/theorems/d1082787-fc43-5edb-bb66-7f266f5bedfa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_eb.Thm_GRHPack_pairTheta_modDatum_decay
 -- name    : GRHPack.pairTheta_modDatum_decay
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:55:48.820549+00:00
 -- url     : https://prove2.me/theorems/11eb26e9-4e37-5ad3-b19c-031613146241

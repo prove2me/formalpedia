@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_da.Thm_GlobalTheory_T_exists_packingSet_measure_ge_covolume
 -- name    : GlobalTheory.T.exists_packingSet_measure_ge_covolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:53:34.409335+00:00
 -- url     : https://prove2.me/theorems/c4dab6c0-491c-5c36-9eca-1bfeb3b25d3a

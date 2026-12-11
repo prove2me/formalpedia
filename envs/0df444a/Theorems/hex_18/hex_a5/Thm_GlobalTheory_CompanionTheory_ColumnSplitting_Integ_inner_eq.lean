@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a5.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_Integ_inner_eq
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.Integ.inner_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:31:18.871439+00:00
 -- url     : https://prove2.me/theorems/18a50937-67f2-5702-876b-499fe2d84c72

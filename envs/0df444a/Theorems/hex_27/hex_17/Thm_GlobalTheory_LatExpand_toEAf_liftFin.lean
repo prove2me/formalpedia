@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_17.Thm_GlobalTheory_LatExpand_toEAf_liftFin
 -- name    : GlobalTheory.LatExpand.toEAf_liftFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:11:46.0061+00:00
 -- url     : https://prove2.me/theorems/2717d300-680e-5525-9348-031b11eaafc6

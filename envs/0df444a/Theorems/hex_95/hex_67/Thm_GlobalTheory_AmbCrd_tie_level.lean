@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_67.Thm_GlobalTheory_AmbCrd_tie_level
 -- name    : GlobalTheory.AmbCrd.tie_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:24:36.507501+00:00
 -- url     : https://prove2.me/theorems/956749ba-79e5-5b80-a4df-8a2472ddd07a

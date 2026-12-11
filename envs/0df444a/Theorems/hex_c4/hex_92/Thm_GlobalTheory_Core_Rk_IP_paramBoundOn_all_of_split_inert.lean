@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_92.Thm_GlobalTheory_Core_Rk_IP_paramBoundOn_all_of_split_inert
 -- name    : GlobalTheory.Core.Rk.IP.paramBoundOn_all_of_split_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:12:53.67948+00:00
 -- url     : https://prove2.me/theorems/c492058c-ab80-577e-a663-c7cd111128ec

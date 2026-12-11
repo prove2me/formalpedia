@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_98.Thm_GlobalTheory_T_scalarDilationElement_support_det_pullback
 -- name    : GlobalTheory.T.scalarDilationElement_support_det_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:34:26.053068+00:00
 -- url     : https://prove2.me/theorems/92984065-1c5d-5ce4-8bf0-2f39ee02ca36

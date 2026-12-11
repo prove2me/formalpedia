@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_8b.Thm_P2M_GlobalTheory_TorsSpec_mono_torsion___6341f34577b2
 -- name    : P2M_GlobalTheory_TorsSpec_mono_torsion___6341f34577b2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:14:51.256223+00:00
 -- url     : https://prove2.me/theorems/4e8bc63d-03fb-5340-85bf-251124ea5017

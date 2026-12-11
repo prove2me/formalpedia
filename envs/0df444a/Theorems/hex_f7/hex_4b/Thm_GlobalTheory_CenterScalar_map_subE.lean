@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_4b.Thm_GlobalTheory_CenterScalar_map_subE
 -- name    : GlobalTheory.CenterScalar.map_subE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:16:40.303339+00:00
 -- url     : https://prove2.me/theorems/f74b5811-6d93-5a16-86e3-33b5a6d5796b

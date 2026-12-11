@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c6.Thm_GlobalTheory_CompanionTheory_SiegelRed_siegelSetUnitary
 -- name    : GlobalTheory.CompanionTheory.SiegelRed.siegelSetUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:43:04.16705+00:00
 -- url     : https://prove2.me/theorems/84c66781-44f1-5022-bc2f-b1e60baca3a7

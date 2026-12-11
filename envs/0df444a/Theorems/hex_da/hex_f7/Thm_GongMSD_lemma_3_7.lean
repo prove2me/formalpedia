@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f7.Thm_GongMSD_lemma_3_7
 -- name    : GongMSD.lemma_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:21:17.733403+00:00
 -- url     : https://prove2.me/theorems/daf7ef34-c343-59f7-b6f9-439a1133f2c0

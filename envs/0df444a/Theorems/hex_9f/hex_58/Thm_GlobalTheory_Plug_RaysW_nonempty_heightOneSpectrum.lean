@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_58.Thm_GlobalTheory_Plug_RaysW_nonempty_heightOneSpectrum
 -- name    : GlobalTheory.Plug.RaysW.nonempty_heightOneSpectrum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:45:56.480848+00:00
 -- url     : https://prove2.me/theorems/9f583898-1f18-57c2-b748-26ebaf4adaee

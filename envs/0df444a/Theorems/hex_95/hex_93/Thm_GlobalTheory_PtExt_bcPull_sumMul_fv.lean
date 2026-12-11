@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_93.Thm_GlobalTheory_PtExt_bcPull_sumMul_fv
 -- name    : GlobalTheory.PtExt.bcPull_sumMul_fv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:14:48.686101+00:00
 -- url     : https://prove2.me/theorems/9593048e-2341-5cf9-a029-334e5177c51f

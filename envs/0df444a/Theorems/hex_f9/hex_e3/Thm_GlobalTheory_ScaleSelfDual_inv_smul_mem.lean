@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e3.Thm_GlobalTheory_ScaleSelfDual_inv_smul_mem
 -- name    : GlobalTheory.ScaleSelfDual.inv_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:07:38.57223+00:00
 -- url     : https://prove2.me/theorems/f9e36621-273c-53e5-80e8-a0f85f465a4c

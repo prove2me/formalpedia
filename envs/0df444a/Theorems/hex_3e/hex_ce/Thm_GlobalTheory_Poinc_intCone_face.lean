@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ce.Thm_GlobalTheory_Poinc_intCone_face
 -- name    : GlobalTheory.Poinc.intCone_face
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:12:19.614688+00:00
 -- url     : https://prove2.me/theorems/3ece9ffa-f4a5-55e6-80c0-e7eb50095dbd

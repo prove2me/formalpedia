@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_72.Thm_GlobalTheory_T_equalIdentificationPairPrice_le_six_fifths
 -- name    : GlobalTheory.T.equalIdentificationPairPrice_le_six_fifths
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:31:39.887478+00:00
 -- url     : https://prove2.me/theorems/10725824-afbf-50f6-a3b4-f3b1bacc4977

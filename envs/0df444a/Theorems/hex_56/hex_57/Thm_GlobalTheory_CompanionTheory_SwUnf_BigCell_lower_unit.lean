@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_57.Thm_GlobalTheory_CompanionTheory_SwUnf_BigCell_lower_unit
 -- name    : GlobalTheory.CompanionTheory.SwUnf.BigCell.lower_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:31:48.064938+00:00
 -- url     : https://prove2.me/theorems/56570a2e-d0b2-5f87-bad2-260e97bba4db

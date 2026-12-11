@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ed.Thm_GlobalTheory_NonFieldType_covol_lt_top
 -- name    : GlobalTheory.NonFieldType.covol_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:43:17.020621+00:00
 -- url     : https://prove2.me/theorems/a3edbf87-9a35-5462-b521-0e22e287846e

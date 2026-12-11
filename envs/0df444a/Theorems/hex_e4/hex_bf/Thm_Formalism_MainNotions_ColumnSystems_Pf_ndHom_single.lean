@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_bf.Thm_Formalism_MainNotions_ColumnSystems_Pf_ndHom_single
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.ndHom_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:42:20.182298+00:00
 -- url     : https://prove2.me/theorems/e4bf96e5-5c18-5574-b024-c0510b4f72a4

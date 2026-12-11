@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_99.Thm_GlobalTheory_Mem_Col2_KerRat_rowForm_baseChange
 -- name    : GlobalTheory.Mem.Col2.KerRat.rowForm_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:18:06.190485+00:00
 -- url     : https://prove2.me/theorems/909926a5-4d95-5208-94f9-9cc46c1b4779

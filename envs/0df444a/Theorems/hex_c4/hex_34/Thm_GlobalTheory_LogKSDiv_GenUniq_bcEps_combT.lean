@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_34.Thm_GlobalTheory_LogKSDiv_GenUniq_bcEps_combT
 -- name    : GlobalTheory.LogKSDiv.GenUniq.bcEps_combT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:02:07.623571+00:00
 -- url     : https://prove2.me/theorems/c4341970-b4be-511a-a297-817ef828fffb

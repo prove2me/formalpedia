@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_0c.Thm_GlobalTheory_AdForm_DeepMove_map_sub_one_apply
 -- name    : GlobalTheory.AdForm.DeepMove.map_sub_one_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:07:19.778316+00:00
 -- url     : https://prove2.me/theorems/d40c859a-034a-5195-8234-8780eae6986a

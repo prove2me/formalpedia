@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5c.Thm_GlobalTheory_AdForm_chOf_dil
 -- name    : GlobalTheory.AdForm.chOf_dil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:14:58.838615+00:00
 -- url     : https://prove2.me/theorems/355c3ced-49a1-59d3-959a-5e31e3899954

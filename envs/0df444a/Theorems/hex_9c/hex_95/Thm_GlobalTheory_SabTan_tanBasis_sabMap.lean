@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_95.Thm_GlobalTheory_SabTan_tanBasis_sabMap
 -- name    : GlobalTheory.SabTan.tanBasis_sabMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:12:10.979918+00:00
 -- url     : https://prove2.me/theorems/9c95a89b-1596-5a2e-ae53-4951d1f7ebcc

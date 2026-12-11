@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_86.Thm_GlobalTheory_Mem_Top_Bl_forcedContent_eq_closedContent_numericalDatum
 -- name    : GlobalTheory.Mem.Top.Bl.forcedContent_eq_closedContent_numericalDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:02:46.131582+00:00
 -- url     : https://prove2.me/theorems/0786ac2f-8780-53e7-9adf-1f7bfb8e69ed

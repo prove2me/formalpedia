@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_7f.Thm_PositivityTheory_Rg_Rs_JFinTr_ltr_lie
 -- name    : PositivityTheory.Rg.Rs.JFinTr.ltr_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:43:11.69318+00:00
 -- url     : https://prove2.me/theorems/e27ffd91-78df-50c5-af33-efd91fe4935e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_4d.Thm_GlobalTheory_ThetaIsoGood_one_mem_at
 -- name    : GlobalTheory.ThetaIsoGood.one_mem_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:07:23.721938+00:00
 -- url     : https://prove2.me/theorems/374d2051-bd8f-5c60-ae5d-b52446f52644

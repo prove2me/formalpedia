@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_8e.Thm_GlobalTheory_DStepSupp_mem_cong
 -- name    : GlobalTheory.DStepSupp.mem_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:27:33.354191+00:00
 -- url     : https://prove2.me/theorems/248e6c5e-2fdc-51fb-85de-f147d159dbd5

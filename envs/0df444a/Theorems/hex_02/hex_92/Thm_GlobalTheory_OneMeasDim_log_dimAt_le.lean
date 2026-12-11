@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_92.Thm_GlobalTheory_OneMeasDim_log_dimAt_le
 -- name    : GlobalTheory.OneMeasDim.log_dimAt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:32:27.57027+00:00
 -- url     : https://prove2.me/theorems/02926f4c-0256-53eb-9dc9-e1118ba6e995

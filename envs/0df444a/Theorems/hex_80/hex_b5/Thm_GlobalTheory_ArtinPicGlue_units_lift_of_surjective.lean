@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b5.Thm_GlobalTheory_ArtinPicGlue_units_lift_of_surjective
 -- name    : GlobalTheory.ArtinPicGlue.units_lift_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:17:31.723534+00:00
 -- url     : https://prove2.me/theorems/80b51441-e11f-51a9-90ef-db4fe70bf346

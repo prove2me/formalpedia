@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_fd.Thm_GlobalTheory_CompanionTheory_HopfLe_S_cup_R
 -- name    : GlobalTheory.CompanionTheory.HopfLe.S_cup_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:21:25.677498+00:00
 -- url     : https://prove2.me/theorems/ccfdcb55-322d-5d52-9b90-9e51cf9628d1

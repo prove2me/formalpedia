@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_0b.Thm_GlobalTheory_CompanionTheory_FewEq_Cochain_exists_cochain
 -- name    : GlobalTheory.CompanionTheory.FewEq.Cochain.exists_cochain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:45:54.57049+00:00
 -- url     : https://prove2.me/theorems/c00bdecb-87cb-5143-98de-aed148ec15be

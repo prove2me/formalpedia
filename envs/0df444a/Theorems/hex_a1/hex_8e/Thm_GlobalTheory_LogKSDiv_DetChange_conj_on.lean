@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8e.Thm_GlobalTheory_LogKSDiv_DetChange_conj_on
 -- name    : GlobalTheory.LogKSDiv.DetChange.conj_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:04:31.664525+00:00
 -- url     : https://prove2.me/theorems/a18e1213-52d8-5901-a311-3ce656b0a538

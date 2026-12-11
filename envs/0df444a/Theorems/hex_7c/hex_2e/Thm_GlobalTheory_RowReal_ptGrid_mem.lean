@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_2e.Thm_GlobalTheory_RowReal_ptGrid_mem
 -- name    : GlobalTheory.RowReal.ptGrid_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:11:50.589627+00:00
 -- url     : https://prove2.me/theorems/7c2e36e3-2960-5dc0-add0-b88cd6c1336f

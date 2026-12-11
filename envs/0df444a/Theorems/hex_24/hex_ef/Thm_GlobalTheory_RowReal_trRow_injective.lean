@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ef.Thm_GlobalTheory_RowReal_trRow_injective
 -- name    : GlobalTheory.RowReal.trRow_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:41:40.075626+00:00
 -- url     : https://prove2.me/theorems/24ef5849-ca8a-59ec-a823-41c03ddee793

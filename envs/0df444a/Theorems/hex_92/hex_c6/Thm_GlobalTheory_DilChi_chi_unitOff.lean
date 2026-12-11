@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c6.Thm_GlobalTheory_DilChi_chi_unitOff
 -- name    : GlobalTheory.DilChi.chi_unitOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:33:00.5843+00:00
 -- url     : https://prove2.me/theorems/92c61da1-38b1-5642-b530-6458a5a13039

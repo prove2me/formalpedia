@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_91.Thm_GlobalTheory_FockDerUnif_dRho_ptF_uniform
 -- name    : GlobalTheory.FockDerUnif.dRho_ptF_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:32:04.423335+00:00
 -- url     : https://prove2.me/theorems/7c9170d1-92cf-55fa-bd16-12b526d8e87b

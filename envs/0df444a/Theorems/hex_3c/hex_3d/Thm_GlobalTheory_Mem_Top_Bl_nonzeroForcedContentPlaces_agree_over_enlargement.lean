@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_3d.Thm_GlobalTheory_Mem_Top_Bl_nonzeroForcedContentPlaces_agree_over_enlargement
 -- name    : GlobalTheory.Mem.Top.Bl.nonzeroForcedContentPlaces_agree_over_enlargement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:31:14.593528+00:00
 -- url     : https://prove2.me/theorems/3c3d155e-58b0-5d31-af20-8a1994fc9aee

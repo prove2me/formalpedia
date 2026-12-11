@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e2.Thm_GlobalTheory_FinPl_SplitPt_val_unif_pos
 -- name    : GlobalTheory.FinPl.SplitPt.val_unif_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:45:19.937565+00:00
 -- url     : https://prove2.me/theorems/7fe2847b-b7a8-5ce4-8784-53e9242702b0

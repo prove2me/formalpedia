@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_76.Thm_GlobalTheory_DStepSupp_vac_om
 -- name    : GlobalTheory.DStepSupp.vac_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:31:24.488711+00:00
 -- url     : https://prove2.me/theorems/4376a1b8-6a75-51bb-b027-487a35b12b03

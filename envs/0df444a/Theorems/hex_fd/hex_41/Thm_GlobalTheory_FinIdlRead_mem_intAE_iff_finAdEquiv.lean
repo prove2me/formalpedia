@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_41.Thm_GlobalTheory_FinIdlRead_mem_intAE_iff_finAdEquiv
 -- name    : GlobalTheory.FinIdlRead.mem_intAE_iff_finAdEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:38:08.539583+00:00
 -- url     : https://prove2.me/theorems/fd41ad01-abf5-5171-ac66-c8ac2f26a1c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a4.Thm_GlobalTheory_KeyAtFam_relAmple_iff_of_cls
 -- name    : GlobalTheory.KeyAtFam.relAmple_iff_of_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:48:30.984696+00:00
 -- url     : https://prove2.me/theorems/1ba40469-f0e8-58d2-8216-c379bacee0a8

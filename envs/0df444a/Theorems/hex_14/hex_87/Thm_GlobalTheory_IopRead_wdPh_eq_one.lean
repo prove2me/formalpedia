@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_87.Thm_GlobalTheory_IopRead_wdPh_eq_one
 -- name    : GlobalTheory.IopRead.wdPh_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:09:39.184547+00:00
 -- url     : https://prove2.me/theorems/1487ca42-79cb-5624-93b7-157b9cf41043

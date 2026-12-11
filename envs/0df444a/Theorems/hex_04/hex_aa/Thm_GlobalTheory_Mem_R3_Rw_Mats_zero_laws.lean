@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_aa.Thm_GlobalTheory_Mem_R3_Rw_Mats_zero_laws
 -- name    : GlobalTheory.Mem.R3.Rw.Mats.zero_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:08:42.170866+00:00
 -- url     : https://prove2.me/theorems/04aa6249-d563-5eae-87bc-3151e7987e5b

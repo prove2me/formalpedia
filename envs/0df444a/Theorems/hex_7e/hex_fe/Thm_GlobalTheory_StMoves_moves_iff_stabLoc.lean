@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_fe.Thm_GlobalTheory_StMoves_moves_iff_stabLoc
 -- name    : GlobalTheory.StMoves.moves_iff_stabLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:36:00.568938+00:00
 -- url     : https://prove2.me/theorems/7efedfe6-1cd1-504a-b65b-45422091a4af

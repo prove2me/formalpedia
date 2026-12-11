@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_82.Thm_GlobalTheory_CoverDesc_section_descends
 -- name    : GlobalTheory.CoverDesc.section_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:42:19.178192+00:00
 -- url     : https://prove2.me/theorems/29820b8e-29bd-56a8-b26e-9c4191e4fedd

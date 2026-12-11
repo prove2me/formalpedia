@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_01.Thm_GlobalTheory_SplitProj_infPart_spl
 -- name    : GlobalTheory.SplitProj.infPart_spl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:54:24.139022+00:00
 -- url     : https://prove2.me/theorems/2a01cf9f-7345-5a14-82e8-1003b9dc75c9

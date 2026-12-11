@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_91.Thm_GlobalTheory_FinPl_SplitPt_val_le_unif
 -- name    : GlobalTheory.FinPl.SplitPt.val_le_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:11:08.63382+00:00
 -- url     : https://prove2.me/theorems/4d910b5e-4354-52ec-9090-014740089390

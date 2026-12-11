@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ba.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibCompact_exists_right_invariant
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibCompact.exists_right_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:31:39.771608+00:00
 -- url     : https://prove2.me/theorems/8eba8e58-632f-5498-8ae4-f1fd065cbea5

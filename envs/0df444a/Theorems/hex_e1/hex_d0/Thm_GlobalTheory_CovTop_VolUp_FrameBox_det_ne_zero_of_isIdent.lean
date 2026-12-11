@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_d0.Thm_GlobalTheory_CovTop_VolUp_FrameBox_det_ne_zero_of_isIdent
 -- name    : GlobalTheory.CovTop.VolUp.FrameBox.det_ne_zero_of_isIdent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:09:59.016312+00:00
 -- url     : https://prove2.me/theorems/e1d05bf6-e0b5-5d1d-bb46-06948b8c9207

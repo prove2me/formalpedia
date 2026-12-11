@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_95.Thm_GlobalTheory_FinPl_ValDbl_overAll_cons
 -- name    : GlobalTheory.FinPl.ValDbl.overAll_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:16:24.648581+00:00
 -- url     : https://prove2.me/theorems/1c95db17-e4b3-5ad0-bab9-6c39984fff89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e7.Thm_CoadjointFlagSync_pi5_det_zero_core
 -- name    : CoadjointFlagSync.pi5_det_zero_core
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:56:44.541172+00:00
 -- url     : https://prove2.me/theorems/d3e7bc36-5f4b-5490-8990-295b892606e0

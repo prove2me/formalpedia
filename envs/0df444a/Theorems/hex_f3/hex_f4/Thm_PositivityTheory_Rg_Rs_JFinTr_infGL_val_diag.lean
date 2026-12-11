@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f4.Thm_PositivityTheory_Rg_Rs_JFinTr_infGL_val_diag
 -- name    : PositivityTheory.Rg.Rs.JFinTr.infGL_val_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:47:38.194619+00:00
 -- url     : https://prove2.me/theorems/f3f4f4d0-fc45-5186-8905-5dd6bb2a755d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_11.Thm_GlobalTheory_T_sections_flat_baseChange_affineMilnorSquare_open
 -- name    : GlobalTheory.T.sections_flat_baseChange_affineMilnorSquare_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:28:32.460512+00:00
 -- url     : https://prove2.me/theorems/6111b3ff-00d2-5204-aa49-101b2601d017

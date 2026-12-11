@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_af.Thm_CatalyticLorenzRE_lemma_12
 -- name    : CatalyticLorenzRE.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:14:49.365069+00:00
 -- url     : https://prove2.me/theorems/e2afb847-f6a2-5e2b-bb09-c6574f26f4c1

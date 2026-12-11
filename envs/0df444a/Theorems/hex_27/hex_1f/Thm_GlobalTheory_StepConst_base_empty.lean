@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1f.Thm_GlobalTheory_StepConst_base_empty
 -- name    : GlobalTheory.StepConst.base_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:56:02.67478+00:00
 -- url     : https://prove2.me/theorems/271f9c90-a27e-5871-b8de-dff053d9daf4

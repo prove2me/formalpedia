@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_17.Thm_Formalism_L2_Ker_Cd_Base_eNat_normSq
 -- name    : Formalism.L2.Ker.Cd.Base.eNat_normSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:04:19.851318+00:00
 -- url     : https://prove2.me/theorems/5c176b84-8c80-53c1-849a-b65321ab8e93

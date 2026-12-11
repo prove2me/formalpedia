@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1b.Thm_GlobalTheory_CompanionTheory_AdmDiscFin_le_coeffSpan_dualRep
 -- name    : GlobalTheory.CompanionTheory.AdmDiscFin.le_coeffSpan_dualRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:07:26.926838+00:00
 -- url     : https://prove2.me/theorems/691b8127-d4d9-543e-95f7-07aa1d03ca3a

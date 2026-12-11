@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a1.Thm_GlobalTheory_FibreKeyTheta_isoSymm_isGen
 -- name    : GlobalTheory.FibreKeyTheta.isoSymm_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:27:59.783012+00:00
 -- url     : https://prove2.me/theorems/0ea1b432-fe60-574e-a9d7-93eaaf8c8740

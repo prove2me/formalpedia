@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_9d.Thm_Formalism_MainNotions_Proposition5Numerics_labO_support
 -- name    : Formalism.MainNotions.Proposition5Numerics.labO_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:59:08.712059+00:00
 -- url     : https://prove2.me/theorems/d89de641-98f4-58d1-8eb3-bbe8ff4362de

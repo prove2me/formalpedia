@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_4a.Thm_GlobalTheory_Core_Mi_BotPin_isContAut_multT
 -- name    : GlobalTheory.Core.Mi.BotPin.isContAut_multT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:32:34.817111+00:00
 -- url     : https://prove2.me/theorems/834a3e55-0042-5dd7-90a7-43a27ba19f3b

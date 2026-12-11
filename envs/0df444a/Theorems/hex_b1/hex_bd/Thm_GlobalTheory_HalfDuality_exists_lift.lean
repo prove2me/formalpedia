@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_bd.Thm_GlobalTheory_HalfDuality_exists_lift
 -- name    : GlobalTheory.HalfDuality.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:10:46.489649+00:00
 -- url     : https://prove2.me/theorems/b1bdb7a5-0a8e-57fb-9e3a-2430bdc3a2cd

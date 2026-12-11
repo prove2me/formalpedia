@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_bc.Thm_GlobalTheory_AdForm_isTr_unique
 -- name    : GlobalTheory.AdForm.isTr_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:12:20.605933+00:00
 -- url     : https://prove2.me/theorems/5abc32e6-7c8d-5410-8d09-da3a1eb07fce

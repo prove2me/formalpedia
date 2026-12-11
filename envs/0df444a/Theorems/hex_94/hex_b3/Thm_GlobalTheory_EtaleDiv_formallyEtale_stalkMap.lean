@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_b3.Thm_GlobalTheory_EtaleDiv_formallyEtale_stalkMap
 -- name    : GlobalTheory.EtaleDiv.formallyEtale_stalkMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:33:15.973482+00:00
 -- url     : https://prove2.me/theorems/94b333fb-8594-546f-b39f-0d6dd9a8e55f

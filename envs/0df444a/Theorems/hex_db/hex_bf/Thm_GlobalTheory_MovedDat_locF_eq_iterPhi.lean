@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_bf.Thm_GlobalTheory_MovedDat_locF_eq_iterPhi
 -- name    : GlobalTheory.MovedDat.locF_eq_iterPhi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:47:49.494391+00:00
 -- url     : https://prove2.me/theorems/dbbf30af-7d88-565f-83ff-cfe22fe888fd

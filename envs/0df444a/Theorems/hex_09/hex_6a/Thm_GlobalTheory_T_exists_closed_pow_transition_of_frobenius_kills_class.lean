@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_6a.Thm_GlobalTheory_T_exists_closed_pow_transition_of_frobenius_kills_class
 -- name    : GlobalTheory.T.exists_closed_pow_transition_of_frobenius_kills_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:18:19.330485+00:00
 -- url     : https://prove2.me/theorems/096a05b0-0c54-53da-8a11-16b7df0cabe0

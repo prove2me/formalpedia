@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3c.Thm_RootFieldNumerics_ptsFam
 -- name    : RootFieldNumerics.ptsFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:28:53.544541+00:00
 -- url     : https://prove2.me/theorems/573ccdd9-6c56-5a14-90aa-cfe279c025e2

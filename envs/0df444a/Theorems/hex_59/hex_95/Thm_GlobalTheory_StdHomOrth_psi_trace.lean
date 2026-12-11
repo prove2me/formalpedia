@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_95.Thm_GlobalTheory_StdHomOrth_psi_trace
 -- name    : GlobalTheory.StdHomOrth.psi_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:08:31.989883+00:00
 -- url     : https://prove2.me/theorems/5995abf6-5493-5a82-88d1-9ac6cfdb990c

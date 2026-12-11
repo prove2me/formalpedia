@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_45.Thm_GlobalTheory_PairStep_Centre_exists_centreAt
 -- name    : GlobalTheory.PairStep.Centre.exists_centreAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:09:41.250716+00:00
 -- url     : https://prove2.me/theorems/a6454d70-fd2e-5570-8174-50aa13281b08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_50.Thm_GlobalTheory_BigOn_Exp_readInj_alt
 -- name    : GlobalTheory.BigOn.Exp.readInj_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:14:01.940534+00:00
 -- url     : https://prove2.me/theorems/90507279-2ad7-5164-8d5f-084ac607c6fe

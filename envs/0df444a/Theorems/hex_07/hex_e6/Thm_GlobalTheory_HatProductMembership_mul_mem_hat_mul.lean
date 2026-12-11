@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e6.Thm_GlobalTheory_HatProductMembership_mul_mem_hat_mul
 -- name    : GlobalTheory.HatProductMembership.mul_mem_hat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:45:32.102177+00:00
 -- url     : https://prove2.me/theorems/07e633b0-9e39-5005-84f3-1288ba0a51fe

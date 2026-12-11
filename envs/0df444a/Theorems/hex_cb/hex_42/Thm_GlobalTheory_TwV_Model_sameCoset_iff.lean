@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_42.Thm_GlobalTheory_TwV_Model_sameCoset_iff
 -- name    : GlobalTheory.TwV.Model.sameCoset_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:33:15.957064+00:00
 -- url     : https://prove2.me/theorems/cb429d88-de7c-564e-a6c8-ff0d1d89e613

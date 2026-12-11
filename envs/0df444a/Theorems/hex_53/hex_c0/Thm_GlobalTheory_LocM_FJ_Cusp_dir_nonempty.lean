@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_c0.Thm_GlobalTheory_LocM_FJ_Cusp_dir_nonempty
 -- name    : GlobalTheory.LocM.FJ.Cusp.dir_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:12:46.356028+00:00
 -- url     : https://prove2.me/theorems/53c09ae2-8f56-596d-86a8-942920b3d354

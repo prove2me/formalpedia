@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e6.Thm_UpperTheory_WildA_expEx
 -- name    : UpperTheory.WildA.expEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:48:37.822141+00:00
 -- url     : https://prove2.me/theorems/68e640ff-cb3c-5120-a64e-ada8b3c2878d

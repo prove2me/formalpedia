@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c4.Thm_GRHPack_Filling_Fits_exists_translate_finrank_comap_le
 -- name    : GRHPack.Filling.Fits.exists_translate_finrank_comap_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:51:25.571245+00:00
 -- url     : https://prove2.me/theorems/45c43833-bb69-5518-a46b-091307bf1834

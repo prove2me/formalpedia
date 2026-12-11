@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_32.Thm_Formalism_L2_Col_clXQ_chrOk_of
 -- name    : Formalism.L2.Col.clXQ_chrOk_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T20:44:41.620803+00:00
 -- url     : https://prove2.me/theorems/d8325c65-21bd-563a-b468-79d37100f782

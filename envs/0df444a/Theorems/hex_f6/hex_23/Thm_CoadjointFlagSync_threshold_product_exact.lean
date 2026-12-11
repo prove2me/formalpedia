@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_23.Thm_CoadjointFlagSync_threshold_product_exact
 -- name    : CoadjointFlagSync.threshold_product_exact
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:55:51.60269+00:00
 -- url     : https://prove2.me/theorems/f6232013-94a1-5608-b117-80895fd3931e

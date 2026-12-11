@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_45.Thm_GlobalTheory_QTw_xi_eq_xiOff_mul
 -- name    : GlobalTheory.QTw.xi_eq_xiOff_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:43:47.928418+00:00
 -- url     : https://prove2.me/theorems/25459e02-d07d-5d04-a9e9-7104c428f7f8

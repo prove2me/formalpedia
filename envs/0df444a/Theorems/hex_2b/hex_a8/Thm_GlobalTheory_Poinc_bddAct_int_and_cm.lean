@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a8.Thm_GlobalTheory_Poinc_bddAct_int_and_cm
 -- name    : GlobalTheory.Poinc.bddAct_int_and_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:38:34.313492+00:00
 -- url     : https://prove2.me/theorems/2ba8e146-a721-5a1f-bb34-6233a52e6106

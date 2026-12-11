@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ab.Thm_GRHPack_exists_twisted_classSum_ge
 -- name    : GRHPack.exists_twisted_classSum_ge
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:51:28.178997+00:00
 -- url     : https://prove2.me/theorems/a6ab16a5-1dd6-59d5-85bb-357d6c5e8252

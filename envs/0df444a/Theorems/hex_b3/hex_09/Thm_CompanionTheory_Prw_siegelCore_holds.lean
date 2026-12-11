@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_09.Thm_CompanionTheory_Prw_siegelCore_holds
 -- name    : CompanionTheory.Prw.siegelCore_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:11:02.290905+00:00
 -- url     : https://prove2.me/theorems/b309849e-b498-51f7-b9ea-d822b11137f9

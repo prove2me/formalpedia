@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_bd.Thm_GlobalTheory_T_exists_whittaker_lam_psi_half_unip
 -- name    : GlobalTheory.T.exists_whittaker_lam_psi_half_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:37:08.47553+00:00
 -- url     : https://prove2.me/theorems/02bdbf31-3818-5877-9903-de873476ff70

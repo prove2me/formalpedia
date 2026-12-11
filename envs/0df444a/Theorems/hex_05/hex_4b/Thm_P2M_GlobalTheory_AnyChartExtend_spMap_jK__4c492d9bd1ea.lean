@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_4b.Thm_P2M_GlobalTheory_AnyChartExtend_spMap_jK__4c492d9bd1ea
 -- name    : P2M_GlobalTheory_AnyChartExtend_spMap_jK__4c492d9bd1ea
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:43:34.635998+00:00
 -- url     : https://prove2.me/theorems/054b7f04-c395-5e51-af21-117f440f131d

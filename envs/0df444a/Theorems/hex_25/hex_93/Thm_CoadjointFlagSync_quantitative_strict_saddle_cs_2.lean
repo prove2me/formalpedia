@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_93.Thm_CoadjointFlagSync_quantitative_strict_saddle_cs_2
 -- name    : CoadjointFlagSync.quantitative_strict_saddle_cs_2
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:57:02.233839+00:00
 -- url     : https://prove2.me/theorems/25935bf9-adda-53cd-bbf9-c86c518c9386

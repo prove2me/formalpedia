@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_60.Thm_PositivityTheory_Rg_Sw_Glob_OG_neg_block_matrix
 -- name    : PositivityTheory.Rg.Sw.Glob.OG.neg_block_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:46:14.16565+00:00
 -- url     : https://prove2.me/theorems/376096e9-1e43-5670-bb25-55e7e4e9a758

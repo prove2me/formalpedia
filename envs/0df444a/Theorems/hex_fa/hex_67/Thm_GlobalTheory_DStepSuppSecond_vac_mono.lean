@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_67.Thm_GlobalTheory_DStepSuppSecond_vac_mono
 -- name    : GlobalTheory.DStepSuppSecond.vac_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:35:14.246614+00:00
 -- url     : https://prove2.me/theorems/fa6758d5-1169-5d21-8428-80e9409b71d1

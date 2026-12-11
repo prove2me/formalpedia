@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_da.Thm_P2M_GlobalTheory_PlaceMatch_suppAt_conj__6a3b95b94a00
 -- name    : P2M_GlobalTheory_PlaceMatch_suppAt_conj__6a3b95b94a00
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:45:33.370285+00:00
 -- url     : https://prove2.me/theorems/e8daa3f9-dc0e-5b94-af19-cec99dfb3815

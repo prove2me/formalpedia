@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_43.Thm_GlobalTheory_IopRead_mem_of_inId
 -- name    : GlobalTheory.IopRead.mem_of_inId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:24:53.558136+00:00
 -- url     : https://prove2.me/theorems/c9437f7f-7679-53eb-8793-d5abc157f4ea

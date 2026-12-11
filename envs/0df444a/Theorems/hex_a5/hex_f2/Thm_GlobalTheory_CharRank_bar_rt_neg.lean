@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f2.Thm_GlobalTheory_CharRank_bar_rt_neg
 -- name    : GlobalTheory.CharRank.bar_rt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:32:35.236284+00:00
 -- url     : https://prove2.me/theorems/a5f2d9b9-3d1e-5859-9ae2-3eea44245c28

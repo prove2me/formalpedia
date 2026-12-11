@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_68.Thm_GlobalTheory_TwoPoint_exists_two_embeddings
 -- name    : GlobalTheory.TwoPoint.exists_two_embeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:32:35.111853+00:00
 -- url     : https://prove2.me/theorems/9c685c88-b1b3-565a-aee9-7eae17692390

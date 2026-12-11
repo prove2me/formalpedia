@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_08.Thm_GlobalTheory_BotClassDict_frame_mem_range
 -- name    : GlobalTheory.BotClassDict.frame_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:44:02.385986+00:00
 -- url     : https://prove2.me/theorems/d108e1ce-bbde-5fad-ac37-dba0a11d58b7

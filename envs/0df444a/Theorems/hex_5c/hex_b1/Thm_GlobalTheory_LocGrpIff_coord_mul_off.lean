@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b1.Thm_GlobalTheory_LocGrpIff_coord_mul_off
 -- name    : GlobalTheory.LocGrpIff.coord_mul_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:56:26.635538+00:00
 -- url     : https://prove2.me/theorems/5cb1aab0-af97-59c7-8858-4a7eb596eab5

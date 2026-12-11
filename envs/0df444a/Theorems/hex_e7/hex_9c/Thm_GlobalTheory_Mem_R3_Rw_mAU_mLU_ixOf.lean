@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9c.Thm_GlobalTheory_Mem_R3_Rw_mAU_mLU_ixOf
 -- name    : GlobalTheory.Mem.R3.Rw.mAU_mLU_ixOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:09:00.696227+00:00
 -- url     : https://prove2.me/theorems/e79cef18-03a2-5e57-9c4d-26a6203bd6aa

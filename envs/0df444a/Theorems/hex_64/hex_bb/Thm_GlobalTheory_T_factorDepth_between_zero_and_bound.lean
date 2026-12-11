@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_bb.Thm_GlobalTheory_T_factorDepth_between_zero_and_bound
 -- name    : GlobalTheory.T.factorDepth_between_zero_and_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:13:42.859871+00:00
 -- url     : https://prove2.me/theorems/64bbfd9c-371d-5979-adc7-3c1ce2323443

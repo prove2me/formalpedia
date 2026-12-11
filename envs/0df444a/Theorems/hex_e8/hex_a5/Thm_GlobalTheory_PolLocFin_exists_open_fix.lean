@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a5.Thm_GlobalTheory_PolLocFin_exists_open_fix
 -- name    : GlobalTheory.PolLocFin.exists_open_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:55:53.166645+00:00
 -- url     : https://prove2.me/theorems/e8a53a48-9164-55b6-90b8-3ab664134ec0

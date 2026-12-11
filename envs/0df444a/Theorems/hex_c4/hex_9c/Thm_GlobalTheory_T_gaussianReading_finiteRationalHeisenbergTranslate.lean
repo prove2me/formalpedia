@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_9c.Thm_GlobalTheory_T_gaussianReading_finiteRationalHeisenbergTranslate
 -- name    : GlobalTheory.T.gaussianReading_finiteRationalHeisenbergTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:26:46.541247+00:00
 -- url     : https://prove2.me/theorems/c49c2975-8b21-5145-902d-a24a1b19241b

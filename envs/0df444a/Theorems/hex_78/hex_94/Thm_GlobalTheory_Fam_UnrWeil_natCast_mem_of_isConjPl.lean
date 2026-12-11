@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_94.Thm_GlobalTheory_Fam_UnrWeil_natCast_mem_of_isConjPl
 -- name    : GlobalTheory.Fam.UnrWeil.natCast_mem_of_isConjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:34:19.397021+00:00
 -- url     : https://prove2.me/theorems/7894116f-9785-55e9-a08d-ac3cc67193be

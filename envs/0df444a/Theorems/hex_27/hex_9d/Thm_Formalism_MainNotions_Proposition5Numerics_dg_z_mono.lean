@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_9d.Thm_Formalism_MainNotions_Proposition5Numerics_dg_z_mono
 -- name    : Formalism.MainNotions.Proposition5Numerics.dg_z_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:43:13.979973+00:00
 -- url     : https://prove2.me/theorems/279d39f8-de7c-573a-a1f0-c5d7b2277e47

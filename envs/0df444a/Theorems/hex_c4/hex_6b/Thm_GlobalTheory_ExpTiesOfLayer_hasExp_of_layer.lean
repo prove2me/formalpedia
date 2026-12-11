@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_6b.Thm_GlobalTheory_ExpTiesOfLayer_hasExp_of_layer
 -- name    : GlobalTheory.ExpTiesOfLayer.hasExp_of_layer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:32:41.918796+00:00
 -- url     : https://prove2.me/theorems/c46b4806-3963-50c8-bc05-157133b7db67

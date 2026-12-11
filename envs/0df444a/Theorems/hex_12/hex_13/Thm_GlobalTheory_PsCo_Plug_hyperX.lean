@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_13.Thm_GlobalTheory_PsCo_Plug_hyperX
 -- name    : GlobalTheory.PsCo.Plug.hyperX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:21:38.872649+00:00
 -- url     : https://prove2.me/theorems/12133897-e3d2-51cc-9809-37e6e7f98520

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ef.Thm_GlobalTheory_RowHoweAvg_realIn_coe
 -- name    : GlobalTheory.RowHoweAvg.realIn_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:11:41.347313+00:00
 -- url     : https://prove2.me/theorems/f7ef23c2-a78b-5a68-867c-b446c786e20b

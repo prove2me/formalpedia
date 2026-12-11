@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_82.Thm_GlobalTheory_ConjSeq_RankConj_conjDR_summand
 -- name    : GlobalTheory.ConjSeq.RankConj.conjDR_summand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:12:14.543127+00:00
 -- url     : https://prove2.me/theorems/6a82cf9c-3c7f-5d1a-bf9e-46711ae43217

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_8a.Thm_PositivityTheory_Rg_Rsw_L_LIkEq2_main
 -- name    : PositivityTheory.Rg.Rsw.L.LIkEq2.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:48:46.859841+00:00
 -- url     : https://prove2.me/theorems/a68af043-63cc-5c3c-82d6-4817a064474d

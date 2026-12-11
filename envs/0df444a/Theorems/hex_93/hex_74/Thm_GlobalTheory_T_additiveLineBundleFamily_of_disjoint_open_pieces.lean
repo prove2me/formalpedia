@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_74.Thm_GlobalTheory_T_additiveLineBundleFamily_of_disjoint_open_pieces
 -- name    : GlobalTheory.T.additiveLineBundleFamily_of_disjoint_open_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:05:04.621993+00:00
 -- url     : https://prove2.me/theorems/9374efdd-87e0-5f0b-900c-21d5c1ed60c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ed.Thm_GlobalTheory_MiTop_GluedLine_pr_mem_of_intAt
 -- name    : GlobalTheory.MiTop.GluedLine.pr_mem_of_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:11:18.936823+00:00
 -- url     : https://prove2.me/theorems/58eda1b3-9fb3-5787-8601-548636761add

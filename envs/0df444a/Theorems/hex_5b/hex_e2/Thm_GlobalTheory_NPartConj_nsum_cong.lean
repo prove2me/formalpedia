@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e2.Thm_GlobalTheory_NPartConj_nsum_cong
 -- name    : GlobalTheory.NPartConj.nsum_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:51:19.897547+00:00
 -- url     : https://prove2.me/theorems/5be243da-a592-5902-8805-5982a13b31ab

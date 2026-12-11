@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_d0.Thm_GlobalTheory_ChainTw_UpQProof_isGen_of_injective
 -- name    : GlobalTheory.ChainTw.UpQProof.isGen_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:18:27.858521+00:00
 -- url     : https://prove2.me/theorems/e1d00ec0-d6cf-55a7-9226-27aa079cef7b

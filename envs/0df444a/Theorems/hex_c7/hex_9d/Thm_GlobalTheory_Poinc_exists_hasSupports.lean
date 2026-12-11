@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_9d.Thm_GlobalTheory_Poinc_exists_hasSupports
 -- name    : GlobalTheory.Poinc.exists_hasSupports
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:28:52.440787+00:00
 -- url     : https://prove2.me/theorems/c79d4093-faca-578b-887f-933634cc4463

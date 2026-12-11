@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d5.Thm_GlobalTheory_T_linear_witt_model_unitary_action
 -- name    : GlobalTheory.T.linear_witt_model_unitary_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:26:58.811689+00:00
 -- url     : https://prove2.me/theorems/bad55d2e-ddfc-544b-9a47-95a1ba8d2973

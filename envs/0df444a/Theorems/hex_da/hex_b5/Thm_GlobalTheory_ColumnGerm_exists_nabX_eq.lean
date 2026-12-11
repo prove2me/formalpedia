@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b5.Thm_GlobalTheory_ColumnGerm_exists_nabX_eq
 -- name    : GlobalTheory.ColumnGerm.exists_nabX_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:44:01.427343+00:00
 -- url     : https://prove2.me/theorems/dab500d9-ae0e-5d9f-8439-ade179907c6e

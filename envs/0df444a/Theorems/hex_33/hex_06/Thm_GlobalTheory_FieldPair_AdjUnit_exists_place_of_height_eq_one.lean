@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_06.Thm_GlobalTheory_FieldPair_AdjUnit_exists_place_of_height_eq_one
 -- name    : GlobalTheory.FieldPair.AdjUnit.exists_place_of_height_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:27:14.439816+00:00
 -- url     : https://prove2.me/theorems/3306b009-d111-5d21-a945-e1badc39371c

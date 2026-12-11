@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d5.Thm_GlobalTheory_T_exists_level_elements_step_vector_alt
 -- name    : GlobalTheory.T.exists_level_elements_step_vector_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:44:41.349492+00:00
 -- url     : https://prove2.me/theorems/4ad53b2d-e1d5-5c8b-81e3-7c6374dae68c

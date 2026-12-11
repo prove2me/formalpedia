@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_6d.Thm_GlobalTheory_BigOn_extremal_vectors_split_part
 -- name    : GlobalTheory.BigOn.extremal_vectors_split_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:15:08.665897+00:00
 -- url     : https://prove2.me/theorems/5b6d0cef-1642-534c-8528-255d6d7241a0

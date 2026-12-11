@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_2c.Thm_GlobalTheory_SumBound_primeSum_eOf
 -- name    : GlobalTheory.SumBound.primeSum_eOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:07:19.002489+00:00
 -- url     : https://prove2.me/theorems/4e2c0858-37b8-5aa9-b353-54c4e5d1c645

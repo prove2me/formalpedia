@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_35.Thm_GlobalTheory_CongMove_intAtA_add
 -- name    : GlobalTheory.CongMove.intAtA_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:06:16.826215+00:00
 -- url     : https://prove2.me/theorems/c935c670-c922-5a53-af20-88b847992f82

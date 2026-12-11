@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ec.Thm_GlobalTheory_StalkDerField_germ_field_congr
 -- name    : GlobalTheory.StalkDerField.germ_field_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:09:54.476257+00:00
 -- url     : https://prove2.me/theorems/40ec5dea-4da3-5d08-aac1-cf315d347f70

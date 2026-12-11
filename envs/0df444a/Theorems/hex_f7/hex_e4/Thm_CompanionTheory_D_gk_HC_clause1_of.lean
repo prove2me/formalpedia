@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e4.Thm_CompanionTheory_D_gk_HC_clause1_of
 -- name    : CompanionTheory.D.gk.HC.clause1_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:48:05.814753+00:00
 -- url     : https://prove2.me/theorems/f7e499a9-07af-5567-9efe-03cd05fad2c3

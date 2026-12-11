@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_23.Thm_GlobalTheory_EqvFib_isMonHom_fibEnd
 -- name    : GlobalTheory.EqvFib.isMonHom_fibEnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:52:05.03649+00:00
 -- url     : https://prove2.me/theorems/e523eea6-8b21-5a2c-8c58-808a8c9e9e61

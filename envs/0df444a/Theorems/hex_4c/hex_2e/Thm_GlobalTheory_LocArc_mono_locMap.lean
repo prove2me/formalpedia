@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_2e.Thm_GlobalTheory_LocArc_mono_locMap
 -- name    : GlobalTheory.LocArc.mono_locMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:47:07.083475+00:00
 -- url     : https://prove2.me/theorems/4c2eebf3-730f-51a8-9a79-99746470bf4c

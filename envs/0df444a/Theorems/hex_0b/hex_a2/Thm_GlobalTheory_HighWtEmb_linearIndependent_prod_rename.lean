@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_a2.Thm_GlobalTheory_HighWtEmb_linearIndependent_prod_rename
 -- name    : GlobalTheory.HighWtEmb.linearIndependent_prod_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:43:19.788746+00:00
 -- url     : https://prove2.me/theorems/0ba2d35e-0445-57ba-98c1-3ef6c20a1c00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_67.Thm_GlobalTheory_SumRowType_lamQB_sumE
 -- name    : GlobalTheory.SumRowType.lamQB_sumE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:58:21.735542+00:00
 -- url     : https://prove2.me/theorems/e867d1e6-9128-5cf9-aa56-4524b9b12163

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_49.Thm_GlobalTheory_TorsSpec_act_natCast
 -- name    : GlobalTheory.TorsSpec.act_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:13:31.928516+00:00
 -- url     : https://prove2.me/theorems/09499d1e-274a-51b5-922d-39cb1d300d9f

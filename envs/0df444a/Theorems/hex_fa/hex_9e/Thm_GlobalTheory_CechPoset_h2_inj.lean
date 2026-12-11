@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_9e.Thm_GlobalTheory_CechPoset_h2_inj
 -- name    : GlobalTheory.CechPoset.h2_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:26:23.364255+00:00
 -- url     : https://prove2.me/theorems/fa9e0d53-436e-51e5-aab9-86a7daab5240

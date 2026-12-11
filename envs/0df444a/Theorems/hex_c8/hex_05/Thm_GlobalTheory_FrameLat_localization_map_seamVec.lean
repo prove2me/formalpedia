@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_05.Thm_GlobalTheory_FrameLat_localization_map_seamVec
 -- name    : GlobalTheory.FrameLat.localization_map_seamVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:01:59.40973+00:00
 -- url     : https://prove2.me/theorems/c8058d7d-f9a7-5043-9c33-f0a2679dcf55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_65.Thm_GlobalTheory_T_exists_neatPrime_levelAutSubgroup_unipotent
 -- name    : GlobalTheory.T.exists_neatPrime_levelAutSubgroup_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:56:24.295054+00:00
 -- url     : https://prove2.me/theorems/88655086-0ba7-54a8-af19-3c510946f7e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ca.Thm_GlobalTheory_RowPlacementReal_placement_of_realisation
 -- name    : GlobalTheory.RowPlacementReal.placement_of_realisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:08:25.398061+00:00
 -- url     : https://prove2.me/theorems/0ccaf740-1408-568a-b7bb-6d7a405d868f

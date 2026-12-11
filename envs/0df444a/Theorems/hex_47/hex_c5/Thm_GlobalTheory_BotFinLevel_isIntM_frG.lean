@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c5.Thm_GlobalTheory_BotFinLevel_isIntM_frG
 -- name    : GlobalTheory.BotFinLevel.isIntM_frG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:08:04.850209+00:00
 -- url     : https://prove2.me/theorems/47c553d9-8620-5c49-9ae3-535d83de7c13

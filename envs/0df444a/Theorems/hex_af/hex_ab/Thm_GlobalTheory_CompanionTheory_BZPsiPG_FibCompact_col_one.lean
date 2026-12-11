@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ab.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibCompact_col_one
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibCompact.col_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:26:51.1596+00:00
 -- url     : https://prove2.me/theorems/afab1ce8-abfb-5ca2-9d18-6d15efb1e719

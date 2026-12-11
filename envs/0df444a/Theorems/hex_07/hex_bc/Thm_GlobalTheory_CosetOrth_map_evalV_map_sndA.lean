@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_bc.Thm_GlobalTheory_CosetOrth_map_evalV_map_sndA
 -- name    : GlobalTheory.CosetOrth.map_evalV_map_sndA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:37:05.289085+00:00
 -- url     : https://prove2.me/theorems/07bc4940-90d8-5951-9008-eb2242a3a5ab

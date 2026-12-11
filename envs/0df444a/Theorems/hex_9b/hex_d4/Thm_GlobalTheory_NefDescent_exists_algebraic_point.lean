@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d4.Thm_GlobalTheory_NefDescent_exists_algebraic_point
 -- name    : GlobalTheory.NefDescent.exists_algebraic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:26:48.550288+00:00
 -- url     : https://prove2.me/theorems/9bd4c371-a077-5d15-bd63-a4f7eff2a8a7

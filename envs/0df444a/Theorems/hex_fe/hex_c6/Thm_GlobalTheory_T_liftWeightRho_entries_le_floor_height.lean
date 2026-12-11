@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c6.Thm_GlobalTheory_T_liftWeightRho_entries_le_floor_height
 -- name    : GlobalTheory.T.liftWeightRho_entries_le_floor_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:08:00.341146+00:00
 -- url     : https://prove2.me/theorems/fec6ac2d-2928-5f07-83c9-187af4f2c222

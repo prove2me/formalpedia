@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ff.Thm_GlobalTheory_RefSum_ThetaExp_thA_le_conj
 -- name    : GlobalTheory.RefSum.ThetaExp.thA_le_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:11:29.879189+00:00
 -- url     : https://prove2.me/theorems/75ffd1a1-47f9-5a28-83ca-c6485a317db1

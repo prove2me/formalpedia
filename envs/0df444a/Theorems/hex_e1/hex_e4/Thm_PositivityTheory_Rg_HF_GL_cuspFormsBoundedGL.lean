@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e4.Thm_PositivityTheory_Rg_HF_GL_cuspFormsBoundedGL
 -- name    : PositivityTheory.Rg.HF.GL.cuspFormsBoundedGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:36:14.896497+00:00
 -- url     : https://prove2.me/theorems/e1e4b95a-297c-5b52-adb1-913cc3538350

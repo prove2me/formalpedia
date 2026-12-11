@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_24.Thm_GlobalTheory_Plug_hostArith_bpt
 -- name    : GlobalTheory.Plug.hostArith_bpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:32:15.114019+00:00
 -- url     : https://prove2.me/theorems/10244494-8abc-5ab6-a4f5-6b07194c3845

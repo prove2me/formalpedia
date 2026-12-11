@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ba.Thm_GlobalTheory_AdForm_JetRead_realPt_eq
 -- name    : GlobalTheory.AdForm.JetRead.realPt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:08:57.136329+00:00
 -- url     : https://prove2.me/theorems/58baf82c-af42-5eaf-a5dc-4fd169235f07

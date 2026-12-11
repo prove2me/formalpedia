@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_db.Thm_GlobalTheory_QTw_exists_xOrd
 -- name    : GlobalTheory.QTw.exists_xOrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:08:04.171439+00:00
 -- url     : https://prove2.me/theorems/b8dbb360-add5-5899-b0ce-14a87dffdbdd

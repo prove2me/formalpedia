@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_03.Thm_GlobalTheory_PtExt_cohom_sndPull_zero
 -- name    : GlobalTheory.PtExt.cohom_sndPull_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:02:06.981721+00:00
 -- url     : https://prove2.me/theorems/ff035541-8b6a-5ed8-be10-02d066b25824

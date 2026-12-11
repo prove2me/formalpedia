@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_eb.Thm_GRHPack_Filling_hasSum_amplitudeSum_change_of_weight
 -- name    : GRHPack.Filling.hasSum_amplitudeSum_change_of_weight
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:49:15.979658+00:00
 -- url     : https://prove2.me/theorems/feeb82de-0b56-53ee-8cac-c0338ea868a4

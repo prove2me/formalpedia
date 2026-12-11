@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_99.Thm_GlobalTheory_LogDerLoc_exists_logDer_basicOpen
 -- name    : GlobalTheory.LogDerLoc.exists_logDer_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:39:39.482174+00:00
 -- url     : https://prove2.me/theorems/24992b77-c426-564f-91f8-78d68b253a86

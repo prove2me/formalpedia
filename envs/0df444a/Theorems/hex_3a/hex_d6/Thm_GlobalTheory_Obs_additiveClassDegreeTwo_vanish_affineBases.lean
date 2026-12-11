@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d6.Thm_GlobalTheory_Obs_additiveClassDegreeTwo_vanish_affineBases
 -- name    : GlobalTheory.Obs.additiveClassDegreeTwo_vanish_affineBases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:19:46.870427+00:00
 -- url     : https://prove2.me/theorems/3ad6dbe9-8df6-55f0-877a-876f36711e04

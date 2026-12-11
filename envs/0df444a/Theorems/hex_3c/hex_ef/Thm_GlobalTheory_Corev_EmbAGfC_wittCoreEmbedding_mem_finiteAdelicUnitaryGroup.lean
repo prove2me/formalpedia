@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ef.Thm_GlobalTheory_Corev_EmbAGfC_wittCoreEmbedding_mem_finiteAdelicUnitaryGroup
 -- name    : GlobalTheory.Corev.EmbAGfC.wittCoreEmbedding_mem_finiteAdelicUnitaryGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:46:34.929947+00:00
 -- url     : https://prove2.me/theorems/3cef2d74-eefd-562e-b559-6b8fd34806e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5f.Thm_GlobalTheory_FinPl_SplitPt_pr_incA_int_mem
 -- name    : GlobalTheory.FinPl.SplitPt.pr_incA_int_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:07:29.23722+00:00
 -- url     : https://prove2.me/theorems/1b5fd422-cf62-542e-9f89-4f2dffc9ecfe

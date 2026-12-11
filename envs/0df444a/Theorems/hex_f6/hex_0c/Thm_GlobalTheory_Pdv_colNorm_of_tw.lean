@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_0c.Thm_GlobalTheory_Pdv_colNorm_of_tw
 -- name    : GlobalTheory.Pdv.colNorm_of_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:02:37.090131+00:00
 -- url     : https://prove2.me/theorems/f60c7066-c266-53ed-b88e-8f539721ba51

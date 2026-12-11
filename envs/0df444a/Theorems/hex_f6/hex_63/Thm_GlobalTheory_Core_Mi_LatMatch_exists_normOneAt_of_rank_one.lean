@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_63.Thm_GlobalTheory_Core_Mi_LatMatch_exists_normOneAt_of_rank_one
 -- name    : GlobalTheory.Core.Mi.LatMatch.exists_normOneAt_of_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:25:25.838832+00:00
 -- url     : https://prove2.me/theorems/f6635541-c83f-5923-84bc-8e3770e5ceba

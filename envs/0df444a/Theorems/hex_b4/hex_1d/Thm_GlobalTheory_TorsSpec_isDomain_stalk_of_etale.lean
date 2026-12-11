@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_1d.Thm_GlobalTheory_TorsSpec_isDomain_stalk_of_etale
 -- name    : GlobalTheory.TorsSpec.isDomain_stalk_of_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:08:35.60787+00:00
 -- url     : https://prove2.me/theorems/b41d00e2-f2e0-5cc8-90a4-660aefd12733

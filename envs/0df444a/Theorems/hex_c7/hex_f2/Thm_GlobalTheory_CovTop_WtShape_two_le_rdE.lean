@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f2.Thm_GlobalTheory_CovTop_WtShape_two_le_rdE
 -- name    : GlobalTheory.CovTop.WtShape.two_le_rdE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:22:27.77824+00:00
 -- url     : https://prove2.me/theorems/c7f28713-9324-5ff4-95e0-ff454206a10d

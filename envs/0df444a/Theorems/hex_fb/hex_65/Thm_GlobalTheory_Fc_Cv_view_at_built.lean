@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_65.Thm_GlobalTheory_Fc_Cv_view_at_built
 -- name    : GlobalTheory.Fc.Cv.view_at_built
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:26:23.413798+00:00
 -- url     : https://prove2.me/theorems/fb653e1e-123a-5bcd-b2e6-fae3f3228f64

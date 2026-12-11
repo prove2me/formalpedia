@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a7.Thm_GRHPack_IsPotCrys_relIndex_dvd_of_orthogonal
 -- name    : GRHPack.IsPotCrys.relIndex_dvd_of_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T22:49:25.22456+00:00
 -- url     : https://prove2.me/theorems/3ba7c809-683b-52ad-a26f-71250568cd79

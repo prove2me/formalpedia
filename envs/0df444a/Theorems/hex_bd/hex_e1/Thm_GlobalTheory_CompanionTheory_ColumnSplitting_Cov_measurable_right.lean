@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e1.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_Cov_measurable_right
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.Cov.measurable_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:24:24.083996+00:00
 -- url     : https://prove2.me/theorems/bde16d9b-9077-5706-bc07-261050c36f40

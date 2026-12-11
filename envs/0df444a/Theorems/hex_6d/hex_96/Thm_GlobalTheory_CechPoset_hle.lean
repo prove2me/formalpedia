@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_96.Thm_GlobalTheory_CechPoset_hle
 -- name    : GlobalTheory.CechPoset.hle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:12:29.402045+00:00
 -- url     : https://prove2.me/theorems/6d9679fb-126c-574f-99db-5b7e93e1d8c9

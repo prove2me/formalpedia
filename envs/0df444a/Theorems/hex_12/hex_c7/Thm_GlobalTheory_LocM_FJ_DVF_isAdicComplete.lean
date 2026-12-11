@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c7.Thm_GlobalTheory_LocM_FJ_DVF_isAdicComplete
 -- name    : GlobalTheory.LocM.FJ.DVF.isAdicComplete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:14:40.435594+00:00
 -- url     : https://prove2.me/theorems/12c7afe2-4179-5c93-bf6b-06a13ac4c48b

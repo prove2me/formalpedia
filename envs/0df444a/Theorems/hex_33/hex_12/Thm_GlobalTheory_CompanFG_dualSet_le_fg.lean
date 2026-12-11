@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_12.Thm_GlobalTheory_CompanFG_dualSet_le_fg
 -- name    : GlobalTheory.CompanFG.dualSet_le_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:43:40.375568+00:00
 -- url     : https://prove2.me/theorems/3312ebe8-e8e9-5a68-b0e8-3097dcb05c47

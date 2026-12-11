@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f5.Thm_GlobalTheory_CompanionTheory_StdChart_mem_P
 -- name    : GlobalTheory.CompanionTheory.StdChart.mem_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:48:37.725757+00:00
 -- url     : https://prove2.me/theorems/9cf5b08d-cd97-5df4-96ff-b97b342e98c7

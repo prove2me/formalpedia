@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_95.Thm_GlobalTheory_SiegUniq_eq_of_siegPB
 -- name    : GlobalTheory.SiegUniq.eq_of_siegPB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:52:56.938184+00:00
 -- url     : https://prove2.me/theorems/b3957c16-26f6-5257-af0e-8669ec2c658f

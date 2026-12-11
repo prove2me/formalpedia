@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_68.Thm_GlobalTheory_AdForm_RatMove_sd_lat
 -- name    : GlobalTheory.AdForm.RatMove.sd_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:45:59.438205+00:00
 -- url     : https://prove2.me/theorems/ad68f34a-1711-54dc-90ee-57eb57900456

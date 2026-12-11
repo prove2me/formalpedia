@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_78.Thm_GlobalTheory_LogKS_FieldImage_app_push
 -- name    : GlobalTheory.LogKS.FieldImage.app_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:11:04.767597+00:00
 -- url     : https://prove2.me/theorems/ba782933-23e9-5ced-83fc-3ba6f8bec067

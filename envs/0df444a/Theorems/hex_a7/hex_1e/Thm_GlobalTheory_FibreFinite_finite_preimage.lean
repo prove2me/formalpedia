@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_1e.Thm_GlobalTheory_FibreFinite_finite_preimage
 -- name    : GlobalTheory.FibreFinite.finite_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:27:19.614351+00:00
 -- url     : https://prove2.me/theorems/a71e0a52-a363-5243-b9c1-579d4b5eb8df

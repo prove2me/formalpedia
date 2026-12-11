@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_68.Thm_GlobalTheory_CompanionTheory_RkCoef_integral_right_rat
 -- name    : GlobalTheory.CompanionTheory.RkCoef.integral_right_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:27:23.782663+00:00
 -- url     : https://prove2.me/theorems/ef687aff-aa6a-57f4-bdd2-b25e561bece5

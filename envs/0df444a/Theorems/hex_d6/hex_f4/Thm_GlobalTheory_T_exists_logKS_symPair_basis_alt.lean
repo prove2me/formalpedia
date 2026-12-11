@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f4.Thm_GlobalTheory_T_exists_logKS_symPair_basis_alt
 -- name    : GlobalTheory.T.exists_logKS_symPair_basis_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:12:44.135134+00:00
 -- url     : https://prove2.me/theorems/d6f4d440-449d-5083-a3b1-e1e9e6769de6

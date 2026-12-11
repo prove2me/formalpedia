@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f6.Thm_GlobalTheory_SplitFrameLat_sec_mem_iff
 -- name    : GlobalTheory.SplitFrameLat.sec_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:50:22.359809+00:00
 -- url     : https://prove2.me/theorems/59f60871-ce24-5863-bac8-d15372ea91a4

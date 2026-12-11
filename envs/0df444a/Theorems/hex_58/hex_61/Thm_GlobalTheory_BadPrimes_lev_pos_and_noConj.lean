@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_61.Thm_GlobalTheory_BadPrimes_lev_pos_and_noConj
 -- name    : GlobalTheory.BadPrimes.lev_pos_and_noConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:38:29.51948+00:00
 -- url     : https://prove2.me/theorems/5861416a-1350-59d1-9814-b368ea94b30b

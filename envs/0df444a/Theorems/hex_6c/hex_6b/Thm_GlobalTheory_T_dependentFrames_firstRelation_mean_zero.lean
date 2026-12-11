@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_6b.Thm_GlobalTheory_T_dependentFrames_firstRelation_mean_zero
 -- name    : GlobalTheory.T.dependentFrames_firstRelation_mean_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:17:01.106327+00:00
 -- url     : https://prove2.me/theorems/6c6b3ea0-5d7e-5ae3-a6cf-8e4c42e0ae6e

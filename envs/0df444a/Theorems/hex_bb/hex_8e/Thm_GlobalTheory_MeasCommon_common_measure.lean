@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_8e.Thm_GlobalTheory_MeasCommon_common_measure
 -- name    : GlobalTheory.MeasCommon.common_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:32:42.67608+00:00
 -- url     : https://prove2.me/theorems/bb8e4361-3ed4-55ab-896b-4eca81d12aae

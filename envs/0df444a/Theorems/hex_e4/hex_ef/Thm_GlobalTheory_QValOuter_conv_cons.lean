@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ef.Thm_GlobalTheory_QValOuter_conv_cons
 -- name    : GlobalTheory.QValOuter.conv_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:43:51.341811+00:00
 -- url     : https://prove2.me/theorems/e4efe28b-6ff6-56c1-bae6-6f637f75aa1c

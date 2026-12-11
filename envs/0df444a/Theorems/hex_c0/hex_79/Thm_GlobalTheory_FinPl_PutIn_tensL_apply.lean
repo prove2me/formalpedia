@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_79.Thm_GlobalTheory_FinPl_PutIn_tensL_apply
 -- name    : GlobalTheory.FinPl.PutIn.tensL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:29:32.726868+00:00
 -- url     : https://prove2.me/theorems/c079b5d8-5572-5d3a-a3a6-a9e8ef561da8

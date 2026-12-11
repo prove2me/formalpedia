@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_9d.Thm_GlobalTheory_Obs_PrimitivePullback_isPullO2_unique
 -- name    : GlobalTheory.Obs.PrimitivePullback.isPullO2_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:28:53.210957+00:00
 -- url     : https://prove2.me/theorems/e19d6d58-d315-5b8f-b673-545461bc86d9

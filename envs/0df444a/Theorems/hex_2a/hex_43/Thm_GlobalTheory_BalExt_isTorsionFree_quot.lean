@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_43.Thm_GlobalTheory_BalExt_isTorsionFree_quot
 -- name    : GlobalTheory.BalExt.isTorsionFree_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:16:26.576577+00:00
 -- url     : https://prove2.me/theorems/2a4327ac-fd6c-5859-a9b6-a9f532bc7a67

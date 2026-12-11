@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e7.Thm_GlobalTheory_KeySwapSec_exists_isFibreOf_of_isMul
 -- name    : GlobalTheory.KeySwapSec.exists_isFibreOf_of_isMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:49:45.467793+00:00
 -- url     : https://prove2.me/theorems/9ce7f277-a10f-559f-b192-89a7de010d50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ef.Thm_GlobalTheory_PolDeg_Wit_grpPullback_id
 -- name    : GlobalTheory.PolDeg.Wit.grpPullback_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:09:49.497018+00:00
 -- url     : https://prove2.me/theorems/17efc4a0-f768-59f7-a463-08cfec12723e

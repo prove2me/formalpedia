@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b0.Thm_PositivityTheory_Rg_Sw_Glob_OG_exists_nU
 -- name    : PositivityTheory.Rg.Sw.Glob.OG.exists_nU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:07:49.008796+00:00
 -- url     : https://prove2.me/theorems/1cb0aaa0-2483-5f7c-8e0d-9c1f3865c456

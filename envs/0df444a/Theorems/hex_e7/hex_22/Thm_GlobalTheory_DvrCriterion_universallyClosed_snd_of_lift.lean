@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_22.Thm_GlobalTheory_DvrCriterion_universallyClosed_snd_of_lift
 -- name    : GlobalTheory.DvrCriterion.universallyClosed_snd_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:34:37.382712+00:00
 -- url     : https://prove2.me/theorems/e722bc39-3727-588d-8fe5-feae8c58fa4d

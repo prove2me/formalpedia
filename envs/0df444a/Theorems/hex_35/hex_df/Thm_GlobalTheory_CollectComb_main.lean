@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_df.Thm_GlobalTheory_CollectComb_main
 -- name    : GlobalTheory.CollectComb.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:37:29.77306+00:00
 -- url     : https://prove2.me/theorems/35df6f88-9563-5e0e-9bf5-4cf9ccdcf0bb

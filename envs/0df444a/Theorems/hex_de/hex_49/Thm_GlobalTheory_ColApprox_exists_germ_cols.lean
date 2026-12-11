@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_49.Thm_GlobalTheory_ColApprox_exists_germ_cols
 -- name    : GlobalTheory.ColApprox.exists_germ_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:42:14.21815+00:00
 -- url     : https://prove2.me/theorems/de499757-1f75-529d-970d-fdde9e186875

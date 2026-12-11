@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_7d.Thm_GlobalTheory_HalfTmul_exists_tmul_mem_perO
 -- name    : GlobalTheory.HalfTmul.exists_tmul_mem_perO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:05:34.643292+00:00
 -- url     : https://prove2.me/theorems/a47dcec4-b0cd-5084-aff5-1aae44b8680e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_9c.Thm_GlobalTheory_Core_Mi_KTwoAwayLevel_conj_fix
 -- name    : GlobalTheory.Core.Mi.KTwoAwayLevel.conj_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:24:41.931381+00:00
 -- url     : https://prove2.me/theorems/339cc204-05e5-5bb5-b6cc-1ec5aad77970

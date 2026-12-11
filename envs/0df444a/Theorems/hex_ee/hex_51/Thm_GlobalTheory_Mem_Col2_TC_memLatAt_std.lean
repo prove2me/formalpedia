@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_51.Thm_GlobalTheory_Mem_Col2_TC_memLatAt_std
 -- name    : GlobalTheory.Mem.Col2.TC.memLatAt_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:11:23.162761+00:00
 -- url     : https://prove2.me/theorems/ee514e4e-e601-5bb7-8912-23db78eb94ac

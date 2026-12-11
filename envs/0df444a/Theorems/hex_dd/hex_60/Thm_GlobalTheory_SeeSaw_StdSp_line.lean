@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_60.Thm_GlobalTheory_SeeSaw_StdSp_line
 -- name    : GlobalTheory.SeeSaw.StdSp.line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:57:38.117068+00:00
 -- url     : https://prove2.me/theorems/dd60d664-b491-5011-bb43-de91675f9a9b

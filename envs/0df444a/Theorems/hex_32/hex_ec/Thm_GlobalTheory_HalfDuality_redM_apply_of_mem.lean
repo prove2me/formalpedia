@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ec.Thm_GlobalTheory_HalfDuality_redM_apply_of_mem
 -- name    : GlobalTheory.HalfDuality.redM_apply_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:38:37.784779+00:00
 -- url     : https://prove2.me/theorems/32ecc3cf-c7e1-58c4-989c-d609d6616bde

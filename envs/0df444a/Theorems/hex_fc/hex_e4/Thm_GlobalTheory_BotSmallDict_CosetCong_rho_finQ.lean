@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e4.Thm_GlobalTheory_BotSmallDict_CosetCong_rho_finQ
 -- name    : GlobalTheory.BotSmallDict.CosetCong.rho_finQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:15:07.160925+00:00
 -- url     : https://prove2.me/theorems/fce405b4-d139-55f2-a73f-fe69f16fd587

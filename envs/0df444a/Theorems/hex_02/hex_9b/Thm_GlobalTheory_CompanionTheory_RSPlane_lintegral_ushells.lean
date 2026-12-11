@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_9b.Thm_GlobalTheory_CompanionTheory_RSPlane_lintegral_ushells
 -- name    : GlobalTheory.CompanionTheory.RSPlane.lintegral_ushells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:58:56.871165+00:00
 -- url     : https://prove2.me/theorems/029b7815-a09a-535c-b3c6-6a580a7c9f76

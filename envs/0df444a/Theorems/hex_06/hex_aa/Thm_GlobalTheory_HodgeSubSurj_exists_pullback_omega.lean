@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_aa.Thm_GlobalTheory_HodgeSubSurj_exists_pullback_omega
 -- name    : GlobalTheory.HodgeSubSurj.exists_pullback_omega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:59:03.144039+00:00
 -- url     : https://prove2.me/theorems/06aa9935-7f95-54bc-a567-23d66069249a

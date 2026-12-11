@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_0f.Thm_GRHPack_BesselSystem_open_cell
 -- name    : GRHPack.BesselSystem.open_cell
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:38:28.859281+00:00
 -- url     : https://prove2.me/theorems/190f63ec-fa57-5526-a75c-4a4d6a8a3c25

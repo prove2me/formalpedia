@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_1d.Thm_GRHPack_CMLattice_one_le_norm_coeff_translatedWp_nonsplit
 -- name    : GRHPack.CMLattice.one_le_norm_coeff_translatedWp_nonsplit
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:48:10.984535+00:00
 -- url     : https://prove2.me/theorems/f81db678-a575-5801-9ab6-e32df74a293b

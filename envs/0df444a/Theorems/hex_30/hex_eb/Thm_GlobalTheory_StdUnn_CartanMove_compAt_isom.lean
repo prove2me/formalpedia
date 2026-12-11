@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_eb.Thm_GlobalTheory_StdUnn_CartanMove_compAt_isom
 -- name    : GlobalTheory.StdUnn.CartanMove.compAt_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:13:06.981934+00:00
 -- url     : https://prove2.me/theorems/30eb416b-0ae1-56cb-9164-13e250e98a5f

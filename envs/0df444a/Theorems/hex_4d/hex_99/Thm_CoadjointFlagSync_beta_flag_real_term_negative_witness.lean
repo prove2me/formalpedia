@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_99.Thm_CoadjointFlagSync_beta_flag_real_term_negative_witness
 -- name    : CoadjointFlagSync.beta_flag_real_term_negative_witness
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:55:11.891606+00:00
 -- url     : https://prove2.me/theorems/4d993d4f-4ec9-58cd-86d5-4ebf14b64bb5

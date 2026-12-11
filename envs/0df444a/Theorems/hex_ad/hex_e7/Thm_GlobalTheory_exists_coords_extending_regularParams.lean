@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e7.Thm_GlobalTheory_exists_coords_extending_regularParams
 -- name    : GlobalTheory.exists_coords_extending_regularParams
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:34:27.152882+00:00
 -- url     : https://prove2.me/theorems/ade7a3f1-69e1-5efd-81fe-94c27dee67d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ee.Thm_GlobalTheory_HoweSplitSmall_isPair_small
 -- name    : GlobalTheory.HoweSplitSmall.isPair_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:23:08.341239+00:00
 -- url     : https://prove2.me/theorems/e3ee5b7a-e0cb-51fa-8e0f-d3b461400082

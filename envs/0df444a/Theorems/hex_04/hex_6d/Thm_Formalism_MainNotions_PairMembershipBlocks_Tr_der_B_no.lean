@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_6d.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_der_B_no
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.der_B_no
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:32:36.086363+00:00
 -- url     : https://prove2.me/theorems/046d7b96-5e53-5f2b-81c0-3cbdd8e56e23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e8.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_mul_Bpl
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.mul_Bpl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:33:49.236824+00:00
 -- url     : https://prove2.me/theorems/a7e82a45-c2d7-5965-9024-ee122fde2712

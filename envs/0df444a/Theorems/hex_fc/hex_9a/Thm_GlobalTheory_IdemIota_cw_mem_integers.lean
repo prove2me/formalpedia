@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_9a.Thm_GlobalTheory_IdemIota_cw_mem_integers
 -- name    : GlobalTheory.IdemIota.cw_mem_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:10:26.024466+00:00
 -- url     : https://prove2.me/theorems/fc9afb56-d146-5635-b710-96a40ec6a4cf

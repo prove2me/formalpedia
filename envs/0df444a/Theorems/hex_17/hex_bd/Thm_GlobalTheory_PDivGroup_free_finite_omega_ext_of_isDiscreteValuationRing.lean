@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_bd.Thm_GlobalTheory_PDivGroup_free_finite_omega_ext_of_isDiscreteValuationRing
 -- name    : GlobalTheory.PDivGroup.free_finite_omega_ext_of_isDiscreteValuationRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:13:29.537945+00:00
 -- url     : https://prove2.me/theorems/17bd2fb9-8067-56d8-b049-eb5141457c0e

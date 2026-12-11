@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a3.Thm_P2M_GlobalTheory_SiegCover_unitOn_one__cabbe0a8c7e4
 -- name    : P2M_GlobalTheory_SiegCover_unitOn_one__cabbe0a8c7e4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:15:18.576325+00:00
 -- url     : https://prove2.me/theorems/dea3adaf-13b8-5317-b69b-86da1e45604f

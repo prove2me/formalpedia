@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0b.Thm_GlobalTheory_LastOmb_isLoc_one
 -- name    : GlobalTheory.LastOmb.isLoc_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:42:22.779958+00:00
 -- url     : https://prove2.me/theorems/540b309c-0961-5804-92a6-a9fee226fd05

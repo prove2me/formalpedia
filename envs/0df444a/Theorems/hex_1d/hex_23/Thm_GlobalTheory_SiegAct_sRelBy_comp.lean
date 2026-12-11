@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_23.Thm_GlobalTheory_SiegAct_sRelBy_comp
 -- name    : GlobalTheory.SiegAct.sRelBy_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:37:10.084403+00:00
 -- url     : https://prove2.me/theorems/1d232db9-0af1-5c94-b738-6b3ab7742cf6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ce.Thm_GlobalTheory_T_abelianLift_reduction_standard_facts
 -- name    : GlobalTheory.T.abelianLift_reduction_standard_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:09:23.501089+00:00
 -- url     : https://prove2.me/theorems/34ce4c34-a24e-534c-aab0-4402d33ae897

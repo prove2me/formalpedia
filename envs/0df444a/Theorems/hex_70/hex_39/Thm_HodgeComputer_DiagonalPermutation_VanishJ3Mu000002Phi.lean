@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_39.Thm_HodgeComputer_DiagonalPermutation_VanishJ3Mu000002Phi
 -- name    : HodgeComputer.DiagonalPermutation.VanishJ3Mu000002Phi
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-11T04:17:49.871797+00:00
 -- url     : https://prove2.me/theorems/7039aa21-aaff-5360-9570-c1a5727f6d04

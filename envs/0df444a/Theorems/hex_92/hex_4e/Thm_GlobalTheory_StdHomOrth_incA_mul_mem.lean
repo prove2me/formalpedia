@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_4e.Thm_GlobalTheory_StdHomOrth_incA_mul_mem
 -- name    : GlobalTheory.StdHomOrth.incA_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:03:15.891474+00:00
 -- url     : https://prove2.me/theorems/924ead29-e73f-5792-9199-32800dc36139

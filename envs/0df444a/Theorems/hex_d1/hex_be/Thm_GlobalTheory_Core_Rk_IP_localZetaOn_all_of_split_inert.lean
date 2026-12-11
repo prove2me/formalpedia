@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_be.Thm_GlobalTheory_Core_Rk_IP_localZetaOn_all_of_split_inert
 -- name    : GlobalTheory.Core.Rk.IP.localZetaOn_all_of_split_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:08:14.511413+00:00
 -- url     : https://prove2.me/theorems/d1be1567-9234-5f4e-b4ca-ea6decf6ff4c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a8.Thm_GlobalTheory_EpsRedFr_epsRed_tangent_frX
 -- name    : GlobalTheory.EpsRedFr.epsRed_tangent_frX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:27:13.63122+00:00
 -- url     : https://prove2.me/theorems/d1a83055-56b7-52f4-8e92-adf8b35ec0e9

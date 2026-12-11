@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f9.Thm_GlobalTheory_SeeSawLastValue_autFun_add
 -- name    : GlobalTheory.SeeSawLastValue.autFun_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:08:25.992687+00:00
 -- url     : https://prove2.me/theorems/c7f90c09-e2be-5a76-b217-0f312be9d422

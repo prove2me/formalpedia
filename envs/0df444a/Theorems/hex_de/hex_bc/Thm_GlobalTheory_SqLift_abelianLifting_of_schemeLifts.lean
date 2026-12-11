@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_bc.Thm_GlobalTheory_SqLift_abelianLifting_of_schemeLifts
 -- name    : GlobalTheory.SqLift.abelianLifting_of_schemeLifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:58:54.346514+00:00
 -- url     : https://prove2.me/theorems/debc4162-e6cd-5cf3-90ab-9570c831e3eb

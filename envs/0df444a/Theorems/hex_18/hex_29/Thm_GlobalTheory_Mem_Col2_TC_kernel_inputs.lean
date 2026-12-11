@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_29.Thm_GlobalTheory_Mem_Col2_TC_kernel_inputs
 -- name    : GlobalTheory.Mem.Col2.TC.kernel_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:46:31.505552+00:00
 -- url     : https://prove2.me/theorems/18292da3-6584-50ee-8d01-f3ab0d0b0f44

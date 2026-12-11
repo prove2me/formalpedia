@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for MFInterchange.lemma_B_3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @joaobasso
 -- created : 2026-12-11T01:13:59.753059+00:00
 -- url     : https://prove2.me/submissions/b22b44e3-c05f-4b01-b02a-052b6d46fce4
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_0b.hex_42.Thm_QAlgorithms_Papers_Independent_Extend50_P18_young_projector_partial_trace
 import Theorems.hex_29.hex_dd.Thm_KWSpectrum_Estimator_eq_2_4_projections

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c7.Thm_P2M_GlobalTheory_IdVGen_intAt_add__09c84df51910
 -- name    : P2M_GlobalTheory_IdVGen_intAt_add__09c84df51910
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:11:00.342358+00:00
 -- url     : https://prove2.me/theorems/6bc72afd-741e-556e-a8c0-b19a7773b891

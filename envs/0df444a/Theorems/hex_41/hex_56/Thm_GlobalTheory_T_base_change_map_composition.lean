@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_56.Thm_GlobalTheory_T_base_change_map_composition
 -- name    : GlobalTheory.T.base_change_map_composition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:42:15.057578+00:00
 -- url     : https://prove2.me/theorems/415675a6-9311-53fd-8641-ca6a708f1ed0

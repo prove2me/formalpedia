@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_12.Thm_GlobalTheory_MovedTransLat_mem_La_of_finRat
 -- name    : GlobalTheory.MovedTransLat.mem_La_of_finRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:41:47.804391+00:00
 -- url     : https://prove2.me/theorems/7112ad16-370c-55fa-ba69-6850caa7b508

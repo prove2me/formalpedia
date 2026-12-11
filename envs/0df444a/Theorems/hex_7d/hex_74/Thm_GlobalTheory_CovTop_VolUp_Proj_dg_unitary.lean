@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_74.Thm_GlobalTheory_CovTop_VolUp_Proj_dg_unitary
 -- name    : GlobalTheory.CovTop.VolUp.Proj.dg_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:19:20.892549+00:00
 -- url     : https://prove2.me/theorems/7d74320d-6ba1-58d9-887e-af309f73796e

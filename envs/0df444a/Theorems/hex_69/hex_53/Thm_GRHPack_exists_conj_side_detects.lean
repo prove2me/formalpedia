@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_53.Thm_GRHPack_exists_conj_side_detects
 -- name    : GRHPack.exists_conj_side_detects
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:50:13.290973+00:00
 -- url     : https://prove2.me/theorems/6953b9c9-57e3-53f9-af94-1a4c5a66153f

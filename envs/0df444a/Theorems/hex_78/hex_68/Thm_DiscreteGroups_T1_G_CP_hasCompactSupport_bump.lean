@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_68.Thm_DiscreteGroups_T1_G_CP_hasCompactSupport_bump
 -- name    : DiscreteGroups.T1.G.CP.hasCompactSupport_bump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:47:52.055721+00:00
 -- url     : https://prove2.me/theorems/7868e2a2-e842-5a31-b5fa-679c4a091261

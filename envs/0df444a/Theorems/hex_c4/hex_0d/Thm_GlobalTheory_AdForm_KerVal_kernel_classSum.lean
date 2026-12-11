@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0d.Thm_GlobalTheory_AdForm_KerVal_kernel_classSum
 -- name    : GlobalTheory.AdForm.KerVal.kernel_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:25:02.52719+00:00
 -- url     : https://prove2.me/theorems/c40d2459-b324-5ae1-9b92-f6738b43e785

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_78.Thm_GlobalTheory_FieldPair_AdjModel_eq_of_centre
 -- name    : GlobalTheory.FieldPair.AdjModel.eq_of_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:20:11.071637+00:00
 -- url     : https://prove2.me/theorems/13787e25-491b-55e0-9da9-d7b1c0fbcf2e

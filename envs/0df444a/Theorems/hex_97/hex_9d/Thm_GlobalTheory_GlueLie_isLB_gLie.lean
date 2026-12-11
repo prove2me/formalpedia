@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9d.Thm_GlobalTheory_GlueLie_isLB_gLie
 -- name    : GlobalTheory.GlueLie.isLB_gLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:05:18.160535+00:00
 -- url     : https://prove2.me/theorems/979db697-4c9d-5304-b52b-4c75aa6a556f

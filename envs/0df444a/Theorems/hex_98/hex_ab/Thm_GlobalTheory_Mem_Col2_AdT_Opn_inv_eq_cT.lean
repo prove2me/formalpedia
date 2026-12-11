@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ab.Thm_GlobalTheory_Mem_Col2_AdT_Opn_inv_eq_cT
 -- name    : GlobalTheory.Mem.Col2.AdT.Opn.inv_eq_cT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:06:01.621253+00:00
 -- url     : https://prove2.me/theorems/98ab6339-b2db-5be9-a6e0-ba8817abc6b4

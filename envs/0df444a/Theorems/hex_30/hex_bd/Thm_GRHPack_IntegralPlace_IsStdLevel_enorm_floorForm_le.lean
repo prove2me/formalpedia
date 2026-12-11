@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_bd.Thm_GRHPack_IntegralPlace_IsStdLevel_enorm_floorForm_le
 -- name    : GRHPack.IntegralPlace.IsStdLevel.enorm_floorForm_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T22:49:24.155883+00:00
 -- url     : https://prove2.me/theorems/30bdc077-0a86-500d-b667-c0b207e08c59

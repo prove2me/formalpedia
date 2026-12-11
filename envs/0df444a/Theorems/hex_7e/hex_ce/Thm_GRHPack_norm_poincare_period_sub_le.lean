@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ce.Thm_GRHPack_norm_poincare_period_sub_le
 -- name    : GRHPack.norm_poincare_period_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:30:47.467001+00:00
 -- url     : https://prove2.me/theorems/7ece1e7a-40ef-5c59-8338-8e283fb0e6dc

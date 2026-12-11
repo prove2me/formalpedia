@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ab.Thm_GlobalTheory_T_weil_convergence_of_siegel_set
 -- name    : GlobalTheory.T.weil_convergence_of_siegel_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:50:10.041391+00:00
 -- url     : https://prove2.me/theorems/0babf602-cac5-57c6-befc-bcf1f578ca5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_05.Thm_GlobalTheory_Core_Mi_LatMatch_pair_eq_dot
 -- name    : GlobalTheory.Core.Mi.LatMatch.pair_eq_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:25:26.81895+00:00
 -- url     : https://prove2.me/theorems/02056d18-9611-52fd-97bd-b7323b66bc35

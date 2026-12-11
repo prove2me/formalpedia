@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_26.Thm_P2M_GlobalTheory_ScaleSelfDual_mulVec_smul__2e87ad20e1ff
 -- name    : P2M_GlobalTheory_ScaleSelfDual_mulVec_smul__2e87ad20e1ff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:47:18.41006+00:00
 -- url     : https://prove2.me/theorems/0d26d50b-2af7-5030-94b5-cb12799870dd

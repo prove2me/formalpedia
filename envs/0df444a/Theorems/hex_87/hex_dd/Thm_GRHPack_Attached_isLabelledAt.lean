@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_dd.Thm_GRHPack_Attached_isLabelledAt
 -- name    : GRHPack.Attached.isLabelledAt
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T22:02:29.912486+00:00
 -- url     : https://prove2.me/theorems/87ddc74e-5b61-5848-af2d-054fa0b0d735

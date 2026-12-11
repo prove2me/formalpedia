@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_1b.Thm_GlobalTheory_CountableCompletion_exists_cdvr_mk_le_continuum
 -- name    : GlobalTheory.CountableCompletion.exists_cdvr_mk_le_continuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:02:32.635059+00:00
 -- url     : https://prove2.me/theorems/ea1b4ea4-e75e-5d62-a69c-435762c0b7fb

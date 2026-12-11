@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_df.Thm_GlobalTheory_PDForm_lie_pow_smul_mDR
 -- name    : GlobalTheory.PDForm.lie_pow_smul_mDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:10:48.669905+00:00
 -- url     : https://prove2.me/theorems/6fdf4775-903c-5840-a38f-d76918afacb5

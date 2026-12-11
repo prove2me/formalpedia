@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_9d.Thm_GlobalTheory_HomAtPer_homAt_iff_locP_perO
 -- name    : GlobalTheory.HomAtPer.homAt_iff_locP_perO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:25:40.705353+00:00
 -- url     : https://prove2.me/theorems/ea9db07c-29a7-5c1d-8550-c47846f5187b

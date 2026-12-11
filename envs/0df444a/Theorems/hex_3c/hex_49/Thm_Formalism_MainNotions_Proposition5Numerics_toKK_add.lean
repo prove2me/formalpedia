@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_49.Thm_Formalism_MainNotions_Proposition5Numerics_toKK_add
 -- name    : Formalism.MainNotions.Proposition5Numerics.toKK_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:05:01.477728+00:00
 -- url     : https://prove2.me/theorems/3c4979ae-d38e-5f96-9412-6af8e4eac7ad

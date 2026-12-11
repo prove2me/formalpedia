@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_c5.Thm_GlobalTheory_LieDual_tanVal_pullForm_eq_zero_of_lieBasis
 -- name    : GlobalTheory.LieDual.tanVal_pullForm_eq_zero_of_lieBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:51:44.69246+00:00
 -- url     : https://prove2.me/theorems/f2c5a68e-72b8-55af-8f0e-68df81c0032e

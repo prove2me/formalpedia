@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_59.Thm_GlobalTheory_CompanionTheory_IwaAd_iwaRedA
 -- name    : GlobalTheory.CompanionTheory.IwaAd.iwaRedA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:29:11.067146+00:00
 -- url     : https://prove2.me/theorems/7f59c52b-6223-5022-ab06-54c38190cb05

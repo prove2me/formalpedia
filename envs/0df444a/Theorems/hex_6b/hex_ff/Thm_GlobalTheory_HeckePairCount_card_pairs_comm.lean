@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ff.Thm_GlobalTheory_HeckePairCount_card_pairs_comm
 -- name    : GlobalTheory.HeckePairCount.card_pairs_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:21:20.85299+00:00
 -- url     : https://prove2.me/theorems/6bffcc80-e779-5f12-8af7-7d7d69366bca

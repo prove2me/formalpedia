@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8d.Thm_GlobalTheory_FinPl_ValDbl_over_keep
 -- name    : GlobalTheory.FinPl.ValDbl.over_keep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:17:03.126352+00:00
 -- url     : https://prove2.me/theorems/458dfdf9-19aa-507e-8489-ebfd08aa1ec8

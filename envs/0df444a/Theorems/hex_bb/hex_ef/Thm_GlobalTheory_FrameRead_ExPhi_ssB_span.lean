@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ef.Thm_GlobalTheory_FrameRead_ExPhi_ssB_span
 -- name    : GlobalTheory.FrameRead.ExPhi.ssB_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:48:42.315574+00:00
 -- url     : https://prove2.me/theorems/bbefad90-416e-546e-a785-a4e1796d3176

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_35.Thm_GlobalTheory_TorRef_idlAlong_pow
 -- name    : GlobalTheory.TorRef.idlAlong_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:14:59.335586+00:00
 -- url     : https://prove2.me/theorems/1035c9cf-0a0c-5e4a-80a7-d2b529d858ae

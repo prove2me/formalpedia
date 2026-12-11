@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_42.Thm_GlobalTheory_FormalOrigin_TaylorRingHom_iterate_one
 -- name    : GlobalTheory.FormalOrigin.TaylorRingHom.iterate_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:11:13.507822+00:00
 -- url     : https://prove2.me/theorems/a34278a0-6f61-537d-9273-b0fe3a54bf9b

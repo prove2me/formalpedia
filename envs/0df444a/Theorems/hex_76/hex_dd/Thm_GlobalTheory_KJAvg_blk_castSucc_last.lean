@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_dd.Thm_GlobalTheory_KJAvg_blk_castSucc_last
 -- name    : GlobalTheory.KJAvg.blk_castSucc_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:38:47.876613+00:00
 -- url     : https://prove2.me/theorems/76dd9932-d620-5724-8d5c-aaacfe067287

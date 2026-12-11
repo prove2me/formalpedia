@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_22.Thm_P2M_GlobalTheory_SeeSaw_IdVMul_tmul_mul_tmul__0a066eda2e24
 -- name    : P2M_GlobalTheory_SeeSaw_IdVMul_tmul_mul_tmul__0a066eda2e24
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:38:22.666432+00:00
 -- url     : https://prove2.me/theorems/d722b24a-712d-5b13-acfe-7ffa754cb787

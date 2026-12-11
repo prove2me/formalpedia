@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f4.Thm_GlobalTheory_CoreDesc_fnAlgClosed_core_alt
 -- name    : GlobalTheory.CoreDesc.fnAlgClosed_core_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:35:36.123935+00:00
 -- url     : https://prove2.me/theorems/93f4093b-cc31-58d1-a9fc-992a2469d499

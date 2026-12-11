@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_5d.Thm_GlobalTheory_T_loopRows_of_large_gap_discreteSeries
 -- name    : GlobalTheory.T.loopRows_of_large_gap_discreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:44:14.398073+00:00
 -- url     : https://prove2.me/theorems/1d5d7318-6cb8-541b-93ef-e4843fc84b9a

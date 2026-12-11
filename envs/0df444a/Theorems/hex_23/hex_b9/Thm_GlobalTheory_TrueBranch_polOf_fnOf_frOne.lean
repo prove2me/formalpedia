@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b9.Thm_GlobalTheory_TrueBranch_polOf_fnOf_frOne
 -- name    : GlobalTheory.TrueBranch.polOf_fnOf_frOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:46:03.523849+00:00
 -- url     : https://prove2.me/theorems/23b9b50d-4de4-50c1-a3bb-20fbe1a6688f

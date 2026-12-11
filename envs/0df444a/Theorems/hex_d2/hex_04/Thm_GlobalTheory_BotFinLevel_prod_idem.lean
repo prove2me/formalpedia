@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_04.Thm_GlobalTheory_BotFinLevel_prod_idem
 -- name    : GlobalTheory.BotFinLevel.prod_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:08:40.750725+00:00
 -- url     : https://prove2.me/theorems/d2042316-1811-575b-874a-2bc7fe87fa70

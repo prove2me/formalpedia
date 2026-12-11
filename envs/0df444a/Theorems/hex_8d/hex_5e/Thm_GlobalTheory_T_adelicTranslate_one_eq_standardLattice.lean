@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_5e.Thm_GlobalTheory_T_adelicTranslate_one_eq_standardLattice
 -- name    : GlobalTheory.T.adelicTranslate_one_eq_standardLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:15:39.873365+00:00
 -- url     : https://prove2.me/theorems/8d5e8635-6105-5086-9201-fece2ca8b1a9

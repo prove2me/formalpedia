@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_78.Thm_GlobalTheory_SquareDescent_eSec_lift_one
 -- name    : GlobalTheory.SquareDescent.eSec_lift_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:41:26.096932+00:00
 -- url     : https://prove2.me/theorems/6578fa6d-958b-5233-8a3d-10ae97cf6cd9

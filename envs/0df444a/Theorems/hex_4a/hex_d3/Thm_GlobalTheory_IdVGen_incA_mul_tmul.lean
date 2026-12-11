@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d3.Thm_GlobalTheory_IdVGen_incA_mul_tmul
 -- name    : GlobalTheory.IdVGen.incA_mul_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:07:06.930041+00:00
 -- url     : https://prove2.me/theorems/4ad3399d-9699-5dde-8811-017f29ca8c8e

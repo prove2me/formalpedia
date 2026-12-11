@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ab.Thm_GlobalTheory_AmpleDown_isFinite_of_lift
 -- name    : GlobalTheory.AmpleDown.isFinite_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:08:32.718833+00:00
 -- url     : https://prove2.me/theorems/1cabf3e2-9c2c-5ecd-886c-ccb05a3b5215

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ed.Thm_GlobalTheory_BotFinLevel_dualCoord_actO
 -- name    : GlobalTheory.BotFinLevel.dualCoord_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:18:28.993943+00:00
 -- url     : https://prove2.me/theorems/d8ed0a2c-aa18-5d16-bfa7-4ceb9000a204

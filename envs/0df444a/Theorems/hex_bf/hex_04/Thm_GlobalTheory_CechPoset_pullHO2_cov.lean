@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_04.Thm_GlobalTheory_CechPoset_pullHO2_cov
 -- name    : GlobalTheory.CechPoset.pullHO2_cov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:17:24.820528+00:00
 -- url     : https://prove2.me/theorems/bf047bf0-ea10-5312-9c3a-bf10f46d8e54

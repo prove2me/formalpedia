@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_55.Thm_GlobalTheory_T_liftWeightRho_nonThickPlace_centre_width
 -- name    : GlobalTheory.T.liftWeightRho_nonThickPlace_centre_width
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:53:41.66451+00:00
 -- url     : https://prove2.me/theorems/e455b910-9ef4-5675-966a-8a5cda106f50

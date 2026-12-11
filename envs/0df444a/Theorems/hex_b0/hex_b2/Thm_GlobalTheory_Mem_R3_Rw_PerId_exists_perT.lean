@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b2.Thm_GlobalTheory_Mem_R3_Rw_PerId_exists_perT
 -- name    : GlobalTheory.Mem.R3.Rw.PerId.exists_perT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:07:23.42199+00:00
 -- url     : https://prove2.me/theorems/b0b2c8d8-445e-5afa-9e81-c9e198bc5c0b

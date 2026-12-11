@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_be.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibCompact_exists_compact_support
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibCompact.exists_compact_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:30:46.487686+00:00
 -- url     : https://prove2.me/theorems/25be7551-7baa-5d7c-8877-efbf9e237b05

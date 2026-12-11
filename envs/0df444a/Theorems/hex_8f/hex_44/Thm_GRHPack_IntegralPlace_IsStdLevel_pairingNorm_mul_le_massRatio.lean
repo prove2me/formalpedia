@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_44.Thm_GRHPack_IntegralPlace_IsStdLevel_pairingNorm_mul_le_massRatio
 -- name    : GRHPack.IntegralPlace.IsStdLevel.pairingNorm_mul_le_massRatio
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T22:49:25.082057+00:00
 -- url     : https://prove2.me/theorems/8f440db5-953c-5879-894b-b1804b6367a9

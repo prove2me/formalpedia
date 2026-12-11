@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_17.Thm_GlobalTheory_ArcLieCoord_tan_le
 -- name    : GlobalTheory.ArcLieCoord.tan_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:09:08.356663+00:00
 -- url     : https://prove2.me/theorems/ad179536-e160-5898-b980-3fc79d115437

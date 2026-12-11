@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a7.Thm_GlobalTheory_Core_Mi_LatMatch_TraceX_latV_iff_hatL
 -- name    : GlobalTheory.Core.Mi.LatMatch.TraceX.latV_iff_hatL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:10:43.668874+00:00
 -- url     : https://prove2.me/theorems/ada7ee6c-5d58-5e2d-af9e-cfb9410adbc0

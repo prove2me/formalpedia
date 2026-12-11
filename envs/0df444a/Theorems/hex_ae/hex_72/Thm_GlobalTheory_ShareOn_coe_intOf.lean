@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_72.Thm_GlobalTheory_ShareOn_coe_intOf
 -- name    : GlobalTheory.ShareOn.coe_intOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:13:50.094491+00:00
 -- url     : https://prove2.me/theorems/ae72eceb-fb20-5a8b-a73c-0ef8323a9617

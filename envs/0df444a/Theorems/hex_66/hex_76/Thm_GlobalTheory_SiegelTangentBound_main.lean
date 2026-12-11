@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_76.Thm_GlobalTheory_SiegelTangentBound_main
 -- name    : GlobalTheory.SiegelTangentBound.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:34:22.852725+00:00
 -- url     : https://prove2.me/theorems/6676c64d-87d5-5e92-a08c-a32914ecd097

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_0a.Thm_GlobalTheory_CompanionTheory_SmallLift_exB_of_bc
 -- name    : GlobalTheory.CompanionTheory.SmallLift.exB_of_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:06:53.443427+00:00
 -- url     : https://prove2.me/theorems/880a4251-bc07-5732-acd7-698334343392

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_38.Thm_GlobalTheory_SiegLevCalc_sRel_principal
 -- name    : GlobalTheory.SiegLevCalc.sRel_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:32:50.411553+00:00
 -- url     : https://prove2.me/theorems/ab38340c-9de0-56a7-8de8-18dd251ebb43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_fe.Thm_GlobalTheory_T_eq_adjoint_apply_of_weightedQuadraticSum_polar
 -- name    : GlobalTheory.T.eq_adjoint_apply_of_weightedQuadraticSum_polar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:11:12.335326+00:00
 -- url     : https://prove2.me/theorems/93fe0d24-3e89-592d-a0e4-db5981efc20a

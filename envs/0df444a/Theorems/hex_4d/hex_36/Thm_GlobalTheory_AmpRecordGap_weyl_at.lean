@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_36.Thm_GlobalTheory_AmpRecordGap_weyl_at
 -- name    : GlobalTheory.AmpRecordGap.weyl_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:16:39.15508+00:00
 -- url     : https://prove2.me/theorems/4d3648f8-bf3f-5e86-bc9e-e7b543ba6b3c

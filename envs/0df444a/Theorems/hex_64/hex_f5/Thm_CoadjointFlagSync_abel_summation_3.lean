@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f5.Thm_CoadjointFlagSync_abel_summation_3
 -- name    : CoadjointFlagSync.abel_summation_3
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:54:43.09621+00:00
 -- url     : https://prove2.me/theorems/64f54bb9-e4b6-548c-9669-9d43d8b27093

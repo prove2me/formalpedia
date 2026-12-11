@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f7.Thm_GlobalTheory_AbelianLimit_abelianScheme_descends_to_fg_subring_anyDim
 -- name    : GlobalTheory.AbelianLimit.abelianScheme_descends_to_fg_subring_anyDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:40:40.181614+00:00
 -- url     : https://prove2.me/theorems/45f74faa-60d3-5978-99e6-d090942eab80

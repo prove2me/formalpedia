@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_74.Thm_GlobalTheory_T_cuspFormsRatioOnComponent_of_birational
 -- name    : GlobalTheory.T.cuspFormsRatioOnComponent_of_birational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:49:11.269311+00:00
 -- url     : https://prove2.me/theorems/f97424f1-024d-54e6-9f49-da40ffa01227

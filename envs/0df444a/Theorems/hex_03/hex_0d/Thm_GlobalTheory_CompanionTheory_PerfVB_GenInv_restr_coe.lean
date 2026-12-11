@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0d.Thm_GlobalTheory_CompanionTheory_PerfVB_GenInv_restr_coe
 -- name    : GlobalTheory.CompanionTheory.PerfVB.GenInv.restr_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:13:14.156699+00:00
 -- url     : https://prove2.me/theorems/030d4cf3-1146-59bf-b7f6-07abe96af033

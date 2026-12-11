@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_80.Thm_GlobalTheory_CompanionTheory_RSPlane_exists_K_shell
 -- name    : GlobalTheory.CompanionTheory.RSPlane.exists_K_shell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:59:44.678694+00:00
 -- url     : https://prove2.me/theorems/f5806af0-28ce-59a2-bbb3-ef8f5d4e964f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ff.Thm_GlobalTheory_BalExt_finite_bilinForm
 -- name    : GlobalTheory.BalExt.finite_bilinForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:10:21.594209+00:00
 -- url     : https://prove2.me/theorems/65ff62da-b65b-5d31-81a9-48b6d8be6a79

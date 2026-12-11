@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d4.Thm_GlobalTheory_FockFrameChange_change_mul
 -- name    : GlobalTheory.FockFrameChange.change_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:38:35.893939+00:00
 -- url     : https://prove2.me/theorems/fdd42281-a690-562f-aeda-d6d06a883984

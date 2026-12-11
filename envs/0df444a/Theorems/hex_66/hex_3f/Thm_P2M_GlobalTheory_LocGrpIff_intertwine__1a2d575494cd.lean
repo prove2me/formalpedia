@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_3f.Thm_P2M_GlobalTheory_LocGrpIff_intertwine__1a2d575494cd
 -- name    : P2M_GlobalTheory_LocGrpIff_intertwine__1a2d575494cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:57:00.504019+00:00
 -- url     : https://prove2.me/theorems/663f6376-2fa7-5bdc-b3c0-11856bf838f1

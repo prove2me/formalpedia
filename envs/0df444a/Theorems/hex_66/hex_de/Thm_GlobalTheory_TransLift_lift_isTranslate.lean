@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_de.Thm_GlobalTheory_TransLift_lift_isTranslate
 -- name    : GlobalTheory.TransLift.lift_isTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:09:49.81224+00:00
 -- url     : https://prove2.me/theorems/66de7ecc-03a1-510d-8c97-f1b853609a00

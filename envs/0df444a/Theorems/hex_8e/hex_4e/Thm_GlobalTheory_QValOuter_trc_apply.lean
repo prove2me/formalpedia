@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4e.Thm_GlobalTheory_QValOuter_trc_apply
 -- name    : GlobalTheory.QValOuter.trc_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:11:05.019892+00:00
 -- url     : https://prove2.me/theorems/8e4e2c94-aaf3-5851-8017-03a4702f9af3

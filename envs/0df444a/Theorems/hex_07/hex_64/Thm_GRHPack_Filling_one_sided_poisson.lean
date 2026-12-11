@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_64.Thm_GRHPack_Filling_one_sided_poisson
 -- name    : GRHPack.Filling.one_sided_poisson
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T22:00:18.318985+00:00
 -- url     : https://prove2.me/theorems/076429ec-42c8-5e18-a7e5-5935bd0557a6

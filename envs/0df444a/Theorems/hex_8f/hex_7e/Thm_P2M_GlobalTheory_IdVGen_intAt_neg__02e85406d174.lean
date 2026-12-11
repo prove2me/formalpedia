@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_7e.Thm_P2M_GlobalTheory_IdVGen_intAt_neg__02e85406d174
 -- name    : P2M_GlobalTheory_IdVGen_intAt_neg__02e85406d174
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:11:41.671234+00:00
 -- url     : https://prove2.me/theorems/8f7e0a71-a9dc-54f6-89df-082dcf0dec23

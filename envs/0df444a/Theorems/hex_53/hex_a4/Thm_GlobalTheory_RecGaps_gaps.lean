@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a4.Thm_GlobalTheory_RecGaps_gaps
 -- name    : GlobalTheory.RecGaps.gaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:12:17.573777+00:00
 -- url     : https://prove2.me/theorems/53a4bd2a-d550-50ac-9de6-7ff57ca409ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_81.Thm_GlobalTheory_CosetIndCompare_frame_smul_incA
 -- name    : GlobalTheory.CosetIndCompare.frame_smul_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:41:03.681601+00:00
 -- url     : https://prove2.me/theorems/dd81cbd3-5c1e-55f5-bc70-a87935154a19

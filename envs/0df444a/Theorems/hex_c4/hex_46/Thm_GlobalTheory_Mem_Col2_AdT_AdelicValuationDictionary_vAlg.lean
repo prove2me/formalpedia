@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_46.Thm_GlobalTheory_Mem_Col2_AdT_AdelicValuationDictionary_vAlg
 -- name    : GlobalTheory.Mem.Col2.AdT.AdelicValuationDictionary.vAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:06:09.907483+00:00
 -- url     : https://prove2.me/theorems/c4461f8c-1080-5dd2-b692-029955cbdcc1

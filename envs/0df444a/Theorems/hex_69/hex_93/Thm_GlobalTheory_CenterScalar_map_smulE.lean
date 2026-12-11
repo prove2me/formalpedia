@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_93.Thm_GlobalTheory_CenterScalar_map_smulE
 -- name    : GlobalTheory.CenterScalar.map_smulE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:14:11.436367+00:00
 -- url     : https://prove2.me/theorems/69932252-ea82-5c8c-bf19-f917d01586fa

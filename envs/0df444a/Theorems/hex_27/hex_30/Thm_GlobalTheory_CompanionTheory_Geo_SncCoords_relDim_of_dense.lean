@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_30.Thm_GlobalTheory_CompanionTheory_Geo_SncCoords_relDim_of_dense
 -- name    : GlobalTheory.CompanionTheory.Geo.SncCoords.relDim_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:09:32.679488+00:00
 -- url     : https://prove2.me/theorems/273049b8-cac0-5dc2-bf56-e10892301c99

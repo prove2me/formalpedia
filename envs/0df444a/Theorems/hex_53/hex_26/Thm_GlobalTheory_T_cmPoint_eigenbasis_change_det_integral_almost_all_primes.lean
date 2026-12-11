@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_26.Thm_GlobalTheory_T_cmPoint_eigenbasis_change_det_integral_almost_all_primes
 -- name    : GlobalTheory.T.cmPoint_eigenbasis_change_det_integral_almost_all_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:16:48.053968+00:00
 -- url     : https://prove2.me/theorems/5326d0b5-737d-50b6-8bb9-4598a506dcbd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_07.Thm_GlobalTheory_BigOn_Exp_expAlg_of_serAlg_alt
 -- name    : GlobalTheory.BigOn.Exp.expAlg_of_serAlg_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:11:07.638609+00:00
 -- url     : https://prove2.me/theorems/e5070921-78e3-50b2-b761-59ea377270d2

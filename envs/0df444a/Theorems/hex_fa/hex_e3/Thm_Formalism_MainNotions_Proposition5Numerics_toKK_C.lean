@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e3.Thm_Formalism_MainNotions_Proposition5Numerics_toKK_C
 -- name    : Formalism.MainNotions.Proposition5Numerics.toKK_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:05:10.555887+00:00
 -- url     : https://prove2.me/theorems/fae30831-ad92-580b-9c12-6571e214efac

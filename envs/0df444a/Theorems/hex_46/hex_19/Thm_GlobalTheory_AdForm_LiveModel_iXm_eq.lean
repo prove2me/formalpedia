@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_19.Thm_GlobalTheory_AdForm_LiveModel_iXm_eq
 -- name    : GlobalTheory.AdForm.LiveModel.iXm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:07:24.589628+00:00
 -- url     : https://prove2.me/theorems/461974f8-a281-5abc-993f-cfa0f86f7fd3

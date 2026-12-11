@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_0f.Thm_GlobalTheory_Mem_JointsTrue_isDetLift_local
 -- name    : GlobalTheory.Mem.JointsTrue.isDetLift_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:01:32.855616+00:00
 -- url     : https://prove2.me/theorems/000fecaa-c1a1-5020-b518-7f2aa575fdd7

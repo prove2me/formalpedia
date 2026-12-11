@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c3.Thm_GlobalTheory_T_automorphic_rep_weight_embedding
 -- name    : GlobalTheory.T.automorphic_rep_weight_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:38:16.311209+00:00
 -- url     : https://prove2.me/theorems/e7c3abb6-5582-5c7b-965c-592311b16d9b

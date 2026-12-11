@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_18.Thm_GlobalTheory_IdealSpread_ideal_eq_span_of_germ
 -- name    : GlobalTheory.IdealSpread.ideal_eq_span_of_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:35:42.544733+00:00
 -- url     : https://prove2.me/theorems/9e1801ee-ef05-5512-858b-5d17e20048a2

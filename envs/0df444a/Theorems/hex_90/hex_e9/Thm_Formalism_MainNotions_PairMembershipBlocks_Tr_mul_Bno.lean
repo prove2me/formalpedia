@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e9.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_mul_Bno
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.mul_Bno
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:39:19.913479+00:00
 -- url     : https://prove2.me/theorems/90e97314-dace-578e-80f5-d0069e58aad9

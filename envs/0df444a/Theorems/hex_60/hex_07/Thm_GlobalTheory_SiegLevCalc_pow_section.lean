@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_07.Thm_GlobalTheory_SiegLevCalc_pow_section
 -- name    : GlobalTheory.SiegLevCalc.pow_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:32:35.366532+00:00
 -- url     : https://prove2.me/theorems/60079142-d3b6-54e1-8d0d-643a38a83fd4

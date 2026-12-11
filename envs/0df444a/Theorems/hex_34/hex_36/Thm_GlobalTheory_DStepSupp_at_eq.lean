@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_36.Thm_GlobalTheory_DStepSupp_at_eq
 -- name    : GlobalTheory.DStepSupp.at_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:13:05.724344+00:00
 -- url     : https://prove2.me/theorems/34368e03-4131-5a29-8639-97f5a48c6630

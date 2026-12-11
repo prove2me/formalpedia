@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e2.Thm_P2M_GlobalTheory_SqTower_Normal_ker__eq_c4a2473c9bc8
 -- name    : P2M_GlobalTheory_SqTower_Normal_ker__eq_c4a2473c9bc8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:26:42.05371+00:00
 -- url     : https://prove2.me/theorems/22e228a8-5938-5677-9d83-21c432f33663

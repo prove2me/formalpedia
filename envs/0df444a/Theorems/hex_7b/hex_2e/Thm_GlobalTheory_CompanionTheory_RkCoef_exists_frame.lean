@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2e.Thm_GlobalTheory_CompanionTheory_RkCoef_exists_frame
 -- name    : GlobalTheory.CompanionTheory.RkCoef.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:18:57.042671+00:00
 -- url     : https://prove2.me/theorems/7b2ec5ad-6c36-5ffd-b393-4c84f030dc1a

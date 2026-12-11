@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_82.Thm_GlobalTheory_ConjugateMultiplicitySum_mult_add_mult_conj
 -- name    : GlobalTheory.ConjugateMultiplicitySum.mult_add_mult_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:35:38.871479+00:00
 -- url     : https://prove2.me/theorems/a382c7c5-1421-588d-bd3b-a895997b0464

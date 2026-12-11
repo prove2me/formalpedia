@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c1.Thm_GlobalTheory_PolFan_cone_meet
 -- name    : GlobalTheory.PolFan.cone_meet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:00:15.914405+00:00
 -- url     : https://prove2.me/theorems/28c1ad0e-f477-5024-b718-9a2d58e4d0e2

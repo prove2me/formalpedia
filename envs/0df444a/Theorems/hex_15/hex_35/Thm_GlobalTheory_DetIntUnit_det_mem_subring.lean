@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_35.Thm_GlobalTheory_DetIntUnit_det_mem_subring
 -- name    : GlobalTheory.DetIntUnit.det_mem_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:33:05.937025+00:00
 -- url     : https://prove2.me/theorems/1535985c-eff1-5f14-b7e1-ad9905080bc8

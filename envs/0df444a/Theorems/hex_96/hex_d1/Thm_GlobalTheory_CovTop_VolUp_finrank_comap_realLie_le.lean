@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d1.Thm_GlobalTheory_CovTop_VolUp_finrank_comap_realLie_le
 -- name    : GlobalTheory.CovTop.VolUp.finrank_comap_realLie_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:36:40.415485+00:00
 -- url     : https://prove2.me/theorems/96d1d396-b7b2-537b-be9d-0e926b08719a

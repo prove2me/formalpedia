@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_e7.Thm_GlobalTheory_T_exists_vector_groupDeterminants_ne_zero
 -- name    : GlobalTheory.T.exists_vector_groupDeterminants_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:22:06.491926+00:00
 -- url     : https://prove2.me/theorems/83e7fe38-834b-59a1-a48b-de938c208e57

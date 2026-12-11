@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_73.Thm_GlobalTheory_IdVGen_exists_gen_semiLoc
 -- name    : GlobalTheory.IdVGen.exists_gen_semiLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:41:43.676726+00:00
 -- url     : https://prove2.me/theorems/b273d057-2551-565f-b1fd-e1409ed6784d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b1.Thm_GlobalTheory_SeeSaw_symLevel_chi
 -- name    : GlobalTheory.SeeSaw.symLevel_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:17:40.189121+00:00
 -- url     : https://prove2.me/theorems/3eb1a1f7-f671-5a58-9be0-efceff26c7e3

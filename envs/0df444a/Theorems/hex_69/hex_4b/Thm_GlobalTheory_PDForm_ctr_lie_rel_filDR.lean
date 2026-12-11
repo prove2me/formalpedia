@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_4b.Thm_GlobalTheory_PDForm_ctr_lie_rel_filDR
 -- name    : GlobalTheory.PDForm.ctr_lie_rel_filDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:54:36.641477+00:00
 -- url     : https://prove2.me/theorems/694bbcac-1407-5e85-8656-fc304b4bfd9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_0b.Thm_GlobalTheory_MatNthRoot_bnd_zero
 -- name    : GlobalTheory.MatNthRoot.bnd_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:45:07.653978+00:00
 -- url     : https://prove2.me/theorems/710bf6cb-e560-5aa0-8249-9cbcba14b43b

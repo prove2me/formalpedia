@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_71.Thm_GlobalTheory_GenFibre_isNormalScheme_of_flat_preimmersion
 -- name    : GlobalTheory.GenFibre.isNormalScheme_of_flat_preimmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:45:12.573951+00:00
 -- url     : https://prove2.me/theorems/427161c3-de79-5e2b-872f-96beeae3dcab

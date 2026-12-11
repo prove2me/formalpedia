@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e1.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_phMu_eq_ballPot_half
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.phMu_eq_ballPot_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:22:08.21162+00:00
 -- url     : https://prove2.me/theorems/92e1c6d9-aded-53b3-8454-56c9dcb26278

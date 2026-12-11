@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_79.Thm_GlobalTheory_LocM_Curve_degGr_eq
 -- name    : GlobalTheory.LocM.Curve.degGr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:45:43.459738+00:00
 -- url     : https://prove2.me/theorems/9d79178d-0ff2-5a8c-b2d0-5897751a1aed

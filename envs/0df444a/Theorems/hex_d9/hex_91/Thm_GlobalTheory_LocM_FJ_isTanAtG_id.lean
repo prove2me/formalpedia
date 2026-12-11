@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_91.Thm_GlobalTheory_LocM_FJ_isTanAtG_id
 -- name    : GlobalTheory.LocM.FJ.isTanAtG_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:48:24.847669+00:00
 -- url     : https://prove2.me/theorems/d9918925-34be-5d41-998f-0c71b9c34f7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d2.Thm_GlobalTheory_StdUnn_Inhab_hyps_satisfiable
 -- name    : GlobalTheory.StdUnn.Inhab.hyps_satisfiable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:18:24.518172+00:00
 -- url     : https://prove2.me/theorems/52d23d73-5b56-5695-814e-0beb23e36743

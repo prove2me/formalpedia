@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_8d.Thm_GlobalTheory_CompanionTheory_RSPlane_plane_measure_zero
 -- name    : GlobalTheory.CompanionTheory.RSPlane.plane_measure_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:03:30.380636+00:00
 -- url     : https://prove2.me/theorems/df8d0051-8a79-5283-b679-4aad5e54679b

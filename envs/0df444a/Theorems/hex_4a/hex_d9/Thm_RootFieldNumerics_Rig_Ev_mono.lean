@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d9.Thm_RootFieldNumerics_Rig_Ev_mono
 -- name    : RootFieldNumerics.Rig.Ev.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:16:15.021936+00:00
 -- url     : https://prove2.me/theorems/4ad9adc4-d73c-5736-804d-2c3ac9e16ca0

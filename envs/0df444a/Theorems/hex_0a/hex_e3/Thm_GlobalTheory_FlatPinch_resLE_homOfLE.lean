@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e3.Thm_GlobalTheory_FlatPinch_resLE_homOfLE
 -- name    : GlobalTheory.FlatPinch.resLE_homOfLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:30:44.648216+00:00
 -- url     : https://prove2.me/theorems/0ae3a465-c43b-53ef-a006-99c7a1d5564a

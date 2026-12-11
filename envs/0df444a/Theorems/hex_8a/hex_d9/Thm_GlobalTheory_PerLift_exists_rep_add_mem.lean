@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d9.Thm_GlobalTheory_PerLift_exists_rep_add_mem
 -- name    : GlobalTheory.PerLift.exists_rep_add_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:10:14.332231+00:00
 -- url     : https://prove2.me/theorems/8ad97d7c-e907-5e73-94f1-b2ef2da6f158

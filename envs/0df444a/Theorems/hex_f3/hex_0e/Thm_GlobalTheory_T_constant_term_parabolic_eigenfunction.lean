@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_0e.Thm_GlobalTheory_T_constant_term_parabolic_eigenfunction
 -- name    : GlobalTheory.T.constant_term_parabolic_eigenfunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:07:44.660963+00:00
 -- url     : https://prove2.me/theorems/f30e57ad-7896-5a33-b8c5-3ddf73d57701

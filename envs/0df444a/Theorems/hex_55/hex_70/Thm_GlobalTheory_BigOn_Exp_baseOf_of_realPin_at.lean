@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_70.Thm_GlobalTheory_BigOn_Exp_baseOf_of_realPin_at
 -- name    : GlobalTheory.BigOn.Exp.baseOf_of_realPin_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:08:58.293917+00:00
 -- url     : https://prove2.me/theorems/5570b3b8-8844-5d33-b5c8-3179343ac9cb

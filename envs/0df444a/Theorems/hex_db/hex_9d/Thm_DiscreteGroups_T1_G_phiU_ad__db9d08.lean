@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_9d.Thm_DiscreteGroups_T1_G_phiU_ad__db9d08
 -- name    : DiscreteGroups.T1.G.phiU_ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:54:36.689983+00:00
 -- url     : https://prove2.me/theorems/db9d0820-e560-5021-98ad-f38037b90f43

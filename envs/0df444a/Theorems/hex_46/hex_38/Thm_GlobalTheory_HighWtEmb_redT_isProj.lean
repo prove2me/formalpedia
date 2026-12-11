@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_38.Thm_GlobalTheory_HighWtEmb_redT_isProj
 -- name    : GlobalTheory.HighWtEmb.redT_isProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:37:13.450386+00:00
 -- url     : https://prove2.me/theorems/46380186-2e44-5adf-938c-39e9090bd770

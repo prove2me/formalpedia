@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_73.Thm_GlobalTheory_Core_Mi_LatMatch_TraceX_transport
 -- name    : GlobalTheory.Core.Mi.LatMatch.TraceX.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:28:20.995071+00:00
 -- url     : https://prove2.me/theorems/f1730b80-797c-5c0e-b61e-9754687913f7

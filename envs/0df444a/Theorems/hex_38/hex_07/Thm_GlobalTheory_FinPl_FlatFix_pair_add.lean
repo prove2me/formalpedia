@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_07.Thm_GlobalTheory_FinPl_FlatFix_pair_add
 -- name    : GlobalTheory.FinPl.FlatFix.pair_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:07:13.937945+00:00
 -- url     : https://prove2.me/theorems/3807f959-d144-5f08-a3b8-91ce68494df6

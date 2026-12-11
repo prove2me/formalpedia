@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_15.Thm_GlobalTheory_KeyUnitModels_isMul_self
 -- name    : GlobalTheory.KeyUnitModels.isMul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:13:09.889782+00:00
 -- url     : https://prove2.me/theorems/db157c58-2584-51a5-82c2-91db78ba94eb

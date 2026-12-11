@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_71.Thm_GlobalTheory_T_lineBundleLiftObstruction_refine_finerBasis
 -- name    : GlobalTheory.T.lineBundleLiftObstruction_refine_finerBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:42:20.012675+00:00
 -- url     : https://prove2.me/theorems/fa717f3d-d22e-5dbc-a126-f482c0fd8203

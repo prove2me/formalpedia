@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_2a.Thm_GlobalTheory_SummandEig_offBad
 -- name    : GlobalTheory.SummandEig.offBad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:50:41.464498+00:00
 -- url     : https://prove2.me/theorems/4d2a53c0-6d55-56d6-aa55-c3c830901efa

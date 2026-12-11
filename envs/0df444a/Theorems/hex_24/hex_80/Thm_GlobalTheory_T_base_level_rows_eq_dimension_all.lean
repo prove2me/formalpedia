@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_80.Thm_GlobalTheory_T_base_level_rows_eq_dimension_all
 -- name    : GlobalTheory.T.base_level_rows_eq_dimension_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:24:42.592244+00:00
 -- url     : https://prove2.me/theorems/248080c7-c663-5811-8de3-94aa94bf3b96

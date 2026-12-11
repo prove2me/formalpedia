@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_06.Thm_Formalism_MainNotions_PairMembershipBlocks_plEul
 -- name    : Formalism.MainNotions.PairMembershipBlocks.plEul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:49:08.770705+00:00
 -- url     : https://prove2.me/theorems/fc0687aa-82ce-5fd7-873d-f147728a4b3f

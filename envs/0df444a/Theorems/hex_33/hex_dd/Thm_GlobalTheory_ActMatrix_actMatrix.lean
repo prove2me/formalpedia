@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_dd.Thm_GlobalTheory_ActMatrix_actMatrix
 -- name    : GlobalTheory.ActMatrix.actMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:38:30.334387+00:00
 -- url     : https://prove2.me/theorems/33dd5df3-031e-571e-b88c-4f68abc1aaf3

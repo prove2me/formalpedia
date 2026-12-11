@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_1c.Thm_GlobalTheory_IopRead_wd_pt_mul
 -- name    : GlobalTheory.IopRead.wd_pt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:09:40.375085+00:00
 -- url     : https://prove2.me/theorems/bb1c2ad6-0a39-5cd0-8457-a51f472e5260

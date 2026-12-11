@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_82.Thm_GlobalTheory_BaseLevelInj_eq_one_of_lev_sub_mem_Mb
 -- name    : GlobalTheory.BaseLevelInj.eq_one_of_lev_sub_mem_Mb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:18:56.527106+00:00
 -- url     : https://prove2.me/theorems/2782966d-3b64-5c46-bb65-c4c70079558d

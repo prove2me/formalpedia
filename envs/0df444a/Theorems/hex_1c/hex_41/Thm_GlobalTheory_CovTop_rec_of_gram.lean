@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_41.Thm_GlobalTheory_CovTop_rec_of_gram
 -- name    : GlobalTheory.CovTop.rec_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:01:57.337542+00:00
 -- url     : https://prove2.me/theorems/1c41aa81-5c03-5eba-a606-ccafd9f4b13e

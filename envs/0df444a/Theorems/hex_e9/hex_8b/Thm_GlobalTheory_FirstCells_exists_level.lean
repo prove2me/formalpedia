@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_8b.Thm_GlobalTheory_FirstCells_exists_level
 -- name    : GlobalTheory.FirstCells.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:32:18.213371+00:00
 -- url     : https://prove2.me/theorems/e98b9d0a-b958-5a0d-826c-c2dd769e413c

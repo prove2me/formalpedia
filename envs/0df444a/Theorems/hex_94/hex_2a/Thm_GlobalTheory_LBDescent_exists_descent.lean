@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2a.Thm_GlobalTheory_LBDescent_exists_descent
 -- name    : GlobalTheory.LBDescent.exists_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:00:51.561724+00:00
 -- url     : https://prove2.me/theorems/942a96b3-0f7b-5156-a0b4-62a1f09a76cc

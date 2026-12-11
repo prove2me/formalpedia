@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_e1.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_left_move_triangles_of_unit
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.left_move_triangles_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:48:17.837383+00:00
 -- url     : https://prove2.me/theorems/8be1e672-ebf9-5b02-9fa6-3c0cc1347179

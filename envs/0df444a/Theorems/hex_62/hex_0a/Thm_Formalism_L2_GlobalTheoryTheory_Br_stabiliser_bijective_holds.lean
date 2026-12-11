@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_0a.Thm_Formalism_L2_GlobalTheoryTheory_Br_stabiliser_bijective_holds
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.stabiliser_bijective_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:25:16.274674+00:00
 -- url     : https://prove2.me/theorems/620a3ae5-ac1b-5607-bd37-154fd0822464

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_28.Thm_GlobalTheory_CompanionTheory_QKAvg_RadMeas_exists_radN_measure
 -- name    : GlobalTheory.CompanionTheory.QKAvg.RadMeas.exists_radN_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:17:57.265352+00:00
 -- url     : https://prove2.me/theorems/4d28ac39-d63f-5e63-b512-24fa9b7dfb0e

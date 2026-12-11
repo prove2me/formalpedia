@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_72.Thm_GlobalTheory_Core_Mi_LatMatch_SZ_cY_eq_repr
 -- name    : GlobalTheory.Core.Mi.LatMatch.SZ.cY_eq_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:10:43.703212+00:00
 -- url     : https://prove2.me/theorems/8972bdc1-efce-5e8b-9e1f-a126585eb9a6

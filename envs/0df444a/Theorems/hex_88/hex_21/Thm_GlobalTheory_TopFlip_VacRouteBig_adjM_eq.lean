@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_21.Thm_GlobalTheory_TopFlip_VacRouteBig_adjM_eq
 -- name    : GlobalTheory.TopFlip.VacRouteBig.adjM_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:45:34.207911+00:00
 -- url     : https://prove2.me/theorems/88210eb7-b3cb-5fc8-9b66-2e76389e8eb7

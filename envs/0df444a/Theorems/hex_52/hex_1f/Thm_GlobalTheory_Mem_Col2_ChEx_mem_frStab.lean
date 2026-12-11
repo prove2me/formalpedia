@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_1f.Thm_GlobalTheory_Mem_Col2_ChEx_mem_frStab
 -- name    : GlobalTheory.Mem.Col2.ChEx.mem_frStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:07:11.928264+00:00
 -- url     : https://prove2.me/theorems/521f3615-23ae-5512-8889-9f081a82ab9b

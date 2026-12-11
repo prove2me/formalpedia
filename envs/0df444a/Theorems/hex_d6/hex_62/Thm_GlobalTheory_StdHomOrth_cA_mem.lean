@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_62.Thm_GlobalTheory_StdHomOrth_cA_mem
 -- name    : GlobalTheory.StdHomOrth.cA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:06:28.752483+00:00
 -- url     : https://prove2.me/theorems/d66227b9-4122-5471-8855-459e5b3b4f45

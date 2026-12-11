@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_3a.Thm_GlobalTheory_CoreDesc_def_of_not_fnAlgClosed
 -- name    : GlobalTheory.CoreDesc.def_of_not_fnAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:54:24.715837+00:00
 -- url     : https://prove2.me/theorems/213a09d6-3297-5871-bebc-60a0646c66b8

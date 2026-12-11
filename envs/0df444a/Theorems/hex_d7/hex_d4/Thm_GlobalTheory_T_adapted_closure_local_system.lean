@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d4.Thm_GlobalTheory_T_adapted_closure_local_system
 -- name    : GlobalTheory.T.adapted_closure_local_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:27:02.214582+00:00
 -- url     : https://prove2.me/theorems/d7d4f17d-0d2b-59e5-be1b-68f217409512

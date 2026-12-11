@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ec.Thm_GlobalTheory_Core_Mi_FrameMove_finE_mulVec_hat
 -- name    : GlobalTheory.Core.Mi.FrameMove.finE_mulVec_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:06:23.772905+00:00
 -- url     : https://prove2.me/theorems/a4ecf9b4-9425-5965-b2b9-19d49d3e96c3

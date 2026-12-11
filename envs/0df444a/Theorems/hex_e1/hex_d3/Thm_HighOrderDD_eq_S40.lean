@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_d3.Thm_HighOrderDD_eq_S40
 -- name    : HighOrderDD.eq_S40
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:23:25.149697+00:00
 -- url     : https://prove2.me/theorems/e1d3f9ef-ba88-5c4b-b3fa-dc3abb3f7788

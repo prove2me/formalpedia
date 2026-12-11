@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_a1.Thm_GlobalTheory_SubClosure_exists_closure
 -- name    : GlobalTheory.SubClosure.exists_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:19:34.770867+00:00
 -- url     : https://prove2.me/theorems/4ba18bb2-5d4b-5dd1-a11d-32faf6815ce4

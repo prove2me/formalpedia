@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_34.Thm_GlobalTheory_AdForm_LevLift_exists_mem_U_finM
 -- name    : GlobalTheory.AdForm.LevLift.exists_mem_U_finM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:06:41.780754+00:00
 -- url     : https://prove2.me/theorems/d3349114-df54-5977-8f81-337887b08e23

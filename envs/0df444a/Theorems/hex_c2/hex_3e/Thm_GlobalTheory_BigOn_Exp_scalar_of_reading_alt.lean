@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_3e.Thm_GlobalTheory_BigOn_Exp_scalar_of_reading_alt
 -- name    : GlobalTheory.BigOn.Exp.scalar_of_reading_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:29:49.684712+00:00
 -- url     : https://prove2.me/theorems/c23e3650-fe47-583d-8f62-7b76f4bb836c

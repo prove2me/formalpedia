@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_93.Thm_GlobalTheory_FlatEval_ev_core
 -- name    : GlobalTheory.FlatEval.ev_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:12:21.917619+00:00
 -- url     : https://prove2.me/theorems/c4939960-dda7-5c4a-bd50-b32c3c587457

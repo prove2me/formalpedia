@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c8.Thm_GlobalTheory_T_fundamental_domain_measure_ne_top
 -- name    : GlobalTheory.T.fundamental_domain_measure_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:25:15.969489+00:00
 -- url     : https://prove2.me/theorems/d8c88b24-482e-5830-8d88-e8ee920dac60

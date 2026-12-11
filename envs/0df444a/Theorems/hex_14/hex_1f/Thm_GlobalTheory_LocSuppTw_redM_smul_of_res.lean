@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_1f.Thm_GlobalTheory_LocSuppTw_redM_smul_of_res
 -- name    : GlobalTheory.LocSuppTw.redM_smul_of_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:33:24.703076+00:00
 -- url     : https://prove2.me/theorems/141f0842-7b6e-5a80-a633-a62c645ff4bc

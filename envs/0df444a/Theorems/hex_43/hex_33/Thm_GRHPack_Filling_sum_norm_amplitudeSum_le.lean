@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_33.Thm_GRHPack_Filling_sum_norm_amplitudeSum_le
 -- name    : GRHPack.Filling.sum_norm_amplitudeSum_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:49:48.67739+00:00
 -- url     : https://prove2.me/theorems/4333f95d-c369-5029-8d30-11663f82989c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_5e.Thm_GlobalTheory_SlopeDesc_rulBC_idem
 -- name    : GlobalTheory.SlopeDesc.rulBC_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:02:43.894274+00:00
 -- url     : https://prove2.me/theorems/da5e3856-77fb-5da8-a984-abd8039c432e

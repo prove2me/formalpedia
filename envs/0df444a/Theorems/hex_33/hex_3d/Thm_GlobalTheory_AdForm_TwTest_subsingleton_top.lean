@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_3d.Thm_GlobalTheory_AdForm_TwTest_subsingleton_top
 -- name    : GlobalTheory.AdForm.TwTest.subsingleton_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:15:33.868682+00:00
 -- url     : https://prove2.me/theorems/333dfe32-a1bf-5948-b817-87ca0c1ff957

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_26.Thm_GlobalTheory_Obs_PrimitivePullback_pullback_wedge_cup_square
 -- name    : GlobalTheory.Obs.PrimitivePullback.pullback_wedge_cup_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:30:35.217333+00:00
 -- url     : https://prove2.me/theorems/fc26599c-4062-5ee1-ab1a-c938604276ea

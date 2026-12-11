@@ -1,0 +1,48 @@
+-- Prove2me | Definitions.hex_e1.hex_8d.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationGluesOverCover
+-- name    : Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationGluesOverCover
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-12-11T05:51:01.800481+00:00
+-- url     : https://prove2.me/theorems/e18d8f49-8e44-50f6-b738-b8f9696f82b6
+-- title:
+--   Polarization Glues Over Cover
+-- statement:
+--   Definitions and structural lemmas for Polarization Glues Over Cover, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/PolarizationGluesOverCover.lean
+
+import Mathlib
+import Definitions.hex_20.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsChartOf
+import Definitions.hex_02.hex_0a.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_GlueSchemesOverOpensAlongCocycle
+import Definitions.hex_8a.hex_2e.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSemiAbelianTripleGlueCommonGenericPart
+import Definitions.hex_08.hex_af.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_SemiAbelianHomExtendsUniquelyOverDvr
+import Definitions.hex_5b.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabDescentOfFieldExtension
+import Definitions.hex_77.hex_94.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsAbelianTripleGlueTwoOpenImmersions
+import Definitions.hex_13.hex_c4.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationBaseChangeModels
+import Definitions.hex_ef.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AmpleOfLocalAffineCover
+import Definitions.hex_b6.hex_b1.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GlueEffectiveCartier
+import Definitions.hex_ef.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IsProjOverIffIsProperAndExistsIsAmpleLB
+import Definitions.hex_ac.hex_82.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsModelDominatingModelsOnOpenCover
+import Definitions.hex_bc.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsAbelianSchemeAndRelDimOfOpenCover
+import Definitions.hex_41.hex_d7.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsAffineOpenGUInf
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open AlgebraicGeometry CategoryTheory Limits NumberField TopologicalSpace
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory GlobalTheory.TorRef GlobalTheory.FlagMod GlobalTheory.Reg GlobalTheory.PolFin
+open ReciprocityTheory.ChartRestriction.G.PullbackSections (TanM tv mkT tanM_ext tv_mem)
+open MonoidalCategory CartesianMonoidalCategory MonObj Formalism.L2.Pj
+attribute [local instance] Over.cartesianMonoidalCategory
+namespace GlobalTheory.GlueProj
+end GlobalTheory.GlueProj
+namespace GlobalTheory.GlueProj
+open GlobalTheory.GlueLie GlobalTheory.ShFam GlobalTheory.LocM
+end GlobalTheory.GlueProj
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_08.Thm_GlobalTheory_SeeSaw_LatAt_pairA_mul
 -- name    : GlobalTheory.SeeSaw.LatAt.pairA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:11:54.498399+00:00
 -- url     : https://prove2.me/theorems/3c082acb-1683-516b-95ed-c3ba7eb8ed14

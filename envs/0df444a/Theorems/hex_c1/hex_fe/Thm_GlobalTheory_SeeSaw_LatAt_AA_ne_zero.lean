@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_fe.Thm_GlobalTheory_SeeSaw_LatAt_AA_ne_zero
 -- name    : GlobalTheory.SeeSaw.LatAt.AA_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:11:05.035561+00:00
 -- url     : https://prove2.me/theorems/c1fe47b9-30eb-5fa0-a5d7-c77cc8222a1d

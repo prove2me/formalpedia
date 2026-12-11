@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2a.Thm_GlobalTheory_AtG_RX_rowPin_of_rx
 -- name    : GlobalTheory.AtG.RX.rowPin_of_rx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:52:18.834147+00:00
 -- url     : https://prove2.me/theorems/6d2a9a92-19b0-5856-84ba-485f1baa4102

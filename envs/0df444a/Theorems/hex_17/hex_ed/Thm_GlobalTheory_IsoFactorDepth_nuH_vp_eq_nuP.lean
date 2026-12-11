@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ed.Thm_GlobalTheory_IsoFactorDepth_nuH_vp_eq_nuP
 -- name    : GlobalTheory.IsoFactorDepth.nuH_vp_eq_nuP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:29:40.506226+00:00
 -- url     : https://prove2.me/theorems/17ed511d-3e03-56da-a90c-62ef6a375db0

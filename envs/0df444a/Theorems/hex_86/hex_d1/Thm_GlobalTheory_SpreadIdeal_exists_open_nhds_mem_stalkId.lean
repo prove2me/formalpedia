@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d1.Thm_GlobalTheory_SpreadIdeal_exists_open_nhds_mem_stalkId
 -- name    : GlobalTheory.SpreadIdeal.exists_open_nhds_mem_stalkId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:52:06.720486+00:00
 -- url     : https://prove2.me/theorems/86d1b57e-6f7a-5811-8241-80d0218d27df

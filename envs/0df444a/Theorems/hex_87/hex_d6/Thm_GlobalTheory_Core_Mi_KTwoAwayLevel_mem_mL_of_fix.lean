@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d6.Thm_GlobalTheory_Core_Mi_KTwoAwayLevel_mem_mL_of_fix
 -- name    : GlobalTheory.Core.Mi.KTwoAwayLevel.mem_mL_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:29:47.205844+00:00
 -- url     : https://prove2.me/theorems/87d68b5d-854a-587e-a0c1-0178bc4d9287

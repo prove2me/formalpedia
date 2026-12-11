@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_0a.Thm_P2M_GlobalTheory_SiegAct_spMap_id__2dc5a5a6f0b3
 -- name    : P2M_GlobalTheory_SiegAct_spMap_id__2dc5a5a6f0b3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:33:57.675055+00:00
 -- url     : https://prove2.me/theorems/3d0a75fb-4a68-5fb3-be6f-6a1e7a52bd7b

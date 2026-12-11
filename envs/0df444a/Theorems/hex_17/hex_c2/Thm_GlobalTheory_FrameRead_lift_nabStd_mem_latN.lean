@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c2.Thm_GlobalTheory_FrameRead_lift_nabStd_mem_latN
 -- name    : GlobalTheory.FrameRead.lift_nabStd_mem_latN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:41:06.76995+00:00
 -- url     : https://prove2.me/theorems/17c2f496-8cf4-55e9-9ab3-40e243aa121d

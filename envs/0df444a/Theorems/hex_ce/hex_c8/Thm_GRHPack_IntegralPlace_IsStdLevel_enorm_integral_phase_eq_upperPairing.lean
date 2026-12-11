@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_c8.Thm_GRHPack_IntegralPlace_IsStdLevel_enorm_integral_phase_eq_upperPairing
 -- name    : GRHPack.IntegralPlace.IsStdLevel.enorm_integral_phase_eq_upperPairing
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T22:49:27.598754+00:00
 -- url     : https://prove2.me/theorems/cec8b23b-9b8d-528f-b252-c0fd395b59af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_64.Thm_GlobalTheory_T_span_invariantOneForms_affineOpen_abelianScheme_eq_top
 -- name    : GlobalTheory.T.span_invariantOneForms_affineOpen_abelianScheme_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:43:43.432713+00:00
 -- url     : https://prove2.me/theorems/b4647e44-6fe0-5af9-92ce-e5f9d193e16a

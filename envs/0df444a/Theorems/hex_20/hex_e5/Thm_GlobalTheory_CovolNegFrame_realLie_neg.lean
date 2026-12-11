@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e5.Thm_GlobalTheory_CovolNegFrame_realLie_neg
 -- name    : GlobalTheory.CovolNegFrame.realLie_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:35:10.176125+00:00
 -- url     : https://prove2.me/theorems/20e544b3-201b-51ce-944c-9d1c67b7fb97

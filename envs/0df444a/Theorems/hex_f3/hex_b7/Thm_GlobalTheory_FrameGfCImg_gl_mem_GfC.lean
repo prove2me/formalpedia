@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b7.Thm_GlobalTheory_FrameGfCImg_gl_mem_GfC
 -- name    : GlobalTheory.FrameGfCImg.gl_mem_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:38:01.809703+00:00
 -- url     : https://prove2.me/theorems/f3b73325-54e1-53ac-b93d-8b08861e1e3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_6e.Thm_GlobalTheory_RowVacScalar_isIdemAt_idemAt
 -- name    : GlobalTheory.RowVacScalar.isIdemAt_idemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:14:53.684902+00:00
 -- url     : https://prove2.me/theorems/d86e907f-f4d1-5f3c-8b70-d6c7fd7fe89a

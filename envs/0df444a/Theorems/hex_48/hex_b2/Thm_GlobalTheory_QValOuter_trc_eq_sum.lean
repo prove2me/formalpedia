@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b2.Thm_GlobalTheory_QValOuter_trc_eq_sum
 -- name    : GlobalTheory.QValOuter.trc_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:45:22.440067+00:00
 -- url     : https://prove2.me/theorems/48b21180-7cc1-5fbf-b197-f30972c734a9

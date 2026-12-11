@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_db.Thm_GlobalTheory_CovTop_VolLow_OneMeasure_exists_sign
 -- name    : GlobalTheory.CovTop.VolLow.OneMeasure.exists_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:27:41.258875+00:00
 -- url     : https://prove2.me/theorems/9cdb80b7-75d0-5901-b50e-e626d517dece

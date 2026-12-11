@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_93.Thm_GlobalTheory_KJStdInt_carries_std_integral
 -- name    : GlobalTheory.KJStdInt.carries_std_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:45:47.599636+00:00
 -- url     : https://prove2.me/theorems/ae9338ec-f0e1-5406-ab9d-d859a8a19ccd

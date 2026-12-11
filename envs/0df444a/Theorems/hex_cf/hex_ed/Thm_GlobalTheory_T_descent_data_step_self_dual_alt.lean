@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ed.Thm_GlobalTheory_T_descent_data_step_self_dual_alt
 -- name    : GlobalTheory.T.descent_data_step_self_dual_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:20:45.231984+00:00
 -- url     : https://prove2.me/theorems/cfed529c-28b4-52e8-9bb4-67167dd0fa03

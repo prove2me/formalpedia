@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_51.Thm_GlobalTheory_LogPole_VertDet_det_vert
 -- name    : GlobalTheory.LogPole.VertDet.det_vert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:01:09.209834+00:00
 -- url     : https://prove2.me/theorems/2b515bdd-f262-5591-acf9-ef191da84b10

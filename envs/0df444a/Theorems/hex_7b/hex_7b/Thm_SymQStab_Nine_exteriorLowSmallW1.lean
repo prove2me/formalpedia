@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_7b.Thm_SymQStab_Nine_exteriorLowSmallW1
 -- name    : SymQStab.Nine.exteriorLowSmallW1
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-11T04:53:24.178556+00:00
 -- url     : https://prove2.me/theorems/7b7b966e-9d0d-5185-8557-5bdadb12d6b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_22.Thm_GlobalTheory_SeeSaw_TopLevel_rd_all
 -- name    : GlobalTheory.SeeSaw.TopLevel.rd_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:13:20.110489+00:00
 -- url     : https://prove2.me/theorems/4122c46e-b856-54f7-b74d-f3f1d0eb7a09

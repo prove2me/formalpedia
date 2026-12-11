@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_08.Thm_GlobalTheory_LevelCharExp_chiAt_inRange
 -- name    : GlobalTheory.LevelCharExp.chiAt_inRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:48:50.654712+00:00
 -- url     : https://prove2.me/theorems/8608cc97-7e01-597f-a1f9-12072ed2518c

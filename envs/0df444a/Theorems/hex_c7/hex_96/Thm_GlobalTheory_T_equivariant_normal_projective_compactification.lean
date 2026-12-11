@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_96.Thm_GlobalTheory_T_equivariant_normal_projective_compactification
 -- name    : GlobalTheory.T.equivariant_normal_projective_compactification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:27:36.920927+00:00
 -- url     : https://prove2.me/theorems/c796faa0-9287-5ec2-9247-ef585fe0db15

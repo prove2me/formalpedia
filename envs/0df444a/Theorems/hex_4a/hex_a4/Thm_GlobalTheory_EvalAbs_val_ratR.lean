@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a4.Thm_GlobalTheory_EvalAbs_val_ratR
 -- name    : GlobalTheory.EvalAbs.val_ratR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:37:04.391884+00:00
 -- url     : https://prove2.me/theorems/4aa447d8-a8cc-536b-bbf6-159d525824d3

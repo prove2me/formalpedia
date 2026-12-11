@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ef.Thm_GlobalTheory_LatOpen_exists_open_hLat_std
 -- name    : GlobalTheory.LatOpen.exists_open_hLat_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:47:21.094383+00:00
 -- url     : https://prove2.me/theorems/afefbbb9-8a3e-558c-8e6e-f37b7dbcfb66

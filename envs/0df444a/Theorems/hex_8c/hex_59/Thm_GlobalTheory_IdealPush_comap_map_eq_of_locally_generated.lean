@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_59.Thm_GlobalTheory_IdealPush_comap_map_eq_of_locally_generated
 -- name    : GlobalTheory.IdealPush.comap_map_eq_of_locally_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:41:10.671706+00:00
 -- url     : https://prove2.me/theorems/8c5937ea-1cda-5bf7-9474-ea360fc10ce5

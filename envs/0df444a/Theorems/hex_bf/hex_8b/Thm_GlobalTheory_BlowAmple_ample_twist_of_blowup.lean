@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_8b.Thm_GlobalTheory_BlowAmple_ample_twist_of_blowup
 -- name    : GlobalTheory.BlowAmple.ample_twist_of_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:14:20.71585+00:00
 -- url     : https://prove2.me/theorems/bf8bfad7-1ca1-50c1-84ea-cd0907ee417f

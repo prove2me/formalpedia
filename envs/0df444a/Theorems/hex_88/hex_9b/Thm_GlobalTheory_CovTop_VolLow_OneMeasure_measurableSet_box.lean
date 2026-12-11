@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_9b.Thm_GlobalTheory_CovTop_VolLow_OneMeasure_measurableSet_box
 -- name    : GlobalTheory.CovTop.VolLow.OneMeasure.measurableSet_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:26:58.691489+00:00
 -- url     : https://prove2.me/theorems/889bedb2-94ce-50cf-be90-f11ec8a16b1c

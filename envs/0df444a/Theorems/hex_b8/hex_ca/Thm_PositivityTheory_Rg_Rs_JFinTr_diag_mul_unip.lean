@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ca.Thm_PositivityTheory_Rg_Rs_JFinTr_diag_mul_unip
 -- name    : PositivityTheory.Rg.Rs.JFinTr.diag_mul_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:08:07.655493+00:00
 -- url     : https://prove2.me/theorems/b8ca042a-3240-53bd-a12b-1ff7803bbc69

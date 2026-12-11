@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a9.Thm_GlobalTheory_CompanionTheory_GroupLaw_bilinear_statement_with_descent_hypotheses
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.bilinear_statement_with_descent_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:14:52.021347+00:00
 -- url     : https://prove2.me/theorems/1ca9608c-7cf5-547b-836d-06bd2b3aad7c

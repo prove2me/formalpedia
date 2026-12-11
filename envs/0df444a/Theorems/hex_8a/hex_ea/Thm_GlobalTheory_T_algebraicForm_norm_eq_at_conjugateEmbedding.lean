@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ea.Thm_GlobalTheory_T_algebraicForm_norm_eq_at_conjugateEmbedding
 -- name    : GlobalTheory.T.algebraicForm_norm_eq_at_conjugateEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:51:08.811481+00:00
 -- url     : https://prove2.me/theorems/8aea6326-d2ce-55b1-8182-1b23220eb3d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ca.Thm_GlobalTheory_ZM_exists_isGaloisCover_of_isQProjOver_noetherian
 -- name    : GlobalTheory.ZM.exists_isGaloisCover_of_isQProjOver_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:48:39.0124+00:00
 -- url     : https://prove2.me/theorems/eeca3fe7-0429-5ab7-b14a-1d7620cc7c54

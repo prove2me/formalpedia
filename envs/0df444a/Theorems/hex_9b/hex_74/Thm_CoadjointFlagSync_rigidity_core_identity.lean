@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_74.Thm_CoadjointFlagSync_rigidity_core_identity
 -- name    : CoadjointFlagSync.rigidity_core_identity
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:55:18.425203+00:00
 -- url     : https://prove2.me/theorems/9b74f454-a502-5ac3-8b49-e45d8d4e7fba

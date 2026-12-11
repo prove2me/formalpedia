@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f5.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Sq_psiT_one
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Sq.psiT_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:46:04.111754+00:00
 -- url     : https://prove2.me/theorems/5bf5f76c-a999-5e7d-a312-54f22052f1f1

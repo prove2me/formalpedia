@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_3c.Thm_GlobalTheory_CompanionTheory_HopfLe_U_smul
 -- name    : GlobalTheory.CompanionTheory.HopfLe.U_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:23:55.209857+00:00
 -- url     : https://prove2.me/theorems/e93cad76-34ec-5ded-9937-ff143388fcbc

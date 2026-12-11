@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_af.Thm_GlobalTheory_DatumHalves_omegaG_of_empty
 -- name    : GlobalTheory.DatumHalves.omegaG_of_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:33:54.100181+00:00
 -- url     : https://prove2.me/theorems/92af6562-ee9e-5852-a92d-ae7ac413c305

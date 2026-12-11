@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_4b.Thm_GlobalTheory_T_cusp_form_product_lattice
 -- name    : GlobalTheory.T.cusp_form_product_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:45:32.052368+00:00
 -- url     : https://prove2.me/theorems/1d4b7a14-9254-5516-a98b-2201fe93af40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ad.Thm_GlobalTheory_BotFinLevel_ring_mul
 -- name    : GlobalTheory.BotFinLevel.ring_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:14:21.80738+00:00
 -- url     : https://prove2.me/theorems/29adc52a-b0dd-58d9-a2e1-fdec2a4345b8

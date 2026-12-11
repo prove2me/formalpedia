@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_13.Thm_GlobalTheory_FinPl_carriesLattice_wittEmbedding_iff_core
 -- name    : GlobalTheory.FinPl.carriesLattice_wittEmbedding_iff_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:56:45.321513+00:00
 -- url     : https://prove2.me/theorems/2c136fa9-3ee5-52d6-8bba-d308404bdee9

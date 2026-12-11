@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_27.Thm_GlobalTheory_BotFinLevel_rightBlock_mul
 -- name    : GlobalTheory.BotFinLevel.rightBlock_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:13:42.77257+00:00
 -- url     : https://prove2.me/theorems/4d279c1a-bf1d-5f65-9858-aa5642811faf

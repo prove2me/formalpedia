@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ea.Thm_GlobalTheory_SplitTorusZero_hyperZero
 -- name    : GlobalTheory.SplitTorusZero.hyperZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:23:34.892873+00:00
 -- url     : https://prove2.me/theorems/c8ead004-4549-5bb4-8f70-43470b516e9d

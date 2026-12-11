@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3f.Thm_GlobalTheory_LatMoveStd_int_conj
 -- name    : GlobalTheory.LatMoveStd.int_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:28:45.021483+00:00
 -- url     : https://prove2.me/theorems/683fb1a2-d163-5e02-a86e-5929cc917e23

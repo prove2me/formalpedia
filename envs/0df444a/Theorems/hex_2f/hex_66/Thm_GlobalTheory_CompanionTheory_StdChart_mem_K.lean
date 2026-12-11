@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_66.Thm_GlobalTheory_CompanionTheory_StdChart_mem_K
 -- name    : GlobalTheory.CompanionTheory.StdChart.mem_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:48:35.28755+00:00
 -- url     : https://prove2.me/theorems/2f6683a3-fe6e-5a52-a2a5-00e70f5b1821

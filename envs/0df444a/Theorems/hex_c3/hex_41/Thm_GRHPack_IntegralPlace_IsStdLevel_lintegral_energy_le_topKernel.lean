@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_41.Thm_GRHPack_IntegralPlace_IsStdLevel_lintegral_energy_le_topKernel
 -- name    : GRHPack.IntegralPlace.IsStdLevel.lintegral_energy_le_topKernel
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T22:49:17.447867+00:00
 -- url     : https://prove2.me/theorems/c3410731-befe-5410-bc41-9a4cdb075e82

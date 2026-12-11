@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_6c.Thm_GlobalTheory_FrameLab_labels_ok_alt
 -- name    : GlobalTheory.FrameLab.labels_ok_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:30:29.878723+00:00
 -- url     : https://prove2.me/theorems/9c6c1920-7a88-5d9d-9098-82c51b95bf06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_97.Thm_GlobalTheory_T_base_chain_stage_Y_valid
 -- name    : GlobalTheory.T.base_chain_stage_Y_valid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:31:38.710896+00:00
 -- url     : https://prove2.me/theorems/f7975ded-f46d-5341-8bd8-0546cf37798b

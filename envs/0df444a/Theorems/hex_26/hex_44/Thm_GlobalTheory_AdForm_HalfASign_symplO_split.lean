@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_44.Thm_GlobalTheory_AdForm_HalfASign_symplO_split
 -- name    : GlobalTheory.AdForm.HalfASign.symplO_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:13:05.301687+00:00
 -- url     : https://prove2.me/theorems/2644fc18-4240-567a-ab03-354bf8afb40b

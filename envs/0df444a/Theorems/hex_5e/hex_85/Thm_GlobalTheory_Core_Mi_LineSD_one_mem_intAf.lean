@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_85.Thm_GlobalTheory_Core_Mi_LineSD_one_mem_intAf
 -- name    : GlobalTheory.Core.Mi.LineSD.one_mem_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:27:58.011497+00:00
 -- url     : https://prove2.me/theorems/5e85934f-4c23-5306-bf2c-6bad50fc65ac

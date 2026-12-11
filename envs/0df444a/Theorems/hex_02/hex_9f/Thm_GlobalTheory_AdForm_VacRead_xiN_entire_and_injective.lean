@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_9f.Thm_GlobalTheory_AdForm_VacRead_xiN_entire_and_injective
 -- name    : GlobalTheory.AdForm.VacRead.xiN_entire_and_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:07:34.467237+00:00
 -- url     : https://prove2.me/theorems/029f0d19-4db9-56da-915c-b81e00c39599

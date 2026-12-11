@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_53.Thm_GlobalTheory_PtExt_CocSec_comp_liftU
 -- name    : GlobalTheory.PtExt.CocSec.comp_liftU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:09:21.26399+00:00
 -- url     : https://prove2.me/theorems/0553253e-f7a1-57bb-8d62-dea1bb67cb56

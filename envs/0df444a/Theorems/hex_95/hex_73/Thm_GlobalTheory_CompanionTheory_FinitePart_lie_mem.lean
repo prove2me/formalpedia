@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_73.Thm_GlobalTheory_CompanionTheory_FinitePart_lie_mem
 -- name    : GlobalTheory.CompanionTheory.FinitePart.lie_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:29:37.241929+00:00
 -- url     : https://prove2.me/theorems/95730924-5e72-522e-8219-a96bb58c2082

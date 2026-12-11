@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_39.Thm_GlobalTheory_RayEv_Transport_Near_act
 -- name    : GlobalTheory.RayEv.Transport.Near.act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:42:23.28384+00:00
 -- url     : https://prove2.me/theorems/3b390ad0-ec6f-5d20-86c2-6263a0b6e784

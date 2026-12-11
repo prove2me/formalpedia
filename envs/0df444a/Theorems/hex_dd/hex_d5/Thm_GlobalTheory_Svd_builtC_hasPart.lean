@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_d5.Thm_GlobalTheory_Svd_builtC_hasPart
 -- name    : GlobalTheory.Svd.builtC_hasPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:12:52.493481+00:00
 -- url     : https://prove2.me/theorems/ddd59836-b247-5f2a-a232-beaa2cf2834e

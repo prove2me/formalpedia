@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a9.Thm_GlobalTheory_CovTop_WtRead_laOf_big
 -- name    : GlobalTheory.CovTop.WtRead.laOf_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:49:58.313501+00:00
 -- url     : https://prove2.me/theorems/6ca9c0dd-65c8-5fc7-8b2e-57d5c393952e

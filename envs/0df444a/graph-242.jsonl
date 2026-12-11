@@ -8613,19 +8613,19 @@
 {"parent": "GlobalTheory.SpanBall.isLocalHom_ball", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FamilySectionSpanPullbacksUnitBall", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0942", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0640", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsSchwartzBruhatHalfSplitDatumCompletedLatticeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsThetaFunSplitPlaceSchroedingerModelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IdempotentMulAddOneSubInverse", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceSectionAddComplementMul", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceLinearModelLatticeVacuumBase", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilHomActionFixOfTrivialAtSplitPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceHermitianFramePropertiesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceLinearLawHalfVacuumStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceLocalCharacterIsUnramifiedOfHeckeUnramStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceBaseVacuumDatumExistsUniqueStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsSchwartzBruhatHalfSplitDatumCompletedLatticeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsThetaFunSplitPlaceSchroedingerModelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IdempotentMulAddOneSubInverse", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceSectionAddComplementMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceLinearModelLatticeVacuumBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilHomActionFixOfTrivialAtSplitPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceHermitianFramePropertiesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceLinearLawHalfVacuumStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceLocalCharacterIsUnramifiedOfHeckeUnramStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLinAt.linModelAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceBaseVacuumDatumExistsUniqueStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FJE.Transport.rational_map_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaLiftEisensteinLevelSubgroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FJE.Transport.rational_map_sub", "child": "GlobalTheory.CompanionTheory.BruhatCell.submatrix_fromBlocks_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FJE.Transport.rational_map_sub", "child": "P2M_GlobalTheory_CompanionTheory_ThTw_block_mul__555796cb0573", "via": ["solution", "statement"]}

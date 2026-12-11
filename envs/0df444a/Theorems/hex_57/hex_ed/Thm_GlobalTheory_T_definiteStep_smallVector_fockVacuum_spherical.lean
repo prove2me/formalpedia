@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ed.Thm_GlobalTheory_T_definiteStep_smallVector_fockVacuum_spherical
 -- name    : GlobalTheory.T.definiteStep_smallVector_fockVacuum_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:22:35.694605+00:00
 -- url     : https://prove2.me/theorems/57ed82d2-84ae-53d7-8504-2f6cf2135e09

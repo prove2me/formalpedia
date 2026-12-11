@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f4.Thm_GRHPack_Filling_tsum_invPowWeight_le_of_codim_le
 -- name    : GRHPack.Filling.tsum_invPowWeight_le_of_codim_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:56:10.572098+00:00
 -- url     : https://prove2.me/theorems/57f49b97-f8b2-5611-9f81-f908b5363dc7

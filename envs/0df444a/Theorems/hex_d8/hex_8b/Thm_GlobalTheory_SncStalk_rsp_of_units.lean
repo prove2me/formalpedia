@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8b.Thm_GlobalTheory_SncStalk_rsp_of_units
 -- name    : GlobalTheory.SncStalk.rsp_of_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:17:06.197535+00:00
 -- url     : https://prove2.me/theorems/d88b0cf5-d45a-541a-8804-93fd5a7ad09a

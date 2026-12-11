@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d8.Thm_GlobalTheory_T_shortSeries_baseDatum_adelicForm_multiple
 -- name    : GlobalTheory.T.shortSeries_baseDatum_adelicForm_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:17:13.706498+00:00
 -- url     : https://prove2.me/theorems/7bd8ada5-e449-5140-9693-3e7005e92c7d

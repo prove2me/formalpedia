@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c7.Thm_GlobalTheory_CompanionTheory_AdmDiscFin_isContRep_dualRep
 -- name    : GlobalTheory.CompanionTheory.AdmDiscFin.isContRep_dualRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:07:57.441135+00:00
 -- url     : https://prove2.me/theorems/abc7e564-f8c2-59d0-baca-9951ef437caf

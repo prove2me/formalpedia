@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_15.Thm_GlobalTheory_RelAmpleQProjNoeth_isQProjOver_of_relAmple_noeth
 -- name    : GlobalTheory.RelAmpleQProjNoeth.isQProjOver_of_relAmple_noeth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:48:07.156261+00:00
 -- url     : https://prove2.me/theorems/9815a613-bed2-55f1-ae92-f644195c1995

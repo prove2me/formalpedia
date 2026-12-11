@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_fa.Thm_GlobalTheory_ExactRatioProof_exact_covolume_ratio
 -- name    : GlobalTheory.ExactRatioProof.exact_covolume_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:32:57.97576+00:00
 -- url     : https://prove2.me/theorems/96fa3c0c-7eb7-5bd1-829f-9e9dec4a641e

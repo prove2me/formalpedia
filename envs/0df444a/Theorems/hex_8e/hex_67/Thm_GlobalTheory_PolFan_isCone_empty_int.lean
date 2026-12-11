@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_67.Thm_GlobalTheory_PolFan_isCone_empty_int
 -- name    : GlobalTheory.PolFan.isCone_empty_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:09:25.381626+00:00
 -- url     : https://prove2.me/theorems/8e677b9c-02f5-5348-bb95-53a6d1c87841

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_23.Thm_Formalism_L2_Col_hs_extUH_pad
 -- name    : Formalism.L2.Col.hs_extUH_pad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:37:01.590983+00:00
 -- url     : https://prove2.me/theorems/a62359c3-5c7d-5bce-91dd-357447c1fa0f

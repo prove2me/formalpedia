@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_92.Thm_GlobalTheory_T_kernelEntry_period_ne_zero_and_lattice_laws
 -- name    : GlobalTheory.T.kernelEntry_period_ne_zero_and_lattice_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:43:39.698385+00:00
 -- url     : https://prove2.me/theorems/1b92c640-fcc1-5623-8ca4-e7a9ca281290

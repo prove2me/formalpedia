@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_78.Thm_GlobalTheory_CongMove_intAtA_int
 -- name    : GlobalTheory.CongMove.intAtA_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:06:29.753243+00:00
 -- url     : https://prove2.me/theorems/407847c0-098b-5721-8c4b-447699ed3bb5

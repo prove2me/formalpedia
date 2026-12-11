@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b2.Thm_GlobalTheory_BotTranslate_compAt_mt_inv
 -- name    : GlobalTheory.BotTranslate.compAt_mt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:58:25.947112+00:00
 -- url     : https://prove2.me/theorems/24b25377-f750-5e08-b072-4ec3f45f1867

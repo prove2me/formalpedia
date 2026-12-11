@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_00.Thm_GlobalTheory_HodgeSubExists_exists_class
 -- name    : GlobalTheory.HodgeSubExists.exists_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:20:01.382902+00:00
 -- url     : https://prove2.me/theorems/78004490-5ba8-5888-b96e-8ab9d1c2c21f

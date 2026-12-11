@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_64.Thm_GRHPack_IntegralPlace_phase_besselU_mul
 -- name    : GRHPack.IntegralPlace.phase_besselU_mul
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T22:49:17.356325+00:00
 -- url     : https://prove2.me/theorems/9a6422c9-ed56-5a57-a8de-d502838ec2f9

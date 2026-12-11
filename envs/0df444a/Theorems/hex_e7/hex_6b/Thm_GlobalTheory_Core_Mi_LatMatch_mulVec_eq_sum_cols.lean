@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6b.Thm_GlobalTheory_Core_Mi_LatMatch_mulVec_eq_sum_cols
 -- name    : GlobalTheory.Core.Mi.LatMatch.mulVec_eq_sum_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:30:03.282418+00:00
 -- url     : https://prove2.me/theorems/e76becda-c442-5156-9edb-f4a1e475eb3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_85.Thm_GlobalTheory_SimilitudeLevel_lev_zero
 -- name    : GlobalTheory.SimilitudeLevel.lev_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:37:57.688107+00:00
 -- url     : https://prove2.me/theorems/42856d7d-fbdd-5e91-bb38-a9af9d37fcc5

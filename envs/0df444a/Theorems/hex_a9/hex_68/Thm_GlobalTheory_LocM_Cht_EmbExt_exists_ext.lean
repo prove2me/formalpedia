@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_68.Thm_GlobalTheory_LocM_Cht_EmbExt_exists_ext
 -- name    : GlobalTheory.LocM.Cht.EmbExt.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:58:15.137201+00:00
 -- url     : https://prove2.me/theorems/a9681dbd-7d2d-54b3-ba65-ddb70a44a417

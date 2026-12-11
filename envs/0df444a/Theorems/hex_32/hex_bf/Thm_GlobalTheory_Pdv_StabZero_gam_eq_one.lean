@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_bf.Thm_GlobalTheory_Pdv_StabZero_gam_eq_one
 -- name    : GlobalTheory.Pdv.StabZero.gam_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:02:59.159129+00:00
 -- url     : https://prove2.me/theorems/32bfede5-6686-5b92-b5e0-75a95727f8eb

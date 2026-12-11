@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ef.Thm_GlobalTheory_MixCondT_main
 -- name    : GlobalTheory.MixCondT.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:25:49.619621+00:00
 -- url     : https://prove2.me/theorems/32ef02bd-aa69-54fa-b0e9-ca6fe24d9ae3

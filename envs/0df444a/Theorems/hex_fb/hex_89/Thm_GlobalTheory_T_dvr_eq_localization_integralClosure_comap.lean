@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_89.Thm_GlobalTheory_T_dvr_eq_localization_integralClosure_comap
 -- name    : GlobalTheory.T.dvr_eq_localization_integralClosure_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:22:37.00358+00:00
 -- url     : https://prove2.me/theorems/fb89fde5-bdba-53aa-81c9-3d78133e37a6

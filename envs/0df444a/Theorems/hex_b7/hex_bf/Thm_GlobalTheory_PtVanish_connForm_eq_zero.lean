@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_bf.Thm_GlobalTheory_PtVanish_connForm_eq_zero
 -- name    : GlobalTheory.PtVanish.connForm_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:49:08.343275+00:00
 -- url     : https://prove2.me/theorems/b7bf9fc5-823b-5403-ba24-75e53d8538e7

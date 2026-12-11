@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_0a.Thm_GlobalTheory_LatMulAt_gen_mul
 -- name    : GlobalTheory.LatMulAt.gen_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:07:13.424002+00:00
 -- url     : https://prove2.me/theorems/b70a747d-cc17-5f8c-a1dc-017ebd5134b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_cd.Thm_GRHPack_eventually_primeError_le_rpow
 -- name    : GRHPack.eventually_primeError_le_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T18:58:31.703383+00:00
 -- url     : https://prove2.me/theorems/b4cda753-8d3f-5361-b053-5797e11de783

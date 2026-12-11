@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_24.Thm_GRHPack_Filling_amplitudeSum_besselU_mul
 -- name    : GRHPack.Filling.amplitudeSum_besselU_mul
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:49:52.291964+00:00
 -- url     : https://prove2.me/theorems/33244025-cd90-5abb-b1a5-844d2a82373d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_00.Thm_GlobalTheory_BotFormula_ConjJet_isFockVacAt_conj
 -- name    : GlobalTheory.BotFormula.ConjJet.isFockVacAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:11:40.560027+00:00
 -- url     : https://prove2.me/theorems/dc0076f2-2fc0-5779-a995-a200e880dc3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_22.Thm_GlobalTheory_T_model_stein_of_comparison
 -- name    : GlobalTheory.T.model_stein_of_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:38:39.115758+00:00
 -- url     : https://prove2.me/theorems/8e22044a-ddb1-5d51-a866-14a8b8158e51

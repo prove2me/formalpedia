@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_0f.Thm_GlobalTheory_ShareOn_IsTransp_eq_of_eq
 -- name    : GlobalTheory.ShareOn.IsTransp.eq_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:49:03.319843+00:00
 -- url     : https://prove2.me/theorems/a40f7c91-38ee-59b4-b41d-2536cf5da743

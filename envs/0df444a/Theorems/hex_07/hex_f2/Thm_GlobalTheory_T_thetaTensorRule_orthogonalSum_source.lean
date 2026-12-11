@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f2.Thm_GlobalTheory_T_thetaTensorRule_orthogonalSum_source
 -- name    : GlobalTheory.T.thetaTensorRule_orthogonalSum_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T20:41:45.851514+00:00
 -- url     : https://prove2.me/theorems/07f221af-ef6b-5b54-a0e5-e4bead236cbf

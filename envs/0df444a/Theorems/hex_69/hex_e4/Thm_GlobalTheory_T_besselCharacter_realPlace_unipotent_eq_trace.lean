@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e4.Thm_GlobalTheory_T_besselCharacter_realPlace_unipotent_eq_trace
 -- name    : GlobalTheory.T.besselCharacter_realPlace_unipotent_eq_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:49:35.039201+00:00
 -- url     : https://prove2.me/theorems/69e4ad6b-8b49-5666-a981-e8d83aa9fe0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_65.Thm_GlobalTheory_Fam_FramesY_normalFrames_exist
 -- name    : GlobalTheory.Fam.FramesY.normalFrames_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:20:10.48839+00:00
 -- url     : https://prove2.me/theorems/2c65e89c-95df-52da-bea7-0c6a73f1cb9d

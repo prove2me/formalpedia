@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_65.Thm_GlobalTheory_PolDeg_Data_val_tau_zero
 -- name    : GlobalTheory.PolDeg.Data.val_tau_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:09:31.769845+00:00
 -- url     : https://prove2.me/theorems/186535fb-92ac-546b-9fda-16df38561d0f

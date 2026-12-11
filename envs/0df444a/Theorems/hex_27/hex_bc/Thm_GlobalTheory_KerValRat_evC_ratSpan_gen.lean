@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_bc.Thm_GlobalTheory_KerValRat_evC_ratSpan_gen
 -- name    : GlobalTheory.KerValRat.evC_ratSpan_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:20:34.38959+00:00
 -- url     : https://prove2.me/theorems/27bcd181-50db-5547-8a16-759e955ad9fe

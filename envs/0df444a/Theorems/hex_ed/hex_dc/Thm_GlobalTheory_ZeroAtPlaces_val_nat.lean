@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_dc.Thm_GlobalTheory_ZeroAtPlaces_val_nat
 -- name    : GlobalTheory.ZeroAtPlaces.val_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:45:41.88372+00:00
 -- url     : https://prove2.me/theorems/eddc6752-06af-5cc7-809d-673664fc9e38

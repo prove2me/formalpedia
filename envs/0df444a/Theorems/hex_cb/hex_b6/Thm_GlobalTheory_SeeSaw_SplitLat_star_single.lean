@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b6.Thm_GlobalTheory_SeeSaw_SplitLat_star_single
 -- name    : GlobalTheory.SeeSaw.SplitLat.star_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:43:42.101519+00:00
 -- url     : https://prove2.me/theorems/cbb6c3b9-b3f7-5306-bc70-f1ae033686e5

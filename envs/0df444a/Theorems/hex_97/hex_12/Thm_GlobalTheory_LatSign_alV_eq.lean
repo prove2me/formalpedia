@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_12.Thm_GlobalTheory_LatSign_alV_eq
 -- name    : GlobalTheory.LatSign.alV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:58:57.275395+00:00
 -- url     : https://prove2.me/theorems/97124f09-7950-50f3-aac5-3fcf6737b56b

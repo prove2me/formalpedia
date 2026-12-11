@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_6f.Thm_GlobalTheory_BigOn_conjPl_mem_twPl
 -- name    : GlobalTheory.BigOn.conjPl_mem_twPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:08:56.662471+00:00
 -- url     : https://prove2.me/theorems/e66f1b99-5fe0-504e-a31e-d08cb8e66a3c

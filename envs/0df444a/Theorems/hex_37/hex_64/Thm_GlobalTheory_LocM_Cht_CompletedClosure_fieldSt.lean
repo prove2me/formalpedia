@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_64.Thm_GlobalTheory_LocM_Cht_CompletedClosure_fieldSt
 -- name    : GlobalTheory.LocM.Cht.CompletedClosure.fieldSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:00:41.472045+00:00
 -- url     : https://prove2.me/theorems/37645ee6-2d72-571d-8d0e-78e31829ee08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_7e.Thm_DiscreteGroups_T1_G_reg_of
 -- name    : DiscreteGroups.T1.G.reg_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:11:40.821842+00:00
 -- url     : https://prove2.me/theorems/277e8d35-be26-5ee2-85ab-caad21010116

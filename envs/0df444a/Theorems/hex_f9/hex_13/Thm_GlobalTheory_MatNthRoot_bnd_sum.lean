@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_13.Thm_GlobalTheory_MatNthRoot_bnd_sum
 -- name    : GlobalTheory.MatNthRoot.bnd_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:37:29.81319+00:00
 -- url     : https://prove2.me/theorems/f91333df-0bd3-5d83-996f-2cb0400357af

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GRHPack.CMLattice.katz_divisibility_limit
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-10T20:52:46.279702+00:00
 -- url     : https://prove2.me/submissions/47f306e3-06e4-4f3f-bdd3-da4b73fb94ca
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Field

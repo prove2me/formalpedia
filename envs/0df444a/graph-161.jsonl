@@ -73207,17 +73207,17 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteFrameCoeffRingQuotientPrimeStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HasBlockOfOccurs", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteFrameCoeffRingQuotientPrimeStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteFrameCoeffRingQuotientPrime", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k1734", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TraceLatticeLeThetaLatticeAtPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LatAtAndSpanAtOfHypC", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LeavesSupSpanLemmaSOfFormTieK", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GoodLiftOnto", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ChartIndependenceUnconditional", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_DepthCond", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_LeafDataOfOnTieOfIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Formalism_LocalToGlobal_Divisibility_NumbersLemmas", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeavesSupSpanData", "via": ["statement"]}
+{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TraceLatticeLeThetaLatticeAtPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LatAtAndSpanAtOfHypC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LeavesSupSpanLemmaSOfFormTieK", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GoodLiftOnto", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ChartIndependenceUnconditional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_DepthCond", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_LeafDataOfOnTieOfIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Formalism_LocalToGlobal_Divisibility_NumbersLemmas", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leaves_sup_span_data", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeavesSupSpanData", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdelicLocalPoint.localComponents", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdelicLocalPoint.localComponents", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdelicLocalPoint.localComponents", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}

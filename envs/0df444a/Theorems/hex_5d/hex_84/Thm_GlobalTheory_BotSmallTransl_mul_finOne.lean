@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_84.Thm_GlobalTheory_BotSmallTransl_mul_finOne
 -- name    : GlobalTheory.BotSmallTransl.mul_finOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:12:44.161142+00:00
 -- url     : https://prove2.me/theorems/5d84ae76-2044-58c9-99fb-62d3e13cdbe6

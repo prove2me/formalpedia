@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ff.Thm_GlobalTheory_AdForm_JetRead_lamU_smul_dir
 -- name    : GlobalTheory.AdForm.JetRead.lamU_smul_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:04:46.845794+00:00
 -- url     : https://prove2.me/theorems/7aff310d-8baa-515c-a2ea-3a29b977eeaf

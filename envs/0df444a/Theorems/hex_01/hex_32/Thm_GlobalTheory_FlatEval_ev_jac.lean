@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_32.Thm_GlobalTheory_FlatEval_ev_jac
 -- name    : GlobalTheory.FlatEval.ev_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:37:23.284325+00:00
 -- url     : https://prove2.me/theorems/01328b7e-3102-535c-bad5-1914e77118f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_35.Thm_GRHPack_lintegral_gramSection_integral_le
 -- name    : GRHPack.lintegral_gramSection_integral_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T22:51:30.146667+00:00
 -- url     : https://prove2.me/theorems/c9359438-8c51-579c-b25a-2fc02bbd5868

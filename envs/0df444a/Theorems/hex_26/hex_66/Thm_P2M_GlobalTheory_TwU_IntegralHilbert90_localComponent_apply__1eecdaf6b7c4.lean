@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_66.Thm_P2M_GlobalTheory_TwU_IntegralHilbert90_localComponent_apply__1eecdaf6b7c4
 -- name    : P2M_GlobalTheory_TwU_IntegralHilbert90_localComponent_apply__1eecdaf6b7c4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:47:43.930254+00:00
 -- url     : https://prove2.me/theorems/2666ead4-23b5-5caa-9756-678f9e7d366a

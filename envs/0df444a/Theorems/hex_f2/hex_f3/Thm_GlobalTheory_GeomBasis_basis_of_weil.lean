@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f3.Thm_GlobalTheory_GeomBasis_basis_of_weil
 -- name    : GlobalTheory.GeomBasis.basis_of_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:40:10.5221+00:00
 -- url     : https://prove2.me/theorems/f2f31d88-41bf-5bd3-a9b9-3dbb42a7541c

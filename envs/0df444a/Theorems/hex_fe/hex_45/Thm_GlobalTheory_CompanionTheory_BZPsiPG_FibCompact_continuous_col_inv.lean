@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_45.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibCompact_continuous_col_inv
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibCompact.continuous_col_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:29:02.308516+00:00
 -- url     : https://prove2.me/theorems/fe453e12-0055-56b1-a31c-708454dba617

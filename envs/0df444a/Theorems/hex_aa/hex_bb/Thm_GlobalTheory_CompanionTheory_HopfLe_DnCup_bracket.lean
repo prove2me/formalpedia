@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_bb.Thm_GlobalTheory_CompanionTheory_HopfLe_DnCup_bracket
 -- name    : GlobalTheory.CompanionTheory.HopfLe.DnCup.bracket
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:14:19.541804+00:00
 -- url     : https://prove2.me/theorems/aabbf8ce-6dda-57b3-8d5b-08a8fde6c434

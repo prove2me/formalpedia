@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_f2.Thm_SymQStab_Nine_intervalInterpolationTop
 -- name    : SymQStab.Nine.intervalInterpolationTop
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-11T04:25:54.392857+00:00
 -- url     : https://prove2.me/theorems/0cf24adf-c4e3-583f-882e-b33b185f9f0e

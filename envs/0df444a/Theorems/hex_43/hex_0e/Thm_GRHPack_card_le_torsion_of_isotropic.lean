@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_0e.Thm_GRHPack_card_le_torsion_of_isotropic
 -- name    : GRHPack.card_le_torsion_of_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:06:06.728916+00:00
 -- url     : https://prove2.me/theorems/430e9f34-9825-5543-88f4-cee77f1496da

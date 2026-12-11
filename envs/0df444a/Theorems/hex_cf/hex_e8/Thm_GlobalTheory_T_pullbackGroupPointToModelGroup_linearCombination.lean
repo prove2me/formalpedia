@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e8.Thm_GlobalTheory_T_pullbackGroupPointToModelGroup_linearCombination
 -- name    : GlobalTheory.T.pullbackGroupPointToModelGroup_linearCombination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:11:24.356105+00:00
 -- url     : https://prove2.me/theorems/cfe8bdfd-a57f-5fad-9aac-3d1117beb2dc

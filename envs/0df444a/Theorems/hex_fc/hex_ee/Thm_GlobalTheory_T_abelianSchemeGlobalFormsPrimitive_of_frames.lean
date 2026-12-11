@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ee.Thm_GlobalTheory_T_abelianSchemeGlobalFormsPrimitive_of_frames
 -- name    : GlobalTheory.T.abelianSchemeGlobalFormsPrimitive_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:59:20.114488+00:00
 -- url     : https://prove2.me/theorems/fceeb64d-f2ff-5a48-904e-4e26c7a44331

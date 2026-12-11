@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f1.Thm_DiscreteGroups_T1_G_thetaA_eq
 -- name    : DiscreteGroups.T1.G.thetaA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:59:41.806557+00:00
 -- url     : https://prove2.me/theorems/42f14a77-6a95-5f39-8536-679ce6acc57e

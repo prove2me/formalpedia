@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_36.Thm_GlobalTheory_CovTop_WtShape_gap_le
 -- name    : GlobalTheory.CovTop.WtShape.gap_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:25:56.166357+00:00
 -- url     : https://prove2.me/theorems/87364eba-2856-5c91-92b5-a345682812b9

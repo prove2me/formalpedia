@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_a2.Thm_Golovanov2026ParallelSum_index_equality_regular_inputs
 -- name    : Golovanov2026ParallelSum.index_equality_regular_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:41:44.632994+00:00
 -- url     : https://prove2.me/theorems/2da29d19-3a3f-5ee9-873d-a746aab98e91

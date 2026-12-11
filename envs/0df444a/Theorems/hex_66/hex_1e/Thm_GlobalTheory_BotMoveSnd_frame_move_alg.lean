@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_1e.Thm_GlobalTheory_BotMoveSnd_frame_move_alg
 -- name    : GlobalTheory.BotMoveSnd.frame_move_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:10:24.126809+00:00
 -- url     : https://prove2.me/theorems/661e16ad-4085-568d-b6b0-b3903b56d866

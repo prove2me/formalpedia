@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_67.Thm_GlobalTheory_PsiCosetInv_psiAt_coset
 -- name    : GlobalTheory.PsiCosetInv.psiAt_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:41:54.476436+00:00
 -- url     : https://prove2.me/theorems/a9675d64-867b-5d5e-8aef-43b70e8b90d4

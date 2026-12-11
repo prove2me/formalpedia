@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_3c.Thm_GlobalTheory_LogKSDiv_tanBasis_basicOpen
 -- name    : GlobalTheory.LogKSDiv.tanBasis_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:42:22.356211+00:00
 -- url     : https://prove2.me/theorems/3e3c19ab-6434-556a-bc6d-f429088b198c

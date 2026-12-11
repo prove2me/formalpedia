@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_36.Thm_GlobalTheory_CharConjFixed_fixed_unit
 -- name    : GlobalTheory.CharConjFixed.fixed_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:31:36.877471+00:00
 -- url     : https://prove2.me/theorems/aa362d8a-ba89-5e44-bdc8-7420b52e974d

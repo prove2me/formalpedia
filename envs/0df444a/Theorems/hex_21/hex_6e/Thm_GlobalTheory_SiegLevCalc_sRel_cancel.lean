@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6e.Thm_GlobalTheory_SiegLevCalc_sRel_cancel
 -- name    : GlobalTheory.SiegLevCalc.sRel_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:32:58.96126+00:00
 -- url     : https://prove2.me/theorems/216e28e4-f7c7-5a56-a768-85a34180dc60

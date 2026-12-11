@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_36.Thm_GlobalTheory_FrameRead_DelStd_linInd_map
 -- name    : GlobalTheory.FrameRead.DelStd.linInd_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:43:26.655527+00:00
 -- url     : https://prove2.me/theorems/9c36b18a-d44e-5b28-8a4c-44a3d35e112c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_34.Thm_GlobalTheory_FlatRInv_opA_eq_zero_iff
 -- name    : GlobalTheory.FlatRInv.opA_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:31:25.314549+00:00
 -- url     : https://prove2.me/theorems/d834a3f8-23e7-50fc-aafa-ce7800ca6e63

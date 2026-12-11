@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_85.Thm_GlobalTheory_T_exists_charExponent_infinity_kernel_shift
 -- name    : GlobalTheory.T.exists_charExponent_infinity_kernel_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:20:23.873574+00:00
 -- url     : https://prove2.me/theorems/e485f055-d36f-5d4f-8ed6-00949b18c8c8

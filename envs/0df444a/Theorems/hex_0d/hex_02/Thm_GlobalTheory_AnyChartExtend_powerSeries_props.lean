@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_02.Thm_GlobalTheory_AnyChartExtend_powerSeries_props
 -- name    : GlobalTheory.AnyChartExtend.powerSeries_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:13:23.529664+00:00
 -- url     : https://prove2.me/theorems/0d02b0a3-8dc2-540a-89da-3bdfda006d2d

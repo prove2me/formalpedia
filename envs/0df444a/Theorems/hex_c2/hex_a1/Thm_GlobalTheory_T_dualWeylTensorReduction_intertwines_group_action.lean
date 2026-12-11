@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a1.Thm_GlobalTheory_T_dualWeylTensorReduction_intertwines_group_action
 -- name    : GlobalTheory.T.dualWeylTensorReduction_intertwines_group_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:10:47.490645+00:00
 -- url     : https://prove2.me/theorems/c2a1f86f-7abc-50d0-ab95-2adced009643

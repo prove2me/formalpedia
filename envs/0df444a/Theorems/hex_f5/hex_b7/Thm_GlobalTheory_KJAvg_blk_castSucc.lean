@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b7.Thm_GlobalTheory_KJAvg_blk_castSucc
 -- name    : GlobalTheory.KJAvg.blk_castSucc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:46:30.768361+00:00
 -- url     : https://prove2.me/theorems/f5b70696-e8fc-58bf-8c4b-3493034b7db9

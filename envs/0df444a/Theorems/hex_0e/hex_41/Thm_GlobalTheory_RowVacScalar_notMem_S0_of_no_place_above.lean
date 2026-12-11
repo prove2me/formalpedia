@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_41.Thm_GlobalTheory_RowVacScalar_notMem_S0_of_no_place_above
 -- name    : GlobalTheory.RowVacScalar.notMem_S0_of_no_place_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:12:53.605983+00:00
 -- url     : https://prove2.me/theorems/0e411974-7676-5532-8417-7b52c65e28fe

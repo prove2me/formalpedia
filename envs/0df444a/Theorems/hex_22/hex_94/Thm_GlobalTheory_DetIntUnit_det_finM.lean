@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_94.Thm_GlobalTheory_DetIntUnit_det_finM
 -- name    : GlobalTheory.DetIntUnit.det_finM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:22:12.617849+00:00
 -- url     : https://prove2.me/theorems/2294e222-fc04-5a8e-a31f-75f562d4eb2e

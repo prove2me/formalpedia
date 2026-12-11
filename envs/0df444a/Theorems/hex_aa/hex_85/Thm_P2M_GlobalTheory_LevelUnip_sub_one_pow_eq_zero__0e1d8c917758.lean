@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_85.Thm_P2M_GlobalTheory_LevelUnip_sub_one_pow_eq_zero__0e1d8c917758
 -- name    : P2M_GlobalTheory_LevelUnip_sub_one_pow_eq_zero__0e1d8c917758
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:35:47.397182+00:00
 -- url     : https://prove2.me/theorems/aa8513e5-6a50-5ec8-9f1e-2ae7f4c874a8

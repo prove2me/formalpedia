@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_31.Thm_GlobalTheory_DilKer_mem_localLattice_iff_redM
 -- name    : GlobalTheory.DilKer.mem_localLattice_iff_redM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:13:10.542649+00:00
 -- url     : https://prove2.me/theorems/1131841a-261d-5be3-960f-aea5224ddf47

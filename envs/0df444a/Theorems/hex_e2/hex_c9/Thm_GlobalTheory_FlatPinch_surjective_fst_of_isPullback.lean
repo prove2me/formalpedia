@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c9.Thm_GlobalTheory_FlatPinch_surjective_fst_of_isPullback
 -- name    : GlobalTheory.FlatPinch.surjective_fst_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:39:20.112851+00:00
 -- url     : https://prove2.me/theorems/e2c96596-ee95-52bb-808c-5c54dea526c1

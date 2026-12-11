@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_97.Thm_GlobalTheory_RowPlacementReal_placement_of_realisation_alt
 -- name    : GlobalTheory.RowPlacementReal.placement_of_realisation_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:18:39.452783+00:00
 -- url     : https://prove2.me/theorems/d597924c-7007-5521-a6c4-8f84c04c81d3

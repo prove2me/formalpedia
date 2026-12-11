@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_bc.Thm_GlobalTheory_Core_Mi_LatMatch_TraceX_hat_reindex
 -- name    : GlobalTheory.Core.Mi.LatMatch.TraceX.hat_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:25:33.467539+00:00
 -- url     : https://prove2.me/theorems/b6bcd69b-ca2c-5940-b3bf-97d7bf6ebfb8

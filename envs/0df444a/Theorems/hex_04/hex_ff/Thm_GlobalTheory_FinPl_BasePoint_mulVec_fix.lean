@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ff.Thm_GlobalTheory_FinPl_BasePoint_mulVec_fix
 -- name    : GlobalTheory.FinPl.BasePoint.mulVec_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:54:56.384413+00:00
 -- url     : https://prove2.me/theorems/04ffc730-5c65-5aa1-a99b-02dc23a5e279

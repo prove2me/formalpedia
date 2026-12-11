@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_41.Thm_GlobalTheory_SquareDescent_square_hom_ext
 -- name    : GlobalTheory.SquareDescent.square_hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:32:35.174013+00:00
 -- url     : https://prove2.me/theorems/20414364-e85a-5337-b988-ee90cd5fe989

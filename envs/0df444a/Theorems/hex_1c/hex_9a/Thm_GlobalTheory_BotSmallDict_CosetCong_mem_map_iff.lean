@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_9a.Thm_GlobalTheory_BotSmallDict_CosetCong_mem_map_iff
 -- name    : GlobalTheory.BotSmallDict.CosetCong.mem_map_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:13:35.09685+00:00
 -- url     : https://prove2.me/theorems/1c9a605d-5732-5369-8963-d4e14dfb66cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_21.Thm_GlobalTheory_LiePull_exists_twComp
 -- name    : GlobalTheory.LiePull.exists_twComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:54:40.690272+00:00
 -- url     : https://prove2.me/theorems/1721e21b-3e96-5fb2-b97e-a141b7199f0b

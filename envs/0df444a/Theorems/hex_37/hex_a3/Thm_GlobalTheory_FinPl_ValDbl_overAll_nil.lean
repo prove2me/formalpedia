@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a3.Thm_GlobalTheory_FinPl_ValDbl_overAll_nil
 -- name    : GlobalTheory.FinPl.ValDbl.overAll_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:15:27.388622+00:00
 -- url     : https://prove2.me/theorems/37a3d920-2cfe-5ccf-a857-4169b742700d

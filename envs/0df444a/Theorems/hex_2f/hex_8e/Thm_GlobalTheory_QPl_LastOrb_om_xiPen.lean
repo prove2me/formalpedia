@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8e.Thm_GlobalTheory_QPl_LastOrb_om_xiPen
 -- name    : GlobalTheory.QPl.LastOrb.om_xiPen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:19:26.803007+00:00
 -- url     : https://prove2.me/theorems/2f8e1e9a-e332-5dda-b52a-d71109f9bf06

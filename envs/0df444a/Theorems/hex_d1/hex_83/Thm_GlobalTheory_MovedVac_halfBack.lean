@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_83.Thm_GlobalTheory_MovedVac_halfBack
 -- name    : GlobalTheory.MovedVac.halfBack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:12:03.645416+00:00
 -- url     : https://prove2.me/theorems/d183b9cb-70e3-5b50-98fe-51b19a25867c

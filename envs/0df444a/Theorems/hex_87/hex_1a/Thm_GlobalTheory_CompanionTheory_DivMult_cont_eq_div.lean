@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_1a.Thm_GlobalTheory_CompanionTheory_DivMult_cont_eq_div
 -- name    : GlobalTheory.CompanionTheory.DivMult.cont_eq_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:18:23.331853+00:00
 -- url     : https://prove2.me/theorems/871a064c-0714-5ed4-84a5-e39eebe4e337

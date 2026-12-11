@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_08.Thm_GlobalTheory_T_logPeriod_eq_kroneckerCharacter_logPeriod_of_host
 -- name    : GlobalTheory.T.logPeriod_eq_kroneckerCharacter_logPeriod_of_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:17:04.872564+00:00
 -- url     : https://prove2.me/theorems/e5080521-3350-5f21-85f1-5ff57f7ae139

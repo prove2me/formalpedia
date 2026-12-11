@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_fa.Thm_MFHeisGibbs_coherent_Pn_perp_bound
 -- name    : MFHeisGibbs.coherent_Pn_perp_bound
--- status  : Open
+-- status  : Proved
 -- author  : @joaobasso
 -- created : 2026-12-11T04:43:33.520564+00:00
 -- url     : https://prove2.me/theorems/08fa5948-d1dc-5ece-8e8d-44e76e3eccb0

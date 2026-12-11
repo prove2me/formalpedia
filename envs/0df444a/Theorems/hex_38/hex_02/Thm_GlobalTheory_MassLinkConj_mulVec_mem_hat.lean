@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_02.Thm_GlobalTheory_MassLinkConj_mulVec_mem_hat
 -- name    : GlobalTheory.MassLinkConj.mulVec_mem_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:36:24.016028+00:00
 -- url     : https://prove2.me/theorems/3802d2ba-b9cf-5c46-9fbe-4f79940968d4

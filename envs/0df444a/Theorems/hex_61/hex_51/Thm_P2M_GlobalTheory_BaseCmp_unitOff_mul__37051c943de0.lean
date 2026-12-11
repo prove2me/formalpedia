@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_51.Thm_P2M_GlobalTheory_BaseCmp_unitOff_mul__37051c943de0
 -- name    : P2M_GlobalTheory_BaseCmp_unitOff_mul__37051c943de0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:47:33.039958+00:00
 -- url     : https://prove2.me/theorems/61515377-1583-5e58-a269-22932acb884b

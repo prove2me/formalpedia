@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a1.Thm_GlobalTheory_KeyAtEx_exists_keyAt_model
 -- name    : GlobalTheory.KeyAtEx.exists_keyAt_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:14:16.905624+00:00
 -- url     : https://prove2.me/theorems/92a1d0ee-378d-5be6-b6d4-9f44656b10db

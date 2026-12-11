@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_60.Thm_GlobalTheory_T_traitGenericPoint_mem_compactFlagSpaceOpenPart
 -- name    : GlobalTheory.T.traitGenericPoint_mem_compactFlagSpaceOpenPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:26:43.105226+00:00
 -- url     : https://prove2.me/theorems/7b608213-85fe-55e1-bc57-28c1b2b39c93

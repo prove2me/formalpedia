@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_17.Thm_GRHPack_tilting
 -- name    : GRHPack.tilting
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:07:54.845461+00:00
 -- url     : https://prove2.me/theorems/6b17bd38-9e97-5ecd-bb89-fcb96b4f11cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_64.Thm_GlobalTheory_T_crystallineCocycleOnTrivialThickenings_pullback
 -- name    : GlobalTheory.T.crystallineCocycleOnTrivialThickenings_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:39:12.815933+00:00
 -- url     : https://prove2.me/theorems/a66467a7-af20-5530-b10a-02f87f051235

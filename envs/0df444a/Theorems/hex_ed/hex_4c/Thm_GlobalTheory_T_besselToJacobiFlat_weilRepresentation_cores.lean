@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_4c.Thm_GlobalTheory_T_besselToJacobiFlat_weilRepresentation_cores
 -- name    : GlobalTheory.T.besselToJacobiFlat_weilRepresentation_cores
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:15:33.578694+00:00
 -- url     : https://prove2.me/theorems/ed4c8204-794f-5f2c-bdac-e3a0a392cafa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_8c.Thm_GlobalTheory_DenseGL_entry_le
 -- name    : GlobalTheory.DenseGL.entry_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:24:07.121582+00:00
 -- url     : https://prove2.me/theorems/268c324f-9089-51d7-8d2a-4e810335bcf1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_7a.Thm_GlobalTheory_LocM_Tower_exists_sab_square
 -- name    : GlobalTheory.LocM.Tower.exists_sab_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:52:58.350074+00:00
 -- url     : https://prove2.me/theorems/257a6696-574c-5725-99e0-6f782d94df74

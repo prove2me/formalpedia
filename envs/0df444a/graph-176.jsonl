@@ -63920,7 +63920,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k3989", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CongW.PlaceEmb.exists_embedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormLeOneOfIsIntegralInt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CongW.PlaceEmb.exists_embedding", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CongWtLvLac", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch10.Draft.result_10_11_marginal", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["statement"]}
+{"parent": "Kyprianou.Ch10.Draft.result_10_11_marginal", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CurveDens.form_re_pos", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CurveDens.form_re_pos", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CurveDens.form_re_pos", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}

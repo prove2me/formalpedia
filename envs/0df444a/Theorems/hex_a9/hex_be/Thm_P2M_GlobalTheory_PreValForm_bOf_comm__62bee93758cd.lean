@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_be.Thm_P2M_GlobalTheory_PreValForm_bOf_comm__62bee93758cd
 -- name    : P2M_GlobalTheory_PreValForm_bOf_comm__62bee93758cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:12:51.360399+00:00
 -- url     : https://prove2.me/theorems/a9be0df5-d76f-573d-9faf-332202e579ef

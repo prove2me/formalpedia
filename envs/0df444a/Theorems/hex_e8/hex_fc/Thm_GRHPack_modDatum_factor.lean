@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_fc.Thm_GRHPack_modDatum_factor
 -- name    : GRHPack.modDatum_factor
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:54:59.206654+00:00
 -- url     : https://prove2.me/theorems/e8fc3d41-622d-5708-b157-6e37bf4b1288

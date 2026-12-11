@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_34.Thm_GlobalTheory_Mem_Col2_AdT_CosShape_pow_smul_mem
 -- name    : GlobalTheory.Mem.Col2.AdT.CosShape.pow_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:40:23.549861+00:00
 -- url     : https://prove2.me/theorems/19347907-e744-50d9-9fe2-3d7709730869

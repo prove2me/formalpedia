@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_06.Thm_GlobalTheory_Mem_Col2_ChEx_mem_map_conj
 -- name    : GlobalTheory.Mem.Col2.ChEx.mem_map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:05:07.690469+00:00
 -- url     : https://prove2.me/theorems/2d06da48-2319-52b7-991c-45e56a7a3b96

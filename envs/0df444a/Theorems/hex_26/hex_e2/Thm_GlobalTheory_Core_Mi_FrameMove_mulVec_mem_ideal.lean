@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e2.Thm_GlobalTheory_Core_Mi_FrameMove_mulVec_mem_ideal
 -- name    : GlobalTheory.Core.Mi.FrameMove.mulVec_mem_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:07:31.965887+00:00
 -- url     : https://prove2.me/theorems/26e250e1-b436-5c5b-a9ba-d0bea2646878

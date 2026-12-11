@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c2.Thm_GlobalTheory_BotSmallTransl_single_mem
 -- name    : GlobalTheory.BotSmallTransl.single_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:26:53.632312+00:00
 -- url     : https://prove2.me/theorems/98c28638-4afb-5f44-8a18-91d065571524

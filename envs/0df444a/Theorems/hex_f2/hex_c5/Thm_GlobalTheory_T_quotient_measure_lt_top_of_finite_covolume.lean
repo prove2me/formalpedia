@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_c5.Thm_GlobalTheory_T_quotient_measure_lt_top_of_finite_covolume
 -- name    : GlobalTheory.T.quotient_measure_lt_top_of_finite_covolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:40:14.041195+00:00
 -- url     : https://prove2.me/theorems/f2c50f7d-a4c7-53d9-accc-da25aca00965

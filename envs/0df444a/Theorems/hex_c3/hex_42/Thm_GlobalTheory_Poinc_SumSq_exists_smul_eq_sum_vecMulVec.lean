@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_42.Thm_GlobalTheory_Poinc_SumSq_exists_smul_eq_sum_vecMulVec
 -- name    : GlobalTheory.Poinc.SumSq.exists_smul_eq_sum_vecMulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:34:09.062678+00:00
 -- url     : https://prove2.me/theorems/c3427555-96fd-55e3-b538-4f07e8a942cd

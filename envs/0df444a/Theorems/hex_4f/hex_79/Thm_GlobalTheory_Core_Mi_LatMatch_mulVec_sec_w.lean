@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_79.Thm_GlobalTheory_Core_Mi_LatMatch_mulVec_sec_w
 -- name    : GlobalTheory.Core.Mi.LatMatch.mulVec_sec_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:24:18.607013+00:00
 -- url     : https://prove2.me/theorems/4f7908e5-933e-57de-b997-ed87f9a0bce9

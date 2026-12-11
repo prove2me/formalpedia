@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_5b.Thm_GlobalTheory_CompanionTheory_RSPlane_measurable_push
 -- name    : GlobalTheory.CompanionTheory.RSPlane.measurable_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:56:02.361514+00:00
 -- url     : https://prove2.me/theorems/8b5bff15-b3c0-569a-a824-6e6aa93e8251

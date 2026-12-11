@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_4b.Thm_GlobalTheory_Mem_Col2_TC_TwModel_not_ok_G
 -- name    : GlobalTheory.Mem.Col2.TC.TwModel.not_ok_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:31:16.222578+00:00
 -- url     : https://prove2.me/theorems/434b84bd-0039-5ad6-8c09-f86eaac0472b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_38.Thm_GlobalTheory_BoxLine_isLB_triv
 -- name    : GlobalTheory.BoxLine.isLB_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:12:55.96321+00:00
 -- url     : https://prove2.me/theorems/8b38051e-2b1f-5cc1-8602-3b1fb4feefd7

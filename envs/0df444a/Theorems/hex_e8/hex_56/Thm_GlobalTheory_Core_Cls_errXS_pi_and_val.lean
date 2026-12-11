@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_56.Thm_GlobalTheory_Core_Cls_errXS_pi_and_val
 -- name    : GlobalTheory.Core.Cls.errXS_pi_and_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:27:57.618301+00:00
 -- url     : https://prove2.me/theorems/e856083e-45a3-5fbc-a9f7-019a5217c122

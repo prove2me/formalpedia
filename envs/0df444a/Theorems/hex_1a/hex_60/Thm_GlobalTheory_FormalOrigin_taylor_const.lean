@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_60.Thm_GlobalTheory_FormalOrigin_taylor_const
 -- name    : GlobalTheory.FormalOrigin.taylor_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:36:35.263793+00:00
 -- url     : https://prove2.me/theorems/1a6090d7-ecfc-5f14-8776-6e4cbb8f5ddd

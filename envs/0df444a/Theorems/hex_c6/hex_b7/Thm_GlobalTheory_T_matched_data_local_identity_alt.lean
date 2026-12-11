@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b7.Thm_GlobalTheory_T_matched_data_local_identity_alt
 -- name    : GlobalTheory.T.matched_data_local_identity_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:32:37.864313+00:00
 -- url     : https://prove2.me/theorems/c6b750bd-d2f4-5091-8bd3-7ede5640d7e9

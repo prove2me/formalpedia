@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_73.Thm_GlobalTheory_CovTop_WtShape_two_le_of_log_pos
 -- name    : GlobalTheory.CovTop.WtShape.two_le_of_log_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:38:09.216037+00:00
 -- url     : https://prove2.me/theorems/7d73a3ff-c097-5fa7-a81e-57d8b5821f35

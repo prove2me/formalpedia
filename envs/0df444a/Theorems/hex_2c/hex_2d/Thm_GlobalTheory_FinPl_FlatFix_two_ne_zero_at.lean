@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_2d.Thm_GlobalTheory_FinPl_FlatFix_two_ne_zero_at
 -- name    : GlobalTheory.FinPl.FlatFix.two_ne_zero_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:20:55.570898+00:00
 -- url     : https://prove2.me/theorems/2c2d16d0-f5fe-5fc5-851c-7f940a2f4ad8

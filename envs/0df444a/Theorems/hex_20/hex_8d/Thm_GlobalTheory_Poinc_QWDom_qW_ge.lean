@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_8d.Thm_GlobalTheory_Poinc_QWDom_qW_ge
 -- name    : GlobalTheory.Poinc.QWDom.qW_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:34:29.709271+00:00
 -- url     : https://prove2.me/theorems/208da838-95b6-5cf9-be3b-ca27500e2303

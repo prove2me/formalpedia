@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_5e.Thm_GlobalTheory_T_locIso_transport_cochains_in_ideal
 -- name    : GlobalTheory.T.locIso_transport_cochains_in_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:40:35.547657+00:00
 -- url     : https://prove2.me/theorems/4d5ec181-29b7-5ffd-905b-cb4268ccb16e

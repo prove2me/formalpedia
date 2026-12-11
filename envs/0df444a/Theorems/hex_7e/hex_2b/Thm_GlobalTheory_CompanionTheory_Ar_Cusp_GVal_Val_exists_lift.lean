@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_2b.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_GVal_Val_exists_lift
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.GVal.Val.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:33:20.822+00:00
 -- url     : https://prove2.me/theorems/7e2b4aa2-a022-5984-ae5d-c9924fb6a106

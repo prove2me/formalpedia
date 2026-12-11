@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_8a.Thm_RootFieldNumerics_Rig_Ev_all
 -- name    : RootFieldNumerics.Rig.Ev.all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:14:59.383105+00:00
 -- url     : https://prove2.me/theorems/818a5f18-b220-586d-9128-7d4281e68afb

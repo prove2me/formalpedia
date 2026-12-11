@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_42.Thm_GlobalTheory_LevNorm_embA_injective
 -- name    : GlobalTheory.LevNorm.embA_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:34:03.304388+00:00
 -- url     : https://prove2.me/theorems/5042c89f-6e77-55c6-95e3-c4d200d8a8ea

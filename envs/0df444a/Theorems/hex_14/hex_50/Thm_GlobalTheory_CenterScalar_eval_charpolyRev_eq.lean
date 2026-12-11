@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_50.Thm_GlobalTheory_CenterScalar_eval_charpolyRev_eq
 -- name    : GlobalTheory.CenterScalar.eval_charpolyRev_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:25:27.206414+00:00
 -- url     : https://prove2.me/theorems/1450fc0e-2aa9-55d4-9c1e-3b14fa9d7629

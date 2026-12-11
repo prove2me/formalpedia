@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_43.Thm_GlobalTheory_LastOmb_actO_one_of_away
 -- name    : GlobalTheory.LastOmb.actO_one_of_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:42:04.370846+00:00
 -- url     : https://prove2.me/theorems/44430509-ea4a-54ee-9965-160fc1f1851d

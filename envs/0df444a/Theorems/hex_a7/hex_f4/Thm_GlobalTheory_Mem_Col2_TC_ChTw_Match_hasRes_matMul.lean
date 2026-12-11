@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f4.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_hasRes_matMul
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.hasRes_matMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:34:52.920719+00:00
 -- url     : https://prove2.me/theorems/a7f44717-95a5-5470-afca-92a65faf58da

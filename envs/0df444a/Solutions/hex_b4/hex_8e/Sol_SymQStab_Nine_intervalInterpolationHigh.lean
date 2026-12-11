@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SymQStab.Nine.intervalInterpolationHigh
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-11T04:26:36.971245+00:00
 -- url     : https://prove2.me/submissions/266d66fc-b611-47ef-87b9-da427080a8cb
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_c7.hex_6a.Def_SymQStabSpec
 import Theorems.hex_13.hex_d9.Thm_SymQStab_Nine_intervalInterpolationMid

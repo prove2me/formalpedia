@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8a.Thm_GlobalTheory_T_componentStabilizer_acts_by_levelChange
 -- name    : GlobalTheory.T.componentStabilizer_acts_by_levelChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:20:02.33078+00:00
 -- url     : https://prove2.me/theorems/448a6a6b-ec0e-56df-a023-7ddc7eeb7ee2

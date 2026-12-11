@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_08.Thm_GlobalTheory_ResLift_resS_eq
 -- name    : GlobalTheory.ResLift.resS_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:46:28.938255+00:00
 -- url     : https://prove2.me/theorems/0708a5e5-2c92-5603-afbd-48d40ec01147

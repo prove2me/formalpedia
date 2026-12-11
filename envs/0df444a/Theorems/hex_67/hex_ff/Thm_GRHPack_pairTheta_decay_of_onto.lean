@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ff.Thm_GRHPack_pairTheta_decay_of_onto
 -- name    : GRHPack.pairTheta_decay_of_onto
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:52:29.979039+00:00
 -- url     : https://prove2.me/theorems/67ff1106-c0fb-5614-b887-3fb8824bf549

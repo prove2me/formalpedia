@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_30.Thm_GlobalTheory_SBMove_actO_actO_inv
 -- name    : GlobalTheory.SBMove.actO_actO_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:35:40.539091+00:00
 -- url     : https://prove2.me/theorems/7230f2ca-fb83-5693-9c05-7714d5aceb7b

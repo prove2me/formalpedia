@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_bd.Thm_GlobalTheory_BotScal_xi_awayIm_of_infPart
 -- name    : GlobalTheory.BotScal.xi_awayIm_of_infPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:15:37.046177+00:00
 -- url     : https://prove2.me/theorems/d4bd4c37-9e65-539d-ba94-521801db24dd

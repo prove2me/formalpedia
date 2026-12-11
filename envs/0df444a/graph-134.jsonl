@@ -20575,45 +20575,45 @@
 {"parent": "GroundTheory.Automorphic.GL2Classical.weightSpan_map_mem", "child": "GroundTheory_AutomorphicForms_GL2Classical_EigenformTranslatesIrreducible", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FamilyUniformisationBasePointOrthogonalBis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_SemiAbelianDvrExtensionsIsoCompatible", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsEmbeddingCompleteAlgClosedFixedCarrierStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_DegenerationDataAtModelPointOfUniformisation", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LatticePeriodFormIndependentOfModels", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HasDataCondition", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ResChPrime", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepLaws", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsOpenOfRangeGenericSubset", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Formalism.MainNotions.G.KapIDef.le", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.AmpleLocal.IsLoc.le", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Formalism.MainNotions.G.KapIDef.le", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.AmpleLocal.IsLoc.le", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_DegenerationDataCoordsNeZeroLatticesIsomorphicStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Formalism.MainNotions.G.EpDef.le", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Formalism.MainNotions.G.EpDef.le", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LatPAddRight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ParCanon", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.UT.CoefVal.HV.le", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.UT.CoefVal.HV.le", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_of_uniformisation", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VB.IsSplitBy.act_proj", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ToBidualNaturalityDualSheafTranspose", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VB.IsSplitBy.act_proj", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsQuasicoherentEigenQuot", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VB.IsSplitBy.act_proj", "child": "GlobalTheory.Cartier.resG_self", "via": ["solution", "statement"]}

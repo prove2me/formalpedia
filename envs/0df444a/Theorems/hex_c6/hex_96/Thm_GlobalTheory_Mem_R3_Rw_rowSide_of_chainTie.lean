@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_96.Thm_GlobalTheory_Mem_R3_Rw_rowSide_of_chainTie
 -- name    : GlobalTheory.Mem.R3.Rw.rowSide_of_chainTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:04:50.898324+00:00
 -- url     : https://prove2.me/theorems/c696d8dd-d627-58d5-a32d-6ef4da0c3647

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f2.Thm_GlobalTheory_SquareDict_AlgSmall_creationOperator_externalProductOnHermitianSum
 -- name    : GlobalTheory.SquareDict.AlgSmall.creationOperator_externalProductOnHermitianSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:19:59.567199+00:00
 -- url     : https://prove2.me/theorems/74f2f67a-d509-5404-b504-c895c4acda14

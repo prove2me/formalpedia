@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_44.Thm_GlobalTheory_CovTop_VolLow_OneMeasure_rad_le
 -- name    : GlobalTheory.CovTop.VolLow.OneMeasure.rad_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:08:57.013923+00:00
 -- url     : https://prove2.me/theorems/bf4430d4-9376-574a-a721-1e4fbbf3a7e4

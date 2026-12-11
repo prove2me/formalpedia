@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c8.Thm_GlobalTheory_EigenDecomp_sSup_stable
 -- name    : GlobalTheory.EigenDecomp.sSup_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:38:04.086839+00:00
 -- url     : https://prove2.me/theorems/ffc8cc02-5a0a-5b0c-ba8c-671ab5cadea3

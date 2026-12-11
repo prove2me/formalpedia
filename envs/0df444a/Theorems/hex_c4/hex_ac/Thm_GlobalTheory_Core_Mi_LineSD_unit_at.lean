@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ac.Thm_GlobalTheory_Core_Mi_LineSD_unit_at
 -- name    : GlobalTheory.Core.Mi.LineSD.unit_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:26:39.173847+00:00
 -- url     : https://prove2.me/theorems/c4acec83-ac5b-58ec-92a7-17e51440e9b4

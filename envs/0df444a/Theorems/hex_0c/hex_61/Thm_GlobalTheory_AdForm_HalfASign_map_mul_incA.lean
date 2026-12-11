@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_61.Thm_GlobalTheory_AdForm_HalfASign_map_mul_incA
 -- name    : GlobalTheory.AdForm.HalfASign.map_mul_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:05:48.272783+00:00
 -- url     : https://prove2.me/theorems/0c61a52f-8efc-55c0-9364-dabb374cdda0

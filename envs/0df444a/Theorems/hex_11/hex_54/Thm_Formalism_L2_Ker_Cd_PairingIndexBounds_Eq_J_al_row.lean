@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_54.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_al_row
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.al_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:49:22.754737+00:00
 -- url     : https://prove2.me/theorems/1154dbbc-b4fa-549f-8d37-16de7f6dc8a4

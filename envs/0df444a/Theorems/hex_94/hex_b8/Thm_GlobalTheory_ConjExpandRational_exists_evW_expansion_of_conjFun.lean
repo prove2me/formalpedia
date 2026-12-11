@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_b8.Thm_GlobalTheory_ConjExpandRational_exists_evW_expansion_of_conjFun
 -- name    : GlobalTheory.ConjExpandRational.exists_evW_expansion_of_conjFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:31:32.898015+00:00
 -- url     : https://prove2.me/theorems/94b80064-e01c-5a92-a98a-1c6ab17708c0

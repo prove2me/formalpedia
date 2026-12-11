@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_96.Thm_GlobalTheory_ShortPhi_exists_shortBasis
 -- name    : GlobalTheory.ShortPhi.exists_shortBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:30:44.602944+00:00
 -- url     : https://prove2.me/theorems/0096233b-ec1d-5702-a049-6908cc151086

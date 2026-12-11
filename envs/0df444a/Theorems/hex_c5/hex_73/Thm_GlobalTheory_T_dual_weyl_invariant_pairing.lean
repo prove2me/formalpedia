@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_73.Thm_GlobalTheory_T_dual_weyl_invariant_pairing
 -- name    : GlobalTheory.T.dual_weyl_invariant_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:02:27.642387+00:00
 -- url     : https://prove2.me/theorems/c57317b2-7315-54a2-8804-c3d028c058fa

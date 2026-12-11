@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c8.Thm_GlobalTheory_CongFlag_finiteRing_sq_sub_mul_sq_eq_of_card
 -- name    : GlobalTheory.CongFlag.finiteRing_sq_sub_mul_sq_eq_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:09:02.936899+00:00
 -- url     : https://prove2.me/theorems/04c83fcd-49d7-5bbd-95d1-cdc18aca0ac2

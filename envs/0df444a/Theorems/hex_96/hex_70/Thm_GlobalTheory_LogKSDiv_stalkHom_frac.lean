@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_70.Thm_GlobalTheory_LogKSDiv_stalkHom_frac
 -- name    : GlobalTheory.LogKSDiv.stalkHom_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:04:05.191779+00:00
 -- url     : https://prove2.me/theorems/96706418-65d1-5d2b-95b7-ea0c9da45c6e

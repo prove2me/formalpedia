@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_fe.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_SO_stdOK
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.stdOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:08:44.364478+00:00
 -- url     : https://prove2.me/theorems/2ffe21f5-b4fd-542e-b9a7-186aafd6afa8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_2b.Thm_GlobalTheory_FinPl_FlatFix_int_alg_pair
 -- name    : GlobalTheory.FinPl.FlatFix.int_alg_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:42:25.904844+00:00
 -- url     : https://prove2.me/theorems/8a2bfc9c-ef94-52d5-8a84-cff9fb028c33

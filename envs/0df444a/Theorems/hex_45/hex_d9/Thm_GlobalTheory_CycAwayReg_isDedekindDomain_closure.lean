@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d9.Thm_GlobalTheory_CycAwayReg_isDedekindDomain_closure
 -- name    : GlobalTheory.CycAwayReg.isDedekindDomain_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:21:03.496173+00:00
 -- url     : https://prove2.me/theorems/45d90dca-db65-5d89-8160-97e047e37368

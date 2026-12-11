@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_6b.Thm_GlobalTheory_T_e0_thDn_tprod_eq
 -- name    : GlobalTheory.T.e0_thDn_tprod_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:02:52.401518+00:00
 -- url     : https://prove2.me/theorems/8a6b9bee-cfd8-570d-8a3b-e3d197564ea3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_5d.Thm_GlobalTheory_BaseLevelInj_eq_one_of_lev_cong
 -- name    : GlobalTheory.BaseLevelInj.eq_one_of_lev_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:49:27.732327+00:00
 -- url     : https://prove2.me/theorems/ca5da0fb-5a80-5753-b71f-1408d931d059

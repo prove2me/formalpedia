@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_2d.Thm_GlobalTheory_Mem_ChiDVal_ideles_values
 -- name    : GlobalTheory.Mem.ChiDVal.ideles_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:51:40.296319+00:00
 -- url     : https://prove2.me/theorems/af2df76f-84f9-5759-936c-1474dd1963ac

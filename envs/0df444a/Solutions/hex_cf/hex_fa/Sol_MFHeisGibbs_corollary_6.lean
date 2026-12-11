@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for MFHeisGibbs.corollary_6
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @joaobasso
 -- created : 2026-12-11T04:43:53.499072+00:00
 -- url     : https://prove2.me/submissions/36ae3e52-661c-4e41-9243-0717885cf929
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_ed.hex_66.Def_MFHeisGibbs_Generators
 import Definitions.hex_f8.hex_e2.Def_MFHeisGibbs_KMS

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d5.Thm_GlobalTheory_SplitCharValue_finIso_idem
 -- name    : GlobalTheory.SplitCharValue.finIso_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:18:41.499483+00:00
 -- url     : https://prove2.me/theorems/6bd56249-8e5f-5be2-a8b1-66ec39e9e801

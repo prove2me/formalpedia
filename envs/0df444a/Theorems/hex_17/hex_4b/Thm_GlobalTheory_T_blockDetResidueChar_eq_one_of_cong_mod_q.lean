@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_4b.Thm_GlobalTheory_T_blockDetResidueChar_eq_one_of_cong_mod_q
 -- name    : GlobalTheory.T.blockDetResidueChar_eq_one_of_cong_mod_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:30:58.447799+00:00
 -- url     : https://prove2.me/theorems/174b3f60-d1db-5544-b4e8-3ec0ac9fd219

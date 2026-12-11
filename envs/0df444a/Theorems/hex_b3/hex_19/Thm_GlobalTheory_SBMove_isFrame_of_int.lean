@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_19.Thm_GlobalTheory_SBMove_isFrame_of_int
 -- name    : GlobalTheory.SBMove.isFrame_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:12:23.564143+00:00
 -- url     : https://prove2.me/theorems/b319562f-296d-50f8-a826-2506e77d3563

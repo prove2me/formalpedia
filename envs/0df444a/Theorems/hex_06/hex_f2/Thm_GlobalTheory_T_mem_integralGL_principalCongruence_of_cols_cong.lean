@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f2.Thm_GlobalTheory_T_mem_integralGL_principalCongruence_of_cols_cong
 -- name    : GlobalTheory.T.mem_integralGL_principalCongruence_of_cols_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:39:49.339827+00:00
 -- url     : https://prove2.me/theorems/06f2aed1-d47d-58ab-aa58-be8e874d0ed4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e1.Thm_GlobalTheory_FockFrameChange_map_mul_inv
 -- name    : GlobalTheory.FockFrameChange.map_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:31:48.971771+00:00
 -- url     : https://prove2.me/theorems/38e15b83-2110-54fe-b836-43887361f428

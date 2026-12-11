@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_52.Thm_GlobalTheory_T_cocycle_cohomologous_of_de_rham_surjective
 -- name    : GlobalTheory.T.cocycle_cohomologous_of_de_rham_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:15:13.368095+00:00
 -- url     : https://prove2.me/theorems/b35205bc-f83d-55fe-ac29-e6c490513ba4

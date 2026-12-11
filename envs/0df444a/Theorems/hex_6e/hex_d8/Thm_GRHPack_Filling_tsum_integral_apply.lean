@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d8.Thm_GRHPack_Filling_tsum_integral_apply
 -- name    : GRHPack.Filling.tsum_integral_apply
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T19:14:32.719692+00:00
 -- url     : https://prove2.me/theorems/6ed8cd48-898a-5f37-be4e-3e96298c3f0f

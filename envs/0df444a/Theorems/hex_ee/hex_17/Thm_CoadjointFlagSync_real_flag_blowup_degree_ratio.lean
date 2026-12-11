@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_17.Thm_CoadjointFlagSync_real_flag_blowup_degree_ratio
 -- name    : CoadjointFlagSync.real_flag_blowup_degree_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:56:09.948625+00:00
 -- url     : https://prove2.me/theorems/ee179a7f-985e-5229-a863-769ff2f12bb4

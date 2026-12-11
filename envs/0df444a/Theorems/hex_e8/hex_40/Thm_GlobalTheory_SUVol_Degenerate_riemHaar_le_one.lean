@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_40.Thm_GlobalTheory_SUVol_Degenerate_riemHaar_le_one
 -- name    : GlobalTheory.SUVol.Degenerate.riemHaar_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:38:09.158561+00:00
 -- url     : https://prove2.me/theorems/e840b854-e5c6-5349-8395-2b8ae8032a57

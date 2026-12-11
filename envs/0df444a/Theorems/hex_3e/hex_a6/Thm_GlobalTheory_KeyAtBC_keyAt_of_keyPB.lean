@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a6.Thm_GlobalTheory_KeyAtBC_keyAt_of_keyPB
 -- name    : GlobalTheory.KeyAtBC.keyAt_of_keyPB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:58:45.344857+00:00
 -- url     : https://prove2.me/theorems/3ea64864-6fee-5b1a-be47-7f661195e524

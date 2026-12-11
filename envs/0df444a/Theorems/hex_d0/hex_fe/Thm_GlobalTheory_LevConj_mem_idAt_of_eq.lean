@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_fe.Thm_GlobalTheory_LevConj_mem_idAt_of_eq
 -- name    : GlobalTheory.LevConj.mem_idAt_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:40:08.652123+00:00
 -- url     : https://prove2.me/theorems/d0fe0389-bc3c-525c-a665-3fb1bf0f1563

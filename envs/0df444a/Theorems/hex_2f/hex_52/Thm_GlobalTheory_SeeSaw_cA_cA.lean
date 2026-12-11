@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_52.Thm_GlobalTheory_SeeSaw_cA_cA
 -- name    : GlobalTheory.SeeSaw.cA_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:44:24.863813+00:00
 -- url     : https://prove2.me/theorems/2f52e18a-d8ef-5435-b99f-571a9ef29f27

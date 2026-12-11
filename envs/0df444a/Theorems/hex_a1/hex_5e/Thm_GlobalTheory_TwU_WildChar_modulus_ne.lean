@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_5e.Thm_GlobalTheory_TwU_WildChar_modulus_ne
 -- name    : GlobalTheory.TwU.WildChar.modulus_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:44:07.678685+00:00
 -- url     : https://prove2.me/theorems/a15ef51e-68e0-5c0f-835c-3fed6b6b95f3

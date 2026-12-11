@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_36.Thm_GlobalTheory_CompanionTheory_JtUnif_jt_unif
 -- name    : GlobalTheory.CompanionTheory.JtUnif.jt_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:33:08.438229+00:00
 -- url     : https://prove2.me/theorems/5a36d70d-c147-541f-aa35-a8ceaa04dce4

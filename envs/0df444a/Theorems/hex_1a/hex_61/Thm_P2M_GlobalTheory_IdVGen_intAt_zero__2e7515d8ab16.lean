@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_61.Thm_P2M_GlobalTheory_IdVGen_intAt_zero__2e7515d8ab16
 -- name    : P2M_GlobalTheory_IdVGen_intAt_zero__2e7515d8ab16
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:06:48.242284+00:00
 -- url     : https://prove2.me/theorems/1a615e96-c1f3-583f-a64f-778e41645f60

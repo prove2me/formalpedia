@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_5a.Thm_GlobalTheory_PolDeg_Data_IsMonomialTau_isPos
 -- name    : GlobalTheory.PolDeg.Data.IsMonomialTau.isPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:13:28.204063+00:00
 -- url     : https://prove2.me/theorems/c65a37a0-fcbd-5cd8-b70f-760e8f5eb64c

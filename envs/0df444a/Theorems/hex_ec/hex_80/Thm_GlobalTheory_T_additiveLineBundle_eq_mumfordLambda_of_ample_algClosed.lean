@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_80.Thm_GlobalTheory_T_additiveLineBundle_eq_mumfordLambda_of_ample_algClosed
 -- name    : GlobalTheory.T.additiveLineBundle_eq_mumfordLambda_of_ample_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:57:27.204817+00:00
 -- url     : https://prove2.me/theorems/ec806d28-e9a3-5a14-9b2d-2e4bcc4d8c9c

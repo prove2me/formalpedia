@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_56.Thm_GlobalTheory_BotClassDict_finQ_inclR
 -- name    : GlobalTheory.BotClassDict.finQ_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:36:23.830881+00:00
 -- url     : https://prove2.me/theorems/e45650ca-eeb4-5883-b8bc-050df20339d1

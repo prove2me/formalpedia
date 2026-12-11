@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a4.Thm_GlobalTheory_FlagTan_spMap_comp_spMap
 -- name    : GlobalTheory.FlagTan.spMap_comp_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:44:09.181422+00:00
 -- url     : https://prove2.me/theorems/f7a44aea-0dcf-5554-804f-5b76f91a6b6b

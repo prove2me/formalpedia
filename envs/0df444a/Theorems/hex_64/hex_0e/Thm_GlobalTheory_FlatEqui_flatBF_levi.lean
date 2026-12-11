@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_0e.Thm_GlobalTheory_FlatEqui_flatBF_levi
 -- name    : GlobalTheory.FlatEqui.flatBF_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:47:44.633112+00:00
 -- url     : https://prove2.me/theorems/640e3585-ba24-5b0a-b1c7-8210c1e2a647

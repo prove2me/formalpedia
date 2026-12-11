@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a6.Thm_GlobalTheory_FinPl_FlatVacuum_wittExtendByZero_mem_completedHomLattice
 -- name    : GlobalTheory.FinPl.FlatVacuum.wittExtendByZero_mem_completedHomLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:22:19.659448+00:00
 -- url     : https://prove2.me/theorems/a0a6b13f-417c-56b3-981b-77b0d7eaef9c

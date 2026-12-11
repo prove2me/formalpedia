@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_15.Thm_Formalism_MainNotions_Proposition5Numerics_lf_fr_per
 -- name    : Formalism.MainNotions.Proposition5Numerics.lf_fr_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:01:52.863418+00:00
 -- url     : https://prove2.me/theorems/d315e6d2-0fda-51f4-9e27-b3c8abe315d3

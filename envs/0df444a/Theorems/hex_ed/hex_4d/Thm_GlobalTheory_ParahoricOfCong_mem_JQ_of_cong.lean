@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_4d.Thm_GlobalTheory_ParahoricOfCong_mem_JQ_of_cong
 -- name    : GlobalTheory.ParahoricOfCong.mem_JQ_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:46:38.869467+00:00
 -- url     : https://prove2.me/theorems/ed4d20c0-35b1-50f0-9309-52c941209e4c

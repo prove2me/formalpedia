@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b6.Thm_GlobalTheory_AdForm_HalfLat_mem_localization_of_component
 -- name    : GlobalTheory.AdForm.HalfLat.mem_localization_of_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:19:38.567852+00:00
 -- url     : https://prove2.me/theorems/6cb649da-b62e-5760-9c97-d78a41899543

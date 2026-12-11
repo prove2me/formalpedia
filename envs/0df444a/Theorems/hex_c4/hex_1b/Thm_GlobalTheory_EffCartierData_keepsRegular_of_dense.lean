@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_1b.Thm_GlobalTheory_EffCartierData_keepsRegular_of_dense
 -- name    : GlobalTheory.EffCartierData.keepsRegular_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:33:13.253663+00:00
 -- url     : https://prove2.me/theorems/c41b54ba-faa9-5f83-8e76-fd4cd4100d79

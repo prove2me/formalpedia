@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_49.Thm_GlobalTheory_ShareOn_shareSt_of_shareWSt
 -- name    : GlobalTheory.ShareOn.shareSt_of_shareWSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:00:00.870954+00:00
 -- url     : https://prove2.me/theorems/62497f86-c0af-5fef-88c7-cc8ef07ef5cc

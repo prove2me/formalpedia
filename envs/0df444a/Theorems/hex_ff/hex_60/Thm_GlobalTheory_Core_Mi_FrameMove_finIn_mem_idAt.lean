@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_60.Thm_GlobalTheory_Core_Mi_FrameMove_finIn_mem_idAt
 -- name    : GlobalTheory.Core.Mi.FrameMove.finIn_mem_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:25:15.321126+00:00
 -- url     : https://prove2.me/theorems/ff6084d9-1541-50d3-aa83-902fd61e674d

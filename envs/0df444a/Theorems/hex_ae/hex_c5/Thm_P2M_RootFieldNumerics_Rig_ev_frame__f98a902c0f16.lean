@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c5.Thm_P2M_RootFieldNumerics_Rig_ev_frame__f98a902c0f16
 -- name    : P2M_RootFieldNumerics_Rig_ev_frame__f98a902c0f16
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:58:01.561457+00:00
 -- url     : https://prove2.me/theorems/aec5a652-487d-5cda-925e-8890ec71a4c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_50.Thm_GlobalTheory_PartialIdemSum_mul_sum_of_isIdemAt
 -- name    : GlobalTheory.PartialIdemSum.mul_sum_of_isIdemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:11:06.518744+00:00
 -- url     : https://prove2.me/theorems/3350b36b-e299-5363-a68d-e91ec7ddfdbd

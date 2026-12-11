@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_8a.Thm_GlobalTheory_Mem_R3_Rw_Mats_hform_sa
 -- name    : GlobalTheory.Mem.R3.Rw.Mats.hform_sa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:03:10.295586+00:00
 -- url     : https://prove2.me/theorems/608ad3f2-fee2-5cb3-a0e3-b8470e68cd94

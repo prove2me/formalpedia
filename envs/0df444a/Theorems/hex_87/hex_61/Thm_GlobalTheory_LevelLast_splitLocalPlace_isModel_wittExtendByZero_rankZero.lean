@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_61.Thm_GlobalTheory_LevelLast_splitLocalPlace_isModel_wittExtendByZero_rankZero
 -- name    : GlobalTheory.LevelLast.splitLocalPlace_isModel_wittExtendByZero_rankZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:54:08.683323+00:00
 -- url     : https://prove2.me/theorems/876150f9-50b9-5f70-a54d-85c8bd499836

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_13.Thm_GlobalTheory_FinPl_Vertex_overMap
 -- name    : GlobalTheory.FinPl.Vertex.overMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:23:51.755641+00:00
 -- url     : https://prove2.me/theorems/c113233c-5362-5c6f-9195-69a2a6d6957a

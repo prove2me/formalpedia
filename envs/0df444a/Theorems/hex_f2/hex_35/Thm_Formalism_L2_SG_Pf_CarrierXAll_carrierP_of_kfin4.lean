@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_35.Thm_Formalism_L2_SG_Pf_CarrierXAll_carrierP_of_kfin4
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.carrierP_of_kfin4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:58:09.150485+00:00
 -- url     : https://prove2.me/theorems/f2355b90-9305-5dc7-a76c-2cd31f95b51f

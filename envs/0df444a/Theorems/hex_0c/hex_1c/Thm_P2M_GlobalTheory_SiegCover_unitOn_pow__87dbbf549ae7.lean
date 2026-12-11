@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_1c.Thm_P2M_GlobalTheory_SiegCover_unitOn_pow__87dbbf549ae7
 -- name    : P2M_GlobalTheory_SiegCover_unitOn_pow__87dbbf549ae7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:07:43.543845+00:00
 -- url     : https://prove2.me/theorems/0c1c8055-2dde-527a-9f9a-779741b763b5

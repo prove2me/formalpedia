@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_34.Thm_GlobalTheory_Pdv_colSide_of_std
 -- name    : GlobalTheory.Pdv.colSide_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:03:33.441572+00:00
 -- url     : https://prove2.me/theorems/9e342191-b747-5739-ba1c-a82260f838c6

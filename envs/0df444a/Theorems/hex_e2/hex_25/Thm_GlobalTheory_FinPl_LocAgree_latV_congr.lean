@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_25.Thm_GlobalTheory_FinPl_LocAgree_latV_congr
 -- name    : GlobalTheory.FinPl.LocAgree.latV_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:26:37.64828+00:00
 -- url     : https://prove2.me/theorems/e225ebf4-dfd5-5af5-82be-a171f894dae2

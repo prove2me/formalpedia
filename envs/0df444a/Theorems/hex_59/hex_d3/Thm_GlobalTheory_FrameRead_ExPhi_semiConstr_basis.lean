@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d3.Thm_GlobalTheory_FrameRead_ExPhi_semiConstr_basis
 -- name    : GlobalTheory.FrameRead.ExPhi.semiConstr_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:48:08.965573+00:00
 -- url     : https://prove2.me/theorems/59d3dc92-7042-53a0-83d1-2ce40e38c192

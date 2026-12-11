@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_be.Thm_GlobalTheory_LocM_Tower_j_s
 -- name    : GlobalTheory.LocM.Tower.j_s
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:47:14.586927+00:00
 -- url     : https://prove2.me/theorems/19be4e45-e95a-557d-acca-40fc979de754

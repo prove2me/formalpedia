@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_59.Thm_GlobalTheory_DefiniteRealZeta_zetaOn_real
 -- name    : GlobalTheory.DefiniteRealZeta.zetaOn_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:05:31.426574+00:00
 -- url     : https://prove2.me/theorems/2759acbf-7c43-5750-b82f-18b5846211d5

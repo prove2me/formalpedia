@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_03.Thm_CoadjointFlagSync_cs_weighted_2
 -- name    : CoadjointFlagSync.cs_weighted_2
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:56:15.142765+00:00
 -- url     : https://prove2.me/theorems/250370be-6625-5011-887c-814859ee6fa0

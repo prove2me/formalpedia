@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_08.Thm_GlobalTheory_RowHoweAvg_substF_rename
 -- name    : GlobalTheory.RowHoweAvg.substF_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:41:34.816429+00:00
 -- url     : https://prove2.me/theorems/1508657f-7035-5af7-979f-a726e1df0f8b

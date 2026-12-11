@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_72.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_Cov_map_id_prod
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.Cov.map_id_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:21:57.7134+00:00
 -- url     : https://prove2.me/theorems/fe7296c4-24ea-5179-8967-cbde188a598b

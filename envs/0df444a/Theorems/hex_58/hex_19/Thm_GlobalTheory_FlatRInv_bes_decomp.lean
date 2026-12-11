@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_19.Thm_GlobalTheory_FlatRInv_bes_decomp
 -- name    : GlobalTheory.FlatRInv.bes_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:31:31.401399+00:00
 -- url     : https://prove2.me/theorems/58198088-e259-534d-a16a-90af60345fec

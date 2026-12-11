@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_d3.Thm_GlobalTheory_SiegLower_isGrpPullback_id
 -- name    : GlobalTheory.SiegLower.isGrpPullback_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:39:11.92784+00:00
 -- url     : https://prove2.me/theorems/afd3f26f-6a76-5c26-9150-deb6cd414d3f

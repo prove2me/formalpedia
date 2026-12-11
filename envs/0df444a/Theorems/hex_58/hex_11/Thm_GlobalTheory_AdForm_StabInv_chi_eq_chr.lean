@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_11.Thm_GlobalTheory_AdForm_StabInv_chi_eq_chr
 -- name    : GlobalTheory.AdForm.StabInv.chi_eq_chr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:07:36.583606+00:00
 -- url     : https://prove2.me/theorems/58110f46-1744-5f53-86fb-3a7a60b4fca4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ea.Thm_GlobalTheory_LevelMoveRestr_restr_eq
 -- name    : GlobalTheory.LevelMoveRestr.restr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:12:12.962875+00:00
 -- url     : https://prove2.me/theorems/c1eaf09b-159f-5b87-992e-6522dd58aec3

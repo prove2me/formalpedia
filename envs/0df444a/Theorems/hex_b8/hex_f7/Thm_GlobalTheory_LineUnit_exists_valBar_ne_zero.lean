@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f7.Thm_GlobalTheory_LineUnit_exists_valBar_ne_zero
 -- name    : GlobalTheory.LineUnit.exists_valBar_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:43:58.42304+00:00
 -- url     : https://prove2.me/theorems/b8f77c70-74d9-5531-a6a4-acfaf259f0c9

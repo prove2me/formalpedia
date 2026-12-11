@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_68.Thm_GlobalTheory_FinPl_AllCombProof_over_unique
 -- name    : GlobalTheory.FinPl.AllCombProof.over_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:08:11.606314+00:00
 -- url     : https://prove2.me/theorems/6c682825-b1a2-5c29-962e-d222fbd65e2d

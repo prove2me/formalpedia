@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_59.Thm_GlobalTheory_KZ_ES_DescInv_gamma_anti
 -- name    : GlobalTheory.KZ.ES.DescInv.gamma_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:43:50.035435+00:00
 -- url     : https://prove2.me/theorems/82595c57-c89c-5516-ae90-069cffc4ad8d

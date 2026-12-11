@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_37.Thm_GlobalTheory_FinPl_SplitPt_val_prF_le_one
 -- name    : GlobalTheory.FinPl.SplitPt.val_prF_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:13:02.182408+00:00
 -- url     : https://prove2.me/theorems/3037764c-769e-5c0a-986c-370a9f584248

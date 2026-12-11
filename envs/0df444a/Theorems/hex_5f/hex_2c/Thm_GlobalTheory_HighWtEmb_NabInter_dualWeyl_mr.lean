@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2c.Thm_GlobalTheory_HighWtEmb_NabInter_dualWeyl_mr
 -- name    : GlobalTheory.HighWtEmb.NabInter.dualWeyl_mr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:36:24.845081+00:00
 -- url     : https://prove2.me/theorems/5f2c692c-a9d5-5c24-882a-a9e6e2a1e95c

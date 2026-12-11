@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_eb.Thm_GlobalTheory_AdForm_CocycleSS_conjP_not_mem
 -- name    : GlobalTheory.AdForm.CocycleSS.conjP_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:08:40.19175+00:00
 -- url     : https://prove2.me/theorems/afeb9167-f102-5875-bcd2-473eee195d22

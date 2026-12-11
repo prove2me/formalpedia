@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f5.Thm_GlobalTheory_RowVacScalar_attChr_charUnramAt
 -- name    : GlobalTheory.RowVacScalar.attChr_charUnramAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:43:56.256963+00:00
 -- url     : https://prove2.me/theorems/e0f5b46e-08b2-566d-b7e4-cbb977c4f5ef

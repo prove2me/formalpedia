@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_28.Thm_GlobalTheory_Mem_Col2_DnAdel_actSameOff
 -- name    : GlobalTheory.Mem.Col2.DnAdel.actSameOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:39:01.287591+00:00
 -- url     : https://prove2.me/theorems/38283acc-af44-5a4d-9d4e-f707ca51e27f

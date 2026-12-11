@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_82.Thm_GlobalTheory_ConjSeq_eq_sub_of_pow_eq_sub
 -- name    : GlobalTheory.ConjSeq.eq_sub_of_pow_eq_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:25:42.569795+00:00
 -- url     : https://prove2.me/theorems/c8828164-ef68-51c4-8c88-bb6e25e9b685

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_cc.Thm_GlobalTheory_Obs_appLE_appLE_of_retr
 -- name    : GlobalTheory.Obs.appLE_appLE_of_retr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:01:01.61086+00:00
 -- url     : https://prove2.me/theorems/25ccb3df-442d-5990-b07a-86ecf2294924

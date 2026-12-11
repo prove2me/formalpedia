@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_dd.Thm_GlobalTheory_T_effQCartierNumEquivMultiple_nonneg_smul
 -- name    : GlobalTheory.T.effQCartierNumEquivMultiple_nonneg_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:59:38.358701+00:00
 -- url     : https://prove2.me/theorems/47dd4cab-ce4a-51a1-8a56-c027a0963e57

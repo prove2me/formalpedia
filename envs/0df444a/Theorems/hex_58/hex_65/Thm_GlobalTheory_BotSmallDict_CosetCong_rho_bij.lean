@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_65.Thm_GlobalTheory_BotSmallDict_CosetCong_rho_bij
 -- name    : GlobalTheory.BotSmallDict.CosetCong.rho_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:13:39.694928+00:00
 -- url     : https://prove2.me/theorems/58659963-a245-54f1-b566-44269d961eaf

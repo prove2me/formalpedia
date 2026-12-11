@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e7.Thm_GlobalTheory_AdForm_CocycleSS_conjP_conjP
 -- name    : GlobalTheory.AdForm.CocycleSS.conjP_conjP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:02:36.727576+00:00
 -- url     : https://prove2.me/theorems/73e793af-d27c-5336-943a-dd888291c968

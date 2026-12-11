@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_97.Thm_GlobalTheory_SeeSawLastValue_integral_sum_sum
 -- name    : GlobalTheory.SeeSawLastValue.integral_sum_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:10:07.455766+00:00
 -- url     : https://prove2.me/theorems/e8975898-f042-540e-9a3f-2033e35c2e4f

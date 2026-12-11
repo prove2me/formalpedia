@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_76.Thm_GlobalTheory_FinPl_SplitPt_val_unif_lt_one
 -- name    : GlobalTheory.FinPl.SplitPt.val_unif_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:14:01.941995+00:00
 -- url     : https://prove2.me/theorems/14766f77-1d9a-56e3-a299-23ea3c51e77a

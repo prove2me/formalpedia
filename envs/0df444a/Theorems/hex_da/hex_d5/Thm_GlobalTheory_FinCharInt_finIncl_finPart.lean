@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d5.Thm_GlobalTheory_FinCharInt_finIncl_finPart
 -- name    : GlobalTheory.FinCharInt.finIncl_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:32:09.036264+00:00
 -- url     : https://prove2.me/theorems/dad5a1cf-e470-5d1d-b1b2-f316a086adbe

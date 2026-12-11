@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_56.Thm_GlobalTheory_TrueBranch_domWeight_ext
 -- name    : GlobalTheory.TrueBranch.domWeight_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:47:02.643659+00:00
 -- url     : https://prove2.me/theorems/8b56c935-b45a-5d84-b186-3fdba533014e

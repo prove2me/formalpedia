@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_2e.Thm_GlobalTheory_T_commutant_reduction_real
 -- name    : GlobalTheory.T.commutant_reduction_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:48:37.872766+00:00
 -- url     : https://prove2.me/theorems/0d2eeab2-c9cf-54c0-b84c-f1f55f3ae25b

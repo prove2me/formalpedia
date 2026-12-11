@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_be.Thm_GRHPack_IntegralPlace_IsStdLevel_floorZeroForm_le_main_term
 -- name    : GRHPack.IntegralPlace.IsStdLevel.floorZeroForm_le_main_term
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T22:52:04.603719+00:00
 -- url     : https://prove2.me/theorems/d8be1ff3-5329-583e-be0b-8249b0167dcc

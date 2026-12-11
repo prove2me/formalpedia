@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_15.Thm_GlobalTheory_KeyAtBC_keyPB_of_keyAt
 -- name    : GlobalTheory.KeyAtBC.keyPB_of_keyAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:00:58.204888+00:00
 -- url     : https://prove2.me/theorems/7d157f11-f739-5323-89d6-8f15f40c00ee

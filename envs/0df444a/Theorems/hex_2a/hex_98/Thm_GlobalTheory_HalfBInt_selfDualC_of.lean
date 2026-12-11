@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_98.Thm_GlobalTheory_HalfBInt_selfDualC_of
 -- name    : GlobalTheory.HalfBInt.selfDualC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:42:44.462538+00:00
 -- url     : https://prove2.me/theorems/2a98cac7-13bf-5b24-914b-91957fae6747

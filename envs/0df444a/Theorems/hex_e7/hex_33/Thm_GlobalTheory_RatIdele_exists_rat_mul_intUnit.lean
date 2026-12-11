@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_33.Thm_GlobalTheory_RatIdele_exists_rat_mul_intUnit
 -- name    : GlobalTheory.RatIdele.exists_rat_mul_intUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:15:51.273625+00:00
 -- url     : https://prove2.me/theorems/e7330cbb-de54-519d-a86e-9a8c2b354e0e

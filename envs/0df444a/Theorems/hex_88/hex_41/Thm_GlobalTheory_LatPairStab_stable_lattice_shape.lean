@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_41.Thm_GlobalTheory_LatPairStab_stable_lattice_shape
 -- name    : GlobalTheory.LatPairStab.stable_lattice_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:44:37.964486+00:00
 -- url     : https://prove2.me/theorems/88418870-e647-5f19-b76c-ad451b2f3892

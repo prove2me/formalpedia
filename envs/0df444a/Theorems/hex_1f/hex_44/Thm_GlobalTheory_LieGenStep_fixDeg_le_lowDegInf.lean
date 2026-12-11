@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_44.Thm_GlobalTheory_LieGenStep_fixDeg_le_lowDegInf
 -- name    : GlobalTheory.LieGenStep.fixDeg_le_lowDegInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:03:59.015216+00:00
 -- url     : https://prove2.me/theorems/1f445e6b-ea4e-57d4-9d71-8fb36793fa72

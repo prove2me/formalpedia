@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_13.Thm_GlobalTheory_KJAvg_blk_mul
 -- name    : GlobalTheory.KJAvg.blk_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:44:56.516923+00:00
 -- url     : https://prove2.me/theorems/ce138109-82f6-53ac-a1d6-41ceeb0b7a3b

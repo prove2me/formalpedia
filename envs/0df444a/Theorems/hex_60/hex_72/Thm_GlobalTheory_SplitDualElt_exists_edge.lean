@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_72.Thm_GlobalTheory_SplitDualElt_exists_edge
 -- name    : GlobalTheory.SplitDualElt.exists_edge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:51:06.709371+00:00
 -- url     : https://prove2.me/theorems/60721b32-60a5-541a-adb9-acf3b585d82f

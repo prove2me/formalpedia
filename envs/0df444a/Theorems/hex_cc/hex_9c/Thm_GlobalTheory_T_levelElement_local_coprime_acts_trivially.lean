@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_9c.Thm_GlobalTheory_T_levelElement_local_coprime_acts_trivially
 -- name    : GlobalTheory.T.levelElement_local_coprime_acts_trivially
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:49:21.733669+00:00
 -- url     : https://prove2.me/theorems/cc9c00cc-d12f-5da5-84ec-b72ef4ebde09

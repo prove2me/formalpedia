@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_a4.Thm_GlobalTheory_Poinc_TateSys_unit_eq_one
 -- name    : GlobalTheory.Poinc.TateSys.unit_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:15:17.985598+00:00
 -- url     : https://prove2.me/theorems/aca4955f-b5a0-5e10-89da-7f5b3f6692f3

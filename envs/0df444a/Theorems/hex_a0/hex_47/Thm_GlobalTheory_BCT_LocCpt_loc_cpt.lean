@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_47.Thm_GlobalTheory_BCT_LocCpt_loc_cpt
 -- name    : GlobalTheory.BCT.LocCpt.loc_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:19:04.352162+00:00
 -- url     : https://prove2.me/theorems/a047607d-0c8b-5a53-8978-44aa8b409d2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_3e.Thm_GlobalTheory_T_exists_charZero_eigenform_surviving_compositionFactor
 -- name    : GlobalTheory.T.exists_charZero_eigenform_surviving_compositionFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:09:40.48948+00:00
 -- url     : https://prove2.me/theorems/b03e662d-3cd3-5c59-befa-92788796c185

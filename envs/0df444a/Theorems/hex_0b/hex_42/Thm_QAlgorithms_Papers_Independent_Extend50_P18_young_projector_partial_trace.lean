@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_42.Thm_QAlgorithms_Papers_Independent_Extend50_P18_young_projector_partial_trace
 -- name    : QAlgorithms.Papers.Independent.Extend50.P18.young_projector_partial_trace
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T19:59:02.388109+00:00
 -- url     : https://prove2.me/theorems/0b4261e2-75b2-43d6-9e4b-bcf9d0f628f1

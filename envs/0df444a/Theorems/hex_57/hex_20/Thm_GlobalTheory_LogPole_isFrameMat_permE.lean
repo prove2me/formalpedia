@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_20.Thm_GlobalTheory_LogPole_isFrameMat_permE
 -- name    : GlobalTheory.LogPole.isFrameMat_permE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:59:33.81348+00:00
 -- url     : https://prove2.me/theorems/57206d5f-3fde-5834-ab12-fc238f8093ee

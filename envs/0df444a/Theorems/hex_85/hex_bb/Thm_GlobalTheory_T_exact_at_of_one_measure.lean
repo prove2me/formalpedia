@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_bb.Thm_GlobalTheory_T_exact_at_of_one_measure
 -- name    : GlobalTheory.T.exact_at_of_one_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:45:34.256063+00:00
 -- url     : https://prove2.me/theorems/85bb7abf-0893-5d19-ba83-adead0feff8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_75.Thm_GlobalTheory_LocM_Diag_isDiag_diagCl
 -- name    : GlobalTheory.LocM.Diag.isDiag_diagCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:51:40.648391+00:00
 -- url     : https://prove2.me/theorems/91759086-850b-51d9-aa11-b02d257723ee

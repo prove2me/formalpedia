@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_0a.Thm_GlobalTheory_CovTop_WtShape_one_le_nWn
 -- name    : GlobalTheory.CovTop.WtShape.one_le_nWn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:29:40.841562+00:00
 -- url     : https://prove2.me/theorems/af0af1a7-04de-53f9-99fb-d5d44185c94f

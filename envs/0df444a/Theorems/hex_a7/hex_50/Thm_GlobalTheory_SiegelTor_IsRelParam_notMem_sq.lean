@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_50.Thm_GlobalTheory_SiegelTor_IsRelParam_notMem_sq
 -- name    : GlobalTheory.SiegelTor.IsRelParam.notMem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:46:48.193395+00:00
 -- url     : https://prove2.me/theorems/a7500500-5302-5b87-a9b8-45ea9cabd1fc

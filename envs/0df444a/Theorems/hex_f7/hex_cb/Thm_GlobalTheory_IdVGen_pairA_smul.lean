@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_cb.Thm_GlobalTheory_IdVGen_pairA_smul
 -- name    : GlobalTheory.IdVGen.pairA_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:36:15.733845+00:00
 -- url     : https://prove2.me/theorems/f7cbe815-4134-5bc6-905c-21a6a8f32673

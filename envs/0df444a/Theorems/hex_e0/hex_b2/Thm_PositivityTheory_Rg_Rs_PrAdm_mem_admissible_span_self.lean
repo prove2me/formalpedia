@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b2.Thm_PositivityTheory_Rg_Rs_PrAdm_mem_admissible_span_self
 -- name    : PositivityTheory.Rg.Rs.PrAdm.mem_admissible_span_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:11:30.964614+00:00
 -- url     : https://prove2.me/theorems/e0b2cf89-1b8c-55fa-8fa9-c5d25ea42a74

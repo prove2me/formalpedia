@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a5.Thm_GlobalTheory_CovTop_WtRead_sigW_add
 -- name    : GlobalTheory.CovTop.WtRead.sigW_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:41:06.192484+00:00
 -- url     : https://prove2.me/theorems/f7a560c5-78a6-5c7a-ae63-5934028e2c0a

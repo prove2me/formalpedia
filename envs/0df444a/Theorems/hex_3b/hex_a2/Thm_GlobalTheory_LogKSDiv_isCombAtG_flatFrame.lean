@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a2.Thm_GlobalTheory_LogKSDiv_isCombAtG_flatFrame
 -- name    : GlobalTheory.LogKSDiv.isCombAtG_flatFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:01:56.293852+00:00
 -- url     : https://prove2.me/theorems/3ba274ff-4a0f-5025-b183-c7160f606296

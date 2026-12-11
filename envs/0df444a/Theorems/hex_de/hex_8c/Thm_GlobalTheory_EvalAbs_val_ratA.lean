@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_8c.Thm_GlobalTheory_EvalAbs_val_ratA
 -- name    : GlobalTheory.EvalAbs.val_ratA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:28:41.611162+00:00
 -- url     : https://prove2.me/theorems/de8c558b-a2b1-5111-a170-d667cf744eb9

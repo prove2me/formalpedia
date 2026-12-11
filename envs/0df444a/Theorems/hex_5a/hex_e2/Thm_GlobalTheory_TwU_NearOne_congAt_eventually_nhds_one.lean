@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e2.Thm_GlobalTheory_TwU_NearOne_congAt_eventually_nhds_one
 -- name    : GlobalTheory.TwU.NearOne.congAt_eventually_nhds_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:44:29.780992+00:00
 -- url     : https://prove2.me/theorems/5ae260e3-7ead-56f8-bbf7-cc6470c4b483

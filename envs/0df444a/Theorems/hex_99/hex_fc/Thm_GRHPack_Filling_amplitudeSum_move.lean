@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_fc.Thm_GRHPack_Filling_amplitudeSum_move
 -- name    : GRHPack.Filling.amplitudeSum_move
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:50:28.193484+00:00
 -- url     : https://prove2.me/theorems/99fcb9d9-0650-5957-af2a-86375ff69ffe

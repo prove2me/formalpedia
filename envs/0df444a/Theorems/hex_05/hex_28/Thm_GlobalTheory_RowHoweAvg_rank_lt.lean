@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_28.Thm_GlobalTheory_RowHoweAvg_rank_lt
 -- name    : GlobalTheory.RowHoweAvg.rank_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:41:12.207477+00:00
 -- url     : https://prove2.me/theorems/05288c80-b367-53e5-bbd9-b3ad4fe3ce7c

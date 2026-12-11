@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_03.Thm_GlobalTheory_RefSum_ThetaExp_sum_lieFactorRank_mul_exponentGap_eq
 -- name    : GlobalTheory.RefSum.ThetaExp.sum_lieFactorRank_mul_exponentGap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:11:20.954505+00:00
 -- url     : https://prove2.me/theorems/020312cf-757c-5e20-9597-c190e0f76bd4

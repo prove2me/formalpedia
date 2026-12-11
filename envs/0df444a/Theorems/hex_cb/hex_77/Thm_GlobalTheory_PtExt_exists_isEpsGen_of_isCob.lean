@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_77.Thm_GlobalTheory_PtExt_exists_isEpsGen_of_isCob
 -- name    : GlobalTheory.PtExt.exists_isEpsGen_of_isCob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:53:44.047302+00:00
 -- url     : https://prove2.me/theorems/cb771b06-fd85-5821-80af-c08a080bb884

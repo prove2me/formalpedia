@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c4.Thm_GlobalTheory_ZeroAtPlaces_mem_OhE_iff
 -- name    : GlobalTheory.ZeroAtPlaces.mem_OhE_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:50:53.627178+00:00
 -- url     : https://prove2.me/theorems/9fc476fd-a148-5fea-991a-01dbaf8ae37c

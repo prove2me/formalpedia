@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d6.Thm_PositivityTheory_Rg_Rs_PrAdm_admissible_span_le
 -- name    : PositivityTheory.Rg.Rs.PrAdm.admissible_span_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:14:17.779728+00:00
 -- url     : https://prove2.me/theorems/6dd6a4e7-40bd-551f-ad6f-1b088e88e841

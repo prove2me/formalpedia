@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_b5.Thm_GlobalTheory_Cartier_CommonEqnOpen_exists_generatesAt_vanishesAt
 -- name    : GlobalTheory.Cartier.CommonEqnOpen.exists_generatesAt_vanishesAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:52:36.732562+00:00
 -- url     : https://prove2.me/theorems/27b54e16-7ef5-5dfb-a83a-4ef283d0e851

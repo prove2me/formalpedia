@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_db.Thm_GlobalTheory_CovTop_WtShape_dat_q
 -- name    : GlobalTheory.CovTop.WtShape.dat_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:40:37.958473+00:00
 -- url     : https://prove2.me/theorems/a6dbea84-c52d-555f-a980-f093c9954db1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_01.Thm_GlobalTheory_CompanionTheory_HopfLe_U_evz
 -- name    : GlobalTheory.CompanionTheory.HopfLe.U_evz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:14:30.881173+00:00
 -- url     : https://prove2.me/theorems/400178d1-d7fa-52b6-954a-61845e908faf

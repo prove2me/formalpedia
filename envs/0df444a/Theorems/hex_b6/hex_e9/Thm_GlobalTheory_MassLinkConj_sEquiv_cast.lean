@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e9.Thm_GlobalTheory_MassLinkConj_sEquiv_cast
 -- name    : GlobalTheory.MassLinkConj.sEquiv_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:11:22.267921+00:00
 -- url     : https://prove2.me/theorems/b6e9d197-3847-5a4b-a2fb-cfbcda346b15

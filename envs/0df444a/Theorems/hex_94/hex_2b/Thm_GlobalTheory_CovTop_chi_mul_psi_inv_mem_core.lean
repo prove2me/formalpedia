@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2b.Thm_GlobalTheory_CovTop_chi_mul_psi_inv_mem_core
 -- name    : GlobalTheory.CovTop.chi_mul_psi_inv_mem_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:12:42.567709+00:00
 -- url     : https://prove2.me/theorems/942b3acf-f9c2-511b-a20e-4f72b35e108c

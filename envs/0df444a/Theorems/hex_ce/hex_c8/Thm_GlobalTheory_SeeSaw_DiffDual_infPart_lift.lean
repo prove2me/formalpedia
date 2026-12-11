@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_c8.Thm_GlobalTheory_SeeSaw_DiffDual_infPart_lift
 -- name    : GlobalTheory.SeeSaw.DiffDual.infPart_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:10:13.061+00:00
 -- url     : https://prove2.me/theorems/cec8f5f3-18d0-5427-b124-34e06ab8860e

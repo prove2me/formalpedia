@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_93.Thm_GlobalTheory_HalfDuality_trace_id
 -- name    : GlobalTheory.HalfDuality.trace_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:44:50.820533+00:00
 -- url     : https://prove2.me/theorems/cb938004-d8cf-5f40-af48-0e3d89bac225

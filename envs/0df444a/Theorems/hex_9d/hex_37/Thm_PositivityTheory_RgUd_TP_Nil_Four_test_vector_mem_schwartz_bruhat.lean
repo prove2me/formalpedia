@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_37.Thm_PositivityTheory_RgUd_TP_Nil_Four_test_vector_mem_schwartz_bruhat
 -- name    : PositivityTheory.RgUd.TP.Nil.Four.test_vector_mem_schwartz_bruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:44:33.664969+00:00
 -- url     : https://prove2.me/theorems/9d3751da-cca8-580c-a6c5-6428875324ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_cc.Thm_GlobalTheory_CubeSeries_blinHom_apply
 -- name    : GlobalTheory.CubeSeries.blinHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:14:49.991506+00:00
 -- url     : https://prove2.me/theorems/c2cce2f5-43b6-5dd1-b310-55ac39e19096

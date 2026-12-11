@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c3.Thm_GlobalTheory_BotSmallDict_CosetCong_core
 -- name    : GlobalTheory.BotSmallDict.CosetCong.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:15:41.610177+00:00
 -- url     : https://prove2.me/theorems/bfc3c80e-7c2e-5755-b048-5968a3baadbc

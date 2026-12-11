@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_48.Thm_GlobalTheory_Heat_gammaSpecIso_appLE_section_constantSection_eq
 -- name    : GlobalTheory.Heat.gammaSpecIso_appLE_section_constantSection_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:02:03.959798+00:00
 -- url     : https://prove2.me/theorems/2a483189-eec0-5c7f-b6ac-6379e1736354

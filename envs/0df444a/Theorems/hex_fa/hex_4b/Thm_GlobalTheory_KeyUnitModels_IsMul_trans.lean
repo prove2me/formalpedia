@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_4b.Thm_GlobalTheory_KeyUnitModels_IsMul_trans
 -- name    : GlobalTheory.KeyUnitModels.IsMul.trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:58:07.912734+00:00
 -- url     : https://prove2.me/theorems/fa4b76d7-5d8f-5944-a2cb-43529cc174e6

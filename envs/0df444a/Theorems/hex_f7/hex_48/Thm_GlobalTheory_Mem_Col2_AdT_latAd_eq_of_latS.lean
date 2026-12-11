@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_48.Thm_GlobalTheory_Mem_Col2_AdT_latAd_eq_of_latS
 -- name    : GlobalTheory.Mem.Col2.AdT.latAd_eq_of_latS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:45:07.026092+00:00
 -- url     : https://prove2.me/theorems/f748a72a-d9e2-51db-bb1f-f8115fce10b0

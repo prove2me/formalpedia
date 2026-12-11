@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7d.Thm_GlobalTheory_AdForm_DeepMove_exists_exp_le_natCast
 -- name    : GlobalTheory.AdForm.DeepMove.exists_exp_le_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:06:02.630555+00:00
 -- url     : https://prove2.me/theorems/387daea7-38d9-5b51-8dc3-ad3bc309092f

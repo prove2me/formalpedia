@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_9f.Thm_GlobalTheory_BotFinLevel_inId_mul
 -- name    : GlobalTheory.BotFinLevel.inId_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:12:36.889725+00:00
 -- url     : https://prove2.me/theorems/c49f6dfe-d119-5e13-84ff-6f435b249d1c

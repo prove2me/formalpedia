@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b0.Thm_GlobalTheory_IopRead_coprime_conj
 -- name    : GlobalTheory.IopRead.coprime_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:23:32.715309+00:00
 -- url     : https://prove2.me/theorems/bbb0327b-3542-5c87-b2d9-2b2e915f4820

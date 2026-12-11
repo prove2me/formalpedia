@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_fe.Thm_GlobalTheory_AnyChartExtend_detFrame
 -- name    : GlobalTheory.AnyChartExtend.detFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:08:46.964384+00:00
 -- url     : https://prove2.me/theorems/72fed32a-b65c-501f-acef-38a16cc270a1

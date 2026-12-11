@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_e1.Thm_GlobalTheory_Poinc_SumSqFunctional_quadR_pos_rat
 -- name    : GlobalTheory.Poinc.SumSqFunctional.quadR_pos_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:27:04.497602+00:00
 -- url     : https://prove2.me/theorems/a9e104ae-1985-57b6-9fde-d6f652a81dfa

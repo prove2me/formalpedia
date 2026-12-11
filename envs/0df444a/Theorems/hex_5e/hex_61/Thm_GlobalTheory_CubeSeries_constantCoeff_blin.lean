@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_61.Thm_GlobalTheory_CubeSeries_constantCoeff_blin
 -- name    : GlobalTheory.CubeSeries.constantCoeff_blin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:37:31.691437+00:00
 -- url     : https://prove2.me/theorems/5e6141dc-ad6e-58fc-b25a-4db9cc1d34af

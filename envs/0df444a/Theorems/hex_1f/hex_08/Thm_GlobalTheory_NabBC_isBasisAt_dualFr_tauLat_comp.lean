@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_08.Thm_GlobalTheory_NabBC_isBasisAt_dualFr_tauLat_comp
 -- name    : GlobalTheory.NabBC.isBasisAt_dualFr_tauLat_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:46:08.327866+00:00
 -- url     : https://prove2.me/theorems/1f08207c-7879-51d0-a439-554bfb6199de

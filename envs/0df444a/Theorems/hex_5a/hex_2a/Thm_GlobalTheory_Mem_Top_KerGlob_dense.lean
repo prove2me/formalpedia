@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2a.Thm_GlobalTheory_Mem_Top_KerGlob_dense
 -- name    : GlobalTheory.Mem.Top.KerGlob.dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:37:25.874824+00:00
 -- url     : https://prove2.me/theorems/5a2ac545-7aee-5eb6-b364-c4e916ca805d

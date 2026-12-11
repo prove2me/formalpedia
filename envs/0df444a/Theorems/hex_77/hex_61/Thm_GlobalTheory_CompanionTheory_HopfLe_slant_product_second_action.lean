@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_61.Thm_GlobalTheory_CompanionTheory_HopfLe_slant_product_second_action
 -- name    : GlobalTheory.CompanionTheory.HopfLe.slant_product_second_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:16:43.21522+00:00
 -- url     : https://prove2.me/theorems/7761ecd2-65bd-55cb-bf4f-5239bff4832f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e1.Thm_GlobalTheory_CoefDuty_OPinModel_labFixed_iff
 -- name    : GlobalTheory.CoefDuty.OPinModel.labFixed_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:39:55.654423+00:00
 -- url     : https://prove2.me/theorems/a7e18091-37c6-56cd-9a77-e2abd1dc2974

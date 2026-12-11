@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ff.Thm_P2M_GlobalTheory_SeeSaw_SplitLat_e__mem_d31f08f5b9e7
 -- name    : P2M_GlobalTheory_SeeSaw_SplitLat_e__mem_d31f08f5b9e7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:34:43.461456+00:00
 -- url     : https://prove2.me/theorems/58ff956f-f2cd-5545-a0e7-29b801caa6ec

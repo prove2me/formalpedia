@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_63.Thm_GlobalTheory_T_chevalley_exists_le_sup_maximalIdeal_pow_of_antitone
 -- name    : GlobalTheory.T.chevalley_exists_le_sup_maximalIdeal_pow_of_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:46:34.654885+00:00
 -- url     : https://prove2.me/theorems/006398c5-01cc-5dc4-884a-0df50ce3994e

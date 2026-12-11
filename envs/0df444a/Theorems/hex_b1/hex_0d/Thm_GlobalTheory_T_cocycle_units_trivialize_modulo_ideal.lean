@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_0d.Thm_GlobalTheory_T_cocycle_units_trivialize_modulo_ideal
 -- name    : GlobalTheory.T.cocycle_units_trivialize_modulo_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:43:05.945093+00:00
 -- url     : https://prove2.me/theorems/b10d3774-36dd-5ee0-a292-eeb05b4cddd5

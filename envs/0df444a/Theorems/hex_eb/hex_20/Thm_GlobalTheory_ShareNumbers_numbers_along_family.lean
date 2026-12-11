@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_20.Thm_GlobalTheory_ShareNumbers_numbers_along_family
 -- name    : GlobalTheory.ShareNumbers.numbers_along_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:54:36.248485+00:00
 -- url     : https://prove2.me/theorems/eb20128f-dcc9-5f39-873e-6f0ad30607d8

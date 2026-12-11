@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c2.Thm_GlobalTheory_CovTop_VolUp_OneMeasure_entry_lt
 -- name    : GlobalTheory.CovTop.VolUp.OneMeasure.entry_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:27:10.488296+00:00
 -- url     : https://prove2.me/theorems/a7c2f0c8-4ce0-5def-ad3b-e0eb8bb41ae2

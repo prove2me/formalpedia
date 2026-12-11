@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_30.Thm_GlobalTheory_Mem_NonzeroPlacesOverPrimes_jw_finite_of_lat
 -- name    : GlobalTheory.Mem.NonzeroPlacesOverPrimes.jw_finite_of_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:02:14.624622+00:00
 -- url     : https://prove2.me/theorems/e430afb1-b293-5ce0-bac3-b1aa7b979408

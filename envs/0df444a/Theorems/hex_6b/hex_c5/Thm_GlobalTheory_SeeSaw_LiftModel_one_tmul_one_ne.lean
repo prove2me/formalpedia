@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c5.Thm_GlobalTheory_SeeSaw_LiftModel_one_tmul_one_ne
 -- name    : GlobalTheory.SeeSaw.LiftModel.one_tmul_one_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:06:18.167076+00:00
 -- url     : https://prove2.me/theorems/6bc5641e-786b-54c6-80fe-92330bfbcb6f

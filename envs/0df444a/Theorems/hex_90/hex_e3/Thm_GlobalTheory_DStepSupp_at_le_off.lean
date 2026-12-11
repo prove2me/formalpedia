@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e3.Thm_GlobalTheory_DStepSupp_at_le_off
 -- name    : GlobalTheory.DStepSupp.at_le_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:14:06.012487+00:00
 -- url     : https://prove2.me/theorems/90e3bce4-73ea-5843-9455-aeb111dde469

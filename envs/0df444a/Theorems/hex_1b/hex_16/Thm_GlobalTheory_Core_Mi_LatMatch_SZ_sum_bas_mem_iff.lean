@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_16.Thm_GlobalTheory_Core_Mi_LatMatch_SZ_sum_bas_mem_iff
 -- name    : GlobalTheory.Core.Mi.LatMatch.SZ.sum_bas_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:24:32.467001+00:00
 -- url     : https://prove2.me/theorems/1b16fd62-4f2d-5036-a783-ca137146c7bf

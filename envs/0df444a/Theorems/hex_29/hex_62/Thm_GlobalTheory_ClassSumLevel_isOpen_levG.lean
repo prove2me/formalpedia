@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_62.Thm_GlobalTheory_ClassSumLevel_isOpen_levG
 -- name    : GlobalTheory.ClassSumLevel.isOpen_levG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:32:47.280869+00:00
 -- url     : https://prove2.me/theorems/2962077f-6dd7-50aa-8df2-647c5fc6f5eb

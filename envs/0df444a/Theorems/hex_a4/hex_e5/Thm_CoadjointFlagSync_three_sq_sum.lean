@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e5.Thm_CoadjointFlagSync_three_sq_sum
 -- name    : CoadjointFlagSync.three_sq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:53:49.310641+00:00
 -- url     : https://prove2.me/theorems/a4e5e16b-9aea-5bb2-958c-b71660225194

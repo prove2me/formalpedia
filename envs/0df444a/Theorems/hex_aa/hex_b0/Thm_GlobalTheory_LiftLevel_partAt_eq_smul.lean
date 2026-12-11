@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b0.Thm_GlobalTheory_LiftLevel_partAt_eq_smul
 -- name    : GlobalTheory.LiftLevel.partAt_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:08:04.72678+00:00
 -- url     : https://prove2.me/theorems/aab0b0a5-692b-5f28-855f-f05b97ee1e61

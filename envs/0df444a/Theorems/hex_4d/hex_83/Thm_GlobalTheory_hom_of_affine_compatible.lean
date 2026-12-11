@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_83.Thm_GlobalTheory_hom_of_affine_compatible
 -- name    : GlobalTheory.hom_of_affine_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:15:41.090257+00:00
 -- url     : https://prove2.me/theorems/4d8359cc-88a5-5f7d-8857-7fd84c7d84b4

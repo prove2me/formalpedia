@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_16.Thm_PositivityTheory_Rg_Rs_SatakeVectors_SatakeVectorEventually_iSup_range_eq
 -- name    : PositivityTheory.Rg.Rs.SatakeVectors.SatakeVectorEventually.iSup_range_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:12:27.957427+00:00
 -- url     : https://prove2.me/theorems/bf162221-5325-5d60-8586-11610ec25eb0

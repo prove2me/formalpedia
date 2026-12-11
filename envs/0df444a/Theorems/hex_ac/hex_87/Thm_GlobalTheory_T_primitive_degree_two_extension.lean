@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_87.Thm_GlobalTheory_T_primitive_degree_two_extension
 -- name    : GlobalTheory.T.primitive_degree_two_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:16:08.355603+00:00
 -- url     : https://prove2.me/theorems/ac87755e-bfbf-5fa4-8557-7854db49c9cf

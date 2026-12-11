@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_71.Thm_GlobalTheory_InvEqn_functionFieldMap_comp
 -- name    : GlobalTheory.InvEqn.functionFieldMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:10:17.031407+00:00
 -- url     : https://prove2.me/theorems/7b712447-d742-5547-97c9-b1187ea5b026

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_37.Thm_GlobalTheory_PDForm_exists_lift_pair_hom
 -- name    : GlobalTheory.PDForm.exists_lift_pair_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:20:56.387917+00:00
 -- url     : https://prove2.me/theorems/b537ed21-2c06-5645-bbd1-c22ee80dc53c

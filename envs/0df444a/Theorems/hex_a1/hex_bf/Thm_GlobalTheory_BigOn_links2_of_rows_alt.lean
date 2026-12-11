@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_bf.Thm_GlobalTheory_BigOn_links2_of_rows_alt
 -- name    : GlobalTheory.BigOn.links2_of_rows_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:42:41.664778+00:00
 -- url     : https://prove2.me/theorems/a1bfb7a7-50c2-5f29-8a2b-390849bcada6

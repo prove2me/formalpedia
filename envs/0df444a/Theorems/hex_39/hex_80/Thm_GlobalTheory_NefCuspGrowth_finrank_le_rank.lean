@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_80.Thm_GlobalTheory_NefCuspGrowth_finrank_le_rank
 -- name    : GlobalTheory.NefCuspGrowth.finrank_le_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:50:48.054593+00:00
 -- url     : https://prove2.me/theorems/398017a4-f71a-5181-a951-a0d88c1cb12d

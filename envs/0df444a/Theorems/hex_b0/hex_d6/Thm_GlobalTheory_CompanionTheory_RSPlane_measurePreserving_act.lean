@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d6.Thm_GlobalTheory_CompanionTheory_RSPlane_measurePreserving_act
 -- name    : GlobalTheory.CompanionTheory.RSPlane.measurePreserving_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:56:30.91959+00:00
 -- url     : https://prove2.me/theorems/b0d684c4-8fa6-5882-9e64-6bb3211ae777

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ff.Thm_GlobalTheory_NormRatio_StdLevel_mem_latHat_stdLat
 -- name    : GlobalTheory.NormRatio.StdLevel.mem_latHat_stdLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:49:13.65763+00:00
 -- url     : https://prove2.me/theorems/d3ff2861-bc8f-5a0d-b8c3-a237e2e0cf59

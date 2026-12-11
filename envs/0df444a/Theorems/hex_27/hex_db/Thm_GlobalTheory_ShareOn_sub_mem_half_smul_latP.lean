@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_db.Thm_GlobalTheory_ShareOn_sub_mem_half_smul_latP
 -- name    : GlobalTheory.ShareOn.sub_mem_half_smul_latP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:55:33.988655+00:00
 -- url     : https://prove2.me/theorems/27db86f9-8374-5982-85e8-9eda54e123fc

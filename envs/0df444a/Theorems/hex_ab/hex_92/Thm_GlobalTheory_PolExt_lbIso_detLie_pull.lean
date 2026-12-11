@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_92.Thm_GlobalTheory_PolExt_lbIso_detLie_pull
 -- name    : GlobalTheory.PolExt.lbIso_detLie_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:01:58.815092+00:00
 -- url     : https://prove2.me/theorems/ab9260e4-3069-5c60-88e8-8a580ccd03ee

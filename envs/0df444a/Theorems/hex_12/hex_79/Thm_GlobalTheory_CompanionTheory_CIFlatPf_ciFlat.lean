@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_79.Thm_GlobalTheory_CompanionTheory_CIFlatPf_ciFlat
 -- name    : GlobalTheory.CompanionTheory.CIFlatPf.ciFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:41:31.910052+00:00
 -- url     : https://prove2.me/theorems/1279e6cc-9302-59d0-95ec-b62545122883

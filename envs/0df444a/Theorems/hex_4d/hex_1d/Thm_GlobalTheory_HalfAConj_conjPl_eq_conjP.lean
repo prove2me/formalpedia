@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_1d.Thm_GlobalTheory_HalfAConj_conjPl_eq_conjP
 -- name    : GlobalTheory.HalfAConj.conjPl_eq_conjP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:41:07.500665+00:00
 -- url     : https://prove2.me/theorems/4d1d0d57-6f35-5899-a832-72e3194343ee

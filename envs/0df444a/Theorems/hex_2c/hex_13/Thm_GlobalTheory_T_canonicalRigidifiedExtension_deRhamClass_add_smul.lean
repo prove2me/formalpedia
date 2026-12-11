@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_13.Thm_GlobalTheory_T_canonicalRigidifiedExtension_deRhamClass_add_smul
 -- name    : GlobalTheory.T.canonicalRigidifiedExtension_deRhamClass_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:13:40.234424+00:00
 -- url     : https://prove2.me/theorems/2c132903-7216-52a5-b9e4-b456d7cab705

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_99.Thm_GlobalTheory_Core_Mi_LatMatch_sMoves_of_wComp
 -- name    : GlobalTheory.Core.Mi.LatMatch.sMoves_of_wComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:28:31.598885+00:00
 -- url     : https://prove2.me/theorems/11990dd3-875e-586f-9058-6fc847629989

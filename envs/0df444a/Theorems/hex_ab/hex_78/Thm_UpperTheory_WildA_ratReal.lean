@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_78.Thm_UpperTheory_WildA_ratReal
 -- name    : UpperTheory.WildA.ratReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:56:30.474062+00:00
 -- url     : https://prove2.me/theorems/ab78acfc-ea80-51eb-bb61-b217f2ed1bec

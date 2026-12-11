@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_84.Thm_GlobalTheory_CoeffValuation_mem_of_forall_natCast
 -- name    : GlobalTheory.CoeffValuation.mem_of_forall_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:28:27.343062+00:00
 -- url     : https://prove2.me/theorems/7384c144-5570-5ed6-8a51-4258d234429c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_66.Thm_GlobalTheory_T_cubeValue_complexPoints_eq_frameAlternatingProduct
 -- name    : GlobalTheory.T.cubeValue_complexPoints_eq_frameAlternatingProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:15:38.239265+00:00
 -- url     : https://prove2.me/theorems/1266084c-a691-58ed-9f84-a1fb2fe572cc

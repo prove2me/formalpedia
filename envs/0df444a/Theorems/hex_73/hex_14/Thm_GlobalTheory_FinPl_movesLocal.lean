@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_14.Thm_GlobalTheory_FinPl_movesLocal
 -- name    : GlobalTheory.FinPl.movesLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:30:28.665131+00:00
 -- url     : https://prove2.me/theorems/7314649f-a902-526a-9fe5-c29ecb98bb6a

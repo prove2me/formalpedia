@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_00.Thm_GlobalTheory_T_thetaTranslateTerms_jets_bounded
 -- name    : GlobalTheory.T.thetaTranslateTerms_jets_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:38:31.093333+00:00
 -- url     : https://prove2.me/theorems/3500cab4-1d55-5e44-b740-a034ca04060d

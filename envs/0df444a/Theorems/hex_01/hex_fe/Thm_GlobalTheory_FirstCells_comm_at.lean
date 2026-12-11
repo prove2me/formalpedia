@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_fe.Thm_GlobalTheory_FirstCells_comm_at
 -- name    : GlobalTheory.FirstCells.comm_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:38:34.490313+00:00
 -- url     : https://prove2.me/theorems/01fe5584-17b5-59f5-8688-787b04863caa

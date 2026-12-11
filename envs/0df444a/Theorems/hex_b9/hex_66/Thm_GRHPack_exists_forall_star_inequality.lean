@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_66.Thm_GRHPack_exists_forall_star_inequality
 -- name    : GRHPack.exists_forall_star_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T19:55:44.869479+00:00
 -- url     : https://prove2.me/theorems/b9662864-43eb-504f-b31d-2077e2be818f

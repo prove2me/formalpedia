@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_92.Thm_GlobalTheory_BoxNonzeroClosed_flat_powObj
 -- name    : GlobalTheory.BoxNonzeroClosed.flat_powObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:27:25.407784+00:00
 -- url     : https://prove2.me/theorems/6a927768-5e75-5fb6-9307-63f8e3aa957b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_51.Thm_GlobalTheory_BoxPhaseW_invOf_two_eq
 -- name    : GlobalTheory.BoxPhaseW.invOf_two_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:24:31.686427+00:00
 -- url     : https://prove2.me/theorems/075107f8-98bb-5d36-8bfc-927afe294b10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_50.Thm_GlobalTheory_CompanionTheory_WSum_Jt_add
 -- name    : GlobalTheory.CompanionTheory.WSum.Jt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:42:41.400836+00:00
 -- url     : https://prove2.me/theorems/73500a5c-4f89-5603-9c7f-3edcdf6617aa

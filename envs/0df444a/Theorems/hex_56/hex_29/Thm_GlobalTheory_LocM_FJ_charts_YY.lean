@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_29.Thm_GlobalTheory_LocM_FJ_charts_YY
 -- name    : GlobalTheory.LocM.FJ.charts_YY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:14:31.593805+00:00
 -- url     : https://prove2.me/theorems/56293a6b-a146-50e7-b37e-a48fb6617a0f

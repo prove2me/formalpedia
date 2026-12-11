@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_73.Thm_GlobalTheory_GenericFibrePoint_fibre_map_univ
 -- name    : GlobalTheory.GenericFibrePoint.fibre_map_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:49:50.532569+00:00
 -- url     : https://prove2.me/theorems/9f73cb23-1417-5927-afb0-1ab24804c946

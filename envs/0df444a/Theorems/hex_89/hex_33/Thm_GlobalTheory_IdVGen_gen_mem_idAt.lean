@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_33.Thm_GlobalTheory_IdVGen_gen_mem_idAt
 -- name    : GlobalTheory.IdVGen.gen_mem_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:43:17.764685+00:00
 -- url     : https://prove2.me/theorems/8933cf14-678f-59f9-90bd-064b1a21a7db

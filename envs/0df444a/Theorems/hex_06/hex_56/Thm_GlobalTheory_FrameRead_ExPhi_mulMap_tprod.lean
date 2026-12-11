@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_56.Thm_GlobalTheory_FrameRead_ExPhi_mulMap_tprod
 -- name    : GlobalTheory.FrameRead.ExPhi.mulMap_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:46:32.245363+00:00
 -- url     : https://prove2.me/theorems/065675f5-4c4f-5cde-90f0-3e561ad55981

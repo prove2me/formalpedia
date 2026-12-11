@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_bd.Thm_GlobalTheory_MatNthRoot_bnd_mono
 -- name    : GlobalTheory.MatNthRoot.bnd_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:10:32.901148+00:00
 -- url     : https://prove2.me/theorems/a1bd8da4-41e3-5473-b399-37813a843ee9

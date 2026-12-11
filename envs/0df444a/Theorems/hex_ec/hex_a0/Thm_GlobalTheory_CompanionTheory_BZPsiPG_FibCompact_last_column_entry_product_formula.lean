@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_a0.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibCompact_last_column_entry_product_formula
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibCompact.last_column_entry_product_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:25:52.26449+00:00
 -- url     : https://prove2.me/theorems/eca06ae1-dca2-539d-a660-b0f05d03b3f1

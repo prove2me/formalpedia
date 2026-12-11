@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_71.Thm_GlobalTheory_SiegCover_weilIs_congr_base
 -- name    : GlobalTheory.SiegCover.weilIs_congr_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:49:34.21731+00:00
 -- url     : https://prove2.me/theorems/7371be93-9530-52b3-b42d-aba93c91aacb

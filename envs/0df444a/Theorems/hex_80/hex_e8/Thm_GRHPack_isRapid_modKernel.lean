@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e8.Thm_GRHPack_isRapid_modKernel
 -- name    : GRHPack.isRapid_modKernel
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:54:25.52914+00:00
 -- url     : https://prove2.me/theorems/80e867a7-dc0f-5ad8-af7e-5426027f1690

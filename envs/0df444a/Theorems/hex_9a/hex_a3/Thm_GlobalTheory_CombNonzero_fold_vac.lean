@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a3.Thm_GlobalTheory_CombNonzero_fold_vac
 -- name    : GlobalTheory.CombNonzero.fold_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:29:50.346729+00:00
 -- url     : https://prove2.me/theorems/9aa35a2b-bc83-564a-b9c5-fe2079e74bbe

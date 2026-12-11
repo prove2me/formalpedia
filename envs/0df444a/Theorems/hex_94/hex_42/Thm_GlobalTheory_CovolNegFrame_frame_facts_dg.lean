@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_42.Thm_GlobalTheory_CovolNegFrame_frame_facts_dg
 -- name    : GlobalTheory.CovolNegFrame.frame_facts_dg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:29:01.330941+00:00
 -- url     : https://prove2.me/theorems/944209d0-f681-59e9-b2c1-cbc954552068

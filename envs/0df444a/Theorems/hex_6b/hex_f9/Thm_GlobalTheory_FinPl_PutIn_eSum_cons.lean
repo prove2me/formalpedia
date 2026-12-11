@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f9.Thm_GlobalTheory_FinPl_PutIn_eSum_cons
 -- name    : GlobalTheory.FinPl.PutIn.eSum_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:09:35.16875+00:00
 -- url     : https://prove2.me/theorems/6bf92abf-493b-548c-9bc9-ee1707eaf8bd

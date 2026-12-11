@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_89.Thm_GlobalTheory_CompanionTheory_QKAvg_top_GL
 -- name    : GlobalTheory.CompanionTheory.QKAvg.top_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:31:18.258675+00:00
 -- url     : https://prove2.me/theorems/56897768-06a8-5296-bff8-4c1d1d53a9c7

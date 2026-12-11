@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_6f.Thm_GlobalTheory_FrameRead_DelStd_res_eq
 -- name    : GlobalTheory.FrameRead.DelStd.res_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:45:59.809516+00:00
 -- url     : https://prove2.me/theorems/866f4838-29a9-580f-ae7b-e817789065a4

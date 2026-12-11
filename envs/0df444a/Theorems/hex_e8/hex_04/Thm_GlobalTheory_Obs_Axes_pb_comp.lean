@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_04.Thm_GlobalTheory_Obs_Axes_pb_comp
 -- name    : GlobalTheory.Obs.Axes.pb_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:44:28.301497+00:00
 -- url     : https://prove2.me/theorems/e8049951-fbdc-547e-80ec-c8e3ecfd1672

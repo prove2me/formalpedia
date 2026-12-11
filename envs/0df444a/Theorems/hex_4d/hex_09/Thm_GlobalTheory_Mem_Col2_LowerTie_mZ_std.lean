@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_09.Thm_GlobalTheory_Mem_Col2_LowerTie_mZ_std
 -- name    : GlobalTheory.Mem.Col2.LowerTie.mZ_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:46:20.133343+00:00
 -- url     : https://prove2.me/theorems/4d09afa8-bb13-5e44-aa42-54de5582aeae

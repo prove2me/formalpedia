@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_8d.Thm_GlobalTheory_Mem_Col2_AdT_qOf_pos
 -- name    : GlobalTheory.Mem.Col2.AdT.qOf_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:06:02.949784+00:00
 -- url     : https://prove2.me/theorems/b38ddfbc-1453-5aae-9cec-1516c43b0954

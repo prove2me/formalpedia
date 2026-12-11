@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a5.Thm_GlobalTheory_T_cech_first_cohomology_away_natural
 -- name    : GlobalTheory.T.cech_first_cohomology_away_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:48:28.262529+00:00
 -- url     : https://prove2.me/theorems/23a57b92-951f-52e2-9eda-25de7c8e1230

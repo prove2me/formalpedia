@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_95.Thm_PositivityTheory_RgUd_TP_Nil_Four_fourier_transform_on_base
 -- name    : PositivityTheory.RgUd.TP.Nil.Four.fourier_transform_on_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:07:49.165027+00:00
 -- url     : https://prove2.me/theorems/3495cde4-0350-58e4-80f2-19bf6e555e2f

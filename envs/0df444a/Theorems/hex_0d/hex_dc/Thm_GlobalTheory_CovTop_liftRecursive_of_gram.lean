@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_dc.Thm_GlobalTheory_CovTop_liftRecursive_of_gram
 -- name    : GlobalTheory.CovTop.liftRecursive_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:05:57.063479+00:00
 -- url     : https://prove2.me/theorems/0ddc209c-231c-51b2-bf7a-719a9ee5e095

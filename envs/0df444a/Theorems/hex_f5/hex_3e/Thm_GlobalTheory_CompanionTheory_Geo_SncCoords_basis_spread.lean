@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_3e.Thm_GlobalTheory_CompanionTheory_Geo_SncCoords_basis_spread
 -- name    : GlobalTheory.CompanionTheory.Geo.SncCoords.basis_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:28:28.094138+00:00
 -- url     : https://prove2.me/theorems/f53e6985-4e12-5acc-8d85-b09efed43b64

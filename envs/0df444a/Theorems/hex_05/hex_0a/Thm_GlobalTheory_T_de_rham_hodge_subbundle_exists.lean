@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_0a.Thm_GlobalTheory_T_de_rham_hodge_subbundle_exists
 -- name    : GlobalTheory.T.de_rham_hodge_subbundle_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:49:06.995597+00:00
 -- url     : https://prove2.me/theorems/050a5b87-e59f-5ca8-b389-7eaee30609a1

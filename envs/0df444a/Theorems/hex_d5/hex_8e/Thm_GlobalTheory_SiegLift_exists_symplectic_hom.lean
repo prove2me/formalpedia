@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8e.Thm_GlobalTheory_SiegLift_exists_symplectic_hom
 -- name    : GlobalTheory.SiegLift.exists_symplectic_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:45:48.540372+00:00
 -- url     : https://prove2.me/theorems/d58ebf5b-fcb6-506e-9ad8-9b40425da48c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_9e.Thm_GlobalTheory_BotClassDict_finStd_of_isFinPt
 -- name    : GlobalTheory.BotClassDict.finStd_of_isFinPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:36:03.392259+00:00
 -- url     : https://prove2.me/theorems/3c9e6bc6-f34f-5841-8bb1-9f8fa03c2028

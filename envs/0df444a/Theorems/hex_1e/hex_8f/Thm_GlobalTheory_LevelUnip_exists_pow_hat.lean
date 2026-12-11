@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_8f.Thm_GlobalTheory_LevelUnip_exists_pow_hat
 -- name    : GlobalTheory.LevelUnip.exists_pow_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:03:09.396103+00:00
 -- url     : https://prove2.me/theorems/1e8fb39f-5b72-53f5-a0a4-4c126a3f9368

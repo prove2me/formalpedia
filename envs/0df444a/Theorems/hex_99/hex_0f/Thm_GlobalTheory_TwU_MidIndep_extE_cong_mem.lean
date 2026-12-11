@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_0f.Thm_GlobalTheory_TwU_MidIndep_extE_cong_mem
 -- name    : GlobalTheory.TwU.MidIndep.extE_cong_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:44:42.696535+00:00
 -- url     : https://prove2.me/theorems/990fd6b6-b02f-57af-9f0c-e071e9e2565a

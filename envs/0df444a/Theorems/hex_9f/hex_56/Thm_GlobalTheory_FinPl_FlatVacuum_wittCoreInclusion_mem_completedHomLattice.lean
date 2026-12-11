@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_56.Thm_GlobalTheory_FinPl_FlatVacuum_wittCoreInclusion_mem_completedHomLattice
 -- name    : GlobalTheory.FinPl.FlatVacuum.wittCoreInclusion_mem_completedHomLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:13:43.212656+00:00
 -- url     : https://prove2.me/theorems/9f5637a9-c6fb-511d-ac5a-f8f74cb5310f

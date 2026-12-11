@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c7.Thm_GlobalTheory_PolDeg_Wit_gw_idPull
 -- name    : GlobalTheory.PolDeg.Wit.gw_idPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:09:02.154331+00:00
 -- url     : https://prove2.me/theorems/bcc76ba6-bd71-50db-84bd-a669b5144e3b

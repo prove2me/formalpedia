@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_af.Thm_GlobalTheory_FrameLab_labels_ok
 -- name    : GlobalTheory.FrameLab.labels_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:19:14.171484+00:00
 -- url     : https://prove2.me/theorems/84afb0f8-c3b1-5775-b548-a6ddb130df27

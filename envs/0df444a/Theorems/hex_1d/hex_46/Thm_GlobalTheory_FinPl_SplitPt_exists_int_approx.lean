@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_46.Thm_GlobalTheory_FinPl_SplitPt_exists_int_approx
 -- name    : GlobalTheory.FinPl.SplitPt.exists_int_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:41:19.69893+00:00
 -- url     : https://prove2.me/theorems/1d46b7dd-b07f-585f-a136-a9e804334183

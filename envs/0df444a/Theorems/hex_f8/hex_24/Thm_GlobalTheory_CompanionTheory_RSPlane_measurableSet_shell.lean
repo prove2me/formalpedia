@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_24.Thm_GlobalTheory_CompanionTheory_RSPlane_measurableSet_shell
 -- name    : GlobalTheory.CompanionTheory.RSPlane.measurableSet_shell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:57:18.263116+00:00
 -- url     : https://prove2.me/theorems/f82491ea-20ce-56fd-afb4-be970da451cf

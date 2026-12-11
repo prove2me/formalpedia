@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a9.Thm_Formalism_MainNotions_Proposition5Numerics_mfh_of
 -- name    : Formalism.MainNotions.Proposition5Numerics.mfh_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:35:56.976499+00:00
 -- url     : https://prove2.me/theorems/f4a92d63-6545-5ed7-84b8-90b1cac6ca58

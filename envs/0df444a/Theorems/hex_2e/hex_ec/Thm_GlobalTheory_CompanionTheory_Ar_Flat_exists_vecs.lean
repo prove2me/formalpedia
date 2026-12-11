@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ec.Thm_GlobalTheory_CompanionTheory_Ar_Flat_exists_vecs
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.exists_vecs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:28:18.121124+00:00
 -- url     : https://prove2.me/theorems/2eec87c9-0dd9-535c-9de6-6a887c6946af

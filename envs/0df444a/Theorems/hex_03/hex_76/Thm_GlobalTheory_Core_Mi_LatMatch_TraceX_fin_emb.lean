@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_76.Thm_GlobalTheory_Core_Mi_LatMatch_TraceX_fin_emb
 -- name    : GlobalTheory.Core.Mi.LatMatch.TraceX.fin_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:31:56.581431+00:00
 -- url     : https://prove2.me/theorems/0376f976-ba5a-505f-941b-313f8cae7a84

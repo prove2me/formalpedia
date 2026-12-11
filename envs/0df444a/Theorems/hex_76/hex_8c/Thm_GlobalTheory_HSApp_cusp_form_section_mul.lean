@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_8c.Thm_GlobalTheory_HSApp_cusp_form_section_mul
 -- name    : GlobalTheory.HSApp.cusp_form_section_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:40:27.38134+00:00
 -- url     : https://prove2.me/theorems/768c76f4-3f96-58c7-9fc6-dacfad906893

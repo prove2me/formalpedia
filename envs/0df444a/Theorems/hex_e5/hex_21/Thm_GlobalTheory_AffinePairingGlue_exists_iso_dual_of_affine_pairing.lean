@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_21.Thm_GlobalTheory_AffinePairingGlue_exists_iso_dual_of_affine_pairing
 -- name    : GlobalTheory.AffinePairingGlue.exists_iso_dual_of_affine_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:19:02.800577+00:00
 -- url     : https://prove2.me/theorems/e5215603-72dc-5105-8ef4-70e5cb90990d

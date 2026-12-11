@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_8f.Thm_GlobalTheory_InvEqn_regAt_sig
 -- name    : GlobalTheory.InvEqn.regAt_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:10:24.869908+00:00
 -- url     : https://prove2.me/theorems/a58f07eb-4c3b-5267-aeb9-d66edce17781

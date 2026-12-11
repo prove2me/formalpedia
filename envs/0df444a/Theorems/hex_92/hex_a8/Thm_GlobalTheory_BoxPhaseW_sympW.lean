@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a8.Thm_GlobalTheory_BoxPhaseW_sympW
 -- name    : GlobalTheory.BoxPhaseW.sympW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:26:17.872529+00:00
 -- url     : https://prove2.me/theorems/92a8efed-987e-5b81-933f-b49618f01dda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_af.Thm_GlobalTheory_ArcThetaFib_val_linComb
 -- name    : GlobalTheory.ArcThetaFib.val_linComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:15:16.912536+00:00
 -- url     : https://prove2.me/theorems/04af33c9-8745-5f74-8168-f18d276373f6

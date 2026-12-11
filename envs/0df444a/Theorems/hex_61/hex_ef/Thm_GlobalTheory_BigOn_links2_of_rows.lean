@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_ef.Thm_GlobalTheory_BigOn_links2_of_rows
 -- name    : GlobalTheory.BigOn.links2_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:22:45.864635+00:00
 -- url     : https://prove2.me/theorems/61ef6291-42dc-5cf1-828c-ed0067bf2d84

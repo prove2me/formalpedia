@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_fb.Thm_Formalism_L2_Col_clXQ_xiLawQ_of
 -- name    : Formalism.L2.Col.clXQ_xiLawQ_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:44:50.158039+00:00
 -- url     : https://prove2.me/theorems/d4fb11ad-d762-5ed7-9519-57dbd2020dfe

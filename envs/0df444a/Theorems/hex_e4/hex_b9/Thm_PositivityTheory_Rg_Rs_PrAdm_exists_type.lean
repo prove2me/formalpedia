@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b9.Thm_PositivityTheory_Rg_Rs_PrAdm_exists_type
 -- name    : PositivityTheory.Rg.Rs.PrAdm.exists_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:07:28.950139+00:00
 -- url     : https://prove2.me/theorems/e4b9c73a-482b-5c90-bf10-ba658950232e

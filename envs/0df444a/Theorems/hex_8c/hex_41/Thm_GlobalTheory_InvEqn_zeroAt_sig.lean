@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_41.Thm_GlobalTheory_InvEqn_zeroAt_sig
 -- name    : GlobalTheory.InvEqn.zeroAt_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:09:54.853485+00:00
 -- url     : https://prove2.me/theorems/8c41d17c-41da-54a9-b9fa-b584626be935

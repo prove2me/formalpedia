@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_73.Thm_GlobalTheory_T_eventual_points_of_row_ties
 -- name    : GlobalTheory.T.eventual_points_of_row_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:09:17.999684+00:00
 -- url     : https://prove2.me/theorems/5a73e5ac-777f-5530-912a-c21e21000eb5

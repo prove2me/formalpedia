@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f1.Thm_GlobalTheory_RowHoweAvg_jetOp_coe
 -- name    : GlobalTheory.RowHoweAvg.jetOp_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:15:31.195685+00:00
 -- url     : https://prove2.me/theorems/0bf18787-8bdc-505a-8e5b-19e972d5fa75

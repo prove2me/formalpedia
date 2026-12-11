@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_dd.Thm_GlobalTheory_ShareOn_UnipLevel_levUnip_mod_place
 -- name    : GlobalTheory.ShareOn.UnipLevel.levUnip_mod_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:41:14.891199+00:00
 -- url     : https://prove2.me/theorems/a6dd937f-e06b-5957-a114-6a7012d7c168

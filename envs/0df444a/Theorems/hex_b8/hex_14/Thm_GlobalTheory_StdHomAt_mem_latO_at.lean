@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_14.Thm_GlobalTheory_StdHomAt_mem_latO_at
 -- name    : GlobalTheory.StdHomAt.mem_latO_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:44:01.556488+00:00
 -- url     : https://prove2.me/theorems/b8143d98-752e-5114-a056-b0b265325c1a

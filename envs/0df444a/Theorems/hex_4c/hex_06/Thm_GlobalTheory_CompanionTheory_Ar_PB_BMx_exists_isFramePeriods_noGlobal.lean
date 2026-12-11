@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_06.Thm_GlobalTheory_CompanionTheory_Ar_PB_BMx_exists_isFramePeriods_noGlobal
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.BMx.exists_isFramePeriods_noGlobal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:01:52.630463+00:00
 -- url     : https://prove2.me/theorems/4c069148-b143-5ff3-babd-751740588cda

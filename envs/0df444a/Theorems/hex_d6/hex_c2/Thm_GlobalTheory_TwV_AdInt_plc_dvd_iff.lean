@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_c2.Thm_GlobalTheory_TwV_AdInt_plc_dvd_iff
 -- name    : GlobalTheory.TwV.AdInt.plc_dvd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:07:27.376162+00:00
 -- url     : https://prove2.me/theorems/d6c20286-4120-5368-9dae-d657feee75ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_07.Thm_GlobalTheory_HodgeQuotRank_span_image_span
 -- name    : GlobalTheory.HodgeQuotRank.span_image_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:40:02.271834+00:00
 -- url     : https://prove2.me/theorems/9707853e-e9f0-5936-8765-24dcc39eb9a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_96.Thm_GlobalTheory_CompanionTheory_PerfVB_GenInv_apply_mem_smul_top
 -- name    : GlobalTheory.CompanionTheory.PerfVB.GenInv.apply_mem_smul_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:17:43.205402+00:00
 -- url     : https://prove2.me/theorems/ba96d280-bb07-524e-bfff-54d4dba73b3a

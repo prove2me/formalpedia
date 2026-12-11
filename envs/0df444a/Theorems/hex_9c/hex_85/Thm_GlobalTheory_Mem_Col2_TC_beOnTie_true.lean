@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_85.Thm_GlobalTheory_Mem_Col2_TC_beOnTie_true
 -- name    : GlobalTheory.Mem.Col2.TC.beOnTie_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:45:37.753879+00:00
 -- url     : https://prove2.me/theorems/9c855139-e3ee-5035-aca2-47ad9c9f54c1

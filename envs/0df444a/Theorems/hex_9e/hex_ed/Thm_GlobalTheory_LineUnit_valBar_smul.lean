@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ed.Thm_GlobalTheory_LineUnit_valBar_smul
 -- name    : GlobalTheory.LineUnit.valBar_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:42:43.07806+00:00
 -- url     : https://prove2.me/theorems/9eed0725-4349-577e-9a62-1e6b9c8a4c81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d7.Thm_GlobalTheory_EvExtend_exists_ext
 -- name    : GlobalTheory.EvExtend.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:35:00.403606+00:00
 -- url     : https://prove2.me/theorems/2fd713fe-b304-530d-bd32-57cc437251ed

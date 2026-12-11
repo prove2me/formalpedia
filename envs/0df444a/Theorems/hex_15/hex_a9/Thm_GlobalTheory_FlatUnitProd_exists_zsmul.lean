@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a9.Thm_GlobalTheory_FlatUnitProd_exists_zsmul
 -- name    : GlobalTheory.FlatUnitProd.exists_zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:54:32.751883+00:00
 -- url     : https://prove2.me/theorems/15a96062-c5f6-54d1-a79e-40f8da3a9ad0

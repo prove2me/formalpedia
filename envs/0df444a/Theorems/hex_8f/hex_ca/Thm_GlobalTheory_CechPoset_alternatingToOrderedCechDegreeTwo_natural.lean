@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ca.Thm_GlobalTheory_CechPoset_alternatingToOrderedCechDegreeTwo_natural
 -- name    : GlobalTheory.CechPoset.alternatingToOrderedCechDegreeTwo_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:16:12.040495+00:00
 -- url     : https://prove2.me/theorems/8fcabe97-5636-5d4b-a282-26dbb6e5273b

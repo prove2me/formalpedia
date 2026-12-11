@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1b.Thm_GRHPack_IntegralPlace_IsStdLevel_floorForm_top_eq_integral
 -- name    : GRHPack.IntegralPlace.IsStdLevel.floorForm_top_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T22:49:44.991583+00:00
 -- url     : https://prove2.me/theorems/751bb286-b487-5aae-bb10-6cb62d6368eb

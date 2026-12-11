@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_68.Thm_GlobalTheory_Fam_LiftVol_lift_levelP
 -- name    : GlobalTheory.Fam.LiftVol.lift_levelP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:09:11.260878+00:00
 -- url     : https://prove2.me/theorems/1c68543c-292c-5c37-a0fa-5adc40502635

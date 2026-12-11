@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_c4.Thm_GlobalTheory_FinPl_VLast_KernPf_theta_restrict_j_zero
 -- name    : GlobalTheory.FinPl.VLast.KernPf.theta_restrict_j_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:54:19.702812+00:00
 -- url     : https://prove2.me/theorems/49c40d90-3010-5080-a785-05d9ce77524e

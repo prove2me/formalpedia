@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_b5.Thm_PositivityTheory_Rg_Sw_Glob_OG_component_block_matrix
 -- name    : PositivityTheory.Rg.Sw.Glob.OG.component_block_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:52:24.364609+00:00
 -- url     : https://prove2.me/theorems/4bb5e816-9460-54d8-8466-25d15942c530

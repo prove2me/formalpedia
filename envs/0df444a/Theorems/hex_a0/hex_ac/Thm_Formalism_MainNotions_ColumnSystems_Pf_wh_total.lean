@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ac.Thm_Formalism_MainNotions_ColumnSystems_Pf_wh_total
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.wh_total
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:04:50.315634+00:00
 -- url     : https://prove2.me/theorems/a0acd5e5-78f6-54eb-8a0b-2dea8336aaf5

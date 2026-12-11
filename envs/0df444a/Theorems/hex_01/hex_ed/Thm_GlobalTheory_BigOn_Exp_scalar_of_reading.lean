@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ed.Thm_GlobalTheory_BigOn_Exp_scalar_of_reading
 -- name    : GlobalTheory.BigOn.Exp.scalar_of_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:14:02.021112+00:00
 -- url     : https://prove2.me/theorems/01ed06ae-cccf-5573-87c8-40399c4a50f1

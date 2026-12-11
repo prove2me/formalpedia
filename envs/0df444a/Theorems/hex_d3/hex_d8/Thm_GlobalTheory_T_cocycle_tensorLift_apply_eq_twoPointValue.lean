@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d8.Thm_GlobalTheory_T_cocycle_tensorLift_apply_eq_twoPointValue
 -- name    : GlobalTheory.T.cocycle_tensorLift_apply_eq_twoPointValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:04:42.922891+00:00
 -- url     : https://prove2.me/theorems/d3d82098-c49c-5ca1-ace9-7e73d68553ed

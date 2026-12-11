@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_f2.Thm_GlobalTheory_SeeSaw_VacShape_nonempty_pl
 -- name    : GlobalTheory.SeeSaw.VacShape.nonempty_pl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:51:34.476155+00:00
 -- url     : https://prove2.me/theorems/94f211c9-100f-50f7-ac28-b6a6e0e3c274

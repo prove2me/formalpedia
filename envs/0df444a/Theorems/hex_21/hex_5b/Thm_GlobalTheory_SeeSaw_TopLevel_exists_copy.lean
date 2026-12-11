@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_5b.Thm_GlobalTheory_SeeSaw_TopLevel_exists_copy
 -- name    : GlobalTheory.SeeSaw.TopLevel.exists_copy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:11:13.22528+00:00
 -- url     : https://prove2.me/theorems/215bc43b-b1cc-5a58-86c2-b31fc7137046

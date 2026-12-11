@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4e.Thm_Formalism_L2_SG_TheoremSConclusion_theoremS_of_conj
 -- name    : Formalism.L2.SG.TheoremSConclusion.theoremS_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:44:59.357494+00:00
 -- url     : https://prove2.me/theorems/b94e48b0-8a5f-5d04-a8dc-1cc8c7b4baaf

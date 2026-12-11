@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_5c.Thm_GlobalTheory_cechPic_sp_field_eq_zero
 -- name    : GlobalTheory.cechPic_sp_field_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:35:58.961782+00:00
 -- url     : https://prove2.me/theorems/475c4e18-54e5-54ea-9f59-a628f6733704

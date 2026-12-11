@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ea.Thm_GlobalTheory_MiTop_AtReal_dc_heq_alt
 -- name    : GlobalTheory.MiTop.AtReal.dc_heq_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:42:08.06355+00:00
 -- url     : https://prove2.me/theorems/69eae018-fc08-5bf6-8aad-e44a3e34ab35

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6e.Thm_DiscreteGroups_T1_G_CP_norm_bump_eq_one
 -- name    : DiscreteGroups.T1.G.CP.norm_bump_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:52:12.395165+00:00
 -- url     : https://prove2.me/theorems/b06e7c60-5817-573d-a75d-8810a3514a0a

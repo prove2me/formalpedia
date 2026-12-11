@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4c.Thm_GlobalTheory_LogPole_frVec_isVert_isCombAtG
 -- name    : GlobalTheory.LogPole.frVec_isVert_isCombAtG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:06:08.172261+00:00
 -- url     : https://prove2.me/theorems/ff4cace5-1b67-5964-a86f-0b5f9125f9ec

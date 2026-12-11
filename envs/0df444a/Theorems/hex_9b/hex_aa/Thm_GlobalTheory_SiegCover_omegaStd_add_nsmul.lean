@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_aa.Thm_GlobalTheory_SiegCover_omegaStd_add_nsmul
 -- name    : GlobalTheory.SiegCover.omegaStd_add_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:08:09.753624+00:00
 -- url     : https://prove2.me/theorems/9baa2d01-6a19-5010-8987-d33e7a1f6a6a

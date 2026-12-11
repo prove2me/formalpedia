@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ff.Thm_GlobalTheory_T_exists_weilDatum_doubled_of_schrodingerFormulas
 -- name    : GlobalTheory.T.exists_weilDatum_doubled_of_schrodingerFormulas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:48:46.188661+00:00
 -- url     : https://prove2.me/theorems/e9ffe133-8d88-5bdf-8eb8-1a6ac5cc3c5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_fd.Thm_GlobalTheory_LastOmb_biComb_eq_sum
 -- name    : GlobalTheory.LastOmb.biComb_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:42:05.24255+00:00
 -- url     : https://prove2.me/theorems/bdfdfd8f-0b71-5399-951a-cba7f6521263

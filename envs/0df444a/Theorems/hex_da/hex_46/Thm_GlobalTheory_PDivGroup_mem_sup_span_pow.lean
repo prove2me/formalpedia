@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_46.Thm_GlobalTheory_PDivGroup_mem_sup_span_pow
 -- name    : GlobalTheory.PDivGroup.mem_sup_span_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:13:39.158235+00:00
 -- url     : https://prove2.me/theorems/da46abee-a346-50e9-adb2-fc10aeab3594

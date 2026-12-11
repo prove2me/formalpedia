@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_8d.Thm_GlobalTheory_FrameRead_ExPhi_res_eq
 -- name    : GlobalTheory.FrameRead.ExPhi.res_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:39:09.262026+00:00
 -- url     : https://prove2.me/theorems/a98dfc61-7f33-5b6d-a9bf-6514174fb269

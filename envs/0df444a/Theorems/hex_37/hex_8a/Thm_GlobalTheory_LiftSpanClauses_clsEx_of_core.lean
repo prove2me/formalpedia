@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_8a.Thm_GlobalTheory_LiftSpanClauses_clsEx_of_core
 -- name    : GlobalTheory.LiftSpanClauses.clsEx_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:38:56.990485+00:00
 -- url     : https://prove2.me/theorems/378aa241-f213-5c09-bee5-559da4a0c015

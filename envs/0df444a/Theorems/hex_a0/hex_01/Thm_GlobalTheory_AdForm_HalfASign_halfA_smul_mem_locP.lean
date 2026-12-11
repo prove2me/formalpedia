@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_01.Thm_GlobalTheory_AdForm_HalfASign_halfA_smul_mem_locP
 -- name    : GlobalTheory.AdForm.HalfASign.halfA_smul_mem_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:06:50.3367+00:00
 -- url     : https://prove2.me/theorems/a0017d7a-586f-50f1-87e0-b04099a5595f

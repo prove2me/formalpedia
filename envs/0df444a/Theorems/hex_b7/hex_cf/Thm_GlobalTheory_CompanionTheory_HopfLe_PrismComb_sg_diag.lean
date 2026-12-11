@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_cf.Thm_GlobalTheory_CompanionTheory_HopfLe_PrismComb_sg_diag
 -- name    : GlobalTheory.CompanionTheory.HopfLe.PrismComb.sg_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:59:37.777229+00:00
 -- url     : https://prove2.me/theorems/b7cf719e-52b8-50aa-afb1-20b609a9a216

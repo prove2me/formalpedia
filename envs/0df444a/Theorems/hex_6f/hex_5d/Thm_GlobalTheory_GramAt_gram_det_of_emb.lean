@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_5d.Thm_GlobalTheory_GramAt_gram_det_of_emb
 -- name    : GlobalTheory.GramAt.gram_det_of_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:31:35.912365+00:00
 -- url     : https://prove2.me/theorems/6f5d9ab0-504d-50b1-b830-7ebc23db2355

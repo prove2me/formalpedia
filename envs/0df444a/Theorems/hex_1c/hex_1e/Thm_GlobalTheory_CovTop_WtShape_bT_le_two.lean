@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_1e.Thm_GlobalTheory_CovTop_WtShape_bT_le_two
 -- name    : GlobalTheory.CovTop.WtShape.bT_le_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:24:27.582534+00:00
 -- url     : https://prove2.me/theorems/1c1efec2-b076-55fc-94b9-0396de465e3e

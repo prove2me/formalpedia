@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_33.Thm_GlobalTheory_LieInjField_lieVal_apply
 -- name    : GlobalTheory.LieInjField.lieVal_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:48:16.238284+00:00
 -- url     : https://prove2.me/theorems/173330cf-3a7d-5531-b065-65ff40418664

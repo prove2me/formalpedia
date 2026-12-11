@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8b.Thm_GRHPack_CMLattice_katz_divisibility_limit
 -- name    : GRHPack.CMLattice.katz_divisibility_limit
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T20:49:24.697789+00:00
 -- url     : https://prove2.me/theorems/f58bc5a4-f2e0-52e3-9ca4-3544018cd6fb

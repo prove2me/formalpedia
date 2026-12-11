@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f4.Thm_GlobalTheory_T_divPowerCompatRel_filtration_twoSided_rel_eq_bot_of_base
 -- name    : GlobalTheory.T.divPowerCompatRel_filtration_twoSided_rel_eq_bot_of_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:46:47.39613+00:00
 -- url     : https://prove2.me/theorems/29f4ed5e-05d7-5a5f-adec-d203e1934d24

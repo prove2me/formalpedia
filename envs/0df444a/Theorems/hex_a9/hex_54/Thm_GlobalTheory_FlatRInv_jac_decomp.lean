@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_54.Thm_GlobalTheory_FlatRInv_jac_decomp
 -- name    : GlobalTheory.FlatRInv.jac_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:35:01.030485+00:00
 -- url     : https://prove2.me/theorems/a9548c21-25fb-5c63-9c9c-a1e013858910

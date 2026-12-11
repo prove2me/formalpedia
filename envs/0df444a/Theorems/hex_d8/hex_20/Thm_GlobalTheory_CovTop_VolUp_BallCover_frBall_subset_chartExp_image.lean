@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_20.Thm_GlobalTheory_CovTop_VolUp_BallCover_frBall_subset_chartExp_image
 -- name    : GlobalTheory.CovTop.VolUp.BallCover.frBall_subset_chartExp_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:34:44.150482+00:00
 -- url     : https://prove2.me/theorems/d820be45-7b6b-5d7d-9630-cca8827fa280

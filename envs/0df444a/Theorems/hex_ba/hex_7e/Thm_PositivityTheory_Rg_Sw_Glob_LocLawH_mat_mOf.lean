@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_7e.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_mat_mOf
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.mat_mOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:47:07.856581+00:00
 -- url     : https://prove2.me/theorems/ba7e83b3-ffb6-5edb-8280-cf889a0e666f

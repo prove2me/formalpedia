@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_db.Thm_GlobalTheory_SeeSawLastValue_contAut_biLift
 -- name    : GlobalTheory.SeeSawLastValue.contAut_biLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:44:28.981819+00:00
 -- url     : https://prove2.me/theorems/61db28ad-b5fa-5dfe-b6ea-cac66a72c631

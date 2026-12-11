@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_85.Thm_Formalism_L2_SG_Pf_CarrierXAll_carrierP_of_kFinite
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.carrierP_of_kFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:52:39.566743+00:00
 -- url     : https://prove2.me/theorems/6085d8a6-e084-51a9-b15e-313fe9936177

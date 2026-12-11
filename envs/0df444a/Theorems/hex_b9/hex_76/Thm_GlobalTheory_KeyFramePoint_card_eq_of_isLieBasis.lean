@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_76.Thm_GlobalTheory_KeyFramePoint_card_eq_of_isLieBasis
 -- name    : GlobalTheory.KeyFramePoint.card_eq_of_isLieBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:15:12.079561+00:00
 -- url     : https://prove2.me/theorems/b9763ece-3de2-554c-8755-c90b116dad5b

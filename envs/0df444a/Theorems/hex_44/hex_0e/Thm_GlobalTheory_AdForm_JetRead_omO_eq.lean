@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_0e.Thm_GlobalTheory_AdForm_JetRead_omO_eq
 -- name    : GlobalTheory.AdForm.JetRead.omO_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:07:54.715518+00:00
 -- url     : https://prove2.me/theorems/440e9770-d64f-5787-81f6-3ed47ae17793

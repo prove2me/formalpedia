@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_34.Thm_GlobalTheory_RefSum_NumSizes_ranks_le
 -- name    : GlobalTheory.RefSum.NumSizes.ranks_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:03:27.271103+00:00
 -- url     : https://prove2.me/theorems/3c34de39-f41f-546a-9d44-402b78f429c6

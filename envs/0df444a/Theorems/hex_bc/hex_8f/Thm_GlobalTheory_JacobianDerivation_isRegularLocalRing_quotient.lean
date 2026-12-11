@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_8f.Thm_GlobalTheory_JacobianDerivation_isRegularLocalRing_quotient
 -- name    : GlobalTheory.JacobianDerivation.isRegularLocalRing_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:49:09.301677+00:00
 -- url     : https://prove2.me/theorems/bc8f869d-c4d9-59a5-9665-1eba74e622c0

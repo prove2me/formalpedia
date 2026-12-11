@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_26.Thm_GlobalTheory_T_exists_extend_mul_simplePole_of_vanishing
 -- name    : GlobalTheory.T.exists_extend_mul_simplePole_of_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:29:04.97222+00:00
 -- url     : https://prove2.me/theorems/c426e9e6-a9ed-59dd-b89a-a81716662a57

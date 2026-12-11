@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_32.Thm_GlobalTheory_FinPl_FlatFix_fix_add
 -- name    : GlobalTheory.FinPl.FlatFix.fix_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:31:54.203808+00:00
 -- url     : https://prove2.me/theorems/f93282b2-b412-5658-b039-41be8dcd1a9f

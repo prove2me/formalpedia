@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_5b.Thm_GlobalTheory_LineUnit_mem_intLoc_iff_valBar
 -- name    : GlobalTheory.LineUnit.mem_intLoc_iff_valBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:41:58.131482+00:00
 -- url     : https://prove2.me/theorems/685ba01d-6c17-5823-b72b-91e6b9790007

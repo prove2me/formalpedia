@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_0b.Thm_GlobalTheory_FrameAut_VecProj_rep_smooth
 -- name    : GlobalTheory.FrameAut.VecProj.rep_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:06:14.67451+00:00
 -- url     : https://prove2.me/theorems/800bfafa-2611-5534-b9bf-51ccfa654018

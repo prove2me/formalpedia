@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_01.Thm_GlobalTheory_ScaleSelfDual_mem_iff_of_pass
 -- name    : GlobalTheory.ScaleSelfDual.mem_iff_of_pass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:11:24.484087+00:00
 -- url     : https://prove2.me/theorems/9401a8c1-da48-5a29-9b2a-26611d173617

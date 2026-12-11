@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_3d.Thm_GlobalTheory_DualCon_hasRep_of_local
 -- name    : GlobalTheory.DualCon.hasRep_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:36:51.494762+00:00
 -- url     : https://prove2.me/theorems/2e3d4801-bd00-5570-9fa3-edfca5f4b167

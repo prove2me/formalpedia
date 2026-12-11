@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f6.Thm_GlobalTheory_NormRatio_StdLevel_preserves_iff
 -- name    : GlobalTheory.NormRatio.StdLevel.preserves_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:50:10.887741+00:00
 -- url     : https://prove2.me/theorems/05f6f20c-795b-5467-b88a-8fc0b1a5e257

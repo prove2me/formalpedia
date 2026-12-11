@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_24.Thm_GlobalTheory_Core_Rk_Top_sgT_eq_perIn_sgT
 -- name    : GlobalTheory.Core.Rk.Top.sgT_eq_perIn_sgT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:07:55.218783+00:00
 -- url     : https://prove2.me/theorems/fc2472ba-f685-5623-aa3a-b6a29430bf52

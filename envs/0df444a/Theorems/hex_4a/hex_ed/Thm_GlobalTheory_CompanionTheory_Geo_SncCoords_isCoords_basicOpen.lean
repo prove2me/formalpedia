@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ed.Thm_GlobalTheory_CompanionTheory_Geo_SncCoords_isCoords_basicOpen
 -- name    : GlobalTheory.CompanionTheory.Geo.SncCoords.isCoords_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:25:17.568347+00:00
 -- url     : https://prove2.me/theorems/4aed3d73-6d70-5f87-aaa7-9a0034367020

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_44.Thm_GlobalTheory_Fc_Ind_pt_realised_alt
 -- name    : GlobalTheory.Fc.Ind.pt_realised_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:33:18.07781+00:00
 -- url     : https://prove2.me/theorems/95448ed8-f4fc-53d2-9936-2d8d23b0193a

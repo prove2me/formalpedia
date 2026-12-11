@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_33.Thm_GlobalTheory_Core_Mi_LatMatch_TraceX_mulVec_mem_ideal
 -- name    : GlobalTheory.Core.Mi.LatMatch.TraceX.mulVec_mem_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:25:46.521263+00:00
 -- url     : https://prove2.me/theorems/b93304b4-ae42-5e5c-8b05-d9a4dbd63f56

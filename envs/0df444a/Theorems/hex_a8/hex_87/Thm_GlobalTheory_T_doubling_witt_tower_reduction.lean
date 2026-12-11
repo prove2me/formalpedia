@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_87.Thm_GlobalTheory_T_doubling_witt_tower_reduction
 -- name    : GlobalTheory.T.doubling_witt_tower_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:22:23.834698+00:00
 -- url     : https://prove2.me/theorems/a887ba70-2a57-54c2-8c81-c50046b1c6a0

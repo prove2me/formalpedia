@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d8.Thm_GlobalTheory_FinPl_Rebase_rebase
 -- name    : GlobalTheory.FinPl.Rebase.rebase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T19:17:39.550716+00:00
 -- url     : https://prove2.me/theorems/80d806b4-d94c-509f-b05f-04f04bbdf602

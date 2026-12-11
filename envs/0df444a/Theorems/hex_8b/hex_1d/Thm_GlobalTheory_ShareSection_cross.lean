@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_1d.Thm_GlobalTheory_ShareSection_cross
 -- name    : GlobalTheory.ShareSection.cross
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:56:04.395953+00:00
 -- url     : https://prove2.me/theorems/8b1d79ef-706b-5e4f-a52e-b43570aed28f

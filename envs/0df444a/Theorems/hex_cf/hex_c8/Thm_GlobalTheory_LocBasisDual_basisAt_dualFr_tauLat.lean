@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c8.Thm_GlobalTheory_LocBasisDual_basisAt_dualFr_tauLat
 -- name    : GlobalTheory.LocBasisDual.basisAt_dualFr_tauLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:34:08.011523+00:00
 -- url     : https://prove2.me/theorems/cfc87f42-fe70-51c6-95d0-7e2aa50ecde8

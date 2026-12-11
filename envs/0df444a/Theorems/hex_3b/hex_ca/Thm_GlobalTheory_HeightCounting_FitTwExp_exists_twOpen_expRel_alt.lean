@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ca.Thm_GlobalTheory_HeightCounting_FitTwExp_exists_twOpen_expRel_alt
 -- name    : GlobalTheory.HeightCounting.FitTwExp.exists_twOpen_expRel_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:40:47.855482+00:00
 -- url     : https://prove2.me/theorems/3bca2705-a16b-554d-a9ba-9251a0e4209a

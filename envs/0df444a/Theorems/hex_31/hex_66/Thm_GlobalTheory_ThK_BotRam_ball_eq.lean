@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_66.Thm_GlobalTheory_ThK_BotRam_ball_eq
 -- name    : GlobalTheory.ThK.BotRam.ball_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:15:11.041091+00:00
 -- url     : https://prove2.me/theorems/31662577-9f4e-5a1d-88e3-f2845488b2a3

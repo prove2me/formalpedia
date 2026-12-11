@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_64.Thm_GlobalTheory_ShareOn_Reading_rdFun_onto
 -- name    : GlobalTheory.ShareOn.Reading.rdFun_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:07:41.382346+00:00
 -- url     : https://prove2.me/theorems/376464e7-a5cc-5cad-b342-4626ca01f933

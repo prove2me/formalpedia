@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_77.Thm_GlobalTheory_PolScale_isTwInv_comb
 -- name    : GlobalTheory.PolScale.isTwInv_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:12:12.566703+00:00
 -- url     : https://prove2.me/theorems/5c777237-fb84-5984-8d9d-55ed53c6d736

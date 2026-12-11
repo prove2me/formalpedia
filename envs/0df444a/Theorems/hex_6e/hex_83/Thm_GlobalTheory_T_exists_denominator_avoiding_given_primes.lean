@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_83.Thm_GlobalTheory_T_exists_denominator_avoiding_given_primes
 -- name    : GlobalTheory.T.exists_denominator_avoiding_given_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:50:20.162813+00:00
 -- url     : https://prove2.me/theorems/6e83f4fb-8716-530c-8bec-7d23425c2d43

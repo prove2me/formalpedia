@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b7.Thm_GlobalTheory_ZeroAtPlaces_ev_mul
 -- name    : GlobalTheory.ZeroAtPlaces.ev_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:08:16.536895+00:00
 -- url     : https://prove2.me/theorems/1eb71147-e49e-549b-bdde-4138c4bbf3ff

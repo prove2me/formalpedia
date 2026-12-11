@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f8.Thm_GlobalTheory_FrameRead_ExPhi_detPol_ne_zero
 -- name    : GlobalTheory.FrameRead.ExPhi.detPol_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:46:24.815247+00:00
 -- url     : https://prove2.me/theorems/a3f8dd08-5e71-5e88-afb1-6ca3a3cdf368

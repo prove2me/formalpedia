@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_6b.Thm_GlobalTheory_CovTop_haarMeasure_fundamentalDomain_ne_zero_of_cocompact
 -- name    : GlobalTheory.CovTop.haarMeasure_fundamentalDomain_ne_zero_of_cocompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:34:48.915648+00:00
 -- url     : https://prove2.me/theorems/bb6ba633-f309-5919-b273-c760eba132e0

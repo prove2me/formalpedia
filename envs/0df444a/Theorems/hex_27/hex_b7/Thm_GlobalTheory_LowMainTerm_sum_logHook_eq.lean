@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_b7.Thm_GlobalTheory_LowMainTerm_sum_logHook_eq
 -- name    : GlobalTheory.LowMainTerm.sum_logHook_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:04:25.900257+00:00
 -- url     : https://prove2.me/theorems/27b7aba8-3a0a-57c5-9bbc-d65978255069

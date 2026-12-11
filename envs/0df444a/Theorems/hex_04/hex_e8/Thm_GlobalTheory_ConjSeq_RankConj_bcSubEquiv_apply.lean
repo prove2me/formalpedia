@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e8.Thm_GlobalTheory_ConjSeq_RankConj_bcSubEquiv_apply
 -- name    : GlobalTheory.ConjSeq.RankConj.bcSubEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:29:19.241491+00:00
 -- url     : https://prove2.me/theorems/04e85480-df67-55c5-aae0-ff73947fc908

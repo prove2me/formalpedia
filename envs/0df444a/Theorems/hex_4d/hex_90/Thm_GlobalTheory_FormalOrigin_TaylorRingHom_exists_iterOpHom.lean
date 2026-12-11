@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_90.Thm_GlobalTheory_FormalOrigin_TaylorRingHom_exists_iterOpHom
 -- name    : GlobalTheory.FormalOrigin.TaylorRingHom.exists_iterOpHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:11:07.880537+00:00
 -- url     : https://prove2.me/theorems/4d909c42-d2c3-531b-82c5-bce0d04ff897

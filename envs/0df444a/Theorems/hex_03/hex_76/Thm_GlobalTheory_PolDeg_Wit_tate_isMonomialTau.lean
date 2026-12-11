@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_76.Thm_GlobalTheory_PolDeg_Wit_tate_isMonomialTau
 -- name    : GlobalTheory.PolDeg.Wit.tate_isMonomialTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:40:09.665479+00:00
 -- url     : https://prove2.me/theorems/037607e7-c72a-5b95-a3e9-b69fae396ec9

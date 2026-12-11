@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_07.Thm_GlobalTheory_CechPoset_h2_surj
 -- name    : GlobalTheory.CechPoset.h2_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:16:25.008831+00:00
 -- url     : https://prove2.me/theorems/cc078576-e74f-5087-bde9-ad94ee055532

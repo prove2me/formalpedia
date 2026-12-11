@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_4c.Thm_GlobalTheory_NormRatio_StdLevel_mem_intAE_iff_swap
 -- name    : GlobalTheory.NormRatio.StdLevel.mem_intAE_iff_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:44:58.998523+00:00
 -- url     : https://prove2.me/theorems/e84c1ee8-77d0-5cb6-bc0a-73699e8aeed3

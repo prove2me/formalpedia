@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_4e.Thm_GlobalTheory_Mem_Col2_DnAdel_ufGL_UJ
 -- name    : GlobalTheory.Mem.Col2.DnAdel.ufGL_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:43:34.388526+00:00
 -- url     : https://prove2.me/theorems/594e03aa-90e0-5815-aa4f-f98e3d5645d5

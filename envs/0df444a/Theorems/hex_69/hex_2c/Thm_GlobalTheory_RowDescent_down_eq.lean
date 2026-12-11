@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_2c.Thm_GlobalTheory_RowDescent_down_eq
 -- name    : GlobalTheory.RowDescent.down_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:46:54.086965+00:00
 -- url     : https://prove2.me/theorems/692c6a1f-ec7d-50c1-a309-6b7e1ac1818f

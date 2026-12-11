@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_65.Thm_GlobalTheory_CharLogOfChar_pderiv_of_mul
 -- name    : GlobalTheory.CharLogOfChar.pderiv_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:08:33.993561+00:00
 -- url     : https://prove2.me/theorems/d065bdc9-9adc-56db-91e5-93bd0dc8518d

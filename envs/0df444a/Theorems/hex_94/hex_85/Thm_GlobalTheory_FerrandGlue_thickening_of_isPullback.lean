@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_85.Thm_GlobalTheory_FerrandGlue_thickening_of_isPullback
 -- name    : GlobalTheory.FerrandGlue.thickening_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:26:36.226277+00:00
 -- url     : https://prove2.me/theorems/94852087-61e4-5db7-8b67-dafef31fc698

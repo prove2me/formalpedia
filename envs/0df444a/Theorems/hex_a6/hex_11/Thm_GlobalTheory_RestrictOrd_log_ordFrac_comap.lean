@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_11.Thm_GlobalTheory_RestrictOrd_log_ordFrac_comap
 -- name    : GlobalTheory.RestrictOrd.log_ordFrac_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:12:45.75193+00:00
 -- url     : https://prove2.me/theorems/a6116fc3-3cee-5d5e-9851-3f1735e45efb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d2.Thm_P2M_GlobalTheory_LocArc_spMap_comp__edf19d61b285
 -- name    : P2M_GlobalTheory_LocArc_spMap_comp__edf19d61b285
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:12:24.612949+00:00
 -- url     : https://prove2.me/theorems/5bd255af-bc01-51de-af80-6a8046da8968

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_1a.Thm_Formalism_L2_Ker_Cd_Base_eNat_left
 -- name    : Formalism.L2.Ker.Cd.Base.eNat_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:03:26.367535+00:00
 -- url     : https://prove2.me/theorems/041a829b-e32f-5b99-877b-88fc8d139385

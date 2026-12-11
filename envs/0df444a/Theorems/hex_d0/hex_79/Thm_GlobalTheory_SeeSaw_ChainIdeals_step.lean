@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_79.Thm_GlobalTheory_SeeSaw_ChainIdeals_step
 -- name    : GlobalTheory.SeeSaw.ChainIdeals.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:08:48.711497+00:00
 -- url     : https://prove2.me/theorems/d0799c24-95c5-5947-b74b-03f3e0b9bfa7

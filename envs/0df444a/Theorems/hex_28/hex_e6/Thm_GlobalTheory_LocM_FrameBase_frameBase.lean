@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e6.Thm_GlobalTheory_LocM_FrameBase_frameBase
 -- name    : GlobalTheory.LocM.FrameBase.frameBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:58:14.80734+00:00
 -- url     : https://prove2.me/theorems/28e6ddc4-504d-5025-929d-1cb8fb31c3db

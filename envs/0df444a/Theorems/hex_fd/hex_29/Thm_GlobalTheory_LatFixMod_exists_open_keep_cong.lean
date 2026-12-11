@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_29.Thm_GlobalTheory_LatFixMod_exists_open_keep_cong
 -- name    : GlobalTheory.LatFixMod.exists_open_keep_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:11:19.202792+00:00
 -- url     : https://prove2.me/theorems/fd29eb72-6568-5456-abc3-d2350b5566d4

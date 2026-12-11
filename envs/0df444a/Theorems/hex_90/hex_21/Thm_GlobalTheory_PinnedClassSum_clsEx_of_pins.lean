@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_21.Thm_GlobalTheory_PinnedClassSum_clsEx_of_pins
 -- name    : GlobalTheory.PinnedClassSum.clsEx_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:05:51.065459+00:00
 -- url     : https://prove2.me/theorems/90210d68-6bb9-5357-bc31-21899d42b959

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_39.Thm_GlobalTheory_CompanionTheory_MM_mono_mem
 -- name    : GlobalTheory.CompanionTheory.MM.mono_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:32:07.192511+00:00
 -- url     : https://prove2.me/theorems/83399ae8-aa39-51d6-aee5-7ba9504b3b8c

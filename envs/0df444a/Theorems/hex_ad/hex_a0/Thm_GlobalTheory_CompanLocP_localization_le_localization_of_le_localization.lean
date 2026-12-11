@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a0.Thm_GlobalTheory_CompanLocP_localization_le_localization_of_le_localization
 -- name    : GlobalTheory.CompanLocP.localization_le_localization_of_le_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:46:44.655245+00:00
 -- url     : https://prove2.me/theorems/ada0034d-c04a-5947-9688-92dfdca9092c

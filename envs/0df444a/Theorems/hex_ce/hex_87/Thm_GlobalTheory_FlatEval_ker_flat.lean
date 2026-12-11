@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_87.Thm_GlobalTheory_FlatEval_ker_flat
 -- name    : GlobalTheory.FlatEval.ker_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:14:12.195474+00:00
 -- url     : https://prove2.me/theorems/ce87ce49-8344-5eaa-a86a-3d7688bc96fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1e.Thm_GlobalTheory_KSRowsFil_isKSRow_of_isKSValue
 -- name    : GlobalTheory.KSRowsFil.isKSRow_of_isKSValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:50:46.878768+00:00
 -- url     : https://prove2.me/theorems/a81ec4da-090e-543c-8d82-b894e4868fe2

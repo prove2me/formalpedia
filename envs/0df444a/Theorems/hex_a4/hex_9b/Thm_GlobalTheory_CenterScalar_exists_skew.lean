@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_9b.Thm_GlobalTheory_CenterScalar_exists_skew
 -- name    : GlobalTheory.CenterScalar.exists_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:22:09.174967+00:00
 -- url     : https://prove2.me/theorems/a49b47a5-7888-594d-9ac3-b6752762ce8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_de.Thm_GlobalTheory_CovTop_VolUp_Proj_det_conj
 -- name    : GlobalTheory.CovTop.VolUp.Proj.det_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:25:29.041325+00:00
 -- url     : https://prove2.me/theorems/3fde899b-b1f8-56ef-b44a-ae289192c292

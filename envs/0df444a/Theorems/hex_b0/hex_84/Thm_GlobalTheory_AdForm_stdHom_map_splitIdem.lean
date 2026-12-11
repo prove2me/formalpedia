@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_84.Thm_GlobalTheory_AdForm_stdHom_map_splitIdem
 -- name    : GlobalTheory.AdForm.stdHom_map_splitIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:37:25.553258+00:00
 -- url     : https://prove2.me/theorems/b084a1f3-d726-529c-94c8-eef2c4380c04

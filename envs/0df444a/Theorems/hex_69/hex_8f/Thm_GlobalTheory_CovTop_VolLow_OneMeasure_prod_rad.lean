@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_8f.Thm_GlobalTheory_CovTop_VolLow_OneMeasure_prod_rad
 -- name    : GlobalTheory.CovTop.VolLow.OneMeasure.prod_rad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:30:32.663056+00:00
 -- url     : https://prove2.me/theorems/698f0aea-542a-5e82-898a-be940cd5a475

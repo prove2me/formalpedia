@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f6.Thm_GlobalTheory_LiftLevel_coe_stO
 -- name    : GlobalTheory.LiftLevel.coe_stO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:44:06.092401+00:00
 -- url     : https://prove2.me/theorems/c2f61f44-e397-52fa-b81c-bbf92196a3fb

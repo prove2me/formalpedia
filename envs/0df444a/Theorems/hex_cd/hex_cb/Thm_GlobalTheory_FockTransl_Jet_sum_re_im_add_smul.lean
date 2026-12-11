@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_cb.Thm_GlobalTheory_FockTransl_Jet_sum_re_im_add_smul
 -- name    : GlobalTheory.FockTransl.Jet.sum_re_im_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:35:44.556963+00:00
 -- url     : https://prove2.me/theorems/cdcbfcde-ad58-5cce-b0fd-727e0a759a1a

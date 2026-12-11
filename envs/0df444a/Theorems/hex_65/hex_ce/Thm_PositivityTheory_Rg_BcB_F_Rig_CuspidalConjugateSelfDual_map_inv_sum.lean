@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ce.Thm_PositivityTheory_Rg_BcB_F_Rig_CuspidalConjugateSelfDual_map_inv_sum
 -- name    : PositivityTheory.Rg.BcB.F.Rig.CuspidalConjugateSelfDual.map_inv_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:45:56.608932+00:00
 -- url     : https://prove2.me/theorems/65ce758d-e3ca-51e4-8541-3a5130ec56e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_9e.Thm_GlobalTheory_DStepSuppSecond_om_mul
 -- name    : GlobalTheory.DStepSuppSecond.om_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:25:34.73588+00:00
 -- url     : https://prove2.me/theorems/d89e341d-91c6-5968-92f1-ea88e0c18faa

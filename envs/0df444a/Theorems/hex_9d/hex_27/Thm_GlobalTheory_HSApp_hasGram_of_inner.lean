@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_27.Thm_GlobalTheory_HSApp_hasGram_of_inner
 -- name    : GlobalTheory.HSApp.hasGram_of_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:29:48.728015+00:00
 -- url     : https://prove2.me/theorems/9d27682a-938e-5e0f-9755-b6cc8ac57e04

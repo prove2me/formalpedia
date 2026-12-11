@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b2.Thm_GlobalTheory_SeeSaw_SplitLat_exists_ne_zero
 -- name    : GlobalTheory.SeeSaw.SplitLat.exists_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:14:57.809305+00:00
 -- url     : https://prove2.me/theorems/b3b20342-878f-5314-88e9-6780376d60c5

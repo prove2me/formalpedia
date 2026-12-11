@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_39.Thm_GlobalTheory_SplitCharValue_finIso_one_tmul
 -- name    : GlobalTheory.SplitCharValue.finIso_one_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:04:02.972488+00:00
 -- url     : https://prove2.me/theorems/fd39b579-b660-57f3-8ee0-4d2d163705c3

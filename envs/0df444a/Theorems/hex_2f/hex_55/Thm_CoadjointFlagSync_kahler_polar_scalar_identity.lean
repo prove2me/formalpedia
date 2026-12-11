@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_55.Thm_CoadjointFlagSync_kahler_polar_scalar_identity
 -- name    : CoadjointFlagSync.kahler_polar_scalar_identity
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:54:19.669355+00:00
 -- url     : https://prove2.me/theorems/2f550b99-a0d5-5be7-a540-5e5c0e4f8a17

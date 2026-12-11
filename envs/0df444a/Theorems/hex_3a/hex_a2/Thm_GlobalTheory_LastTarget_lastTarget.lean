@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a2.Thm_GlobalTheory_LastTarget_lastTarget
 -- name    : GlobalTheory.LastTarget.lastTarget
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:45:05.927754+00:00
 -- url     : https://prove2.me/theorems/3aa2a021-90a5-585b-8a92-90c165804252

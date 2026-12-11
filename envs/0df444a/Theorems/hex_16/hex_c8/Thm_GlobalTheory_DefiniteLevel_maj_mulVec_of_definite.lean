@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c8.Thm_GlobalTheory_DefiniteLevel_maj_mulVec_of_definite
 -- name    : GlobalTheory.DefiniteLevel.maj_mulVec_of_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:44:15.223743+00:00
 -- url     : https://prove2.me/theorems/16c8be49-b411-51aa-8059-165715e948a8

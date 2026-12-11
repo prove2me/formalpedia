@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_8b.Thm_GlobalTheory_TraceLevelPf_traceLevel
 -- name    : GlobalTheory.TraceLevelPf.traceLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:14:37.105489+00:00
 -- url     : https://prove2.me/theorems/d78beccd-ba1b-57f1-8e42-300534146f6a

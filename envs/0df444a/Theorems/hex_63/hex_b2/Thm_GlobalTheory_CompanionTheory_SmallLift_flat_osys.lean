@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b2.Thm_GlobalTheory_CompanionTheory_SmallLift_flat_osys
 -- name    : GlobalTheory.CompanionTheory.SmallLift.flat_osys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:17:33.44049+00:00
 -- url     : https://prove2.me/theorems/63b2c1b6-fd85-5de3-8cee-814fb561fb09

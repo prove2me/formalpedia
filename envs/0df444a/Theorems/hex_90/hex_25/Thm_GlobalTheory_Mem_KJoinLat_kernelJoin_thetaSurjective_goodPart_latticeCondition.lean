@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_25.Thm_GlobalTheory_Mem_KJoinLat_kernelJoin_thetaSurjective_goodPart_latticeCondition
 -- name    : GlobalTheory.Mem.KJoinLat.kernelJoin_thetaSurjective_goodPart_latticeCondition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:23:11.652154+00:00
 -- url     : https://prove2.me/theorems/9025728f-6f29-5616-b3c0-cff857290db4

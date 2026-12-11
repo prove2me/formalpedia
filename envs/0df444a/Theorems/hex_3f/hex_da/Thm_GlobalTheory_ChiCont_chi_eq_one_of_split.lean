@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_da.Thm_GlobalTheory_ChiCont_chi_eq_one_of_split
 -- name    : GlobalTheory.ChiCont.chi_eq_one_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:19:52.511394+00:00
 -- url     : https://prove2.me/theorems/3fda1bb3-6603-54da-8466-1d607996a1a4

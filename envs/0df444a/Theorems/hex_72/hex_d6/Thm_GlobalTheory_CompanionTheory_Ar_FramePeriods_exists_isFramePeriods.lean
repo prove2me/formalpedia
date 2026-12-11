@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d6.Thm_GlobalTheory_CompanionTheory_Ar_FramePeriods_exists_isFramePeriods
 -- name    : GlobalTheory.CompanionTheory.Ar.FramePeriods.exists_isFramePeriods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:40:03.286616+00:00
 -- url     : https://prove2.me/theorems/72d64b24-01e7-5e74-8a23-370d9b046bd0

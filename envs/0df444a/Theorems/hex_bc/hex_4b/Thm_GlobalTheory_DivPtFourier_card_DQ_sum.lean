@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_4b.Thm_GlobalTheory_DivPtFourier_card_DQ_sum
 -- name    : GlobalTheory.DivPtFourier.card_DQ_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:10:24.56338+00:00
 -- url     : https://prove2.me/theorems/bc4b1e29-24ae-5041-9c70-21a037d5ff0c

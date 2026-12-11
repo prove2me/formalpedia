@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_51.Thm_GlobalTheory_LastSeeSawDatum_comb_swap
 -- name    : GlobalTheory.LastSeeSawDatum.comb_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:30:39.489754+00:00
 -- url     : https://prove2.me/theorems/a351a87c-a611-5e08-ac83-6f6eab9e694d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_bd.Thm_GlobalTheory_BigOn_Exp_TwConj_conjTw_of_twAdm_latSmallGen_normAt_twOne
 -- name    : GlobalTheory.BigOn.Exp.TwConj.conjTw_of_twAdm_latSmallGen_normAt_twOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:16:57.1177+00:00
 -- url     : https://prove2.me/theorems/a0bd175f-f1ca-55ee-8cd0-de06cdfe8e91

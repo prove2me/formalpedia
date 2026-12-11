@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c8.Thm_GlobalTheory_LevelVac_om_pow_eq
 -- name    : GlobalTheory.LevelVac.om_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:11:39.834028+00:00
 -- url     : https://prove2.me/theorems/c6c89a66-c6b4-5524-a69a-84fde32d0b1d

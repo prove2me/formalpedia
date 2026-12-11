@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_51.Thm_GlobalTheory_Core_Rk_exp_add_exp_le_exp_max_succ
 -- name    : GlobalTheory.Core.Rk.exp_add_exp_le_exp_max_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:26:07.257662+00:00
 -- url     : https://prove2.me/theorems/9f51461a-a63e-5e4a-ae17-7bbaa19bfe3a

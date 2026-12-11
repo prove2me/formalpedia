@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_29.Thm_GlobalTheory_FieldPair_AdjModel_neighbour_ne
 -- name    : GlobalTheory.FieldPair.AdjModel.neighbour_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:12:31.535635+00:00
 -- url     : https://prove2.me/theorems/852944b5-3058-5636-af55-cf3dd1f2cf61

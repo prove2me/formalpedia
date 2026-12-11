@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_01.Thm_GlobalTheory_Core_Mi_LatMatch_moves_emb0_iff_moves_of_monoAt
 -- name    : GlobalTheory.Core.Mi.LatMatch.moves_emb0_iff_moves_of_monoAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:26:23.55657+00:00
 -- url     : https://prove2.me/theorems/6b01dbe3-7d29-53f0-af73-e8c6844f1152

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a3.Thm_GlobalTheory_Core_Rk_Exh_SmallSupp_selfDual_frameLat
 -- name    : GlobalTheory.Core.Rk.Exh.SmallSupp.selfDual_frameLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:33:44.133494+00:00
 -- url     : https://prove2.me/theorems/8ba3b257-942b-52fd-ad2e-86203629e86d

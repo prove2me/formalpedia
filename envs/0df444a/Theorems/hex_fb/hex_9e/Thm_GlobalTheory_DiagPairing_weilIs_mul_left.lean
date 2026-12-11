@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_9e.Thm_GlobalTheory_DiagPairing_weilIs_mul_left
 -- name    : GlobalTheory.DiagPairing.weilIs_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:37:21.808269+00:00
 -- url     : https://prove2.me/theorems/fb9e8c8f-389d-5e9d-9770-3f6cdc8708ea

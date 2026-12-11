@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d3.Thm_GlobalTheory_CompanionTheory_Geo_SncCoords_hasSncCoords_of_local
 -- name    : GlobalTheory.CompanionTheory.Geo.SncCoords.hasSncCoords_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:35:22.435873+00:00
 -- url     : https://prove2.me/theorems/c2d37ca1-350e-5a5c-8d40-c8892d84778e

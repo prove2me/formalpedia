@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_36.Thm_GlobalTheory_IdVGen_inv_mem_integers
 -- name    : GlobalTheory.IdVGen.inv_mem_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:37:50.386626+00:00
 -- url     : https://prove2.me/theorems/6d366af8-74ec-5933-ad4d-58d7c34a7d2d

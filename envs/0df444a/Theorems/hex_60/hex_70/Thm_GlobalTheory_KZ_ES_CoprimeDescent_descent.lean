@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_70.Thm_GlobalTheory_KZ_ES_CoprimeDescent_descent
 -- name    : GlobalTheory.KZ.ES.CoprimeDescent.descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:29:59.653917+00:00
 -- url     : https://prove2.me/theorems/60709e8c-395e-5133-a005-bb9da9768902

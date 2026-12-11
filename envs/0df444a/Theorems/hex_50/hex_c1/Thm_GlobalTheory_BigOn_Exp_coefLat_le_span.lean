@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c1.Thm_GlobalTheory_BigOn_Exp_coefLat_le_span
 -- name    : GlobalTheory.BigOn.Exp.coefLat_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:08:54.688595+00:00
 -- url     : https://prove2.me/theorems/50c122cb-93f5-58b1-a8da-2ad189494c38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_62.Thm_GlobalTheory_FinPl_PutIn_pr_e
 -- name    : GlobalTheory.FinPl.PutIn.pr_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:07:28.394805+00:00
 -- url     : https://prove2.me/theorems/df6280c4-830c-5ffa-8971-6d5dda27977c

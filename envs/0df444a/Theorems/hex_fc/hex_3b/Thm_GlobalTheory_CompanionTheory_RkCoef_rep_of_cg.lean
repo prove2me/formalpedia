@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3b.Thm_GlobalTheory_CompanionTheory_RkCoef_rep_of_cg
 -- name    : GlobalTheory.CompanionTheory.RkCoef.rep_of_cg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:18:06.295746+00:00
 -- url     : https://prove2.me/theorems/fc3b77cd-72e4-5826-a36e-5f96645a6503

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_77.Thm_GlobalTheory_SplitCharValue_mem_intAE_iff
 -- name    : GlobalTheory.SplitCharValue.mem_intAE_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:04:55.335692+00:00
 -- url     : https://prove2.me/theorems/c0775a2d-971e-54a2-ad46-b821c56c7f61

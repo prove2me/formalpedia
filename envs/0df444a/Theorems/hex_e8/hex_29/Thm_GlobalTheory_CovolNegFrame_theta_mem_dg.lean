@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_29.Thm_GlobalTheory_CovolNegFrame_theta_mem_dg
 -- name    : GlobalTheory.CovolNegFrame.theta_mem_dg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:37:00.91555+00:00
 -- url     : https://prove2.me/theorems/e8290dcb-8a76-5365-8458-65c7d6fa41a5

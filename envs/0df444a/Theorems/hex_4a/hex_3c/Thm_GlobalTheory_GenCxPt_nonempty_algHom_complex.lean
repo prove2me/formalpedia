@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3c.Thm_GlobalTheory_GenCxPt_nonempty_algHom_complex
 -- name    : GlobalTheory.GenCxPt.nonempty_algHom_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:56:33.15959+00:00
 -- url     : https://prove2.me/theorems/4a3c3c49-0a9d-5347-9981-e22d2a886951

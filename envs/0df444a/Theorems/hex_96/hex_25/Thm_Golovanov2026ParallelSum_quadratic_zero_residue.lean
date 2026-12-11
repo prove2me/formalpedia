@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_25.Thm_Golovanov2026ParallelSum_quadratic_zero_residue
 -- name    : Golovanov2026ParallelSum.quadratic_zero_residue
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:44:15.009167+00:00
 -- url     : https://prove2.me/theorems/96252be1-406d-5955-b092-96add3dc13d6

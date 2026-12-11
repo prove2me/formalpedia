@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_da.Thm_GlobalTheory_FerrandGlue_kernel_nilpotent
 -- name    : GlobalTheory.FerrandGlue.kernel_nilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:26:34.609061+00:00
 -- url     : https://prove2.me/theorems/a5da80ba-5ba2-5f6f-aeb6-dc15cb57984e

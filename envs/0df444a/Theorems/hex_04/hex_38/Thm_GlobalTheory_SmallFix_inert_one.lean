@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_38.Thm_GlobalTheory_SmallFix_inert_one
 -- name    : GlobalTheory.SmallFix.inert_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:20:56.669146+00:00
 -- url     : https://prove2.me/theorems/0438b443-e8f8-5e92-9d1b-e6ad2a27ac6c

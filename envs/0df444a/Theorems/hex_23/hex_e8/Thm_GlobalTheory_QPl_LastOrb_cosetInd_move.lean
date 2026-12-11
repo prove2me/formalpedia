@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e8.Thm_GlobalTheory_QPl_LastOrb_cosetInd_move
 -- name    : GlobalTheory.QPl.LastOrb.cosetInd_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:18:40.860891+00:00
 -- url     : https://prove2.me/theorems/23e8e750-3c28-559a-88eb-d71533dd4b04

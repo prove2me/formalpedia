@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ff.Thm_GlobalTheory_BigOn_tie_thetaJ
 -- name    : GlobalTheory.BigOn.tie_thetaJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:16:38.157477+00:00
 -- url     : https://prove2.me/theorems/b2ffeb39-3e08-598e-8235-3a9bccd85cd9

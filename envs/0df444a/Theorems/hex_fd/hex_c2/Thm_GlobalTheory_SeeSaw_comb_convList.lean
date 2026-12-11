@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c2.Thm_GlobalTheory_SeeSaw_comb_convList
 -- name    : GlobalTheory.SeeSaw.comb_convList
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:10:03.157607+00:00
 -- url     : https://prove2.me/theorems/fdc274c8-0d19-5fb8-bb09-86b9ee58d001

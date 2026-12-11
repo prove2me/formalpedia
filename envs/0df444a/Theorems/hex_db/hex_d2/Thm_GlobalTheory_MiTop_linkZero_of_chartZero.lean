@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d2.Thm_GlobalTheory_MiTop_linkZero_of_chartZero
 -- name    : GlobalTheory.MiTop.linkZero_of_chartZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:44:47.357373+00:00
 -- url     : https://prove2.me/theorems/dbd20761-1dea-55e4-a1c5-0dc2f13855fa

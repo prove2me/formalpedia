@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_37.Thm_GlobalTheory_CompanionTheory_DualAb_exists_point
 -- name    : GlobalTheory.CompanionTheory.DualAb.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:01:18.473687+00:00
 -- url     : https://prove2.me/theorems/4b370742-5ee1-5688-a476-9da8102bc026

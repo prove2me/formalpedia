@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_39.Thm_GlobalTheory_FibreKeyTheta_cst_id
 -- name    : GlobalTheory.FibreKeyTheta.cst_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:27:28.406012+00:00
 -- url     : https://prove2.me/theorems/2b39c4d5-99ca-5cb0-a87f-42f5f2187c6f

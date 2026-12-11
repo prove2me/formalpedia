@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0c.Thm_GlobalTheory_BotSmallDict_CosetCong_sgA_hatId
 -- name    : GlobalTheory.BotSmallDict.CosetCong.sgA_hatId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:27:45.269414+00:00
 -- url     : https://prove2.me/theorems/590c04e4-38a8-559e-ae00-9558b8371665

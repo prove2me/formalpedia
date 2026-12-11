@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_5d.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_GVal_Val_factor_near
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.GVal.Val.factor_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:34:50.653756+00:00
 -- url     : https://prove2.me/theorems/d85d969d-4897-5a5e-8b54-22350e7bfa24

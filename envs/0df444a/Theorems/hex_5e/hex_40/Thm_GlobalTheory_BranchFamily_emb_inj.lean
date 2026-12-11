@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_40.Thm_GlobalTheory_BranchFamily_emb_inj
 -- name    : GlobalTheory.BranchFamily.emb_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:15:07.785284+00:00
 -- url     : https://prove2.me/theorems/5e4021bd-0919-56c5-b6c8-bb4324af27c9

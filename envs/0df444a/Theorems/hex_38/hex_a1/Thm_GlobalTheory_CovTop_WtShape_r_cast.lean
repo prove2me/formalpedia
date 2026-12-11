@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a1.Thm_GlobalTheory_CovTop_WtShape_r_cast
 -- name    : GlobalTheory.CovTop.WtShape.r_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:14:40.888575+00:00
 -- url     : https://prove2.me/theorems/38a1d7b0-d327-50af-9885-fb4356eb90a0

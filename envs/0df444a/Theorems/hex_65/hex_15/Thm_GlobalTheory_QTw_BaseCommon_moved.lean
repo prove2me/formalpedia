@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_15.Thm_GlobalTheory_QTw_BaseCommon_moved
 -- name    : GlobalTheory.QTw.BaseCommon.moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:12:12.783586+00:00
 -- url     : https://prove2.me/theorems/6515d28d-bed4-593e-95eb-646d09ccb23d

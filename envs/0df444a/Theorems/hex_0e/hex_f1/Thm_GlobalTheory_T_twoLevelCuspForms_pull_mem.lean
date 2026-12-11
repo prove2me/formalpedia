@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f1.Thm_GlobalTheory_T_twoLevelCuspForms_pull_mem
 -- name    : GlobalTheory.T.twoLevelCuspForms_pull_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:13:54.386746+00:00
 -- url     : https://prove2.me/theorems/0ef15d45-b9e2-5c76-a516-488ca3ad4b55

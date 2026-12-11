@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_75.Thm_CoadjointFlagSync_real_flag_c5_mode_3pi5_stable
 -- name    : CoadjointFlagSync.real_flag_c5_mode_3pi5_stable
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-11T04:56:50.159334+00:00
 -- url     : https://prove2.me/theorems/c1751c6c-c810-54bd-adef-6f72d839a725

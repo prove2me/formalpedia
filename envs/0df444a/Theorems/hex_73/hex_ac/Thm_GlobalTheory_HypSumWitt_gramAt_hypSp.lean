@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ac.Thm_GlobalTheory_HypSumWitt_gramAt_hypSp
 -- name    : GlobalTheory.HypSumWitt.gramAt_hypSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:38:22.946511+00:00
 -- url     : https://prove2.me/theorems/73ac07ac-d916-5fe3-be8d-e44dd9d7c1ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_22.Thm_GlobalTheory_LogKSDiv_LocSpan_span_eq_top
 -- name    : GlobalTheory.LogKSDiv.LocSpan.span_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:06:38.980812+00:00
 -- url     : https://prove2.me/theorems/d32234c4-8d0d-5261-bce7-b8629242ea1d

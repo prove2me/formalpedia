@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_da.Thm_GlobalTheory_SemiTrace_alV_embH_eq_neg_one_zpow
 -- name    : GlobalTheory.SemiTrace.alV_embH_eq_neg_one_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:25:53.535423+00:00
 -- url     : https://prove2.me/theorems/2bda068e-2650-5edb-99a4-efcb4af1b4da

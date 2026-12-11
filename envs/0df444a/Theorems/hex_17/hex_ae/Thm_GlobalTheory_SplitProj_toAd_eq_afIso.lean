@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ae.Thm_GlobalTheory_SplitProj_toAd_eq_afIso
 -- name    : GlobalTheory.SplitProj.toAd_eq_afIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:48:42.820488+00:00
 -- url     : https://prove2.me/theorems/17ae7aa8-cf30-57ae-86e6-357cd17a82d9

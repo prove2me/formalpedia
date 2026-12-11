@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_94.Thm_GlobalTheory_HalfDuality_trace_mul_single
 -- name    : GlobalTheory.HalfDuality.trace_mul_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:08:39.502202+00:00
 -- url     : https://prove2.me/theorems/5894d998-8f79-5e25-b2c9-efaeeec330eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b4.Thm_GlobalTheory_RunSizes_gaps_large
 -- name    : GlobalTheory.RunSizes.gaps_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:58:22.309041+00:00
 -- url     : https://prove2.me/theorems/20b49a96-0f25-5eab-a416-2fe444439c02

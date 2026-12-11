@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a5.Thm_GlobalTheory_DenseGL_bound
 -- name    : GlobalTheory.DenseGL.bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:23:07.583655+00:00
 -- url     : https://prove2.me/theorems/c3a50840-f233-5f71-a628-1ce6fd6f5e5b

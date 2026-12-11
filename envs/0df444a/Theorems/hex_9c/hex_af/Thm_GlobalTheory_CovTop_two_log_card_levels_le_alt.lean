@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_af.Thm_GlobalTheory_CovTop_two_log_card_levels_le_alt
 -- name    : GlobalTheory.CovTop.two_log_card_levels_le_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:32:09.150426+00:00
 -- url     : https://prove2.me/theorems/9caf5582-01b7-5dfb-8a82-187dbe68e571
