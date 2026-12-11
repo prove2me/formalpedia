@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_07.Thm_Mata2024_Bridges_regularLowerCandidateSlope
 -- name    : Mata2024.Bridges.regularLowerCandidateSlope
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:05:38.181889+00:00
 -- url     : https://prove2.me/theorems/6e07f320-1470-5f58-a2a0-9073676455ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_4d.Thm_GlobalTheory_CosetIndCompare_cmpS_mk
 -- name    : GlobalTheory.CosetIndCompare.cmpS_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:41:32.904914+00:00
 -- url     : https://prove2.me/theorems/b04d9782-6165-5683-986e-38dd8264135c

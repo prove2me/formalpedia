@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_74.Thm_GlobalTheory_FrobOrbit_injective_of_det
 -- name    : GlobalTheory.FrobOrbit.injective_of_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:13:21.704737+00:00
 -- url     : https://prove2.me/theorems/58746946-4f80-5b9a-b327-60fdc1bd3e63

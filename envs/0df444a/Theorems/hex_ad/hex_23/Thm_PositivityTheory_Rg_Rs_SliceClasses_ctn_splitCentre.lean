@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_23.Thm_PositivityTheory_Rg_Rs_SliceClasses_ctn_splitCentre
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.ctn_splitCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:41:00.824764+00:00
 -- url     : https://prove2.me/theorems/ad23c238-efdd-5d48-a00a-a68660a00aef

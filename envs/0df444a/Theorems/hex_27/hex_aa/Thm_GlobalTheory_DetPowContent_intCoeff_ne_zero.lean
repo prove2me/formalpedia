@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_aa.Thm_GlobalTheory_DetPowContent_intCoeff_ne_zero
 -- name    : GlobalTheory.DetPowContent.intCoeff_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:09:50.699719+00:00
 -- url     : https://prove2.me/theorems/27aa747e-6ce1-5ea6-9cd2-92498f60c1af

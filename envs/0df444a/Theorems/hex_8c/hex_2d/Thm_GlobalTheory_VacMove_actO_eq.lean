@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_2d.Thm_GlobalTheory_VacMove_actO_eq
 -- name    : GlobalTheory.VacMove.actO_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:10:08.340071+00:00
 -- url     : https://prove2.me/theorems/8c2d23ef-df3b-554d-b947-69016073e38a

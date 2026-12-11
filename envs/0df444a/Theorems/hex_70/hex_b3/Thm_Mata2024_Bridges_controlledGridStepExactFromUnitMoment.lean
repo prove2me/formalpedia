@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b3.Thm_Mata2024_Bridges_controlledGridStepExactFromUnitMoment
 -- name    : Mata2024.Bridges.controlledGridStepExactFromUnitMoment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:03:50.290202+00:00
 -- url     : https://prove2.me/theorems/70b3ce9e-979a-50eb-9aff-1e3dd83d0546

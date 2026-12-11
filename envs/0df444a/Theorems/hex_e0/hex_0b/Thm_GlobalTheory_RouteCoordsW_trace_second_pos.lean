@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_0b.Thm_GlobalTheory_RouteCoordsW_trace_second_pos
 -- name    : GlobalTheory.RouteCoordsW.trace_second_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:12:19.744712+00:00
 -- url     : https://prove2.me/theorems/e00b4d6d-070e-5754-885f-6d9ac6ac909f

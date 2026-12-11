@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_7a.Thm_GlobalTheory_Core_Mi_MemMatch_column_mem_K_two
 -- name    : GlobalTheory.Core.Mi.MemMatch.column_mem_K_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:27:17.501656+00:00
 -- url     : https://prove2.me/theorems/d07a9d07-c1d2-5878-9e87-e6ec55bfa6ca

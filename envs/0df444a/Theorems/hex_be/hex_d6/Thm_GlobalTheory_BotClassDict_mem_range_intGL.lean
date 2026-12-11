@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d6.Thm_GlobalTheory_BotClassDict_mem_range_intGL
 -- name    : GlobalTheory.BotClassDict.mem_range_intGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:30:10.65584+00:00
 -- url     : https://prove2.me/theorems/bed6b31c-a9bb-5a2f-997e-40dd4d51990c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_82.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_GP_isoP
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.GP.isoP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:52:55.315853+00:00
 -- url     : https://prove2.me/theorems/da82b80d-987a-509f-8df7-2af139b198b3

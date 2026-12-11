@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a0.Thm_Mata2024_Bridges_generatorPatchAtCandidate
 -- name    : Mata2024.Bridges.generatorPatchAtCandidate
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:05:00.019706+00:00
 -- url     : https://prove2.me/theorems/8ca080a4-ddec-5e33-ac6a-937bdaeb00b2

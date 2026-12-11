@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_14.Thm_GlobalTheory_TupRoot_pow_eq_one_of_chrEq
 -- name    : GlobalTheory.TupRoot.pow_eq_one_of_chrEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:44:57.392222+00:00
 -- url     : https://prove2.me/theorems/d2147f05-c930-5bcc-8004-577d691691db

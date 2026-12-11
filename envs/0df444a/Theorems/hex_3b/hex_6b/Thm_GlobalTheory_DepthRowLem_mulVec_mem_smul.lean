@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6b.Thm_GlobalTheory_DepthRowLem_mulVec_mem_smul
 -- name    : GlobalTheory.DepthRowLem.mulVec_mem_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:40:51.988479+00:00
 -- url     : https://prove2.me/theorems/3b6bb0b5-4325-5bd3-93d9-7273c4f0a6a7

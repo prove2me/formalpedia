@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e6.Thm_GlobalTheory_MassLinkConj_det_mem_intAf
 -- name    : GlobalTheory.MassLinkConj.det_mem_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:11:36.220424+00:00
 -- url     : https://prove2.me/theorems/e7e6d76d-eab4-5f24-b8ee-bd0cdf054812

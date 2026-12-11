@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_28.Thm_GlobalTheory_NPartConj_term_each
 -- name    : GlobalTheory.NPartConj.term_each
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:58:07.828493+00:00
 -- url     : https://prove2.me/theorems/4a283f30-8834-5842-b7f8-fe968c3b288a

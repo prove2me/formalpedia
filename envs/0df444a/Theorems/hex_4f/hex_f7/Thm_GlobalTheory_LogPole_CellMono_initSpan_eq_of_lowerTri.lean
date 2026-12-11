@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f7.Thm_GlobalTheory_LogPole_CellMono_initSpan_eq_of_lowerTri
 -- name    : GlobalTheory.LogPole.CellMono.initSpan_eq_of_lowerTri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:05:00.17778+00:00
 -- url     : https://prove2.me/theorems/4ff78877-7024-5cf6-8bb3-1e5e9b07fa2e

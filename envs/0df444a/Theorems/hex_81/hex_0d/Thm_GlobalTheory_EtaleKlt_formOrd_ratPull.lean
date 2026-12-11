@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_0d.Thm_GlobalTheory_EtaleKlt_formOrd_ratPull
 -- name    : GlobalTheory.EtaleKlt.formOrd_ratPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:22:05.215563+00:00
 -- url     : https://prove2.me/theorems/810d3d5a-8788-56d2-9fe8-5c859cf7347b

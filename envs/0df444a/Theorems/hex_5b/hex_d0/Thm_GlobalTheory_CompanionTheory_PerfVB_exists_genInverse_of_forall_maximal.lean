@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d0.Thm_GlobalTheory_CompanionTheory_PerfVB_exists_genInverse_of_forall_maximal
 -- name    : GlobalTheory.CompanionTheory.PerfVB.exists_genInverse_of_forall_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:32:20.998933+00:00
 -- url     : https://prove2.me/theorems/5bd0a4f5-5f4f-5264-8b18-ece3a344ed9c

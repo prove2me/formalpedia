@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_6f.Thm_GlobalTheory_AdForm_RatMove_exists_unitary
 -- name    : GlobalTheory.AdForm.RatMove.exists_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:37:52.201695+00:00
 -- url     : https://prove2.me/theorems/566fc11f-dec5-5831-94a5-ce9e43b91288

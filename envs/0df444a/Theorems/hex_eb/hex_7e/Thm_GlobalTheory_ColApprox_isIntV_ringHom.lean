@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_7e.Thm_GlobalTheory_ColApprox_isIntV_ringHom
 -- name    : GlobalTheory.ColApprox.isIntV_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:42:05.512952+00:00
 -- url     : https://prove2.me/theorems/eb7ef330-15f3-5ec7-ac5b-464d55865939

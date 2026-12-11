@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_62.Thm_GlobalTheory_Fam_latV_N_eq_off_level
 -- name    : GlobalTheory.Fam.latV_N_eq_off_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:45:03.438208+00:00
 -- url     : https://prove2.me/theorems/3f62042c-9788-540f-8ca4-e3c73b9e0527

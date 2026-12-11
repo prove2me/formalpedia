@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_5d.Thm_Mata2024_Bridges_boundedMeasurableConvolutionContinuous
 -- name    : Mata2024.Bridges.boundedMeasurableConvolutionContinuous
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:40:10.010195+00:00
 -- url     : https://prove2.me/theorems/0a5db154-a8e3-5f3e-b92a-b7014be797e9

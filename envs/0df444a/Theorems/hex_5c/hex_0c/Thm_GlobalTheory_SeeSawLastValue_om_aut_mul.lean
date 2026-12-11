@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0c.Thm_GlobalTheory_SeeSawLastValue_om_aut_mul
 -- name    : GlobalTheory.SeeSawLastValue.om_aut_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:32:43.499808+00:00
 -- url     : https://prove2.me/theorems/5c0c569f-c932-5e0d-9c4f-603f89dedaaf

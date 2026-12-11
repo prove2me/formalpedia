@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_37.Thm_GlobalTheory_AtG_RX_rowPin_core
 -- name    : GlobalTheory.AtG.RX.rowPin_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:52:18.646763+00:00
 -- url     : https://prove2.me/theorems/4c3798ca-4c47-50be-b99f-818398621406

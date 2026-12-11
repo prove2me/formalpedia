@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_80.Thm_GlobalTheory_Pdv_StabZero_idx_empty
 -- name    : GlobalTheory.Pdv.StabZero.idx_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:03:32.70585+00:00
 -- url     : https://prove2.me/theorems/52807505-7356-5266-a1a2-0823aff914c5

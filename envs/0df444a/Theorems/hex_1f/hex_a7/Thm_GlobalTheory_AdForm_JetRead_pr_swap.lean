@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a7.Thm_GlobalTheory_AdForm_JetRead_pr_swap
 -- name    : GlobalTheory.AdForm.JetRead.pr_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:04:31.971674+00:00
 -- url     : https://prove2.me/theorems/1fa79198-4ca8-59f0-a46f-d5b948a2f167

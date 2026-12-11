@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b5.Thm_GlobalTheory_GenCut_isEmpty_of_topologicalKrullDim_lt_zero
 -- name    : GlobalTheory.GenCut.isEmpty_of_topologicalKrullDim_lt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:58:09.73878+00:00
 -- url     : https://prove2.me/theorems/abb57db5-a0b2-5b02-b0d9-4a2e8ed20c16

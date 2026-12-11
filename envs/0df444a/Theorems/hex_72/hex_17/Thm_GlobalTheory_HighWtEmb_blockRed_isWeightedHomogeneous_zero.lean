@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_17.Thm_GlobalTheory_HighWtEmb_blockRed_isWeightedHomogeneous_zero
 -- name    : GlobalTheory.HighWtEmb.blockRed_isWeightedHomogeneous_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:30:24.281498+00:00
 -- url     : https://prove2.me/theorems/7217b91d-7042-5ebb-b0e6-8aa3da655721

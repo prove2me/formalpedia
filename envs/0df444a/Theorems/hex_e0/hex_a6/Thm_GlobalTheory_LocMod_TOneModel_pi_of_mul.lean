@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a6.Thm_GlobalTheory_LocMod_TOneModel_pi_of_mul
 -- name    : GlobalTheory.LocMod.TOneModel.pi_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:01:01.949655+00:00
 -- url     : https://prove2.me/theorems/e0a6a3c7-7d04-51e9-bffb-6afc4cbdc57b

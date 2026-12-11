@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_00.Thm_GlobalTheory_T_exists_rowPlacement_finiteElement_matches_levels
 -- name    : GlobalTheory.T.exists_rowPlacement_finiteElement_matches_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:09:56.370933+00:00
 -- url     : https://prove2.me/theorems/87008f72-1616-5373-a79c-46c0631d2414

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_68.Thm_GlobalTheory_SDLatY_exists_selfDual_latY_alt
 -- name    : GlobalTheory.SDLatY.exists_selfDual_latY_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:20:27.442488+00:00
 -- url     : https://prove2.me/theorems/7968f419-ec98-59c2-a8ca-403bdd0adb62

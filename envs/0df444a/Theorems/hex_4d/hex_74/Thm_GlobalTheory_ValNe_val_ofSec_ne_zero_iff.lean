@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_74.Thm_GlobalTheory_ValNe_val_ofSec_ne_zero_iff
 -- name    : GlobalTheory.ValNe.val_ofSec_ne_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:38:21.791806+00:00
 -- url     : https://prove2.me/theorems/4d740d32-a01a-5b4b-a902-363d160b0822

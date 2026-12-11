@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_aa.Thm_GlobalTheory_CompanionTheory_GroupLaw_biSt_of
 -- name    : GlobalTheory.CompanionTheory.GroupLaw.biSt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:14:47.888086+00:00
 -- url     : https://prove2.me/theorems/86aab883-cdb3-5820-bb8a-d984d578e352

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_81.Thm_GlobalTheory_LocM_Frm_left_bcTan
 -- name    : GlobalTheory.LocM.Frm.left_bcTan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:58:47.219238+00:00
 -- url     : https://prove2.me/theorems/b081969b-6836-5fee-834d-b4be883a4c5e

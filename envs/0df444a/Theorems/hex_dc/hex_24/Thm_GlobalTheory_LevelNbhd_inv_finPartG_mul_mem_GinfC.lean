@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_24.Thm_GlobalTheory_LevelNbhd_inv_finPartG_mul_mem_GinfC
 -- name    : GlobalTheory.LevelNbhd.inv_finPartG_mul_mem_GinfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:36:50.560933+00:00
 -- url     : https://prove2.me/theorems/dc240643-d023-5022-9797-e2b6265c4b01

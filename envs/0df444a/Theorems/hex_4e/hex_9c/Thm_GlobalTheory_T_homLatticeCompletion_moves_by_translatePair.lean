@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_9c.Thm_GlobalTheory_T_homLatticeCompletion_moves_by_translatePair
 -- name    : GlobalTheory.T.homLatticeCompletion_moves_by_translatePair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:21:39.974661+00:00
 -- url     : https://prove2.me/theorems/4e9cff5b-270f-5521-895f-d3186df8dd00

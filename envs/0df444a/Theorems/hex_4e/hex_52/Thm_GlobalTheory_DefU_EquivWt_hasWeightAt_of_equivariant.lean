@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_52.Thm_GlobalTheory_DefU_EquivWt_hasWeightAt_of_equivariant
 -- name    : GlobalTheory.DefU.EquivWt.hasWeightAt_of_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:18:40.262985+00:00
 -- url     : https://prove2.me/theorems/4e52d4c1-6b6f-53e2-866d-7c5ce249e6d9

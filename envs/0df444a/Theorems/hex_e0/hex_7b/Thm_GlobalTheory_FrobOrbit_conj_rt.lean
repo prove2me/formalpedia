@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_7b.Thm_GlobalTheory_FrobOrbit_conj_rt
 -- name    : GlobalTheory.FrobOrbit.conj_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:00:09.211473+00:00
 -- url     : https://prove2.me/theorems/e07bc0e9-90b5-5d91-aa25-9963cfa7fa0b

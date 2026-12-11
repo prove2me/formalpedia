@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c9.Thm_GlobalTheory_discreteSeriesCoef_pointwiseBound
 -- name    : GlobalTheory.discreteSeriesCoef_pointwiseBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:03:05.489051+00:00
 -- url     : https://prove2.me/theorems/3dc9e7d4-2f25-51d4-a05e-20e337c14627

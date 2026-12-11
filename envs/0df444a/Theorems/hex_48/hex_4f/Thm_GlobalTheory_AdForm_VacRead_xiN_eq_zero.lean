@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_4f.Thm_GlobalTheory_AdForm_VacRead_xiN_eq_zero
 -- name    : GlobalTheory.AdForm.VacRead.xiN_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:08:01.09598+00:00
 -- url     : https://prove2.me/theorems/484f5215-ec85-5b6a-bfe0-a48e36c082b1

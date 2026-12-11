@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e7.Thm_GlobalTheory_BranchMultOne_eq_smul_of_unitary_equivariant
 -- name    : GlobalTheory.BranchMultOne.eq_smul_of_unitary_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:41:36.889849+00:00
 -- url     : https://prove2.me/theorems/88e797fc-6686-51df-8156-be75efb88aa4

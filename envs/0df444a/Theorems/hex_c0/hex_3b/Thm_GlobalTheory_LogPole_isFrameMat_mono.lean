@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_3b.Thm_GlobalTheory_LogPole_isFrameMat_mono
 -- name    : GlobalTheory.LogPole.isFrameMat_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:03:07.346493+00:00
 -- url     : https://prove2.me/theorems/c03bf5bb-a2a0-5d13-aac8-84bade2ed416

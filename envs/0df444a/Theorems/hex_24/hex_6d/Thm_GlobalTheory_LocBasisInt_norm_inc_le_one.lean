@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_6d.Thm_GlobalTheory_LocBasisInt_norm_inc_le_one
 -- name    : GlobalTheory.LocBasisInt.norm_inc_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:48:22.44059+00:00
 -- url     : https://prove2.me/theorems/246dadb3-68b7-551b-b476-33079a2b1cd7

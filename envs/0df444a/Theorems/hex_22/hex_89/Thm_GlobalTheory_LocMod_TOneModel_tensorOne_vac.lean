@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_89.Thm_GlobalTheory_LocMod_TOneModel_tensorOne_vac
 -- name    : GlobalTheory.LocMod.TOneModel.tensorOne_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:10:42.545626+00:00
 -- url     : https://prove2.me/theorems/2289e73f-40cd-5cd4-af4c-dc964057f3b5

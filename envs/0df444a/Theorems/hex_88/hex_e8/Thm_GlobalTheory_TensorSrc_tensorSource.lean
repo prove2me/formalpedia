@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e8.Thm_GlobalTheory_TensorSrc_tensorSource
 -- name    : GlobalTheory.TensorSrc.tensorSource
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T19:06:48.942314+00:00
 -- url     : https://prove2.me/theorems/88e8cb44-c23e-5800-934c-53eb578d0dbb

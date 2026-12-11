@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a0.Thm_GlobalTheory_LiftSys_hodgeFiltration_lift_map_eq_crystalline_kernel
 -- name    : GlobalTheory.LiftSys.hodgeFiltration_lift_map_eq_crystalline_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:07:32.459804+00:00
 -- url     : https://prove2.me/theorems/74a0aa22-ae4b-56bc-8d60-e14324e80113

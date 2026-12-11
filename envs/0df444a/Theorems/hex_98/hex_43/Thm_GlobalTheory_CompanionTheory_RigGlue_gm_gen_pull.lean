@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_43.Thm_GlobalTheory_CompanionTheory_RigGlue_gm_gen_pull
 -- name    : GlobalTheory.CompanionTheory.RigGlue.gm_gen_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:24:07.987368+00:00
 -- url     : https://prove2.me/theorems/98431a76-8b88-5659-8c93-674f1c369d85

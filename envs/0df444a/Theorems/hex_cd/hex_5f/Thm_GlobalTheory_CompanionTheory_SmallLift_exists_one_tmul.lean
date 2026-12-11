@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_5f.Thm_GlobalTheory_CompanionTheory_SmallLift_exists_one_tmul
 -- name    : GlobalTheory.CompanionTheory.SmallLift.exists_one_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:05:25.777361+00:00
 -- url     : https://prove2.me/theorems/cd5f88e4-7787-53c6-b7d3-3e2f592b1787

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_8c.Thm_GlobalTheory_CompanionTheory_TrivFlat_trivLocusFlat
 -- name    : GlobalTheory.CompanionTheory.TrivFlat.trivLocusFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:42:27.666489+00:00
 -- url     : https://prove2.me/theorems/488cb9a6-10b3-5769-89c2-2546870bca7e

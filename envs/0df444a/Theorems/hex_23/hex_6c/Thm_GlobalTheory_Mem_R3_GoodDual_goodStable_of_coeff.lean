@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_6c.Thm_GlobalTheory_Mem_R3_GoodDual_goodStable_of_coeff
 -- name    : GlobalTheory.Mem.R3.GoodDual.goodStable_of_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:20:40.908478+00:00
 -- url     : https://prove2.me/theorems/236c6300-0d3e-5911-814a-b1991b27195c

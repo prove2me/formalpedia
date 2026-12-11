@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ee.Thm_GlobalTheory_CompanionTheory_WzLevi_emb_comm
 -- name    : GlobalTheory.CompanionTheory.WzLevi.emb_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:08:44.405845+00:00
 -- url     : https://prove2.me/theorems/c4ee9509-cbd0-5b0f-b56b-15510062f7b1

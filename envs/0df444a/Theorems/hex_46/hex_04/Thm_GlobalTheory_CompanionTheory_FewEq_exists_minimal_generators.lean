@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_04.Thm_GlobalTheory_CompanionTheory_FewEq_exists_minimal_generators
 -- name    : GlobalTheory.CompanionTheory.FewEq.exists_minimal_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:37:26.241277+00:00
 -- url     : https://prove2.me/theorems/46044220-4194-5f3d-ac79-b0e0fd725dbe

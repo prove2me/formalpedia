@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_df.Thm_GlobalTheory_RecGaps_bigEnt
 -- name    : GlobalTheory.RecGaps.bigEnt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:19:43.531049+00:00
 -- url     : https://prove2.me/theorems/36dfcaa4-3121-548a-8613-b2262fa98a3f

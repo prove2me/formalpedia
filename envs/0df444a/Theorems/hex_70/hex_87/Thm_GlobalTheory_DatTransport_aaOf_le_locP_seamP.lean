@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_87.Thm_GlobalTheory_DatTransport_aaOf_le_locP_seamP
 -- name    : GlobalTheory.DatTransport.aaOf_le_locP_seamP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:45:31.384631+00:00
 -- url     : https://prove2.me/theorems/7087abd2-a88e-5d0c-ab5b-b6f5e4fdb0a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_09.Thm_GlobalTheory_ConjHalfCocycle_hO_nsmul_left
 -- name    : GlobalTheory.ConjHalfCocycle.hO_nsmul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:41:09.98224+00:00
 -- url     : https://prove2.me/theorems/c90915d4-99a0-59df-a14d-4b236d80b568

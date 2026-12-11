@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_fc.Thm_GlobalTheory_LocMod_SymChainAt_prO_lt
 -- name    : GlobalTheory.LocMod.SymChainAt.prO_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:39:30.874566+00:00
 -- url     : https://prove2.me/theorems/e9fc2b0b-1310-529d-84ea-5e61384973fa

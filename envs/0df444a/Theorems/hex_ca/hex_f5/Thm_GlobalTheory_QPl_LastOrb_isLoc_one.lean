@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f5.Thm_GlobalTheory_QPl_LastOrb_isLoc_one
 -- name    : GlobalTheory.QPl.LastOrb.isLoc_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:19:29.492698+00:00
 -- url     : https://prove2.me/theorems/caf5c027-552f-5eeb-8ccb-1f405f8dc748

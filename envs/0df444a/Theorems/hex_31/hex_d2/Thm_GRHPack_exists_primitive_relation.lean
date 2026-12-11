@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d2.Thm_GRHPack_exists_primitive_relation
 -- name    : GRHPack.exists_primitive_relation
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T18:58:31.740191+00:00
 -- url     : https://prove2.me/theorems/31d28019-8bcf-5139-9e30-7bc3a41e04d4

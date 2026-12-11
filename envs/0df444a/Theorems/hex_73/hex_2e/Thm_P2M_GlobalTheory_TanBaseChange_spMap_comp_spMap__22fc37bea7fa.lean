@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_2e.Thm_P2M_GlobalTheory_TanBaseChange_spMap_comp_spMap__22fc37bea7fa
 -- name    : P2M_GlobalTheory_TanBaseChange_spMap_comp_spMap__22fc37bea7fa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:13:21.876766+00:00
 -- url     : https://prove2.me/theorems/732e9b7f-96c3-5fff-a4fe-805d006eeec9

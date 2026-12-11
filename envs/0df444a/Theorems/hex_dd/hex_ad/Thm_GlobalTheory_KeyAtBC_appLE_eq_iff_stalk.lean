@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ad.Thm_GlobalTheory_KeyAtBC_appLE_eq_iff_stalk
 -- name    : GlobalTheory.KeyAtBC.appLE_eq_iff_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:03:54.190529+00:00
 -- url     : https://prove2.me/theorems/ddada086-8ce4-58b4-b7e4-bf6dd5758653

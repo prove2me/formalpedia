@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_7c.Thm_Mata2024_Bridges_barrierValueInitialReserveClipping
 -- name    : Mata2024.Bridges.barrierValueInitialReserveClipping
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:44:45.889845+00:00
 -- url     : https://prove2.me/theorems/d77cb1a6-637a-5802-be85-f20eeb05df64

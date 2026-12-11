@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c6.Thm_GlobalTheory_CoreDesc_fnAlgClosed_core
 -- name    : GlobalTheory.CoreDesc.fnAlgClosed_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:37:51.070821+00:00
 -- url     : https://prove2.me/theorems/aac6afb6-f2c2-5d5a-8804-cf79a6930027

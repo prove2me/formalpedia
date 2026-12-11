@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9f.Thm_GlobalTheory_BigOn_Exp_tieRat_of_alt
 -- name    : GlobalTheory.BigOn.Exp.tieRat_of_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:43:22.883303+00:00
 -- url     : https://prove2.me/theorems/e99f122c-aa7f-5627-a813-51a2f7dd2e35

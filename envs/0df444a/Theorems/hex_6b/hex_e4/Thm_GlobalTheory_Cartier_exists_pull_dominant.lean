@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e4.Thm_GlobalTheory_Cartier_exists_pull_dominant
 -- name    : GlobalTheory.Cartier.exists_pull_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:47:43.408421+00:00
 -- url     : https://prove2.me/theorems/6be41d7f-5d1b-5b67-a699-3003941ec67a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8d.Thm_GlobalTheory_GenericGroupDet_exists_vec_det_ne_zero
 -- name    : GlobalTheory.GenericGroupDet.exists_vec_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:55:17.25+00:00
 -- url     : https://prove2.me/theorems/458d5077-8f30-5d4f-b399-6ff981ce2e6e

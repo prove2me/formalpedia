@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_13.Thm_GlobalTheory_CompanionTheory_Ar_Flat_ChartFamily_exists_vec
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.ChartFamily.exists_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:54:07.250385+00:00
 -- url     : https://prove2.me/theorems/7913b6be-e4e4-5da8-a86b-8702aa82ceab

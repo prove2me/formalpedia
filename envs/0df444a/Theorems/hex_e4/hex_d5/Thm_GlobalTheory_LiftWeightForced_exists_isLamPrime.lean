@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d5.Thm_GlobalTheory_LiftWeightForced_exists_isLamPrime
 -- name    : GlobalTheory.LiftWeightForced.exists_isLamPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:20:27.102013+00:00
 -- url     : https://prove2.me/theorems/e4d5d9ab-41d2-5d4b-8b8f-2e0a3ce6d403

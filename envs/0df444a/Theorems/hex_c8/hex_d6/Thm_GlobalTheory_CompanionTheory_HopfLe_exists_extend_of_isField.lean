@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d6.Thm_GlobalTheory_CompanionTheory_HopfLe_exists_extend_of_isField
 -- name    : GlobalTheory.CompanionTheory.HopfLe.exists_extend_of_isField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:14:12.499478+00:00
 -- url     : https://prove2.me/theorems/c8d6b5b8-ea7d-522c-af80-0361a0aa7e38

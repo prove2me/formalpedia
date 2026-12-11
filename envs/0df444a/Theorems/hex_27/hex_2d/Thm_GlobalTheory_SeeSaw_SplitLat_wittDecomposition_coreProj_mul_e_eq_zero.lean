@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2d.Thm_GlobalTheory_SeeSaw_SplitLat_wittDecomposition_coreProj_mul_e_eq_zero
 -- name    : GlobalTheory.SeeSaw.SplitLat.wittDecomposition_coreProj_mul_e_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:33:45.137613+00:00
 -- url     : https://prove2.me/theorems/272d5a0b-3099-537d-a4bf-b7ec25cd0ee2

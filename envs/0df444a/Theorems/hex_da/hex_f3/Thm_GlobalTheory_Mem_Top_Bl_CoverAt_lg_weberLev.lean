@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f3.Thm_GlobalTheory_Mem_Top_Bl_CoverAt_lg_weberLev
 -- name    : GlobalTheory.Mem.Top.Bl.CoverAt.lg_weberLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:32:46.14949+00:00
 -- url     : https://prove2.me/theorems/daf38b2b-8c94-513a-9587-2153a33740b6

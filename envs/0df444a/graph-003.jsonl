@@ -56403,7 +56403,7 @@
 {"parent": "ChvatalOneHard398.SAT.proposition_16_exact_size", "child": "ChvatalOneHard398_SAT_Encoding", "via": ["statement"]}
 {"parent": "ChvatalOneHard398.SAT.proposition_16_residueExact_polyTime", "child": "ChvatalOneHard398_SAT_Encoding", "via": ["statement"]}
 {"parent": "ChvatalOneHard398.SAT.proposition_16_shift_polyTime", "child": "ChvatalOneHard398_SAT_Encoding", "via": ["statement"]}
-{"parent": "ChvatalOneHard398.SAT.proposition_16_unique_candidates", "child": "ChvatalOneHard398_SAT_Encoding", "via": ["statement"]}
+{"parent": "ChvatalOneHard398.SAT.proposition_16_unique_candidates", "child": "ChvatalOneHard398_SAT_Encoding", "via": ["solution", "statement"]}
 {"parent": "ChvatalOneHard398.SAT.proposition_24", "child": "ChvatalOneHard398_SAT_Residue", "via": ["solution", "statement"]}
 {"parent": "ChvatalOneHard398.SAT.reduction_solverConsequence", "child": "ChvatalOneHard398.SAT.oracleRun_output_polyTime", "via": ["solution"]}
 {"parent": "ChvatalOneHard398.SAT.reduction_solverConsequence", "child": "ChvatalOneHard398_SAT_Oracle", "via": ["solution", "statement"]}

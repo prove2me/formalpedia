@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_08.Thm_GlobalTheory_FieldPair_AdjModel_exists_plane
 -- name    : GlobalTheory.FieldPair.AdjModel.exists_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:23:18.56463+00:00
 -- url     : https://prove2.me/theorems/3b0828c9-c962-5645-b345-2742fda3ebb0

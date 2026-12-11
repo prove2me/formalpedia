@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_7c.Thm_GlobalTheory_PetDef_muUnit_one
 -- name    : GlobalTheory.PetDef.muUnit_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:30:49.499719+00:00
 -- url     : https://prove2.me/theorems/ae7c1d19-de18-5f91-a0c1-56a324e9ee6c

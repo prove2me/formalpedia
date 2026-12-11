@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_60.Thm_Mata2024_Bridges_stoppedMarkTailAveraged
 -- name    : Mata2024.Bridges.stoppedMarkTailAveraged
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:42:36.746904+00:00
 -- url     : https://prove2.me/theorems/c0609f4d-ff49-505e-ac94-f82c6e83a2f5

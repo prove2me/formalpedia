@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_07.Thm_GlobalTheory_SquareDict_AlgSmall_heisenbergDerivative_externalProduct_complexStructure
 -- name    : GlobalTheory.SquareDict.AlgSmall.heisenbergDerivative_externalProduct_complexStructure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:21:54.755472+00:00
 -- url     : https://prove2.me/theorems/4c07ca83-80be-57d9-bcac-9fe31278d10c

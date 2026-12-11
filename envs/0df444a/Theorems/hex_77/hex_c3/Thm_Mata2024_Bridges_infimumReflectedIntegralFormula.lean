@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c3.Thm_Mata2024_Bridges_infimumReflectedIntegralFormula
 -- name    : Mata2024.Bridges.infimumReflectedIntegralFormula
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:24:52.310796+00:00
 -- url     : https://prove2.me/theorems/77c35a15-4581-5972-a101-49a74af81287

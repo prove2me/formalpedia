@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Mata2024.lemma3_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-10T17:14:21.488023+00:00
 -- url     : https://prove2.me/submissions/23c3523a-b779-4888-9907-da9a5a34ae77
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_2e.hex_ce.Thm_Noba2021_Bridges_cashExhaustion
 import Theorems.hex_54.hex_8c.Thm_Noba2021_Bridges_cashLimitOrder

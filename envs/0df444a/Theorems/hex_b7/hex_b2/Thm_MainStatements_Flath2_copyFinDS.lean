@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_b2.Thm_MainStatements_Flath2_copyFinDS
 -- name    : MainStatements.Flath2.copyFinDS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:09:10.609125+00:00
 -- url     : https://prove2.me/theorems/b7b2f0cf-34e7-5600-a9eb-514037bdf7f2

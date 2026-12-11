@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_80.Thm_GlobalTheory_LogKSDiv_frame_eq_unit_smul_dForm
 -- name    : GlobalTheory.LogKSDiv.frame_eq_unit_smul_dForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:11:28.391785+00:00
 -- url     : https://prove2.me/theorems/1c80c2c1-a023-5092-bde3-b57955023448

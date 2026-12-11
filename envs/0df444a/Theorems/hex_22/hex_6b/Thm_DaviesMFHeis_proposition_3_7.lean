@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_6b.Thm_DaviesMFHeis_proposition_3_7
 -- name    : DaviesMFHeis.proposition_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:16:03.783483+00:00
 -- url     : https://prove2.me/theorems/226bdf06-f49d-59cc-b771-62145246dea7

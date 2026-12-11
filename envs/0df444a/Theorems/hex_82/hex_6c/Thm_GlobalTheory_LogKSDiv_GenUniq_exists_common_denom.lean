@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_6c.Thm_GlobalTheory_LogKSDiv_GenUniq_exists_common_denom
 -- name    : GlobalTheory.LogKSDiv.GenUniq.exists_common_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:02:36.564129+00:00
 -- url     : https://prove2.me/theorems/826c4c9d-3615-5486-b2ef-a8e0d06f4aa6

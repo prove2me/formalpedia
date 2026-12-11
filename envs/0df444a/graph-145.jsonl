@@ -80317,7 +80317,7 @@
 {"parent": "GlobalTheory.ClsVal.exists_cusp_isThClsD_unique", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsSectionOfLevelCoverThetaClassSumStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClsVal.exists_cusp_isThClsD_unique", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsCuspIsThClsDUnique", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClsVal.exists_cusp_isThClsD_unique", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ThetaClassSumDominantWeightIsCuspFormStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ClsVal.exists_cusp_isThClsD_unique", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
+{"parent": "GlobalTheory.ClsVal.exists_cusp_isThClsD_unique", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClsVal.exists_cusp_isThClsD_unique", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_EqOfForallAlgClosed", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.isoRangeOpens_inv_comp", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_IdealSheafOrder", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.isoRangeOpens_inv_comp", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_IdealSheafFlatComapInjective", "via": ["solution", "statement"]}
@@ -97349,31 +97349,31 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.Act.C4.not_inl", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilActions_CtSplitOfParts", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Act.C4.not_inl", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_UnfoldingCompactness_MatrixOfUnipotentFrame", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Act.C4.not_inl", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilActions_SplitPrimeIdeals", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_UpperTheory_Reformulated_B_DYla1_main__4c524b73bdcb", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_UpperTheory_Reformulated_B_DYla1_main__4c524b73bdcb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ExistsThetaSupBoundLogMean", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "GroundTheory_HeightsAndTheta_Heights_LatticeLemmas_StatementsBundles", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_TorsionValueNormEqThetaNormStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorsionValueUniqueBaseChangeStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ThetaFunctionEvenBoundStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsFullTorsionNumberFieldStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ThetaMultiplierQuadraticCharacterStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorsionValueIntegralStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsThetaMeanSquareNorm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_CoordWeak", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ThetaFunctionArchimedeanFrameStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_UpperTheory_Reformulated_B_CardEmbeddingsRestrict_card_embeddings_restrict__3e5c16d106ca", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_UpperTheory_Reformulated_B_CardEmbeddingsRestrict_card_embeddings_restrict__3e5c16d106ca", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ZhangDimensionPushDownGrassmannianHeightBounds", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean", "child": "GroundTheory_HeightsAndTheta_Heights_KernelsLattice", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachLatticeEqFiltrationSumAtLevel", "child": "Reformulated.AutPerF.Bst.map_algebraMap_padic", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachLatticeEqFiltrationSumAtLevel", "child": "Reformulated.AutPerF.Bst.map_logFlat", "via": ["statement"]}

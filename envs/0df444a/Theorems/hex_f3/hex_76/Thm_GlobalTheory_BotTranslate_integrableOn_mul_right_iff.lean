@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_76.Thm_GlobalTheory_BotTranslate_integrableOn_mul_right_iff
 -- name    : GlobalTheory.BotTranslate.integrableOn_mul_right_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:05:55.350492+00:00
 -- url     : https://prove2.me/theorems/f376cdfe-325f-5187-80a5-bc526c2f3632

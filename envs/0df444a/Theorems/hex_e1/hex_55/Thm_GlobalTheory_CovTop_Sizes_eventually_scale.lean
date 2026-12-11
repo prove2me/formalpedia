@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_55.Thm_GlobalTheory_CovTop_Sizes_eventually_scale
 -- name    : GlobalTheory.CovTop.Sizes.eventually_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:38:53.928073+00:00
 -- url     : https://prove2.me/theorems/e1554558-277d-56f7-a2a0-b8d7de6570a3

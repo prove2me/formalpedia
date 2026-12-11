@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_27.Thm_GlobalTheory_AdForm_RatMove_root_eq
 -- name    : GlobalTheory.AdForm.RatMove.root_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:43:05.209487+00:00
 -- url     : https://prove2.me/theorems/41274d63-a4f9-5410-9cd0-920dee6ec283

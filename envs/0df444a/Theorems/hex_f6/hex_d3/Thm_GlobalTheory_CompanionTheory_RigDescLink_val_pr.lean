@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_d3.Thm_GlobalTheory_CompanionTheory_RigDescLink_val_pr
 -- name    : GlobalTheory.CompanionTheory.RigDescLink.val_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:16:17.982006+00:00
 -- url     : https://prove2.me/theorems/f6d34feb-ad51-576b-b685-fa635c607c32

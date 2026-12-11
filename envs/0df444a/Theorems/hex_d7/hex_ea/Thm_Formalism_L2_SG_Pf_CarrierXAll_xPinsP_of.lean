@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ea.Thm_Formalism_L2_SG_Pf_CarrierXAll_xPinsP_of
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.xPinsP_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:56:51.586843+00:00
 -- url     : https://prove2.me/theorems/d7ea1e44-2b33-52cc-a7e7-18c53175ef5b

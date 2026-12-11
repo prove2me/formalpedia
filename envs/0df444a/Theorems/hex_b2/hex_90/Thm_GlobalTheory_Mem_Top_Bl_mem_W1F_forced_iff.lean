@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_90.Thm_GlobalTheory_Mem_Top_Bl_mem_W1F_forced_iff
 -- name    : GlobalTheory.Mem.Top.Bl.mem_W1F_forced_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:50:21.385362+00:00
 -- url     : https://prove2.me/theorems/b290fe5b-e148-51ba-b253-2a7453b7ed7d

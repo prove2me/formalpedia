@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_2e.Thm_GlobalTheory_TwoPoint_nonempty_ringHom_complex
 -- name    : GlobalTheory.TwoPoint.nonempty_ringHom_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:44:42.563361+00:00
 -- url     : https://prove2.me/theorems/bf2eb818-b948-5178-8ffc-37393df12ce2

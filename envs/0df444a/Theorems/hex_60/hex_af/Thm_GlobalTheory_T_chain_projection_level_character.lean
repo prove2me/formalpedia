@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_af.Thm_GlobalTheory_T_chain_projection_level_character
 -- name    : GlobalTheory.T.chain_projection_level_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:10:45.74725+00:00
 -- url     : https://prove2.me/theorems/60afb052-bfca-5430-9fab-11531fc467c3

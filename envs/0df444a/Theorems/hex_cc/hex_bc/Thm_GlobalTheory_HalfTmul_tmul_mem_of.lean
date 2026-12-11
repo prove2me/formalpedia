@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_bc.Thm_GlobalTheory_HalfTmul_tmul_mem_of
 -- name    : GlobalTheory.HalfTmul.tmul_mem_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:06:14.173547+00:00
 -- url     : https://prove2.me/theorems/ccbcaa8c-058a-5016-a181-eaa37bda25fa

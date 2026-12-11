@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f5.Thm_GlobalTheory_T_isLocalAtPlace_conj_product
 -- name    : GlobalTheory.T.isLocalAtPlace_conj_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:01:30.771965+00:00
 -- url     : https://prove2.me/theorems/8ef5523d-fa96-504b-a259-a28be2b615f8

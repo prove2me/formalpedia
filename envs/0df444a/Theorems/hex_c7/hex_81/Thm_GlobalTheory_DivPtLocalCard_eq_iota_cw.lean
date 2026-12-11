@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_81.Thm_GlobalTheory_DivPtLocalCard_eq_iota_cw
 -- name    : GlobalTheory.DivPtLocalCard.eq_iota_cw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:07:08.642854+00:00
 -- url     : https://prove2.me/theorems/c7818258-5d3c-5e55-a9b8-b1856f22e3e4

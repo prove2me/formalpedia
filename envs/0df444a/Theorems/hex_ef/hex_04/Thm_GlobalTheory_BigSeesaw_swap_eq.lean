@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_04.Thm_GlobalTheory_BigSeesaw_swap_eq
 -- name    : GlobalTheory.BigSeesaw.swap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:42:48.35348+00:00
 -- url     : https://prove2.me/theorems/ef04bd5d-b768-5b91-9066-6982f2bb82e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b6.Thm_GlobalTheory_reading_linearIndependent_secZ
 -- name    : GlobalTheory.reading_linearIndependent_secZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:45:29.055262+00:00
 -- url     : https://prove2.me/theorems/0ab64b60-c9ff-5533-942a-99676579d66d

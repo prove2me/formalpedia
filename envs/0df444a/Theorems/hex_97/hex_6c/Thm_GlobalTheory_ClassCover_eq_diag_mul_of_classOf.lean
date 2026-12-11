@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_6c.Thm_GlobalTheory_ClassCover_eq_diag_mul_of_classOf
 -- name    : GlobalTheory.ClassCover.eq_diag_mul_of_classOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:38:36.40282+00:00
 -- url     : https://prove2.me/theorems/976ca411-7fd3-591b-a67b-5a69120b871d

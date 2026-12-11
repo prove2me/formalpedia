@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ad.Thm_GlobalTheory_Cartier_PullPres_presents_pull
 -- name    : GlobalTheory.Cartier.PullPres.presents_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:45:07.423615+00:00
 -- url     : https://prove2.me/theorems/beada1b9-4900-5148-a283-1994a99ebc9a

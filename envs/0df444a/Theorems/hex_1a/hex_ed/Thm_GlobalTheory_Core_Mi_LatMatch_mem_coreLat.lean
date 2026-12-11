@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ed.Thm_GlobalTheory_Core_Mi_LatMatch_mem_coreLat
 -- name    : GlobalTheory.Core.Mi.LatMatch.mem_coreLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:35:29.138555+00:00
 -- url     : https://prove2.me/theorems/1aedff3d-c1a2-5273-9eec-7770e2efb84d

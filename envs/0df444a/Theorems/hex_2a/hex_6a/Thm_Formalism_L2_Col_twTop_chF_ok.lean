@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_6a.Thm_Formalism_L2_Col_twTop_chF_ok
 -- name    : Formalism.L2.Col.twTop_chF_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:41:58.547238+00:00
 -- url     : https://prove2.me/theorems/2a6a6ebe-0a50-5a4f-8482-812874065e8e

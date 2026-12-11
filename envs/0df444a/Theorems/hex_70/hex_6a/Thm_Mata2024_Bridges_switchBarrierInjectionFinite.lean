@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_6a.Thm_Mata2024_Bridges_switchBarrierInjectionFinite
 -- name    : Mata2024.Bridges.switchBarrierInjectionFinite
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:04:46.876424+00:00
 -- url     : https://prove2.me/theorems/706a6fa8-11db-5dcb-bd7a-94527884fd18

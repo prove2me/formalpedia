@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.native_exact_query_from_live_text_snapshot
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-10T17:44:20.366741+00:00
 -- url     : https://prove2.me/submissions/8928e0e3-a47e-4c61-98ef-0c0d5ac7e78e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_29.hex_3d.Def_DynApproxIdx_Main_NativeSnapshotFallback
 import Theorems.hex_38.hex_72.Thm_DynApproxIdx_Main_native_materialize_raw_text_snapshot

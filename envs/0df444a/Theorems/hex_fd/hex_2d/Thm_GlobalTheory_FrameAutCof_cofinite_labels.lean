@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_2d.Thm_GlobalTheory_FrameAutCof_cofinite_labels
 -- name    : GlobalTheory.FrameAutCof.cofinite_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:27:40.496923+00:00
 -- url     : https://prove2.me/theorems/fd2d2cb1-3b35-5e4e-a3ea-f77352f1c262

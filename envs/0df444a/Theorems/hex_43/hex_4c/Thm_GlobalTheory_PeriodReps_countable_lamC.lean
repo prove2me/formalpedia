@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_4c.Thm_GlobalTheory_PeriodReps_countable_lamC
 -- name    : GlobalTheory.PeriodReps.countable_lamC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:11:27.565341+00:00
 -- url     : https://prove2.me/theorems/434cdcb8-fab6-5b0d-8463-2704a8447b9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d1.Thm_GlobalTheory_LogCanonicalReflexive_exists_extend_mul_of_simplePole
 -- name    : GlobalTheory.LogCanonicalReflexive.exists_extend_mul_of_simplePole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:56:14.450544+00:00
 -- url     : https://prove2.me/theorems/e6d14743-5c6c-5da1-996d-c774191be597

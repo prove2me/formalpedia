@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f9.Thm_GlobalTheory_EqModel_exists_equivariant_model
 -- name    : GlobalTheory.EqModel.exists_equivariant_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:52:30.188767+00:00
 -- url     : https://prove2.me/theorems/3ef983d2-aaef-5036-ad7c-67ba35403b9d

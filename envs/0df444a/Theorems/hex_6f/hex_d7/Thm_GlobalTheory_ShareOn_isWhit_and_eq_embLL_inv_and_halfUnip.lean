@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d7.Thm_GlobalTheory_ShareOn_isWhit_and_eq_embLL_inv_and_halfUnip
 -- name    : GlobalTheory.ShareOn.isWhit_and_eq_embLL_inv_and_halfUnip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:19:02.268025+00:00
 -- url     : https://prove2.me/theorems/6fd797c3-de2a-5966-b603-2d8c38b03966

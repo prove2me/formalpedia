@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_40.Thm_GlobalTheory_CovTop_Assembly_covolX_of_lift_bounds_and_coreLe
 -- name    : GlobalTheory.CovTop.Assembly.covolX_of_lift_bounds_and_coreLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:30:01.124163+00:00
 -- url     : https://prove2.me/theorems/f6401413-f6e6-5313-9fd3-5977104f9c0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_cd.Thm_GlobalTheory_BigOn_Exp_TupLe_eq_smul_of_read
 -- name    : GlobalTheory.BigOn.Exp.TupLe.eq_smul_of_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:22:22.419789+00:00
 -- url     : https://prove2.me/theorems/85cdd402-99b5-50fb-8883-45b7f63edec0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c7.Thm_GlobalTheory_BranchFamily_actL_apply
 -- name    : GlobalTheory.BranchFamily.actL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:22:13.76748+00:00
 -- url     : https://prove2.me/theorems/09c733e4-4b89-5b7a-b81e-01c2b3d61860

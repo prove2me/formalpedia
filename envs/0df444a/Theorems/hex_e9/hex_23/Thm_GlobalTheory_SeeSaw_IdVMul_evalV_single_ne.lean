@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_23.Thm_GlobalTheory_SeeSaw_IdVMul_evalV_single_ne
 -- name    : GlobalTheory.SeeSaw.IdVMul.evalV_single_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:35:59.196631+00:00
 -- url     : https://prove2.me/theorems/e9237c84-bc7f-5815-b86d-a1f036506496

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c8.Thm_GlobalTheory_FrameRead_exists_reading
 -- name    : GlobalTheory.FrameRead.exists_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:26:45.344743+00:00
 -- url     : https://prove2.me/theorems/35c82351-c776-5cd9-97f5-317639502903

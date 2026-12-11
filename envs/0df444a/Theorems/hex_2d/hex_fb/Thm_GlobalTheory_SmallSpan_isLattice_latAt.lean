@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_fb.Thm_GlobalTheory_SmallSpan_isLattice_latAt
 -- name    : GlobalTheory.SmallSpan.isLattice_latAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:38:36.047705+00:00
 -- url     : https://prove2.me/theorems/2dfb9083-4abf-53b8-bb92-2e3930b78d4f

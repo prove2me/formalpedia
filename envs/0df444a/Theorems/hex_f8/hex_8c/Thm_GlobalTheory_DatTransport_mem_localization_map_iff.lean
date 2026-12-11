@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8c.Thm_GlobalTheory_DatTransport_mem_localization_map_iff
 -- name    : GlobalTheory.DatTransport.mem_localization_map_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:44:53.261491+00:00
 -- url     : https://prove2.me/theorems/f88ca45b-f001-51b5-91bb-3e46c5e5a60b

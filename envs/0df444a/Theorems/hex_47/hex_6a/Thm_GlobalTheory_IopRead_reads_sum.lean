@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6a.Thm_GlobalTheory_IopRead_reads_sum
 -- name    : GlobalTheory.IopRead.reads_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:13:15.556731+00:00
 -- url     : https://prove2.me/theorems/476a9e94-4f4c-52da-95a7-997d4fcc5e0e

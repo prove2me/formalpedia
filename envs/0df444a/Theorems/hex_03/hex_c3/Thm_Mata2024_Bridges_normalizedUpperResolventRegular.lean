@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c3.Thm_Mata2024_Bridges_normalizedUpperResolventRegular
 -- name    : Mata2024.Bridges.normalizedUpperResolventRegular
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:37:17.904832+00:00
 -- url     : https://prove2.me/theorems/03c38ce5-2256-5df9-9c2b-ba1ef8cce444

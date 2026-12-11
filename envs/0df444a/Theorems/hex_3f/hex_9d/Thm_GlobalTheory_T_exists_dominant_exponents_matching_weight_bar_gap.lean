@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9d.Thm_GlobalTheory_T_exists_dominant_exponents_matching_weight_bar_gap
 -- name    : GlobalTheory.T.exists_dominant_exponents_matching_weight_bar_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:47:46.341774+00:00
 -- url     : https://prove2.me/theorems/3f9d76f7-fbb1-5fd2-ac60-96257942b7e9

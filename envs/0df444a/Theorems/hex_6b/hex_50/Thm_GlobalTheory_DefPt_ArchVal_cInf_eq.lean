@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_50.Thm_GlobalTheory_DefPt_ArchVal_cInf_eq
 -- name    : GlobalTheory.DefPt.ArchVal.cInf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:55:18.984432+00:00
 -- url     : https://prove2.me/theorems/6b504ae2-79fa-55cf-a6ca-e05e454fb6f5

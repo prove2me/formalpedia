@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_83.Thm_GlobalTheory_CompanLocP_ointSmul
 -- name    : GlobalTheory.CompanLocP.ointSmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:40:03.347379+00:00
 -- url     : https://prove2.me/theorems/50835b4f-b0db-59ce-8ab8-18da8fdea48e

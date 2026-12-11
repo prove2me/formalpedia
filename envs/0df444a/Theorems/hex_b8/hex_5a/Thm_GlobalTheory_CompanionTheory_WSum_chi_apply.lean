@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_5a.Thm_GlobalTheory_CompanionTheory_WSum_chi_apply
 -- name    : GlobalTheory.CompanionTheory.WSum.chi_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:35:39.823942+00:00
 -- url     : https://prove2.me/theorems/b85a4008-c7d9-5dcc-9717-55b8e2998e7d

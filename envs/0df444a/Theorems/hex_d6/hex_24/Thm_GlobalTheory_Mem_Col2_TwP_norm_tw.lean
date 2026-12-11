@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_24.Thm_GlobalTheory_Mem_Col2_TwP_norm_tw
 -- name    : GlobalTheory.Mem.Col2.TwP.norm_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:06:49.315485+00:00
 -- url     : https://prove2.me/theorems/d6246b22-7538-5776-a231-34eea5afbc4a

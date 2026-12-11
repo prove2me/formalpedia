@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_43.Thm_GlobalTheory_Poinc_Cover_exists_cone
 -- name    : GlobalTheory.Poinc.Cover.exists_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:36:44.275687+00:00
 -- url     : https://prove2.me/theorems/50432f09-d03b-5ddf-8b04-9bf720b9712a

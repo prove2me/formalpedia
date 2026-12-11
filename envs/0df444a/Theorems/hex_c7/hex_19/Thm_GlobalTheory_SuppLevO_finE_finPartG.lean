@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_19.Thm_GlobalTheory_SuppLevO_finE_finPartG
 -- name    : GlobalTheory.SuppLevO.finE_finPartG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:55:09.417609+00:00
 -- url     : https://prove2.me/theorems/c719b6fe-4c93-53b7-a6cf-4c5831f3e126

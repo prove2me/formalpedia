@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_73.Thm_GlobalTheory_CentreInherit_centre_preserves_forms
 -- name    : GlobalTheory.CentreInherit.centre_preserves_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:40:58.586528+00:00
 -- url     : https://prove2.me/theorems/dd734af9-26a0-5787-8738-cb33b2616768

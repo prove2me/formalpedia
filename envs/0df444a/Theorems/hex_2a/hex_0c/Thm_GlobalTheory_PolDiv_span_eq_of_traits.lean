@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0c.Thm_GlobalTheory_PolDiv_span_eq_of_traits
 -- name    : GlobalTheory.PolDiv.span_eq_of_traits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:03:20.433652+00:00
 -- url     : https://prove2.me/theorems/2a0cc52c-8039-5172-873d-fdc5aca8fba4

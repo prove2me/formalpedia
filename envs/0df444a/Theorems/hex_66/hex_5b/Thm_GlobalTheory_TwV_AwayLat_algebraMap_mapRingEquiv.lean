@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_5b.Thm_GlobalTheory_TwV_AwayLat_algebraMap_mapRingEquiv
 -- name    : GlobalTheory.TwV.AwayLat.algebraMap_mapRingEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:31:30.843738+00:00
 -- url     : https://prove2.me/theorems/665bcda1-42cd-5201-8820-ee4cef52bca4

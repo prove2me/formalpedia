@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_70.Thm_GlobalTheory_CompanionTheory_IwaRedHand_mod_of_cg
 -- name    : GlobalTheory.CompanionTheory.IwaRedHand.mod_of_cg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:50:10.928956+00:00
 -- url     : https://prove2.me/theorems/0170efb9-a67e-5d56-adbd-d245c4632c7e

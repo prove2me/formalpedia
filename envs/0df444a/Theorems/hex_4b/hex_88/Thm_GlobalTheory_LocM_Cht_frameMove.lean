@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_88.Thm_GlobalTheory_LocM_Cht_frameMove
 -- name    : GlobalTheory.LocM.Cht.frameMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:59:51.855983+00:00
 -- url     : https://prove2.me/theorems/4b88f75a-5805-528f-bba7-1601d0b462da

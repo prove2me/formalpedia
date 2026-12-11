@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e7.Thm_GlobalTheory_KeyAtBC_mem_of_comm
 -- name    : GlobalTheory.KeyAtBC.mem_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:04:29.165667+00:00
 -- url     : https://prove2.me/theorems/24e703ab-936d-5748-a2d3-3e7aecbbcdd6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1d.Thm_GlobalTheory_ColRows_FldDef_sd_of_isSdLat
 -- name    : GlobalTheory.ColRows.FldDef.sd_of_isSdLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:40:08.158003+00:00
 -- url     : https://prove2.me/theorems/481de09a-ed10-5997-adf7-abd3a5088949

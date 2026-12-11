@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_59.Thm_RFRidge_Basic_lemma_2
 -- name    : RFRidge.Basic.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T00:50:06.284683+00:00
 -- url     : https://prove2.me/theorems/da5982a3-ee84-4d73-9bed-efe26364dcc8

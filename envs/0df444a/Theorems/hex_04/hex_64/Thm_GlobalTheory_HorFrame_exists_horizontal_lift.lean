@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_64.Thm_GlobalTheory_HorFrame_exists_horizontal_lift
 -- name    : GlobalTheory.HorFrame.exists_horizontal_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:45:31.154172+00:00
 -- url     : https://prove2.me/theorems/046406b2-0aa6-5672-bb7e-71771ccf31ce

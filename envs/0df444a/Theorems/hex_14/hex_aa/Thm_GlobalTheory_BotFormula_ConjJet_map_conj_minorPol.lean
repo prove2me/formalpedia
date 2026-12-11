@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_aa.Thm_GlobalTheory_BotFormula_ConjJet_map_conj_minorPol
 -- name    : GlobalTheory.BotFormula.ConjJet.map_conj_minorPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:17:33.956921+00:00
 -- url     : https://prove2.me/theorems/14aaa66e-013b-5dcc-89a0-d9f589869e79

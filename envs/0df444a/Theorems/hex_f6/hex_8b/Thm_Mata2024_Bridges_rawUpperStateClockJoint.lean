@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8b.Thm_Mata2024_Bridges_rawUpperStateClockJoint
 -- name    : Mata2024.Bridges.rawUpperStateClockJoint
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:27:11.063459+00:00
 -- url     : https://prove2.me/theorems/f68b7c77-294e-54a2-b83f-db23d290c62d

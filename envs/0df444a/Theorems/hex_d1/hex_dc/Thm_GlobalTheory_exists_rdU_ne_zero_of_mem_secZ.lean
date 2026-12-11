@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_dc.Thm_GlobalTheory_exists_rdU_ne_zero_of_mem_secZ
 -- name    : GlobalTheory.exists_rdU_ne_zero_of_mem_secZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:40:29.236721+00:00
 -- url     : https://prove2.me/theorems/d1dc9c57-2015-5003-ac47-b5df10793440

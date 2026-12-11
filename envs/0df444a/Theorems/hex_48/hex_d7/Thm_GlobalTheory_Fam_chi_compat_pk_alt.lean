@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d7.Thm_GlobalTheory_Fam_chi_compat_pk_alt
 -- name    : GlobalTheory.Fam.chi_compat_pk_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:53:45.452402+00:00
 -- url     : https://prove2.me/theorems/48d7346a-e3db-5c21-8660-c9d66b69ed90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ec.Thm_NonuniformKuramoto_PhaseSync_arc_positively_invariant
 -- name    : NonuniformKuramoto.PhaseSync.arc_positively_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T13:21:45.460176+00:00
 -- url     : https://prove2.me/theorems/37ec686a-3b45-4007-94b0-2362b448ffad

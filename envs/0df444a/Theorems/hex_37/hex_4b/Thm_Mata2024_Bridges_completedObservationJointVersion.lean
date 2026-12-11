@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_4b.Thm_Mata2024_Bridges_completedObservationJointVersion
 -- name    : Mata2024.Bridges.completedObservationJointVersion
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:05:08.147119+00:00
 -- url     : https://prove2.me/theorems/374bacdd-0933-59a1-b485-8eab3b728f02

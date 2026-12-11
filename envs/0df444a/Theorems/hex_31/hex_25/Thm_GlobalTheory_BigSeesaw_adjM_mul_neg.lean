@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_25.Thm_GlobalTheory_BigSeesaw_adjM_mul_neg
 -- name    : GlobalTheory.BigSeesaw.adjM_mul_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:37:10.615855+00:00
 -- url     : https://prove2.me/theorems/31251f87-03c3-5729-b658-d4dbdf0b19ce

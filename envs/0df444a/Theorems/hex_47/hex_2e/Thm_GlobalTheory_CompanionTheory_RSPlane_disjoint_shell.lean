@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_2e.Thm_GlobalTheory_CompanionTheory_RSPlane_disjoint_shell
 -- name    : GlobalTheory.CompanionTheory.RSPlane.disjoint_shell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:59:11.72048+00:00
 -- url     : https://prove2.me/theorems/472eb923-d2b3-594c-8864-d56a5cacbbaa

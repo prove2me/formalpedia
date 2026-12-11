@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_2e.Thm_GlobalTheory_FinPl_FlatVacuum_mulVec_latV_of_local
 -- name    : GlobalTheory.FinPl.FlatVacuum.mulVec_latV_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:24:34.473407+00:00
 -- url     : https://prove2.me/theorems/012e0e4a-2027-5637-9055-d2b242836435

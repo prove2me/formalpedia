@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e7.Thm_GlobalTheory_FockReal_negGA_mem_GfC
 -- name    : GlobalTheory.FockReal.negGA_mem_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:31:45.34918+00:00
 -- url     : https://prove2.me/theorems/eae789bb-3b8f-58e3-88f8-2bd5aa61056a

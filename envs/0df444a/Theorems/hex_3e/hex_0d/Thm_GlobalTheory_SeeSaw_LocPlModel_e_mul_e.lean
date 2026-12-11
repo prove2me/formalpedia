@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_0d.Thm_GlobalTheory_SeeSaw_LocPlModel_e_mul_e
 -- name    : GlobalTheory.SeeSaw.LocPlModel.e_mul_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:36:50.749885+00:00
 -- url     : https://prove2.me/theorems/3e0dbf94-c4d5-525b-869e-329349dca584

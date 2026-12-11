@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_4c.Thm_GlobalTheory_FinPl_IdeleChange_idAt_le_idOff
 -- name    : GlobalTheory.FinPl.IdeleChange.idAt_le_idOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:55:52.904895+00:00
 -- url     : https://prove2.me/theorems/214c9f83-f381-5ed2-8ee6-70fb4847a637

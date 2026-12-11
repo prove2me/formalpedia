@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_42.Thm_GlobalTheory_T_standard_pair_along_chain
 -- name    : GlobalTheory.T.standard_pair_along_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:28:04.92448+00:00
 -- url     : https://prove2.me/theorems/58420a54-0bd6-5597-b8c3-59017d7b32aa

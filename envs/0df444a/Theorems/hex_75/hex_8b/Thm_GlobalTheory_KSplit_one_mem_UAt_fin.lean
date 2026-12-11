@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_8b.Thm_GlobalTheory_KSplit_one_mem_UAt_fin
 -- name    : GlobalTheory.KSplit.one_mem_UAt_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:09:46.312549+00:00
 -- url     : https://prove2.me/theorems/758b211b-5d4c-5a50-9eba-25e62fe8e254

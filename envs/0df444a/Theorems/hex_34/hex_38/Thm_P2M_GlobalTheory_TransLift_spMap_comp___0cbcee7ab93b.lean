@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_38.Thm_P2M_GlobalTheory_TransLift_spMap_comp___0cbcee7ab93b
 -- name    : P2M_GlobalTheory_TransLift_spMap_comp___0cbcee7ab93b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:12:33.247527+00:00
 -- url     : https://prove2.me/theorems/3438c64c-6b39-5545-88f6-a3edb7729bb8

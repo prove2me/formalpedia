@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_56.Thm_GlobalTheory_RefSum_PolyBetween_mono
 -- name    : GlobalTheory.RefSum.PolyBetween.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:32:33.260494+00:00
 -- url     : https://prove2.me/theorems/de5645db-0855-5870-b833-92de3334bced

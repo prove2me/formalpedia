@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b9.Thm_GlobalTheory_CanonBirat_val_congr
 -- name    : GlobalTheory.CanonBirat.val_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:47:06.815575+00:00
 -- url     : https://prove2.me/theorems/5bb912c2-5547-5067-b1e1-c5e3cb005453

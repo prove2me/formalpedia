@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_de.Thm_GlobalTheory_CovTop_LevelIndex_card_levelQuotientGroup_le_prod_absNorm_pow_sq
 -- name    : GlobalTheory.CovTop.LevelIndex.card_levelQuotientGroup_le_prod_absNorm_pow_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:20:36.421037+00:00
 -- url     : https://prove2.me/theorems/81de9d3b-665c-5b99-a30c-2ed660614ba6

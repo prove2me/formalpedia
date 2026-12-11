@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_45.Thm_GlobalTheory_CompanionTheory_RkCoef_map_right_rat
 -- name    : GlobalTheory.CompanionTheory.RkCoef.map_right_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:24:05.786618+00:00
 -- url     : https://prove2.me/theorems/2d45da16-75b3-54cd-bfd7-9e9f1fe97e3d

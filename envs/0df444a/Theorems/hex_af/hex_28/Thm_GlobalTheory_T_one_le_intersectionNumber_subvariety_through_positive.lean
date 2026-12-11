@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_28.Thm_GlobalTheory_T_one_le_intersectionNumber_subvariety_through_positive
 -- name    : GlobalTheory.T.one_le_intersectionNumber_subvariety_through_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:43:14.626254+00:00
 -- url     : https://prove2.me/theorems/af28d57b-e5f6-56b2-ba3d-2f2097f4d608

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c5.Thm_GlobalTheory_GrowthMul_growthOn_nsmul
 -- name    : GlobalTheory.GrowthMul.growthOn_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:11:44.163689+00:00
 -- url     : https://prove2.me/theorems/c7c5b84b-750f-5fa0-90bf-f794610ffd03

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_bb.Thm_P2M_GlobalTheory_CentreScalar_cT_sub__27e448dc13dd
 -- name    : P2M_GlobalTheory_CentreScalar_cT_sub__27e448dc13dd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:34:01.480682+00:00
 -- url     : https://prove2.me/theorems/30bb43b4-e115-5cc6-b9d5-8b67e53aa0ca

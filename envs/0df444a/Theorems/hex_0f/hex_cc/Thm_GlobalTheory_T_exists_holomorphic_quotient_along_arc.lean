@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_cc.Thm_GlobalTheory_T_exists_holomorphic_quotient_along_arc
 -- name    : GlobalTheory.T.exists_holomorphic_quotient_along_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:39:05.899636+00:00
 -- url     : https://prove2.me/theorems/0fcc6488-4183-5946-8428-4fe0d708f5d9

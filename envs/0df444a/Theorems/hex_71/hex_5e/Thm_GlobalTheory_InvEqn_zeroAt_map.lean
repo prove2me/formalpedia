@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_5e.Thm_GlobalTheory_InvEqn_zeroAt_map
 -- name    : GlobalTheory.InvEqn.zeroAt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:00:45.391644+00:00
 -- url     : https://prove2.me/theorems/715e68bc-5693-54e7-810e-710ae5c65314

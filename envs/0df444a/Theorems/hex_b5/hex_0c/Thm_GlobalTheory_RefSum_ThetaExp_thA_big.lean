@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0c.Thm_GlobalTheory_RefSum_ThetaExp_thA_big
 -- name    : GlobalTheory.RefSum.ThetaExp.thA_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:13:07.328822+00:00
 -- url     : https://prove2.me/theorems/b50cd782-14e7-5bfa-91e4-66b18b310ca6

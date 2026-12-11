@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_cb.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_cay_inj
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.cay_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:04:11.48366+00:00
 -- url     : https://prove2.me/theorems/c7cb3ff9-3a5c-5595-b2a7-28e1d46e18ef

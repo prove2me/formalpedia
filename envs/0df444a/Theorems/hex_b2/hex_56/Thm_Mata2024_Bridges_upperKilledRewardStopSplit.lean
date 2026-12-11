@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_56.Thm_Mata2024_Bridges_upperKilledRewardStopSplit
 -- name    : Mata2024.Bridges.upperKilledRewardStopSplit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:37:52.210394+00:00
 -- url     : https://prove2.me/theorems/b2561909-1325-5b54-9a47-a740e03a376b

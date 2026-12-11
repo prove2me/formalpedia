@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_fa.Thm_GlobalTheory_CubeDual_abelianDeRham_duality
 -- name    : GlobalTheory.CubeDual.abelianDeRham_duality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:39:16.403327+00:00
 -- url     : https://prove2.me/theorems/f6fa73d0-9dde-51b6-8eae-8d02e0b90ed3

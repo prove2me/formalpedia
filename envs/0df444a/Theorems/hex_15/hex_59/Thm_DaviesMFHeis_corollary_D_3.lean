@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_59.Thm_DaviesMFHeis_corollary_D_3
 -- name    : DaviesMFHeis.corollary_D_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:42.263703+00:00
 -- url     : https://prove2.me/theorems/15590126-c462-5850-bc43-1b97c7aed0bc

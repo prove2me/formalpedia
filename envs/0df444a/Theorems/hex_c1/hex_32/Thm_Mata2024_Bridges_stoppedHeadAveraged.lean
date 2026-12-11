@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_32.Thm_Mata2024_Bridges_stoppedHeadAveraged
 -- name    : Mata2024.Bridges.stoppedHeadAveraged
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:41:28.046281+00:00
 -- url     : https://prove2.me/theorems/c132a2ce-2530-558d-84c3-73fbfbdd5585

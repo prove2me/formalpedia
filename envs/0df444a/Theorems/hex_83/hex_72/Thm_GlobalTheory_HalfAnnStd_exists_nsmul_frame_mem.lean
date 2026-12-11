@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_72.Thm_GlobalTheory_HalfAnnStd_exists_nsmul_frame_mem
 -- name    : GlobalTheory.HalfAnnStd.exists_nsmul_frame_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:25:36.634487+00:00
 -- url     : https://prove2.me/theorems/83728ac4-cf61-506a-93c4-be2db1323839

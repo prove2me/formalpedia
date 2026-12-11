@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b6.Thm_GlobalTheory_T_exists_move_selfDual_lattice_split_frames
 -- name    : GlobalTheory.T.exists_move_selfDual_lattice_split_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:05:51.090535+00:00
 -- url     : https://prove2.me/theorems/48b69097-322e-5aab-874f-232c7aa965eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_bf.Thm_GlobalTheory_HighWtEmb_extHom_unit
 -- name    : GlobalTheory.HighWtEmb.extHom_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:33:16.733364+00:00
 -- url     : https://prove2.me/theorems/9ebfc1c6-2597-5f60-8681-8834aa475a8f

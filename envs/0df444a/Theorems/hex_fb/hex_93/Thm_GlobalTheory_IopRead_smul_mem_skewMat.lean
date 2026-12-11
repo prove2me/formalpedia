@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_93.Thm_GlobalTheory_IopRead_smul_mem_skewMat
 -- name    : GlobalTheory.IopRead.smul_mem_skewMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:03:15.134506+00:00
 -- url     : https://prove2.me/theorems/fb930bcf-633e-5753-92a6-c48940aa1111

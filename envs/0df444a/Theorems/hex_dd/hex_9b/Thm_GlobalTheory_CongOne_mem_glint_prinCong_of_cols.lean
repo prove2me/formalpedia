@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_9b.Thm_GlobalTheory_CongOne_mem_glint_prinCong_of_cols
 -- name    : GlobalTheory.CongOne.mem_glint_prinCong_of_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:20:28.591323+00:00
 -- url     : https://prove2.me/theorems/dd9ba4ee-e833-5e78-afa1-33176007d52b

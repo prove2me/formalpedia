@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c8.Thm_GlobalTheory_LogKSLoc_exists_frac
 -- name    : GlobalTheory.LogKSLoc.exists_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:46:47.751817+00:00
 -- url     : https://prove2.me/theorems/3ec86d39-f4d5-5148-8e55-b26288b67c84

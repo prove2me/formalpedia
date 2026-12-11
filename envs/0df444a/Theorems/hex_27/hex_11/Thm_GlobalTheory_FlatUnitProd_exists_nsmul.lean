@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_11.Thm_GlobalTheory_FlatUnitProd_exists_nsmul
 -- name    : GlobalTheory.FlatUnitProd.exists_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:47:46.961028+00:00
 -- url     : https://prove2.me/theorems/27112b8a-f7c8-5d74-8c6e-1efa9b264c32

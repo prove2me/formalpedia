@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_46.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockCapelli_zspan_le
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockCapelli.zspan_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:40:49.401006+00:00
 -- url     : https://prove2.me/theorems/1b464c38-8ed4-576d-8ff7-4ca2ec07c557

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c0.Thm_GlobalTheory_BigOn_Exp_readExt_scalar_mem_range
 -- name    : GlobalTheory.BigOn.Exp.readExt_scalar_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:11:53.670712+00:00
 -- url     : https://prove2.me/theorems/ebc0bb60-97e8-5491-ac7f-e27a3df5d621

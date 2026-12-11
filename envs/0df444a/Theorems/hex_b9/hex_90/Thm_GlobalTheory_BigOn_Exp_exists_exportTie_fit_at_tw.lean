@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_90.Thm_GlobalTheory_BigOn_Exp_exists_exportTie_fit_at_tw
 -- name    : GlobalTheory.BigOn.Exp.exists_exportTie_fit_at_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:26:18.945052+00:00
 -- url     : https://prove2.me/theorems/b99017e8-fb61-50c8-8a5a-2ac65040c1eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_48.Thm_GlobalTheory_CovTop_VolUp_eq_zero_of_skew_of_I_smul_skew
 -- name    : GlobalTheory.CovTop.VolUp.eq_zero_of_skew_of_I_smul_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:36:38.682801+00:00
 -- url     : https://prove2.me/theorems/dc4891fe-2a76-55fb-914f-6b3c5789a9c6

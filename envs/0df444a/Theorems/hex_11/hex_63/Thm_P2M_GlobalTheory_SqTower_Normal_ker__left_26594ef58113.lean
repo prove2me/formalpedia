@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_63.Thm_P2M_GlobalTheory_SqTower_Normal_ker__left_26594ef58113
 -- name    : P2M_GlobalTheory_SqTower_Normal_ker__left_26594ef58113
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:20:38.436787+00:00
 -- url     : https://prove2.me/theorems/1163aef4-84e5-574b-ba29-a4571b3c0c35

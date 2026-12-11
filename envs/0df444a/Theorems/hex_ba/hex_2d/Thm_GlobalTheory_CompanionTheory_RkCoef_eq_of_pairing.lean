@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_2d.Thm_GlobalTheory_CompanionTheory_RkCoef_eq_of_pairing
 -- name    : GlobalTheory.CompanionTheory.RkCoef.eq_of_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:17:30.071428+00:00
 -- url     : https://prove2.me/theorems/ba2de252-5cd6-5ece-8d53-1b07887e658e

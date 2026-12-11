@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6b.Thm_GlobalTheory_CompanFG_fg_of_le_fg
 -- name    : GlobalTheory.CompanFG.fg_of_le_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:40:52.442501+00:00
 -- url     : https://prove2.me/theorems/7b6b1379-fd58-54f7-9c29-cb9fe281c98f

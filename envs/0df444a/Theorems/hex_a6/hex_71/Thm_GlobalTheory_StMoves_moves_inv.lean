@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_71.Thm_GlobalTheory_StMoves_moves_inv
 -- name    : GlobalTheory.StMoves.moves_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:29:49.228536+00:00
 -- url     : https://prove2.me/theorems/a671ef22-95b9-5a88-b0e4-9a696aa9a57e

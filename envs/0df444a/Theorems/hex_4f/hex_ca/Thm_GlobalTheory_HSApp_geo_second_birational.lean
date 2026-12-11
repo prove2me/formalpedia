@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ca.Thm_GlobalTheory_HSApp_geo_second_birational
 -- name    : GlobalTheory.HSApp.geo_second_birational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:32:44.688226+00:00
 -- url     : https://prove2.me/theorems/4fcada68-1cc0-5e70-8ebe-fad0132f0271

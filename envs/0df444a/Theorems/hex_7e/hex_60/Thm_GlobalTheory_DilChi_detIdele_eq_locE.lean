@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_60.Thm_GlobalTheory_DilChi_detIdele_eq_locE
 -- name    : GlobalTheory.DilChi.detIdele_eq_locE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:07:22.438698+00:00
 -- url     : https://prove2.me/theorems/7e60ad15-f631-5002-9f90-b9acda922019

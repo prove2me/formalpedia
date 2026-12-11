@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c9.Thm_GlobalTheory_SeeSawLastValue_grpAt_comm
 -- name    : GlobalTheory.SeeSawLastValue.grpAt_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:47:55.821273+00:00
 -- url     : https://prove2.me/theorems/9dc9b5b8-8aac-5954-9247-d23d44a5b102

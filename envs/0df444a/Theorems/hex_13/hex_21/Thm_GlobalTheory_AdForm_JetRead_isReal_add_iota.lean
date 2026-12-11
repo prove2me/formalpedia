@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_21.Thm_GlobalTheory_AdForm_JetRead_isReal_add_iota
 -- name    : GlobalTheory.AdForm.JetRead.isReal_add_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:11:29.407899+00:00
 -- url     : https://prove2.me/theorems/13211c30-ed10-5ac8-8729-3772bbed78a7

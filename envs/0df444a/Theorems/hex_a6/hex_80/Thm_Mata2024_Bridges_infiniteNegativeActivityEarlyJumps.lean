@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_80.Thm_Mata2024_Bridges_infiniteNegativeActivityEarlyJumps
 -- name    : Mata2024.Bridges.infiniteNegativeActivityEarlyJumps
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:24:09.742699+00:00
 -- url     : https://prove2.me/theorems/a680e3b3-5de0-52f7-81a5-df6db038b17e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_56.Thm_GlobalTheory_ParahoricOfCong_mem_stabL_of_cong
 -- name    : GlobalTheory.ParahoricOfCong.mem_stabL_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:50:27.127741+00:00
 -- url     : https://prove2.me/theorems/0e56ae2c-f1d5-5fba-8f5a-c0b6b66e4f17

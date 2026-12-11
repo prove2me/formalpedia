@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_07.Thm_GlobalTheory_Branching_exists_surjective_detPowMul_dualWeyl
 -- name    : GlobalTheory.Branching.exists_surjective_detPowMul_dualWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:57:41.135285+00:00
 -- url     : https://prove2.me/theorems/b9072356-60e9-5f07-8d64-8ee797720438

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c8.Thm_GlobalTheory_CosetIndCompare_frame_smul
 -- name    : GlobalTheory.CosetIndCompare.frame_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:40:51.771628+00:00
 -- url     : https://prove2.me/theorems/4bc88702-d9e2-5a1b-aff8-470d0f762464

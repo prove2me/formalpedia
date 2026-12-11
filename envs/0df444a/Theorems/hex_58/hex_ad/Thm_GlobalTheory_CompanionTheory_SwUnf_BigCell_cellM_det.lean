@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ad.Thm_GlobalTheory_CompanionTheory_SwUnf_BigCell_cellM_det
 -- name    : GlobalTheory.CompanionTheory.SwUnf.BigCell.cellM_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:25:56.974613+00:00
 -- url     : https://prove2.me/theorems/58adfcc0-365a-52d8-bfc9-a8009c303094

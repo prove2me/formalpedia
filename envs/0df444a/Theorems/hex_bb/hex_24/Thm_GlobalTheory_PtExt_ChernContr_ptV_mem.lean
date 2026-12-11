@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_24.Thm_GlobalTheory_PtExt_ChernContr_ptV_mem
 -- name    : GlobalTheory.PtExt.ChernContr.ptV_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:57:11.157748+00:00
 -- url     : https://prove2.me/theorems/bb247099-8edd-534e-9259-01460fb549c8

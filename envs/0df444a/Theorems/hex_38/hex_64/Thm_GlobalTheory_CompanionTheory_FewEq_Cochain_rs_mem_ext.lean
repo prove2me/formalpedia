@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_64.Thm_GlobalTheory_CompanionTheory_FewEq_Cochain_rs_mem_ext
 -- name    : GlobalTheory.CompanionTheory.FewEq.Cochain.rs_mem_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:46:39.747972+00:00
 -- url     : https://prove2.me/theorems/3864920e-83b8-54a7-91a1-945d4938b657

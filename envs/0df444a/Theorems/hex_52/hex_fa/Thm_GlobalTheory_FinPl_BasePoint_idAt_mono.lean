@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_fa.Thm_GlobalTheory_FinPl_BasePoint_idAt_mono
 -- name    : GlobalTheory.FinPl.BasePoint.idAt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:42:22.397199+00:00
 -- url     : https://prove2.me/theorems/52fa511d-074a-504d-aa8c-4fa007d3351b

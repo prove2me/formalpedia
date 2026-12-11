@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_af.Thm_GlobalTheory_GyLat_latTiedAt_canon
 -- name    : GlobalTheory.GyLat.latTiedAt_canon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:31:32.081288+00:00
 -- url     : https://prove2.me/theorems/f8afcf10-8604-577b-a96c-1ed9c299fea5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_51.Thm_GlobalTheory_Mem_Col2_AdT_CongE_symm
 -- name    : GlobalTheory.Mem.Col2.AdT.CongE.symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:58:03.124074+00:00
 -- url     : https://prove2.me/theorems/d051dac6-3f97-57e5-858f-4df43083c9be

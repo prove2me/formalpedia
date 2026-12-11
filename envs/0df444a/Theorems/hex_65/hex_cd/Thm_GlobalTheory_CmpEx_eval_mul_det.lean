@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_cd.Thm_GlobalTheory_CmpEx_eval_mul_det
 -- name    : GlobalTheory.CmpEx.eval_mul_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:41:52.829881+00:00
 -- url     : https://prove2.me/theorems/65cd8013-8038-5eb0-b3b8-e46cb8f5439b

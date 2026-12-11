@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_74.Thm_GlobalTheory_Mem_NonzeroPlacesOverPrimes_idx_finite_of_fg
 -- name    : GlobalTheory.Mem.NonzeroPlacesOverPrimes.idx_finite_of_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:02:00.458024+00:00
 -- url     : https://prove2.me/theorems/42740483-4589-52a8-a4a6-1545be064ac7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d4.Thm_GlobalTheory_SemiTrace_tauE_star
 -- name    : GlobalTheory.SemiTrace.tauE_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:25:56.284664+00:00
 -- url     : https://prove2.me/theorems/7bd4fbcb-215f-5ae5-8c7e-992edcb759f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d4.Thm_GlobalTheory_RegSch_pass_isWeilSch
 -- name    : GlobalTheory.RegSch.pass_isWeilSch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:19:59.412171+00:00
 -- url     : https://prove2.me/theorems/b4d450c8-27c6-5d04-92d7-6fca3d6ba6a4

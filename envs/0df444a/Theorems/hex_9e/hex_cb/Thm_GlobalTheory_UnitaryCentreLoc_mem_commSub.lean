@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_cb.Thm_GlobalTheory_UnitaryCentreLoc_mem_commSub
 -- name    : GlobalTheory.UnitaryCentreLoc.mem_commSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:23:58.070777+00:00
 -- url     : https://prove2.me/theorems/9ecb98ae-1857-51cb-8e49-8fee9b82e1b1

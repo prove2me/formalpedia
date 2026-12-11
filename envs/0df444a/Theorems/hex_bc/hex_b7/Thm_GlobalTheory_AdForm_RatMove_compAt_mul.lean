@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b7.Thm_GlobalTheory_AdForm_RatMove_compAt_mul
 -- name    : GlobalTheory.AdForm.RatMove.compAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:40:25.626931+00:00
 -- url     : https://prove2.me/theorems/bcb78afb-221e-5d39-832d-600f0bea59a6

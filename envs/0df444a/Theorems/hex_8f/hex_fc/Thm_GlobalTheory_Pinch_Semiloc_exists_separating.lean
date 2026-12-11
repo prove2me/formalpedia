@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_fc.Thm_GlobalTheory_Pinch_Semiloc_exists_separating
 -- name    : GlobalTheory.Pinch.Semiloc.exists_separating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:54:07.924561+00:00
 -- url     : https://prove2.me/theorems/8ffcb974-5eca-54dc-9df8-b852ff7c7fb0

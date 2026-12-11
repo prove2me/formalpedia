@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_38.Thm_GlobalTheory_LogKSDiv_DetChange_emb_rt_cases
 -- name    : GlobalTheory.LogKSDiv.DetChange.emb_rt_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:07:30.527093+00:00
 -- url     : https://prove2.me/theorems/253869de-abc4-5f20-ae53-05f873609d5b

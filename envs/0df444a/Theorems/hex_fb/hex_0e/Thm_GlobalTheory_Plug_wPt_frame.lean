@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_0e.Thm_GlobalTheory_Plug_wPt_frame
 -- name    : GlobalTheory.Plug.wPt_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:10:13.592461+00:00
 -- url     : https://prove2.me/theorems/fb0e8f4a-1d1f-5aa6-b4ea-2a86a1f1803b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_57.Thm_GlobalTheory_HCF_finiteDimensional_cuspGL
 -- name    : GlobalTheory.HCF.finiteDimensional_cuspGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:38:11.289717+00:00
 -- url     : https://prove2.me/theorems/68575864-e3d1-5c8a-89c1-c7ea7af7b2a1

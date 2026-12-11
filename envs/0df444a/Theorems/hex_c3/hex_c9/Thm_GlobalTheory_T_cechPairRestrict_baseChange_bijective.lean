@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c9.Thm_GlobalTheory_T_cechPairRestrict_baseChange_bijective
 -- name    : GlobalTheory.T.cechPairRestrict_baseChange_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:50:21.863489+00:00
 -- url     : https://prove2.me/theorems/c3c9223e-8bc2-56d6-98ec-90128dd410a8

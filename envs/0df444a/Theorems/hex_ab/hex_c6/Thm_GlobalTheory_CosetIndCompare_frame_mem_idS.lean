@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c6.Thm_GlobalTheory_CosetIndCompare_frame_mem_idS
 -- name    : GlobalTheory.CosetIndCompare.frame_mem_idS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:46:58.821048+00:00
 -- url     : https://prove2.me/theorems/abc65c81-598b-5054-981d-078d44bcfd08

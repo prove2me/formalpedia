@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_25.Thm_Mata2024_Bridges_barrierTerminalPayoffStartingLipschitz
 -- name    : Mata2024.Bridges.barrierTerminalPayoffStartingLipschitz
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:44:12.11495+00:00
 -- url     : https://prove2.me/theorems/cf251fb6-1915-5023-a015-0984d874ec3e

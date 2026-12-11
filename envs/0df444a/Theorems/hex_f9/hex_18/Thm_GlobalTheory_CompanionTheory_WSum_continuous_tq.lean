@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_18.Thm_GlobalTheory_CompanionTheory_WSum_continuous_tq
 -- name    : GlobalTheory.CompanionTheory.WSum.continuous_tq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:36:07.547829+00:00
 -- url     : https://prove2.me/theorems/f918ceb6-eb20-5a51-95cb-d6668c3efc1f

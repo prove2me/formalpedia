@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_21.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_LawPf_ac_zp
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.LawPf.ac_zp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:57:45.227481+00:00
 -- url     : https://prove2.me/theorems/90215974-4d99-5e47-8421-5f301ea15326

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_02.Thm_GlobalTheory_CompanionTheory_RkCoef_det_ne_of_gram
 -- name    : GlobalTheory.CompanionTheory.RkCoef.det_ne_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:17:42.013888+00:00
 -- url     : https://prove2.me/theorems/5802cf15-56eb-5025-9439-98543d94225e

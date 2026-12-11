@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_8c.Thm_GlobalTheory_TwV_Model_isPtAd_rep
 -- name    : GlobalTheory.TwV.Model.isPtAd_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:32:52.257743+00:00
 -- url     : https://prove2.me/theorems/f08c4003-9926-56c1-9dc3-512dd4565019

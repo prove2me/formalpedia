@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_80.Thm_Mata2024_zero_candidate_criterion
 -- name    : Mata2024.zero_candidate_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:17:50.265483+00:00
 -- url     : https://prove2.me/theorems/6380c687-21c0-5593-a068-987e2c509774

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_89.Thm_GlobalTheory_Mem_R3_Rw_LiftRd_liftTie_of_lfT
 -- name    : GlobalTheory.Mem.R3.Rw.LiftRd.liftTie_of_lfT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:03:26.052009+00:00
 -- url     : https://prove2.me/theorems/5a89b7a3-1113-55be-9e1e-68a7e58739b3

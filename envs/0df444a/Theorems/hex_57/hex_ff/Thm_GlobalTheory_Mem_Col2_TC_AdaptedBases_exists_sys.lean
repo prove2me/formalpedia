@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ff.Thm_GlobalTheory_Mem_Col2_TC_AdaptedBases_exists_sys
 -- name    : GlobalTheory.Mem.Col2.TC.AdaptedBases.exists_sys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:38:33.097541+00:00
 -- url     : https://prove2.me/theorems/57ffe310-b201-547a-b546-a2fcf03ca862

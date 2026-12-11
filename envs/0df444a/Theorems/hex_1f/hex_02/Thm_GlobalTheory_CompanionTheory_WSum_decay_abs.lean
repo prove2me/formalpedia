@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_02.Thm_GlobalTheory_CompanionTheory_WSum_decay_abs
 -- name    : GlobalTheory.CompanionTheory.WSum.decay_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:36:55.285447+00:00
 -- url     : https://prove2.me/theorems/1f025406-d55b-5d97-9e52-e1c2cd6da7c2

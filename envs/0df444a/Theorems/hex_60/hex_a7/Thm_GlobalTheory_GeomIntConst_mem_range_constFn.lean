@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a7.Thm_GlobalTheory_GeomIntConst_mem_range_constFn
 -- name    : GlobalTheory.GeomIntConst.mem_range_constFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:33:51.63017+00:00
 -- url     : https://prove2.me/theorems/60a73d5a-62a9-5bb4-b921-b672529674b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_58.Thm_GlobalTheory_Obs_obstructionPullback_eq_zero_of_naturalLift
 -- name    : GlobalTheory.Obs.obstructionPullback_eq_zero_of_naturalLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:22:10.212682+00:00
 -- url     : https://prove2.me/theorems/a5582fc2-5217-5d33-9aa5-eb407d4b553b

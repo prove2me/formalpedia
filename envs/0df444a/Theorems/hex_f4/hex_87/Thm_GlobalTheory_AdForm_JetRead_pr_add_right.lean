@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_87.Thm_GlobalTheory_AdForm_JetRead_pr_add_right
 -- name    : GlobalTheory.AdForm.JetRead.pr_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:02:38.534317+00:00
 -- url     : https://prove2.me/theorems/f487c59a-06b6-590d-bee9-8295f6d3a9bd

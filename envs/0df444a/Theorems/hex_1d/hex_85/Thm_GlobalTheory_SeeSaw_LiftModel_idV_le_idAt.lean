@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_85.Thm_GlobalTheory_SeeSaw_LiftModel_idV_le_idAt
 -- name    : GlobalTheory.SeeSaw.LiftModel.idV_le_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:30:36.91053+00:00
 -- url     : https://prove2.me/theorems/1d854b58-e4d9-57af-a0a5-f15b1cf8d321

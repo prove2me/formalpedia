@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_6f.Thm_GlobalTheory_AdForm_HeisRead_xiN_heisO_finOf
 -- name    : GlobalTheory.AdForm.HeisRead.xiN_heisO_finOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:30:16.142029+00:00
 -- url     : https://prove2.me/theorems/756fd0c6-0b5a-5d19-95cc-3a6a2567b542

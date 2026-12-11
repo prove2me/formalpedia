@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b8.Thm_GlobalTheory_CoreLat_split_vec
 -- name    : GlobalTheory.CoreLat.split_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:31:25.816491+00:00
 -- url     : https://prove2.me/theorems/44b8e892-86ff-51b1-822e-50b50f3c0ff0

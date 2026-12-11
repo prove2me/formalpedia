@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_6b.Thm_Formalism_L2_GlobalTheoryTheory_Br_fvStab_holds
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.fvStab_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:40:23.951912+00:00
 -- url     : https://prove2.me/theorems/8a6bd8f7-352d-5d43-a077-f69de088bee5

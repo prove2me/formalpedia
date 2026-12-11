@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_be.Thm_GlobalTheory_CharConjFixed_fixed_mem
 -- name    : GlobalTheory.CharConjFixed.fixed_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:37:37.953162+00:00
 -- url     : https://prove2.me/theorems/e5be1122-b479-5731-801a-b1468fdb7de2

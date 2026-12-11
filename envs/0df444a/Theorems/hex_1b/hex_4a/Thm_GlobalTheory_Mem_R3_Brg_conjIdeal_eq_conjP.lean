@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_4a.Thm_GlobalTheory_Mem_R3_Brg_conjIdeal_eq_conjP
 -- name    : GlobalTheory.Mem.R3.Brg.conjIdeal_eq_conjP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:35:41.395126+00:00
 -- url     : https://prove2.me/theorems/1b4ae2e5-c945-5c18-a26c-e1e7282b499f

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Mata2024.map_reflection
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-10T19:14:15.847666+00:00
 -- url     : https://prove2.me/submissions/1fc2502a-d6db-4ee7-9744-84056b2ea8db
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_3d.hex_8b.Thm_Mata2024_Bridges_switchBarrierAdaptedExistence
 import Theorems.hex_c0.hex_48.Thm_Mata2024_Bridges_switchBarrierUniqueness

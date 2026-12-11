@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c6.Thm_GlobalTheory_CompanionTheory_DivMult_isMerExt_glue
 -- name    : GlobalTheory.CompanionTheory.DivMult.isMerExt_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:17:35.073144+00:00
 -- url     : https://prove2.me/theorems/dbc6be22-e894-551b-b8d3-1a106a37f557

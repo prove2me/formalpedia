@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_77.Thm_GlobalTheory_Mem_Col2_LowerTie_fnOf_lastAll
 -- name    : GlobalTheory.Mem.Col2.LowerTie.fnOf_lastAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:46:44.625584+00:00
 -- url     : https://prove2.me/theorems/8c776174-936f-5442-aa48-0ca346038ab0

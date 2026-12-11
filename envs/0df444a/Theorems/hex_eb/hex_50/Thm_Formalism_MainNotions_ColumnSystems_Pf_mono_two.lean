@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_50.Thm_Formalism_MainNotions_ColumnSystems_Pf_mono_two
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.mono_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:57:23.21852+00:00
 -- url     : https://prove2.me/theorems/eb509f91-9407-50ab-9414-aafd4d1422c3

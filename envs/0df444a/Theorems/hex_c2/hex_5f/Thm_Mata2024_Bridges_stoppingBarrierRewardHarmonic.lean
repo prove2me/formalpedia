@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_5f.Thm_Mata2024_Bridges_stoppingBarrierRewardHarmonic
 -- name    : Mata2024.Bridges.stoppingBarrierRewardHarmonic
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:57:32.746858+00:00
 -- url     : https://prove2.me/theorems/c25fdf27-ddaa-5806-bd70-2e08d5b0725d

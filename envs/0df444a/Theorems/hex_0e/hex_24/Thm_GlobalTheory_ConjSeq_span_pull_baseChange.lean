@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_24.Thm_GlobalTheory_ConjSeq_span_pull_baseChange
 -- name    : GlobalTheory.ConjSeq.span_pull_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:13:49.043005+00:00
 -- url     : https://prove2.me/theorems/0e2483a9-6a3e-5a06-8755-e679d4bccf84

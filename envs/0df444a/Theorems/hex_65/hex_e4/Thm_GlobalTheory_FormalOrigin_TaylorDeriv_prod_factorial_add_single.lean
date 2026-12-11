@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e4.Thm_GlobalTheory_FormalOrigin_TaylorDeriv_prod_factorial_add_single
 -- name    : GlobalTheory.FormalOrigin.TaylorDeriv.prod_factorial_add_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:55:22.667144+00:00
 -- url     : https://prove2.me/theorems/65e4d0f4-3e78-5c5f-84d2-a356a5c6b622

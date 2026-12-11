@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a9.Thm_GlobalTheory_FrameMoves_map_pr_of_grpOff
 -- name    : GlobalTheory.FrameMoves.map_pr_of_grpOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:38:00.767922+00:00
 -- url     : https://prove2.me/theorems/3fa9e132-082b-5202-ac99-83380ceb56d1

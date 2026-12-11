@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_f1.Thm_GlobalTheory_Transport_Last_intM_of_mul_right
 -- name    : GlobalTheory.Transport.Last.intM_of_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:14:58.438613+00:00
 -- url     : https://prove2.me/theorems/23f13ee1-94f8-5ae2-8dbe-978b6b41211d

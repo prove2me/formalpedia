@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_93.Thm_GlobalTheory_CovTop_VolUp_exists_frame_of_sig
 -- name    : GlobalTheory.CovTop.VolUp.exists_frame_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:06:52.089089+00:00
 -- url     : https://prove2.me/theorems/439330cc-bc6b-564e-b81f-f43ade37ccd7

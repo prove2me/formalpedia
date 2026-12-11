@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ba.Thm_GlobalTheory_CompanionTheory_SmallLift_isSeparated_scheme
 -- name    : GlobalTheory.CompanionTheory.SmallLift.isSeparated_scheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:09:40.864694+00:00
 -- url     : https://prove2.me/theorems/e3baebda-f9a2-55f7-9408-14e5a86f90b0

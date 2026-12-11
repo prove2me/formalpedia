@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3a.Thm_GlobalTheory_CompanionTheory_HopfLe_chains_finite
 -- name    : GlobalTheory.CompanionTheory.HopfLe.chains_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:05:25.842296+00:00
 -- url     : https://prove2.me/theorems/063ae4ed-8da1-53f2-9fc7-a6a286eb2df0

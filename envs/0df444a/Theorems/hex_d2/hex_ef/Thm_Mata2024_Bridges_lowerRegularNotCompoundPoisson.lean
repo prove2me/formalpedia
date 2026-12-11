@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ef.Thm_Mata2024_Bridges_lowerRegularNotCompoundPoisson
 -- name    : Mata2024.Bridges.lowerRegularNotCompoundPoisson
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:23:40.247751+00:00
 -- url     : https://prove2.me/theorems/d2efc9ed-6c77-5325-96d6-3103a41a7e2a

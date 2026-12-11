@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_63.Thm_GlobalTheory_BranchFamily_fnOf_inj
 -- name    : GlobalTheory.BranchFamily.fnOf_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:16:24.872575+00:00
 -- url     : https://prove2.me/theorems/d863c6f1-dc9f-5bea-8461-388130d5c604

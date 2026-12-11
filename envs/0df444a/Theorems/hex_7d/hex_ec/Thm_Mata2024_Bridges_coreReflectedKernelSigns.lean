@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ec.Thm_Mata2024_Bridges_coreReflectedKernelSigns
 -- name    : Mata2024.Bridges.coreReflectedKernelSigns
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:17:52.235888+00:00
 -- url     : https://prove2.me/theorems/7decd26d-5ec8-52df-be7b-9682da8c97d8

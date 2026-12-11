@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c1.Thm_GlobalTheory_DilScalar_scalar_dil_facts
 -- name    : GlobalTheory.DilScalar.scalar_dil_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:45:40.256749+00:00
 -- url     : https://prove2.me/theorems/c6c14dac-e50d-5874-b033-10ca1aadbc0b

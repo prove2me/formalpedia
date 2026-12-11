@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b1.Thm_PositivityTheory_Rg_BcB_E1_growthJ_of_ell
 -- name    : PositivityTheory.Rg.BcB.E1.growthJ_of_ell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:04:48.960474+00:00
 -- url     : https://prove2.me/theorems/beb13664-a477-505b-b3df-2fdc28be8131

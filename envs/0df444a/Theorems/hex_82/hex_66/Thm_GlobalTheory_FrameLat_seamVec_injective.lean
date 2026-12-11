@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_66.Thm_GlobalTheory_FrameLat_seamVec_injective
 -- name    : GlobalTheory.FrameLat.seamVec_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:56:02.305219+00:00
 -- url     : https://prove2.me/theorems/82669c89-4e25-5f79-8c27-c968dd5ce724

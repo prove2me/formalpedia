@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_bf.Thm_Mata2024_Bridges_adaptedSequenceTimingLimit
 -- name    : Mata2024.Bridges.adaptedSequenceTimingLimit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:45:02.353827+00:00
 -- url     : https://prove2.me/theorems/a3bf6a1c-3d31-53a2-9743-4893613f9a89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_64.Thm_GlobalTheory_LogPole_CellQF_initSpan_eq_of_lower
 -- name    : GlobalTheory.LogPole.CellQF.initSpan_eq_of_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:09:54.930277+00:00
 -- url     : https://prove2.me/theorems/826408bf-501b-58fd-b7a8-517353c86379

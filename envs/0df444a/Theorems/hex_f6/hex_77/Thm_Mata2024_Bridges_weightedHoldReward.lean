@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_77.Thm_Mata2024_Bridges_weightedHoldReward
 -- name    : Mata2024.Bridges.weightedHoldReward
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:43:31.016619+00:00
 -- url     : https://prove2.me/theorems/f677aa0a-9328-5f85-bf33-5e8235444748

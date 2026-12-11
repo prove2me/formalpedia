@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_62.Thm_GlobalTheory_ColRows_hostTie_stdKer
 -- name    : GlobalTheory.ColRows.hostTie_stdKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:57:31.606308+00:00
 -- url     : https://prove2.me/theorems/04621506-336e-552b-9273-d8d0cab27dc5

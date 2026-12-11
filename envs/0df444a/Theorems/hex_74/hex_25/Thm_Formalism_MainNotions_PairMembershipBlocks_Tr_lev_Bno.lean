@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_25.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_lev_Bno
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.lev_Bno
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:09:41.174637+00:00
 -- url     : https://prove2.me/theorems/7425ee60-d14b-51dc-acf8-b99da9886f58

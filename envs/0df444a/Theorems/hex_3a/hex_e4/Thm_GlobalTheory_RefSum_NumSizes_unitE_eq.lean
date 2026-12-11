@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e4.Thm_GlobalTheory_RefSum_NumSizes_unitE_eq
 -- name    : GlobalTheory.RefSum.NumSizes.unitE_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:21:41.635568+00:00
 -- url     : https://prove2.me/theorems/3ae4d049-005e-5fc0-a396-75ec7e637a70

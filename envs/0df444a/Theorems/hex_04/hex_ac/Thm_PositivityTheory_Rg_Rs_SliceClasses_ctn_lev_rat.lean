@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ac.Thm_PositivityTheory_Rg_Rs_SliceClasses_ctn_lev_rat
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.ctn_lev_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:34:44.269759+00:00
 -- url     : https://prove2.me/theorems/04ac5801-bba8-559b-bbad-b4cc9a9b43ce

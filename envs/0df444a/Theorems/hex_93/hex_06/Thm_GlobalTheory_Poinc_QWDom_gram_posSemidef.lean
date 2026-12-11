@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_06.Thm_GlobalTheory_Poinc_QWDom_gram_posSemidef
 -- name    : GlobalTheory.Poinc.QWDom.gram_posSemidef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:35:15.314234+00:00
 -- url     : https://prove2.me/theorems/93067c93-463e-595a-9a96-bb4314b7b3dd

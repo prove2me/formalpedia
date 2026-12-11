@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e1.Thm_GlobalTheory_FrameRead_lamG_mem_lattices
 -- name    : GlobalTheory.FrameRead.lamG_mem_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:55:25.637489+00:00
 -- url     : https://prove2.me/theorems/20e18840-60dd-54e4-b4a3-464f490c279e

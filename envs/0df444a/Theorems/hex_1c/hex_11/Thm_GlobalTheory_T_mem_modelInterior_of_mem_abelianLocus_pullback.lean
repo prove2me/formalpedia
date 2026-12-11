@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_11.Thm_GlobalTheory_T_mem_modelInterior_of_mem_abelianLocus_pullback
 -- name    : GlobalTheory.T.mem_modelInterior_of_mem_abelianLocus_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:27:19.82834+00:00
 -- url     : https://prove2.me/theorems/1c111358-cff7-5e9d-9dce-40f745ef3583

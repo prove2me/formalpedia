@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_00.Thm_GlobalTheory_T_integerExponentSection_mul_eq_zero_imp_eq_zero
 -- name    : GlobalTheory.T.integerExponentSection_mul_eq_zero_imp_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:20:01.397042+00:00
 -- url     : https://prove2.me/theorems/2b00e20a-80bc-5298-bf48-e22464ca9fc8

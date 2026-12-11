@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ef.Thm_GlobalTheory_CongAssemble_isIntM_of_smul_maps
 -- name    : GlobalTheory.CongAssemble.isIntM_of_smul_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:47:23.170791+00:00
 -- url     : https://prove2.me/theorems/05efea4a-7187-54d6-8b62-cf5621c16817

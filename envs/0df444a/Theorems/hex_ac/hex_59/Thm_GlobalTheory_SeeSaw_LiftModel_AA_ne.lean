@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_59.Thm_GlobalTheory_SeeSaw_LiftModel_AA_ne
 -- name    : GlobalTheory.SeeSaw.LiftModel.AA_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:35:48.768949+00:00
 -- url     : https://prove2.me/theorems/ac596946-3579-5433-89ba-e2ba49615dd4

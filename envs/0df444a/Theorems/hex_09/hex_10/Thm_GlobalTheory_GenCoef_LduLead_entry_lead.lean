@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_10.Thm_GlobalTheory_GenCoef_LduLead_entry_lead
 -- name    : GlobalTheory.GenCoef.LduLead.entry_lead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:48:43.53977+00:00
 -- url     : https://prove2.me/theorems/0910bdac-3cb0-5f94-8369-7e5edd5dac4a

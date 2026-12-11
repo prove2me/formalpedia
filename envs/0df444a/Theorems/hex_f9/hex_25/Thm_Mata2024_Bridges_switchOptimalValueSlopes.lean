@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_25.Thm_Mata2024_Bridges_switchOptimalValueSlopes
 -- name    : Mata2024.Bridges.switchOptimalValueSlopes
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:36:03.288766+00:00
 -- url     : https://prove2.me/theorems/f925616b-5777-55cc-b9f6-66e04d295665

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_80.Thm_Mata2024_Bridges_finiteVerificationWithSource
 -- name    : Mata2024.Bridges.finiteVerificationWithSource
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:36:09.810383+00:00
 -- url     : https://prove2.me/theorems/f680fba6-eb70-5b59-9c5c-85bfbc718ef1

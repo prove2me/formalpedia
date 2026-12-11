@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ff.Thm_GlobalTheory_Mem_WeightBideterminants_weightPolynomial_mem_span_bideterminantProducts
 -- name    : GlobalTheory.Mem.WeightBideterminants.weightPolynomial_mem_span_bideterminantProducts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:50:30.346874+00:00
 -- url     : https://prove2.me/theorems/e2ff9773-ba8a-5ec4-9875-3971ced94a2b

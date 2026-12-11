@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b8.Thm_GlobalTheory_AdForm_RdLaw_finM_mul
 -- name    : GlobalTheory.AdForm.RdLaw.finM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:18:07.17938+00:00
 -- url     : https://prove2.me/theorems/f5b863a8-796a-5403-8a17-7368f004f910

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ca.Thm_GlobalTheory_OffDen_exists_den_avoid
 -- name    : GlobalTheory.OffDen.exists_den_avoid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:28:44.101991+00:00
 -- url     : https://prove2.me/theorems/43ca3bdd-c377-50fa-b08c-67770c2bf012

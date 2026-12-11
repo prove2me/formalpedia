@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_9d.Thm_GlobalTheory_T_exists_additiveFamily_representative_zariski_glue
 -- name    : GlobalTheory.T.exists_additiveFamily_representative_zariski_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:19:39.932026+00:00
 -- url     : https://prove2.me/theorems/199d6090-75e7-5d86-aa04-164890e9667a

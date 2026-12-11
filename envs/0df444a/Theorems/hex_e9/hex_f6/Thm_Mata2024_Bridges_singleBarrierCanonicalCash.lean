@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f6.Thm_Mata2024_Bridges_singleBarrierCanonicalCash
 -- name    : Mata2024.Bridges.singleBarrierCanonicalCash
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:32:51.209619+00:00
 -- url     : https://prove2.me/theorems/e9f6347f-69e7-568e-ae10-410d2234740d

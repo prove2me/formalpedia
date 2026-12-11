@@ -12663,7 +12663,7 @@
 {"parent": "ActiveSaddleSGD.lemma_5", "child": "ActiveSaddleSGD_ProjectedIterates", "via": ["statement"]}
 {"parent": "ActiveSaddleSGD.lemma_5", "child": "PathoSubgrad_Circle_Setting", "via": ["statement"]}
 {"parent": "ActiveSaddleSGD.lemma_5", "child": "ProjLikeRetr_Retractor_tangentBundle", "via": ["statement"]}
-{"parent": "ActiveSaddleSGD.lemma_7", "child": "ActiveSaddleSGD_CenterStable", "via": ["statement"]}
+{"parent": "ActiveSaddleSGD.lemma_7", "child": "ActiveSaddleSGD_CenterStable", "via": ["solution", "statement"]}
 {"parent": "ActiveSaddleSGD.lemma_9", "child": "ActiveSaddleSGD_CenterStable", "via": ["statement"]}
 {"parent": "ActiveSaddleSGD.lemma_9", "child": "ActiveSaddleSGD_ProjectedIterates", "via": ["statement"]}
 {"parent": "ActiveSaddleSGD.lemma_9", "child": "ActiveSaddleSGD_Repulsive", "via": ["statement"]}
@@ -21842,7 +21842,7 @@
 {"parent": "AggGameNet.Gossip.lemma_7", "child": "AggGameNet_Gossip_Setting", "via": ["statement"]}
 {"parent": "AggGameNet.Gossip.proposition_3", "child": "AggGameNet_Gossip_Setting", "via": ["statement"]}
 {"parent": "AggGameNet.Gossip.relations_30_31", "child": "AggGameNet_Gossip_Setting", "via": ["statement"]}
-{"parent": "AggGameNet.Gossip.vi_exists_unique", "child": "AggGameNet_Gossip_Setting", "via": ["statement"]}
+{"parent": "AggGameNet.Gossip.vi_exists_unique", "child": "AggGameNet_Gossip_Setting", "via": ["solution", "statement"]}
 {"parent": "AggGameNet.GossipConst.lemma_11", "child": "AggGameNet_GossipConst_Gossip", "via": ["statement"]}
 {"parent": "AggGameNet.GossipConst.lemma_2", "child": "AggGameNet_GossipConst_Gossip", "via": ["solution", "statement"]}
 {"parent": "AggGameNet.GossipConst.lemma_3", "child": "AggGameNet_GossipConst_Gossip", "via": ["statement"]}
@@ -21850,7 +21850,7 @@
 {"parent": "AggGameNet.GossipConst.relation_44", "child": "AggGameNet_GossipConst_Gossip", "via": ["statement"]}
 {"parent": "AggGameNet.GossipConst.relation_55_equal", "child": "AggGameNet_GossipConst_Gossip", "via": ["statement"]}
 {"parent": "AggGameNet.GossipConst.relations_30_31", "child": "AggGameNet_GossipConst_Gossip", "via": ["statement"]}
-{"parent": "AggGameNet.GossipConst.vi_exists_unique", "child": "AggGameNet_GossipConst_Game", "via": ["statement"]}
+{"parent": "AggGameNet.GossipConst.vi_exists_unique", "child": "AggGameNet_GossipConst_Game", "via": ["solution", "statement"]}
 {"parent": "AggGameNet.Sync.lemma_1", "child": "AggGameNet_Sync_Setting", "via": ["solution", "statement"]}
 {"parent": "AggGameNet.Sync.lemma_1", "child": "DistAvgNOOT.lemma_5", "via": ["solution"]}
 {"parent": "AggGameNet.Sync.lemma_2", "child": "AggGameNet_Sync_Setting", "via": ["solution", "statement"]}

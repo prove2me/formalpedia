@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_17.Thm_GlobalTheory_LogKS_FieldImage_appEquiv_apply
 -- name    : GlobalTheory.LogKS.FieldImage.appEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:59:05.083216+00:00
 -- url     : https://prove2.me/theorems/cd17ff9f-4bf0-5749-b735-b9a21f7a0312

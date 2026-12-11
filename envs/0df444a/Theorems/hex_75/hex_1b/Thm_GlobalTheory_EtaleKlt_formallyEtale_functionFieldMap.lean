@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1b.Thm_GlobalTheory_EtaleKlt_formallyEtale_functionFieldMap
 -- name    : GlobalTheory.EtaleKlt.formallyEtale_functionFieldMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:17:51.175413+00:00
 -- url     : https://prove2.me/theorems/751bc9d2-8cbd-505a-9cc2-5ee3d557bf2e

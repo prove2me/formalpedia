@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d2.Thm_GlobalTheory_T_levi_embedding_height_bound
 -- name    : GlobalTheory.T.levi_embedding_height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:12:05.299624+00:00
 -- url     : https://prove2.me/theorems/6fd2ef3a-eac4-589e-aba4-a595000c45a2

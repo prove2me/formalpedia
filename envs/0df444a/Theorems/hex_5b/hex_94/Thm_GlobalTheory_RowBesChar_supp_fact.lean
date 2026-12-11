@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_94.Thm_GlobalTheory_RowBesChar_supp_fact
 -- name    : GlobalTheory.RowBesChar.supp_fact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:57:21.288531+00:00
 -- url     : https://prove2.me/theorems/5b94dce5-9862-5046-9d84-6bab3f0bf471

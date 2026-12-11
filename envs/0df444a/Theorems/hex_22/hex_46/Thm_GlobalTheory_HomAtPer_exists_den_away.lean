@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_46.Thm_GlobalTheory_HomAtPer_exists_den_away
 -- name    : GlobalTheory.HomAtPer.exists_den_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:31:47.587199+00:00
 -- url     : https://prove2.me/theorems/2246fcbd-7ff7-555f-aec4-bb9f721cb504

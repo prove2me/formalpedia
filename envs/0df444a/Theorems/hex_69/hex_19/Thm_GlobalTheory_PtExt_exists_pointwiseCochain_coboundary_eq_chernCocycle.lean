@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_19.Thm_GlobalTheory_PtExt_exists_pointwiseCochain_coboundary_eq_chernCocycle
 -- name    : GlobalTheory.PtExt.exists_pointwiseCochain_coboundary_eq_chernCocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:11:58.507478+00:00
 -- url     : https://prove2.me/theorems/6919d186-4bac-5f23-8108-75379d5d5028

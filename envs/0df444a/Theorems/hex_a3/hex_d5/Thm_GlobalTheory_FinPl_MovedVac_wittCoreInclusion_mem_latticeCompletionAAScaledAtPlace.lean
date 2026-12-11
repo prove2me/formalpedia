@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d5.Thm_GlobalTheory_FinPl_MovedVac_wittCoreInclusion_mem_latticeCompletionAAScaledAtPlace
 -- name    : GlobalTheory.FinPl.MovedVac.wittCoreInclusion_mem_latticeCompletionAAScaledAtPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:58:53.941913+00:00
 -- url     : https://prove2.me/theorems/a3d5a52e-36a3-5c08-a135-d918a2e3bd42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f8.Thm_GlobalTheory_TupRoot_twist_eq
 -- name    : GlobalTheory.TupRoot.twist_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:37:12.03306+00:00
 -- url     : https://prove2.me/theorems/d3f80a3a-f2dd-5d43-8ef0-257eb82a699f

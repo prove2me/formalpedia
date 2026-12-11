@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_5f.Thm_GlobalTheory_HermLine_signLine_norm
 -- name    : GlobalTheory.HermLine.signLine_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:01:29.961262+00:00
 -- url     : https://prove2.me/theorems/f35f15b5-5948-5c9f-b8e7-384f2fccc0c5

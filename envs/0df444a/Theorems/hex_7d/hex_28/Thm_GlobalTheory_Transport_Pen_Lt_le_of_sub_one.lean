@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_28.Thm_GlobalTheory_Transport_Pen_Lt_le_of_sub_one
 -- name    : GlobalTheory.Transport.Pen.Lt.le_of_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:52:26.320754+00:00
 -- url     : https://prove2.me/theorems/7d28e51d-a873-51ea-a8b7-af949214c312

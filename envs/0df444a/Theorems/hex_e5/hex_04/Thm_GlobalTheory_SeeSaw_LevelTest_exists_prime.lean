@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_04.Thm_GlobalTheory_SeeSaw_LevelTest_exists_prime
 -- name    : GlobalTheory.SeeSaw.LevelTest.exists_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:31:08.583717+00:00
 -- url     : https://prove2.me/theorems/e5045a15-5137-566e-bd86-d64e923071cd

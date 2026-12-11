@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c6.Thm_GlobalTheory_CompanionTheory_ThTot_rank_one_majorant_of_parts
 -- name    : GlobalTheory.CompanionTheory.ThTot.rank_one_majorant_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:46:58.646592+00:00
 -- url     : https://prove2.me/theorems/d4c61131-37b9-54e3-8c50-43579791d2dc

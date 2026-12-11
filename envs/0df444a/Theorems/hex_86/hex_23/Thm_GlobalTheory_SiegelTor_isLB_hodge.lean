@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_23.Thm_GlobalTheory_SiegelTor_isLB_hodge
 -- name    : GlobalTheory.SiegelTor.isLB_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:23:18.454165+00:00
 -- url     : https://prove2.me/theorems/8623d76b-d104-57d5-b2ce-e23c99ed9da6

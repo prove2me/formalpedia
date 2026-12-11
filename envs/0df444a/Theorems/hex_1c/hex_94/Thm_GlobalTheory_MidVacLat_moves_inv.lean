@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_94.Thm_GlobalTheory_MidVacLat_moves_inv
 -- name    : GlobalTheory.MidVacLat.moves_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:23:29.16456+00:00
 -- url     : https://prove2.me/theorems/1c946646-fa74-5bc7-9b98-53c66160d04d

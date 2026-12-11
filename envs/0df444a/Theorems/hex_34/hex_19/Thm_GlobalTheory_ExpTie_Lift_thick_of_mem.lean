@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_19.Thm_GlobalTheory_ExpTie_Lift_thick_of_mem
 -- name    : GlobalTheory.ExpTie.Lift.thick_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:51:47.326679+00:00
 -- url     : https://prove2.me/theorems/3419febe-1595-5151-bd69-24b1b6dfb77e

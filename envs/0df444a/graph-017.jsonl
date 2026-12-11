@@ -25587,9 +25587,9 @@
 {"parent": "HeilmanPropeller.lemma_2_1", "child": "GaussianPropeller", "via": ["statement"]}
 {"parent": "HeilmanPropeller.lemma_2_1", "child": "HeilmanPropeller_MaximizesAmong", "via": ["statement"]}
 {"parent": "HeilmanPropeller.lemma_2_1", "child": "OAI_Probability_GaussianPropeller_Dual", "via": ["statement"]}
-{"parent": "HeilmanPropeller.lemma_2_3", "child": "GaussianPropeller", "via": ["statement"]}
-{"parent": "HeilmanPropeller.lemma_2_3", "child": "HeilmanPropeller_AchievesCk", "via": ["statement"]}
-{"parent": "HeilmanPropeller.lemma_2_3", "child": "OAI_Probability_GaussianPropeller_Dual", "via": ["statement"]}
+{"parent": "HeilmanPropeller.lemma_2_3", "child": "GaussianPropeller", "via": ["solution", "statement"]}
+{"parent": "HeilmanPropeller.lemma_2_3", "child": "HeilmanPropeller_AchievesCk", "via": ["solution", "statement"]}
+{"parent": "HeilmanPropeller.lemma_2_3", "child": "OAI_Probability_GaussianPropeller_Dual", "via": ["solution", "statement"]}
 {"parent": "HeilmanPropeller.lemma_3_1", "child": "GaussianPropeller", "via": ["statement"]}
 {"parent": "HeilmanPropeller.lemma_3_1", "child": "OAI_Probability_GaussianPropeller_Dual", "via": ["statement"]}
 {"parent": "HeilmanPropeller.lemma_5_1", "child": "GaussianPropeller", "via": ["statement"]}
@@ -25601,8 +25601,8 @@
 {"parent": "HeilmanPropeller.lemma_7_1", "child": "GaussianPropeller", "via": ["statement"]}
 {"parent": "HeilmanPropeller.lemma_7_1", "child": "HeilmanPropeller_AchievesCk", "via": ["statement"]}
 {"parent": "HeilmanPropeller.remark_1_2", "child": "GaussianPropeller", "via": ["solution", "statement"]}
-{"parent": "HeilmanPropeller.remark_2_2", "child": "GaussianPropeller", "via": ["statement"]}
-{"parent": "HeilmanPropeller.remark_2_2", "child": "HeilmanPropeller_MaximizesAmong", "via": ["statement"]}
+{"parent": "HeilmanPropeller.remark_2_2", "child": "GaussianPropeller", "via": ["solution", "statement"]}
+{"parent": "HeilmanPropeller.remark_2_2", "child": "HeilmanPropeller_MaximizesAmong", "via": ["solution", "statement"]}
 {"parent": "HeilmanPropeller_AchievesCk", "child": "GaussianPropeller", "via": ["statement"]}
 {"parent": "HeilmanPropeller_MaximizesAmong", "child": "GaussianPropeller", "via": ["statement"]}
 {"parent": "HeisenbergRep.Knill.anticommute_conj_neg", "child": "QAlgorithms_Defs_QECC", "via": ["solution", "statement"]}

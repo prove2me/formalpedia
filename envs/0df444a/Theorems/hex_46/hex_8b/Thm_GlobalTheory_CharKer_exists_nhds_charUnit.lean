@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_8b.Thm_GlobalTheory_CharKer_exists_nhds_charUnit
 -- name    : GlobalTheory.CharKer.exists_nhds_charUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:01:35.146703+00:00
 -- url     : https://prove2.me/theorems/468bd142-42c4-530e-b0e3-c221e2c8d647

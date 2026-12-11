@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_bc.Thm_GlobalTheory_FrobOrbit_cm_generator_sq_quadratic_eq
 -- name    : GlobalTheory.FrobOrbit.cm_generator_sq_quadratic_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:07:29.42091+00:00
 -- url     : https://prove2.me/theorems/bebcd7bc-82fc-5e45-93e3-288ad6359598

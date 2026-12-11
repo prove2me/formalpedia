@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_34.Thm_GlobalTheory_FlipFixSum_half_two
 -- name    : GlobalTheory.FlipFixSum.half_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:04:17.911902+00:00
 -- url     : https://prove2.me/theorems/e234251c-6b2e-5f77-af25-0aa1eb7df584

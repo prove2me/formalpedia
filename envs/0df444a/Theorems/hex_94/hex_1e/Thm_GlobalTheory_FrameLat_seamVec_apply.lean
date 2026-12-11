@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_1e.Thm_GlobalTheory_FrameLat_seamVec_apply
 -- name    : GlobalTheory.FrameLat.seamVec_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:35:29.375708+00:00
 -- url     : https://prove2.me/theorems/941e82b8-c112-5c21-aceb-6d60ceab9bfd

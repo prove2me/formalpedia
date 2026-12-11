@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d4.Thm_Mata2024_Bridges_independentStoppedRegulatorCash
 -- name    : Mata2024.Bridges.independentStoppedRegulatorCash
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:05:54.72353+00:00
 -- url     : https://prove2.me/theorems/f7d4559c-5c52-5ee3-a6a3-9b8364d90b48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d0.Thm_GlobalTheory_Mem_Top_Bl_TieModel_exists_isFormOf
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.exists_isFormOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:39:47.440768+00:00
 -- url     : https://prove2.me/theorems/b7d09d26-2b97-5df1-b883-6ff774ecedcb

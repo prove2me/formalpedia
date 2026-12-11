@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_1a.Thm_GlobalTheory_LocMod_Place_intInd_mem_SB
 -- name    : GlobalTheory.LocMod.Place.intInd_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:39:42.684043+00:00
 -- url     : https://prove2.me/theorems/081a5529-8731-5126-8f63-7af6c5660dbb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_70.Thm_GlobalTheory_CompanionTheory_HopfLe_DnCup_front_eq_incl
 -- name    : GlobalTheory.CompanionTheory.HopfLe.DnCup.front_eq_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:19:25.24663+00:00
 -- url     : https://prove2.me/theorems/6c7067a0-5195-51fd-882a-bb6cb6b7da07

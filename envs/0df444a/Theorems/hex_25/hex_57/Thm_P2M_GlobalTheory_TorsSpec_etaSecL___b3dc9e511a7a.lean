@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_57.Thm_P2M_GlobalTheory_TorsSpec_etaSecL___b3dc9e511a7a
 -- name    : P2M_GlobalTheory_TorsSpec_etaSecL___b3dc9e511a7a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:35:53.843469+00:00
 -- url     : https://prove2.me/theorems/2557ba60-b4b0-5911-9344-5457acb7298f

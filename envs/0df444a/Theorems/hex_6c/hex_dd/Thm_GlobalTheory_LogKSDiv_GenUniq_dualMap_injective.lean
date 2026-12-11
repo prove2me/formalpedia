@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_dd.Thm_GlobalTheory_LogKSDiv_GenUniq_dualMap_injective
 -- name    : GlobalTheory.LogKSDiv.GenUniq.dualMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:06:06.166562+00:00
 -- url     : https://prove2.me/theorems/6cdd4ff6-8b26-5a7b-9be3-26fae20d751f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_61.Thm_GlobalTheory_BotTranslate_compAt_mt_of_suppAt
 -- name    : GlobalTheory.BotTranslate.compAt_mt_of_suppAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:58:49.633599+00:00
 -- url     : https://prove2.me/theorems/5f616eb0-e2fd-5587-9f25-56d447dc960f

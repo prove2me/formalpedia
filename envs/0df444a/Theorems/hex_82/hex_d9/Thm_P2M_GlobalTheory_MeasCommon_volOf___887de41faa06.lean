@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_d9.Thm_P2M_GlobalTheory_MeasCommon_volOf___887de41faa06
 -- name    : P2M_GlobalTheory_MeasCommon_volOf___887de41faa06
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:29:05.818488+00:00
 -- url     : https://prove2.me/theorems/82d999cf-a542-5f9d-9ac4-b9b2fa3529bd

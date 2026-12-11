@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_dc.Thm_GlobalTheory_CompHS_nonempty_choice
 -- name    : GlobalTheory.CompHS.nonempty_choice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:59:46.161465+00:00
 -- url     : https://prove2.me/theorems/73dcc3d0-c1c7-5a52-b3f3-8b996edd810e

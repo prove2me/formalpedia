@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_6c.Thm_GlobalTheory_RepresentativesImage_isReps_image
 -- name    : GlobalTheory.RepresentativesImage.isReps_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:40:03.519183+00:00
 -- url     : https://prove2.me/theorems/886c7604-5993-534d-ac96-32607b0d39e1

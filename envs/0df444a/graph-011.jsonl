@@ -16746,10 +16746,10 @@
 {"parent": "FrontierMathLean_DimitrovConjecture3", "child": "FrontierMathLean_NesbittRatioInequality", "via": ["statement"]}
 {"parent": "FrontierMathLean_DimitrovConjecture3Equality", "child": "FrontierMathLean_DimitrovConjecture3", "via": ["statement"]}
 {"parent": "FrontierMathLean_ThreeTermInequality", "child": "FrontierMathLean_AbstractInequality", "via": ["statement"]}
-{"parent": "FuchsThesis.Broadcast.eq_4_101", "child": "FuchsThesis_Broadcast_IsBroadcast", "via": ["statement"]}
+{"parent": "FuchsThesis.Broadcast.eq_4_101", "child": "FuchsThesis_Broadcast_IsBroadcast", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Broadcast.eq_4_101", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "FuchsThesis.Broadcast.eq_4_55", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "FuchsThesis.Broadcast.eq_4_55", "child": "WildeQIT_partialTrace", "via": ["statement"]}
+{"parent": "FuchsThesis.Broadcast.eq_4_55", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Broadcast.eq_4_55", "child": "WildeQIT_partialTrace", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Broadcast.eq_4_57", "child": "QAlgorithms_Defs_QuantumInformation", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Broadcast.eq_4_57", "child": "QAlgorithms_Papers_Independent_Information100_P50", "via": ["solution"]}
 {"parent": "FuchsThesis.Broadcast.eq_4_57", "child": "WildeQIT.Purification.exists_unitary_eq_mul_of_mul_conjTranspose_eq", "via": ["solution"]}
@@ -16809,8 +16809,8 @@
 {"parent": "FuchsThesis.Broadcast.fidelity_range", "child": "WildeQIT_fidelity", "via": ["solution"]}
 {"parent": "FuchsThesis.Broadcast.fidelity_range", "child": "WildeQIT_traceDist", "via": ["solution"]}
 {"parent": "FuchsThesis.Broadcast.fidelity_range", "child": "WildeQIT_traceNorm", "via": ["solution"]}
-{"parent": "FuchsThesis.Broadcast.no_broadcasting", "child": "FuchsThesis_Broadcast_IsBroadcast", "via": ["statement"]}
-{"parent": "FuchsThesis.Broadcast.no_broadcasting", "child": "FuchsThesis_Broadcast_IsClone", "via": ["statement"]}
+{"parent": "FuchsThesis.Broadcast.no_broadcasting", "child": "FuchsThesis_Broadcast_IsBroadcast", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Broadcast.no_broadcasting", "child": "FuchsThesis_Broadcast_IsClone", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Broadcast.no_broadcasting", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "FuchsThesis.Chernoff.eq_2_11", "child": "CalibratedCE_Forecast_IsDist", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Chernoff.eq_2_11", "child": "FuchsThesis_Chernoff_IsBayesDecision", "via": ["solution", "statement"]}
@@ -16953,8 +16953,8 @@
 {"parent": "FuchsThesis.Helstrom.eq_3_15", "child": "FuchsThesis_Helstrom_gammaOp", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Helstrom.eq_3_15", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Helstrom.eq_3_15", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
-{"parent": "FuchsThesis.Helstrom.eq_3_18", "child": "FuchsThesis_Helstrom_gammaOp", "via": ["statement"]}
-{"parent": "FuchsThesis.Helstrom.eq_3_18", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "FuchsThesis.Helstrom.eq_3_18", "child": "FuchsThesis_Helstrom_gammaOp", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Helstrom.eq_3_18", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Helstrom.eq_3_19", "child": "FuchsThesis_Helstrom_gammaOp", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Helstrom.eq_3_19", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Helstrom.eq_3_23", "child": "FuchsThesis_Helstrom_bayesError", "via": ["solution", "statement"]}
@@ -16971,35 +16971,35 @@
 {"parent": "FuchsThesis.Holevo.eq_3_156", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Holevo.eq_3_156", "child": "FuchsVdGraaf_outcomeDist", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Holevo.eq_3_156", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_160", "child": "FuchsThesis_Holevo_eigCoord", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_160", "child": "FuchsThesis_Holevo_eigval", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_160", "child": "FuchsThesis_Holevo_holevoS", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_160", "child": "FuchsThesis_Holevo_mixState", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_160", "child": "FuchsThesis_Holevo_phi", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_160", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_167", "child": "FuchsThesis_Holevo_IsIntermediateL", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_167", "child": "FuchsThesis_Holevo_accessibleInfo", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_167", "child": "FuchsThesis_Holevo_holevoS", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_167", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_181", "child": "FuchsThesis_Holevo_eigCoord", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_181", "child": "FuchsThesis_Holevo_eigval", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_181", "child": "FuchsThesis_Holevo_lyapInv", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_181", "child": "FuchsThesis_Holevo_mixState", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_181", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_160", "child": "FuchsThesis_Holevo_eigCoord", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_160", "child": "FuchsThesis_Holevo_eigval", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_160", "child": "FuchsThesis_Holevo_holevoS", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_160", "child": "FuchsThesis_Holevo_mixState", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_160", "child": "FuchsThesis_Holevo_phi", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_160", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_167", "child": "FuchsThesis_Holevo_IsIntermediateL", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_167", "child": "FuchsThesis_Holevo_accessibleInfo", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_167", "child": "FuchsThesis_Holevo_holevoS", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_167", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_181", "child": "FuchsThesis_Holevo_eigCoord", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_181", "child": "FuchsThesis_Holevo_eigval", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_181", "child": "FuchsThesis_Holevo_lyapInv", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_181", "child": "FuchsThesis_Holevo_mixState", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_181", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Holevo.eq_3_182", "child": "FuchsThesis_Holevo_lyapInv", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Holevo.eq_3_182", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_183", "child": "FuchsThesis_Holevo_eigCoord", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_183", "child": "FuchsThesis_Holevo_eigval", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_183", "child": "FuchsThesis_Holevo_lyapInv", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_183", "child": "FuchsThesis_Holevo_mixState", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_183", "child": "FuchsThesis_Holevo_mutualInfo", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_183", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_183", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_188", "child": "FuchsThesis_Holevo_eigCoord", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_188", "child": "FuchsThesis_Holevo_eigval", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_188", "child": "FuchsThesis_Holevo_mixState", "via": ["statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_183", "child": "FuchsThesis_Holevo_eigCoord", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_183", "child": "FuchsThesis_Holevo_eigval", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_183", "child": "FuchsThesis_Holevo_lyapInv", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_183", "child": "FuchsThesis_Holevo_mixState", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_183", "child": "FuchsThesis_Holevo_mutualInfo", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_183", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_183", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_188", "child": "FuchsThesis_Holevo_eigCoord", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_188", "child": "FuchsThesis_Holevo_eigval", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_188", "child": "FuchsThesis_Holevo_mixState", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Holevo.eq_3_188", "child": "FuchsThesis_Holevo_phi", "via": ["statement"]}
-{"parent": "FuchsThesis.Holevo.eq_3_188", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "FuchsThesis.Holevo.eq_3_188", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Holevo.eq_3_189", "child": "FuchsThesis_Holevo_phi", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.HonestExpert.eq_2_50", "child": "FuchsThesis_HonestExpert_KeepsHonest", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.HonestExpert.eq_2_54_2_56", "child": "FuchsThesis_HonestExpert_KeepsHonest", "via": ["solution", "statement"]}

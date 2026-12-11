@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0f.Thm_GlobalTheory_SummandEig_frameReps
 -- name    : GlobalTheory.SummandEig.frameReps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:30:34.403724+00:00
 -- url     : https://prove2.me/theorems/db0fca3f-3441-5d12-868d-c8403b7e1cc8

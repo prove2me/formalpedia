@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_34.Thm_GlobalTheory_VanishAwayInt_intAtA_of_prV_eq_zero
 -- name    : GlobalTheory.VanishAwayInt.intAtA_of_prV_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:23:12.936029+00:00
 -- url     : https://prove2.me/theorems/7f342ef3-3980-5a11-9230-11e6fed32dd0

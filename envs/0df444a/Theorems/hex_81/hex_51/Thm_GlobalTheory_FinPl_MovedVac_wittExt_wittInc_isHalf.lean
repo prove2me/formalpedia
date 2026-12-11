@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_51.Thm_GlobalTheory_FinPl_MovedVac_wittExt_wittInc_isHalf
 -- name    : GlobalTheory.FinPl.MovedVac.wittExt_wittInc_isHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:00:23.536289+00:00
 -- url     : https://prove2.me/theorems/81519cf3-4bfe-59b8-9954-dd8498969b15

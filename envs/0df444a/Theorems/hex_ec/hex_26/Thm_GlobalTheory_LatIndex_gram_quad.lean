@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_26.Thm_GlobalTheory_LatIndex_gram_quad
 -- name    : GlobalTheory.LatIndex.gram_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:59:40.309592+00:00
 -- url     : https://prove2.me/theorems/ec260e81-90fe-59f9-b522-aef1cdc8b319

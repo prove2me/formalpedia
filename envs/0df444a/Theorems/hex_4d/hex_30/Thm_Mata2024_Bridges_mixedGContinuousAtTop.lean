@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_30.Thm_Mata2024_Bridges_mixedGContinuousAtTop
 -- name    : Mata2024.Bridges.mixedGContinuousAtTop
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:47:56.154922+00:00
 -- url     : https://prove2.me/theorems/4d3097b8-484c-5306-938b-ab4b167f77c1

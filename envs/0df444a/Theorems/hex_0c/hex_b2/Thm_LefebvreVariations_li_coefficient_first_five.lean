@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b2.Thm_LefebvreVariations_li_coefficient_first_five
 -- name    : LefebvreVariations.li_coefficient_first_five
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:19:29.234873+00:00
 -- url     : https://prove2.me/theorems/0cb22d08-0e58-4e96-989e-9565003d1d6d

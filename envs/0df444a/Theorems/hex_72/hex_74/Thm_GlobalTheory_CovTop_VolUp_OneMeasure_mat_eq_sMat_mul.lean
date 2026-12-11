@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_74.Thm_GlobalTheory_CovTop_VolUp_OneMeasure_mat_eq_sMat_mul
 -- name    : GlobalTheory.CovTop.VolUp.OneMeasure.mat_eq_sMat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:27:11.844439+00:00
 -- url     : https://prove2.me/theorems/7274ad55-eaf4-5eac-8ef8-5ed1772db88f

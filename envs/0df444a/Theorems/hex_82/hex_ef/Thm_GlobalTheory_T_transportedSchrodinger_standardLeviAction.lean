@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ef.Thm_GlobalTheory_T_transportedSchrodinger_standardLeviAction
 -- name    : GlobalTheory.T.transportedSchrodinger_standardLeviAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:08:10.320345+00:00
 -- url     : https://prove2.me/theorems/82ef645c-bab9-59b3-8059-cec268fe578e

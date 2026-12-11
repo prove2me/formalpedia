@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_88.Thm_GlobalTheory_PtExt_OmRes_cotMap_res_om
 -- name    : GlobalTheory.PtExt.OmRes.cotMap_res_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:41:19.358712+00:00
 -- url     : https://prove2.me/theorems/a78819dc-fd54-5169-895f-319ecdf4b70f

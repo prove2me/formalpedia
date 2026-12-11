@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a4.Thm_GlobalTheory_EqvFib_descend
 -- name    : GlobalTheory.EqvFib.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:51:52.079502+00:00
 -- url     : https://prove2.me/theorems/3ea47346-4374-59ee-a9e9-de78b4a3f2c5

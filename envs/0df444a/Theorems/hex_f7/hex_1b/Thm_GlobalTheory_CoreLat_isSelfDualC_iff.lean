@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_1b.Thm_GlobalTheory_CoreLat_isSelfDualC_iff
 -- name    : GlobalTheory.CoreLat.isSelfDualC_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:07:54.108711+00:00
 -- url     : https://prove2.me/theorems/f71bbbb1-6b7d-5e9b-847b-f06b4f323d4d

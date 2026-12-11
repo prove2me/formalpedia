@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_66.Thm_DaviesMFHeis_theorem_3_9
 -- name    : DaviesMFHeis.theorem_3_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:16:02.042728+00:00
 -- url     : https://prove2.me/theorems/4866d1eb-f101-5c14-b71b-59091cefefad

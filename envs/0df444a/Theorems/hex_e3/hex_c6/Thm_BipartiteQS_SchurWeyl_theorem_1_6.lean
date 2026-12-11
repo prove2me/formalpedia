@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c6.Thm_BipartiteQS_SchurWeyl_theorem_1_6
 -- name    : BipartiteQS.SchurWeyl.theorem_1_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:59:53.99483+00:00
 -- url     : https://prove2.me/theorems/e3c66520-6ca4-519c-a9e4-ef32336151b4

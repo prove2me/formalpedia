@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a8.Thm_GlobalTheory_LocMod_SplitCompl_exists_place
 -- name    : GlobalTheory.LocMod.SplitCompl.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:06:40.568651+00:00
 -- url     : https://prove2.me/theorems/c9a845ee-c147-5e49-8eec-4819b4aba448

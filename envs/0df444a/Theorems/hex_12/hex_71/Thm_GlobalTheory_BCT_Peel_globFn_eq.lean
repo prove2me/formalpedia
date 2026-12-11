@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_71.Thm_GlobalTheory_BCT_Peel_globFn_eq
 -- name    : GlobalTheory.BCT.Peel.globFn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:25:31.773721+00:00
 -- url     : https://prove2.me/theorems/12713b0c-8574-5b74-8f65-d88ea1456f95

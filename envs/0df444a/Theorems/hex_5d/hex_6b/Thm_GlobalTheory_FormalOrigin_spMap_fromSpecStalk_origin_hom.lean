@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_6b.Thm_GlobalTheory_FormalOrigin_spMap_fromSpecStalk_origin_hom
 -- name    : GlobalTheory.FormalOrigin.spMap_fromSpecStalk_origin_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:38:20.889746+00:00
 -- url     : https://prove2.me/theorems/5d6bb296-24bf-55a2-9f09-388f08abe365

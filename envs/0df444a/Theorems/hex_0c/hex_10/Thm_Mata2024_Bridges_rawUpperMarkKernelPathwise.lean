@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_10.Thm_Mata2024_Bridges_rawUpperMarkKernelPathwise
 -- name    : Mata2024.Bridges.rawUpperMarkKernelPathwise
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:33:07.74521+00:00
 -- url     : https://prove2.me/theorems/0c10d508-420d-5cfb-8ed5-825ae4a71c03

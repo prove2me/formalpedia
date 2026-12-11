@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ea.Thm_DaviesMFHeis_proposition_B_2
 -- name    : DaviesMFHeis.proposition_B_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:55.326066+00:00
 -- url     : https://prove2.me/theorems/abeaf3d3-22c8-536c-b92f-e1b47f1c7641

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_83.Thm_GlobalTheory_BaseChain_stageY_is
 -- name    : GlobalTheory.BaseChain.stageY_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:23:27.186965+00:00
 -- url     : https://prove2.me/theorems/bd831804-0ef9-5a08-8eb3-3893233c79e2

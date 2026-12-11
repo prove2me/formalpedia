@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_58.Thm_UpperTheory_exists_unitaryAutomorphicForm_of_weightVectorValued
 -- name    : UpperTheory.exists_unitaryAutomorphicForm_of_weightVectorValued
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:06:54.693204+00:00
 -- url     : https://prove2.me/theorems/225877a7-df83-584e-bd23-9f1ebc0549aa

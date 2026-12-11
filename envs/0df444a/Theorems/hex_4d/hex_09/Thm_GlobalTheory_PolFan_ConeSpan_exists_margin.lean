@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_09.Thm_GlobalTheory_PolFan_ConeSpan_exists_margin
 -- name    : GlobalTheory.PolFan.ConeSpan.exists_margin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:45:17.306014+00:00
 -- url     : https://prove2.me/theorems/4d0988a6-d630-58cd-ac6f-03c77b0a17f5

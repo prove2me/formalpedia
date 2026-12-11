@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_71.Thm_GlobalTheory_PrinFrame_rowChi_eq_one
 -- name    : GlobalTheory.PrinFrame.rowChi_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:24:06.804225+00:00
 -- url     : https://prove2.me/theorems/8c71af86-fd6b-558d-965b-db9d29ec1769

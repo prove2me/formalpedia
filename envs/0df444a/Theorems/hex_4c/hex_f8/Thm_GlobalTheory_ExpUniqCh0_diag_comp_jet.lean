@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f8.Thm_GlobalTheory_ExpUniqCh0_diag_comp_jet
 -- name    : GlobalTheory.ExpUniqCh0.diag_comp_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:13:29.311747+00:00
 -- url     : https://prove2.me/theorems/4cf84644-0488-547c-98c8-fb60eb156de4

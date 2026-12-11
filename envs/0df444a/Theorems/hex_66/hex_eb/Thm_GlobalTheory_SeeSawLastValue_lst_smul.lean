@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_eb.Thm_GlobalTheory_SeeSawLastValue_lst_smul
 -- name    : GlobalTheory.SeeSawLastValue.lst_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:06:37.688413+00:00
 -- url     : https://prove2.me/theorems/66eb65c5-595b-5a6d-b7c4-a1cbc60f0e84

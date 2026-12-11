@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ad.Thm_GlobalTheory_CovTop_SizedCover_stable_of_normal
 -- name    : GlobalTheory.CovTop.SizedCover.stable_of_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:12:27.305567+00:00
 -- url     : https://prove2.me/theorems/5fadf7e3-2c7e-50ee-a823-cecac0a4f56f

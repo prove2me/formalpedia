@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c3.Thm_GlobalTheory_CovTop_VolUp_OneMeasure_norm_det_mat
 -- name    : GlobalTheory.CovTop.VolUp.OneMeasure.norm_det_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:39:08.562052+00:00
 -- url     : https://prove2.me/theorems/fbc360c5-1991-5da1-9229-84d7c0ef1fea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f8.Thm_GlobalTheory_ShareOn_lact_mul_lact
 -- name    : GlobalTheory.ShareOn.lact_mul_lact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:03:49.239961+00:00
 -- url     : https://prove2.me/theorems/60f8a108-566f-5a7f-9f2d-7e53774af00c

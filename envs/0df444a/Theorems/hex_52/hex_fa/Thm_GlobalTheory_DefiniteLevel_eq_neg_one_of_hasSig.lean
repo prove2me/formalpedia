@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_fa.Thm_GlobalTheory_DefiniteLevel_eq_neg_one_of_hasSig
 -- name    : GlobalTheory.DefiniteLevel.eq_neg_one_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:55:55.113318+00:00
 -- url     : https://prove2.me/theorems/52fa8ce3-b27f-5831-9fe4-b487f4ed1b28

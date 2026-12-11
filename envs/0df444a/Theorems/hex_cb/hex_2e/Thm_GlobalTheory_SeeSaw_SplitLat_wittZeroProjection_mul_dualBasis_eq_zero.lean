@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_2e.Thm_GlobalTheory_SeeSaw_SplitLat_wittZeroProjection_mul_dualBasis_eq_zero
 -- name    : GlobalTheory.SeeSaw.SplitLat.wittZeroProjection_mul_dualBasis_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:33:38.006747+00:00
 -- url     : https://prove2.me/theorems/cb2ef1fe-10eb-5c4c-8e84-3144cc89f96b

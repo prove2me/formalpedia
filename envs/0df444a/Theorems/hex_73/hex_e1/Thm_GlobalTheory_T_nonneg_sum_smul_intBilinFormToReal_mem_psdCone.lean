@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e1.Thm_GlobalTheory_T_nonneg_sum_smul_intBilinFormToReal_mem_psdCone
 -- name    : GlobalTheory.T.nonneg_sum_smul_intBilinFormToReal_mem_psdCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:38:06.512999+00:00
 -- url     : https://prove2.me/theorems/73e129b8-4b04-5412-9422-3e689adb6bf3

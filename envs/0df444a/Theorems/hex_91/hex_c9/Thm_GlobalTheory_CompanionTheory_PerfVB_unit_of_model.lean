@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c9.Thm_GlobalTheory_CompanionTheory_PerfVB_unit_of_model
 -- name    : GlobalTheory.CompanionTheory.PerfVB.unit_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:46:37.591621+00:00
 -- url     : https://prove2.me/theorems/91c99e8a-79d8-58bf-aa9d-22cccf07d93e

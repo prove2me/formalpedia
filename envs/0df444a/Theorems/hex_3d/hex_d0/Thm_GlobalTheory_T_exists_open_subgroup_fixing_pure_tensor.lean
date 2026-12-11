@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_d0.Thm_GlobalTheory_T_exists_open_subgroup_fixing_pure_tensor
 -- name    : GlobalTheory.T.exists_open_subgroup_fixing_pure_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:40:46.300973+00:00
 -- url     : https://prove2.me/theorems/3dd07e2d-3445-5f39-b887-7c0111a8b9e2

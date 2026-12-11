@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_16.Thm_GlobalTheory_BotClassDict_transport
 -- name    : GlobalTheory.BotClassDict.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:34:23.852313+00:00
 -- url     : https://prove2.me/theorems/5f1669dd-16fc-591f-8434-547c0bc7c4a0

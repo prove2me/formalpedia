@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c9.Thm_P2M_GlobalTheory_SiegelTor_cycBase___447328cb2f7f
 -- name    : P2M_GlobalTheory_SiegelTor_cycBase___447328cb2f7f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:16:45.873323+00:00
 -- url     : https://prove2.me/theorems/63c93f7a-e6c0-5179-b15e-00a9eb75a1d0

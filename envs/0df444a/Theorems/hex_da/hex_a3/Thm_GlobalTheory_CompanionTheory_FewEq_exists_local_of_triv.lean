@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a3.Thm_GlobalTheory_CompanionTheory_FewEq_exists_local_of_triv
 -- name    : GlobalTheory.CompanionTheory.FewEq.exists_local_of_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:22:39.421249+00:00
 -- url     : https://prove2.me/theorems/daa3f945-40ef-5413-9c0f-1adb5fffa1fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f0.Thm_GlobalTheory_FnPull_functionFieldMap_act
 -- name    : GlobalTheory.FnPull.functionFieldMap_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:21:48.177027+00:00
 -- url     : https://prove2.me/theorems/2df0d82b-4284-5352-8dc8-4b7fbe69d8c7

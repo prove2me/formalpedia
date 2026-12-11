@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_1b.Thm_Mata2024_main_results
 -- name    : Mata2024.main_results
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:25:04.305232+00:00
 -- url     : https://prove2.me/theorems/fb1bc646-84e3-5ce9-8f3d-75b1e6024502

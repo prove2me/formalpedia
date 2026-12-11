@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6c.Thm_P2M_GlobalTheory_NefStep_L__headWt_58f616bd5667
 -- name    : P2M_GlobalTheory_NefStep_L__headWt_58f616bd5667
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:40:07.952491+00:00
 -- url     : https://prove2.me/theorems/946cd81d-24d8-51d7-ba7b-1de5c315622c

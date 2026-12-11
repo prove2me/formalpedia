@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_3a.Thm_GlobalTheory_AdForm_RdLaw_rat_finM
 -- name    : GlobalTheory.AdForm.RdLaw.rat_finM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:18:17.981468+00:00
 -- url     : https://prove2.me/theorems/1c3a744c-b535-5b4c-98ff-a93f01757995

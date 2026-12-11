@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_42.Thm_GlobalTheory_ExpTie_Lift_other_of_not_thick
 -- name    : GlobalTheory.ExpTie.Lift.other_of_not_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:14:51.00107+00:00
 -- url     : https://prove2.me/theorems/61423356-e5f7-5575-b4c7-1cd561a9a86f

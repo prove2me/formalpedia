@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ab.Thm_GlobalTheory_AddLineField_additive_eq_lam_of_ample
 -- name    : GlobalTheory.AddLineField.additive_eq_lam_of_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:45:02.281477+00:00
 -- url     : https://prove2.me/theorems/6fabd486-1cba-5dc1-8f2d-53cadf9e9ca9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_1d.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_tens_slice
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.tens_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:49:59.42268+00:00
 -- url     : https://prove2.me/theorems/b51defac-70d9-538d-9f27-734c3634cd74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_5f.Thm_QAlgorithms_Papers_Independent_Intake100_P73_pinsker_full_l1
 -- name    : QAlgorithms.Papers.Independent.Intake100.P73.pinsker_full_l1
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T14:59:32.409833+00:00
 -- url     : https://prove2.me/theorems/115f6c5f-c75e-4b73-b209-623860ff8a1a

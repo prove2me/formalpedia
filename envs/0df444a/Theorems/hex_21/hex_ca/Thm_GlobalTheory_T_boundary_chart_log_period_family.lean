@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ca.Thm_GlobalTheory_T_boundary_chart_log_period_family
 -- name    : GlobalTheory.T.boundary_chart_log_period_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:17:26.662499+00:00
 -- url     : https://prove2.me/theorems/21cab1b4-3ba7-5902-899a-495dbae021b0

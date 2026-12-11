@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_51.Thm_GlobalTheory_BaseChain_rows_mem_CC
 -- name    : GlobalTheory.BaseChain.rows_mem_CC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:46:04.144018+00:00
 -- url     : https://prove2.me/theorems/4c516bdc-3780-5438-8431-0bc82ba90808

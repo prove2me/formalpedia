@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_66.Thm_GlobalTheory_CompanionTheory_HyperbolicDecompositionLaw_law
 -- name    : GlobalTheory.CompanionTheory.HyperbolicDecompositionLaw.law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:54:14.021487+00:00
 -- url     : https://prove2.me/theorems/ff6675e4-1a12-5f2c-ba6d-080af98c910a

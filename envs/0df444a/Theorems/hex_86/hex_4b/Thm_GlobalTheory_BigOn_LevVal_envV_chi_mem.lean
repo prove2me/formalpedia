@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_4b.Thm_GlobalTheory_BigOn_LevVal_envV_chi_mem
 -- name    : GlobalTheory.BigOn.LevVal.envV_chi_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:35:08.357365+00:00
 -- url     : https://prove2.me/theorems/864b06f7-3656-50a0-bdbe-a05a9cddae95

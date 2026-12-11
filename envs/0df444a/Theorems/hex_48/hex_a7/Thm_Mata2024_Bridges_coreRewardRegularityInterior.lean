@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a7.Thm_Mata2024_Bridges_coreRewardRegularityInterior
 -- name    : Mata2024.Bridges.coreRewardRegularityInterior
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:32:10.263883+00:00
 -- url     : https://prove2.me/theorems/48a71886-73dd-5b46-abf7-88ced34f2e66

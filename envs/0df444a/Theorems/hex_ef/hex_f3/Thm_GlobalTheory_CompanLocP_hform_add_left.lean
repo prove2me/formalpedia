@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f3.Thm_GlobalTheory_CompanLocP_hform_add_left
 -- name    : GlobalTheory.CompanLocP.hform_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:41:00.840708+00:00
 -- url     : https://prove2.me/theorems/eff35411-fe78-5525-a4cd-9a79c9eafccf

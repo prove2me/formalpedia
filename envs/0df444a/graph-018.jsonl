@@ -20899,7 +20899,7 @@
 {"parent": "HyperMatchDelay.Batching.observation_3", "child": "HyperMatchDelay_Batching_Model", "via": ["solution", "statement"]}
 {"parent": "HyperMatchDelay.Batching.reduction_4", "child": "HyperMatchDelay_Batching_Model", "via": ["solution", "statement"]}
 {"parent": "HyperMatchDelay.Batching.theorem_3", "child": "HyperMatchDelay_Batching_Model", "via": ["solution", "statement"]}
-{"parent": "HyperbolicBackstepping.Kernel.lemma_A_3", "child": "HyperbolicBackstepping_Kernel_Goursat", "via": ["statement"]}
+{"parent": "HyperbolicBackstepping.Kernel.lemma_A_3", "child": "HyperbolicBackstepping_Kernel_Goursat", "via": ["solution", "statement"]}
 {"parent": "HyperbolicBackstepping.Kernel.lemma_A_4", "child": "HyperbolicBackstepping_Kernel_Goursat", "via": ["statement"]}
 {"parent": "HyperbolicBackstepping.Kernel.lemma_A_5", "child": "HyperbolicBackstepping_Kernel_Goursat", "via": ["statement"]}
 {"parent": "HyperbolicBackstepping.Kernel.proposition_A_6", "child": "HyperbolicBackstepping_Kernel_Goursat", "via": ["statement"]}
@@ -65174,14 +65174,14 @@
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpMartingaleModificationFromUniformV1", "child": "Kyprianou_Ch02_IndependentComponents", "via": ["statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpMartingaleModificationFromUniformV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpMartingaleModificationFromUniformV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "Kyprianou_Ch02_CompensatedSmallJumpBand", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "Kyprianou_Ch02_IndependentComponents", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "Kyprianou_Ch02_CompensatedSmallJumpBand", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "Kyprianou_Ch02_IndependentComponents", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.compensatedSmallJumpStronglyAdaptedVersionOfUniformLimitV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["solution", "statement"]}

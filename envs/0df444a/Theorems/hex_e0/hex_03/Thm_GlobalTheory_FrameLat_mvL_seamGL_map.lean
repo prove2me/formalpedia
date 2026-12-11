@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_03.Thm_GlobalTheory_FrameLat_mvL_seamGL_map
 -- name    : GlobalTheory.FrameLat.mvL_seamGL_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:55:46.457719+00:00
 -- url     : https://prove2.me/theorems/e003495d-85c1-5a1c-98b4-000b3d29c2bd

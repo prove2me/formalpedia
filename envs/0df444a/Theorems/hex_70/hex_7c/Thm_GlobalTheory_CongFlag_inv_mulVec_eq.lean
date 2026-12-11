@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_7c.Thm_GlobalTheory_CongFlag_inv_mulVec_eq
 -- name    : GlobalTheory.CongFlag.inv_mulVec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:04:54.438511+00:00
 -- url     : https://prove2.me/theorems/707c00c7-2446-55b7-b7c4-dc8184c43aba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_f3.Thm_GlobalTheory_CompanionTheory_FewEq_FibreRed_dep_fibre
 -- name    : GlobalTheory.CompanionTheory.FewEq.FibreRed.dep_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:13:15.018876+00:00
 -- url     : https://prove2.me/theorems/a2f3a436-1bcb-52e2-92e4-5fa1f8115eef

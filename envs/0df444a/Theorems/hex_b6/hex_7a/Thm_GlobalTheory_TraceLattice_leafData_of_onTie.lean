@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_7a.Thm_GlobalTheory_TraceLattice_leafData_of_onTie
 -- name    : GlobalTheory.TraceLattice.leafData_of_onTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:22:35.513564+00:00
 -- url     : https://prove2.me/theorems/b67a2bd6-819e-5eb4-b5b9-8f7929706859

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_38.Thm_GlobalTheory_RefSum_ThetaExp_thA_small
 -- name    : GlobalTheory.RefSum.ThetaExp.thA_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:12:20.762098+00:00
 -- url     : https://prove2.me/theorems/49380ece-a747-5080-b4b6-917c8149c8c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_fb.Thm_Mata2024_Bridges_rawCanonicalLegSettlement
 -- name    : Mata2024.Bridges.rawCanonicalLegSettlement
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:36:40.872128+00:00
 -- url     : https://prove2.me/theorems/33fbc16e-afe1-5b46-87f4-8be88dcdf567

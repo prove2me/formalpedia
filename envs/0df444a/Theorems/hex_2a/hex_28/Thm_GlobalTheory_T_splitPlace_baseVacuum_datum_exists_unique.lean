@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_28.Thm_GlobalTheory_T_splitPlace_baseVacuum_datum_exists_unique
 -- name    : GlobalTheory.T.splitPlace_baseVacuum_datum_exists_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:49:12.172699+00:00
 -- url     : https://prove2.me/theorems/2a28e9cf-3121-5ac6-9f14-24fb1be06e41

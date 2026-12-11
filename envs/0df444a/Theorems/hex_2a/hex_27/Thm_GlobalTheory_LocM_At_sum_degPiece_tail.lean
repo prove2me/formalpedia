@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_27.Thm_GlobalTheory_LocM_At_sum_degPiece_tail
 -- name    : GlobalTheory.LocM.At.sum_degPiece_tail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:52:40.565878+00:00
 -- url     : https://prove2.me/theorems/2a274d4a-7271-5a9d-892d-8a25399893e3

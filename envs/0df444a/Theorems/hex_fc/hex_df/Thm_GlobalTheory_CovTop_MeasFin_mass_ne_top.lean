@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_df.Thm_GlobalTheory_CovTop_MeasFin_mass_ne_top
 -- name    : GlobalTheory.CovTop.MeasFin.mass_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:27:13.075715+00:00
 -- url     : https://prove2.me/theorems/fcdf8216-e701-51ea-b336-8dddf57b2cca

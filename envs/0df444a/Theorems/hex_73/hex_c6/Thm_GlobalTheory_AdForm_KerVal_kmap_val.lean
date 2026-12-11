@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c6.Thm_GlobalTheory_AdForm_KerVal_kmap_val
 -- name    : GlobalTheory.AdForm.KerVal.kmap_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:24:09.563375+00:00
 -- url     : https://prove2.me/theorems/73c66e7a-a6cd-5d61-a8a4-d78e5b44aae6

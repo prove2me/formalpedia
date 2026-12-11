@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a8.Thm_Mata2024_Bridges_mixedGExterior
 -- name    : Mata2024.Bridges.mixedGExterior
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:48:26.057989+00:00
 -- url     : https://prove2.me/theorems/43a82750-d2a3-5949-90c1-8814af1cc2c0

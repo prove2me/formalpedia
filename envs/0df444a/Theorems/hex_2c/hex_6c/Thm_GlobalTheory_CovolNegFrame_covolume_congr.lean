@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_6c.Thm_GlobalTheory_CovolNegFrame_covolume_congr
 -- name    : GlobalTheory.CovolNegFrame.covolume_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:26:34.693807+00:00
 -- url     : https://prove2.me/theorems/2c6cba9c-e471-5376-930e-2bd4386c2d32

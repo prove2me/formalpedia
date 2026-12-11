@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_6b.Thm_GlobalTheory_Fc_Row_of_tied
 -- name    : GlobalTheory.Fc.Row.of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:29:17.058368+00:00
 -- url     : https://prove2.me/theorems/4a6bb8fc-1770-55b7-81cb-b8fd22e71628

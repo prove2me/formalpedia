@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_2d.Thm_GlobalTheory_VacTranslate_exists_finCong_mod
 -- name    : GlobalTheory.VacTranslate.exists_finCong_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:13:40.647488+00:00
 -- url     : https://prove2.me/theorems/cf2d3dcd-b93b-529c-989e-4efffa6cc9b1

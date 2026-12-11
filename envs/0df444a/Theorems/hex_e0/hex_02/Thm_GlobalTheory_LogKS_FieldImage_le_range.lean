@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_02.Thm_GlobalTheory_LogKS_FieldImage_le_range
 -- name    : GlobalTheory.LogKS.FieldImage.le_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:02:19.008481+00:00
 -- url     : https://prove2.me/theorems/e002b854-37ac-530e-8f08-5c84cab6a544

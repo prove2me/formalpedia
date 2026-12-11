@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_01.Thm_GlobalTheory_CompanionTheory_SmallLift_mem_of_smul_eq_zero
 -- name    : GlobalTheory.CompanionTheory.SmallLift.mem_of_smul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:17:07.490749+00:00
 -- url     : https://prove2.me/theorems/5c015aff-7d4c-5ae9-b0a1-0e3e441283f5

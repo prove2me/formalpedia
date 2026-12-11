@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a0.Thm_GlobalTheory_Plug_hostArith_of_over
 -- name    : GlobalTheory.Plug.hostArith_of_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:05:58.823711+00:00
 -- url     : https://prove2.me/theorems/d8a00059-4193-527b-8210-700fd6321f92

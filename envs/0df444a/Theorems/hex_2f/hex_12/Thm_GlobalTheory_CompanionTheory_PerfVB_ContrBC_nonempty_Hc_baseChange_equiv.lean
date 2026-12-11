@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_12.Thm_GlobalTheory_CompanionTheory_PerfVB_ContrBC_nonempty_Hc_baseChange_equiv
 -- name    : GlobalTheory.CompanionTheory.PerfVB.ContrBC.nonempty_Hc_baseChange_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:19:26.053851+00:00
 -- url     : https://prove2.me/theorems/2f12d0fd-a159-57ec-adc8-be5f768628b8

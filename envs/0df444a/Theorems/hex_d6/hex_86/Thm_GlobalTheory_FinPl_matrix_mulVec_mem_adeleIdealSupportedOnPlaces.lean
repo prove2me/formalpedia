@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_86.Thm_GlobalTheory_FinPl_matrix_mulVec_mem_adeleIdealSupportedOnPlaces
 -- name    : GlobalTheory.FinPl.matrix_mulVec_mem_adeleIdealSupportedOnPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:52:59.984203+00:00
 -- url     : https://prove2.me/theorems/d68648bf-b7f3-555e-876a-2a89064c2175

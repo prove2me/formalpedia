@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_6d.Thm_GlobalTheory_SeamCong_cong_seam
 -- name    : GlobalTheory.SeamCong.cong_seam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:05:07.413547+00:00
 -- url     : https://prove2.me/theorems/ba6dd8c5-627c-50b2-a4c6-45bf1e4f900b

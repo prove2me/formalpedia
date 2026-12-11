@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_38.Thm_GlobalTheory_CompanionTheory_HopfLe_map_slv
 -- name    : GlobalTheory.CompanionTheory.HopfLe.map_slv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:16:32.002169+00:00
 -- url     : https://prove2.me/theorems/2a38636a-7349-58a7-b6e0-7cc9cad6f222

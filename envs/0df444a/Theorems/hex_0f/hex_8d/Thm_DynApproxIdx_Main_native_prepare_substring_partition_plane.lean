@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_8d.Thm_DynApproxIdx_Main_native_prepare_substring_partition_plane
 -- name    : DynApproxIdx.Main.native_prepare_substring_partition_plane
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T17:39:59.656258+00:00
 -- url     : https://prove2.me/theorems/0f8d947a-0021-561f-928e-0ecf859c624b

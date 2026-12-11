@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a2.Thm_GlobalTheory_Mem_Top_Bl_FK_enl
 -- name    : GlobalTheory.Mem.Top.Bl.FK_enl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:37:02.709223+00:00
 -- url     : https://prove2.me/theorems/d8a2737d-e295-5c0f-9851-23925f9d4861

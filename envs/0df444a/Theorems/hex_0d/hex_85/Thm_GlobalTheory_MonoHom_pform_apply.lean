@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_85.Thm_GlobalTheory_MonoHom_pform_apply
 -- name    : GlobalTheory.MonoHom.pform_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:20:18.252101+00:00
 -- url     : https://prove2.me/theorems/0d857531-80f5-5d70-a47b-39097e85da10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a4.Thm_GlobalTheory_PtExt_CupA_bval
 -- name    : GlobalTheory.PtExt.CupA.bval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:36:23.868579+00:00
 -- url     : https://prove2.me/theorems/fba4c019-151a-5ff8-9a02-e89b260df5ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_06.Thm_Formalism_L2_Col_evzTied
 -- name    : Formalism.L2.Col.evzTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:09:30.582819+00:00
 -- url     : https://prove2.me/theorems/0906511a-deed-54da-9526-9f26f913cbf7

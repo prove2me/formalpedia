@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f3.Thm_GlobalTheory_GenFrac_injective_and_frac
 -- name    : GlobalTheory.GenFrac.injective_and_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:00:02.622477+00:00
 -- url     : https://prove2.me/theorems/d9f329e2-1963-5815-bd7a-ef1597152747

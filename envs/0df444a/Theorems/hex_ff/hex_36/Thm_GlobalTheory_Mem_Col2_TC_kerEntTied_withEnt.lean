@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_36.Thm_GlobalTheory_Mem_Col2_TC_kerEntTied_withEnt
 -- name    : GlobalTheory.Mem.Col2.TC.kerEntTied_withEnt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:03:15.284925+00:00
 -- url     : https://prove2.me/theorems/ff365c46-129d-5a33-a8f4-a363c02bab77

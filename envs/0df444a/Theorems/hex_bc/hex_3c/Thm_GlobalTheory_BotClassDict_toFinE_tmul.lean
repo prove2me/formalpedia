@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3c.Thm_GlobalTheory_BotClassDict_toFinE_tmul
 -- name    : GlobalTheory.BotClassDict.toFinE_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:36:36.878921+00:00
 -- url     : https://prove2.me/theorems/bc3ccef4-f8b8-52fa-b581-ff3959350198

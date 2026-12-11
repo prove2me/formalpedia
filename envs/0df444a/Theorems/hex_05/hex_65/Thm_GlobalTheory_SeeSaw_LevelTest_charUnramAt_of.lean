@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_65.Thm_GlobalTheory_SeeSaw_LevelTest_charUnramAt_of
 -- name    : GlobalTheory.SeeSaw.LevelTest.charUnramAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:17:49.696698+00:00
 -- url     : https://prove2.me/theorems/056542c6-3d86-509d-a1d0-e564c0aa21c4

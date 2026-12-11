@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_86.Thm_GlobalTheory_DefiniteRealZeta_sumPl_tprod
 -- name    : GlobalTheory.DefiniteRealZeta.sumPl_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:58:40.327206+00:00
 -- url     : https://prove2.me/theorems/ff860621-cf19-515e-8936-5f5b24c62c89

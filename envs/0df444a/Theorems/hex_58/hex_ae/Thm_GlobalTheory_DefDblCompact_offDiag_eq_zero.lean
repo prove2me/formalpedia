@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ae.Thm_GlobalTheory_DefDblCompact_offDiag_eq_zero
 -- name    : GlobalTheory.DefDblCompact.offDiag_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:15:21.105211+00:00
 -- url     : https://prove2.me/theorems/58ae45e8-3a6f-5271-bcc1-66849fd6c3be

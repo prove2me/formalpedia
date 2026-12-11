@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_11.Thm_GlobalTheory_SmallFix_isDetRoot_one
 -- name    : GlobalTheory.SmallFix.isDetRoot_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:27:55.104687+00:00
 -- url     : https://prove2.me/theorems/f011dd9b-f224-5493-bbd2-e442486f8928

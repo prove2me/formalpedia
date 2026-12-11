@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_28.Thm_GlobalTheory_T_indicator_localHomLattice_mem_schwartzBruhat
 -- name    : GlobalTheory.T.indicator_localHomLattice_mem_schwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:21:09.02368+00:00
 -- url     : https://prove2.me/theorems/13280e3e-a006-58f4-9cb6-559e86d9d35a

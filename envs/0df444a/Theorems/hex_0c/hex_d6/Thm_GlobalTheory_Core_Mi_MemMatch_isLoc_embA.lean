@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d6.Thm_GlobalTheory_Core_Mi_MemMatch_isLoc_embA
 -- name    : GlobalTheory.Core.Mi.MemMatch.isLoc_embA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:31:40.538319+00:00
 -- url     : https://prove2.me/theorems/0cd68365-06b8-55f1-93e5-c96fcbd1dff3

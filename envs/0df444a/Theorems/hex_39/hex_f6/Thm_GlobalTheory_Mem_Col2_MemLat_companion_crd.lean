@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f6.Thm_GlobalTheory_Mem_Col2_MemLat_companion_crd
 -- name    : GlobalTheory.Mem.Col2.MemLat.companion_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:09:54.913207+00:00
 -- url     : https://prove2.me/theorems/39f664fe-36c7-5d1b-ac45-43b183b6e49b

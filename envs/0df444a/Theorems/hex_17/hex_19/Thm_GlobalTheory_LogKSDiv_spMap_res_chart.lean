@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_19.Thm_GlobalTheory_LogKSDiv_spMap_res_chart
 -- name    : GlobalTheory.LogKSDiv.spMap_res_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:31:43.001459+00:00
 -- url     : https://prove2.me/theorems/1719e3dd-716f-5b02-9abe-4fb835fec453

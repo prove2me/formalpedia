@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_13.Thm_GlobalTheory_CompanionTheory_SmallLift_tensor_prop
 -- name    : GlobalTheory.CompanionTheory.SmallLift.tensor_prop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:05:41.421618+00:00
 -- url     : https://prove2.me/theorems/72134948-18e4-5408-a84c-7b1ee49c113d

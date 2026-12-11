@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_21.Thm_GlobalTheory_InvEqn_fnAct_val
 -- name    : GlobalTheory.InvEqn.fnAct_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:07:37.571878+00:00
 -- url     : https://prove2.me/theorems/fc210b7c-6270-50ca-be5b-874ab4da14e3

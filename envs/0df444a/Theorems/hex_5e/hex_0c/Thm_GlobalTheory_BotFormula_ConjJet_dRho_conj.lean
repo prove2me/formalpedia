@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_0c.Thm_GlobalTheory_BotFormula_ConjJet_dRho_conj
 -- name    : GlobalTheory.BotFormula.ConjJet.dRho_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:10:01.079995+00:00
 -- url     : https://prove2.me/theorems/5e0c493b-736e-5935-bc05-794557379232

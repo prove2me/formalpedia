@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_99.Thm_GlobalTheory_CovolNegFrame_dgM_transpose
 -- name    : GlobalTheory.CovolNegFrame.dgM_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:28:09.065481+00:00
 -- url     : https://prove2.me/theorems/eb992bf2-7637-5e74-bcc7-5c815764cbe8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_68.Thm_GlobalTheory_Mem_CsumForm_ipK_zOf_eq
 -- name    : GlobalTheory.Mem.CsumForm.ipK_zOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:02:24.702186+00:00
 -- url     : https://prove2.me/theorems/7a680ed7-71b4-5a1e-93b1-e8babd7adade

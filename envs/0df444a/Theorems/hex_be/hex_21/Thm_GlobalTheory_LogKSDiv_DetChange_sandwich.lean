@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_21.Thm_GlobalTheory_LogKSDiv_DetChange_sandwich
 -- name    : GlobalTheory.LogKSDiv.DetChange.sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:45:59.240939+00:00
 -- url     : https://prove2.me/theorems/be21cbd5-6bbc-5142-96c8-792f57796d32

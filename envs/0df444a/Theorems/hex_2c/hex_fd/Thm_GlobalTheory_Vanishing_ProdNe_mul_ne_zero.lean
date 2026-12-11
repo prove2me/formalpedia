@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_fd.Thm_GlobalTheory_Vanishing_ProdNe_mul_ne_zero
 -- name    : GlobalTheory.Vanishing.ProdNe.mul_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:41:35.741841+00:00
 -- url     : https://prove2.me/theorems/2cfd7f4d-95fe-530a-aba4-46db4fc74197

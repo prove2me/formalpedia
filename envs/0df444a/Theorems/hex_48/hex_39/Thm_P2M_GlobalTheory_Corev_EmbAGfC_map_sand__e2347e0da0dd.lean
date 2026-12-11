@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_39.Thm_P2M_GlobalTheory_Corev_EmbAGfC_map_sand__e2347e0da0dd
 -- name    : P2M_GlobalTheory_Corev_EmbAGfC_map_sand__e2347e0da0dd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:35:19.409996+00:00
 -- url     : https://prove2.me/theorems/48391107-6a57-5383-a367-b8c428afdd5f

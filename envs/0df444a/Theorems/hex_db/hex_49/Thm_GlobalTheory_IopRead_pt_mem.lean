@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_49.Thm_GlobalTheory_IopRead_pt_mem
 -- name    : GlobalTheory.IopRead.pt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:10:17.934035+00:00
 -- url     : https://prove2.me/theorems/db49610f-4b55-5e21-940d-c427206b2516

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_3e.Thm_GlobalTheory_CoverDesc_ruleDown_mem
 -- name    : GlobalTheory.CoverDesc.ruleDown_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:45:27.454956+00:00
 -- url     : https://prove2.me/theorems/0e3e7554-2cb6-5540-8deb-5d12764b029a

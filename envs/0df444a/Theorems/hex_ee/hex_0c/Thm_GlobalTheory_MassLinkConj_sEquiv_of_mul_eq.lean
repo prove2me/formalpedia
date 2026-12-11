@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_0c.Thm_GlobalTheory_MassLinkConj_sEquiv_of_mul_eq
 -- name    : GlobalTheory.MassLinkConj.sEquiv_of_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:04:01.807613+00:00
 -- url     : https://prove2.me/theorems/ee0c89c2-55aa-5218-9110-c6b6ed50def2

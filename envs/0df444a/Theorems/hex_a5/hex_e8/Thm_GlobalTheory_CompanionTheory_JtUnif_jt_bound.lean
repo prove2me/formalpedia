@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e8.Thm_GlobalTheory_CompanionTheory_JtUnif_jt_bound
 -- name    : GlobalTheory.CompanionTheory.JtUnif.jt_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:39:08.254695+00:00
 -- url     : https://prove2.me/theorems/a5e8ba85-6a5c-5831-ad0b-49fb6311ce78

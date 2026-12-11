@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c9.Thm_Mata2024_Bridges_stoppedUpperKilledRewardBalance
 -- name    : Mata2024.Bridges.stoppedUpperKilledRewardBalance
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:30:48.433977+00:00
 -- url     : https://prove2.me/theorems/57c9a218-aa64-5ae8-b674-12327dedf6ab

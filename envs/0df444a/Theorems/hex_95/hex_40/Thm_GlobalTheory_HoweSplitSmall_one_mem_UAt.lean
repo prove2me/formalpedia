@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_40.Thm_GlobalTheory_HoweSplitSmall_one_mem_UAt
 -- name    : GlobalTheory.HoweSplitSmall.one_mem_UAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:21:29.49266+00:00
 -- url     : https://prove2.me/theorems/954093be-1ce0-5549-8b94-40111ec3da02

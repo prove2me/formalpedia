@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_12.Thm_PositivityTheory_Rg_Sw_Glob_SchDH_matL_apply
 -- name    : PositivityTheory.Rg.Sw.Glob.SchDH.matL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:06:17.224492+00:00
 -- url     : https://prove2.me/theorems/1a1289e4-d3f0-5908-92dc-ba515aabac31

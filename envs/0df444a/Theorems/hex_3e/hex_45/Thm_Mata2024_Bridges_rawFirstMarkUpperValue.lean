@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_45.Thm_Mata2024_Bridges_rawFirstMarkUpperValue
 -- name    : Mata2024.Bridges.rawFirstMarkUpperValue
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:31:36.434749+00:00
 -- url     : https://prove2.me/theorems/3e45a6fa-d899-5a07-8266-cebcf3a0e9d2

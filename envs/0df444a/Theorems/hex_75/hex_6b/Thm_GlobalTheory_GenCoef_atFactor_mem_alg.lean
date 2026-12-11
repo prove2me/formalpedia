@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_6b.Thm_GlobalTheory_GenCoef_atFactor_mem_alg
 -- name    : GlobalTheory.GenCoef.atFactor_mem_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:54:02.305327+00:00
 -- url     : https://prove2.me/theorems/756bc863-aee2-5c4c-84b3-edcca5682f04

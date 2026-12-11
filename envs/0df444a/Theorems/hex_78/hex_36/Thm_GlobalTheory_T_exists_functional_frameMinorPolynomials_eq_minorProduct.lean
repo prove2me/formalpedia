@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_36.Thm_GlobalTheory_T_exists_functional_frameMinorPolynomials_eq_minorProduct
 -- name    : GlobalTheory.T.exists_functional_frameMinorPolynomials_eq_minorProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:17:21.432803+00:00
 -- url     : https://prove2.me/theorems/7836ba84-fee8-5753-9681-020b48d604d0

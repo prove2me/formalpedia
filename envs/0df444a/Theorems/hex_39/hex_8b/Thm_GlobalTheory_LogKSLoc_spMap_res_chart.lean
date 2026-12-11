@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_8b.Thm_GlobalTheory_LogKSLoc_spMap_res_chart
 -- name    : GlobalTheory.LogKSLoc.spMap_res_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:41:12.519786+00:00
 -- url     : https://prove2.me/theorems/398bab86-e741-5d11-9a3e-319481e10699

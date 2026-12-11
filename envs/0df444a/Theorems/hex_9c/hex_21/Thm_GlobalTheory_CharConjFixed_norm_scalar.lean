@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_21.Thm_GlobalTheory_CharConjFixed_norm_scalar
 -- name    : GlobalTheory.CharConjFixed.norm_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:31:01.781067+00:00
 -- url     : https://prove2.me/theorems/9c21697d-023d-53aa-a78f-1d792fa88c90

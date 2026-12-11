@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e4.Thm_P2M_GlobalTheory_UnitaryCentreLoc_cT_smul__61f87d53944f
 -- name    : P2M_GlobalTheory_UnitaryCentreLoc_cT_smul__61f87d53944f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:24:38.11268+00:00
 -- url     : https://prove2.me/theorems/84e4e338-bda2-5f3d-ad1d-60ccf434d0c9

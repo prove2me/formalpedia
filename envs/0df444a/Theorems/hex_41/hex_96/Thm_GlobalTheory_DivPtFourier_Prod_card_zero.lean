@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_96.Thm_GlobalTheory_DivPtFourier_Prod_card_zero
 -- name    : GlobalTheory.DivPtFourier.Prod.card_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:08:53.913139+00:00
 -- url     : https://prove2.me/theorems/4196ff08-a6bc-54a6-adf4-46b3b03370fa

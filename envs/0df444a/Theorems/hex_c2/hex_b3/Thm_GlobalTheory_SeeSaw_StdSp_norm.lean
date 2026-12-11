@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b3.Thm_GlobalTheory_SeeSaw_StdSp_norm
 -- name    : GlobalTheory.SeeSaw.StdSp.norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:01:57.600183+00:00
 -- url     : https://prove2.me/theorems/c2b391ce-7473-5a20-a415-50443adf5a92

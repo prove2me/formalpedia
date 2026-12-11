@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f9.Thm_GlobalTheory_CompanionTheory_FewEq_Dep_exists_isPot
 -- name    : GlobalTheory.CompanionTheory.FewEq.Dep.exists_isPot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:22:33.915394+00:00
 -- url     : https://prove2.me/theorems/5ff93a75-b9f2-5524-88f4-2054f9106f3e

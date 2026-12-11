@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_60.Thm_GlobalTheory_AdForm_JetRead_zW_add_iota
 -- name    : GlobalTheory.AdForm.JetRead.zW_add_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:03:00.491509+00:00
 -- url     : https://prove2.me/theorems/3a6095b8-013d-52f3-bb9b-b7a34383a163

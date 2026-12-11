@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_1c.Thm_GRHPack_integral_orbitMeasure_iwasawa
 -- name    : GRHPack.integral_orbitMeasure_iwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T19:14:12.065855+00:00
 -- url     : https://prove2.me/theorems/b11c4ecf-a8ef-503b-9a62-070fca70e1b5

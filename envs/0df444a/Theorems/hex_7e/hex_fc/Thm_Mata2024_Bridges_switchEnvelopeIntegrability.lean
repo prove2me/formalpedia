@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_fc.Thm_Mata2024_Bridges_switchEnvelopeIntegrability
 -- name    : Mata2024.Bridges.switchEnvelopeIntegrability
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:45:09.871254+00:00
 -- url     : https://prove2.me/theorems/7efc25ce-ca76-566f-bff4-c09615ef2976

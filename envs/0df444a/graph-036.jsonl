@@ -961,11 +961,11 @@
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P73.identification_counting_converse", "child": "QAlgorithms_Papers_Independent_Intake100_P73", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P73.identification_resolvability_relations", "child": "QAlgorithms_Papers_Independent_Intake100_P73", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P73.iid_approximation_expectations", "child": "QAlgorithms_Papers_Independent_Intake100_P73", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P73.information_spectrum_complement", "child": "QAlgorithms_Papers_Independent_Intake100_P73", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P73.information_spectrum_complement", "child": "QAlgorithms_Papers_Independent_Intake100_P73", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P73.kl_likelihood_tail", "child": "QAlgorithms_Papers_Independent_Intake100_P73", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P73.memoryless_resolvability_exponents", "child": "QAlgorithms_Papers_Independent_Intake100_P73", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P73.memoryless_wiretap_exponents", "child": "QAlgorithms_Papers_Independent_Intake100_P73", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P73.pinsker_full_l1", "child": "QAlgorithms_Papers_Independent_Intake100_P73", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P73.pinsker_full_l1", "child": "QAlgorithms_Papers_Independent_Intake100_P73", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P73.pinsker_resolvability_exponents", "child": "QAlgorithms_Papers_Independent_Intake100_P73", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P73.resolvability_existence", "child": "QAlgorithms_Papers_Independent_Intake100_P73", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P73.wiretap_converse", "child": "QAlgorithms_Papers_Independent_Intake100_P73", "via": ["statement"]}
@@ -2159,9 +2159,9 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P80.bb84_trajectory_invariants", "child": "QAlgorithms_Papers_Independent_Intakenext100_P80", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P80.bp_error_updates", "child": "QAlgorithms_Papers_Independent_Intakenext100_P80", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P81.bounded_conjugation_continuous", "child": "QAlgorithms_Papers_Independent_Intakenext100_P81", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P81.cyclic_vacuum_strong_continuity", "child": "QAlgorithms_Papers_Independent_Intakenext100_P81", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P81.cyclic_vacuum_strong_continuity", "child": "QAlgorithms_Papers_Independent_Intakenext100_P81", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P81.emergent_gauge_convex_hull", "child": "QAlgorithms_Papers_Independent_Intakenext100_P81", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P81.invariant_ray_removes_projective_phase", "child": "QAlgorithms_Papers_Independent_Intakenext100_P81", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P81.invariant_ray_removes_projective_phase", "child": "QAlgorithms_Papers_Independent_Intakenext100_P81", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P81.local_unitary_factorization", "child": "QAlgorithms_Papers_Independent_Intakenext100_P81", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P81.sector_phases_removable", "child": "QAlgorithms_Papers_Independent_Intakenext100_P81", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P81.strong_iff_joint", "child": "QAlgorithms_Papers_Independent_Intakenext100_P81", "via": ["solution", "statement"]}
@@ -3286,8 +3286,8 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.exact_3_3", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_10", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_11", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_12", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_3", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_12", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_3", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_7", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.lemma_2_9", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P93.local_data", "child": "QAlgorithms_Papers_Independent_Intakethird100_P93", "via": ["statement"]}

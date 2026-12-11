@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_21.Thm_GlobalTheory_T_transportedSchrodinger_siegelUnipotentAction
 -- name    : GlobalTheory.T.transportedSchrodinger_siegelUnipotentAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:08:34.055303+00:00
 -- url     : https://prove2.me/theorems/1d2184a7-1b2c-535a-8340-cf011e4cd630

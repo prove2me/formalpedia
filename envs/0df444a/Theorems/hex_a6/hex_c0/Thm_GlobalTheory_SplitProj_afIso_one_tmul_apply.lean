@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c0.Thm_GlobalTheory_SplitProj_afIso_one_tmul_apply
 -- name    : GlobalTheory.SplitProj.afIso_one_tmul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:30:59.098714+00:00
 -- url     : https://prove2.me/theorems/a6c0554f-42c6-5a84-b684-9cda69bd11e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_26.Thm_GlobalTheory_FrameLab_under_conjPl
 -- name    : GlobalTheory.FrameLab.under_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:18:50.773155+00:00
 -- url     : https://prove2.me/theorems/a926c5b7-4082-58f7-88a9-8a19bb054225

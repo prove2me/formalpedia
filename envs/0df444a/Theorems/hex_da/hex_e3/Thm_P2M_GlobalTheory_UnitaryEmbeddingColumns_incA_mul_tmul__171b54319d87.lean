@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e3.Thm_P2M_GlobalTheory_UnitaryEmbeddingColumns_incA_mul_tmul__171b54319d87
 -- name    : P2M_GlobalTheory_UnitaryEmbeddingColumns_incA_mul_tmul__171b54319d87
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:36:10.163757+00:00
 -- url     : https://prove2.me/theorems/dae32ce1-9a88-57b1-91c4-4353d3b5fe34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e2.Thm_GlobalTheory_KerValRat_natW_lamTG
 -- name    : GlobalTheory.KerValRat.natW_lamTG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:24:27.228858+00:00
 -- url     : https://prove2.me/theorems/ebe2c83f-f17e-596c-8aa0-b670ca1e21e5

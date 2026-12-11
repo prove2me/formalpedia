@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_1f.Thm_GlobalTheory_LBObs_obAt_refine
 -- name    : GlobalTheory.LBObs.obAt_refine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:49:16.634747+00:00
 -- url     : https://prove2.me/theorems/c81fe0fa-2226-5446-966d-5f024595be96

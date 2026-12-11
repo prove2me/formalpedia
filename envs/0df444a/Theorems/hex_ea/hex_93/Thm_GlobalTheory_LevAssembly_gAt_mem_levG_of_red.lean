@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_93.Thm_GlobalTheory_LevAssembly_gAt_mem_levG_of_red
 -- name    : GlobalTheory.LevAssembly.gAt_mem_levG_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:05:46.640992+00:00
 -- url     : https://prove2.me/theorems/ea939d2a-7745-5623-9946-33e8f7288f51

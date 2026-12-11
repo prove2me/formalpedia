@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_13.Thm_GlobalTheory_T_splitPlace_detRootChar_mul
 -- name    : GlobalTheory.T.splitPlace_detRootChar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:19:29.266387+00:00
 -- url     : https://prove2.me/theorems/0613e655-70e6-5abd-b3f6-3a4bf58e8171

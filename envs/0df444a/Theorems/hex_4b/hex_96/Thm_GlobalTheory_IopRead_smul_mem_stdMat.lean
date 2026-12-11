@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_96.Thm_GlobalTheory_IopRead_smul_mem_stdMat
 -- name    : GlobalTheory.IopRead.smul_mem_stdMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:08:33.167288+00:00
 -- url     : https://prove2.me/theorems/4b96abe9-b5ec-5200-bf7f-3e806833c9c2

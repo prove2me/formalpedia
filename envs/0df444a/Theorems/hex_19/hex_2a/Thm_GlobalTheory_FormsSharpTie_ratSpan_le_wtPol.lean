@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_2a.Thm_GlobalTheory_FormsSharpTie_ratSpan_le_wtPol
 -- name    : GlobalTheory.FormsSharpTie.ratSpan_le_wtPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:33:24.006487+00:00
 -- url     : https://prove2.me/theorems/192abf82-b3f5-5046-8e04-8b5d3266e1ed

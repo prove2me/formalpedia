@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b1.Thm_GlobalTheory_Heat_constFn_mul_on_open
 -- name    : GlobalTheory.Heat.constFn_mul_on_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:01:33.197384+00:00
 -- url     : https://prove2.me/theorems/f3b1a9a2-1d48-5597-a062-bf0b55ca3acd

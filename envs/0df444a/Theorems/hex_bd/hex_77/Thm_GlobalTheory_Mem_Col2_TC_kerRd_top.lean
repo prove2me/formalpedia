@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_77.Thm_GlobalTheory_Mem_Col2_TC_kerRd_top
 -- name    : GlobalTheory.Mem.Col2.TC.kerRd_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:28:48.338499+00:00
 -- url     : https://prove2.me/theorems/bd77b728-d8de-5135-bec5-84fc282f9077

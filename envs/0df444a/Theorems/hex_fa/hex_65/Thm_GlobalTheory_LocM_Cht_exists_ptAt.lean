@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_65.Thm_GlobalTheory_LocM_Cht_exists_ptAt
 -- name    : GlobalTheory.LocM.Cht.exists_ptAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:01:18.840986+00:00
 -- url     : https://prove2.me/theorems/fa658b8f-8c2e-5c9e-aa63-000a4e4f4f51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_eb.Thm_GlobalTheory_CompanionTheory_FewEq_minimal_generators_flat_independent
 -- name    : GlobalTheory.CompanionTheory.FewEq.minimal_generators_flat_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:50:52.667063+00:00
 -- url     : https://prove2.me/theorems/36eb6943-cdde-51e9-92ef-d1370882af44

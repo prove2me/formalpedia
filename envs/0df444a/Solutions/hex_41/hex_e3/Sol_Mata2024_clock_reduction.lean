@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Mata2024.clock_reduction
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-10T19:13:58.249575+00:00
 -- url     : https://prove2.me/submissions/c62cca34-627b-4afd-a6b6-69cae712bca5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_37.hex_4b.Thm_Mata2024_Bridges_completedObservationJointVersion
 import Theorems.hex_f7.hex_d4.Thm_Mata2024_Bridges_independentStoppedRegulatorCash

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_29.Thm_GlobalTheory_LocMod_SymChainAt_continuous_idl
 -- name    : GlobalTheory.LocMod.SymChainAt.continuous_idl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:27:11.10977+00:00
 -- url     : https://prove2.me/theorems/88297516-bd5a-5d2b-8a40-d5b81747ea30

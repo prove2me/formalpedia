@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_78.Thm_GlobalTheory_SeeSaw_SplitLat_qX_e
 -- name    : GlobalTheory.SeeSaw.SplitLat.qX_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:39:01.652362+00:00
 -- url     : https://prove2.me/theorems/4278584d-a863-5f31-867d-e3dba25ee246

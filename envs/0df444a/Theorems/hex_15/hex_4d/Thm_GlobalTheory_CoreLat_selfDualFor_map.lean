@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_4d.Thm_GlobalTheory_CoreLat_selfDualFor_map
 -- name    : GlobalTheory.CoreLat.selfDualFor_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:10:16.614977+00:00
 -- url     : https://prove2.me/theorems/154d24fd-bc6c-52ec-9b55-5e09df1a5bd1

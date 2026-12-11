@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_cc.Thm_GlobalTheory_RefSum_ThetaExp_card_psi
 -- name    : GlobalTheory.RefSum.ThetaExp.card_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:09:56.896682+00:00
 -- url     : https://prove2.me/theorems/ddccca74-de8d-581c-b702-a701c18a1d9a

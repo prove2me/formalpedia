@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_05.Thm_GlobalTheory_T_exists_pointwiseLineBundleGenerator_of_trivial_pullback
 -- name    : GlobalTheory.T.exists_pointwiseLineBundleGenerator_of_trivial_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:10:14.88663+00:00
 -- url     : https://prove2.me/theorems/15052e4d-3ac7-5e6b-8006-ac732169f945

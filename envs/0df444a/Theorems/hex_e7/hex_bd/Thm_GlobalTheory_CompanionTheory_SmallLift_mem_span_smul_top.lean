@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_bd.Thm_GlobalTheory_CompanionTheory_SmallLift_mem_span_smul_top
 -- name    : GlobalTheory.CompanionTheory.SmallLift.mem_span_smul_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:20:10.874391+00:00
 -- url     : https://prove2.me/theorems/e7bd9e14-9d88-5b60-8080-8b0524dff372

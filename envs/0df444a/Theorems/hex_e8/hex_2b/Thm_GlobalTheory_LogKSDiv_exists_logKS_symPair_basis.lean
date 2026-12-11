@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_2b.Thm_GlobalTheory_LogKSDiv_exists_logKS_symPair_basis
 -- name    : GlobalTheory.LogKSDiv.exists_logKS_symPair_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:36:54.744469+00:00
 -- url     : https://prove2.me/theorems/e82b7547-36dc-5681-ba95-18be424b354f

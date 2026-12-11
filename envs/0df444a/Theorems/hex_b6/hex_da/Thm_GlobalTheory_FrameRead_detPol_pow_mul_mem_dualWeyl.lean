@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_da.Thm_GlobalTheory_FrameRead_detPol_pow_mul_mem_dualWeyl
 -- name    : GlobalTheory.FrameRead.detPol_pow_mul_mem_dualWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:36:24.175364+00:00
 -- url     : https://prove2.me/theorems/b6da886b-d8e7-5595-a73f-759382b170b0

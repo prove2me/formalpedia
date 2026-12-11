@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_62.Thm_GlobalTheory_TraitGen_extAt_lbPow
 -- name    : GlobalTheory.TraitGen.extAt_lbPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:30:42.158747+00:00
 -- url     : https://prove2.me/theorems/9662f899-77c9-5661-9e23-de1942bc8faa

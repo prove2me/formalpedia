@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_83.Thm_GlobalTheory_Mem_R3_Rw_SideTie_real
 -- name    : GlobalTheory.Mem.R3.Rw.SideTie.real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:35:54.302805+00:00
 -- url     : https://prove2.me/theorems/c38346ca-5ce2-55e2-a824-a80efc171849

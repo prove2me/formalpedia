@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ed.Thm_GlobalTheory_RefSum_ThetaExp_mult_conj
 -- name    : GlobalTheory.RefSum.ThetaExp.mult_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:11:23.904632+00:00
 -- url     : https://prove2.me/theorems/0bed0353-f1cb-58ee-bed3-650d56d8a6d3

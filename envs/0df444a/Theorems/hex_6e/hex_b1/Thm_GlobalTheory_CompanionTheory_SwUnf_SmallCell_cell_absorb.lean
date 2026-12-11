@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b1.Thm_GlobalTheory_CompanionTheory_SwUnf_SmallCell_cell_absorb
 -- name    : GlobalTheory.CompanionTheory.SwUnf.SmallCell.cell_absorb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:59:27.016037+00:00
 -- url     : https://prove2.me/theorems/6eb14093-df4e-500e-baa1-299306d60890

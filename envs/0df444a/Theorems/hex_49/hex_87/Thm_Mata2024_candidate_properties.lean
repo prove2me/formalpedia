@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_87.Thm_Mata2024_candidate_properties
 -- name    : Mata2024.candidate_properties
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:17:24.922474+00:00
 -- url     : https://prove2.me/theorems/4987bc1f-5f53-5c93-9b6b-fd35a9ac8be1

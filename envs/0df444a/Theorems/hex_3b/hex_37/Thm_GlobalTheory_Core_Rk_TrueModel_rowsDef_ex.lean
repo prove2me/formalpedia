@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_37.Thm_GlobalTheory_Core_Rk_TrueModel_rowsDef_ex
 -- name    : GlobalTheory.Core.Rk.TrueModel.rowsDef_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:56:27.427088+00:00
 -- url     : https://prove2.me/theorems/3b3758ac-b3cc-503d-9db9-a8a859f26cff

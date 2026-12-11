@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_be.Thm_GlobalTheory_FrameAut_norm_sq_blockValue_alt
 -- name    : GlobalTheory.FrameAut.norm_sq_blockValue_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:21:38.436585+00:00
 -- url     : https://prove2.me/theorems/9dbe3a16-a52f-5f0a-b30a-f5a65380d0cc

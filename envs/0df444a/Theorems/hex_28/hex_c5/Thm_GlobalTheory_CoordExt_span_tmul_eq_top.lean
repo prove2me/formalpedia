@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c5.Thm_GlobalTheory_CoordExt_span_tmul_eq_top
 -- name    : GlobalTheory.CoordExt.span_tmul_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:42:29.880657+00:00
 -- url     : https://prove2.me/theorems/28c5a1f9-dfaa-5fe4-9180-6261a28262c2

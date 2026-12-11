@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_8a.Thm_Mata2024_Bridges_equalMeshNegativeGridCoverage
 -- name    : Mata2024.Bridges.equalMeshNegativeGridCoverage
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:23:00.44951+00:00
 -- url     : https://prove2.me/theorems/f48a54d3-89c1-5679-9f5a-35b65ccfd4f8

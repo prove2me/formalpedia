@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_78.Thm_GlobalTheory_OffIdemDen_delta_mem
 -- name    : GlobalTheory.OffIdemDen.delta_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:38:47.655274+00:00
 -- url     : https://prove2.me/theorems/3e785b40-9679-5286-a40f-1b87ec7ce159

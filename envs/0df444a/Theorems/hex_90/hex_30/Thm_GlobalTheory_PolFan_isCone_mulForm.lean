@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_30.Thm_GlobalTheory_PolFan_isCone_mulForm
 -- name    : GlobalTheory.PolFan.isCone_mulForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:42:51.688273+00:00
 -- url     : https://prove2.me/theorems/90303adc-1c8e-5d6d-986f-8ccead3b2c14

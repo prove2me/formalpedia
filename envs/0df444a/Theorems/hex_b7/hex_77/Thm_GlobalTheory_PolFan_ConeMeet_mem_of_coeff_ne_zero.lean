@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_77.Thm_GlobalTheory_PolFan_ConeMeet_mem_of_coeff_ne_zero
 -- name    : GlobalTheory.PolFan.ConeMeet.mem_of_coeff_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:59:50.254522+00:00
 -- url     : https://prove2.me/theorems/b7775db9-50ca-5414-9a2f-a867bac24bdb

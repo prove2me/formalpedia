@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_4d.Thm_GlobalTheory_FinPl_BasePoint_algebraMap_placeIdem_mem
 -- name    : GlobalTheory.FinPl.BasePoint.algebraMap_placeIdem_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:54:09.609975+00:00
 -- url     : https://prove2.me/theorems/1e4d6072-1f55-586c-814e-199593d9a9bf

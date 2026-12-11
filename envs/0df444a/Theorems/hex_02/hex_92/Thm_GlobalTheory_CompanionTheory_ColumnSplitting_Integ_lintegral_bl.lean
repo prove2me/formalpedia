@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_92.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_Integ_lintegral_bl
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.Integ.lintegral_bl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:31:31.839138+00:00
 -- url     : https://prove2.me/theorems/0292e181-ace9-53b3-92a9-56499c145dac

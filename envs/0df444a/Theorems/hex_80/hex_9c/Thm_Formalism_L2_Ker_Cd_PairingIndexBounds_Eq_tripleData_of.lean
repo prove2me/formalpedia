@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_9c.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_tripleData_of
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.tripleData_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:51:15.631499+00:00
 -- url     : https://prove2.me/theorems/809c42ed-2a4c-51cd-9d3d-a739f27828d9

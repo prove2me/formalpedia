@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b0.Thm_GlobalTheory_CountableCompletion_mk_adicCompletion_le_continuum
 -- name    : GlobalTheory.CountableCompletion.mk_adicCompletion_le_continuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:00:03.980502+00:00
 -- url     : https://prove2.me/theorems/86b0d1db-0b89-5926-87a7-a507f2ee7319

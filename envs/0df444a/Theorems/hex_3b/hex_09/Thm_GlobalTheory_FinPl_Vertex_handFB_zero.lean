@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_09.Thm_GlobalTheory_FinPl_Vertex_handFB_zero
 -- name    : GlobalTheory.FinPl.Vertex.handFB_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:36:13.135974+00:00
 -- url     : https://prove2.me/theorems/3b09eec5-5f17-5e21-8711-aff3bf57c991

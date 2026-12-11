@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_fa.Thm_GlobalTheory_KSLin_valR_eq_evAt
 -- name    : GlobalTheory.KSLin.valR_eq_evAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:02:29.840931+00:00
 -- url     : https://prove2.me/theorems/e3fa343f-98e3-5721-a38e-83ef188caa67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_96.Thm_GlobalTheory_CompanionTheory_SmallLift_flat_sec
 -- name    : GlobalTheory.CompanionTheory.SmallLift.flat_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:17:34.726001+00:00
 -- url     : https://prove2.me/theorems/6d9680bc-1563-5436-99b4-2dd7d0a398ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_8d.Thm_GlobalTheory_T_crystallineClass_secondSystem_eq_neg_defect
 -- name    : GlobalTheory.T.crystallineClass_secondSystem_eq_neg_defect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:33:20.10823+00:00
 -- url     : https://prove2.me/theorems/5c8d3ed3-4f27-5948-9c68-a191cf440e4b

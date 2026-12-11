@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_7d.Thm_GlobalTheory_IntPlaces_mem_intAf_of_split
 -- name    : GlobalTheory.IntPlaces.mem_intAf_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:02:25.351053+00:00
 -- url     : https://prove2.me/theorems/f17d1ba6-350b-5677-b140-03c637226e6f

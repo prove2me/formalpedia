@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_10.Thm_GlobalTheory_SeeSaw_LocPlModel_exists_latInd
 -- name    : GlobalTheory.SeeSaw.LocPlModel.exists_latInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:34:57.831513+00:00
 -- url     : https://prove2.me/theorems/191060b0-4015-5d60-87d9-ef7545bb1dd4

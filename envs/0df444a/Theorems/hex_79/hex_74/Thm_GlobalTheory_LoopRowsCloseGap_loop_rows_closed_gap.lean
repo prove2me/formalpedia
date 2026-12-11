@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_74.Thm_GlobalTheory_LoopRowsCloseGap_loop_rows_closed_gap
 -- name    : GlobalTheory.LoopRowsCloseGap.loop_rows_closed_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:12:55.273673+00:00
 -- url     : https://prove2.me/theorems/797445a8-dc80-5132-ba5c-3be187c30927

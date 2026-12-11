@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_c2.Thm_P2M_GlobalTheory_Corev_EmbAGfC_mem_GfC_iff__92d48443f669
 -- name    : P2M_GlobalTheory_Corev_EmbAGfC_mem_GfC_iff__92d48443f669
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:33:53.438614+00:00
 -- url     : https://prove2.me/theorems/05c2c862-2bef-5d57-a3ff-5a108298c938

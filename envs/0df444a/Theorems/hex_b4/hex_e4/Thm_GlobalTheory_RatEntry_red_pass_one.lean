@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e4.Thm_GlobalTheory_RatEntry_red_pass_one
 -- name    : GlobalTheory.RatEntry.red_pass_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:05:28.846976+00:00
 -- url     : https://prove2.me/theorems/b4e47752-5d1f-5e79-acc2-e26d23ce48cd

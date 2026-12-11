@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b8.Thm_P2M_GlobalTheory_SeeSaw_SplitLat_qX_i__8597180175fa
 -- name    : P2M_GlobalTheory_SeeSaw_SplitLat_qX_i__8597180175fa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:39:01.896481+00:00
 -- url     : https://prove2.me/theorems/42b8131d-6851-510d-b1a2-da8bb808d8de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b2.Thm_GlobalTheory_EtaleReducedEq_isRadical_map_of_etale
 -- name    : GlobalTheory.EtaleReducedEq.isRadical_map_of_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:38:48.087937+00:00
 -- url     : https://prove2.me/theorems/7bb2ead7-45ff-50c0-9777-ed0a1679b191

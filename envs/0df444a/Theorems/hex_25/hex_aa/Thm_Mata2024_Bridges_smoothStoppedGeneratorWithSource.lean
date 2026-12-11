@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_aa.Thm_Mata2024_Bridges_smoothStoppedGeneratorWithSource
 -- name    : Mata2024.Bridges.smoothStoppedGeneratorWithSource
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:57:11.036201+00:00
 -- url     : https://prove2.me/theorems/25aa21c1-b2a6-51ba-b4d6-9f0a216326b7

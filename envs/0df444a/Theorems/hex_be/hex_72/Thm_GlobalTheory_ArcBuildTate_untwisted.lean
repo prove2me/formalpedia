@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_72.Thm_GlobalTheory_ArcBuildTate_untwisted
 -- name    : GlobalTheory.ArcBuildTate.untwisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:16:50.247569+00:00
 -- url     : https://prove2.me/theorems/be72d2d8-56ab-5a62-8968-d7be994dcde3

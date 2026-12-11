@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_aa.Thm_Mata2024_Bridges_coreInfimumReflectedOccupation
 -- name    : Mata2024.Bridges.coreInfimumReflectedOccupation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:26:03.055541+00:00
 -- url     : https://prove2.me/theorems/25aa6a54-a717-582e-82d1-72ae42e1ec77

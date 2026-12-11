@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a4.Thm_GlobalTheory_ShFam_Descent_exists_rep
 -- name    : GlobalTheory.ShFam.Descent.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:53:48.234733+00:00
 -- url     : https://prove2.me/theorems/57a471b2-2d62-5a43-b36f-a482cd473105

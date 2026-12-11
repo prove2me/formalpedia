@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_09.Thm_GlobalTheory_SquareAgree_KerPCpt_isPair_small
 -- name    : GlobalTheory.SquareAgree.KerPCpt.isPair_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:10:20.01017+00:00
 -- url     : https://prove2.me/theorems/9c09cd2e-03db-5767-8a00-7c4e5b75d03b

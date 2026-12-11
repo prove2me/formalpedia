@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.native_prepare_partition_from_serialized_arm
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-10T17:47:06.575393+00:00
 -- url     : https://prove2.me/submissions/489a30fb-4bb9-4cea-8a50-9bc2f28391ec
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_12.hex_62.Def_DynApproxIdx_Main_NativePrepareSerializedSidePlan
 import Theorems.hex_b5.hex_42.Thm_DynApproxIdx_Main_native_load_partition_arguments_from_job

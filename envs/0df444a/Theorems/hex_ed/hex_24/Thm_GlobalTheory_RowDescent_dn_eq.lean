@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_24.Thm_GlobalTheory_RowDescent_dn_eq
 -- name    : GlobalTheory.RowDescent.dn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:40:29.257396+00:00
 -- url     : https://prove2.me/theorems/ed2491cf-24ad-5f9e-988e-58f258f8c007

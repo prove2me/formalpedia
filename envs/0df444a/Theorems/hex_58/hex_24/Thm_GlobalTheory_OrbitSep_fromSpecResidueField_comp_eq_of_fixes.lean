@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_24.Thm_GlobalTheory_OrbitSep_fromSpecResidueField_comp_eq_of_fixes
 -- name    : GlobalTheory.OrbitSep.fromSpecResidueField_comp_eq_of_fixes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:37:04.059893+00:00
 -- url     : https://prove2.me/theorems/582439dd-faca-5ac0-9fc4-7ec9f6550c7b

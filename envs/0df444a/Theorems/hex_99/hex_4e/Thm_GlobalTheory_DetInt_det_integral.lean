@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4e.Thm_GlobalTheory_DetInt_det_integral
 -- name    : GlobalTheory.DetInt.det_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:00:45.968111+00:00
 -- url     : https://prove2.me/theorems/994e3748-3567-5895-8509-b32c555b39f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_c0.Thm_Mata2024_Bridges_mixedCostPayoffData
 -- name    : Mata2024.Bridges.mixedCostPayoffData
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:47:37.992524+00:00
 -- url     : https://prove2.me/theorems/9ec0694d-6482-5831-808f-95fcf11d55e6

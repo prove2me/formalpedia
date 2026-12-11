@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_83.Thm_GlobalTheory_AdForm_RdLaw_infM_mul
 -- name    : GlobalTheory.AdForm.RdLaw.infM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:18:03.45332+00:00
 -- url     : https://prove2.me/theorems/70832c2c-a144-5ae7-9fbc-a38ffc37450c

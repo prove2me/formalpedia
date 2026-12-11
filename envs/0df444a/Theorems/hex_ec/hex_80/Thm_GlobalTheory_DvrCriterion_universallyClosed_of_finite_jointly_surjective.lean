@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_80.Thm_GlobalTheory_DvrCriterion_universallyClosed_of_finite_jointly_surjective
 -- name    : GlobalTheory.DvrCriterion.universallyClosed_of_finite_jointly_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:49:03.100314+00:00
 -- url     : https://prove2.me/theorems/ec803675-ea62-5853-9c79-8468d122e297

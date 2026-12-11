@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c1.Thm_GlobalTheory_Fam_FramesY_val_hz
 -- name    : GlobalTheory.Fam.FramesY.val_hz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:22:52.828884+00:00
 -- url     : https://prove2.me/theorems/68c11158-43d1-5b50-b207-559ab0b331d7

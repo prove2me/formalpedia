@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_52.Thm_GlobalTheory_CovTop_FromComp_u_low_of_cover_hyps
 -- name    : GlobalTheory.CovTop.FromComp.u_low_of_cover_hyps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:54:51.787435+00:00
 -- url     : https://prove2.me/theorems/7352a677-d6f2-55af-82b6-22d8efe69d57

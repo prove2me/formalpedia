@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_17.Thm_AggGameNet_Gossip_vi_exists_unique
 -- name    : AggGameNet.Gossip.vi_exists_unique
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T04:34:34.419152+00:00
 -- url     : https://prove2.me/theorems/24173838-7f58-4190-891e-8ac3afbcbc66

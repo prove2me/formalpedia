@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_24.Thm_GlobalTheory_Mem_Top_Bl_Model3_type_mem
 -- name    : GlobalTheory.Mem.Top.Bl.Model3.type_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:57:51.898114+00:00
 -- url     : https://prove2.me/theorems/6724284c-3a58-5f31-9498-676234577f81

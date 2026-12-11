@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f8.Thm_DaviesMFHeis_proposition_3_10
 -- name    : DaviesMFHeis.proposition_3_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:17.613542+00:00
 -- url     : https://prove2.me/theorems/6cf8d5fe-8892-50e8-a05e-a19adcaa300b

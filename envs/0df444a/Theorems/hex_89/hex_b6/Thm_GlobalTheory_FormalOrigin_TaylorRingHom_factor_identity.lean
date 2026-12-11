@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b6.Thm_GlobalTheory_FormalOrigin_TaylorRingHom_factor_identity
 -- name    : GlobalTheory.FormalOrigin.TaylorRingHom.factor_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:20:53.291069+00:00
 -- url     : https://prove2.me/theorems/89b624b0-3f4c-510e-a836-1201f8ed9f3b

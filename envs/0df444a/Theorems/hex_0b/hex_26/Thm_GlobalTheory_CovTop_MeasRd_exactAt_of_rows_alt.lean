@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_26.Thm_GlobalTheory_CovTop_MeasRd_exactAt_of_rows_alt
 -- name    : GlobalTheory.CovTop.MeasRd.exactAt_of_rows_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:30:06.269332+00:00
 -- url     : https://prove2.me/theorems/0b26fb65-af09-5414-ac46-6528fb38e65a

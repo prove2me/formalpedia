@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c4.Thm_GlobalTheory_EqvFib_m_one
 -- name    : GlobalTheory.EqvFib.m_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:43:10.75738+00:00
 -- url     : https://prove2.me/theorems/48c4db29-5e76-5666-a1f2-e3a4b6ecd108

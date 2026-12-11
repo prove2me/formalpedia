@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_0a.Thm_GlobalTheory_RayEv_Transport_Near_comp
 -- name    : GlobalTheory.RayEv.Transport.Near.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:41:40.340672+00:00
 -- url     : https://prove2.me/theorems/4d0aca47-e8c6-5957-a32a-8211cf5a9996

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_0a.Thm_GlobalTheory_LevCusp_ss_transfer
 -- name    : GlobalTheory.LevCusp.ss_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:54:07.536148+00:00
 -- url     : https://prove2.me/theorems/7f0aeece-d2e0-59ee-8ec1-837772bd12d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_87.Thm_Formalism_MainNotions_PairMembershipBlocks_Tr_der_A_no
 -- name    : Formalism.MainNotions.PairMembershipBlocks.Tr.der_A_no
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:34:19.701777+00:00
 -- url     : https://prove2.me/theorems/e887b86b-98fc-563e-99ee-f5f6d3944c1e

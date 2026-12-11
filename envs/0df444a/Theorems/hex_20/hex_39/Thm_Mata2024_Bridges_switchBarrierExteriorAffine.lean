@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_39.Thm_Mata2024_Bridges_switchBarrierExteriorAffine
 -- name    : Mata2024.Bridges.switchBarrierExteriorAffine
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:03:15.462727+00:00
 -- url     : https://prove2.me/theorems/20393acc-b024-5830-aa30-daa3bd23fa93

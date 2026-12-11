@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f0.Thm_GlobalTheory_FinPl_BasePoint_xi_ne
 -- name    : GlobalTheory.FinPl.BasePoint.xi_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:55:17.674894+00:00
 -- url     : https://prove2.me/theorems/64f024c2-676f-5e90-95ca-012e8c457e85

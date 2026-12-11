@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_60.Thm_GlobalTheory_HalfAnnStd_symplO_nsmul_swap
 -- name    : GlobalTheory.HalfAnnStd.symplO_nsmul_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:31:20.002707+00:00
 -- url     : https://prove2.me/theorems/0360dd2d-4c9e-57c9-8cca-3793a36a3a8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f1.Thm_GlobalTheory_Fc_Ind_evWC_onPt_of_guarded
 -- name    : GlobalTheory.Fc.Ind.evWC_onPt_of_guarded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:28:15.924711+00:00
 -- url     : https://prove2.me/theorems/83f1033a-1f36-5602-a6d7-068bb253d7aa

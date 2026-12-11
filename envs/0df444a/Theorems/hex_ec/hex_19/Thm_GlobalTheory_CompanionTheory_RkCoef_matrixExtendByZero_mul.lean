@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_19.Thm_GlobalTheory_CompanionTheory_RkCoef_matrixExtendByZero_mul
 -- name    : GlobalTheory.CompanionTheory.RkCoef.matrixExtendByZero_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:17:15.694592+00:00
 -- url     : https://prove2.me/theorems/ec19e933-bb70-5353-a68b-e2579eddeee6

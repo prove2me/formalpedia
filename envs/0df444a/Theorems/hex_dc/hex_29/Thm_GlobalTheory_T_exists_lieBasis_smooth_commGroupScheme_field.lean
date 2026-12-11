@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_29.Thm_GlobalTheory_T_exists_lieBasis_smooth_commGroupScheme_field
 -- name    : GlobalTheory.T.exists_lieBasis_smooth_commGroupScheme_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:06:14.664764+00:00
 -- url     : https://prove2.me/theorems/dc29bbfd-5718-5fe7-8df8-bf5ae2c92cfe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f9.Thm_GlobalTheory_FormalOrigin_iterOp_zero
 -- name    : GlobalTheory.FormalOrigin.iterOp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:24:46.042865+00:00
 -- url     : https://prove2.me/theorems/d3f9dc40-cbe6-5fd3-bc94-4f8e02d85470

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_d2.Thm_GlobalTheory_PhiTLat_exists_over
 -- name    : GlobalTheory.PhiTLat.exists_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:24:26.806578+00:00
 -- url     : https://prove2.me/theorems/94d27285-495c-5ec7-9a8a-640f92ef45c4

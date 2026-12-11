@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_bd.Thm_GlobalTheory_TieAlgValues_emb_mem_Qbar
 -- name    : GlobalTheory.TieAlgValues.emb_mem_Qbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:30:58.528164+00:00
 -- url     : https://prove2.me/theorems/73bd3f4d-aec5-59ab-9eb6-2b9b563e7c4e

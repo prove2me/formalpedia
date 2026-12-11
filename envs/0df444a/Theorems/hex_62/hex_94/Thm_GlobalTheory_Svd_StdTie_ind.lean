@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_94.Thm_GlobalTheory_Svd_StdTie_ind
 -- name    : GlobalTheory.Svd.StdTie.ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:04:41.059842+00:00
 -- url     : https://prove2.me/theorems/6294b0b5-56f4-5f24-9abb-0d1758ed23e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_94.Thm_Mata2024_Bridges_upperAdaptedStoppedData
 -- name    : Mata2024.Bridges.upperAdaptedStoppedData
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:23:49.852659+00:00
 -- url     : https://prove2.me/theorems/dc94f441-2104-51e3-ae51-00705d4413dd

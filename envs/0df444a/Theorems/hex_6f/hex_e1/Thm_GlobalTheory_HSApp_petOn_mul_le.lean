@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e1.Thm_GlobalTheory_HSApp_petOn_mul_le
 -- name    : GlobalTheory.HSApp.petOn_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:47:35.780341+00:00
 -- url     : https://prove2.me/theorems/6fe1444f-eef3-58be-9460-3824bd50d9f5

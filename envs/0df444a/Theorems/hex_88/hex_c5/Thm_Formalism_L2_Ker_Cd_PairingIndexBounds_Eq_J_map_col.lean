@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c5.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_map_col
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.map_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:02:17.39132+00:00
 -- url     : https://prove2.me/theorems/88c5eaf8-4c2b-5735-9a61-dbcc217d9193

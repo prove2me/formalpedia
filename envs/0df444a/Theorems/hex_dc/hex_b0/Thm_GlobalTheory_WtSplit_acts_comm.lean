@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_b0.Thm_GlobalTheory_WtSplit_acts_comm
 -- name    : GlobalTheory.WtSplit.acts_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:39:52.334641+00:00
 -- url     : https://prove2.me/theorems/dcb038b5-f704-58d3-a5bc-ffc8466807f1

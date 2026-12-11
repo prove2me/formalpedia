@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_90.Thm_GlobalTheory_ShareOn_baseLevel_isWhit
 -- name    : GlobalTheory.ShareOn.baseLevel_isWhit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:32:20.004857+00:00
 -- url     : https://prove2.me/theorems/799009ef-08f0-5a36-bb89-9b42633654e1

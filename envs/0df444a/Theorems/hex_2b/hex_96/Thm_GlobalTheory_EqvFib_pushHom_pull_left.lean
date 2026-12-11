@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_96.Thm_GlobalTheory_EqvFib_pushHom_pull_left
 -- name    : GlobalTheory.EqvFib.pushHom_pull_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:03:15.548053+00:00
 -- url     : https://prove2.me/theorems/2b9674b8-7748-5dd7-9919-0bf7746df9f1

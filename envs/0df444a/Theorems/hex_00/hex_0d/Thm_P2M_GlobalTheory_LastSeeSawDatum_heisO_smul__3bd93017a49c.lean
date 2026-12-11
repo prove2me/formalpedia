@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_0d.Thm_P2M_GlobalTheory_LastSeeSawDatum_heisO_smul__3bd93017a49c
 -- name    : P2M_GlobalTheory_LastSeeSawDatum_heisO_smul__3bd93017a49c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:36:39.483163+00:00
 -- url     : https://prove2.me/theorems/000d1d45-1095-5b68-a2b6-7e93e9618b87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_7d.Thm_GlobalTheory_T_isProper_of_completeDVR_lift_genericPoint
 -- name    : GlobalTheory.T.isProper_of_completeDVR_lift_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:32:10.506494+00:00
 -- url     : https://prove2.me/theorems/517de01d-e208-5452-aea0-510e6b47a0f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_39.Thm_GlobalTheory_CoreLat_line_mat_eq
 -- name    : GlobalTheory.CoreLat.line_mat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:13:52.818042+00:00
 -- url     : https://prove2.me/theorems/f43997b4-98d1-57e1-a4a7-76b30d3d9ecf

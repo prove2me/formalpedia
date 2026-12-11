@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e3.Thm_Mata2024_clock_reduction
 -- name    : Mata2024.clock_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:00:46.70749+00:00
 -- url     : https://prove2.me/theorems/41e3c6d9-aa87-54d2-a71e-14abb4c394f9

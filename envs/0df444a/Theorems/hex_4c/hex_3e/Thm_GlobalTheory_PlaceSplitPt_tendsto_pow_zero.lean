@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_3e.Thm_GlobalTheory_PlaceSplitPt_tendsto_pow_zero
 -- name    : GlobalTheory.PlaceSplitPt.tendsto_pow_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:44:21.678517+00:00
 -- url     : https://prove2.me/theorems/4c3ee1b5-eb4e-597e-b5fe-3b1ae623d03f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_16.Thm_GlobalTheory_T_ownPrime_isUnit_at_place
 -- name    : GlobalTheory.T.ownPrime_isUnit_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:18:20.103867+00:00
 -- url     : https://prove2.me/theorems/9816febb-a77e-5893-abbd-a2f72eddc68c

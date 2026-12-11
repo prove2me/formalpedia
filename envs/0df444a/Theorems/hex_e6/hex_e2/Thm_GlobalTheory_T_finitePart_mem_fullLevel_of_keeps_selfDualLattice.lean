@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e2.Thm_GlobalTheory_T_finitePart_mem_fullLevel_of_keeps_selfDualLattice
 -- name    : GlobalTheory.T.finitePart_mem_fullLevel_of_keeps_selfDualLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:18:28.248603+00:00
 -- url     : https://prove2.me/theorems/e6e2dd8f-609f-5a72-8ef6-169562e11cbc

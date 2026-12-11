@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_3a.Thm_GlobalTheory_MovedDat_locF_prod_level_alt
 -- name    : GlobalTheory.MovedDat.locF_prod_level_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:05:44.678694+00:00
 -- url     : https://prove2.me/theorems/2f3aabe3-a193-5898-a0d0-2525850ddea1

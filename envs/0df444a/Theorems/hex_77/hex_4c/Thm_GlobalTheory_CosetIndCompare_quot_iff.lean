@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_4c.Thm_GlobalTheory_CosetIndCompare_quot_iff
 -- name    : GlobalTheory.CosetIndCompare.quot_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:43:37.043241+00:00
 -- url     : https://prove2.me/theorems/774cb842-5a7e-5d35-a7d6-0652a7df6ed7

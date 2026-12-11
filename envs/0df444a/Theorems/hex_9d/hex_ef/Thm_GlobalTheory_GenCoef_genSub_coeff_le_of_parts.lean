@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ef.Thm_GlobalTheory_GenCoef_genSub_coeff_le_of_parts
 -- name    : GlobalTheory.GenCoef.genSub_coeff_le_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:55:42.266748+00:00
 -- url     : https://prove2.me/theorems/9defaf23-ae5f-5eb7-bf6f-c65f8fbef9a3

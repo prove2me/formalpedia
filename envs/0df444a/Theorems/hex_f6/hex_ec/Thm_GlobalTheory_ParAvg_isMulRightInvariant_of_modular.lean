@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ec.Thm_GlobalTheory_ParAvg_isMulRightInvariant_of_modular
 -- name    : GlobalTheory.ParAvg.isMulRightInvariant_of_modular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:08:14.6096+00:00
 -- url     : https://prove2.me/theorems/f6ecb29e-8620-5396-84ec-3c0574151dcf

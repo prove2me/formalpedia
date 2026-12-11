@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_37.Thm_P2M_GlobalTheory_LastSeeSawDatum_heisO_zero__491bb02cdccb
 -- name    : P2M_GlobalTheory_LastSeeSawDatum_heisO_zero__491bb02cdccb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:43:05.321416+00:00
 -- url     : https://prove2.me/theorems/fd37e1e9-b3cb-5240-a6ba-f58b391f46ea

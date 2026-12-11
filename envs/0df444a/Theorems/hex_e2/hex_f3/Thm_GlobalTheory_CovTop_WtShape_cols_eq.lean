@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f3.Thm_GlobalTheory_CovTop_WtShape_cols_eq
 -- name    : GlobalTheory.CovTop.WtShape.cols_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:33:51.022265+00:00
 -- url     : https://prove2.me/theorems/e2f3afaf-d0f6-54ec-9a6e-796e2d9e42e7

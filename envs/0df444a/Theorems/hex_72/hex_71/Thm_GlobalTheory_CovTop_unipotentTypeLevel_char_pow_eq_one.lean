@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_71.Thm_GlobalTheory_CovTop_unipotentTypeLevel_char_pow_eq_one
 -- name    : GlobalTheory.CovTop.unipotentTypeLevel_char_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:12:41.517469+00:00
 -- url     : https://prove2.me/theorems/72715827-8e24-543c-aee4-7d6ef3a75fbb

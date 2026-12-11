@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_13.Thm_GlobalTheory_HomExact_chi_homMod_shortExact
 -- name    : GlobalTheory.HomExact.chi_homMod_shortExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:51:05.674365+00:00
 -- url     : https://prove2.me/theorems/3b13aee3-4381-5bb6-b22c-2bda5a21c757

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_24.Thm_GlobalTheory_KSplit_om_linW_split
 -- name    : GlobalTheory.KSplit.om_linW_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:15:22.177699+00:00
 -- url     : https://prove2.me/theorems/0424c2e2-1033-5675-b7f6-68bfae0abf81

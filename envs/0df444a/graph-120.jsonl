@@ -28820,14 +28820,14 @@
 {"parent": "OAIQ684N028", "child": "OAIQ684N026", "via": ["statement"]}
 {"parent": "OAIQ684N028", "child": "OAIQ684E000", "via": ["statement"]}
 {"parent": "OAIQ684N028", "child": "OAIQ684E001", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.leafData_of_onTie", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ThetaSeriesTies", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.leafData_of_onTie", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsDetOfMemSt", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.leafData_of_onTie", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsAlgebraMapOfSigRFixed", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.leafData_of_onTie", "child": "Development_AbelianVarietyTheory_Counterexamples_JetSurvey_OrientationExclusive", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.leafData_of_onTie", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_WeightedPrimeSumBound", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.leafData_of_onTie", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TwistTrivialOnRational", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.leafData_of_onTie", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_WeightOnDatum", "via": ["statement"]}
-{"parent": "GlobalTheory.TraceLattice.leafData_of_onTie", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_LeafDataOfOnTieOfIntegral", "via": ["statement"]}
+{"parent": "GlobalTheory.TraceLattice.leafData_of_onTie", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ThetaSeriesTies", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.leafData_of_onTie", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsDetOfMemSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.leafData_of_onTie", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsAlgebraMapOfSigRFixed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.leafData_of_onTie", "child": "Development_AbelianVarietyTheory_Counterexamples_JetSurvey_OrientationExclusive", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.leafData_of_onTie", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_WeightedPrimeSumBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.leafData_of_onTie", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TwistTrivialOnRational", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.leafData_of_onTie", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_WeightOnDatum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TraceLattice.leafData_of_onTie", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_LeafDataOfOnTieOfIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SatNonzero.mon_add", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RingSpecNormalisedCharacterEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SatNonzero.mon_add", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_UnitarySatakeEqOfSameUnramifiedBaseChange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SatNonzero.mon_add", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_UnitarySatakeTransformIsLaurentPolynomial", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c4.Thm_GlobalTheory_AdForm_RatMove_gramAt_one
 -- name    : GlobalTheory.AdForm.RatMove.gramAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:33:08.175495+00:00
 -- url     : https://prove2.me/theorems/3ac4c739-cade-5d5c-b741-fe59308f55ff

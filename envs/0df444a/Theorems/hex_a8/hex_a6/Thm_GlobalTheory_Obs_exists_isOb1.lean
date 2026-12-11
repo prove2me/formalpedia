@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a6.Thm_GlobalTheory_Obs_exists_isOb1
 -- name    : GlobalTheory.Obs.exists_isOb1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:13:14.607869+00:00
 -- url     : https://prove2.me/theorems/a8a6fed7-7089-5fe5-9d2e-33ee30d1fdd6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_02.Thm_GlobalTheory_AdForm_HalfLat_expand
 -- name    : GlobalTheory.AdForm.HalfLat.expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:19:18.921277+00:00
 -- url     : https://prove2.me/theorems/b0026711-0dfe-59ae-ba61-5278e4c59924

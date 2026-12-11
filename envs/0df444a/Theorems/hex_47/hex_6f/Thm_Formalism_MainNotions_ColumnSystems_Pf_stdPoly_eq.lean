@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6f.Thm_Formalism_MainNotions_ColumnSystems_Pf_stdPoly_eq
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.stdPoly_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:53:02.875605+00:00
 -- url     : https://prove2.me/theorems/476f848c-7d42-59d2-98dc-96eb97f0af3d

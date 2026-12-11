@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_16.Thm_GlobalTheory_CompanFG_hform_single
 -- name    : GlobalTheory.CompanFG.hform_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:40:56.709231+00:00
 -- url     : https://prove2.me/theorems/6816f286-d9bc-50cd-8f46-bbd7904257a4

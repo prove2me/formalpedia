@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_8a.Thm_GlobalTheory_LevelLast_splitLocalPlace_up_wittExtendByZero_rankZero
 -- name    : GlobalTheory.LevelLast.splitLocalPlace_up_wittExtendByZero_rankZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:11:43.97111+00:00
 -- url     : https://prove2.me/theorems/c58aef24-3c5b-55ee-8dea-056dff92d96b

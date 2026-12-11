@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_aa.Thm_GlobalTheory_T_trueColumnSteps_are_standardHermitianPairs
 -- name    : GlobalTheory.T.trueColumnSteps_are_standardHermitianPairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:42:57.127283+00:00
 -- url     : https://prove2.me/theorems/8faaf973-1c57-57f3-9ae8-766fd8167472

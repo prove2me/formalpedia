@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_78.Thm_GlobalTheory_EtaleReducedEq_isUnit_ger_iff_not_mem
 -- name    : GlobalTheory.EtaleReducedEq.isUnit_ger_iff_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:02:23.083169+00:00
 -- url     : https://prove2.me/theorems/04782c0e-91e7-5254-892c-452de016da3d

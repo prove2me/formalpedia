@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.native_raw_query_fixed_workspace
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-10T17:44:19.011707+00:00
 -- url     : https://prove2.me/submissions/f2f85fdc-b4a1-4f64-9275-da2e20c14b62
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_02.hex_50.Def_DynApproxIdx_Main_NativeRawSearchSpace
 import Theorems.hex_c3.hex_28.Thm_DynApproxIdx_Main_native_command_fixed_store_space

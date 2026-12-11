@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1e.Thm_GlobalTheory_Mem_Col2_Reside_last_of_fT
 -- name    : GlobalTheory.Mem.Col2.Reside.last_of_fT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:18:39.356724+00:00
 -- url     : https://prove2.me/theorems/5c1e9d39-d864-57ad-856e-b7d41c7da370

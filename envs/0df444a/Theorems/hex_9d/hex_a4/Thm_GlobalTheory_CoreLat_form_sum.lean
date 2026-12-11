@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a4.Thm_GlobalTheory_CoreLat_form_sum
 -- name    : GlobalTheory.CoreLat.form_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:28:41.544093+00:00
 -- url     : https://prove2.me/theorems/9da4130a-cea6-503a-ad20-8a4ac68b8d62

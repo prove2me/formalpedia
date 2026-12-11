@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_cd.Thm_GlobalTheory_T_exists_relativeFrobenius_grpScheme_charP
 -- name    : GlobalTheory.T.exists_relativeFrobenius_grpScheme_charP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:12:03.490476+00:00
 -- url     : https://prove2.me/theorems/6ccd5e5d-a6d5-53a6-9b0a-00808c9b298a

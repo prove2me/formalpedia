@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_41.Thm_GlobalTheory_Transport_Last_intM_ratM
 -- name    : GlobalTheory.Transport.Last.intM_ratM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:12:06.5649+00:00
 -- url     : https://prove2.me/theorems/034149e0-0cd2-5d88-a397-7263f8bae680

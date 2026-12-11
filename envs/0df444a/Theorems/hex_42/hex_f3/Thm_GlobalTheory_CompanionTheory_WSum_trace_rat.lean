@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f3.Thm_GlobalTheory_CompanionTheory_WSum_trace_rat
 -- name    : GlobalTheory.CompanionTheory.WSum.trace_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:45:52.560481+00:00
 -- url     : https://prove2.me/theorems/42f3e1ca-fa02-5095-9517-af012b288d09

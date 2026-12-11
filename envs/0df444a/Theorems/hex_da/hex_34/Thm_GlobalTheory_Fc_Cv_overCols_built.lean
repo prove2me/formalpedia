@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_34.Thm_GlobalTheory_Fc_Cv_overCols_built
 -- name    : GlobalTheory.Fc.Cv.overCols_built
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:01:04.282852+00:00
 -- url     : https://prove2.me/theorems/da34711e-3c57-5d42-82a9-76e483299143

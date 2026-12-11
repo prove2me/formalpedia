@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b8.Thm_Formalism_IndefR_LevelRealisationRankEquality_tupAllUsed_of_real
 -- name    : Formalism.IndefR.LevelRealisationRankEquality.tupAllUsed_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:06:02.703483+00:00
 -- url     : https://prove2.me/theorems/dab8c155-f812-5093-952a-c3e62fe3460a

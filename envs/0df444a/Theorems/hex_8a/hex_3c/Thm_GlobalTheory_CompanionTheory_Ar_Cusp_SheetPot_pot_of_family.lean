@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_3c.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_SheetPot_pot_of_family
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.SheetPot.pot_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:22:09.157531+00:00
 -- url     : https://prove2.me/theorems/8a3cecdb-6acb-5d2f-9882-5b0ee0c9026b

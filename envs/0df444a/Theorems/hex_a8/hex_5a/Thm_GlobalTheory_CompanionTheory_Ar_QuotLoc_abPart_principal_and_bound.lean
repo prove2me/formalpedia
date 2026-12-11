@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_5a.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_abPart_principal_and_bound
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.abPart_principal_and_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:45:47.579343+00:00
 -- url     : https://prove2.me/theorems/a85a5772-1b67-5dae-a0a2-0910071108fe

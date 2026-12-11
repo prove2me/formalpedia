@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_87.Thm_GlobalTheory_PrincipalCongruenceLevelK1_prinCong_stab
 -- name    : GlobalTheory.PrincipalCongruenceLevelK1.prinCong_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:55:30.28195+00:00
 -- url     : https://prove2.me/theorems/1d87a87f-403b-5882-82f5-7281f432f585

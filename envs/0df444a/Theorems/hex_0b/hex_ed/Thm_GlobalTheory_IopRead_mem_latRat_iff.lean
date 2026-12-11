@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ed.Thm_GlobalTheory_IopRead_mem_latRat_iff
 -- name    : GlobalTheory.IopRead.mem_latRat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:32:06.137652+00:00
 -- url     : https://prove2.me/theorems/0bed0c49-2cc6-5a67-bae0-81898c3731ca

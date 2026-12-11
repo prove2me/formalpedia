@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_fc.Thm_GlobalTheory_PairStep_exists_sec_sep_of_lcCut
 -- name    : GlobalTheory.PairStep.exists_sec_sep_of_lcCut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:49:02.632672+00:00
 -- url     : https://prove2.me/theorems/78fc1cbf-e5b0-56b2-9d16-b95513a1a582

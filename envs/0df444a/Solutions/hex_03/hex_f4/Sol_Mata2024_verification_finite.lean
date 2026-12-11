@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Mata2024.verification_finite
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-10T19:41:59.576269+00:00
 -- url     : https://prove2.me/submissions/95e3d4c2-475b-430c-a2ec-bd424900fceb
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_6c.hex_32.Def_Noba2021_DoubleBarrier_Model
 import Theorems.hex_bb.hex_f0.Thm_Noba2021_finite_first_moment

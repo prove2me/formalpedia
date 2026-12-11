@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_04.Thm_GlobalTheory_CompanionTheory_StdChart_level_iff
 -- name    : GlobalTheory.CompanionTheory.StdChart.level_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:55:31.364246+00:00
 -- url     : https://prove2.me/theorems/1f045ee5-0e79-583b-a4b9-ca4252f3dcac

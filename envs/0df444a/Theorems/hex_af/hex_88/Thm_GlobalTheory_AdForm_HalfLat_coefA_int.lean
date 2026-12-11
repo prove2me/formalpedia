@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_88.Thm_GlobalTheory_AdForm_HalfLat_coefA_int
 -- name    : GlobalTheory.AdForm.HalfLat.coefA_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:20:03.161415+00:00
 -- url     : https://prove2.me/theorems/af88ace6-a338-53a9-94db-8ffcdf901122

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_2a.Thm_GlobalTheory_Mem_JPin_seeEx_joinPin_alt
 -- name    : GlobalTheory.Mem.JPin.seeEx_joinPin_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:16:37.515019+00:00
 -- url     : https://prove2.me/theorems/732ab403-b5f9-50cd-9815-23035ee5380f

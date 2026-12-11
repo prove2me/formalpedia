@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5a.Thm_GlobalTheory_Mem_R3_Rw_Mats_posDef_of_mk
 -- name    : GlobalTheory.Mem.R3.Rw.Mats.posDef_of_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:12:36.467346+00:00
 -- url     : https://prove2.me/theorems/fc5a4f10-961b-5360-8404-845d36976e85

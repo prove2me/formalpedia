@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_0a.Thm_GlobalTheory_DefConst_pnorm_factor
 -- name    : GlobalTheory.DefConst.pnorm_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:18:28.046484+00:00
 -- url     : https://prove2.me/theorems/ea0a71b2-25a5-5d6a-9a6b-c6e4bcdeef0a

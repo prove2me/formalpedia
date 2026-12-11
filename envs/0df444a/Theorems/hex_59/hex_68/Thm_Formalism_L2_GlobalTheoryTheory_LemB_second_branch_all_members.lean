@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_68.Thm_Formalism_L2_GlobalTheoryTheory_LemB_second_branch_all_members
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.second_branch_all_members
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:19:58.489026+00:00
 -- url     : https://prove2.me/theorems/59680cda-6cfb-5f0f-95cd-92c054414ebd

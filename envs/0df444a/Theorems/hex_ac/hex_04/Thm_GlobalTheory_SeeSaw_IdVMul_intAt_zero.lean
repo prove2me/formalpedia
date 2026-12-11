@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_04.Thm_GlobalTheory_SeeSaw_IdVMul_intAt_zero
 -- name    : GlobalTheory.SeeSaw.IdVMul.intAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:37:30.45699+00:00
 -- url     : https://prove2.me/theorems/ac04006a-a240-5723-9a4e-eac2f3524cbc

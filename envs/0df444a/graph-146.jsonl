@@ -22654,41 +22654,41 @@
 {"parent": "PositivityTheory.Rg.Sw.Glob.PlaceFactsH.upper_right_entry_block_matrix", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.PlaceFactsH.upper_right_entry_block_matrix", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_FourierZeroN", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.PlaceFactsH.upper_right_entry_block_matrix", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_PlaceFacts", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NonnegOfMemCStarSet", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SemiAbelianModelDeterminedByGenericFibre", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ExistsNonzeroOfGenerator", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_PhiCSmulPull", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HasPhiExistsExtAndUnique", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_PsiCoordOfIsPullDegId", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SlopeRec.hasPhi_exists_ext_and_unique", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BaseTerm.finrank_Vp_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnitriangularChangeRationalFlagIffRationalUnipot", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BaseTerm.finrank_Vp_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsDatumOfTwoCongruentFramesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BaseTerm.finrank_Vp_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RationalUnitriangularFrameChangeLocalScalings", "via": ["solution", "statement"]}

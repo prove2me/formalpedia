@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_64.Thm_GlobalTheory_ColRows_FldDef_fieldOfDefinition_congr
 -- name    : GlobalTheory.ColRows.FldDef.fieldOfDefinition_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:42:45.05215+00:00
 -- url     : https://prove2.me/theorems/a6648369-7fdc-5a70-b0e8-9f350f5f3532

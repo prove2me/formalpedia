@@ -69628,7 +69628,7 @@
 {"parent": "PrettyGoodShadow.data_processing_label", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "PrettyGoodShadow.definition_3_1_validity", "child": "PrettyGoodShadow_pgmEffect", "via": ["statement"]}
 {"parent": "PrettyGoodShadow.definition_3_1_validity", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.eq_11_derivative_log", "child": "PrettyGoodShadow_divS", "via": ["statement"]}
+{"parent": "PrettyGoodShadow.eq_11_derivative_log", "child": "PrettyGoodShadow_divS", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodShadow.eq_25_entropy_gap", "child": "PrettyGoodShadow_Delta", "via": ["statement"]}
 {"parent": "PrettyGoodShadow.eq_25_entropy_gap", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
 {"parent": "PrettyGoodShadow.eq_25_entropy_gap", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["statement"]}

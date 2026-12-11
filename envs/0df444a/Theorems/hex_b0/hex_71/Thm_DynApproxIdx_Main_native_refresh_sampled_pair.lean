@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_71.Thm_DynApproxIdx_Main_native_refresh_sampled_pair
 -- name    : DynApproxIdx.Main.native_refresh_sampled_pair
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T18:02:40.08175+00:00
 -- url     : https://prove2.me/theorems/b071d236-190c-5cc4-9905-f963aa081695

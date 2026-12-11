@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_70.Thm_GlobalTheory_AdForm_HalfPairing_char_sympl_halfB
 -- name    : GlobalTheory.AdForm.HalfPairing.char_sympl_halfB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:27:04.56261+00:00
 -- url     : https://prove2.me/theorems/0e70bddc-fc6d-5c09-97c6-a4a938be0c55

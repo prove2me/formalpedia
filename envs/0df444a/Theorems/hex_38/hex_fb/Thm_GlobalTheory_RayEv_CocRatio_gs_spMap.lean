@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fb.Thm_GlobalTheory_RayEv_CocRatio_gs_spMap
 -- name    : GlobalTheory.RayEv.CocRatio.gs_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:44:49.173708+00:00
 -- url     : https://prove2.me/theorems/38fb1889-7db8-5060-bd1c-30011de60f7c

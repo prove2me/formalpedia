@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_3d.Thm_GlobalTheory_CompanionTheory_Ar_Flat_ChartFamily_spMap_dual
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.ChartFamily.spMap_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:06:06.799561+00:00
 -- url     : https://prove2.me/theorems/9e3d20c0-4cd2-5f2d-b8bc-e514544f8318

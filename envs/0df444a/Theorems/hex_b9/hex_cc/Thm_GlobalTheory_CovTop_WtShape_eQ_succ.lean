@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_cc.Thm_GlobalTheory_CovTop_WtShape_eQ_succ
 -- name    : GlobalTheory.CovTop.WtShape.eQ_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:38:35.414478+00:00
 -- url     : https://prove2.me/theorems/b9cc2bfc-2e5c-5468-ad8c-02ef95e72723

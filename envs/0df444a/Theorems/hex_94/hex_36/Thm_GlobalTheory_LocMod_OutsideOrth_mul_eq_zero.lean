@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_36.Thm_GlobalTheory_LocMod_OutsideOrth_mul_eq_zero
 -- name    : GlobalTheory.LocMod.OutsideOrth.mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:32:19.033422+00:00
 -- url     : https://prove2.me/theorems/9436f5a9-449b-5f56-8c41-ea5fbcbc66e3

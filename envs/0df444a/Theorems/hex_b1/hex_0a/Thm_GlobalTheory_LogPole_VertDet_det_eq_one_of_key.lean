@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_0a.Thm_GlobalTheory_LogPole_VertDet_det_eq_one_of_key
 -- name    : GlobalTheory.LogPole.VertDet.det_eq_one_of_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:02:24.753082+00:00
 -- url     : https://prove2.me/theorems/b10a1b04-3a0f-55b4-a66a-246e16e96aa9

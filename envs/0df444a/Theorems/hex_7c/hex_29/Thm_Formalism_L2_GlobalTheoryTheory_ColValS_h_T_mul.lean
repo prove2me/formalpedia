@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_29.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_h_T_mul
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.h_T_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:30:15.37047+00:00
 -- url     : https://prove2.me/theorems/7c29d872-ac81-5e5f-967e-c1aef0f2f28c

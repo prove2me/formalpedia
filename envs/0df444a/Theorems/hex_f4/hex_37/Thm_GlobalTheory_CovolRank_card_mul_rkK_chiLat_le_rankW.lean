@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_37.Thm_GlobalTheory_CovolRank_card_mul_rkK_chiLat_le_rankW
 -- name    : GlobalTheory.CovolRank.card_mul_rkK_chiLat_le_rankW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:26:12.644551+00:00
 -- url     : https://prove2.me/theorems/f4370b0d-d228-5246-b259-5f839001090c

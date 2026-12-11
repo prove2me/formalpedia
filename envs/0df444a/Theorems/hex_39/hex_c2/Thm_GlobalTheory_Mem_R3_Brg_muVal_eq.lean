@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_c2.Thm_GlobalTheory_Mem_R3_Brg_muVal_eq
 -- name    : GlobalTheory.Mem.R3.Brg.muVal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:08:33.535318+00:00
 -- url     : https://prove2.me/theorems/39c23014-686d-5f8e-a7f2-6e2e5dfa8f53

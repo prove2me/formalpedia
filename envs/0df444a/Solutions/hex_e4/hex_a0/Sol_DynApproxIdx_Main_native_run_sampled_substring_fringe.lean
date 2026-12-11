@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.native_run_sampled_substring_fringe
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-10T17:52:17.754807+00:00
 -- url     : https://prove2.me/submissions/cdcda3ff-600a-4bc6-b732-e06ce8aa7c5f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_6f.hex_c4.Def_DynApproxIdx_Main_NativeRunSampledFringe
 import Theorems.hex_9d.hex_22.Thm_DynApproxIdx_Main_native_realize_partition_from_tape

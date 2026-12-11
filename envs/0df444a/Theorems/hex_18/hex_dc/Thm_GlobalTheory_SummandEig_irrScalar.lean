@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_dc.Thm_GlobalTheory_SummandEig_irrScalar
 -- name    : GlobalTheory.SummandEig.irrScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:41:08.722975+00:00
 -- url     : https://prove2.me/theorems/18dcf659-2830-588c-a682-c1e55b5f5612

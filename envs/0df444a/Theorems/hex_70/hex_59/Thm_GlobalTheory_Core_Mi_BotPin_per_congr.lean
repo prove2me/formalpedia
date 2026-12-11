@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_59.Thm_GlobalTheory_Core_Mi_BotPin_per_congr
 -- name    : GlobalTheory.Core.Mi.BotPin.per_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:34:35.90028+00:00
 -- url     : https://prove2.me/theorems/70593fb1-9a64-5295-bae4-948d8106616d

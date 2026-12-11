@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_50.Thm_GlobalTheory_BigOn_Exp_twAdm_alt
 -- name    : GlobalTheory.BigOn.Exp.twAdm_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:10:11.655334+00:00
 -- url     : https://prove2.me/theorems/5050e1f1-aabf-5e42-9097-056d01a32e7d

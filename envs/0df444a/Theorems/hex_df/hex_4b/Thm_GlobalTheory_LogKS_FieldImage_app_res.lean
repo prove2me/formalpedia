@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_4b.Thm_GlobalTheory_LogKS_FieldImage_app_res
 -- name    : GlobalTheory.LogKS.FieldImage.app_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:59:31.515593+00:00
 -- url     : https://prove2.me/theorems/df4b2edf-8508-5a0b-ad04-5cc4f93769e3

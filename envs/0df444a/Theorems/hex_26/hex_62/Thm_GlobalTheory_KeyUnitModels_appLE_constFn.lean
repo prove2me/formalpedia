@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_62.Thm_GlobalTheory_KeyUnitModels_appLE_constFn
 -- name    : GlobalTheory.KeyUnitModels.appLE_constFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:58:40.9956+00:00
 -- url     : https://prove2.me/theorems/26623bb5-ea72-577e-a852-8768e2233d65

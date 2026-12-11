@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_3b.Thm_Mata2024_Bridges_baseLevyInteriorPassageContinuity
 -- name    : Mata2024.Bridges.baseLevyInteriorPassageContinuity
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:42:47.862475+00:00
 -- url     : https://prove2.me/theorems/bb3ba6e2-a9f0-531c-bd5b-d5b559c320ee

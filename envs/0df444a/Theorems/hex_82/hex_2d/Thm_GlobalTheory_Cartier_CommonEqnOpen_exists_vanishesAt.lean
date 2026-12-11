@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_2d.Thm_GlobalTheory_Cartier_CommonEqnOpen_exists_vanishesAt
 -- name    : GlobalTheory.Cartier.CommonEqnOpen.exists_vanishesAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:43:53.157589+00:00
 -- url     : https://prove2.me/theorems/822d7f48-9957-5a3f-b880-6e89be3864fc

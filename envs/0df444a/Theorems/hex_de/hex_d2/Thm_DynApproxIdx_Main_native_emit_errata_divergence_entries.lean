@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d2.Thm_DynApproxIdx_Main_native_emit_errata_divergence_entries
 -- name    : DynApproxIdx.Main.native_emit_errata_divergence_entries
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T18:03:41.890681+00:00
 -- url     : https://prove2.me/theorems/ded2ab90-c8d0-5345-957d-6679111ae5cf

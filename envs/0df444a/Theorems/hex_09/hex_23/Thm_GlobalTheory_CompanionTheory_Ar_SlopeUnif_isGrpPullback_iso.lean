@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_23.Thm_GlobalTheory_CompanionTheory_Ar_SlopeUnif_isGrpPullback_iso
 -- name    : GlobalTheory.CompanionTheory.Ar.SlopeUnif.isGrpPullback_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:47:39.566226+00:00
 -- url     : https://prove2.me/theorems/09232c32-8b8d-5348-9327-2282fee20b5a

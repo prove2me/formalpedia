@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f7.Thm_GlobalTheory_PlaceIdemUniq_idemAt_unique_orth
 -- name    : GlobalTheory.PlaceIdemUniq.idemAt_unique_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:38:11.626495+00:00
 -- url     : https://prove2.me/theorems/16f7064f-71c2-5e96-b835-0a088d2562b6

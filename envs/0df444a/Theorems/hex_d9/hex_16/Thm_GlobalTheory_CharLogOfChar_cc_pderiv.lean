@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_16.Thm_GlobalTheory_CharLogOfChar_cc_pderiv
 -- name    : GlobalTheory.CharLogOfChar.cc_pderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:10:03.899507+00:00
 -- url     : https://prove2.me/theorems/d916c31c-1fc8-58f5-bc9e-bcd393c950c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_3a.Thm_GlobalTheory_BigOn_Exp_bigOn_expZero
 -- name    : GlobalTheory.BigOn.Exp.bigOn_expZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:11:34.678532+00:00
 -- url     : https://prove2.me/theorems/2f3a7a1b-51ed-5f2e-a906-0d285603dc8c

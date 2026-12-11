@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_9e.Thm_GlobalTheory_BottomFinComb_stdSnd_shift
 -- name    : GlobalTheory.BottomFinComb.stdSnd_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:19:33.815001+00:00
 -- url     : https://prove2.me/theorems/299ef01d-34f6-5a9a-83fa-f016b2e9d49e

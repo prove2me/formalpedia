@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_48.Thm_GlobalTheory_HodgeSub_corr_add_smul
 -- name    : GlobalTheory.HodgeSub.corr_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:08:31.452602+00:00
 -- url     : https://prove2.me/theorems/a4484bb4-e4b5-551c-afd9-122e10ee0332

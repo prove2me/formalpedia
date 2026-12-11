@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_6b.Thm_GlobalTheory_Core_Cls_JointsStd_om_std
 -- name    : GlobalTheory.Core.Cls.JointsStd.om_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:22:52.568247+00:00
 -- url     : https://prove2.me/theorems/056bdca5-6a5e-53c8-a580-50ab87285ac4

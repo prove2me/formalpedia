@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_67.Thm_GlobalTheory_CompanionTheory_CTFin_centre
 -- name    : GlobalTheory.CompanionTheory.CTFin.centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:26:17.845799+00:00
 -- url     : https://prove2.me/theorems/0f67339e-88cf-587c-a1dd-5142c55e5913

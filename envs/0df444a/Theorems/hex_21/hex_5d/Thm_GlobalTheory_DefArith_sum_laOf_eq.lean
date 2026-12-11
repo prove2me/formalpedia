@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_5d.Thm_GlobalTheory_DefArith_sum_laOf_eq
 -- name    : GlobalTheory.DefArith.sum_laOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:42:20.117797+00:00
 -- url     : https://prove2.me/theorems/215d374f-902a-5e91-aaca-c6594bb46958

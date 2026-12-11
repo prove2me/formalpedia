@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_67.Thm_GlobalTheory_LBObs_ObEx_exists_isObL
 -- name    : GlobalTheory.LBObs.ObEx.exists_isObL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:09:04.538317+00:00
 -- url     : https://prove2.me/theorems/63670a09-75ef-5e5e-b689-fd26b984c7d3

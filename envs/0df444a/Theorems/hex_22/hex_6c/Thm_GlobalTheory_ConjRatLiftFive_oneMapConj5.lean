@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_6c.Thm_GlobalTheory_ConjRatLiftFive_oneMapConj5
 -- name    : GlobalTheory.ConjRatLiftFive.oneMapConj5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:08:11.490601+00:00
 -- url     : https://prove2.me/theorems/226c6e7d-a188-5e45-a69a-bf8848a02972

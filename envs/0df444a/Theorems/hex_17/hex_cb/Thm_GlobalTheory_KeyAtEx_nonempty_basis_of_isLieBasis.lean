@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_cb.Thm_GlobalTheory_KeyAtEx_nonempty_basis_of_isLieBasis
 -- name    : GlobalTheory.KeyAtEx.nonempty_basis_of_isLieBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:09:52.329076+00:00
 -- url     : https://prove2.me/theorems/17cb40d2-23fa-51b3-99c4-a9f9e3e5f485

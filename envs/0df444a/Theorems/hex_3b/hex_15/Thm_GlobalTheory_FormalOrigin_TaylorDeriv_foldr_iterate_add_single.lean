@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_15.Thm_GlobalTheory_FormalOrigin_TaylorDeriv_foldr_iterate_add_single
 -- name    : GlobalTheory.FormalOrigin.TaylorDeriv.foldr_iterate_add_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:03:50.034376+00:00
 -- url     : https://prove2.me/theorems/3b15d49f-bcef-5ace-9cbd-debbfcb6bef2

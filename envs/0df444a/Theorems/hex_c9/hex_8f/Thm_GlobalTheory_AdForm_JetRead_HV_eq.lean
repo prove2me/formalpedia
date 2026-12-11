@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_8f.Thm_GlobalTheory_AdForm_JetRead_HV_eq
 -- name    : GlobalTheory.AdForm.JetRead.HV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:05:44.48013+00:00
 -- url     : https://prove2.me/theorems/c98fa656-5dbe-50b5-921a-bf4a72effc29

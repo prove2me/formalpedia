@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_7b.Thm_GlobalTheory_TupExt_okOf_subset
 -- name    : GlobalTheory.TupExt.okOf_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:02:47.35048+00:00
 -- url     : https://prove2.me/theorems/f77b497c-c182-57b1-a8ec-3c545ecea9b9

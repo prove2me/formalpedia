@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_be.Thm_GlobalTheory_LogKSDiv_LocSpan_sum_apply
 -- name    : GlobalTheory.LogKSDiv.LocSpan.sum_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:37:09.87703+00:00
 -- url     : https://prove2.me/theorems/48be3329-414b-5b4b-b6b4-05ef249c255a

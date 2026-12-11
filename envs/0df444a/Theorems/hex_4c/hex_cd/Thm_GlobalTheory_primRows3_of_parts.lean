@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_cd.Thm_GlobalTheory_primRows3_of_parts
 -- name    : GlobalTheory.primRows3_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:44:01.90756+00:00
 -- url     : https://prove2.me/theorems/4ccdabb5-1f53-56a3-98ea-66ad1279f679

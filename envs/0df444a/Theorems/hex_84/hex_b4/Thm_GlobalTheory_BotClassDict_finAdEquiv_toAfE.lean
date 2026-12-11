@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b4.Thm_GlobalTheory_BotClassDict_finAdEquiv_toAfE
 -- name    : GlobalTheory.BotClassDict.finAdEquiv_toAfE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:36:00.432758+00:00
 -- url     : https://prove2.me/theorems/84b45402-a014-5a21-8ad2-64200d97e51e

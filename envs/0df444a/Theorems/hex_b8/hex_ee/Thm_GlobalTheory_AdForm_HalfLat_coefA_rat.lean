@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ee.Thm_GlobalTheory_AdForm_HalfLat_coefA_rat
 -- name    : GlobalTheory.AdForm.HalfLat.coefA_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:22:26.084862+00:00
 -- url     : https://prove2.me/theorems/b8ee18fa-a4ed-5779-bcef-d3ef14b24b51

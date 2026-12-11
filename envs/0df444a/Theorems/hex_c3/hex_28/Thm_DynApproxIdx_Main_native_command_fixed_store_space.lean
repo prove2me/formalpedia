@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_28.Thm_DynApproxIdx_Main_native_command_fixed_store_space
 -- name    : DynApproxIdx.Main.native_command_fixed_store_space
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T17:33:27.946871+00:00
 -- url     : https://prove2.me/theorems/c32818a4-e56e-5cb8-b99a-023756f10d1c

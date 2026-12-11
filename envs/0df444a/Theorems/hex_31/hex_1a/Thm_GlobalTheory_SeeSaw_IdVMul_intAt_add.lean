@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_1a.Thm_GlobalTheory_SeeSaw_IdVMul_intAt_add
 -- name    : GlobalTheory.SeeSaw.IdVMul.intAt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:45:54.689181+00:00
 -- url     : https://prove2.me/theorems/311ad389-2daf-54d1-8018-5116ac2ca269

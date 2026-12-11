@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_94.Thm_GlobalTheory_LieGenStep_exists_kFix_map_eq
 -- name    : GlobalTheory.LieGenStep.exists_kFix_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:59:47.399376+00:00
 -- url     : https://prove2.me/theorems/d89468fd-93f3-5fc5-89be-64ed0f1cf74e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a4.Thm_GlobalTheory_CompanionTheory_JtUnif_exists_weil_value
 -- name    : GlobalTheory.CompanionTheory.JtUnif.exists_weil_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:38:36.888058+00:00
 -- url     : https://prove2.me/theorems/81a49cf4-cc4b-5f17-a7db-03d3c12f734a

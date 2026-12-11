@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f0.Thm_GlobalTheory_Pdv_UnStd_mtType_of_frame_mul
 -- name    : GlobalTheory.Pdv.UnStd.mtType_of_frame_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:57:14.234757+00:00
 -- url     : https://prove2.me/theorems/0ef05f4e-c5d3-5fa2-9abe-460c8188b6c0

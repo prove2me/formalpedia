@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_bf.Thm_GlobalTheory_ExpUniqCh0_SqZeroFactor_incl_comp_lift
 -- name    : GlobalTheory.ExpUniqCh0.SqZeroFactor.incl_comp_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:00:33.682524+00:00
 -- url     : https://prove2.me/theorems/54bf5953-1970-545e-a606-01dc8a5d8d1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_4a.Thm_GlobalTheory_CoreLat_exists_prime_not_mem
 -- name    : GlobalTheory.CoreLat.exists_prime_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:14:40.650486+00:00
 -- url     : https://prove2.me/theorems/794acf27-cc68-578f-8c3c-425307cb50cd

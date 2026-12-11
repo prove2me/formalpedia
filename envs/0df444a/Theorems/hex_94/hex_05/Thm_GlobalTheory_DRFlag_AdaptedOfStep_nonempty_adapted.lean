@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_05.Thm_GlobalTheory_DRFlag_AdaptedOfStep_nonempty_adapted
 -- name    : GlobalTheory.DRFlag.AdaptedOfStep.nonempty_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:44:14.400876+00:00
 -- url     : https://prove2.me/theorems/9405924a-f9ec-50f9-a70b-1e7109d6bb35

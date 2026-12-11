@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_02.Thm_GlobalTheory_LBObs_PairInj_restrict_pair_injective
 -- name    : GlobalTheory.LBObs.PairInj.restrict_pair_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:21:34.181888+00:00
 -- url     : https://prove2.me/theorems/840293e5-c679-564c-890e-9eef24779e40

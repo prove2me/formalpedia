@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_fb.Thm_GlobalTheory_CompanionTheory_SmallLift_sq_mul
 -- name    : GlobalTheory.CompanionTheory.SmallLift.sq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:58:53.524772+00:00
 -- url     : https://prove2.me/theorems/c0fbe4f6-19a9-5210-bd90-151583ca9454

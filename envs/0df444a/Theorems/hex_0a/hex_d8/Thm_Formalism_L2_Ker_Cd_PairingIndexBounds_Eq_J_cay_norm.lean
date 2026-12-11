@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_d8.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_cay_norm
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.cay_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:06:52.04135+00:00
 -- url     : https://prove2.me/theorems/0ad89e2a-01eb-5bbb-ad7b-965119dbcb07

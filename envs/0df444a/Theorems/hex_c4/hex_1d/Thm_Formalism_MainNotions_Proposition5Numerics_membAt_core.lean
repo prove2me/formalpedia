@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_1d.Thm_Formalism_MainNotions_Proposition5Numerics_membAt_core
 -- name    : Formalism.MainNotions.Proposition5Numerics.membAt_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:44:50.217735+00:00
 -- url     : https://prove2.me/theorems/c41dfd8d-b08b-593e-b6f6-a88e7ee05b9f

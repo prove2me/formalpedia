@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_77.Thm_GlobalTheory_LiftSys_exists_corr_of_defect
 -- name    : GlobalTheory.LiftSys.exists_corr_of_defect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:46:03.649876+00:00
 -- url     : https://prove2.me/theorems/d0775ffd-e62d-5e58-9a1e-cd86ad8399bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_04.Thm_GlobalTheory_RowChain_flagGen_diag
 -- name    : GlobalTheory.RowChain.flagGen_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:43:37.963215+00:00
 -- url     : https://prove2.me/theorems/890497a4-b703-5aad-a2b8-8b54b3b3ee7a

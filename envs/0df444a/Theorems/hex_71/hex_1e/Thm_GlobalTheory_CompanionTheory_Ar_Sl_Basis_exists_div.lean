@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1e.Thm_GlobalTheory_CompanionTheory_Ar_Sl_Basis_exists_div
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.Basis.exists_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:08:39.520051+00:00
 -- url     : https://prove2.me/theorems/711eea4d-b40a-5c3b-a7f6-febdbb807c67

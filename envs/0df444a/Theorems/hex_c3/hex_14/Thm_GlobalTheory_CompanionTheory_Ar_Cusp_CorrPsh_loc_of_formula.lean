@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_14.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_CorrPsh_loc_of_formula
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.CorrPsh.loc_of_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:24:34.076178+00:00
 -- url     : https://prove2.me/theorems/c314ecb0-94e6-5c36-b01f-ef81084dac6c

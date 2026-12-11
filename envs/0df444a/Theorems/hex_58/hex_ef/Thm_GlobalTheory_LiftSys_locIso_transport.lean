@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ef.Thm_GlobalTheory_LiftSys_locIso_transport
 -- name    : GlobalTheory.LiftSys.locIso_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:06:11.532595+00:00
 -- url     : https://prove2.me/theorems/58ef4d3d-4caf-5db8-8ea0-1ea3f81b0319

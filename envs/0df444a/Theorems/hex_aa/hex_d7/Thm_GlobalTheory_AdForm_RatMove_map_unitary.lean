@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d7.Thm_GlobalTheory_AdForm_RatMove_map_unitary
 -- name    : GlobalTheory.AdForm.RatMove.map_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:37:11.688551+00:00
 -- url     : https://prove2.me/theorems/aad7936c-da79-5def-8351-b0d57af60f64

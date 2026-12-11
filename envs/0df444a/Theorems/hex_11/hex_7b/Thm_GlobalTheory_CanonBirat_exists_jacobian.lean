@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7b.Thm_GlobalTheory_CanonBirat_exists_jacobian
 -- name    : GlobalTheory.CanonBirat.exists_jacobian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:40:11.864069+00:00
 -- url     : https://prove2.me/theorems/117b8690-a6e0-5ac2-9fa3-dc7822a37c07

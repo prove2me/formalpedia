@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_64.Thm_GlobalTheory_Mem_R3_StageMove_spectralStage_point_rowPlacement_transfer
 -- name    : GlobalTheory.Mem.R3.StageMove.spectralStage_point_rowPlacement_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:11:53.573868+00:00
 -- url     : https://prove2.me/theorems/d064324a-7f4d-5bb3-8e63-88bcae22d2a1

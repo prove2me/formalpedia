@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_90.Thm_GlobalTheory_CosetIndCompare_step_bwd
 -- name    : GlobalTheory.CosetIndCompare.step_bwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:41:25.02368+00:00
 -- url     : https://prove2.me/theorems/b890650c-0d86-5c7a-aec7-fb0246b5b912

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8e.Thm_GlobalTheory_CompanionTheory_HtPull_isHt_blockPull
 -- name    : GlobalTheory.CompanionTheory.HtPull.isHt_blockPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:55:46.704041+00:00
 -- url     : https://prove2.me/theorems/458ed6b5-f77f-59ed-a820-e53ec61e1557

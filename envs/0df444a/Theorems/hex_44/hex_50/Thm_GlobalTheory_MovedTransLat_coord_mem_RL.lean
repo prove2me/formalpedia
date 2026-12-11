@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_50.Thm_GlobalTheory_MovedTransLat_coord_mem_RL
 -- name    : GlobalTheory.MovedTransLat.coord_mem_RL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:42:38.447481+00:00
 -- url     : https://prove2.me/theorems/4450e09c-4cdd-50e5-a1a2-217b1982c2ac

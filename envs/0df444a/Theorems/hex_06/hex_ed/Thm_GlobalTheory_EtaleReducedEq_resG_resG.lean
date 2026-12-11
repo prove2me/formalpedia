@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ed.Thm_GlobalTheory_EtaleReducedEq_resG_resG
 -- name    : GlobalTheory.EtaleReducedEq.resG_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:35:58.023292+00:00
 -- url     : https://prove2.me/theorems/06ed3707-c16a-51d2-b888-bfdfc517ee36

@@ -69358,14 +69358,14 @@
 {"parent": "GlobalTheory.PinnedTuples.exists_pins_of_base", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseTuplePinsOrientationStandardFrameLevelMapStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PinnedTuples.exists_pins_of_base", "child": "Formalism_LocalRingCardinality_DataTies", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PinnedTuples.exists_pins_of_base", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNormalisedTupleDataGivenLevelCoeffMapsStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PinnedTuples.exists_pins_of_base", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["statement"]}
+{"parent": "GlobalTheory.PinnedTuples.exists_pins_of_base", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PinnedTuples.exists_pins_of_base", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsCoversOfHalves", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PinnedTuples.exists_pins_of_base", "child": "Formalism_LocalToGlobal_IndefiniteReal_ConcretePkgSpec", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PinnedTuples.exists_pins_of_base", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
-{"parent": "GlobalTheory.PinnedTuples.exists_pins_of_base", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["statement"]}
+{"parent": "GlobalTheory.PinnedTuples.exists_pins_of_base", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PinnedTuples.exists_pins_of_base", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PinnedTuples.exists_pins_of_base", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PinnedTuples.exists_pins_of_base", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNormalisedDataAllTuplesOfBaseTuple", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PinnedTuples.exists_pins_of_base", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
+{"parent": "GlobalTheory.PinnedTuples.exists_pins_of_base", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFiniteTypeValuationCenterStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFiniteTypeValuationCenter", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFiniteTypeValuationCenterStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteIntegralClosureOfEssFiniteTypeIntDomain", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFiniteTypeValuationCenterStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsProperToroidalModelStructureMap", "via": ["statement"]}

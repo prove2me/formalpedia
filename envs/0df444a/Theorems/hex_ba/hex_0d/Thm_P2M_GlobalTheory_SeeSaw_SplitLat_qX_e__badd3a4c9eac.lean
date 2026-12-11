@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_0d.Thm_P2M_GlobalTheory_SeeSaw_SplitLat_qX_e__badd3a4c9eac
 -- name    : P2M_GlobalTheory_SeeSaw_SplitLat_qX_e__badd3a4c9eac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:35:16.07495+00:00
 -- url     : https://prove2.me/theorems/ba0dbd90-46eb-521d-994f-05550c42b417

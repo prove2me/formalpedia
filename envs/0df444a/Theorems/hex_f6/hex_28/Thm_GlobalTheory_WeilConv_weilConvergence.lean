@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_28.Thm_GlobalTheory_WeilConv_weilConvergence
 -- name    : GlobalTheory.WeilConv.weilConvergence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:26:51.710504+00:00
 -- url     : https://prove2.me/theorems/f628ed6c-adf4-5020-a1cd-d0cabbb365e2

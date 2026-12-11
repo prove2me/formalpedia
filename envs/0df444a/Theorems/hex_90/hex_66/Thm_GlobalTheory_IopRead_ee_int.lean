@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_66.Thm_GlobalTheory_IopRead_ee_int
 -- name    : GlobalTheory.IopRead.ee_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:14:07.448702+00:00
 -- url     : https://prove2.me/theorems/9066447c-2b0e-53d7-9f2a-d750917c4551

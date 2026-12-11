@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_fa.Thm_Formalism_L2_DIV_closed_linkDIVt_of_closed_bridge_kernel
 -- name    : Formalism.L2.DIV.closed_linkDIVt_of_closed_bridge_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:18:28.151983+00:00
 -- url     : https://prove2.me/theorems/09fa40b4-c2d3-5a0a-b3b2-2d3dc44c7ff6

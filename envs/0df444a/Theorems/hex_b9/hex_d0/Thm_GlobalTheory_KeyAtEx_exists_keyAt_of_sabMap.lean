@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d0.Thm_GlobalTheory_KeyAtEx_exists_keyAt_of_sabMap
 -- name    : GlobalTheory.KeyAtEx.exists_keyAt_of_sabMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:58:57.850588+00:00
 -- url     : https://prove2.me/theorems/b9d0db72-9df7-532d-b559-38579678f5bd

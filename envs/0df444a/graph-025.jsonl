@@ -10820,14 +10820,14 @@
 {"parent": "NonuniformCompetitive_Snoopy_Supplement_spinLearning", "child": "NonuniformCompetitive_SpinBlock_Model", "via": ["statement"]}
 {"parent": "NonuniformCompetitive_Snoopy_randomized", "child": "NonuniformCompetitive_Snoopy_model", "via": ["statement"]}
 {"parent": "NonuniformCompetitive_SpinBlock_Randomized", "child": "NonuniformCompetitive_SpinBlock_Model", "via": ["statement"]}
-{"parent": "NonuniformKuramoto.CondI.arc_invariance", "child": "NonuniformKuramoto_CondI_Constants", "via": ["statement"]}
-{"parent": "NonuniformKuramoto.CondI.arc_invariance", "child": "NonuniformKuramoto_CondI_Model", "via": ["statement"]}
+{"parent": "NonuniformKuramoto.CondI.arc_invariance", "child": "NonuniformKuramoto_CondI_Constants", "via": ["solution", "statement"]}
+{"parent": "NonuniformKuramoto.CondI.arc_invariance", "child": "NonuniformKuramoto_CondI_Model", "via": ["solution", "statement"]}
 {"parent": "NonuniformKuramoto.CondI.dihedral_angle_bound", "child": "NonuniformKuramoto_CondI_Constants", "via": ["solution", "statement"]}
 {"parent": "NonuniformKuramoto.CondI.dihedral_angle_bound", "child": "NonuniformKuramoto_CondI_Model", "via": ["solution", "statement"]}
 {"parent": "NonuniformKuramoto.CondI.dini_derivative_bound", "child": "NonuniformKuramoto_CondI_Constants", "via": ["solution", "statement"]}
 {"parent": "NonuniformKuramoto.CondI.dini_derivative_bound", "child": "NonuniformKuramoto_CondI_Model", "via": ["solution", "statement"]}
-{"parent": "NonuniformKuramoto.CondI.enters_cohesive_arc", "child": "NonuniformKuramoto_CondI_Constants", "via": ["statement"]}
-{"parent": "NonuniformKuramoto.CondI.enters_cohesive_arc", "child": "NonuniformKuramoto_CondI_Model", "via": ["statement"]}
+{"parent": "NonuniformKuramoto.CondI.enters_cohesive_arc", "child": "NonuniformKuramoto_CondI_Constants", "via": ["solution", "statement"]}
+{"parent": "NonuniformKuramoto.CondI.enters_cohesive_arc", "child": "NonuniformKuramoto_CondI_Model", "via": ["solution", "statement"]}
 {"parent": "NonuniformKuramoto.CondI.eq_20_frequency_dynamics", "child": "NonuniformKuramoto_CondI_Constants", "via": ["solution", "statement"]}
 {"parent": "NonuniformKuramoto.CondI.eq_20_frequency_dynamics", "child": "NonuniformKuramoto_CondI_Model", "via": ["solution", "statement"]}
 {"parent": "NonuniformKuramoto.CondI.gamma_min_max", "child": "NonuniformKuramoto_CondI_Constants", "via": ["solution", "statement"]}
@@ -10867,7 +10867,7 @@
 {"parent": "NonuniformKuramoto.CondII.theorem_V_5", "child": "NonuniformKuramoto_CondII_Constants", "via": ["statement"]}
 {"parent": "NonuniformKuramoto.CondII.theorem_V_5", "child": "NonuniformKuramoto_CondII_Graph", "via": ["statement"]}
 {"parent": "NonuniformKuramoto.CondII.theorem_V_5", "child": "NonuniformKuramoto_CondII_Model", "via": ["statement"]}
-{"parent": "NonuniformKuramoto.PhaseSync.arc_positively_invariant", "child": "NonuniformKuramoto_CondI_Model", "via": ["statement"]}
+{"parent": "NonuniformKuramoto.PhaseSync.arc_positively_invariant", "child": "NonuniformKuramoto_CondI_Model", "via": ["solution", "statement"]}
 {"parent": "NonuniformKuramoto.PhaseSync.dini_derivative_nonpos", "child": "NonuniformKuramoto_CondI_Model", "via": ["solution", "statement"]}
 {"parent": "NonuniformKuramoto.PhaseSync.rotating_frame_consensus", "child": "NonuniformKuramoto_CondI_Model", "via": ["solution", "statement"]}
 {"parent": "NonuniformKuramoto.PhaseSync.theorem_V_10", "child": "NonuniformKuramoto_CondI_Model", "via": ["statement"]}

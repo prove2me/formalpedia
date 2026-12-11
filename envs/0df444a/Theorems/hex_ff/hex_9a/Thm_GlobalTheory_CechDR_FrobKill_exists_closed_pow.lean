@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_9a.Thm_GlobalTheory_CechDR_FrobKill_exists_closed_pow
 -- name    : GlobalTheory.CechDR.FrobKill.exists_closed_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:59:13.03329+00:00
 -- url     : https://prove2.me/theorems/ff9af836-8c7f-5eb3-a1d6-8e87c0079ebe

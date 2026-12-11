@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b8.Thm_GlobalTheory_Mem_Col2_AdT_keeps_one
 -- name    : GlobalTheory.Mem.Col2.AdT.keeps_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:57:55.587837+00:00
 -- url     : https://prove2.me/theorems/6cb8ce22-dc63-5c03-b609-cc57481fb483

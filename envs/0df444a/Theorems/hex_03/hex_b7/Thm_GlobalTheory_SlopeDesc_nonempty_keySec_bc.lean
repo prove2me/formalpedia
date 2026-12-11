@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_b7.Thm_GlobalTheory_SlopeDesc_nonempty_keySec_bc
 -- name    : GlobalTheory.SlopeDesc.nonempty_keySec_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:38:10.187275+00:00
 -- url     : https://prove2.me/theorems/03b7d565-84b6-5381-b244-50c0c463cb6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4c.Thm_GlobalTheory_HalfFourier_thetaAt_eq_sum_heis_translates
 -- name    : GlobalTheory.HalfFourier.thetaAt_eq_sum_heis_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:00:54.22359+00:00
 -- url     : https://prove2.me/theorems/b94cee61-ad40-59a1-913b-5152064e3d89

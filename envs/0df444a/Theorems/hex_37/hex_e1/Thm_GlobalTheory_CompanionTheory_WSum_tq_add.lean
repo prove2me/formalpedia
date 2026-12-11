@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e1.Thm_GlobalTheory_CompanionTheory_WSum_tq_add
 -- name    : GlobalTheory.CompanionTheory.WSum.tq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:36:04.703672+00:00
 -- url     : https://prove2.me/theorems/37e1b62c-455a-57f2-a31c-5b0ca86d90e1

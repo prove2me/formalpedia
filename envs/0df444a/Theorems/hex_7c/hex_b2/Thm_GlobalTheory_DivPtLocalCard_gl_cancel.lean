@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b2.Thm_GlobalTheory_DivPtLocalCard_gl_cancel
 -- name    : GlobalTheory.DivPtLocalCard.gl_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:07:11.543286+00:00
 -- url     : https://prove2.me/theorems/7cb2295c-c466-5d5a-ae23-d8020d94c0e5

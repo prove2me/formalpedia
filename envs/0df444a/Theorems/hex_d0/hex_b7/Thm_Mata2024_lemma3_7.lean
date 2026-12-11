@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b7.Thm_Mata2024_lemma3_7
 -- name    : Mata2024.lemma3_7
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:21:12.97911+00:00
 -- url     : https://prove2.me/theorems/d0b73df8-3074-5000-b97c-a7c75505b3f0

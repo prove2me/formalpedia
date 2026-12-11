@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1d.Thm_GlobalTheory_KeyUnitModels_constFn_congr
 -- name    : GlobalTheory.KeyUnitModels.constFn_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:59:02.426058+00:00
 -- url     : https://prove2.me/theorems/e71d7046-916e-500e-9de9-6e9bcda88277

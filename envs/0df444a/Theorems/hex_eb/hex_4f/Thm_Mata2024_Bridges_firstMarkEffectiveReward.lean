@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_4f.Thm_Mata2024_Bridges_firstMarkEffectiveReward
 -- name    : Mata2024.Bridges.firstMarkEffectiveReward
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:41:36.804667+00:00
 -- url     : https://prove2.me/theorems/eb4ff5a1-18d5-56be-846e-5b0ac7da5d10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_3c.Thm_GlobalTheory_LogPole_ev_spMap_top
 -- name    : GlobalTheory.LogPole.ev_spMap_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:03:04.227793+00:00
 -- url     : https://prove2.me/theorems/0d3cb932-4bbf-5aab-81e0-af5229d974d3

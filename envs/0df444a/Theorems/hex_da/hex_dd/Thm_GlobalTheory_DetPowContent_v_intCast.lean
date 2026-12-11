@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_dd.Thm_GlobalTheory_DetPowContent_v_intCast
 -- name    : GlobalTheory.DetPowContent.v_intCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:10:45.655719+00:00
 -- url     : https://prove2.me/theorems/dadda8f8-30db-533c-a1b9-2b47034b8719

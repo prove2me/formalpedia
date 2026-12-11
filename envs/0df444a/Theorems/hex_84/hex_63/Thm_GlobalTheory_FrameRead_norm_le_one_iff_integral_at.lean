@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_63.Thm_GlobalTheory_FrameRead_norm_le_one_iff_integral_at
 -- name    : GlobalTheory.FrameRead.norm_le_one_iff_integral_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:27:54.676963+00:00
 -- url     : https://prove2.me/theorems/8463c886-b848-5eea-a10a-ea47b6d2c89e

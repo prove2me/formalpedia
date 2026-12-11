@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6e.Thm_GlobalTheory_Core_Mi_MemMatch_st_of_levS
 -- name    : GlobalTheory.Core.Mi.MemMatch.st_of_levS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:38:55.262195+00:00
 -- url     : https://prove2.me/theorems/ca6eda80-9208-58fa-b729-e15c1542f397

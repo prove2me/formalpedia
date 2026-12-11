@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6d.Thm_GlobalTheory_SeeSaw_comb_unit
 -- name    : GlobalTheory.SeeSaw.comb_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:18:52.802508+00:00
 -- url     : https://prove2.me/theorems/b06d4a17-81e8-5694-ad8c-42aab8d340ea

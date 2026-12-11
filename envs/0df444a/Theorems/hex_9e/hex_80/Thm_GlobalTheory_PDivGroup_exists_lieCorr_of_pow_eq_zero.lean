@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_80.Thm_GlobalTheory_PDivGroup_exists_lieCorr_of_pow_eq_zero
 -- name    : GlobalTheory.PDivGroup.exists_lieCorr_of_pow_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:35:04.497406+00:00
 -- url     : https://prove2.me/theorems/9e80791b-d7d1-548c-8522-12771a96a90c

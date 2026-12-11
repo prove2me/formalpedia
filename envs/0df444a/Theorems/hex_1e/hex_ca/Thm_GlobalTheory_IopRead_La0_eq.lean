@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ca.Thm_GlobalTheory_IopRead_La0_eq
 -- name    : GlobalTheory.IopRead.La0_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:14:07.241576+00:00
 -- url     : https://prove2.me/theorems/1eca029b-7ed6-5483-8d6c-b4fcc079a8e9

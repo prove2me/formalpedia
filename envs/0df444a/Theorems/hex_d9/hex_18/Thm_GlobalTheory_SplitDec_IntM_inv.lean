@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_18.Thm_GlobalTheory_SplitDec_IntM_inv
 -- name    : GlobalTheory.SplitDec.IntM.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:27:09.034423+00:00
 -- url     : https://prove2.me/theorems/d9180912-d568-5f84-8653-ab1c51b3e2e5

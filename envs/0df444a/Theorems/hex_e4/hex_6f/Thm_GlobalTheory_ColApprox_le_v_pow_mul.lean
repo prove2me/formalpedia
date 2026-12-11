@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_6f.Thm_GlobalTheory_ColApprox_le_v_pow_mul
 -- name    : GlobalTheory.ColApprox.le_v_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:34:45.267575+00:00
 -- url     : https://prove2.me/theorems/e46fcca7-825d-5354-828d-8af303b7de7c

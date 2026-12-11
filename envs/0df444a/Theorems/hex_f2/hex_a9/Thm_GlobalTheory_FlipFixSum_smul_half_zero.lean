@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a9.Thm_GlobalTheory_FlipFixSum_smul_half_zero
 -- name    : GlobalTheory.FlipFixSum.smul_half_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:05:07.232403+00:00
 -- url     : https://prove2.me/theorems/f2a97497-78f1-53c0-b02b-663e6f92568a

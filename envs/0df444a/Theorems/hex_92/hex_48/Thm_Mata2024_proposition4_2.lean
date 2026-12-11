@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_48.Thm_Mata2024_proposition4_2
 -- name    : Mata2024.proposition4_2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:22:53.903503+00:00
 -- url     : https://prove2.me/theorems/924819c2-5d6b-5502-b73d-28d12ce9484c

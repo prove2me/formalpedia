@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_f5.Thm_GlobalTheory_BoundaryFibre_eff_nsmul
 -- name    : GlobalTheory.BoundaryFibre.eff_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:00:10.381705+00:00
 -- url     : https://prove2.me/theorems/c4f5a39f-8829-50d7-beea-b4ba0da93354

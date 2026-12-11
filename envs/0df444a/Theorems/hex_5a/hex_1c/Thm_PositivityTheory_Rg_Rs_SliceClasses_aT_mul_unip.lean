@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_1c.Thm_PositivityTheory_Rg_Rs_SliceClasses_aT_mul_unip
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.aT_mul_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:34:07.386895+00:00
 -- url     : https://prove2.me/theorems/5a1c105b-26ba-5724-a72c-5265edf6c1ba

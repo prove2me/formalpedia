@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a4.Thm_GlobalTheory_MBLow_Cl_cub_of_geo
 -- name    : GlobalTheory.MBLow.Cl.cub_of_geo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:55:45.333323+00:00
 -- url     : https://prove2.me/theorems/d9a4a3de-84f6-57a4-8865-38774801c121

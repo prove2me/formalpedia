@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_35.Thm_GlobalTheory_CovTop_WtShape_lamAt_eq
 -- name    : GlobalTheory.CovTop.WtShape.lamAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:42:28.184107+00:00
 -- url     : https://prove2.me/theorems/7135d550-c483-5705-a063-a10fd34943ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e8.Thm_GlobalTheory_QuotUnfBound_unitaryAdelicHeight_wittEmbedding_le
 -- name    : GlobalTheory.QuotUnfBound.unitaryAdelicHeight_wittEmbedding_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:30:19.534386+00:00
 -- url     : https://prove2.me/theorems/bde8a02f-b844-5f31-b079-c80075788543

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_9a.Thm_GlobalTheory_CtrFil_lie_mem_filDR
 -- name    : GlobalTheory.CtrFil.lie_mem_filDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:45:18.120606+00:00
 -- url     : https://prove2.me/theorems/199add60-57d5-5249-baec-8c965e69d485

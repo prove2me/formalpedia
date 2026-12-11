@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_2f.Thm_GlobalTheory_T_comparison_degree_one_tower_formula
 -- name    : GlobalTheory.T.comparison_degree_one_tower_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:42:53.99609+00:00
 -- url     : https://prove2.me/theorems/de2f7614-7421-5da2-b50d-51abcdbbb773

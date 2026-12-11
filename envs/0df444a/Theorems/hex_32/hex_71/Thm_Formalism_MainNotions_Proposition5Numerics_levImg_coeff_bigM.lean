@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_71.Thm_Formalism_MainNotions_Proposition5Numerics_levImg_coeff_bigM
 -- name    : Formalism.MainNotions.Proposition5Numerics.levImg_coeff_bigM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:30:03.900967+00:00
 -- url     : https://prove2.me/theorems/3271f4aa-e694-53c2-b613-6917f77179dd

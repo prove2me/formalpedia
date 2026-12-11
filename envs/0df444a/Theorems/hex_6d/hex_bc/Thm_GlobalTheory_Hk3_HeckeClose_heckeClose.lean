@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_bc.Thm_GlobalTheory_Hk3_HeckeClose_heckeClose
 -- name    : GlobalTheory.Hk3.HeckeClose.heckeClose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:55:31.306394+00:00
 -- url     : https://prove2.me/theorems/6dbcac72-b364-5d71-9ade-dad18f2d0ba9

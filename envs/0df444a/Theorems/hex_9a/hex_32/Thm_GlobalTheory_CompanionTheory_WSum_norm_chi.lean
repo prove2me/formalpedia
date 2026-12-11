@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_32.Thm_GlobalTheory_CompanionTheory_WSum_norm_chi
 -- name    : GlobalTheory.CompanionTheory.WSum.norm_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:31:33.213486+00:00
 -- url     : https://prove2.me/theorems/9a32d752-e3e2-58ab-a03e-f4d7358af1c6

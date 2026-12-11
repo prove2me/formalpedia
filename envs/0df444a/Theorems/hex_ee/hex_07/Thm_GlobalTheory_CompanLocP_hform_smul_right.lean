@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_07.Thm_GlobalTheory_CompanLocP_hform_smul_right
 -- name    : GlobalTheory.CompanLocP.hform_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:41:03.180914+00:00
 -- url     : https://prove2.me/theorems/ee073415-9214-55fb-b2c2-4b9854b0680c

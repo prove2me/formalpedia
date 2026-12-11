@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_5b.Thm_GlobalTheory_CompanionTheory_SiegelRed_siegelCore
 -- name    : GlobalTheory.CompanionTheory.SiegelRed.siegelCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:48:41.391042+00:00
 -- url     : https://prove2.me/theorems/2b5bfabc-edba-5a98-8ab3-b590be0b0999

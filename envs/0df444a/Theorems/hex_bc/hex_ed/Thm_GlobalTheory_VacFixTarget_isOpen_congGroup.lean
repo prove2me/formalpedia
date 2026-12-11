@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ed.Thm_GlobalTheory_VacFixTarget_isOpen_congGroup
 -- name    : GlobalTheory.VacFixTarget.isOpen_congGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:12:52.544147+00:00
 -- url     : https://prove2.me/theorems/bced9c24-8c3a-5ba3-be62-42167d0d37b3

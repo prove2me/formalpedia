@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_64.Thm_GlobalTheory_EvLocal_map_eq_one_of_isLocEnv
 -- name    : GlobalTheory.EvLocal.map_eq_one_of_isLocEnv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:31:45.861274+00:00
 -- url     : https://prove2.me/theorems/9e64b0cf-ae30-523a-9f3a-7f7c40b043c1

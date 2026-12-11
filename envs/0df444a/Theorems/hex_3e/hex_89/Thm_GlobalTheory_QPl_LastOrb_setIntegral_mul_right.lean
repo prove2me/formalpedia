@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_89.Thm_GlobalTheory_QPl_LastOrb_setIntegral_mul_right
 -- name    : GlobalTheory.QPl.LastOrb.setIntegral_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:06:15.135651+00:00
 -- url     : https://prove2.me/theorems/3e895c8f-0f92-5b39-bcea-53eadd82915b

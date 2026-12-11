@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_4b.Thm_GlobalTheory_CompanionTheory_SmallLift_transfer
 -- name    : GlobalTheory.CompanionTheory.SmallLift.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:22:28.174464+00:00
 -- url     : https://prove2.me/theorems/b74b3bb9-682d-5583-b1cf-778f82267268

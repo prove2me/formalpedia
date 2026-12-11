@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fe.Thm_Mata2024_Bridges_switchArbitraryPolicyLowerApprox
 -- name    : Mata2024.Bridges.switchArbitraryPolicyLowerApprox
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:37:38.444119+00:00
 -- url     : https://prove2.me/theorems/acfe296a-4240-51c1-8837-f3539cc36fe8

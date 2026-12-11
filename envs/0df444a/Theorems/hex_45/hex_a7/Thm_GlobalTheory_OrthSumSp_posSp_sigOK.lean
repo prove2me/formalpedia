@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a7.Thm_GlobalTheory_OrthSumSp_posSp_sigOK
 -- name    : GlobalTheory.OrthSumSp.posSp_sigOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:42:54.571224+00:00
 -- url     : https://prove2.me/theorems/45a7d90a-1bd6-5363-bdd1-08390817ad99

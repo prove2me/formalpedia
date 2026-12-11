@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_64.Thm_GlobalTheory_AdForm_CongAtIdem_cong_at_idem
 -- name    : GlobalTheory.AdForm.CongAtIdem.cong_at_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:36:19.880655+00:00
 -- url     : https://prove2.me/theorems/1f64a603-f0e5-5ad7-8a2b-7a2f45967423

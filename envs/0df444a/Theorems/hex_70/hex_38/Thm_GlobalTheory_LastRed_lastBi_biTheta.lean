@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_38.Thm_GlobalTheory_LastRed_lastBi_biTheta
 -- name    : GlobalTheory.LastRed.lastBi_biTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:36:26.296198+00:00
 -- url     : https://prove2.me/theorems/703862a3-21b9-5a05-9bae-4eb3047058f3

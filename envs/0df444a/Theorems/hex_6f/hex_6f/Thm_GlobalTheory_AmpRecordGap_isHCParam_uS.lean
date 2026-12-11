@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_6f.Thm_GlobalTheory_AmpRecordGap_isHCParam_uS
 -- name    : GlobalTheory.AmpRecordGap.isHCParam_uS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:16:35.126818+00:00
 -- url     : https://prove2.me/theorems/6f6f3965-41b6-51d0-94c9-75a3b632e8a6

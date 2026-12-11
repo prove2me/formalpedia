@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_78.Thm_GlobalTheory_BaseChain_stageX_is_at_m
 -- name    : GlobalTheory.BaseChain.stageX_is_at_m
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:21:17.987023+00:00
 -- url     : https://prove2.me/theorems/0c7813dc-e39a-55b5-9e2c-7d94652d1289

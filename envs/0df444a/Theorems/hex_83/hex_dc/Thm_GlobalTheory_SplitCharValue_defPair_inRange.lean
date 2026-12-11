@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_dc.Thm_GlobalTheory_SplitCharValue_defPair_inRange
 -- name    : GlobalTheory.SplitCharValue.defPair_inRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:09:46.254628+00:00
 -- url     : https://prove2.me/theorems/83dc7203-f79f-5769-9e7b-b68a18a68bc0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ec.Thm_P2M_GlobalTheory_CompHS_exists_suppOn_sec__eq_bb0e5eeb4ee8
 -- name    : P2M_GlobalTheory_CompHS_exists_suppOn_sec__eq_bb0e5eeb4ee8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:45:45.006357+00:00
 -- url     : https://prove2.me/theorems/afecbc7b-795a-5df5-b6de-eb7738f08924

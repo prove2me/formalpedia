@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_9d.Thm_GlobalTheory_HalfTmul_exists_prime_to_dvd_away
 -- name    : GlobalTheory.HalfTmul.exists_prime_to_dvd_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:02:27.107035+00:00
 -- url     : https://prove2.me/theorems/0c9d98cd-d4b2-5acf-910a-38c0fa46e05d

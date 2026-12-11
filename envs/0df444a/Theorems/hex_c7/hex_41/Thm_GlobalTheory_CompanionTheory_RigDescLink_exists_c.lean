@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_41.Thm_GlobalTheory_CompanionTheory_RigDescLink_exists_c
 -- name    : GlobalTheory.CompanionTheory.RigDescLink.exists_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:19:16.013595+00:00
 -- url     : https://prove2.me/theorems/c74174f3-3894-5a26-8d83-0a6d332919e6

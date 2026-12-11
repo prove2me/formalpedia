@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_25.Thm_GlobalTheory_T_doubleMixedModel_baseValue_equivariant
 -- name    : GlobalTheory.T.doubleMixedModel_baseValue_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:11:12.852102+00:00
 -- url     : https://prove2.me/theorems/ff25d08f-6aa6-574e-ad26-bb9bebd993c6

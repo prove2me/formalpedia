@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_97.Thm_GlobalTheory_Core_Mi_LatMatch_normOneAt_one
 -- name    : GlobalTheory.Core.Mi.LatMatch.normOneAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:41:03.361883+00:00
 -- url     : https://prove2.me/theorems/a097cb98-a962-53d7-9d17-54b8133fc3aa

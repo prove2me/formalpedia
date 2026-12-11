@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_cd.Thm_GlobalTheory_SqTower_Normal_rigging_cartan_eq_one_of_gram_one
 -- name    : GlobalTheory.SqTower.Normal.rigging_cartan_eq_one_of_gram_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:19:51.170692+00:00
 -- url     : https://prove2.me/theorems/1acda69b-3bf0-5a72-badc-3d0371a6f8ad

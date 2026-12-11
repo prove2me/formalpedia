@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_00.Thm_GlobalTheory_ActMatrix_isTanAtG_act
 -- name    : GlobalTheory.ActMatrix.isTanAtG_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:35:16.837362+00:00
 -- url     : https://prove2.me/theorems/310019c3-00b6-56d4-8b15-64d665c44e52

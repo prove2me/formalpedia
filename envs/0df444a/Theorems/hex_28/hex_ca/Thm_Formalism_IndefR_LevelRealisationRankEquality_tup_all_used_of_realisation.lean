@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ca.Thm_Formalism_IndefR_LevelRealisationRankEquality_tup_all_used_of_realisation
 -- name    : Formalism.IndefR.LevelRealisationRankEquality.tup_all_used_of_realisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:06:37.854351+00:00
 -- url     : https://prove2.me/theorems/28caa33f-d1ce-50bc-a068-b5973d095a8d

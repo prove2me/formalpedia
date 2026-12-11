@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_37.Thm_GlobalTheory_SeeSawLastValue_contAut_trc
 -- name    : GlobalTheory.SeeSawLastValue.contAut_trc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:38:10.060729+00:00
 -- url     : https://prove2.me/theorems/1a373ada-9aed-5dc9-8855-4d15c8435596

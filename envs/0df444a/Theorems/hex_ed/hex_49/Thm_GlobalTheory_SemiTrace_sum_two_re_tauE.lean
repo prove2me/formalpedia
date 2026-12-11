@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_49.Thm_GlobalTheory_SemiTrace_sum_two_re_tauE
 -- name    : GlobalTheory.SemiTrace.sum_two_re_tauE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:24:34.868164+00:00
 -- url     : https://prove2.me/theorems/ed494f55-ee31-58e7-996d-666abf6aabd4

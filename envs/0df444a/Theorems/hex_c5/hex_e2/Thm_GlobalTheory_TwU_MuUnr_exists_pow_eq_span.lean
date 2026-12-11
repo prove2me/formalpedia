@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e2.Thm_GlobalTheory_TwU_MuUnr_exists_pow_eq_span
 -- name    : GlobalTheory.TwU.MuUnr.exists_pow_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:36:05.055613+00:00
 -- url     : https://prove2.me/theorems/c5e24f12-4582-56ec-84d9-6aa88b6bfde5

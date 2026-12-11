@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_30.Thm_GlobalTheory_AdForm_VacRead_xiN_differentiable
 -- name    : GlobalTheory.AdForm.VacRead.xiN_differentiable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:12:08.828662+00:00
 -- url     : https://prove2.me/theorems/87304e74-3a08-5caf-93c3-d3401f5a169c

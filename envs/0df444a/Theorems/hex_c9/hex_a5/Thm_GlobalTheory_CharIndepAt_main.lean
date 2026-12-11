@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a5.Thm_GlobalTheory_CharIndepAt_main
 -- name    : GlobalTheory.CharIndepAt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:55:51.801061+00:00
 -- url     : https://prove2.me/theorems/c9a539f8-a45f-5038-94c8-73ff718d9500

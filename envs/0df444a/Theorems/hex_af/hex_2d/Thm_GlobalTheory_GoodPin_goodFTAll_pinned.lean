@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_2d.Thm_GlobalTheory_GoodPin_goodFTAll_pinned
 -- name    : GlobalTheory.GoodPin.goodFTAll_pinned
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:07:11.262708+00:00
 -- url     : https://prove2.me/theorems/af2d724d-5b3f-5a4e-83bd-bde86e46bb08

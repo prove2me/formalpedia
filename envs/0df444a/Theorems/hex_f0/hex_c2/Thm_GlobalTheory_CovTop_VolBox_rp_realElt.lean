@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c2.Thm_GlobalTheory_CovTop_VolBox_rp_realElt
 -- name    : GlobalTheory.CovTop.VolBox.rp_realElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:37:53.337818+00:00
 -- url     : https://prove2.me/theorems/f0c22ef1-3386-5cb7-b4ce-22ae44082fcf

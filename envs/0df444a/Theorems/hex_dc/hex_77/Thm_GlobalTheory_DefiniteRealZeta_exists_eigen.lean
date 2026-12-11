@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_77.Thm_GlobalTheory_DefiniteRealZeta_exists_eigen
 -- name    : GlobalTheory.DefiniteRealZeta.exists_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:05:40.612034+00:00
 -- url     : https://prove2.me/theorems/dc77811d-585c-52d8-82aa-3e528bb9a713

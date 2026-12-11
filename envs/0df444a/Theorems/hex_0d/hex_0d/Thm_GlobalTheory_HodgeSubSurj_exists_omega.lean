@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_0d.Thm_GlobalTheory_HodgeSubSurj_exists_omega
 -- name    : GlobalTheory.HodgeSubSurj.exists_omega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:56:07.38881+00:00
 -- url     : https://prove2.me/theorems/0d0dc564-79d2-563d-ab7d-426ba38f675f

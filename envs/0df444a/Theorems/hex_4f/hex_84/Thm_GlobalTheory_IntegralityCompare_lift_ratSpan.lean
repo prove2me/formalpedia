@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_84.Thm_GlobalTheory_IntegralityCompare_lift_ratSpan
 -- name    : GlobalTheory.IntegralityCompare.lift_ratSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:17:04.116216+00:00
 -- url     : https://prove2.me/theorems/4f8451fe-f899-5959-9786-f2cde194d25c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_58.Thm_GlobalTheory_CoreLat_mem_sumLat
 -- name    : GlobalTheory.CoreLat.mem_sumLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:28:49.133487+00:00
 -- url     : https://prove2.me/theorems/0758f479-06f8-57e1-b5cb-6d0aefff4a50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_e8.Thm_GlobalTheory_FieldPair_AdjUnit_isFractionRing
 -- name    : GlobalTheory.FieldPair.AdjUnit.isFractionRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:27:05.536565+00:00
 -- url     : https://prove2.me/theorems/cbe85968-ff09-5671-bcb5-769ec535950a

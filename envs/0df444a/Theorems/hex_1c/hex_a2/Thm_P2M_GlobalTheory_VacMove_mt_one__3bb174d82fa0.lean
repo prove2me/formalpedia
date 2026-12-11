@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a2.Thm_P2M_GlobalTheory_VacMove_mt_one__3bb174d82fa0
 -- name    : P2M_GlobalTheory_VacMove_mt_one__3bb174d82fa0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:09:30.686693+00:00
 -- url     : https://prove2.me/theorems/1ca224e1-f79b-54b9-8607-3135edea24f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8c.Thm_GlobalTheory_PsiCosetInv_core
 -- name    : GlobalTheory.PsiCosetInv.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:05:29.860809+00:00
 -- url     : https://prove2.me/theorems/a88c1fbc-2f51-525d-a24c-ffc1ee4e7cd8

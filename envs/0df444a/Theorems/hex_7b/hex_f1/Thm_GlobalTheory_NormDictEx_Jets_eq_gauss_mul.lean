@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f1.Thm_GlobalTheory_NormDictEx_Jets_eq_gauss_mul
 -- name    : GlobalTheory.NormDictEx.Jets.eq_gauss_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:09:40.407373+00:00
 -- url     : https://prove2.me/theorems/7bf1cc00-aea9-5bf9-8046-ebb4884afe3e

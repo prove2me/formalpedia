@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8c.Thm_GlobalTheory_ColApprox_map_polyT
 -- name    : GlobalTheory.ColApprox.map_polyT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:45:24.488178+00:00
 -- url     : https://prove2.me/theorems/a18c3bde-b24d-5622-99ea-61bee8588532

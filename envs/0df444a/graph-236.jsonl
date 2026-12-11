@@ -77782,8 +77782,8 @@
 {"parent": "TCS500.Atlas.TCS6570", "child": "TCS500_A_Transducers", "via": ["statement"]}
 {"parent": "QMACollapse_Interaction", "child": "QMACollapse_Registers", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2765", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "QSpeedupDepth.proposition_7_8", "child": "QSpeedupDepth_Distances", "via": ["statement"]}
-{"parent": "QSpeedupDepth.proposition_7_8", "child": "QSpeedupDepth_QueryModel", "via": ["statement"]}
+{"parent": "QSpeedupDepth.proposition_7_8", "child": "QSpeedupDepth_Distances", "via": ["solution", "statement"]}
+{"parent": "QSpeedupDepth.proposition_7_8", "child": "QSpeedupDepth_QueryModel", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS6449", "child": "TCS500_B_Quantum", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3595", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.PcB.lowerUnipotent_mul_blockDiagonal", "child": "GlobalTheory.SatakeWeyl.mat_injective", "via": ["solution", "statement"]}
@@ -77830,8 +77830,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3760", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SpectralAmpFQ.eq_A17_supercell_linear", "child": "SpectralAmpFQ_Supercell", "via": ["statement"]}
 {"parent": "Prove2MeDukesRevstack.negative_roots_interlace", "child": "Prove2MeDukesRevstack", "via": ["statement"]}
-{"parent": "QSpeedupDepth.proposition_9_1", "child": "QSpeedupDepth_QueryModel", "via": ["statement"]}
-{"parent": "QSpeedupDepth.proposition_9_1", "child": "QSpeedupDepth_Restrictions", "via": ["statement"]}
+{"parent": "QSpeedupDepth.proposition_9_1", "child": "QSpeedupDepth_QueryModel", "via": ["solution", "statement"]}
+{"parent": "QSpeedupDepth.proposition_9_1", "child": "QSpeedupDepth_Restrictions", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaEigenCompatibilitySixthStatement", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ThetaMod", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaEigenCompatibilitySixthStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsSpanFormsNeBot_6dc011777b75f87a", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaEigenCompatibilitySixthStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TendstoOneOfSummable", "via": ["statement"]}
@@ -85881,7 +85881,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2603", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "WSSRobust.corollary_24", "child": "WSSRobust_Observables", "via": ["statement"]}
 {"parent": "WSSRobust.corollary_24", "child": "WSSRobust_RandomNoise", "via": ["statement"]}
-{"parent": "QObliqueEig.lemma_15", "child": "QObliqueEig_Core", "via": ["statement"]}
+{"parent": "QObliqueEig.lemma_15", "child": "QObliqueEig_Core", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.vdil_res_one", "child": "Formalism_LocalToGlobal_Columns_TiedValDil", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.vdil_res_one", "child": "Formalism_LocalToGlobal_Columns_TiedVal", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.vdil_res_one", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}

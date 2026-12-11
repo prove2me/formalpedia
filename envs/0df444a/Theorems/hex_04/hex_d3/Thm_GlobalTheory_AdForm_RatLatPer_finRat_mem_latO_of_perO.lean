@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d3.Thm_GlobalTheory_AdForm_RatLatPer_finRat_mem_latO_of_perO
 -- name    : GlobalTheory.AdForm.RatLatPer.finRat_mem_latO_of_perO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:37:55.704166+00:00
 -- url     : https://prove2.me/theorems/04d39f08-3ef3-53cf-b459-46cd489f7c99

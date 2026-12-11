@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_9f.Thm_NonuniformKuramoto_CondI_enters_cohesive_arc
 -- name    : NonuniformKuramoto.CondI.enters_cohesive_arc
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:25:11.515365+00:00
 -- url     : https://prove2.me/theorems/719fe807-38c4-49b5-bdeb-7a7f86423000

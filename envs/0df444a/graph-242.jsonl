@@ -951,17 +951,17 @@
 {"parent": "GlobalTheory.MBLow.OrdRing.isDVR", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_KeyPBIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.OrdRing.isDVR", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.OrdRing.isDVR", "child": "GlobalTheory.EvenTriv.Compat.ev", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_MahlerFinal", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_CutCountOf", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_KernelDiagonalIntegrableHolds", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsFundamentalDomainRangeProdMap", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TsumProdEqPow", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FrameRight", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousLogSizeM", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SumMulSqLe", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_KernelDiagonalIntegrableOf", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MulLeSqAddSq", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_KernelRowsColumnsSquareIntegrable", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_MahlerFinal", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_CutCountOf", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_KernelDiagonalIntegrableHolds", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsFundamentalDomainRangeProdMap", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TsumProdEqPow", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FrameRight", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousLogSizeM", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SumMulSqLe", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_KernelDiagonalIntegrableOf", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MulLeSqAddSq", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_of_ell", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_KernelRowsColumnsSquareIntegrable", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.JacquetShalikaLocal.g1", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsUnitOfOneAdd", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.JacquetShalikaLocal.g1", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ColumnAverageQuasiInvariant", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.JacquetShalikaLocal.g1", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnipCMemIntegralGL", "via": ["solution", "statement"]}
@@ -6090,8 +6090,8 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsSelfDualLatticePrescribedSplitPlaceStatement", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_CombAtSingleZero", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsSelfDualLatticePrescribedSplitPlaceStatement", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsCombAt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsSelfDualLatticePrescribedSplitPlaceStatement", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsSelfDualLatticePrescribedSplitPlace", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Proposition5Numerics.proposition5_of_three_parts", "child": "Formalism_SharpRestriction_GrowthBounds_DiagonalSupport_Proposition5OfThreeParts", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Proposition5Numerics.proposition5_of_three_parts", "child": "Formalism_SharpRestriction_GrowthBounds_DiagonalSupport_DecompositionOfThreeParts", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.Proposition5Numerics.proposition5_of_three_parts", "child": "Formalism_SharpRestriction_GrowthBounds_DiagonalSupport_Proposition5OfThreeParts", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Proposition5Numerics.proposition5_of_three_parts", "child": "Formalism_SharpRestriction_GrowthBounds_DiagonalSupport_DecompositionOfThreeParts", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_OffBaseGramTermSumInvariantRationalFlagUnipotent", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_KerBF", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_OffBaseGramTermSumInvariantRationalFlagUnipotent", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_OffBaseGramTermSumInvariantRationalFlagUnipotent", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MixedThetaSeriesTermsLawsUnipotentRationalStatement", "via": ["statement"]}

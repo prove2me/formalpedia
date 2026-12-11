@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_0f.Thm_GlobalTheory_T_badShareSize_bounds_along_family
 -- name    : GlobalTheory.T.badShareSize_bounds_along_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:36:19.248887+00:00
 -- url     : https://prove2.me/theorems/c10fce95-0c1f-5e94-85a5-76a5730eca21

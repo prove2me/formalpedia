@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_5e.Thm_DaviesMFHeis_theorem_3_1
 -- name    : DaviesMFHeis.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:14:23.884546+00:00
 -- url     : https://prove2.me/theorems/f05e512c-7720-52d2-978b-59ff66a6b0ec

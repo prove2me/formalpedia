@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_12.Thm_GlobalTheory_BinomRatio_two_binom_ratios
 -- name    : GlobalTheory.BinomRatio.two_binom_ratios
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:07:38.325534+00:00
 -- url     : https://prove2.me/theorems/e6129b8f-cc9a-5021-a255-82f97502ffa1

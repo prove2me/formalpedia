@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c6.Thm_GlobalTheory_HeightCounting_FormsStep_second_step
 -- name    : GlobalTheory.HeightCounting.FormsStep.second_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:52:48.354622+00:00
 -- url     : https://prove2.me/theorems/c8c60c07-c7f8-518c-8e88-61a03df5a3c6

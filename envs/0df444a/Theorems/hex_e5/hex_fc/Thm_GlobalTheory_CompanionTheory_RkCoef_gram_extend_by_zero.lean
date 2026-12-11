@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_fc.Thm_GlobalTheory_CompanionTheory_RkCoef_gram_extend_by_zero
 -- name    : GlobalTheory.CompanionTheory.RkCoef.gram_extend_by_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:23:26.433065+00:00
 -- url     : https://prove2.me/theorems/e5fcbc6a-f013-54e7-92ea-940acc253fce

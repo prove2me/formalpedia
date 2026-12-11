@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_fd.Thm_GlobalTheory_SeeSaw_DiffDual_psiE_zero
 -- name    : GlobalTheory.SeeSaw.DiffDual.psiE_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:35:33.14598+00:00
 -- url     : https://prove2.me/theorems/65fdcd45-f2fc-521c-97a6-d03ce840a3b9

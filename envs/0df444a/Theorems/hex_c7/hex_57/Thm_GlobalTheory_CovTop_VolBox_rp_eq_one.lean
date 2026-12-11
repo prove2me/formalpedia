@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_57.Thm_GlobalTheory_CovTop_VolBox_rp_eq_one
 -- name    : GlobalTheory.CovTop.VolBox.rp_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:42:49.492486+00:00
 -- url     : https://prove2.me/theorems/c75793be-54b2-589f-98ba-f78d746998ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_1d.Thm_GlobalTheory_FlatRInv_wittCoreEmbedding_preserves_supportedUnitarySubgroup
 -- name    : GlobalTheory.FlatRInv.wittCoreEmbedding_preserves_supportedUnitarySubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:24:43.77648+00:00
 -- url     : https://prove2.me/theorems/d81de899-65b6-5824-b865-57f6c209748e

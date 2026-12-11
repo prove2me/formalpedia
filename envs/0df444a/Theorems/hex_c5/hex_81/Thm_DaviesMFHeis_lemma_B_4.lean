@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_81.Thm_DaviesMFHeis_lemma_B_4
 -- name    : DaviesMFHeis.lemma_B_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:43.047561+00:00
 -- url     : https://prove2.me/theorems/c581eae7-aee1-5eb0-9e6b-88f16b014f16

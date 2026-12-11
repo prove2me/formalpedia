@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_75.Thm_P2M_GlobalTheory_SBMove_actO_add__e6d1b9fffd56
 -- name    : P2M_GlobalTheory_SBMove_actO_add__e6d1b9fffd56
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:41:24.115183+00:00
 -- url     : https://prove2.me/theorems/bc7547fb-a829-5a8b-bb5b-7073f61d9208

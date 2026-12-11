@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_63.Thm_P2M_GlobalTheory_CenterLocU_cT_smul__55f016d1a305
 -- name    : P2M_GlobalTheory_CenterLocU_cT_smul__55f016d1a305
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:40:08.75841+00:00
 -- url     : https://prove2.me/theorems/8d63bc1a-5a14-5a40-9325-159043f8e6e6

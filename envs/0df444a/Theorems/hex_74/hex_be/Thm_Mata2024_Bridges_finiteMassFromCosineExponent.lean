@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_be.Thm_Mata2024_Bridges_finiteMassFromCosineExponent
 -- name    : Mata2024.Bridges.finiteMassFromCosineExponent
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:45:17.933232+00:00
 -- url     : https://prove2.me/theorems/74be5fc6-f7f6-5a74-8cda-af0300a2b1e1

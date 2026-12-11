@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f4.Thm_GlobalTheory_T_exists_holomorphicFrameOrbit_unipotent_order_two
 -- name    : GlobalTheory.T.exists_holomorphicFrameOrbit_unipotent_order_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:53:00.94033+00:00
 -- url     : https://prove2.me/theorems/b5f4f1f9-5b14-5fc4-9e20-f6b3954bc626

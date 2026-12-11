@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_57.Thm_GlobalTheory_FrameAut_VecProj_rep_val
 -- name    : GlobalTheory.FrameAut.VecProj.rep_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:08:44.874532+00:00
 -- url     : https://prove2.me/theorems/8c57a136-ef13-5283-9d31-a8714fd98884

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_59.Thm_GlobalTheory_AdForm_RatMove_curveIdeal_top
 -- name    : GlobalTheory.AdForm.RatMove.curveIdeal_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:33:55.493489+00:00
 -- url     : https://prove2.me/theorems/5d593bf0-1a55-5861-b38d-5df27577f568

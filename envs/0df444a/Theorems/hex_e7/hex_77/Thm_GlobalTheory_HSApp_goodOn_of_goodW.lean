@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_77.Thm_GlobalTheory_HSApp_goodOn_of_goodW
 -- name    : GlobalTheory.HSApp.goodOn_of_goodW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:46:43.201218+00:00
 -- url     : https://prove2.me/theorems/e777a859-f689-5695-8412-74df8b81846a

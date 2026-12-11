@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_7a.Thm_GlobalTheory_CovTop_FromComp_uLow_of
 -- name    : GlobalTheory.CovTop.FromComp.uLow_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:18:59.18893+00:00
 -- url     : https://prove2.me/theorems/d77a8e81-b7d9-5fb4-9dd1-ff0558a7ed09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_2e.Thm_GlobalTheory_AbelianBaseChange_abelianDeRham_baseChange_of_smoothLift
 -- name    : GlobalTheory.AbelianBaseChange.abelianDeRham_baseChange_of_smoothLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:51:22.226508+00:00
 -- url     : https://prove2.me/theorems/b62e1f07-7529-5079-ac9a-b541fe224724

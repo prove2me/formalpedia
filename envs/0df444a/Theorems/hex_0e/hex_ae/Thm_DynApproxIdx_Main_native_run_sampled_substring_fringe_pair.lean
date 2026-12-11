@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ae.Thm_DynApproxIdx_Main_native_run_sampled_substring_fringe_pair
 -- name    : DynApproxIdx.Main.native_run_sampled_substring_fringe_pair
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T17:59:15.904564+00:00
 -- url     : https://prove2.me/theorems/0eaee99f-2686-50e4-a46c-21d0a2ff1021

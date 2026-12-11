@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_16.Thm_GlobalTheory_TieAlgValues_mem_Qbar_of_pow
 -- name    : GlobalTheory.TieAlgValues.mem_Qbar_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:40:14.443564+00:00
 -- url     : https://prove2.me/theorems/0616144a-9c95-5032-8c78-a2dc6efb1edc

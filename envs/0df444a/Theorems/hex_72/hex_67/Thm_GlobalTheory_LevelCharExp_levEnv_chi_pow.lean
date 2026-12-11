@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_67.Thm_GlobalTheory_LevelCharExp_levEnv_chi_pow
 -- name    : GlobalTheory.LevelCharExp.levEnv_chi_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:40:33.759431+00:00
 -- url     : https://prove2.me/theorems/726726c3-687c-5023-91f8-7ac6e073502f

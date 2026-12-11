@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_26.Thm_GlobalTheory_FinPl_LatCong_latO_le_left
 -- name    : GlobalTheory.FinPl.LatCong.latO_le_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:27:05.488526+00:00
 -- url     : https://prove2.me/theorems/59268fd0-10b8-5063-9c4c-39693bdd7748

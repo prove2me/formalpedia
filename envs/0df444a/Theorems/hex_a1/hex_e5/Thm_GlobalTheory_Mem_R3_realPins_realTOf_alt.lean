@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e5.Thm_GlobalTheory_Mem_R3_realPins_realTOf_alt
 -- name    : GlobalTheory.Mem.R3.realPins_realTOf_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:40:31.29673+00:00
 -- url     : https://prove2.me/theorems/a1e5f736-5e7c-5ff7-934f-e62c37a1fe67

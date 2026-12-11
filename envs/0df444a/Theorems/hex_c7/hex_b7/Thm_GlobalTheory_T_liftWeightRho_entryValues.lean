@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b7.Thm_GlobalTheory_T_liftWeightRho_entryValues
 -- name    : GlobalTheory.T.liftWeightRho_entryValues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:11:55.484299+00:00
 -- url     : https://prove2.me/theorems/c7b76849-b103-5285-9665-2ed2a8f14926

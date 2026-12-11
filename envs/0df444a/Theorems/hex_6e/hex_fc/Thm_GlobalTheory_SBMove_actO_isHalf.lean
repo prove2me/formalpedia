@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_fc.Thm_GlobalTheory_SBMove_actO_isHalf
 -- name    : GlobalTheory.SBMove.actO_isHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:04:09.215552+00:00
 -- url     : https://prove2.me/theorems/6efc8392-aa2c-54e7-ad33-fd703faff9ef

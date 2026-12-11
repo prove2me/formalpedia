@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b2.Thm_GlobalTheory_CovTop_VolUp_BallCover_exists_exp_lower
 -- name    : GlobalTheory.CovTop.VolUp.BallCover.exists_exp_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:29:25.581314+00:00
 -- url     : https://prove2.me/theorems/fbb2d2f3-2d04-5217-8fd3-c206c68c797f

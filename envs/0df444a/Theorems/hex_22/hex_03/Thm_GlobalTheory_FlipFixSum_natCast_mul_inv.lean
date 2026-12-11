@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_03.Thm_GlobalTheory_FlipFixSum_natCast_mul_inv
 -- name    : GlobalTheory.FlipFixSum.natCast_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:58:31.028952+00:00
 -- url     : https://prove2.me/theorems/22038562-f607-580e-88ad-5e2417893915

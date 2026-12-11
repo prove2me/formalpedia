@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_db.Thm_GlobalTheory_ColApprox_lin_col
 -- name    : GlobalTheory.ColApprox.lin_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:18:02.912029+00:00
 -- url     : https://prove2.me/theorems/86dbf046-5af8-54e0-99c3-26b929fba314

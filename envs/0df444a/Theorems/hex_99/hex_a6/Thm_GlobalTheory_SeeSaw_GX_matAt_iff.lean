@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a6.Thm_GlobalTheory_SeeSaw_GX_matAt_iff
 -- name    : GlobalTheory.SeeSaw.GX.matAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:56:48.356638+00:00
 -- url     : https://prove2.me/theorems/99a650b4-81d5-5866-85a9-d46ca020927a

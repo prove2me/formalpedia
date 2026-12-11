@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_63.Thm_GlobalTheory_IdemIota_toCompl_map_mem
 -- name    : GlobalTheory.IdemIota.toCompl_map_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:19:03.526876+00:00
 -- url     : https://prove2.me/theorems/9f63f773-f14f-5e75-8010-535704f148f1

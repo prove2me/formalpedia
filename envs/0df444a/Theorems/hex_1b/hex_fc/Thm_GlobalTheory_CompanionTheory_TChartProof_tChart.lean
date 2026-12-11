@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_fc.Thm_GlobalTheory_CompanionTheory_TChartProof_tChart
 -- name    : GlobalTheory.CompanionTheory.TChartProof.tChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:53:48.38269+00:00
 -- url     : https://prove2.me/theorems/1bfc1aa7-fa65-5e30-9736-946e58d05730

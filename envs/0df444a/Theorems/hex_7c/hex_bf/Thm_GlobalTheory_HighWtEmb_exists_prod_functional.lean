@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_bf.Thm_GlobalTheory_HighWtEmb_exists_prod_functional
 -- name    : GlobalTheory.HighWtEmb.exists_prod_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:38:31.073726+00:00
 -- url     : https://prove2.me/theorems/7cbfd5c8-a644-58cc-b252-25c77dc42574

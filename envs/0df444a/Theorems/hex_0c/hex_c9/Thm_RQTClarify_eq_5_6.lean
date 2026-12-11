@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c9.Thm_RQTClarify_eq_5_6
 -- name    : RQTClarify.eq_5_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T03:25:31.369235+00:00
 -- url     : https://prove2.me/theorems/0cc9ea33-e6d4-5863-a3a9-308f422d03a3

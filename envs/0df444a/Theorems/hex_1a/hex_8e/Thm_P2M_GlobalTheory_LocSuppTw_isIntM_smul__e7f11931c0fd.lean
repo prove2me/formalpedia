@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_8e.Thm_P2M_GlobalTheory_LocSuppTw_isIntM_smul__e7f11931c0fd
 -- name    : P2M_GlobalTheory_LocSuppTw_isIntM_smul__e7f11931c0fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:39:18.191028+00:00
 -- url     : https://prove2.me/theorems/1a8edea5-5121-53c7-b577-5e4aa4b820f3

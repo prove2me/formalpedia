@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d4.Thm_GlobalTheory_CovTop_WtShape_inR
 -- name    : GlobalTheory.CovTop.WtShape.inR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:42:00.143049+00:00
 -- url     : https://prove2.me/theorems/fbd43d04-5b42-57a9-960f-d0cc6b67feb3

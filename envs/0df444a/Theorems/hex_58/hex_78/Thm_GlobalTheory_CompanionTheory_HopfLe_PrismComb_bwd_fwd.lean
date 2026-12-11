@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_78.Thm_GlobalTheory_CompanionTheory_HopfLe_PrismComb_bwd_fwd
 -- name    : GlobalTheory.CompanionTheory.HopfLe.PrismComb.bwd_fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:53:29.101346+00:00
 -- url     : https://prove2.me/theorems/58786571-a69c-54d5-b443-cf8d9eef2604

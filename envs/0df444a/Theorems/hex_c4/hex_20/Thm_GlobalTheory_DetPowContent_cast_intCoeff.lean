@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_20.Thm_GlobalTheory_DetPowContent_cast_intCoeff
 -- name    : GlobalTheory.DetPowContent.cast_intCoeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:00:22.554648+00:00
 -- url     : https://prove2.me/theorems/c42032c9-fcfb-5cff-b43f-cb12f1ccbdb1

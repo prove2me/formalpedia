@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_0c.Thm_GlobalTheory_CompanionTheory_PerfVB_const_on_fibre
 -- name    : GlobalTheory.CompanionTheory.PerfVB.const_on_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:20:47.638952+00:00
 -- url     : https://prove2.me/theorems/fb0c78c8-132f-552f-9994-8144bc9aaee0

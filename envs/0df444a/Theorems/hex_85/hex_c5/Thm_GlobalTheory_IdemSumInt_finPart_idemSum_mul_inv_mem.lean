@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c5.Thm_GlobalTheory_IdemSumInt_finPart_idemSum_mul_inv_mem
 -- name    : GlobalTheory.IdemSumInt.finPart_idemSum_mul_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:31:56.17476+00:00
 -- url     : https://prove2.me/theorems/85c54b41-1f79-5ffb-a9ed-9f43e1263620

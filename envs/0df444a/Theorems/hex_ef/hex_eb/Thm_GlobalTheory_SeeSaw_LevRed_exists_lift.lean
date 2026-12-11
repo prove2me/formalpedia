@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_eb.Thm_GlobalTheory_SeeSaw_LevRed_exists_lift
 -- name    : GlobalTheory.SeeSaw.LevRed.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:13:46.043483+00:00
 -- url     : https://prove2.me/theorems/efebf906-bbeb-54d9-89f0-f85c5888d690

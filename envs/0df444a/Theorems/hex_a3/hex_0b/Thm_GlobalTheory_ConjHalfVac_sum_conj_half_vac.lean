@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_0b.Thm_GlobalTheory_ConjHalfVac_sum_conj_half_vac
 -- name    : GlobalTheory.ConjHalfVac.sum_conj_half_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:06:43.190121+00:00
 -- url     : https://prove2.me/theorems/a30b2b78-d4f0-56e9-af75-c3e6e38e03ea

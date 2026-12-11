@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_92.Thm_GlobalTheory_FrameLat_seam_lat_eq_map
 -- name    : GlobalTheory.FrameLat.seam_lat_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:02:01.324078+00:00
 -- url     : https://prove2.me/theorems/8892987b-6680-50fe-8c65-193ae293d137

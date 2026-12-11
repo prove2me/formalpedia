@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.native_prepare_both_fringe_partitions
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-10T17:57:39.579778+00:00
 -- url     : https://prove2.me/submissions/5844f28e-6d75-4126-acc3-f2fb0f6dd526
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_e0.hex_14.Def_DynApproxIdx_Main_NativePrepareBothFringeSides
 import Theorems.hex_07.hex_9a.Thm_DynApproxIdx_Main_native_choose_joint_fringe_partition

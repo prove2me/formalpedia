@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_bb.Thm_HyperbolicBackstepping_Kernel_lemma_A_3
 -- name    : HyperbolicBackstepping.Kernel.lemma_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T12:36:29.608588+00:00
 -- url     : https://prove2.me/theorems/6ebb67ec-ffec-4166-91c2-98811313e544

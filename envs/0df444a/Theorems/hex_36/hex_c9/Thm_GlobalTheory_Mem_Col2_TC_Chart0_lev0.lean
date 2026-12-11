@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c9.Thm_GlobalTheory_Mem_Col2_TC_Chart0_lev0
 -- name    : GlobalTheory.Mem.Col2.TC.Chart0.lev0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:31:12.793686+00:00
 -- url     : https://prove2.me/theorems/36c97f1f-45e8-50b4-ad01-b4b882df9e20

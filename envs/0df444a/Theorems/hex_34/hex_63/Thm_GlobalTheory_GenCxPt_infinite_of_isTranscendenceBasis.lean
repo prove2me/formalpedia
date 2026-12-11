@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_63.Thm_GlobalTheory_GenCxPt_infinite_of_isTranscendenceBasis
 -- name    : GlobalTheory.GenCxPt.infinite_of_isTranscendenceBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:58:19.903879+00:00
 -- url     : https://prove2.me/theorems/3463b3ba-de11-58b0-b4ea-46ba8048d255

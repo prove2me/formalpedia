@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f2.Thm_GlobalTheory_ExpTie_Lift_wts_U_le_h0_of_large
 -- name    : GlobalTheory.ExpTie.Lift.wts_U_le_h0_of_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:16:29.349536+00:00
 -- url     : https://prove2.me/theorems/10f22847-7e4c-538e-aaef-e3d8bcb1fb5f

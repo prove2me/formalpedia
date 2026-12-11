@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_30.Thm_Formalism_MainNotions_ColumnSystems_Pf_topOdd_ne_endAny
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.topOdd_ne_endAny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:56:36.006417+00:00
 -- url     : https://prove2.me/theorems/db3052b3-66a0-57dd-9425-f3f895a7ae41

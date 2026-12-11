@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_76.Thm_GlobalTheory_LogKSDiv_DetChange_hostRoot_conj_eq_neg_and_ne_zero
 -- name    : GlobalTheory.LogKSDiv.DetChange.hostRoot_conj_eq_neg_and_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:37:08.03282+00:00
 -- url     : https://prove2.me/theorems/8576cb78-f993-5c83-888a-a99a9b8a0b0b

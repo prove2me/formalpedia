@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_2e.Thm_GlobalTheory_BaseRestrict_phaseTie_base
 -- name    : GlobalTheory.BaseRestrict.phaseTie_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:22:55.463841+00:00
 -- url     : https://prove2.me/theorems/f42e744e-39ca-5209-997e-8eeb02b3d1a2

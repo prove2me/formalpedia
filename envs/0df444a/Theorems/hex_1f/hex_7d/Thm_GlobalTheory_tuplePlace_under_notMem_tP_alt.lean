@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_7d.Thm_GlobalTheory_tuplePlace_under_notMem_tP_alt
 -- name    : GlobalTheory.tuplePlace_under_notMem_tP_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:41:15.733354+00:00
 -- url     : https://prove2.me/theorems/1f7d77a6-3e15-56e5-8a1b-8ace689b807c

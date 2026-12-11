@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_84.Thm_GlobalTheory_ColRows_FldDef_sd_stdL
 -- name    : GlobalTheory.ColRows.FldDef.sd_stdL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:44:33.400269+00:00
 -- url     : https://prove2.me/theorems/b584ce60-2a7f-527b-9e1d-468ea4deb93e

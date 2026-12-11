@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_c8.Thm_Formalism_MainNotions_ColumnSystems_Pf_fMk_pol
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.fMk_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:52:03.520488+00:00
 -- url     : https://prove2.me/theorems/6dc831ef-e6f5-5bf1-8ca0-30f287f00a82

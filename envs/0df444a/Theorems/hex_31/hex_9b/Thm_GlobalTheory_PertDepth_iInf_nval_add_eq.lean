@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_9b.Thm_GlobalTheory_PertDepth_iInf_nval_add_eq
 -- name    : GlobalTheory.PertDepth.iInf_nval_add_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:00:07.652695+00:00
 -- url     : https://prove2.me/theorems/319b7d41-bbcb-523d-b0fa-3d28d19a4e5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_00.Thm_GlobalTheory_T_algebraicConstants_descend_to_normalIntegralScheme
 -- name    : GlobalTheory.T.algebraicConstants_descend_to_normalIntegralScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:04:28.73338+00:00
 -- url     : https://prove2.me/theorems/c6006226-62a5-5095-bbd3-eac5f5059140

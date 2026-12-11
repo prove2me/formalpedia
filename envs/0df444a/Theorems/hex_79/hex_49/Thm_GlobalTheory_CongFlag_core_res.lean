@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_49.Thm_GlobalTheory_CongFlag_core_res
 -- name    : GlobalTheory.CongFlag.core_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:00:39.739843+00:00
 -- url     : https://prove2.me/theorems/79494a6b-0693-5687-a8b0-d97cc5f84878

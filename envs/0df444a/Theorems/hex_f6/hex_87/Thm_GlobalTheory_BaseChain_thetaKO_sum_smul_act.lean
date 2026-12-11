@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_87.Thm_GlobalTheory_BaseChain_thetaKO_sum_smul_act
 -- name    : GlobalTheory.BaseChain.thetaKO_sum_smul_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:31:06.07285+00:00
 -- url     : https://prove2.me/theorems/f687c652-9c03-5793-8f04-0d11ff6a11c3

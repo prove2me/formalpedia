@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d6.Thm_GlobalTheory_CompanLocP_hform_smul_left
 -- name    : GlobalTheory.CompanLocP.hform_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:41:00.247008+00:00
 -- url     : https://prove2.me/theorems/5ed6fcd2-93ff-51ce-bc0e-e55558b70e6b

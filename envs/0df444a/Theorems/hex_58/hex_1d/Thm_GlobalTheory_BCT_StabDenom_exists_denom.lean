@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_1d.Thm_GlobalTheory_BCT_StabDenom_exists_denom
 -- name    : GlobalTheory.BCT.StabDenom.exists_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:00:38.845669+00:00
 -- url     : https://prove2.me/theorems/581db11a-274b-51bd-a0d5-5c36395cfee7

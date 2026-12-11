@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a6.Thm_GlobalTheory_CompanionTheory_RSPlane_integral_div
 -- name    : GlobalTheory.CompanionTheory.RSPlane.integral_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:03:25.170484+00:00
 -- url     : https://prove2.me/theorems/08a651a9-f6d8-5df4-94f7-a566b8cda16e

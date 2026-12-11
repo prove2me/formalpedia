@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_16.Thm_GlobalTheory_RefSum_ThetaExp_mult_psi
 -- name    : GlobalTheory.RefSum.ThetaExp.mult_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:12:17.69858+00:00
 -- url     : https://prove2.me/theorems/f516aea6-b254-5e54-9835-cff7ac0b142b

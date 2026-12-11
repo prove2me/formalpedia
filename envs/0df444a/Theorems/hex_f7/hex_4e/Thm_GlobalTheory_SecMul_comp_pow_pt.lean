@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_4e.Thm_GlobalTheory_SecMul_comp_pow_pt
 -- name    : GlobalTheory.SecMul.comp_pow_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:48:33.279005+00:00
 -- url     : https://prove2.me/theorems/f74e6f3d-d628-5803-b4ab-a8bf872e737d

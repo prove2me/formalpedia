@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_54.Thm_Formalism_L2_Ker_Cd_Base_thMoved_ne_zero
 -- name    : Formalism.L2.Ker.Cd.Base.thMoved_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T04:49:55.133588+00:00
 -- url     : https://prove2.me/theorems/6b54875a-70be-59cb-8917-0f026673dc87

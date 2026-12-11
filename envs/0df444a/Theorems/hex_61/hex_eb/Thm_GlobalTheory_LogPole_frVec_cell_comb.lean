@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_eb.Thm_GlobalTheory_LogPole_frVec_cell_comb
 -- name    : GlobalTheory.LogPole.frVec_cell_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:38:23.690536+00:00
 -- url     : https://prove2.me/theorems/61eb5409-c5fd-58e4-ba8d-1215d7bd1d63

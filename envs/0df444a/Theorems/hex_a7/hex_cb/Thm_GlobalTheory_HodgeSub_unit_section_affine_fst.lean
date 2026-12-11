@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_cb.Thm_GlobalTheory_HodgeSub_unit_section_affine_fst
 -- name    : GlobalTheory.HodgeSub.unit_section_affine_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:05:43.540744+00:00
 -- url     : https://prove2.me/theorems/a7cb3107-4973-51d7-ba28-3ab8a0368a5e

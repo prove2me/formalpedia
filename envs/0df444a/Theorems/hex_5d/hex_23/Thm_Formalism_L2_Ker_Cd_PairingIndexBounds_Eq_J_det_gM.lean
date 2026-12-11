@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_23.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_det_gM
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.det_gM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:01:33.77729+00:00
 -- url     : https://prove2.me/theorems/5d23450b-882d-594d-89da-4f931cbca5de

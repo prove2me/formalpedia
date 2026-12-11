@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b9.Thm_NonuniformKuramoto_CondI_arc_invariance
 -- name    : NonuniformKuramoto.CondI.arc_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:24:36.281891+00:00
 -- url     : https://prove2.me/theorems/22b9b2f1-9500-44f2-b8f3-94f9fb341f0b

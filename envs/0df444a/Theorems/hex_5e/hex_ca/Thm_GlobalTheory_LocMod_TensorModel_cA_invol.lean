@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ca.Thm_GlobalTheory_LocMod_TensorModel_cA_invol
 -- name    : GlobalTheory.LocMod.TensorModel.cA_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:36:54.658011+00:00
 -- url     : https://prove2.me/theorems/5ecaa29c-0e84-51c8-8d20-494f8cb5b226

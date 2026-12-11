@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_e4.Thm_GlobalTheory_AbLiftGlue_exists_lift_of_split
 -- name    : GlobalTheory.AbLiftGlue.exists_lift_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:43:45.567591+00:00
 -- url     : https://prove2.me/theorems/7ee43e9c-8d93-5e7b-9f85-d5cd44149e4f

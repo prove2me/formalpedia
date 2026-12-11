@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_26.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_hasRes_sum
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.hasRes_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:53:53.176479+00:00
 -- url     : https://prove2.me/theorems/fa26fcda-bcc5-537d-98a3-9ae1a915a494

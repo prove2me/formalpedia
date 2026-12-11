@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_fa.Thm_GlobalTheory_SplitDec_exists_split_mul
 -- name    : GlobalTheory.SplitDec.exists_split_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:58:02.126896+00:00
 -- url     : https://prove2.me/theorems/75fa8a72-e57c-58e5-8ccf-8e22f37d430c

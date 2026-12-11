@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_92.Thm_GlobalTheory_Core_Rk_ResKill_res_killed
 -- name    : GlobalTheory.Core.Rk.ResKill.res_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:39:05.978392+00:00
 -- url     : https://prove2.me/theorems/e2927339-b354-50eb-b20c-65c62d3e10a4

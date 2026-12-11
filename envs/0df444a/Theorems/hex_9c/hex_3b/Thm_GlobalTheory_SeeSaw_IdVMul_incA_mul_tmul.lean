@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_3b.Thm_GlobalTheory_SeeSaw_IdVMul_incA_mul_tmul
 -- name    : GlobalTheory.SeeSaw.IdVMul.incA_mul_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:38:18.844918+00:00
 -- url     : https://prove2.me/theorems/9c3bfa84-40f1-5ff9-80ea-89cbf89f759c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_0f.Thm_GlobalTheory_ShareOn_cusp_decomp
 -- name    : GlobalTheory.ShareOn.cusp_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:54:24.329649+00:00
 -- url     : https://prove2.me/theorems/3a0f71f1-bb36-5c0a-a45e-052930c52d49

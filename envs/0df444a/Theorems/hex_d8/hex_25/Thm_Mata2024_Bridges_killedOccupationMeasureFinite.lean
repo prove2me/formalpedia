@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_25.Thm_Mata2024_Bridges_killedOccupationMeasureFinite
 -- name    : Mata2024.Bridges.killedOccupationMeasureFinite
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:24:32.444796+00:00
 -- url     : https://prove2.me/theorems/d8257427-d3c8-5bfb-9fbb-3807e4ef9950

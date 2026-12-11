@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_1b.Thm_GlobalTheory_CompanionTheory_IwaAd_whit_step
 -- name    : GlobalTheory.CompanionTheory.IwaAd.whit_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:20:45.277388+00:00
 -- url     : https://prove2.me/theorems/0d1b70af-b552-5225-89bd-1db9323e304e

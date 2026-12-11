@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_3e.Thm_GlobalTheory_T_anisotropic_torus_fundamentalDomain_finite_measure
 -- name    : GlobalTheory.T.anisotropic_torus_fundamentalDomain_finite_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:28:48.642246+00:00
 -- url     : https://prove2.me/theorems/b03e5e5c-ab37-505a-b7c3-5ddadc32d5ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_19.Thm_GlobalTheory_AscFin_UnitaryEmbeddingLine_tmul_mul_inc
 -- name    : GlobalTheory.AscFin.UnitaryEmbeddingLine.tmul_mul_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:38:25.659044+00:00
 -- url     : https://prove2.me/theorems/971947eb-2505-578e-8411-d812b8f8d340

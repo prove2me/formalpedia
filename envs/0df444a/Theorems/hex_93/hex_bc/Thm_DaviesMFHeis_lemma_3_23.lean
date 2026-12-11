@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_bc.Thm_DaviesMFHeis_lemma_3_23
 -- name    : DaviesMFHeis.lemma_3_23
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:18:15.270857+00:00
 -- url     : https://prove2.me/theorems/93bc39ef-e810-57a7-8687-6891d88aa2d8

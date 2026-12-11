@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_90.Thm_GlobalTheory_CompanionTheory_RSPlane_plane_measure_ball
 -- name    : GlobalTheory.CompanionTheory.RSPlane.plane_measure_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:51:28.609719+00:00
 -- url     : https://prove2.me/theorems/f390f49a-26ba-5793-b53a-cce58f647a7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b5.Thm_GlobalTheory_LocM_IsGrLB_cls_eq
 -- name    : GlobalTheory.LocM.IsGrLB.cls_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:54:32.959207+00:00
 -- url     : https://prove2.me/theorems/0eb5a286-5f36-5b41-a4bf-a643c42f034f

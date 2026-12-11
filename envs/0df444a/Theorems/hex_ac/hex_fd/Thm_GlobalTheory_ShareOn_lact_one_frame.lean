@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fd.Thm_GlobalTheory_ShareOn_lact_one_frame
 -- name    : GlobalTheory.ShareOn.lact_one_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:03:14.08348+00:00
 -- url     : https://prove2.me/theorems/acfd8245-490f-5c01-923a-18435dc1477e

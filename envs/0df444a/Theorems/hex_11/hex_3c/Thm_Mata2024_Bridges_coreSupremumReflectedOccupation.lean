@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_3c.Thm_Mata2024_Bridges_coreSupremumReflectedOccupation
 -- name    : Mata2024.Bridges.coreSupremumReflectedOccupation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:31:13.948486+00:00
 -- url     : https://prove2.me/theorems/113c9bc0-fb1c-59e8-bef4-214c93969863

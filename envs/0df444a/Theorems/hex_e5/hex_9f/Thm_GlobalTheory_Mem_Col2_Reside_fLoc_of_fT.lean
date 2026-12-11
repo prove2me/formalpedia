@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9f.Thm_GlobalTheory_Mem_Col2_Reside_fLoc_of_fT
 -- name    : GlobalTheory.Mem.Col2.Reside.fLoc_of_fT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:17:57.002543+00:00
 -- url     : https://prove2.me/theorems/e59f8bf4-a9c6-5645-9c41-0bf2ab1b0d9f

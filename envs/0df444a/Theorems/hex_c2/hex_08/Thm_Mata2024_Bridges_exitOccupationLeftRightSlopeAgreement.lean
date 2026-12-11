@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_08.Thm_Mata2024_Bridges_exitOccupationLeftRightSlopeAgreement
 -- name    : Mata2024.Bridges.exitOccupationLeftRightSlopeAgreement
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:45:09.981299+00:00
 -- url     : https://prove2.me/theorems/c20827f0-99ec-57a9-a632-5908433fa1a6

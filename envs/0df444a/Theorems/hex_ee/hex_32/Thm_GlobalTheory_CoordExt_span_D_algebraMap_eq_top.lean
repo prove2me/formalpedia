@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_32.Thm_GlobalTheory_CoordExt_span_D_algebraMap_eq_top
 -- name    : GlobalTheory.CoordExt.span_D_algebraMap_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:49:36.726731+00:00
 -- url     : https://prove2.me/theorems/ee320898-663b-5d94-9860-d1ae2b5aa601

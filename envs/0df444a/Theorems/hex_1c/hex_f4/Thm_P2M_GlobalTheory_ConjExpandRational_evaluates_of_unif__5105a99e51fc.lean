@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f4.Thm_P2M_GlobalTheory_ConjExpandRational_evaluates_of_unif__5105a99e51fc
 -- name    : P2M_GlobalTheory_ConjExpandRational_evaluates_of_unif__5105a99e51fc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:04:52.356681+00:00
 -- url     : https://prove2.me/theorems/1cf43e0e-765b-579b-a001-a97216c85f40

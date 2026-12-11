@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_7d.Thm_GlobalTheory_FinPl_LatCong_latO_le_right
 -- name    : GlobalTheory.FinPl.LatCong.latO_le_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:29:30.170291+00:00
 -- url     : https://prove2.me/theorems/2f7d8448-f39e-5427-9e73-15496b610b08

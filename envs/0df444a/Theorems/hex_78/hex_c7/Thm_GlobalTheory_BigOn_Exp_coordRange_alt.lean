@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c7.Thm_GlobalTheory_BigOn_Exp_coordRange_alt
 -- name    : GlobalTheory.BigOn.Exp.coordRange_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:33:53.789858+00:00
 -- url     : https://prove2.me/theorems/78c729d1-bd24-5564-ba44-4940bf0a460f

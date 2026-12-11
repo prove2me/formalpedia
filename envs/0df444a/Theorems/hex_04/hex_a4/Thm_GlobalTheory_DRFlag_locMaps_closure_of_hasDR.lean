@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a4.Thm_GlobalTheory_DRFlag_locMaps_closure_of_hasDR
 -- name    : GlobalTheory.DRFlag.locMaps_closure_of_hasDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:43:53.933846+00:00
 -- url     : https://prove2.me/theorems/04a4d168-fe2d-5806-be84-881161327e53

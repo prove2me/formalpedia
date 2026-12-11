@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_27.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_isStable_space
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Trees.isStable_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:19:03.77985+00:00
 -- url     : https://prove2.me/theorems/1827584d-920e-5097-a21d-2a491e982dfe

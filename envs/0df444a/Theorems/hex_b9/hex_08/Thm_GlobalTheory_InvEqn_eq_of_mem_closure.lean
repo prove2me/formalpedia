@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_08.Thm_GlobalTheory_InvEqn_eq_of_mem_closure
 -- name    : GlobalTheory.InvEqn.eq_of_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:03:46.109305+00:00
 -- url     : https://prove2.me/theorems/b9083888-9f47-5262-af70-b97abfe7a6fc

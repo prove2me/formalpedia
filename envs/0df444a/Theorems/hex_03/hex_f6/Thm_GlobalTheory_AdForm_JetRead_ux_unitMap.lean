@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f6.Thm_GlobalTheory_AdForm_JetRead_ux_unitMap
 -- name    : GlobalTheory.AdForm.JetRead.ux_unitMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:03:10.608708+00:00
 -- url     : https://prove2.me/theorems/03f6c9d8-442d-515e-a903-59d5638fa7e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9a.Thm_GlobalTheory_CompanionTheory_HopfLe_slv_mul_left
 -- name    : GlobalTheory.CompanionTheory.HopfLe.slv_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:14:12.007837+00:00
 -- url     : https://prove2.me/theorems/3f9ac6f2-5276-51fc-8735-d315bb6aca79

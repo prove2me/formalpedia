@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_a1.Thm_GlobalTheory_IdemSumVac_symplOH_eq_zero_of_hO
 -- name    : GlobalTheory.IdemSumVac.symplOH_eq_zero_of_hO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:02:40.964388+00:00
 -- url     : https://prove2.me/theorems/bda145f6-4094-5292-9c59-15498e34d16a

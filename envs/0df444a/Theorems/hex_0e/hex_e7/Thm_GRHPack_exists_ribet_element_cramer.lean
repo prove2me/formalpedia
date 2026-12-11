@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e7.Thm_GRHPack_exists_ribet_element_cramer
 -- name    : GRHPack.exists_ribet_element_cramer
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T19:14:11.915522+00:00
 -- url     : https://prove2.me/theorems/0ee7f0ef-b5e1-503e-972d-99ef662c6196

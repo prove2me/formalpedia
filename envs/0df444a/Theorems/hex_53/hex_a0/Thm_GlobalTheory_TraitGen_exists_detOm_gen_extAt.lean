@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a0.Thm_GlobalTheory_TraitGen_exists_detOm_gen_extAt
 -- name    : GlobalTheory.TraitGen.exists_detOm_gen_extAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:52:12.552639+00:00
 -- url     : https://prove2.me/theorems/53a0fee0-ed01-53d5-a776-074099b700ea

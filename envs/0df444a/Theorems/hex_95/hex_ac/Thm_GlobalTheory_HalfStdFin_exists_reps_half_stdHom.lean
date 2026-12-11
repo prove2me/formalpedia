@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ac.Thm_GlobalTheory_HalfStdFin_exists_reps_half_stdHom
 -- name    : GlobalTheory.HalfStdFin.exists_reps_half_stdHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:37:43.778662+00:00
 -- url     : https://prove2.me/theorems/95ace779-50ef-5731-b276-91d62fa5d308

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_fb.Thm_GlobalTheory_T_exists_weilDatum_transport_schwartzBruhat_standard
 -- name    : GlobalTheory.T.exists_weilDatum_transport_schwartzBruhat_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:05:49.464074+00:00
 -- url     : https://prove2.me/theorems/e1fb5c2e-4728-555b-b80d-d6b3b94a9da9

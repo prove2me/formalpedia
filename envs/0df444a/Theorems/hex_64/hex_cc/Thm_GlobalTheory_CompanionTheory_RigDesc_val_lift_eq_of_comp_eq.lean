@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_cc.Thm_GlobalTheory_CompanionTheory_RigDesc_val_lift_eq_of_comp_eq
 -- name    : GlobalTheory.CompanionTheory.RigDesc.val_lift_eq_of_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:38:42.366558+00:00
 -- url     : https://prove2.me/theorems/64ccc181-3ae8-5226-a7d1-fbe2e974a8d3

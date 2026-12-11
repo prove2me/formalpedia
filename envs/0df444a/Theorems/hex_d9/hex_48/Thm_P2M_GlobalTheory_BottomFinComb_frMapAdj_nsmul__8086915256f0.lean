@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_48.Thm_P2M_GlobalTheory_BottomFinComb_frMapAdj_nsmul__8086915256f0
 -- name    : P2M_GlobalTheory_BottomFinComb_frMapAdj_nsmul__8086915256f0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:17:58.771485+00:00
 -- url     : https://prove2.me/theorems/d9489001-cca8-592c-81e3-d586b891c79f

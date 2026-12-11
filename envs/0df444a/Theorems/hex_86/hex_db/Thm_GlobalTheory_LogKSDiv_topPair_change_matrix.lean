@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_db.Thm_GlobalTheory_LogKSDiv_topPair_change_matrix
 -- name    : GlobalTheory.LogKSDiv.topPair_change_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:03:35.755671+00:00
 -- url     : https://prove2.me/theorems/86db47c3-e8de-512b-9ea6-89f0c32a0f74

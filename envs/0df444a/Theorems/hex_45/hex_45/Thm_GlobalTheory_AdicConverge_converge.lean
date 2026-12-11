@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_45.Thm_GlobalTheory_AdicConverge_converge
 -- name    : GlobalTheory.AdicConverge.converge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:47:20.299904+00:00
 -- url     : https://prove2.me/theorems/4545df66-feb2-5c84-886c-ea4e8fd36932

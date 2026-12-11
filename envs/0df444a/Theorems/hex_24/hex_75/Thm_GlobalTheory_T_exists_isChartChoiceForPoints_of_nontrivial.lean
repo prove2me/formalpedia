@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_75.Thm_GlobalTheory_T_exists_isChartChoiceForPoints_of_nontrivial
 -- name    : GlobalTheory.T.exists_isChartChoiceForPoints_of_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:57:28.1579+00:00
 -- url     : https://prove2.me/theorems/2475ec80-df14-5665-a422-3ff2ef9e7a3a

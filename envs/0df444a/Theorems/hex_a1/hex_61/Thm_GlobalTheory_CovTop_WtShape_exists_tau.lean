@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_61.Thm_GlobalTheory_CovTop_WtShape_exists_tau
 -- name    : GlobalTheory.CovTop.WtShape.exists_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:32:10.415189+00:00
 -- url     : https://prove2.me/theorems/a1611045-b150-5f7f-8c53-2ca01ff4fb83

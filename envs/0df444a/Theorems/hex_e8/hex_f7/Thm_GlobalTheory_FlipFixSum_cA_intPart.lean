@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f7.Thm_GlobalTheory_FlipFixSum_cA_intPart
 -- name    : GlobalTheory.FlipFixSum.cA_intPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:06:01.716674+00:00
 -- url     : https://prove2.me/theorems/e8f78506-23c9-577b-b6de-a5586091041a

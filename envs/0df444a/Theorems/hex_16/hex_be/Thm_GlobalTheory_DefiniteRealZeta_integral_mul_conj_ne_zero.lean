@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_be.Thm_GlobalTheory_DefiniteRealZeta_integral_mul_conj_ne_zero
 -- name    : GlobalTheory.DefiniteRealZeta.integral_mul_conj_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:06:41.012472+00:00
 -- url     : https://prove2.me/theorems/16beae42-1a0d-5e81-94a5-2f2f0e22c962

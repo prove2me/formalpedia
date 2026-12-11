@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_51.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_Cov_first_columns_join_eq
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.Cov.first_columns_join_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:37:27.778648+00:00
 -- url     : https://prove2.me/theorems/6251cda1-7d5c-542f-b0d8-c3fa0e184e77

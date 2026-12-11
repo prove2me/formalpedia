@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_83.Thm_GlobalTheory_DivPtFourier_Prod_sum_orth
 -- name    : GlobalTheory.DivPtFourier.Prod.sum_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:06:18.503184+00:00
 -- url     : https://prove2.me/theorems/9e83f9a2-fe08-5575-bc83-0192fa8691f0

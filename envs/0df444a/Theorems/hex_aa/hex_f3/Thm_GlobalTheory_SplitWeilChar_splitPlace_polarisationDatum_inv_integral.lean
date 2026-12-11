@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f3.Thm_GlobalTheory_SplitWeilChar_splitPlace_polarisationDatum_inv_integral
 -- name    : GlobalTheory.SplitWeilChar.splitPlace_polarisationDatum_inv_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:37:52.525506+00:00
 -- url     : https://prove2.me/theorems/aaf34d85-c3ac-57fd-a304-bff9c5b7e7f3

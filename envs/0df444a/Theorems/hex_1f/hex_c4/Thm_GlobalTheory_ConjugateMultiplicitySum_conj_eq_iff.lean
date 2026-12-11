@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c4.Thm_GlobalTheory_ConjugateMultiplicitySum_conj_eq_iff
 -- name    : GlobalTheory.ConjugateMultiplicitySum.conj_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:38:35.118485+00:00
 -- url     : https://prove2.me/theorems/1fc45353-53e4-55f6-9cd1-c3c077e0212e

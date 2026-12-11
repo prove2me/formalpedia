@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_30.Thm_GlobalTheory_DatTransport_tr_injective
 -- name    : GlobalTheory.DatTransport.tr_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:46:40.125691+00:00
 -- url     : https://prove2.me/theorems/5b30e316-5525-56e3-99b4-5016f1fe45e5

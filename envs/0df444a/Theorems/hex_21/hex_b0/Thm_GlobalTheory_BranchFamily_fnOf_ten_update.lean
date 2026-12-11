@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b0.Thm_GlobalTheory_BranchFamily_fnOf_ten_update
 -- name    : GlobalTheory.BranchFamily.fnOf_ten_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:15:27.937425+00:00
 -- url     : https://prove2.me/theorems/21b05b2f-6d91-5cf1-8ac9-c665e5b3d18a

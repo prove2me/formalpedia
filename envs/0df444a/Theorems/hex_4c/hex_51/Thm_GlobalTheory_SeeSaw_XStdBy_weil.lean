@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_51.Thm_GlobalTheory_SeeSaw_XStdBy_weil
 -- name    : GlobalTheory.SeeSaw.XStdBy.weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:57:19.235756+00:00
 -- url     : https://prove2.me/theorems/4c51a54e-441e-5c05-8886-ea5a186cec3a

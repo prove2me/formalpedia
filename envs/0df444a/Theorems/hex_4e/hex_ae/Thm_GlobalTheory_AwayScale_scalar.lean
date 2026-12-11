@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ae.Thm_GlobalTheory_AwayScale_scalar
 -- name    : GlobalTheory.AwayScale.scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:37:38.529488+00:00
 -- url     : https://prove2.me/theorems/4eae5835-8e8e-508a-8f71-d8fca9a26c5d

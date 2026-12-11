@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_cf.Thm_GlobalTheory_AdForm_RatMove_thMoved_rat
 -- name    : GlobalTheory.AdForm.RatMove.thMoved_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:38:30.997172+00:00
 -- url     : https://prove2.me/theorems/bbcfa8c3-0a7a-5c90-812d-5dc97bb9b6f1

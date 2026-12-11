@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_32.Thm_GlobalTheory_T_conj_extend_principalCongruence_cong_one_mod_q
 -- name    : GlobalTheory.T.conj_extend_principalCongruence_cong_one_mod_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:14:21.753798+00:00
 -- url     : https://prove2.me/theorems/43322219-3c51-5f14-a4ce-0a4bf813a5c4

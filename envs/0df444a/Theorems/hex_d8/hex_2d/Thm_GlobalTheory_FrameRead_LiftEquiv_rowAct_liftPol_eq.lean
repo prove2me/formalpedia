@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_2d.Thm_GlobalTheory_FrameRead_LiftEquiv_rowAct_liftPol_eq
 -- name    : GlobalTheory.FrameRead.LiftEquiv.rowAct_liftPol_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:36:36.327293+00:00
 -- url     : https://prove2.me/theorems/d82d8db9-001c-5f63-a032-85096e2c4027

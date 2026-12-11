@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_6d.Thm_GlobalTheory_Transport_Pen_le_of_mul_right
 -- name    : GlobalTheory.Transport.Pen.le_of_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:58:01.173948+00:00
 -- url     : https://prove2.me/theorems/616d42da-4693-5b81-8ebc-fd6b82f3526c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_87.Thm_GlobalTheory_PlaceSplitPt_continuous_toFv
 -- name    : GlobalTheory.PlaceSplitPt.continuous_toFv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:42:17.584497+00:00
 -- url     : https://prove2.me/theorems/5287b5cc-361f-5339-be11-4a717bbe7f78

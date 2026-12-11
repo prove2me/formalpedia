@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_2f.Thm_Formalism_L2_Ker_Cd_baseExists_of_gammaP
 -- name    : Formalism.L2.Ker.Cd.baseExists_of_gammaP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T04:50:12.089582+00:00
 -- url     : https://prove2.me/theorems/fd2f65b1-2e49-5fdd-b816-346b3b801e03

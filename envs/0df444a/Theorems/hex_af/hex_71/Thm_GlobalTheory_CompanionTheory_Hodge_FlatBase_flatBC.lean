@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_71.Thm_GlobalTheory_CompanionTheory_Hodge_FlatBase_flatBC
 -- name    : GlobalTheory.CompanionTheory.Hodge.FlatBase.flatBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:14:03.047244+00:00
 -- url     : https://prove2.me/theorems/af717c07-4127-587e-ba32-0c183968975a

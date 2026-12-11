@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_2d.Thm_GlobalTheory_TwV_unit_hform_mulVec
 -- name    : GlobalTheory.TwV.unit_hform_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:33:10.697955+00:00
 -- url     : https://prove2.me/theorems/cf2dc382-9c04-5677-afcd-79f0e51468c8

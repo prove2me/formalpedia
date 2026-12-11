@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ba.Thm_GlobalTheory_StepLevelP_ioX_levChi_gen
 -- name    : GlobalTheory.StepLevelP.ioX_levChi_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:19:41.281547+00:00
 -- url     : https://prove2.me/theorems/30ba2850-ca1e-5a55-b48a-1822f99c8dc1

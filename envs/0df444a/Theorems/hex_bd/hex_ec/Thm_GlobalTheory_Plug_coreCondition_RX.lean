@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ec.Thm_GlobalTheory_Plug_coreCondition_RX
 -- name    : GlobalTheory.Plug.coreCondition_RX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:36:50.399456+00:00
 -- url     : https://prove2.me/theorems/bdecbed7-3c62-5b61-8265-e5e8733e6597

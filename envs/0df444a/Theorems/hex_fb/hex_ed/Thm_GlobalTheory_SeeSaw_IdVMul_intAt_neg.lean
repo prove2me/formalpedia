@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ed.Thm_GlobalTheory_SeeSaw_IdVMul_intAt_neg
 -- name    : GlobalTheory.SeeSaw.IdVMul.intAt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:36:38.294085+00:00
 -- url     : https://prove2.me/theorems/fbed4ee3-b740-5392-a4f2-4557978dead0

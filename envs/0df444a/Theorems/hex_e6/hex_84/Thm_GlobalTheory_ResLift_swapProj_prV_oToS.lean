@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_84.Thm_GlobalTheory_ResLift_swapProj_prV_oToS
 -- name    : GlobalTheory.ResLift.swapProj_prV_oToS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:47:49.767692+00:00
 -- url     : https://prove2.me/theorems/e68481e3-a422-579b-bc18-8af0d34b08ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_3c.Thm_PositivityTheory_Rg_BcB_F_ellLin_holds
 -- name    : PositivityTheory.Rg.BcB.F.ellLin_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:48:22.974514+00:00
 -- url     : https://prove2.me/theorems/fb3c3f95-beb7-55fe-97d0-5a33183d7915

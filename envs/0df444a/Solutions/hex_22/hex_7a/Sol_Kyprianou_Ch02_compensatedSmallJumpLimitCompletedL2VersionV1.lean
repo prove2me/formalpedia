@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch02.compensatedSmallJumpLimitCompletedL2VersionV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-23T20:40:04.05149+00:00
 -- url     : https://prove2.me/submissions/5300564a-e461-42c4-8f0b-11202fa81714
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_fa.hex_f9.Thm_Kyprianou_Ch02_compensatedSmallJumpLimitStrongAdaptedVersionV1
 import Theorems.hex_2a.hex_59.Thm_Kyprianou_Ch02_compensatedSmallJumpStrongAdaptedL2MartingaleV1

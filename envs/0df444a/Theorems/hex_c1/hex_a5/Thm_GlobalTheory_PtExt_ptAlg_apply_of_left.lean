@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a5.Thm_GlobalTheory_PtExt_ptAlg_apply_of_left
 -- name    : GlobalTheory.PtExt.ptAlg_apply_of_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:08:26.502962+00:00
 -- url     : https://prove2.me/theorems/c1a59e13-1a09-5b48-aacb-85f875243013

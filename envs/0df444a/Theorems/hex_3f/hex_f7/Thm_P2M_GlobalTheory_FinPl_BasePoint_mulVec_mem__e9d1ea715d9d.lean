@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f7.Thm_P2M_GlobalTheory_FinPl_BasePoint_mulVec_mem__e9d1ea715d9d
 -- name    : P2M_GlobalTheory_FinPl_BasePoint_mulVec_mem__e9d1ea715d9d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:34:21.772249+00:00
 -- url     : https://prove2.me/theorems/3ff70953-41e9-54c2-9e71-23eb1ecc4008

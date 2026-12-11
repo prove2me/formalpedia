@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d2.Thm_GlobalTheory_CentreScalar_finE_ratPt
 -- name    : GlobalTheory.CentreScalar.finE_ratPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:40:59.809048+00:00
 -- url     : https://prove2.me/theorems/80d2ed7b-1fd9-5e7d-9e27-fb55e7fcaaf1

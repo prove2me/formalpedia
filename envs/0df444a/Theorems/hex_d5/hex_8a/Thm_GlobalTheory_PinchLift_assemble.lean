@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8a.Thm_GlobalTheory_PinchLift_assemble
 -- name    : GlobalTheory.PinchLift.assemble
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:25:17.161389+00:00
 -- url     : https://prove2.me/theorems/d58a51eb-f13f-5cac-831c-e86bd97a82f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b1.Thm_GlobalTheory_BaseLevelInj_hatL_cong_of_hat
 -- name    : GlobalTheory.BaseLevelInj.hatL_cong_of_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:39:55.26813+00:00
 -- url     : https://prove2.me/theorems/c5b151f1-d3b7-5709-8833-8da5cac86b9e

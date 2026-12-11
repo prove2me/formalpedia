@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ce.Thm_Formalism_MainNotions_ColumnSystems_Pf_bMk_eq
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.bMk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:58:06.009484+00:00
 -- url     : https://prove2.me/theorems/15cec45e-8251-5558-aab1-0c0f5ac72d12

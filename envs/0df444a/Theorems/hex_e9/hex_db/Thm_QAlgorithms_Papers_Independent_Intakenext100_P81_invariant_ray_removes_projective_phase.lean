@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_db.Thm_QAlgorithms_Papers_Independent_Intakenext100_P81_invariant_ray_removes_projective_phase
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P81.invariant_ray_removes_projective_phase
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T08:01:00.67064+00:00
 -- url     : https://prove2.me/theorems/e9dbc56c-88f5-4c36-b1c3-937fbb0bc0ce

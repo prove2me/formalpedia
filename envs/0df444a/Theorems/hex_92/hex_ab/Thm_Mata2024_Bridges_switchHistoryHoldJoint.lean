@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ab.Thm_Mata2024_Bridges_switchHistoryHoldJoint
 -- name    : Mata2024.Bridges.switchHistoryHoldJoint
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:41:02.363651+00:00
 -- url     : https://prove2.me/theorems/92ab8bfb-2681-5168-ad46-d225defffa0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_9e.Thm_GlobalTheory_KeyUnitModels_NonzeroClosed_of_isMul
 -- name    : GlobalTheory.KeyUnitModels.NonzeroClosed.of_isMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:03:30.121829+00:00
 -- url     : https://prove2.me/theorems/6e9ea00b-c277-5aa9-9eaf-3a6caaa2e8ab

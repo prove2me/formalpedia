@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d7.Thm_GlobalTheory_FrobOrbit_emb_rt_sq
 -- name    : GlobalTheory.FrobOrbit.emb_rt_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:07:53.406487+00:00
 -- url     : https://prove2.me/theorems/5cd79652-bc18-58ea-8c13-d8e68cbcf1ed

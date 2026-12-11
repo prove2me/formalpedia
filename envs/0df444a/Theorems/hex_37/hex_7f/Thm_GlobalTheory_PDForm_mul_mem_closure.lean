@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_7f.Thm_GlobalTheory_PDForm_mul_mem_closure
 -- name    : GlobalTheory.PDForm.mul_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:16:15.583075+00:00
 -- url     : https://prove2.me/theorems/377f96d4-89f4-52de-915f-53abad296db1

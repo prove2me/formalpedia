@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_16.Thm_GlobalTheory_CompanionTheory_HopfLe_sg_backS
 -- name    : GlobalTheory.CompanionTheory.HopfLe.sg_backS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:24:45.685379+00:00
 -- url     : https://prove2.me/theorems/701652d3-d8c0-57d7-955d-8ba44f768441

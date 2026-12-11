@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_8a.Thm_GlobalTheory_FieldPair_AdjModel_formallyEtale_incl
 -- name    : GlobalTheory.FieldPair.AdjModel.formallyEtale_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:17:21.066578+00:00
 -- url     : https://prove2.me/theorems/628a6a23-6bde-59eb-b025-cc79f5ec4c17

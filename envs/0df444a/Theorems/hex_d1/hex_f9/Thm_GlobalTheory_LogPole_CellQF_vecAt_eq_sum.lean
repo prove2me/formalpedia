@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f9.Thm_GlobalTheory_LogPole_CellQF_vecAt_eq_sum
 -- name    : GlobalTheory.LogPole.CellQF.vecAt_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:10:18.882199+00:00
 -- url     : https://prove2.me/theorems/d1f94b1a-03a3-5f15-8643-5507592c5c8c

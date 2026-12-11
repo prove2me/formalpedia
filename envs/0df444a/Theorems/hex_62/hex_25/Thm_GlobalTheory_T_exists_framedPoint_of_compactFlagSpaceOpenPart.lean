@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_25.Thm_GlobalTheory_T_exists_framedPoint_of_compactFlagSpaceOpenPart
 -- name    : GlobalTheory.T.exists_framedPoint_of_compactFlagSpaceOpenPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:27:24.778204+00:00
 -- url     : https://prove2.me/theorems/622561cc-4254-5f6b-bf3f-95e5b4555e59

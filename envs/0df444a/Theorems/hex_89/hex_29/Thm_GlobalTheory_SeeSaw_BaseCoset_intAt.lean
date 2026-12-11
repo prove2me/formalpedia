@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_29.Thm_GlobalTheory_SeeSaw_BaseCoset_intAt
 -- name    : GlobalTheory.SeeSaw.BaseCoset.intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:04:25.751306+00:00
 -- url     : https://prove2.me/theorems/8929916c-4b78-5183-89cd-c4fdd20ef23f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e9.Thm_GlobalTheory_Mem_NonzeroPlacesOverPrimes_conjPl_injective
 -- name    : GlobalTheory.Mem.NonzeroPlacesOverPrimes.conjPl_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:10:41.241269+00:00
 -- url     : https://prove2.me/theorems/8fe9be7b-9a70-564a-a851-e265d57d7b0c

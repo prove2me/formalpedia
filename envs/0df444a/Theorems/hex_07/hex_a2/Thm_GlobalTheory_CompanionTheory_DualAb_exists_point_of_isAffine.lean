@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a2.Thm_GlobalTheory_CompanionTheory_DualAb_exists_point_of_isAffine
 -- name    : GlobalTheory.CompanionTheory.DualAb.exists_point_of_isAffine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:08:18.988641+00:00
 -- url     : https://prove2.me/theorems/07a2fde8-7a4e-56f8-b89f-1ff8c0163ee6

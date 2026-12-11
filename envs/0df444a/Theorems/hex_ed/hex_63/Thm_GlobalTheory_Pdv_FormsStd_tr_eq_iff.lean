@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_63.Thm_GlobalTheory_Pdv_FormsStd_tr_eq_iff
 -- name    : GlobalTheory.Pdv.FormsStd.tr_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:02:28.905062+00:00
 -- url     : https://prove2.me/theorems/ed63fd4d-e4bf-563e-9012-fc0f03aa81dd

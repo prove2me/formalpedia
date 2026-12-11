@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_fb.Thm_GlobalTheory_LevelVac_vac_eq_smul
 -- name    : GlobalTheory.LevelVac.vac_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:04:28.020691+00:00
 -- url     : https://prove2.me/theorems/a1fb7c5e-082a-5ac5-aa4b-caad0e2019bb

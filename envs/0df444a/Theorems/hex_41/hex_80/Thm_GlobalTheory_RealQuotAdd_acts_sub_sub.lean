@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_80.Thm_GlobalTheory_RealQuotAdd_acts_sub_sub
 -- name    : GlobalTheory.RealQuotAdd.acts_sub_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:15:57.397972+00:00
 -- url     : https://prove2.me/theorems/41806814-e9bc-5fdf-974a-058f829d6c6f

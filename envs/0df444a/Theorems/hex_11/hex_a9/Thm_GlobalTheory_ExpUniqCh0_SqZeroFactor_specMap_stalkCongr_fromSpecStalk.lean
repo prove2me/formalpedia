@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a9.Thm_GlobalTheory_ExpUniqCh0_SqZeroFactor_specMap_stalkCongr_fromSpecStalk
 -- name    : GlobalTheory.ExpUniqCh0.SqZeroFactor.specMap_stalkCongr_fromSpecStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:53:39.034312+00:00
 -- url     : https://prove2.me/theorems/11a920b8-77ba-50c9-9889-3eb826b4ef17

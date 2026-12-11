@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c1.Thm_GlobalTheory_CovTop_VolUp_OneMeasure_num_le
 -- name    : GlobalTheory.CovTop.VolUp.OneMeasure.num_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:35:37.45898+00:00
 -- url     : https://prove2.me/theorems/94c10afd-0e9c-5e85-84ce-85c2340c957b

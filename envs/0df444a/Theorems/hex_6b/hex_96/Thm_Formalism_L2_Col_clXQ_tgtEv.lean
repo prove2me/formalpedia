@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_96.Thm_Formalism_L2_Col_clXQ_tgtEv
 -- name    : Formalism.L2.Col.clXQ_tgtEv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:42:47.630289+00:00
 -- url     : https://prove2.me/theorems/6b9656f4-95bf-59e9-bf66-0804a4eb4c0c

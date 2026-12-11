@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_35.Thm_GlobalTheory_AdForm_JetRead_dOp_const_mul
 -- name    : GlobalTheory.AdForm.JetRead.dOp_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:00:27.041411+00:00
 -- url     : https://prove2.me/theorems/0c35cb2d-a469-54a8-a31f-b3e21d90d48f

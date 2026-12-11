@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_52.Thm_GlobalTheory_CovTop_VolUp_RatStab_main
 -- name    : GlobalTheory.CovTop.VolUp.RatStab.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:45:23.566723+00:00
 -- url     : https://prove2.me/theorems/32521d2d-bf56-5e15-8b61-9bc72aadc0b7

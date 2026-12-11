@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_48.Thm_Mata2024_Bridges_switchBarrierUniqueness
 -- name    : Mata2024.Bridges.switchBarrierUniqueness
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:04:02.302463+00:00
 -- url     : https://prove2.me/theorems/c048e28a-e511-57b1-9773-4bb738258453

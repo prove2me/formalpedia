@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_51.Thm_GlobalTheory_GenExt_generic_le
 -- name    : GlobalTheory.GenExt.generic_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:11:22.491488+00:00
 -- url     : https://prove2.me/theorems/5a510632-e2ca-5fe0-9bf0-8574977a6615

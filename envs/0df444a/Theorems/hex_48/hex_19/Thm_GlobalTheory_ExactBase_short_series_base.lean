@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_19.Thm_GlobalTheory_ExactBase_short_series_base
 -- name    : GlobalTheory.ExactBase.short_series_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:15:18.090244+00:00
 -- url     : https://prove2.me/theorems/4819148c-d183-53a1-8b90-5aec43e1b0a2

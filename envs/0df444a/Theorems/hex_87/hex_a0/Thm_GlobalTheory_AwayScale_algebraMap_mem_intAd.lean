@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_a0.Thm_GlobalTheory_AwayScale_algebraMap_mem_intAd
 -- name    : GlobalTheory.AwayScale.algebraMap_mem_intAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:40:22.628483+00:00
 -- url     : https://prove2.me/theorems/87a0e2bc-c506-5d0b-bd76-668231d7d7ea

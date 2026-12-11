@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_13.Thm_GlobalTheory_AdForm_stdPair_world
 -- name    : GlobalTheory.AdForm.stdPair_world
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:22:14.402581+00:00
 -- url     : https://prove2.me/theorems/b5139b8d-6ad0-560a-ad14-20220f92dd26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_aa.Thm_GlobalTheory_EqvFib_pullAct_fst
 -- name    : GlobalTheory.EqvFib.pullAct_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:52:48.315371+00:00
 -- url     : https://prove2.me/theorems/2eaa1ee4-07d4-51ea-a43e-1d6da5a16efd

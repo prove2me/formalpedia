@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_42.Thm_GlobalTheory_DualCon_Good_of_opens
 -- name    : GlobalTheory.DualCon.Good.of_opens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:29:35.812073+00:00
 -- url     : https://prove2.me/theorems/42428f04-2cde-53bb-a701-8c3d6d762826

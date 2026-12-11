@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_1d.Thm_GlobalTheory_ExactRatioProof_K2
 -- name    : GlobalTheory.ExactRatioProof.K2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:41:07.689265+00:00
 -- url     : https://prove2.me/theorems/f21d8db9-194a-59e1-b029-aaaf45840152

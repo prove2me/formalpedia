@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_0e.Thm_GlobalTheory_Pdv_FormsStd_lamTG_eq
 -- name    : GlobalTheory.Pdv.FormsStd.lamTG_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:03:26.651565+00:00
 -- url     : https://prove2.me/theorems/aa0e492f-e7f0-501c-a930-27fd1061432d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_7f.Thm_Mata2024_Bridges_linearRationalLevyEnvelope
 -- name    : Mata2024.Bridges.linearRationalLevyEnvelope
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:44:07.99747+00:00
 -- url     : https://prove2.me/theorems/b17f1862-4b7b-5915-83b0-0acc7f5c1c38

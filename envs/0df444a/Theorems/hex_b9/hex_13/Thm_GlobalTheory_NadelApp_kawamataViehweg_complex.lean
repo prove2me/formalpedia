@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_13.Thm_GlobalTheory_NadelApp_kawamataViehweg_complex
 -- name    : GlobalTheory.NadelApp.kawamataViehweg_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:57:17.1782+00:00
 -- url     : https://prove2.me/theorems/b913b047-66ed-5cd2-87af-709247134455

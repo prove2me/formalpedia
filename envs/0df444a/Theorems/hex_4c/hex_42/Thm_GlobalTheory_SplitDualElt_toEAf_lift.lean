@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_42.Thm_GlobalTheory_SplitDualElt_toEAf_lift
 -- name    : GlobalTheory.SplitDualElt.toEAf_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:50:45.237596+00:00
 -- url     : https://prove2.me/theorems/4c423bb6-566e-538c-ac1e-4c0d3a0b1977

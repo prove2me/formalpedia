@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_56.Thm_GlobalTheory_SlopeRec_valV_map_of_vV
 -- name    : GlobalTheory.SlopeRec.valV_map_of_vV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:39:32.003484+00:00
 -- url     : https://prove2.me/theorems/5856f911-5cdd-544d-b255-0d40ef186253

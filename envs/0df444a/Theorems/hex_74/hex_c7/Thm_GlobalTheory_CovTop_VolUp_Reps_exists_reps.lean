@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c7.Thm_GlobalTheory_CovTop_VolUp_Reps_exists_reps
 -- name    : GlobalTheory.CovTop.VolUp.Reps.exists_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:05:44.604215+00:00
 -- url     : https://prove2.me/theorems/74c72596-defa-545e-a123-1e9f7f715d21

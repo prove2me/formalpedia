@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_94.Thm_GlobalTheory_SeeSawLastValue_autFun_rTrans
 -- name    : GlobalTheory.SeeSawLastValue.autFun_rTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:09:01.46822+00:00
 -- url     : https://prove2.me/theorems/5c94b642-4950-5aef-b58f-c6944cf0df18

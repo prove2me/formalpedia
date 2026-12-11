@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_07.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_rational_integrality_link
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.rational_integrality_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:27:43.440061+00:00
 -- url     : https://prove2.me/theorems/3f076755-8460-58f9-b35b-926fa8378643

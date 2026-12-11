@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b2.Thm_GlobalTheory_Mem_R3_Rw_lMat_famR_eq
 -- name    : GlobalTheory.Mem.R3.Rw.lMat_famR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:08:08.984343+00:00
 -- url     : https://prove2.me/theorems/a4b2fbbe-d86b-5e18-94fe-6e9ad78d5981

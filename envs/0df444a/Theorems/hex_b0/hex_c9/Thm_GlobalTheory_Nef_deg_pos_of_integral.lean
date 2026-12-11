@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c9.Thm_GlobalTheory_Nef_deg_pos_of_integral
 -- name    : GlobalTheory.Nef.deg_pos_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:15:52.321958+00:00
 -- url     : https://prove2.me/theorems/b0c9d4cf-f79e-5e5c-b6aa-8147ccf0ed9e

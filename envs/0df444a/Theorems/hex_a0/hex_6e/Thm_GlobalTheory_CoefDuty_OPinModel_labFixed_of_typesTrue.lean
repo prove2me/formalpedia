@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_6e.Thm_GlobalTheory_CoefDuty_OPinModel_labFixed_of_typesTrue
 -- name    : GlobalTheory.CoefDuty.OPinModel.labFixed_of_typesTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:40:58.033569+00:00
 -- url     : https://prove2.me/theorems/a06e513e-e298-5680-a551-8cd082a9f606

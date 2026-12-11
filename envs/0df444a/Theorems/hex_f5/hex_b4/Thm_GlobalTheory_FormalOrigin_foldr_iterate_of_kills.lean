@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b4.Thm_GlobalTheory_FormalOrigin_foldr_iterate_of_kills
 -- name    : GlobalTheory.FormalOrigin.foldr_iterate_of_kills
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:04:27.644788+00:00
 -- url     : https://prove2.me/theorems/f5b46737-8a27-52a8-ad6a-73b70a45a2ec

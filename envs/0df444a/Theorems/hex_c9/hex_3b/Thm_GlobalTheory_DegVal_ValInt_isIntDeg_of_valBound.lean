@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_3b.Thm_GlobalTheory_DegVal_ValInt_isIntDeg_of_valBound
 -- name    : GlobalTheory.DegVal.ValInt.isIntDeg_of_valBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:04:54.399756+00:00
 -- url     : https://prove2.me/theorems/c93b8dd5-1285-59d6-aae2-16f357360399

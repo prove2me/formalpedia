@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a9.Thm_GlobalTheory_AwayScale_prV_tmul
 -- name    : GlobalTheory.AwayScale.prV_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:36:48.881893+00:00
 -- url     : https://prove2.me/theorems/cca9d6be-21a9-56b3-99cc-96d9854a370f

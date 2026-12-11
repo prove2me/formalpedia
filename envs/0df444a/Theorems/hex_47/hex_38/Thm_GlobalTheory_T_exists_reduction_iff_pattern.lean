@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_38.Thm_GlobalTheory_T_exists_reduction_iff_pattern
 -- name    : GlobalTheory.T.exists_reduction_iff_pattern
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:09:18.433491+00:00
 -- url     : https://prove2.me/theorems/4738afe3-6666-5df9-8f3c-a4ade656f9d3

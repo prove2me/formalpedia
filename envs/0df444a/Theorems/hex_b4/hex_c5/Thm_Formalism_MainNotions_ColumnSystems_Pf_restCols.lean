@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c5.Thm_Formalism_MainNotions_ColumnSystems_Pf_restCols
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.restCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:30:37.096359+00:00
 -- url     : https://prove2.me/theorems/b4c52bcd-81fc-5bfa-b2f6-10fc8056bc81

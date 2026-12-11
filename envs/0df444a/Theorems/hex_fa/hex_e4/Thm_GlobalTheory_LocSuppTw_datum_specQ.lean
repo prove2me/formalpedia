@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e4.Thm_GlobalTheory_LocSuppTw_datum_specQ
 -- name    : GlobalTheory.LocSuppTw.datum_specQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:41:13.568051+00:00
 -- url     : https://prove2.me/theorems/fae4791f-8372-526b-8186-83ba4d1edac6

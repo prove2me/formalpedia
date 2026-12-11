@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e1.Thm_GlobalTheory_MassFullLevel_levW_le
 -- name    : GlobalTheory.MassFullLevel.levW_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:23:00.892278+00:00
 -- url     : https://prove2.me/theorems/0be194ae-91ac-549e-bd3e-19bdb11bcd15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_74.Thm_Mata2024_Bridges_stoppedRelativeBarrierPoisson
 -- name    : Mata2024.Bridges.stoppedRelativeBarrierPoisson
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:57:53.997059+00:00
 -- url     : https://prove2.me/theorems/e374489c-170d-5015-a419-8d4bae968a97

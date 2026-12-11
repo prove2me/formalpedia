@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_1e.Thm_Formalism_MainNotions_ColumnSystems_Pf_pd_le
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.pd_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:53:56.725482+00:00
 -- url     : https://prove2.me/theorems/bb1e716a-469d-52f1-b36e-041867cac8b9

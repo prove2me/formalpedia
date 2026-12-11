@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f2.Thm_GlobalTheory_CompanionTheory_LbCocycle_exists_lb
 -- name    : GlobalTheory.CompanionTheory.LbCocycle.exists_lb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:49:47.531631+00:00
 -- url     : https://prove2.me/theorems/11f266db-d41b-51c4-8372-51e2cfb95481

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_dd.Thm_GlobalTheory_TwInputs_supLaws_of_sides
 -- name    : GlobalTheory.TwInputs.supLaws_of_sides
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:39:29.875148+00:00
 -- url     : https://prove2.me/theorems/82dd8a76-f972-5972-87ff-ad486ddfbc47

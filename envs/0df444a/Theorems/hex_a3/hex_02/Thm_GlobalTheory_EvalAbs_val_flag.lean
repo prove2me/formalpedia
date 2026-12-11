@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_02.Thm_GlobalTheory_EvalAbs_val_flag
 -- name    : GlobalTheory.EvalAbs.val_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:28:56.253095+00:00
 -- url     : https://prove2.me/theorems/a302b93c-185c-5c4a-a55a-df1a1e32670c

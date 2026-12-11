@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_22.Thm_GlobalTheory_CosetIndCompare_frame_sub
 -- name    : GlobalTheory.CosetIndCompare.frame_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:46:05.518679+00:00
 -- url     : https://prove2.me/theorems/3722ffa6-4918-5a46-b9f2-0448cd09fb2a

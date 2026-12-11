@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_2b.Thm_Mata2024_Bridges_interiorExitDiscountContinuous
 -- name    : Mata2024.Bridges.interiorExitDiscountContinuous
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:46:10.216286+00:00
 -- url     : https://prove2.me/theorems/c72bde4e-b5e8-5234-9cb8-ea118e709dc4

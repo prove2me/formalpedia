@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_0e.Thm_GlobalTheory_KLat_hatP_of_mem
 -- name    : GlobalTheory.KLat.hatP_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:33:35.389049+00:00
 -- url     : https://prove2.me/theorems/0d0ed554-fac5-53e5-a01c-aaddb7ed1707

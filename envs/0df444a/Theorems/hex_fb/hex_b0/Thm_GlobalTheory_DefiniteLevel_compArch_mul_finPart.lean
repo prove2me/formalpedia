@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b0.Thm_GlobalTheory_DefiniteLevel_compArch_mul_finPart
 -- name    : GlobalTheory.DefiniteLevel.compArch_mul_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:52:26.980657+00:00
 -- url     : https://prove2.me/theorems/fbb09494-a7cc-5f02-bee4-09572b5c6c9a

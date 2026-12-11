@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_4b.Thm_GlobalTheory_AdForm_StabMove_isMov_of_intG
 -- name    : GlobalTheory.AdForm.StabMove.isMov_of_intG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:18:40.135777+00:00
 -- url     : https://prove2.me/theorems/ce4b09a1-75cc-5bbb-ab80-f3908feac976

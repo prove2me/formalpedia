@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_da.Thm_GlobalTheory_AdForm_JetRead_pr_smul_right
 -- name    : GlobalTheory.AdForm.JetRead.pr_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:59:37.263483+00:00
 -- url     : https://prove2.me/theorems/ddda9c53-d9c7-5632-a65d-3e4120167e78

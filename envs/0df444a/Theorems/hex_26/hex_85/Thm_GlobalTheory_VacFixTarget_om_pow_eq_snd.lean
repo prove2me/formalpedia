@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_85.Thm_GlobalTheory_VacFixTarget_om_pow_eq_snd
 -- name    : GlobalTheory.VacFixTarget.om_pow_eq_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:10:37.251174+00:00
 -- url     : https://prove2.me/theorems/2685e7a4-59a8-5613-884f-9fbaed3d1808

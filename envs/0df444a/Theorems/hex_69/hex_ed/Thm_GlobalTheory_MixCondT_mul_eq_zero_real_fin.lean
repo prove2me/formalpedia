@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ed.Thm_GlobalTheory_MixCondT_mul_eq_zero_real_fin
 -- name    : GlobalTheory.MixCondT.mul_eq_zero_real_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:18:14.356476+00:00
 -- url     : https://prove2.me/theorems/69ed399d-e937-59c4-855e-ddf217e40184

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.native_materialize_errata_suffix_group
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-10T18:29:20.307799+00:00
 -- url     : https://prove2.me/submissions/fabbda9a-d9e8-433e-86f1-dae790493e09
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_34.hex_ae.Def_DynApproxIdx_Main_NativeErrataSuffixGroup
 import Theorems.hex_bf.hex_77.Thm_DynApproxIdx_Main_native_scan_packed_errata_group

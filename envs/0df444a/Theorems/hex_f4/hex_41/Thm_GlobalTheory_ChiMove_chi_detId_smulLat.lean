@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_41.Thm_GlobalTheory_ChiMove_chi_detId_smulLat
 -- name    : GlobalTheory.ChiMove.chi_detId_smulLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:39:24.987486+00:00
 -- url     : https://prove2.me/theorems/f4413bc1-3b1c-5dbc-9256-3a3c8af151d3

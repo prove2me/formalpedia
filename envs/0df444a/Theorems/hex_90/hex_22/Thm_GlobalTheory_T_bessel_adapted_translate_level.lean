@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_22.Thm_GlobalTheory_T_bessel_adapted_translate_level
 -- name    : GlobalTheory.T.bessel_adapted_translate_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:21:33.272602+00:00
 -- url     : https://prove2.me/theorems/9022bd11-679e-5c15-b1c4-dfa66fa9b202

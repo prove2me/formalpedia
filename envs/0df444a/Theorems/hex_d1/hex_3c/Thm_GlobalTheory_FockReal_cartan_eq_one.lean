@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_3c.Thm_GlobalTheory_FockReal_cartan_eq_one
 -- name    : GlobalTheory.FockReal.cartan_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:44:04.333267+00:00
 -- url     : https://prove2.me/theorems/d13cb0dd-e01b-501d-a896-d7c917afc15b

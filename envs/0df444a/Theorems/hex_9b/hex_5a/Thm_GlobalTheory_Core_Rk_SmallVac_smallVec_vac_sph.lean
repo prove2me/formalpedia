@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5a.Thm_GlobalTheory_Core_Rk_SmallVac_smallVec_vac_sph
 -- name    : GlobalTheory.Core.Rk.SmallVac.smallVec_vac_sph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:04:16.667288+00:00
 -- url     : https://prove2.me/theorems/9b5a7a29-8b52-59b4-85c8-40ceb0820215

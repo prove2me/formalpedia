@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d2.Thm_GlobalTheory_CompanionTheory_RkCoef_gramQ_mul
 -- name    : GlobalTheory.CompanionTheory.RkCoef.gramQ_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:23:49.669049+00:00
 -- url     : https://prove2.me/theorems/c3d231a4-b611-5a0a-ab55-cede9b106691

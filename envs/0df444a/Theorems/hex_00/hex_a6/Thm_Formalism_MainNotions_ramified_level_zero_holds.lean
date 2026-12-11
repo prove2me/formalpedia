@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a6.Thm_Formalism_MainNotions_ramified_level_zero_holds
 -- name    : Formalism.MainNotions.ramified_level_zero_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:28:52.831688+00:00
 -- url     : https://prove2.me/theorems/00a60563-8beb-5942-9b95-5a4e5025b8ef

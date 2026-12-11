@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_08.Thm_GlobalTheory_AdForm_TwTest_chartIndex_injective_offLastStep
 -- name    : GlobalTheory.AdForm.TwTest.chartIndex_injective_offLastStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:22:08.520361+00:00
 -- url     : https://prove2.me/theorems/6c087ab4-d672-533e-bbcc-d5a24e5ffb74

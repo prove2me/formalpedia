@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_80.Thm_GlobalTheory_derivation_extend_localization_atPrime
 -- name    : GlobalTheory.derivation_extend_localization_atPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:46:12.796068+00:00
 -- url     : https://prove2.me/theorems/458098eb-51ae-528b-9179-3481940a998d

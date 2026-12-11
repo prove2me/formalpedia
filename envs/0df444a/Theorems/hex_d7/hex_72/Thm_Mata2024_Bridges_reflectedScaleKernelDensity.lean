@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_72.Thm_Mata2024_Bridges_reflectedScaleKernelDensity
 -- name    : Mata2024.Bridges.reflectedScaleKernelDensity
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:21:35.851985+00:00
 -- url     : https://prove2.me/theorems/d7722a99-4eff-52e1-abd7-9afd1b11f5a0

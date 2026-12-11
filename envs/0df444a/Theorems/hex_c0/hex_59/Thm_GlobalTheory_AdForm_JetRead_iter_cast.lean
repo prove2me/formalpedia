@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_59.Thm_GlobalTheory_AdForm_JetRead_iter_cast
 -- name    : GlobalTheory.AdForm.JetRead.iter_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:01:36.781656+00:00
 -- url     : https://prove2.me/theorems/c059c6e8-c579-56c6-b144-e2d73946568f

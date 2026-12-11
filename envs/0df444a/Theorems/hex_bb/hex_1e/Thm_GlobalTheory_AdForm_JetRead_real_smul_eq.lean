@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_1e.Thm_GlobalTheory_AdForm_JetRead_real_smul_eq
 -- name    : GlobalTheory.AdForm.JetRead.real_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:05:10.354234+00:00
 -- url     : https://prove2.me/theorems/bb1e8347-6065-5ad3-a28e-f29cc7249e5e

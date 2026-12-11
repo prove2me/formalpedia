@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_dd.Thm_GlobalTheory_Mem_Col2_TwP_weightedInner_twisted
 -- name    : GlobalTheory.Mem.Col2.TwP.weightedInner_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:04:43.384716+00:00
 -- url     : https://prove2.me/theorems/96dd807a-6290-5ed5-a88e-d0c1765aa3fe

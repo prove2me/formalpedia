@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_1e.Thm_GlobalTheory_CovTop_LevelIndex_relIndex_lev_le
 -- name    : GlobalTheory.CovTop.LevelIndex.relIndex_lev_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:18:49.29428+00:00
 -- url     : https://prove2.me/theorems/021efd5e-4a08-57ba-9e94-fdcf20a932d9

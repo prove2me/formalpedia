@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_fa.Thm_GlobalTheory_AdForm_RatMove_moves_iff
 -- name    : GlobalTheory.AdForm.RatMove.moves_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:39:14.185369+00:00
 -- url     : https://prove2.me/theorems/6bfa2e1f-35a5-5b5a-a29f-6321f01a7e86

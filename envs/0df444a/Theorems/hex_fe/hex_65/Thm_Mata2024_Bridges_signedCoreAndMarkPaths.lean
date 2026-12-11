@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_65.Thm_Mata2024_Bridges_signedCoreAndMarkPaths
 -- name    : Mata2024.Bridges.signedCoreAndMarkPaths
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:43:37.431265+00:00
 -- url     : https://prove2.me/theorems/fe65d238-bb7e-59a4-937f-65ee9495daab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_cd.Thm_GlobalTheory_SeeSaw_WeilLines_charUnram_inv
 -- name    : GlobalTheory.SeeSaw.WeilLines.charUnram_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:05:21.096491+00:00
 -- url     : https://prove2.me/theorems/aecd8479-419c-59cf-b85b-8225b6d44608

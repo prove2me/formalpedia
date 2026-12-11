@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_1b.Thm_GlobalTheory_RefSum_NumSizes_r_log_div_le
 -- name    : GlobalTheory.RefSum.NumSizes.r_log_div_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:11:25.130938+00:00
 -- url     : https://prove2.me/theorems/5d1ba6aa-e2cb-5d38-b18f-f32a198a77c0

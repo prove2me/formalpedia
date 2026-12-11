@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_c6.Thm_GlobalTheory_LocMod_Place_isSBHalf_tensorAt
 -- name    : GlobalTheory.LocMod.Place.isSBHalf_tensorAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:37:10.281479+00:00
 -- url     : https://prove2.me/theorems/5fc65724-6870-55d4-bba3-f1235e7cc55e

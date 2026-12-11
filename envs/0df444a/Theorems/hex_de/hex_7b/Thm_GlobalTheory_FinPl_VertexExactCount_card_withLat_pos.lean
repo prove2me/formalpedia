@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_7b.Thm_GlobalTheory_FinPl_VertexExactCount_card_withLat_pos
 -- name    : GlobalTheory.FinPl.VertexExactCount.card_withLat_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:35:59.345983+00:00
 -- url     : https://prove2.me/theorems/de7ba279-edbd-559f-81d4-f33bb437cfe6

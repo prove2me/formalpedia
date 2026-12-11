@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ba.Thm_GlobalTheory_CompanionTheory_RSPlane_measurable_act
 -- name    : GlobalTheory.CompanionTheory.RSPlane.measurable_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:51:29.412297+00:00
 -- url     : https://prove2.me/theorems/69bae2ea-4fd2-5a3a-bcb7-310e4c92349e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_db.Thm_GlobalTheory_CompanionTheory_WzHeis_nzx_comm
 -- name    : GlobalTheory.CompanionTheory.WzHeis.nzx_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:55:11.073939+00:00
 -- url     : https://prove2.me/theorems/39db023e-561a-57ad-8556-1d3f9a6fe394

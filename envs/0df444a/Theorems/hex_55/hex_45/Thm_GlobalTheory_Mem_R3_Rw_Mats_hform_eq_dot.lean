@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_45.Thm_GlobalTheory_Mem_R3_Rw_Mats_hform_eq_dot
 -- name    : GlobalTheory.Mem.R3.Rw.Mats.hform_eq_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:37:03.88559+00:00
 -- url     : https://prove2.me/theorems/5545e2de-26ee-593d-8af9-9f3119228c69

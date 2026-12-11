@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Mata2024.lemma2_4
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-10T17:18:12.594351+00:00
 -- url     : https://prove2.me/submissions/7b9429bd-f546-4570-8b39-a4c03c8f8255
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_6c.hex_32.Def_Noba2021_DoubleBarrier_Model
 import Theorems.hex_f5.hex_96.Thm_Noba2021_Bridges_discountedBarrierDenominator

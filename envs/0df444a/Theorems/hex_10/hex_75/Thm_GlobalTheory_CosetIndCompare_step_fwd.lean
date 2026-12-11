@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_75.Thm_GlobalTheory_CosetIndCompare_step_fwd
 -- name    : GlobalTheory.CosetIndCompare.step_fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:48:36.216283+00:00
 -- url     : https://prove2.me/theorems/1075a8fd-9b8e-5838-94f1-3660caf2ddfd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e2.Thm_Mata2024_Bridges_interiorCashValueAnalytic
 -- name    : Mata2024.Bridges.interiorCashValueAnalytic
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:47:17.836742+00:00
 -- url     : https://prove2.me/theorems/76e21be8-4c97-5f1f-922a-d2c9700c5f47

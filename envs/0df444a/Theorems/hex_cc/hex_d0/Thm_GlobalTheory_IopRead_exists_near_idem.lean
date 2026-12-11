@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d0.Thm_GlobalTheory_IopRead_exists_near_idem
 -- name    : GlobalTheory.IopRead.exists_near_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:31:23.965437+00:00
 -- url     : https://prove2.me/theorems/ccd09a60-9619-5ed9-9170-b6aab711c2c1

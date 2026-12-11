@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_aa.Thm_GlobalTheory_GenCoef_expr_of_finset
 -- name    : GlobalTheory.GenCoef.expr_of_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:39:49.74999+00:00
 -- url     : https://prove2.me/theorems/44aaec64-1227-5265-a666-f53cc34f7dbb

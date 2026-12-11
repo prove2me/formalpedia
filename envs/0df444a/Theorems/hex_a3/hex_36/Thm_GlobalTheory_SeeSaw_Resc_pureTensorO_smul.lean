@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_36.Thm_GlobalTheory_SeeSaw_Resc_pureTensorO_smul
 -- name    : GlobalTheory.SeeSaw.Resc.pureTensorO_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:10:37.413788+00:00
 -- url     : https://prove2.me/theorems/a3363f40-b9a2-5f3c-a2b0-db3a40f819b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_0a.Thm_GlobalTheory_Obs_primE2_of_primO2
 -- name    : GlobalTheory.Obs.primE2_of_primO2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:06:34.358995+00:00
 -- url     : https://prove2.me/theorems/400ae39a-f52f-5cf5-b351-b0ae8170f53a

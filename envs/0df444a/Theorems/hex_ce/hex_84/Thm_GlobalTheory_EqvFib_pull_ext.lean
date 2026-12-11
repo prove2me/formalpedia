@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_84.Thm_GlobalTheory_EqvFib_pull_ext
 -- name    : GlobalTheory.EqvFib.pull_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:39:18.87971+00:00
 -- url     : https://prove2.me/theorems/ce8422ca-333b-53bd-9175-866ca5666df7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_bf.Thm_GlobalTheory_LatFixMod_eventually_keep_cong
 -- name    : GlobalTheory.LatFixMod.eventually_keep_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:17:40.480781+00:00
 -- url     : https://prove2.me/theorems/3ebff41e-6071-5e3c-8629-a4690aa12350

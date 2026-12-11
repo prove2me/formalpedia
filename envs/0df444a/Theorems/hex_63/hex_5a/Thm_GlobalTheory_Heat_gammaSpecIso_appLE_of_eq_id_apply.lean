@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5a.Thm_GlobalTheory_Heat_gammaSpecIso_appLE_of_eq_id_apply
 -- name    : GlobalTheory.Heat.gammaSpecIso_appLE_of_eq_id_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:00:31.418773+00:00
 -- url     : https://prove2.me/theorems/635a2d21-95db-532f-a779-e81054588ad2

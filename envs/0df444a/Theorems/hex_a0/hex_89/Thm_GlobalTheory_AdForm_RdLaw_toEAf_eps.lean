@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_89.Thm_GlobalTheory_AdForm_RdLaw_toEAf_eps
 -- name    : GlobalTheory.AdForm.RdLaw.toEAf_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:19:49.124128+00:00
 -- url     : https://prove2.me/theorems/a089e555-a529-5a76-94fe-60bfe15b8573

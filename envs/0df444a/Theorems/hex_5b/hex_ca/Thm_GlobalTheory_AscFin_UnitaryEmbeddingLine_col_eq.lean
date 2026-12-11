@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ca.Thm_GlobalTheory_AscFin_UnitaryEmbeddingLine_col_eq
 -- name    : GlobalTheory.AscFin.UnitaryEmbeddingLine.col_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:36:35.932638+00:00
 -- url     : https://prove2.me/theorems/5bcae812-1a6a-5a53-96b0-c60a81bec39d

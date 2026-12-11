@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d7.Thm_GlobalTheory_Svd_StdTie_intro
 -- name    : GlobalTheory.Svd.StdTie.intro
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:57:09.225896+00:00
 -- url     : https://prove2.me/theorems/10d72ca3-cbae-5914-8d4c-003374e9442e

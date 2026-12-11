@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_cd.Thm_GlobalTheory_CovolNegFrame_dgM_mul
 -- name    : GlobalTheory.CovolNegFrame.dgM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:31:06.062375+00:00
 -- url     : https://prove2.me/theorems/68cdade5-32be-506e-95cc-c03e42646f01

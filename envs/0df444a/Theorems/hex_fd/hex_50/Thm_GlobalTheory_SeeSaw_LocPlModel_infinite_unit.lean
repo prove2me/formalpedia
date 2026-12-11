@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_50.Thm_GlobalTheory_SeeSaw_LocPlModel_infinite_unit
 -- name    : GlobalTheory.SeeSaw.LocPlModel.infinite_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:39:49.334858+00:00
 -- url     : https://prove2.me/theorems/fd505e95-0dfa-582c-b6bc-1dacc3a67af3

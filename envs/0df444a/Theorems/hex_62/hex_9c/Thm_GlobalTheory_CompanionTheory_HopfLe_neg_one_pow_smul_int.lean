@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_9c.Thm_GlobalTheory_CompanionTheory_HopfLe_neg_one_pow_smul_int
 -- name    : GlobalTheory.CompanionTheory.HopfLe.neg_one_pow_smul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:16:31.328311+00:00
 -- url     : https://prove2.me/theorems/629c5e49-3cbf-519c-81eb-4679902d39d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f0.Thm_GlobalTheory_FinPl_FlatVacuum_mulVec_latA
 -- name    : GlobalTheory.FinPl.FlatVacuum.mulVec_latA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:13:04.216484+00:00
 -- url     : https://prove2.me/theorems/02f02c70-82cb-50db-8edb-a439a42ee2bf

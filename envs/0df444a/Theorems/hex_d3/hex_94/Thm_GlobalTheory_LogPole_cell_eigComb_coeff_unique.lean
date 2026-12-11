@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_94.Thm_GlobalTheory_LogPole_cell_eigComb_coeff_unique
 -- name    : GlobalTheory.LogPole.cell_eigComb_coeff_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:38:43.681315+00:00
 -- url     : https://prove2.me/theorems/d394a5b1-1b33-5c44-8afb-460787920279

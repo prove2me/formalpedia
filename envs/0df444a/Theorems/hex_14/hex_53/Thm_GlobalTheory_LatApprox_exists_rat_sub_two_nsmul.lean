@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_53.Thm_GlobalTheory_LatApprox_exists_rat_sub_two_nsmul
 -- name    : GlobalTheory.LatApprox.exists_rat_sub_two_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:20:54.648498+00:00
 -- url     : https://prove2.me/theorems/14536f1b-0a2a-5db5-b38f-545b92531c60

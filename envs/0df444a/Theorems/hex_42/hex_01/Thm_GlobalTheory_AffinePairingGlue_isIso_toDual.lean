@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_01.Thm_GlobalTheory_AffinePairingGlue_isIso_toDual
 -- name    : GlobalTheory.AffinePairingGlue.isIso_toDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:14:54.129481+00:00
 -- url     : https://prove2.me/theorems/4201c550-c657-5974-9776-6c4421293151

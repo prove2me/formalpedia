@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_57.Thm_GlobalTheory_HSApp_AmpleTwist_ampleAt_of_sec
 -- name    : GlobalTheory.HSApp.AmpleTwist.ampleAt_of_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:35:29.730418+00:00
 -- url     : https://prove2.me/theorems/95570489-0bd0-5079-b6fc-2beca5e3a5d0

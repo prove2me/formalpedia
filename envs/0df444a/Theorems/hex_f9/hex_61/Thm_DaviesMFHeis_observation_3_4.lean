@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_61.Thm_DaviesMFHeis_observation_3_4
 -- name    : DaviesMFHeis.observation_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:14:25.896484+00:00
 -- url     : https://prove2.me/theorems/f9615991-ab36-5098-ae84-a2c6b69010e2

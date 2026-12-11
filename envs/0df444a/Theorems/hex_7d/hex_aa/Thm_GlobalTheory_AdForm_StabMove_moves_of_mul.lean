@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_aa.Thm_GlobalTheory_AdForm_StabMove_moves_of_mul
 -- name    : GlobalTheory.AdForm.StabMove.moves_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:23:09.23205+00:00
 -- url     : https://prove2.me/theorems/7daa21b0-a1ec-597e-a05c-e9b383f3fcea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_fe.Thm_GlobalTheory_CompanionTheory_RSPlane_avg_act
 -- name    : GlobalTheory.CompanionTheory.RSPlane.avg_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:59:10.946501+00:00
 -- url     : https://prove2.me/theorems/b4fe5500-0047-59ed-8664-3c6273ccfb22

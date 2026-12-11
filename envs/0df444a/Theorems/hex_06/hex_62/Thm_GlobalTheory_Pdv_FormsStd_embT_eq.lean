@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_62.Thm_GlobalTheory_Pdv_FormsStd_embT_eq
 -- name    : GlobalTheory.Pdv.FormsStd.embT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:08:31.622672+00:00
 -- url     : https://prove2.me/theorems/0662aaea-96be-5eec-8640-202816e0dd9a

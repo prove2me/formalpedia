@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_7d.Thm_GlobalTheory_PDForm_rel_two_sided_and_bot
 -- name    : GlobalTheory.PDForm.rel_two_sided_and_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:14:38.340483+00:00
 -- url     : https://prove2.me/theorems/577d76f8-c3a3-50ba-b3fd-88a53664041d

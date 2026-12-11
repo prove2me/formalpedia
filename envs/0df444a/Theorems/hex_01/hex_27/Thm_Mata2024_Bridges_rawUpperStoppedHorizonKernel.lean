@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_27.Thm_Mata2024_Bridges_rawUpperStoppedHorizonKernel
 -- name    : Mata2024.Bridges.rawUpperStoppedHorizonKernel
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:44:33.492152+00:00
 -- url     : https://prove2.me/theorems/0127b80d-de11-567a-a89f-8890c5c17015

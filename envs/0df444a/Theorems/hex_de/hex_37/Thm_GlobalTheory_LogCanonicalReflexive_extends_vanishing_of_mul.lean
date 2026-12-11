@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_37.Thm_GlobalTheory_LogCanonicalReflexive_extends_vanishing_of_mul
 -- name    : GlobalTheory.LogCanonicalReflexive.extends_vanishing_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:49:40.905162+00:00
 -- url     : https://prove2.me/theorems/de3795d9-7e4e-5a85-b685-99db4002a106

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_33.Thm_GlobalTheory_T_transport_classMinimisers_along_linearEquiv
 -- name    : GlobalTheory.T.transport_classMinimisers_along_linearEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:43:49.779303+00:00
 -- url     : https://prove2.me/theorems/f73321ba-a1d6-5c6e-8b77-99bfec24f8c6

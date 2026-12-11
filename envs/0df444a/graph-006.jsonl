@@ -85861,7 +85861,7 @@
 {"parent": "EntAssistOneWay_Separation_Supplement_InteractiveEA", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "EntAssistOneWay_Separation_Supplement_OneWayEA", "child": "EntAssistOneWay_Separation_POVM", "via": ["statement"]}
 {"parent": "EntAssistOneWay_Separation_Supplement_OneWayEA", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "EntFluctCDS.GreenKubo.lemma_4_4", "child": "EntFluctCDS_GreenKubo_Family", "via": ["statement"]}
+{"parent": "EntFluctCDS.GreenKubo.lemma_4_4", "child": "EntFluctCDS_GreenKubo_Family", "via": ["solution", "statement"]}
 {"parent": "EntFluctCDS.GreenKubo.proposition_4_2", "child": "EntFluctCDS_GreenKubo_Family", "via": ["statement"]}
 {"parent": "EntFluctCDS.GreenKubo.proposition_4_3", "child": "EntFluctCDS_GreenKubo_Family", "via": ["statement"]}
 {"parent": "EntFluctCDS.GreenKubo.proposition_4_6", "child": "EntFluctCDS_GreenKubo_Family", "via": ["statement"]}

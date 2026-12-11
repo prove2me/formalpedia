@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_03.Thm_Mata2024_gamma_contraction
 -- name    : Mata2024.gamma_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:23:54.759911+00:00
 -- url     : https://prove2.me/theorems/3003be43-3b44-523e-8691-0a11f060b955

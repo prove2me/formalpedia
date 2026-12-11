@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ee.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_al_prod
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.al_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:50:40.391487+00:00
 -- url     : https://prove2.me/theorems/e3ee6086-0af1-5a93-8b27-592e96a3e9d9

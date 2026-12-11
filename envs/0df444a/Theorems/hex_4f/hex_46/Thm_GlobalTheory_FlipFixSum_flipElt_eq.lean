@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_46.Thm_GlobalTheory_FlipFixSum_flipElt_eq
 -- name    : GlobalTheory.FlipFixSum.flipElt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:10:45.612166+00:00
 -- url     : https://prove2.me/theorems/4f46ddcc-8e1d-5f2f-95a8-69bb7710e7e6

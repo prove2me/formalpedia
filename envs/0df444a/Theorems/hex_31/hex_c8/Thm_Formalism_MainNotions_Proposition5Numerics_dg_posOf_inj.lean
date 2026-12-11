@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c8.Thm_Formalism_MainNotions_Proposition5Numerics_dg_posOf_inj
 -- name    : Formalism.MainNotions.Proposition5Numerics.dg_posOf_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:46:34.629488+00:00
 -- url     : https://prove2.me/theorems/31c818b7-6c34-5da3-8d8c-7e43807c939c

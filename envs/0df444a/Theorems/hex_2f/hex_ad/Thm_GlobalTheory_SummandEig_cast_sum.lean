@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ad.Thm_GlobalTheory_SummandEig_cast_sum
 -- name    : GlobalTheory.SummandEig.cast_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:35:31.985709+00:00
 -- url     : https://prove2.me/theorems/2fad8c7c-3025-501c-a856-e6c32fb895e8

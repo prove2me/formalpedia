@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_42.Thm_GlobalTheory_chartPull_g_appLE
 -- name    : GlobalTheory.chartPull_g_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:01:54.712294+00:00
 -- url     : https://prove2.me/theorems/534282de-a8ee-581b-91e4-0d79589f4538

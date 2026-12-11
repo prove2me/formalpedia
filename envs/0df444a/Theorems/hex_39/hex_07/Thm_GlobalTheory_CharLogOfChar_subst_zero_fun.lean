@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_07.Thm_GlobalTheory_CharLogOfChar_subst_zero_fun
 -- name    : GlobalTheory.CharLogOfChar.subst_zero_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:59:24.113796+00:00
 -- url     : https://prove2.me/theorems/390744dc-c3f4-5020-88ad-6e76740e2674

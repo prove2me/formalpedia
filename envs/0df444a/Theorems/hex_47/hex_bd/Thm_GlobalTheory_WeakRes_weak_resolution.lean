@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_bd.Thm_GlobalTheory_WeakRes_weak_resolution
 -- name    : GlobalTheory.WeakRes.weak_resolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:30:36.582549+00:00
 -- url     : https://prove2.me/theorems/47bd9bd9-006e-5250-9dc9-980f33a48d3d

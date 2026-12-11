@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_14.Thm_Mata2024_Bridges_rawUpperKilledOccupationJoint
 -- name    : Mata2024.Bridges.rawUpperKilledOccupationJoint
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:21:55.470424+00:00
 -- url     : https://prove2.me/theorems/33148423-9c44-5c96-91c7-b802eb6245f9

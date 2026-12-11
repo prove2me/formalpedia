@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_46.Thm_GlobalTheory_BotClassDict_toAfE_finStd
 -- name    : GlobalTheory.BotClassDict.toAfE_finStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:44:31.315182+00:00
 -- url     : https://prove2.me/theorems/69464192-9c6e-55a8-bcd0-e19023700c8b

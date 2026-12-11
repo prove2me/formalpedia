@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_bd.Thm_DaviesMFHeis_proposition_3_13
 -- name    : DaviesMFHeis.proposition_3_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:01.31966+00:00
 -- url     : https://prove2.me/theorems/d5bdcd86-f9e6-592a-a743-baf260d4cce5

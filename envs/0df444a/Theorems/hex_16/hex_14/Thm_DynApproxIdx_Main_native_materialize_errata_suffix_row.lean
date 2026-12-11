@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_14.Thm_DynApproxIdx_Main_native_materialize_errata_suffix_row
 -- name    : DynApproxIdx.Main.native_materialize_errata_suffix_row
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T18:26:50.893598+00:00
 -- url     : https://prove2.me/theorems/16145687-008a-585f-9dd8-3b71268c8e29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_dc.Thm_GlobalTheory_AdForm_JetRead_sc_mul
 -- name    : GlobalTheory.AdForm.JetRead.sc_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:06:51.981992+00:00
 -- url     : https://prove2.me/theorems/19dc3412-47c7-51e2-b6b5-5750a629d2b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_51.Thm_GlobalTheory_FinPl_Vertex_lift_step
 -- name    : GlobalTheory.FinPl.Vertex.lift_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:14:55.070058+00:00
 -- url     : https://prove2.me/theorems/39512155-f92b-5334-beb0-5ee7791b0988

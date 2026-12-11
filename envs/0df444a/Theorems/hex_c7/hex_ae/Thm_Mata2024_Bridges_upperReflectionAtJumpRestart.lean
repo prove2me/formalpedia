@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ae.Thm_Mata2024_Bridges_upperReflectionAtJumpRestart
 -- name    : Mata2024.Bridges.upperReflectionAtJumpRestart
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:22:48.435431+00:00
 -- url     : https://prove2.me/theorems/c7aeff68-b7a6-5fe7-a5b2-997591c91637

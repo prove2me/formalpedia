@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_8b.Thm_GlobalTheory_CanonBirat_val_canId_eq
 -- name    : GlobalTheory.CanonBirat.val_canId_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:51:46.707633+00:00
 -- url     : https://prove2.me/theorems/ca8b88e9-654b-5e77-8fc7-fd8f39d06080

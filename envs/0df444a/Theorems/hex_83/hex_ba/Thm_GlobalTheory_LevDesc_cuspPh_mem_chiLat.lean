@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ba.Thm_GlobalTheory_LevDesc_cuspPh_mem_chiLat
 -- name    : GlobalTheory.LevDesc.cuspPh_mem_chiLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:23:31.985949+00:00
 -- url     : https://prove2.me/theorems/83ba5b1e-b18d-5593-b05f-f8d0b26daa46

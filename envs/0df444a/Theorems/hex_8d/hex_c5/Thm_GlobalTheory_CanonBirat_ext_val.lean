@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c5.Thm_GlobalTheory_CanonBirat_ext_val
 -- name    : GlobalTheory.CanonBirat.ext_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:40:14.659271+00:00
 -- url     : https://prove2.me/theorems/8dc57cbe-ee21-501c-8ccc-faa08016b87d

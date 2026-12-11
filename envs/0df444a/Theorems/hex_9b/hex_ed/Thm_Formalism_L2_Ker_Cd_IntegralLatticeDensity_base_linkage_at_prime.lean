@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ed.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_base_linkage_at_prime
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.base_linkage_at_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:27:43.135873+00:00
 -- url     : https://prove2.me/theorems/9bed90d7-dad3-5e6a-8acc-bc59e43c964f

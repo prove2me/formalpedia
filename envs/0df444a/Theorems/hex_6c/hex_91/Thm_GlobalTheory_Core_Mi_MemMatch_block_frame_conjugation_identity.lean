@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_91.Thm_GlobalTheory_Core_Mi_MemMatch_block_frame_conjugation_identity
 -- name    : GlobalTheory.Core.Mi.MemMatch.block_frame_conjugation_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:35:24.117906+00:00
 -- url     : https://prove2.me/theorems/6c9110f3-1d22-5137-a8e5-b359e7b6136d

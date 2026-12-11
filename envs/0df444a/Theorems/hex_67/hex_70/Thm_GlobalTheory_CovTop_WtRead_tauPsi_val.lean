@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_70.Thm_GlobalTheory_CovTop_WtRead_tauPsi_val
 -- name    : GlobalTheory.CovTop.WtRead.tauPsi_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:37:18.624257+00:00
 -- url     : https://prove2.me/theorems/6770574d-9565-551f-a37c-2cd457ab6d21

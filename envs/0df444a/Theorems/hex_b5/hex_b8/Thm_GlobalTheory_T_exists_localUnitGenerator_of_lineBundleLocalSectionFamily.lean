@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b8.Thm_GlobalTheory_T_exists_localUnitGenerator_of_lineBundleLocalSectionFamily
 -- name    : GlobalTheory.T.exists_localUnitGenerator_of_lineBundleLocalSectionFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:06:57.411643+00:00
 -- url     : https://prove2.me/theorems/b5b830f7-1e7e-584e-ae06-abac16953173

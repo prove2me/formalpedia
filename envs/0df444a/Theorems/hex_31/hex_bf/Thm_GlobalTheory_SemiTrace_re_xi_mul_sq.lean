@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_bf.Thm_GlobalTheory_SemiTrace_re_xi_mul_sq
 -- name    : GlobalTheory.SemiTrace.re_xi_mul_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:32:46.399478+00:00
 -- url     : https://prove2.me/theorems/31bf82c3-1a51-5542-843c-cd59439e8218

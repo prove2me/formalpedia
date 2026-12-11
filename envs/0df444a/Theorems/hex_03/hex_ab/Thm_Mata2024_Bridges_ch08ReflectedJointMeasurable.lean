@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ab.Thm_Mata2024_Bridges_ch08ReflectedJointMeasurable
 -- name    : Mata2024.Bridges.ch08ReflectedJointMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:26:53.028252+00:00
 -- url     : https://prove2.me/theorems/03ab9aaf-e4dd-5403-b4eb-c3680f86188e

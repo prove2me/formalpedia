@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ec.Thm_GlobalTheory_GramAt_sumV_bijective
 -- name    : GlobalTheory.GramAt.sumV_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:20:08.299241+00:00
 -- url     : https://prove2.me/theorems/1fec94a3-1bbd-5429-8b27-c48d02782426

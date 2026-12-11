@@ -49,6 +49,20 @@
 --   **Related results.** [Separable profiles (Corollary 4.2)](https://prove2.me/theorems/78750d96-d9de-46a8-8659-77376dd8fedc) · [Finite-feature design (Proposition 4.3)](https://prove2.me/theorems/4dd784f1-031f-48f0-b0d2-951480e5aee4) · [Geometry classification (Theorem 5.1)](https://prove2.me/theorems/7c34b392-dd3f-4671-be5a-26a7d75835ba) · [Parameter localization (Theorem 7.1)](https://prove2.me/theorems/b35f0a31-5173-472e-a00e-338bd545e1ef) · [Entropy-mixture specialization](https://prove2.me/theorems/16d88707-66f2-4072-abc1-4e0089053379)
 --
 --   **Further examples and certificates.** [positive measure entropy extension](https://prove2.me/theorems/cbb9835f-44dc-466c-a418-060ff9eb0673) · [loss matched one step](https://prove2.me/theorems/5cea0578-3f05-4c5f-a562-c9030062bf32)
+--
+--   ### Scope of the power identity in coupled dimensions
+--
+--   Take the convex quadratic loss and penalty with Hessians
+--   $$
+--   A=\begin{pmatrix}1&4/5\\4/5&1\end{pmatrix},\qquad B=\begin{pmatrix}1&0\\0&4\end{pmatrix}.
+--   $$
+--   Both Hessians are positive definite. The loss has eigenvalues $1\pm4/5$, and the penalty has eigenvalues $1$ and $4$. Use Euclidean geometry and unit inverse stepsize. For a linear tilt $\ell$, the next iterate $x^+$ satisfies $(I+B)x^+=(I-A)x-\ell$. The objective gradient is $g_\ell(x)=(A+B)x+\ell$.
+--
+--   The step gives $g_\ell(x)=(I+B)(x-x^+)$ and $g_\ell(x^+)=(I-A)(x-x^+)$. Thus $g_\ell(x^+)=Sg_\ell(x)$ with
+--   $$
+--   S=(I-A)(I+B)^{-1}=\begin{pmatrix}0&-4/25\\-2/5&0\end{pmatrix}.
+--   $$
+--   Every initial gradient is realized by fixing $x=0$ and varying $\ell$. For a gradient $g=(g_1,g_2)$, the one-step squared norm is $(2/5)^2g_1^2+(4/25)^2g_2^2$, so the exact worst-case one-step ratio is $4/25$, attained at $g=(1,0)$. Meanwhile $S^2=(8/125)I$, so the two-step squared norm ratio is $64/15625$ for every nonzero initial gradient. Since $64/15625<(4/25)^2$, the exact finite-horizon power identity fails in this coupled example.
 -- source:
 --   Author manuscript: Exact Residual Bounds and Optimal Geometry Selection for Proximal Gradient Methods, revised reading edition, 13 November 2026, Theorem 4.1, p. 10; source file sections/04_bregman_framework.tex, label thm:bg_reduction.
 

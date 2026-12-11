@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_0a.Thm_GlobalTheory_SeeSaw_StdSp_vec
 -- name    : GlobalTheory.SeeSaw.StdSp.vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:56:59.896722+00:00
 -- url     : https://prove2.me/theorems/6e0a086b-8f9d-5e6c-acd0-bfb3d749209e

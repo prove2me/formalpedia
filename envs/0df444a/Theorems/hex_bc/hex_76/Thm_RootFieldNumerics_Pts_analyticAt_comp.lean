@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_76.Thm_RootFieldNumerics_Pts_analyticAt_comp
 -- name    : RootFieldNumerics.Pts.analyticAt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:28:16.807127+00:00
 -- url     : https://prove2.me/theorems/bc768e8a-ca26-5984-a1d8-019edca551b5

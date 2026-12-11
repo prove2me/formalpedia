@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_bd.Thm_GlobalTheory_RefSum_NumSizes_sq_le_dim
 -- name    : GlobalTheory.RefSum.NumSizes.sq_le_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:21:10.119691+00:00
 -- url     : https://prove2.me/theorems/e8bd1b61-6490-51f0-b6b0-5aedd5a6197d

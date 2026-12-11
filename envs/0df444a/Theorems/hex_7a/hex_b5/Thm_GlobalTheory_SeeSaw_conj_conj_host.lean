@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_b5.Thm_GlobalTheory_SeeSaw_conj_conj_host
 -- name    : GlobalTheory.SeeSaw.conj_conj_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:31:33.318482+00:00
 -- url     : https://prove2.me/theorems/7ab5c50d-e3dd-5cf7-9e63-d3a1e84e4cfe

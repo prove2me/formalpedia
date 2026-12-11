@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_d7.Thm_GlobalTheory_LevelIsometry_exists_induces
 -- name    : GlobalTheory.LevelIsometry.exists_induces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:28:23.642941+00:00
 -- url     : https://prove2.me/theorems/02d79b14-50e1-516d-8b06-f6b666a3709b

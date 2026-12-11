@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d6.Thm_ChvatalOneHard398_SAT_proposition_16_unique_candidates
 -- name    : ChvatalOneHard398.SAT.proposition_16_unique_candidates
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T04:00:29.651663+00:00
 -- url     : https://prove2.me/theorems/e8d617bc-bc95-4fc9-9c97-6ff2977c8b51

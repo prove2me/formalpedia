@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_98.Thm_GlobalTheory_GlueLie_gBasis_toMatrix
 -- name    : GlobalTheory.GlueLie.gBasis_toMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:04:59.013641+00:00
 -- url     : https://prove2.me/theorems/bf988a91-db59-5cab-87c6-806fd1caf212

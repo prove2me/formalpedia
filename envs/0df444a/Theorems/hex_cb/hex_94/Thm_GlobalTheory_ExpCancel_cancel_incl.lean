@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_94.Thm_GlobalTheory_ExpCancel_cancel_incl
 -- name    : GlobalTheory.ExpCancel.cancel_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:29:25.353705+00:00
 -- url     : https://prove2.me/theorems/cb9456e6-982e-5ed2-8fbc-56619fe4d347

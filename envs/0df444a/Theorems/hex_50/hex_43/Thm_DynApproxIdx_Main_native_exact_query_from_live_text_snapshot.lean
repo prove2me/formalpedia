@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_43.Thm_DynApproxIdx_Main_native_exact_query_from_live_text_snapshot
 -- name    : DynApproxIdx.Main.native_exact_query_from_live_text_snapshot
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T17:43:15.23106+00:00
 -- url     : https://prove2.me/theorems/5043c676-d875-5100-b6f8-c4e1fc365a32

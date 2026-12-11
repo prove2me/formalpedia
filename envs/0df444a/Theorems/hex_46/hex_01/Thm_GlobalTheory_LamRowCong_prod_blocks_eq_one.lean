@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_01.Thm_GlobalTheory_LamRowCong_prod_blocks_eq_one
 -- name    : GlobalTheory.LamRowCong.prod_blocks_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:20:57.421694+00:00
 -- url     : https://prove2.me/theorems/46018051-551c-54b8-9c66-de35415ca565

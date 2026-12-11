@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b9.Thm_GlobalTheory_FockReal_negGA_mem_GinfC
 -- name    : GlobalTheory.FockReal.negGA_mem_GinfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:41:53.469343+00:00
 -- url     : https://prove2.me/theorems/51b955a3-bf98-522b-9754-c249d25bf04f

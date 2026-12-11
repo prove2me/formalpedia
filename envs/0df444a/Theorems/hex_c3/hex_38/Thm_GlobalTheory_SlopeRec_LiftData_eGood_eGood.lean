@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_38.Thm_GlobalTheory_SlopeRec_LiftData_eGood_eGood
 -- name    : GlobalTheory.SlopeRec.LiftData.eGood_eGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:55:53.271875+00:00
 -- url     : https://prove2.me/theorems/c3384294-0958-5b48-a7a1-f4cfd33b8b99

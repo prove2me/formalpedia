@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f4.Thm_GlobalTheory_SeeSawLastValue_biTheta_biComb
 -- name    : GlobalTheory.SeeSawLastValue.biTheta_biComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:04:09.708957+00:00
 -- url     : https://prove2.me/theorems/adf4c984-4b9b-5e7f-9b64-81dac70d0ba4

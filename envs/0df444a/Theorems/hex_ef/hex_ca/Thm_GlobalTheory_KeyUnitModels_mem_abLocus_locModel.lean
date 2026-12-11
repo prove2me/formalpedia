@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ca.Thm_GlobalTheory_KeyUnitModels_mem_abLocus_locModel
 -- name    : GlobalTheory.KeyUnitModels.mem_abLocus_locModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:01:22.457409+00:00
 -- url     : https://prove2.me/theorems/efca2594-30a8-5831-a0b6-7dcb1cb65f8c

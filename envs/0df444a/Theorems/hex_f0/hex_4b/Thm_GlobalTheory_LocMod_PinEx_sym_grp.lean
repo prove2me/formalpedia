@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4b.Thm_GlobalTheory_LocMod_PinEx_sym_grp
 -- name    : GlobalTheory.LocMod.PinEx.sym_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:05:53.392112+00:00
 -- url     : https://prove2.me/theorems/f04b57e1-4ea3-5b13-bd69-5d70452fb829

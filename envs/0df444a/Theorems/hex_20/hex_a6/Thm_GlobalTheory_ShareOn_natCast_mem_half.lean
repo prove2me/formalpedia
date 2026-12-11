@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a6.Thm_GlobalTheory_ShareOn_natCast_mem_half
 -- name    : GlobalTheory.ShareOn.natCast_mem_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:02:50.181565+00:00
 -- url     : https://prove2.me/theorems/20a60988-a26e-56b8-b6df-1ae8d5787150

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_87.Thm_GlobalTheory_T_countable_rationalSubgroupInRealSpecialUnitary
 -- name    : GlobalTheory.T.countable_rationalSubgroupInRealSpecialUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:24:59.106557+00:00
 -- url     : https://prove2.me/theorems/3687d4ad-1fc7-570d-af3a-19010df0b384

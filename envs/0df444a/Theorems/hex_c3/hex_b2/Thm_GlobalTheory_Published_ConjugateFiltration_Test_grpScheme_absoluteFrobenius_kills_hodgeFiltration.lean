@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b2.Thm_GlobalTheory_Published_ConjugateFiltration_Test_grpScheme_absoluteFrobenius_kills_hodgeFiltration
 -- name    : GlobalTheory.Published.ConjugateFiltration.Test.grpScheme_absoluteFrobenius_kills_hodgeFiltration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:58:32.084635+00:00
 -- url     : https://prove2.me/theorems/c3b20426-ead5-5483-9fd2-acc33968052c

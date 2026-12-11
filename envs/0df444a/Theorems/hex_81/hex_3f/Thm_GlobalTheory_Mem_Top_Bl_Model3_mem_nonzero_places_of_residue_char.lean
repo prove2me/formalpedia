@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_3f.Thm_GlobalTheory_Mem_Top_Bl_Model3_mem_nonzero_places_of_residue_char
 -- name    : GlobalTheory.Mem.Top.Bl.Model3.mem_nonzero_places_of_residue_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:03:58.724669+00:00
 -- url     : https://prove2.me/theorems/813f9722-4c6d-56cb-88ad-3dbd176cd185

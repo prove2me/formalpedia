@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3d.Thm_GlobalTheory_BottomFinComb_exists_nat_den
 -- name    : GlobalTheory.BottomFinComb.exists_nat_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:22:06.399249+00:00
 -- url     : https://prove2.me/theorems/5b3d9f77-dec6-57fe-9953-808ea8b53904

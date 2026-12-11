@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b6.Thm_GlobalTheory_Mem_R3_Reads_mt_mj_read
 -- name    : GlobalTheory.Mem.R3.Reads.mt_mj_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:28:47.390369+00:00
 -- url     : https://prove2.me/theorems/b4b669c7-cebf-5d1b-8515-7a140c8f60af

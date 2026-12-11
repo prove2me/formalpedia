@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_9a.Thm_Mata2024_Bridges_scaleConvolutionContinuousPrimitive
 -- name    : Mata2024.Bridges.scaleConvolutionContinuousPrimitive
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:21:15.835754+00:00
 -- url     : https://prove2.me/theorems/aa9ab391-ce37-5082-8155-f1d6c70a1b27

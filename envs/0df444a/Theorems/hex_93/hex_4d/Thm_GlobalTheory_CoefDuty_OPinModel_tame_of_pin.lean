@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_4d.Thm_GlobalTheory_CoefDuty_OPinModel_tame_of_pin
 -- name    : GlobalTheory.CoefDuty.OPinModel.tame_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:41:15.403031+00:00
 -- url     : https://prove2.me/theorems/934d629b-b2cd-5696-b0f8-74578f2dc47e

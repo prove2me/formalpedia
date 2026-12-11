@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_47.Thm_GlobalTheory_ColRows_charTie_stdKer
 -- name    : GlobalTheory.ColRows.charTie_stdKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:03:22.317004+00:00
 -- url     : https://prove2.me/theorems/b04770b6-aa08-55de-8213-7ee0a3a8f259

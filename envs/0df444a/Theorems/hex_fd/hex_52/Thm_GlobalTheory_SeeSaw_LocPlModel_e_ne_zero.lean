@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_52.Thm_GlobalTheory_SeeSaw_LocPlModel_e_ne_zero
 -- name    : GlobalTheory.SeeSaw.LocPlModel.e_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:39:24.566207+00:00
 -- url     : https://prove2.me/theorems/fd528dcc-5c9a-5f29-a107-411d4469546f

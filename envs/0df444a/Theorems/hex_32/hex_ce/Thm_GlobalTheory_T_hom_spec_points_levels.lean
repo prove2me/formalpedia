@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ce.Thm_GlobalTheory_T_hom_spec_points_levels
 -- name    : GlobalTheory.T.hom_spec_points_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:36:10.328032+00:00
 -- url     : https://prove2.me/theorems/32ce722c-4f86-5b84-9b11-418a2fb1fde4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_6c.Thm_GlobalTheory_PlaceSplitPt_continuous_toFv_symm
 -- name    : GlobalTheory.PlaceSplitPt.continuous_toFv_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:42:20.685541+00:00
 -- url     : https://prove2.me/theorems/146cafdd-f9b4-5ef2-8588-72f596f0cee0

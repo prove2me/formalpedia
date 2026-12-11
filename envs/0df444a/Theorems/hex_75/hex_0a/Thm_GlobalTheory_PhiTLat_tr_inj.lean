@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0a.Thm_GlobalTheory_PhiTLat_tr_inj
 -- name    : GlobalTheory.PhiTLat.tr_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:24:38.738377+00:00
 -- url     : https://prove2.me/theorems/750a0628-ec35-5256-bd58-a027e657913d

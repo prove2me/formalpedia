@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_50.Thm_GlobalTheory_T_finiteDoubleClasses_rational_liftFormsLevel
 -- name    : GlobalTheory.T.finiteDoubleClasses_rational_liftFormsLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:58:21.073307+00:00
 -- url     : https://prove2.me/theorems/f4501eab-43bd-5c42-b192-7c5c9e2a5628

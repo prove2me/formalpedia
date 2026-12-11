@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_49.Thm_GlobalTheory_T_jacobiToBesselFlat_intertwines_weilAction
 -- name    : GlobalTheory.T.jacobiToBesselFlat_intertwines_weilAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:51:29.804118+00:00
 -- url     : https://prove2.me/theorems/d54992d4-b34f-5bdd-84ae-2a8aaeb468c6

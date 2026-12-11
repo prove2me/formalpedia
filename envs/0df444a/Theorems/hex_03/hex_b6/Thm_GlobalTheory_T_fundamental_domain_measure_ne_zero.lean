@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_b6.Thm_GlobalTheory_T_fundamental_domain_measure_ne_zero
 -- name    : GlobalTheory.T.fundamental_domain_measure_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:40:18.722977+00:00
 -- url     : https://prove2.me/theorems/03b66af8-1c60-5bdc-ba0e-8ab1070c7492

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4e.Thm_GlobalTheory_Unf_UnfoldBound_unfolded_integral_le
 -- name    : GlobalTheory.Unf.UnfoldBound.unfolded_integral_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:25:09.528998+00:00
 -- url     : https://prove2.me/theorems/c64e7523-105d-502d-8d75-5bd3f3761a8b

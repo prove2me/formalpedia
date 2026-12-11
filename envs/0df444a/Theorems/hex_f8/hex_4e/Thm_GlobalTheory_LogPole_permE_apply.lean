@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_4e.Thm_GlobalTheory_LogPole_permE_apply
 -- name    : GlobalTheory.LogPole.permE_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:08:25.661741+00:00
 -- url     : https://prove2.me/theorems/f84eeb49-413d-5d33-a963-c2d887fec484

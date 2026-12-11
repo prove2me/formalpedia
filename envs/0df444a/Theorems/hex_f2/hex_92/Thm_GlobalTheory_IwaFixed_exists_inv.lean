@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_92.Thm_GlobalTheory_IwaFixed_exists_inv
 -- name    : GlobalTheory.IwaFixed.exists_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:18:21.036742+00:00
 -- url     : https://prove2.me/theorems/f292d4a2-96a6-5805-afc6-0c29fe6ef9e1

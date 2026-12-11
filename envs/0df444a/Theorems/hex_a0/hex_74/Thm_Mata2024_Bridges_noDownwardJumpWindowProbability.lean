@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_74.Thm_Mata2024_Bridges_noDownwardJumpWindowProbability
 -- name    : Mata2024.Bridges.noDownwardJumpWindowProbability
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T17:44:39.610116+00:00
 -- url     : https://prove2.me/theorems/a074c636-076d-5a37-bc15-4938a7fb6d8e

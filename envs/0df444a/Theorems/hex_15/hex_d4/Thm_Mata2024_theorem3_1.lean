@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d4.Thm_Mata2024_theorem3_1
 -- name    : Mata2024.theorem3_1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:21:40.008384+00:00
 -- url     : https://prove2.me/theorems/15d4e210-af27-525c-8857-cb5a1808dc16

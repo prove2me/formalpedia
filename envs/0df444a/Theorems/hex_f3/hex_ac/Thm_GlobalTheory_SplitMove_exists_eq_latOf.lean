@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ac.Thm_GlobalTheory_SplitMove_exists_eq_latOf
 -- name    : GlobalTheory.SplitMove.exists_eq_latOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:19:24.258567+00:00
 -- url     : https://prove2.me/theorems/f3ac375c-4e5b-507d-b8ef-b55016a28d54

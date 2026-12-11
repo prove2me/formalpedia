@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ef.Thm_GlobalTheory_CovolNegFrame_cj_dgM
 -- name    : GlobalTheory.CovolNegFrame.cj_dgM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:30:51.019251+00:00
 -- url     : https://prove2.me/theorems/00efbd8f-ee65-5374-9c9d-328835fe4730

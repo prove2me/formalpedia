@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_fb.Thm_QAlgorithms_Papers_Independent_Intake100_P73_information_spectrum_complement
 -- name    : QAlgorithms.Papers.Independent.Intake100.P73.information_spectrum_complement
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T14:54:07.531848+00:00
 -- url     : https://prove2.me/theorems/52fb1ca5-4d72-4a4a-a2ec-4c7e636fec78

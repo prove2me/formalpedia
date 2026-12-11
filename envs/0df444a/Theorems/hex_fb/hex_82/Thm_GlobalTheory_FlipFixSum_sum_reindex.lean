@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_82.Thm_GlobalTheory_FlipFixSum_sum_reindex
 -- name    : GlobalTheory.FlipFixSum.sum_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:59:41.534585+00:00
 -- url     : https://prove2.me/theorems/fb827294-29e1-573d-a31f-ac7d5cd2bf0f

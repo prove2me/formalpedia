@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_33.Thm_GlobalTheory_TwU_AtTrue_ReadsOne_readsK
 -- name    : GlobalTheory.TwU.AtTrue.ReadsOne.readsK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:54:11.973022+00:00
 -- url     : https://prove2.me/theorems/f8331978-3778-5abd-95c1-b744680a5466

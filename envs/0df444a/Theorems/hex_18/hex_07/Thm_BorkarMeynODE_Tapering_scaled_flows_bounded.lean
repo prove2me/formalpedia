@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_07.Thm_BorkarMeynODE_Tapering_scaled_flows_bounded
 -- name    : BorkarMeynODE.Tapering.scaled_flows_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-27T19:42:23.156493+00:00
 -- url     : https://prove2.me/theorems/180730f4-d370-4c0e-b5e8-a18e72c08e19

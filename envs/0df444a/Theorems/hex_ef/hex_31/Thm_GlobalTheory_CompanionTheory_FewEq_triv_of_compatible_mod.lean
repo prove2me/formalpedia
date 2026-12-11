@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_31.Thm_GlobalTheory_CompanionTheory_FewEq_triv_of_compatible_mod
 -- name    : GlobalTheory.CompanionTheory.FewEq.triv_of_compatible_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:22:51.233315+00:00
 -- url     : https://prove2.me/theorems/ef31d706-66d6-548f-95ab-c7d2e1e8ad3b

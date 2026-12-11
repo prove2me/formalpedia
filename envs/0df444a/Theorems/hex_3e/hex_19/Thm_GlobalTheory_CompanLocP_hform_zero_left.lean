@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_19.Thm_GlobalTheory_CompanLocP_hform_zero_left
 -- name    : GlobalTheory.CompanLocP.hform_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:45:37.922238+00:00
 -- url     : https://prove2.me/theorems/3e19cf81-ef07-541d-85b7-5f3335dee0f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_7e.Thm_GlobalTheory_QuotUnfBound_covolOne_lintegral_mul_right
 -- name    : GlobalTheory.QuotUnfBound.covolOne_lintegral_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:25:39.020703+00:00
 -- url     : https://prove2.me/theorems/0a7eee8c-07f1-5459-8ab8-8365155b8540

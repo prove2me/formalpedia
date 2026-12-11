@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_b7.Thm_GlobalTheory_Mem_Col2_TC_tuplePrimedSpace_classes
 -- name    : GlobalTheory.Mem.Col2.TC.tuplePrimedSpace_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:11:59.556272+00:00
 -- url     : https://prove2.me/theorems/dcb7d827-8c8d-5782-86c5-037acc89b063

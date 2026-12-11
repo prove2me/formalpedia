@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d8.Thm_Formalism_L2_Col_clXQ_srcEv
 -- name    : Formalism.L2.Col.clXQ_srcEv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T20:42:24.612603+00:00
 -- url     : https://prove2.me/theorems/bbd8c560-d466-5220-a2fd-6fca69d56e13

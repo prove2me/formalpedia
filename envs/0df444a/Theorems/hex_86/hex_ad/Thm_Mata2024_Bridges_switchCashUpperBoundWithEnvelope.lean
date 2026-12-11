@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ad.Thm_Mata2024_Bridges_switchCashUpperBoundWithEnvelope
 -- name    : Mata2024.Bridges.switchCashUpperBoundWithEnvelope
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:03:37.643122+00:00
 -- url     : https://prove2.me/theorems/86ade285-f151-574f-be67-7a30fd25d87b

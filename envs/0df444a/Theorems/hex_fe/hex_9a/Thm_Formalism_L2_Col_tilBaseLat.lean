@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_9a.Thm_Formalism_L2_Col_tilBaseLat
 -- name    : Formalism.L2.Col.tilBaseLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:52:17.223984+00:00
 -- url     : https://prove2.me/theorems/fe9a6916-714d-56b3-b1d6-4cbacc1d8cc7

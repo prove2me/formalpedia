@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_37.Thm_GlobalTheory_Heat_scheme_constantSection_add
 -- name    : GlobalTheory.Heat.scheme_constantSection_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:09:32.638642+00:00
 -- url     : https://prove2.me/theorems/bb375c62-e47a-57a6-b31c-123b2751e8a5

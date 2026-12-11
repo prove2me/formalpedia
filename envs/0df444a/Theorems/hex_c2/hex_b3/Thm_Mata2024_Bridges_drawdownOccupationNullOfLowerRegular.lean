@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b3.Thm_Mata2024_Bridges_drawdownOccupationNullOfLowerRegular
 -- name    : Mata2024.Bridges.drawdownOccupationNullOfLowerRegular
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T17:33:57.002375+00:00
 -- url     : https://prove2.me/theorems/c2b3b47b-8b70-5f42-8789-a1a40d72138d

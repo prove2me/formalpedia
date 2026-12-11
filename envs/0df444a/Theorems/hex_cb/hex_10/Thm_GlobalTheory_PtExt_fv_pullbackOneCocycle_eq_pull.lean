@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_10.Thm_GlobalTheory_PtExt_fv_pullbackOneCocycle_eq_pull
 -- name    : GlobalTheory.PtExt.fv_pullbackOneCocycle_eq_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:05:01.172844+00:00
 -- url     : https://prove2.me/theorems/cb10786b-094a-5471-955a-dcc9bec6bf58

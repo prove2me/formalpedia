@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e0.Thm_GlobalTheory_Mem_R3_rowConditions_at_companion_from_readings
 -- name    : GlobalTheory.Mem.R3.rowConditions_at_companion_from_readings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:13:16.862936+00:00
 -- url     : https://prove2.me/theorems/abe0246e-0c0b-5749-8a9a-895a8db64837

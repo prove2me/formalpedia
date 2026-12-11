@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_2b.Thm_GlobalTheory_HodgeSubInj_sep
 -- name    : GlobalTheory.HodgeSubInj.sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:12:48.097882+00:00
 -- url     : https://prove2.me/theorems/9e2b9240-b00f-5ce2-a634-2334e8d6970d

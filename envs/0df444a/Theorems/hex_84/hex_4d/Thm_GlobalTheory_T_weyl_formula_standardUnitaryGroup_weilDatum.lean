@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_4d.Thm_GlobalTheory_T_weyl_formula_standardUnitaryGroup_weilDatum
 -- name    : GlobalTheory.T.weyl_formula_standardUnitaryGroup_weilDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:05:09.637372+00:00
 -- url     : https://prove2.me/theorems/844d7d70-62c8-5615-9d38-d48ea709b8b2

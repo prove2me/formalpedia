@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_67.Thm_GlobalTheory_KSLin_top_le_of_fst
 -- name    : GlobalTheory.KSLin.top_le_of_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:02:07.155282+00:00
 -- url     : https://prove2.me/theorems/8f67b64b-50a6-52c7-b4c3-974404eb370f

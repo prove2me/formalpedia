@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_71.Thm_GlobalTheory_RowChain_getD_all
 -- name    : GlobalTheory.RowChain.getD_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:31:02.296795+00:00
 -- url     : https://prove2.me/theorems/d97138a2-289f-56a2-82b0-85783688bfe1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_86.Thm_RootFieldNumerics_Pts_not_mem_top
 -- name    : RootFieldNumerics.Pts.not_mem_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:22:17.273141+00:00
 -- url     : https://prove2.me/theorems/388638c8-ee67-5f3e-8c2b-9fea2a7b8d67

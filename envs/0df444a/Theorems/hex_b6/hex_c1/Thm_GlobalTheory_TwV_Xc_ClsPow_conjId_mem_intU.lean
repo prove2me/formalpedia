@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c1.Thm_GlobalTheory_TwV_Xc_ClsPow_conjId_mem_intU
 -- name    : GlobalTheory.TwV.Xc.ClsPow.conjId_mem_intU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:40:50.151766+00:00
 -- url     : https://prove2.me/theorems/b6c16108-a1c5-534e-81c3-afbf725efe23

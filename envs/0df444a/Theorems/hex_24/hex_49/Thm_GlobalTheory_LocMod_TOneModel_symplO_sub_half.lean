@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_49.Thm_GlobalTheory_LocMod_TOneModel_symplO_sub_half
 -- name    : GlobalTheory.LocMod.TOneModel.symplO_sub_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:00:32.876905+00:00
 -- url     : https://prove2.me/theorems/24499749-c3f7-5c87-ac8b-f80e1783d65d

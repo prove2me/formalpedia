@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Mata2024.gamma_contraction
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-10T13:15:31.849776+00:00
 -- url     : https://prove2.me/submissions/73feef5f-0a94-4149-a870-4742e3feb4e5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_15.hex_d4.Thm_Mata2024_theorem3_1
 import Theorems.hex_79.hex_22.Thm_Mata2024_lemma2_1

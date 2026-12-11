@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_06.Thm_GlobalTheory_T_isCuspForm_operator_act
 -- name    : GlobalTheory.T.isCuspForm_operator_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:13:53.828928+00:00
 -- url     : https://prove2.me/theorems/9b0606ac-33a3-5635-86cf-a5c93ed70a61

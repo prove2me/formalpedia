@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c2.Thm_GlobalTheory_T_chain_projection_level_character_alt
 -- name    : GlobalTheory.T.chain_projection_level_character_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:10:07.798483+00:00
 -- url     : https://prove2.me/theorems/d2c2c6e1-d11e-5e1a-82bb-2363247586ce

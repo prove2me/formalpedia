@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_99.Thm_GlobalTheory_BaseChain_under_mem_S_alt
 -- name    : GlobalTheory.BaseChain.under_mem_S_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:37:30.464125+00:00
 -- url     : https://prove2.me/theorems/dc99cfab-fb91-5f17-8157-3b0643fe3321

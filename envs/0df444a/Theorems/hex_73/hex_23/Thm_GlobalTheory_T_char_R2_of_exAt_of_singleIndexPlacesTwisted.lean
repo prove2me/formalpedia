@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_23.Thm_GlobalTheory_T_char_R2_of_exAt_of_singleIndexPlacesTwisted
 -- name    : GlobalTheory.T.char_R2_of_exAt_of_singleIndexPlacesTwisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:14:04.927433+00:00
 -- url     : https://prove2.me/theorems/7323cd3a-4bc0-561f-9754-33a3e0f9b0bf

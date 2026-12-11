@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b6.Thm_GlobalTheory_OffIdemDen_conjP_eq_cP
 -- name    : GlobalTheory.OffIdemDen.conjP_eq_cP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:30:39.274315+00:00
 -- url     : https://prove2.me/theorems/90b611bd-25da-5e34-a277-c4cafb5ffcd8

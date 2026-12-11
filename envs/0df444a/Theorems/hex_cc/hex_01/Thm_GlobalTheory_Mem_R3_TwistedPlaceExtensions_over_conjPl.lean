@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_01.Thm_GlobalTheory_Mem_R3_TwistedPlaceExtensions_over_conjPl
 -- name    : GlobalTheory.Mem.R3.TwistedPlaceExtensions.over_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:50:13.526646+00:00
 -- url     : https://prove2.me/theorems/cc019bb6-cfd1-53fc-bb17-85dd4062fb20

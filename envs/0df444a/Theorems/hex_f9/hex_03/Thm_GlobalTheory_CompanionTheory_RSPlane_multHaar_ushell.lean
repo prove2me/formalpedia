@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_03.Thm_GlobalTheory_CompanionTheory_RSPlane_multHaar_ushell
 -- name    : GlobalTheory.CompanionTheory.RSPlane.multHaar_ushell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:56:49.215744+00:00
 -- url     : https://prove2.me/theorems/f903461e-7f8e-5b69-9390-705f318ca5ec

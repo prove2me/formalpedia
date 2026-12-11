@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_74.Thm_GlobalTheory_DefiniteRealZeta_inl_mem_stab
 -- name    : GlobalTheory.DefiniteRealZeta.inl_mem_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:06:11.772009+00:00
 -- url     : https://prove2.me/theorems/8c746234-8aed-50a0-a2c9-8eef05fa182e

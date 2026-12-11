@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_5c.Thm_GlobalTheory_T_exists_specialPrime_levelCover_of_fieldConditions
 -- name    : GlobalTheory.T.exists_specialPrime_levelCover_of_fieldConditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:07:57.798068+00:00
 -- url     : https://prove2.me/theorems/205c5f1f-c312-5731-96e2-db7241a2f232

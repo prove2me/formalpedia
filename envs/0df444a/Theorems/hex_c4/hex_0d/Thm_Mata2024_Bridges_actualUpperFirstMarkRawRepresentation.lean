@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0d.Thm_Mata2024_Bridges_actualUpperFirstMarkRawRepresentation
 -- name    : Mata2024.Bridges.actualUpperFirstMarkRawRepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:32:36.247298+00:00
 -- url     : https://prove2.me/theorems/c40d9b71-1464-551c-af6a-ac4dc6c1520c

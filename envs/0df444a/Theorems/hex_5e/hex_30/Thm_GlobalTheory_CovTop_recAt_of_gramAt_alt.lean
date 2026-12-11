@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_30.Thm_GlobalTheory_CovTop_recAt_of_gramAt_alt
 -- name    : GlobalTheory.CovTop.recAt_of_gramAt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:06:30.307256+00:00
 -- url     : https://prove2.me/theorems/5e30e857-0ac4-5cc1-ba5e-85a3753ec6e6

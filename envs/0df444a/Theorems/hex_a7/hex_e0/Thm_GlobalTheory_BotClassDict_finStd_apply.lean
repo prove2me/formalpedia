@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e0.Thm_GlobalTheory_BotClassDict_finStd_apply
 -- name    : GlobalTheory.BotClassDict.finStd_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:30:35.235596+00:00
 -- url     : https://prove2.me/theorems/a7e0d40f-4b0f-5075-a08d-922050acbc42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_9a.Thm_GlobalTheory_T_deRhamAlgebra_quotientRing_surjective_and_kernel
 -- name    : GlobalTheory.T.deRhamAlgebra_quotientRing_surjective_and_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:37:49.006034+00:00
 -- url     : https://prove2.me/theorems/5d9a5ad3-55aa-5e74-a587-20b1e7018d68

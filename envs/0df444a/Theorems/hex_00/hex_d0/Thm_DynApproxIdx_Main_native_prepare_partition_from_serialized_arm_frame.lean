@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_d0.Thm_DynApproxIdx_Main_native_prepare_partition_from_serialized_arm_frame
 -- name    : DynApproxIdx.Main.native_prepare_partition_from_serialized_arm_frame
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T17:47:32.277637+00:00
 -- url     : https://prove2.me/theorems/00d01cb9-7159-557c-8842-c2f8dd172ac7

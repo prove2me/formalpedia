@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_7b.Thm_GlobalTheory_Unf_FlatCommBF_flatBF_om
 -- name    : GlobalTheory.Unf.FlatCommBF.flatBF_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:09:40.560763+00:00
 -- url     : https://prove2.me/theorems/de7b2a7e-7825-5e28-90e0-97a9edad63cb

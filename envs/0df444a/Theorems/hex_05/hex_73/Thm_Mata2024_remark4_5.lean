@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_73.Thm_Mata2024_remark4_5
 -- name    : Mata2024.remark4_5
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:23:43.608863+00:00
 -- url     : https://prove2.me/theorems/0573837e-7939-5fa8-af71-0c0a921db49f

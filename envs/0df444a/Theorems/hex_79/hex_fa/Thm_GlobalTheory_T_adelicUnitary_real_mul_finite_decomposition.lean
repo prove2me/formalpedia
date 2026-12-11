@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_fa.Thm_GlobalTheory_T_adelicUnitary_real_mul_finite_decomposition
 -- name    : GlobalTheory.T.adelicUnitary_real_mul_finite_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:15:31.964519+00:00
 -- url     : https://prove2.me/theorems/79fa2880-a622-5cc2-9019-3fdfa813108e

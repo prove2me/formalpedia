@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_2f.Thm_GlobalTheory_CompanionTheory_Mass_Rank_euler_scaled
 -- name    : GlobalTheory.CompanionTheory.Mass.Rank.euler_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:30:34.574924+00:00
 -- url     : https://prove2.me/theorems/752f3e9d-e871-5bc8-bbae-cbb5464d846e

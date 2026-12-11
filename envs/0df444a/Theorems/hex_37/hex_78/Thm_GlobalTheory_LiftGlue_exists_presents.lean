@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_78.Thm_GlobalTheory_LiftGlue_exists_presents
 -- name    : GlobalTheory.LiftGlue.exists_presents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:26:23.924006+00:00
 -- url     : https://prove2.me/theorems/37784b89-82a7-5a93-b587-2184f95ed6f8

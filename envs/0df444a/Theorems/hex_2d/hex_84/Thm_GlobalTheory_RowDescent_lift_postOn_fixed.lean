@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_84.Thm_GlobalTheory_RowDescent_lift_postOn_fixed
 -- name    : GlobalTheory.RowDescent.lift_postOn_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:41:30.481652+00:00
 -- url     : https://prove2.me/theorems/2d84f6d6-67f7-5081-bbd8-33492b708e7c

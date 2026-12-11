@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_21.Thm_GlobalTheory_Fam_pg_qAll_under_inj_alt
 -- name    : GlobalTheory.Fam.pg_qAll_under_inj_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:09:48.590512+00:00
 -- url     : https://prove2.me/theorems/4c21c28a-d99e-5277-8032-5c5c8ec5e3ed

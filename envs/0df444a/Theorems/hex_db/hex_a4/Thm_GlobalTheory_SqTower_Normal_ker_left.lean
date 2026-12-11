@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a4.Thm_GlobalTheory_SqTower_Normal_ker_left
 -- name    : GlobalTheory.SqTower.Normal.ker_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:19:09.295013+00:00
 -- url     : https://prove2.me/theorems/dba4b1eb-71fe-5101-9c23-f34a21a8ee98

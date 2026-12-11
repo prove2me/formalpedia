@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_40.Thm_Mata2024_Bridges_interiorTerminalPayoffDerivative
 -- name    : Mata2024.Bridges.interiorTerminalPayoffDerivative
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:46:35.105397+00:00
 -- url     : https://prove2.me/theorems/7e408638-1f1b-5808-8a0f-31f4e1889baf

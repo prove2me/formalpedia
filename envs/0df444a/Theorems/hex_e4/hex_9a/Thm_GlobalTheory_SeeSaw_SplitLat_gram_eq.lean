@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_9a.Thm_GlobalTheory_SeeSaw_SplitLat_gram_eq
 -- name    : GlobalTheory.SeeSaw.SplitLat.gram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:34:16.927999+00:00
 -- url     : https://prove2.me/theorems/e49a5fb1-1728-596c-97e7-4512e11bfac7

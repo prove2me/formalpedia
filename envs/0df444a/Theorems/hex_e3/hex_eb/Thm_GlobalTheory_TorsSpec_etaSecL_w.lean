@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_eb.Thm_GlobalTheory_TorsSpec_etaSecL_w
 -- name    : GlobalTheory.TorsSpec.etaSecL_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:42:45.636979+00:00
 -- url     : https://prove2.me/theorems/e3ebea66-3f58-534b-9825-a4921b8bc8a3

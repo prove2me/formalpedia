@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_64.Thm_GlobalTheory_PtExt_GlueSec_glue_exists
 -- name    : GlobalTheory.PtExt.GlueSec.glue_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:55:43.942478+00:00
 -- url     : https://prove2.me/theorems/ac64e157-43d2-594d-bacd-6fef5c7458b2

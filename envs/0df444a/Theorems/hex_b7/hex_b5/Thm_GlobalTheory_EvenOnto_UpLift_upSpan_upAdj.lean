@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_b5.Thm_GlobalTheory_EvenOnto_UpLift_upSpan_upAdj
 -- name    : GlobalTheory.EvenOnto.UpLift.upSpan_upAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:56:20.090476+00:00
 -- url     : https://prove2.me/theorems/b7b5f187-6dc0-5647-b661-012b2bc0936e

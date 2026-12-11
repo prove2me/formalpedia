@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_14.Thm_GlobalTheory_CompanionTheory_BlockCapelliWords_commutant_block_capelli_words
 -- name    : GlobalTheory.CompanionTheory.BlockCapelliWords.commutant_block_capelli_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:16:57.409719+00:00
 -- url     : https://prove2.me/theorems/041478af-e1c5-5414-bdbc-1751934c90f7

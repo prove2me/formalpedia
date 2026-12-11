@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_da.Thm_GlobalTheory_Core_Cls_IsTrueWith_ind
 -- name    : GlobalTheory.Core.Cls.IsTrueWith.ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:01:59.017254+00:00
 -- url     : https://prove2.me/theorems/4dda40dd-88ec-5622-a334-53d368367c89

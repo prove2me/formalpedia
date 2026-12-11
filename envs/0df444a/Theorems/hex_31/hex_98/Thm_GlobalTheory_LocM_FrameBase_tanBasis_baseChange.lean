@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_98.Thm_GlobalTheory_LocM_FrameBase_tanBasis_baseChange
 -- name    : GlobalTheory.LocM.FrameBase.tanBasis_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:59:13.316197+00:00
 -- url     : https://prove2.me/theorems/319870e6-a6b8-57b8-87e0-b889484d2ff4

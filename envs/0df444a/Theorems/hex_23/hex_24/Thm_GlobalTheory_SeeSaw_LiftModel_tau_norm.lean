@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_24.Thm_GlobalTheory_SeeSaw_LiftModel_tau_norm
 -- name    : GlobalTheory.SeeSaw.LiftModel.tau_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:29:56.289019+00:00
 -- url     : https://prove2.me/theorems/232408c9-4ac1-5f1e-87f7-a98da7d78ac1

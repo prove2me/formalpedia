@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_dd.Thm_GlobalTheory_RatHalfDense_exists_nsmul_mem_stdHom
 -- name    : GlobalTheory.RatHalfDense.exists_nsmul_mem_stdHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:00:15.134427+00:00
 -- url     : https://prove2.me/theorems/afdd0c60-78de-5a7d-962d-c80355cedbe2

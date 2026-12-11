@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e7.Thm_EntFluctCDS_GreenKubo_lemma_4_4
 -- name    : EntFluctCDS.GreenKubo.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:45:46.154045+00:00
 -- url     : https://prove2.me/theorems/bfe731f7-9a53-45cb-8fe9-a094158bded7

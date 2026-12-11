@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_79.Thm_GlobalTheory_Poinc_intCone_absorb
 -- name    : GlobalTheory.Poinc.intCone_absorb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:10:31.905452+00:00
 -- url     : https://prove2.me/theorems/5d7917ad-65b6-5b7a-ad7a-da7d19c4264d

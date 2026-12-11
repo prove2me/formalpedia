@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ed.Thm_GlobalTheory_SmallElement_smallElement
 -- name    : GlobalTheory.SmallElement.smallElement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:55:52.165085+00:00
 -- url     : https://prove2.me/theorems/e3eda085-3267-5bf9-a56e-50cbd1017534

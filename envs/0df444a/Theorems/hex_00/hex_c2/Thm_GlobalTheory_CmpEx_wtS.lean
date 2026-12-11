@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c2.Thm_GlobalTheory_CmpEx_wtS
 -- name    : GlobalTheory.CmpEx.wtS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:49:49.105077+00:00
 -- url     : https://prove2.me/theorems/00c2d642-8a80-5ccf-87fb-a51231e00353

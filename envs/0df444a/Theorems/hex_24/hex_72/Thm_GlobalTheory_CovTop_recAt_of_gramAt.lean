@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_72.Thm_GlobalTheory_CovTop_recAt_of_gramAt
 -- name    : GlobalTheory.CovTop.recAt_of_gramAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:59:55.209486+00:00
 -- url     : https://prove2.me/theorems/24722b41-124e-57bf-af08-4b57e14f2693

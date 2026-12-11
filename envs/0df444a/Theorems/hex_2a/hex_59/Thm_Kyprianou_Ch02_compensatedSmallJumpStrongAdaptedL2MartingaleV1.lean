@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_59.Thm_Kyprianou_Ch02_compensatedSmallJumpStrongAdaptedL2MartingaleV1
 -- name    : Kyprianou.Ch02.compensatedSmallJumpStrongAdaptedL2MartingaleV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T20:39:32.569332+00:00
 -- url     : https://prove2.me/theorems/2a59f577-d160-4f14-9790-d9c87b3eade3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e2.Thm_GlobalTheory_SeeSaw_WeilLines_charUnram_mul
 -- name    : GlobalTheory.SeeSaw.WeilLines.charUnram_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:04:23.319536+00:00
 -- url     : https://prove2.me/theorems/37e2d012-8c74-5ec0-be05-45e226218b22

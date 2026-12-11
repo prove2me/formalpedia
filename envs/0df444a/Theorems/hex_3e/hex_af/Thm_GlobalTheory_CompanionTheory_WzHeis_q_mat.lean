@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_af.Thm_GlobalTheory_CompanionTheory_WzHeis_q_mat
 -- name    : GlobalTheory.CompanionTheory.WzHeis.q_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:46:09.310329+00:00
 -- url     : https://prove2.me/theorems/3eaf4f37-e295-54af-97dd-7b2b59453632

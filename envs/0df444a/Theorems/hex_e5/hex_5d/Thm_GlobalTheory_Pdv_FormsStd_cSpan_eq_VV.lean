@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5d.Thm_GlobalTheory_Pdv_FormsStd_cSpan_eq_VV
 -- name    : GlobalTheory.Pdv.FormsStd.cSpan_eq_VV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:58:39.961613+00:00
 -- url     : https://prove2.me/theorems/e55dc22d-3e6c-50c2-b09a-c4ab8ae6ffe8

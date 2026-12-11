@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a3.Thm_GlobalTheory_IopRead_finPt_eq
 -- name    : GlobalTheory.IopRead.finPt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:00:04.970478+00:00
 -- url     : https://prove2.me/theorems/c5a3aaf4-7390-5cbb-b3f1-e0851077aaee

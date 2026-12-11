@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_98.Thm_Mata2024_Bridges_switchEpochDiscountGeometric
 -- name    : Mata2024.Bridges.switchEpochDiscountGeometric
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:32:46.302523+00:00
 -- url     : https://prove2.me/theorems/68982a9e-eae2-552b-9a8d-80190edc498c

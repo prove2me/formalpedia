@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f5.Thm_GlobalTheory_PDForm_rel_add_smul
 -- name    : GlobalTheory.PDForm.rel_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:16:25.736747+00:00
 -- url     : https://prove2.me/theorems/a9f59cc3-4424-5c43-9e3d-dad5528dc96d

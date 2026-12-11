@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_26.Thm_GlobalTheory_RatEntry_unitV_det_red_one
 -- name    : GlobalTheory.RatEntry.unitV_det_red_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:05:48.900353+00:00
 -- url     : https://prove2.me/theorems/ae26a203-a852-5606-9a9d-e668b53ce75f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_56.Thm_GlobalTheory_AdForm_RdLaw_rat_infM
 -- name    : GlobalTheory.AdForm.RdLaw.rat_infM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:22:17.532927+00:00
 -- url     : https://prove2.me/theorems/1156e3c8-8284-558d-b86b-60aa53ad00aa

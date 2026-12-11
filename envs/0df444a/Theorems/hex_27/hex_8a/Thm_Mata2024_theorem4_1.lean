@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_8a.Thm_Mata2024_theorem4_1
 -- name    : Mata2024.theorem4_1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:24:44.316959+00:00
 -- url     : https://prove2.me/theorems/278a31b4-4206-5365-bb96-105ef0f76547

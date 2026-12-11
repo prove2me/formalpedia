@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ff.Thm_GlobalTheory_ColRows_weightTie_of_stdKer
 -- name    : GlobalTheory.ColRows.weightTie_of_stdKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:57:12.378948+00:00
 -- url     : https://prove2.me/theorems/9dffa3d7-c570-5de6-a612-23f8f34967fe

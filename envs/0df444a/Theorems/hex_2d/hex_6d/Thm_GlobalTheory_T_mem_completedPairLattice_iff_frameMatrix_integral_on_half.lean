@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_6d.Thm_GlobalTheory_T_mem_completedPairLattice_iff_frameMatrix_integral_on_half
 -- name    : GlobalTheory.T.mem_completedPairLattice_iff_frameMatrix_integral_on_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:50:39.085609+00:00
 -- url     : https://prove2.me/theorems/2d6d1c29-efd9-574e-b1df-d72356ab19f1

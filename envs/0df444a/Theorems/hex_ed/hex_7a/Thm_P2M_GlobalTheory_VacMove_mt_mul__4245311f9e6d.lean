@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_7a.Thm_P2M_GlobalTheory_VacMove_mt_mul__4245311f9e6d
 -- name    : P2M_GlobalTheory_VacMove_mt_mul__4245311f9e6d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:04:19.230916+00:00
 -- url     : https://prove2.me/theorems/ed7aa21f-57f6-507c-b637-e66f0b95ab5d

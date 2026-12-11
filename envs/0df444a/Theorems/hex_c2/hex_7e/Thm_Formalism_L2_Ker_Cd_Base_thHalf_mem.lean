@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_7e.Thm_Formalism_L2_Ker_Cd_Base_thHalf_mem
 -- name    : Formalism.L2.Ker.Cd.Base.thHalf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:00:38.155787+00:00
 -- url     : https://prove2.me/theorems/c27ecee1-7558-5661-9645-86f600ead100

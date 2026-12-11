@@ -71921,11 +71921,11 @@
 {"parent": "GlobalTheory.T.convolution_smooth_lie_derivative", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConvolutionSmoothLieDerivative", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.convolution_smooth_lie_derivative", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConvolutionSmoothLieDerivativeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.convolution_smooth_lie_derivative", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__NotIsFinitePartOfBot_411f8648bdf7f9f3", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.discreteSeriesCoef_pointwiseBound", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_ActualClassesCompactSupport", "via": ["statement"]}
-{"parent": "GlobalTheory.discreteSeriesCoef_pointwiseBound", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_PointwiseBoundDiscreteSeriesCoefficientsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.discreteSeriesCoef_pointwiseBound", "child": "Development_AbelianVarietyTheory_Statements_DiscreteSeriesShifts_ThmBpDS", "via": ["statement"]}
-{"parent": "GlobalTheory.discreteSeriesCoef_pointwiseBound", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_BesselXiIntegrableHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.discreteSeriesCoef_pointwiseBound", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_DiscreteSeriesCoefPointwiseBoundUnconditional", "via": ["statement"]}
+{"parent": "GlobalTheory.discreteSeriesCoef_pointwiseBound", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_ActualClassesCompactSupport", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.discreteSeriesCoef_pointwiseBound", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_PointwiseBoundDiscreteSeriesCoefficientsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.discreteSeriesCoef_pointwiseBound", "child": "Development_AbelianVarietyTheory_Statements_DiscreteSeriesShifts_ThmBpDS", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.discreteSeriesCoef_pointwiseBound", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_BesselXiIntegrableHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.discreteSeriesCoef_pointwiseBound", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_DiscreteSeriesCoefPointwiseBoundUnconditional", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CurveDictionary.wp_sub_kur", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_SingleLetterBiextensionRelation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CurveDictionary.wp_sub_kur", "child": "Formalism_LocalToGlobal_TorsionIntegrality_UniformGaussModels_StatementL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CurveDictionary.wp_sub_kur", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_LatticeOnly", "via": ["solution", "statement"]}

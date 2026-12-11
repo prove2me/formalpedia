@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d3.Thm_GlobalTheory_SeeSaw_SplitLat_wittDecomposition_coreProj_mul_core_eq_one
 -- name    : GlobalTheory.SeeSaw.SplitLat.wittDecomposition_coreProj_mul_core_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:34:46.123874+00:00
 -- url     : https://prove2.me/theorems/1dd310fd-e405-5bc3-a6d8-0b51093b2a4f

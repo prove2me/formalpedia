@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_8f.Thm_GlobalTheory_RealFockPos_om_pureTensorO_pos
 -- name    : GlobalTheory.RealFockPos.om_pureTensorO_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:27:11.683958+00:00
 -- url     : https://prove2.me/theorems/838f4322-94e1-5911-93d0-bdc6e3ca613a

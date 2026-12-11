@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_61.Thm_GlobalTheory_LocMod_TensorModel_half_sum
 -- name    : GlobalTheory.LocMod.TensorModel.half_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:33:56.385588+00:00
 -- url     : https://prove2.me/theorems/76610476-c17b-5d54-bf9d-6dbbcb12d514

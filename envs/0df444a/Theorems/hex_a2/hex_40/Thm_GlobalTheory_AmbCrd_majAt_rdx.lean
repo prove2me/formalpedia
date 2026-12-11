@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_40.Thm_GlobalTheory_AmbCrd_majAt_rdx
 -- name    : GlobalTheory.AmbCrd.majAt_rdx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:21:32.153703+00:00
 -- url     : https://prove2.me/theorems/a24065a0-17ed-5768-93d9-f8df8ce91920

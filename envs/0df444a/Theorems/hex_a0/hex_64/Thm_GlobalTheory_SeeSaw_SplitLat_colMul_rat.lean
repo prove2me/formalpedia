@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_64.Thm_GlobalTheory_SeeSaw_SplitLat_colMul_rat
 -- name    : GlobalTheory.SeeSaw.SplitLat.colMul_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:35:10.844068+00:00
 -- url     : https://prove2.me/theorems/a064be78-7fa2-5a94-b06f-02eaa8ad82e2

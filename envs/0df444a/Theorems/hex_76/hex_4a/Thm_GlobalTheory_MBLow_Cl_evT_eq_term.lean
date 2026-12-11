@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_4a.Thm_GlobalTheory_MBLow_Cl_evT_eq_term
 -- name    : GlobalTheory.MBLow.Cl.evT_eq_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:06:58.729488+00:00
 -- url     : https://prove2.me/theorems/764a9ab5-7442-5d6f-bd48-13b0dcd27144

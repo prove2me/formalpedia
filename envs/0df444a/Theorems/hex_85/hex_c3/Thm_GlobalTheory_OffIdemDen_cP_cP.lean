@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c3.Thm_GlobalTheory_OffIdemDen_cP_cP
 -- name    : GlobalTheory.OffIdemDen.cP_cP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:31:04.322975+00:00
 -- url     : https://prove2.me/theorems/85c3a85c-c2d7-5137-a97c-eec0cf0c86f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0a.Thm_P2M_GlobalTheory_LocMod_TensorModel_symplO_add_left__9efbc532c600
 -- name    : P2M_GlobalTheory_LocMod_TensorModel_symplO_add_left__9efbc532c600
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:41:24.370357+00:00
 -- url     : https://prove2.me/theorems/d80ad1c8-0d80-5979-9c67-ec55758039d5

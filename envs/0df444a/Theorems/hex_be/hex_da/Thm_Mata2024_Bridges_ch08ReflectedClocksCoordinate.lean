@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_da.Thm_Mata2024_Bridges_ch08ReflectedClocksCoordinate
 -- name    : Mata2024.Bridges.ch08ReflectedClocksCoordinate
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:26:29.94394+00:00
 -- url     : https://prove2.me/theorems/bedafaa4-e865-54a9-9258-389118018e9c

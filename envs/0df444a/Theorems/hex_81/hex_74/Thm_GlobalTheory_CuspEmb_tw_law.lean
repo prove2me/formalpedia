@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_74.Thm_GlobalTheory_CuspEmb_tw_law
 -- name    : GlobalTheory.CuspEmb.tw_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:21:27.471382+00:00
 -- url     : https://prove2.me/theorems/81741ee3-7907-5a60-9bd7-b46d6d47bad0

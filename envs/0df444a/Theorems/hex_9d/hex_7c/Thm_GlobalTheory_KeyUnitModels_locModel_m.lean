@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_7c.Thm_GlobalTheory_KeyUnitModels_locModel_m
 -- name    : GlobalTheory.KeyUnitModels.locModel_m
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:05:10.209085+00:00
 -- url     : https://prove2.me/theorems/9d7cad17-8014-5268-a3b8-d15f00d7cdb4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_db.Thm_GlobalTheory_SqTower_Normal_e_ideal_eq
 -- name    : GlobalTheory.SqTower.Normal.e_ideal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:24:33.724023+00:00
 -- url     : https://prove2.me/theorems/93db0149-ccab-56d6-9953-a522c0241e37

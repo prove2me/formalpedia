@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b2.Thm_GlobalTheory_CompanFG_exists_smul_mem
 -- name    : GlobalTheory.CompanFG.exists_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:41:13.327759+00:00
 -- url     : https://prove2.me/theorems/70b27cdb-f867-58d3-8339-dabc4543ff82

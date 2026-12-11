@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f4.Thm_GlobalTheory_RayEv_Transport_pt_act
 -- name    : GlobalTheory.RayEv.Transport.pt_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:08:57.50869+00:00
 -- url     : https://prove2.me/theorems/47f491fc-470c-5c74-a613-deea5467665f

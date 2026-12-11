@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_82.Thm_GlobalTheory_SeeSmallPf_mid
 -- name    : GlobalTheory.SeeSmallPf.mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:34:33.935258+00:00
 -- url     : https://prove2.me/theorems/07820560-23f7-591e-8469-6e5959cb3f72

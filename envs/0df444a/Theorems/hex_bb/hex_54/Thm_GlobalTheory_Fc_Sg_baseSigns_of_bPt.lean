@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_54.Thm_GlobalTheory_Fc_Sg_baseSigns_of_bPt
 -- name    : GlobalTheory.Fc.Sg.baseSigns_of_bPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:30:39.838038+00:00
 -- url     : https://prove2.me/theorems/bb54d9be-b18b-5f2e-b055-06e2f2531232

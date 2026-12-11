@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_55.Thm_GlobalTheory_LogKSLoc_leibniz_frac
 -- name    : GlobalTheory.LogKSLoc.leibniz_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:38:21.834348+00:00
 -- url     : https://prove2.me/theorems/6855fc17-c28f-5273-8f19-8659446a1745

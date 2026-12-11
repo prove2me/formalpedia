@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_4c.Thm_GlobalTheory_CovTop_MeasFin_volume_fundamentalDomain_ne_top_of_finite_covolume
 -- name    : GlobalTheory.CovTop.MeasFin.volume_fundamentalDomain_ne_top_of_finite_covolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:40:34.056438+00:00
 -- url     : https://prove2.me/theorems/eb4ccd09-659f-557d-83c0-9f38a384cb3a

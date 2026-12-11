@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_81.Thm_GlobalTheory_HeckeCommFrame_exists_equiv_of_fibre_card
 -- name    : GlobalTheory.HeckeCommFrame.exists_equiv_of_fibre_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:32:50.838762+00:00
 -- url     : https://prove2.me/theorems/ef81f7f8-4ad2-5160-85ee-1c8051f81624

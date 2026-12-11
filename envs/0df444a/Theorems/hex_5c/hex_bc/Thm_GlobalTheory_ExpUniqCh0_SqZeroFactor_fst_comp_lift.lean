@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_bc.Thm_GlobalTheory_ExpUniqCh0_SqZeroFactor_fst_comp_lift
 -- name    : GlobalTheory.ExpUniqCh0.SqZeroFactor.fst_comp_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:00:34.147109+00:00
 -- url     : https://prove2.me/theorems/5cbc9ce4-5f7d-51a8-9234-7a93931dc348

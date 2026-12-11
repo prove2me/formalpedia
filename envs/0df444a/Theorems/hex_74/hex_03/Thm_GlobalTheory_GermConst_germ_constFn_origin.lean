@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_03.Thm_GlobalTheory_GermConst_germ_constFn_origin
 -- name    : GlobalTheory.GermConst.germ_constFn_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:42:56.065416+00:00
 -- url     : https://prove2.me/theorems/7403f925-14ab-5230-a946-128e91081fc0

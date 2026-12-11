@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c4.Thm_GlobalTheory_DefiniteLevel_finPart_inf
 -- name    : GlobalTheory.DefiniteLevel.finPart_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:56:17.889521+00:00
 -- url     : https://prove2.me/theorems/e4c4cfeb-9676-5d5e-a676-bbbe2825fd34

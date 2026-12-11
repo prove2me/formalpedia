@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a9.Thm_Mata2024_proposition4_1
 -- name    : Mata2024.proposition4_1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:22:41.012795+00:00
 -- url     : https://prove2.me/theorems/4da9e237-fb05-5a00-9510-03ee5496afb1

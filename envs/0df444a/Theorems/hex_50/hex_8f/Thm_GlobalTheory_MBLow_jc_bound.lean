@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_8f.Thm_GlobalTheory_MBLow_jc_bound
 -- name    : GlobalTheory.MBLow.jc_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:51:36.121417+00:00
 -- url     : https://prove2.me/theorems/508f8344-4b77-590f-9c87-dd9ff98394e6

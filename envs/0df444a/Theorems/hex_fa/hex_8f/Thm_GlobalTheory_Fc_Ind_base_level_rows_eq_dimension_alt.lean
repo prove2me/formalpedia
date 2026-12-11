@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8f.Thm_GlobalTheory_Fc_Ind_base_level_rows_eq_dimension_alt
 -- name    : GlobalTheory.Fc.Ind.base_level_rows_eq_dimension_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:28:00.435381+00:00
 -- url     : https://prove2.me/theorems/fa8f3008-769a-5d67-8cd0-e1245eab8af7

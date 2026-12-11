@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_21.Thm_GlobalTheory_CovTop_card_GL_zmod_le
 -- name    : GlobalTheory.CovTop.card_GL_zmod_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:36:37.738095+00:00
 -- url     : https://prove2.me/theorems/af21ae46-d59e-536a-95f6-5247e1f12b4e

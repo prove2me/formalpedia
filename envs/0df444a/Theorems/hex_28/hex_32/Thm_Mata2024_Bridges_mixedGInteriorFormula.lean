@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_32.Thm_Mata2024_Bridges_mixedGInteriorFormula
 -- name    : Mata2024.Bridges.mixedGInteriorFormula
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:49:05.895572+00:00
 -- url     : https://prove2.me/theorems/2832d70c-6563-5cd9-992e-22e2a757a19b

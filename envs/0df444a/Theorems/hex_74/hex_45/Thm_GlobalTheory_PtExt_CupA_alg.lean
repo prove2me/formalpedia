@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_45.Thm_GlobalTheory_PtExt_CupA_alg
 -- name    : GlobalTheory.PtExt.CupA.alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:06:57.839353+00:00
 -- url     : https://prove2.me/theorems/7445b2b0-fc45-5ab4-801c-a32aa7e38baf

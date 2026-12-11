@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b2.Thm_GlobalTheory_BesselCoords_besChar_atTau_coords
 -- name    : GlobalTheory.BesselCoords.besChar_atTau_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:13:02.080944+00:00
 -- url     : https://prove2.me/theorems/d5b25a04-918f-5db9-b718-30b114392554

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_da.Thm_GlobalTheory_FockReal_ker_mul
 -- name    : GlobalTheory.FockReal.ker_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:30:19.501655+00:00
 -- url     : https://prove2.me/theorems/7bda6a4e-6c96-5fde-9032-3c4b529c9d83

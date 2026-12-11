@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_85.Thm_Mata2024_Bridges_drawdownPositiveLevelOccupationNull
 -- name    : Mata2024.Bridges.drawdownPositiveLevelOccupationNull
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:22:00.338348+00:00
 -- url     : https://prove2.me/theorems/438595a1-2b4f-5ad4-9ad2-08913f0a312c

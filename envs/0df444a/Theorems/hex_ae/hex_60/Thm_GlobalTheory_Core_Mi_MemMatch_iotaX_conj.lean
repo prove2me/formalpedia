@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_60.Thm_GlobalTheory_Core_Mi_MemMatch_iotaX_conj
 -- name    : GlobalTheory.Core.Mi.MemMatch.iotaX_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:32:03.320505+00:00
 -- url     : https://prove2.me/theorems/ae6039dd-ae92-5a36-8834-a24b8fe64591

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_7c.Thm_GlobalTheory_RepsCard_card_reps_eq
 -- name    : GlobalTheory.RepsCard.card_reps_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:22:16.91656+00:00
 -- url     : https://prove2.me/theorems/ac7c0993-c6fc-5123-b873-6734de6bd4aa

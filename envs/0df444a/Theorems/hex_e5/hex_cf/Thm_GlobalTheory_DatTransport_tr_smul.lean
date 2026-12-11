@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_cf.Thm_GlobalTheory_DatTransport_tr_smul
 -- name    : GlobalTheory.DatTransport.tr_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:34:49.7572+00:00
 -- url     : https://prove2.me/theorems/e5cf47b8-e86a-5f54-b101-839ab593a2fa

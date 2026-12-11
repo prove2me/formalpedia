@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d6.Thm_GlobalTheory_T_coset_cell_invariant_unipotent
 -- name    : GlobalTheory.T.coset_cell_invariant_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:38:44.367799+00:00
 -- url     : https://prove2.me/theorems/07d6659c-737e-592b-be01-ce2b6db099ad

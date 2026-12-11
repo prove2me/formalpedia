@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d0.Thm_GlobalTheory_FrameAut_VecProj_rep_fd
 -- name    : GlobalTheory.FrameAut.VecProj.rep_fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:13:01.282658+00:00
 -- url     : https://prove2.me/theorems/05d0315d-7976-5621-89d5-05d793989cd8

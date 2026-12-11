@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_5b.Thm_Formalism_L2_Col_hs_conj
 -- name    : Formalism.L2.Col.hs_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:38:11.336613+00:00
 -- url     : https://prove2.me/theorems/475b2b07-e3bb-50ba-860a-3b8b6dbefb7a

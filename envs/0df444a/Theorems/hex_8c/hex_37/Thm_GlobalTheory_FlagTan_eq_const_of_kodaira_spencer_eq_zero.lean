@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_37.Thm_GlobalTheory_FlagTan_eq_const_of_kodaira_spencer_eq_zero
 -- name    : GlobalTheory.FlagTan.eq_const_of_kodaira_spencer_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:05:09.874499+00:00
 -- url     : https://prove2.me/theorems/8c37635e-d021-5e45-a694-eaa9077271e5

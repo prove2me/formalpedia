@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c6.Thm_GlobalTheory_AdForm_RdLaw_eps_mul_self
 -- name    : GlobalTheory.AdForm.RdLaw.eps_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:24:22.993952+00:00
 -- url     : https://prove2.me/theorems/41c643f5-0309-5c30-942d-5a4f47b73ec9

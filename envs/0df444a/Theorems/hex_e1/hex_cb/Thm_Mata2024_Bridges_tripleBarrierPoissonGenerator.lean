@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_cb.Thm_Mata2024_Bridges_tripleBarrierPoissonGenerator
 -- name    : Mata2024.Bridges.tripleBarrierPoissonGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:59:20.901872+00:00
 -- url     : https://prove2.me/theorems/e1cb71b5-b50c-5aab-9d85-6e88019718cc

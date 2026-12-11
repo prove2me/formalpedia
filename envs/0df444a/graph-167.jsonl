@@ -96739,17 +96739,17 @@
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFibreMapBaseChangeAndIsogenyPairIffStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FiniteAndIntegralStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IntegralFrameChangeIntegralInvertibleMatrix", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
+{"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaTraceIsTranslSumStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Formalism_LocalToGlobal_ProjectiveLattices_IntAllProofFree", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_TriangularReframeCompBaseChangeBorel", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["statement"]}
+{"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_VVAlgebraMapNonneg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LowerTriIsUnitDet", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLocalRingTrivSqZeroExt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegralScalarOfPulledBackGeneratorExtendsModelStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIsRigIsoOfBaseChangeStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsProperModelOfExtendsFibreIsogenyStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsLinearHeckeIsogenyInverseUpToPSqStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IntegralIff", "via": ["solution", "statement"]}
@@ -96769,7 +96769,7 @@
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LieImageCompatibleWithBaseChangeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ModuliPointIntegralFrameAfterFiniteExtensionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FramedModuliAlgebraicLawsChartWeightIntegrality", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
+{"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HkIntegral.exists_frBor_unit", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_IntegralFramedPointBaseChangeStable", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_LeviDecomp_mat_mul_inv__347a1bab43cb", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_LeviDecomp_mat_mul_inv__347a1bab43cb", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeviEmbeddingExistsDoublingConfiguration", "via": ["solution", "statement"]}

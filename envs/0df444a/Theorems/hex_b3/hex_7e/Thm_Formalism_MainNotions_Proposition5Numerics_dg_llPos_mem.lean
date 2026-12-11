@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_7e.Thm_Formalism_MainNotions_Proposition5Numerics_dg_llPos_mem
 -- name    : Formalism.MainNotions.Proposition5Numerics.dg_llPos_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:48:24.74212+00:00
 -- url     : https://prove2.me/theorems/b37ea701-da10-57ca-8ff2-2aaa421700ea

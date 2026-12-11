@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_03.Thm_GlobalTheory_CompanionTheory_WSum_W_eq_chi
 -- name    : GlobalTheory.CompanionTheory.WSum.W_eq_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:43:48.439487+00:00
 -- url     : https://prove2.me/theorems/540324d6-dd56-53f7-b93d-0b179773a693

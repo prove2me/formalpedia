@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_52.Thm_GlobalTheory_BigOn_Exp_twist_at_statement_of_ratHypAt
 -- name    : GlobalTheory.BigOn.Exp.twist_at_statement_of_ratHypAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:13:40.174593+00:00
 -- url     : https://prove2.me/theorems/39522f5c-645a-55b4-b7dd-9bffbdbf0aac

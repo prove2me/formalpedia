@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d8.Thm_GlobalTheory_PairStep_qNum_smul
 -- name    : GlobalTheory.PairStep.qNum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:43:49.778284+00:00
 -- url     : https://prove2.me/theorems/90d866f1-178d-5af5-97af-437650b9b3a3

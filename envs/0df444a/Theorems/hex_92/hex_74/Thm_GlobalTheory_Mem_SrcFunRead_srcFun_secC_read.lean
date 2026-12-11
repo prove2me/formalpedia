@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_74.Thm_GlobalTheory_Mem_SrcFunRead_srcFun_secC_read
 -- name    : GlobalTheory.Mem.SrcFunRead.srcFun_secC_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:49:59.557581+00:00
 -- url     : https://prove2.me/theorems/9274d020-6eae-5b75-9888-210ae82eb313

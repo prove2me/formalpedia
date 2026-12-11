@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d6.Thm_GlobalTheory_ColRows_analyticTie_of_stdKer
 -- name    : GlobalTheory.ColRows.analyticTie_of_stdKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:01:05.100281+00:00
 -- url     : https://prove2.me/theorems/4ad6e06a-0d76-53d6-ac7c-d9bc101e8c49

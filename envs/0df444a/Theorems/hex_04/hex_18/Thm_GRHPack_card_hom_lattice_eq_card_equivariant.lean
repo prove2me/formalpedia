@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_18.Thm_GRHPack_card_hom_lattice_eq_card_equivariant
 -- name    : GRHPack.card_hom_lattice_eq_card_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T18:58:32.124622+00:00
 -- url     : https://prove2.me/theorems/04187488-44b6-530b-b37d-f3a5fe0338c2

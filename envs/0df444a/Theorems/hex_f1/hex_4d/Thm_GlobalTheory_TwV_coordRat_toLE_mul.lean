@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_4d.Thm_GlobalTheory_TwV_coordRat_toLE_mul
 -- name    : GlobalTheory.TwV.coordRat_toLE_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:33:42.166296+00:00
 -- url     : https://prove2.me/theorems/f14d315a-fcb3-5506-a05c-f516f50df49a

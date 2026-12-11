@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_10.Thm_GlobalTheory_CompanionTheory_HopfLe_shuffle_cup1_formula
 -- name    : GlobalTheory.CompanionTheory.HopfLe.shuffle_cup1_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:10:47.424479+00:00
 -- url     : https://prove2.me/theorems/c0101c30-f60b-5cd1-bf9f-73b598bf07ec

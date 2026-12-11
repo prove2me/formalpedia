@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_24.Thm_GlobalTheory_VacFixTarget_isThetaFunO_fixSig
 -- name    : GlobalTheory.VacFixTarget.isThetaFunO_fixSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:59:59.579942+00:00
 -- url     : https://prove2.me/theorems/482445fd-229d-5776-8509-aaf210b5548e

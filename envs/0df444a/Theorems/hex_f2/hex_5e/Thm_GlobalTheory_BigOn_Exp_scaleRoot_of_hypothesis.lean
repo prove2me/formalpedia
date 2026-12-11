@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_5e.Thm_GlobalTheory_BigOn_Exp_scaleRoot_of_hypothesis
 -- name    : GlobalTheory.BigOn.Exp.scaleRoot_of_hypothesis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:21:47.938853+00:00
 -- url     : https://prove2.me/theorems/f25ef32c-bfd0-5b08-aedc-36c7e4edbc26

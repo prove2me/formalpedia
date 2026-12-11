@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_44.Thm_GlobalTheory_AdForm_MovesOne_moves_one
 -- name    : GlobalTheory.AdForm.MovesOne.moves_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:09:59.19003+00:00
 -- url     : https://prove2.me/theorems/c2449220-f203-5343-92d7-5a5dfa5a1336

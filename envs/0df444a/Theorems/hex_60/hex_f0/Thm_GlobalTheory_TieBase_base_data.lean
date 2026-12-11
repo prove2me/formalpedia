@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f0.Thm_GlobalTheory_TieBase_base_data
 -- name    : GlobalTheory.TieBase.base_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:41:09.13754+00:00
 -- url     : https://prove2.me/theorems/60f0f858-4e41-5255-8c20-322dc4dc6e1b

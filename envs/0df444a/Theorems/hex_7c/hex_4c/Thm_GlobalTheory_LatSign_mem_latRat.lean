@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_4c.Thm_GlobalTheory_LatSign_mem_latRat
 -- name    : GlobalTheory.LatSign.mem_latRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:02:55.91988+00:00
 -- url     : https://prove2.me/theorems/7c4c5550-5686-5b25-8a7f-0c3a65b13d5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_b6.Thm_GlobalTheory_PtExt_Dat_lift_coc
 -- name    : GlobalTheory.PtExt.Dat.lift_coc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:02:49.08291+00:00
 -- url     : https://prove2.me/theorems/d9b6ec66-5d2a-5f02-80b9-6a667b48e6be

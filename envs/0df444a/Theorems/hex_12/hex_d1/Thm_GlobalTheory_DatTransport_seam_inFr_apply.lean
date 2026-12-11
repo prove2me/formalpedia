@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d1.Thm_GlobalTheory_DatTransport_seam_inFr_apply
 -- name    : GlobalTheory.DatTransport.seam_inFr_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:38:01.497891+00:00
 -- url     : https://prove2.me/theorems/12d1e387-1ab5-5fdd-a9b4-dc74121dc283

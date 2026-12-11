@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_22.Thm_GlobalTheory_SeeSawLastValue_autFun_smul
 -- name    : GlobalTheory.SeeSawLastValue.autFun_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:04:03.045427+00:00
 -- url     : https://prove2.me/theorems/422223e1-26a0-50e7-aeec-0f62d367b313

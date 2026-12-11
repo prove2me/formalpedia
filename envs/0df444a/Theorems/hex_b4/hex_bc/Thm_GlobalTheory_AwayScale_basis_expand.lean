@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_bc.Thm_GlobalTheory_AwayScale_basis_expand
 -- name    : GlobalTheory.AwayScale.basis_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:41:58.25262+00:00
 -- url     : https://prove2.me/theorems/b4bc55a6-ebea-5508-862e-2eb0077cc5f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_8f.Thm_GlobalTheory_FormalOrigin_TaylorRingHom_eq_zero_iff_succ
 -- name    : GlobalTheory.FormalOrigin.TaylorRingHom.eq_zero_iff_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:11:09.902484+00:00
 -- url     : https://prove2.me/theorems/e98f4d19-edec-5f1e-962c-e7a551fb5494

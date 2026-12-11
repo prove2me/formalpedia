@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4a.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_wE_unit
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.wE_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:46:14.352497+00:00
 -- url     : https://prove2.me/theorems/c64ad84c-33cc-5d7c-b7a0-c5d6c52741ec

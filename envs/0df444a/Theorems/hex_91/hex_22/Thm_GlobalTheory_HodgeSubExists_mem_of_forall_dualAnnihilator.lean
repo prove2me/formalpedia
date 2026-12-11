@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_22.Thm_GlobalTheory_HodgeSubExists_mem_of_forall_dualAnnihilator
 -- name    : GlobalTheory.HodgeSubExists.mem_of_forall_dualAnnihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:10:25.365606+00:00
 -- url     : https://prove2.me/theorems/9122b5be-b9f9-5f7c-bb60-63293e9097e0

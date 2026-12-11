@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_42.Thm_Mata2024_Bridges_boundedRawUpperReward
 -- name    : Mata2024.Bridges.boundedRawUpperReward
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:24:09.498572+00:00
 -- url     : https://prove2.me/theorems/b742dd36-b2fb-5926-a5e8-48f38d158829

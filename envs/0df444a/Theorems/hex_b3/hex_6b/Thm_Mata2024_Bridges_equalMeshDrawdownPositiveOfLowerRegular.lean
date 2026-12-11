@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_6b.Thm_Mata2024_Bridges_equalMeshDrawdownPositiveOfLowerRegular
 -- name    : Mata2024.Bridges.equalMeshDrawdownPositiveOfLowerRegular
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:23:20.162773+00:00
 -- url     : https://prove2.me/theorems/b36b01d6-d679-5ea3-a919-c385565a1b46

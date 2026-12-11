@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_44.Thm_GlobalTheory_KSLin_spMap_comp_spMap
 -- name    : GlobalTheory.KSLin.spMap_comp_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:37:47.833643+00:00
 -- url     : https://prove2.me/theorems/56440ac8-85f4-541d-9f24-39f56cb29f8f

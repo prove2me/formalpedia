@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b8.Thm_GlobalTheory_TwV_Model_sameCoset_symm
 -- name    : GlobalTheory.TwV.Model.sameCoset_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:33:30.144302+00:00
 -- url     : https://prove2.me/theorems/f6b8ee9e-002b-522d-8d62-ac7a372cf350

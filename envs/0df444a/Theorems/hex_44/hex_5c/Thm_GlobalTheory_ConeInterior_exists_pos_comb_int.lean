@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_5c.Thm_GlobalTheory_ConeInterior_exists_pos_comb_int
 -- name    : GlobalTheory.ConeInterior.exists_pos_comb_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:01:37.663085+00:00
 -- url     : https://prove2.me/theorems/445c2372-dd78-5ca7-b113-67bf2a75cff9

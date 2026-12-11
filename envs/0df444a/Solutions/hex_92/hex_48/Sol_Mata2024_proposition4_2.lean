@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Mata2024.proposition4_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-10T19:40:19.8003+00:00
 -- url     : https://prove2.me/submissions/aeeb5cdc-e190-4094-a171-f64ad318343b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_33.hex_fb.Thm_Mata2024_Bridges_rawCanonicalLegSettlement
 import Theorems.hex_c5.hex_e6.Thm_Mata2024_Bridges_switchCashDPPParts

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_36.Thm_P2M_GlobalTheory_LastSeeSawDatum_comb_apply__dd609673b3a9
 -- name    : P2M_GlobalTheory_LastSeeSawDatum_comb_apply__dd609673b3a9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:45:45.872321+00:00
 -- url     : https://prove2.me/theorems/16363d98-91f8-596d-b78f-cb7be205074b

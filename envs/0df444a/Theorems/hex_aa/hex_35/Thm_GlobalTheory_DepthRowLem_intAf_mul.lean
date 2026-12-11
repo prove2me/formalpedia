@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_35.Thm_GlobalTheory_DepthRowLem_intAf_mul
 -- name    : GlobalTheory.DepthRowLem.intAf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:41:43.997455+00:00
 -- url     : https://prove2.me/theorems/aa35d9b9-d872-5dd4-a9f3-2dfa0564de89

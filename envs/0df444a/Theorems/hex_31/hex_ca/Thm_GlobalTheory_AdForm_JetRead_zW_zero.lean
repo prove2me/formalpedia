@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ca.Thm_GlobalTheory_AdForm_JetRead_zW_zero
 -- name    : GlobalTheory.AdForm.JetRead.zW_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:04:11.433686+00:00
 -- url     : https://prove2.me/theorems/31ca3673-fb40-5bef-9129-e5840f6133b6

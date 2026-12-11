@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_fc.Thm_GlobalTheory_BigOn_Exp_serAlg_of_ref
 -- name    : GlobalTheory.BigOn.Exp.serAlg_of_ref
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:53:29.819563+00:00
 -- url     : https://prove2.me/theorems/19fc8264-f209-571a-bfe0-c0987ef0c070

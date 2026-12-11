@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_09.Thm_GlobalTheory_TwoPoint_countable_of_fg
 -- name    : GlobalTheory.TwoPoint.countable_of_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:35:11.415427+00:00
 -- url     : https://prove2.me/theorems/450923f3-6761-52bc-9caa-4b4910bb6395

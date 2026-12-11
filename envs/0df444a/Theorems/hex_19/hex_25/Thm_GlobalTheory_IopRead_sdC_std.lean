@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_25.Thm_GlobalTheory_IopRead_sdC_std
 -- name    : GlobalTheory.IopRead.sdC_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:07:14.238696+00:00
 -- url     : https://prove2.me/theorems/1925bca2-5722-58f3-94f6-38b2f174f802

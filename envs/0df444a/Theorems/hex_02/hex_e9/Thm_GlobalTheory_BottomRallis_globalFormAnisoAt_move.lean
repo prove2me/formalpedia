@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_e9.Thm_GlobalTheory_BottomRallis_globalFormAnisoAt_move
 -- name    : GlobalTheory.BottomRallis.globalFormAnisoAt_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:28:34.125794+00:00
 -- url     : https://prove2.me/theorems/02e96d41-c95b-55be-a01a-18ba130778af

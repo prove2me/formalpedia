@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_44.Thm_GlobalTheory_CenterLocU_exists_anti
 -- name    : GlobalTheory.CenterLocU.exists_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:36:32.038065+00:00
 -- url     : https://prove2.me/theorems/3844389b-888e-5754-91fb-79a812e0f109

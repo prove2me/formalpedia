@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_9c.Thm_GlobalTheory_FormsSharpTie_isVLam_of_wtPol
 -- name    : GlobalTheory.FormsSharpTie.isVLam_of_wtPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:23:35.550024+00:00
 -- url     : https://prove2.me/theorems/8b9c647a-eb27-5399-897a-a7ef295192bc

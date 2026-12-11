@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_f1.Thm_GlobalTheory_PolArc_eq_of_comp_eq_of_generic
 -- name    : GlobalTheory.PolArc.eq_of_comp_eq_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:26:46.140479+00:00
 -- url     : https://prove2.me/theorems/85f155a8-3aec-58ef-b9e5-676c820464da

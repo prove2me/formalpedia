@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e4.Thm_GlobalTheory_CRTFrame_exists_pow_intAt_div
 -- name    : GlobalTheory.CRTFrame.exists_pow_intAt_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:41:29.930118+00:00
 -- url     : https://prove2.me/theorems/5ee4bb43-a822-5d20-86dd-8792c7802e16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_aa.Thm_Mata2024_Bridges_drawdownOriginRegularityClassification
 -- name    : Mata2024.Bridges.drawdownOriginRegularityClassification
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T17:35:30.981515+00:00
 -- url     : https://prove2.me/theorems/b1aa5e8c-4a1e-5522-a159-4865a2485ee1

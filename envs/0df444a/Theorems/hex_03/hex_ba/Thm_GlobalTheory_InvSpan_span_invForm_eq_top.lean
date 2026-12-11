@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ba.Thm_GlobalTheory_InvSpan_span_invForm_eq_top
 -- name    : GlobalTheory.InvSpan.span_invForm_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:57:43.15938+00:00
 -- url     : https://prove2.me/theorems/03ba102e-0a66-51fe-a64b-7cd7c7f623bd

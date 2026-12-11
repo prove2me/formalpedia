@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_2c.Thm_GlobalTheory_Fc_Ind_small_along_alt
 -- name    : GlobalTheory.Fc.Ind.small_along_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:15:20.608066+00:00
 -- url     : https://prove2.me/theorems/512c4936-bf90-569e-8b1e-8348acaaa78b

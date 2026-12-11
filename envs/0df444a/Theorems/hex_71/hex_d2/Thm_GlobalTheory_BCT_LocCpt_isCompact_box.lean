@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d2.Thm_GlobalTheory_BCT_LocCpt_isCompact_box
 -- name    : GlobalTheory.BCT.LocCpt.isCompact_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:18:28.857481+00:00
 -- url     : https://prove2.me/theorems/71d22ca5-217b-54e7-aede-be99752d4e2b

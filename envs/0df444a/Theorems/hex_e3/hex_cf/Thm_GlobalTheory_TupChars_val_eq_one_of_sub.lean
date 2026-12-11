@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_cf.Thm_GlobalTheory_TupChars_val_eq_one_of_sub
 -- name    : GlobalTheory.TupChars.val_eq_one_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:31:35.202742+00:00
 -- url     : https://prove2.me/theorems/e3cfb6fc-1153-5151-972c-a6e2e0dda18a

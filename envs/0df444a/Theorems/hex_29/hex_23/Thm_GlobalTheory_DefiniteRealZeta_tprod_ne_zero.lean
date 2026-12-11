@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_23.Thm_GlobalTheory_DefiniteRealZeta_tprod_ne_zero
 -- name    : GlobalTheory.DefiniteRealZeta.tprod_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:05:36.502594+00:00
 -- url     : https://prove2.me/theorems/2923ee75-d39d-5fb9-a5ee-c3dbbb3e5580

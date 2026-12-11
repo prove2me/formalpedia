@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_46.Thm_GlobalTheory_SplitLevel_level_halfSplit
 -- name    : GlobalTheory.SplitLevel.level_halfSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:33:22.167684+00:00
 -- url     : https://prove2.me/theorems/2f46ca03-97a6-501c-acfc-09358e6dd482

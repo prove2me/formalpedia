@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a2.Thm_GlobalTheory_TwV_Model_sameCoset_trans
 -- name    : GlobalTheory.TwV.Model.sameCoset_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:32:16.184603+00:00
 -- url     : https://prove2.me/theorems/69a2c96e-b91c-54ad-a242-1763227566be

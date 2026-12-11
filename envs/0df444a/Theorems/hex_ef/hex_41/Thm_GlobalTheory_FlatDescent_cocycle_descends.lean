@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_41.Thm_GlobalTheory_FlatDescent_cocycle_descends
 -- name    : GlobalTheory.FlatDescent.cocycle_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:59:10.750166+00:00
 -- url     : https://prove2.me/theorems/ef4108e9-0172-5419-8f2a-32e2875f0feb

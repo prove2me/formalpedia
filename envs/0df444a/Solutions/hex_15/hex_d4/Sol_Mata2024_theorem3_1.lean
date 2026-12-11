@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Mata2024.theorem3_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-10T12:49:57.92848+00:00
 -- url     : https://prove2.me/submissions/64868218-34c5-4c96-a678-ddc2ea015da1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_56.hex_ce.Def_Mata2024_RegimeSwitching_Model
 import Theorems.hex_49.hex_87.Thm_Mata2024_candidate_properties

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_1f.Thm_GlobalTheory_KeyUnitModels_locModel_j
 -- name    : GlobalTheory.KeyUnitModels.locModel_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:05:32.588485+00:00
 -- url     : https://prove2.me/theorems/0d1feaa8-8983-52ef-a625-375511171252

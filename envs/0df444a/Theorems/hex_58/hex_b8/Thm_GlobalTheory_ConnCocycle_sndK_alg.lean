@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b8.Thm_GlobalTheory_ConnCocycle_sndK_alg
 -- name    : GlobalTheory.ConnCocycle.sndK_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:17:16.18567+00:00
 -- url     : https://prove2.me/theorems/58b82838-cea4-5da4-a686-8c078ec41298

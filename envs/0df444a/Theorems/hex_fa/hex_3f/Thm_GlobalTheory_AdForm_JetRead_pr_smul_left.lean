@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3f.Thm_GlobalTheory_AdForm_JetRead_pr_smul_left
 -- name    : GlobalTheory.AdForm.JetRead.pr_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:04:18.401665+00:00
 -- url     : https://prove2.me/theorems/fa3f3a87-0d95-5973-a7ef-eeae6c6477d1

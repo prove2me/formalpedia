@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_84.Thm_GlobalTheory_CovTop_VolUp_OneMeasure_norm_update_one
 -- name    : GlobalTheory.CovTop.VolUp.OneMeasure.norm_update_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:34:08.936696+00:00
 -- url     : https://prove2.me/theorems/f3847ac4-5513-525a-affb-8bdb1a6b7cbd

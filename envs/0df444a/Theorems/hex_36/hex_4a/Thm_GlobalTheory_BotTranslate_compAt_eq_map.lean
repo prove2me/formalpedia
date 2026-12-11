@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_4a.Thm_GlobalTheory_BotTranslate_compAt_eq_map
 -- name    : GlobalTheory.BotTranslate.compAt_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:18:10.400174+00:00
 -- url     : https://prove2.me/theorems/364aba99-21bd-5b5a-ac71-608e86ed2df4

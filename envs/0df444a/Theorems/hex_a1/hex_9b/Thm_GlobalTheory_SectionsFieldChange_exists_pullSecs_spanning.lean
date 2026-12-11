@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_9b.Thm_GlobalTheory_SectionsFieldChange_exists_pullSecs_spanning
 -- name    : GlobalTheory.SectionsFieldChange.exists_pullSecs_spanning
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:49:35.991332+00:00
 -- url     : https://prove2.me/theorems/a19b9be7-6b91-53c0-83af-7ef2f393d753

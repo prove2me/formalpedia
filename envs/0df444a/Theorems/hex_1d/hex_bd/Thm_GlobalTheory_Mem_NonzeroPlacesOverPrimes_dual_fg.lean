@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_bd.Thm_GlobalTheory_Mem_NonzeroPlacesOverPrimes_dual_fg
 -- name    : GlobalTheory.Mem.NonzeroPlacesOverPrimes.dual_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:35:49.475999+00:00
 -- url     : https://prove2.me/theorems/1dbd238c-5db0-5cdc-8433-7b62f2411109

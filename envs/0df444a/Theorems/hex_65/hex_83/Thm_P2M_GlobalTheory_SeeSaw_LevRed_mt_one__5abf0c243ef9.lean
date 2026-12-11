@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_83.Thm_P2M_GlobalTheory_SeeSaw_LevRed_mt_one__5abf0c243ef9
 -- name    : P2M_GlobalTheory_SeeSaw_LevRed_mt_one__5abf0c243ef9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:45:58.100521+00:00
 -- url     : https://prove2.me/theorems/65838759-5d8f-5caa-a425-09ea719d5c09

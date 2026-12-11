@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_05.Thm_GlobalTheory_CovTop_VolUp_exists_realPart_hom
 -- name    : GlobalTheory.CovTop.VolUp.exists_realPart_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:29:04.84614+00:00
 -- url     : https://prove2.me/theorems/90057acd-dc4a-5cf0-8aa0-9f35ec4e2145

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f7.Thm_GlobalTheory_FlatEval_ev_om
 -- name    : GlobalTheory.FlatEval.ev_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:44:32.340938+00:00
 -- url     : https://prove2.me/theorems/b7f74df5-2140-5cdf-ab7c-91641eb692ed

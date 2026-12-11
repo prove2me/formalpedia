@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_56.Thm_BipartiteQS_SchurWeyl_theorem_1_3
 -- name    : BipartiteQS.SchurWeyl.theorem_1_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:59:55.897595+00:00
 -- url     : https://prove2.me/theorems/40565ed5-5618-55db-98f8-6962ee0221d3

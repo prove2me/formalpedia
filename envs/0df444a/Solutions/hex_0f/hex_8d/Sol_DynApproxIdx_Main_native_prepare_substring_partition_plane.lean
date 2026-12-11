@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.native_prepare_substring_partition_plane
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-10T17:41:06.587222+00:00
 -- url     : https://prove2.me/submissions/0bb9f63e-079b-4c78-8b27-05d6a11f6838
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_86.hex_c3.Def_DynApproxIdx_Main_NativePreparePartitionPlane
 import Theorems.hex_5f.hex_d7.Thm_DynApproxIdx_Main_native_prepare_query_side_requests

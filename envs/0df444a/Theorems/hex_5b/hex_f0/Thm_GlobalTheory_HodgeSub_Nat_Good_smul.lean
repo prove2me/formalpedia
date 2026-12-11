@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f0.Thm_GlobalTheory_HodgeSub_Nat_Good_smul
 -- name    : GlobalTheory.HodgeSub.Nat.Good.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:52:03.127837+00:00
 -- url     : https://prove2.me/theorems/5bf0c2ee-de0c-57fd-ba65-e3682be76e79

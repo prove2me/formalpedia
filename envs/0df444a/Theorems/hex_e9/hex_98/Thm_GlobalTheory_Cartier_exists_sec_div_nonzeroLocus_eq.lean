@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_98.Thm_GlobalTheory_Cartier_exists_sec_div_nonzeroLocus_eq
 -- name    : GlobalTheory.Cartier.exists_sec_div_nonzeroLocus_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:55:16.523074+00:00
 -- url     : https://prove2.me/theorems/e998bafa-c769-5bba-8465-eafcbf31fc9f

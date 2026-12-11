@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d0.Thm_GlobalTheory_AvgLevel_key_step
 -- name    : GlobalTheory.AvgLevel.key_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:43:41.933817+00:00
 -- url     : https://prove2.me/theorems/bed06bc0-4d48-5b31-9b26-4047f1fceecb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_47.Thm_GlobalTheory_HalfCocycle_half_eq
 -- name    : GlobalTheory.HalfCocycle.half_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:59:43.903651+00:00
 -- url     : https://prove2.me/theorems/0847145e-b38d-5a57-b37d-e82167bdf227

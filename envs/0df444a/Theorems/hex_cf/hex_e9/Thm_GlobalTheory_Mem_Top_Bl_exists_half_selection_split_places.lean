@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e9.Thm_GlobalTheory_Mem_Top_Bl_exists_half_selection_split_places
 -- name    : GlobalTheory.Mem.Top.Bl.exists_half_selection_split_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:32:59.168898+00:00
 -- url     : https://prove2.me/theorems/cfe9d5d7-88ab-5907-983e-ca11ad2687dc

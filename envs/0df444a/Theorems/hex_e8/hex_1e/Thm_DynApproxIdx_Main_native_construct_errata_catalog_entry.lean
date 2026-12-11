@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_1e.Thm_DynApproxIdx_Main_native_construct_errata_catalog_entry
 -- name    : DynApproxIdx.Main.native_construct_errata_catalog_entry
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T17:45:06.182239+00:00
 -- url     : https://prove2.me/theorems/e81ecf28-4a61-56bf-8d8f-f8460b1400d1

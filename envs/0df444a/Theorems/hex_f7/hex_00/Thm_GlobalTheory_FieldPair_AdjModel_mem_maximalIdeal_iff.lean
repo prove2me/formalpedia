@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_00.Thm_GlobalTheory_FieldPair_AdjModel_mem_maximalIdeal_iff
 -- name    : GlobalTheory.FieldPair.AdjModel.mem_maximalIdeal_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:12:43.868564+00:00
 -- url     : https://prove2.me/theorems/f70036f9-ba5f-5922-91a1-c755954f9e13

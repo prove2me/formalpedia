@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_94.Thm_GlobalTheory_FrobOrbit_bijective_frob_twist
 -- name    : GlobalTheory.FrobOrbit.bijective_frob_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:59:47.222705+00:00
 -- url     : https://prove2.me/theorems/3a94597b-e286-504a-be96-c1783549e5d9

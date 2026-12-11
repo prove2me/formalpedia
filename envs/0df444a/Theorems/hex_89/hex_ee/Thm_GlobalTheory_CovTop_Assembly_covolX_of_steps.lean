@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ee.Thm_GlobalTheory_CovTop_Assembly_covolX_of_steps
 -- name    : GlobalTheory.CovTop.Assembly.covolX_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:57:28.066355+00:00
 -- url     : https://prove2.me/theorems/89ee02bb-0688-5920-9812-5f7cbd12fd34

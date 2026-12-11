@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_73.Thm_Formalism_L2_Col_tb_baseFv
 -- name    : Formalism.L2.Col.tb_baseFv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:09:36.047978+00:00
 -- url     : https://prove2.me/theorems/32737872-a576-54bf-b89d-ad4139557fd5

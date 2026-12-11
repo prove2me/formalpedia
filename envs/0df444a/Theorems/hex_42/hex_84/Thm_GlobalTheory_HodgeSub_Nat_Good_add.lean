@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_84.Thm_GlobalTheory_HodgeSub_Nat_Good_add
 -- name    : GlobalTheory.HodgeSub.Nat.Good.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:50:12.732751+00:00
 -- url     : https://prove2.me/theorems/42846fa3-569a-583e-a0a5-94e90c66314e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5e.Thm_GlobalTheory_KLat_sigR_mem_IA
 -- name    : GlobalTheory.KLat.sigR_mem_IA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:27:26.180126+00:00
 -- url     : https://prove2.me/theorems/285ea51a-33a0-53ea-892a-3a3bd7e0883a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_64.Thm_GlobalTheory_ColApprox_exists_cols
 -- name    : GlobalTheory.ColApprox.exists_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:38:51.178767+00:00
 -- url     : https://prove2.me/theorems/c1642f3e-cfa9-535f-8ffa-4ab9ebd78db2

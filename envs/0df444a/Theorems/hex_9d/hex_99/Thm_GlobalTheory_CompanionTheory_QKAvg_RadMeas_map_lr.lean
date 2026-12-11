@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_99.Thm_GlobalTheory_CompanionTheory_QKAvg_RadMeas_map_lr
 -- name    : GlobalTheory.CompanionTheory.QKAvg.RadMeas.map_lr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:18:38.214886+00:00
 -- url     : https://prove2.me/theorems/9d99413b-8c14-5073-aeff-db74a81620f8

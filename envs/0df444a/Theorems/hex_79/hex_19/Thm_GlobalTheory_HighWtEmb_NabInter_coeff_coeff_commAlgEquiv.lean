@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_19.Thm_GlobalTheory_HighWtEmb_NabInter_coeff_coeff_commAlgEquiv
 -- name    : GlobalTheory.HighWtEmb.NabInter.coeff_coeff_commAlgEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:35:05.675742+00:00
 -- url     : https://prove2.me/theorems/79199625-1558-5956-a202-98a503651667

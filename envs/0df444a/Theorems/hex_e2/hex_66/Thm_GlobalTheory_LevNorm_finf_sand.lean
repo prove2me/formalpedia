@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_66.Thm_GlobalTheory_LevNorm_finf_sand
 -- name    : GlobalTheory.LevNorm.finf_sand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:30:42.335609+00:00
 -- url     : https://prove2.me/theorems/e2667938-099d-563e-8d3b-cd2aab46d473

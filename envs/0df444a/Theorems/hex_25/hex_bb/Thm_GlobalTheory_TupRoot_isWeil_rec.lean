@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_bb.Thm_GlobalTheory_TupRoot_isWeil_rec
 -- name    : GlobalTheory.TupRoot.isWeil_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:42:48.550199+00:00
 -- url     : https://prove2.me/theorems/25bb41d8-7624-52bc-bbca-84fb4fe61113

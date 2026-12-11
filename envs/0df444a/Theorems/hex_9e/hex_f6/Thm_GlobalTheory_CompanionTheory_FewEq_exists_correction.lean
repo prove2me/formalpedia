@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f6.Thm_GlobalTheory_CompanionTheory_FewEq_exists_correction
 -- name    : GlobalTheory.CompanionTheory.FewEq.exists_correction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:17:08.180031+00:00
 -- url     : https://prove2.me/theorems/9ef6ddf7-667a-507e-afce-59003e9bec37

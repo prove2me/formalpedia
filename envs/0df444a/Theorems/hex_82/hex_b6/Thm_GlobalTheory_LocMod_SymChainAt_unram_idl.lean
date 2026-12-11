@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_b6.Thm_GlobalTheory_LocMod_SymChainAt_unram_idl
 -- name    : GlobalTheory.LocMod.SymChainAt.unram_idl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:37:14.895603+00:00
 -- url     : https://prove2.me/theorems/82b6af0d-b682-597d-8859-31dc2c8e8844

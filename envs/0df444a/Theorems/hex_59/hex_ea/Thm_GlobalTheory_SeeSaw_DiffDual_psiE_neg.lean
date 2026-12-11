@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ea.Thm_GlobalTheory_SeeSaw_DiffDual_psiE_neg
 -- name    : GlobalTheory.SeeSaw.DiffDual.psiE_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:04:14.663079+00:00
 -- url     : https://prove2.me/theorems/59ea51e7-9f40-5f3f-8390-25a37b98d3ab

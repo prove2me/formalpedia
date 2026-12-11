@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_9b.Thm_Formalism_MainNotions_Proposition5Numerics_noAt
 -- name    : Formalism.MainNotions.Proposition5Numerics.noAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:56:42.608196+00:00
 -- url     : https://prove2.me/theorems/d39bcbed-3242-53ce-8193-d2f16e6548b2

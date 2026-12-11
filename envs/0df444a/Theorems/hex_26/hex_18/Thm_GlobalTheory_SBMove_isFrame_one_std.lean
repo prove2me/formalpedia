@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_18.Thm_GlobalTheory_SBMove_isFrame_one_std
 -- name    : GlobalTheory.SBMove.isFrame_one_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:12:58.297328+00:00
 -- url     : https://prove2.me/theorems/26189aa8-e84e-52e2-aa6b-6fbe19556bff

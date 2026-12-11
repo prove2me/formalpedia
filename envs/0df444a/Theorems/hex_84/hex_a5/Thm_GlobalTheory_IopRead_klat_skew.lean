@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a5.Thm_GlobalTheory_IopRead_klat_skew
 -- name    : GlobalTheory.IopRead.klat_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:03:06.909484+00:00
 -- url     : https://prove2.me/theorems/84a50d60-14b9-5b2c-9c14-82b2374a9652

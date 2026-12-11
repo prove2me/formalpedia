@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d7.Thm_GlobalTheory_AbCoh_primF_of_isAbelianScheme
 -- name    : GlobalTheory.AbCoh.primF_of_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:16:27.824821+00:00
 -- url     : https://prove2.me/theorems/88d7d264-279f-55b5-a178-9269bd582949

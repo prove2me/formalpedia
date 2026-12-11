@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1a.Thm_GlobalTheory_Mem_Col2_LowerTie_branchingProjection_act_last
 -- name    : GlobalTheory.Mem.Col2.LowerTie.branchingProjection_act_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:45:40.395218+00:00
 -- url     : https://prove2.me/theorems/3b1a5eb7-ebeb-5c33-95a7-4cf6a5c03e6d

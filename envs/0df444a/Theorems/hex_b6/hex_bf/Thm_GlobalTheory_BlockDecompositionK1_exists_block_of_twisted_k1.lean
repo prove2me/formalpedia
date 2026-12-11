@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_bf.Thm_GlobalTheory_BlockDecompositionK1_exists_block_of_twisted_k1
 -- name    : GlobalTheory.BlockDecompositionK1.exists_block_of_twisted_k1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:46:42.312116+00:00
 -- url     : https://prove2.me/theorems/b6bfc093-ff5a-5154-a85f-0e7398ac4362

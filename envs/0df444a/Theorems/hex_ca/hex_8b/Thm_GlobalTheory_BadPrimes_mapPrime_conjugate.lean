@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_8b.Thm_GlobalTheory_BadPrimes_mapPrime_conjugate
 -- name    : GlobalTheory.BadPrimes.mapPrime_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:36:31.29977+00:00
 -- url     : https://prove2.me/theorems/ca8b7ebd-2534-5f3d-a2b8-8e4927ebda97

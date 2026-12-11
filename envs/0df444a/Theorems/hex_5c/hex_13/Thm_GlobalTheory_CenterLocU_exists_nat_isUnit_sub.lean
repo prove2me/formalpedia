@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_13.Thm_GlobalTheory_CenterLocU_exists_nat_isUnit_sub
 -- name    : GlobalTheory.CenterLocU.exists_nat_isUnit_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:38:03.172988+00:00
 -- url     : https://prove2.me/theorems/5c13686f-6c9a-587c-926a-7a300a820c5b

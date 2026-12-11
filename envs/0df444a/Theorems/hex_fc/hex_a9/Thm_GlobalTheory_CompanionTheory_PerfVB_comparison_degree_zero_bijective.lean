@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a9.Thm_GlobalTheory_CompanionTheory_PerfVB_comparison_degree_zero_bijective
 -- name    : GlobalTheory.CompanionTheory.PerfVB.comparison_degree_zero_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:20:01.099992+00:00
 -- url     : https://prove2.me/theorems/fca9f225-9a94-5622-9830-39b9aa3787ec

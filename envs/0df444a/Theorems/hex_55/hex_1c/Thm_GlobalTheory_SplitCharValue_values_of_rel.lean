@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_1c.Thm_GlobalTheory_SplitCharValue_values_of_rel
 -- name    : GlobalTheory.SplitCharValue.values_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:04:55.420527+00:00
 -- url     : https://prove2.me/theorems/551c110f-5104-5840-ab9d-2bae6b8359c3

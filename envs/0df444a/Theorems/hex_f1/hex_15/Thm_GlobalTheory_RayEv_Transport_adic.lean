@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_15.Thm_GlobalTheory_RayEv_Transport_adic
 -- name    : GlobalTheory.RayEv.Transport.adic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:07:59.162659+00:00
 -- url     : https://prove2.me/theorems/f1153a3c-62fe-529c-b178-7192c0062198

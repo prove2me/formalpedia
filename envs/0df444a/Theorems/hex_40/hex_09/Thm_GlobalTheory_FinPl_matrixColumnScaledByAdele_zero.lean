@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_09.Thm_GlobalTheory_FinPl_matrixColumnScaledByAdele_zero
 -- name    : GlobalTheory.FinPl.matrixColumnScaledByAdele_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:00:12.225431+00:00
 -- url     : https://prove2.me/theorems/4009704c-2ab4-5376-8a40-f37050af0b0a

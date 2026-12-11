@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_39.Thm_GlobalTheory_DivPtFourier_Prod_card_add
 -- name    : GlobalTheory.DivPtFourier.Prod.card_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:12:46.417605+00:00
 -- url     : https://prove2.me/theorems/bc39335d-222a-53b5-829d-1b9e1f4aea39

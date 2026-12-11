@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_22.Thm_GlobalTheory_TwV_SeamPer_trHom_apply
 -- name    : GlobalTheory.TwV.SeamPer.trHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:33:58.582871+00:00
 -- url     : https://prove2.me/theorems/5f221810-f3dd-56da-a629-05305f64e859

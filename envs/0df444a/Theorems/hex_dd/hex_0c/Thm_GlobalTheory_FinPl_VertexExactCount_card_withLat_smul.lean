@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_0c.Thm_GlobalTheory_FinPl_VertexExactCount_card_withLat_smul
 -- name    : GlobalTheory.FinPl.VertexExactCount.card_withLat_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:37:06.600853+00:00
 -- url     : https://prove2.me/theorems/dd0c1276-8257-5c66-b588-b22e6ad5d258

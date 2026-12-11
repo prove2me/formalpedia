@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ea.Thm_GlobalTheory_DRFlag_StepAtlas_exists_stepAtlas
 -- name    : GlobalTheory.DRFlag.StepAtlas.exists_stepAtlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:36:39.331765+00:00
 -- url     : https://prove2.me/theorems/43ea9773-ef13-5bcc-b70b-0167359c75b0

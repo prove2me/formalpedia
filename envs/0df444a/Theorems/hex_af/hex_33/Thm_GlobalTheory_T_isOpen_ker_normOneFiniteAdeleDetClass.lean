@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_33.Thm_GlobalTheory_T_isOpen_ker_normOneFiniteAdeleDetClass
 -- name    : GlobalTheory.T.isOpen_ker_normOneFiniteAdeleDetClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:40:23.399342+00:00
 -- url     : https://prove2.me/theorems/af33ede6-ad90-54d3-9768-029a52782a8e

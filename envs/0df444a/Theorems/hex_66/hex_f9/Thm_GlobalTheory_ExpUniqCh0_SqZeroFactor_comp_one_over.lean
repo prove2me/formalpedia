@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f9.Thm_GlobalTheory_ExpUniqCh0_SqZeroFactor_comp_one_over
 -- name    : GlobalTheory.ExpUniqCh0.SqZeroFactor.comp_one_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:03:54.95391+00:00
 -- url     : https://prove2.me/theorems/66f9266c-da34-55dd-aa88-a709030dce19

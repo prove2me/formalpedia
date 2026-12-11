@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_27.Thm_GlobalTheory_ShareOn_Reading_mem_dom_iff
 -- name    : GlobalTheory.ShareOn.Reading.mem_dom_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:17:44.211525+00:00
 -- url     : https://prove2.me/theorems/d3272c79-d792-5b33-a411-a8039f6a4d29

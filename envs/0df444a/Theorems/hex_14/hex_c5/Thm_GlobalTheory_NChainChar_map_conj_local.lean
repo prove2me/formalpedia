@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c5.Thm_GlobalTheory_NChainChar_map_conj_local
 -- name    : GlobalTheory.NChainChar.map_conj_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:39:07.750723+00:00
 -- url     : https://prove2.me/theorems/14c522f9-906e-57ee-a0d9-7262f9df9716

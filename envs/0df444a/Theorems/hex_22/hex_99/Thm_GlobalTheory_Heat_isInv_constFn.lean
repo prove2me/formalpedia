@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_99.Thm_GlobalTheory_Heat_isInv_constFn
 -- name    : GlobalTheory.Heat.isInv_constFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:37:03.174997+00:00
 -- url     : https://prove2.me/theorems/229963d1-2c1f-5102-8800-ecfd0ff7aed4

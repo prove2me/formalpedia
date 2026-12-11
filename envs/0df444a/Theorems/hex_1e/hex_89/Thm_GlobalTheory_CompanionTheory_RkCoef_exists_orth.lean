@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_89.Thm_GlobalTheory_CompanionTheory_RkCoef_exists_orth
 -- name    : GlobalTheory.CompanionTheory.RkCoef.exists_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:16:56.907935+00:00
 -- url     : https://prove2.me/theorems/1e892acf-6311-5050-81f2-1f59089ed94e

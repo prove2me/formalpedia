@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1d.Thm_GlobalTheory_ThetaInter_inter_eq_sum_reps
 -- name    : GlobalTheory.ThetaInter.inter_eq_sum_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:35:53.714892+00:00
 -- url     : https://prove2.me/theorems/931d0f9e-d4de-54bf-9822-e3c520aadf70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_b7.Thm_KeylQIT_Channels_proposition_2_2_1
 -- name    : KeylQIT.Channels.proposition_2_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:18:35.576212+00:00
 -- url     : https://prove2.me/theorems/a9b7c270-6d90-530f-b998-3f909bc1faac

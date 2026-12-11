@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_43.Thm_GlobalTheory_LocComm_mul_comm_of_isLocEnv
 -- name    : GlobalTheory.LocComm.mul_comm_of_isLocEnv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:53:29.069477+00:00
 -- url     : https://prove2.me/theorems/d343203e-dbaf-5172-82d4-f9fc202c01e0

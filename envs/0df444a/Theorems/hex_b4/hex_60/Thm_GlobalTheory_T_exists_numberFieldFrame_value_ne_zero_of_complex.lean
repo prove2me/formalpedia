@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_60.Thm_GlobalTheory_T_exists_numberFieldFrame_value_ne_zero_of_complex
 -- name    : GlobalTheory.T.exists_numberFieldFrame_value_ne_zero_of_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:57:44.054547+00:00
 -- url     : https://prove2.me/theorems/b46084c3-0425-5499-a4ff-72d7584a33f2

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Mata2024.remark4_5
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-10T12:57:15.072364+00:00
 -- url     : https://prove2.me/submissions/ee98c49e-ac53-4dfd-947c-a86f365c1e12
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_18.hex_06.Thm_Mata2024_hat_properties
 import Theorems.hex_15.hex_d4.Thm_Mata2024_theorem3_1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_36.Thm_GlobalTheory_T_eventual_small_of_parts
 -- name    : GlobalTheory.T.eventual_small_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:16:47.835136+00:00
 -- url     : https://prove2.me/theorems/3e3600d8-c926-592a-bf59-6c04194b68fa

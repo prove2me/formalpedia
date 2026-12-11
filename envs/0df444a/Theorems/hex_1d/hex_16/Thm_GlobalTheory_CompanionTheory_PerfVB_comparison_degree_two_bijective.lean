@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_16.Thm_GlobalTheory_CompanionTheory_PerfVB_comparison_degree_two_bijective
 -- name    : GlobalTheory.CompanionTheory.PerfVB.comparison_degree_two_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:28:53.366549+00:00
 -- url     : https://prove2.me/theorems/1d16c5e3-9209-5cb1-8e95-18b4ddee1b99

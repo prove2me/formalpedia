@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_47.Thm_Mata2024_Bridges_finiteRewardRepresentation
 -- name    : Mata2024.Bridges.finiteRewardRepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:35:50.3926+00:00
 -- url     : https://prove2.me/theorems/de470c40-6b5d-5ee7-aab7-19db90e76bfa

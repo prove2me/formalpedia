@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e7.Thm_GlobalTheory_RefSum_NumSizes_dim_eq
 -- name    : GlobalTheory.RefSum.NumSizes.dim_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:12:11.448614+00:00
 -- url     : https://prove2.me/theorems/9fe7f833-5443-5d72-8827-db8a4ba5dc97

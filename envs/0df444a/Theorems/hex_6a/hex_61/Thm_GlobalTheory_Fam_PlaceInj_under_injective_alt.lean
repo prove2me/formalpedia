@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_61.Thm_GlobalTheory_Fam_PlaceInj_under_injective_alt
 -- name    : GlobalTheory.Fam.PlaceInj.under_injective_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:26:09.571919+00:00
 -- url     : https://prove2.me/theorems/6a61fa1a-7e8b-5914-b5b7-218dde6deab2

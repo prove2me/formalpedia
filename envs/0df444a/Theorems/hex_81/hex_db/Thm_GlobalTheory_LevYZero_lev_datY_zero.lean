@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_db.Thm_GlobalTheory_LevYZero_lev_datY_zero
 -- name    : GlobalTheory.LevYZero.lev_datY_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:29:10.101509+00:00
 -- url     : https://prove2.me/theorems/81db42b6-6f5d-5870-9e83-0afc67e3aae0

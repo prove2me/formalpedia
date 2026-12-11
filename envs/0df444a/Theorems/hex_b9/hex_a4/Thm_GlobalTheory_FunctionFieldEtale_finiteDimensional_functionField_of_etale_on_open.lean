@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_a4.Thm_GlobalTheory_FunctionFieldEtale_finiteDimensional_functionField_of_etale_on_open
 -- name    : GlobalTheory.FunctionFieldEtale.finiteDimensional_functionField_of_etale_on_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:20:58.745712+00:00
 -- url     : https://prove2.me/theorems/b9a4a5fb-800e-5f0f-b5b7-f09520d5fb94

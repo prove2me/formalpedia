@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8a.Thm_GlobalTheory_AdForm_JetRead_fockScale_inv
 -- name    : GlobalTheory.AdForm.JetRead.fockScale_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:10:08.407235+00:00
 -- url     : https://prove2.me/theorems/d58a566e-46ff-5a2f-9742-c814527af1db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_8f.Thm_GlobalTheory_PhiTLat_latAd_fg
 -- name    : GlobalTheory.PhiTLat.latAd_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:24:19.866592+00:00
 -- url     : https://prove2.me/theorems/9b8f601e-f1ff-5a3b-8b30-9e47fc13f7bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a3.Thm_GlobalTheory_LocSuppTw_idemSum_left
 -- name    : GlobalTheory.LocSuppTw.idemSum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:36:14.550119+00:00
 -- url     : https://prove2.me/theorems/67a35b46-446c-5b5d-944c-24fe0d255693

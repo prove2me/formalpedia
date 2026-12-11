@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_dc.Thm_GlobalTheory_FrobOrbit_card_ringHom_le
 -- name    : GlobalTheory.FrobOrbit.card_ringHom_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:07:02.320932+00:00
 -- url     : https://prove2.me/theorems/2ddc6770-414f-5ed4-8fa5-35d2c11420f5

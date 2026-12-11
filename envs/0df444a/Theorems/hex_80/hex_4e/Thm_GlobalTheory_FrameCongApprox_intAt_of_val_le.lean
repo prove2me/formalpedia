@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_4e.Thm_GlobalTheory_FrameCongApprox_intAt_of_val_le
 -- name    : GlobalTheory.FrameCongApprox.intAt_of_val_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:55:31.86182+00:00
 -- url     : https://prove2.me/theorems/804e76b6-d4a5-573c-9278-12e9d18d995d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_5b.Thm_GlobalTheory_StMoves_exists_supp_vecLoc_eq
 -- name    : GlobalTheory.StMoves.exists_supp_vecLoc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:36:53.58306+00:00
 -- url     : https://prove2.me/theorems/e05b249d-7e2a-58bb-88f1-99a2528ba5ab

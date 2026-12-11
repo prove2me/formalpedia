@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_01.Thm_GlobalTheory_CompanionTheory_FnDesc_triv_of_invariant_gen
 -- name    : GlobalTheory.CompanionTheory.FnDesc.triv_of_invariant_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:47:41.962108+00:00
 -- url     : https://prove2.me/theorems/a40167c0-427f-579f-be8b-777e4f742dea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_b8.Thm_GlobalTheory_CompanionTheory_WSum_tq_path
 -- name    : GlobalTheory.CompanionTheory.WSum.tq_path
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:37:06.868484+00:00
 -- url     : https://prove2.me/theorems/5fb8ea89-a6f7-5d8b-bedb-d8a47c317d98

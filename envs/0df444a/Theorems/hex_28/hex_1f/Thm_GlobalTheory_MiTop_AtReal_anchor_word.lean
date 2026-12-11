@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1f.Thm_GlobalTheory_MiTop_AtReal_anchor_word
 -- name    : GlobalTheory.MiTop.AtReal.anchor_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:04:02.326203+00:00
 -- url     : https://prove2.me/theorems/281f6b77-db19-5f05-a86d-a3e61298fa76

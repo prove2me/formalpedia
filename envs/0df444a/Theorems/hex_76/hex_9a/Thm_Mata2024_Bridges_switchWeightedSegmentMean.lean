@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_9a.Thm_Mata2024_Bridges_switchWeightedSegmentMean
 -- name    : Mata2024.Bridges.switchWeightedSegmentMean
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:44:24.650289+00:00
 -- url     : https://prove2.me/theorems/769ab894-ed6c-534a-850a-81ec52421489

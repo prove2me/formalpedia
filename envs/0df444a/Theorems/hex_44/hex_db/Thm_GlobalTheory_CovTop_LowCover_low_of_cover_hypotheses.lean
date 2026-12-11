@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_db.Thm_GlobalTheory_CovTop_LowCover_low_of_cover_hypotheses
 -- name    : GlobalTheory.CovTop.LowCover.low_of_cover_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:54:59.899041+00:00
 -- url     : https://prove2.me/theorems/44db7681-dca5-5f0a-ad9c-7cb23b403c38

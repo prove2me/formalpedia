@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_93.Thm_Mata2024_Bridges_upperReflectionRestartAtTime
 -- name    : Mata2024.Bridges.upperReflectionRestartAtTime
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:23:10.492634+00:00
 -- url     : https://prove2.me/theorems/5793a763-7a4c-55ab-84e2-e9052cb76213

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_51.Thm_GlobalTheory_CompanionTheory_HopfLe_exact_of_stein
 -- name    : GlobalTheory.CompanionTheory.HopfLe.exact_of_stein
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:15:11.148469+00:00
 -- url     : https://prove2.me/theorems/d95164bd-caa7-587f-a8b3-24dc24f5bc8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f0.Thm_GlobalTheory_SeeSaw_SplitLat_mulVec_eq_sum_colMul
 -- name    : GlobalTheory.SeeSaw.SplitLat.mulVec_eq_sum_colMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:34:44.284625+00:00
 -- url     : https://prove2.me/theorems/eaf0ec7a-aff5-5d18-9b8f-7ba71ca4d976

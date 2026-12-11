@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_09.Thm_Formalism_L2_Col_hs_tilG
 -- name    : Formalism.L2.Col.hs_tilG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:37:37.592089+00:00
 -- url     : https://prove2.me/theorems/ae094360-ee30-5e66-bac5-e2fc15dac95d

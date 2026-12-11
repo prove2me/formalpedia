@@ -17235,7 +17235,7 @@
 {"parent": "GlobalTheory.CharDepth.colength_bound_at_two", "child": "Development_AbelianVarietyTheory_Definitions_Jets_TwoPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharDepth.colength_bound_at_two", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_ConnectionKillsSeries", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharDepth.colength_bound_at_two", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsCmTypeEmbeddingsIntoValuationRingStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CharDepth.colength_bound_at_two", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
+{"parent": "GlobalTheory.CharDepth.colength_bound_at_two", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharDepth.colength_bound_at_two", "child": "Development_AutomorphicArithmetic_CMTraceForms_Places", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharDepth.colength_bound_at_two", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_IntegralChartColengthBoundPrimeTwo", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEst.W.piInf_fi", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsOpenNsmulAdelicCompletionOfVectorSet", "via": ["solution", "statement"]}

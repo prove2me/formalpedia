@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_93.Thm_GlobalTheory_SeeSaw_comb_conv
 -- name    : GlobalTheory.SeeSaw.comb_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:12:45.887267+00:00
 -- url     : https://prove2.me/theorems/6693bb38-5c5b-5d05-888d-b3257f03e2dc

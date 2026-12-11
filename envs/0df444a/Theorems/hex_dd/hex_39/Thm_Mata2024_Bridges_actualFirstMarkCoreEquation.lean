@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_39.Thm_Mata2024_Bridges_actualFirstMarkCoreEquation
 -- name    : Mata2024.Bridges.actualFirstMarkCoreEquation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:36:45.798402+00:00
 -- url     : https://prove2.me/theorems/dd39d425-3db3-5fb6-aad4-74c815b64417

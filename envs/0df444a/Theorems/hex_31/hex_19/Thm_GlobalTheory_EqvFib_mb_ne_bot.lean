@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_19.Thm_GlobalTheory_EqvFib_mb_ne_bot
 -- name    : GlobalTheory.EqvFib.mb_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:00:52.445004+00:00
 -- url     : https://prove2.me/theorems/31190622-bde0-58a5-b12a-fb10314d9ff1

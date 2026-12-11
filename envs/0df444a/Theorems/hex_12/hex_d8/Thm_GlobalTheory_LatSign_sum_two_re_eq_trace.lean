@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d8.Thm_GlobalTheory_LatSign_sum_two_re_eq_trace
 -- name    : GlobalTheory.LatSign.sum_two_re_eq_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:51:31.724462+00:00
 -- url     : https://prove2.me/theorems/12d8f360-46c9-55bd-885e-c4c15a24e555

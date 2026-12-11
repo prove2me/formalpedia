@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_03.Thm_GlobalTheory_CompanionTheory_Ar_Flat_ChartFamily_exists_model_chart
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.ChartFamily.exists_model_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:04:33.367486+00:00
 -- url     : https://prove2.me/theorems/65033957-82ff-5551-9531-bd77702663b6

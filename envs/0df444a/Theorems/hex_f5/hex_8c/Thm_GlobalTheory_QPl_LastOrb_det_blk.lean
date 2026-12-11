@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8c.Thm_GlobalTheory_QPl_LastOrb_det_blk
 -- name    : GlobalTheory.QPl.LastOrb.det_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:06:26.97499+00:00
 -- url     : https://prove2.me/theorems/f58c162e-5f3e-5591-935b-75216bfe98f3

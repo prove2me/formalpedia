@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_17.Thm_RootFieldNumerics_Pts_isHolTo_of_local
 -- name    : RootFieldNumerics.Pts.isHolTo_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:29:47.572035+00:00
 -- url     : https://prove2.me/theorems/371728cf-0439-57da-85a3-a097ba0b12d3

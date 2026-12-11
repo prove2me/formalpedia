@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c5.Thm_GlobalTheory_LocM_Cht_GoodOfZero_abOfTriv
 -- name    : GlobalTheory.LocM.Cht.GoodOfZero.abOfTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:06:08.032019+00:00
 -- url     : https://prove2.me/theorems/afc50da8-7bb8-547a-91ce-6d6d71caa33a

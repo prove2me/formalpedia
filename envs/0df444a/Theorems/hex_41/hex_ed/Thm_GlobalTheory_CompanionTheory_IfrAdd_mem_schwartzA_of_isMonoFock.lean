@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ed.Thm_GlobalTheory_CompanionTheory_IfrAdd_mem_schwartzA_of_isMonoFock
 -- name    : GlobalTheory.CompanionTheory.IfrAdd.mem_schwartzA_of_isMonoFock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:17:24.774738+00:00
 -- url     : https://prove2.me/theorems/41ed5384-b4a4-5466-9a40-98a60875c258

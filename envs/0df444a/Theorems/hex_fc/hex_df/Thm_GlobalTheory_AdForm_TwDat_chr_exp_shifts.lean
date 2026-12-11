@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_df.Thm_GlobalTheory_AdForm_TwDat_chr_exp_shifts
 -- name    : GlobalTheory.AdForm.TwDat.chr_exp_shifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:56:57.646323+00:00
 -- url     : https://prove2.me/theorems/fcdfc894-0919-5f96-b40a-322f4619cea0

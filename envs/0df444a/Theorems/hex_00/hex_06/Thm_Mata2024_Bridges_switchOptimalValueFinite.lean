@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_06.Thm_Mata2024_Bridges_switchOptimalValueFinite
 -- name    : Mata2024.Bridges.switchOptimalValueFinite
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:35:43.762114+00:00
 -- url     : https://prove2.me/theorems/00066965-496f-546a-a0dc-db4c88bbe361

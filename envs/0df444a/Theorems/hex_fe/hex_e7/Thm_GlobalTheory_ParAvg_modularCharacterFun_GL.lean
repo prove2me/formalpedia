@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e7.Thm_GlobalTheory_ParAvg_modularCharacterFun_GL
 -- name    : GlobalTheory.ParAvg.modularCharacterFun_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:15:22.712288+00:00
 -- url     : https://prove2.me/theorems/fee7d008-9579-52e5-887c-f8f0ecc17545

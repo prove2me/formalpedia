@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Mata2024.map_value_bounds
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-10T19:38:26.269582+00:00
 -- url     : https://prove2.me/submissions/e2b334b7-2bf5-4f21-b353-9547894f8a70
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_00.hex_06.Thm_Mata2024_Bridges_switchOptimalValueFinite
 import Theorems.hex_f9.hex_25.Thm_Mata2024_Bridges_switchOptimalValueSlopes

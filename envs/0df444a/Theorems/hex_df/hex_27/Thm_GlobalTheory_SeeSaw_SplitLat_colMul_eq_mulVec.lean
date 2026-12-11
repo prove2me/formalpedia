@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_27.Thm_GlobalTheory_SeeSaw_SplitLat_colMul_eq_mulVec
 -- name    : GlobalTheory.SeeSaw.SplitLat.colMul_eq_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:31:32.681595+00:00
 -- url     : https://prove2.me/theorems/df270cd8-ce92-56d1-bc5b-0931d5d76ead

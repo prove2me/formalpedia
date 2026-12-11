@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_7a.Thm_GlobalTheory_AscFin_UnitaryEmbeddingLine_exists_coeff
 -- name    : GlobalTheory.AscFin.UnitaryEmbeddingLine.exists_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:38:47.161989+00:00
 -- url     : https://prove2.me/theorems/957aa010-69b9-5376-8b7e-0f7063f3a397

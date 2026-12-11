@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_01.Thm_GlobalTheory_AdForm_JetRead_formAt_eq
 -- name    : GlobalTheory.AdForm.JetRead.formAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:03:35.293127+00:00
 -- url     : https://prove2.me/theorems/1d011df7-77d8-507b-9afb-19f532615cc7

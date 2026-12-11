@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9e.Thm_GlobalTheory_Mem_R3_RecPinsTie_main_alt_alt
 -- name    : GlobalTheory.Mem.R3.RecPinsTie.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:52:03.524966+00:00
 -- url     : https://prove2.me/theorems/7f9e9fec-cfe3-5922-b172-0596d89d05de

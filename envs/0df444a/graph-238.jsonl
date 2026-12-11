@@ -76008,7 +76008,7 @@
 {"parent": "LoeffenRenaud2010.Bridges.actual_first_primitive_residual", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "AmortChanDiv.corollary_23", "child": "AmortChanDiv_Discrimination", "via": ["statement"]}
 {"parent": "AmortChanDiv.corollary_23", "child": "AmortChanDiv_ChannelDivergences", "via": ["statement"]}
-{"parent": "BipartiteQS.SchurWeyl.theorem_1_3", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["statement"]}
+{"parent": "BipartiteQS.SchurWeyl.theorem_1_3", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["solution", "statement"]}
 {"parent": "EffectiveSubspace_Arithmetic_Roth_Subspace_leftHandSide_v2", "child": "EffectiveSubspace_Arithmetic_Roth_Subspace_finiteNorm_v2", "via": ["statement"]}
 {"parent": "EffectiveSubspace_Arithmetic_Roth_Subspace_leftHandSide_v2", "child": "EffectiveSubspace_Arithmetic_Roth_Subspace_infiniteNorm_v2", "via": ["statement"]}
 {"parent": "CumulantFermion.lemma_4_7", "child": "CumulantFermion_Green", "via": ["statement"]}
@@ -77500,8 +77500,8 @@
 {"parent": "SutterCapApprox.lemma_4_10", "child": "SuperaddPerm_QuantumBasics", "via": ["statement"]}
 {"parent": "SutterCapApprox.lemma_4_10", "child": "WildeQIT_EntBreaking_IsQuantumChannel", "via": ["statement"]}
 {"parent": "SutterCapApprox.lemma_4_10", "child": "SutterCapApprox_Continuous", "via": ["statement"]}
-{"parent": "QDriftConc.lemma_3_6", "child": "QDriftCompiler_Channels", "via": ["statement"]}
-{"parent": "QDriftConc.lemma_3_6", "child": "QDriftConc_Basic", "via": ["statement"]}
+{"parent": "QDriftConc.lemma_3_6", "child": "QDriftCompiler_Channels", "via": ["solution", "statement"]}
+{"parent": "QDriftConc.lemma_3_6", "child": "QDriftConc_Basic", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4296", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Common_Corollaries_IsModelAt", "child": "Common_Corollaries_IntegralAt", "via": ["statement"]}
 {"parent": "QReadingCap_Bosonic", "child": "QReadingCap_Operators", "via": ["statement"]}
@@ -83554,7 +83554,7 @@
 {"parent": "GaussFlowTest_Basic", "child": "GaussTesting_rejProb", "via": ["statement"]}
 {"parent": "GaussFlowTest_Basic", "child": "GaussTesting_symSub", "via": ["statement"]}
 {"parent": "GaussFlowTest_Basic", "child": "GaussTesting_proj", "via": ["statement"]}
-{"parent": "BipartiteQS.SchurWeyl.theorem_1_6", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["statement"]}
+{"parent": "BipartiteQS.SchurWeyl.theorem_1_6", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["solution", "statement"]}
 {"parent": "RenyiCMI.lemma_36", "child": "RenyiCMI_Core", "via": ["statement"]}
 {"parent": "RenyiCMI.lemma_36", "child": "RenyiCMI_Basic", "via": ["statement"]}
 {"parent": "RenyiCMI.lemma_36", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
@@ -87183,7 +87183,7 @@
 {"parent": "PottsCIZeroFree.Supplement.polydisc_high_girth", "child": "PottsCIZeroFree_Supplement_fieldNormPinned", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4943", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "YM69HeavyQuarkDiffusionCerts.table3_all_certified", "child": "HeavyQuarkDiffusionCerts_9P8AHR", "via": ["solution", "statement"]}
-{"parent": "KeylQIT.Channels.proposition_2_2_1", "child": "KeylQIT_Channels_IsSchmidtDecomposition", "via": ["statement"]}
+{"parent": "KeylQIT.Channels.proposition_2_2_1", "child": "KeylQIT_Channels_IsSchmidtDecomposition", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4621", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4723", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4684", "child": "GoldbachSieve", "via": ["solution", "statement"]}

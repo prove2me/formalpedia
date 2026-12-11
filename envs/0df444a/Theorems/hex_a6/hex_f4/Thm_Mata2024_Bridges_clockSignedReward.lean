@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f4.Thm_Mata2024_Bridges_clockSignedReward
 -- name    : Mata2024.Bridges.clockSignedReward
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:06:15.599344+00:00
 -- url     : https://prove2.me/theorems/a6f4110a-6cb2-5dc4-877d-25dcc67fc55e

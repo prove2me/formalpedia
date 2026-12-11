@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f2.Thm_GlobalTheory_FinPl_movesLocal_supp_iff
 -- name    : GlobalTheory.FinPl.movesLocal_supp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:53:42.14591+00:00
 -- url     : https://prove2.me/theorems/eff23753-fc75-54e8-a92b-515c04b81b54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ef.Thm_Mata2024_lemma3_8
 -- name    : Mata2024.lemma3_8
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:21:25.491579+00:00
 -- url     : https://prove2.me/theorems/69efd4d0-4911-5dd1-ae54-f81e2b546a7d

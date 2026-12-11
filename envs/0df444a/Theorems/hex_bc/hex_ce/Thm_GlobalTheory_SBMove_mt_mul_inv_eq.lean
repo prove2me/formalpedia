@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ce.Thm_GlobalTheory_SBMove_mt_mul_inv_eq
 -- name    : GlobalTheory.SBMove.mt_mul_inv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:06:13.374323+00:00
 -- url     : https://prove2.me/theorems/bccee082-9b19-562c-aecd-a3e5cd4ffb30

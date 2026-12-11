@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d0.Thm_GlobalTheory_LogKSDiv_DetChange_flatFrame_eq
 -- name    : GlobalTheory.LogKSDiv.DetChange.flatFrame_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:07:56.008286+00:00
 -- url     : https://prove2.me/theorems/a1d0b11e-83a2-5f2a-90f2-0b203bf98ad2

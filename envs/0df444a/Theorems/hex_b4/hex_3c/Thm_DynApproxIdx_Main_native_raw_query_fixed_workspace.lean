@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_3c.Thm_DynApproxIdx_Main_native_raw_query_fixed_workspace
 -- name    : DynApproxIdx.Main.native_raw_query_fixed_workspace
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T17:41:40.414745+00:00
 -- url     : https://prove2.me/theorems/b43cfa29-d1ea-56a4-a249-892ffd619cba

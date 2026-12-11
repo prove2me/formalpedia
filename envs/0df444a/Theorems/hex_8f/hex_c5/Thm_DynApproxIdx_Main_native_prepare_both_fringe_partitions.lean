@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c5.Thm_DynApproxIdx_Main_native_prepare_both_fringe_partitions
 -- name    : DynApproxIdx.Main.native_prepare_both_fringe_partitions
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T17:57:07.277669+00:00
 -- url     : https://prove2.me/theorems/8fc5fef2-a388-599c-b982-c1ec0f729a40

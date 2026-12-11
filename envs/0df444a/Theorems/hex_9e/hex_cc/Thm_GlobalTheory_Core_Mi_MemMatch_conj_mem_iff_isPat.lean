@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_cc.Thm_GlobalTheory_Core_Mi_MemMatch_conj_mem_iff_isPat
 -- name    : GlobalTheory.Core.Mi.MemMatch.conj_mem_iff_isPat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:33:23.469825+00:00
 -- url     : https://prove2.me/theorems/9eccb69e-bc53-5dcb-afb5-196729868830

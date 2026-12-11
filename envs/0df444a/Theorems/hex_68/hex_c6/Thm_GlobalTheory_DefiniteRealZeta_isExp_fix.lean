@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c6.Thm_GlobalTheory_DefiniteRealZeta_isExp_fix
 -- name    : GlobalTheory.DefiniteRealZeta.isExp_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:57:36.924028+00:00
 -- url     : https://prove2.me/theorems/68c6e967-f426-56c3-a79d-b3537f1b17bb

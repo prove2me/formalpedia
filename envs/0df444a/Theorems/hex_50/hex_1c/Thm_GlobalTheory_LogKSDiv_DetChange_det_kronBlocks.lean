@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_1c.Thm_GlobalTheory_LogKSDiv_DetChange_det_kronBlocks
 -- name    : GlobalTheory.LogKSDiv.DetChange.det_kronBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:00:05.858754+00:00
 -- url     : https://prove2.me/theorems/501cbe8b-f638-5588-871b-3226acdc1c5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_99.Thm_GlobalTheory_GaussUnit_unitOff_prod_gaussSum
 -- name    : GlobalTheory.GaussUnit.unitOff_prod_gaussSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:12:05.199021+00:00
 -- url     : https://prove2.me/theorems/e499fd1f-ec49-5b08-89e8-07ba3bb0942e

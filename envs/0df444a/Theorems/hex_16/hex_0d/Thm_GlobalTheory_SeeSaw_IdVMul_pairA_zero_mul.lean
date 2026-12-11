@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_0d.Thm_GlobalTheory_SeeSaw_IdVMul_pairA_zero_mul
 -- name    : GlobalTheory.SeeSaw.IdVMul.pairA_zero_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:04:05.637736+00:00
 -- url     : https://prove2.me/theorems/160d3acc-d600-5dd7-90e7-f3cf3473db62

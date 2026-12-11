@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_71.Thm_GlobalTheory_CovTop_WtShape_unit_eq
 -- name    : GlobalTheory.CovTop.WtShape.unit_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:43:06.87343+00:00
 -- url     : https://prove2.me/theorems/0f71df08-5f8e-5607-96af-38ce6d3632de

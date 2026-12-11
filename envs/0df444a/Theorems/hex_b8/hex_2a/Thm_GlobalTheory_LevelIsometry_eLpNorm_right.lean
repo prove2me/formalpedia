@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_2a.Thm_GlobalTheory_LevelIsometry_eLpNorm_right
 -- name    : GlobalTheory.LevelIsometry.eLpNorm_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:27:39.962802+00:00
 -- url     : https://prove2.me/theorems/b82a5118-22a4-5692-844b-a00cd06385a3

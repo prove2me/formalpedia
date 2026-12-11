@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c1.Thm_GlobalTheory_SummandEig_extV_inf
 -- name    : GlobalTheory.SummandEig.extV_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:43:39.9342+00:00
 -- url     : https://prove2.me/theorems/a3c14d3d-39f3-5b85-8eb8-733f28033ed8

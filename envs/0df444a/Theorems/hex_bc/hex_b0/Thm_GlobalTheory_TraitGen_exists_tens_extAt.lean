@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b0.Thm_GlobalTheory_TraitGen_exists_tens_extAt
 -- name    : GlobalTheory.TraitGen.exists_tens_extAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:31:19.086334+00:00
 -- url     : https://prove2.me/theorems/bcb0746a-2c35-5a8e-ba3f-448831696059

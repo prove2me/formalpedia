@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_11.Thm_GlobalTheory_DRFlag_Spez_natTo_specialise
 -- name    : GlobalTheory.DRFlag.Spez.natTo_specialise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:39:54.47648+00:00
 -- url     : https://prove2.me/theorems/4d117ad4-ad76-5495-b69a-8dec4f9e712d

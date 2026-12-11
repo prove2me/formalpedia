@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_2a.Thm_GlobalTheory_CompanionTheory_HopfLe_exists_factor_of_exact_isField
 -- name    : GlobalTheory.CompanionTheory.HopfLe.exists_factor_of_exact_isField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:22:47.449646+00:00
 -- url     : https://prove2.me/theorems/af2a086b-ab97-5711-90ff-53dc0c79bf88

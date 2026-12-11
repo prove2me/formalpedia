@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_00.Thm_GlobalTheory_PDivGroup_liftSemi_frobTwist_rig_bijective
 -- name    : GlobalTheory.PDivGroup.liftSemi_frobTwist_rig_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:56:10.96261+00:00
 -- url     : https://prove2.me/theorems/c300050f-f315-507f-a12b-61e10118899d

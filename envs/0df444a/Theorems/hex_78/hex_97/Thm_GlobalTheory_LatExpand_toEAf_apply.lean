@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_97.Thm_GlobalTheory_LatExpand_toEAf_apply
 -- name    : GlobalTheory.LatExpand.toEAf_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:35:36.004837+00:00
 -- url     : https://prove2.me/theorems/7897d07e-59c4-5c84-affd-35bbd6d3c541

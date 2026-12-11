@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_91.Thm_Mata2024_Bridges_mixedGUpperCostShape
 -- name    : Mata2024.Bridges.mixedGUpperCostShape
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:49:26.76317+00:00
 -- url     : https://prove2.me/theorems/3e91bbc5-d061-56a9-9b20-5346ad900cda

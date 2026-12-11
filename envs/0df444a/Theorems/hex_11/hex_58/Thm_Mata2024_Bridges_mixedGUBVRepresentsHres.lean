@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_58.Thm_Mata2024_Bridges_mixedGUBVRepresentsHres
 -- name    : Mata2024.Bridges.mixedGUBVRepresentsHres
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:49:47.27885+00:00
 -- url     : https://prove2.me/theorems/1158a61b-e7bb-5efc-90b2-f21cc022e545

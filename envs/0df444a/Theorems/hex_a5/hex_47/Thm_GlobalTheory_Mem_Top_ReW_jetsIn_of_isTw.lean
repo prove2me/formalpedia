@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_47.Thm_GlobalTheory_Mem_Top_ReW_jetsIn_of_isTw
 -- name    : GlobalTheory.Mem.Top.ReW.jetsIn_of_isTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:50:41.115566+00:00
 -- url     : https://prove2.me/theorems/a5471f69-7110-5f9e-b0ae-7172f35513a1

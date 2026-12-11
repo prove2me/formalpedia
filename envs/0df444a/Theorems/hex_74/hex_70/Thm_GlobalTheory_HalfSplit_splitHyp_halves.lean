@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_70.Thm_GlobalTheory_HalfSplit_splitHyp_halves
 -- name    : GlobalTheory.HalfSplit.splitHyp_halves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:29:32.376637+00:00
 -- url     : https://prove2.me/theorems/7470f2b9-aaaf-58bf-a978-dbb3a63c4e11

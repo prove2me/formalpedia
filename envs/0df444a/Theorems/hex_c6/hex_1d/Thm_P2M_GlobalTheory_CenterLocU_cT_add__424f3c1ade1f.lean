@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_1d.Thm_P2M_GlobalTheory_CenterLocU_cT_add__424f3c1ade1f
 -- name    : P2M_GlobalTheory_CenterLocU_cT_add__424f3c1ade1f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:35:11.602484+00:00
 -- url     : https://prove2.me/theorems/c61dd0fe-b6d9-5124-bafb-e43e297e4ad3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_78.Thm_RootFieldNumerics_Pts_sat_iff
 -- name    : RootFieldNumerics.Pts.sat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:27:30.412026+00:00
 -- url     : https://prove2.me/theorems/037873a8-c0c0-5c4c-8343-84350da2c79a

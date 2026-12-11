@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_4b.Thm_GlobalTheory_FinPl_BasePoint_pr_e_mul
 -- name    : GlobalTheory.FinPl.BasePoint.pr_e_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:00:53.415726+00:00
 -- url     : https://prove2.me/theorems/1c4bf133-2539-5f8e-b3da-3332a560605c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_79.Thm_GlobalTheory_ConjRefTup_conjFun_sum
 -- name    : GlobalTheory.ConjRefTup.conjFun_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:25:02.15857+00:00
 -- url     : https://prove2.me/theorems/e579ef1e-df4a-5666-a71f-fc09c253889d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5c.Thm_P2M_GlobalTheory_T_one_le_dimAt__77561fbd5bc8
 -- name    : P2M_GlobalTheory_T_one_le_dimAt__77561fbd5bc8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:32:47.021023+00:00
 -- url     : https://prove2.me/theorems/9b5c3134-3154-586b-8804-4b9b8d77be38

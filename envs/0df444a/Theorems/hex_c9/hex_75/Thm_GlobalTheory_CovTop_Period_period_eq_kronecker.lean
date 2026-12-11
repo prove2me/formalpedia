@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_75.Thm_GlobalTheory_CovTop_Period_period_eq_kronecker
 -- name    : GlobalTheory.CovTop.Period.period_eq_kronecker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:43:21.34282+00:00
 -- url     : https://prove2.me/theorems/c9758db9-4813-59a0-9980-df6b1ed7eeae

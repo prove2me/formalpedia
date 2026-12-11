@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_62.Thm_GlobalTheory_TraitGen_exists_dual_gen_extAt
 -- name    : GlobalTheory.TraitGen.exists_dual_gen_extAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:14:14.952809+00:00
 -- url     : https://prove2.me/theorems/ad62dbda-c9fe-5f11-9387-826fb0aea073

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f3.Thm_GlobalTheory_Mem_R3_lower_map_sharp_ambient_tie_alt
 -- name    : GlobalTheory.Mem.R3.lower_map_sharp_ambient_tie_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:52:07.36272+00:00
 -- url     : https://prove2.me/theorems/c9f3eb43-76fc-5111-9ab7-1f01e5895cc5

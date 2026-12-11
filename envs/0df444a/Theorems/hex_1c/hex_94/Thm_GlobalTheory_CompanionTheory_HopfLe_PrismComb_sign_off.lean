@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_94.Thm_GlobalTheory_CompanionTheory_HopfLe_PrismComb_sign_off
 -- name    : GlobalTheory.CompanionTheory.HopfLe.PrismComb.sign_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:53:16.756159+00:00
 -- url     : https://prove2.me/theorems/1c94029e-e0c8-5418-b867-c09cd766266c

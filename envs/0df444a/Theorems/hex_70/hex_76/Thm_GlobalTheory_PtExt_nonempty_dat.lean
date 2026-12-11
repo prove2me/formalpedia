@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_76.Thm_GlobalTheory_PtExt_nonempty_dat
 -- name    : GlobalTheory.PtExt.nonempty_dat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:11:11.722168+00:00
 -- url     : https://prove2.me/theorems/70763604-0f41-5fc9-bad4-9435050fb1ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_79.Thm_GlobalTheory_QPl_LastOrb_isComp_inv
 -- name    : GlobalTheory.QPl.LastOrb.isComp_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:18:38.104775+00:00
 -- url     : https://prove2.me/theorems/b6790429-0597-5bb1-bb99-8428e00a7dcc

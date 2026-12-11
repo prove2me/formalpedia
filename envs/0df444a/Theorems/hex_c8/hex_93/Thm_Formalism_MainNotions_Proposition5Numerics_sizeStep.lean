@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_93.Thm_Formalism_MainNotions_Proposition5Numerics_sizeStep
 -- name    : Formalism.MainNotions.Proposition5Numerics.sizeStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:19:05.347924+00:00
 -- url     : https://prove2.me/theorems/c89347e2-cace-552d-8da1-a1f93559cd1e

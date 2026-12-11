@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b1.Thm_Mata2024_Bridges_hresMeasurableAndBounded
 -- name    : Mata2024.Bridges.hresMeasurableAndBounded
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:22:26.617705+00:00
 -- url     : https://prove2.me/theorems/ddb116a7-e7e2-5ece-ba0e-3581959a2cef

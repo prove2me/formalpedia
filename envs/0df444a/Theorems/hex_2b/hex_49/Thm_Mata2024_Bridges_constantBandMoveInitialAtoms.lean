@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_49.Thm_Mata2024_Bridges_constantBandMoveInitialAtoms
 -- name    : Mata2024.Bridges.constantBandMoveInitialAtoms
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:41:33.622141+00:00
 -- url     : https://prove2.me/theorems/2b49c24b-6cc4-5fbc-bb0c-a8c00cce5a24

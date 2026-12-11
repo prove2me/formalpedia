@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f5.Thm_Formalism_L2_Ker_Cd_gammaPExists
 -- name    : Formalism.L2.Ker.Cd.gammaPExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T04:50:48.323801+00:00
 -- url     : https://prove2.me/theorems/f2f52e5b-028a-523b-9bc1-bff30b77bc4e

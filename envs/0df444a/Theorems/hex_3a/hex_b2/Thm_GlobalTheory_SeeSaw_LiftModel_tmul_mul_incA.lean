@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b2.Thm_GlobalTheory_SeeSaw_LiftModel_tmul_mul_incA
 -- name    : GlobalTheory.SeeSaw.LiftModel.tmul_mul_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:30:18.89793+00:00
 -- url     : https://prove2.me/theorems/3ab21646-58bb-5bbf-8a0a-da7e8a0ef37d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_2a.Thm_GlobalTheory_LogKS_FieldImage_inj_app
 -- name    : GlobalTheory.LogKS.FieldImage.inj_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:59:13.474774+00:00
 -- url     : https://prove2.me/theorems/5d2a624a-80ad-55b6-890f-914f4585d163

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e5.Thm_GlobalTheory_DepthRowLem_pairA_mul
 -- name    : GlobalTheory.DepthRowLem.pairA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:40:59.5756+00:00
 -- url     : https://prove2.me/theorems/a1e582ce-cc4c-5ba2-8ba8-2fd6730c225a

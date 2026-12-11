@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_72.Thm_PrettyGoodShadow_eq_11_derivative_log
 -- name    : PrettyGoodShadow.eq_11_derivative_log
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T02:24:00.34419+00:00
 -- url     : https://prove2.me/theorems/a6720341-fc8c-4472-bc4b-1fd048daf1a5

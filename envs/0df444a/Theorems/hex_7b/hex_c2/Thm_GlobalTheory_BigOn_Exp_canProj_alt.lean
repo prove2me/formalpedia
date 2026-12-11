@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c2.Thm_GlobalTheory_BigOn_Exp_canProj_alt
 -- name    : GlobalTheory.BigOn.Exp.canProj_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:43:12.252561+00:00
 -- url     : https://prove2.me/theorems/7bc29b33-7caa-5b78-9325-6d5388d161e6

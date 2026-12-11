@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_73.Thm_Mata2024_Bridges_exitOccupationSlopeContinuous
 -- name    : Mata2024.Bridges.exitOccupationSlopeContinuous
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T18:45:35.620124+00:00
 -- url     : https://prove2.me/theorems/fa733577-7277-5c62-8ffc-4edb5985c9cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_5a.Thm_DaviesMFHeis_proposition_C_5
 -- name    : DaviesMFHeis.proposition_C_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:15.003562+00:00
 -- url     : https://prove2.me/theorems/8d5ab974-0f10-5bd8-8f1e-dde7e5fa8001

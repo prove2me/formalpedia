@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c3.Thm_GlobalTheory_CompanionTheory_WTC_weilThetaConvergence_of_core
 -- name    : GlobalTheory.CompanionTheory.WTC.weilThetaConvergence_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:49:34.999367+00:00
 -- url     : https://prove2.me/theorems/fdc39ff2-d25d-5186-b8c2-3c0b0d2f4e7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_60.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_ShiftP_integral_shear
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.ShiftP.integral_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:41:36.772089+00:00
 -- url     : https://prove2.me/theorems/8160f0f6-152a-50de-8992-21f489cff1d2

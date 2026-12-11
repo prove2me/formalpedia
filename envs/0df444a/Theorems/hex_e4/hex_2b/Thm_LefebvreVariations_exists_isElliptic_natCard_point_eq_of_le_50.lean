@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_2b.Thm_LefebvreVariations_exists_isElliptic_natCard_point_eq_of_le_50
 -- name    : LefebvreVariations.exists_isElliptic_natCard_point_eq_of_le_50
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T06:46:39.387476+00:00
 -- url     : https://prove2.me/theorems/e42be3d6-0034-5647-ab56-c1c74aee2031

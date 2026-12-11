@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_12.Thm_GlobalTheory_GramAt_sumT_injective
 -- name    : GlobalTheory.GramAt.sumT_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:26:58.712839+00:00
 -- url     : https://prove2.me/theorems/fc124e04-709d-5a43-9639-e4b7f5ace4fa

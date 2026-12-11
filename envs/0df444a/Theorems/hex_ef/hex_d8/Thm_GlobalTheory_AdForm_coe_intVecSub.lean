@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d8.Thm_GlobalTheory_AdForm_coe_intVecSub
 -- name    : GlobalTheory.AdForm.coe_intVecSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:30:28.599738+00:00
 -- url     : https://prove2.me/theorems/efd81f1b-65db-5f79-88a1-cac6a032c5e6

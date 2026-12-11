@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_99.Thm_GlobalTheory_FinPl_Vertex_neg_one_smul_pair
 -- name    : GlobalTheory.FinPl.Vertex.neg_one_smul_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:24:50.423223+00:00
 -- url     : https://prove2.me/theorems/719973cb-6412-5756-aa84-c0ffba04fab4

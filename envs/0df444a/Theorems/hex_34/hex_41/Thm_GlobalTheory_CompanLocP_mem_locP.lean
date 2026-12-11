@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_41.Thm_GlobalTheory_CompanLocP_mem_locP
 -- name    : GlobalTheory.CompanLocP.mem_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:37:12.549257+00:00
 -- url     : https://prove2.me/theorems/3441a3f2-de8c-5362-b641-15719351ff87

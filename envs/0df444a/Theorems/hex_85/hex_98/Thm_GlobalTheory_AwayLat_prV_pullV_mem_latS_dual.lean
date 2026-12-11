@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_98.Thm_GlobalTheory_AwayLat_prV_pullV_mem_latS_dual
 -- name    : GlobalTheory.AwayLat.prV_pullV_mem_latS_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:38:43.07975+00:00
 -- url     : https://prove2.me/theorems/85988c9e-ed94-5b70-82e6-aff5472b2941

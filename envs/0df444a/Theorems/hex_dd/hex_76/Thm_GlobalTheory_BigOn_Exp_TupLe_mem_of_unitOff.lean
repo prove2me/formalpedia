@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_76.Thm_GlobalTheory_BigOn_Exp_TupLe_mem_of_unitOff
 -- name    : GlobalTheory.BigOn.Exp.TupLe.mem_of_unitOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:15:18.040737+00:00
 -- url     : https://prove2.me/theorems/dd763208-b1da-5aa7-8173-212225608ba3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_af.Thm_GlobalTheory_CompanionTheory_HopfLe_L1_pullback_naturality
 -- name    : GlobalTheory.CompanionTheory.HopfLe.L1_pullback_naturality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:08:45.69261+00:00
 -- url     : https://prove2.me/theorems/bbaf40b4-0f6e-5a55-88b1-f6a5242bd225

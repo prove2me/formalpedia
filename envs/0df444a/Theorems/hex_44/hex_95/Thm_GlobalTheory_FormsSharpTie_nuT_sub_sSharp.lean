@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_95.Thm_GlobalTheory_FormsSharpTie_nuT_sub_sSharp
 -- name    : GlobalTheory.FormsSharpTie.nuT_sub_sSharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:33:15.39449+00:00
 -- url     : https://prove2.me/theorems/449542e9-197b-5787-bdce-d3e068e9a9f3

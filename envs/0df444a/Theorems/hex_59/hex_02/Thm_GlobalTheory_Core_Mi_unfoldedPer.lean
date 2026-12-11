@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_02.Thm_GlobalTheory_Core_Mi_unfoldedPer
 -- name    : GlobalTheory.Core.Mi.unfoldedPer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:12:16.6674+00:00
 -- url     : https://prove2.me/theorems/5902fb47-2ebf-54df-9866-f090562d22eb

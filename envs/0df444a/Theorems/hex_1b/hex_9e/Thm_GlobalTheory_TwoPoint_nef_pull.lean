@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_9e.Thm_GlobalTheory_TwoPoint_nef_pull
 -- name    : GlobalTheory.TwoPoint.nef_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:37:34.501198+00:00
 -- url     : https://prove2.me/theorems/1b9ef678-6d69-5fbb-ac82-eccf4c76daba

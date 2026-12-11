@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ae.Thm_GlobalTheory_AdForm_TwDat_chr_root_mul_base
 -- name    : GlobalTheory.AdForm.TwDat.chr_root_mul_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:20:20.570683+00:00
 -- url     : https://prove2.me/theorems/60aeddc2-72ea-5f3f-a32f-eea332a27ea8

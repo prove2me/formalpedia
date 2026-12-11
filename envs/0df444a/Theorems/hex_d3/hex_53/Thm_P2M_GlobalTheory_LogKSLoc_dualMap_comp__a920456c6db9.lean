@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_53.Thm_P2M_GlobalTheory_LogKSLoc_dualMap_comp__a920456c6db9
 -- name    : P2M_GlobalTheory_LogKSLoc_dualMap_comp__a920456c6db9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:30:40.949252+00:00
 -- url     : https://prove2.me/theorems/d3539c3f-fc52-5b7f-b195-b3b7e3e1b7ce

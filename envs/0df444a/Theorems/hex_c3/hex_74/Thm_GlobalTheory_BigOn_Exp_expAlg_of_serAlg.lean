@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_74.Thm_GlobalTheory_BigOn_Exp_expAlg_of_serAlg
 -- name    : GlobalTheory.BigOn.Exp.expAlg_of_serAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:53:53.078207+00:00
 -- url     : https://prove2.me/theorems/c374e85c-7201-58bf-b38c-89b9f74d0b2d

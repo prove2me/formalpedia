@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_be.Thm_GlobalTheory_CompanionTheory_Rodier_SmIntHaar_map_inv_mulVec
 -- name    : GlobalTheory.CompanionTheory.Rodier.SmIntHaar.map_inv_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:03:10.408262+00:00
 -- url     : https://prove2.me/theorems/3fbec4f7-797f-59a7-b01e-7bf243fb27bd

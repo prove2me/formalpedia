@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7b.Thm_GlobalTheory_Mem_R3_Rw_PerId_exists_crd_equiv
 -- name    : GlobalTheory.Mem.R3.Rw.PerId.exists_crd_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:08:20.184682+00:00
 -- url     : https://prove2.me/theorems/537b8b4a-8ac9-5f65-8bdd-fd18cabe33b7

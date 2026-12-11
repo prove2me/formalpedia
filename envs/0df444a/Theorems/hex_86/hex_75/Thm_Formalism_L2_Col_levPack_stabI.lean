@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_75.Thm_Formalism_L2_Col_levPack_stabI
 -- name    : Formalism.L2.Col.levPack_stabI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:38:57.460113+00:00
 -- url     : https://prove2.me/theorems/86756660-32f9-57db-aa84-97108a93e987

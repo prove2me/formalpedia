@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_cb.Thm_GlobalTheory_PullCocycle_exists_cocycle
 -- name    : GlobalTheory.PullCocycle.exists_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:43:44.757068+00:00
 -- url     : https://prove2.me/theorems/cdcb4b6b-ce99-5ba8-b0bf-77fae057df49

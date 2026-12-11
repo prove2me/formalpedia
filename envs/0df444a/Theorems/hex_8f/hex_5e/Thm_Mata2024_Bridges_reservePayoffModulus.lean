@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_5e.Thm_Mata2024_Bridges_reservePayoffModulus
 -- name    : Mata2024.Bridges.reservePayoffModulus
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:35:37.866955+00:00
 -- url     : https://prove2.me/theorems/8f5e7299-dcd0-5139-b8c2-72f5dcd0185b

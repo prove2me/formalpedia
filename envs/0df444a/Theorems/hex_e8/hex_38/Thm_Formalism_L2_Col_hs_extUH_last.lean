@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_38.Thm_Formalism_L2_Col_hs_extUH_last
 -- name    : Formalism.L2.Col.hs_extUH_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:36:18.978239+00:00
 -- url     : https://prove2.me/theorems/e8384b80-0ac1-5957-a070-ae6326c22d1b

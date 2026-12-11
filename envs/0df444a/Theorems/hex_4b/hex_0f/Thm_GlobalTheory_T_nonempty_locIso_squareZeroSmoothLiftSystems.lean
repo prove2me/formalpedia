@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_0f.Thm_GlobalTheory_T_nonempty_locIso_squareZeroSmoothLiftSystems
 -- name    : GlobalTheory.T.nonempty_locIso_squareZeroSmoothLiftSystems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:25:54.198129+00:00
 -- url     : https://prove2.me/theorems/4b0feddd-1a47-5085-8e0f-06b26fff02f5

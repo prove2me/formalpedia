@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0b.Thm_GlobalTheory_EvExtend_val_lt_one_iff
 -- name    : GlobalTheory.EvExtend.val_lt_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:40:37.377991+00:00
 -- url     : https://prove2.me/theorems/5c0b3cce-df68-533d-b7bf-7ce1bab84807

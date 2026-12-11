@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_03.Thm_Formalism_MainNotions_Proposition5Numerics_dg_surj
 -- name    : Formalism.MainNotions.Proposition5Numerics.dg_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:43:06.613637+00:00
 -- url     : https://prove2.me/theorems/530383a1-acee-5e16-8cda-e00fd3f12d1e

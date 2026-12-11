@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f5.Thm_GlobalTheory_T_schroedingerFunction_fockVector_polynomial_gaussian
 -- name    : GlobalTheory.T.schroedingerFunction_fockVector_polynomial_gaussian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:05:16.834262+00:00
 -- url     : https://prove2.me/theorems/71f538d2-eedf-5fb2-945d-491afeb8ba57

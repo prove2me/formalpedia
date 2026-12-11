@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_01.Thm_GlobalTheory_AdForm_JetRead_pr_add_left
 -- name    : GlobalTheory.AdForm.JetRead.pr_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:03:26.836991+00:00
 -- url     : https://prove2.me/theorems/78015b52-580b-543b-ae2d-0119dd856828

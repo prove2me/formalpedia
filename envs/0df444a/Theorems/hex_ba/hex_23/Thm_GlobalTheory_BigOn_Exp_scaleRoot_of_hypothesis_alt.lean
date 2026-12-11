@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_23.Thm_GlobalTheory_BigOn_Exp_scaleRoot_of_hypothesis_alt
 -- name    : GlobalTheory.BigOn.Exp.scaleRoot_of_hypothesis_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:18:01.073482+00:00
 -- url     : https://prove2.me/theorems/ba23166b-d4a2-501c-8577-307fb97fad29

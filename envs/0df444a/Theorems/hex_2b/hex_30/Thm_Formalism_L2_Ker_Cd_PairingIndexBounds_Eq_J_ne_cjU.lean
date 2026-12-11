@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_30.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_ne_cjU
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.ne_cjU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:06:11.709514+00:00
 -- url     : https://prove2.me/theorems/2b30f9e2-0ccc-5d65-bd67-0955086c104c

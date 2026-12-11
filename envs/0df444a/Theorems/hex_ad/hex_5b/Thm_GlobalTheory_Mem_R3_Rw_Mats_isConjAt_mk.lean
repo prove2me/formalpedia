@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_5b.Thm_GlobalTheory_Mem_R3_Rw_Mats_isConjAt_mk
 -- name    : GlobalTheory.Mem.R3.Rw.Mats.isConjAt_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:04:54.681162+00:00
 -- url     : https://prove2.me/theorems/ad5b6982-b6fe-552c-a80b-6337c07f5fe5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_22.Thm_GlobalTheory_CovTop_WtShape_nV_half
 -- name    : GlobalTheory.CovTop.WtShape.nV_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:50:40.063416+00:00
 -- url     : https://prove2.me/theorems/202225be-a477-5ae9-a3a3-b245128d8b51

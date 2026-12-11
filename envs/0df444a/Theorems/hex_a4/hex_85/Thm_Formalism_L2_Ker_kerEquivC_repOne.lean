@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_85.Thm_Formalism_L2_Ker_kerEquivC_repOne
 -- name    : Formalism.L2.Ker.kerEquivC_repOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:07:17.883422+00:00
 -- url     : https://prove2.me/theorems/a485fdeb-4800-53a1-b171-d4f96d46c799

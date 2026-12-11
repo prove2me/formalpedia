@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e2.Thm_ShadowTomography_QuantumLB_entropy_sigma_lower
 -- name    : ShadowTomography.QuantumLB.entropy_sigma_lower
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T01:35:04.911486+00:00
 -- url     : https://prove2.me/theorems/98e277f7-f16f-40c4-9dd5-531beecc9c53

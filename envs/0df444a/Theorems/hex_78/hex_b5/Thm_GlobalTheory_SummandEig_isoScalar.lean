@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b5.Thm_GlobalTheory_SummandEig_isoScalar
 -- name    : GlobalTheory.SummandEig.isoScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:33:21.263981+00:00
 -- url     : https://prove2.me/theorems/78b503b3-0022-59ee-bc32-6be654d6d0c3

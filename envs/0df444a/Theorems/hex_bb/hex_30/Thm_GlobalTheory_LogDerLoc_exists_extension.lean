@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_30.Thm_GlobalTheory_LogDerLoc_exists_extension
 -- name    : GlobalTheory.LogDerLoc.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:42:54.955365+00:00
 -- url     : https://prove2.me/theorems/bb30b60f-1cd3-5b2d-b86e-0565ba5b0e27

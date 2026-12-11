@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_24.Thm_GlobalTheory_QPl_LastOrb_actO_away
 -- name    : GlobalTheory.QPl.LastOrb.actO_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:08:40.576043+00:00
 -- url     : https://prove2.me/theorems/0724662e-a7ca-55e9-80e4-a36e23b50a84

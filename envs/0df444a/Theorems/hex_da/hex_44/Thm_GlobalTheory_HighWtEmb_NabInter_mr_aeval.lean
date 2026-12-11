@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_44.Thm_GlobalTheory_HighWtEmb_NabInter_mr_aeval
 -- name    : GlobalTheory.HighWtEmb.NabInter.mr_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:28:32.447882+00:00
 -- url     : https://prove2.me/theorems/da44a66f-61ee-508c-9ab6-5b4a7ee2cfb4

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Mata2024.main_results
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-10T14:57:26.80196+00:00
 -- url     : https://prove2.me/submissions/31215342-e786-4308-b01d-aa4ece15a6b9
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_49.hex_cb.Thm_Mata2024_reflection_exists
 import Theorems.hex_41.hex_e3.Thm_Mata2024_clock_reduction

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d7.Thm_GlobalTheory_NChainChar_redFn_conj_eq_one
 -- name    : GlobalTheory.NChainChar.redFn_conj_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:39:06.846975+00:00
 -- url     : https://prove2.me/theorems/7bd76f53-516a-50db-86f3-bcb2f34ab831

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_dc.Thm_GlobalTheory_RefSum_JetNum_mono
 -- name    : GlobalTheory.RefSum.JetNum.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:42:05.105107+00:00
 -- url     : https://prove2.me/theorems/84dcc66f-801b-56bb-8867-89971bfcbaea

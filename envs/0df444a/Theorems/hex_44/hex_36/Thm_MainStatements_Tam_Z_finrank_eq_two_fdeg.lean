@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_36.Thm_MainStatements_Tam_Z_finrank_eq_two_fdeg
 -- name    : MainStatements.Tam.Z.finrank_eq_two_fdeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:35:39.783703+00:00
 -- url     : https://prove2.me/theorems/4436a164-0c75-511d-8922-3b4da19f65c0

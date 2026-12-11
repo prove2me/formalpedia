@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_67.Thm_GlobalTheory_CompanionTheory_StdChart_stab_iff
 -- name    : GlobalTheory.CompanionTheory.StdChart.stab_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:50:15.695757+00:00
 -- url     : https://prove2.me/theorems/6467b8c4-c5f2-5fd1-b384-de12c95d6cef

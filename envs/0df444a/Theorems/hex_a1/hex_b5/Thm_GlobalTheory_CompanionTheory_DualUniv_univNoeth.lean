@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b5.Thm_GlobalTheory_CompanionTheory_DualUniv_univNoeth
 -- name    : GlobalTheory.CompanionTheory.DualUniv.univNoeth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:07:57.41101+00:00
 -- url     : https://prove2.me/theorems/a1b537a0-67e8-5014-9c57-32dbf4d30617

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b5.Thm_GlobalTheory_CompanionTheory_FewEq_Cochain_sum_cst_rs
 -- name    : GlobalTheory.CompanionTheory.FewEq.Cochain.sum_cst_rs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:52:05.164557+00:00
 -- url     : https://prove2.me/theorems/11b5e48c-63a9-519b-bca0-cd77675e2535

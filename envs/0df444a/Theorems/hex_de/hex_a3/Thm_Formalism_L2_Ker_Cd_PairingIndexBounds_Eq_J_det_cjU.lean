@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a3.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_det_cjU
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.det_cjU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:02:33.476226+00:00
 -- url     : https://prove2.me/theorems/dea3eff1-02ec-582a-ae26-7c0061ee2ed7

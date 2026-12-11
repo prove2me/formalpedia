@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_be.Thm_PositivityTheory_Rg_HF_GL_cuspRapidDecaySiegelGL
 -- name    : PositivityTheory.Rg.HF.GL.cuspRapidDecaySiegelGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:39:05.938556+00:00
 -- url     : https://prove2.me/theorems/08be4272-c4c3-5544-8903-960c78d87922

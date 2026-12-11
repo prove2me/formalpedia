@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f9.Thm_GlobalTheory_VacScalar_heisO_eig
 -- name    : GlobalTheory.VacScalar.heisO_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:36:49.361184+00:00
 -- url     : https://prove2.me/theorems/36f9b594-ff97-562d-9d71-55a9974a966c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a0.Thm_DynApproxIdx_Main_native_run_sampled_substring_fringe
 -- name    : DynApproxIdx.Main.native_run_sampled_substring_fringe
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T17:51:37.077241+00:00
 -- url     : https://prove2.me/theorems/e4a0a7ec-9a42-5612-a964-67079f0bfc15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b9.Thm_GlobalTheory_T_irreducible_cuspidal_smooth_module
 -- name    : GlobalTheory.T.irreducible_cuspidal_smooth_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:30:25.764986+00:00
 -- url     : https://prove2.me/theorems/4eb9e555-b1dd-593e-8c80-b4c04875572e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_23.Thm_PositivityTheory_Rg_Rs_SliceClasses_ctn_unip
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.ctn_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:34:25.290023+00:00
 -- url     : https://prove2.me/theorems/20239b71-d412-5bd3-8d82-49261612ae05

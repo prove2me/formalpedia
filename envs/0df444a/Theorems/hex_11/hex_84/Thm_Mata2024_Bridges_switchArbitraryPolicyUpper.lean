@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_84.Thm_Mata2024_Bridges_switchArbitraryPolicyUpper
 -- name    : Mata2024.Bridges.switchArbitraryPolicyUpper
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:36:52.173332+00:00
 -- url     : https://prove2.me/theorems/118492d5-e139-52ca-8411-9b7b4a3af8aa

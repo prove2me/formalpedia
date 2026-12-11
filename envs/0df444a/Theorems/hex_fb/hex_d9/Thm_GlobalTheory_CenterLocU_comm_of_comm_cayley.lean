@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d9.Thm_GlobalTheory_CenterLocU_comm_of_comm_cayley
 -- name    : GlobalTheory.CenterLocU.comm_of_comm_cayley
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:28:54.505656+00:00
 -- url     : https://prove2.me/theorems/fbd95489-0ba4-57fa-9292-e11fb9bf5380

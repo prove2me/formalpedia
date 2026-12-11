@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_72.Thm_GlobalTheory_CompanionTheory_CIFlatPf_flat_localization
 -- name    : GlobalTheory.CompanionTheory.CIFlatPf.flat_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:00:13.58712+00:00
 -- url     : https://prove2.me/theorems/f2723c2e-abf3-5931-b8a0-b4fa49f0bb93

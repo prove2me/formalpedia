@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e6.Thm_GlobalTheory_Mem_CanonicalSurjection_prod_bidFns_eq_minY
 -- name    : GlobalTheory.Mem.CanonicalSurjection.prod_bidFns_eq_minY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:45:33.547463+00:00
 -- url     : https://prove2.me/theorems/26e60184-abc1-551b-937d-15f0ed730f20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f4.Thm_GlobalTheory_ConjHalfCocycle_hO_smul_right
 -- name    : GlobalTheory.ConjHalfCocycle.hO_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:47:07.491588+00:00
 -- url     : https://prove2.me/theorems/7ff48b13-bceb-5c52-b2d6-fc2054f6c98b

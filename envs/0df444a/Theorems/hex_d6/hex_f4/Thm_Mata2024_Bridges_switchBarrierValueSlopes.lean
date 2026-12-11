@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f4.Thm_Mata2024_Bridges_switchBarrierValueSlopes
 -- name    : Mata2024.Bridges.switchBarrierValueSlopes
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:36:32.136295+00:00
 -- url     : https://prove2.me/theorems/d6f48d91-ce11-5bb8-bb80-55254c8c5606

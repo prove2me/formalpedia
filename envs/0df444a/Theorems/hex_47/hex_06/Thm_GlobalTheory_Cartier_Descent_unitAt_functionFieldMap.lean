@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_06.Thm_GlobalTheory_Cartier_Descent_unitAt_functionFieldMap
 -- name    : GlobalTheory.Cartier.Descent.unitAt_functionFieldMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:50:21.063857+00:00
 -- url     : https://prove2.me/theorems/4706a6a3-14c5-5f40-8a23-ac4e1eea4a95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b2.Thm_GlobalTheory_SBMove_int_of_moves
 -- name    : GlobalTheory.SBMove.int_of_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:05:04.875278+00:00
 -- url     : https://prove2.me/theorems/6bb2b09b-4a79-5e91-bfc2-dc861413a8e6

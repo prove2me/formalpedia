@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e3.Thm_GlobalTheory_RayEv_Transport_exists_adic_expansion
 -- name    : GlobalTheory.RayEv.Transport.exists_adic_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:45:18.465486+00:00
 -- url     : https://prove2.me/theorems/77e3b468-280b-5a72-b680-6f3a95453376

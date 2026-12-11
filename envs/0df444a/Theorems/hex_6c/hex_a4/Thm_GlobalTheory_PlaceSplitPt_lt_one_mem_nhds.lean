@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a4.Thm_GlobalTheory_PlaceSplitPt_lt_one_mem_nhds
 -- name    : GlobalTheory.PlaceSplitPt.lt_one_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:41:30.046497+00:00
 -- url     : https://prove2.me/theorems/6ca4bce0-40cf-534b-8b91-4c32daa32c1e

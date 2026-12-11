@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_99.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_LawPf_map_left_add
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.LawPf.map_left_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:46:31.335662+00:00
 -- url     : https://prove2.me/theorems/199965e3-c077-5b42-b8a1-773d3e9ca8db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a9.Thm_GlobalTheory_PtExt_cohom_fv_of_toH1O_surjective
 -- name    : GlobalTheory.PtExt.cohom_fv_of_toH1O_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:53:22.380716+00:00
 -- url     : https://prove2.me/theorems/93a90f33-eea6-5602-babb-0bfbe75aaa65

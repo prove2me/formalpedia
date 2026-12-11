@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_be.Thm_GlobalTheory_IntSpanCmp_keyCoord
 -- name    : GlobalTheory.IntSpanCmp.keyCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:43:57.273586+00:00
 -- url     : https://prove2.me/theorems/91be3d38-b08e-59a1-9757-7684ebf00696

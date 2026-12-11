@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_7b.Thm_GlobalTheory_Mem_R3_Rw_Ex_kapDef_of_ka
 -- name    : GlobalTheory.Mem.R3.Rw.Ex.kapDef_of_ka
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:06:03.310872+00:00
 -- url     : https://prove2.me/theorems/7e7b2a18-c3d8-5370-8484-aec2e3cc7c85

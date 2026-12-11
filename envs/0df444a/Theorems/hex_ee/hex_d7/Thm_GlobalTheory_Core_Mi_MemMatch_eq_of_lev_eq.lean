@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d7.Thm_GlobalTheory_Core_Mi_MemMatch_eq_of_lev_eq
 -- name    : GlobalTheory.Core.Mi.MemMatch.eq_of_lev_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:30:37.078917+00:00
 -- url     : https://prove2.me/theorems/eed7fa88-2de9-5ba1-bcd4-972ed15291bd

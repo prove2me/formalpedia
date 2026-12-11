@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_14.Thm_GlobalTheory_CharLogOfChar_mul_of_char
 -- name    : GlobalTheory.CharLogOfChar.mul_of_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:59:02.425499+00:00
 -- url     : https://prove2.me/theorems/68143f5c-b81e-5f59-b200-529f31534c07

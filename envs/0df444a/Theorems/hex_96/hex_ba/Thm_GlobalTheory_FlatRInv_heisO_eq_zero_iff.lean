@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ba.Thm_GlobalTheory_FlatRInv_heisO_eq_zero_iff
 -- name    : GlobalTheory.FlatRInv.heisO_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:32:29.324222+00:00
 -- url     : https://prove2.me/theorems/96ba6e1e-0f31-5b8f-ae62-360c8dd04254

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ac.Thm_GlobalTheory_TupChars_cmp_apply
 -- name    : GlobalTheory.TupChars.cmp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:30:38.753224+00:00
 -- url     : https://prove2.me/theorems/ceac0df6-ea06-5060-a423-cb00686889ba

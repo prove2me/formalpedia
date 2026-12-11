@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_0b.Thm_PositivityTheory_Rg_Sw_Glob_AW_triv_mul
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.triv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:56:39.671737+00:00
 -- url     : https://prove2.me/theorems/700b7145-4f23-5496-ae8e-f2f15501122f

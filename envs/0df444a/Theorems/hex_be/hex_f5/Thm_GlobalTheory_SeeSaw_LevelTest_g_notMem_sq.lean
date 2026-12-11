@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f5.Thm_GlobalTheory_SeeSaw_LevelTest_g_notMem_sq
 -- name    : GlobalTheory.SeeSaw.LevelTest.g_notMem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:23:33.684218+00:00
 -- url     : https://prove2.me/theorems/bef57c86-8b65-5987-a9af-99c6f434453f

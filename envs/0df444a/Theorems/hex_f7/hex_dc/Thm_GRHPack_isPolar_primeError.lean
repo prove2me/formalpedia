@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_dc.Thm_GRHPack_isPolar_primeError
 -- name    : GRHPack.isPolar_primeError
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T18:58:36.306032+00:00
 -- url     : https://prove2.me/theorems/f7dcc3ca-9120-50b7-b05b-7fea6a9318d3

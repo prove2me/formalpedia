@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_0a.Thm_GlobalTheory_SummandEig_rep_mem
 -- name    : GlobalTheory.SummandEig.rep_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:45:58.125489+00:00
 -- url     : https://prove2.me/theorems/7d0acfac-594b-5d7e-84a6-dfebbf0b2640

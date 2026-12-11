@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_df.Thm_GlobalTheory_Transport_Last_intM_of_near
 -- name    : GlobalTheory.Transport.Last.intM_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:12:05.998968+00:00
 -- url     : https://prove2.me/theorems/7fdf4e81-82a5-5651-81ab-e545d8cbed0f

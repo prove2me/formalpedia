@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_01.Thm_Mata2024_Bridges_killedOccupationRealReadback
 -- name    : Mata2024.Bridges.killedOccupationRealReadback
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:43:53.926942+00:00
 -- url     : https://prove2.me/theorems/e3018e77-49eb-51bf-a4ba-f290d9a98f5f

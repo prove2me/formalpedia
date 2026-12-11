@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_2f.Thm_GlobalTheory_StepComb_idemSum_mem_idAt
 -- name    : GlobalTheory.StepComb.idemSum_mem_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:08:34.853315+00:00
 -- url     : https://prove2.me/theorems/502fd032-badd-583f-979c-d23dc5a9b0f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_1d.Thm_GlobalTheory_RayEv_Transport_exists_refine
 -- name    : GlobalTheory.RayEv.Transport.exists_refine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:09:54.658492+00:00
 -- url     : https://prove2.me/theorems/011db9a8-9b95-5ea6-9856-13ba48028fe0

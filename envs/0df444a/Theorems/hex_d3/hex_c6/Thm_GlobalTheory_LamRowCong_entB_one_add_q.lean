@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_c6.Thm_GlobalTheory_LamRowCong_entB_one_add_q
 -- name    : GlobalTheory.LamRowCong.entB_one_add_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:29:19.958269+00:00
 -- url     : https://prove2.me/theorems/d3c6f11a-51eb-5c56-a179-8cff921ed006

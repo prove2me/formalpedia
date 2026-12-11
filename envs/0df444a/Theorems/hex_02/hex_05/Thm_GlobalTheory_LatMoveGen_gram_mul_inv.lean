@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_05.Thm_GlobalTheory_LatMoveGen_gram_mul_inv
 -- name    : GlobalTheory.LatMoveGen.gram_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:00:42.211435+00:00
 -- url     : https://prove2.me/theorems/02053587-025b-53b8-87af-18b63b26b2a5

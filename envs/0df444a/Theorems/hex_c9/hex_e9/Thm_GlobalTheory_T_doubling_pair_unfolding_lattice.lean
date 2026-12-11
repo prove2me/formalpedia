@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e9.Thm_GlobalTheory_T_doubling_pair_unfolding_lattice
 -- name    : GlobalTheory.T.doubling_pair_unfolding_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:16:29.721552+00:00
 -- url     : https://prove2.me/theorems/c9e9001a-9594-5069-8bd5-b1f30aa17f83

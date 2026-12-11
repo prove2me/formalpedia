@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_92.Thm_RFRidge_Basic_proposition_9
 -- name    : RFRidge.Basic.proposition_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T00:49:54.514509+00:00
 -- url     : https://prove2.me/theorems/589245aa-a362-4daa-9e0b-97e496a14123

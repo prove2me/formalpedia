@@ -11511,7 +11511,7 @@
 {"parent": "GlobalTheory.CoverTransform.dvd_pairing", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CoverFourierCoeffEqFiniteFourierSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.NewformLiftDecay.norm_level", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftRapidDecay", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.NewformLiftDecay.norm_level", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_VerticalStrips_UnramifiedEulerProductIntegral", "via": ["solution", "statement"]}
-{"parent": "GeneralQPA.lemma_S4_8", "child": "GeneralQPA_Diagrams", "via": ["statement"]}
+{"parent": "GeneralQPA.lemma_S4_8", "child": "GeneralQPA_Diagrams", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ParCocompact.LeviOne.inv_act", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ParCocompact.LeviOne.inv_act", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnipMinSubsetMinParOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ParCocompact.LeviOne.inv_act", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeviParabolicIntersectionClosed", "via": ["solution", "statement"]}
@@ -11849,7 +11849,7 @@
 {"parent": "GlobalTheory.Cartier.CommonEqn.exists_isEqn_of_finite", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Cartier.CommonEqn.exists_isEqn_of_finite", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RingKrullDimIntegers", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k4334", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.lemma_3_22", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.lemma_3_22", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_Targets_CurveVertPointInj_01471d87c53c", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualGeomDegStandard", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_Targets_CurveVertPointInj_01471d87c53c", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PDefectConstZero", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_Targets_CurveVertPointInj_01471d87c53c", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutCompare", "via": ["solution", "statement"]}
@@ -15672,7 +15672,7 @@
 {"parent": "GlobalTheory.CompanionTheory.MPDict.UnderExists.exists_isUnder", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsUniqueComplexPointUnder", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MPDict.UnderExists.exists_isUnder", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsPullHermPullLine", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MPDict.UnderExists.exists_isUnder", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ResidueDegreeOfIsClosedImmersion_506cfde0f956a738", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.lemma_B_4", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.lemma_B_4", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.NewformLiftConductor.natCast_ne", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_VerticalStrips_UnramifiedEulerProductIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.NewformLiftConductor.natCast_ne", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftConductor", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DegKeep.mem_degLE_of_hw", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHarmonicHighestWeight", "via": ["solution", "statement"]}
@@ -19819,7 +19819,7 @@
 {"parent": "GlobalTheory.ThetaConeSwap.schr_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigAStabilizerThetaFinite", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaConeSwap.schr_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralIdeleMajorantFinite", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaConeSwap.schr_add", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.proposition_3_13", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.proposition_3_13", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k0090", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LTPer.Tilt.exists_gal_extending_embedding", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalEmbeddingRangeEqField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LTPer.Tilt.exists_gal_extending_embedding", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsGaloisExtensionOfEmbedding", "via": ["solution", "statement"]}
@@ -23601,7 +23601,7 @@
 {"parent": "GlobalTheory.BotMatch.coord_fst", "child": "GlobalTheory.GaugeEx.HermMod.Scales.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotMatch.coord_fst", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotMatch.coord_fst", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.lemma_D_10", "child": "DaviesMFHeis_Laplace", "via": ["statement"]}
+{"parent": "DaviesMFHeis.lemma_D_10", "child": "DaviesMFHeis_Laplace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WhNe.mul_mem_ball_iff", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_SquareIntegrable_SSmooth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WhNe.mul_mem_ball_iff", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerNonvanishing", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k4629", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -58627,7 +58627,7 @@
 {"parent": "Ad3.S.e1", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RootCountEqCardZmod", "via": ["solution", "statement"]}
 {"parent": "Ad3.S.e1", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormZInvLe", "via": ["solution", "statement"]}
 {"parent": "Ad3.S.e1", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SquareEuler", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.observation_3_4", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.observation_3_4", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HtEx.htExist", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IwasawaDecompositionUnitary", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HtEx.htExist", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_HeckeEta", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HtEx.htExist", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SiegelParabolicUnnMatrixBlockUpperTriangular", "via": ["solution", "statement"]}
@@ -71491,7 +71491,7 @@
 {"parent": "PositivityTheory.ThKW.LatRepA.pair_add", "child": "GroundTheory_GlobalFields_Adele_Approximation", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.LatRepA.pair_add", "child": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_GoodLat", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.LatRepA.pair_add", "child": "Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_PlaceDualB", "via": ["solution", "statement"]}
-{"parent": "DaviesMFHeis.theorem_3_5", "child": "DaviesMFHeis_Model", "via": ["statement"]}
+{"parent": "DaviesMFHeis.theorem_3_5", "child": "DaviesMFHeis_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k3289", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k4393", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAstepCOneB", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_LiftedSchrodingerDatum", "via": ["statement"]}

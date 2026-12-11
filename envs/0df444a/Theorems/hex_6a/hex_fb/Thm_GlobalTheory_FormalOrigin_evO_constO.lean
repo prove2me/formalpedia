@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_fb.Thm_GlobalTheory_FormalOrigin_evO_constO
 -- name    : GlobalTheory.FormalOrigin.evO_constO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:03:37.041452+00:00
 -- url     : https://prove2.me/theorems/6afb3c7b-e029-576c-ae86-71e9d325a58a

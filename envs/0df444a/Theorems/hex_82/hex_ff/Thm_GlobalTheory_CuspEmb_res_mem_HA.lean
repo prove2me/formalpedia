@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ff.Thm_GlobalTheory_CuspEmb_res_mem_HA
 -- name    : GlobalTheory.CuspEmb.res_mem_HA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:03:24.89088+00:00
 -- url     : https://prove2.me/theorems/82ff59a2-f5c9-5c95-9c6d-904d7aa320b4

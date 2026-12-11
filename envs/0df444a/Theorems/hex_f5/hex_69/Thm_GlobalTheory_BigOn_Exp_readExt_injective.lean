@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_69.Thm_GlobalTheory_BigOn_Exp_readExt_injective
 -- name    : GlobalTheory.BigOn.Exp.readExt_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:37:06.501499+00:00
 -- url     : https://prove2.me/theorems/f5695a12-f793-5faa-9d85-354f43371fbd

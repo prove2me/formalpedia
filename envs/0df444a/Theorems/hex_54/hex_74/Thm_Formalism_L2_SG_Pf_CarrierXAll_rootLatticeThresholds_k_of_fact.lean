@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_74.Thm_Formalism_L2_SG_Pf_CarrierXAll_rootLatticeThresholds_k_of_fact
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.rootLatticeThresholds_k_of_fact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:04:38.557503+00:00
 -- url     : https://prove2.me/theorems/54746532-4847-5219-886d-b3894d509a21

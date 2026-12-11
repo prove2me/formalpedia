@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_be.Thm_GlobalTheory_FinPl_VLast_KernPf_symplectic_restrict_j_zero
 -- name    : GlobalTheory.FinPl.VLast.KernPf.symplectic_restrict_j_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:47:01.296408+00:00
 -- url     : https://prove2.me/theorems/a7be9c62-aa41-5e72-80d3-1b0999711e03

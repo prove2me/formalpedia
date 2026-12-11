@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7a.Thm_P2M_GlobalTheory_CovolNegFrame_hermC_neg__2bd740f836b9
 -- name    : P2M_GlobalTheory_CovolNegFrame_hermC_neg__2bd740f836b9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:42:30.496527+00:00
 -- url     : https://prove2.me/theorems/c37ad37c-c9b7-59a2-9ac1-a487b5d6cb33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_0c.Thm_GlobalTheory_DiagRowSubst_rowSubst_diagonal_eq_sum_components
 -- name    : GlobalTheory.DiagRowSubst.rowSubst_diagonal_eq_sum_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:51:00.312981+00:00
 -- url     : https://prove2.me/theorems/d60c41b9-57e3-5654-aac6-f054b729c0a4

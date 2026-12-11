@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_43.Thm_GlobalTheory_CompanionTheory_RigGlue_gm_pull_div_g
 -- name    : GlobalTheory.CompanionTheory.RigGlue.gm_pull_div_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:20:39.757652+00:00
 -- url     : https://prove2.me/theorems/7a43b226-cc0f-506a-988f-c0d6b565676c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_d5.Thm_GlobalTheory_GlueLie_ev_gDet
 -- name    : GlobalTheory.GlueLie.ev_gDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:39:29.857487+00:00
 -- url     : https://prove2.me/theorems/9ad589ad-8fa6-5c03-b957-2d5db4b0d6f8

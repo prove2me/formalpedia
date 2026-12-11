@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4c.Thm_GlobalTheory_VacMove_mulVec_mem_latA
 -- name    : GlobalTheory.VacMove.mulVec_mem_latA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:19:47.22205+00:00
 -- url     : https://prove2.me/theorems/c64c0c36-4670-52dd-8c35-507f52a160a7

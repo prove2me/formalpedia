@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c4.Thm_GlobalTheory_KeyAtEx_smoothOfRelativeDimension_fibre
 -- name    : GlobalTheory.KeyAtEx.smoothOfRelativeDimension_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:58:27.123806+00:00
 -- url     : https://prove2.me/theorems/93c4506f-1b0e-5956-9656-543b1df6b85b

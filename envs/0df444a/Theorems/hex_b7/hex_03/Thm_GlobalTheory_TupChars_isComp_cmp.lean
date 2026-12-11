@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_03.Thm_GlobalTheory_TupChars_isComp_cmp
 -- name    : GlobalTheory.TupChars.isComp_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:36:10.62018+00:00
 -- url     : https://prove2.me/theorems/b703b781-c8d7-58ed-b454-e0585634bd28

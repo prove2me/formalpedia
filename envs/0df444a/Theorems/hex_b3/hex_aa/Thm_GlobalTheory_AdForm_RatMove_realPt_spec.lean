@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_aa.Thm_GlobalTheory_AdForm_RatMove_realPt_spec
 -- name    : GlobalTheory.AdForm.RatMove.realPt_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:33:26.102824+00:00
 -- url     : https://prove2.me/theorems/b3aaf09a-3b89-5cf9-b893-a8b891c6fcd7

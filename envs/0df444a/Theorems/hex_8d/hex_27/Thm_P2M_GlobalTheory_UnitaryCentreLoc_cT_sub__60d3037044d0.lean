@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_27.Thm_P2M_GlobalTheory_UnitaryCentreLoc_cT_sub__60d3037044d0
 -- name    : P2M_GlobalTheory_UnitaryCentreLoc_cT_sub__60d3037044d0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:22:46.724067+00:00
 -- url     : https://prove2.me/theorems/8d27b333-91ff-5fa3-8115-148b0d28bc4b

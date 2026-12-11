@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d4.Thm_P2M_GlobalTheory_SeeSaw_LevRed_mt_mul__d3850beffe27
 -- name    : P2M_GlobalTheory_SeeSaw_LevRed_mt_mul__d3850beffe27
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:34:42.281618+00:00
 -- url     : https://prove2.me/theorems/add44833-3648-54f0-9120-af8e2cfd7859

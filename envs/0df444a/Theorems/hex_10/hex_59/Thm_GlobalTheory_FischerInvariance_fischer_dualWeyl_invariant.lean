@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_59.Thm_GlobalTheory_FischerInvariance_fischer_dualWeyl_invariant
 -- name    : GlobalTheory.FischerInvariance.fischer_dualWeyl_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:43:47.770119+00:00
 -- url     : https://prove2.me/theorems/1059f4c3-3d88-5a7d-9909-0b36d8ed3ade

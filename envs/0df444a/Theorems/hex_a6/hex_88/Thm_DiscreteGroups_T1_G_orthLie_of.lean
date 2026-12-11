@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_88.Thm_DiscreteGroups_T1_G_orthLie_of
 -- name    : DiscreteGroups.T1.G.orthLie_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:22:47.452572+00:00
 -- url     : https://prove2.me/theorems/a688fb49-4c18-553f-92fc-400c7e88ab9a

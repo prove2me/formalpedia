@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_1d.Thm_GlobalTheory_SiegelTor_HasChart_idl_eq_top_iff
 -- name    : GlobalTheory.SiegelTor.HasChart.idl_eq_top_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:23:36.486184+00:00
 -- url     : https://prove2.me/theorems/d91d90bc-4bbd-5404-8241-a3c38765aba3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_11.Thm_GRHPack_Filling_tsum_le_of_colouring
 -- name    : GRHPack.Filling.tsum_le_of_colouring
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-10T19:14:32.539147+00:00
 -- url     : https://prove2.me/theorems/6e11dbe9-b0c7-5914-a208-233f5b26788c

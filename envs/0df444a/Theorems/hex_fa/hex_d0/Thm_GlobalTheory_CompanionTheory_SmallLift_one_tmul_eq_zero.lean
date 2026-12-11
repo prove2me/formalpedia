@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d0.Thm_GlobalTheory_CompanionTheory_SmallLift_one_tmul_eq_zero
 -- name    : GlobalTheory.CompanionTheory.SmallLift.one_tmul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:10:27.902755+00:00
 -- url     : https://prove2.me/theorems/fad07096-1504-529b-a429-e4b10a2a830d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a3.Thm_GlobalTheory_Nef_closedPoint_mem_nonzeroLocus
 -- name    : GlobalTheory.Nef.closedPoint_mem_nonzeroLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:16:22.400289+00:00
 -- url     : https://prove2.me/theorems/19a36c13-3985-5428-9f82-5307b5f94e94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_b8.Thm_P2M_Formalism_MainNotions_PairMembershipBlocks_plMul__a5b56a010472
 -- name    : P2M_Formalism_MainNotions_PairMembershipBlocks_plMul__a5b56a010472
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:35:36.442037+00:00
 -- url     : https://prove2.me/theorems/32b84dfc-f2d0-5b89-8b38-49f3005bd6db

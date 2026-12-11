@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c3.Thm_GlobalTheory_BigOn_Exp_TupLe_mem_of_ringOfIntegers
 -- name    : GlobalTheory.BigOn.Exp.TupLe.mem_of_ringOfIntegers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:17:39.482639+00:00
 -- url     : https://prove2.me/theorems/c7c36e4a-b18b-5c11-82a5-9a8130437ba7

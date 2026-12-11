@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_eb.Thm_FuchsThesis_Broadcast_no_broadcasting
 -- name    : FuchsThesis.Broadcast.no_broadcasting
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-30T15:57:28.098429+00:00
 -- url     : https://prove2.me/theorems/0beb6e72-fedc-43ad-ae44-0fd6d401f23c

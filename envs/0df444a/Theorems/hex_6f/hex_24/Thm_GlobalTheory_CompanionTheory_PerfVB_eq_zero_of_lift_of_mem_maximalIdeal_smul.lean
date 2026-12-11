@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_24.Thm_GlobalTheory_CompanionTheory_PerfVB_eq_zero_of_lift_of_mem_maximalIdeal_smul
 -- name    : GlobalTheory.CompanionTheory.PerfVB.eq_zero_of_lift_of_mem_maximalIdeal_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:21:13.068798+00:00
 -- url     : https://prove2.me/theorems/6f241060-e956-592f-bd76-e11763964860

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_63.Thm_P2M_GlobalTheory_ShareOn_Comparison__leafShareI_of_shareW_10154fd9e93d
 -- name    : P2M_GlobalTheory_ShareOn_Comparison__leafShareI_of_shareW_10154fd9e93d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:46:01.498964+00:00
 -- url     : https://prove2.me/theorems/2e638ed2-effa-510a-bc80-43728c876ace

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6e.Thm_GlobalTheory_CovTop_VolUp_DetImMeas_measurableSet_det_im_pos
 -- name    : GlobalTheory.CovTop.VolUp.DetImMeas.measurableSet_det_im_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:27:40.131774+00:00
 -- url     : https://prove2.me/theorems/bc6ea557-528e-542d-b7f3-e5e3b9fbfa72

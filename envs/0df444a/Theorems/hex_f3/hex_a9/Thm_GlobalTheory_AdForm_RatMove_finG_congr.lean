@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a9.Thm_GlobalTheory_AdForm_RatMove_finG_congr
 -- name    : GlobalTheory.AdForm.RatMove.finG_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:45:25.251214+00:00
 -- url     : https://prove2.me/theorems/f3a9ed5f-5d6b-52d5-a667-51becb6a7645

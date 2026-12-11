@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_2a.Thm_GlobalTheory_FormalOrigin_TaylorDeriv_foldr_iterate_comm
 -- name    : GlobalTheory.FormalOrigin.TaylorDeriv.foldr_iterate_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:55:49.323091+00:00
 -- url     : https://prove2.me/theorems/e32a5eb5-85d1-58d9-93ce-8e39d519ff25

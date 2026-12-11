@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_48.Thm_GlobalTheory_Core_Mi_LatMatch_sMoves_one
 -- name    : GlobalTheory.Core.Mi.LatMatch.sMoves_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:40:10.988895+00:00
 -- url     : https://prove2.me/theorems/234881b0-a621-57e2-95db-74a4f794b8e6

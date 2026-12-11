@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_4f.Thm_GlobalTheory_Core_Mi_BotPin_isContAut_rTrans
 -- name    : GlobalTheory.Core.Mi.BotPin.isContAut_rTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:38:43.386217+00:00
 -- url     : https://prove2.me/theorems/9a4f2c70-9e06-5136-8c0a-8eea6a7d323e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_95.Thm_GlobalTheory_CharLogOfChar_coeff_of_pderiv
 -- name    : GlobalTheory.CharLogOfChar.coeff_of_pderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:06:56.748848+00:00
 -- url     : https://prove2.me/theorems/5f95d4ba-3735-5e01-b73d-882c66df970b

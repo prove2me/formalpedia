@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b2.Thm_Formalism_L2_Ker_AmbIn_chiF_ne
 -- name    : Formalism.L2.Ker.AmbIn.chiF_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:17:55.459887+00:00
 -- url     : https://prove2.me/theorems/16b2ca63-83a2-52b7-b4d2-a0b27abc89a4

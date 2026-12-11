@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_32.Thm_GlobalTheory_KeyUnitModels_constFn_mul
 -- name    : GlobalTheory.KeyUnitModels.constFn_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:06:07.386938+00:00
 -- url     : https://prove2.me/theorems/be3289e0-04fd-510c-b343-df0a374e0f1b

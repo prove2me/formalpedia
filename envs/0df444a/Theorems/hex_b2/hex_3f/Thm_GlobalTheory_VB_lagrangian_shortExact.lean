@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_3f.Thm_GlobalTheory_VB_lagrangian_shortExact
 -- name    : GlobalTheory.VB.lagrangian_shortExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:36:17.079328+00:00
 -- url     : https://prove2.me/theorems/b23fe787-6525-561b-8d5d-2f8a455b36e0

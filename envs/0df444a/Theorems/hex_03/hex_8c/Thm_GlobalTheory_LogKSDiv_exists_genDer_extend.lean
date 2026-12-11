@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_8c.Thm_GlobalTheory_LogKSDiv_exists_genDer_extend
 -- name    : GlobalTheory.LogKSDiv.exists_genDer_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:38:54.413585+00:00
 -- url     : https://prove2.me/theorems/038c5e6d-b3fe-5f34-9f3e-af658bc5eee0

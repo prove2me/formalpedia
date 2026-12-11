@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_39.Thm_Mata2024_map_reflection
 -- name    : Mata2024.map_reflection
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:21:54.282133+00:00
 -- url     : https://prove2.me/theorems/d739a207-be52-5977-a855-0501eed6dc40

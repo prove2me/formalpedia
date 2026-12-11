@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f4.Thm_GlobalTheory_KeyUnitModels_locModel_pushInvertible
 -- name    : GlobalTheory.KeyUnitModels.locModel_pushInvertible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:14:07.087484+00:00
 -- url     : https://prove2.me/theorems/f7f4c6ba-61ef-5c60-a334-d18d7327b273

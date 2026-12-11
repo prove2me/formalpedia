@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Mata2024.lemma2_3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-10T17:40:52.477677+00:00
 -- url     : https://prove2.me/submissions/c51ce1c5-d616-45b5-acbd-257556317e2a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_ad.hex_9b.Thm_Mata2024_Bridges_drawdownCandidateContinuousFromOccupation
 import Theorems.hex_70.hex_72.Thm_Mata2024_Bridges_adaptedDrawdownOccupationData

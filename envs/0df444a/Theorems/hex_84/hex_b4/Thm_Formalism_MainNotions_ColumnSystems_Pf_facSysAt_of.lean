@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b4.Thm_Formalism_MainNotions_ColumnSystems_Pf_facSysAt_of
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.facSysAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:35:28.041272+00:00
 -- url     : https://prove2.me/theorems/84b4b0c3-c8b8-5ffe-b46e-075c78cf0f41

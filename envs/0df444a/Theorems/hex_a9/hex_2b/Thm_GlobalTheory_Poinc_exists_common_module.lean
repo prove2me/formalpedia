@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_2b.Thm_GlobalTheory_Poinc_exists_common_module
 -- name    : GlobalTheory.Poinc.exists_common_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:53:25.812541+00:00
 -- url     : https://prove2.me/theorems/a92b7f05-7b5b-50a9-9d2c-a2b47fbd5b49

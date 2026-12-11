@@ -20751,7 +20751,7 @@
 {"parent": "QWildMatch.Supplement.theorem_9_1", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
 {"parent": "QWildMatch.Supplement.theorem_9_1", "child": "QWildMatch_Match", "via": ["statement"]}
 {"parent": "QWildMatch.Supplement.theorem_9_1", "child": "QWildMatch_textOracle", "via": ["statement"]}
-{"parent": "QWildMatch.block_partition", "child": "QWildMatch_J", "via": ["statement"]}
+{"parent": "QWildMatch.block_partition", "child": "QWildMatch_J", "via": ["solution", "statement"]}
 {"parent": "QWildMatch.block_reduction", "child": "QWildMatch_Match", "via": ["statement"]}
 {"parent": "QWildMatch.block_reduction", "child": "QWildMatch_SparsePromise", "via": ["statement"]}
 {"parent": "QWildMatch.lemma_3_1", "child": "QWildMatch_pathCost", "via": ["statement"]}
@@ -29408,7 +29408,7 @@
 {"parent": "QuantumSymmetryBreaking_CycleColoring_Supplement_LocalModel", "child": "QuantumSymmetryBreaking_CycleColoring_FiniteRealization", "via": ["statement"]}
 {"parent": "QuantumTriangleFinding.Search.common_block_coordinates", "child": "QuantumTriangleFinding_Search_ConditionalOperators", "via": ["statement"]}
 {"parent": "QuantumTriangleFinding.Search.comparison_computations", "child": "QuantumTriangleFinding_Search_Verification", "via": ["statement"]}
-{"parent": "QuantumTriangleFinding.Search.comparison_independent_bits", "child": "QuantumTriangleFinding_Search_ConditionalOperators", "via": ["statement"]}
+{"parent": "QuantumTriangleFinding.Search.comparison_independent_bits", "child": "QuantumTriangleFinding_Search_ConditionalOperators", "via": ["solution", "statement"]}
 {"parent": "QuantumTriangleFinding.Search.conditional_resampling_properties", "child": "QuantumTriangleFinding_Search_ConditionalOperators", "via": ["statement"]}
 {"parent": "QuantumTriangleFinding.Search.fixed_graph_triangle_search", "child": "QuantumTriangleFinding_Search_GraphModel", "via": ["statement"]}
 {"parent": "QuantumTriangleFinding.Search.local_comparison", "child": "QuantumTriangleFinding_Search_TriangleComparison", "via": ["statement"]}
@@ -39841,8 +39841,8 @@
 {"parent": "RBMSensitivity_jointTransition", "child": "RBMSensitivity_E", "via": ["statement"]}
 {"parent": "RBMSensitivity_pathSup", "child": "RBMSensitivity_E", "via": ["statement"]}
 {"parent": "RBMSensitivity_theta", "child": "RBMSensitivity_E", "via": ["statement"]}
-{"parent": "RFRidge.Basic.lemma_1", "child": "RFRidge_Basic_Model", "via": ["statement"]}
-{"parent": "RFRidge.Basic.lemma_2", "child": "RFRidge_Basic_Model", "via": ["statement"]}
+{"parent": "RFRidge.Basic.lemma_1", "child": "RFRidge_Basic_Model", "via": ["solution", "statement"]}
+{"parent": "RFRidge.Basic.lemma_2", "child": "RFRidge_Basic_Model", "via": ["solution", "statement"]}
 {"parent": "RFRidge.Basic.proposition_8", "child": "RFRidge_Basic_LambdaMax", "via": ["statement"]}
 {"parent": "RFRidge.Basic.theorem_1", "child": "RFRidge_Basic_Model", "via": ["statement"]}
 {"parent": "RGGDetect.lemma_10", "child": "RGGDetect_Regime", "via": ["statement"]}

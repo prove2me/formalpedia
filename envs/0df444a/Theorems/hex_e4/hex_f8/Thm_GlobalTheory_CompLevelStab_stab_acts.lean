@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f8.Thm_GlobalTheory_CompLevelStab_stab_acts
 -- name    : GlobalTheory.CompLevelStab.stab_acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:49:34.683035+00:00
 -- url     : https://prove2.me/theorems/e4f8feb2-9cec-5e84-bcf4-6bd6b81b39ac

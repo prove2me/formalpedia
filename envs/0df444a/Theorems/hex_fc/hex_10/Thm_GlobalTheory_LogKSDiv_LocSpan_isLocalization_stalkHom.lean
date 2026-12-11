@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_10.Thm_GlobalTheory_LogKSDiv_LocSpan_isLocalization_stalkHom
 -- name    : GlobalTheory.LogKSDiv.LocSpan.isLocalization_stalkHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:04:24.958685+00:00
 -- url     : https://prove2.me/theorems/fc10e866-1f17-50b7-944f-8044324977a2

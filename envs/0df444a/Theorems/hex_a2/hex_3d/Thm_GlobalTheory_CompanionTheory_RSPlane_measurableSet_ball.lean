@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_3d.Thm_GlobalTheory_CompanionTheory_RSPlane_measurableSet_ball
 -- name    : GlobalTheory.CompanionTheory.RSPlane.measurableSet_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:52:48.741784+00:00
 -- url     : https://prove2.me/theorems/a23d127e-6dc4-55bd-ad57-e531577cacdc

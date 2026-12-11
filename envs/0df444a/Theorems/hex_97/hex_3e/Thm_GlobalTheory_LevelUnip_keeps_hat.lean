@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_3e.Thm_GlobalTheory_LevelUnip_keeps_hat
 -- name    : GlobalTheory.LevelUnip.keeps_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:45:11.204478+00:00
 -- url     : https://prove2.me/theorems/973ed388-57d8-5901-a2c8-8b6e946af6e2

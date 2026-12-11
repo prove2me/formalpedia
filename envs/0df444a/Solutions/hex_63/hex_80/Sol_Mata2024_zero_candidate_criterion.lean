@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Mata2024.zero_candidate_criterion
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-10T17:57:04.804425+00:00
 -- url     : https://prove2.me/submissions/8833d1fd-155e-4fe3-ae0d-51c97eb9f363
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_49.hex_87.Thm_Mata2024_candidate_properties
 import Theorems.hex_4e.hex_9e.Thm_Mata2024_Bridges_zeroBarrierSurvival

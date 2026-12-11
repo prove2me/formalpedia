@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c5.Thm_GlobalTheory_SeeSaw_GValMid_biComb_foldr
 -- name    : GlobalTheory.SeeSaw.GValMid.biComb_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:00:25.649186+00:00
 -- url     : https://prove2.me/theorems/e5c53f53-cfa0-506a-a1f8-d664498c5321

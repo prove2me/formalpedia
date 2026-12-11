@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_9b.Thm_GlobalTheory_RefSum_ThetaExp_psi_or_conj
 -- name    : GlobalTheory.RefSum.ThetaExp.psi_or_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:02:00.3583+00:00
 -- url     : https://prove2.me/theorems/759b5df1-78d4-5a4f-b089-b95245adbdee

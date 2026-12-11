@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e6.Thm_Mata2024_Bridges_weightedHoldTransform
 -- name    : Mata2024.Bridges.weightedHoldTransform
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:32:20.476231+00:00
 -- url     : https://prove2.me/theorems/12e6c334-43da-5cdb-9e60-d0437c2c9c93

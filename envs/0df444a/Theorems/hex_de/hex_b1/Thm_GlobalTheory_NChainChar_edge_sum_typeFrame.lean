@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b1.Thm_GlobalTheory_NChainChar_edge_sum_typeFrame
 -- name    : GlobalTheory.NChainChar.edge_sum_typeFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:39:18.106232+00:00
 -- url     : https://prove2.me/theorems/deb1ac1e-2ec1-5c88-9617-130985fc7cc4

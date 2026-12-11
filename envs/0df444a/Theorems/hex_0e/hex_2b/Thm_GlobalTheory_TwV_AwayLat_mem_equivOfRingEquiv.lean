@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2b.Thm_GlobalTheory_TwV_AwayLat_mem_equivOfRingEquiv
 -- name    : GlobalTheory.TwV.AwayLat.mem_equivOfRingEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:36:07.209461+00:00
 -- url     : https://prove2.me/theorems/0e2b573f-0a47-5ccb-b5cc-24f24a8b9183

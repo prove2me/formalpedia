@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_30.Thm_GlobalTheory_RefSum_ThetaExp_thA_out
 -- name    : GlobalTheory.RefSum.ThetaExp.thA_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:04:22.982305+00:00
 -- url     : https://prove2.me/theorems/c4303fa6-c809-5b97-8c7b-17024c94484e

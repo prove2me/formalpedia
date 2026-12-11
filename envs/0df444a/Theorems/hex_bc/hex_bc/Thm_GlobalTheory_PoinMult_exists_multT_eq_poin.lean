@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_bc.Thm_GlobalTheory_PoinMult_exists_multT_eq_poin
 -- name    : GlobalTheory.PoinMult.exists_multT_eq_poin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:17:15.722179+00:00
 -- url     : https://prove2.me/theorems/bcbcb90b-cc4a-5985-9b67-d8a25c7f675a

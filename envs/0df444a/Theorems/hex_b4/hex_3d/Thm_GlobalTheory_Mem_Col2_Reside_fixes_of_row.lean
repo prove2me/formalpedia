@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_3d.Thm_GlobalTheory_Mem_Col2_Reside_fixes_of_row
 -- name    : GlobalTheory.Mem.Col2.Reside.fixes_of_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:17:10.131709+00:00
 -- url     : https://prove2.me/theorems/b43d0004-1681-5dcc-b23c-c2453e647fdf

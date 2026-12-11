@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_af.Thm_GlobalTheory_OrbitSep_exists_neatPrime_unipAt
 -- name    : GlobalTheory.OrbitSep.exists_neatPrime_unipAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:56:03.169463+00:00
 -- url     : https://prove2.me/theorems/f0afa4e2-1f7a-5e64-8ec2-2958f4995363

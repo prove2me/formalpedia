@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a7.Thm_GlobalTheory_Core_Mi_BotPin_isContAut_smul
 -- name    : GlobalTheory.Core.Mi.BotPin.isContAut_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:27:28.671948+00:00
 -- url     : https://prove2.me/theorems/4aa70b3e-83e7-5158-9850-1614fc158ba4

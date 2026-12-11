@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_2b.Thm_GlobalTheory_BigOn_Exp_TupLe_series_eq_gen
 -- name    : GlobalTheory.BigOn.Exp.TupLe.series_eq_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:15:03.283323+00:00
 -- url     : https://prove2.me/theorems/512b4952-fcd8-5985-94e0-d418f3d76a07

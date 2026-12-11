@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_49.Thm_GlobalTheory_AscFlatEquiFB_psiBes_eq_psiUni
 -- name    : GlobalTheory.AscFlatEquiFB.psiBes_eq_psiUni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:35:10.15085+00:00
 -- url     : https://prove2.me/theorems/5a490d1b-9645-5238-8b9c-c606b04d04ad

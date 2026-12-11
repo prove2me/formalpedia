@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ca.Thm_GlobalTheory_Fam_sdY_frames_alt
 -- name    : GlobalTheory.Fam.sdY_frames_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:30:55.28886+00:00
 -- url     : https://prove2.me/theorems/10ca27a2-e90d-572a-9f0a-5f74bf291985

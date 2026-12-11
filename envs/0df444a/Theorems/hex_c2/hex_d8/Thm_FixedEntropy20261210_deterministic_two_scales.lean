@@ -17,6 +17,12 @@
 --   \end{aligned}
 --   $$
 --   The same oracle model is used at both scales. At the quadratic scale a new upper bound meets the coordinate lower bound. At the cubic scale the logarithmic lower bound meets the mirror-descent upper bound. These two regimes locate opposite outcomes for the logarithmic gap in Aguirre–Ostrovskii's Remark R1.
+--
+--   ### Query budget for a target error
+--
+--   Write $n=L/\varepsilon$. If $d\asymp n^2$, the least deterministic budget for worst-case error at most $\varepsilon$ is $\Theta(n)$. The dimension-dependent upper bound gives a budget of order $n$ with a large constant. At a sufficiently small constant times $n$, the quadratic-coordinate lower bound exceeds $\varepsilon$.
+--
+--   If $d\asymp(n\log n)^3$, the least budget is $\Theta(n\log n)$. The mirror-descent upper bound uses $\log d=O(\log n)$. At a small constant times $n\log n$, the polynomial-dimensional logarithmic lower bound applies and exceeds $\varepsilon$. Unused calls may be padded, so those lower bounds also rule out smaller budgets.
 -- source:
 --   Sharp first-order query bounds for fixed negative-entropy relative smoothness, v2 (10 December 2026). Contribution 1. Proof notes dated 9 December 2026, serial-query notes Sections 1–5 and cubic-dimensional notes Sections 2, 8 and 9. Literature connection: https://arxiv.org/html/2607.27476v1#S1.
 

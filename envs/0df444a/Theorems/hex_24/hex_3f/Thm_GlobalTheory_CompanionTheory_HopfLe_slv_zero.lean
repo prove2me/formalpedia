@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_3f.Thm_GlobalTheory_CompanionTheory_HopfLe_slv_zero
 -- name    : GlobalTheory.CompanionTheory.HopfLe.slv_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:19:10.23339+00:00
 -- url     : https://prove2.me/theorems/243fba2f-4c05-5d34-a1ee-8a19a5e9de45

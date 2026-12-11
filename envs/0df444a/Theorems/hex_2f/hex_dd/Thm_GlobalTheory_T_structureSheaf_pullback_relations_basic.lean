@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_dd.Thm_GlobalTheory_T_structureSheaf_pullback_relations_basic
 -- name    : GlobalTheory.T.structureSheaf_pullback_relations_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:20:58.920975+00:00
 -- url     : https://prove2.me/theorems/2fdd0bdb-9bbc-5d55-aa89-2364fb51675f

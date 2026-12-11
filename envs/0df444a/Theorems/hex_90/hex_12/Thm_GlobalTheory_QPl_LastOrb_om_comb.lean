@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_12.Thm_GlobalTheory_QPl_LastOrb_om_comb
 -- name    : GlobalTheory.QPl.LastOrb.om_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:14:28.953491+00:00
 -- url     : https://prove2.me/theorems/9012e444-d906-527c-8809-8550d4c7bbc3

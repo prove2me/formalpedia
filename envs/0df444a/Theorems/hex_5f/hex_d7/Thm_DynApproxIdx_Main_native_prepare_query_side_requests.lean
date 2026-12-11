@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d7.Thm_DynApproxIdx_Main_native_prepare_query_side_requests
 -- name    : DynApproxIdx.Main.native_prepare_query_side_requests
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T17:38:34.033663+00:00
 -- url     : https://prove2.me/theorems/5fd76c6b-9b01-5223-9907-2bbf34b15ddb

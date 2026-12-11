@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_03.Thm_GlobalTheory_Mem_NonzeroPlacesOverPrimes_resChar_symm_conjPl
 -- name    : GlobalTheory.Mem.NonzeroPlacesOverPrimes.resChar_symm_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:37:07.861218+00:00
 -- url     : https://prove2.me/theorems/5503221d-d65f-5f71-8490-cbeef57b7025

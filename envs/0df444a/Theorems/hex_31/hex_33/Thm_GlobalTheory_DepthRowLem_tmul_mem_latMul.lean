@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_33.Thm_GlobalTheory_DepthRowLem_tmul_mem_latMul
 -- name    : GlobalTheory.DepthRowLem.tmul_mem_latMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:41:53.225876+00:00
 -- url     : https://prove2.me/theorems/31332c61-a11b-5b70-87d0-741d279dee24

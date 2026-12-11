@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_96.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_yy_conj
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.yy_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:09:34.930856+00:00
 -- url     : https://prove2.me/theorems/5796f07d-921d-542c-af86-7224af4774ac

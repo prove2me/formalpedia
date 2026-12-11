@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_cf.Thm_GlobalTheory_PhiTLat_loc_latAd
 -- name    : GlobalTheory.PhiTLat.loc_latAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:31:20.822721+00:00
 -- url     : https://prove2.me/theorems/22cf7618-7c0c-5ebb-922b-7a577929b0fb

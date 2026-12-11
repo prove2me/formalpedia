@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_94.Thm_GlobalTheory_LinFrob_frobDR_res
 -- name    : GlobalTheory.LinFrob.frobDR_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:12:18.456336+00:00
 -- url     : https://prove2.me/theorems/6994141b-aafc-5afc-9d62-f7fe0753aaaa

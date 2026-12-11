@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b5.Thm_GlobalTheory_SeeSaw_IdVMul_gen_mem
 -- name    : GlobalTheory.SeeSaw.IdVMul.gen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:33:18.773353+00:00
 -- url     : https://prove2.me/theorems/5bb513f5-5fdf-578d-b333-dc30cfe8a8fb

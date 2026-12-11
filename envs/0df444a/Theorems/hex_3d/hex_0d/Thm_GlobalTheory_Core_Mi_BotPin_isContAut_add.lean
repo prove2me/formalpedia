@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_0d.Thm_GlobalTheory_Core_Mi_BotPin_isContAut_add
 -- name    : GlobalTheory.Core.Mi.BotPin.isContAut_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:31:17.714053+00:00
 -- url     : https://prove2.me/theorems/3d0d8b31-0888-57ff-8a89-62c5c5ece02b

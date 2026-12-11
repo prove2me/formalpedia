@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ee.Thm_GlobalTheory_AdForm_JetRead_lineAt_eq
 -- name    : GlobalTheory.AdForm.JetRead.lineAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:02:57.499516+00:00
 -- url     : https://prove2.me/theorems/a8ee7ca9-9852-543f-bb90-729d66e9df9e

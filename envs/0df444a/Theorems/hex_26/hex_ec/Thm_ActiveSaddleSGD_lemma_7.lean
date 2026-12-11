@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ec.Thm_ActiveSaddleSGD_lemma_7
 -- name    : ActiveSaddleSGD.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T04:10:14.799404+00:00
 -- url     : https://prove2.me/theorems/26ec1f0d-4902-4622-92b7-69a24f77ba40

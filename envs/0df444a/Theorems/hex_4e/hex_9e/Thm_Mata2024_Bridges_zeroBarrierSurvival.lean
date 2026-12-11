@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_9e.Thm_Mata2024_Bridges_zeroBarrierSurvival
 -- name    : Mata2024.Bridges.zeroBarrierSurvival
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T17:44:58.878434+00:00
 -- url     : https://prove2.me/theorems/4e9eb979-4152-5c89-a1d4-570f9cdaa1d5

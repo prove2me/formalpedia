@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_47.Thm_GlobalTheory_IdealSpread_exists_of_map_eq_span
 -- name    : GlobalTheory.IdealSpread.exists_of_map_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:02:37.186532+00:00
 -- url     : https://prove2.me/theorems/0047510c-bd19-519e-9c3b-246eda83dbe6

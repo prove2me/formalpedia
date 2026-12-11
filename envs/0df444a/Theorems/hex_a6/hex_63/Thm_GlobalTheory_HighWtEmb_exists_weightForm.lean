@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_63.Thm_GlobalTheory_HighWtEmb_exists_weightForm
 -- name    : GlobalTheory.HighWtEmb.exists_weightForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:22:02.231935+00:00
 -- url     : https://prove2.me/theorems/a6637625-5464-5556-8f07-22480978c8d4

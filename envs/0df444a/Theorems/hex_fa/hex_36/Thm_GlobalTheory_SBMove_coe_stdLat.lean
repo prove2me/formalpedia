@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_36.Thm_GlobalTheory_SBMove_coe_stdLat
 -- name    : GlobalTheory.SBMove.coe_stdLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:07:12.939896+00:00
 -- url     : https://prove2.me/theorems/fa360a66-707e-523a-8802-3dbc08db323d

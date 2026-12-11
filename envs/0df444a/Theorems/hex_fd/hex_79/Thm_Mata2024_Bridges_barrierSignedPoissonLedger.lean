@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_79.Thm_Mata2024_Bridges_barrierSignedPoissonLedger
 -- name    : Mata2024.Bridges.barrierSignedPoissonLedger
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:03:02.925627+00:00
 -- url     : https://prove2.me/theorems/fd799750-06ad-5dc0-adab-c393fe238826

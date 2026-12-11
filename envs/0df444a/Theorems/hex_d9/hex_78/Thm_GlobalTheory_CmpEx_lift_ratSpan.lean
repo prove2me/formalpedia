@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_78.Thm_GlobalTheory_CmpEx_lift_ratSpan
 -- name    : GlobalTheory.CmpEx.lift_ratSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:46:41.009657+00:00
 -- url     : https://prove2.me/theorems/d978f080-abef-5bfe-910e-091c1f016629

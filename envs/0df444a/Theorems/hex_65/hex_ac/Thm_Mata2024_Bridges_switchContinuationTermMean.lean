@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ac.Thm_Mata2024_Bridges_switchContinuationTermMean
 -- name    : Mata2024.Bridges.switchContinuationTermMean
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:37:11.880815+00:00
 -- url     : https://prove2.me/theorems/65ac6fbf-fc88-5151-a34e-a621ab69bc06

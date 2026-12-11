@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ba.Thm_GlobalTheory_LocMod_PinEx_sym_chr
 -- name    : GlobalTheory.LocMod.PinEx.sym_chr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:08:44.51148+00:00
 -- url     : https://prove2.me/theorems/40ba4d8f-1580-5ab7-aaea-335417a16aa9

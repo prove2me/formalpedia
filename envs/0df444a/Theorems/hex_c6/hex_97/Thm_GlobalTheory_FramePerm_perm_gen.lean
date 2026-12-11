@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_97.Thm_GlobalTheory_FramePerm_perm_gen
 -- name    : GlobalTheory.FramePerm.perm_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:29:56.353701+00:00
 -- url     : https://prove2.me/theorems/c69731ea-dbe0-5127-a89c-ed5112f3819c

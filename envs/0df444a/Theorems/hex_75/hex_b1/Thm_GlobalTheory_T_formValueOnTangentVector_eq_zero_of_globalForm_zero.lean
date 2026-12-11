@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b1.Thm_GlobalTheory_T_formValueOnTangentVector_eq_zero_of_globalForm_zero
 -- name    : GlobalTheory.T.formValueOnTangentVector_eq_zero_of_globalForm_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:28:59.309477+00:00
 -- url     : https://prove2.me/theorems/75b141f3-07c1-5803-a8d7-f740dadeea29

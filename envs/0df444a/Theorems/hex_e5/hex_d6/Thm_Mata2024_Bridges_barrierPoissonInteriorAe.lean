@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d6.Thm_Mata2024_Bridges_barrierPoissonInteriorAe
 -- name    : Mata2024.Bridges.barrierPoissonInteriorAe
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:00:06.634217+00:00
 -- url     : https://prove2.me/theorems/e5d64e72-dc25-5911-870b-43a893edbddb

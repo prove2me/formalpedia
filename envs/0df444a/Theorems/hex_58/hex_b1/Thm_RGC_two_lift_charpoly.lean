@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b1.Thm_RGC_two_lift_charpoly
 -- name    : RGC.two_lift_charpoly
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-06T11:57:53.059898+00:00
 -- url     : https://prove2.me/theorems/58b12d8e-59eb-53a4-b0bf-872656ff1299

@@ -12220,9 +12220,9 @@
 {"parent": "ShadowTomography.QuantumLB.entropy_sigma", "child": "ShadowTomography_QuantumLB_IsHalfProjector", "via": ["solution", "statement"]}
 {"parent": "ShadowTomography.QuantumLB.entropy_sigma", "child": "ShadowTomography_QuantumLB_sigmaState", "via": ["solution", "statement"]}
 {"parent": "ShadowTomography.QuantumLB.entropy_sigma", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["solution", "statement"]}
-{"parent": "ShadowTomography.QuantumLB.entropy_sigma_lower", "child": "ShadowTomography_QuantumLB_IsHalfProjector", "via": ["statement"]}
-{"parent": "ShadowTomography.QuantumLB.entropy_sigma_lower", "child": "ShadowTomography_QuantumLB_sigmaState", "via": ["statement"]}
-{"parent": "ShadowTomography.QuantumLB.entropy_sigma_lower", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["statement"]}
+{"parent": "ShadowTomography.QuantumLB.entropy_sigma_lower", "child": "ShadowTomography_QuantumLB_IsHalfProjector", "via": ["solution", "statement"]}
+{"parent": "ShadowTomography.QuantumLB.entropy_sigma_lower", "child": "ShadowTomography_QuantumLB_sigmaState", "via": ["solution", "statement"]}
+{"parent": "ShadowTomography.QuantumLB.entropy_sigma_lower", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["solution", "statement"]}
 {"parent": "ShadowTomography.QuantumLB.eq_2", "child": "ShadowTomography_QuantumLB_IsHalfProjector", "via": ["solution", "statement"]}
 {"parent": "ShadowTomography.QuantumLB.eq_2", "child": "ShadowTomography_QuantumLB_rhoState", "via": ["solution", "statement"]}
 {"parent": "ShadowTomography.QuantumLB.mutual_information", "child": "ShadowTomography_QuantumLB_holevoInfo", "via": ["statement"]}

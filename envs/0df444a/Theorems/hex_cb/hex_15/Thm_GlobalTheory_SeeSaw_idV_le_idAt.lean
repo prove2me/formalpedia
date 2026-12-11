@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_15.Thm_GlobalTheory_SeeSaw_idV_le_idAt
 -- name    : GlobalTheory.SeeSaw.idV_le_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:35:37.061753+00:00
 -- url     : https://prove2.me/theorems/cb1599a1-ad2a-55ac-99e3-7f0167c602c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_01.Thm_GlobalTheory_Mem_KJoinLat_exists_read_of_latTie
 -- name    : GlobalTheory.Mem.KJoinLat.exists_read_of_latTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:17:43.680479+00:00
 -- url     : https://prove2.me/theorems/66016355-78d2-56ce-a5f3-b1bc1e017405

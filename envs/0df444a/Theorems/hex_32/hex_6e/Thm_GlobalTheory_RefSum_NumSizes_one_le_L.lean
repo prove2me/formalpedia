@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_6e.Thm_GlobalTheory_RefSum_NumSizes_one_le_L
 -- name    : GlobalTheory.RefSum.NumSizes.one_le_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:02:22.663882+00:00
 -- url     : https://prove2.me/theorems/326e6686-a563-5da2-a422-d6bac0cb8404

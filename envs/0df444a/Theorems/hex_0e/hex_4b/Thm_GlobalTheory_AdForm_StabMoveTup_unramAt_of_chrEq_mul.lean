@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_4b.Thm_GlobalTheory_AdForm_StabMoveTup_unramAt_of_chrEq_mul
 -- name    : GlobalTheory.AdForm.StabMoveTup.unramAt_of_chrEq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:08:35.307773+00:00
 -- url     : https://prove2.me/theorems/0e4b785c-87e8-52e7-8105-4f8514b74ff6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9a.Thm_GlobalTheory_AtG_RX_lat_of_rx
 -- name    : GlobalTheory.AtG.RX.lat_of_rx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:52:17.964+00:00
 -- url     : https://prove2.me/theorems/259a6095-2db7-5c29-ae90-5e1d69bf5ecf

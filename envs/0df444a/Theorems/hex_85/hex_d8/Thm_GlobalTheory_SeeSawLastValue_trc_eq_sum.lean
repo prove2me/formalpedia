@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d8.Thm_GlobalTheory_SeeSawLastValue_trc_eq_sum
 -- name    : GlobalTheory.SeeSawLastValue.trc_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:07:33.458597+00:00
 -- url     : https://prove2.me/theorems/85d8ffb1-43ab-50fc-b068-b8fe30bf9a70

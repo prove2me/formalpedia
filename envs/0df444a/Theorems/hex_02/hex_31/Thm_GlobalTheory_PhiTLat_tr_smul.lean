@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_31.Thm_GlobalTheory_PhiTLat_tr_smul
 -- name    : GlobalTheory.PhiTLat.tr_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:30:57.507229+00:00
 -- url     : https://prove2.me/theorems/023168c5-1401-5582-a0c3-c4b4463e3183

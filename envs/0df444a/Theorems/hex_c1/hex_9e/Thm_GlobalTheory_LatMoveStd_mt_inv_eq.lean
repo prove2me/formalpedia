@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_9e.Thm_GlobalTheory_LatMoveStd_mt_inv_eq
 -- name    : GlobalTheory.LatMoveStd.mt_inv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:31:29.506619+00:00
 -- url     : https://prove2.me/theorems/c19e1c71-2af3-56f5-9da2-65261a08804d

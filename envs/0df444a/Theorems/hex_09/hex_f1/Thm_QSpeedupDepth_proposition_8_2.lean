@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f1.Thm_QSpeedupDepth_proposition_8_2
 -- name    : QSpeedupDepth.proposition_8_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:24:20.564793+00:00
 -- url     : https://prove2.me/theorems/09f1ee73-6246-52f4-856f-c4b53bca7c58

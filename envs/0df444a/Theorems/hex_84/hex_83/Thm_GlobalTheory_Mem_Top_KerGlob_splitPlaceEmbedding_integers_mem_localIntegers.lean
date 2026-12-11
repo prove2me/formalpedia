@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_83.Thm_GlobalTheory_Mem_Top_KerGlob_splitPlaceEmbedding_integers_mem_localIntegers
 -- name    : GlobalTheory.Mem.Top.KerGlob.splitPlaceEmbedding_integers_mem_localIntegers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:45:33.510634+00:00
 -- url     : https://prove2.me/theorems/8483ab1c-3903-5ba3-976f-0c5324d62e47

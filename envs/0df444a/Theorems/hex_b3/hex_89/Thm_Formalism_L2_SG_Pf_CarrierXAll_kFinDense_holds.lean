@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_89.Thm_Formalism_L2_SG_Pf_CarrierXAll_kFinDense_holds
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.kFinDense_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:54:57.528311+00:00
 -- url     : https://prove2.me/theorems/b3895aa9-8068-53f1-8829-3c178fa332a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_cb.Thm_GlobalTheory_SplitDec_IntM_mul
 -- name    : GlobalTheory.SplitDec.IntM.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:25:53.122416+00:00
 -- url     : https://prove2.me/theorems/0dcba237-14bb-571c-856e-d117754183ee

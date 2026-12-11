@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_63.Thm_GlobalTheory_SeeSaw_SplitLat_colProj_mulVec
 -- name    : GlobalTheory.SeeSaw.SplitLat.colProj_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:38:39.713363+00:00
 -- url     : https://prove2.me/theorems/eb635c3b-5d6b-5c28-a807-f2d57be021f4

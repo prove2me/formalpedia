@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_7e.Thm_GlobalTheory_PDForm_LiftRes_smoothLift_degreeTwoRes_totalDifferentialOne
 -- name    : GlobalTheory.PDForm.LiftRes.smoothLift_degreeTwoRes_totalDifferentialOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:35:03.122477+00:00
 -- url     : https://prove2.me/theorems/377e9420-f12d-58cf-99e4-886af07002de

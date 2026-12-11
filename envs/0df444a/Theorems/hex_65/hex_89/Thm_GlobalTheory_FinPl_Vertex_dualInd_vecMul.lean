@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_89.Thm_GlobalTheory_FinPl_Vertex_dualInd_vecMul
 -- name    : GlobalTheory.FinPl.Vertex.dualInd_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:12:29.17353+00:00
 -- url     : https://prove2.me/theorems/6589b057-279b-52b0-be03-49574ddaa489

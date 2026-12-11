@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_4c.Thm_GlobalTheory_StMoves_moves_mul
 -- name    : GlobalTheory.StMoves.moves_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:30:49.289351+00:00
 -- url     : https://prove2.me/theorems/9b4cbb18-e8de-514d-81c3-504dbfe013c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_41.Thm_P2M_GlobalTheory_TransLift_dualMap_comp___3685489cded7
 -- name    : P2M_GlobalTheory_TransLift_dualMap_comp___3685489cded7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:11:58.18394+00:00
 -- url     : https://prove2.me/theorems/464159fb-789f-5fb5-b13e-1d1d453e19da

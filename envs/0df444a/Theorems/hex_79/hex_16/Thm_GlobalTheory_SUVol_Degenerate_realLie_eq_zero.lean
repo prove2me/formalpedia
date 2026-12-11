@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_16.Thm_GlobalTheory_SUVol_Degenerate_realLie_eq_zero
 -- name    : GlobalTheory.SUVol.Degenerate.realLie_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:48:01.898485+00:00
 -- url     : https://prove2.me/theorems/79160b89-f21c-50c7-9330-19fb32708c11

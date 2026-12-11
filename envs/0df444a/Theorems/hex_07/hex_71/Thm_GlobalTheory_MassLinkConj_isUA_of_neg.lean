@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_71.Thm_GlobalTheory_MassLinkConj_isUA_of_neg
 -- name    : GlobalTheory.MassLinkConj.isUA_of_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:01:24.350637+00:00
 -- url     : https://prove2.me/theorems/0771154c-bafc-5f9e-aa31-a6049339d32b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_29.Thm_GlobalTheory_T_complexUniformizationLaws_of_goodDeepCover
 -- name    : GlobalTheory.T.complexUniformizationLaws_of_goodDeepCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:38:15.670614+00:00
 -- url     : https://prove2.me/theorems/2929e08a-3f5f-5f12-a52d-9284f1ee3475

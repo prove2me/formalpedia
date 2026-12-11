@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d0.Thm_GlobalTheory_LastRed_liftS_trans
 -- name    : GlobalTheory.LastRed.liftS_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:44:59.526827+00:00
 -- url     : https://prove2.me/theorems/c8d0ece6-dfc7-5f52-b659-990fa1fa1e4b

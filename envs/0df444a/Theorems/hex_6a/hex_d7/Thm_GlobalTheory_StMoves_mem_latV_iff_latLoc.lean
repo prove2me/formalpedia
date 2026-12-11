@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d7.Thm_GlobalTheory_StMoves_mem_latV_iff_latLoc
 -- name    : GlobalTheory.StMoves.mem_latV_iff_latLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:35:51.932482+00:00
 -- url     : https://prove2.me/theorems/6ad777fa-1248-5531-a4bc-395623fde48a

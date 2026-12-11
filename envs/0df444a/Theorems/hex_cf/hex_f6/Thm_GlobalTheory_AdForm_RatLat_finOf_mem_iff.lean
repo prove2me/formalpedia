@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f6.Thm_GlobalTheory_AdForm_RatLat_finOf_mem_iff
 -- name    : GlobalTheory.AdForm.RatLat.finOf_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:42:46.996173+00:00
 -- url     : https://prove2.me/theorems/cff6b5b8-1b16-5b5d-b69c-5845c18c5bed

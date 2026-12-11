@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_30.Thm_GlobalTheory_IdemSumVac_isSplitIdem_cA
 -- name    : GlobalTheory.IdemSumVac.isSplitIdem_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:41:03.667918+00:00
 -- url     : https://prove2.me/theorems/8630ab51-1e47-5ce4-90b5-ef90c3e94514

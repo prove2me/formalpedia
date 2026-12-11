@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_62.Thm_GlobalTheory_CanonBirat_val_restr
 -- name    : GlobalTheory.CanonBirat.val_restr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:41:26.115234+00:00
 -- url     : https://prove2.me/theorems/1562ec6d-409f-5950-aa97-4864df1b78ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_70.Thm_GlobalTheory_DivPtLocalCard_phi_apply
 -- name    : GlobalTheory.DivPtLocalCard.phi_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:07:12.723497+00:00
 -- url     : https://prove2.me/theorems/f470d8e4-8488-5b0c-94a6-479d21119756

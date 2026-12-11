@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_43.Thm_DaviesMFHeis_corollary_C_4
 -- name    : DaviesMFHeis.corollary_C_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:13.35204+00:00
 -- url     : https://prove2.me/theorems/904328ae-287a-5d5e-b602-00d9deacc883

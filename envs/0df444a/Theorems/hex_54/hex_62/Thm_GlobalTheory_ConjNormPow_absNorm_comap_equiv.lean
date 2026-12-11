@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_62.Thm_GlobalTheory_ConjNormPow_absNorm_comap_equiv
 -- name    : GlobalTheory.ConjNormPow.absNorm_comap_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:03:37.275778+00:00
 -- url     : https://prove2.me/theorems/5462c008-76fb-5b64-aa40-41b6132665ab

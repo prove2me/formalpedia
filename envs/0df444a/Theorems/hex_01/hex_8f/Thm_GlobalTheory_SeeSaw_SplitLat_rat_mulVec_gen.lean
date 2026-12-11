@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8f.Thm_GlobalTheory_SeeSaw_SplitLat_rat_mulVec_gen
 -- name    : GlobalTheory.SeeSaw.SplitLat.rat_mulVec_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:30:04.797854+00:00
 -- url     : https://prove2.me/theorems/018f829f-f1cd-5652-b8fc-f19c01896c82

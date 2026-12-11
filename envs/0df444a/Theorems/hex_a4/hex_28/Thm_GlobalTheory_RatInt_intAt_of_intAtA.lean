@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_28.Thm_GlobalTheory_RatInt_intAt_of_intAtA
 -- name    : GlobalTheory.RatInt.intAt_of_intAtA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:21:32.420412+00:00
 -- url     : https://prove2.me/theorems/a4284cde-81a4-5775-8bfc-ad60e74e69c5

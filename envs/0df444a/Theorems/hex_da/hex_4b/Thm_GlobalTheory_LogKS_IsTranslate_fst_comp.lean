@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_4b.Thm_GlobalTheory_LogKS_IsTranslate_fst_comp
 -- name    : GlobalTheory.LogKS.IsTranslate.fst_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:06:02.587131+00:00
 -- url     : https://prove2.me/theorems/da4bd912-579b-5718-92c5-bc30d69d463a

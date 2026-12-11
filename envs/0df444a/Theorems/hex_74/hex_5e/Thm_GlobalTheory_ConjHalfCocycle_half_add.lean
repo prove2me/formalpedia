@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5e.Thm_GlobalTheory_ConjHalfCocycle_half_add
 -- name    : GlobalTheory.ConjHalfCocycle.half_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:41:25.83095+00:00
 -- url     : https://prove2.me/theorems/745e4c24-113d-51f8-887a-ab7e90bf7f72

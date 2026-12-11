@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3f.Thm_Formalism_L2_Col_hs_iX
 -- name    : Formalism.L2.Col.hs_iX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:34:16.469967+00:00
 -- url     : https://prove2.me/theorems/063f3531-b29a-55bf-a98c-77b5ad484ca1

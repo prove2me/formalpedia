@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_0f.Thm_GlobalTheory_BigOn_Exp_canEx_holds_alt
 -- name    : GlobalTheory.BigOn.Exp.canEx_holds_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:30:48.498117+00:00
 -- url     : https://prove2.me/theorems/a20ff463-4314-57b2-b63b-8164d6faf8a6

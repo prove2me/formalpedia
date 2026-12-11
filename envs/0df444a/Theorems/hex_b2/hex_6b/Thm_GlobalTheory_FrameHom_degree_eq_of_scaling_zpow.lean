@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_6b.Thm_GlobalTheory_FrameHom_degree_eq_of_scaling_zpow
 -- name    : GlobalTheory.FrameHom.degree_eq_of_scaling_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:41:24.439823+00:00
 -- url     : https://prove2.me/theorems/b26b6eca-ffff-5561-9f75-8f1096a9bb63

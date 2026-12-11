@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d0.Thm_GlobalTheory_Mem_Col2_TC_branchingNorm_identity_trueColumns_members
 -- name    : GlobalTheory.Mem.Col2.TC.branchingNorm_identity_trueColumns_members
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:49:50.330503+00:00
 -- url     : https://prove2.me/theorems/86d0559c-b6e1-5c96-9cf3-26a752fa999c

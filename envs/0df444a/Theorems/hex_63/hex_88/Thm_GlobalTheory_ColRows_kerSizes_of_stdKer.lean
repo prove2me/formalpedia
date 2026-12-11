@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_88.Thm_GlobalTheory_ColRows_kerSizes_of_stdKer
 -- name    : GlobalTheory.ColRows.kerSizes_of_stdKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:06:25.247583+00:00
 -- url     : https://prove2.me/theorems/6388e16e-1133-5df4-88a8-d6bd8e653aea

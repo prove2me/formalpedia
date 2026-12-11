@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_55.Thm_GlobalTheory_FinPl_BasePoint_e_mul_eps
 -- name    : GlobalTheory.FinPl.BasePoint.e_mul_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:00:00.725565+00:00
 -- url     : https://prove2.me/theorems/cf554d3c-83a8-5e6a-9eb1-8be12d37a9ae

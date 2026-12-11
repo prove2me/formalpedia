@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4b.Thm_GlobalTheory_T_exists_local_finiteDim_finiteParts_weilOperators
 -- name    : GlobalTheory.T.exists_local_finiteDim_finiteParts_weilOperators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:35:59.306477+00:00
 -- url     : https://prove2.me/theorems/c44b5480-ce92-5b2c-9dcd-20d182e23096

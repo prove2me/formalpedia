@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_93.Thm_GlobalTheory_Plug_coreTies_of_tied
 -- name    : GlobalTheory.Plug.coreTies_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:37:16.509713+00:00
 -- url     : https://prove2.me/theorems/76933e98-1fda-5ab9-b673-f06b3e32cad1

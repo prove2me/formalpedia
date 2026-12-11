@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e9.Thm_QuantumTriangleFinding_Search_comparison_independent_bits
 -- name    : QuantumTriangleFinding.Search.comparison_independent_bits
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:27:05.002225+00:00
 -- url     : https://prove2.me/theorems/7ce9b53b-4f69-4565-9336-4c304f1f2921

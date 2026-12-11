@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_58.Thm_Mata2024_Bridges_switchBarrierShiftAbove
 -- name    : Mata2024.Bridges.switchBarrierShiftAbove
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:44:04.013932+00:00
 -- url     : https://prove2.me/theorems/6e58c1fc-eabe-5d64-9855-50d454f5b78d

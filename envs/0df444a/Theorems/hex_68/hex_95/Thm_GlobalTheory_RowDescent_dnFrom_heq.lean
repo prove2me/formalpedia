@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_95.Thm_GlobalTheory_RowDescent_dnFrom_heq
 -- name    : GlobalTheory.RowDescent.dnFrom_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:42:50.72649+00:00
 -- url     : https://prove2.me/theorems/68955f59-2968-5355-9059-cf25fe196696

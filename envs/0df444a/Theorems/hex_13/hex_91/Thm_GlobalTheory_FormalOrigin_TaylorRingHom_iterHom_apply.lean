@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_91.Thm_GlobalTheory_FormalOrigin_TaylorRingHom_iterHom_apply
 -- name    : GlobalTheory.FormalOrigin.TaylorRingHom.iterHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:19:32.059018+00:00
 -- url     : https://prove2.me/theorems/1391506b-f853-52d0-9696-bac092667ad4

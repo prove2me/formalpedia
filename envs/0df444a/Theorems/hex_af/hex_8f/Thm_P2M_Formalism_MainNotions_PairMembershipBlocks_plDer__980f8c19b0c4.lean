@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_8f.Thm_P2M_Formalism_MainNotions_PairMembershipBlocks_plDer__980f8c19b0c4
 -- name    : P2M_Formalism_MainNotions_PairMembershipBlocks_plDer__980f8c19b0c4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:35:35.399567+00:00
 -- url     : https://prove2.me/theorems/af8f2f98-427d-5f8b-9e57-7a26036cbe09

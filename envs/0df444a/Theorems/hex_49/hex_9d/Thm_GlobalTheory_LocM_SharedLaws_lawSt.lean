@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_9d.Thm_GlobalTheory_LocM_SharedLaws_lawSt
 -- name    : GlobalTheory.LocM.SharedLaws.lawSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T20:48:02.476157+00:00
 -- url     : https://prove2.me/theorems/499db612-100b-594b-95c6-c57589c1d4ca

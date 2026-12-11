@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_22.Thm_Mata2024_Bridges_boundedCharacteristicExcludesBase
 -- name    : Mata2024.Bridges.boundedCharacteristicExcludesBase
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-10T19:44:37.782911+00:00
 -- url     : https://prove2.me/theorems/e322691d-8494-5a1b-8055-14e2c90a90a9

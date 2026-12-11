@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f3.Thm_GlobalTheory_PhiTLat_loc_compan
 -- name    : GlobalTheory.PhiTLat.loc_compan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:31:12.136324+00:00
 -- url     : https://prove2.me/theorems/9bf320be-9306-533f-b39d-bcee9653fe0a

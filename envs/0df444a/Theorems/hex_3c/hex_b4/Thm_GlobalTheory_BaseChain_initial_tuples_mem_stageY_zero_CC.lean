@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b4.Thm_GlobalTheory_BaseChain_initial_tuples_mem_stageY_zero_CC
 -- name    : GlobalTheory.BaseChain.initial_tuples_mem_stageY_zero_CC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:00:12.649566+00:00
 -- url     : https://prove2.me/theorems/3cb4a733-0b29-5169-a248-d52549dce38a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_3d.Thm_GlobalTheory_StdUnn_SchDatum_exists_datum
 -- name    : GlobalTheory.StdUnn.SchDatum.exists_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:55:41.639378+00:00
 -- url     : https://prove2.me/theorems/203dfbc7-2450-5721-8fc4-c2120cb490d4

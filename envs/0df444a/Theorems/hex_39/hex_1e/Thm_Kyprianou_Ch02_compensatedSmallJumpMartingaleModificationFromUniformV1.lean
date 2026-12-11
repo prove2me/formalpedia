@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_1e.Thm_Kyprianou_Ch02_compensatedSmallJumpMartingaleModificationFromUniformV1
 -- name    : Kyprianou.Ch02.compensatedSmallJumpMartingaleModificationFromUniformV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T20:45:45.5062+00:00
 -- url     : https://prove2.me/theorems/391e0592-6ea7-41dd-8b88-13b4bb1e1f89

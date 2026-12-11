@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ec.Thm_GlobalTheory_Core_Cls_JointsStd_finAf_localIdele
 -- name    : GlobalTheory.Core.Cls.JointsStd.finAf_localIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:16:15.220629+00:00
 -- url     : https://prove2.me/theorems/63ecb382-0ba9-5f02-8ab6-9e3023a5e83a

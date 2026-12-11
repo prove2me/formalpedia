@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_97.Thm_GlobalTheory_FlatRInv_comp_mem_grpAt
 -- name    : GlobalTheory.FlatRInv.comp_mem_grpAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:22:53.953754+00:00
 -- url     : https://prove2.me/theorems/9f9762c4-1817-5115-8382-09a69bf48f71

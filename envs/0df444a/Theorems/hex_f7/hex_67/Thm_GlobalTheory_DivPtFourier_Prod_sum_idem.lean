@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_67.Thm_GlobalTheory_DivPtFourier_Prod_sum_idem
 -- name    : GlobalTheory.DivPtFourier.Prod.sum_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:06:07.353724+00:00
 -- url     : https://prove2.me/theorems/f76723f8-7320-5cce-a6e4-2ba7044834df

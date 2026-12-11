@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f3.Thm_GlobalTheory_InvEqn_map_genericPoint
 -- name    : GlobalTheory.InvEqn.map_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:12:03.201482+00:00
 -- url     : https://prove2.me/theorems/16f3856d-0b56-5540-aaab-2c0de087fda6

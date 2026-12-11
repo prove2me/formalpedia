@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_bf.Thm_GlobalTheory_ConjNorm_pConj
 -- name    : GlobalTheory.ConjNorm.pConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:29:04.628693+00:00
 -- url     : https://prove2.me/theorems/64bfe599-71c9-5422-a42b-378621918a8a

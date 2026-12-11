@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_63.Thm_GlobalTheory_CompanionTheory_HopfLe_slv_mul_right
 -- name    : GlobalTheory.CompanionTheory.HopfLe.slv_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:17:26.110772+00:00
 -- url     : https://prove2.me/theorems/e263e163-0646-5eb5-8047-2e2ed6d926f5

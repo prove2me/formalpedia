@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_53.Thm_GlobalTheory_OrthSumSp_hypSp_sig
 -- name    : GlobalTheory.OrthSumSp.hypSp_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:37:17.178429+00:00
 -- url     : https://prove2.me/theorems/5753cf48-b7e0-51a9-a6d3-fff4a0d88a71

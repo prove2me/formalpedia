@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_32.Thm_Formalism_MainNotions_Proposition5Numerics_gaAt
 -- name    : Formalism.MainNotions.Proposition5Numerics.gaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:46:05.16347+00:00
 -- url     : https://prove2.me/theorems/fc325964-4643-50d4-9726-30c1dbb58085

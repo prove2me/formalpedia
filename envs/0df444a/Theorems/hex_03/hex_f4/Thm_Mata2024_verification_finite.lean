@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f4.Thm_Mata2024_verification_finite
 -- name    : Mata2024.verification_finite
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:19:29.684643+00:00
 -- url     : https://prove2.me/theorems/03f41d8f-eb25-58ce-bf9e-416cff0598a6

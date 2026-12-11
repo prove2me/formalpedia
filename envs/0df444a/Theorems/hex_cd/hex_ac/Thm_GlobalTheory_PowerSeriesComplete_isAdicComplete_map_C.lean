@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ac.Thm_GlobalTheory_PowerSeriesComplete_isAdicComplete_map_C
 -- name    : GlobalTheory.PowerSeriesComplete.isAdicComplete_map_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:06:18.06767+00:00
 -- url     : https://prove2.me/theorems/cdac5966-5051-5837-b898-a16c7bfadd89

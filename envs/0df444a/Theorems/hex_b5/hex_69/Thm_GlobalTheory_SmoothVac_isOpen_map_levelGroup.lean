@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_69.Thm_GlobalTheory_SmoothVac_isOpen_map_levelGroup
 -- name    : GlobalTheory.SmoothVac.isOpen_map_levelGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:52:17.987389+00:00
 -- url     : https://prove2.me/theorems/b569b02b-7ea5-5dd5-aae0-99680cad59c4

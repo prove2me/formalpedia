@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b2.Thm_GlobalTheory_SplitCharValue_offPrime_conj
 -- name    : GlobalTheory.SplitCharValue.offPrime_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:03:39.576756+00:00
 -- url     : https://prove2.me/theorems/19b2cad0-0577-5701-91e3-8d5af03d86dd

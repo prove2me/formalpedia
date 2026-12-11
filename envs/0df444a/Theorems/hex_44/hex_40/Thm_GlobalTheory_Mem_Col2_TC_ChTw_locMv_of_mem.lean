@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_40.Thm_GlobalTheory_Mem_Col2_TC_ChTw_locMv_of_mem
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.locMv_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:35:29.825906+00:00
 -- url     : https://prove2.me/theorems/444067f8-096c-539a-a864-15d84a7c3270

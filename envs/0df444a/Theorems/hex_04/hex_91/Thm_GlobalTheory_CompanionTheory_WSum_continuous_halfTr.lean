@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_91.Thm_GlobalTheory_CompanionTheory_WSum_continuous_halfTr
 -- name    : GlobalTheory.CompanionTheory.WSum.continuous_halfTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:39:07.482049+00:00
 -- url     : https://prove2.me/theorems/04916944-b973-5296-98c1-3061406ff1c3

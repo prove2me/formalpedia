@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_45.Thm_Mata2024_map_value_bounds
 -- name    : Mata2024.map_value_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:22:09.503985+00:00
 -- url     : https://prove2.me/theorems/3345c3c6-7652-5c80-9f4a-1a4c93c2a096

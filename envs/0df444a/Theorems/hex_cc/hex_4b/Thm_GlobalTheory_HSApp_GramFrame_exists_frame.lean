@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_4b.Thm_GlobalTheory_HSApp_GramFrame_exists_frame
 -- name    : GlobalTheory.HSApp.GramFrame.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:47:03.554791+00:00
 -- url     : https://prove2.me/theorems/cc4b96f2-29f7-5734-ba66-ad4b65ad88d3

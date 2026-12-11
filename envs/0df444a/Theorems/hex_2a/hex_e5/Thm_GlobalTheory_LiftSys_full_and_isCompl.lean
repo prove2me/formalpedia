@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e5.Thm_GlobalTheory_LiftSys_full_and_isCompl
 -- name    : GlobalTheory.LiftSys.full_and_isCompl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:12:57.829747+00:00
 -- url     : https://prove2.me/theorems/2ae59636-6315-581d-8664-24ec22e58437

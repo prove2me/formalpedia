@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_49.Thm_GlobalTheory_StdUnn_Inhab_weil_exists
 -- name    : GlobalTheory.StdUnn.Inhab.weil_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T04:51:54.03359+00:00
 -- url     : https://prove2.me/theorems/16493533-3b58-575d-8e02-3a319cd230c2

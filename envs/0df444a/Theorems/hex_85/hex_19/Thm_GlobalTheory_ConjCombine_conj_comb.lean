@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_19.Thm_GlobalTheory_ConjCombine_conj_comb
 -- name    : GlobalTheory.ConjCombine.conj_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:21:57.428467+00:00
 -- url     : https://prove2.me/theorems/8519e54e-5590-570a-bb92-7b9c960f7818
