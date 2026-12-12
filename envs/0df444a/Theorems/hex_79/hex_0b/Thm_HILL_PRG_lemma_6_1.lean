@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_0b.Thm_HILL_PRG_lemma_6_1
 -- name    : HILL.PRG.lemma_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T22:46:18.50844+00:00
 -- url     : https://prove2.me/theorems/790b9be3-6dc4-4e6b-851e-a4b6ce28ba39

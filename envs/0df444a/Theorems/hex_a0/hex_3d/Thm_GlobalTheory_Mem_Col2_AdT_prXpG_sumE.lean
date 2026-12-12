@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_3d.Thm_GlobalTheory_Mem_Col2_AdT_prXpG_sumE
 -- name    : GlobalTheory.Mem.Col2.AdT.prXpG_sumE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:46:53.384533+00:00
 -- url     : https://prove2.me/theorems/a03d8aa7-9efa-5e3b-ac2b-d0302aab42d3

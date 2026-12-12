@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e9.Thm_QAlgorithms_Papers_Independent_Extend50_P34_quotient_even_content_multisets
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.quotient_even_content_multisets
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:04:52.834463+00:00
 -- url     : https://prove2.me/theorems/48e94377-bf05-40a8-8b34-676aee8d0a1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_fa.Thm_BeyondConvexity_APTAS_proposition_1
 -- name    : BeyondConvexity.APTAS.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:16:01.7982+00:00
 -- url     : https://prove2.me/theorems/45fa0e2f-5ff0-41d1-8aa2-3e6d36c3e8aa

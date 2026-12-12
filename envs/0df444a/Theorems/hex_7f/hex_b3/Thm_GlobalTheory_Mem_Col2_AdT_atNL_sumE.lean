@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_b3.Thm_GlobalTheory_Mem_Col2_AdT_atNL_sumE
 -- name    : GlobalTheory.Mem.Col2.AdT.atNL_sumE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:49:33.644502+00:00
 -- url     : https://prove2.me/theorems/7fb36e2d-b9ee-5fc7-a66c-1154ec720c2c

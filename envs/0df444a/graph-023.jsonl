@@ -56326,7 +56326,7 @@
 {"parent": "MinRankRecovery_Recovery_ripConst", "child": "HighDimStat_MatrixRank_Core", "via": ["statement"]}
 {"parent": "MinSharing.corollary_2_4", "child": "CompetitiveChores_RichFamily_Setting", "via": ["solution", "statement"]}
 {"parent": "MinSharing.corollary_2_6", "child": "CompetitiveChores_RichFamily_Setting", "via": ["statement"]}
-{"parent": "MinSharing.corollary_2_6", "child": "MinSharing_Setting", "via": ["statement"]}
+{"parent": "MinSharing.corollary_2_6", "child": "MinSharing_Setting", "via": ["solution", "statement"]}
 {"parent": "MinSharing.ef_fpo_exists", "child": "CompetitiveChores_RichFamily_Setting", "via": ["statement"]}
 {"parent": "MinSharing.ef_fpo_exists", "child": "MinSharing_Setting", "via": ["statement"]}
 {"parent": "MinSharing.lemma_2_1", "child": "CompetitiveChores_RichFamily_Setting", "via": ["statement"]}
@@ -57807,10 +57807,10 @@
 {"parent": "MobilePromo.eq_8_9", "child": "MobilePromo_Assumption2", "via": ["statement"]}
 {"parent": "MobilePromo.eq_8_9", "child": "MobilePromo_Assumption3", "via": ["statement"]}
 {"parent": "MobilePromo.eq_8_9", "child": "MobilePromo_phaseGap", "via": ["statement"]}
-{"parent": "MobilePromo.eq_A3", "child": "MobilePromo_Assumption1", "via": ["statement"]}
-{"parent": "MobilePromo.eq_A3", "child": "MobilePromo_V", "via": ["statement"]}
-{"parent": "MobilePromo.eq_A4", "child": "MobilePromo_Assumption1", "via": ["statement"]}
-{"parent": "MobilePromo.eq_A4", "child": "MobilePromo_V", "via": ["statement"]}
+{"parent": "MobilePromo.eq_A3", "child": "MobilePromo_Assumption1", "via": ["solution", "statement"]}
+{"parent": "MobilePromo.eq_A3", "child": "MobilePromo_V", "via": ["solution", "statement"]}
+{"parent": "MobilePromo.eq_A4", "child": "MobilePromo_Assumption1", "via": ["solution", "statement"]}
+{"parent": "MobilePromo.eq_A4", "child": "MobilePromo_V", "via": ["solution", "statement"]}
 {"parent": "MobilePromo.eq_A5", "child": "MobilePromo_Assumption1", "via": ["statement"]}
 {"parent": "MobilePromo.eq_A5", "child": "MobilePromo_Assumption3", "via": ["statement"]}
 {"parent": "MobilePromo.eq_A5", "child": "MobilePromo_regret", "via": ["statement"]}

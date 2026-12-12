@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_dd.Thm_GlobalTheory_FacUpOdd_tsum_const
 -- name    : GlobalTheory.FacUpOdd.tsum_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:49.499794+00:00
 -- url     : https://prove2.me/theorems/a7dd51d0-f197-54e0-ad3a-ff5f4ae845f3

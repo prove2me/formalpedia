@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_5c.Thm_QAlgorithms_Papers_Independent_Information100_P08_formationMarginal
 -- name    : QAlgorithms.Papers.Independent.Information100.P08.formationMarginal
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T16:19:52.077121+00:00
 -- url     : https://prove2.me/theorems/4a5c54df-7c29-450f-a58e-e71cabcf0a60

@@ -757,7 +757,7 @@
 {"parent": "BeyondConvexity.APTAS.Supplement.theorem_2", "child": "BeyondConvexity_APTAS_Supplement_UniformRepresentativeRoundable", "via": ["statement"]}
 {"parent": "BeyondConvexity.APTAS.lemma_1", "child": "BeyondConvexity_APTAS_PolynomialOn", "via": ["statement"]}
 {"parent": "BeyondConvexity.APTAS.lemma_11", "child": "BeyondConvexity_APTAS_nfdh", "via": ["statement"]}
-{"parent": "BeyondConvexity.APTAS.proposition_1", "child": "BeyondConvexity_APTAS_RasterWitness", "via": ["statement"]}
+{"parent": "BeyondConvexity.APTAS.proposition_1", "child": "BeyondConvexity_APTAS_RasterWitness", "via": ["solution", "statement"]}
 {"parent": "BeyondConvexity.APTAS.theorem_1", "child": "BeyondConvexity_APTAS_APTASScheme", "via": ["statement"]}
 {"parent": "BeyondConvexity.APTAS.theorem_1", "child": "BeyondConvexity_APTAS_RasterWitness", "via": ["statement"]}
 {"parent": "BeyondConvexity.APTAS.theorem_1", "child": "BeyondConvexity_APTAS_RationalRoundability", "via": ["statement"]}

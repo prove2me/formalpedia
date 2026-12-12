@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_0a.Thm_HILL_PRG_false_entropy64_to_gen
 -- name    : HILL.PRG.false_entropy64_to_gen
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T20:50:08.485634+00:00
 -- url     : https://prove2.me/theorems/a40a25cf-bd2b-5356-a65a-62fa760c05e5

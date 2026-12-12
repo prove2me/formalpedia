@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a0.Thm_BNSNoisyChannel_limits_exist
 -- name    : BNSNoisyChannel.limits_exist
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:41:42.490476+00:00
 -- url     : https://prove2.me/theorems/03a04eb1-7ea1-57da-8552-8f39650606c0

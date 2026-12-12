@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_97.Thm_SqueezeSense_lemma_4
 -- name    : SqueezeSense.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:35:48.376003+00:00
 -- url     : https://prove2.me/theorems/da97bd66-511a-54fb-a82a-65a3dee669eb

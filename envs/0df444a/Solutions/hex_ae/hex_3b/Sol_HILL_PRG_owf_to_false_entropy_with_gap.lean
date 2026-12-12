@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HILL.PRG.owf_to_false_entropy_with_gap
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-11-30T20:52:04.1292+00:00
 -- url     : https://prove2.me/submissions/ed173a8a-3352-469d-bc59-9d566e5dfa2e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_fd.hex_67.Def_HILL_PRG_Model
 import Mathlib.Tactic.Linarith

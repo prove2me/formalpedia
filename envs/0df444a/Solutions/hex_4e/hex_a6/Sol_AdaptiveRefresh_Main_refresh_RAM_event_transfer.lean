@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AdaptiveRefresh.Main.refresh_RAM_event_transfer
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @diandian
 -- created : 2026-12-11T21:11:26.01116+00:00
 -- url     : https://prove2.me/submissions/8411a54f-3fb9-4a6a-8b25-6cbcd906e391
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_6c.hex_02.Def_AdaptiveRefresh_Main_RAMExecutionBounds
 import Theorems.hex_c6.hex_4f.Thm_AdaptiveRefresh_Main_tape_outer_measure_preimage

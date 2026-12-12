@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_de.Thm_QAlgorithms_Papers_Independent_Intakethird100_P20_boolean_quasipoint_generates_sector
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P20.boolean_quasipoint_generates_sector
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T07:51:19.741203+00:00
 -- url     : https://prove2.me/theorems/59de2c66-8325-469d-a189-3643b30110b8

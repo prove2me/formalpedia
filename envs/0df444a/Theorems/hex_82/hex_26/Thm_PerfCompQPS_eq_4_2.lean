@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_26.Thm_PerfCompQPS_eq_4_2
 -- name    : PerfCompQPS.eq_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:30:17.984619+00:00
 -- url     : https://prove2.me/theorems/8226948d-bfc4-5bb1-919e-c5cb7caecda3

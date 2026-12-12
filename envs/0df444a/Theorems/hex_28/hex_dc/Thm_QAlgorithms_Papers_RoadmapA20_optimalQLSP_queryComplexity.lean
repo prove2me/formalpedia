@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_dc.Thm_QAlgorithms_Papers_RoadmapA20_optimalQLSP_queryComplexity
 -- name    : QAlgorithms.Papers.RoadmapA20.optimalQLSP_queryComplexity
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-18T19:45:46.714047+00:00
 -- url     : https://prove2.me/theorems/28dc2e71-a70f-4985-8052-d54d360e58e4

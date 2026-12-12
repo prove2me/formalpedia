@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_86.Thm_AdaptiveRefresh_Main_decremental_additive_continuous
 -- name    : AdaptiveRefresh.Main.decremental_additive_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-09T23:36:21.835305+00:00
 -- url     : https://prove2.me/theorems/8a86d654-bb64-506f-9ed8-513afbdf0a0b

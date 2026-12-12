@@ -57257,7 +57257,7 @@
 {"parent": "Formalism.MainNotions.family_conditions_of_layer_two", "child": "Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_TheoremThreeHypothesesOfMultiplicity", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.family_conditions_of_layer_two", "child": "Formalism_LocalToGlobal_GlobalTheory_GL5_LocalEndomorphismContinuous", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.family_conditions_of_layer_two", "child": "Formalism_SharpRestriction_GlobalSchurBounds_TheoremThreeUnderScaleOfGeneral", "via": ["solution", "statement"]}
-{"parent": "Ning2026AFK.thm_4", "child": "Ning2026AFK_Defs", "via": ["statement"]}
+{"parent": "Ning2026AFK.thm_4", "child": "Ning2026AFK_Defs", "via": ["solution", "statement"]}
 {"parent": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_LocalProductMeasures", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_LocalProductMeasures_MlZFacSupport", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_LocalProductMeasures", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_LocalProductMeasures_HeckeCharacterCompatibleSystem", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_LocalProductMeasures", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_LocalProductMeasures_XiProd", "via": ["statement"]}

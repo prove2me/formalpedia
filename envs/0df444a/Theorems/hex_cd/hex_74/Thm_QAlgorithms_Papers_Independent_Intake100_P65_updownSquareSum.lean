@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_74.Thm_QAlgorithms_Papers_Independent_Intake100_P65_updownSquareSum
 -- name    : QAlgorithms.Papers.Independent.Intake100.P65.updownSquareSum
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T14:22:51.764983+00:00
 -- url     : https://prove2.me/theorems/cd745992-d2b3-462c-b64b-997b1534cd70

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AdaptiveRefresh.Main.decremental_additive_continuous
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @diandian
 -- created : 2026-12-10T00:49:14.501001+00:00
 -- url     : https://prove2.me/submissions/d1697f95-5b55-4122-a8da-6f6ae9214b85
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_a6.hex_90.Thm_AdaptiveRefresh_Main_amplified_refresh_event
 import Theorems.hex_4e.hex_a6.Thm_AdaptiveRefresh_Main_refresh_RAM_event_transfer

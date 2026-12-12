@@ -28400,7 +28400,7 @@
 {"parent": "ExpanderBIS.HardCore.sparse_card_le", "child": "ExpanderBIS_HardCore_Setting", "via": ["solution", "statement"]}
 {"parent": "ExpanderBIS.HardCore.theorem_1_reduction", "child": "ExpanderBIS_HardCore_Setting", "via": ["statement"]}
 {"parent": "ExpanderBIS.HardCore.ztilde_eq", "child": "ExpanderBIS_HardCore_Setting", "via": ["statement"]}
-{"parent": "ExpanderBIS.Potts.eq_5", "child": "ExpanderBIS_Potts_Setting", "via": ["statement"]}
+{"parent": "ExpanderBIS.Potts.eq_5", "child": "ExpanderBIS_Potts_Setting", "via": ["solution", "statement"]}
 {"parent": "ExpanderBIS.Potts.lemma_12", "child": "ExpanderBIS_Potts_Setting", "via": ["statement"]}
 {"parent": "ExpanderBIS.Potts.lemma_13", "child": "ExpanderBIS_Potts_Setting", "via": ["statement"]}
 {"parent": "ExpanderBIS.Potts.lemma_14", "child": "ExpanderBIS_Potts_Setting", "via": ["solution", "statement"]}

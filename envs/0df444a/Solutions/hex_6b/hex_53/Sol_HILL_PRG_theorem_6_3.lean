@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HILL.PRG.theorem_6_3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Victorized
 -- created : 2026-10-24T04:48:52.279728+00:00
 -- url     : https://prove2.me/submissions/061eb1f2-e718-48d1-9927-edaa2097ccc1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_ae.hex_3b.Thm_HILL_PRG_owf_to_false_entropy_with_gap
 import Theorems.hex_d8.hex_ef.Thm_HILL_PRG_false_entropy_to_pseudoentropy_with_gap

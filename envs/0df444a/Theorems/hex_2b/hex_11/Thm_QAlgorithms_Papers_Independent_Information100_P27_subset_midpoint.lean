@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_11.Thm_QAlgorithms_Papers_Independent_Information100_P27_subset_midpoint
 -- name    : QAlgorithms.Papers.Independent.Information100.P27.subset_midpoint
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T10:20:51.185714+00:00
 -- url     : https://prove2.me/theorems/2b118b63-8169-4e2a-9e7e-c0bd0f38a12b

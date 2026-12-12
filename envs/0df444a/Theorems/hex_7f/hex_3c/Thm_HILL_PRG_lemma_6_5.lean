@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_3c.Thm_HILL_PRG_lemma_6_5
 -- name    : HILL.PRG.lemma_6_5
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T22:46:03.774151+00:00
 -- url     : https://prove2.me/theorems/7f3cde82-a509-55b4-8e0e-7e24598fb537

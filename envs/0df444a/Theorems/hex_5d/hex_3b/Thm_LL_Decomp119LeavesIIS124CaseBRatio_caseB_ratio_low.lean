@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_3b.Thm_LL_Decomp119LeavesIIS124CaseBRatio_caseB_ratio_low
 -- name    : LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_low
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-11-24T16:00:43.958503+00:00
 -- url     : https://prove2.me/theorems/5d3b70f1-db27-4a93-a8aa-cf18d2a9fc29

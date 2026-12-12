@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_2d.Thm_MayersUSQC_proposition_5
 -- name    : MayersUSQC.proposition_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:18:40.441344+00:00
 -- url     : https://prove2.me/theorems/262d4258-22c7-5a95-83fd-f587b9cb2f18

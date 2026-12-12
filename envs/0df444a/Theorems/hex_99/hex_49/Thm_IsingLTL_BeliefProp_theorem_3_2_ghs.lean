@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_49.Thm_IsingLTL_BeliefProp_theorem_3_2_ghs
 -- name    : IsingLTL.BeliefProp.theorem_3_2_ghs
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:16:24.781998+00:00
 -- url     : https://prove2.me/theorems/99492df2-ee5f-454a-a249-8fd988748114

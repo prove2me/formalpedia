@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_5c.Thm_HILL_PRG_pseudoentropy_to_uniform_prg_with_gap
 -- name    : HILL.PRG.pseudoentropy_to_uniform_prg_with_gap
--- status  : Open
+-- status  : Proved
 -- author  : @Victorized
 -- created : 2026-10-24T04:44:12.40678+00:00
 -- url     : https://prove2.me/theorems/785cc2e3-6ca3-440b-9084-bfb133284994

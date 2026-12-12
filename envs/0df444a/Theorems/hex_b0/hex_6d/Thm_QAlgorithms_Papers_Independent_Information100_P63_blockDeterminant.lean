@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6d.Thm_QAlgorithms_Papers_Independent_Information100_P63_blockDeterminant
 -- name    : QAlgorithms.Papers.Independent.Information100.P63.blockDeterminant
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:35:00.418851+00:00
 -- url     : https://prove2.me/theorems/b06de601-9441-47a0-a9a8-c891ea468776

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c8.Thm_QAlgorithms_Papers_Independent_Intakethird100_P04_weighted_testing_inequality
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P04.weighted_testing_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T03:51:30.723649+00:00
 -- url     : https://prove2.me/theorems/cfc84a79-4d61-4c0f-9fd6-f8e763106779

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_0d.Thm_denseRange_shift_of_dissipativity
 -- name    : denseRange_shift_of_dissipativity
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T06:24:53.852059+00:00
 -- url     : https://prove2.me/theorems/830d6292-cfa4-4d2c-823e-40f100ebb1b9

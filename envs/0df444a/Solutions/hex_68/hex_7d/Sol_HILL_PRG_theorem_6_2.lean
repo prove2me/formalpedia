@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HILL.PRG.theorem_6_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-11-30T22:33:27.602791+00:00
 -- url     : https://prove2.me/submissions/023b6814-01ed-428e-95c3-38d71bcfb097
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_fd.hex_67.Def_HILL_PRG_Model
 import Mathlib.Tactic.Linarith

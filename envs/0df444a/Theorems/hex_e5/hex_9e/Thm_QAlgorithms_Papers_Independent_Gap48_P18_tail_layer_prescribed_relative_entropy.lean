@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9e.Thm_QAlgorithms_Papers_Independent_Gap48_P18_tail_layer_prescribed_relative_entropy
 -- name    : QAlgorithms.Papers.Independent.Gap48.P18.tail_layer_prescribed_relative_entropy
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T07:52:23.864193+00:00
 -- url     : https://prove2.me/theorems/e59eb0f4-6311-4f8e-a87f-04606a298de5

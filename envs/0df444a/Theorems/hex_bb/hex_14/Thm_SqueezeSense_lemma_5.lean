@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_14.Thm_SqueezeSense_lemma_5
 -- name    : SqueezeSense.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:35:49.076004+00:00
 -- url     : https://prove2.me/theorems/bb14940e-bcc1-5390-be21-d4b3023bfdd1

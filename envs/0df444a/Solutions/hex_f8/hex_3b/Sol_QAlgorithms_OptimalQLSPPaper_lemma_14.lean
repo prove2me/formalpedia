@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.OptimalQLSPPaper.lemma_14
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Robin Kothari
 -- created : 2026-12-11T21:34:35.908009+00:00
 -- url     : https://prove2.me/submissions/8c02bc3d-5066-4c81-aea1-9532f65a8f68
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_c4.hex_ad.Def_QAlgorithms_OptimalQLSPPaper_QueryInterfaces

@@ -5316,7 +5316,7 @@
 {"parent": "Formalism.L2.Ker.lamC_of_mem", "child": "Formalism_GradedWeylDivisibility_FockSpaceTableaux_TensorBasis", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.lamC_of_mem", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_IsAdmissibleFlagPairOfUnitriangularLeftAutomorph", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.lamC_of_mem", "child": "Formalism_LocalRingCardinality_CoeNeZeroOfNotMem", "via": ["solution", "statement"]}
-{"parent": "NearlyOptimalListLabeling.claim14", "child": "NearlyOptimalListLabeling_Problem", "via": ["statement"]}
+{"parent": "NearlyOptimalListLabeling.claim14", "child": "NearlyOptimalListLabeling_Problem", "via": ["solution", "statement"]}
 {"parent": "NearlyOptimalListLabeling.claim14", "child": "NearlyOptimalListLabeling_Concentration", "via": ["statement"]}
 {"parent": "GlobalTheory.CoefMapRecord.aMi_cast", "child": "Formalism_LocalToGlobal_IndefiniteReal_ConcretePkgSpec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoefMapRecord.aMi_cast", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_WeightExponentsEmbeddingsDegree", "via": ["solution", "statement"]}

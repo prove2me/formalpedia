@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_fd.Thm_GlobalTheory_JetChain_sum_sel
 -- name    : GlobalTheory.JetChain.sum_sel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:40:16.128535+00:00
 -- url     : https://prove2.me/theorems/07fd3094-7c0f-5154-a7ca-e53ad79ad59f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_3b.Thm_HILL_PRG_owf_to_false_entropy_with_gap
 -- name    : HILL.PRG.owf_to_false_entropy_with_gap
--- status  : Open
+-- status  : Proved
 -- author  : @Victorized
 -- created : 2026-10-24T04:44:13.10736+00:00
 -- url     : https://prove2.me/theorems/ae3b353c-3d81-4897-b79a-b78687d8ba05

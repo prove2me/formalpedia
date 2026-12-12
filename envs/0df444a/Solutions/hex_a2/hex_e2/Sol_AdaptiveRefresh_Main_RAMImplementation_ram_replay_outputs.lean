@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AdaptiveRefresh.Main.RAMImplementation.ram_replay_outputs
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @diandian
 -- created : 2026-12-11T22:15:30.250634+00:00
 -- url     : https://prove2.me/submissions/57bc63df-c07b-44f3-87a6-4a14eb74bc8e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_ab.hex_18.Thm_AdaptiveRefresh_Main_RAMImplementation_ram_uniform_sampling_horizon
 import Theorems.hex_08.hex_9e.Thm_AdaptiveRefresh_Main_RAMImplementation_ram_output_matching_of_sample_limit

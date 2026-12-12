@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_e6.Thm_QAlgorithms_Papers_Independent_Extend50_P34_schur_width_height_tails
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.schur_width_height_tails
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T16:51:22.620399+00:00
 -- url     : https://prove2.me/theorems/95e6ad9d-e524-4984-87df-028d2c0b8397

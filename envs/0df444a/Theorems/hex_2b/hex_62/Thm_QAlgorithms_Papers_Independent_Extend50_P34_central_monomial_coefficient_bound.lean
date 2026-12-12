@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_62.Thm_QAlgorithms_Papers_Independent_Extend50_P34_central_monomial_coefficient_bound
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.central_monomial_coefficient_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:13:36.366984+00:00
 -- url     : https://prove2.me/theorems/2b620d62-c08c-4900-a06f-ca1fbec80fc3

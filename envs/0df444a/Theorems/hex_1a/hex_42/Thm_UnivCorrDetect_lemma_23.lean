@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_42.Thm_UnivCorrDetect_lemma_23
 -- name    : UnivCorrDetect.lemma_23
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:53:28.740388+00:00
 -- url     : https://prove2.me/theorems/1a429091-62ac-5150-83ac-2b2ce93e5fd6

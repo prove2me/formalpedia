@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_9e.Thm_AdaptiveRefresh_Main_RAMImplementation_ram_output_matching_of_sample_limit
 -- name    : AdaptiveRefresh.Main.RAMImplementation.ram_output_matching_of_sample_limit
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-11T22:14:44.498259+00:00
 -- url     : https://prove2.me/theorems/089eacbf-f74f-5e5a-ad46-73a91800b101

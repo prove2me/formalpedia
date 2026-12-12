@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_20.Thm_GlobalTheory_Poinc_SumSqFunctional_quadR_nonneg
 -- name    : GlobalTheory.Poinc.SumSqFunctional.quadR_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:29:39.711402+00:00
 -- url     : https://prove2.me/theorems/b32052d5-27b6-52b2-aaf4-074469e83e3a

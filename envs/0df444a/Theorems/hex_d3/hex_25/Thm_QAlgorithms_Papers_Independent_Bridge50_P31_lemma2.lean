@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_25.Thm_QAlgorithms_Papers_Independent_Bridge50_P31_lemma2
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P31.lemma2
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T15:38:47.098313+00:00
 -- url     : https://prove2.me/theorems/d3257414-1b2e-405f-b904-b126673ba957

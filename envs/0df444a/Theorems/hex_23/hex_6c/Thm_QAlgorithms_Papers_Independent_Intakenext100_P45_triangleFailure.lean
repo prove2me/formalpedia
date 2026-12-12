@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_6c.Thm_QAlgorithms_Papers_Independent_Intakenext100_P45_triangleFailure
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P45.triangleFailure
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:04:34.515227+00:00
 -- url     : https://prove2.me/theorems/236cf09d-560c-44f6-93b1-20cc44763c19

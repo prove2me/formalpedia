@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_4e.Thm_HILL_PRG_construction_6_8_ptime
 -- name    : HILL.PRG.construction_6_8_ptime
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T22:25:15.392141+00:00
 -- url     : https://prove2.me/theorems/424e1f58-7bdc-5d54-bbf9-abf326d45ada

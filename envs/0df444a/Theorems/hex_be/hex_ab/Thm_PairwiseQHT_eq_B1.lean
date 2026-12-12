@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ab.Thm_PairwiseQHT_eq_B1
 -- name    : PairwiseQHT.eq_B1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:26:10.386485+00:00
 -- url     : https://prove2.me/theorems/beabe0b6-ae67-5701-9406-0c4c3c7d347e

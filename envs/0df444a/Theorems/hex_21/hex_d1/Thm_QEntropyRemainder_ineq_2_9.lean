@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d1.Thm_QEntropyRemainder_ineq_2_9
 -- name    : QEntropyRemainder.ineq_2_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:27:26.02369+00:00
 -- url     : https://prove2.me/theorems/21d1c09d-be5a-5b82-b36b-c942e12ba226

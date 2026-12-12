@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.RoadmapA20.optimalQLSP_queryComplexity
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Robin Kothari
 -- created : 2026-12-11T20:19:27.680448+00:00
 -- url     : https://prove2.me/submissions/db55bf5c-86fd-4f18-addb-5fb3a3b8f7a5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_35.hex_08.Def_QAlgorithms_Defs_OptimalQLSPComplexity
 import Theorems.hex_07.hex_4f.Thm_QAlgorithms_OptimalQLSPPaper_theorem_10

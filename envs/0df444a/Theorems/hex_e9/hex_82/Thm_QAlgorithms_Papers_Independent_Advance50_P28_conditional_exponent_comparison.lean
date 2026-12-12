@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_82.Thm_QAlgorithms_Papers_Independent_Advance50_P28_conditional_exponent_comparison
 -- name    : QAlgorithms.Papers.Independent.Advance50.P28.conditional_exponent_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T10:52:56.558495+00:00
 -- url     : https://prove2.me/theorems/e982746d-e3d9-4cbe-a639-ee9b0b4de04d

@@ -24513,7 +24513,7 @@
 {"parent": "QuadraticProbe717.Insertion.expected_insertion_time", "child": "QuadraticProbe717_Insertion_laws", "via": ["statement"]}
 {"parent": "QuadraticProbe717.Insertion.fixed_load_tail", "child": "QuadraticProbe717_Insertion_arithmetic", "via": ["statement"]}
 {"parent": "QuadraticProbe717.Insertion.fixed_load_tail", "child": "QuadraticProbe717_Insertion_laws", "via": ["statement"]}
-{"parent": "QuadraticProbe717.Insertion.harris_inequality", "child": "QuadraticProbe717_Insertion_association", "via": ["statement"]}
+{"parent": "QuadraticProbe717.Insertion.harris_inequality", "child": "QuadraticProbe717_Insertion_association", "via": ["solution", "statement"]}
 {"parent": "QuadraticProbe717.Insertion.modular_hyperbola", "child": "QuadraticProbe717_Insertion_arithmetic", "via": ["statement"]}
 {"parent": "QuadraticProbe717.Insertion.monotone_independent_association", "child": "QuadraticProbe717_Insertion_association", "via": ["statement"]}
 {"parent": "QuadraticProbe717.Insertion.occupied_set_monotonicity", "child": "QuadraticProbe717_Insertion_probing", "via": ["solution", "statement"]}
@@ -26732,7 +26732,7 @@
 {"parent": "QuantumMC.MeanEst.theorem_5_l2_bound", "child": "QuantumMC_MeanEst_Setting", "via": ["solution", "statement"]}
 {"parent": "QuantumMC.MeanEst.theorem_5_recombination", "child": "QuantumMC_MeanEst_Setting", "via": ["solution", "statement"]}
 {"parent": "QuantumMaxCut.exists_0498_approximation", "child": "QuantumMaxCutApproximationModel", "via": ["statement"]}
-{"parent": "QuantumMaxCut.exists_half_approximation", "child": "QuantumMaxCutApproximationModel", "via": ["statement"]}
+{"parent": "QuantumMaxCut.exists_half_approximation", "child": "QuantumMaxCutApproximationModel", "via": ["solution", "statement"]}
 {"parent": "QuantumMaxCut.exists_quarter_approximation", "child": "QuantumMaxCutApproximationModel", "via": ["solution", "statement"]}
 {"parent": "QuantumMaxCutEdgeCrossSum", "child": "QuantumMaxCutEnergyEstimationModel", "via": ["statement"]}
 {"parent": "QuantumMaxCutEdgeInternalSum", "child": "QuantumMaxCutEnergyEstimationModel", "via": ["statement"]}

@@ -41553,8 +41553,8 @@
 {"parent": "PolyVoting.total_tendsto_atTop", "child": "PolyVoting_Model", "via": ["statement"]}
 {"parent": "PolyaLaplacian.li_yau_sum", "child": "PolyaLaplacian_Spectral", "via": ["solution", "statement"]}
 {"parent": "PolyaLaplacian.polya_annulus", "child": "PolyaLaplacian_Spectral", "via": ["solution", "statement"]}
-{"parent": "PolyaLaplacian.polya_counterexample", "child": "PolyaLaplacian_Polygon", "via": ["statement"]}
-{"parent": "PolyaLaplacian.polya_counterexample", "child": "PolyaLaplacian_Spectral", "via": ["statement"]}
+{"parent": "PolyaLaplacian.polya_counterexample", "child": "PolyaLaplacian_Polygon", "via": ["solution", "statement"]}
+{"parent": "PolyaLaplacian.polya_counterexample", "child": "PolyaLaplacian_Spectral", "via": ["solution", "statement"]}
 {"parent": "PolyaLaplacian.polya_disk", "child": "PolyaLaplacian_Spectral", "via": ["solution", "statement"]}
 {"parent": "PolyaLaplacian.polya_tiling", "child": "PolyaLaplacian_Spectral", "via": ["solution", "statement"]}
 {"parent": "PolyakJuditsky.Averaging.averaged_sa_asymptotic_normality", "child": "PolyakJuditsky_Averaging_Assumptions", "via": ["statement"]}
@@ -93599,7 +93599,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P02.ns_moments_tensor", "child": "QAlgorithms_Papers_Independent_Advance50_P02", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P02.oneShot_classicalSpectrum", "child": "QAlgorithms_Papers_Independent_Advance50_P02", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P02.pauli_binomial_spectrum", "child": "QAlgorithms_Papers_Independent_Advance50_P02", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P02.pinching_inequality", "child": "QAlgorithms_Papers_Independent_Advance50_P02", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P02.pinching_inequality", "child": "QAlgorithms_Papers_Independent_Advance50_P02", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P02.relativeEntropy_properties", "child": "QAlgorithms_Papers_Independent_Advance50_P02", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P02.relativeEntropy_six_bounds", "child": "QAlgorithms_Papers_Independent_Advance50_P02", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P02.smoothMax_iid_secondOrder", "child": "QAlgorithms_Papers_Independent_Advance50_P02", "via": ["statement"]}
@@ -93952,7 +93952,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P28.conditional_exponent_comparison", "child": "QAlgorithms_Papers_Independent_Advance50_P28", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P28.conditional_iid_constructive", "child": "QAlgorithms_Papers_Independent_Advance50_P28", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P28.conditional_privacy_amplification", "child": "QAlgorithms_Papers_Independent_Advance50_P28", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P28.conditional_renyi_jensen", "child": "QAlgorithms_Papers_Independent_Advance50_P28", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P28.conditional_renyi_jensen", "child": "QAlgorithms_Papers_Independent_Advance50_P28", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P28.general_additive_channel_identities", "child": "QAlgorithms_Papers_Independent_Advance50_P28", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P28.general_additive_linear_secrecy", "child": "QAlgorithms_Papers_Independent_Advance50_P28", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P28.heavy_atom_lower_bound", "child": "QAlgorithms_Papers_Independent_Advance50_P28", "via": ["solution", "statement"]}
@@ -94400,13 +94400,13 @@
 {"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.corollary1", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.corollary2", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.example1", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.lemma1", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.lemma1", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.lemma10", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.lemma11", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.lemma2", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.lemma3", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.lemma4", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.lemma5", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.lemma2", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.lemma3", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.lemma4", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.lemma5", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.lemma6", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.lemma9", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Bridge50.P31.proposition1", "child": "QAlgorithms_Papers_Independent_Bridge50_P31", "via": ["statement"]}
@@ -95549,7 +95549,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P09.cBeta_nonnegative", "child": "QAlgorithms_Papers_Independent_Dependency50_P09", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P09.cBeta_stable", "child": "QAlgorithms_Papers_Independent_Dependency50_P09", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P09.capacity_comparison_expurgation", "child": "QAlgorithms_Papers_Independent_Dependency50_P09", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Dependency50.P09.channel_divergences_lowerSemicontinuous", "child": "QAlgorithms_Papers_Independent_Dependency50_P09", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Dependency50.P09.channel_divergences_lowerSemicontinuous", "child": "QAlgorithms_Papers_Independent_Dependency50_P09", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P09.classicalCorrelation_converse", "child": "QAlgorithms_Papers_Independent_Dependency50_P09", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P09.compact_comparator_limits", "child": "QAlgorithms_Papers_Independent_Dependency50_P09", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P09.comparator_success", "child": "QAlgorithms_Papers_Independent_Dependency50_P09", "via": ["solution", "statement"]}
@@ -95563,7 +95563,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P09.feedback_strong_covariant", "child": "QAlgorithms_Papers_Independent_Dependency50_P09", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P09.forward_strongConverse", "child": "QAlgorithms_Papers_Independent_Dependency50_P09", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P09.geometric_channel_limit", "child": "QAlgorithms_Papers_Independent_Dependency50_P09", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Dependency50.P09.geometric_state_continuity", "child": "QAlgorithms_Papers_Independent_Dependency50_P09", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Dependency50.P09.geometric_state_continuity", "child": "QAlgorithms_Papers_Independent_Dependency50_P09", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P09.nonidentical_finiteCode", "child": "QAlgorithms_Papers_Independent_Dependency50_P09", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P09.partialSwap_Haar_reduction", "child": "QAlgorithms_Papers_Independent_Dependency50_P09", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P09.partialSwap_capacity_endpoints", "child": "QAlgorithms_Papers_Independent_Dependency50_P09", "via": ["statement"]}
@@ -95941,7 +95941,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P28.F_CPTP_monotone", "child": "QAlgorithms_Papers_Independent_Dependency50_P28", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P28.F_convex", "child": "QAlgorithms_Papers_Independent_Dependency50_P28", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P28.Hstar_piecewise", "child": "QAlgorithms_Papers_Independent_Dependency50_P28", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Dependency50.P28.Lieb_Thirring", "child": "QAlgorithms_Papers_Independent_Dependency50_P28", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Dependency50.P28.Lieb_Thirring", "child": "QAlgorithms_Papers_Independent_Dependency50_P28", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P28.Q_CPTP_monotone", "child": "QAlgorithms_Papers_Independent_Dependency50_P28", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P28.Q_joint_convex", "child": "QAlgorithms_Papers_Independent_Dependency50_P28", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P28.Renyi_operational_cutoff", "child": "QAlgorithms_Papers_Independent_Dependency50_P28", "via": ["statement"]}
@@ -96021,7 +96021,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P35.classical_conditioning", "child": "QAlgorithms_Papers_Independent_Dependency50_P35", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P35.classical_divergence", "child": "QAlgorithms_Papers_Independent_Dependency50_P35", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P35.classical_specializations", "child": "QAlgorithms_Papers_Independent_Dependency50_P35", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Dependency50.P35.conditional_dataProcessing", "child": "QAlgorithms_Papers_Independent_Dependency50_P35", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Dependency50.P35.conditional_dataProcessing", "child": "QAlgorithms_Papers_Independent_Dependency50_P35", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P35.conditional_distance", "child": "QAlgorithms_Papers_Independent_Dependency50_P35", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P35.conditional_optimizer", "child": "QAlgorithms_Papers_Independent_Dependency50_P35", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P35.conditional_order_antitone", "child": "QAlgorithms_Papers_Independent_Dependency50_P35", "via": ["statement"]}
@@ -96986,12 +96986,12 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.central_character_expectation", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.central_character_moment_bound", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.central_character_variance", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.central_monomial_coefficient_bound", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.central_monomial_coefficient_bound", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.character_convolution_identity", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.classical_lower_bound_transfers", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.diagonal_trace_distance", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.error_constants_growth", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.error_term_fixed_degree", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.error_constants_growth", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.error_term_fixed_degree", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.eyd_bounded_ratio_lower_bound", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.eyd_headline_lower_bound", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.eyd_large_ratio_lower_bound", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
@@ -97006,8 +97006,8 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.mixedness_tester_correct", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.paninski_chi_squared_bound", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.paninski_exact_even_expansion", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.perturbation_chi_squared_identity", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.quotient_even_content_multisets", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.perturbation_chi_squared_identity", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.quotient_even_content_multisets", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.rank_copy_complexity", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.rank_tester_adjacent_uniform", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.rank_tester_copy_complexity", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
@@ -97019,9 +97019,9 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.schur_excess_height_zero", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.schur_ratio_squared_identity", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.schur_rsk_law", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.schur_width_height_tails", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.schur_width_height_tails", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.shifted_moment_identities", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.shifted_schur_product_expectation", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.shifted_schur_product_expectation", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.shifted_schur_weighted_cancellation", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.star_power_central_expansion", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.structure_constants_cycle_probability", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
@@ -97030,9 +97030,9 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.uniform_central_character_expectation", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.uniform_rank_distinguishing_complexity", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.uniform_schur_and_word_count", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.unusual_probability", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.unusual_probability", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.usual_log_truncation", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.usual_plus_probability", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.usual_plus_probability", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P36.antisymmetric_werner_reductions", "child": "QAlgorithms_Papers_Independent_Extend50_P36", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P36.classical_quantum_incompatible", "child": "QAlgorithms_Papers_Independent_Extend50_P36", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P36.classical_triples_region", "child": "QAlgorithms_Papers_Independent_Extend50_P36", "via": ["statement"]}
@@ -98188,7 +98188,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P18.regularity_requirements_are_essential", "child": "QAlgorithms_Papers_Independent_Gap48_P18", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P18.retained_mass_factor_cannot_be_removed", "child": "QAlgorithms_Papers_Independent_Gap48_P18", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P18.strong_projection_capacity_and_average_approximation", "child": "QAlgorithms_Papers_Independent_Gap48_P18", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P18.tail_layer_prescribed_relative_entropy", "child": "QAlgorithms_Papers_Independent_Gap48_P18", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P18.tail_layer_prescribed_relative_entropy", "child": "QAlgorithms_Papers_Independent_Gap48_P18", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P19.classical_minimum_zero", "child": "QAlgorithms_Papers_Independent_Gap48_P19", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P19.classical_noCommunication_bound", "child": "QAlgorithms_Papers_Independent_Gap48_P19", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P19.commonCause_zero", "child": "QAlgorithms_Papers_Independent_Gap48_P19", "via": ["solution", "statement"]}
@@ -98786,7 +98786,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P47.propositionOne", "child": "QAlgorithms_Papers_Independent_Gap48_P47", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P47.propositionTwo", "child": "QAlgorithms_Papers_Independent_Gap48_P47", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap50repair.P01.alternative_rotation_degree", "child": "QAlgorithms_Papers_Independent_Gap50repair_P01", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap50repair.P01.classical_extension_degree_independence", "child": "QAlgorithms_Papers_Independent_Gap50repair_P01", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap50repair.P01.classical_extension_degree_independence", "child": "QAlgorithms_Papers_Independent_Gap50repair_P01", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap50repair.P01.classical_index_characterization", "child": "QAlgorithms_Papers_Independent_Gap50repair_P01", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap50repair.P01.classical_index_degree_independence_parity", "child": "QAlgorithms_Papers_Independent_Gap50repair_P01", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap50repair.P01.classical_index_eight_properties", "child": "QAlgorithms_Papers_Independent_Gap50repair_P01", "via": ["statement"]}
@@ -99391,7 +99391,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Information100.P08.finiteCopyCorrelation", "child": "QAlgorithms_Papers_Independent_Information100_P08", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P08.fixedAverageChoi", "child": "QAlgorithms_Papers_Independent_Information100_P08", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P08.fixedStrengthGain", "child": "QAlgorithms_Papers_Independent_Information100_P08", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Information100.P08.formationMarginal", "child": "QAlgorithms_Papers_Independent_Information100_P08", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Information100.P08.formationMarginal", "child": "QAlgorithms_Papers_Independent_Information100_P08", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P08.globalDepolarizingOptimizer", "child": "QAlgorithms_Papers_Independent_Information100_P08", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P08.globalThermalCertificate", "child": "QAlgorithms_Papers_Independent_Information100_P08", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P08.isotropicStateChannel", "child": "QAlgorithms_Papers_Independent_Information100_P08", "via": ["statement"]}
@@ -99636,7 +99636,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Information100.P27.refined_quantum_memory_witness", "child": "QAlgorithms_Papers_Independent_Information100_P27", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P27.subset_concavity_and_increment", "child": "QAlgorithms_Papers_Independent_Information100_P27", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P27.subset_interpolation", "child": "QAlgorithms_Papers_Independent_Information100_P27", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Information100.P27.subset_midpoint", "child": "QAlgorithms_Papers_Independent_Information100_P27", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Information100.P27.subset_midpoint", "child": "QAlgorithms_Papers_Independent_Information100_P27", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P27.unrestricted_bottleneck_additive", "child": "QAlgorithms_Papers_Independent_Information100_P27", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P30.both_endpoint_orientations", "child": "QAlgorithms_Papers_Independent_Information100_P30", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P30.depolarizing_counterexample", "child": "QAlgorithms_Papers_Independent_Information100_P30", "via": ["solution", "statement"]}

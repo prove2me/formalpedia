@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_16.Thm_Prove2MeMixedLurothInterval_mixed_interval
 -- name    : Prove2MeMixedLurothInterval.mixed_interval
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:53:23.121848+00:00
 -- url     : https://prove2.me/theorems/0b16b0d2-4458-574b-a12f-d98e890e3f77

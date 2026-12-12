@@ -86193,7 +86193,7 @@
 {"parent": "GlobalTheory.Core.Mi.LatMatch.sMoves_of_wComp", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_NormOneHomothetyCarriesSelfDualOfSplitComponent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatMatch.sMoves_of_wComp", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatMatch.sMoves_of_wComp", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s47", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s47", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventualOntoOfMorePoints", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_RowSideOfCompatibleThetaPair", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventualOntoOfMorePoints", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_SingleIndexPlacesAreTwisted", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventualOntoOfMorePoints", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventualPointsOfRowTiesStatement", "via": ["statement"]}
@@ -92809,7 +92809,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LowDegreeKEquivariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KStab", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LowDegreeKEquivariant", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LowDegreeKEquivariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LowPartKEquivariantExtensionStatement", "via": ["statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s28", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s28", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearBarSpanGlIntegralStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearBarSpanGlIntegral", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearBarSpanGlIntegralStatement", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsContinuousPadic", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearBarSpanGlIntegralStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsCompactIsOpenUnitsAt", "via": ["statement"]}
@@ -94177,7 +94177,7 @@
 {"parent": "GlobalTheory.AdForm.HalfASign.char_symplO_halfA", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_DifferentiableOfChar", "via": ["statement"]}
 {"parent": "GlobalTheory.AdForm.HalfASign.char_symplO_halfA", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_RealIdemMulOfReal", "via": ["statement"]}
 {"parent": "GlobalTheory.AdForm.HalfASign.char_symplO_halfA", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s44", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s44", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LogChernCocycleContractionInvariantFieldTriviali", "child": "ReciprocityTheory.L2DbarEstimates.C.ext", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LogChernCocycleContractionInvariantFieldTriviali", "child": "GlobalTheory.UT.SymFrame.GRep.triv", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LogChernCocycleContractionInvariantFieldTriviali", "child": "GlobalTheory.FullPoint.IsFibre.ext", "via": ["statement"]}
@@ -99435,7 +99435,7 @@
 {"parent": "GlobalTheory.GenFibre.isLocallyNoetherian_of_isPreimmersion", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
 {"parent": "GlobalTheory.GenFibre.isLocallyNoetherian_of_isPreimmersion", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
 {"parent": "GlobalTheory.GenFibre.isLocallyNoetherian_of_isPreimmersion", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s41", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s41", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1402", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GRHPackT079", "child": "GRHPackT054", "via": ["statement"]}
 {"parent": "GRHPackT079", "child": "GRHPackT059", "via": ["statement"]}

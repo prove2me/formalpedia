@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6f.Thm_Formalism_MainNotions_Proposition5Numerics_posU_le_iff
 -- name    : Formalism.MainNotions.Proposition5Numerics.posU_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:05:18.109068+00:00
 -- url     : https://prove2.me/theorems/956f624d-c5c7-52f8-bdc9-2b1b2ceb045a

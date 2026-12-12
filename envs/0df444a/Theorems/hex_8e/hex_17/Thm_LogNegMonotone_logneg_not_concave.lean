@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_17.Thm_LogNegMonotone_logneg_not_concave
 -- name    : LogNegMonotone.logneg_not_concave
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:37:54.168383+00:00
 -- url     : https://prove2.me/theorems/8e174322-d172-567e-b6a2-c51de7a0f700

@@ -31335,7 +31335,7 @@
 {"parent": "CongestedPlatforms.Surge.proposition_1_a", "child": "CongestedPlatforms_Surge_Setting", "via": ["solution", "statement"]}
 {"parent": "CongestedPlatforms.Surge.proposition_1_d", "child": "CongestedPlatforms_Surge_Setting", "via": ["solution", "statement"]}
 {"parent": "CongestedPlatforms.Surge.proposition_3", "child": "CongestedPlatforms_Surge_Setting", "via": ["solution", "statement"]}
-{"parent": "CongestionApproxPNE.alphaBound_attained", "child": "CongestionApproxPNE_alphaBound", "via": ["statement"]}
+{"parent": "CongestionApproxPNE.alphaBound_attained", "child": "CongestionApproxPNE_alphaBound", "via": ["solution", "statement"]}
 {"parent": "CongestionApproxPNE.alphaBound_attained", "child": "CongestionApproxPNE_ratioOne", "via": ["statement"]}
 {"parent": "CongestionApproxPNE.alphaBound_attained", "child": "CongestionApproxPNE_ratioTwo", "via": ["statement"]}
 {"parent": "CongestionApproxPNE.case_one", "child": "CongestionApproxPNE_gadget", "via": ["solution", "statement"]}

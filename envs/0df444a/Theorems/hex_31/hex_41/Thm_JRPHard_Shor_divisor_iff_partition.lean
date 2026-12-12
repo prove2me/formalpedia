@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_41.Thm_JRPHard_Shor_divisor_iff_partition
 -- name    : JRPHard.Shor.divisor_iff_partition
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T12:39:42.49098+00:00
 -- url     : https://prove2.me/theorems/31417059-af51-4bdb-97b5-e9a0f7b94a6b

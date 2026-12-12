@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AdaptiveRefresh.Main.RAMImplementation.ram_sampled_execution_coupling
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @diandian
 -- created : 2026-12-11T21:12:57.564851+00:00
 -- url     : https://prove2.me/submissions/bc4eb357-ffd1-4f9a-ad77-2580a9ecb1c4
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_89.hex_cf.Def_AdaptiveRefresh_Main_RAMTapeReplay
 import Theorems.hex_4a.hex_11.Thm_AdaptiveRefresh_Main_RAMImplementation_ram_replay_law

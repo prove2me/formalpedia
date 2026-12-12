@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f3.Thm_MobilePromo_eq_A4
 -- name    : MobilePromo.eq_A4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-03T05:17:08.740357+00:00
 -- url     : https://prove2.me/theorems/bef31897-a7ca-4d8a-8ba8-4eb92148ba28

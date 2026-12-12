@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a7.Thm_QAlgorithms_Papers_Independent_Extend50_P34_shifted_schur_product_expectation
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.shifted_schur_product_expectation
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:03:09.446147+00:00
 -- url     : https://prove2.me/theorems/2ca75dfd-47d6-433c-968c-6a8c8cfc4e8a

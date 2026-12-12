@@ -27442,18 +27442,18 @@
 {"parent": "LL_Burst9MatrixR3_tableKernel", "child": "LL_Burst9MatrixR3_tableParams", "via": ["statement"]}
 {"parent": "LL_Burst9MatrixR3_tableKernel", "child": "LL_Burst9MatrixR3_tableSp", "via": ["statement"]}
 {"parent": "LL_Burst9MatrixR3_tableParams", "child": "LL_Burst9MatrixR3_Params", "via": ["statement"]}
-{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio", "child": "LL_Decomp119LeavesIIS124CaseBRatio_U", "via": ["statement"]}
-{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio", "child": "LL_Decomp119LeavesIIS124CaseBRatio_V", "via": ["statement"]}
-{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio", "child": "LL_Decomp119LeavesIIS124CaseBRatio_caseBDisplay", "via": ["statement"]}
-{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio", "child": "LL_Decomp119LeavesIIS124CaseBRatio_frakF", "via": ["statement"]}
-{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_high", "child": "LL_Decomp119LeavesIIS124CaseBRatio_U", "via": ["statement"]}
-{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_high", "child": "LL_Decomp119LeavesIIS124CaseBRatio_V", "via": ["statement"]}
-{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_high", "child": "LL_Decomp119LeavesIIS124CaseBRatio_caseBDisplay", "via": ["statement"]}
-{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_high", "child": "LL_Decomp119LeavesIIS124CaseBRatio_frakF", "via": ["statement"]}
-{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_low", "child": "LL_Decomp119LeavesIIS124CaseBRatio_U", "via": ["statement"]}
-{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_low", "child": "LL_Decomp119LeavesIIS124CaseBRatio_V", "via": ["statement"]}
-{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_low", "child": "LL_Decomp119LeavesIIS124CaseBRatio_caseBDisplay", "via": ["statement"]}
-{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_low", "child": "LL_Decomp119LeavesIIS124CaseBRatio_frakF", "via": ["statement"]}
+{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio", "child": "LL_Decomp119LeavesIIS124CaseBRatio_U", "via": ["solution", "statement"]}
+{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio", "child": "LL_Decomp119LeavesIIS124CaseBRatio_V", "via": ["solution", "statement"]}
+{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio", "child": "LL_Decomp119LeavesIIS124CaseBRatio_caseBDisplay", "via": ["solution", "statement"]}
+{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio", "child": "LL_Decomp119LeavesIIS124CaseBRatio_frakF", "via": ["solution", "statement"]}
+{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_high", "child": "LL_Decomp119LeavesIIS124CaseBRatio_U", "via": ["solution", "statement"]}
+{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_high", "child": "LL_Decomp119LeavesIIS124CaseBRatio_V", "via": ["solution", "statement"]}
+{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_high", "child": "LL_Decomp119LeavesIIS124CaseBRatio_caseBDisplay", "via": ["solution", "statement"]}
+{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_high", "child": "LL_Decomp119LeavesIIS124CaseBRatio_frakF", "via": ["solution", "statement"]}
+{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_low", "child": "LL_Decomp119LeavesIIS124CaseBRatio_U", "via": ["solution", "statement"]}
+{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_low", "child": "LL_Decomp119LeavesIIS124CaseBRatio_V", "via": ["solution", "statement"]}
+{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_low", "child": "LL_Decomp119LeavesIIS124CaseBRatio_caseBDisplay", "via": ["solution", "statement"]}
+{"parent": "LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_low", "child": "LL_Decomp119LeavesIIS124CaseBRatio_frakF", "via": ["solution", "statement"]}
 {"parent": "LL_Decomp119LeavesIIS124CaseBRatio_caseBDisplay", "child": "LL_Decomp119LeavesIIS124CaseBRatio_U", "via": ["statement"]}
 {"parent": "LL_Decomp119LeavesIIS124CaseBRatio_caseBDisplay", "child": "LL_Decomp119LeavesIIS124CaseBRatio_V", "via": ["statement"]}
 {"parent": "LL_Decomp119LeavesIIS124CaseBRatio_caseBDisplay", "child": "LL_Decomp119LeavesIIS124CaseBRatio_frakF", "via": ["statement"]}
@@ -97545,7 +97545,7 @@
 {"parent": "LefebvreVariations.burau_four_kernel_le_commutator", "child": "BurauFaithful_UnreducedBurau", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.burau_injective_on_center_le_four", "child": "BurauFaithful_UnreducedBurau", "via": ["statement"]}
 {"parent": "LefebvreVariations.caccettaHaggkvist_semicomplete", "child": "TenChallenges_CaccettaHaggkvist", "via": ["solution", "statement"]}
-{"parent": "LefebvreVariations.caccetta_haggkvist_three_card_le_nine", "child": "TenChallenges_CaccettaHaggkvist", "via": ["statement"]}
+{"parent": "LefebvreVariations.caccetta_haggkvist_three_card_le_nine", "child": "TenChallenges_CaccettaHaggkvist", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.catalanMersenne_prime_of_le_four", "child": "FCP_Mersenne", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.ch2_unif_two_not_gf_representable", "child": "TenChallenges_MatroidRepresentability", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.ch3_small_separator", "child": "TenChallenges_CaccettaHaggkvist", "via": ["statement"]}

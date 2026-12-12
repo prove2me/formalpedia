@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c1.Thm_ExpanderBIS_Potts_eq_5
 -- name    : ExpanderBIS.Potts.eq_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:34:31.670911+00:00
 -- url     : https://prove2.me/theorems/9fc1e70d-4ddd-4b6d-a398-0c268dd1b8f9

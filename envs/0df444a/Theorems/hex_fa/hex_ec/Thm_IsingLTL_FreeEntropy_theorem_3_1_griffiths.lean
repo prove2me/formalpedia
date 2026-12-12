@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ec.Thm_IsingLTL_FreeEntropy_theorem_3_1_griffiths
 -- name    : IsingLTL.FreeEntropy.theorem_3_1_griffiths
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:11:12.657352+00:00
 -- url     : https://prove2.me/theorems/faec1598-f116-479e-9a50-309f3ab512c5

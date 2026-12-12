@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5b.Thm_NearestDSM_lemma_3_12
 -- name    : NearestDSM.lemma_3_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-03T05:19:57.968451+00:00
 -- url     : https://prove2.me/theorems/535bb333-f681-46fa-b61f-60e54d0c7565

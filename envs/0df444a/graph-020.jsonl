@@ -16061,7 +16061,7 @@
 {"parent": "LinearOptimization_SimplexPivot", "child": "LinearOptimization_ReducedCost", "via": ["statement"]}
 {"parent": "LinearOptimization_SimplexPivot", "child": "Polyhedron", "via": ["statement"]}
 {"parent": "LinearOptimization_TreeSolution", "child": "LinearOptimization_NetworkFlowProblem", "via": ["statement"]}
-{"parent": "LinearPathTuran.Exact.bound_1", "child": "LinearPathTuran_Exact_Setting", "via": ["statement"]}
+{"parent": "LinearPathTuran.Exact.bound_1", "child": "LinearPathTuran_Exact_Setting", "via": ["solution", "statement"]}
 {"parent": "LinearPathTuran.Exact.claim_3", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["statement"]}
 {"parent": "LinearPathTuran.Exact.claim_3", "child": "LinearPathTuran_Exact_Setting", "via": ["statement"]}
 {"parent": "LinearPathTuran.Exact.constructions", "child": "LinearPathTuran_Exact_Setting", "via": ["solution", "statement"]}

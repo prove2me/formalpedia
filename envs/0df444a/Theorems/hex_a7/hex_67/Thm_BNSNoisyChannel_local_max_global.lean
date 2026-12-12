@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_67.Thm_BNSNoisyChannel_local_max_global
 -- name    : BNSNoisyChannel.local_max_global
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:41:45.013873+00:00
 -- url     : https://prove2.me/theorems/a7678ca1-438b-580c-b0c0-faf4a7747372

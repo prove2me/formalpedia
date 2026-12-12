@@ -59385,9 +59385,9 @@
 {"parent": "GlobalTheory.ChainTw.VolScale.idxQ_pos", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "CoupledLayerProduct.coupled_layer_tensor", "child": "CoupledLayerProduct_Tensor", "via": ["statement"]}
 {"parent": "CoupledLayerProduct.coupled_layer_tensor", "child": "CoupledLayerProduct_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_22", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_22", "child": "SqueezeSense_Signal", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_22", "child": "SqueezeSense_GaussProtocol", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_22", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_22", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_22", "child": "SqueezeSense_GaussProtocol", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.OrderReductionCorrectness.blowupLiftEqOnControlledTransform", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_WeakTransform", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.OrderReductionCorrectness.blowupLiftEqOnControlledTransform", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_StrictTransformCharts_ControlledTransform", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.OrderReductionCorrectness.blowupLiftEqOnControlledTransform", "child": "Development_ResolutionOfSingularities_Foundations_Schemes_IdealSheafData", "via": ["solution", "statement"]}

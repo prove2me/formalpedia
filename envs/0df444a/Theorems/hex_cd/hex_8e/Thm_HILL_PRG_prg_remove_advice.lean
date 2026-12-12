@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8e.Thm_HILL_PRG_prg_remove_advice
 -- name    : HILL.PRG.prg_remove_advice
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T20:50:08.648898+00:00
 -- url     : https://prove2.me/theorems/cd8eea2b-271b-5093-a804-e020ba596a9b

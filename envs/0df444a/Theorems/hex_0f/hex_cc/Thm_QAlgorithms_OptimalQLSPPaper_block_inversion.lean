@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_cc.Thm_QAlgorithms_OptimalQLSPPaper_block_inversion
 -- name    : QAlgorithms.OptimalQLSPPaper.block_inversion
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-10T23:06:07.942126+00:00
 -- url     : https://prove2.me/theorems/0fcc9eca-4519-5789-bf5b-c08923138b11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e2.Thm_AdaptiveRefresh_Main_RAMImplementation_ram_replay_outputs
 -- name    : AdaptiveRefresh.Main.RAMImplementation.ram_replay_outputs
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-11T21:12:21.87536+00:00
 -- url     : https://prove2.me/theorems/a2e2c07e-3976-5a1c-ada3-99b275c96947

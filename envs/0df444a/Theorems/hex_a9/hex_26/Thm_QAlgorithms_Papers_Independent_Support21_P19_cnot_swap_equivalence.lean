@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_26.Thm_QAlgorithms_Papers_Independent_Support21_P19_cnot_swap_equivalence
 -- name    : QAlgorithms.Papers.Independent.Support21.P19.cnot_swap_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T05:04:28.194979+00:00
 -- url     : https://prove2.me/theorems/a926c977-72de-46ed-a994-f2e4f11de296

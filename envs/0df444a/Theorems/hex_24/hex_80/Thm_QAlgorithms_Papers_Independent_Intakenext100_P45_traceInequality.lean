@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_80.Thm_QAlgorithms_Papers_Independent_Intakenext100_P45_traceInequality
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P45.traceInequality
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:00:59.928427+00:00
 -- url     : https://prove2.me/theorems/24804ef0-b3d2-4d12-bb38-3274d5349e84

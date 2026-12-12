@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_bc.Thm_QuantumMaxCut_exists_half_approximation
 -- name    : QuantumMaxCut.exists_half_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-10-31T22:06:00.082877+00:00
 -- url     : https://prove2.me/theorems/ffbcb52e-1303-4a25-be2a-65c3922c537d

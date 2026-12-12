@@ -74774,13 +74774,13 @@
 {"parent": "TailRiskTheory.Generator.lemma_B1_iii", "child": "StochasticOrders_Usual_UsualOrder", "via": ["solution"]}
 {"parent": "TailRiskTheory.Generator.lemma_B1_iii", "child": "TailRiskTheory_Generator_Model", "via": ["solution", "statement"]}
 {"parent": "TailRiskTheory.Generator.proposition_1", "child": "TailRiskTheory_Generator_Model", "via": ["solution", "statement"]}
-{"parent": "TailRiskTheory.Generator.theorem_1_i", "child": "TailRiskTheory_Generator_Model", "via": ["statement"]}
+{"parent": "TailRiskTheory.Generator.theorem_1_i", "child": "TailRiskTheory_Generator_Model", "via": ["solution", "statement"]}
 {"parent": "TailRiskTheory.Generator.theorem_1_ii", "child": "TailRiskTheory_Generator_Model", "via": ["statement"]}
 {"parent": "TailRiskTheory.Generator.theorem_1_iii", "child": "TailRiskTheory.Generator.theorem_1_i", "via": ["solution"]}
 {"parent": "TailRiskTheory.Generator.theorem_1_iii", "child": "TailRiskTheory.Generator.theorem_1_ii", "via": ["solution"]}
 {"parent": "TailRiskTheory.Generator.theorem_1_iii", "child": "TailRiskTheory.Generator.theorem_3", "via": ["solution"]}
 {"parent": "TailRiskTheory.Generator.theorem_1_iii", "child": "TailRiskTheory_Generator_Model", "via": ["solution", "statement"]}
-{"parent": "TailRiskTheory.Generator.theorem_3", "child": "TailRiskTheory_Generator_Model", "via": ["statement"]}
+{"parent": "TailRiskTheory.Generator.theorem_3", "child": "TailRiskTheory_Generator_Model", "via": ["solution", "statement"]}
 {"parent": "TailRiskTheory_Generator_Model", "child": "StochasticOrders_Convex_ConvexOrder", "via": ["statement"]}
 {"parent": "TailRiskTheory_Generator_Model", "child": "TailRiskSharing_ComonoConv_Comonotone", "via": ["statement"]}
 {"parent": "TailRiskTheory_Generator_Model", "child": "TailRiskSharing_TailConv_Setting", "via": ["statement"]}

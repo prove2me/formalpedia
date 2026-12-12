@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c8.Thm_LL_Decomp119LeavesIIS124CaseBRatio_caseB_ratio_high
 -- name    : LL_Decomp119LeavesIIS124CaseBRatio.caseB_ratio_high
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-11-24T16:14:37.043004+00:00
 -- url     : https://prove2.me/theorems/84c8c0c3-92cf-452b-b8ae-36813614031c

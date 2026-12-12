@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HILL.PRG.corollary_6_6
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-11-30T22:48:43.944013+00:00
 -- url     : https://prove2.me/submissions/25c13e83-71ec-4393-94cf-73d57fa7a1b9
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_fd.hex_67.Def_HILL_PRG_Model

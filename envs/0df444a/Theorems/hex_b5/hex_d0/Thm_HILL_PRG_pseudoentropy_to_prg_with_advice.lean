@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_d0.Thm_HILL_PRG_pseudoentropy_to_prg_with_advice
 -- name    : HILL.PRG.pseudoentropy_to_prg_with_advice
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T20:50:03.53149+00:00
 -- url     : https://prove2.me/theorems/b5d05b07-4191-50fb-8f55-7e359c6629de

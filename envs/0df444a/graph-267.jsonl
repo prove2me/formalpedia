@@ -23153,12 +23153,12 @@
 {"parent": "GlobalTheory.JacMono.conj_intAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsSplitPointWeilCharConductorOneOfUnits", "via": ["statement"]}
 {"parent": "GlobalTheory.JacMono.conj_intAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MonoAtOfJacFrame", "via": ["statement"]}
 {"parent": "GlobalTheory.JacMono.conj_intAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualLatticeAtPlaceSplitsHyperbolicPlusCore", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.colSw_p", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_IsAdmissibleFlagPairOfUnitriangularLeftAutomorph", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.colSw_p", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_MuConc", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.colSw_p", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_RightMoveTrianglesOfUnit", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.colSw_p", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_JArith", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.colSw_p", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_SecondConstantHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.colSw_p", "child": "Formalism_LocalToGlobal_PairingIndexBounds_SplitPairEquations_TripleSumIndependence_TripleSumIndep", "via": ["statement"]}
+{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.colSw_p", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_IsAdmissibleFlagPairOfUnitriangularLeftAutomorph", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.colSw_p", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_MuConc", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.colSw_p", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_RightMoveTrianglesOfUnit", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.colSw_p", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_JArith", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.colSw_p", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_SecondConstantHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.colSw_p", "child": "Formalism_LocalToGlobal_PairingIndexBounds_SplitPairEquations_TripleSumIndependence_TripleSumIndep", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k0596", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CasimirOrder.htStar_star", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdjugateGramSymm", "via": ["statement"]}
 {"parent": "GlobalTheory.CasimirOrder.htStar_star", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSpanningPosDefRelationHarrisTaylorOrder", "via": ["statement"]}
@@ -44820,12 +44820,12 @@
 {"parent": "GlobalTheory.CompanionTheory.CapScal.polyTopLocal", "child": "GlobalTheory.GKExtLevel.lev", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapScal.polyTopLocal", "child": "Formalism.DivisionValues.W5.blk", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapScal.polyTopLocal", "child": "GlobalTheory.LieONB.coeff", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowSw_apply", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_IsAdmissibleFlagPairOfUnitriangularLeftAutomorph", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowSw_apply", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_MuConc", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowSw_apply", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_RightMoveTrianglesOfUnit", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowSw_apply", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_JArith", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowSw_apply", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_SecondConstantHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowSw_apply", "child": "Formalism_LocalToGlobal_PairingIndexBounds_SplitPairEquations_TripleSumIndependence_TripleSumIndep", "via": ["statement"]}
+{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowSw_apply", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_IsAdmissibleFlagPairOfUnitriangularLeftAutomorph", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowSw_apply", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_MuConc", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowSw_apply", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_RightMoveTrianglesOfUnit", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowSw_apply", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_JArith", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowSw_apply", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_SecondConstantHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowSw_apply", "child": "Formalism_LocalToGlobal_PairingIndexBounds_SplitPairEquations_TripleSumIndependence_TripleSumIndep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosedPt.exists_max_specializes", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosedPt.exists_max_specializes", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosedPt.exists_max_specializes", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
@@ -56790,7 +56790,7 @@
 {"parent": "GlobalTheory.CompanionTheory.BZPsiPG.FibUnip.map_smInt_translate", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnipotentTopMemParabolicStatement", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZPsiPG.FibUnip.map_smInt_translate", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MulVecMidBlockDecompStatement", "via": ["statement"]}
 {"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.swp_lt", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_IsAdmissibleFlagPairOfUnitriangularLeftAutomorph", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.swp_lt", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_MuConc", "via": ["statement"]}
+{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.swp_lt", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_MuConc", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.swp_lt", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_RightMoveTrianglesOfUnit", "via": ["statement"]}
 {"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.swp_lt", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_JArith", "via": ["statement"]}
 {"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.swp_lt", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_SecondConstantHolds", "via": ["statement"]}
@@ -70366,7 +70366,7 @@
 {"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowSw_la", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_JArith", "via": ["statement"]}
 {"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowSw_la", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_SecondConstantHolds", "via": ["statement"]}
 {"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowSw_la", "child": "Formalism_LocalToGlobal_PairingIndexBounds_SplitPairEquations_TripleSumIndependence_TripleSumIndep", "via": ["statement"]}
-{"parent": "GlobalTheory.ConeSq.sum_mem", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFinsetSquaresConeOfCompactPosDef", "via": ["statement"]}
+{"parent": "GlobalTheory.ConeSq.sum_mem", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFinsetSquaresConeOfCompactPosDef", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeSq.sum_mem", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PosDefQuadMargin", "via": ["statement"]}
 {"parent": "GlobalTheory.ConeSq.sum_mem", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsSiegelZeroFront", "via": ["statement"]}
 {"parent": "GlobalTheory.HalfAComp.halfA_mem_locP_conj", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsDenominatorAvoidingGivenPrimesStatement", "via": ["statement"]}
@@ -70956,7 +70956,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClassifyingMapSymplecticLevelEquivariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarrisTaylorObjectMapsComposeCancel", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClassifyingMapSymplecticLevelEquivariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocallyOfFinitePresentationOfIsQProjOver", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClassifyingMapSymplecticLevelEquivariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ZetaAwayPowSelf", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.NormalSetCounting.mlOf_wc", "child": "Formalism_SharpRestriction_GrowthBounds_AevalValuation_RestSpec", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.NormalSetCounting.mlOf_wc", "child": "Formalism_SharpRestriction_GrowthBounds_AevalValuation_RestSpec", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.NormalSetCounting.mlOf_wc", "child": "Formalism_SharpRestriction_GrowthBounds_PolynomialLevels_LowestWeightNonposOffSet", "via": ["statement"]}
 {"parent": "Formalism.MainNotions.NormalSetCounting.mlOf_wc", "child": "Formalism_SharpRestriction_GrowthBounds_PolynomialLevels_FrRevInj", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZPsiPG.FibQ.main", "child": "GlobalTheory.LatticeBoundedAction.main", "via": ["statement"]}

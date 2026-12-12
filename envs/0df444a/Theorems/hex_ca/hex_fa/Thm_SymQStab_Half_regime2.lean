@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_fa.Thm_SymQStab_Half_regime2
 -- name    : SymQStab.Half.regime2
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:24:53.371177+00:00
 -- url     : https://prove2.me/theorems/cafa4589-5aa2-50a5-a7cd-7afe2b5cec66

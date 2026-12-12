@@ -66995,7 +66995,7 @@
 {"parent": "MohriFoML_OnlineToBatch_hypSeq", "child": "MohriFoML_OnlineToBatch_OnlineAlgorithm", "via": ["statement"]}
 {"parent": "MohriFoML_OnlineToBatch_regret", "child": "MohriFoML_OnlineToBatch_OnlineAlgorithm", "via": ["statement"]}
 {"parent": "MohriFoML_OnlineToBatch_regret", "child": "MohriFoML_OnlineToBatch_hypSeq", "via": ["statement"]}
-{"parent": "Moise.EuclideanComplex.isConnected_tfae", "child": "Moise_Ch0_Ch1_Extra", "via": ["statement"]}
+{"parent": "Moise.EuclideanComplex.isConnected_tfae", "child": "Moise_Ch0_Ch1_Extra", "via": ["solution", "statement"]}
 {"parent": "Moise.EuclideanComplex.isConnected_tfae", "child": "Moise_EuclideanComplex", "via": ["statement"]}
 {"parent": "Moise.combinatorialEquiv_iff_plHomeomorph", "child": "Moise_Ch0_Ch1_Extra", "via": ["statement"]}
 {"parent": "Moise.combinatorialEquiv_iff_plHomeomorph", "child": "Moise_EuclideanComplex", "via": ["statement"]}
@@ -98892,7 +98892,7 @@
 {"parent": "NearestDSM.display_3_25", "child": "NearestDSM_solSet", "via": ["statement"]}
 {"parent": "NearestDSM.lemma_2_3", "child": "NearestDSM_IsConnectedMat", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.lemma_2_3", "child": "NearestDSM_Vmat", "via": ["solution", "statement"]}
-{"parent": "NearestDSM.lemma_3_12", "child": "NearestDSM_equivClass", "via": ["statement"]}
+{"parent": "NearestDSM.lemma_3_12", "child": "NearestDSM_equivClass", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.lemma_3_14", "child": "NearestDSM_equivClass", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.lemma_3_14", "child": "NearestDSM_shiftVec", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.lemma_3_16", "child": "NearestDSM_Fres", "via": ["statement"]}

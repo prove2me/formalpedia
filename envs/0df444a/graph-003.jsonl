@@ -23879,7 +23879,7 @@
 {"parent": "CarbonPolicy.TaxVsCap.proposition_2a", "child": "CarbonPolicy.TaxVsCap.moment_cap", "via": ["solution"]}
 {"parent": "CarbonPolicy.TaxVsCap.proposition_2a", "child": "CarbonPolicy.TaxVsCap.moment_tax", "via": ["solution"]}
 {"parent": "CarbonPolicy.TaxVsCap.proposition_2a", "child": "CarbonPolicy_TaxVsCap_Setting", "via": ["solution", "statement"]}
-{"parent": "CardinalMatching.efpo_ppad_hard", "child": "CardinalMatching_ApproxHZProblem", "via": ["statement"]}
+{"parent": "CardinalMatching.efpo_ppad_hard", "child": "CardinalMatching_ApproxHZProblem", "via": ["solution", "statement"]}
 {"parent": "CardinalMatching.efpo_ppad_hard", "child": "CardinalMatching_EFPO", "via": ["statement"]}
 {"parent": "CardinalMatching.efpo_ppad_hard", "child": "CardinalMatching_SearchReduces", "via": ["statement"]}
 {"parent": "CardinalMatching.efpo_ppad_hard", "child": "TetrisHard_Rows_Search", "via": ["statement"]}
@@ -23912,10 +23912,10 @@
 {"parent": "CardinalMatching.lemma_6", "child": "CardinalMatching_encRatMatrix", "via": ["statement"]}
 {"parent": "CardinalMatching.lemma_6", "child": "CardinalMatching_weightedWelfare", "via": ["statement"]}
 {"parent": "CardinalMatching.lemma_6", "child": "CookPvsNP_defs", "via": ["statement"]}
-{"parent": "CardinalMatching.theorem_24", "child": "CardinalMatching_IsApproxHZ", "via": ["statement"]}
+{"parent": "CardinalMatching.theorem_24", "child": "CardinalMatching_IsApproxHZ", "via": ["solution", "statement"]}
 {"parent": "CardinalMatching.theorem_24", "child": "CardinalMatching_ModParams", "via": ["statement"]}
 {"parent": "CardinalMatching.theorem_24", "child": "CardinalMatching_ModParams_IsStep2Context", "via": ["statement"]}
-{"parent": "CardinalMatching.theorem_24", "child": "CardinalMatching_ModParams_xhat", "via": ["statement"]}
+{"parent": "CardinalMatching.theorem_24", "child": "CardinalMatching_ModParams_xhat", "via": ["solution", "statement"]}
 {"parent": "CardinalMatching_ApproxHZProblem", "child": "CardinalMatching_IsApproxHZ", "via": ["statement"]}
 {"parent": "CardinalMatching_ApproxHZProblem", "child": "CardinalMatching_encRatMatrix", "via": ["statement"]}
 {"parent": "CardinalMatching_ApproxHZProblem", "child": "TetrisHard_Rows_Search", "via": ["statement"]}

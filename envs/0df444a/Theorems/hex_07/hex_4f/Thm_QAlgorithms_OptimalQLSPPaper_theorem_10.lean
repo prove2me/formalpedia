@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4f.Thm_QAlgorithms_OptimalQLSPPaper_theorem_10
 -- name    : QAlgorithms.OptimalQLSPPaper.theorem_10
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-10T23:06:28.992137+00:00
 -- url     : https://prove2.me/theorems/074fae32-62b3-5862-8fd3-17b538c86020

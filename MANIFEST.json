@@ -2,7 +2,7 @@
   "generated_by": "scripts/export/dump_formalpedia.py",
   "format_version": 2,
   "path_layout": "uuid-hex-2x2",
-  "generated_at": "2026-12-11T22:45:21.557796+00:00",
+  "generated_at": "2026-12-12T01:45:21.755811+00:00",
   "licensing": {
     "terms_version": "public-content-v3",
     "effective_at": "2026-09-24T15:55:00Z",
@@ -30,10 +30,10 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "toolchain": "leanprover/lean4:v4.33.1",
       "is_default": true,
-      "theorems": 1241225,
-      "definitions": 299833,
-      "solutions": 1267723,
-      "edges": 27004288
+      "theorems": 1243685,
+      "definitions": 300069,
+      "solutions": 1270485,
+      "edges": 27009652
     },
     {
       "dir": "777aaa6",

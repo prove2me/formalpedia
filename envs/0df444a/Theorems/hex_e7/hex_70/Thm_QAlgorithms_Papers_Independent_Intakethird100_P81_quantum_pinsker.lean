@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_70.Thm_QAlgorithms_Papers_Independent_Intakethird100_P81_quantum_pinsker
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P81.quantum_pinsker
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:56:20.417866+00:00
 -- url     : https://prove2.me/theorems/e77014e2-7fd9-4f36-9d66-2f76bceb64ed

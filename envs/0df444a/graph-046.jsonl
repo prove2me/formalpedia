@@ -52757,7 +52757,7 @@
 {"parent": "SalesEffort.cumRate_diff_bounded_below", "child": "SalesEffort_Model", "via": ["statement"]}
 {"parent": "SalesEffort.delta_one_lower", "child": "SalesEffort_Model", "via": ["statement"]}
 {"parent": "SalesEffort.delta_one_upper_of_b_le_p", "child": "SalesEffort_Model", "via": ["statement"]}
-{"parent": "SalesEffort.inequality_OA_1", "child": "SalesEffort_Model", "via": ["statement"]}
+{"parent": "SalesEffort.inequality_OA_1", "child": "SalesEffort_Model", "via": ["solution", "statement"]}
 {"parent": "SalesEffort.lemma_A1_i", "child": "SalesEffort_Model", "via": ["statement"]}
 {"parent": "SalesEffort.lemma_A1_ii", "child": "SalesEffort_Model", "via": ["statement"]}
 {"parent": "SalesEffort.lemma_A1_iii", "child": "SalesEffort_Model", "via": ["statement"]}

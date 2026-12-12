@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a6.Thm_AdaptiveRefresh_Main_refresh_RAM_event_transfer
 -- name    : AdaptiveRefresh.Main.refresh_RAM_event_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-10T00:49:12.769175+00:00
 -- url     : https://prove2.me/theorems/4ea620c8-4cb1-5f12-a343-33238f15934b

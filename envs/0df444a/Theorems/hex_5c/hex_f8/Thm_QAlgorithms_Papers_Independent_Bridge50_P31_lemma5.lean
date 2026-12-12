@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f8.Thm_QAlgorithms_Papers_Independent_Bridge50_P31_lemma5
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P31.lemma5
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T15:45:13.453688+00:00
 -- url     : https://prove2.me/theorems/5cf81034-e8ce-42a4-bf6f-b5726a25d58a

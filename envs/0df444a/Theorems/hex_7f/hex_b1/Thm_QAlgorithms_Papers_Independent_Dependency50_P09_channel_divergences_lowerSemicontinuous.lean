@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_b1.Thm_QAlgorithms_Papers_Independent_Dependency50_P09_channel_divergences_lowerSemicontinuous
 -- name    : QAlgorithms.Papers.Independent.Dependency50.P09.channel_divergences_lowerSemicontinuous
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T18:13:23.063992+00:00
 -- url     : https://prove2.me/theorems/7fb12e20-9711-47e4-8ebf-b00dfa0b6e6d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_1d.Thm_QuadraticProbe717_Insertion_harris_inequality
 -- name    : QuadraticProbe717.Insertion.harris_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T12:21:00.187594+00:00
 -- url     : https://prove2.me/theorems/421d6fe2-96db-46d7-bddb-8a57c1509f25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e4.Thm_LinearPathTuran_Exact_bound_1
 -- name    : LinearPathTuran.Exact.bound_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:23:45.754419+00:00
 -- url     : https://prove2.me/theorems/ece4243d-4e82-4150-b8d1-a488fc604af1

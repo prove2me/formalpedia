@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_5c.Thm_QAlgorithms_Papers_Independent_Extend50_P34_unusual_probability
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.unusual_probability
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:08:08.763067+00:00
 -- url     : https://prove2.me/theorems/1a5c80fa-03c5-4c1a-be21-dc2ccd0f4559

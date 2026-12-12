@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_d7.Thm_QAlgorithms_Papers_Independent_Extend50_P34_usual_plus_probability
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.usual_plus_probability
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:17:06.212653+00:00
 -- url     : https://prove2.me/theorems/08d74ffb-2d2c-4ace-b42a-2ca6e375f932

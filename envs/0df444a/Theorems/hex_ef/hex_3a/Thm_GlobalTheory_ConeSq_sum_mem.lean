@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_3a.Thm_GlobalTheory_ConeSq_sum_mem
 -- name    : GlobalTheory.ConeSq.sum_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:58:54.703108+00:00
 -- url     : https://prove2.me/theorems/ef3a0db0-28d9-50f4-a0fb-df443ece90a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a5.Thm_AJOnline_rand_tensor_competitive
 -- name    : AJOnline.rand_tensor_competitive
--- status  : Open
+-- status  : Proved
 -- author  : @martelus trismortuus
 -- created : 2026-11-18T15:39:18.802704+00:00
 -- url     : https://prove2.me/theorems/48a5cc11-cb76-4c60-958a-7bf35927a602

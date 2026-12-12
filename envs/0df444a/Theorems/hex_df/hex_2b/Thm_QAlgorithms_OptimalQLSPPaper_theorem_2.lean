@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_2b.Thm_QAlgorithms_OptimalQLSPPaper_theorem_2
 -- name    : QAlgorithms.OptimalQLSPPaper.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-10T23:06:29.193176+00:00
 -- url     : https://prove2.me/theorems/df2b5547-722a-51d6-9401-934a76d35f65

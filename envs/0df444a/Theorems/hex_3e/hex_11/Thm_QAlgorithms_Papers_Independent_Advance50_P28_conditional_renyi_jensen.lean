@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_11.Thm_QAlgorithms_Papers_Independent_Advance50_P28_conditional_renyi_jensen
 -- name    : QAlgorithms.Papers.Independent.Advance50.P28.conditional_renyi_jensen
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T10:52:25.704243+00:00
 -- url     : https://prove2.me/theorems/3e11399d-2922-4924-b284-ac9a195df3d4

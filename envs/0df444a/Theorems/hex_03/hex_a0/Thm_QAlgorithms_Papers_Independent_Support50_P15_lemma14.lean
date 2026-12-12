@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a0.Thm_QAlgorithms_Papers_Independent_Support50_P15_lemma14
 -- name    : QAlgorithms.Papers.Independent.Support50.P15.lemma14
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-23T19:52:18.164339+00:00
 -- url     : https://prove2.me/theorems/03a006d7-fb8b-4f35-99da-65437a6e5379

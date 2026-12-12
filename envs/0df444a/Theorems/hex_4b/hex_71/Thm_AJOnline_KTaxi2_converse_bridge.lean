@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_71.Thm_AJOnline_KTaxi2_converse_bridge
 -- name    : AJOnline.KTaxi2.converse_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @martelus trismortuus
 -- created : 2026-11-18T15:38:15.121217+00:00
 -- url     : https://prove2.me/theorems/4b71d86c-dfb5-4a6f-ad78-3e59a98a5c8f

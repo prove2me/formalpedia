@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e6.Thm_Moise_EuclideanComplex_isConnected_tfae
 -- name    : Moise.EuclideanComplex.isConnected_tfae
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-11-24T19:14:30.029505+00:00
 -- url     : https://prove2.me/theorems/e5e6a1ae-d6e6-4500-a5d6-2ce2d9af94f3

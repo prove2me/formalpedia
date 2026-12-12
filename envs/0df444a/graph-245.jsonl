@@ -44959,8 +44959,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k3492", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k3745", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0117", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "SymQStab.Half.regime2", "child": "SymQStabStructure", "via": ["statement"]}
-{"parent": "SymQStab.Half.regime2", "child": "SymQStabSpec", "via": ["statement"]}
+{"parent": "SymQStab.Half.regime2", "child": "SymQStabStructure", "via": ["solution", "statement"]}
+{"parent": "SymQStab.Half.regime2", "child": "SymQStabSpec", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k3599", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GRHReadableT028", "child": "GRHReadableT015", "via": ["statement"]}
 {"parent": "GRHReadableT028", "child": "GRHReadableT014", "via": ["statement"]}

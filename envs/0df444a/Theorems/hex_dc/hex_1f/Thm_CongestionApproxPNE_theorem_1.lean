@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_1f.Thm_CongestionApproxPNE_theorem_1
 -- name    : CongestionApproxPNE.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-30T21:17:51.195345+00:00
 -- url     : https://prove2.me/theorems/dc1f3848-e9d6-498c-ba8c-e341214bdf86

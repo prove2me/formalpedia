@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_0a.Thm_QAlgorithms_Papers_Independent_Intakethird100_P20_boolean_quasipoint_unique_sector
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P20.boolean_quasipoint_unique_sector
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T07:50:48.415419+00:00
 -- url     : https://prove2.me/theorems/930ab3f6-f59b-48cf-ba5d-c55cff150c5d

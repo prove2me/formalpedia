@@ -64891,7 +64891,7 @@
 {"parent": "GRHLean.Filling.hasCommonFlagVector_of_le", "child": "GRHLeanT377", "via": ["solution", "statement"]}
 {"parent": "TakeokaWildeNoise_Operators", "child": "QAlgorithms_Papers_Independent_Dependency50_P33", "via": ["statement"]}
 {"parent": "TakeokaWildeNoise_Operators", "child": "QAlgorithms_Papers_Independent_Frontier18_P01", "via": ["statement"]}
-{"parent": "Prove2MeMixedLurothInterval.mixed_interval", "child": "Prove2MeMixedLurothInterval", "via": ["statement"]}
+{"parent": "Prove2MeMixedLurothInterval.mixed_interval", "child": "Prove2MeMixedLurothInterval", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4547", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2301", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3973", "child": "GoldbachSieve", "via": ["solution", "statement"]}

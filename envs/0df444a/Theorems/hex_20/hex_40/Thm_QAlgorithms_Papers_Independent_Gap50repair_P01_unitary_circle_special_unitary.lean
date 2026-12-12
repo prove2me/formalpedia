@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_40.Thm_QAlgorithms_Papers_Independent_Gap50repair_P01_unitary_circle_special_unitary
 -- name    : QAlgorithms.Papers.Independent.Gap50repair.P01.unitary_circle_special_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T06:15:35.8264+00:00
 -- url     : https://prove2.me/theorems/2040680d-3a5c-45c8-8ca9-6bcc9a4f9ee6

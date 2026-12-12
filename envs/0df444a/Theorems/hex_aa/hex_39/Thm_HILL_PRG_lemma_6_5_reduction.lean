@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_39.Thm_HILL_PRG_lemma_6_5_reduction
 -- name    : HILL.PRG.lemma_6_5_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-12-01T00:11:09.292795+00:00
 -- url     : https://prove2.me/theorems/aa3942cf-3887-4901-af30-a4d14b07b660

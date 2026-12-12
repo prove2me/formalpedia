@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b0.Thm_PolyaLaplacian_polya_counterexample
 -- name    : PolyaLaplacian.polya_counterexample
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-18T13:53:04.134575+00:00
 -- url     : https://prove2.me/theorems/b3b088c9-92d8-40f5-92b0-984b8152df50

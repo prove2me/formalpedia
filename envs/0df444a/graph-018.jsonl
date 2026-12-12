@@ -42408,7 +42408,7 @@
 {"parent": "IsingLTL.BeliefProp.theorem_2_7_local_marginals", "child": "IsingLTL_BeliefProp_BPIteration", "via": ["statement"]}
 {"parent": "IsingLTL.BeliefProp.theorem_2_7_local_marginals", "child": "IsingLTL_BeliefProp_BallApprox", "via": ["statement"]}
 {"parent": "IsingLTL.BeliefProp.theorem_3_1_griffiths", "child": "IsingLTL_BeliefProp_IsingModel", "via": ["statement"]}
-{"parent": "IsingLTL.BeliefProp.theorem_3_2_ghs", "child": "IsingLTL_BeliefProp_IsingModel", "via": ["statement"]}
+{"parent": "IsingLTL.BeliefProp.theorem_3_2_ghs", "child": "IsingLTL_BeliefProp_IsingModel", "via": ["solution", "statement"]}
 {"parent": "IsingLTL.BeliefProp.theorem_4_2_boundary_effect", "child": "IsingLTL_BeliefProp_CondIndepTree", "via": ["statement"]}
 {"parent": "IsingLTL.FreeEntropy.corollary_4_5_correlation_decay", "child": "IsingLTL_FreeEntropy_CondIndepTree", "via": ["statement"]}
 {"parent": "IsingLTL.FreeEntropy.corollary_6_3_bethe_stability", "child": "IsingLTL_FreeEntropy_BetheFunctional", "via": ["statement"]}
@@ -42428,7 +42428,7 @@
 {"parent": "IsingLTL.FreeEntropy.theorem_2_4_free_entropy", "child": "IsingLTL_FreeEntropy_BetheFunctional", "via": ["statement"]}
 {"parent": "IsingLTL.FreeEntropy.theorem_2_4_free_entropy", "child": "IsingLTL_FreeEntropy_LocalConvergence", "via": ["statement"]}
 {"parent": "IsingLTL.FreeEntropy.theorem_2_4_free_entropy", "child": "IsingLTL_FreeEntropy_PartitionFunction", "via": ["statement"]}
-{"parent": "IsingLTL.FreeEntropy.theorem_3_1_griffiths", "child": "IsingLTL_FreeEntropy_IsingModel", "via": ["statement"]}
+{"parent": "IsingLTL.FreeEntropy.theorem_3_1_griffiths", "child": "IsingLTL_FreeEntropy_IsingModel", "via": ["solution", "statement"]}
 {"parent": "IsingLTL.FreeEntropy.theorem_3_2_ghs", "child": "IsingLTL_FreeEntropy_IsingModel", "via": ["statement"]}
 {"parent": "IsingLTL_BeliefProp_BPIteration", "child": "IsingLTL_BeliefProp_IsingModel", "via": ["statement"]}
 {"parent": "IsingLTL_BeliefProp_BallApprox", "child": "IsingLTL_BeliefProp_IsingModel", "via": ["statement"]}
@@ -46991,7 +46991,7 @@
 {"parent": "JRPHard.RangeDiv.lemma_3", "child": "JRPHard_RangeDiv_Setting", "via": ["solution", "statement"]}
 {"parent": "JRPHard.RangeDiv.nondivisor_lower_bound", "child": "JRPHard_RangeDiv_Setting", "via": ["solution", "statement"]}
 {"parent": "JRPHard.Shor.appendix_reduction", "child": "JRPHard_Shor_Setting", "via": ["solution", "statement"]}
-{"parent": "JRPHard.Shor.divisor_iff_partition", "child": "JRPHard_Shor_Setting", "via": ["statement"]}
+{"parent": "JRPHard.Shor.divisor_iff_partition", "child": "JRPHard_Shor_Setting", "via": ["solution", "statement"]}
 {"parent": "JRPHard.Shor.range_condition", "child": "JRPHard_Shor_Setting", "via": ["solution", "statement"]}
 {"parent": "JRPHard.Shor.rounding", "child": "JRPHard_Shor_DecisionProblems", "via": ["solution", "statement"]}
 {"parent": "JRPHard.Shor.subset_sum_iff_product", "child": "JRPHard_Shor_Setting", "via": ["statement"]}

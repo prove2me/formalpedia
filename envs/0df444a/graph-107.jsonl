@@ -55338,7 +55338,7 @@
 {"parent": "GlobalTheory.CompanionTheory.UGeo.sum_proj", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_RightDerivativeZeroOutsideSupport", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.UGeo.sum_proj", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_HilbertSchmidtDecay_HaarExists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.UGeo.sum_proj", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_HsConjTranspose", "via": ["solution", "statement"]}
-{"parent": "NearlyOptimalListLabeling.corollary4", "child": "NearlyOptimalListLabeling_Problem", "via": ["statement"]}
+{"parent": "NearlyOptimalListLabeling.corollary4", "child": "NearlyOptimalListLabeling_Problem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LPositivity.tendsto_one_of_summable", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_BcParamEqOfSatUEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LPositivity.tendsto_one_of_summable", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_UnitarySphericalReps", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LPositivity.tendsto_one_of_summable", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitarySatakeTransformStarParameterEqOfUnitarisaStatement", "via": ["solution", "statement"]}

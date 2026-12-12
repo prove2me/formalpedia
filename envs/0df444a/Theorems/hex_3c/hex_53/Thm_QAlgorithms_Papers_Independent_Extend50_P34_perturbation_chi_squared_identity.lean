@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_53.Thm_QAlgorithms_Papers_Independent_Extend50_P34_perturbation_chi_squared_identity
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.perturbation_chi_squared_identity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:01:25.270965+00:00
 -- url     : https://prove2.me/theorems/3c534ae2-2f9d-433b-89d1-28ffb17f7bd6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_53.Thm_HILL_PRG_theorem_6_3
 -- name    : HILL.PRG.theorem_6_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:11:19.712879+00:00
 -- url     : https://prove2.me/theorems/6b5367e0-e7e1-4977-8b6a-f8f7eaaf0203

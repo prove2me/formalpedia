@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_08.Thm_LL_PintzG1201_leaf_left_to_zero
 -- name    : LL_PintzG1201.leaf_left_to_zero
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T08:57:17.265945+00:00
 -- url     : https://prove2.me/theorems/6108e9de-1517-528a-b671-8eaa433dd137

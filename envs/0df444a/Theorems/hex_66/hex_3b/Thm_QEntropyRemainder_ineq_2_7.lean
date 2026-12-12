@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_3b.Thm_QEntropyRemainder_ineq_2_7
 -- name    : QEntropyRemainder.ineq_2_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:27:01.268815+00:00
 -- url     : https://prove2.me/theorems/663b2af9-34fb-5ec0-9549-fae5f55e94fe

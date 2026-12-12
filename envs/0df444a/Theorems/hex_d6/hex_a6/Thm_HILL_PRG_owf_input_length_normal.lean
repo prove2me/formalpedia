@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_a6.Thm_HILL_PRG_owf_input_length_normal
 -- name    : HILL.PRG.owf_input_length_normal
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T20:50:05.049608+00:00
 -- url     : https://prove2.me/theorems/d6a6cfba-5fa9-59d9-9704-632e7cd11e1c

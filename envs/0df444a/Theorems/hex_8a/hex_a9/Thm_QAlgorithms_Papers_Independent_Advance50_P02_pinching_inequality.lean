@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a9.Thm_QAlgorithms_Papers_Independent_Advance50_P02_pinching_inequality
 -- name    : QAlgorithms.Papers.Independent.Advance50.P02.pinching_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T15:20:16.880256+00:00
 -- url     : https://prove2.me/theorems/8aa96ddb-a5fd-40af-a90c-cecda2844a56

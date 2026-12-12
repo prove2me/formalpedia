@@ -1299,13 +1299,13 @@
 {"parent": "AJGames_Tensor", "child": "AJGames_Game", "via": ["statement"]}
 {"parent": "AJOnline.KTaxi2.bridge", "child": "AJOnline_KTaxi2", "via": ["solution", "statement"]}
 {"parent": "AJOnline.KTaxi2.competitive_transfer", "child": "AJOnline_KTaxi2", "via": ["solution", "statement"]}
-{"parent": "AJOnline.KTaxi2.converse_bridge", "child": "AJOnline_KTaxi2", "via": ["statement"]}
+{"parent": "AJOnline.KTaxi2.converse_bridge", "child": "AJOnline_KTaxi2", "via": ["solution", "statement"]}
 {"parent": "AJOnline.KTaxi2.frontier", "child": "AJOnline_KTaxi2", "via": ["statement"]}
 {"parent": "AJOnline.KTaxi2.memory_helps", "child": "AJGames_BehTensor", "via": ["statement"]}
 {"parent": "AJOnline.KTaxi2.memory_helps", "child": "AJOnline_KTaxi2", "via": ["statement"]}
 {"parent": "AJOnline.ofStrategy_randCompetitive", "child": "AJOnline_CostedGame", "via": ["solution", "statement"]}
-{"parent": "AJOnline.rand_tensor_competitive", "child": "AJGames_BehTensor", "via": ["statement"]}
-{"parent": "AJOnline.rand_tensor_competitive", "child": "AJOnline_CostedGame", "via": ["statement"]}
+{"parent": "AJOnline.rand_tensor_competitive", "child": "AJGames_BehTensor", "via": ["solution", "statement"]}
+{"parent": "AJOnline.rand_tensor_competitive", "child": "AJOnline_CostedGame", "via": ["solution", "statement"]}
 {"parent": "AJOnline.tensor_competitive", "child": "AJOnline_CostedGame", "via": ["solution", "statement"]}
 {"parent": "AJOnline.tensor_tight_left", "child": "AJOnline_CostedGame", "via": ["solution", "statement"]}
 {"parent": "AJOnline_CostedGame", "child": "AJGames_Behaviour", "via": ["statement"]}

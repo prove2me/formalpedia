@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_07.Thm_QAlgorithms_OptimalQLSPPaper_corollary_3
 -- name    : QAlgorithms.OptimalQLSPPaper.corollary_3
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-10T23:06:20.511324+00:00
 -- url     : https://prove2.me/theorems/c2075927-1f83-5727-bbcf-516e7f6969c9

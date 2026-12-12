@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b7.Thm_HILL_PRG_corollary_6_6
 -- name    : HILL.PRG.corollary_6_6
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T22:25:15.556433+00:00
 -- url     : https://prove2.me/theorems/bcb743d1-0697-5ad1-bc36-5a363c99686d

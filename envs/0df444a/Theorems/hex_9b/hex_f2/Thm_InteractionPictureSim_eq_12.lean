@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f2.Thm_InteractionPictureSim_eq_12
 -- name    : InteractionPictureSim.eq_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:12:06.875982+00:00
 -- url     : https://prove2.me/theorems/9bf22b2a-fd0c-5a7d-ad92-6c46f8ce0460

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b9.Thm_LefebvreVariations_caccetta_haggkvist_three_card_le_nine
 -- name    : LefebvreVariations.caccetta_haggkvist_three_card_le_nine
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T00:48:16.837819+00:00
 -- url     : https://prove2.me/theorems/c6b9f029-5958-5868-ab64-e83bee123740

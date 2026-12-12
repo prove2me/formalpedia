@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_27.Thm_AdaptiveRefresh_Main_RAMImplementation_ram_sampled_execution_coupling
 -- name    : AdaptiveRefresh.Main.RAMImplementation.ram_sampled_execution_coupling
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-11T21:11:09.716551+00:00
 -- url     : https://prove2.me/theorems/9b27bc5c-efcc-5e98-b3ff-a5202a5d27da

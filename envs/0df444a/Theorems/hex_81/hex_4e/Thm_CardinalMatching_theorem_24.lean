@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4e.Thm_CardinalMatching_theorem_24
 -- name    : CardinalMatching.theorem_24
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T04:30:18.157309+00:00
 -- url     : https://prove2.me/theorems/814ef9f1-e889-4d8d-be43-fdfacf62f32e

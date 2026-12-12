@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e8.Thm_GlobalTheory_JetChain_sum4
 -- name    : GlobalTheory.JetChain.sum4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:39:15.742515+00:00
 -- url     : https://prove2.me/theorems/56e89da2-2372-5ab7-ab8f-4d2e3182fc61

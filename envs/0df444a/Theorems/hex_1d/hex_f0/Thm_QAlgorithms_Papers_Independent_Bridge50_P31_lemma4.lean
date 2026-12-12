@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_f0.Thm_QAlgorithms_Papers_Independent_Bridge50_P31_lemma4
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P31.lemma4
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T15:41:31.372346+00:00
 -- url     : https://prove2.me/theorems/1df04249-3e34-4170-bfb0-400544998b4b

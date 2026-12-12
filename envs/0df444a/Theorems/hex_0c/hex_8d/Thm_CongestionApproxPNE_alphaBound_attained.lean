@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_8d.Thm_CongestionApproxPNE_alphaBound_attained
 -- name    : CongestionApproxPNE.alphaBound_attained
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-30T21:17:34.146357+00:00
 -- url     : https://prove2.me/theorems/0c8d491a-6e08-451c-b7b8-33d75ca64ba8
