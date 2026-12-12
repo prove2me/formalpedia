@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumLTF.Membership.Supplement.tomography_ideal_input_56
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-03T17:10:01.211156+00:00
 -- url     : https://prove2.me/submissions/a3befa13-790b-4579-bade-0559a8a36e59
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_dc.hex_78.Def_QAlgorithms_Defs_Circuit

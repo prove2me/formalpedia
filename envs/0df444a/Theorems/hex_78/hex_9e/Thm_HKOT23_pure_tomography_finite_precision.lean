@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9e.Thm_HKOT23_pure_tomography_finite_precision
 -- name    : HKOT23.pure_tomography_finite_precision
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-11-27T12:18:43.324654+00:00
 -- url     : https://prove2.me/theorems/789e5294-7094-4b2b-86a6-f28f65071633

@@ -1,0 +1,147 @@
+-- Prove2me | Theorems.hex_53.hex_0e.Thm_OptHT_comb_real_hyb_xa
+-- name    : OptHT.comb_real_hyb_xa
+-- status  : Proved
+-- author  : @axhoover
+-- created : 2026-12-11T22:56:48.217343+00:00
+-- url     : https://prove2.me/theorems/530ed1e9-ab5a-5d0e-a4fa-021550f1a036
+-- title:
+--   CombHT security step 1 for build-trace-adaptive adversaries
+-- statement:
+--   . `OptHT.comb_real_hyb` for a build-trace-adaptive family `ab` with common
+--   input `I` (distinct keys) instead of one adversary: under the same hypotheses on the CombHT machine and its
+--   sub-tables, `realExpXA … I ab T` is `(del140 + Pr[¬GLoad])`-close to the mixture `a ~ Wa, O uniform, then
+--   Sw a O on good latents / Y a O otherwise`, for every `Y` and every `Sw` dominating `RAQA` on good latents.
+-- source:
+--   Asharov, Komargodski, Lin, Nayak, Peserico, Shi, OptORAMa: Optimal Oblivious RAM, eprint 2018/892, https://eprint.iacr.org/2018/892, Section 8 (CombHT), Section 9 (use inside the ORAM)
+
+import Mathlib
+import Definitions.hex_4f.hex_5a.Def_OblivHTSpec
+import Definitions.hex_9e.hex_cc.Def_CombHT
+import Definitions.hex_89.hex_1b.Def_OblivHTXA
+import Definitions.hex_f5.hex_fb.Def_CombHTXA
+
+-- Rationale: first step of the adaptive CombHT security proof (real experiment to hybrid), cut out so that each proof file stays under 1 MB.
+
+set_option autoImplicit false
+
+namespace OptHT
+
+open OblivRAM OblivHT OblivHT2
+open OblivRAM OblivHT OblivHT2 OblivRAMLib CombX.Call CombX.BuildG CombX.RDLoop CombX.RDBins
+  CombX.FictBins CombX.FictRD CombX.Roles CombX.RoleMem CombX.RouteAll CombX.Compact CombX.PreSub
+  CombX.Coarse CombX.BuildPh CombX.SubIn CombX.Loop CombX.PiF CombX.BinLat CombX.PileLat
+  CombX.Real140Ge CombX.GoodL CombX.Ctl CombX.Look CombX.Close140 CombX.Close140X CombX.CoarseGe
+  CombX.HybPost CombX.BinsLat CombX.CombBuild CombX.CombSIn CombX.Close140C CombX.BadG
+  OblivRAMLib2.Retag SmallX.EmbedR960 CombX.Wrap CombX.Close140A CombX.OutM CombX.PostQ
+  CombX.Outer140 CombX.Fact0I CombX.RealClose CombX.ExtG CombX.ExpORP CombX.ExtJunk CombX.LkJunk
+  CombX.PostJunk CombX.RealCloseQ CombX.Load CombX.HybS CombXA.PostQ OblivHTXA CombX
+open OblivCircuit (Rec readRecs Circuit)
+open scoped ENNReal
+open OblivCircuit (uprob)
+open CombXA CombXA.HybSA
+
+variable {w : ℕ}
+variable (o : OG w) (hk : OGOK o) (hg : BGOK o.e.g)
+  {τP bP τB bB τC bC : ℕ}
+  {jP mP sP : ℕ}
+  {RepP : Oracle w → (Fin (o.e.g.q.n - o.e.g.q.nK) → Elem w) → Regs w 960 → Mem w → Prop}
+  {StP : (Fin (o.e.g.q.n - o.e.g.q.nK) → Option (OblivHTSpec.Bins jP)) →
+    Finset (Fin (o.e.g.q.n - o.e.g.q.nK))}
+  {tbP teP : Trace} {LTP : OblivHTSpec.Bins jP → Trace}
+  (SP : OblivHTSpec.CuckooSpec o.e.g.MP (fun O => O ∘ tagF τP bP) o.e.g.fuP jP mP sP RepP StP tbP
+    teP LTP)
+  {jB m s L : ℕ} {Λ : Type} [iF : Fintype Λ] [iN : Nonempty Λ]
+  {act : Equiv.Perm (Fin o.e.g.q.μ) → Equiv.Perm Λ}
+  {lay : (Fin o.e.g.q.μ → Option (OblivHTSpec.Bins jB)) → Λ → Fin L → Option (Fin o.e.g.q.μ)}
+  {stp : (Fin o.e.g.q.μ → Option (OblivHTSpec.Bins jB)) → Λ → Fin m → Option (Fin o.e.g.q.μ)}
+  {ν : PMF Trace} {Z : Type} {κE : (Fin L → Bool) → PMF Z}
+  {θ' : (Fin L → Bool) → Z → Fin o.e.g.q.μ → Option (Fin L)}
+  {Rep : Oracle w → (Fin L → Option (Fin o.e.g.q.μ)) → (Fin o.e.g.q.μ → Elem w) → Regs w 960 →
+    Mem w → Prop}
+  {te : Trace} {LT : OblivHTSpec.Bins jB → Trace}
+  (S : OblivHTSpec.BinSpec o.e.g.MB (fun O => O ∘ tagF τB bB) o.e.g.fuBn jB m s L Λ act lay stp ν Z
+    κE θ' Rep te LT)
+  (hstp : ∀ hv l p p' i, stp hv l p = some i → stp hv l p' = some i → p = p')
+  {cOff : ℕ} (hCG : CGeo o.e.g m cOff) {pB cB : ℕ} (hE : EGeo o.e.g pB cB) (he : EGOK o.e)
+  {jC mC sC : ℕ} {RepC : Oracle w → (Fin (o.e.g.q.B * m) → Elem w) → Regs w 960 → Mem w → Prop}
+  {StC : (Fin (o.e.g.q.B * m) → Option (OblivHTSpec.Bins jC)) → Finset (Fin (o.e.g.q.B * m))}
+  {tb teC : Trace} {LTC : OblivHTSpec.Bins jC → Trace}
+  (SC : OblivHTSpec.CuckooSpec o.e.g.MC (fun O => O ∘ tagF τC bC) o.e.g.fuC jC mC sC RepC StC tb
+    teC LTC)
+  {fP jP' fB m₁B fC jC' : ℕ} {HPf : Oracle w → Word w → Fin (2 ^ jP') × Fin (2 ^ jP')}
+  {teP' : Trace} {LTP' : Fin (2 ^ jP') × Fin (2 ^ jP') → Trace}
+  {HBf : Oracle w → Word w → SmallX.Bins jB}
+  {Λ₁ : Type} [iF₁ : Fintype Λ₁] [iN₁ : Nonempty Λ₁] {act₁ : Equiv.Perm (Fin o.e.g.q.μ) → Equiv.Perm Λ₁}
+  {lay₁ : (Fin o.e.g.q.μ → Option (SmallX.Bins jB)) → Λ₁ → Fin L → Option (Fin o.e.g.q.μ)}
+  {stp₁ : (Fin o.e.g.q.μ → Option (SmallX.Bins jB)) → Λ₁ → Fin m₁B → Option (Fin o.e.g.q.μ)}
+  {ν₁ : PMF Trace} {Z₁ : Type} {κE₁ : (Fin L → Bool) → PMF Z₁}
+  {θ₁ : (Fin L → Bool) → Z₁ → Fin o.e.g.q.μ → Option (Fin L)}
+  {GoodB : Oracle w → (Fin o.e.g.q.μ → Elem w) → Prop} {teB : Trace} {LTB : SmallX.Bins jB → Trace}
+  {HCf : Oracle w → Word w → Fin (2 ^ jC') × Fin (2 ^ jC')}
+  {teC' : Trace} {LTC' : Fin (2 ^ jC') × Fin (2 ^ jC') → Trace}
+  (SPl : LkX o.p.MP fP jP' HPf RepP teP' LTP')
+  (SBl : CombX.SpecB2 o.p.MB fB jB m₁B L HBf Λ₁ act₁ lay₁ stp₁ ν₁ Z₁ κE₁ θ₁ Rep GoodB teB LTB)
+  (SCl : LkX o.p.MC fC jC' HCf RepC teC' LTC')
+  (SPe : LkX o.e.g.MP o.e.fuPe jP' HPf RepP teP' LTP')
+  (SBe : CombX.SpecB2 o.e.g.MB o.e.fuBe jB m₁B L HBf Λ₁ act₁ lay₁ stp₁ ν₁ Z₁ κE₁ θ₁ Rep GoodB teB LTB)
+  (SCe : LkX o.e.g.MC o.e.fuCe jC' HCf RepC teC' LTC')
+
+open Classical in
+include hk hg SP S hstp hCG hE he SC SPl SBl SCl SPe SBe SCe in
+/-- **CombHT, adaptive lookups: the real experiment against any law above the common
+sub-measure.** `OptHT.comb_real_hyb` with the fixed adversary replaced by a build-trace-adaptive
+family `ab : Trace → Adversary` with common input `I` (distinct keys): under the same hypotheses on
+the CombHT outer machine and its three sub-tables, `realExpXA … I ab T` is
+`(del140 + Pr[¬GLoad])`-close to the mixture drawing latents `a ~ Wa`, a uniform oracle `O`, then
+`Sw a O` on good latents and `Y a O` otherwise, for every `Y` and every `Sw` dominating the explicit
+sub-measure `RAQA` (the sub-measure `RAQ` with the lookup strategy `ab` applied to the build trace)
+on good latents. -/
+theorem comb_real_hyb_xa {m₁ m₂ : ℕ} (fuel : ℕ) (hfuel : fuel = 1 + F100 o.e.g)
+    (I : Fin o.e.g.q.n → Elem w) (hJ : DistinctKeys I)
+    (ab : Trace → OblivHT.Adversary w o.e.g.q.n) (T : ℕ)
+    {K : ℕ} [iB : NeZero o.e.g.q.B] [iK : NeZero K] (hBK : K * o.e.g.q.B = 2 ^ w)
+    (hdom : CombX.Look.wd w o.e.g.q.dom ≠ CombX.Look.wd w o.e.g.q.domD)
+    (hdD : wd w o.p.dom ≠ wd w o.e.g.q.domD)
+    (hsub : ∀ r c, PO o r = some c → ∀ ri x nx, c.M.step ri = .query x nx →
+      x 1 ≠ wd w o.e.g.q.domD)
+    (hμ : o.e.g.q.μ < 2 ^ w)
+    (hP0 : ∀ O X r m, RepP O X r m → RepP O X (fun _ => Word.zero w) m)
+    (hB0 : ∀ O ℓ X r m, Rep O ℓ X r m → Rep O ℓ X (fun _ => Word.zero w) m)
+    (hC0 : ∀ O X r m, RepC O X r m → RepC O X (fun _ => Word.zero w) m)
+    (hpbP : o.p.bP = o.e.g.q.ovA) (hpSP : o.p.SpP = o.e.g.SpP) (hpbB : o.p.bB = o.e.g.q.binA)
+    (hpSB : o.p.SpB = o.e.g.q.st) (hpB : o.p.B = o.e.g.q.B) (hpbC : o.p.bC = o.e.g.bC)
+    (hpSC : o.p.SpC = o.e.g.SpC)
+    (hlay : o.p.bB + o.p.B * o.p.SpB ≤ o.p.bP ∧ o.p.bP + o.p.SpP ≤ o.p.bC)
+    (haP : ∀ a, ∀ e ∈ LTP' a, e.2 < o.p.SpP)
+    (haB : ∀ b, ∀ e ∈ LTB b, e.2 < o.p.SpB) (haC : ∀ c, ∀ e ∈ LTC' c, e.2 < o.p.SpC)
+    (hbL : ∀ a b c, (LTP' a).length + (LTB b).length + (LTC' c).length ≤ o.p.Cl)
+    (hX : o.e.g.bC + o.e.g.SpC ≤ o.e.XA + 3 * o.e.NT)
+    (htP : ∀ a ∈ teP', a.2 < o.e.g.SpP) (htB : ∀ a ∈ teB, a.2 < o.e.g.q.st)
+    (htC : ∀ a ∈ teC', a.2 < o.e.g.SpC)
+    (hcn : teP'.length + o.e.g.q.B * teB.length + teC'.length + K330 o.e < o.e.g.C)
+    (hsP : 3 * (o.e.g.q.n - o.e.g.q.nK) ≤ o.e.g.SpP)
+    (hbP3 : 3 * o.e.g.q.n ≤ o.p.bB) (hl : Lay o.e (3 * o.e.g.q.n))
+    (hfL : fL fP fB fC ≤ fuel) (hfE : 1 + F300 o.e ≤ fuel)
+    (TB : ℕ) (hν : ∀ tr ∈ ν.support, (∀ e ∈ tr, e.2 < o.e.g.q.st) ∧ tr.length ≤ TB)
+    (htbP : ∀ e ∈ tbP, e.2 < o.e.g.SpP) (htb : ∀ e ∈ tb, e.2 < o.e.g.SpC)
+    (hb : c1 o.e.g + 2 * (ccTC w o.e.g.q.n).cost + KRD o.e.g + tbP.length + o.e.g.q.B * TB +
+      2 * (2 * o.e.g.NI) + tb.length + K200 o.e.g < o.e.g.C)
+    (hjP : jP ≤ w) (hbP : bP + 2 ≤ 2 ^ w) (hmP : 16 * (o.e.g.q.n - o.e.g.q.nK) ≤ 2 ^ jP)
+    (hjB : jB ≤ w) (hbB : bB + 2 ≤ 2 ^ w) (hmB : 16 * o.e.g.q.μ ≤ 2 ^ jB)
+    (hjC : jC ≤ w) (hbC : bC + 2 ≤ 2 ^ w) (hmC : 16 * (o.e.g.q.B * m) ≤ 2 ^ jC)
+    (hdisj : ∀ x, x ∈ tagS (w := w) τB bB → x ∉ tagS (w := w) τC bC)
+    (hqP : ∀ p, qR o.e.g.q.qA I p ∉ tagS τP bP)
+    (hqB : ∀ p, qR o.e.g.q.qA I p ∉ tagS τB bB)
+    (hqC : ∀ p, qR o.e.g.q.qA I p ∉ tagS τC bC)
+    (Sw Y : Lat o.e.g K → Oracle w → PMF (Option (OutcomeX w o.e.g.q.n m₁ m₂)))
+    (hS : ∀ a, GdL o.e.g a → ∀ O z, RAQA o RepP Rep RepC m₁ m₂ I ab T fuel hBK τP bP τB bB jP sP jB s
+      a O z ≤ Sw a O z) :
+    Close (realExpXA m₁ m₂ (gM (PO o) dn (cmOf o) o.Sm (ctlO o)) fuel I ab T)
+      ((Wa o.e.g.q.n o.e.g.q.B K o.e.g.q.nK).bind fun a =>
+        (PMF.uniformOfFintype (Oracle w)).bind fun O =>
+          if GdL o.e.g a then Sw a O else Y a O)
+      (del140 o.e.g sP s sC m + uprob fun p : (Fin o.e.g.q.n → Fin o.e.g.q.B) ×
+        (Fin o.e.g.q.nK → Fin o.e.g.q.B) => ¬ GLoad o.e.g.q.μ p.1 p.2) := by
+  sorry
+
+end OptHT

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c8.Thm_TaoFivePrimes_axler_theta_error_log_four
 -- name    : TaoFivePrimes.axler_theta_error_log_four
--- status  : Open
+-- status  : Proved
 -- author  : @xuanji
 -- created : 2026-09-27T22:42:37.71977+00:00
 -- url     : https://prove2.me/theorems/79c840cc-14fb-4156-8dc6-a54d85771dad

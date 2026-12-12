@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d1.Thm_PhiFourQSim_proposition_2
 -- name    : PhiFourQSim.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:08:25.491648+00:00
 -- url     : https://prove2.me/theorems/27d19a65-f903-5697-968e-c5f9332c5cc2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e0.Thm_QuantumLTF_Membership_Supplement_theorem_5_6
 -- name    : QuantumLTF.Membership.Supplement.theorem_5_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T10:49:19.53238+00:00
 -- url     : https://prove2.me/theorems/80e0b2ae-579e-435a-8ae8-9c7289ed228e

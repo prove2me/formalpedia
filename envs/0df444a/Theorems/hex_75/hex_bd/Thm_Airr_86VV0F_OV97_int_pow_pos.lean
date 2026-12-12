@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_bd.Thm_Airr_86VV0F_OV97_int_pow_pos
 -- name    : Airr_86VV0F.OV97.int_pow_pos
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:35:29.892321+00:00
 -- url     : https://prove2.me/theorems/75bde23c-8f43-5c95-9753-1fcff1bc8979

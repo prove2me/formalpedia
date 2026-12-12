@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_be.Thm_NieYangPareto_mem_interior_iff_omega_neg
 -- name    : NieYangPareto.mem_interior_iff_omega_neg
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-30T19:04:32.717983+00:00
 -- url     : https://prove2.me/theorems/e3bed1b6-c4f8-4b98-9797-7126d0481ad5

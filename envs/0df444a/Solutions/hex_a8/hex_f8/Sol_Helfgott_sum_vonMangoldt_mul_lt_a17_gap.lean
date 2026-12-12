@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.sum_vonMangoldt_mul_lt_a17_gap
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-12T05:53:44.436815+00:00
 -- url     : https://prove2.me/submissions/a7abe43f-b75b-438a-ad1b-673c7ec407f2
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_47.hex_6c.Thm_Helfgott_psi_cert_gap

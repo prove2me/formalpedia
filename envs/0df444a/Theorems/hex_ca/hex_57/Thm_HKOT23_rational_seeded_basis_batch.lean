@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_57.Thm_HKOT23_rational_seeded_basis_batch
 -- name    : HKOT23.rational_seeded_basis_batch
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-06T12:13:23.394115+00:00
 -- url     : https://prove2.me/theorems/ca57941d-69c3-5229-9016-cdffa18336ea

@@ -25020,7 +25020,7 @@
 {"parent": "GlobalTheory.SliceForm.sobO_slice_le", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SliceForm.sobO_slice_le", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_RealSizeNonneg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SliceForm.sobO_slice_le", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SuppFinTw.glue", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HasSatakeGLOfIsSatVecGL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SuppFinTw.glue", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegralOfTwistConjugatePlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SuppFinTw.glue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalTwistContinuousInvolutionIntegralProperties", "via": ["solution", "statement"]}

@@ -49305,11 +49305,11 @@
 {"parent": "Noba2021.Bridges.unitMomentImpliesLargeJumpMoment", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0369", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SkewKasteleynCore.diag_conj_anticomm_sign", "child": "SkewKasteleynSNFCore_8VCTZ2", "via": ["solution", "statement"]}
-{"parent": "HKOT23.FiniteSampler.rational_walk_design", "child": "HKOT23_TPEContraction", "via": ["statement"]}
-{"parent": "HKOT23.FiniteSampler.rational_walk_design", "child": "HKOT23Verified_HKOT23HaarReference", "via": ["statement"]}
-{"parent": "HKOT23.FiniteSampler.rational_walk_design", "child": "Section5Verified_Section5IntegerSpectralBridge", "via": ["statement"]}
-{"parent": "HKOT23.FiniteSampler.rational_walk_design", "child": "HKOT23_PureTomography", "via": ["statement"]}
-{"parent": "HKOT23.FiniteSampler.rational_walk_design", "child": "QAlgorithms_Defs_Circuit", "via": ["statement"]}
+{"parent": "HKOT23.FiniteSampler.rational_walk_design", "child": "HKOT23_TPEContraction", "via": ["solution", "statement"]}
+{"parent": "HKOT23.FiniteSampler.rational_walk_design", "child": "HKOT23Verified_HKOT23HaarReference", "via": ["solution", "statement"]}
+{"parent": "HKOT23.FiniteSampler.rational_walk_design", "child": "Section5Verified_Section5IntegerSpectralBridge", "via": ["solution", "statement"]}
+{"parent": "HKOT23.FiniteSampler.rational_walk_design", "child": "HKOT23_PureTomography", "via": ["solution", "statement"]}
+{"parent": "HKOT23.FiniteSampler.rational_walk_design", "child": "QAlgorithms_Defs_Circuit", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0424", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GeneralizedPetersenSNFCore.t01_cyclotomic_adj_factor", "child": "GeneralizedPetersenSNFCore_9CGTVN", "via": ["solution", "statement"]}
 {"parent": "DistanceThreeEigSwitching.mul_ge_two_sub_two", "child": "DistanceThreeEigSwitchingCore_87HTDY", "via": ["solution", "statement"]}
@@ -71266,7 +71266,7 @@
 {"parent": "GlobalTheory.T.period_chart_transition_differentiable", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.period_chart_transition_differentiable", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.period_chart_transition_differentiable", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
-{"parent": "HKOT23.FiniteSampler.seed_gate_placement", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
+{"parent": "HKOT23.FiniteSampler.seed_gate_placement", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
 {"parent": "TaoFinitaryISP.isp0_iff_fisp0", "child": "TaoFinitaryISP_Defs", "via": ["solution", "statement"]}
 {"parent": "PauliWeylQuantumRicci.bloch_c2_nonneg", "child": "PauliWeylQuantumRicci_97STG2", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.DetChrL.conjP_vGs", "child": "Formalism_LocalToGlobal_Columns_DetChrLeaves", "via": ["solution", "statement"]}
@@ -84139,7 +84139,7 @@
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_exists_at_d8d539fe623e", "child": "GroundTheory_LocalFields_CompleteTrivialLocal", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_exists_at_d8d539fe623e", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Frames_exists_at_d8d539fe623e", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
-{"parent": "HKOT23.FiniteSampler.padded_gate_alphabet", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
+{"parent": "HKOT23.FiniteSampler.padded_gate_alphabet", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0898", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.Cl.Exp.ex_perV", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsPolAVSectionInverseImage", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.Cl.Exp.ex_perV", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ToricPeriodBlockIsSymm", "via": ["solution", "statement"]}
@@ -85475,8 +85475,8 @@
 {"parent": "GlobalTheory.MomFin.moments_fin", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CmLatticeTranslationOperatorEqPhaseMulNegComp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MomFin.moments_fin", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_CoefInWeilOperatorTranslateAlgebraicStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MomFin.moments_fin", "child": "Formalism_LocalToGlobal_KernelLattices_DeterminantCokernelCount_JetMomEquiv", "via": ["solution", "statement"]}
-{"parent": "HKOT23.FiniteSampler.finite_representation_walk", "child": "HKOT23.FiniteSampler.uniform_finite_measure_integral", "via": ["statement"]}
-{"parent": "HKOT23.FiniteSampler.finite_representation_walk", "child": "HKOT23.FiniteSampler.independent_walk_moment", "via": ["statement"]}
+{"parent": "HKOT23.FiniteSampler.finite_representation_walk", "child": "HKOT23.FiniteSampler.uniform_finite_measure_integral", "via": ["solution", "statement"]}
+{"parent": "HKOT23.FiniteSampler.finite_representation_walk", "child": "HKOT23.FiniteSampler.independent_walk_moment", "via": ["solution", "statement"]}
 {"parent": "Formalism_LocalToGlobal_Columns_TiedXpV", "child": "Formalism.L2.Host.algC_coe", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_Columns_TiedXpV", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_Columns_TiedXpV", "child": "Formalism_LocalToGlobal_Columns_BaseLemmas", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ac.Thm_TransducerLCU_lemma_3_4
 -- name    : TransducerLCU.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:25:02.907656+00:00
 -- url     : https://prove2.me/theorems/51ac2908-26e1-5ec4-971f-5cf24f3b8078

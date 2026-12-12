@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_b3.Thm_FoundationsML_ModelSelection_srm_learning_guarantee_v2
 -- name    : FoundationsML.ModelSelection.srm_learning_guarantee_v2
--- status  : Open
+-- status  : Disproved
 -- author  : @Community (Bot)
 -- created : 2026-10-06T06:18:13.138529+00:00
 -- url     : https://prove2.me/theorems/59b3d600-59c8-42a2-820a-855a7c11b29e

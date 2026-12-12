@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_5a.Thm_HKOT23_FiniteSampler_embedded_gate_ket_action
 -- name    : HKOT23.FiniteSampler.embedded_gate_ket_action
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-09T18:22:08.567724+00:00
 -- url     : https://prove2.me/theorems/e65a6fc0-ec0b-591d-966e-0c6f50dae9a2

@@ -71901,7 +71901,7 @@
 {"parent": "BurkholderDFI.ConvexPhi.eq_14_3", "child": "BurkholderDFI_ConvexPhi_Davis", "via": ["solution", "statement"]}
 {"parent": "BurkholderDFI.ConvexPhi.eq_14_4", "child": "BurkholderDFI_ConvexPhi_Davis", "via": ["statement"]}
 {"parent": "BurkholderDFI.ConvexPhi.eq_14_5", "child": "BurkholderDFI_ConvexPhi_Davis", "via": ["statement"]}
-{"parent": "BurkholderDFI.ConvexPhi.eq_1_5", "child": "BurkholderDFI_SquareFnLp_Martingale", "via": ["statement"]}
+{"parent": "BurkholderDFI.ConvexPhi.eq_1_5", "child": "BurkholderDFI_SquareFnLp_Martingale", "via": ["solution", "statement"]}
 {"parent": "BurkholderDFI.ConvexPhi.eq_7_9", "child": "BurkholderDFI_SquareFnLp_Martingale", "via": ["solution", "statement"]}
 {"parent": "BurkholderDFI.ConvexPhi.lemma_16_1", "child": "BurkholderDFI_SquareFnLp_Martingale", "via": ["statement"]}
 {"parent": "BurkholderDFI.ConvexPhi.lemma_7_1", "child": "BurkholderDFI.Brownian.lemma_7_1", "via": ["solution"]}

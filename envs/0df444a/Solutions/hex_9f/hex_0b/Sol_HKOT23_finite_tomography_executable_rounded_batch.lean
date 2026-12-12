@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HKOT23.finite_tomography_executable_rounded_batch
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-06T12:28:25.853493+00:00
 -- url     : https://prove2.me/submissions/86587847-ca04-4c1a-ab98-e6a7124192ed
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_83.hex_a7.Def_HKOT23Verified_Def_HKOT23_MeasuredEnsembles
 import Definitions.hex_e4.hex_b8.Def_HKOT23Verified_HKOT23HaarReference

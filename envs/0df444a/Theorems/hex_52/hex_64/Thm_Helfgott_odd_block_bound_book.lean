@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_64.Thm_Helfgott_odd_block_bound_book
 -- name    : Helfgott.odd_block_bound_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T04:50:29.531669+00:00
 -- url     : https://prove2.me/theorems/526492e5-8a3a-5e1f-a8fc-6d7d278bbb39

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d2.Thm_GlobalTheory_T_dominatesLinearFormsOnBalancedForms_cm
 -- name    : GlobalTheory.T.dominatesLinearFormsOnBalancedForms_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:19:59.89247+00:00
 -- url     : https://prove2.me/theorems/8cd266aa-1216-5aae-b9fa-8d80008b2b7c

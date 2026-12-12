@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumLTF.Membership.Supplement.theorem_5_6
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-11-24T19:24:58.992424+00:00
 -- url     : https://prove2.me/submissions/d1981fbf-27e2-4083-9b51-5db7b477345e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_97.hex_cc.Thm_QuantumLTF_Membership_Supplement_probMixed_pad_stability
 import Theorems.hex_75.hex_d2.Thm_QuantumLTF_Membership_Supplement_tomography_ideal_input_56

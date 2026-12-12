@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for HKOT23.rational_seeded_basis_batch
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-09T16:50:19.509976+00:00
 -- url     : https://prove2.me/submissions/bcd96361-bfa0-485c-bd0c-ef3e5c31b374
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_1d.hex_7a.Thm_HKOT23_FiniteSampler_rational_walk_design
 import Theorems.hex_d4.hex_af.Thm_HKOT23_FiniteSampler_compile_coherent_basis_batch_pos

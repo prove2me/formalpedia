@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_1c.Thm_MindUpload_InterleaveSlack_exactAlternatingClockMargin
 -- name    : MindUpload.InterleaveSlack.exactAlternatingClockMargin
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T16:35:42.660175+00:00
 -- url     : https://prove2.me/theorems/1a1c3d0f-fde9-534e-b4a8-42b5fd2c66f5

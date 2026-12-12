@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_bc.Thm_HKOT23_FiniteSampler_finite_representation_walk
 -- name    : HKOT23.FiniteSampler.finite_representation_walk
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-09T18:22:00.500583+00:00
 -- url     : https://prove2.me/theorems/a4bc6ef7-89cc-5e22-bfe2-043e0b3fca1b

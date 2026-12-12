@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d4.Thm_Airr_86VV0F_OV97_upper_defect_quad_pos
 -- name    : Airr_86VV0F.OV97.upper_defect_quad_pos
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:36:49.028319+00:00
 -- url     : https://prove2.me/theorems/96d4db30-4eda-5fbf-bd6a-27b585a2b950

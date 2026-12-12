@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_df.Thm_Airr_86VV0F_OV97_equicorr_perm_exact_certs
 -- name    : Airr_86VV0F.OV97.equicorr_perm_exact_certs
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:36:07.934185+00:00
 -- url     : https://prove2.me/theorems/b6df20a8-3e57-56f3-9d9b-811a40b89fe9

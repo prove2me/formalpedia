@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f5.Thm_NestedCRP_ncrp_hasSum_one
 -- name    : NestedCRP.ncrp_hasSum_one
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T02:28:30.558389+00:00
 -- url     : https://prove2.me/theorems/c9f54156-db81-4aaf-882b-75ba497bea67

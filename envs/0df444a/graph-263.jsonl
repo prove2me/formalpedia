@@ -69039,7 +69039,7 @@
 {"parent": "GlobalTheory.BotCosetValue.cA_cA", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardLatticeDoubleCosetClassesStabilisers", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotCosetValue.cA_cA", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodIdemEmpty", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotCosetValue.cA_cA", "child": "GlobalTheory.MovedIdem.cA_cA", "via": ["statement"]}
-{"parent": "MetabelianHyperfinite.hyperfinite_of_eventual_finiteRelations", "child": "HellmanLevy_CBER_IsHyperfinite", "via": ["statement"]}
+{"parent": "MetabelianHyperfinite.hyperfinite_of_eventual_finiteRelations", "child": "HellmanLevy_CBER_IsHyperfinite", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.zero_temperature_gap_order", "child": "MFHeisGibbs_Gap", "via": ["statement"]}
 {"parent": "MFHeisGibbs.zero_temperature_gap_order", "child": "MFHeisGibbs_Mixing", "via": ["solution", "statement"]}
 {"parent": "MFHeisGibbs.zero_temperature_gap_order", "child": "MFHeisGibbs_Generators", "via": ["solution", "statement"]}

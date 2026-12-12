@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_3f.Thm_GlobalTheory_T_exists_degenerationData_values_ultrametric
 -- name    : GlobalTheory.T.exists_degenerationData_values_ultrametric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:18:08.067174+00:00
 -- url     : https://prove2.me/theorems/6f3fd1f1-5fc7-5f18-968c-95edcb4d3b31

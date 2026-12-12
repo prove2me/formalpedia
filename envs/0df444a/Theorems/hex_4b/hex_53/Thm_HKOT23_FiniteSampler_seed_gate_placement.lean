@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_53.Thm_HKOT23_FiniteSampler_seed_gate_placement
 -- name    : HKOT23.FiniteSampler.seed_gate_placement
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-09T18:21:44.639196+00:00
 -- url     : https://prove2.me/theorems/4b533bcf-ad5b-5916-9d9f-6dad692353ec

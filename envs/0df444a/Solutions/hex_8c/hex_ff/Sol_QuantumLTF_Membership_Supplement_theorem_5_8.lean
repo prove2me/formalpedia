@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumLTF.Membership.Supplement.theorem_5_8
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Robin Kothari
 -- created : 2026-11-28T06:37:39.894803+00:00
 -- url     : https://prove2.me/submissions/e4d96865-54a5-4bfa-b79b-2878b5265d60
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_dc.hex_78.Def_QAlgorithms_Defs_Circuit

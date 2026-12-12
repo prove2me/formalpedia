@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d5.Thm_KingTerrain_NPHard_theorem_1
 -- name    : KingTerrain.NPHard.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T23:53:33.664518+00:00
 -- url     : https://prove2.me/theorems/a1d50bec-553a-48ba-bb12-1cc50419997f

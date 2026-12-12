@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_80.Thm_Airr_86VV0F_OV97_obstruction_val_neg
 -- name    : Airr_86VV0F.OV97.obstruction_val_neg
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:36:31.559062+00:00
 -- url     : https://prove2.me/theorems/2080238e-493d-5696-9d28-0d7a2f1a2944

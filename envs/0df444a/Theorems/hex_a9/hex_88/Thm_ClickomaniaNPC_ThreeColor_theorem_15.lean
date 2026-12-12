@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_88.Thm_ClickomaniaNPC_ThreeColor_theorem_15
 -- name    : ClickomaniaNPC.ThreeColor.theorem_15
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T04:13:33.264+00:00
 -- url     : https://prove2.me/theorems/a9880aa5-dfe0-485f-9052-a153e7812e18

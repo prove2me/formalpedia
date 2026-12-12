@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_43.Thm_Helfgott_sum_vonMangoldt_le_a14_gap
 -- name    : Helfgott.sum_vonMangoldt_le_a14_gap
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T04:59:26.289645+00:00
 -- url     : https://prove2.me/theorems/6e43a0ce-6ff2-56ed-8e8e-da9525536e86

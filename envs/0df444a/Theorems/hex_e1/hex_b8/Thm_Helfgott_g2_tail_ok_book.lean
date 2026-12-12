@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_b8.Thm_Helfgott_g2_tail_ok_book
 -- name    : Helfgott.g2_tail_ok_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T00:43:30.840222+00:00
 -- url     : https://prove2.me/theorems/e1b859d2-8d73-51b7-8b69-ad9c2134b6df

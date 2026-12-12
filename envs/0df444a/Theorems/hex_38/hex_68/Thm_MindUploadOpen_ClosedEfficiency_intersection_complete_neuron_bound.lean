@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_68.Thm_MindUploadOpen_ClosedEfficiency_intersection_complete_neuron_bound
 -- name    : MindUploadOpen.ClosedEfficiency.intersection_complete_neuron_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-11T09:39:27.396172+00:00
 -- url     : https://prove2.me/theorems/3868336e-3a1f-5284-864f-5b58f05f9d30

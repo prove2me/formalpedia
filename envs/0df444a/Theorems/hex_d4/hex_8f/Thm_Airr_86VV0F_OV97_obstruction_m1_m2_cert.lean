@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_8f.Thm_Airr_86VV0F_OV97_obstruction_m1_m2_cert
 -- name    : Airr_86VV0F.OV97.obstruction_m1_m2_cert
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:34:43.442582+00:00
 -- url     : https://prove2.me/theorems/d48f70ff-37dd-58d4-a9c7-75d8c5a9c0b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_a4.Thm_BonnetTerrain_NPC_theorem_3
 -- name    : BonnetTerrain.NPC.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T04:20:24.875346+00:00
 -- url     : https://prove2.me/theorems/02a45ed0-bab1-437a-93f0-001cfeb17cae

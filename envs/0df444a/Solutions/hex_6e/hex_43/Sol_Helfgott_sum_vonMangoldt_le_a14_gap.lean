@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.sum_vonMangoldt_le_a14_gap
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-12T05:46:42.27257+00:00
 -- url     : https://prove2.me/submissions/277bf4da-d0b3-4e49-a660-c5f272bb1fd5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_47.hex_6c.Thm_Helfgott_psi_cert_gap

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e5.Thm_Helfgott_sum_log_sq_primes_le_book
 -- name    : Helfgott.sum_log_sq_primes_le_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T03:56:33.703599+00:00
 -- url     : https://prove2.me/theorems/52e5002f-8fa8-50c0-a19e-07a9571e9982

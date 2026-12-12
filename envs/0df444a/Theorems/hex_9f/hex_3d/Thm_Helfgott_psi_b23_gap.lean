@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_3d.Thm_Helfgott_psi_b23_gap
 -- name    : Helfgott.psi_b23_gap
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T05:46:16.726918+00:00
 -- url     : https://prove2.me/theorems/9f3dbe3e-81d1-5a3c-b587-e22877dcd2e6

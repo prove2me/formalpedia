@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_af.Thm_HKOT23_FiniteSampler_compile_coherent_basis_batch_pos
 -- name    : HKOT23.FiniteSampler.compile_coherent_basis_batch_pos
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-09T16:48:48.976675+00:00
 -- url     : https://prove2.me/theorems/d4af8f94-7ece-50ad-9640-0e5cd7f99e96

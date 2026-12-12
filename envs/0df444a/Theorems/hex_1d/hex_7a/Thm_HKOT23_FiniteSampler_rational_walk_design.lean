@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_7a.Thm_HKOT23_FiniteSampler_rational_walk_design
 -- name    : HKOT23.FiniteSampler.rational_walk_design
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-09T16:37:35.755547+00:00
 -- url     : https://prove2.me/theorems/1d7a5e6b-51de-530b-a5fb-b954333c0b19

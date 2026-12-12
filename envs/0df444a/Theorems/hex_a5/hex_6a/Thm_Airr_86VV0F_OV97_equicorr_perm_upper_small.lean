@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_6a.Thm_Airr_86VV0F_OV97_equicorr_perm_upper_small
 -- name    : Airr_86VV0F.OV97.equicorr_perm_upper_small
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:36:02.163271+00:00
 -- url     : https://prove2.me/theorems/a56a8e0c-2568-5fb9-86b3-55564abe193f

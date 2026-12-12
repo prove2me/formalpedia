@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HKOT23.finite_tomography_matrix_and_decoder
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-12-04T11:46:50.158265+00:00
 -- url     : https://prove2.me/submissions/b166f59e-073b-47b4-86e9-651986ee17fd
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_83.hex_a7.Def_HKOT23Verified_Def_HKOT23_MeasuredEnsembles
 import Definitions.hex_e4.hex_b8.Def_HKOT23Verified_HKOT23HaarReference

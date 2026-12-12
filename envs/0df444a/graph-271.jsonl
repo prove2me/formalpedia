@@ -70804,10 +70804,10 @@
 {"parent": "Helfgott_PZL6_6", "child": "Helfgott_PZL2_92", "via": ["statement"]}
 {"parent": "Helfgott_PZL6_6", "child": "Helfgott_PZL2_86", "via": ["statement"]}
 {"parent": "Helfgott_PZL6_6", "child": "Helfgott_PZL2_88", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_basic_properties", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaBasicPropertiesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_basic_properties", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaBasicProperties", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_basic_properties", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_basic_properties", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["statement"]}
+{"parent": "GlobalTheory.T.theta_basic_properties", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaBasicPropertiesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_basic_properties", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaBasicProperties", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_basic_properties", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_basic_properties", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUniformisationBaseChangeWithCoordinatesStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUniformisationBaseChangeWithCoordinates", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUniformisationBaseChangeWithCoordinatesStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsSiegPull", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1205", "child": "GoldbachSieve", "via": ["solution", "statement"]}

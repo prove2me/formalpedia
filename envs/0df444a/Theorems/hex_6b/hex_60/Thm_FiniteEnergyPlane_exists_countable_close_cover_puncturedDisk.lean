@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_60.Thm_FiniteEnergyPlane_exists_countable_close_cover_puncturedDisk
 -- name    : FiniteEnergyPlane.exists_countable_close_cover_puncturedDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-12T12:56:27.856367+00:00
 -- url     : https://prove2.me/theorems/6b600f0f-3c2c-5ca9-8e12-9f74662374e8

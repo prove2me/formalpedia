@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_18.Thm_Helfgott_sum_vonMangoldt_mul_lt_a17
 -- name    : Helfgott.sum_vonMangoldt_mul_lt_a17
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-11T12:38:20.599293+00:00
 -- url     : https://prove2.me/theorems/a21821e6-0925-5619-9535-ee0eef7f29cb

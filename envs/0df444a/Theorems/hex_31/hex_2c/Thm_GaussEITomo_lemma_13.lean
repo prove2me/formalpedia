@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_2c.Thm_GaussEITomo_lemma_13
 -- name    : GaussEITomo.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:54:17.894748+00:00
 -- url     : https://prove2.me/theorems/312cdfc4-a6ed-511a-b79f-467ac90a8e3b

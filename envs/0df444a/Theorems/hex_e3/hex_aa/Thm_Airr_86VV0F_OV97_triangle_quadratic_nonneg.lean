@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_aa.Thm_Airr_86VV0F_OV97_triangle_quadratic_nonneg
 -- name    : Airr_86VV0F.OV97.triangle_quadratic_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:35:03.174225+00:00
 -- url     : https://prove2.me/theorems/e3aaa853-e8e9-5c8c-9d27-4a2543c85063

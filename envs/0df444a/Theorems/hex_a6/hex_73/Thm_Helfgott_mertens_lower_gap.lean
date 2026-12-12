@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_73.Thm_Helfgott_mertens_lower_gap
 -- name    : Helfgott.mertens_lower_gap
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T04:59:23.709755+00:00
 -- url     : https://prove2.me/theorems/a6732ec5-f3e1-532d-a7bc-9e45c99cd750

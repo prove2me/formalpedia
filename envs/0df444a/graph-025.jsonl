@@ -1179,9 +1179,9 @@
 {"parent": "NestedCRP.dirichlet_moment", "child": "NestedCRP_dirichletMeasure", "via": ["solution", "statement"]}
 {"parent": "NestedCRP.gem_sticks_sum_one", "child": "NestedCRP_Hyper", "via": ["solution", "statement"]}
 {"parent": "NestedCRP.gem_sticks_sum_one", "child": "NestedCRP_gemLaw", "via": ["solution", "statement"]}
-{"parent": "NestedCRP.gibbs_posterior_stationary", "child": "NestedCRP_posterior", "via": ["statement"]}
-{"parent": "NestedCRP.gibbs_posterior_stationary", "child": "NestedCRP_sweep", "via": ["statement"]}
-{"parent": "NestedCRP.gibbs_posterior_stationary", "child": "mm_countable", "via": ["statement"]}
+{"parent": "NestedCRP.gibbs_posterior_stationary", "child": "NestedCRP_posterior", "via": ["solution", "statement"]}
+{"parent": "NestedCRP.gibbs_posterior_stationary", "child": "NestedCRP_sweep", "via": ["solution", "statement"]}
+{"parent": "NestedCRP.gibbs_posterior_stationary", "child": "mm_countable", "via": ["solution", "statement"]}
 {"parent": "NestedCRP.last_customer_rule", "child": "NestedCRP_Tree", "via": ["solution"]}
 {"parent": "NestedCRP.last_customer_rule", "child": "NestedCRP_ncrpMass", "via": ["solution", "statement"]}
 {"parent": "NestedCRP.level_conditional", "child": "NestedCRP_Hyper", "via": ["solution"]}
@@ -1196,15 +1196,15 @@
 {"parent": "NestedCRP.level_prior", "child": "NestedCRP_stickMass", "via": ["solution", "statement"]}
 {"parent": "NestedCRP.ncrp_exchangeable", "child": "NestedCRP_Tree", "via": ["solution"]}
 {"parent": "NestedCRP.ncrp_exchangeable", "child": "NestedCRP_ncrpMass", "via": ["solution", "statement"]}
-{"parent": "NestedCRP.ncrp_hasSum_one", "child": "NestedCRP_ncrpMass", "via": ["statement"]}
-{"parent": "NestedCRP.path_conditional", "child": "NestedCRP_pathWeight", "via": ["statement"]}
-{"parent": "NestedCRP.path_conditional", "child": "NestedCRP_posterior", "via": ["statement"]}
-{"parent": "NestedCRP.path_conditional_truncated", "child": "NestedCRP_pathWeight", "via": ["statement"]}
-{"parent": "NestedCRP.sweep_invariant", "child": "NestedCRP_posterior", "via": ["statement"]}
-{"parent": "NestedCRP.sweep_invariant", "child": "NestedCRP_sweep", "via": ["statement"]}
-{"parent": "NestedCRP.sweep_invariant", "child": "mm_countable", "via": ["statement"]}
-{"parent": "NestedCRP.sweep_irreducible_aperiodic", "child": "NestedCRP_sweep", "via": ["statement"]}
-{"parent": "NestedCRP.sweep_irreducible_aperiodic", "child": "mm_countable", "via": ["statement"]}
+{"parent": "NestedCRP.ncrp_hasSum_one", "child": "NestedCRP_ncrpMass", "via": ["solution", "statement"]}
+{"parent": "NestedCRP.path_conditional", "child": "NestedCRP_pathWeight", "via": ["solution", "statement"]}
+{"parent": "NestedCRP.path_conditional", "child": "NestedCRP_posterior", "via": ["solution", "statement"]}
+{"parent": "NestedCRP.path_conditional_truncated", "child": "NestedCRP_pathWeight", "via": ["solution", "statement"]}
+{"parent": "NestedCRP.sweep_invariant", "child": "NestedCRP_posterior", "via": ["solution", "statement"]}
+{"parent": "NestedCRP.sweep_invariant", "child": "NestedCRP_sweep", "via": ["solution", "statement"]}
+{"parent": "NestedCRP.sweep_invariant", "child": "mm_countable", "via": ["solution", "statement"]}
+{"parent": "NestedCRP.sweep_irreducible_aperiodic", "child": "NestedCRP_sweep", "via": ["solution", "statement"]}
+{"parent": "NestedCRP.sweep_irreducible_aperiodic", "child": "mm_countable", "via": ["solution", "statement"]}
 {"parent": "NestedCRP.word_likelihood", "child": "NestedCRP_Hyper", "via": ["solution", "statement"]}
 {"parent": "NestedCRP.word_likelihood", "child": "NestedCRP_dirichletMeasure", "via": ["solution"]}
 {"parent": "NestedCRP.word_likelihood", "child": "NestedCRP_levelWeight", "via": ["solution"]}
@@ -5385,21 +5385,21 @@
 {"parent": "NicolasBRH.prime_ramp_bound_of_RH", "child": "LandauCriterion.psi_error_of_riemannHypothesis", "via": ["solution"]}
 {"parent": "NicolasBRH.prime_ramp_bound_of_RH", "child": "LandauCriterion.sum_multiplicity_div_normSq_zeros_le", "via": ["solution"]}
 {"parent": "NicolasBRH.prime_ramp_bound_of_RH", "child": "MasulloRH.prime_ramp_integrated_explicit_formula", "via": ["solution"]}
-{"parent": "NieYangPareto.dual_nonneg_cone_eq_closure_momentCone", "child": "NieYangPareto_MOP", "via": ["statement"]}
-{"parent": "NieYangPareto.dual_nonneg_cone_eq_closure_momentCone", "child": "NieYangPareto_Tms", "via": ["statement"]}
-{"parent": "NieYangPareto.dual_nonneg_cone_eq_closure_momentCone", "child": "NieYangPareto_momentCone", "via": ["statement"]}
-{"parent": "NieYangPareto.dual_nonneg_cone_eq_closure_momentCone", "child": "NieYangPareto_nonnegCone", "via": ["statement"]}
+{"parent": "NieYangPareto.dual_nonneg_cone_eq_closure_momentCone", "child": "NieYangPareto_MOP", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.dual_nonneg_cone_eq_closure_momentCone", "child": "NieYangPareto_Tms", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.dual_nonneg_cone_eq_closure_momentCone", "child": "NieYangPareto_momentCone", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.dual_nonneg_cone_eq_closure_momentCone", "child": "NieYangPareto_nonnegCone", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.epigraph_eq_add_orthant", "child": "NieYangPareto_MOP", "via": ["statement"]}
 {"parent": "NieYangPareto.epigraph_eq_add_orthant", "child": "NieYangPareto_MOP_U", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.exists_neg_feasible_iff_mem_V", "child": "NieYangPareto_MOP", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.exists_neg_feasible_iff_mem_V", "child": "NieYangPareto_MOP_V", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.exists_neg_feasible_iff_mem_V", "child": "NieYangPareto_Programs", "via": ["solution", "statement"]}
-{"parent": "NieYangPareto.frontier_iff_frontier_closure", "child": "NieYangPareto_MOP", "via": ["statement"]}
-{"parent": "NieYangPareto.frontier_iff_frontier_closure", "child": "NieYangPareto_MOP_U", "via": ["statement"]}
-{"parent": "NieYangPareto.frontier_iff_frontier_closure", "child": "NieYangPareto_MOP_V", "via": ["statement"]}
-{"parent": "NieYangPareto.mem_interior_iff_omega_neg", "child": "NieYangPareto_MOP", "via": ["statement"]}
-{"parent": "NieYangPareto.mem_interior_iff_omega_neg", "child": "NieYangPareto_MOP_U", "via": ["statement"]}
-{"parent": "NieYangPareto.mem_interior_iff_omega_neg", "child": "NieYangPareto_Programs", "via": ["statement"]}
+{"parent": "NieYangPareto.frontier_iff_frontier_closure", "child": "NieYangPareto_MOP", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.frontier_iff_frontier_closure", "child": "NieYangPareto_MOP_U", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.frontier_iff_frontier_closure", "child": "NieYangPareto_MOP_V", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.mem_interior_iff_omega_neg", "child": "NieYangPareto_MOP", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.mem_interior_iff_omega_neg", "child": "NieYangPareto_MOP_U", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.mem_interior_iff_omega_neg", "child": "NieYangPareto_Programs", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.momentCone_interior_nonempty", "child": "NieYangPareto_MOP", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.momentCone_interior_nonempty", "child": "NieYangPareto_Tms", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.momentCone_interior_nonempty", "child": "NieYangPareto_momentCone", "via": ["solution", "statement"]}
@@ -5409,17 +5409,17 @@
 {"parent": "NieYangPareto.proposition_3_1_ii", "child": "NieYangPareto_MOP", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.proposition_3_1_ii", "child": "NieYangPareto_MOP_U", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.proposition_3_1_ii", "child": "NieYangPareto_ParetoNotions", "via": ["solution", "statement"]}
-{"parent": "NieYangPareto.strong_duality", "child": "NieYangPareto_MOP", "via": ["statement"]}
-{"parent": "NieYangPareto.strong_duality", "child": "NieYangPareto_Programs", "via": ["statement"]}
+{"parent": "NieYangPareto.strong_duality", "child": "NieYangPareto_MOP", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.strong_duality", "child": "NieYangPareto_Programs", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.supporting_iff_omega_nonneg", "child": "NieYangPareto_MOP", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.supporting_iff_omega_nonneg", "child": "NieYangPareto_MOP_U", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.supporting_iff_omega_nonneg", "child": "NieYangPareto_Programs", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.supporting_normal_nonneg", "child": "NieYangPareto_MOP", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.supporting_normal_nonneg", "child": "NieYangPareto_MOP_U", "via": ["solution", "statement"]}
-{"parent": "NieYangPareto.theorem_3_2", "child": "NieYangPareto_MOP", "via": ["statement"]}
-{"parent": "NieYangPareto.theorem_3_2", "child": "NieYangPareto_MOP_U", "via": ["statement"]}
-{"parent": "NieYangPareto.theorem_3_2", "child": "NieYangPareto_MOP_V", "via": ["statement"]}
-{"parent": "NieYangPareto.theorem_3_2", "child": "NieYangPareto_ParetoNotions", "via": ["statement"]}
+{"parent": "NieYangPareto.theorem_3_2", "child": "NieYangPareto_MOP", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.theorem_3_2", "child": "NieYangPareto_MOP_U", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.theorem_3_2", "child": "NieYangPareto_MOP_V", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.theorem_3_2", "child": "NieYangPareto_ParetoNotions", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto_MOP_U", "child": "NieYangPareto_MOP", "via": ["statement"]}
 {"parent": "NieYangPareto_MOP_V", "child": "NieYangPareto_MOP", "via": ["statement"]}
 {"parent": "NieYangPareto_MOP_V", "child": "NieYangPareto_momentCone", "via": ["statement"]}

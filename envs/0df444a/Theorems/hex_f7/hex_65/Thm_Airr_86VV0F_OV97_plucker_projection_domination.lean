@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_65.Thm_Airr_86VV0F_OV97_plucker_projection_domination
 -- name    : Airr_86VV0F.OV97.plucker_projection_domination
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:36:37.540486+00:00
 -- url     : https://prove2.me/theorems/f765b641-ecda-5727-bec4-96da02a509ca

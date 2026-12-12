@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_dc.Thm_DDROCS_theorem_1a
 -- name    : DDROCS.theorem_1a
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:31:26.359101+00:00
 -- url     : https://prove2.me/theorems/39dc5b42-600d-4182-98fb-e794135cc42d

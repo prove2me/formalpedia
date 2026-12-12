@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_61.Thm_Airr_86VV0F_OV97_denL_pos
 -- name    : Airr_86VV0F.OV97.denL_pos
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:35:38.025764+00:00
 -- url     : https://prove2.me/theorems/326135db-ba2c-5328-a088-0578bbe01c5e

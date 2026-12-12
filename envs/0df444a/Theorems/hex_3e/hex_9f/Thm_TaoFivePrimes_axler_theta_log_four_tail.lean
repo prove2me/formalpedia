@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_9f.Thm_TaoFivePrimes_axler_theta_log_four_tail
 -- name    : TaoFivePrimes.axler_theta_log_four_tail
--- status  : Open
+-- status  : Proved
 -- author  : @lt9
 -- created : 2026-09-28T14:01:14.436187+00:00
 -- url     : https://prove2.me/theorems/3e9f393e-c00f-42f7-9208-f2e2f87d5814

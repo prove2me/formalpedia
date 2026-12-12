@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_d2.Thm_QuantumLTF_Membership_Supplement_tomography_ideal_input_56
 -- name    : QuantumLTF.Membership.Supplement.tomography_ideal_input_56
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-11-24T19:24:08.819153+00:00
 -- url     : https://prove2.me/theorems/75d2f449-e1a8-4384-b885-f4eae6eb21cf

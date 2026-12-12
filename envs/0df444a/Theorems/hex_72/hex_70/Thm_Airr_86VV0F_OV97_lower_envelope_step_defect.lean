@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_70.Thm_Airr_86VV0F_OV97_lower_envelope_step_defect
 -- name    : Airr_86VV0F.OV97.lower_envelope_step_defect
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:35:20.590291+00:00
 -- url     : https://prove2.me/theorems/7270a7bc-5561-5f76-ae1c-a9c8fcd0c050

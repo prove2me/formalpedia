@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_21.Thm_NieYangPareto_theorem_3_2
 -- name    : NieYangPareto.theorem_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-30T19:04:13.517358+00:00
 -- url     : https://prove2.me/theorems/0921a913-7d64-4f28-b168-5a4ccab8327f

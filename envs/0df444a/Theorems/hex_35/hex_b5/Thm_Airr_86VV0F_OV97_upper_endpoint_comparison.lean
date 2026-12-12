@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b5.Thm_Airr_86VV0F_OV97_upper_endpoint_comparison
 -- name    : Airr_86VV0F.OV97.upper_endpoint_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:35:55.417671+00:00
 -- url     : https://prove2.me/theorems/35b57159-43dc-516c-9d13-140571ff581a

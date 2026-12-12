@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_2f.Thm_Airr_86VV0F_OV97_scaledI_recurrence
 -- name    : Airr_86VV0F.OV97.scaledI_recurrence
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:35:08.605038+00:00
 -- url     : https://prove2.me/theorems/302ffdb6-05ec-5c12-9234-91b310d99b2c

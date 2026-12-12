@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f4.Thm_GlobalTheory_T_theta_basic_properties
 -- name    : GlobalTheory.T.theta_basic_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:16:22.295893+00:00
 -- url     : https://prove2.me/theorems/72f44e87-7555-5fb8-aeec-ede5a6ee4d98

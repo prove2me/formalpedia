@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_74.Thm_NestedCRP_sweep_invariant
 -- name    : NestedCRP.sweep_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T02:31:02.48953+00:00
 -- url     : https://prove2.me/theorems/3a7452aa-eea0-49a7-867a-de42c92d8768

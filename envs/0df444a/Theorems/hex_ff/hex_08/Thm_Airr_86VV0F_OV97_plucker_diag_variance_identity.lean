@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_08.Thm_Airr_86VV0F_OV97_plucker_diag_variance_identity
 -- name    : Airr_86VV0F.OV97.plucker_diag_variance_identity
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:34:53.974317+00:00
 -- url     : https://prove2.me/theorems/ff0899fd-60d1-5a93-b066-38a4b01b3236

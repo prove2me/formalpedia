@@ -2506,7 +2506,7 @@
 {"parent": "GlobalTheory.Svd.Part.kerTie", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_KerTie", "via": ["statement"]}
 {"parent": "GlobalTheory.Svd.Part.kerTie", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ErrorDataGeneratorsEqColumnPreDatumStatement", "via": ["statement"]}
 {"parent": "GlobalTheory.Svd.Part.kerTie", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_KerEntTiedTrueEnt", "via": ["statement"]}
-{"parent": "GlobalTheory.Svd.Part.kerTie", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_HasPartAnd", "via": ["statement"]}
+{"parent": "GlobalTheory.Svd.Part.kerTie", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_HasPartAnd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Svd.Part.kerTie", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ExistsStdFStdLvC", "via": ["statement"]}
 {"parent": "P2M_GlobalTheory_ArcChartExt_sabMap_cast___ed1f1c3ea1ad", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_ArcChartExt_sabMap_cast___ed1f1c3ea1ad", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}

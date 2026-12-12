@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_65.Thm_Airr_86VV0F_OV97_fact_pos
 -- name    : Airr_86VV0F.OV97.fact_pos
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:34:32.955273+00:00
 -- url     : https://prove2.me/theorems/69656382-b825-537d-8756-c00e1431ec33

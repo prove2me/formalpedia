@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.g2_tail_ok_book
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-12T14:49:22.571934+00:00
 -- url     : https://prove2.me/submissions/f8506b77-c0e9-48f3-8aba-d961de031105
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_7e.hex_ab.Def_V2T22a_G2TailNumCore

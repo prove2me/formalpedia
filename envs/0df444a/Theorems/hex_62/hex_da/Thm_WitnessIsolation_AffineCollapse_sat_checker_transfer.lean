@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_da.Thm_WitnessIsolation_AffineCollapse_sat_checker_transfer
 -- name    : WitnessIsolation.AffineCollapse.sat_checker_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:32:44.51537+00:00
 -- url     : https://prove2.me/theorems/62da44ad-128d-4ccf-8181-59fad2472340

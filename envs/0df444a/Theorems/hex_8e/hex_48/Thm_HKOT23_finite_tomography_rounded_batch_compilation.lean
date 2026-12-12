@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_48.Thm_HKOT23_finite_tomography_rounded_batch_compilation
 -- name    : HKOT23.finite_tomography_rounded_batch_compilation
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-04T10:19:42.028841+00:00
 -- url     : https://prove2.me/theorems/8e487007-0b4b-56d1-999c-3026f2971d8f

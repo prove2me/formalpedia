@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_40.Thm_Helfgott_large_sieve_opt2_book
 -- name    : Helfgott.large_sieve_opt2_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T05:02:56.384526+00:00
 -- url     : https://prove2.me/theorems/89402ab0-6a93-5eae-927f-f4d289a6d31f

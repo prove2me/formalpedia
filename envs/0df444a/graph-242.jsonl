@@ -6834,11 +6834,11 @@
 {"parent": "GlobalTheory.RealDict.FockMap.eq_sum_lineAt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchActionReadingsCompatible", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealDict.FockMap.eq_sum_lineAt", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsRationalDarbouxOrientedPairTransport", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealDict.FockMap.eq_sum_lineAt", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsPairReading", "via": ["solution", "statement"]}
-{"parent": "HKOT23.FiniteSampler.compile_coherent_basis_batch_pos", "child": "QAlgorithms_Defs_Circuit", "via": ["statement"]}
-{"parent": "HKOT23.FiniteSampler.compile_coherent_basis_batch_pos", "child": "Section5Verified_Section5IntegerSpectralBridge", "via": ["statement"]}
-{"parent": "HKOT23.FiniteSampler.compile_coherent_basis_batch_pos", "child": "HKOT23_TPEContraction", "via": ["statement"]}
-{"parent": "HKOT23.FiniteSampler.compile_coherent_basis_batch_pos", "child": "HKOT23Verified_HKOT23HaarReference", "via": ["statement"]}
-{"parent": "HKOT23.FiniteSampler.compile_coherent_basis_batch_pos", "child": "HKOT23_PureTomography", "via": ["statement"]}
+{"parent": "HKOT23.FiniteSampler.compile_coherent_basis_batch_pos", "child": "QAlgorithms_Defs_Circuit", "via": ["solution", "statement"]}
+{"parent": "HKOT23.FiniteSampler.compile_coherent_basis_batch_pos", "child": "Section5Verified_Section5IntegerSpectralBridge", "via": ["solution", "statement"]}
+{"parent": "HKOT23.FiniteSampler.compile_coherent_basis_batch_pos", "child": "HKOT23_TPEContraction", "via": ["solution", "statement"]}
+{"parent": "HKOT23.FiniteSampler.compile_coherent_basis_batch_pos", "child": "HKOT23Verified_HKOT23HaarReference", "via": ["solution", "statement"]}
+{"parent": "HKOT23.FiniteSampler.compile_coherent_basis_batch_pos", "child": "HKOT23_PureTomography", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.AbKey.exists_bKey", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsPolAVSectionInverseImage", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.AbKey.exists_bKey", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_TanRel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.AbKey.exists_bKey", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["solution", "statement"]}
@@ -8338,7 +8338,7 @@
 {"parent": "GlobalTheory.MBLow.OrdRing.dvd_of_res_dvd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.loc_inA", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_IdentityLiftWeightedHomog", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.loc_inA", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_NormalWeightCovectorZero", "via": ["solution", "statement"]}
-{"parent": "HKOT23.FiniteSampler.embedded_gate_ket_action", "child": "QuantumLTF_Membership_Supplement_thm410_router_blocks", "via": ["statement"]}
+{"parent": "HKOT23.FiniteSampler.embedded_gate_ket_action", "child": "QuantumLTF_Membership_Supplement_thm410_router_blocks", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.softKW", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_IdentityLiftWeightedHomog", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.softKW", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_NormalWeightCovectorZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotClassFin.continuous_finPart", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_DictAt", "via": ["solution", "statement"]}

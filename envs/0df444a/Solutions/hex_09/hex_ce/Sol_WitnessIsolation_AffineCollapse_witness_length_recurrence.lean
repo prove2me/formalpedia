@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WitnessIsolation.AffineCollapse.witness_length_recurrence
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @bhiaibogf
 -- created : 2026-12-12T10:28:48.586201+00:00
 -- url     : https://prove2.me/submissions/2e36f49f-de34-45b2-a51b-6365cbea220a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_62.hex_da.Thm_WitnessIsolation_AffineCollapse_sat_checker_transfer
 import Theorems.hex_6d.hex_42.Thm_WitnessIsolation_AffineCollapse_witness_preserving_promise_transfer

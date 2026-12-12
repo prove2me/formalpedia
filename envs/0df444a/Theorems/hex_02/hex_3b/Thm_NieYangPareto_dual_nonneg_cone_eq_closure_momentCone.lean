@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_3b.Thm_NieYangPareto_dual_nonneg_cone_eq_closure_momentCone
 -- name    : NieYangPareto.dual_nonneg_cone_eq_closure_momentCone
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-30T19:02:46.12026+00:00
 -- url     : https://prove2.me/theorems/023bfd73-7766-4fd6-9bf1-9764d766fddc

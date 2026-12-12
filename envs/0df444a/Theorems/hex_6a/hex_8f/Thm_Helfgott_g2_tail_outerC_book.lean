@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8f.Thm_Helfgott_g2_tail_outerC_book
 -- name    : Helfgott.g2_tail_outerC_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T14:49:13.464795+00:00
 -- url     : https://prove2.me/theorems/6a8f3ca0-6107-5ce2-8cfd-45a79f845422

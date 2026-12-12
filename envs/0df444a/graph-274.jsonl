@@ -46730,8 +46730,8 @@
 {"parent": "GlobalTheory.TauForm.exists_unit_of_ord_eq", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsoFreePerpLabelKernelWeights", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TauForm.exists_unit_of_ord_eq", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsPushEquiv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TauForm.exists_unit_of_ord_eq", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PullbackModelArcPeriod", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.exists_fredholm_chart_puncturedDisk", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.exists_fredholm_chart_puncturedDisk", "child": "FredholmBanach_Setting", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.exists_fredholm_chart_puncturedDisk", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
+{"parent": "FiniteEnergyPlane.exists_fredholm_chart_puncturedDisk", "child": "FredholmBanach_Setting", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LabelCongruenceEndoAllAlgClosedFields", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AssociatedPsiCoordinatesOfTauUnits", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LabelCongruenceEndoAllAlgClosedFields", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLiftValuationSubring", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LabelCongruenceEndoAllAlgClosedFields", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsToricRankOne", "via": ["statement"]}
@@ -67212,7 +67212,7 @@
 {"parent": "GlobalTheory.AV.AbVar.ext_of_pt_eq", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsReducedAlgebraOfSmoothOfIsNoetherianRing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AV.AbVar.ext_of_pt_eq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsDimEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AV.AbVar.ext_of_pt_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianVarietyHomExtPoints", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.exists_countable_close_cover_puncturedDisk", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.exists_countable_close_cover_puncturedDisk", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CtInt.integrableOn_ct", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnipotentFundamentalDomainConstantTerm", "via": ["statement"]}
 {"parent": "GlobalTheory.CtInt.integrableOn_ct", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryAdelicGroupTopology", "via": ["statement"]}
 {"parent": "GlobalTheory.CtInt.integrableOn_ct", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFactorPureTensorComponentAtPlace", "via": ["statement"]}

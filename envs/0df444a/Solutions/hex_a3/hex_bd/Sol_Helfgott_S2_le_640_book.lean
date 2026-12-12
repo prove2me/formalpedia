@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.S2_le_640_book
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-12T04:50:41.459896+00:00
 -- url     : https://prove2.me/submissions/a22ec590-a130-4961-9651-44701af84b56
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_63.hex_4c.Def_V2T33_TIIDefs2

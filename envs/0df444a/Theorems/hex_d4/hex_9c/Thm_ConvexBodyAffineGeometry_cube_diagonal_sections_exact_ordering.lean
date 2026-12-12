@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9c.Thm_ConvexBodyAffineGeometry_cube_diagonal_sections_exact_ordering
 -- name    : ConvexBodyAffineGeometry.cube_diagonal_sections_exact_ordering
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:41:02.041835+00:00
 -- url     : https://prove2.me/theorems/d49cdd78-862b-5d87-aab4-94060185986d

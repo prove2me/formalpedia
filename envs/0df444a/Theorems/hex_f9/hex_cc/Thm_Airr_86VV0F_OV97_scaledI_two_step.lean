@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_cc.Thm_Airr_86VV0F_OV97_scaledI_two_step
 -- name    : Airr_86VV0F.OV97.scaledI_two_step
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:35:14.485399+00:00
 -- url     : https://prove2.me/theorems/f9cc585b-bb5b-5083-8dc7-5aec89035602

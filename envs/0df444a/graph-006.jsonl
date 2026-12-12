@@ -56978,8 +56978,8 @@
 {"parent": "DynStochMatching.Reward.lemma_11", "child": "DynStochMatching_Reward_CountChains", "via": ["statement"]}
 {"parent": "DynStochMatching.Reward.lemma_12", "child": "DynStochMatching_Reward_CountChains", "via": ["statement"]}
 {"parent": "DynStochMatching.Reward.lemma_9", "child": "DynStochMatching_Reward_Algorithm", "via": ["statement"]}
-{"parent": "DynStochMatching.Reward.theorem_2", "child": "DynStochMatching_Reward_Algorithm", "via": ["statement"]}
-{"parent": "DynStochMatching.Reward.theorem_2", "child": "DynStochMatching_Reward_Counts", "via": ["statement"]}
+{"parent": "DynStochMatching.Reward.theorem_2", "child": "DynStochMatching_Reward_Algorithm", "via": ["solution", "statement"]}
+{"parent": "DynStochMatching.Reward.theorem_2", "child": "DynStochMatching_Reward_Counts", "via": ["solution", "statement"]}
 {"parent": "DynStochMatching_Reward_Algorithm", "child": "DynStochMatching_Reward_Compatibility", "via": ["statement"]}
 {"parent": "DynStochMatching_Reward_Algorithm", "child": "DynStochMatching_Reward_RealMachine", "via": ["statement"]}
 {"parent": "DynStochMatching_Reward_Compatibility", "child": "DynStochMatching_Reward_Flows", "via": ["statement"]}

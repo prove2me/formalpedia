@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b4.Thm_MetabelianHyperfinite_hyperfinite_of_eventual_finiteRelations
 -- name    : MetabelianHyperfinite.hyperfinite_of_eventual_finiteRelations
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-11T06:48:48.986922+00:00
 -- url     : https://prove2.me/theorems/31b4f55f-6cac-54a7-b7ec-0534c42b93b8

@@ -43934,7 +43934,7 @@
 {"parent": "PooledTestingAdaptivity_Gap_Supplement_Greedy", "child": "PooledTestingAdaptivity_Gap_Policies", "via": ["statement"]}
 {"parent": "PooledTestingAdaptivity_Gap_Supplement_Hardness", "child": "CookPvsNP_defs", "via": ["statement"]}
 {"parent": "PooledTestingAdaptivity_Gap_Supplement_Hardness", "child": "PooledTestingAdaptivity_Gap_Supplement_Greedy", "via": ["statement"]}
-{"parent": "PopRAM.Supplement.theorem_4", "child": "PopRAM_SimProtocol", "via": ["statement"]}
+{"parent": "PopRAM.Supplement.theorem_4", "child": "PopRAM_SimProtocol", "via": ["solution", "statement"]}
 {"parent": "PopRAM.expected_time_B1", "child": "PopRAM_Protocol", "via": ["solution", "statement"]}
 {"parent": "PopRAM.fact_2", "child": "PopRAM_PProgram", "via": ["solution", "statement"]}
 {"parent": "PopRAM.fact_3", "child": "PopRAM_Reductions", "via": ["solution", "statement"]}
@@ -43945,17 +43945,17 @@
 {"parent": "PopRAM.lemma_11_counter", "child": "PopRAM_Countdown", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_2", "child": "PopRAM_Protocol", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_2", "child": "PopRAM_RegInit", "via": ["solution", "statement"]}
-{"parent": "PopRAM.lemma_3", "child": "PopRAM_Protocol", "via": ["statement"]}
-{"parent": "PopRAM.lemma_3", "child": "PopRAM_WeightCreation", "via": ["statement"]}
+{"parent": "PopRAM.lemma_3", "child": "PopRAM_Protocol", "via": ["solution", "statement"]}
+{"parent": "PopRAM.lemma_3", "child": "PopRAM_WeightCreation", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_6_invariant", "child": "PopRAM_Greedy", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_7", "child": "PopRAM_OutProtocol", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_7", "child": "PopRAM_Protocol", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_9", "child": "PopRAM_Duels", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_9", "child": "PopRAM_Protocol", "via": ["solution", "statement"]}
 {"parent": "PopRAM.theorem_1", "child": "PopRAM_SimProtocol", "via": ["statement"]}
-{"parent": "PopRAM.theorem_3", "child": "PopRAM_SimProtocol", "via": ["statement"]}
-{"parent": "PopRAM.theorem_5", "child": "PopRAM_SimProtocol", "via": ["statement"]}
-{"parent": "PopRAM.theorem_6", "child": "PopRAM_PhaseClock", "via": ["statement"]}
+{"parent": "PopRAM.theorem_3", "child": "PopRAM_SimProtocol", "via": ["solution", "statement"]}
+{"parent": "PopRAM.theorem_5", "child": "PopRAM_SimProtocol", "via": ["solution", "statement"]}
+{"parent": "PopRAM.theorem_6", "child": "PopRAM_PhaseClock", "via": ["solution", "statement"]}
 {"parent": "PopRAM_Meeting", "child": "PopRAM_Protocol", "via": ["statement"]}
 {"parent": "PopRAM_PProgram", "child": "PopRAM_WordRAM", "via": ["statement"]}
 {"parent": "PopRAM_PhaseClock", "child": "PopRAM_Protocol", "via": ["statement"]}

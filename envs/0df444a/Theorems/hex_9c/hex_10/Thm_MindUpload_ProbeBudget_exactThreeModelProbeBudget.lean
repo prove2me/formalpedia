@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_10.Thm_MindUpload_ProbeBudget_exactThreeModelProbeBudget
 -- name    : MindUpload.ProbeBudget.exactThreeModelProbeBudget
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-11T04:30:22.352946+00:00
 -- url     : https://prove2.me/theorems/9c10a8ce-62f9-557e-9d52-30a3b213a537

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_40.Thm_GlobalTheory_Svd_Part_kerTie
 -- name    : GlobalTheory.Svd.Part.kerTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:18:05.414262+00:00
 -- url     : https://prove2.me/theorems/ed40265a-c0fd-5ac1-adaf-9055cef48c5d

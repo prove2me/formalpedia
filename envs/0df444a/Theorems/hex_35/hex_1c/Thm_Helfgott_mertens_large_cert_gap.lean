@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_1c.Thm_Helfgott_mertens_large_cert_gap
 -- name    : Helfgott.mertens_large_cert_gap
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T06:01:18.41372+00:00
 -- url     : https://prove2.me/theorems/351cf9c2-2fa0-5211-8022-6b8e3992450c

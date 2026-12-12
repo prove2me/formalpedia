@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_13.Thm_PopRAM_theorem_6
 -- name    : PopRAM.theorem_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T03:25:52.129764+00:00
 -- url     : https://prove2.me/theorems/fb139ff8-2f8c-46f0-84fe-051bd635e9ed

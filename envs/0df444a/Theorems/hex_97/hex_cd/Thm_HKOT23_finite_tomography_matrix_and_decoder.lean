@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_cd.Thm_HKOT23_finite_tomography_matrix_and_decoder
 -- name    : HKOT23.finite_tomography_matrix_and_decoder
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-03T19:03:56.462473+00:00
 -- url     : https://prove2.me/theorems/97cdbea4-9f9b-57d9-93f5-dff35f212bed

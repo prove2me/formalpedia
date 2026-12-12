@@ -54698,8 +54698,8 @@
 {"parent": "GRHLean.Lift.KummerChart.JumpLattice.finrank_wittFq", "child": "GRHLeanT377", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Lift.KummerChart.JumpLattice.finrank_wittFq", "child": "GRHLeanT366", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3220", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "TransducerLCU.lemma_3_4", "child": "TransducerLCU_Transducer", "via": ["statement"]}
-{"parent": "TransducerLCU.lemma_3_4", "child": "TransducerLCU_FiniteReuse", "via": ["statement"]}
+{"parent": "TransducerLCU.lemma_3_4", "child": "TransducerLCU_Transducer", "via": ["solution", "statement"]}
+{"parent": "TransducerLCU.lemma_3_4", "child": "TransducerLCU_FiniteReuse", "via": ["solution", "statement"]}
 {"parent": "NoLowDegTest.lemma_3_15", "child": "NoLowDegTest_ReedMuller", "via": ["statement"]}
 {"parent": "NoLowDegTest.lemma_3_15", "child": "TwoFoldOPI_Supplement_rmCount", "via": ["statement"]}
 {"parent": "NoLowDegTest.lemma_3_15", "child": "NoLowDegTest_Basic", "via": ["statement"]}
@@ -58194,9 +58194,9 @@
 {"parent": "P2M_GlobalTheory_IdeleAA_claimC__7f7587e0be34", "child": "GlobalTheory.FinPl.Conductor.approx", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2614", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2129", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "TransducerLCU.theorem_4_2", "child": "TransducerLCU_OracleCircuit", "via": ["statement"]}
-{"parent": "TransducerLCU.theorem_4_2", "child": "TransducerLCU_BlockEncoding", "via": ["statement"]}
-{"parent": "TransducerLCU.theorem_4_2", "child": "TransducerLCU_SharedAccess", "via": ["statement"]}
+{"parent": "TransducerLCU.theorem_4_2", "child": "TransducerLCU_OracleCircuit", "via": ["solution", "statement"]}
+{"parent": "TransducerLCU.theorem_4_2", "child": "TransducerLCU_BlockEncoding", "via": ["solution", "statement"]}
+{"parent": "TransducerLCU.theorem_4_2", "child": "TransducerLCU_SharedAccess", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLevel.Std.tgt_law", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SeeSawLocalSourceLevelCharacter", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLevel.Std.tgt_law", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TargetLaw", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLevel.Std.tgt_law", "child": "Formalism.NormUnitaryCountingLemmas.NMul.comb", "via": ["solution", "statement"]}

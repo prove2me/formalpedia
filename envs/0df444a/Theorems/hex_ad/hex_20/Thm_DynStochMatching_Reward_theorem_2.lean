@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_20.Thm_DynStochMatching_Reward_theorem_2
 -- name    : DynStochMatching.Reward.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T20:43:17.771282+00:00
 -- url     : https://prove2.me/theorems/ad207695-7f0c-4f95-9e49-52bbcac5e9ae

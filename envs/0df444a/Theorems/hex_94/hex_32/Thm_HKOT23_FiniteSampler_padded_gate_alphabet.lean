@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_32.Thm_HKOT23_FiniteSampler_padded_gate_alphabet
 -- name    : HKOT23.FiniteSampler.padded_gate_alphabet
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-09T18:21:49.905439+00:00
 -- url     : https://prove2.me/theorems/9432f695-a9b2-5aef-9420-1d647a506fc2

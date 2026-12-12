@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ce.Thm_WitnessIsolation_AffineCollapse_witness_length_recurrence
 -- name    : WitnessIsolation.AffineCollapse.witness_length_recurrence
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:32:48.107274+00:00
 -- url     : https://prove2.me/theorems/09ce3f7f-1fe9-45d3-a892-6c1c91d637c7

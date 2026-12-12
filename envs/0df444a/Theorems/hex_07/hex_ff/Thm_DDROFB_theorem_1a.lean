@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ff.Thm_DDROFB_theorem_1a
 -- name    : DDROFB.theorem_1a
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:06:50.836961+00:00
 -- url     : https://prove2.me/theorems/07ff570e-cad3-4b2f-b468-0627f87a9b3b

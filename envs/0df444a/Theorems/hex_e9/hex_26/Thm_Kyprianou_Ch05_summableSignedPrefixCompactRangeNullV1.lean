@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_26.Thm_Kyprianou_Ch05_summableSignedPrefixCompactRangeNullV1
 -- name    : Kyprianou.Ch05.summableSignedPrefixCompactRangeNullV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-27T20:38:19.808257+00:00
 -- url     : https://prove2.me/theorems/e9264985-78f4-57c3-98ff-8836d75bc83a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_58.Thm_Airr_86VV0F_OV97_upper_envelope_step_defect
 -- name    : Airr_86VV0F.OV97.upper_envelope_step_defect
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:35:49.457347+00:00
 -- url     : https://prove2.me/theorems/6c58a607-87e3-5335-b6fa-bae53eebd173

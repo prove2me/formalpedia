@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f2.Thm_ConvexBodyAffineGeometry_isotropic_ball_vs_cross_base_and_step
 -- name    : ConvexBodyAffineGeometry.isotropic_ball_vs_cross_base_and_step
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:40:56.1699+00:00
 -- url     : https://prove2.me/theorems/d2f2c7b9-9543-5b6e-ae6f-4cb9d28e2ccd

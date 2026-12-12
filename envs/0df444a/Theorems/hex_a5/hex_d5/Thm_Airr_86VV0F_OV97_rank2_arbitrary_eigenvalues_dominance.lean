@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d5.Thm_Airr_86VV0F_OV97_rank2_arbitrary_eigenvalues_dominance
 -- name    : Airr_86VV0F.OV97.rank2_arbitrary_eigenvalues_dominance
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:36:55.00975+00:00
 -- url     : https://prove2.me/theorems/a5d5464e-faf5-58b2-be1d-7b1573b77fa7

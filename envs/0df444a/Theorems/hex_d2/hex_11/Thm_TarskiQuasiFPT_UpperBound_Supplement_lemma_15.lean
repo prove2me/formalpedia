@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_11.Thm_TarskiQuasiFPT_UpperBound_Supplement_lemma_15
 -- name    : TarskiQuasiFPT.UpperBound.Supplement.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:30:50.348279+00:00
 -- url     : https://prove2.me/theorems/d21184dd-3534-4694-aaf0-71d76a2707e0

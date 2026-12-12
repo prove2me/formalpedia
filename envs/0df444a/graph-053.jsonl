@@ -13981,7 +13981,7 @@
 {"parent": "WitnessIsolation.AffineCollapse.hybrid", "child": "WitnessIsolation_AffineCollapse_probability", "via": ["statement"]}
 {"parent": "WitnessIsolation.AffineCollapse.main_iff", "child": "WitnessIsolation_AffineCollapse_model", "via": ["statement"]}
 {"parent": "WitnessIsolation.AffineCollapse.region_test_by_sat", "child": "WitnessIsolation_AffineCollapse_regions", "via": ["statement"]}
-{"parent": "WitnessIsolation.AffineCollapse.sat_checker_transfer", "child": "WitnessIsolation_AffineCollapse_model", "via": ["statement"]}
+{"parent": "WitnessIsolation.AffineCollapse.sat_checker_transfer", "child": "WitnessIsolation_AffineCollapse_model", "via": ["solution", "statement"]}
 {"parent": "WitnessIsolation.AffineCollapse.two_distribution_minimax", "child": "WitnessIsolation_AffineCollapse_probability", "via": ["statement"]}
 {"parent": "WitnessIsolation.AffineCollapse.witness_length_recurrence", "child": "WitnessIsolation_AffineCollapse_model", "via": ["statement"]}
 {"parent": "WitnessIsolation.AffineCollapse.witness_preserving_promise_transfer", "child": "WitnessIsolation_AffineCollapse_model", "via": ["solution", "statement"]}

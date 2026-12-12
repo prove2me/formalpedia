@@ -30753,9 +30753,9 @@
 {"parent": "DDROCS.theorem_10_cs_sets", "child": "DDROCS_PCS", "via": ["solution", "statement"]}
 {"parent": "DDROCS.theorem_10_cs_sets", "child": "DDROCS_SimultaneouslyImplies", "via": ["solution", "statement"]}
 {"parent": "DDROCS.theorem_10_cs_sets", "child": "DDROCS_UCS", "via": ["solution", "statement"]}
-{"parent": "DDROCS.theorem_1a", "child": "DDROCS_ImpliesGuarantee", "via": ["statement"]}
-{"parent": "DDROCS.theorem_1a", "child": "DDROCS_VaR", "via": ["statement"]}
-{"parent": "DDROCS.theorem_1a", "child": "DDROCS_supportFn", "via": ["statement"]}
+{"parent": "DDROCS.theorem_1a", "child": "DDROCS_ImpliesGuarantee", "via": ["solution", "statement"]}
+{"parent": "DDROCS.theorem_1a", "child": "DDROCS_VaR", "via": ["solution", "statement"]}
+{"parent": "DDROCS.theorem_1a", "child": "DDROCS_supportFn", "via": ["solution", "statement"]}
 {"parent": "DDROCS.theorem_3a", "child": "DDROCS_SimultaneouslyImplies", "via": ["statement"]}
 {"parent": "DDROCS.theorem_3a", "child": "DDROCS_VaR", "via": ["statement"]}
 {"parent": "DDROCS.theorem_3a", "child": "DDROCS_supportFn", "via": ["statement"]}
@@ -30770,9 +30770,9 @@
 {"parent": "DDROFB.eq_22_chen_bound", "child": "DDROFB_marginal", "via": ["statement"]}
 {"parent": "DDROFB.eq_24_supportFn_UFB", "child": "DDROFB_UFB", "via": ["statement"]}
 {"parent": "DDROFB.eq_24_supportFn_UFB", "child": "DDROFB_fbBound", "via": ["statement"]}
-{"parent": "DDROFB.theorem_1a", "child": "DDROFB_ImpliesGuarantee", "via": ["statement"]}
-{"parent": "DDROFB.theorem_1a", "child": "DDROFB_VaR", "via": ["statement"]}
-{"parent": "DDROFB.theorem_1a", "child": "DDROFB_supportFn", "via": ["statement"]}
+{"parent": "DDROFB.theorem_1a", "child": "DDROFB_ImpliesGuarantee", "via": ["solution", "statement"]}
+{"parent": "DDROFB.theorem_1a", "child": "DDROFB_VaR", "via": ["solution", "statement"]}
+{"parent": "DDROFB.theorem_1a", "child": "DDROFB_supportFn", "via": ["solution", "statement"]}
 {"parent": "DDROFB.theorem_3a", "child": "DDROFB_SimultaneouslyImplies", "via": ["statement"]}
 {"parent": "DDROFB.theorem_3a", "child": "DDROFB_VaR", "via": ["statement"]}
 {"parent": "DDROFB.theorem_3a", "child": "DDROFB_supportFn", "via": ["statement"]}
