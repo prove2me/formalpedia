@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_60.Thm_MindUploadingTheory_mut33_time_change_with_all_delays
 -- name    : MindUploadingTheory.mut33_time_change_with_all_delays
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:55:16.17821+00:00
 -- url     : https://prove2.me/theorems/9860e678-c47a-5705-87ff-bf9c2dbad0fe

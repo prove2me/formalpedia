@@ -43952,7 +43952,7 @@
 {"parent": "PopRAM.lemma_7", "child": "PopRAM_Protocol", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_9", "child": "PopRAM_Duels", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_9", "child": "PopRAM_Protocol", "via": ["solution", "statement"]}
-{"parent": "PopRAM.theorem_1", "child": "PopRAM_SimProtocol", "via": ["statement"]}
+{"parent": "PopRAM.theorem_1", "child": "PopRAM_SimProtocol", "via": ["solution", "statement"]}
 {"parent": "PopRAM.theorem_3", "child": "PopRAM_SimProtocol", "via": ["solution", "statement"]}
 {"parent": "PopRAM.theorem_5", "child": "PopRAM_SimProtocol", "via": ["solution", "statement"]}
 {"parent": "PopRAM.theorem_6", "child": "PopRAM_PhaseClock", "via": ["solution", "statement"]}

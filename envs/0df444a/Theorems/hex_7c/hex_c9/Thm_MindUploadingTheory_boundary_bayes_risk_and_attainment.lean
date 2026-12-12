@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c9.Thm_MindUploadingTheory_boundary_bayes_risk_and_attainment
 -- name    : MindUploadingTheory.boundary_bayes_risk_and_attainment
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:46:23.37083+00:00
 -- url     : https://prove2.me/theorems/7cc9d51f-2670-50f2-a0a2-0fd0c336ddfd

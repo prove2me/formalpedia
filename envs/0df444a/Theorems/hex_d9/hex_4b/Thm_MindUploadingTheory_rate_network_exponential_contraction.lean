@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_4b.Thm_MindUploadingTheory_rate_network_exponential_contraction
 -- name    : MindUploadingTheory.rate_network_exponential_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:05:01.453515+00:00
 -- url     : https://prove2.me/theorems/d94b5174-ec1c-58d4-b6b8-bf9e9fbb03eb

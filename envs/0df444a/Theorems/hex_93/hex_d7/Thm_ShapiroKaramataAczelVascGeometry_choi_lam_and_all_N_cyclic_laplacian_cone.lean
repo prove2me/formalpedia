@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d7.Thm_ShapiroKaramataAczelVascGeometry_choi_lam_and_all_N_cyclic_laplacian_cone
 -- name    : ShapiroKaramataAczelVascGeometry.choi_lam_and_all_N_cyclic_laplacian_cone
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T15:12:32.507274+00:00
 -- url     : https://prove2.me/theorems/93d74b58-ae84-5ea3-a1fc-00a47d6e30f0

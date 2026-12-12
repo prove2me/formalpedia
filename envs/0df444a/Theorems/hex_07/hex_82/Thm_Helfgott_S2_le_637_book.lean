@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_82.Thm_Helfgott_S2_le_637_book
 -- name    : Helfgott.S2_le_637_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T04:14:43.588551+00:00
 -- url     : https://prove2.me/theorems/0782f64b-1aef-5afc-aae2-7020a39d5170

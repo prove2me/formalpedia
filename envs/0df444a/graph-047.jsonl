@@ -85760,10 +85760,10 @@
 {"parent": "TarskiQuasiFPT.UpperBound.Supplement.lemma_14", "child": "TarskiQuasiFPT_UpperBound_Supplement_LowerBound", "via": ["solution", "statement"]}
 {"parent": "TarskiQuasiFPT.UpperBound.Supplement.lemma_15", "child": "QAlgorithms_Defs_Classical", "via": ["statement"]}
 {"parent": "TarskiQuasiFPT.UpperBound.Supplement.lemma_15", "child": "TarskiQuasiFPT_UpperBound_Grid", "via": ["statement"]}
-{"parent": "TarskiQuasiFPT.UpperBound.Supplement.lemma_15", "child": "TarskiQuasiFPT_UpperBound_Supplement_LowerBound", "via": ["statement"]}
+{"parent": "TarskiQuasiFPT.UpperBound.Supplement.lemma_15", "child": "TarskiQuasiFPT_UpperBound_Supplement_LowerBound", "via": ["solution", "statement"]}
 {"parent": "TarskiQuasiFPT.UpperBound.Supplement.lemma_16", "child": "QAlgorithms_Defs_Classical", "via": ["statement"]}
 {"parent": "TarskiQuasiFPT.UpperBound.Supplement.lemma_16", "child": "TarskiQuasiFPT_UpperBound_Grid", "via": ["statement"]}
-{"parent": "TarskiQuasiFPT.UpperBound.Supplement.lemma_16", "child": "TarskiQuasiFPT_UpperBound_Supplement_LowerBound", "via": ["statement"]}
+{"parent": "TarskiQuasiFPT.UpperBound.Supplement.lemma_16", "child": "TarskiQuasiFPT_UpperBound_Supplement_LowerBound", "via": ["solution", "statement"]}
 {"parent": "TarskiQuasiFPT.UpperBound.Supplement.lemma_17", "child": "QAlgorithms_Defs_Classical", "via": ["statement"]}
 {"parent": "TarskiQuasiFPT.UpperBound.Supplement.lemma_17", "child": "TarskiQuasiFPT_UpperBound_Grid", "via": ["statement"]}
 {"parent": "TarskiQuasiFPT.UpperBound.Supplement.lemma_17", "child": "TarskiQuasiFPT_UpperBound_Supplement_LowerBound", "via": ["statement"]}

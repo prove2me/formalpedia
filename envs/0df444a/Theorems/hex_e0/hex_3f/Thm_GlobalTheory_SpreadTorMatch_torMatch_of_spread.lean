@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_3f.Thm_GlobalTheory_SpreadTorMatch_torMatch_of_spread
 -- name    : GlobalTheory.SpreadTorMatch.torMatch_of_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:17:16.485908+00:00
 -- url     : https://prove2.me/theorems/e03f7690-4aff-5169-bf69-0b1d965211df

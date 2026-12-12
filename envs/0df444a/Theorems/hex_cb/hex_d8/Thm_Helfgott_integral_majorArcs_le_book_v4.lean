@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d8.Thm_Helfgott_integral_majorArcs_le_book_v4
 -- name    : Helfgott.integral_majorArcs_le_book_v4
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-11T01:25:49.350384+00:00
 -- url     : https://prove2.me/theorems/cbd85329-2de4-5dcf-9004-b554f281fddb

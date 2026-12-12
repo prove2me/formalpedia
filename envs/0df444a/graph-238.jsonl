@@ -67646,10 +67646,10 @@
 {"parent": "GRHLean.lintegral_iwasawa", "child": "GRHLeanT370", "via": ["solution", "statement"]}
 {"parent": "GRHLean.lintegral_iwasawa", "child": "GRHLeanT377", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4211", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Helfgott.Farc_eq_book", "child": "Helfgott_ArcCounting", "via": ["statement"]}
-{"parent": "Helfgott.Farc_eq_book", "child": "Helfgott_LargeSieveWeights", "via": ["statement"]}
-{"parent": "Helfgott.Farc_eq_book", "child": "Helfgott_LargeSieveFarc", "via": ["statement"]}
-{"parent": "Helfgott.Farc_eq_book", "child": "Helfgott_LargeSieveArcs", "via": ["statement"]}
+{"parent": "Helfgott.Farc_eq_book", "child": "Helfgott_ArcCounting", "via": ["solution", "statement"]}
+{"parent": "Helfgott.Farc_eq_book", "child": "Helfgott_LargeSieveWeights", "via": ["solution", "statement"]}
+{"parent": "Helfgott.Farc_eq_book", "child": "Helfgott_LargeSieveFarc", "via": ["solution", "statement"]}
+{"parent": "Helfgott.Farc_eq_book", "child": "Helfgott_LargeSieveArcs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4031", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GRHLean.isRapidDatum_integral", "child": "GRHLeanT366", "via": ["solution", "statement"]}
 {"parent": "GRHLean.isRapidDatum_integral", "child": "GRHLeanT350", "via": ["solution", "statement"]}
@@ -68162,9 +68162,9 @@
 {"parent": "GRHLean.partner_block", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "GRHLean.partner_block", "child": "GRHLeanT370", "via": ["solution", "statement"]}
 {"parent": "GRHLean.partner_block", "child": "GRHLeanT377", "via": ["solution", "statement"]}
-{"parent": "Helfgott.arc_integral_eq_interval_book", "child": "Helfgott_ArcCounting", "via": ["statement"]}
-{"parent": "Helfgott.arc_integral_eq_interval_book", "child": "Helfgott_LargeSieveFarc", "via": ["statement"]}
-{"parent": "Helfgott.arc_integral_eq_interval_book", "child": "Helfgott_LargeSieveArcs", "via": ["statement"]}
+{"parent": "Helfgott.arc_integral_eq_interval_book", "child": "Helfgott_ArcCounting", "via": ["solution", "statement"]}
+{"parent": "Helfgott.arc_integral_eq_interval_book", "child": "Helfgott_LargeSieveFarc", "via": ["solution", "statement"]}
+{"parent": "Helfgott.arc_integral_eq_interval_book", "child": "Helfgott_LargeSieveArcs", "via": ["solution", "statement"]}
 {"parent": "WolfBosonicCap.degradable_criterion_general", "child": "WolfBosonicCap_Degradable", "via": ["statement"]}
 {"parent": "WolfBosonicCap.degradable_criterion_general", "child": "WolfBosonicCap_Teleportation", "via": ["statement"]}
 {"parent": "WolfBosonicCap.degradable_criterion_general", "child": "WolfBosonicCap_Composite", "via": ["statement"]}
@@ -68937,10 +68937,10 @@
 {"parent": "MeasSmoothPA.proposition_21", "child": "MeasSmoothPA_CondEntropy", "via": ["statement"]}
 {"parent": "MeasSmoothPA.proposition_21", "child": "MeasSmoothPA_PrivacyAmp", "via": ["statement"]}
 {"parent": "MeasSmoothPA.proposition_21", "child": "MeasSmoothPA_Divergences", "via": ["statement"]}
-{"parent": "Helfgott.Farc_pointwise_le_book", "child": "Helfgott_ArcCounting", "via": ["statement"]}
-{"parent": "Helfgott.Farc_pointwise_le_book", "child": "Helfgott_LargeSieveWeights", "via": ["statement"]}
-{"parent": "Helfgott.Farc_pointwise_le_book", "child": "Helfgott_LargeSieveFarc", "via": ["statement"]}
-{"parent": "Helfgott.Farc_pointwise_le_book", "child": "Helfgott_LargeSieveArcs", "via": ["statement"]}
+{"parent": "Helfgott.Farc_pointwise_le_book", "child": "Helfgott_ArcCounting", "via": ["solution", "statement"]}
+{"parent": "Helfgott.Farc_pointwise_le_book", "child": "Helfgott_LargeSieveWeights", "via": ["solution", "statement"]}
+{"parent": "Helfgott.Farc_pointwise_le_book", "child": "Helfgott_LargeSieveFarc", "via": ["solution", "statement"]}
+{"parent": "Helfgott.Farc_pointwise_le_book", "child": "Helfgott_LargeSieveArcs", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Data.places_modulus_eq_union", "child": "GRHLeanT366", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Data.places_modulus_eq_union", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Data.places_modulus_eq_union", "child": "GRHLeanT355", "via": ["solution", "statement"]}

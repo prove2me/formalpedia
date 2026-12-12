@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_92.Thm_MindUploadingTheory_consistent_cut_realizes_reachable_snapshot
 -- name    : MindUploadingTheory.consistent_cut_realizes_reachable_snapshot
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:52:59.774748+00:00
 -- url     : https://prove2.me/theorems/b6921b90-b488-58e7-b852-552d9b3e1785

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b9.Thm_VSPSqrt_lemma_5_1
 -- name    : VSPSqrt.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Chengu Wang
 -- created : 2026-12-12T19:41:21.939041+00:00
 -- url     : https://prove2.me/theorems/51b9dc2a-aa13-5769-ac31-217e3fe9782a

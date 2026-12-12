@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_36.Thm_MindUploadingTheory_task_sensor_optimal_linear_estimator
 -- name    : MindUploadingTheory.task_sensor_optimal_linear_estimator
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:12:45.565946+00:00
 -- url     : https://prove2.me/theorems/8836a1bc-8a07-5be4-a4a9-5773c1fd7d6a

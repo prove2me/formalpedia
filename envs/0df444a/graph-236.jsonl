@@ -87200,7 +87200,7 @@
 {"parent": "GlobalTheory.UniOff.gen_mem", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MemHomLatticeCompletionIffSupportedMaps", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UniOff.gen_mem", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UniOff.gen_mem", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AdeleIdempotentMulIntegralOfUnitFactorStatement", "via": ["solution", "statement"]}
-{"parent": "TransducerLCU.lemma_2_7", "child": "TransducerLCU_Transducer", "via": ["statement"]}
+{"parent": "TransducerLCU.lemma_2_7", "child": "TransducerLCU_Transducer", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3526", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.theta_coefficient_of_convergence", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SiegelParabolicUnnMatrixBlockUpperTriangular", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.theta_coefficient_of_convergence", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaCoefficientOfConvergenceStatement", "via": ["solution", "statement"]}
@@ -88540,9 +88540,9 @@
 {"parent": "GlobalTheory.CompanionTheory.CartFrames.exists_frames", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PosDefFactor", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3491", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS1138", "child": "TCS500_B_Crypto", "via": ["statement"]}
-{"parent": "Helfgott.sum_arcs_eq_integral_Farc_book", "child": "Helfgott_ArcCounting", "via": ["statement"]}
-{"parent": "Helfgott.sum_arcs_eq_integral_Farc_book", "child": "Helfgott_LargeSieveArcs", "via": ["statement"]}
-{"parent": "Helfgott.sum_arcs_eq_integral_Farc_book", "child": "Helfgott_LargeSieveFarc", "via": ["statement"]}
+{"parent": "Helfgott.sum_arcs_eq_integral_Farc_book", "child": "Helfgott_ArcCounting", "via": ["solution", "statement"]}
+{"parent": "Helfgott.sum_arcs_eq_integral_Farc_book", "child": "Helfgott_LargeSieveArcs", "via": ["solution", "statement"]}
+{"parent": "Helfgott.sum_arcs_eq_integral_Farc_book", "child": "Helfgott_LargeSieveFarc", "via": ["solution", "statement"]}
 {"parent": "GRHLean.TameLocalChar.isLocallyConstant_invOnUnits", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "GRHLean.TameLocalChar.isLocallyConstant_invOnUnits", "child": "GRHLeanT370", "via": ["solution", "statement"]}
 {"parent": "GRHLean.TameLocalChar.isLocallyConstant_invOnUnits", "child": "GRHLeanT377", "via": ["solution", "statement"]}

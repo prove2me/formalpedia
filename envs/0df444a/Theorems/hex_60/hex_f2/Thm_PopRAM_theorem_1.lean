@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f2.Thm_PopRAM_theorem_1
 -- name    : PopRAM.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T03:30:29.233277+00:00
 -- url     : https://prove2.me/theorems/60f225fd-fc71-4992-b8a6-9b3dd6607ef5

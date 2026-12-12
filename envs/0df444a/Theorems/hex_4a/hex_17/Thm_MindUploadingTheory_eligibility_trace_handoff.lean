@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_17.Thm_MindUploadingTheory_eligibility_trace_handoff
 -- name    : MindUploadingTheory.eligibility_trace_handoff
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T17:53:42.750655+00:00
 -- url     : https://prove2.me/theorems/4a1796e1-086f-55be-85f5-4b3928e24c75

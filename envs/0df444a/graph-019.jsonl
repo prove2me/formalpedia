@@ -28838,25 +28838,25 @@
 {"parent": "LL_Novelty1615Count.leaf_candidate_count_mid", "child": "LL_Novelty1615Count_midList", "via": ["solution", "statement"]}
 {"parent": "LL_Novelty1615Count.leaf_candidate_count_top", "child": "LL_Novelty1615Count_topList", "via": ["solution", "statement"]}
 {"parent": "LL_Refute1124Lemma11Step.cex_f3_le_1124", "child": "LL_Refute1124Lemma11Step_bjsF306", "via": ["solution", "statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A6_lower", "child": "LL_S106SplitDecomp93_A0", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A6_lower", "child": "LL_S106SplitDecomp93_A1", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A6_lower", "child": "LL_S106SplitDecomp93_A3", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A6_lower", "child": "LL_S106SplitDecomp93_A6", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_A0", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_A1", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_A2", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_A3", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_A4", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_A7", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_A7one", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_Lsum", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_cseq", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_gamma1Seq", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_stieltjes1", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A9_upper", "child": "LL_S106SplitDecomp93_A0", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A9_upper", "child": "LL_S106SplitDecomp93_A1", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A9_upper", "child": "LL_S106SplitDecomp93_A3", "via": ["statement"]}
-{"parent": "LL_S106SplitDecomp93.bracket_A9_upper", "child": "LL_S106SplitDecomp93_A9", "via": ["statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A6_lower", "child": "LL_S106SplitDecomp93_A0", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A6_lower", "child": "LL_S106SplitDecomp93_A1", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A6_lower", "child": "LL_S106SplitDecomp93_A3", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A6_lower", "child": "LL_S106SplitDecomp93_A6", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_A0", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_A1", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_A2", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_A3", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_A4", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_A7", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_A7one", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_Lsum", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_cseq", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_gamma1Seq", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A7_lower", "child": "LL_S106SplitDecomp93_stieltjes1", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A9_upper", "child": "LL_S106SplitDecomp93_A0", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A9_upper", "child": "LL_S106SplitDecomp93_A1", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A9_upper", "child": "LL_S106SplitDecomp93_A3", "via": ["solution", "statement"]}
+{"parent": "LL_S106SplitDecomp93.bracket_A9_upper", "child": "LL_S106SplitDecomp93_A9", "via": ["solution", "statement"]}
 {"parent": "LL_S106SplitDecomp93_A1", "child": "LL_S106SplitDecomp93_A0", "via": ["statement"]}
 {"parent": "LL_S106SplitDecomp93_A3", "child": "LL_S106SplitDecomp93_A1", "via": ["statement"]}
 {"parent": "LL_S106SplitDecomp93_A4", "child": "LL_S106SplitDecomp93_A2", "via": ["statement"]}

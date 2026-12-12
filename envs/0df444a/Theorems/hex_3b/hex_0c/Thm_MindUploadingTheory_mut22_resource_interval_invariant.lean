@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0c.Thm_MindUploadingTheory_mut22_resource_interval_invariant
 -- name    : MindUploadingTheory.mut22_resource_interval_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:26:00.031299+00:00
 -- url     : https://prove2.me/theorems/3b0ce3a9-d700-5e10-9e9f-87c1e81a65b9

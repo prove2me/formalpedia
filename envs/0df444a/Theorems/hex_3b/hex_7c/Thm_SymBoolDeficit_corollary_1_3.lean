@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_7c.Thm_SymBoolDeficit_corollary_1_3
 -- name    : SymBoolDeficit.corollary_1_3
--- status  : Open
+-- status  : Proved
 -- author  : @Chengu Wang
 -- created : 2026-12-12T18:37:00.902949+00:00
 -- url     : https://prove2.me/theorems/3b7c3cbd-ac2e-52a7-a346-650e5f39f0a3

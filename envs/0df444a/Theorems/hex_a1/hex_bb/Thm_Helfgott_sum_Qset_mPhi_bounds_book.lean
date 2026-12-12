@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_bb.Thm_Helfgott_sum_Qset_mPhi_bounds_book
 -- name    : Helfgott.sum_Qset_mPhi_bounds_book
--- status  : Open
+-- status  : Disproved
 -- author  : @Barry_Wu
 -- created : 2026-12-10T13:44:43.766435+00:00
 -- url     : https://prove2.me/theorems/a1bbcb14-5e6e-5394-8248-42b4962a0a20

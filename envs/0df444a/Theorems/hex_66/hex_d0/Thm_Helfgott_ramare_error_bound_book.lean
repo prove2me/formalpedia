@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d0.Thm_Helfgott_ramare_error_bound_book
 -- name    : Helfgott.ramare_error_bound_book
--- status  : Open
+-- status  : Disproved
 -- author  : @Barry_Wu
 -- created : 2026-12-10T02:42:36.56084+00:00
 -- url     : https://prove2.me/theorems/66d039c8-5b43-5f37-b550-50a221718b45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6c.Thm_SymBoolDeficit_corollary_1_4
 -- name    : SymBoolDeficit.corollary_1_4
--- status  : Open
+-- status  : Proved
 -- author  : @Chengu Wang
 -- created : 2026-12-12T18:37:28.188403+00:00
 -- url     : https://prove2.me/theorems/f06c8d93-ef4b-559c-9bc5-2be6196dcc48

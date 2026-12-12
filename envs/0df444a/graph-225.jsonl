@@ -84641,7 +84641,7 @@
 {"parent": "GlobalTheory.ConjRowLev.e_left", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IntegralInvOfSupport", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConjRowLev.e_left", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConjRowLev.e_left", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedVolumeStatements_LevelSubgroupProperties", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixPer.JacHom.ptT_one", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_WittSmallGroupEmbeddingMemPointwiseStabilizerIso", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixPer.JacHom.ptT_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_JacobiActionTargetFlagUnipotentHomEquivariant", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LocalDecompositionSplitPlace", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IwasawaIsotropicStabiliserSplitPlace", "via": ["statement"]}

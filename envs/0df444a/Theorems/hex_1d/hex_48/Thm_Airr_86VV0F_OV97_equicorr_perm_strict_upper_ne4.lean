@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_48.Thm_Airr_86VV0F_OV97_equicorr_perm_strict_upper_ne4
 -- name    : Airr_86VV0F.OV97.equicorr_perm_strict_upper_ne4
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:37:19.205815+00:00
 -- url     : https://prove2.me/theorems/1d48c1f1-48a6-5498-968d-6b818fdd41ac

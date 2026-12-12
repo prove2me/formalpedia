@@ -1048,7 +1048,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsogenyGoodReductionExtension", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WedgeOrdVpBaseChangeOfNeBot", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsogenyGoodReductionExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllUniformizationLawsHold", "via": ["statement"]}
 {"parent": "HardyCarlemanHilbertOpial.sum1_sub_mul", "child": "HardyCarlemanHilbertOpial_96Q98H", "via": ["solution", "statement"]}
-{"parent": "Airr_9WBRNC.Width3GlobalEightTwentyFifths.thm63_s5_8_25_denominators_pos", "child": "Width3GlobalEightTwentyFifths_9WBRNC", "via": ["statement"]}
+{"parent": "Airr_9WBRNC.Width3GlobalEightTwentyFifths.thm63_s5_8_25_denominators_pos", "child": "Width3GlobalEightTwentyFifths_9WBRNC", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WhitAdd.exists_schwartz_polyGauss", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WhitAdd.exists_schwartz_polyGauss", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ArchimedeanParametersAddCharUniqueStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WhitAdd.exists_schwartz_polyGauss", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
@@ -1310,7 +1310,7 @@
 {"parent": "GlobalTheory.Poinc.FibLat.exists_common_pullback_dvr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemiAbelianHomExtensionHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.FibLat.exists_common_pullback_dvr", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.FibLat.exists_common_pullback_dvr", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
-{"parent": "Airr_9WBRNC.Width3GlobalEightTwentyFifths.thm65_s52_a0_beats_c1_exact_third", "child": "Width3GlobalEightTwentyFifths_9WBRNC", "via": ["statement"]}
+{"parent": "Airr_9WBRNC.Width3GlobalEightTwentyFifths.thm65_s52_a0_beats_c1_exact_third", "child": "Width3GlobalEightTwentyFifths_9WBRNC", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAppellHumbertLineBundleStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAppellHumbertLineBundle", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAppellHumbertLineBundleStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAHOfIsFactorAH", "via": ["statement"]}
 {"parent": "GlobalTheory.TensRosati.formEq_of_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBPull", "via": ["solution", "statement"]}
@@ -1378,7 +1378,7 @@
 {"parent": "GlobalTheory.Poinc.TorsExtend.isIntegrallyClosed_ringOn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsExtraTail", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.TorsExtend.isIntegrallyClosed_ringOn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarizedAbelianVarietyPullbackAffineOpen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.TorsExtend.isIntegrallyClosed_ringOn", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_OverPointsExtOfInjective", "via": ["solution", "statement"]}
-{"parent": "Airr_9WBRNC.Width3GlobalEightTwentyFifths.quad_concave_pos_0H", "child": "Width3GlobalEightTwentyFifths_9WBRNC", "via": ["statement"]}
+{"parent": "Airr_9WBRNC.Width3GlobalEightTwentyFifths.quad_concave_pos_0H", "child": "Width3GlobalEightTwentyFifths_9WBRNC", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteGeneratedSubringLocalisedBasicOpenStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteGeneratedSubringLocalisedBasicOpen", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteGeneratedSubringLocalisedBasicOpenStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFinSubRange", "via": ["statement"]}
 {"parent": "GlobalTheory.ThetaRatPair.det_ne_of_sig", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetNeOfSig", "via": ["solution", "statement"]}

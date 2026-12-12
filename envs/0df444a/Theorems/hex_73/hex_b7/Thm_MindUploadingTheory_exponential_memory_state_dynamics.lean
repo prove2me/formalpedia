@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b7.Thm_MindUploadingTheory_exponential_memory_state_dynamics
 -- name    : MindUploadingTheory.exponential_memory_state_dynamics
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:02:11.001943+00:00
 -- url     : https://prove2.me/theorems/73b77c09-cdb3-5e5c-977e-5ab853635b2d

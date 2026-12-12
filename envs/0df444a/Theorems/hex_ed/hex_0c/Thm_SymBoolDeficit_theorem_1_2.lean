@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_0c.Thm_SymBoolDeficit_theorem_1_2
 -- name    : SymBoolDeficit.theorem_1_2
--- status  : Open
+-- status  : Proved
 -- author  : @Chengu Wang
 -- created : 2026-12-12T18:36:41.947853+00:00
 -- url     : https://prove2.me/theorems/ed0c313b-feeb-5424-8daf-a509e8c0e722

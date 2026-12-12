@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_19.Thm_SymBoolDeficit_corollary_1_5
 -- name    : SymBoolDeficit.corollary_1_5
--- status  : Open
+-- status  : Proved
 -- author  : @Chengu Wang
 -- created : 2026-12-12T18:37:38.063137+00:00
 -- url     : https://prove2.me/theorems/0a19d843-ef9c-5be0-9afe-d0d5afd66b81

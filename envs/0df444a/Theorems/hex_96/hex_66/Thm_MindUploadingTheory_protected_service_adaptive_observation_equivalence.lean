@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_66.Thm_MindUploadingTheory_protected_service_adaptive_observation_equivalence
 -- name    : MindUploadingTheory.protected_service_adaptive_observation_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:57:37.280009+00:00
 -- url     : https://prove2.me/theorems/9666ab29-c31d-5f16-8df1-cf8dc92d2636

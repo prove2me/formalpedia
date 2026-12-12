@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_df.Thm_SandpileSharpHessianExt_d_dim_all_coord_symmetric_barrier_impossibility
 -- name    : SandpileSharpHessianExt.d_dim_all_coord_symmetric_barrier_impossibility
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T06:15:28.217026+00:00
 -- url     : https://prove2.me/theorems/8cdf8334-a920-50e8-a4e2-ba449e14bb2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b1.Thm_NonAbelianSidonDichotomy_q8Embed_hom
 -- name    : NonAbelianSidonDichotomy.q8Embed_hom
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T04:45:32.469991+00:00
 -- url     : https://prove2.me/theorems/e5b149bb-20f3-5d20-b2c6-d5beb43a6dac

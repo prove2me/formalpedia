@@ -36184,8 +36184,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k0541", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k1470", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp06_k0756", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Helfgott.integral_majorArcs_le_book_v4", "child": "Helfgott_EtaSqLogCore", "via": ["statement"]}
-{"parent": "Helfgott.integral_majorArcs_le_book_v4", "child": "Helfgott_MajorArcsBook", "via": ["statement"]}
+{"parent": "Helfgott.integral_majorArcs_le_book_v4", "child": "Helfgott_EtaSqLogCore", "via": ["solution", "statement"]}
+{"parent": "Helfgott.integral_majorArcs_le_book_v4", "child": "Helfgott_MajorArcsBook", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k0974", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "EulerChunk3641_010db", "child": "EulerChunk3641_010da", "via": ["statement"]}
 {"parent": "HodgeBraessCore.stage_energy_cauchy_schwarz_identity", "child": "HodgeBraessCore_8YFBTZ", "via": ["solution", "statement"]}

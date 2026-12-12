@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d1.Thm_SandpileSharpHessianExt_d_dim_anisotropic_lemma2_impossibility
 -- name    : SandpileSharpHessianExt.d_dim_anisotropic_lemma2_impossibility
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T06:15:11.26833+00:00
 -- url     : https://prove2.me/theorems/03d15b3d-6e8d-529e-8448-782199f0d9be

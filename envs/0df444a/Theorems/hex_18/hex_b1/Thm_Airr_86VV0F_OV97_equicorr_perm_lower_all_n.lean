@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b1.Thm_Airr_86VV0F_OV97_equicorr_perm_lower_all_n
 -- name    : Airr_86VV0F.OV97.equicorr_perm_lower_all_n
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:37:01.190563+00:00
 -- url     : https://prove2.me/theorems/18b16592-4cb1-5a4f-ad4a-0080ddd71a22

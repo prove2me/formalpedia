@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_d6.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_Bf_symm
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.Bf_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:43:13.122436+00:00
 -- url     : https://prove2.me/theorems/49d68640-10c4-5518-844c-dbbaef866383

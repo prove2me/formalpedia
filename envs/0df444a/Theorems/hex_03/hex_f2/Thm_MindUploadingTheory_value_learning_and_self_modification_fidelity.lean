@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f2.Thm_MindUploadingTheory_value_learning_and_self_modification_fidelity
 -- name    : MindUploadingTheory.value_learning_and_self_modification_fidelity
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:50:59.780502+00:00
 -- url     : https://prove2.me/theorems/03f2afd1-c4db-58c8-a991-3a688ed88e36

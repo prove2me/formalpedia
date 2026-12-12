@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_94.Thm_Helfgott_Farc_eq_book
 -- name    : Helfgott.Farc_eq_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T08:19:45.944273+00:00
 -- url     : https://prove2.me/theorems/aa944517-cf1d-5522-9d25-ea4c6f5404ad

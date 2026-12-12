@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_05.Thm_MindUploadingTheory_minimum_cost_preservation_boundary
 -- name    : MindUploadingTheory.minimum_cost_preservation_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:46:59.5938+00:00
 -- url     : https://prove2.me/theorems/39056508-05d9-558c-a5eb-6709ca69bb6a

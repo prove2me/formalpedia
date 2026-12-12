@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_3d.Thm_MindUploadingTheory_rate_network_unique_equilibrium
 -- name    : MindUploadingTheory.rate_network_unique_equilibrium
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:05:14.252564+00:00
 -- url     : https://prove2.me/theorems/1c3d10b4-5be8-5e8a-921c-91f6fb4f8b9e

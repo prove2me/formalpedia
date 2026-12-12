@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_16.Thm_VSPSqrt_lemma_6_3
 -- name    : VSPSqrt.lemma_6_3
--- status  : Open
+-- status  : Proved
 -- author  : @Chengu Wang
 -- created : 2026-12-12T19:42:16.000683+00:00
 -- url     : https://prove2.me/theorems/4e16a25f-4dc8-558c-942e-d0193a6bcbdb

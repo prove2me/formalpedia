@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_30.Thm_NonAbelianSidonDichotomy_sp1_steps_d_to_f_and_q8_iso
 -- name    : NonAbelianSidonDichotomy.sp1_steps_d_to_f_and_q8_iso
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T04:46:01.775582+00:00
 -- url     : https://prove2.me/theorems/8430cd55-e794-5dce-8118-fc9183fbd041

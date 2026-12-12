@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_60.Thm_GlobalTheory_T_exists_inclusion_cyclotomicAwayRing_finite_etale
 -- name    : GlobalTheory.T.exists_inclusion_cyclotomicAwayRing_finite_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:19:41.870189+00:00
 -- url     : https://prove2.me/theorems/a5602c75-c22d-57bb-ad56-05ef36485ce2

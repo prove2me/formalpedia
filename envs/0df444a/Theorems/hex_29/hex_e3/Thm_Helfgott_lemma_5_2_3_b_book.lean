@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e3.Thm_Helfgott_lemma_5_2_3_b_book
 -- name    : Helfgott.lemma_5_2_3_b_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T04:48:59.983951+00:00
 -- url     : https://prove2.me/theorems/29e32734-efc2-53a7-aed7-133ce5469090

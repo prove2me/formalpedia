@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_79.Thm_TaoFivePrimes_theorem51_unit_numerator_bound
 -- name    : TaoFivePrimes.theorem51_unit_numerator_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxuan Xu
 -- created : 2026-09-12T13:23:09.780217+00:00
 -- url     : https://prove2.me/theorems/e1794571-24bf-41f1-8f08-9296fbea9a90

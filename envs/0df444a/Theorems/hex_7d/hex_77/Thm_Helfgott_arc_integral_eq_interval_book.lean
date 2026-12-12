@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_77.Thm_Helfgott_arc_integral_eq_interval_book
 -- name    : Helfgott.arc_integral_eq_interval_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T07:46:53.359036+00:00
 -- url     : https://prove2.me/theorems/7d7785ea-beb3-502b-86c8-43f07e175e93

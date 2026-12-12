@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_54.Thm_MindUploadingTheory_boundary_observation_refinement
 -- name    : MindUploadingTheory.boundary_observation_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:46:34.164359+00:00
 -- url     : https://prove2.me/theorems/9c5478a9-1024-5cf7-82ad-72fa08ca808d

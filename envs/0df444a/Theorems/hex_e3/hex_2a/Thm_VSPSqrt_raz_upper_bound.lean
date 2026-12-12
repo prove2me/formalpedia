@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_2a.Thm_VSPSqrt_raz_upper_bound
 -- name    : VSPSqrt.raz_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Chengu Wang
 -- created : 2026-12-12T19:37:54.497028+00:00
 -- url     : https://prove2.me/theorems/e32ad6a8-e007-5904-baab-3c02838e8680

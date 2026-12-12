@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_2f.Thm_LL_S106SplitDecomp93_bracket_A7_lower
 -- name    : LL_S106SplitDecomp93.bracket_A7_lower
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-11-25T03:27:26.489421+00:00
 -- url     : https://prove2.me/theorems/792ff986-ef23-5eda-9358-c5c0610e0456

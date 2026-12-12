@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_27.Thm_Helfgott_T2_le_small_book
 -- name    : Helfgott.T2_le_small_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T05:43:54.950287+00:00
 -- url     : https://prove2.me/theorems/4127754e-c4a3-5594-a516-87dd12ddf8ec

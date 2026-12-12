@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_02.Thm_Helfgott_sum_weighted_mu_sq_div_totient_book
 -- name    : Helfgott.sum_weighted_mu_sq_div_totient_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T05:27:59.174568+00:00
 -- url     : https://prove2.me/theorems/55024e84-e7d9-553c-8305-aa69c2fd378c

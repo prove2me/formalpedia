@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f3.Thm_SymmetricPSM1041_ORLowerBound_Supplement_small_primes
 -- name    : SymmetricPSM1041.ORLowerBound.Supplement.small_primes
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T03:50:48.899564+00:00
 -- url     : https://prove2.me/theorems/7ff35fa5-8373-499d-9c85-2439fbebb57a

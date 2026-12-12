@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_fa.Thm_MindUploadingTheory_mut33_zero_delay_remains_stable
 -- name    : MindUploadingTheory.mut33_zero_delay_remains_stable
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:55:03.320038+00:00
 -- url     : https://prove2.me/theorems/cefa5744-6ef3-5d83-933c-228a18eb8a59

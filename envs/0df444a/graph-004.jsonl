@@ -31608,7 +31608,7 @@
 {"parent": "CongruencyTU.lemma_54", "child": "CongruencyTU_Instance", "via": ["statement"]}
 {"parent": "CongruencyTU.lemma_54", "child": "CongruencyTU_Machine", "via": ["statement"]}
 {"parent": "CongruencyTU.lemma_54", "child": "CongruencyTU_Pattern", "via": ["statement"]}
-{"parent": "CongruencyTU.lemma_57", "child": "CongruencyTU_Pattern", "via": ["statement"]}
+{"parent": "CongruencyTU.lemma_57", "child": "CongruencyTU_Pattern", "via": ["solution", "statement"]}
 {"parent": "CongruencyTU.lemma_7", "child": "CongruencyTU_Appendable", "via": ["statement"]}
 {"parent": "CongruencyTU.lemma_7", "child": "CongruencyTU_Instance", "via": ["statement"]}
 {"parent": "CongruencyTU.lemma_7", "child": "CongruencyTU_Machine", "via": ["statement"]}

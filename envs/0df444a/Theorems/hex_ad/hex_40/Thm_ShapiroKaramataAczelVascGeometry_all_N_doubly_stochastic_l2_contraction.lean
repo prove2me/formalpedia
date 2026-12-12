@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_40.Thm_ShapiroKaramataAczelVascGeometry_all_N_doubly_stochastic_l2_contraction
 -- name    : ShapiroKaramataAczelVascGeometry.all_N_doubly_stochastic_l2_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T15:12:49.946032+00:00
 -- url     : https://prove2.me/theorems/ad40a815-89ef-5d04-bcc7-5d07a4a9a203

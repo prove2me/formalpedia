@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for TaoFivePrimes.exp_sum_estimate_large_q_unit_source_envelope
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Yuxuan Xu
 -- created : 2026-09-12T13:23:53.988197+00:00
 -- url     : https://prove2.me/submissions/308e42ec-6604-4445-8b66-e021c99c18bb
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 

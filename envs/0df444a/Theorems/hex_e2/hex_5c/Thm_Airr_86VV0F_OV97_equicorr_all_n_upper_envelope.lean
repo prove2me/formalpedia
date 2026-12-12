@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_5c.Thm_Airr_86VV0F_OV97_equicorr_all_n_upper_envelope
 -- name    : Airr_86VV0F.OV97.equicorr_all_n_upper_envelope
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:37:07.42478+00:00
 -- url     : https://prove2.me/theorems/e25cfbaf-a0fa-57bc-871f-aa8a6c290ae7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_77.Thm_MindUploadingTheory_external_bit_boundary_threshold
 -- name    : MindUploadingTheory.external_bit_boundary_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:46:40.743925+00:00
 -- url     : https://prove2.me/theorems/35772b2e-cf18-5c2b-9b24-b5a3fb9456d4

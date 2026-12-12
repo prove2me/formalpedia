@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_08.Thm_Airr_86VV0F_OV97_equicorr_all_n_lower_envelope
 -- name    : Airr_86VV0F.OV97.equicorr_all_n_lower_envelope
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T16:36:43.538958+00:00
 -- url     : https://prove2.me/theorems/fb08f08b-ea81-57e8-96d5-b32e2db4c163

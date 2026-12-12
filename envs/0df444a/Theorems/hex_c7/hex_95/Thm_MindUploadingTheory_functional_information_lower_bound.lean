@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_95.Thm_MindUploadingTheory_functional_information_lower_bound
 -- name    : MindUploadingTheory.functional_information_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:00:40.436431+00:00
 -- url     : https://prove2.me/theorems/c795ab04-3a9f-5cfc-a68a-a8bf3bdb3c11

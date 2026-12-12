@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_75.Thm_MindUploadingTheory_static_agreement_can_destroy_learning_and_choice
 -- name    : MindUploadingTheory.static_agreement_can_destroy_learning_and_choice
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:50:49.477155+00:00
 -- url     : https://prove2.me/theorems/1b755117-79a1-5d23-8ccd-d257c4ca727f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_23.Thm_TaoFivePrimes_exp_sum_estimate_large_q_unit_source_envelope
 -- name    : TaoFivePrimes.exp_sum_estimate_large_q_unit_source_envelope
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-09-09T12:08:30.863309+00:00
 -- url     : https://prove2.me/theorems/3d23bf2a-4938-4e21-a27c-2733e36173b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d7.Thm_MindUploadingTheory_functional_information_bound_attained
 -- name    : MindUploadingTheory.functional_information_bound_attained
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:00:53.689112+00:00
 -- url     : https://prove2.me/theorems/34d76d02-a94d-5aab-9719-a1f58bf8ede0

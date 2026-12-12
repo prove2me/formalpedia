@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_da.Thm_LawLocalComp_lemma_2_5_a
 -- name    : LawLocalComp.lemma_2_5_a
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-12T18:03:29.600203+00:00
 -- url     : https://prove2.me/theorems/98da762e-61ea-5c7a-8e4f-fa8436e58613

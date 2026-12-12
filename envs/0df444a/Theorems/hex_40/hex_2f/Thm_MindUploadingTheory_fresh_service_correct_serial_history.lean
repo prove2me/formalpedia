@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_2f.Thm_MindUploadingTheory_fresh_service_correct_serial_history
 -- name    : MindUploadingTheory.fresh_service_correct_serial_history
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:57:25.671868+00:00
 -- url     : https://prove2.me/theorems/402ffa35-02f0-5792-ad7b-56f44a22f745

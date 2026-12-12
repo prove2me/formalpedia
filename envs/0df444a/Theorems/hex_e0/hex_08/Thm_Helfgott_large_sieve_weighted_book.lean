@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_08.Thm_Helfgott_large_sieve_weighted_book
 -- name    : Helfgott.large_sieve_weighted_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T05:27:45.493241+00:00
 -- url     : https://prove2.me/theorems/e008f271-8889-5ae2-8870-87306a898d60

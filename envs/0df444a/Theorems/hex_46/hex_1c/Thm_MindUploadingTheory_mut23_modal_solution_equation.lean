@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1c.Thm_MindUploadingTheory_mut23_modal_solution_equation
 -- name    : MindUploadingTheory.mut23_modal_solution_equation
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:30:38.683769+00:00
 -- url     : https://prove2.me/theorems/461c5602-f5ac-5dd4-b803-47d84732e75a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_9d.Thm_Helfgott_Farc_pointwise_le_book
 -- name    : Helfgott.Farc_pointwise_le_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T10:03:56.264906+00:00
 -- url     : https://prove2.me/theorems/d29d4985-d9f5-5d3a-84e5-31192387b5a5

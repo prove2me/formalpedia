@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a3.Thm_MindUploadingTheory_consistent_cut_keeps_exactly_inflight_messages
 -- name    : MindUploadingTheory.consistent_cut_keeps_exactly_inflight_messages
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:52:42.176729+00:00
 -- url     : https://prove2.me/theorems/59a34984-8641-50e7-8d83-656118f930c2

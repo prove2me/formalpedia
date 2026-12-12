@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_1d.Thm_SymBoolDeficit_lemma_3_1
 -- name    : SymBoolDeficit.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Chengu Wang
 -- created : 2026-12-12T18:36:23.394248+00:00
 -- url     : https://prove2.me/theorems/ee1d9764-42ca-5eee-a207-0785f38e177d
