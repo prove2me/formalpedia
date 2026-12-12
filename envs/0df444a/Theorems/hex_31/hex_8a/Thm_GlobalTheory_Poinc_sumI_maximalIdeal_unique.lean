@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8a.Thm_GlobalTheory_Poinc_sumI_maximalIdeal_unique
 -- name    : GlobalTheory.Poinc.sumI_maximalIdeal_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:39:02.670742+00:00
 -- url     : https://prove2.me/theorems/318a80e1-6a7e-516f-8c4f-babedb9c197a

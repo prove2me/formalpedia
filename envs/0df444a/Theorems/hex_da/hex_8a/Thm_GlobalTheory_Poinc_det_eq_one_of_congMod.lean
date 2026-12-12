@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8a.Thm_GlobalTheory_Poinc_det_eq_one_of_congMod
 -- name    : GlobalTheory.Poinc.det_eq_one_of_congMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:38:27.941609+00:00
 -- url     : https://prove2.me/theorems/da8ac3c5-42a9-5fb4-b155-ac3ad01b3948

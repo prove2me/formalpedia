@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_03.Thm_GlobalTheory_InertLagChar_Scales_unique
 -- name    : GlobalTheory.InertLagChar.Scales.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:14:02.201312+00:00
 -- url     : https://prove2.me/theorems/7e039b99-3fd9-5ead-8af6-9ed675e0fa35

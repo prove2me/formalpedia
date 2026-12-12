@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for syracuse_primitive_word_sparse_rotation_subgroup
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @FormallyCorrect
 -- created : 2026-12-12T05:52:55.973311+00:00
 -- url     : https://prove2.me/submissions/d3ee6e0f-9502-4200-8681-923543c90ec9
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_86.hex_45.Def_syracuseOffsetMod

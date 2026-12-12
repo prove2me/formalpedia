@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_85.Thm_GlobalTheory_FinPl_SplitPhi_sigR_sigR
 -- name    : GlobalTheory.FinPl.SplitPhi.sigR_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:40.833635+00:00
 -- url     : https://prove2.me/theorems/6b85f1c9-147f-56c0-a570-1ad6b4943c9a

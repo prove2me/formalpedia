@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4d.Thm_GlobalTheory_CharLogOfChar_isCharLog_dl
 -- name    : GlobalTheory.CharLogOfChar.isCharLog_dl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:01:01.602427+00:00
 -- url     : https://prove2.me/theorems/f44d6729-603d-5129-ade6-31eb2c47b9fd

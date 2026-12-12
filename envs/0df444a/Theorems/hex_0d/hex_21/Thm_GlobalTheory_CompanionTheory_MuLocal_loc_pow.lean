@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_21.Thm_GlobalTheory_CompanionTheory_MuLocal_loc_pow
 -- name    : GlobalTheory.CompanionTheory.MuLocal.loc_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:41.201903+00:00
 -- url     : https://prove2.me/theorems/0d21a653-8b6b-532b-939d-8aa63d095df5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ee.Thm_GlobalTheory_Mum_Two_HomConst_acts_of_torusHomOf
 -- name    : GlobalTheory.Mum.Two.HomConst.acts_of_torusHomOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:36:49.30074+00:00
 -- url     : https://prove2.me/theorems/cdeef828-b855-559e-bf4b-14d2ca07c807

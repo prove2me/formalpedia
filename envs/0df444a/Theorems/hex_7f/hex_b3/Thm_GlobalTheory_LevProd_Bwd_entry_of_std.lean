@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_b3.Thm_GlobalTheory_LevProd_Bwd_entry_of_std
 -- name    : GlobalTheory.LevProd.Bwd.entry_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:27:51.731577+00:00
 -- url     : https://prove2.me/theorems/7fb361ed-942e-58b1-87ee-070ee9a11bcc

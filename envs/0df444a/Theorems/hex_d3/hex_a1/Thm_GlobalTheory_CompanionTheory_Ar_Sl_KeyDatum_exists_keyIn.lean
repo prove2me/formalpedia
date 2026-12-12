@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a1.Thm_GlobalTheory_CompanionTheory_Ar_Sl_KeyDatum_exists_keyIn
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.exists_keyIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:06:22.079931+00:00
 -- url     : https://prove2.me/theorems/d3a1ded1-4abe-50de-a30a-5328ad613411

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_26.Thm_GlobalTheory_AbLocusOpenGlobal_isOpen_abLocus_gmod
 -- name    : GlobalTheory.AbLocusOpenGlobal.isOpen_abLocus_gmod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:58:05.028874+00:00
 -- url     : https://prove2.me/theorems/05260c1a-118a-5a0d-88a9-a78b3af9eb67

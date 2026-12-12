@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_84.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_FibU_extTensor_fst_one
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.FibU.extTensor_fst_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:18.261385+00:00
 -- url     : https://prove2.me/theorems/a184360a-db69-5941-9a7d-36dd311973b9

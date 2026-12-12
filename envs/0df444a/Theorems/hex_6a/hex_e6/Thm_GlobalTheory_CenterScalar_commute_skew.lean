@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e6.Thm_GlobalTheory_CenterScalar_commute_skew
 -- name    : GlobalTheory.CenterScalar.commute_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:16:39.791257+00:00
 -- url     : https://prove2.me/theorems/6ae64d18-d75e-5f87-af3e-946e8601c32a

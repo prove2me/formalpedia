@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f2.Thm_GlobalTheory_CechKS_comp_hom_of_isTransl
 -- name    : GlobalTheory.CechKS.comp_hom_of_isTransl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:16.6388+00:00
 -- url     : https://prove2.me/theorems/f7f290d6-6efc-5be0-8dc7-453a4125e1f3

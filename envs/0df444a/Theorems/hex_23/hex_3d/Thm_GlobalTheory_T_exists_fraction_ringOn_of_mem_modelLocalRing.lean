@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_3d.Thm_GlobalTheory_T_exists_fraction_ringOn_of_mem_modelLocalRing
 -- name    : GlobalTheory.T.exists_fraction_ringOn_of_mem_modelLocalRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:16:02.575913+00:00
 -- url     : https://prove2.me/theorems/233dc01a-3250-595c-93ed-63222f07b7c3

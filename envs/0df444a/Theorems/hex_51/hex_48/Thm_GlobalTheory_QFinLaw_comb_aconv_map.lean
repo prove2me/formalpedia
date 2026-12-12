@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_48.Thm_GlobalTheory_QFinLaw_comb_aconv_map
 -- name    : GlobalTheory.QFinLaw.comb_aconv_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:13:38.389639+00:00
 -- url     : https://prove2.me/theorems/51485bc1-4011-5b84-93ba-649f94682c3b

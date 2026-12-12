@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f3.Thm_ShiftedSemigroupCore_four_gen_peak_residue_bound
 -- name    : ShiftedSemigroupCore.four_gen_peak_residue_bound
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T07:23:10.085211+00:00
 -- url     : https://prove2.me/theorems/3af32999-21f2-586b-998e-4b3dd54f5488

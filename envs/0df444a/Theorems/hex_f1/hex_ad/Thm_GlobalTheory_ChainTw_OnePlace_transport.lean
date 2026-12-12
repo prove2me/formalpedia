@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ad.Thm_GlobalTheory_ChainTw_OnePlace_transport
 -- name    : GlobalTheory.ChainTw.OnePlace.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:56:46.50015+00:00
 -- url     : https://prove2.me/theorems/f1ad3e1e-f484-5ef8-a9a7-edd89b225188

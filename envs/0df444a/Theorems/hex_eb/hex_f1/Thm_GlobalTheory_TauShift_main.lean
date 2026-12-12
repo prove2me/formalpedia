@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f1.Thm_GlobalTheory_TauShift_main
 -- name    : GlobalTheory.TauShift.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:15:16.117935+00:00
 -- url     : https://prove2.me/theorems/ebf1d962-41d7-5ff4-b2ce-2ff451163f63

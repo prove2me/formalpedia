@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_9d.Thm_GlobalTheory_T_axisTrivial_lineBundle_groupPullback
 -- name    : GlobalTheory.T.axisTrivial_lineBundle_groupPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:20.394041+00:00
 -- url     : https://prove2.me/theorems/819d4e31-3e86-5b84-9312-11b612b4fa6f

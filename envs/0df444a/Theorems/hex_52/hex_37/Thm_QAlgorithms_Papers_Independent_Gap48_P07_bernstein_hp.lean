@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_37.Thm_QAlgorithms_Papers_Independent_Gap48_P07_bernstein_hp
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.bernstein_hp
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:16:51.675104+00:00
 -- url     : https://prove2.me/theorems/52378498-d96b-4b57-9245-7d5cf48abcd9

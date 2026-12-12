@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_24.Thm_GlobalTheory_GoodPos_IsU_pow
 -- name    : GlobalTheory.GoodPos.IsU.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:11:49.523703+00:00
 -- url     : https://prove2.me/theorems/8024c5f3-3bde-54ed-b848-861f24038ed3

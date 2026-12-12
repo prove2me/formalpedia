@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c1.Thm_GlobalTheory_EvenTransl_sym_map
 -- name    : GlobalTheory.EvenTransl.sym_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:18.884974+00:00
 -- url     : https://prove2.me/theorems/9ac10c55-b9a2-5216-8c40-6e4965e7f83d

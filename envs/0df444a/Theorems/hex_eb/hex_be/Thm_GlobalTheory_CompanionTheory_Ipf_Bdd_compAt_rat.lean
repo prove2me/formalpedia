@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_be.Thm_GlobalTheory_CompanionTheory_Ipf_Bdd_compAt_rat
 -- name    : GlobalTheory.CompanionTheory.Ipf.Bdd.compAt_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:26.584803+00:00
 -- url     : https://prove2.me/theorems/ebbedbd3-3021-5b94-bd98-15f884fbe9c5

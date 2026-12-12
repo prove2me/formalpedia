@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_76.Thm_CrystallinePoints_Pd_toP_eq_zero_iff
 -- name    : CrystallinePoints.Pd.toP_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:18.702717+00:00
 -- url     : https://prove2.me/theorems/3f76104e-44fc-51a4-a9be-b8cf273b4834

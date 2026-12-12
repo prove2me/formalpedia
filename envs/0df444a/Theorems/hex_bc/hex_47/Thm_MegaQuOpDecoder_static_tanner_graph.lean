@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_47.Thm_MegaQuOpDecoder_static_tanner_graph
 -- name    : MegaQuOpDecoder.static_tanner_graph
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:26:08.220112+00:00
 -- url     : https://prove2.me/theorems/bc47cbe7-2dcf-5120-8cd7-58319369ed10

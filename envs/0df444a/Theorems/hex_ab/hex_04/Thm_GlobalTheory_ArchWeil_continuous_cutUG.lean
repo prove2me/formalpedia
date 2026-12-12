@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_04.Thm_GlobalTheory_ArchWeil_continuous_cutUG
 -- name    : GlobalTheory.ArchWeil.continuous_cutUG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:20:19.827399+00:00
 -- url     : https://prove2.me/theorems/ab0443f3-fa2c-5d7b-a389-c42113211170

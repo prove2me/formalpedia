@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f7.Thm_GlobalTheory_BigOn_Exp_TwConj_LevAt_exists_isRes
 -- name    : GlobalTheory.BigOn.Exp.TwConj.LevAt.exists_isRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:57.568093+00:00
 -- url     : https://prove2.me/theorems/00f7a045-f3d5-5648-9198-ae645aababcf

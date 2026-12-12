@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_24.Thm_GlobalTheory_ConjSeq_RankConj_isFrame
 -- name    : GlobalTheory.ConjSeq.RankConj.isFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:22:13.373097+00:00
 -- url     : https://prove2.me/theorems/232448eb-299d-51dd-ac07-73a810762937

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_fb.Thm_GlobalTheory_T_integralClosure_galois_finite_autGroup_invariants
 -- name    : GlobalTheory.T.integralClosure_galois_finite_autGroup_invariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:44:53.375484+00:00
 -- url     : https://prove2.me/theorems/83fb1ce1-f87c-5372-9595-f27ece489f0d

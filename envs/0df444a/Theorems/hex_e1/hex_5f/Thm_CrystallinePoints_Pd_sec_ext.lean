@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5f.Thm_CrystallinePoints_Pd_sec_ext
 -- name    : CrystallinePoints.Pd.sec_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:18.798439+00:00
 -- url     : https://prove2.me/theorems/e15f684a-7d6b-5938-8eb3-98efd00acd88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_59.Thm_QAlgorithms_Papers_Independent_Gap48_P17_real_clifford_type_mirrors
 -- name    : QAlgorithms.Papers.Independent.Gap48.P17.real_clifford_type_mirrors
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T22:01:47.619784+00:00
 -- url     : https://prove2.me/theorems/4e59972f-8eea-4722-ab5c-db94d5fc88c7

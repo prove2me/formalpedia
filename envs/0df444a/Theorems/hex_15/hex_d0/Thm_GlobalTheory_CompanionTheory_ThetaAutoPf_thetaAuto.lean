@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d0.Thm_GlobalTheory_CompanionTheory_ThetaAutoPf_thetaAuto
 -- name    : GlobalTheory.CompanionTheory.ThetaAutoPf.thetaAuto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:41:07.789415+00:00
 -- url     : https://prove2.me/theorems/15d09bd9-f1b8-506e-8d4c-9451c42b9c56

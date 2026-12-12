@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_64.Thm_GlobalTheory_ModelChg_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.ModelChg.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:12:36.243564+00:00
 -- url     : https://prove2.me/theorems/1c64b0a7-2025-51ce-afd0-5f8a0092bf22

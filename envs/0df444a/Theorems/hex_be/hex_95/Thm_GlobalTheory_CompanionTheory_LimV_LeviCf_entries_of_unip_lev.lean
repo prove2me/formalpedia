@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_95.Thm_GlobalTheory_CompanionTheory_LimV_LeviCf_entries_of_unip_lev
 -- name    : GlobalTheory.CompanionTheory.LimV.LeviCf.entries_of_unip_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:14.367506+00:00
 -- url     : https://prove2.me/theorems/be9572be-0efb-569c-829c-9c5928bd0487

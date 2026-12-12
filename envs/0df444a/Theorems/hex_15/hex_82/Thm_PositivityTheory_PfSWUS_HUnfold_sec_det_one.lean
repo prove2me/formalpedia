@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_82.Thm_PositivityTheory_PfSWUS_HUnfold_sec_det_one
 -- name    : PositivityTheory.PfSWUS.HUnfold.sec_det_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:16:11.178524+00:00
 -- url     : https://prove2.me/theorems/15826bb1-b8fb-5420-a61f-8b9f8f97442c

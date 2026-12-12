@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_4a.Thm_GlobalTheory_FinPl_SuppShift_heisO_zero
 -- name    : GlobalTheory.FinPl.SuppShift.heisO_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:08.246389+00:00
 -- url     : https://prove2.me/theorems/1d4a972d-acb4-55e2-b53e-6d56ee64e17d

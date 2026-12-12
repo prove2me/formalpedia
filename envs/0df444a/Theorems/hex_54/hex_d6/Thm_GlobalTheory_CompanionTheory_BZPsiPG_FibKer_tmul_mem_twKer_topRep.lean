@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d6.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_tmul_mem_twKer_topRep
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.tmul_mem_twKer_topRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:40.531661+00:00
 -- url     : https://prove2.me/theorems/54d66b2d-0302-5383-9bac-1479b6dca03d

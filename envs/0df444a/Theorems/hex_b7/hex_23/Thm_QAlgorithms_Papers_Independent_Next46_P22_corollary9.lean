@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_23.Thm_QAlgorithms_Papers_Independent_Next46_P22_corollary9
 -- name    : QAlgorithms.Papers.Independent.Next46.P22.corollary9
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T13:51:13.716119+00:00
 -- url     : https://prove2.me/theorems/b7231d1e-5810-4364-8313-e988ed0ca6f5

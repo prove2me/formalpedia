@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_9f.Thm_GlobalTheory_CongStdLoc_ev_mem_std
 -- name    : GlobalTheory.CongStdLoc.ev_mem_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:06.036683+00:00
 -- url     : https://prove2.me/theorems/b19fbb00-49d4-506f-9fb0-1cd76bf00b27

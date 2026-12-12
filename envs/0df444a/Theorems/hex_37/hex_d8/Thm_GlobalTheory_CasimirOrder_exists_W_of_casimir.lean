@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d8.Thm_GlobalTheory_CasimirOrder_exists_W_of_casimir
 -- name    : GlobalTheory.CasimirOrder.exists_W_of_casimir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:25.2688+00:00
 -- url     : https://prove2.me/theorems/37d8552c-0414-5061-a997-38410d1b0a48

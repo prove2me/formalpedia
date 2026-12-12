@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_be.Thm_GlobalTheory_AscFin_MonoJac_auxiliaryLattice_splitsAlongWitt_at_place
 -- name    : GlobalTheory.AscFin.MonoJac.auxiliaryLattice_splitsAlongWitt_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:00.17315+00:00
 -- url     : https://prove2.me/theorems/46bea915-2c6b-5f4f-8e1f-507d6b6363ae

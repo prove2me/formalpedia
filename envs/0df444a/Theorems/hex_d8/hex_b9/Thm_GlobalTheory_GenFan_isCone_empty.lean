@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b9.Thm_GlobalTheory_GenFan_isCone_empty
 -- name    : GlobalTheory.GenFan.isCone_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:33:58.385173+00:00
 -- url     : https://prove2.me/theorems/d8b9735c-04c7-5fa3-9d9b-f4a35043c829

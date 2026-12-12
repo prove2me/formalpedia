@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9e.Thm_GlobalTheory_T_semicharacter_sq_eq_one_on_halfA
 -- name    : GlobalTheory.T.semicharacter_sq_eq_one_on_halfA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:37:07.166762+00:00
 -- url     : https://prove2.me/theorems/7b9e18e0-bea8-5668-a56f-11f42aaa8856

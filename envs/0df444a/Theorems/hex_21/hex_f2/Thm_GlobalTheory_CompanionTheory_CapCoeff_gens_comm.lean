@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f2.Thm_GlobalTheory_CompanionTheory_CapCoeff_gens_comm
 -- name    : GlobalTheory.CompanionTheory.CapCoeff.gens_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:04.521322+00:00
 -- url     : https://prove2.me/theorems/21f2704c-1a74-5d91-9b56-0963790bbc46

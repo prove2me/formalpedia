@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for EulerianLE.theorem_12
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @kmehltretter82
 -- created : 2026-11-30T01:30:15.679234+00:00
 -- url     : https://prove2.me/submissions/a07072b4-d8c7-4a87-8d29-efe18d6b4992
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_18.hex_7f.Def_EulerianLE_ValidConfig

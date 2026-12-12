@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4d.Thm_GlobalTheory_GrpPullPow_pr_pull
 -- name    : GlobalTheory.GrpPullPow.pr_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:33:51.777879+00:00
 -- url     : https://prove2.me/theorems/c44d467f-076f-5274-8117-e5c90150e1f3

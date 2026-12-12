@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_60.Thm_GlobalTheory_ThetaUnifSiegel_min_pow_le_of_mem_cone
 -- name    : GlobalTheory.ThetaUnifSiegel.min_pow_le_of_mem_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:40:42.213434+00:00
 -- url     : https://prove2.me/theorems/76600877-dcb6-5fac-a1d4-4e37d7841335

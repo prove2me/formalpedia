@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_1b.Thm_GlobalTheory_BCT_TrKer_continuous_coef_piTensorMap
 -- name    : GlobalTheory.BCT.TrKer.continuous_coef_piTensorMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:33.968507+00:00
 -- url     : https://prove2.me/theorems/561b6d34-fe3f-5288-a43d-59a3cb7cb072

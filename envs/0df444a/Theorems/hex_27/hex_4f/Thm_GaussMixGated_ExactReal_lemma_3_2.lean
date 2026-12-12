@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_4f.Thm_GaussMixGated_ExactReal_lemma_3_2
 -- name    : GaussMixGated.ExactReal.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T15:25:53.764961+00:00
 -- url     : https://prove2.me/theorems/274fbc66-2ab2-4b1b-9578-e05cbcfa2310

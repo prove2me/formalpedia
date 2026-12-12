@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d2.Thm_GlobalTheory_CompanionTheory_FactorAction_continuous_thF
 -- name    : GlobalTheory.CompanionTheory.FactorAction.continuous_thF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:47.362392+00:00
 -- url     : https://prove2.me/theorems/99d29d72-2731-53bf-a470-a97b4aa3ec46

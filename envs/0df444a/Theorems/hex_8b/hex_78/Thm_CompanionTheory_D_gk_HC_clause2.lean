@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_78.Thm_CompanionTheory_D_gk_HC_clause2
 -- name    : CompanionTheory.D.gk.HC.clause2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:03:45.866425+00:00
 -- url     : https://prove2.me/theorems/8b78126e-8c41-58c2-986e-d7d1fec96ec8

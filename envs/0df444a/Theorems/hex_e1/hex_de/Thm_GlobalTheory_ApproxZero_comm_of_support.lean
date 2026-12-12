@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_de.Thm_GlobalTheory_ApproxZero_comm_of_support
 -- name    : GlobalTheory.ApproxZero.comm_of_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:36.032032+00:00
 -- url     : https://prove2.me/theorems/e1de36b8-79fa-51b2-95fc-649d71951655

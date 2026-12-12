@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ca.Thm_GlobalTheory_QVecJoin_false_of_coprime_mem
 -- name    : GlobalTheory.QVecJoin.false_of_coprime_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:40:00.332535+00:00
 -- url     : https://prove2.me/theorems/d4ca040f-bc73-5046-aff1-5a1af2bfc82b

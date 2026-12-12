@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f8.Thm_GlobalTheory_FinPl_SuppShift_mxAt_mul_right
 -- name    : GlobalTheory.FinPl.SuppShift.mxAt_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:21:08.719321+00:00
 -- url     : https://prove2.me/theorems/fbf84348-b1be-5d3d-8ca0-52c241ab2482

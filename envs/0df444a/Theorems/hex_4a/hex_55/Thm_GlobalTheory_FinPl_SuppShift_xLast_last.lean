@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_55.Thm_GlobalTheory_FinPl_SuppShift_xLast_last
 -- name    : GlobalTheory.FinPl.SuppShift.xLast_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:24:28.905813+00:00
 -- url     : https://prove2.me/theorems/4a55b4e9-fbd2-5dec-8085-164dc828ed52

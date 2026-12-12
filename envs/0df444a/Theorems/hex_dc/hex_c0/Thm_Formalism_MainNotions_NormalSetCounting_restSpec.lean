@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_c0.Thm_Formalism_MainNotions_NormalSetCounting_restSpec
 -- name    : Formalism.MainNotions.NormalSetCounting.restSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:19.400963+00:00
 -- url     : https://prove2.me/theorems/dcc0e769-e30e-5971-b1e4-5fad49dfced6

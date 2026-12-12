@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_66.Thm_GlobalTheory_CompanionTheory_FJE_Domination_summable_tsum_le_of_shift
 -- name    : GlobalTheory.CompanionTheory.FJE.Domination.summable_tsum_le_of_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:42.203003+00:00
 -- url     : https://prove2.me/theorems/d7667d4f-4342-5bee-90ba-d3c50120834c

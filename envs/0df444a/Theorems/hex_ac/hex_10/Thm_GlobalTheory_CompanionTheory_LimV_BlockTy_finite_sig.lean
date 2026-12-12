@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_10.Thm_GlobalTheory_CompanionTheory_LimV_BlockTy_finite_sig
 -- name    : GlobalTheory.CompanionTheory.LimV.BlockTy.finite_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:04.906926+00:00
 -- url     : https://prove2.me/theorems/ac108ed6-e67f-5280-9a8d-8c19420830f8

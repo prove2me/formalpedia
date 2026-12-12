@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0f.Thm_GlobalTheory_BotCosetValue_unitChar_congr
 -- name    : GlobalTheory.BotCosetValue.unitChar_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:01:02.037618+00:00
 -- url     : https://prove2.me/theorems/f40f1093-f4f5-5676-b90b-b59384392503

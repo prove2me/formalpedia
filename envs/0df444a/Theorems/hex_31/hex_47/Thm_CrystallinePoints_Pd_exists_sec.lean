@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_47.Thm_CrystallinePoints_Pd_exists_sec
 -- name    : CrystallinePoints.Pd.exists_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:53.845009+00:00
 -- url     : https://prove2.me/theorems/3147d3ce-815d-5d5e-9d1a-70c241c89418

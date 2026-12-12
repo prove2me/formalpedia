@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fd.Thm_GlobalTheory_KernelKill_comp_eq_one_of_kill_closedPoints
 -- name    : GlobalTheory.KernelKill.comp_eq_one_of_kill_closedPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:29:20.587925+00:00
 -- url     : https://prove2.me/theorems/0efd6d79-f9c7-5434-8b07-76ae4a4c21dc

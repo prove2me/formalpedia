@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d8.Thm_GlobalTheory_AdForm_OffPlace_map_pr_of_off
 -- name    : GlobalTheory.AdForm.OffPlace.map_pr_of_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:06.65652+00:00
 -- url     : https://prove2.me/theorems/ead8602b-ac22-57a1-af44-e46b8037d942

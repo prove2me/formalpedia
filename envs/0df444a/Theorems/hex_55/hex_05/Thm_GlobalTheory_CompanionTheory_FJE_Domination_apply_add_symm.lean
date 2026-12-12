@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_05.Thm_GlobalTheory_CompanionTheory_FJE_Domination_apply_add_symm
 -- name    : GlobalTheory.CompanionTheory.FJE.Domination.apply_add_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:08.533712+00:00
 -- url     : https://prove2.me/theorems/55058f89-a9c2-5746-a994-dd0db03d277f

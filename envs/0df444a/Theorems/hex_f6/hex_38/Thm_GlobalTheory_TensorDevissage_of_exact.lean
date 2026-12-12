@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_38.Thm_GlobalTheory_TensorDevissage_of_exact
 -- name    : GlobalTheory.TensorDevissage.of_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:38:03.639945+00:00
 -- url     : https://prove2.me/theorems/f63825e7-b468-5bc0-94d6-72ecbc17e7ff

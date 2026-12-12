@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d0.Thm_GlobalTheory_AdForm_piT_mem_and_T_mem_place
 -- name    : GlobalTheory.AdForm.piT_mem_and_T_mem_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:52:20.119815+00:00
 -- url     : https://prove2.me/theorems/69d01bb1-5c50-5a26-9120-266b51043f80

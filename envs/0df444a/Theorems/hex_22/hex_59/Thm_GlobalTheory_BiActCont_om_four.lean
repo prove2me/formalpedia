@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_59.Thm_GlobalTheory_BiActCont_om_four
 -- name    : GlobalTheory.BiActCont.om_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:40:42.433287+00:00
 -- url     : https://prove2.me/theorems/22590873-3ba1-5a12-a206-f47e35331f49

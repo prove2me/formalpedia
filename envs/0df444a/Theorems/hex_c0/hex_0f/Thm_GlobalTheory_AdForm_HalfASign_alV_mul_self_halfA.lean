@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_0f.Thm_GlobalTheory_AdForm_HalfASign_alV_mul_self_halfA
 -- name    : GlobalTheory.AdForm.HalfASign.alV_mul_self_halfA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:09:32.69435+00:00
 -- url     : https://prove2.me/theorems/c00fa495-8943-575e-b22e-8bbf813bf25c

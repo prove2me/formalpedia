@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_8f.Thm_GlobalTheory_ClosedFibreDvd_fromSpecStalk_comp
 -- name    : GlobalTheory.ClosedFibreDvd.fromSpecStalk_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:17.327485+00:00
 -- url     : https://prove2.me/theorems/6c8fbda1-5d44-5fda-9dd0-20e0b35a8d4e

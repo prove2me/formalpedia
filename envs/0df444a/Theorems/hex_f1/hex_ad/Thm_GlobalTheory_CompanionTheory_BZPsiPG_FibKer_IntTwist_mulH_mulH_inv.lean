@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ad.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_IntTwist_mulH_mulH_inv
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.IntTwist.mulH_mulH_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:40.636509+00:00
 -- url     : https://prove2.me/theorems/f1ad73ad-6948-5d04-88b1-c73420751033

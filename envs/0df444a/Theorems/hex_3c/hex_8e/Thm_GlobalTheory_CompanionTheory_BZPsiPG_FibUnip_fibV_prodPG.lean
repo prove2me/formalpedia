@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_8e.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibUnip_fibV_prodPG
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibUnip.fibV_prodPG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:34.614538+00:00
 -- url     : https://prove2.me/theorems/3c8eab18-6237-548f-9bae-9d5d7dac84e2

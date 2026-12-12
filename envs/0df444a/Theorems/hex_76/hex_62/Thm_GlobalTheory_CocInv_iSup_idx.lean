@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_62.Thm_GlobalTheory_CocInv_iSup_idx
 -- name    : GlobalTheory.CocInv.iSup_idx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:47.907625+00:00
 -- url     : https://prove2.me/theorems/76629ccf-9779-5862-a063-6067294dbb12

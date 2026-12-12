@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ba.Thm_GlobalTheory_Poinc_Sep_Frames_frame_unit_core
 -- name    : GlobalTheory.Poinc.Sep.Frames.frame_unit_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:01:48.240837+00:00
 -- url     : https://prove2.me/theorems/febab24b-195e-5bd1-a51d-8075b9159d99

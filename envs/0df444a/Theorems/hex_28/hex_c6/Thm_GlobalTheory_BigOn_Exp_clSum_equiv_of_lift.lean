@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c6.Thm_GlobalTheory_BigOn_Exp_clSum_equiv_of_lift
 -- name    : GlobalTheory.BigOn.Exp.clSum_equiv_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:10.278492+00:00
 -- url     : https://prove2.me/theorems/28c6ea7a-f00d-5d7e-b99b-d7b6ab296bfb

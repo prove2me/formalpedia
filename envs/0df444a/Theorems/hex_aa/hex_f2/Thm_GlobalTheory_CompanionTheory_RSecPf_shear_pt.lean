@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f2.Thm_GlobalTheory_CompanionTheory_RSecPf_shear_pt
 -- name    : GlobalTheory.CompanionTheory.RSecPf.shear_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:29:24.930369+00:00
 -- url     : https://prove2.me/theorems/aaf27ec5-25b0-5041-ac66-111ec7d203f2

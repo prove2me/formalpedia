@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a0.Thm_GlobalTheory_CompanionTheory_PfSWUS_FockSplit_evalPoly_monomial_mul
 -- name    : GlobalTheory.CompanionTheory.PfSWUS.FockSplit.evalPoly_monomial_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:41.882196+00:00
 -- url     : https://prove2.me/theorems/93a075a0-84ac-5839-ab6c-42171884c398

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_40.Thm_GlobalTheory_CompanionTheory_SphPole_setLIntegral_le_of_disjoint
 -- name    : GlobalTheory.CompanionTheory.SphPole.setLIntegral_le_of_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:55.462616+00:00
 -- url     : https://prove2.me/theorems/4e40c3ab-a580-515f-8cea-b822b5a54874

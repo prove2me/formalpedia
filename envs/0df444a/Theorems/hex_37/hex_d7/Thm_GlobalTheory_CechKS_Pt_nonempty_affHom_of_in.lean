@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d7.Thm_GlobalTheory_CechKS_Pt_nonempty_affHom_of_in
 -- name    : GlobalTheory.CechKS.Pt.nonempty_affHom_of_in
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:41.460016+00:00
 -- url     : https://prove2.me/theorems/37d7ca7c-a64f-59f4-ab90-0f3f02d02186

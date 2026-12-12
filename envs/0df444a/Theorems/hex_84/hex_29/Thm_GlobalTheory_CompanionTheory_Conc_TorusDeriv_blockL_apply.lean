@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_29.Thm_GlobalTheory_CompanionTheory_Conc_TorusDeriv_blockL_apply
 -- name    : GlobalTheory.CompanionTheory.Conc.TorusDeriv.blockL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:07.130827+00:00
 -- url     : https://prove2.me/theorems/84291dad-8a01-5c0f-b25b-df9091753d12

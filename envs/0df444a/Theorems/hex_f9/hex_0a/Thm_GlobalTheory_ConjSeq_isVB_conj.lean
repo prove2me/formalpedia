@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_0a.Thm_GlobalTheory_ConjSeq_isVB_conj
 -- name    : GlobalTheory.ConjSeq.isVB_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:12:06.703875+00:00
 -- url     : https://prove2.me/theorems/f90a78ed-4fbb-5106-b050-bf7e8c5afde9

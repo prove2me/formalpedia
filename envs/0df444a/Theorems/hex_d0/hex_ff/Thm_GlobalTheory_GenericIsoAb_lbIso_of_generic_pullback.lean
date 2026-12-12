@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ff.Thm_GlobalTheory_GenericIsoAb_lbIso_of_generic_pullback
 -- name    : GlobalTheory.GenericIsoAb.lbIso_of_generic_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:08:40.124754+00:00
 -- url     : https://prove2.me/theorems/d0ff7b3f-26f6-53a1-b3f7-d9d5761bb233

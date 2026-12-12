@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_32.Thm_GlobalTheory_BotInert_prod_segment
 -- name    : GlobalTheory.BotInert.prod_segment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:24:58.092594+00:00
 -- url     : https://prove2.me/theorems/373233c2-8913-53c3-8044-bb19e271e657

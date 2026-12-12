@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_7b.Thm_NonAbelianSidonDichotomy_dic_spsidon_bound_and_witness
 -- name    : NonAbelianSidonDichotomy.dic_spsidon_bound_and_witness
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T04:45:14.214773+00:00
 -- url     : https://prove2.me/theorems/b77b1647-d56d-5375-bdb5-7a488f2c4b1c

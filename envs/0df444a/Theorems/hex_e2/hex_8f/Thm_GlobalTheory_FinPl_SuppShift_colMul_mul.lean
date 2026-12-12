@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_8f.Thm_GlobalTheory_FinPl_SuppShift_colMul_mul
 -- name    : GlobalTheory.FinPl.SuppShift.colMul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:54.732161+00:00
 -- url     : https://prove2.me/theorems/e28ffe4d-5315-5d89-877f-2d216d3dfd1c

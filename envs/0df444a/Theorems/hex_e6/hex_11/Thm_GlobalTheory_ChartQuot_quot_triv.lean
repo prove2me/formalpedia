@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_11.Thm_GlobalTheory_ChartQuot_quot_triv
 -- name    : GlobalTheory.ChartQuot.quot_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:16:10.461183+00:00
 -- url     : https://prove2.me/theorems/e611fb39-ec14-5996-a20f-ede8aac08645

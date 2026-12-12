@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_56.Thm_GlobalTheory_CasimirOrder_exists_W_datum
 -- name    : GlobalTheory.CasimirOrder.exists_W_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:09.183321+00:00
 -- url     : https://prove2.me/theorems/1b56f9de-d616-5792-ab63-7b12b664c8aa

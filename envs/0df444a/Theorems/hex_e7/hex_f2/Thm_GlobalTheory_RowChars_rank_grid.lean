@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_f2.Thm_GlobalTheory_RowChars_rank_grid
 -- name    : GlobalTheory.RowChars.rank_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:34:40.158732+00:00
 -- url     : https://prove2.me/theorems/e7f264ca-ce8a-5192-aca5-58730965fd06

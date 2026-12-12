@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_93.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_HInterior_isLocallyNoetherian_of_coordTie
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.HInterior.isLocallyNoetherian_of_coordTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:11:51.357189+00:00
 -- url     : https://prove2.me/theorems/b1939df3-81f1-5515-bd58-b66159823658

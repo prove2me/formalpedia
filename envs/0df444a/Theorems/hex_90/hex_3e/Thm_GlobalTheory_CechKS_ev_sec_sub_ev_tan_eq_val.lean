@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_3e.Thm_GlobalTheory_CechKS_ev_sec_sub_ev_tan_eq_val
 -- name    : GlobalTheory.CechKS.ev_sec_sub_ev_tan_eq_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:41.376306+00:00
 -- url     : https://prove2.me/theorems/903e92f1-8206-52f8-9046-229f2c0bb84a

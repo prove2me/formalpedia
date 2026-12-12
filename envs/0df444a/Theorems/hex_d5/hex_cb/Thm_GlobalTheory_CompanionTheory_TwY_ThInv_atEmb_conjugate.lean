@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_cb.Thm_GlobalTheory_CompanionTheory_TwY_ThInv_atEmb_conjugate
 -- name    : GlobalTheory.CompanionTheory.TwY.ThInv.atEmb_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:56.976789+00:00
 -- url     : https://prove2.me/theorems/d5cbdb57-5616-5e8d-9060-a40683f6cd51

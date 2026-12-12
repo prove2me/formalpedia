@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b8.Thm_GlobalTheory_CechKS_cechKS_lifts
 -- name    : GlobalTheory.CechKS.cechKS_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:07:40.439483+00:00
 -- url     : https://prove2.me/theorems/46b83db7-1789-5645-981a-9513f8c077f4

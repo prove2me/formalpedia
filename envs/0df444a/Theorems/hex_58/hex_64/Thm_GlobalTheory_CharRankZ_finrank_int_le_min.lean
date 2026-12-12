@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_64.Thm_GlobalTheory_CharRankZ_finrank_int_le_min
 -- name    : GlobalTheory.CharRankZ.finrank_int_le_min
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:02:49.692753+00:00
 -- url     : https://prove2.me/theorems/5864e715-674f-5f86-81f5-2d4519ae115c

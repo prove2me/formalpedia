@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_80.Thm_GlobalTheory_QGeoAt_glOf_loc
 -- name    : GlobalTheory.QGeoAt.glOf_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:35:59.523901+00:00
 -- url     : https://prove2.me/theorems/d880b546-25b0-5b75-bc0e-325c048b3e33

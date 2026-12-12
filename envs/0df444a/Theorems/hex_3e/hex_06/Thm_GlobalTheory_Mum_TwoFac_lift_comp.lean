@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_06.Thm_GlobalTheory_Mum_TwoFac_lift_comp
 -- name    : GlobalTheory.Mum.TwoFac.lift_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:19:55.867113+00:00
 -- url     : https://prove2.me/theorems/3e068e83-0244-528d-876a-19347cc7546a

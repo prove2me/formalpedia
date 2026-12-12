@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_61.Thm_GlobalTheory_FinPl_SuppShift_eps_mul
 -- name    : GlobalTheory.FinPl.SuppShift.eps_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:15:49.431454+00:00
 -- url     : https://prove2.me/theorems/ad616a79-75fc-537a-918c-7fee85938b3d

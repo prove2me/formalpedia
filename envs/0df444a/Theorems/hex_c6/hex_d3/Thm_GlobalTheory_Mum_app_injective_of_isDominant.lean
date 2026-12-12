@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d3.Thm_GlobalTheory_Mum_app_injective_of_isDominant
 -- name    : GlobalTheory.Mum.app_injective_of_isDominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:29:23.38829+00:00
 -- url     : https://prove2.me/theorems/c6d3c3b6-eed4-5564-9571-a07fa603fcff

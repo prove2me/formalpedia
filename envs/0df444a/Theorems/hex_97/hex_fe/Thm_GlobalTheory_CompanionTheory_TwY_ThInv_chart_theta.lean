@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_fe.Thm_GlobalTheory_CompanionTheory_TwY_ThInv_chart_theta
 -- name    : GlobalTheory.CompanionTheory.TwY.ThInv.chart_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:46.360884+00:00
 -- url     : https://prove2.me/theorems/97fe87cb-e862-51af-a5ef-bdc22fc5f8bf

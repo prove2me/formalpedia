@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_94.Thm_GlobalTheory_FlatPlace_epsV_mem
 -- name    : GlobalTheory.FlatPlace.epsV_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:42.822865+00:00
 -- url     : https://prove2.me/theorems/6f94317f-00cd-5337-892e-de6738a180ae

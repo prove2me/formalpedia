@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b3.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_SquareSplitPairs_negpow
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.SquareSplitPairs.negpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:28:45.445971+00:00
 -- url     : https://prove2.me/theorems/14b3fa49-4a75-59bf-98a1-24664bcbb712

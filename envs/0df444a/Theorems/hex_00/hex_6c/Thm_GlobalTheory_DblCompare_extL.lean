@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_6c.Thm_GlobalTheory_DblCompare_extL
 -- name    : GlobalTheory.DblCompare.extL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:18:45.342206+00:00
 -- url     : https://prove2.me/theorems/006c56e1-6413-507c-886c-6fa85c9cdc75

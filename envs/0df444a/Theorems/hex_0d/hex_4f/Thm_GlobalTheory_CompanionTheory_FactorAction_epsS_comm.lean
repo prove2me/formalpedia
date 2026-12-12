@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_4f.Thm_GlobalTheory_CompanionTheory_FactorAction_epsS_comm
 -- name    : GlobalTheory.CompanionTheory.FactorAction.epsS_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:01.147064+00:00
 -- url     : https://prove2.me/theorems/0d4fe11c-a0f7-5724-b0e8-7ea873681aba

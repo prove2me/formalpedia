@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_8a.Thm_GlobalTheory_CompPart_existsUnique_mem
 -- name    : GlobalTheory.CompPart.existsUnique_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:07:45.172831+00:00
 -- url     : https://prove2.me/theorems/368a18a0-d390-5d4f-b69f-4fe6d3734e02

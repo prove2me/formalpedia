@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_d6.Thm_GlobalTheory_RowChain_LastSeeSawStep_lastTau_gram
 -- name    : GlobalTheory.RowChain.LastSeeSawStep.lastTau_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:06.600901+00:00
 -- url     : https://prove2.me/theorems/c9d6e68f-beca-588d-bebf-9b7301ba4754

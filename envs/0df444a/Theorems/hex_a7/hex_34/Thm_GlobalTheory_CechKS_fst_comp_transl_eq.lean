@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_34.Thm_GlobalTheory_CechKS_fst_comp_transl_eq
 -- name    : GlobalTheory.CechKS.fst_comp_transl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:53.90557+00:00
 -- url     : https://prove2.me/theorems/a734c000-e143-54a6-83b7-b3767cb1648a

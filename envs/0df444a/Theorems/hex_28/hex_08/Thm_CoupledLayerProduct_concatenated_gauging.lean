@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_08.Thm_CoupledLayerProduct_concatenated_gauging
 -- name    : CoupledLayerProduct.concatenated_gauging
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:49:17.445736+00:00
 -- url     : https://prove2.me/theorems/2808987a-ccfb-563d-955c-85db68a06d18

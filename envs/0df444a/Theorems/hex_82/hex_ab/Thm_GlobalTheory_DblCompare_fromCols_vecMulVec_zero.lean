@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ab.Thm_GlobalTheory_DblCompare_fromCols_vecMulVec_zero
 -- name    : GlobalTheory.DblCompare.fromCols_vecMulVec_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:14:46.610053+00:00
 -- url     : https://prove2.me/theorems/82ab254a-3831-59b0-9f5c-d3a0da4d8416

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_89.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_Lc_le_Lc_mul
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.Lc_le_Lc_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:41.439516+00:00
 -- url     : https://prove2.me/theorems/75894eec-d415-5612-beac-4f2b1c25c381

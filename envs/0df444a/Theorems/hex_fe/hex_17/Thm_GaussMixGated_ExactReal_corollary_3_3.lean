@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_17.Thm_GaussMixGated_ExactReal_corollary_3_3
 -- name    : GaussMixGated.ExactReal.corollary_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T15:25:30.102768+00:00
 -- url     : https://prove2.me/theorems/fe179ba6-9117-45c8-a0c2-ccf019bd7730

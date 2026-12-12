@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a9.Thm_GlobalTheory_AdForm_JetRead_pureTensorO_zero_eq_jetP
 -- name    : GlobalTheory.AdForm.JetRead.pureTensorO_zero_eq_jetP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:10:52.778982+00:00
 -- url     : https://prove2.me/theorems/0aa9ab5d-cb69-574e-bb90-5c700682c2dc

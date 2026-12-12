@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_8e.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibQ_fibV_mul
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibQ.fibV_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:03.863542+00:00
 -- url     : https://prove2.me/theorems/a98e25d1-f28b-5152-afbd-266f3d37739d

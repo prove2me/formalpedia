@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_02.Thm_P2M_GlobalTheory_HomMum_m__comp_555848b3be5c
 -- name    : P2M_GlobalTheory_HomMum_m__comp_555848b3be5c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:31:46.380875+00:00
 -- url     : https://prove2.me/theorems/d4024bce-1d56-5ab3-9b75-d00cbec60eca

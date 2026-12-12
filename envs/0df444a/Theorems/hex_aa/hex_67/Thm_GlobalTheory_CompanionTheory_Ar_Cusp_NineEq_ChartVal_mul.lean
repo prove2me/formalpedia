@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_67.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_NineEq_ChartVal_mul
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.NineEq.ChartVal.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:24:14.97213+00:00
 -- url     : https://prove2.me/theorems/aa677ab5-6fab-5278-901d-46bbcc4a8528

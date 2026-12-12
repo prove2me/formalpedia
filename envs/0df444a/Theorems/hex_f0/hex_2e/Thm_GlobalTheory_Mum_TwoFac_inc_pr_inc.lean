@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2e.Thm_GlobalTheory_Mum_TwoFac_inc_pr_inc
 -- name    : GlobalTheory.Mum.TwoFac.inc_pr_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:29:26.53743+00:00
 -- url     : https://prove2.me/theorems/f02ec003-8541-5652-9e46-269a07104a60

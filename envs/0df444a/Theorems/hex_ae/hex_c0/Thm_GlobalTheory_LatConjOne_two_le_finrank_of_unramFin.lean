@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c0.Thm_GlobalTheory_LatConjOne_two_le_finrank_of_unramFin
 -- name    : GlobalTheory.LatConjOne.two_le_finrank_of_unramFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:31:09.071125+00:00
 -- url     : https://prove2.me/theorems/aec07f2d-e4e8-5e3a-a7ad-a5499fbe43be

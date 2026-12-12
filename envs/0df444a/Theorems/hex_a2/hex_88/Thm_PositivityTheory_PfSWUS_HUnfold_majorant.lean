@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_88.Thm_PositivityTheory_PfSWUS_HUnfold_majorant
 -- name    : PositivityTheory.PfSWUS.HUnfold.majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:19.973017+00:00
 -- url     : https://prove2.me/theorems/a2886971-e4bf-5577-91e2-318a5195b10c

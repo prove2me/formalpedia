@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_17.Thm_GaloisQudits_Review_dual_basis_props
 -- name    : GaloisQudits.Review.dual_basis_props
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:45:48.706464+00:00
 -- url     : https://prove2.me/theorems/ae17f390-9017-563a-8e73-871f1ed65797

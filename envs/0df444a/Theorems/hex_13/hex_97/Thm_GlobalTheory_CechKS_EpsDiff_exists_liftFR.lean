@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_97.Thm_GlobalTheory_CechKS_EpsDiff_exists_liftFR
 -- name    : GlobalTheory.CechKS.EpsDiff.exists_liftFR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:38.63445+00:00
 -- url     : https://prove2.me/theorems/139773a6-a70a-5b9e-beb3-32f00eea7e35

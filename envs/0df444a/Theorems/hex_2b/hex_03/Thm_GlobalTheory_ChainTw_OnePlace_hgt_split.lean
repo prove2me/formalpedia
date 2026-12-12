@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_03.Thm_GlobalTheory_ChainTw_OnePlace_hgt_split
 -- name    : GlobalTheory.ChainTw.OnePlace.hgt_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:11.192173+00:00
 -- url     : https://prove2.me/theorems/2b033a88-d66a-500f-b031-4b74d4cf103d

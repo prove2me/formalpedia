@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_aa.Thm_GlobalTheory_StdRead_CharMul_ring_mul
 -- name    : GlobalTheory.StdRead.CharMul.ring_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:44:21.592949+00:00
 -- url     : https://prove2.me/theorems/f2aa8a80-3ddb-5fdc-a5ee-204e17dec140

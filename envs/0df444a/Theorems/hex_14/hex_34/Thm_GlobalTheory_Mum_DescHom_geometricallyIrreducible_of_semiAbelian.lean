@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_34.Thm_GlobalTheory_Mum_DescHom_geometricallyIrreducible_of_semiAbelian
 -- name    : GlobalTheory.Mum.DescHom.geometricallyIrreducible_of_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:38:08.474599+00:00
 -- url     : https://prove2.me/theorems/1434d6ff-ab6c-5e2b-8f5b-846ddc0eb348

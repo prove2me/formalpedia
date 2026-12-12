@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_49.Thm_GlobalTheory_RowVal_oneAt
 -- name    : GlobalTheory.RowVal.oneAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:40:55.553451+00:00
 -- url     : https://prove2.me/theorems/3a49fa6b-d414-58ea-9973-432d1e889bb8

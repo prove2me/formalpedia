@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_41.Thm_GlobalTheory_AdForm_CocycleSS_cocycle_trivial
 -- name    : GlobalTheory.AdForm.CocycleSS.cocycle_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:03:07.608726+00:00
 -- url     : https://prove2.me/theorems/76410416-dc9c-5ce0-9bb8-a0c5b62db146

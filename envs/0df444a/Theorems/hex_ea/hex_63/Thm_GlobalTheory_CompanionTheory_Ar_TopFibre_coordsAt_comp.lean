@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_63.Thm_GlobalTheory_CompanionTheory_Ar_TopFibre_coordsAt_comp
 -- name    : GlobalTheory.CompanionTheory.Ar.TopFibre.coordsAt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:06:50.687054+00:00
 -- url     : https://prove2.me/theorems/ea632254-3a61-58a2-95fc-2c4b29ad5c7c

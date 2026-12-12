@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_fa.Thm_Formalism_MainNotions_NormalSetCounting_plMon_psiExpP_add
 -- name    : Formalism.MainNotions.NormalSetCounting.plMon_psiExpP_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:01:25.744078+00:00
 -- url     : https://prove2.me/theorems/e0fadd24-9afe-5a92-bce2-dbd58449c184

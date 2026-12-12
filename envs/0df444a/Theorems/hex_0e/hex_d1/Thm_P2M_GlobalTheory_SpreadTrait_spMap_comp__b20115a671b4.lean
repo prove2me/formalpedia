@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_d1.Thm_P2M_GlobalTheory_SpreadTrait_spMap_comp__b20115a671b4
 -- name    : P2M_GlobalTheory_SpreadTrait_spMap_comp__b20115a671b4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:14:46.851509+00:00
 -- url     : https://prove2.me/theorems/0ed1ea84-d47f-5607-9485-ef377433b909

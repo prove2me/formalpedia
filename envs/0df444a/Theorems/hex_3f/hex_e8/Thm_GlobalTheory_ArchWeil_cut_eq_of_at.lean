@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e8.Thm_GlobalTheory_ArchWeil_cut_eq_of_at
 -- name    : GlobalTheory.ArchWeil.cut_eq_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:47.973321+00:00
 -- url     : https://prove2.me/theorems/3fe820e7-9b2d-54f9-86ee-f7bfa13ca015

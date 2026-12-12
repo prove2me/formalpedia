@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_2b.Thm_GlobalTheory_CoefBase_xPt_eq
 -- name    : GlobalTheory.CoefBase.xPt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:54.595067+00:00
 -- url     : https://prove2.me/theorems/d82b3149-1e1e-5080-aca5-7156e87d967a

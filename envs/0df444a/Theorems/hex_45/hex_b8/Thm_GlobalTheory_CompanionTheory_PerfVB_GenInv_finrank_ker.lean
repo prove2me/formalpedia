@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b8.Thm_GlobalTheory_CompanionTheory_PerfVB_GenInv_finrank_ker
 -- name    : GlobalTheory.CompanionTheory.PerfVB.GenInv.finrank_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:26:08.280792+00:00
 -- url     : https://prove2.me/theorems/45b8fc01-6cb8-55b2-9260-2cc0e34930a6

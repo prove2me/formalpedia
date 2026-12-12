@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a9.Thm_GlobalTheory_ColKer_realSubst_top
 -- name    : GlobalTheory.ColKer.realSubst_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:13:26.455828+00:00
 -- url     : https://prove2.me/theorems/65a9d342-ef42-5285-88d4-559a8a718fc2

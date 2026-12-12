@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_42.Thm_SP4Compression_nullHomotopic_sphereMap_extends_to_disk
 -- name    : SP4Compression.nullHomotopic_sphereMap_extends_to_disk
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-12T05:17:40.006439+00:00
 -- url     : https://prove2.me/theorems/36421be8-ca55-5200-a2f9-3ff821b3e764

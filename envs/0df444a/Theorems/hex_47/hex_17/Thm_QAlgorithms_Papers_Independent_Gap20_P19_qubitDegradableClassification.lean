@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_17.Thm_QAlgorithms_Papers_Independent_Gap20_P19_qubitDegradableClassification
 -- name    : QAlgorithms.Papers.Independent.Gap20.P19.qubitDegradableClassification
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T07:30:53.854532+00:00
 -- url     : https://prove2.me/theorems/4717a677-9a96-4084-9390-2d4707970865

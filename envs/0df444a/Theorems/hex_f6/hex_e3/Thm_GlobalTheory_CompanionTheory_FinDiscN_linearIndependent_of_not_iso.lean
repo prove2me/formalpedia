@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_e3.Thm_GlobalTheory_CompanionTheory_FinDiscN_linearIndependent_of_not_iso
 -- name    : GlobalTheory.CompanionTheory.FinDiscN.linearIndependent_of_not_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:29:39.922557+00:00
 -- url     : https://prove2.me/theorems/f6e31b1a-33f3-5907-b439-732ae29e343e

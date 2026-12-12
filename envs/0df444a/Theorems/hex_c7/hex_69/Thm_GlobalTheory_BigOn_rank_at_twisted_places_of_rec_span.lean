@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_69.Thm_GlobalTheory_BigOn_rank_at_twisted_places_of_rec_span
 -- name    : GlobalTheory.BigOn.rank_at_twisted_places_of_rec_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:57:54.215166+00:00
 -- url     : https://prove2.me/theorems/c769663f-7c9e-5f8e-8837-d3eae2b40a5b

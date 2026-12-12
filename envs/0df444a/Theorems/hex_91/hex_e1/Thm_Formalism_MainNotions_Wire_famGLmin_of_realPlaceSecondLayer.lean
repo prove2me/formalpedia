@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e1.Thm_Formalism_MainNotions_Wire_famGLmin_of_realPlaceSecondLayer
 -- name    : Formalism.MainNotions.Wire.famGLmin_of_realPlaceSecondLayer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:04:49.108362+00:00
 -- url     : https://prove2.me/theorems/91e1453c-ac40-591f-85ff-4189ade80c56

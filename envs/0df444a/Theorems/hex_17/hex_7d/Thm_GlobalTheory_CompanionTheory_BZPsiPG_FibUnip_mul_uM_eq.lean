@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_7d.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibUnip_mul_uM_eq
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibUnip.mul_uM_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:18.535358+00:00
 -- url     : https://prove2.me/theorems/177db7a7-6f38-58cc-91eb-07994be05f19

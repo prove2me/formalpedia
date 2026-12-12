@@ -42992,7 +42992,7 @@
 {"parent": "GaussMixGated.ExactReal.eq_10", "child": "GaussMixGated_ExactReal_Schedule", "via": ["solution", "statement"]}
 {"parent": "GaussMixGated.ExactReal.eq_12", "child": "GaussMixGated_ExactReal_Schedule", "via": ["solution", "statement"]}
 {"parent": "GaussMixGated.ExactReal.eq_49_50", "child": "GaussMixGated_ExactReal_Filter", "via": ["statement"]}
-{"parent": "GaussMixGated.ExactReal.lemma_3_1", "child": "GaussMixGated_ExactReal_Jet", "via": ["statement"]}
+{"parent": "GaussMixGated.ExactReal.lemma_3_1", "child": "GaussMixGated_ExactReal_Jet", "via": ["solution", "statement"]}
 {"parent": "GaussMixGated.ExactReal.lemma_3_2", "child": "GaussMixGated_ExactReal_Jet", "via": ["solution", "statement"]}
 {"parent": "GaussMixGated.ExactReal.lemma_8_1", "child": "GaussMixGated_ExactReal_Filter", "via": ["statement"]}
 {"parent": "GaussMixGated.ExactReal.proposition_4_1", "child": "GaussMixGated_ExactReal_Compression", "via": ["statement"]}

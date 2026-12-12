@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_a7.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_SmFib_isOpen_stabiliser
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.SmFib.isOpen_stabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:13.443823+00:00
 -- url     : https://prove2.me/theorems/e2a7994d-fc85-56dd-8d64-76e2bbb79454

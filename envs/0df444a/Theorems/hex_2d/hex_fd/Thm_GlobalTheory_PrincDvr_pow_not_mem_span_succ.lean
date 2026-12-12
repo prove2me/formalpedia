@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_fd.Thm_GlobalTheory_PrincDvr_pow_not_mem_span_succ
 -- name    : GlobalTheory.PrincDvr.pow_not_mem_span_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:30:19.310871+00:00
 -- url     : https://prove2.me/theorems/2dfd41cd-af32-5c1e-9fd2-e55d1bc47c78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_eb.Thm_GlobalTheory_LamPairing_psum_one
 -- name    : GlobalTheory.LamPairing.psum_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:27:25.337751+00:00
 -- url     : https://prove2.me/theorems/48eb8d7a-ad73-525d-a4d1-2f2604c974c7

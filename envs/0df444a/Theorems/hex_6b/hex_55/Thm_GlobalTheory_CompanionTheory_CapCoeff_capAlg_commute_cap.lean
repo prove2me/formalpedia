@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_55.Thm_GlobalTheory_CompanionTheory_CapCoeff_capAlg_commute_cap
 -- name    : GlobalTheory.CompanionTheory.CapCoeff.capAlg_commute_cap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:54.999873+00:00
 -- url     : https://prove2.me/theorems/6b557e34-63de-5fe3-880c-d457b7a5f785

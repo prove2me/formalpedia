@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fc.Thm_GlobalTheory_BotInert_domain_triv
 -- name    : GlobalTheory.BotInert.domain_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:13.611379+00:00
 -- url     : https://prove2.me/theorems/85fce572-1ac9-501a-9d05-df631660a810

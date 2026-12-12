@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_29.Thm_GlobalTheory_AdForm_VacSplit_inter_const_mul
 -- name    : GlobalTheory.AdForm.VacSplit.inter_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:45.377098+00:00
 -- url     : https://prove2.me/theorems/7829429e-5d0a-5c3f-8a1c-db9b02ea4442

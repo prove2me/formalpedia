@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_d6.Thm_GlobalTheory_RowLatChi_int_of_mem_latO
 -- name    : GlobalTheory.RowLatChi.int_of_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:16:44.362938+00:00
 -- url     : https://prove2.me/theorems/c9d69717-0230-5415-91b4-3d5164bdaa4d

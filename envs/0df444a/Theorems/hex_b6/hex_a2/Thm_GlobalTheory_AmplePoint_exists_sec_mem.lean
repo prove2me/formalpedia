@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a2.Thm_GlobalTheory_AmplePoint_exists_sec_mem
 -- name    : GlobalTheory.AmplePoint.exists_sec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:24:12.704536+00:00
 -- url     : https://prove2.me/theorems/b6a2f72f-585f-5cc2-a0a6-3b8e8ab0dc97

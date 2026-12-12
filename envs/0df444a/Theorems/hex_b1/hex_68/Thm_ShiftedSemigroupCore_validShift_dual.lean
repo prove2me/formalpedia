@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_68.Thm_ShiftedSemigroupCore_validShift_dual
 -- name    : ShiftedSemigroupCore.validShift_dual
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T07:06:26.293865+00:00
 -- url     : https://prove2.me/theorems/b16803f4-8545-553f-a88e-76f13acbccbf

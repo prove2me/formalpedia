@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_29.Thm_GlobalTheory_CompanionTheory_ConjSat_satConj
 -- name    : GlobalTheory.CompanionTheory.ConjSat.satConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:38:15.545759+00:00
 -- url     : https://prove2.me/theorems/be29be8b-5ea7-5028-a65f-fa61333e3ab0

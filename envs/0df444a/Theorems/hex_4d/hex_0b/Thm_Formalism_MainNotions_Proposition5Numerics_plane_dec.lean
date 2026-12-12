@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_0b.Thm_Formalism_MainNotions_Proposition5Numerics_plane_dec
 -- name    : Formalism.MainNotions.Proposition5Numerics.plane_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:20:58.801998+00:00
 -- url     : https://prove2.me/theorems/4d0b1c47-44ae-563a-9955-e8b868992384

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ec.Thm_GlobalTheory_ArchWeil_cut_mul_eq
 -- name    : GlobalTheory.ArchWeil.cut_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:20:55.99248+00:00
 -- url     : https://prove2.me/theorems/f0ecb7fa-ef62-510e-91e1-05607e35ea71

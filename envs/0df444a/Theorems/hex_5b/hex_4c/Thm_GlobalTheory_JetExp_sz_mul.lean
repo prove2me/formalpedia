@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4c.Thm_GlobalTheory_JetExp_sz_mul
 -- name    : GlobalTheory.JetExp.sz_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:35:39.547156+00:00
 -- url     : https://prove2.me/theorems/5b4c45f6-7ee5-5e11-b0ed-4652980534e2

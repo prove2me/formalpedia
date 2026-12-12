@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f2.Thm_GlobalTheory_SeeSaw_TwLev_coarseBlockIndex_eq_twoBlock
 -- name    : GlobalTheory.SeeSaw.TwLev.coarseBlockIndex_eq_twoBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:43:56.679084+00:00
 -- url     : https://prove2.me/theorems/7ef2724a-c5e3-5676-95ae-6d1f51a9e233

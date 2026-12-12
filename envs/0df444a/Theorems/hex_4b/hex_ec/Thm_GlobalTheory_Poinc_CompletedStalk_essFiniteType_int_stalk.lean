@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ec.Thm_GlobalTheory_Poinc_CompletedStalk_essFiniteType_int_stalk
 -- name    : GlobalTheory.Poinc.CompletedStalk.essFiniteType_int_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:18:34.951595+00:00
 -- url     : https://prove2.me/theorems/4bec8ee7-c00b-5320-9b98-9026c0f7b1a3

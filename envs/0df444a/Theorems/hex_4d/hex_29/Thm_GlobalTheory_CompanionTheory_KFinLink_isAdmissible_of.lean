@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_29.Thm_GlobalTheory_CompanionTheory_KFinLink_isAdmissible_of
 -- name    : GlobalTheory.CompanionTheory.KFinLink.isAdmissible_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:46.657511+00:00
 -- url     : https://prove2.me/theorems/4d2952d4-8c49-5ea5-a410-9b27fc80f10e

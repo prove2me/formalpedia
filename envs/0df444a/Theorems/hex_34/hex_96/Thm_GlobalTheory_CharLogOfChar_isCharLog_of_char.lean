@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_96.Thm_GlobalTheory_CharLogOfChar_isCharLog_of_char
 -- name    : GlobalTheory.CharLogOfChar.isCharLog_of_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:07:21.630927+00:00
 -- url     : https://prove2.me/theorems/3496fcfb-bf8c-505c-96dd-776a47ef2c29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_1b.Thm_GlobalTheory_CompanionTheory_AdelicUnimod_isMulRightInvariant_GA
 -- name    : GlobalTheory.CompanionTheory.AdelicUnimod.isMulRightInvariant_GA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:04:49.17603+00:00
 -- url     : https://prove2.me/theorems/591b9258-9066-559a-881f-d47cf6a3481c

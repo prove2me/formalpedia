@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_20.Thm_CrystallinePoints_Pd_exists_unit
 -- name    : CrystallinePoints.Pd.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:54.241739+00:00
 -- url     : https://prove2.me/theorems/1b202f71-dc02-5418-a795-8f5c87bfca91

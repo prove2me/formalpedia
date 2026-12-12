@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_80.Thm_GlobalTheory_AdForm_LevChiTop_exists_ka
 -- name    : GlobalTheory.AdForm.LevChiTop.exists_ka
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:35.133561+00:00
 -- url     : https://prove2.me/theorems/6480c771-faa9-5e81-aa76-f3f2020a7437

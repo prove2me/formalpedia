@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1f.Thm_GlobalTheory_AffinePointLift_exists_lift
 -- name    : GlobalTheory.AffinePointLift.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:46.674982+00:00
 -- url     : https://prove2.me/theorems/a81f3754-c28b-5214-8256-de4a09c6ff59

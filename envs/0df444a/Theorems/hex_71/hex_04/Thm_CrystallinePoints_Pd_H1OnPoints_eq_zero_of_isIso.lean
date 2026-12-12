@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_04.Thm_CrystallinePoints_Pd_H1OnPoints_eq_zero_of_isIso
 -- name    : CrystallinePoints.Pd.H1OnPoints_eq_zero_of_isIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:43.605894+00:00
 -- url     : https://prove2.me/theorems/71042926-659b-562a-8f67-6b052c5642f2

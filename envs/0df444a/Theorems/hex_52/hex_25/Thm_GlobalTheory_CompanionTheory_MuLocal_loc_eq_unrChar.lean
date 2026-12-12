@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_25.Thm_GlobalTheory_CompanionTheory_MuLocal_loc_eq_unrChar
 -- name    : GlobalTheory.CompanionTheory.MuLocal.loc_eq_unrChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:26.400273+00:00
 -- url     : https://prove2.me/theorems/522556ee-8b88-5a7a-b1d5-521bc60bd0a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_70.Thm_GlobalTheory_FactorPull_unif_pull
 -- name    : GlobalTheory.FactorPull.unif_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:17:47.946241+00:00
 -- url     : https://prove2.me/theorems/47703e5f-b743-5ae8-bf00-3ae4c04a3462

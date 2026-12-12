@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_db.Thm_P2M_GlobalTheory_Mum_DescKP_toS_fst__befe9f5d0344
 -- name    : P2M_GlobalTheory_Mum_DescKP_toS_fst__befe9f5d0344
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:30:46.613607+00:00
 -- url     : https://prove2.me/theorems/88dbb949-6a2f-583b-bbbc-b0fbeb9e1b12

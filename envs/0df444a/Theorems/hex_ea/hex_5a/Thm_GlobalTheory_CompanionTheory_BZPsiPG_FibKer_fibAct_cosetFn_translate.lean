@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5a.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_fibAct_cosetFn_translate
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.fibAct_cosetFn_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:23.588517+00:00
 -- url     : https://prove2.me/theorems/ea5a1d48-bf18-5d50-af66-c759b5563711

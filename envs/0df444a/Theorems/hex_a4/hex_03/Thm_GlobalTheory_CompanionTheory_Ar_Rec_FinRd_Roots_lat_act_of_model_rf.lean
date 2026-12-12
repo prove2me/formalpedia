@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_03.Thm_GlobalTheory_CompanionTheory_Ar_Rec_FinRd_Roots_lat_act_of_model_rf
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.FinRd.Roots.lat_act_of_model_rf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:41.467597+00:00
 -- url     : https://prove2.me/theorems/a403bd16-c1b6-5d34-bb35-121f4dee0a04

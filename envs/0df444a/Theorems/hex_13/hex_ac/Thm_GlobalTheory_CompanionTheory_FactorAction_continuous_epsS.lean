@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ac.Thm_GlobalTheory_CompanionTheory_FactorAction_continuous_epsS
 -- name    : GlobalTheory.CompanionTheory.FactorAction.continuous_epsS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:52.811057+00:00
 -- url     : https://prove2.me/theorems/13acea99-e803-5a0b-b811-51a5d81aa525

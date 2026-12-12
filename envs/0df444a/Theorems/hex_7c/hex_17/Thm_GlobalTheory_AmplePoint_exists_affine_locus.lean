@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_17.Thm_GlobalTheory_AmplePoint_exists_affine_locus
 -- name    : GlobalTheory.AmplePoint.exists_affine_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:33:18.443637+00:00
 -- url     : https://prove2.me/theorems/7c1712c9-7127-5b4a-a3bc-3c1fe6cc1214

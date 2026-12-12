@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_01.Thm_GlobalTheory_CompanionTheory_FinDiscAvg_exists_avg
 -- name    : GlobalTheory.CompanionTheory.FinDiscAvg.exists_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:06:19.066484+00:00
 -- url     : https://prove2.me/theorems/3301371c-b12d-529f-a13e-c93a8d05ddd1

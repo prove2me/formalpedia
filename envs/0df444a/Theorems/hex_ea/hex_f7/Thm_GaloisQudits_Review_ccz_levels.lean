@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f7.Thm_GaloisQudits_Review_ccz_levels
 -- name    : GaloisQudits.Review.ccz_levels
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:44.462828+00:00
 -- url     : https://prove2.me/theorems/eaf7c0fc-3f9c-5ead-a5f4-8b16674c82d1

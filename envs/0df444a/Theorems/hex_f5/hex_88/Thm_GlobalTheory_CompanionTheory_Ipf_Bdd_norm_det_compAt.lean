@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_88.Thm_GlobalTheory_CompanionTheory_Ipf_Bdd_norm_det_compAt
 -- name    : GlobalTheory.CompanionTheory.Ipf.Bdd.norm_det_compAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:08.376747+00:00
 -- url     : https://prove2.me/theorems/f5885d1a-84d0-581e-9a57-ca4e776fe11f

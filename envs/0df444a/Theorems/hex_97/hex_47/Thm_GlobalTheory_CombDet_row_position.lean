@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_47.Thm_GlobalTheory_CombDet_row_position
 -- name    : GlobalTheory.CombDet.row_position
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:29:01.023612+00:00
 -- url     : https://prove2.me/theorems/97478f08-2b16-5a09-8399-fe69b96d6df9

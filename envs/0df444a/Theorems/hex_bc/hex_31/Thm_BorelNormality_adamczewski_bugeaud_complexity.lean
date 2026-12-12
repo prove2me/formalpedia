@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_31.Thm_BorelNormality_adamczewski_bugeaud_complexity
 -- name    : BorelNormality.adamczewski_bugeaud_complexity
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-18T17:10:19.127785+00:00
 -- url     : https://prove2.me/theorems/bc314137-1b88-4fd7-ae2a-da19bb5105dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_13.Thm_GlobalTheory_BesMean_inner_law
 -- name    : GlobalTheory.BesMean.inner_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:56:31.733202+00:00
 -- url     : https://prove2.me/theorems/3713c68d-cc5b-5185-9f4e-f0554e6a018b

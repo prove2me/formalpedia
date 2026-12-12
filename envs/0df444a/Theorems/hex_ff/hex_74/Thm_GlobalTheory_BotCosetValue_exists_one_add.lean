@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_74.Thm_GlobalTheory_BotCosetValue_exists_one_add
 -- name    : GlobalTheory.BotCosetValue.exists_one_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:53:13.458731+00:00
 -- url     : https://prove2.me/theorems/ff74a122-81a1-5140-8305-8a4703cf6115

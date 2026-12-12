@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_29.Thm_GlobalTheory_CarrierGap_pinAt_oneG
 -- name    : GlobalTheory.CarrierGap.pinAt_oneG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:07:56.079604+00:00
 -- url     : https://prove2.me/theorems/3b297e4a-7887-591e-b535-9ea38248d343

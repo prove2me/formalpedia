@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_e5.Thm_GlobalTheory_CechKS_top_le_preimage_of_fst
 -- name    : GlobalTheory.CechKS.top_le_preimage_of_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:34.617863+00:00
 -- url     : https://prove2.me/theorems/7ae5bc6b-0101-5f45-a207-382c031fe3c5

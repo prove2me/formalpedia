@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_78.Thm_GlobalTheory_MiTop_Scale_Glue_mem_intAt_iff
 -- name    : GlobalTheory.MiTop.Scale.Glue.mem_intAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:00.264636+00:00
 -- url     : https://prove2.me/theorems/ff78345a-29c0-5c2c-8522-8bdc57b2d9d6

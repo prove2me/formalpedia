@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_28.Thm_GlobalTheory_CompareOff_splitOffBad_of_mul
 -- name    : GlobalTheory.CompareOff.splitOffBad_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:38.13487+00:00
 -- url     : https://prove2.me/theorems/72287bc0-c9e7-5377-9bfa-a32876209cf4

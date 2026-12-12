@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5b.Thm_GlobalTheory_ArcExtForm_eq_of_diag
 -- name    : GlobalTheory.ArcExtForm.eq_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:39.266865+00:00
 -- url     : https://prove2.me/theorems/ce5baf99-518a-5a21-8a00-0a824be3b2bb

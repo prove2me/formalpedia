@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_54.Thm_GlobalTheory_CompanionTheory_RSecPf_wz_family
 -- name    : GlobalTheory.CompanionTheory.RSecPf.wz_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:23:26.841935+00:00
 -- url     : https://prove2.me/theorems/5254621f-20d0-57be-9226-4c9e2d23e2f1

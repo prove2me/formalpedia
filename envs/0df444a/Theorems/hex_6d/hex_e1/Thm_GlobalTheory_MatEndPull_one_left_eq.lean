@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e1.Thm_GlobalTheory_MatEndPull_one_left_eq
 -- name    : GlobalTheory.MatEndPull.one_left_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:00.16558+00:00
 -- url     : https://prove2.me/theorems/6de1f9a8-6ecc-5530-86ca-cfb72075284a

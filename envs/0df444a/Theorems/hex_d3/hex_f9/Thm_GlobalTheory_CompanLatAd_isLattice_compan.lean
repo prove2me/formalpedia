@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f9.Thm_GlobalTheory_CompanLatAd_isLattice_compan
 -- name    : GlobalTheory.CompanLatAd.isLattice_compan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:26.098089+00:00
 -- url     : https://prove2.me/theorems/d3f91f0d-4fa4-575a-bd93-30c66049883a

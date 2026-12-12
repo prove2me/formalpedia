@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f4.Thm_Formalism_MainNotions_Proposition5Numerics_suppOK_of
 -- name    : Formalism.MainNotions.Proposition5Numerics.suppOK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:14:27.476101+00:00
 -- url     : https://prove2.me/theorems/e2f4eb87-eb08-5b27-94ca-3331c6c52098

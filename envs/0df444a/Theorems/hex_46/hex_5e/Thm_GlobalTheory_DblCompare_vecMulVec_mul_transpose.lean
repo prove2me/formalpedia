@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_5e.Thm_GlobalTheory_DblCompare_vecMulVec_mul_transpose
 -- name    : GlobalTheory.DblCompare.vecMulVec_mul_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:16:01.896179+00:00
 -- url     : https://prove2.me/theorems/465e554b-da73-5704-9c14-0f1f7434d236

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_98.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_SquareSplitPairs_al_of_q
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.SquareSplitPairs.al_of_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:26:10.152288+00:00
 -- url     : https://prove2.me/theorems/6e981f9a-f80f-51e7-9d49-b6cfc106df03

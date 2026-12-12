@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_82.Thm_GlobalTheory_T_grpPullback_points_lift_and_compat_mul_inv
 -- name    : GlobalTheory.T.grpPullback_points_lift_and_compat_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:34.750664+00:00
 -- url     : https://prove2.me/theorems/87828d3e-65ee-56cb-8127-3e4358dc909e

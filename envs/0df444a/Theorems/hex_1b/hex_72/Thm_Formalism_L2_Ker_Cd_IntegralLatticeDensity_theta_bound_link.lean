@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_72.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_theta_bound_link
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.theta_bound_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:17:48.918458+00:00
 -- url     : https://prove2.me/theorems/1b72981b-4a9a-521e-a280-d2549336da4e

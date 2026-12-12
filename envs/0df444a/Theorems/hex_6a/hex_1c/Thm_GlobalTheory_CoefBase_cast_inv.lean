@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_1c.Thm_GlobalTheory_CoefBase_cast_inv
 -- name    : GlobalTheory.CoefBase.cast_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:46.077253+00:00
 -- url     : https://prove2.me/theorems/6a1c1d00-86f9-546d-8ce8-378b72072ff5

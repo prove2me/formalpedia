@@ -1,0 +1,86 @@
+-- Prove2me | Theorems.hex_3a.hex_7c.Thm_GlobalTheory_MiTop_LineAtT_UnitScal_pow
+-- name    : GlobalTheory.MiTop.LineAtT.UnitScal.pow
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-12T09:27:25.57383+00:00
+-- url     : https://prove2.me/theorems/3a7cacde-8a46-53db-82d1-53f926b21606
+-- title:
+--   Unit Scal: pow
+-- statement:
+--   The Unit Scal construction uses the pow property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/PlacedBesselAwayPlaces.lean#L42-L45
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/PlacedBesselAwayPlaces.lean#L42-L45
+
+import Mathlib
+import Definitions.hex_ed.hex_54.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_Placed
+import Definitions.hex_5c.hex_be.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacedP
+import Definitions.hex_96.hex_0a.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsSuppVecLocEq
+import Definitions.hex_f1.hex_99.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_SingleMemGluedIff
+import Definitions.hex_72.hex_4b.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_InverseDifferentPowCompletionTrivialAtSplitPlace
+import Definitions.hex_fc.hex_14.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_InverseDifferentCompletionIffCharacterDual
+import Definitions.hex_f3.hex_50.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsSBesUnscaledDual
+import Definitions.hex_50.hex_35.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_NatCoprimeOfCongrMulOneSubModLevel
+import Definitions.hex_ea.hex_60.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsCoprimeMultiplierOneSubNormCongrZero
+import Definitions.hex_d7.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacua
+import Definitions.hex_1f.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsVTOver
+import Definitions.hex_db.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LineOfGlued
+import Definitions.hex_f9.hex_e3.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MulVecSingleAt
+import Definitions.hex_c4.hex_76.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PlacedBesselAwayPlaces
+import Theorems.hex_63.hex_bb.Thm_Formalism_ELL_FormalGroupPointsParam_Ev_pow
+import Theorems.hex_f3.hex_76.Thm_Formalism_FG_FormalGroupCoefficients_hs
+import Theorems.hex_2f.hex_74.Thm_Formalism_FG_InjVAux_Good_pow
+import Theorems.hex_58.hex_1b.Thm_Formalism_FourierDecayAlt_P_A6x8_Near_pow
+import Theorems.hex_77.hex_5c.Thm_Formalism_FourierDecayAlt_P_AdicNeighbourhood_Near_pow
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_6a.hex_6a.Thm_Formalism_FourierDecayAlt_P_OrbitalIntegralReduction_Bd_pow
+import Theorems.hex_95.hex_36.Thm_Formalism_GM_gammaIntegralityLemmas_AllMono_pow
+import Theorems.hex_03.hex_c9.Thm_Formalism_GM_gammaIntegralityLemmas_IsIntP_pow
+import Theorems.hex_99.hex_db.Thm_Formalism_GradedWeylDivisibility_CoeffHom_pow
+import Theorems.hex_c8.hex_6a.Thm_Formalism_HermitianLattices_ExpSeriesBivariate_ExpSeriesAddition_CT_pow
+import Theorems.hex_75.hex_55.Thm_Formalism_L2_Th1_B_Ph_hs
+import Theorems.hex_7e.hex_89.Thm_Formalism_L2_Th1_C_Clo_CoeffCont_pow
+import Theorems.hex_28.hex_cc.Thm_Formalism_L2_Th1_F_TaylorWp_T_pow
+import Theorems.hex_56.hex_2d.Thm_Formalism_LT_CoeffP_Bd_pow
+import Theorems.hex_b8.hex_3d.Thm_Formalism_LT_LTL_Cong_pow
+import Theorems.hex_11.hex_66.Thm_Formalism_LT_LTL_Near_pow
+import Theorems.hex_d7.hex_82.Thm_Formalism_MainNotions_BridgeLemma_LocGen_pow
+import Theorems.hex_f1.hex_9f.Thm_Formalism_MainNotions_LemmaBAlt_HomD_pow
+import Theorems.hex_10.hex_b6.Thm_Formalism_MainNotions_LowestKTypeMultiplicity_InA_pow
+import Theorems.hex_32.hex_e8.Thm_Formalism_NormUnitaryCountingLemmas_ShearCoefficients_CoeffHom_pow
+import Theorems.hex_d5.hex_a4.Thm_GlobalTheory_AmpleLocal_Sc_pow
+import Theorems.hex_93.hex_91.Thm_GlobalTheory_Cartier_IsRegularFn_pow
+import Theorems.hex_d3.hex_a0.Thm_GlobalTheory_CharVal_MaxV_pow
+import Theorems.hex_80.hex_24.Thm_GlobalTheory_GoodPos_IsU_pow
+import Theorems.hex_ca.hex_b9.Thm_GlobalTheory_HasQExpansion_pow
+import Theorems.hex_52.hex_87.Thm_GlobalTheory_InertParity_Ev_pow
+import Theorems.hex_32.hex_27.Thm_GlobalTheory_IsGenerated_pow
+import Theorems.hex_e8.hex_8f.Thm_GlobalTheory_JetConj_JetRel_pow
+import Theorems.hex_75.hex_cc.Thm_GlobalTheory_LFun_IsHeckeF_pow
+import Theorems.hex_6a.hex_62.Thm_GlobalTheory_Mem_PosDirichlet_pow
+import Theorems.hex_73.hex_dc.Thm_GlobalTheory_MulSplit_IsG_pow
+import Theorems.hex_11.hex_75.Thm_GlobalTheory_PairingLevels_Rep_pow
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped InnerProductSpace TensorProduct
+open Formalism.BasicNotions Formalism.MainNotions Formalism.DivisionValues Formalism.L2 Formalism.L2.DIV Formalism.L2.Indef Formalism.L2.Rows Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Cx Formalism.IndefR.Links
+open Formalism.IndefR.Mult Formalism.IndefR.Datum MeasureTheory NumberField IsDedekindDomain
+open Formalism.L2.SG.RowsJoinPinned Formalism.L2.SG.RowDict Formalism.L2.SG.PoincareInHH.PoincareSetting
+open GlobalTheory.MixModel GlobalTheory.MixPer GlobalTheory.Unf GlobalTheory.MiS GlobalTheory.Core.Mi
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.MiTop GlobalTheory.SeeSaw GlobalTheory.Fam ValuativeRel IsLocalRing GlobalTheory.FinPl
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Matrix
+noncomputable section
+open GlobalTheory GlobalTheory.MiTop GlobalTheory.MiTop.LineAtT
+variable {D : D7}
+
+theorem GlobalTheory.MiTop.LineAtT.UnitScal.pow {v : GlobalTheory.FinPl.Pl D} {s : D.host.E} (hs : UnitScal v s) (n : ℕ) : UnitScal v (s ^ n) := by sorry

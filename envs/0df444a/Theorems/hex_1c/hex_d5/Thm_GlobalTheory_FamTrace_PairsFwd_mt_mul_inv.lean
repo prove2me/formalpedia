@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d5.Thm_GlobalTheory_FamTrace_PairsFwd_mt_mul_inv
 -- name    : GlobalTheory.FamTrace.PairsFwd.mt_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:29:59.976843+00:00
 -- url     : https://prove2.me/theorems/1cd5915d-fb2b-5db9-b721-a66ef257fbb6

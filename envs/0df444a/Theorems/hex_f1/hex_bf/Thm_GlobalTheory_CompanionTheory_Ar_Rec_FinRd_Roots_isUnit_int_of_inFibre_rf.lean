@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_bf.Thm_GlobalTheory_CompanionTheory_Ar_Rec_FinRd_Roots_isUnit_int_of_inFibre_rf
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.FinRd.Roots.isUnit_int_of_inFibre_rf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:44.994868+00:00
 -- url     : https://prove2.me/theorems/f1bfe741-181e-5f47-9276-3772578adfd0

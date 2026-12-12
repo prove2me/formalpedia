@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c5.Thm_GlobalTheory_AdForm_LevChiTop_isExt_iff
 -- name    : GlobalTheory.AdForm.LevChiTop.isExt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:26.736421+00:00
 -- url     : https://prove2.me/theorems/14c570f1-ba48-5b3e-8208-971d2eb25485

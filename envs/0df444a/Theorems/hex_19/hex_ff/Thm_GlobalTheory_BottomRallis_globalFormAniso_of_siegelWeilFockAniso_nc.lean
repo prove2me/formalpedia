@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ff.Thm_GlobalTheory_BottomRallis_globalFormAniso_of_siegelWeilFockAniso_nc
 -- name    : GlobalTheory.BottomRallis.globalFormAniso_of_siegelWeilFockAniso_nc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:28:37.65806+00:00
 -- url     : https://prove2.me/theorems/19ffcfd7-0ccd-5910-a2b0-70f8b08056ad

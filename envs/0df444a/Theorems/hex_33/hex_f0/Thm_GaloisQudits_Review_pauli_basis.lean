@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f0.Thm_GaloisQudits_Review_pauli_basis
 -- name    : GaloisQudits.Review.pauli_basis
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:36.333638+00:00
 -- url     : https://prove2.me/theorems/33f09085-b9e4-55e0-aaf4-a8225170aa12

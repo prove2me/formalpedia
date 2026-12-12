@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_1c.Thm_GlobalTheory_CompanionTheory_CapScal_blkE_inj
 -- name    : GlobalTheory.CompanionTheory.CapScal.blkE_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:57.229206+00:00
 -- url     : https://prove2.me/theorems/2a1cd84e-d2bc-5d15-a655-81e4b36a32fa

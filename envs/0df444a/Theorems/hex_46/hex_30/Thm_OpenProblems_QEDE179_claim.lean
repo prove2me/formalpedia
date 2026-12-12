@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_30.Thm_OpenProblems_QEDE179_claim
 -- name    : OpenProblems.QEDE179.claim
--- status  : Open
+-- status  : Proved
 -- author  : @floration
 -- created : 2026-11-28T10:46:45.754811+00:00
 -- url     : https://prove2.me/theorems/4630e7d2-8c3f-4ae6-bf0d-073c207ec70d

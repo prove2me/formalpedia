@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d0.Thm_GlobalTheory_CompanionTheory_LimV_FdNode_fd_inf
 -- name    : GlobalTheory.CompanionTheory.LimV.FdNode.fd_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:29:29.432859+00:00
 -- url     : https://prove2.me/theorems/d4d07c75-6f03-5a81-aed9-3cccc3cb1d32

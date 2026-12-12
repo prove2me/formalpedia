@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_8b.Thm_SmoothedSimplex_TwoPhase_cor_4_3_3
 -- name    : SmoothedSimplex.TwoPhase.cor_4_3_3
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-04T14:29:10.463516+00:00
 -- url     : https://prove2.me/theorems/d38b8ba0-2693-4d0c-8eda-dbeedff2a667

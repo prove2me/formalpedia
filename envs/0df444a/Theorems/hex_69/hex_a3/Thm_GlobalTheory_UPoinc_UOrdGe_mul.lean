@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a3.Thm_GlobalTheory_UPoinc_UOrdGe_mul
 -- name    : GlobalTheory.UPoinc.UOrdGe.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:14:26.212835+00:00
 -- url     : https://prove2.me/theorems/69a3601b-9281-56b8-af09-d7882a2168f6

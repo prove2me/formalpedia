@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_5a.Thm_GlobalTheory_CechKS_mk_algebraMap_eq_mk_baseMap
 -- name    : GlobalTheory.CechKS.mk_algebraMap_eq_mk_baseMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:12.14089+00:00
 -- url     : https://prove2.me/theorems/4a5a5b94-3171-5258-8fbd-b08f0c945f43

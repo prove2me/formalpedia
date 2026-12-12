@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d4.Thm_GlobalTheory_CompanionTheory_TwY_ThInv_Eop_apply
 -- name    : GlobalTheory.CompanionTheory.TwY.ThInv.Eop_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:37.185611+00:00
 -- url     : https://prove2.me/theorems/62d4b2ff-858b-5fa7-b8a3-373ad254760a

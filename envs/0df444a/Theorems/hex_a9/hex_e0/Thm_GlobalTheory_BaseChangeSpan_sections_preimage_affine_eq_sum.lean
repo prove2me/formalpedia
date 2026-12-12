@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_e0.Thm_GlobalTheory_BaseChangeSpan_sections_preimage_affine_eq_sum
 -- name    : GlobalTheory.BaseChangeSpan.sections_preimage_affine_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:23:34.228347+00:00
 -- url     : https://prove2.me/theorems/a9e0dec5-315c-5fab-97f8-71bac9de131b

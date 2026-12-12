@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7e.Thm_GlobalTheory_CompanionTheory_Ipf_Bdd_one_le_prod_tauE
 -- name    : GlobalTheory.CompanionTheory.Ipf.Bdd.one_le_prod_tauE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:30.461487+00:00
 -- url     : https://prove2.me/theorems/877e6650-30be-5b9f-9af9-892f6d037872

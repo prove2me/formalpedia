@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_75.Thm_GlobalTheory_Desc_ChartLaw_chart_mulAgree
 -- name    : GlobalTheory.Desc.ChartLaw.chart_mulAgree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:57:39.046977+00:00
 -- url     : https://prove2.me/theorems/3e750f03-8e57-5a7a-9631-9a4444b8281b

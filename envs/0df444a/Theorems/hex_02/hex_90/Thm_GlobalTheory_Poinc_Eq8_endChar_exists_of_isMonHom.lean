@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_90.Thm_GlobalTheory_Poinc_Eq8_endChar_exists_of_isMonHom
 -- name    : GlobalTheory.Poinc.Eq8.endChar_exists_of_isMonHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:18:19.985606+00:00
 -- url     : https://prove2.me/theorems/029067c1-da0e-59d4-896e-28d6aed8f88d

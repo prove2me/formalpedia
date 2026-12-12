@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_76.Thm_CoupledLayerProduct_coupled_layer_tensor
 -- name    : CoupledLayerProduct.coupled_layer_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:48:41.216835+00:00
 -- url     : https://prove2.me/theorems/9f76bff1-6d15-52f8-a734-9acbdc24ac0d

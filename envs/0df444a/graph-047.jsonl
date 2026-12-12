@@ -24095,8 +24095,8 @@
 {"parent": "SmoothedSimplex.Shadow.shadow_size_bound", "child": "SmoothedSimplex_Shadow_gaussian", "via": ["solution", "statement"]}
 {"parent": "SmoothedSimplex.Shadow.shadow_size_bound", "child": "SmoothedSimplex_Shadow_shadow", "via": ["solution", "statement"]}
 {"parent": "SmoothedSimplex.Shadow.shadow_size_bound", "child": "SmoothedSimplex_Shadow_shadowBound", "via": ["solution", "statement"]}
-{"parent": "SmoothedSimplex.TwoPhase.cor_4_3_3", "child": "SmoothedSimplex_TwoPhase_kappaZero", "via": ["statement"]}
-{"parent": "SmoothedSimplex.TwoPhase.cor_4_3_3", "child": "SmoothedSimplex_TwoPhase_shadowBoundD", "via": ["statement"]}
+{"parent": "SmoothedSimplex.TwoPhase.cor_4_3_3", "child": "SmoothedSimplex_TwoPhase_kappaZero", "via": ["solution", "statement"]}
+{"parent": "SmoothedSimplex.TwoPhase.cor_4_3_3", "child": "SmoothedSimplex_TwoPhase_shadowBoundD", "via": ["solution", "statement"]}
 {"parent": "SmoothedSimplex.TwoPhase.cor_5_1_2", "child": "SmoothedSimplex_TwoPhase_kappaZero", "via": ["statement"]}
 {"parent": "SmoothedSimplex.TwoPhase.cor_5_1_2", "child": "SmoothedSimplex_TwoPhase_shadowBoundD", "via": ["statement"]}
 {"parent": "SmoothedSimplex.TwoPhase.cor_5_1_3", "child": "SmoothedSimplex_TwoPhase_kappaZero", "via": ["statement"]}

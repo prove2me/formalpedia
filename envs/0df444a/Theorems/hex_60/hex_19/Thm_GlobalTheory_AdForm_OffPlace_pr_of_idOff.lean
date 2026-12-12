@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_19.Thm_GlobalTheory_AdForm_OffPlace_pr_of_idOff
 -- name    : GlobalTheory.AdForm.OffPlace.pr_of_idOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:23:52.54236+00:00
 -- url     : https://prove2.me/theorems/60191a67-41d6-546e-8eac-be40a7722433

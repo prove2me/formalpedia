@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_29.Thm_GlobalTheory_CompanionTheory_LimV_FdNode_memInd2_of_mem_indSpan
 -- name    : GlobalTheory.CompanionTheory.LimV.FdNode.memInd2_of_mem_indSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:32:19.48432+00:00
 -- url     : https://prove2.me/theorems/e2295aaf-91ce-5c5d-9ac0-19db5f6ef910

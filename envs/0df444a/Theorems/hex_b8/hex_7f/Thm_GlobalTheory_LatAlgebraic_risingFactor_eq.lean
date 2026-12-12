@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_7f.Thm_GlobalTheory_LatAlgebraic_risingFactor_eq
 -- name    : GlobalTheory.LatAlgebraic.risingFactor_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:29:04.865216+00:00
 -- url     : https://prove2.me/theorems/b87f4ba6-7387-5c7a-b05c-5f675baeaae1

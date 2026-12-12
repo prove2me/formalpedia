@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_05.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_FibU_cInd_point
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.FibU.cInd_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:07.082897+00:00
 -- url     : https://prove2.me/theorems/0605d971-a44e-527e-8640-e5077b2245a2

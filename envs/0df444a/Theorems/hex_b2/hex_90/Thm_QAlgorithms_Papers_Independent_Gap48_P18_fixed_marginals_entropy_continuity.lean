@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_90.Thm_QAlgorithms_Papers_Independent_Gap48_P18_fixed_marginals_entropy_continuity
 -- name    : QAlgorithms.Papers.Independent.Gap48.P18.fixed_marginals_entropy_continuity
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T07:46:26.389132+00:00
 -- url     : https://prove2.me/theorems/b2909614-5de9-4b31-880f-a4e3d7c9e6bd

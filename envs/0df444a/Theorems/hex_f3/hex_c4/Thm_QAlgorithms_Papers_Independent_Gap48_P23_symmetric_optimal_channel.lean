@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c4.Thm_QAlgorithms_Papers_Independent_Gap48_P23_symmetric_optimal_channel
 -- name    : QAlgorithms.Papers.Independent.Gap48.P23.symmetric_optimal_channel
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T22:30:08.756304+00:00
 -- url     : https://prove2.me/theorems/f3c4df29-9bc4-4d4b-b5a2-d07d59b2b85e

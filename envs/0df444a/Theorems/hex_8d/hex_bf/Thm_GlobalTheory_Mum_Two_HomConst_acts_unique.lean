@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_bf.Thm_GlobalTheory_Mum_Two_HomConst_acts_unique
 -- name    : GlobalTheory.Mum.Two.HomConst.acts_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:36:28.835262+00:00
 -- url     : https://prove2.me/theorems/8dbf56b4-c0c7-5b2e-aed7-8f2c215631e4

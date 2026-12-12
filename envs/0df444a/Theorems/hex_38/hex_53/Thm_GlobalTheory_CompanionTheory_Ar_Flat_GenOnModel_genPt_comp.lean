@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_53.Thm_GlobalTheory_CompanionTheory_Ar_Flat_GenOnModel_genPt_comp
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.GenOnModel.genPt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:37.307919+00:00
 -- url     : https://prove2.me/theorems/38537dde-5907-5e4c-bb70-b66c04d0c81c

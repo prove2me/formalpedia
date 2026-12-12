@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_39.Thm_GlobalTheory_CompanionTheory_SwUnf_nb_add
 -- name    : GlobalTheory.CompanionTheory.SwUnf.nb_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:35:58.054293+00:00
 -- url     : https://prove2.me/theorems/4b390f46-f8e4-5ec7-8456-4ac945173041

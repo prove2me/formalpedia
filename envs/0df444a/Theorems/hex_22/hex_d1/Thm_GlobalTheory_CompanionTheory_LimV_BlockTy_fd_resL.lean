@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_d1.Thm_GlobalTheory_CompanionTheory_LimV_BlockTy_fd_resL
 -- name    : GlobalTheory.CompanionTheory.LimV.BlockTy.fd_resL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:15.728954+00:00
 -- url     : https://prove2.me/theorems/22d1cfc6-77e9-53cd-b38b-e2895305c435

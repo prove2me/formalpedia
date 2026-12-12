@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_9d.Thm_GlobalTheory_CombsExist_exists_isCombs
 -- name    : GlobalTheory.CombsExist.exists_isCombs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:22:07.134424+00:00
 -- url     : https://prove2.me/theorems/c59df8bc-003f-598b-86bb-e3d3bc520803

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_35.Thm_GlobalTheory_CompanionTheory_FinDiscRepr_exists_repr_point
 -- name    : GlobalTheory.CompanionTheory.FinDiscRepr.exists_repr_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:29:49.285398+00:00
 -- url     : https://prove2.me/theorems/5935dd21-8e32-5d24-8e59-2a993ce2bd2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_24.Thm_GlobalTheory_CombDet_reproducing
 -- name    : GlobalTheory.CombDet.reproducing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:22:15.362339+00:00
 -- url     : https://prove2.me/theorems/5224c321-3e34-582b-9466-c266aa25dc02

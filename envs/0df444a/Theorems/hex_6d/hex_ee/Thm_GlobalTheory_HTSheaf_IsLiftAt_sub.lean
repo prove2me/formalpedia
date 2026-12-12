@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ee.Thm_GlobalTheory_HTSheaf_IsLiftAt_sub
 -- name    : GlobalTheory.HTSheaf.IsLiftAt.sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:44:40.541934+00:00
 -- url     : https://prove2.me/theorems/6dee8003-5b2e-58f1-9083-a6b7567e5994

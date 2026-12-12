@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2f.Thm_GlobalTheory_CompanionTheory_Published_kFiniteVectors_irreducibleUnitary_unitaryGroupPQ
 -- name    : GlobalTheory.CompanionTheory.Published.kFiniteVectors_irreducibleUnitary_unitaryGroupPQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:33.428802+00:00
 -- url     : https://prove2.me/theorems/972fccee-7ac8-56a9-8a3a-0acca6efd3b0

@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for SubspaceTheorem.siegel_roth_davenport_finite_subspaces
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @FormallyCorrect
 -- created : 2026-12-12T05:42:18.147063+00:00
 -- url     : https://prove2.me/submissions/9319d91c-c5da-4a4d-927e-79670d675757
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_14.hex_fa.Def_SubspaceTheorem_compound_lattice

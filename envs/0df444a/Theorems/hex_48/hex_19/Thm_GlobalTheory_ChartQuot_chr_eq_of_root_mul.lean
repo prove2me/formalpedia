@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_19.Thm_GlobalTheory_ChartQuot_chr_eq_of_root_mul
 -- name    : GlobalTheory.ChartQuot.chr_eq_of_root_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:16:06.967037+00:00
 -- url     : https://prove2.me/theorems/4819eb79-2a3a-561b-ae62-1b4a3de50134

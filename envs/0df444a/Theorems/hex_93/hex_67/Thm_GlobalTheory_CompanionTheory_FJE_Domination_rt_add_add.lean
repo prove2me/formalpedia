@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_67.Thm_GlobalTheory_CompanionTheory_FJE_Domination_rt_add_add
 -- name    : GlobalTheory.CompanionTheory.FJE.Domination.rt_add_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:12.560052+00:00
 -- url     : https://prove2.me/theorems/9367d359-d508-512d-bda6-d4b55ccc423d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_1f.Thm_GlobalTheory_Fam_FinData_main
 -- name    : GlobalTheory.Fam.FinData.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:15.454483+00:00
 -- url     : https://prove2.me/theorems/451fd404-a975-5059-bc5c-a88df6186cac

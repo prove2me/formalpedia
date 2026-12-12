@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_29.Thm_GlobalTheory_ColDepth_iInf_le_of_approx
 -- name    : GlobalTheory.ColDepth.iInf_le_of_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:13:11.494065+00:00
 -- url     : https://prove2.me/theorems/b729f3d2-7a37-5a88-9756-e0e08f0cd128

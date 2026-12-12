@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_58.Thm_GlobalTheory_CompanionTheory_RSPlane_lintegral_push
 -- name    : GlobalTheory.CompanionTheory.RSPlane.lintegral_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:01:39.815852+00:00
 -- url     : https://prove2.me/theorems/8e58b90a-0e3d-5c4a-a30c-c99a173df2bd

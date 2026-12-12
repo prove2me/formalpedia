@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_51.Thm_GlobalTheory_FlatPlace_epsV_apply
 -- name    : GlobalTheory.FlatPlace.epsV_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:18:14.851741+00:00
 -- url     : https://prove2.me/theorems/9051900f-62c7-5e50-9f43-a53d6ddc8318

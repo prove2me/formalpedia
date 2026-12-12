@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_8a.Thm_GlobalTheory_CompanionTheory_Ar_Fan_CMOrd_of_field
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.CMOrd.of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:15:15.073416+00:00
 -- url     : https://prove2.me/theorems/d38a4652-5a35-5070-ad1f-9c0a5ea31c7c

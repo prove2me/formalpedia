@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_09.Thm_GlobalTheory_RowLatChi_fr_neg
 -- name    : GlobalTheory.RowLatChi.fr_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:53.307913+00:00
 -- url     : https://prove2.me/theorems/d7092f73-f8de-5e7e-8809-1fdf8c15a351

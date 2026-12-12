@@ -96306,19 +96306,19 @@
 {"parent": "EulerianLE.Supplement.theorem_40", "child": "EulerianLE_Supplement_orProtocol", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.corollary_14", "child": "EulerianLE_program1", "via": ["statement"]}
 {"parent": "EulerianLE.corollary_15", "child": "EulerianLE_program1", "via": ["statement"]}
-{"parent": "EulerianLE.corollary_34", "child": "EulerianLE_relayTrail", "via": ["statement"]}
+{"parent": "EulerianLE.corollary_34", "child": "EulerianLE_relayTrail", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.lemma_19", "child": "EulerianLE_LReach", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.lemma_19", "child": "EulerianLE_chunkCode", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.lemma_22", "child": "EulerianLE_relayTrail", "via": ["solution", "statement"]}
-{"parent": "EulerianLE.lemma_25", "child": "EulerianLE_relayTrail", "via": ["statement"]}
-{"parent": "EulerianLE.lemma_29", "child": "EulerianLE_relayTrail", "via": ["statement"]}
+{"parent": "EulerianLE.lemma_25", "child": "EulerianLE_relayTrail", "via": ["solution", "statement"]}
+{"parent": "EulerianLE.lemma_29", "child": "EulerianLE_relayTrail", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.lemma_32", "child": "EulerianLE_VNode", "via": ["solution", "statement"]}
-{"parent": "EulerianLE.lemma_36", "child": "EulerianLE_relayTrail", "via": ["statement"]}
+{"parent": "EulerianLE.lemma_36", "child": "EulerianLE_relayTrail", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.lemma_37", "child": "EulerianLE_program1", "via": ["statement"]}
 {"parent": "EulerianLE.lemma_4", "child": "EulerianLE_SameCircuit", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.lemma_6", "child": "EulerianLE_IsComposable", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.lemma_7", "child": "EulerianLE_IsComposable", "via": ["solution", "statement"]}
-{"parent": "EulerianLE.theorem_1", "child": "EulerianLE_IsLeaderElectionFor", "via": ["statement"]}
+{"parent": "EulerianLE.theorem_1", "child": "EulerianLE_IsLeaderElectionFor", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.theorem_12", "child": "EulerianLE_ValidConfig", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.theorem_8", "child": "EulerianLE_IsComposable", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.theorem_8", "child": "EulerianLE_LReach", "via": ["solution", "statement"]}

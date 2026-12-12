@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_b8.Thm_GlobalTheory_ClassPtReps_eq_one_of_GQ
 -- name    : GlobalTheory.ClassPtReps.eq_one_of_GQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:10:50.905621+00:00
 -- url     : https://prove2.me/theorems/82b8e749-5d39-5275-9f6c-3ebb12ac996e

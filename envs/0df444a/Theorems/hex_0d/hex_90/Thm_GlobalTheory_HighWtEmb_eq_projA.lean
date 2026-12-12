@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_90.Thm_GlobalTheory_HighWtEmb_eq_projA
 -- name    : GlobalTheory.HighWtEmb.eq_projA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:30:19.985633+00:00
 -- url     : https://prove2.me/theorems/0d9045bb-5f34-5123-a868-c5ad1c3f6e07

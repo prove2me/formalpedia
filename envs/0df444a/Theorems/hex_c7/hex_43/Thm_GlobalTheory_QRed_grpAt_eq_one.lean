@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_43.Thm_GlobalTheory_QRed_grpAt_eq_one
 -- name    : GlobalTheory.QRed.grpAt_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:50:06.566693+00:00
 -- url     : https://prove2.me/theorems/c743c61d-47ec-5a7a-ae85-85cf621a0df5

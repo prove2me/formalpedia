@@ -42407,7 +42407,7 @@
 {"parent": "IsingLTL.BeliefProp.theorem_2_6_bp_convergence", "child": "IsingLTL_BeliefProp_BPIteration", "via": ["solution", "statement"]}
 {"parent": "IsingLTL.BeliefProp.theorem_2_7_local_marginals", "child": "IsingLTL_BeliefProp_BPIteration", "via": ["statement"]}
 {"parent": "IsingLTL.BeliefProp.theorem_2_7_local_marginals", "child": "IsingLTL_BeliefProp_BallApprox", "via": ["statement"]}
-{"parent": "IsingLTL.BeliefProp.theorem_3_1_griffiths", "child": "IsingLTL_BeliefProp_IsingModel", "via": ["statement"]}
+{"parent": "IsingLTL.BeliefProp.theorem_3_1_griffiths", "child": "IsingLTL_BeliefProp_IsingModel", "via": ["solution", "statement"]}
 {"parent": "IsingLTL.BeliefProp.theorem_3_2_ghs", "child": "IsingLTL_BeliefProp_IsingModel", "via": ["solution", "statement"]}
 {"parent": "IsingLTL.BeliefProp.theorem_4_2_boundary_effect", "child": "IsingLTL_BeliefProp_CondIndepTree", "via": ["statement"]}
 {"parent": "IsingLTL.FreeEntropy.corollary_4_5_correlation_decay", "child": "IsingLTL_FreeEntropy_CondIndepTree", "via": ["statement"]}

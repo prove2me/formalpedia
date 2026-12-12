@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_10.Thm_EulerianLE_theorem_12
 -- name    : EulerianLE.theorem_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T17:02:03.761376+00:00
 -- url     : https://prove2.me/theorems/0310bce6-7028-4c89-a1f4-07741318b609

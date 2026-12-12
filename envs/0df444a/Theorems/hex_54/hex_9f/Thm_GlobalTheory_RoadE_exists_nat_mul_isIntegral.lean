@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_9f.Thm_GlobalTheory_RoadE_exists_nat_mul_isIntegral
 -- name    : GlobalTheory.RoadE.exists_nat_mul_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:35:31.850695+00:00
 -- url     : https://prove2.me/theorems/549f1bf7-0649-51c9-af2f-95bf0c171e41

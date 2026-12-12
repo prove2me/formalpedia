@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b4.Thm_GlobalTheory_CompanionTheory_EGlue_Restrict_pairSpace_le_prodSpan
 -- name    : GlobalTheory.CompanionTheory.EGlue.Restrict.pairSpace_le_prodSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:32.546333+00:00
 -- url     : https://prove2.me/theorems/e8b46e24-2f1d-5a08-b31a-d75277c33018

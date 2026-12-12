@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a4.Thm_GlobalTheory_T_closedPoint_range_eq_fixedGroup_image
 -- name    : GlobalTheory.T.closedPoint_range_eq_fixedGroup_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:26:09.802678+00:00
 -- url     : https://prove2.me/theorems/5fa4728e-10f2-58f9-83ef-5723f6ecd9a2

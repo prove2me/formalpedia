@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_2b.Thm_GlobalTheory_DblUnitaryBox_integral_normSq_pos
 -- name    : GlobalTheory.DblUnitaryBox.integral_normSq_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:03:31.781943+00:00
 -- url     : https://prove2.me/theorems/c02bccf5-5e4a-5db4-9e9b-5450ff8dee86

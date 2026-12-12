@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c5.Thm_GlobalTheory_HolUnifSec_differentiableOn_ev
 -- name    : GlobalTheory.HolUnifSec.differentiableOn_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:29:55.042529+00:00
 -- url     : https://prove2.me/theorems/96c53117-4eee-5fb8-a60e-d7407dfb22c5

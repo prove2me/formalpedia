@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_81.Thm_GlobalTheory_BotClassDict_classes_and_stabilisers
 -- name    : GlobalTheory.BotClassDict.classes_and_stabilisers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:37:30.951969+00:00
 -- url     : https://prove2.me/theorems/aa81ae8d-abef-5b0c-8c0d-bbfd6d1e22e3

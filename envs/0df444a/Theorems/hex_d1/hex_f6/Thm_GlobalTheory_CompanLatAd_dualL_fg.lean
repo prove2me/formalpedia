@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f6.Thm_GlobalTheory_CompanLatAd_dualL_fg
 -- name    : GlobalTheory.CompanLatAd.dualL_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:59.593409+00:00
 -- url     : https://prove2.me/theorems/d1f62624-e3ae-5df0-b489-67d8e5be69b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_63.Thm_GlobalTheory_LamPairing_psum_zero
 -- name    : GlobalTheory.LamPairing.psum_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:33:51.33624+00:00
 -- url     : https://prove2.me/theorems/0863053c-b4d0-50ab-aeac-6da6fb94a5ae

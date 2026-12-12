@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f8.Thm_GlobalTheory_CechKS_dlog_transition_iso
 -- name    : GlobalTheory.CechKS.dlog_transition_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:21.177321+00:00
 -- url     : https://prove2.me/theorems/79f8cc19-e82e-53c7-99fe-a60c10b53660

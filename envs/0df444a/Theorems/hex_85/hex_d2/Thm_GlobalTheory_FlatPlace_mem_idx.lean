@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d2.Thm_GlobalTheory_FlatPlace_mem_idx
 -- name    : GlobalTheory.FlatPlace.mem_idx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:20:51.040628+00:00
 -- url     : https://prove2.me/theorems/85d23aed-1283-5460-9765-7b38740f49ea

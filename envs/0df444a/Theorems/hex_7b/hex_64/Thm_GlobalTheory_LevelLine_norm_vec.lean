@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_64.Thm_GlobalTheory_LevelLine_norm_vec
 -- name    : GlobalTheory.LevelLine.norm_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:43.862782+00:00
 -- url     : https://prove2.me/theorems/7b641721-9aab-58d8-a1bb-60db707e783c

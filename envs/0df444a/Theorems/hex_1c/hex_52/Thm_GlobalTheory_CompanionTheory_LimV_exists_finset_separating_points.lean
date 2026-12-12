@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_52.Thm_GlobalTheory_CompanionTheory_LimV_exists_finset_separating_points
 -- name    : GlobalTheory.CompanionTheory.LimV.exists_finset_separating_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:30.599937+00:00
 -- url     : https://prove2.me/theorems/1c52d4da-264e-5b85-ba37-e9eef6b13794

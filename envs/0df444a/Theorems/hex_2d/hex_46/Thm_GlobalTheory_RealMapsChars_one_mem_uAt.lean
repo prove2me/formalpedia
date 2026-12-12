@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_46.Thm_GlobalTheory_RealMapsChars_one_mem_uAt
 -- name    : GlobalTheory.RealMapsChars.one_mem_uAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:32:10.415802+00:00
 -- url     : https://prove2.me/theorems/2d46742a-df5e-5b82-ae03-d097ae923b3f

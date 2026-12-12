@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_80.Thm_GlobalTheory_ApproxZero_dep_le
 -- name    : GlobalTheory.ApproxZero.dep_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:31.754255+00:00
 -- url     : https://prove2.me/theorems/6a80094f-0e49-59ea-a858-aee8099978c5

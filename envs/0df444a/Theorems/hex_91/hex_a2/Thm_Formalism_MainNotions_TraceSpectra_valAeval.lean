@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a2.Thm_Formalism_MainNotions_TraceSpectra_valAeval
 -- name    : Formalism.MainNotions.TraceSpectra.valAeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:32.939799+00:00
 -- url     : https://prove2.me/theorems/91a2a1e5-28a7-5066-babd-fcc5bf518632

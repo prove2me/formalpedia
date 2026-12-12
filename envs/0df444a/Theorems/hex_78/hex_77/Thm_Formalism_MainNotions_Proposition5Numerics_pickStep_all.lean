@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_77.Thm_Formalism_MainNotions_Proposition5Numerics_pickStep_all
 -- name    : Formalism.MainNotions.Proposition5Numerics.pickStep_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:59:11.896821+00:00
 -- url     : https://prove2.me/theorems/7877b318-7ac6-5921-b031-6749dfe25b18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_18.Thm_QAlgorithms_Papers_Independent_Next46_P22_corollary8
 -- name    : QAlgorithms.Papers.Independent.Next46.P22.corollary8
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T13:50:52.492278+00:00
 -- url     : https://prove2.me/theorems/ad18e8a6-f848-4b72-bda1-fd71fcaea440

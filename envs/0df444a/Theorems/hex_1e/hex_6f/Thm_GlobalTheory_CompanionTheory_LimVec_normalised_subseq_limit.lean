@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_6f.Thm_GlobalTheory_CompanionTheory_LimVec_normalised_subseq_limit
 -- name    : GlobalTheory.CompanionTheory.LimVec.normalised_subseq_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:31.758869+00:00
 -- url     : https://prove2.me/theorems/1e6f5b51-4546-54f5-91bc-a6c0d6b3cf0d

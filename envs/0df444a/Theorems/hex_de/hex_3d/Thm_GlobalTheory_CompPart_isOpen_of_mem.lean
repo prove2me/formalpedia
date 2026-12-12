@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3d.Thm_GlobalTheory_CompPart_isOpen_of_mem
 -- name    : GlobalTheory.CompPart.isOpen_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:09:03.181836+00:00
 -- url     : https://prove2.me/theorems/de3d1a9b-15dc-5bd5-85bd-b3f61eb96fb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_43.Thm_GlobalTheory_EisModular_den_ne
 -- name    : GlobalTheory.EisModular.den_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:16:32.461567+00:00
 -- url     : https://prove2.me/theorems/f043ebff-2bea-5a10-b995-f3ce562707b6

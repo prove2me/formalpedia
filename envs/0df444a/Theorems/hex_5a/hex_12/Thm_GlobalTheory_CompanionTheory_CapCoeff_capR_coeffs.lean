@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_12.Thm_GlobalTheory_CompanionTheory_CapCoeff_capR_coeffs
 -- name    : GlobalTheory.CompanionTheory.CapCoeff.capR_coeffs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:58.99613+00:00
 -- url     : https://prove2.me/theorems/5a12ddbc-862a-5a0c-9b07-18cacb98a932

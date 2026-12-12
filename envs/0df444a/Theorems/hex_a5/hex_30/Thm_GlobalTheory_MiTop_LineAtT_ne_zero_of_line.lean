@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_30.Thm_GlobalTheory_MiTop_LineAtT_ne_zero_of_line
 -- name    : GlobalTheory.MiTop.LineAtT.ne_zero_of_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:15:26.814484+00:00
 -- url     : https://prove2.me/theorems/a530b256-cba2-5972-9cb6-9d7a4ee8eabf

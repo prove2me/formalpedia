@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_b2.Thm_P2M_GlobalTheory_HomMum_m__push_e43f9502b31a
 -- name    : P2M_GlobalTheory_HomMum_m__push_e43f9502b31a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:22:37.561772+00:00
 -- url     : https://prove2.me/theorems/27b2dd17-680c-5ba0-bbcd-c27ff70d0dc0

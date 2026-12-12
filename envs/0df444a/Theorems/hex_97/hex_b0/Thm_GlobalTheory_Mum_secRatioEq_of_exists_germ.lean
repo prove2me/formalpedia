@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b0.Thm_GlobalTheory_Mum_secRatioEq_of_exists_germ
 -- name    : GlobalTheory.Mum.secRatioEq_of_exists_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:51.110328+00:00
 -- url     : https://prove2.me/theorems/97b0ab70-4a66-5f79-bcd0-e7e883d44720

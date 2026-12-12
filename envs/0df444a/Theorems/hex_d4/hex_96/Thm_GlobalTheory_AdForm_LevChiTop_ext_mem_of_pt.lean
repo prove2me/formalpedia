@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_96.Thm_GlobalTheory_AdForm_LevChiTop_ext_mem_of_pt
 -- name    : GlobalTheory.AdForm.LevChiTop.ext_mem_of_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:00.227729+00:00
 -- url     : https://prove2.me/theorems/d4968b67-0021-548d-840e-5f0240192561

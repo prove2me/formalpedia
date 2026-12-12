@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_7a.Thm_GlobalTheory_RowVal_defTot_smul
 -- name    : GlobalTheory.RowVal.defTot_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:40:57.545944+00:00
 -- url     : https://prove2.me/theorems/477ad791-b143-54e6-afbf-78321dd9e3c5

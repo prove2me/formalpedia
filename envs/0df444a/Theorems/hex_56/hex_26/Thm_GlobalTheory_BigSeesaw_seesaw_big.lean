@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_26.Thm_GlobalTheory_BigSeesaw_seesaw_big
 -- name    : GlobalTheory.BigSeesaw.seesaw_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:37:50.224645+00:00
 -- url     : https://prove2.me/theorems/5626dfb4-8790-509d-8a2e-4161c6c5d3f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a3.Thm_GlobalTheory_BotInert_emb_mem_iff
 -- name    : GlobalTheory.BotInert.emb_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:33.99876+00:00
 -- url     : https://prove2.me/theorems/44a34d9a-a49e-53be-8493-3af093516422

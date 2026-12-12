@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ce.Thm_GlobalTheory_CechKS_LinTan_le_preimage_of_fst
 -- name    : GlobalTheory.CechKS.LinTan.le_preimage_of_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:53.414026+00:00
 -- url     : https://prove2.me/theorems/98ce6f0a-4b79-529c-a8c8-eeefda935e01

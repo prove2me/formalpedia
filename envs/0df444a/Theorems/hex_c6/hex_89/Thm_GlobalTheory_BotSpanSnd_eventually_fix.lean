@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_89.Thm_GlobalTheory_BotSpanSnd_eventually_fix
 -- name    : GlobalTheory.BotSpanSnd.eventually_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:06:14.756707+00:00
 -- url     : https://prove2.me/theorems/c68973b6-b256-53b5-9214-fbcdcba2207f

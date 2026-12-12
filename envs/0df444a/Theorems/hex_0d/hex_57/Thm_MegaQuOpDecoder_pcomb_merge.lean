@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_57.Thm_MegaQuOpDecoder_pcomb_merge
 -- name    : MegaQuOpDecoder.pcomb_merge
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:26:06.400469+00:00
 -- url     : https://prove2.me/theorems/0d5743aa-b2b7-5993-abb0-3204b84d8c19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_24.Thm_GlobalTheory_FinPl_SuppShift_eps_idAt
 -- name    : GlobalTheory.FinPl.SuppShift.eps_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:18:18.405913+00:00
 -- url     : https://prove2.me/theorems/d524590a-ded5-5e69-94da-2381cb035942

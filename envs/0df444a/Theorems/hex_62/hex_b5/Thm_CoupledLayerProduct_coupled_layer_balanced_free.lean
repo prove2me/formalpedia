@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b5.Thm_CoupledLayerProduct_coupled_layer_balanced_free
 -- name    : CoupledLayerProduct.coupled_layer_balanced_free
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:49:14.412841+00:00
 -- url     : https://prove2.me/theorems/62b579c9-c4c6-5c33-af99-1b114d24b40b

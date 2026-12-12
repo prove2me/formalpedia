@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_24.Thm_GlobalTheory_PolFan_LinOn_fineMean_evalZ
 -- name    : GlobalTheory.PolFan.LinOn.fineMean_evalZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:20.308433+00:00
 -- url     : https://prove2.me/theorems/15244bef-f422-5698-be6c-20423fd8d433

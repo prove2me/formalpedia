@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d2.Thm_GlobalTheory_CompanionTheory_CapCoeff_capAlg_leftInv
 -- name    : GlobalTheory.CompanionTheory.CapCoeff.capAlg_leftInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:03.18641+00:00
 -- url     : https://prove2.me/theorems/03d219f7-ea40-56d0-9b95-1c062000aa4b

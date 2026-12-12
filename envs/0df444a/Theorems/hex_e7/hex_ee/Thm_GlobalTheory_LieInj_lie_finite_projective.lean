@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ee.Thm_GlobalTheory_LieInj_lie_finite_projective
 -- name    : GlobalTheory.LieInj.lie_finite_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:25.676484+00:00
 -- url     : https://prove2.me/theorems/e7ee0518-5883-50ad-b43c-77544d76fea0

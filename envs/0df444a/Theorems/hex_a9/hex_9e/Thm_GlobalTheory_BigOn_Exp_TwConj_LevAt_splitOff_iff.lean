@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_9e.Thm_GlobalTheory_BigOn_Exp_TwConj_LevAt_splitOff_iff
 -- name    : GlobalTheory.BigOn.Exp.TwConj.LevAt.splitOff_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:28.64768+00:00
 -- url     : https://prove2.me/theorems/a99e7987-a4ea-50af-b19c-41bc0ce5dc33

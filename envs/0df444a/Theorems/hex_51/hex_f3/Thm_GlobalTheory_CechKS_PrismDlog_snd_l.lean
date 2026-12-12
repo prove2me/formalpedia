@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_f3.Thm_GlobalTheory_CechKS_PrismDlog_snd_l
 -- name    : GlobalTheory.CechKS.PrismDlog.snd_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:01:47.845685+00:00
 -- url     : https://prove2.me/theorems/51f32b4c-9ebc-5fec-926e-b0d2117c831f

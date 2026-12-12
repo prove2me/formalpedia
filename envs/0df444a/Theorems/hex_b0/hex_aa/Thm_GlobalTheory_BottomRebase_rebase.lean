@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_aa.Thm_GlobalTheory_BottomRebase_rebase
 -- name    : GlobalTheory.BottomRebase.rebase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:58.915524+00:00
 -- url     : https://prove2.me/theorems/b0aac9ee-f49c-5294-950b-ab2777cf697b

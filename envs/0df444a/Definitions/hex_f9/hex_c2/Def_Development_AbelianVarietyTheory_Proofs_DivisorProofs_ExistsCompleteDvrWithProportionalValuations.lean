@@ -1,0 +1,29 @@
+-- Prove2me | Definitions.hex_f9.hex_c2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCompleteDvrWithProportionalValuations
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCompleteDvrWithProportionalValuations
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-12T09:24:49.823709+00:00
+-- url     : https://prove2.me/theorems/f9c2220e-5dac-5eff-b61e-7a32bebdc2b1
+-- title:
+--   Exists Complete Dvr With Proportional Valuations
+-- statement:
+--   Definitions and structural lemmas for Exists Complete Dvr With Proportional Valuations, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsCompleteDvrWithProportionalValuations.lean
+
+import Mathlib
+import Definitions.hex_6e.hex_8a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCdvrDominating
+import Definitions.hex_5e.hex_f2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDvrOfDimOne
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open IsLocalRing
+namespace GlobalTheory.PropDvr
+end GlobalTheory.PropDvr
+
+

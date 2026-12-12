@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_06.Thm_GlobalTheory_LamPairing_finset_fin_two
 -- name    : GlobalTheory.LamPairing.finset_fin_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:29:39.375491+00:00
 -- url     : https://prove2.me/theorems/1b0614f6-9d8f-500d-92de-033b245765b9

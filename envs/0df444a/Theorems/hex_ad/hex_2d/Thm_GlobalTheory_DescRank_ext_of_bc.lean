@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_2d.Thm_GlobalTheory_DescRank_ext_of_bc
 -- name    : GlobalTheory.DescRank.ext_of_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:22:51.82025+00:00
 -- url     : https://prove2.me/theorems/ad2df784-c6da-5b32-a75e-1eb766716993

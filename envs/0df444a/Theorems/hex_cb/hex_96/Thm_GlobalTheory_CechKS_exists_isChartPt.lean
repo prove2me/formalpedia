@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_96.Thm_GlobalTheory_CechKS_exists_isChartPt
 -- name    : GlobalTheory.CechKS.exists_isChartPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:11:52.081408+00:00
 -- url     : https://prove2.me/theorems/cb9670b3-a3b4-5dcc-bcd2-ef196971f150

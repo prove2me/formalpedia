@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e6.Thm_GlobalTheory_CompanionTheory_Ar_Sl_KeyDatum_isLieComb_tanVec_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.isLieComb_tanVec_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:06:37.929485+00:00
 -- url     : https://prove2.me/theorems/dde6772e-ddab-5182-a7d3-1d7e2cc07695

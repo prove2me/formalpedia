@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f1.Thm_GlobalTheory_Mem_Col2_QChi_chiInv_last_eq_char
 -- name    : GlobalTheory.Mem.Col2.QChi.chiInv_last_eq_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:12:28.056657+00:00
 -- url     : https://prove2.me/theorems/b4f1543c-7dcd-58d6-9350-a963d345cb4f

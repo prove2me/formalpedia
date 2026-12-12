@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a8.Thm_GlobalTheory_BottomAct_conj_invT_compAt
 -- name    : GlobalTheory.BottomAct.conj_invT_compAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:04:05.393647+00:00
 -- url     : https://prove2.me/theorems/33a854e3-4885-552e-b2dd-8df1c1e2f699

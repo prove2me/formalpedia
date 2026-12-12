@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_01.Thm_GlobalTheory_Mum_DescHom_ext_of_open
 -- name    : GlobalTheory.Mum.DescHom.ext_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:38:54.404796+00:00
 -- url     : https://prove2.me/theorems/75011706-b2e8-57fd-bb14-6b6dbb74f330

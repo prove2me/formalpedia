@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_22.Thm_GlobalTheory_QuadGenerator_isIntegral_int
 -- name    : GlobalTheory.QuadGenerator.isIntegral_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:22:29.030521+00:00
 -- url     : https://prove2.me/theorems/4622dc18-82aa-58f0-bae0-ba927b4dc299

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_84.Thm_GlobalTheory_ArcChartExt_exists_sab_cancel_id
 -- name    : GlobalTheory.ArcChartExt.exists_sab_cancel_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:17:04.260672+00:00
 -- url     : https://prove2.me/theorems/ab84e21a-7532-5225-97ba-b5cdd622a920

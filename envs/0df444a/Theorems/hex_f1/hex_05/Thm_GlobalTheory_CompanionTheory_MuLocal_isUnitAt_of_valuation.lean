@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_05.Thm_GlobalTheory_CompanionTheory_MuLocal_isUnitAt_of_valuation
 -- name    : GlobalTheory.CompanionTheory.MuLocal.isUnitAt_of_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:57.867574+00:00
 -- url     : https://prove2.me/theorems/f105db3a-38e0-5b97-850d-56cfd1005a77

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a1.Thm_GlobalTheory_FockBottom_kone_stab
 -- name    : GlobalTheory.FockBottom.kone_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:19:30.064007+00:00
 -- url     : https://prove2.me/theorems/08a14fae-6332-5900-80d7-84ec05f6ffe7

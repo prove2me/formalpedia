@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_61.Thm_GlobalTheory_Poinc_Eq8_TorMatchLaws_tor_eq
 -- name    : GlobalTheory.Poinc.Eq8.TorMatchLaws.tor_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:28.950485+00:00
 -- url     : https://prove2.me/theorems/e6618e94-c666-54b7-800e-43c402d3a406

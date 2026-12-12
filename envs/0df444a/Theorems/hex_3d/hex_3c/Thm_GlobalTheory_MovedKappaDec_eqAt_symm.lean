@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_3c.Thm_GlobalTheory_MovedKappaDec_eqAt_symm
 -- name    : GlobalTheory.MovedKappaDec.eqAt_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:14:14.890415+00:00
 -- url     : https://prove2.me/theorems/3d3c28e1-5133-535d-99f9-31ce1df5606f

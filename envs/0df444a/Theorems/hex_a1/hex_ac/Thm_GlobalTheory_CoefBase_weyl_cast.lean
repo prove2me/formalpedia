@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ac.Thm_GlobalTheory_CoefBase_weyl_cast
 -- name    : GlobalTheory.CoefBase.weyl_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:26.304106+00:00
 -- url     : https://prove2.me/theorems/a1ac154c-452a-5758-a41d-1d3676b76051

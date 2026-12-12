@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_86.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Mu_signData_of
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.signData_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:13:16.967683+00:00
 -- url     : https://prove2.me/theorems/cf86253c-3a03-5bbd-9477-461901c58f60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_fd.Thm_Formalism_MainNotions_PairMembershipBlocks_restTr
 -- name    : Formalism.MainNotions.PairMembershipBlocks.restTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:33.109959+00:00
 -- url     : https://prove2.me/theorems/87fdebac-a318-58b6-93a9-7c5550ad66b5

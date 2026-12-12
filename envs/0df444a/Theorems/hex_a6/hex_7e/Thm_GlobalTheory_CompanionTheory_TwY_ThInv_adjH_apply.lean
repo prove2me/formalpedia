@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_7e.Thm_GlobalTheory_CompanionTheory_TwY_ThInv_adjH_apply
 -- name    : GlobalTheory.CompanionTheory.TwY.ThInv.adjH_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:57.43545+00:00
 -- url     : https://prove2.me/theorems/a67ee94b-5ea0-544c-81aa-861ec2b4ff2f

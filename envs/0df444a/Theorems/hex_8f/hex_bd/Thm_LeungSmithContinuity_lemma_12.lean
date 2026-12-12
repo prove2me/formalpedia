@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_bd.Thm_LeungSmithContinuity_lemma_12
 -- name    : LeungSmithContinuity.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:34:14.367693+00:00
 -- url     : https://prove2.me/theorems/8fbd1426-1f2d-50c1-8040-463cde8f093a

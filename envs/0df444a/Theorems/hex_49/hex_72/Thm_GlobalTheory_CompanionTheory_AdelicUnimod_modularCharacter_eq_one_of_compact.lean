@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_72.Thm_GlobalTheory_CompanionTheory_AdelicUnimod_modularCharacter_eq_one_of_compact
 -- name    : GlobalTheory.CompanionTheory.AdelicUnimod.modularCharacter_eq_one_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:06:31.34818+00:00
 -- url     : https://prove2.me/theorems/497298b8-e7a0-53eb-966c-eec9ab6f716d

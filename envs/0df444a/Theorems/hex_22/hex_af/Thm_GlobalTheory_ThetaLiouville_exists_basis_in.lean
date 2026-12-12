@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_af.Thm_GlobalTheory_ThetaLiouville_exists_basis_in
 -- name    : GlobalTheory.ThetaLiouville.exists_basis_in
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:41:49.946395+00:00
 -- url     : https://prove2.me/theorems/22afabe1-0a63-5daf-8a7d-e404aeacb0b8

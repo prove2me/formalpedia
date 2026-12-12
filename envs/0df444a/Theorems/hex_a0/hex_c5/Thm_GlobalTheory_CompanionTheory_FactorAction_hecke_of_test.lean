@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c5.Thm_GlobalTheory_CompanionTheory_FactorAction_hecke_of_test
 -- name    : GlobalTheory.CompanionTheory.FactorAction.hecke_of_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:43.869949+00:00
 -- url     : https://prove2.me/theorems/a0c5c9fa-102a-5758-821a-40d3f19572a4

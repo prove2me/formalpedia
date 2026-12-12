@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b9.Thm_GlobalTheory_LevelLine_val_nat
 -- name    : GlobalTheory.LevelLine.val_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:12:22.860635+00:00
 -- url     : https://prove2.me/theorems/7bb90c3a-64ea-5a01-b773-c94e350122a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8a.Thm_GlobalTheory_AxisTriv_axes_pull
 -- name    : GlobalTheory.AxisTriv.axes_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:23:48.910041+00:00
 -- url     : https://prove2.me/theorems/e38acd9e-dd21-560b-896a-267242fa6433

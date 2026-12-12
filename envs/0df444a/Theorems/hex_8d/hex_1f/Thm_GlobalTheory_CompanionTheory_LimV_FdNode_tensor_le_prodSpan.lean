@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_1f.Thm_GlobalTheory_CompanionTheory_LimV_FdNode_tensor_le_prodSpan
 -- name    : GlobalTheory.CompanionTheory.LimV.FdNode.tensor_le_prodSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:10.225585+00:00
 -- url     : https://prove2.me/theorems/8d1f5666-d685-50b6-b1a7-23a29d8cc767

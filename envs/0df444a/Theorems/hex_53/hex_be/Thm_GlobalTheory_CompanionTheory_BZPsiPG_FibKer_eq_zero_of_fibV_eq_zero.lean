@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_be.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_eq_zero_of_fibV_eq_zero
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.eq_zero_of_fibV_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:52.574397+00:00
 -- url     : https://prove2.me/theorems/53be3f6e-1d30-5a70-9639-2e54723f0ee3

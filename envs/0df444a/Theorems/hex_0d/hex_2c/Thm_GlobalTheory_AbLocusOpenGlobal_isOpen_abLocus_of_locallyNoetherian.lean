@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_2c.Thm_GlobalTheory_AbLocusOpenGlobal_isOpen_abLocus_of_locallyNoetherian
 -- name    : GlobalTheory.AbLocusOpenGlobal.isOpen_abLocus_of_locallyNoetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:50:17.57812+00:00
 -- url     : https://prove2.me/theorems/0d2c44a7-8609-51c2-a39f-1b8e9f4a166e

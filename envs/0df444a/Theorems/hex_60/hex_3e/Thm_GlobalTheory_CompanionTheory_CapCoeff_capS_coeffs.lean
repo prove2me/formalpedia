@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3e.Thm_GlobalTheory_CompanionTheory_CapCoeff_capS_coeffs
 -- name    : GlobalTheory.CompanionTheory.CapCoeff.capS_coeffs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:16.613006+00:00
 -- url     : https://prove2.me/theorems/603e6490-f9fa-576e-a467-1bc8dbf2d783

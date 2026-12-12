@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_44.Thm_GlobalTheory_CompanionTheory_Ar_Sl_KeyDatum_isLieBasis_tanVec
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.isLieBasis_tanVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:06:27.259014+00:00
 -- url     : https://prove2.me/theorems/8e44e316-9069-5272-bf7c-521679a830b3

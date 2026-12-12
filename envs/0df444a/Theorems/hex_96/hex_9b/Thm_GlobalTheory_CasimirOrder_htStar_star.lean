@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9b.Thm_GlobalTheory_CasimirOrder_htStar_star
 -- name    : GlobalTheory.CasimirOrder.htStar_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:56:55.659654+00:00
 -- url     : https://prove2.me/theorems/969babae-a0df-5125-add4-ff5353c9a5f0

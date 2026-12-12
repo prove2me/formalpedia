@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_1e.Thm_GlobalTheory_BigOn_rankAtPlaces_rec
 -- name    : GlobalTheory.BigOn.rankAtPlaces_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:17:12.702989+00:00
 -- url     : https://prove2.me/theorems/d61ebf86-de2a-5129-b31f-17ad53bccfef

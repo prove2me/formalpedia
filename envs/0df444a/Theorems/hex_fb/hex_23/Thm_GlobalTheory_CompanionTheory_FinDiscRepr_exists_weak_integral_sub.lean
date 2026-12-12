@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_23.Thm_GlobalTheory_CompanionTheory_FinDiscRepr_exists_weak_integral_sub
 -- name    : GlobalTheory.CompanionTheory.FinDiscRepr.exists_weak_integral_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:24:24.672889+00:00
 -- url     : https://prove2.me/theorems/fb235e95-779a-5933-b80d-405bb8e5c779

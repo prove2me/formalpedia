@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d3.Thm_GlobalTheory_T_integral_fundamentalDomain_eq_vol_mul_classSum
 -- name    : GlobalTheory.T.integral_fundamentalDomain_eq_vol_mul_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:37:20.306218+00:00
 -- url     : https://prove2.me/theorems/36d30ff0-1c56-5e92-b99c-bb2b742df790

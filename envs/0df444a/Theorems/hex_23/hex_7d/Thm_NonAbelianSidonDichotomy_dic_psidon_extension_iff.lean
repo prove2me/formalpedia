@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_7d.Thm_NonAbelianSidonDichotomy_dic_psidon_extension_iff
 -- name    : NonAbelianSidonDichotomy.dic_psidon_extension_iff
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T04:45:08.034111+00:00
 -- url     : https://prove2.me/theorems/237d6fac-3e2f-5458-aa22-e15dbe5e4a27

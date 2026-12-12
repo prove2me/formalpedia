@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c1.Thm_GlobalTheory_CompanionTheory_Ipf_Bdd_nonempty_tau
 -- name    : GlobalTheory.CompanionTheory.Ipf.Bdd.nonempty_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:45.544276+00:00
 -- url     : https://prove2.me/theorems/2fc1cb4c-9f45-5e3c-8b81-bffc02db9d16

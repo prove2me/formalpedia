@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_94.Thm_Formalism_MainNotions_ColumnSystems_Pf_multidegree_sum_eq_target_degrees
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.multidegree_sum_eq_target_degrees
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:51:39.744219+00:00
 -- url     : https://prove2.me/theorems/9294d3b5-61a5-5aa9-91ad-9ea03cf73952

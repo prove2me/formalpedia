@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ed.Thm_P2M_GlobalTheory_CompanionTheory_EGlue_TensorOne_ap__mul_eca056d687e5
 -- name    : P2M_GlobalTheory_CompanionTheory_EGlue_TensorOne_ap__mul_eca056d687e5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:36.3257+00:00
 -- url     : https://prove2.me/theorems/01ed6593-8fce-5190-b7d4-93a588c50f20

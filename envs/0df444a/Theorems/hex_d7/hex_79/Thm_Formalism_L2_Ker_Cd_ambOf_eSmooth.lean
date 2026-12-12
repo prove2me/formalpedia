@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_79.Thm_Formalism_L2_Ker_Cd_ambOf_eSmooth
 -- name    : Formalism.L2.Ker.Cd.ambOf_eSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:18:19.128457+00:00
 -- url     : https://prove2.me/theorems/d77960a1-566e-521a-a5db-9746283f0858

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d6.Thm_GlobalTheory_CompanionTheory_RSecPf_rsec_family
 -- name    : GlobalTheory.CompanionTheory.RSecPf.rsec_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:21:19.153979+00:00
 -- url     : https://prove2.me/theorems/a6d63f8f-6497-5f43-8d6c-2cc8d8d4279d

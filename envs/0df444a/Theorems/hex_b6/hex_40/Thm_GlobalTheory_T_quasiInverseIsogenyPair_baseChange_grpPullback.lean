@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_40.Thm_GlobalTheory_T_quasiInverseIsogenyPair_baseChange_grpPullback
 -- name    : GlobalTheory.T.quasiInverseIsogenyPair_baseChange_grpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:27.440436+00:00
 -- url     : https://prove2.me/theorems/b6402e52-39ca-5e17-a4bd-bb65e0941a0d

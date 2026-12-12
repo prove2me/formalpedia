@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_9e.Thm_SubspaceTheorem_p_adic_subspace_theorem_fixed_weights
 -- name    : SubspaceTheorem.p_adic_subspace_theorem_fixed_weights
--- status  : Open
+-- status  : Proved
 -- author  : @Shiv__0
 -- created : 2026-11-27T07:17:58.802335+00:00
 -- url     : https://prove2.me/theorems/8e9e8c03-138a-4077-9d34-ca7f6c7837d0

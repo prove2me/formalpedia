@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_29.Thm_GlobalTheory_CompanionTheory_Geo_SncCoords_point_coords
 -- name    : GlobalTheory.CompanionTheory.Geo.SncCoords.point_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:17:55.514332+00:00
 -- url     : https://prove2.me/theorems/23291ecd-a740-586f-8f1d-3704fbdc595a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_3f.Thm_IsingLTL_BeliefProp_theorem_3_1_griffiths
 -- name    : IsingLTL.BeliefProp.theorem_3_1_griffiths
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:16:49.472284+00:00
 -- url     : https://prove2.me/theorems/c03fe000-920e-46d4-a9dd-49ed887502a3

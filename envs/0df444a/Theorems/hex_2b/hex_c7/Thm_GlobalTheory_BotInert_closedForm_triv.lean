@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_c7.Thm_GlobalTheory_BotInert_closedForm_triv
 -- name    : GlobalTheory.BotInert.closedForm_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:33:53.123419+00:00
 -- url     : https://prove2.me/theorems/2bc7baf2-1f16-5e05-afd9-3b9070401777

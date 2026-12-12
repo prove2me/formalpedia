@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_0f.Thm_GlobalTheory_CompanionTheory_FactorAction_selS_conv
 -- name    : GlobalTheory.CompanionTheory.FactorAction.selS_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:02.946871+00:00
 -- url     : https://prove2.me/theorems/c00f747d-f42d-5fc5-b2da-604887800460

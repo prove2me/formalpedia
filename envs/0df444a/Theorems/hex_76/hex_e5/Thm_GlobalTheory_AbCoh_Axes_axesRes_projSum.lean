@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e5.Thm_GlobalTheory_AbCoh_Axes_axesRes_projSum
 -- name    : GlobalTheory.AbCoh.Axes.axesRes_projSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:17:55.31899+00:00
 -- url     : https://prove2.me/theorems/76e5a30a-2cfe-57f6-a9dc-c5e82c9b4520

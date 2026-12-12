@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_67.Thm_GlobalTheory_ThetaNormal_hasTheta_of_smooth
 -- name    : GlobalTheory.ThetaNormal.hasTheta_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:12.961821+00:00
 -- url     : https://prove2.me/theorems/bf6712b8-d511-5d35-8cbe-4eb3169d3361

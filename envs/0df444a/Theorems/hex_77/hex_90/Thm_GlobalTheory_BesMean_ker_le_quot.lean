@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_90.Thm_GlobalTheory_BesMean_ker_le_quot
 -- name    : GlobalTheory.BesMean.ker_le_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:52:22.182658+00:00
 -- url     : https://prove2.me/theorems/77909a77-f0b3-5ddb-ad27-ffbe2f7edcbd

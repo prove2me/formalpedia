@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ef.Thm_DynApproxIdx_Main_native_parse_levels_text_init
 -- name    : DynApproxIdx.Main.native_parse_levels_text_init
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-12T07:06:14.135924+00:00
 -- url     : https://prove2.me/theorems/23efc4c8-1116-5c7d-87c4-0443bef503bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_71.Thm_GlobalTheory_SymReadEx_tame_step
 -- name    : GlobalTheory.SymReadEx.tame_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:42.267263+00:00
 -- url     : https://prove2.me/theorems/35715912-4455-5f2f-b88d-605239c2600b

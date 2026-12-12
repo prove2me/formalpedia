@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_5f.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_SmFib_exists_nhds_translation_invariant
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.SmFib.exists_nhds_translation_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:31.310752+00:00
 -- url     : https://prove2.me/theorems/ca5fc255-56d8-5fe3-a3ca-3b45c1b6136e

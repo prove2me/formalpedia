@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_23.Thm_GlobalTheory_RowVal_givenLevel_inner
 -- name    : GlobalTheory.RowVal.givenLevel_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:41:43.360064+00:00
 -- url     : https://prove2.me/theorems/ed237716-6ecc-5248-9706-c2772962bbd5

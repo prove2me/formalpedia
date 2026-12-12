@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_2c.Thm_GlobalTheory_FinPl_SuppShift_mulVec_latA
 -- name    : GlobalTheory.FinPl.SuppShift.mulVec_latA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:20:27.988523+00:00
 -- url     : https://prove2.me/theorems/ce2c0f93-81ba-577c-9c1d-31fdadd138b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ca.Thm_GlobalTheory_RealMult_LevelPull_liftPt_push
 -- name    : GlobalTheory.RealMult.LevelPull.liftPt_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:34:33.509162+00:00
 -- url     : https://prove2.me/theorems/e4ca5a5e-b5f5-5c18-9fe3-0c72dfa74551

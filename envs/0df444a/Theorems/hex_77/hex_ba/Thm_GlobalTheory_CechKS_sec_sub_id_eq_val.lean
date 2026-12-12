@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ba.Thm_GlobalTheory_CechKS_sec_sub_id_eq_val
 -- name    : GlobalTheory.CechKS.sec_sub_id_eq_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:40.578478+00:00
 -- url     : https://prove2.me/theorems/77ba4883-986e-5130-963c-7c096284171c

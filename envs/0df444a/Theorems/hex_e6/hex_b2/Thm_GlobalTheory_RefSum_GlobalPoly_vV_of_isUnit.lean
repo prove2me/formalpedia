@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b2.Thm_GlobalTheory_RefSum_GlobalPoly_vV_of_isUnit
 -- name    : GlobalTheory.RefSum.GlobalPoly.vV_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:05.938342+00:00
 -- url     : https://prove2.me/theorems/e6b22c0d-8412-521e-b35d-f67481d5e693

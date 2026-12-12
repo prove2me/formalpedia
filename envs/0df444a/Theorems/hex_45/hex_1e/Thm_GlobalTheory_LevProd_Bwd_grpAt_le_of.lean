@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_1e.Thm_GlobalTheory_LevProd_Bwd_grpAt_le_of
 -- name    : GlobalTheory.LevProd.Bwd.grpAt_le_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:34:18.805646+00:00
 -- url     : https://prove2.me/theorems/451e63cf-aa3c-5a94-b2db-22c2963355e9

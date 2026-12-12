@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a5.Thm_AnalyticReference_unif_of
 -- name    : AnalyticReference.unif_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:18:27.630111+00:00
 -- url     : https://prove2.me/theorems/28a5fa4f-5873-57ee-b733-0988c23ce064

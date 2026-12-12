@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_24.Thm_GlobalTheory_MiTop_Scale_isU_of_val
 -- name    : GlobalTheory.MiTop.Scale.isU_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:18:51.184302+00:00
 -- url     : https://prove2.me/theorems/da246773-dcf2-5237-a524-e15085f34867

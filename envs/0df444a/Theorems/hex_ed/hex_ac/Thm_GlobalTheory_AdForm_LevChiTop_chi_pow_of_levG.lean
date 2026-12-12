@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ac.Thm_GlobalTheory_AdForm_LevChiTop_chi_pow_of_levG
 -- name    : GlobalTheory.AdForm.LevChiTop.chi_pow_of_levG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:00.068132+00:00
 -- url     : https://prove2.me/theorems/edac6a18-a28e-59f8-bb1f-8283a6d86cc2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_46.Thm_GlobalTheory_ArcExtForm_exists_lin_q_eq
 -- name    : GlobalTheory.ArcExtForm.exists_lin_q_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:34.355013+00:00
 -- url     : https://prove2.me/theorems/d346c408-5978-5983-9f1d-eea484382826

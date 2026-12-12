@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d6.Thm_GlobalTheory_ClosedPt_exists_max_specializes
 -- name    : GlobalTheory.ClosedPt.exists_max_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:57.486924+00:00
 -- url     : https://prove2.me/theorems/7fd6ba52-66fc-5cd9-a448-93ecbf57514b

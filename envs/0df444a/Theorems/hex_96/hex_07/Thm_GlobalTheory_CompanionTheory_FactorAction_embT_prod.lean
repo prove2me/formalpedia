@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_07.Thm_GlobalTheory_CompanionTheory_FactorAction_embT_prod
 -- name    : GlobalTheory.CompanionTheory.FactorAction.embT_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:29.209761+00:00
 -- url     : https://prove2.me/theorems/9607f244-4156-5ac8-9b8c-19d768b96983

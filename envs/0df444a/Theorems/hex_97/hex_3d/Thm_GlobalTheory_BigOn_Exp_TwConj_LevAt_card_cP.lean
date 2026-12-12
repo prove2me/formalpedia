@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_3d.Thm_GlobalTheory_BigOn_Exp_TwConj_LevAt_card_cP
 -- name    : GlobalTheory.BigOn.Exp.TwConj.LevAt.card_cP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:04.331668+00:00
 -- url     : https://prove2.me/theorems/973d5521-31c7-517f-9cb7-d0082a4b69c0

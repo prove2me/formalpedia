@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d5.Thm_GlobalTheory_CechKS_FormLocal_ev_idLift_sub_eq_sum
 -- name    : GlobalTheory.CechKS.FormLocal.ev_idLift_sub_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:10:23.317948+00:00
 -- url     : https://prove2.me/theorems/71d5ba84-dec6-5144-87bc-f531b6d54b84

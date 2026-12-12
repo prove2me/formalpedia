@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_26.Thm_GlobalTheory_Overlattice_imForm_swap
 -- name    : GlobalTheory.Overlattice.imForm_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:30:35.436424+00:00
 -- url     : https://prove2.me/theorems/9726fdd2-3959-5f2c-a00f-3fa53dd7f26f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_18.Thm_GlobalTheory_CosetRow_symplO_eq_of_half
 -- name    : GlobalTheory.CosetRow.symplO_eq_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:25:32.851987+00:00
 -- url     : https://prove2.me/theorems/b3186e21-c7f5-5e38-a04b-5d7b5d54f6f6

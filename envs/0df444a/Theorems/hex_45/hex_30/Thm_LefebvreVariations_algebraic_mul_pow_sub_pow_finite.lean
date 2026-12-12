@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_30.Thm_LefebvreVariations_algebraic_mul_pow_sub_pow_finite
 -- name    : LefebvreVariations.algebraic_mul_pow_sub_pow_finite
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-24T22:02:57.4303+00:00
 -- url     : https://prove2.me/theorems/4530a6c6-33dd-483c-800d-01b7033687fc

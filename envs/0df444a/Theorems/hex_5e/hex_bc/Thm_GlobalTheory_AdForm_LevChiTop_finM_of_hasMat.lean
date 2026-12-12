@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_bc.Thm_GlobalTheory_AdForm_LevChiTop_finM_of_hasMat
 -- name    : GlobalTheory.AdForm.LevChiTop.finM_of_hasMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:16.500466+00:00
 -- url     : https://prove2.me/theorems/5ebca555-285f-50b1-b563-e7a4f3e70294

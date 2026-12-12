@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_9f.Thm_GlobalTheory_Overlattice_imForm_apply
 -- name    : GlobalTheory.Overlattice.imForm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:42.642057+00:00
 -- url     : https://prove2.me/theorems/db9f5793-7255-5323-bb5b-58d0fbc9b7ee

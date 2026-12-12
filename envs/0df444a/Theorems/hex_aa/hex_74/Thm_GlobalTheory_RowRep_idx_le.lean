@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_74.Thm_GlobalTheory_RowRep_idx_le
 -- name    : GlobalTheory.RowRep.idx_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:25.445478+00:00
 -- url     : https://prove2.me/theorems/aa74b993-e93a-5f5c-a8f5-847cb082d2a9

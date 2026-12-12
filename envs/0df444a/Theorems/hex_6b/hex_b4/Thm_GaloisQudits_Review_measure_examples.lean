@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b4.Thm_GaloisQudits_Review_measure_examples
 -- name    : GaloisQudits.Review.measure_examples
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:45:51.043065+00:00
 -- url     : https://prove2.me/theorems/6bb46c26-f43a-5795-ac07-72407cc91ba3

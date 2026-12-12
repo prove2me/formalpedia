@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_43.Thm_SmallAngleCliffT_proposition_1
 -- name    : SmallAngleCliffT.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:01:48.478555+00:00
 -- url     : https://prove2.me/theorems/0243127a-2b74-5a88-9297-11bbd20ff72a

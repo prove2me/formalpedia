@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_bf.Thm_GlobalTheory_SmallDVR_traceSubring_cancel
 -- name    : GlobalTheory.SmallDVR.traceSubring_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:43:47.71672+00:00
 -- url     : https://prove2.me/theorems/76bf1ab3-b182-5521-9e5d-2a99153c07ae

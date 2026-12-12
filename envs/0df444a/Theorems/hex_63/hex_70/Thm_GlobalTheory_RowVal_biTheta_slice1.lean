@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_70.Thm_GlobalTheory_RowVal_biTheta_slice1
 -- name    : GlobalTheory.RowVal.biTheta_slice1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:38.054304+00:00
 -- url     : https://prove2.me/theorems/6370ad87-1762-5095-bfae-67d83f4a55d7

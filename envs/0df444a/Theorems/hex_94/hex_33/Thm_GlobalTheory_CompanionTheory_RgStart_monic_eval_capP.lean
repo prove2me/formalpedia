@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_33.Thm_GlobalTheory_CompanionTheory_RgStart_monic_eval_capP
 -- name    : GlobalTheory.CompanionTheory.RgStart.monic_eval_capP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:37.134178+00:00
 -- url     : https://prove2.me/theorems/9433d6c8-d821-555f-b1b6-5288ce803e69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_97.Thm_GlobalTheory_CompanionTheory_KFinLink_lieIrr_of
 -- name    : GlobalTheory.CompanionTheory.KFinLink.lieIrr_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:25.660896+00:00
 -- url     : https://prove2.me/theorems/3f97789c-bd6b-5459-ba17-af511d7ac18f

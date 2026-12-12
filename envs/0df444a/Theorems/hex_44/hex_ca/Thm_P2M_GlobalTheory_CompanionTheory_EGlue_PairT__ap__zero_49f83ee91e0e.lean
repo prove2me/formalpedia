@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ca.Thm_P2M_GlobalTheory_CompanionTheory_EGlue_PairT__ap__zero_49f83ee91e0e
 -- name    : P2M_GlobalTheory_CompanionTheory_EGlue_PairT__ap__zero_49f83ee91e0e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:15.453091+00:00
 -- url     : https://prove2.me/theorems/44ca1a65-62dd-5b0c-be58-26ea34c9b26d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_06.Thm_GlobalTheory_CompanionTheory_PerfVB_GenInv_lift_restr
 -- name    : GlobalTheory.CompanionTheory.PerfVB.GenInv.lift_restr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:27:06.452566+00:00
 -- url     : https://prove2.me/theorems/28063625-026c-5192-b47d-36e0393b3349

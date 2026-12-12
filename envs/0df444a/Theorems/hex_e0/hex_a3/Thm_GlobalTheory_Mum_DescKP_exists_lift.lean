@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a3.Thm_GlobalTheory_Mum_DescKP_exists_lift
 -- name    : GlobalTheory.Mum.DescKP.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:50.610887+00:00
 -- url     : https://prove2.me/theorems/e0a32cf9-8df3-557e-af30-3099e5492375

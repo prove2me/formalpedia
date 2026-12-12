@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a5.Thm_QAlgorithms_Papers_Independent_Intakethird100_P42_iidCovering
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P42.iidCovering
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:11:11.29891+00:00
 -- url     : https://prove2.me/theorems/44a55ad6-f515-47f2-a2e7-567f9b049cf1

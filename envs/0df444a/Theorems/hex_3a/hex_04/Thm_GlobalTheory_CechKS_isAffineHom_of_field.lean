@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_04.Thm_GlobalTheory_CechKS_isAffineHom_of_field
 -- name    : GlobalTheory.CechKS.isAffineHom_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:32.844078+00:00
 -- url     : https://prove2.me/theorems/3a047fdc-a4f7-5ab7-acb6-862ab0e8c1a4

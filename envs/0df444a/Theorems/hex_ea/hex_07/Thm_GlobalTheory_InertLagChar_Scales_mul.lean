@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_07.Thm_GlobalTheory_InertLagChar_Scales_mul
 -- name    : GlobalTheory.InertLagChar.Scales.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:15:40.388478+00:00
 -- url     : https://prove2.me/theorems/ea0784ba-09fe-5d12-b7bb-f8f55ac73df6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ad.Thm_QAlgorithms_Papers_Independent_Intakenext100_P35_corollary_3_20
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P35.corollary_3_20
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T05:19:14.624759+00:00
 -- url     : https://prove2.me/theorems/9dada379-707c-4fdc-9dc0-0d8c8a1b3395

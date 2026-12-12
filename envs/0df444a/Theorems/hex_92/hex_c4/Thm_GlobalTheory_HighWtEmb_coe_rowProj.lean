@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c4.Thm_GlobalTheory_HighWtEmb_coe_rowProj
 -- name    : GlobalTheory.HighWtEmb.coe_rowProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:25:21.392741+00:00
 -- url     : https://prove2.me/theorems/92c47eb5-48d7-5774-b5f5-4a290e6f6e59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_91.Thm_GlobalTheory_BotInert_mulVec_mem_latD
 -- name    : GlobalTheory.BotInert.mulVec_mem_latD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:24:43.248919+00:00
 -- url     : https://prove2.me/theorems/22919e96-0708-5001-b4a3-7a131612f8f1

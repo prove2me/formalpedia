@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_3b.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibUnip_map_smInt_translate
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibUnip.map_smInt_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:35.587697+00:00
 -- url     : https://prove2.me/theorems/d73b1f0d-d5de-5e74-ae45-2cbf857ef2b7

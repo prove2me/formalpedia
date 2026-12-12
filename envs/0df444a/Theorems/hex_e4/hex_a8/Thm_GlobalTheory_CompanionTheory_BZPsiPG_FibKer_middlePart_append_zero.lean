@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a8.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_middlePart_append_zero
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.middlePart_append_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:56.656812+00:00
 -- url     : https://prove2.me/theorems/e4a8824f-a146-5399-84e8-155ca9fb85f4

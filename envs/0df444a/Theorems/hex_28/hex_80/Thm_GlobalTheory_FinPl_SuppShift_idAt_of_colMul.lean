@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_80.Thm_GlobalTheory_FinPl_SuppShift_idAt_of_colMul
 -- name    : GlobalTheory.FinPl.SuppShift.idAt_of_colMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:20.022099+00:00
 -- url     : https://prove2.me/theorems/2880bd76-7f56-5399-b35e-3432b68016c9

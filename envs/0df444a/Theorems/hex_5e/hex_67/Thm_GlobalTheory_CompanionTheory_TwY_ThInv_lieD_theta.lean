@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_67.Thm_GlobalTheory_CompanionTheory_TwY_ThInv_lieD_theta
 -- name    : GlobalTheory.CompanionTheory.TwY.ThInv.lieD_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:15:51.330691+00:00
 -- url     : https://prove2.me/theorems/5e67e2a5-5fe1-5e9e-8e60-f756f0f04d46

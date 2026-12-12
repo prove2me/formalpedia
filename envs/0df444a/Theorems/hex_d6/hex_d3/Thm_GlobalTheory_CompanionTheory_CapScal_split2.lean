@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d3.Thm_GlobalTheory_CompanionTheory_CapScal_split2
 -- name    : GlobalTheory.CompanionTheory.CapScal.split2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:11.803315+00:00
 -- url     : https://prove2.me/theorems/d6d3985f-8ef6-5b52-9439-2cfc4283abb6

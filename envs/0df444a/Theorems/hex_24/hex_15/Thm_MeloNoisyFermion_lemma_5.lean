@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_15.Thm_MeloNoisyFermion_lemma_5
 -- name    : MeloNoisyFermion.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:18:43.352495+00:00
 -- url     : https://prove2.me/theorems/24152646-4899-5559-a1d3-98d1aa775f20

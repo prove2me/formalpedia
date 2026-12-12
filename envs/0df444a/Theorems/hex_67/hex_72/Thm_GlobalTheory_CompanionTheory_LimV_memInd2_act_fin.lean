@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_72.Thm_GlobalTheory_CompanionTheory_LimV_memInd2_act_fin
 -- name    : GlobalTheory.CompanionTheory.LimV.memInd2_act_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:44:18.820486+00:00
 -- url     : https://prove2.me/theorems/67723141-be32-5c6e-9ef8-7ac2bf96e2d8

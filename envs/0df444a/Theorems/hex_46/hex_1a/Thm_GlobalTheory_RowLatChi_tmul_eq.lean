@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1a.Thm_GlobalTheory_RowLatChi_tmul_eq
 -- name    : GlobalTheory.RowLatChi.tmul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:24:11.319536+00:00
 -- url     : https://prove2.me/theorems/461a20b4-6e7e-5d25-bf15-15461916179a

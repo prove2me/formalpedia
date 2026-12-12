@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_66.Thm_GlobalTheory_HighWtEmb_atHom_comm
 -- name    : GlobalTheory.HighWtEmb.atHom_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:25:21.928948+00:00
 -- url     : https://prove2.me/theorems/9b6618fb-480a-520b-9a26-b8a37824c530

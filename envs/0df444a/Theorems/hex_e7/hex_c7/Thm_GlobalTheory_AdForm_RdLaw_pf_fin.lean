@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c7.Thm_GlobalTheory_AdForm_RdLaw_pf_fin
 -- name    : GlobalTheory.AdForm.RdLaw.pf_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:12:03.981754+00:00
 -- url     : https://prove2.me/theorems/e7c75519-3d44-5283-97eb-816f0b97e1f1

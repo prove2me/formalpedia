@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_93.Thm_GlobalTheory_AdForm_TopTranslate_infPt_eq_infM
 -- name    : GlobalTheory.AdForm.TopTranslate.infPt_eq_infM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:49:32.004728+00:00
 -- url     : https://prove2.me/theorems/36937182-e7c2-5ee7-89f9-3deff349c199

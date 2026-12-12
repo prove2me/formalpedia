@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c2.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_exists_hpg_mid_levi
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.exists_hpg_mid_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:28.109382+00:00
 -- url     : https://prove2.me/theorems/66c2c85a-e05f-5dd5-9765-1fd63e9cc85c

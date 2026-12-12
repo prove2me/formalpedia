@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_41.Thm_GlobalTheory_MiTop_LineAtT_unitAt_nat
 -- name    : GlobalTheory.MiTop.LineAtT.unitAt_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:11:26.395899+00:00
 -- url     : https://prove2.me/theorems/3441da49-dfd8-5556-b195-28298c60cd4a

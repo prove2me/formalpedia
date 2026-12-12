@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_0d.Thm_GlobalTheory_ConvDistinct_main
 -- name    : GlobalTheory.ConvDistinct.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:58:26.346719+00:00
 -- url     : https://prove2.me/theorems/9b0d63c2-59e5-52d3-92e1-302735b8c11a

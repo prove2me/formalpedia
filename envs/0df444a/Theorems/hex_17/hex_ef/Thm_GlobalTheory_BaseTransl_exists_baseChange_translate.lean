@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ef.Thm_GlobalTheory_BaseTransl_exists_baseChange_translate
 -- name    : GlobalTheory.BaseTransl.exists_baseChange_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:47.511781+00:00
 -- url     : https://prove2.me/theorems/17efac2b-0366-5518-8310-e65201b56da1

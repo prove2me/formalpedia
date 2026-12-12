@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_51.Thm_GlobalTheory_FinPl_SuppShift_smul_latV
 -- name    : GlobalTheory.FinPl.SuppShift.smul_latV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:41.932077+00:00
 -- url     : https://prove2.me/theorems/df51f847-b9ae-5e10-83c3-85875a392ef6

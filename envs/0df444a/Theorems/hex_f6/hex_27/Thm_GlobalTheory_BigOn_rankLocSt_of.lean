@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_27.Thm_GlobalTheory_BigOn_rankLocSt_of
 -- name    : GlobalTheory.BigOn.rankLocSt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:24:19.098726+00:00
 -- url     : https://prove2.me/theorems/f627ae8b-057a-5e94-b4f9-a8d2ca621f05

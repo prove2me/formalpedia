@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_75.Thm_GlobalTheory_LieLift_isLieBasis_cast
 -- name    : GlobalTheory.LieLift.isLieBasis_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:47.770135+00:00
 -- url     : https://prove2.me/theorems/0875e7ad-487a-5d63-93ce-9021272392a6

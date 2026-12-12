@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_53.Thm_GlobalTheory_CompanionTheory_PfSWUS_FockSplit_exists_fin_sum
 -- name    : GlobalTheory.CompanionTheory.PfSWUS.FockSplit.exists_fin_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:54:09.005409+00:00
 -- url     : https://prove2.me/theorems/cb53493b-1426-52df-bf9b-6a80c5914ddb

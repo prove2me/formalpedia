@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_7a.Thm_GlobalTheory_LocMod_PinEx_res_idl
 -- name    : GlobalTheory.LocMod.PinEx.res_idl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:00:02.33665+00:00
 -- url     : https://prove2.me/theorems/177a2355-f10d-5d60-a750-9cc3226d101a

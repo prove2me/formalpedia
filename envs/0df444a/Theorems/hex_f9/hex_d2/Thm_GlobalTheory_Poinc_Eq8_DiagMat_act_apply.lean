@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d2.Thm_GlobalTheory_Poinc_Eq8_DiagMat_act_apply
 -- name    : GlobalTheory.Poinc.Eq8.DiagMat.act_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:21:35.672333+00:00
 -- url     : https://prove2.me/theorems/f9d26bb1-5889-5473-a68f-8c651455807a

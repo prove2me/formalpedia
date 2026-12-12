@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_95.Thm_GlobalTheory_InvAlg_complEquivFun_val
 -- name    : GlobalTheory.InvAlg.complEquivFun_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:42:48.356729+00:00
 -- url     : https://prove2.me/theorems/cc95d93b-c535-57d1-a913-d1f8370a2137

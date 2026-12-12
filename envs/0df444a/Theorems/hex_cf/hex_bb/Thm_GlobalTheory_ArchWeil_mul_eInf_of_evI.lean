@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_bb.Thm_GlobalTheory_ArchWeil_mul_eInf_of_evI
 -- name    : GlobalTheory.ArchWeil.mul_eInf_of_evI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:53.256631+00:00
 -- url     : https://prove2.me/theorems/cfbbb76a-b691-54a0-9624-9108c2822ae7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e3.Thm_QAlgorithms_Papers_Independent_Intakenext100_P09_corollary_3_17
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P09.corollary_3_17
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T23:14:26.883448+00:00
 -- url     : https://prove2.me/theorems/34e38e2b-9a49-4af2-957c-85b2bae08a5f

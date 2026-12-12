@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_1d.Thm_Formalism_MainNotions_Proposition5Numerics_restPick
 -- name    : Formalism.MainNotions.Proposition5Numerics.restPick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:04:13.450907+00:00
 -- url     : https://prove2.me/theorems/031d4646-bbcf-5b50-847e-787475a81012

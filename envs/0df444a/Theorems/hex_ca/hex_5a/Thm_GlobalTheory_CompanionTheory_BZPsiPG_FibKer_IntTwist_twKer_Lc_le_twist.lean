@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_5a.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_IntTwist_twKer_Lc_le_twist
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.IntTwist.twKer_Lc_le_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:44.951327+00:00
 -- url     : https://prove2.me/theorems/ca5a59e7-36f4-59ae-a508-741d85588afe

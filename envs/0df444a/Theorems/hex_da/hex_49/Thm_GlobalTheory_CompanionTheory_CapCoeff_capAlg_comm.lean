@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_49.Thm_GlobalTheory_CompanionTheory_CapCoeff_capAlg_comm
 -- name    : GlobalTheory.CompanionTheory.CapCoeff.capAlg_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:41.813543+00:00
 -- url     : https://prove2.me/theorems/da499247-c5d7-511a-8940-a6c6ec19eaa0

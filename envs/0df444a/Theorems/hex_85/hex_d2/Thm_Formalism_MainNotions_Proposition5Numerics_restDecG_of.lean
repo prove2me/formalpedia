@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d2.Thm_Formalism_MainNotions_Proposition5Numerics_restDecG_of
 -- name    : Formalism.MainNotions.Proposition5Numerics.restDecG_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:10:40.864429+00:00
 -- url     : https://prove2.me/theorems/85d2d831-53e0-5b92-a8b2-fd1c1e103336

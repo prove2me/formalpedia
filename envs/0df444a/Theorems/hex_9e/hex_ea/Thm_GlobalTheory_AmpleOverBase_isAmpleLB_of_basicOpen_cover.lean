@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ea.Thm_GlobalTheory_AmpleOverBase_isAmpleLB_of_basicOpen_cover
 -- name    : GlobalTheory.AmpleOverBase.isAmpleLB_of_basicOpen_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:28:49.443481+00:00
 -- url     : https://prove2.me/theorems/9eea0115-dd6f-5da7-bed4-d2de20a3d46c

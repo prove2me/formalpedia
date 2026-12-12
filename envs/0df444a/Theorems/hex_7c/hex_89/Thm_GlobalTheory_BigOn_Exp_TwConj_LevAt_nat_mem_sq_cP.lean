@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_89.Thm_GlobalTheory_BigOn_Exp_TwConj_LevAt_nat_mem_sq_cP
 -- name    : GlobalTheory.BigOn.Exp.TwConj.LevAt.nat_mem_sq_cP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:39.010708+00:00
 -- url     : https://prove2.me/theorems/7c890aa8-3775-59f2-841a-56bf831ee733

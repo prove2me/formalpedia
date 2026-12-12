@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_7e.Thm_GlobalTheory_CompleteDvrToComplex_norm_le_one_padicComplexInt
 -- name    : GlobalTheory.CompleteDvrToComplex.norm_le_one_padicComplexInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:54.923953+00:00
 -- url     : https://prove2.me/theorems/f47e8acd-e2e7-529b-bcc7-c79056daba81

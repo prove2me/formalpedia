@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_be.Thm_GlobalTheory_T_conjugatesOfRationalThetaLift_from_characterisation
 -- name    : GlobalTheory.T.conjugatesOfRationalThetaLift_from_characterisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T01:07:33.165819+00:00
 -- url     : https://prove2.me/theorems/fabecccd-a4cf-59bd-a28a-4ac71984c0c6

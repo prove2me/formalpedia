@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_1c.Thm_SmallAngleCliffT_eq_27
 -- name    : SmallAngleCliffT.eq_27
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:58:41.813499+00:00
 -- url     : https://prove2.me/theorems/501c903e-d6bb-5f75-842f-16f7860ebff1

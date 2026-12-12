@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_fd.Thm_CrystallinePoints_Pd_triv_translDiff
 -- name    : CrystallinePoints.Pd.triv_translDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:17:18.883348+00:00
 -- url     : https://prove2.me/theorems/c8fd8f3c-2f6b-5f01-8644-32ff2ebae1d7

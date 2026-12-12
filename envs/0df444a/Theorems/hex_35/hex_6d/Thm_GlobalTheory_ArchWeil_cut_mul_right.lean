@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6d.Thm_GlobalTheory_ArchWeil_cut_mul_right
 -- name    : GlobalTheory.ArchWeil.cut_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:00.225476+00:00
 -- url     : https://prove2.me/theorems/356d314c-7d31-58b1-b85a-058f35cbddd6

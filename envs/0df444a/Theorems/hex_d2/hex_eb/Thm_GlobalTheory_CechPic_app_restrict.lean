@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_eb.Thm_GlobalTheory_CechPic_app_restrict
 -- name    : GlobalTheory.CechPic.app_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:20.234046+00:00
 -- url     : https://prove2.me/theorems/d2eb94b2-e790-58d9-ae78-f9635cffdb3f

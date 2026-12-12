@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_17.Thm_GlobalTheory_FinPl_SuppShift_inv_diag
 -- name    : GlobalTheory.FinPl.SuppShift.inv_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:22:25.119071+00:00
 -- url     : https://prove2.me/theorems/8417d58b-a87e-5cc0-9e60-269a144b43b8

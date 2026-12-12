@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_75.Thm_AnalyticReference_locChart
 -- name    : AnalyticReference.locChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:55:23.001458+00:00
 -- url     : https://prove2.me/theorems/777560fa-682b-5a56-9c8a-a27628cda7fd

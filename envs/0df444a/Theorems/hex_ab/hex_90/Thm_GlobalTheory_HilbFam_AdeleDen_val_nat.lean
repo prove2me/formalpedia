@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_90.Thm_GlobalTheory_HilbFam_AdeleDen_val_nat
 -- name    : GlobalTheory.HilbFam.AdeleDen.val_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:29:14.153826+00:00
 -- url     : https://prove2.me/theorems/ab90179c-469e-5dcf-b404-5be4fdd15591

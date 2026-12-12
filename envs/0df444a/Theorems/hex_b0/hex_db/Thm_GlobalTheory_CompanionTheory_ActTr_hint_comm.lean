@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_db.Thm_GlobalTheory_CompanionTheory_ActTr_hint_comm
 -- name    : GlobalTheory.CompanionTheory.ActTr.hint_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:40:43.709821+00:00
 -- url     : https://prove2.me/theorems/b0db1610-04f9-56ef-9416-e54627a4152e

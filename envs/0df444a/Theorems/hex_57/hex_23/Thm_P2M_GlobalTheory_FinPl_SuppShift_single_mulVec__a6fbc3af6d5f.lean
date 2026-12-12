@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_23.Thm_P2M_GlobalTheory_FinPl_SuppShift_single_mulVec__a6fbc3af6d5f
 -- name    : P2M_GlobalTheory_FinPl_SuppShift_single_mulVec__a6fbc3af6d5f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:04.582084+00:00
 -- url     : https://prove2.me/theorems/5723880f-d911-5ee8-8f7c-587f9ad4ab23

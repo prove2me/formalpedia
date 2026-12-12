@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e1.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_volume_cosetSet_ne_zero
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.volume_cosetSet_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:52.408822+00:00
 -- url     : https://prove2.me/theorems/72e1a9f6-5d4b-5a74-8c14-592a0ce478e8

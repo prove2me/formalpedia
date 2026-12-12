@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_90.Thm_GlobalTheory_CompanionTheory_MuLocal_isUnitAt_conj
 -- name    : GlobalTheory.CompanionTheory.MuLocal.isUnitAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:32.07835+00:00
 -- url     : https://prove2.me/theorems/69903ed8-8b7d-5048-ba9a-7bc0d6f4be1a

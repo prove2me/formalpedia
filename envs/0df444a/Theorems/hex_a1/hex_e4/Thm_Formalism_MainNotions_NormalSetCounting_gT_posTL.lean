@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e4.Thm_Formalism_MainNotions_NormalSetCounting_gT_posTL
 -- name    : Formalism.MainNotions.NormalSetCounting.gT_posTL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:28.309662+00:00
 -- url     : https://prove2.me/theorems/a1e49b34-6ac3-5d7d-aa5f-8dd25077af2a

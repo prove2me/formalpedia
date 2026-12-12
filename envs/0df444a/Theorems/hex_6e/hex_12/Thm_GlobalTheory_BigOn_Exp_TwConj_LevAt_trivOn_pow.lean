@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_12.Thm_GlobalTheory_BigOn_Exp_TwConj_LevAt_trivOn_pow
 -- name    : GlobalTheory.BigOn.Exp.TwConj.LevAt.trivOn_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:39.667438+00:00
 -- url     : https://prove2.me/theorems/6e12e47b-4de1-59be-be54-7c38c6a496b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_98.Thm_GlobalTheory_CompanionTheory_Mass_Rank_mass_formula_of_total_mass_one
 -- name    : GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:39:38.054094+00:00
 -- url     : https://prove2.me/theorems/5a982308-4c4b-59e4-a213-33ae400e394d

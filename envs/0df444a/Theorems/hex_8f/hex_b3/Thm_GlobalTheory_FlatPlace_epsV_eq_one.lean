@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b3.Thm_GlobalTheory_FlatPlace_epsV_eq_one
 -- name    : GlobalTheory.FlatPlace.epsV_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:14:22.090322+00:00
 -- url     : https://prove2.me/theorems/8fb3aa37-5e5d-50a1-8f7d-7e8e2d687f91

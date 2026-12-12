@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ae.Thm_MegaQuOpDecoder_nontrivial_pauli_count
 -- name    : MegaQuOpDecoder.nontrivial_pauli_count
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:26:07.029702+00:00
 -- url     : https://prove2.me/theorems/b8ae9e2d-9927-5d4d-b3db-3f5188d06c13

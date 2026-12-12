@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_23.Thm_GlobalTheory_BotClassMeas_integral_eq_vol_mul_classSum
 -- name    : GlobalTheory.BotClassMeas.integral_eq_vol_mul_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:16:29.28039+00:00
 -- url     : https://prove2.me/theorems/e5236a5d-2aa9-550f-ae32-a00353947a65

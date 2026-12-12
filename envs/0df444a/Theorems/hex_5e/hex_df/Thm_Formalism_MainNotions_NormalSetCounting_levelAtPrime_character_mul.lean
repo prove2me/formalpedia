@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_df.Thm_Formalism_MainNotions_NormalSetCounting_levelAtPrime_character_mul
 -- name    : Formalism.MainNotions.NormalSetCounting.levelAtPrime_character_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:49:18.895091+00:00
 -- url     : https://prove2.me/theorems/5edf6f7a-ce36-59c3-9132-93c660c2e176

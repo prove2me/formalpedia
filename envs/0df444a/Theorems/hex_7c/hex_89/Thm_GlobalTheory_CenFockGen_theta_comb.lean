@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_89.Thm_GlobalTheory_CenFockGen_theta_comb
 -- name    : GlobalTheory.CenFockGen.theta_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:29.436184+00:00
 -- url     : https://prove2.me/theorems/7c89b0db-fce4-5978-bfc1-fa540c9d4ab9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_32.Thm_GlobalTheory_FinPl_SuppShift_sandwich_latO
 -- name    : GlobalTheory.FinPl.SuppShift.sandwich_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:24:28.283482+00:00
 -- url     : https://prove2.me/theorems/5e32e428-33d6-590c-b40f-16d766b86b79

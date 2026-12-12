@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_14.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_exists_coset_reps
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.exists_coset_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:07.729621+00:00
 -- url     : https://prove2.me/theorems/d414bceb-fd1e-586d-9465-74c45c3959de

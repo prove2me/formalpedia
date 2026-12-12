@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5a.Thm_GlobalTheory_ArchWeil_det_ne_zero_of_map
 -- name    : GlobalTheory.ArchWeil.det_ne_zero_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:14.832459+00:00
 -- url     : https://prove2.me/theorems/fc5a1288-f244-544b-b36e-927641acd9f6

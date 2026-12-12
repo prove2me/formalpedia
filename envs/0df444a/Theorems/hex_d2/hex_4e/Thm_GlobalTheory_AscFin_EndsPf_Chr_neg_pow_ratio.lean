@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4e.Thm_GlobalTheory_AscFin_EndsPf_Chr_neg_pow_ratio
 -- name    : GlobalTheory.AscFin.EndsPf.Chr.neg_pow_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:17:18.948522+00:00
 -- url     : https://prove2.me/theorems/d24eef64-48e2-50eb-96d3-4fb793e233d8

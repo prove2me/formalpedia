@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e6.Thm_GlobalTheory_LatJet_An_Check_jet_congr
 -- name    : GlobalTheory.LatJet.An.Check.jet_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:10.961586+00:00
 -- url     : https://prove2.me/theorems/d6e69424-054b-5f72-bc69-f785a4688cdf

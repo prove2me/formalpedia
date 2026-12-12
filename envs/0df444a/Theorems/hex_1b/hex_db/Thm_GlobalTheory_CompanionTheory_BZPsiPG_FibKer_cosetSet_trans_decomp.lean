@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_db.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_cosetSet_trans_decomp
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.cosetSet_trans_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:33.192484+00:00
 -- url     : https://prove2.me/theorems/1bdb75a4-a33f-5bbe-801b-d5005726d256

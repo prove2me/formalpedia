@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ed.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_HInterior_exists_form_interior
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.HInterior.exists_form_interior
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:09.028102+00:00
 -- url     : https://prove2.me/theorems/c6ed7ed7-2cb9-560f-b2e0-0521c9574a88

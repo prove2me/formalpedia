@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b4.Thm_GlobalTheory_TwV_FnlAwayCpl_f_eq_on_at
 -- name    : GlobalTheory.TwV.FnlAwayCpl.f_eq_on_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:40:51.103337+00:00
 -- url     : https://prove2.me/theorems/f1b425ae-62dc-562c-90bf-87be9f07b9b7

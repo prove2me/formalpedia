@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_22.Thm_GlobalTheory_CompanionTheory_FactorAction_comm_WT
 -- name    : GlobalTheory.CompanionTheory.FactorAction.comm_WT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:40.843854+00:00
 -- url     : https://prove2.me/theorems/7022b545-8755-523a-8861-b72934b5c808

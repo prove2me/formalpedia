@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ee.Thm_GlobalTheory_LevelUnif_chi_of_eq
 -- name    : GlobalTheory.LevelUnif.chi_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:12:35.093176+00:00
 -- url     : https://prove2.me/theorems/9ceef532-283a-518a-ad0f-07b98f47f11c

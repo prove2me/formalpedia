@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_9f.Thm_GlobalTheory_CechKS_LiftTriv_eps_part_eq_coboundary
 -- name    : GlobalTheory.CechKS.LiftTriv.eps_part_eq_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:07:48.645603+00:00
 -- url     : https://prove2.me/theorems/069f817c-a547-5f53-b876-c4daaa60d931

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_33.Thm_GlobalTheory_BottomRallis_globalFormAnisoAt_frameLat
 -- name    : GlobalTheory.BottomRallis.globalFormAnisoAt_frameLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:39:04.92802+00:00
 -- url     : https://prove2.me/theorems/22331392-0c48-5d65-9b7f-e60413c55fbd

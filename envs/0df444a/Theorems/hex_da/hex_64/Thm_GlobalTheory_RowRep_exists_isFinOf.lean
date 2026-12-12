@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_64.Thm_GlobalTheory_RowRep_exists_isFinOf
 -- name    : GlobalTheory.RowRep.exists_isFinOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:22:24.626997+00:00
 -- url     : https://prove2.me/theorems/da646eba-287c-58b5-b0de-58e445bd1885

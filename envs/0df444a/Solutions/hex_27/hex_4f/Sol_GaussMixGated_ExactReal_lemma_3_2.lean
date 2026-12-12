@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GaussMixGated.ExactReal.lemma_3_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @mathandai2026
 -- created : 2026-12-11T10:28:39.90708+00:00
 -- url     : https://prove2.me/submissions/e54df090-14cc-4510-b0c2-0b8ebda7b1f2
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_d2.hex_07.Def_GaussMixGated_ExactReal_Jet

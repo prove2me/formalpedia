@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e9.Thm_CrystallinePoints_Pd_cv_eq
 -- name    : CrystallinePoints.Pd.cv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:11:29.464292+00:00
 -- url     : https://prove2.me/theorems/56e90210-5dbf-5c56-baa1-c84480f06f68

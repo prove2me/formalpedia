@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3a.Thm_GlobalTheory_LevelLine_int_pr
 -- name    : GlobalTheory.LevelLine.int_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:14:22.53748+00:00
 -- url     : https://prove2.me/theorems/573adf0b-1b79-5b98-afda-0fb49cd6fe0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c8.Thm_GlobalTheory_GenFan_Tri_exists_sab
 -- name    : GlobalTheory.GenFan.Tri.exists_sab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:56:09.154631+00:00
 -- url     : https://prove2.me/theorems/79c8340e-06c0-5cb4-8adf-59628df51f08

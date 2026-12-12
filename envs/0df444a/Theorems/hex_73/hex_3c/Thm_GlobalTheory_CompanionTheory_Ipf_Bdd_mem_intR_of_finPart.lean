@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_3c.Thm_GlobalTheory_CompanionTheory_Ipf_Bdd_mem_intR_of_finPart
 -- name    : GlobalTheory.CompanionTheory.Ipf.Bdd.mem_intR_of_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:48:18.064177+00:00
 -- url     : https://prove2.me/theorems/733c70ca-2bef-564d-984c-c86af0e95f60

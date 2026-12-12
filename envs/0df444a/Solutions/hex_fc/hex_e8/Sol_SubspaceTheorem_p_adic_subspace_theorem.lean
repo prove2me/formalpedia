@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SubspaceTheorem.p_adic_subspace_theorem
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shiv__0
 -- created : 2026-11-27T07:19:42.680484+00:00
 -- url     : https://prove2.me/submissions/a1e348da-8db1-4995-a1c3-1ada578fa9d0
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.NumberTheory.Padics.PadicNumbers
 import Mathlib.RingTheory.Algebraic.Basic

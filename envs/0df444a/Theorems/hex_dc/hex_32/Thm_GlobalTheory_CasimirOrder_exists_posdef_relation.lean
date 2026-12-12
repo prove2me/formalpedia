@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_32.Thm_GlobalTheory_CasimirOrder_exists_posdef_relation
 -- name    : GlobalTheory.CasimirOrder.exists_posdef_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:59.318481+00:00
 -- url     : https://prove2.me/theorems/dc32dcf2-671a-5855-a08b-048a672225e8

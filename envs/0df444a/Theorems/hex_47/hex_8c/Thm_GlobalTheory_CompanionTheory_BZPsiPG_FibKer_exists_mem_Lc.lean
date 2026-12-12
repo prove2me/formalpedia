@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_8c.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_exists_mem_Lc
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.exists_mem_Lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:41.725743+00:00
 -- url     : https://prove2.me/theorems/478cc32f-7cd8-5271-bdf3-8119f2324963

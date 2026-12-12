@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_8c.Thm_GlobalTheory_FinPl_SuppShift_psi_parts
 -- name    : GlobalTheory.FinPl.SuppShift.psi_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:31:44.345181+00:00
 -- url     : https://prove2.me/theorems/d18c7364-d50a-5135-ba90-fb6861ac8879

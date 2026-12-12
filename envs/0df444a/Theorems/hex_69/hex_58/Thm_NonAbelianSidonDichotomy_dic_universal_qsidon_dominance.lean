@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_58.Thm_NonAbelianSidonDichotomy_dic_universal_qsidon_dominance
 -- name    : NonAbelianSidonDichotomy.dic_universal_qsidon_dominance
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T04:45:56.043476+00:00
 -- url     : https://prove2.me/theorems/6958ad50-e2a4-5ac2-a778-9b485a27eb5e

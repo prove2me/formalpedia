@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_04.Thm_GlobalTheory_CompanionTheory_LimV_FdV_continuous_sliceTC
 -- name    : GlobalTheory.CompanionTheory.LimV.FdV.continuous_sliceTC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:23.492927+00:00
 -- url     : https://prove2.me/theorems/59041057-a735-5d9a-a6e5-fb61fdfac4bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b2.Thm_GlobalTheory_CechKS_val_congr
 -- name    : GlobalTheory.CechKS.val_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:56.518003+00:00
 -- url     : https://prove2.me/theorems/f6b271be-7276-5617-b77a-e7ca7224540a

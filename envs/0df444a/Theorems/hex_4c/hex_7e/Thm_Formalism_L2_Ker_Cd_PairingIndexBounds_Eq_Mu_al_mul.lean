@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7e.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Mu_al_mul
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.al_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:50.508886+00:00
 -- url     : https://prove2.me/theorems/4c7eb3e8-e335-5a45-83fb-2028d326aa15

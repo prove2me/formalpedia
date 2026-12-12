@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a6.Thm_GlobalTheory_CechKS_exists_ringHom_add_eps_mul
 -- name    : GlobalTheory.CechKS.exists_ringHom_add_eps_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:59.636499+00:00
 -- url     : https://prove2.me/theorems/35a6ae4c-a26e-5b3d-a24f-e999b6103a1c

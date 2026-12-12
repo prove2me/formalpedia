@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_dc.Thm_GlobalTheory_FinPl_SuppShift_levi_entry
 -- name    : GlobalTheory.FinPl.SuppShift.levi_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:35:38.62101+00:00
 -- url     : https://prove2.me/theorems/47dc46a4-3416-5cfc-bcf7-aaf375ce51c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_0d.Thm_GlobalTheory_HighWtEmb_coef_comm
 -- name    : GlobalTheory.HighWtEmb.coef_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:57.107362+00:00
 -- url     : https://prove2.me/theorems/9e0d14e6-eaf1-5dc8-8ec5-61115673b8cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_7c.Thm_GlobalTheory_CompanionTheory_JoinSatPf_hasSat_of_satV
 -- name    : GlobalTheory.CompanionTheory.JoinSatPf.hasSat_of_satV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:30:01.152775+00:00
 -- url     : https://prove2.me/theorems/317c2463-ac99-5b97-8955-e6e5a28a5557

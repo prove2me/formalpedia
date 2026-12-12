@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_af.Thm_GlobalTheory_PolFan_LinOn_sum_classMin_le
 -- name    : GlobalTheory.PolFan.LinOn.sum_classMin_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:28.48748+00:00
 -- url     : https://prove2.me/theorems/f7af6937-cde6-5eaf-b671-7249ea91f691

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_4a.Thm_GaloisQudits_Review_claim_4
 -- name    : GaloisQudits.Review.claim_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:45:48.722525+00:00
 -- url     : https://prove2.me/theorems/dc4a4bd2-c75f-5a35-9c4e-3f43822fa20d

@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for GlobalTheory.LatJet.An.Check.jet_congr
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-12T08:52:44.288302+00:00
+-- url     : https://prove2.me/submissions/897018a5-fe66-447c-a62b-c5db69065ada
+
+import Mathlib
+import Definitions.hex_56.hex_b3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_JetAnalytic
+import Definitions.hex_4a.hex_61.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GaussManinPeriods_87e8c78d9b49c53c
+import Definitions.hex_87.hex_c2.Def_Development_AbelianVarietyTheory_Definitions_Divisors_StepsNonvacuous
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_79.hex_0e.Thm_GlobalTheory_PullInt_alg
+import Theorems.hex_4a.hex_18.Thm_GlobalTheory_ThetaMul_alg
+import Theorems.hex_03.hex_15.Thm_GlobalTheory_UU_SymSec_alg
+import Theorems.hex_75.hex_4b.Thm_GlobalTheory_WCub_alg
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_e5.hex_45.Thm_ReciprocityTheory_AnForm_R_JacobianCriterionAlt_taylor
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.Semi GlobalTheory.Cris GlobalTheory.DeRham GlobalTheory.RealMult GlobalTheory.CMVal GlobalTheory.LatVal GlobalTheory.PeriodFamily
+open GlobalTheory.IndefiniteRowSideFullHecke.DefiningCoordinates (IsDefSum iterD defCoord polydisc)
+open scoped Classical Topology
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.LatJet GlobalTheory.LatJet.An
+variable {E : Type} [Field E] [NumberField E] {I : Type} [Fintype I] {𝔠 : FracId (FR E)} {φ : I → E →+* ℂ} {L : Set E} {n : ℕ}
+  {T : CxPt 𝔠 φ L} {J : JetRing ℂ I n}
+attribute [instance] Germ.cr Germ.alg
+open GlobalTheory.LatJet.An.Check
+open GlobalTheory.IndefiniteRowSideFullHecke.LatticeNormTransport (IsLatOf)
+namespace GlobalTheory.LatJet.An.Check
+theorem _root_.solution (J : JetRing ℂ I n) {f g : (I → ℂ) → ℂ} (h : f =ᶠ[𝓝 0] g) : jet J f = jet J g := by
+  unfold jet taylor
+  refine Finset.sum_congr rfl fun k _ ↦ Finset.sum_congr rfl fun s _ ↦ ?_
+  rw [(h.iteratedFDeriv ℂ k).eq_of_nhds]
+end GlobalTheory.LatJet.An.Check

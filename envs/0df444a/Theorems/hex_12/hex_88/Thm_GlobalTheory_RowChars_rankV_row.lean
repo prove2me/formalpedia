@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_88.Thm_GlobalTheory_RowChars_rankV_row
 -- name    : GlobalTheory.RowChars.rankV_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:39:29.819527+00:00
 -- url     : https://prove2.me/theorems/1288b03e-c89e-5439-9b14-2fb41c166e86

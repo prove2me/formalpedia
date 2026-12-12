@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d6.Thm_GlobalTheory_BotBigLevel_ker_mul_level
 -- name    : GlobalTheory.BotBigLevel.ker_mul_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:55:54.342836+00:00
 -- url     : https://prove2.me/theorems/e6d6a875-cd2d-56d9-b202-de5f8fdad9e8

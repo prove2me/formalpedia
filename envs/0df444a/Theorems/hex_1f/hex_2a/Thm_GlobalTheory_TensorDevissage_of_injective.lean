@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_2a.Thm_GlobalTheory_TensorDevissage_of_injective
 -- name    : GlobalTheory.TensorDevissage.of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:19:49.61146+00:00
 -- url     : https://prove2.me/theorems/1f2ad31e-2c4b-57ce-8902-0a10b50bbd01

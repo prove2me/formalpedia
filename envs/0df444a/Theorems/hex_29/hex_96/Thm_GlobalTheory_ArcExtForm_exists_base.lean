@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_96.Thm_GlobalTheory_ArcExtForm_exists_base
 -- name    : GlobalTheory.ArcExtForm.exists_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:56.460612+00:00
 -- url     : https://prove2.me/theorems/2996ba77-879a-5639-8b9f-d462731d957e

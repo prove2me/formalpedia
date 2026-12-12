@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_3e.Thm_GlobalTheory_AdForm_RdLaw_finGL_val
 -- name    : GlobalTheory.AdForm.RdLaw.finGL_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:20:34.932391+00:00
 -- url     : https://prove2.me/theorems/e83e18ab-463a-527c-846c-74134cf228e4

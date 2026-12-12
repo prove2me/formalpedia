@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_19.Thm_GlobalTheory_CharKerSub_projS_dot
 -- name    : GlobalTheory.CharKerSub.projS_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:56.495533+00:00
 -- url     : https://prove2.me/theorems/a4198ef7-6d2f-58ca-804d-be46197c6af4

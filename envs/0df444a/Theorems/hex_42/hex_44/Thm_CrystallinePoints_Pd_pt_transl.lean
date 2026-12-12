@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_44.Thm_CrystallinePoints_Pd_pt_transl
 -- name    : CrystallinePoints.Pd.pt_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:18:02.807506+00:00
 -- url     : https://prove2.me/theorems/4244a7e4-f692-583a-940c-2eab825b48e8

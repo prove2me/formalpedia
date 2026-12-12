@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_0d.Thm_GlobalTheory_CompanionTheory_HullExp_lo_act
 -- name    : GlobalTheory.CompanionTheory.HullExp.lo_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:28:09.041594+00:00
 -- url     : https://prove2.me/theorems/7a0da076-8b28-535c-9c12-532adade60c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_8f.Thm_GlobalTheory_CompareOff_singleSeries_transl
 -- name    : GlobalTheory.CompareOff.singleSeries_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:32.120961+00:00
 -- url     : https://prove2.me/theorems/158fabb7-43d3-5821-a7c0-9c1f39bb5d99

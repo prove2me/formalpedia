@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_46.Thm_GlobalTheory_InertLagChar_box_mem_SB
 -- name    : GlobalTheory.InertLagChar.box_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:33:47.79393+00:00
 -- url     : https://prove2.me/theorems/8546ab70-ea9e-5963-b8f5-2848c71f017c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_4f.Thm_GlobalTheory_FactorPull_degAct_pull
 -- name    : GlobalTheory.FactorPull.degAct_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:55.0205+00:00
 -- url     : https://prove2.me/theorems/a64f78c3-79c1-5de6-8d95-2ef2f0904924

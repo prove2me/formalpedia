@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_0f.Thm_QAlgorithms_Papers_Independent_Intakenext100_P56_maximally_entangled_discord
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P56.maximally_entangled_discord
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:53:57.894703+00:00
 -- url     : https://prove2.me/theorems/9a0fb499-557d-4268-80fe-6b62f6cf1d8e

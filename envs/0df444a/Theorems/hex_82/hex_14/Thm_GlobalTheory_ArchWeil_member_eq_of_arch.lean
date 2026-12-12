@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_14.Thm_GlobalTheory_ArchWeil_member_eq_of_arch
 -- name    : GlobalTheory.ArchWeil.member_eq_of_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:49.133917+00:00
 -- url     : https://prove2.me/theorems/8214ac74-bbfe-5633-a967-fe2cb9af1837

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1e.Thm_GlobalTheory_RescaleBimult_pt_add
 -- name    : GlobalTheory.RescaleBimult.pt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:34:54.323844+00:00
 -- url     : https://prove2.me/theorems/e51e7f30-e948-568b-9c7e-474ff3413390

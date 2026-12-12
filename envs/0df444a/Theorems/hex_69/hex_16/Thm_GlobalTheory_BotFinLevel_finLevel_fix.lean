@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_16.Thm_GlobalTheory_BotFinLevel_finLevel_fix
 -- name    : GlobalTheory.BotFinLevel.finLevel_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:15:42.967238+00:00
 -- url     : https://prove2.me/theorems/6916c4da-e4b9-535b-b46a-5f0eac23a439

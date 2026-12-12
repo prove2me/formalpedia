@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_0e.Thm_GlobalTheory_SiegelLawDblTargetF_exists_gaf
 -- name    : GlobalTheory.SiegelLawDblTargetF.exists_gaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:40:05.716497+00:00
 -- url     : https://prove2.me/theorems/250e01ac-dbf4-58b8-82bb-e7e17eb4e2f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_12.Thm_GlobalTheory_HolUnifSec_sub_mem_of_pt_eq
 -- name    : GlobalTheory.HolUnifSec.sub_mem_of_pt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:31:08.496387+00:00
 -- url     : https://prove2.me/theorems/0d12e81f-b405-549f-a0b0-5e1727a2bb47

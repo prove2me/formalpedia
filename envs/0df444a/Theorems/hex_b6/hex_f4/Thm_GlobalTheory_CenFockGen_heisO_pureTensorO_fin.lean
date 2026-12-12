@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f4.Thm_GlobalTheory_CenFockGen_heisO_pureTensorO_fin
 -- name    : GlobalTheory.CenFockGen.heisO_pureTensorO_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:07.043189+00:00
 -- url     : https://prove2.me/theorems/b6f4d91b-daeb-561a-afca-bdfef7f27734

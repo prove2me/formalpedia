@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f4.Thm_syracuse_primitive_word_six_changes
 -- name    : syracuse_primitive_word_six_changes
--- status  : Open
+-- status  : Proved
 -- author  : @FormallyCorrect
 -- created : 2026-12-12T03:21:41.586255+00:00
 -- url     : https://prove2.me/theorems/89f48ae3-8216-5655-9b63-229275f66519

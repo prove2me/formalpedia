@@ -41748,17 +41748,17 @@
 {"parent": "Noba2021.Bridges.diffuseMarkAvoidsExitClock", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
 {"parent": "Noba2021.Bridges.diffuseMarkAvoidsExitClock", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
 {"parent": "Noba2021.Bridges.diffuseMarkAvoidsExitClock", "child": "Kyprianou_Ch06_MarkedPoissonPointProcess", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIoConjOfFive", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FormalDegreeUpperC", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_JEvExistsAndJEvBar", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugatesOfRationalThetaLiftFromCharacterisatio", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GalLiftOfOneMap", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EvInjOfIsModelsOfTie", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefMapNormEquivariantBasisOfFive", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateLiftUniqueAndBaseDatumStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateLiftOfCharacterisationClausesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateCharactersEmbeddingsOfCharacterisationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CentralShiftPhaseConjReadingsFiveClausesStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIoConjOfFive", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FormalDegreeUpperC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_JEvExistsAndJEvBar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugatesOfRationalThetaLiftFromCharacterisatio", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GalLiftOfOneMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EvInjOfIsModelsOfTie", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefMapNormEquivariantBasisOfFive", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateLiftUniqueAndBaseDatumStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateLiftOfCharacterisationClausesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateCharactersEmbeddingsOfCharacterisationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRatLiftFive.conjRatLift5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CentralShiftPhaseConjReadingsFiveClausesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_fourier_index_rational_pair", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsRepSuppSplit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_fourier_index_rational_pair", "child": "UpperTheory.MU.neg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_fourier_index_rational_pair", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_NormSmall", "via": ["solution", "statement"]}

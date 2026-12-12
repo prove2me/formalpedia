@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_85.Thm_GlobalTheory_LatValUnr_sz_mul
 -- name    : GlobalTheory.LatValUnr.sz_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:55.079281+00:00
 -- url     : https://prove2.me/theorems/1585d3c4-e99e-5fa7-bebe-923e860d3419

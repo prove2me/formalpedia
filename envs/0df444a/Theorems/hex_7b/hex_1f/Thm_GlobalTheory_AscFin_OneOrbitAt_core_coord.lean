@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_1f.Thm_GlobalTheory_AscFin_OneOrbitAt_core_coord
 -- name    : GlobalTheory.AscFin.OneOrbitAt.core_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:30.599952+00:00
 -- url     : https://prove2.me/theorems/7b1f4a61-fe17-5d08-93a1-c2ad7bea73f2

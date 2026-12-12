@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e7.Thm_GlobalTheory_CoefBase_cast_realAll
 -- name    : GlobalTheory.CoefBase.cast_realAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:11.487729+00:00
 -- url     : https://prove2.me/theorems/04e7abd8-7d0a-57f1-b022-02b192b8e517

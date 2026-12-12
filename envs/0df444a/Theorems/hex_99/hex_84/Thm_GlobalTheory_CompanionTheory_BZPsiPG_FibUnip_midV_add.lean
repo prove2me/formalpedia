@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_84.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibUnip_midV_add
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibUnip.midV_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:30.466521+00:00
 -- url     : https://prove2.me/theorems/99849643-956c-5586-a0c4-7c08e9d6fb7b

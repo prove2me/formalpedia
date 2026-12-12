@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ff.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_SmFib_range_finite
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.SmFib.range_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:15.533199+00:00
 -- url     : https://prove2.me/theorems/65fff4dc-5cf5-5824-b736-55c2656a4991

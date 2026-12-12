@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_39.Thm_GlobalTheory_ArcNormal_exists_thetaChar_mulVec_ne
 -- name    : GlobalTheory.ArcNormal.exists_thetaChar_mulVec_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:45.699923+00:00
 -- url     : https://prove2.me/theorems/d839556a-6df0-5533-9268-ef8c20290c60

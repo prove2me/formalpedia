@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_bf.Thm_HiddenCodeSampling_proposition_5_2
 -- name    : HiddenCodeSampling.proposition_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:32.430376+00:00
 -- url     : https://prove2.me/theorems/86bf13dd-7313-533c-930e-848b30064d93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5d.Thm_GlobalTheory_CasimirOrder_htStar_mul
 -- name    : GlobalTheory.CasimirOrder.htStar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:39.581043+00:00
 -- url     : https://prove2.me/theorems/1b5d381c-9ab3-573e-a99f-777296a01796

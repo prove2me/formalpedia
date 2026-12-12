@@ -52888,8 +52888,8 @@
 {"parent": "GlobalTheory.CompanionTheory.ThTw.pr_def", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaSumInvariantWeylInvolution", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ThTw.pr_def", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousHalfTr", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS7387", "child": "TCS500_D_Strings", "via": ["statement"]}
-{"parent": "SmallAngleCliffT.eq_27", "child": "SmallAngleCliffT_Basic", "via": ["statement"]}
-{"parent": "SmallAngleCliffT.eq_27", "child": "SmallAngleCliffT_Coefficients", "via": ["statement"]}
+{"parent": "SmallAngleCliffT.eq_27", "child": "SmallAngleCliffT_Basic", "via": ["solution", "statement"]}
+{"parent": "SmallAngleCliffT.eq_27", "child": "SmallAngleCliffT_Coefficients", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS6511", "child": "TCS500_C_Machines", "via": ["statement"]}
 {"parent": "PositivityTheory.PfSWUS.SwSpan.realConj", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_SchrodingerMatching_PsiPlaces", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.PfSWUS.SwSpan.realConj", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_MatrixInfinitySpan_RealConj", "via": ["solution", "statement"]}
@@ -55682,9 +55682,9 @@
 {"parent": "GlobalTheory.FoldLine.units_lcsc", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FoldLine.units_lcsc", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeviMapPreservesRationalPointsStatement", "via": ["solution", "statement"]}
 {"parent": "ShadowIncapacity.proposition_S22", "child": "ShadowIncapacity_PPTPartner", "via": ["statement"]}
-{"parent": "SmallAngleCliffT.proposition_1", "child": "SmallAngleCliffT_MixedApprox", "via": ["statement"]}
-{"parent": "SmallAngleCliffT.proposition_1", "child": "SmallAngleCliffT_Basic", "via": ["statement"]}
-{"parent": "SmallAngleCliffT.proposition_1", "child": "SmallAngleCliffT_Coefficients", "via": ["statement"]}
+{"parent": "SmallAngleCliffT.proposition_1", "child": "SmallAngleCliffT_MixedApprox", "via": ["solution", "statement"]}
+{"parent": "SmallAngleCliffT.proposition_1", "child": "SmallAngleCliffT_Basic", "via": ["solution", "statement"]}
+{"parent": "SmallAngleCliffT.proposition_1", "child": "SmallAngleCliffT_Coefficients", "via": ["solution", "statement"]}
 {"parent": "WSSRobust.corollary_41", "child": "WSSRobust_Observables", "via": ["statement"]}
 {"parent": "QSpeedupDepth.claim_6_5", "child": "QSpeedupDepth_Distances", "via": ["statement"]}
 {"parent": "QSpeedupDepth.claim_6_5", "child": "QSpeedupDepth_QueryModel", "via": ["statement"]}
@@ -67781,7 +67781,7 @@
 {"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.FL.Hf_embV", "child": "Formalism.L2.Col.ZSubHasBlocks.mono", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.FL.Hf_embV", "child": "Formalism.BasicNotions.Loc.GoodCoef.mono", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.FL.Hf_embV", "child": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.theta_norm_unitary_invariant_of_bounds", "via": ["solution", "statement"]}
-{"parent": "SmallAngleCliffT.eq_43", "child": "SmallAngleCliffT_Coefficients", "via": ["statement"]}
+{"parent": "SmallAngleCliffT.eq_43", "child": "SmallAngleCliffT_Coefficients", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SvalUpSec", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SvalUpSec", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_SvalEqZeroOfExpandsAt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SvalUpSec", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}

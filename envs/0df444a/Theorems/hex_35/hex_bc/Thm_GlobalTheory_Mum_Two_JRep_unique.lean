@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_bc.Thm_GlobalTheory_Mum_Two_JRep_unique
 -- name    : GlobalTheory.Mum.Two.JRep.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:13:25.846727+00:00
 -- url     : https://prove2.me/theorems/35bc8e90-a3d7-5f89-b033-160310834a80

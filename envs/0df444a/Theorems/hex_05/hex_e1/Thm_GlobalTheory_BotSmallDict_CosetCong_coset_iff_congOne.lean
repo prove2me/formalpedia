@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_e1.Thm_GlobalTheory_BotSmallDict_CosetCong_coset_iff_congOne
 -- name    : GlobalTheory.BotSmallDict.CosetCong.coset_iff_congOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:22:08.840895+00:00
 -- url     : https://prove2.me/theorems/05e12032-a0fa-5ad6-a7a7-7e5b647ef1c8

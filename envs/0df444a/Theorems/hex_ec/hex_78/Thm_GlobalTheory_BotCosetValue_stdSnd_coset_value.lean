@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_78.Thm_GlobalTheory_BotCosetValue_stdSnd_coset_value
 -- name    : GlobalTheory.BotCosetValue.stdSnd_coset_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:54:51.714117+00:00
 -- url     : https://prove2.me/theorems/ec78e337-c708-57d9-a5f7-6de174980828

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ee.Thm_GlobalTheory_CompanionTheory_CapScal_poly_eq_zero_of_eval
 -- name    : GlobalTheory.CompanionTheory.CapScal.poly_eq_zero_of_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:44:03.979941+00:00
 -- url     : https://prove2.me/theorems/9eeec305-744b-5e88-8a40-4611d3b83e33

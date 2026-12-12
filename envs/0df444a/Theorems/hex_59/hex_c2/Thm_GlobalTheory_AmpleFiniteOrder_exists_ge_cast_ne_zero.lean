@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c2.Thm_GlobalTheory_AmpleFiniteOrder_exists_ge_cast_ne_zero
 -- name    : GlobalTheory.AmpleFiniteOrder.exists_ge_cast_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:22:59.659309+00:00
 -- url     : https://prove2.me/theorems/59c22355-52c6-5878-a690-b0d1cdc6e525

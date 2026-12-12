@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_6b.Thm_GlobalTheory_AdForm_Keep_kmap_val
 -- name    : GlobalTheory.AdForm.Keep.kmap_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:33:48.880074+00:00
 -- url     : https://prove2.me/theorems/986b86f0-aa5e-5939-9a33-83364ea53283

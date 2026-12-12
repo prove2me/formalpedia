@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_48.Thm_GlobalTheory_CechKS_chartVal_spMap
 -- name    : GlobalTheory.CechKS.chartVal_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:10.55062+00:00
 -- url     : https://prove2.me/theorems/f648cbc0-1b18-523a-9824-0402dfa8be81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_7f.Thm_GlobalTheory_CharKerSub_projS_projS
 -- name    : GlobalTheory.CharKerSub.projS_projS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:38:49.734474+00:00
 -- url     : https://prove2.me/theorems/9f7f60c3-d0f0-5cd2-8942-014cc0260fdd

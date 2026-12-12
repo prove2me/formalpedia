@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f5.Thm_Formalism_MainNotions_NormalSetCounting_levN_zNo
 -- name    : Formalism.MainNotions.NormalSetCounting.levN_zNo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:48:57.229617+00:00
 -- url     : https://prove2.me/theorems/0ff54162-d1e9-5a77-bff7-b18b1df23f81

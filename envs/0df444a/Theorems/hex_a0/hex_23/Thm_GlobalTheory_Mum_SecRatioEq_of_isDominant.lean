@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_23.Thm_GlobalTheory_Mum_SecRatioEq_of_isDominant
 -- name    : GlobalTheory.Mum.SecRatioEq.of_isDominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:36.865248+00:00
 -- url     : https://prove2.me/theorems/a0236aad-13d8-5715-86e1-edf40373dcc0

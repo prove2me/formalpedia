@@ -1,0 +1,58 @@
+-- Prove2me | Definitions.hex_18.hex_e9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SeesawPairRestrictionAdaptedPlane
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_SeesawPairRestrictionAdaptedPlane
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-12T10:13:35.719346+00:00
+-- url     : https://prove2.me/theorems/18e99e14-fea5-59ff-9e37-3b28ebd2d95d
+-- title:
+--   Seesaw Pair Restriction Adapted Plane
+-- statement:
+--   Definitions and structural lemmas for Seesaw Pair Restriction Adapted Plane, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SeesawPairRestrictionAdaptedPlane.lean
+
+import Mathlib
+import Definitions.hex_52.hex_3c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian
+import Definitions.hex_03.hex_e3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone
+import Definitions.hex_1f.hex_4a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubledUnitaryCharacterTrivialOfSiegelStatement
+import Definitions.hex_e7.hex_99.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicStoneVonNeumannLagrangianUniquenessStatement
+import Definitions.hex_4b.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetNeZeroOfIsSkew
+import Definitions.hex_9b.hex_3f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilRepresentationPreservesSchwartz
+import Definitions.hex_02.hex_de.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueLeviElement
+import Definitions.hex_ec.hex_20.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenIntertwinerRestriction
+import Definitions.hex_f2.hex_28.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TensorProductSchwartzAdelic
+import Definitions.hex_02.hex_fe.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SkewAdaptedPairTransfer
+import Definitions.hex_56.hex_7d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdaptedPlaneRestrictionPairFourth
+import Definitions.hex_8b.hex_75.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PairRestrictToSubspaceLeft
+import Definitions.hex_74.hex_02.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FromColsMulBlockDiagTranspose
+import Definitions.hex_cd.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PairRestrictToSubspaceRight
+import Definitions.hex_c1.hex_64.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubledDarbouxCoordsCompatStatement
+import Definitions.hex_19.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubledUnitaryBlockConjugateStatement
+import Theorems.hex_00.hex_6c.Thm_GlobalTheory_DblCompare_extL
+import Theorems.hex_82.hex_ab.Thm_GlobalTheory_DblCompare_fromCols_vecMulVec_zero
+import Theorems.hex_97.hex_ac.Thm_GlobalTheory_DblCompare_fromCols_zero_vecMulVec
+import Theorems.hex_7d.hex_b1.Thm_GlobalTheory_DblCompare_proj_mem_adm
+import Theorems.hex_46.hex_5e.Thm_GlobalTheory_DblCompare_vecMulVec_mul_transpose
+import Theorems.hex_e6.hex_68.Thm_GlobalTheory_MixWChar_boxFun_ne_zero
+import Theorems.hex_97.hex_56.Thm_GlobalTheory_MixWChar_eq_one_of_boxFun
+import Theorems.hex_8f.hex_7b.Thm_GlobalTheory_MixWChar_exists_dbl_left
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct NNReal Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK
+open GlobalTheory.Doubling (absE)
+noncomputable section
+namespace GlobalTheory.MixWCharP
+open GlobalTheory.DblCompare (extL proj_mem_adm vecMulVec_mul_transpose fromCols_vecMulVec_zero fromCols_zero_vecMulVec)
+open GlobalTheory.MixWChar (exists_dbl_left boxFun_ne_zero eq_one_of_boxFun)
+end GlobalTheory.MixWCharP
+
+

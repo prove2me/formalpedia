@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_a4.Thm_GlobalTheory_BigOn_Exp_clSum_trU_of_lift
 -- name    : GlobalTheory.BigOn.Exp.clSum_trU_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:35.280759+00:00
 -- url     : https://prove2.me/theorems/bda41a73-a038-5cb9-9b6a-6f3a39e800c1

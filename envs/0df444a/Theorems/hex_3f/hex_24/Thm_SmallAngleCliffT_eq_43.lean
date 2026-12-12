@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_24.Thm_SmallAngleCliffT_eq_43
 -- name    : SmallAngleCliffT.eq_43
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:58:44.455797+00:00
 -- url     : https://prove2.me/theorems/3f248034-89bf-5a1b-b55e-215da96ca48b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d4.Thm_GlobalTheory_FinPl_SuppShift_mulVec_colMul
 -- name    : GlobalTheory.FinPl.SuppShift.mulVec_colMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:19.677917+00:00
 -- url     : https://prove2.me/theorems/1dd4ffa0-8792-58e5-9d7a-b7b5b0ffcb0e

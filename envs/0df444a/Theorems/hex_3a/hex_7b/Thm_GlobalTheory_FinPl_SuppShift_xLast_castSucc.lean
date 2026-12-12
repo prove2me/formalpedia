@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7b.Thm_GlobalTheory_FinPl_SuppShift_xLast_castSucc
 -- name    : GlobalTheory.FinPl.SuppShift.xLast_castSucc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:22:53.042293+00:00
 -- url     : https://prove2.me/theorems/3a7b613a-16df-570c-969c-cede5a988fba

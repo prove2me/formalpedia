@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c6.Thm_GlobalTheory_CompanionTheory_LimV_finStable_tw
 -- name    : GlobalTheory.CompanionTheory.LimV.finStable_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:44.322695+00:00
 -- url     : https://prove2.me/theorems/5ac650e8-1486-5288-aa0d-1535e25c68cc

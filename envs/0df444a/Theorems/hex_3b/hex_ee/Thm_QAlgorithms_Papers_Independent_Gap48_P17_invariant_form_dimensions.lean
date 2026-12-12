@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ee.Thm_QAlgorithms_Papers_Independent_Gap48_P17_invariant_form_dimensions
 -- name    : QAlgorithms.Papers.Independent.Gap48.P17.invariant_form_dimensions
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T22:06:11.736064+00:00
 -- url     : https://prove2.me/theorems/3beee649-8fd2-4075-a29c-5839bec0a341

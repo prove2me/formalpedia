@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_88.Thm_GlobalTheory_RealMult_Obj_holUnif_dim_eq_of_linear
 -- name    : GlobalTheory.RealMult.Obj.holUnif_dim_eq_of_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:35:39.728393+00:00
 -- url     : https://prove2.me/theorems/478830b5-e598-5d9f-955a-854ef9eb4a87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_c9.Thm_GlobalTheory_CompanionTheory_FactorAction_continuous_loc
 -- name    : GlobalTheory.CompanionTheory.FactorAction.continuous_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:39.345626+00:00
 -- url     : https://prove2.me/theorems/8ec9c2cc-36d2-5cab-908b-c7badb8e7806

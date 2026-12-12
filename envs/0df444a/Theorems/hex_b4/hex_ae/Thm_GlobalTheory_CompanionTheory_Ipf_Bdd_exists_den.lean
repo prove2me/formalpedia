@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ae.Thm_GlobalTheory_CompanionTheory_Ipf_Bdd_exists_den
 -- name    : GlobalTheory.CompanionTheory.Ipf.Bdd.exists_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:15.352793+00:00
 -- url     : https://prove2.me/theorems/b4ae24a8-5eb9-5055-8158-fa8d0f967b8a

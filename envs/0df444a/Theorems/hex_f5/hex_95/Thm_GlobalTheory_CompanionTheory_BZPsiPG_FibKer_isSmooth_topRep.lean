@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_95.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_isSmooth_topRep
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.isSmooth_topRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:52.861036+00:00
 -- url     : https://prove2.me/theorems/f5956ead-39cc-561e-bdad-ae69c6701209

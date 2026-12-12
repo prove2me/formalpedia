@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d5.Thm_GlobalTheory_ConeGrow_apply_eq_of_toReal
 -- name    : GlobalTheory.ConeGrow.apply_eq_of_toReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:19.358711+00:00
 -- url     : https://prove2.me/theorems/8ed574fa-6e5d-5074-b750-1cd70ff7acb7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_2b.Thm_GlobalTheory_AscFin_OneOrbitAt_uni_last
 -- name    : GlobalTheory.AscFin.OneOrbitAt.uni_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:51.537514+00:00
 -- url     : https://prove2.me/theorems/722bcf99-2453-5a5e-868a-15e01fa41d17

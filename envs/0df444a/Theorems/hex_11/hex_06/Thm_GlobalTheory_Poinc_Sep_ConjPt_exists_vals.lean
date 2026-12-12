@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_06.Thm_GlobalTheory_Poinc_Sep_ConjPt_exists_vals
 -- name    : GlobalTheory.Poinc.Sep.ConjPt.exists_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:21:21.047655+00:00
 -- url     : https://prove2.me/theorems/11063e1f-9194-5e1c-813c-c957dfd2718d

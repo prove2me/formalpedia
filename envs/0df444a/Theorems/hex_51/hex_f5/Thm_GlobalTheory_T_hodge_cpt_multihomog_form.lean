@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_f5.Thm_GlobalTheory_T_hodge_cpt_multihomog_form
 -- name    : GlobalTheory.T.hodge_cpt_multihomog_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:55.15907+00:00
 -- url     : https://prove2.me/theorems/51f55eb4-2c32-5788-9aca-d7d3860773c7

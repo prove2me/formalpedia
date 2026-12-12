@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_83.Thm_CrystallinePoints_Pd_cv_comp
 -- name    : CrystallinePoints.Pd.cv_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:14:59.042621+00:00
 -- url     : https://prove2.me/theorems/1683947a-416a-515b-805d-2ee096e64ee9

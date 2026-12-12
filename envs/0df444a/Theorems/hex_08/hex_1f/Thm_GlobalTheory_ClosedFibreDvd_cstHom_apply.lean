@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_1f.Thm_GlobalTheory_ClosedFibreDvd_cstHom_apply
 -- name    : GlobalTheory.ClosedFibreDvd.cstHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:28.132973+00:00
 -- url     : https://prove2.me/theorems/081f423b-0f76-5888-ad94-ed403db07af1

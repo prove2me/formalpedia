@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_9f.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_oneEntry_mem
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.oneEntry_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:59:43.146408+00:00
 -- url     : https://prove2.me/theorems/e89fa659-4b43-54e0-96cb-f651301e8fc3

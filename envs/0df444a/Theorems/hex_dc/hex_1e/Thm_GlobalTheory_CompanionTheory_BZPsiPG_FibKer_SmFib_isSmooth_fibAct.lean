@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_1e.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_SmFib_isSmooth_fibAct
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.SmFib.isSmooth_fibAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:13.583103+00:00
 -- url     : https://prove2.me/theorems/dc1e7a8d-46ba-5747-8770-608c58875234

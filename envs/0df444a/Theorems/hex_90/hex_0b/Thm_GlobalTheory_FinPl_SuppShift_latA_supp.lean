@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_0b.Thm_GlobalTheory_FinPl_SuppShift_latA_supp
 -- name    : GlobalTheory.FinPl.SuppShift.latA_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:36:59.709392+00:00
 -- url     : https://prove2.me/theorems/900b9987-ed6e-536c-9385-4ced60e21c8f

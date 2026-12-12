@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_1a.Thm_GlobalTheory_CompanionTheory_ActTr_relIndex_ne_zero
 -- name    : GlobalTheory.CompanionTheory.ActTr.relIndex_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:58.748503+00:00
 -- url     : https://prove2.me/theorems/f51a646f-2388-54bd-9129-00bdea3f5b1f

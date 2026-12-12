@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_90.Thm_GlobalTheory_CechKS_IsChartPt_of_le
 -- name    : GlobalTheory.CechKS.IsChartPt.of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:04.429425+00:00
 -- url     : https://prove2.me/theorems/51905d6f-d528-5367-876f-7ffafca7881b

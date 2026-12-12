@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f7.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_theta_link_holds
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.theta_link_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:09:15.018977+00:00
 -- url     : https://prove2.me/theorems/91f7867d-755a-54da-96f4-4118618e95b0

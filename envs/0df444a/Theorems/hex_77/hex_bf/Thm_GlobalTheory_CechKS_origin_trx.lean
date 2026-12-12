@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_bf.Thm_GlobalTheory_CechKS_origin_trx
 -- name    : GlobalTheory.CechKS.origin_trx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:06.458142+00:00
 -- url     : https://prove2.me/theorems/77bfb100-c88e-5458-a220-d67c30cee2af

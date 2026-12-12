@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_87.Thm_GlobalTheory_FinRestComm_infPart_of_idemSum
 -- name    : GlobalTheory.FinRestComm.infPart_of_idemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:51.328001+00:00
 -- url     : https://prove2.me/theorems/81874384-0cee-594d-b3c4-12e37d1622fb

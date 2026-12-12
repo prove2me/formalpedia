@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ca.Thm_GlobalTheory_CechInv_pairCocycle_right
 -- name    : GlobalTheory.CechInv.pairCocycle_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:00:56.54071+00:00
 -- url     : https://prove2.me/theorems/10ca2af5-b3a4-5b5b-a338-fc9905be0ae1

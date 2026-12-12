@@ -29554,26 +29554,26 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntersectionNumberPullbackDimSuccDivisorsEqZero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDominantOfSection", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntersectionNumberPullbackDimSuccDivisorsEqZero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntersectionNumberZeroSmallImage", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntersectionNumberPullbackDimSuccDivisorsEqZero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CechPicardPullbackCartierDivisorBundleEq", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousFlatMapWeilRepresentationJoint", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnfoldingBasePointFourierJacobiGroup", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselMeanPeriodConvergesContinuous", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Formalism.HermitianLattices.CumulantEstimateDefs.CumulantEstimates.inner", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Formalism.L2.Indef.IndefCols.height", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryAdelicHeightOrthogonalEmbeddingLePow", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RapidDecRTrans", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryAdelicHeightWittEmbeddingLeConstMul", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Formalism.L2.DIV.DivClauses.height", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatThetaMapsConvergeThetaFunctions", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryQuotientHeightComparableWittDecompositionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselToJacobiFlatMapEquivariant", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsotropicUnipotentRadicalsRationalCocompact", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WittAnisotropicGroupNormalizesFlagUnipotent", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LintegralLeOfTsum", "via": ["statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousFlatMapWeilRepresentationJoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnfoldingBasePointFourierJacobiGroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselMeanPeriodConvergesContinuous", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Formalism.HermitianLattices.CumulantEstimateDefs.CumulantEstimates.inner", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Formalism.L2.Indef.IndefCols.height", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryAdelicHeightOrthogonalEmbeddingLePow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RapidDecRTrans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryAdelicHeightWittEmbeddingLeConstMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Formalism.L2.DIV.DivClauses.height", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatThetaMapsConvergeThetaFunctions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryQuotientHeightComparableWittDecompositionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselToJacobiFlatMapEquivariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsotropicUnipotentRadicalsRationalCocompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WittAnisotropicGroupNormalizesFlagUnipotent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.inner_law", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LintegralLeOfTsum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LastRed.cocpt_zero", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SeeSawWeilBiActionCommutesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LastRed.cocpt_zero", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_HzUnit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LastRed.cocpt_zero", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
@@ -36838,15 +36838,15 @@
 {"parent": "GlobalTheory.UkPart.mL_le_Lf", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_BesselCompatibility", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UkPart.mL_le_Lf", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RestrictedBlockUnipotentSymmetric", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UkPart.mL_le_Lf", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ColumnWittFrameBasisBlockGram", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_Cocompactness", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_IntegralAlmostAllPlacesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HermitianOneByOneIsScalarStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LengthFormulaOfTotalMassOne", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilFormulaRange", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "Development_WeilBound_CoreStatements_ThetaDilations_ThetaLint", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_VectorLengthFormulaOfParts", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SummableOneDivAbsNormSq", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_BaseOneSide_PsiSide", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_Cocompactness", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_IntegralAlmostAllPlacesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HermitianOneByOneIsScalarStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LengthFormulaOfTotalMassOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilFormulaRange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "Development_WeilBound_CoreStatements_ThetaDilations_ThetaLint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_VectorLengthFormulaOfParts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SummableOneDivAbsNormSq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Mass.Rank.mass_formula_of_total_mass_one", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_BaseOneSide_PsiSide", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.L0.finiteTypes_of_full_heckeAlgebra_eigensystems", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftFormsInternalDirectSumIsotypic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.L0.finiteTypes_of_full_heckeAlgebra_eigensystems", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFamilyLabelContainingFiniteTypeParts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.L0.finiteTypes_of_full_heckeAlgebra_eigensystems", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteTypesViaFullHeckeAlgebraEigensystems", "via": ["solution", "statement"]}
@@ -61475,42 +61475,42 @@
 {"parent": "GlobalTheory.EvLocal.ev_eq_zero", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EvLocal.ev_eq_zero", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsPrimeIdemOfInert", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EvLocal.ev_eq_zero", "child": "GlobalTheory.ResLoc.ev_eq_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GramMatrixChangeFrameStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "GlobalTheory.DominatesStalk.comap", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_PotentialsBoundedRegSettingEqReference", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ConjugatePointSameCentreStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ValAtIffValueAtStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FrameDomainInSegreChartStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_SegreChartBundleStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_PairLatticeDegreeBound", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GramMatrixTwoFramesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GlobalPairSumGramBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_InteriorPointPolarisedStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "GlobalTheory.ZH.PowSec.GV.chart", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_PeriodGramComparisonBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "GlobalTheory.GenericFreeness.HasBasisAway.comap", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.gram", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "GlobalTheory.ZH.PowSec.Ratio.chart", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ContDiffUncentre", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "GlobalTheory.SS.OrdMono.chart", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BdryChart", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "GlobalTheory.DiffVanish.comap", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_EmbedsGeneric", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "GlobalTheory.Specialise.HasCoords.chart", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ComplexPointsIffCentresStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LocalRingPointsExistsUniqueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsSegreChartFramesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_PeriodGramSmoothPuncturedStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsPeriodAtRestrict", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_PairSumFrameAtPointStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GramMatrixConjugationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_ClopenCondOnto", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IntegralClosureHeightEqOneOfLiesOver", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GramMatrixChangeFrameStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "GlobalTheory.DominatesStalk.comap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_PotentialsBoundedRegSettingEqReference", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ConjugatePointSameCentreStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ValAtIffValueAtStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FrameDomainInSegreChartStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_SegreChartBundleStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_PairLatticeDegreeBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GramMatrixTwoFramesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GlobalPairSumGramBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_InteriorPointPolarisedStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "GlobalTheory.ZH.PowSec.GV.chart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_PeriodGramComparisonBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "GlobalTheory.GenericFreeness.HasBasisAway.comap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.gram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "GlobalTheory.ZH.PowSec.Ratio.chart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ContDiffUncentre", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "GlobalTheory.SS.OrdMono.chart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BdryChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "GlobalTheory.DiffVanish.comap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_EmbedsGeneric", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "GlobalTheory.Specialise.HasCoords.chart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ComplexPointsIffCentresStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LocalRingPointsExistsUniqueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsSegreChartFramesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_PeriodGramSmoothPuncturedStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsPeriodAtRestrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_PairSumFrameAtPointStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GramMatrixConjugationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_ClopenCondOnto", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IntegralClosureHeightEqOneOfLiesOver", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolynomialCHolInvariantMemNonZeroDivisorsStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolynomialCHolInvariantMemNonZeroDivisors", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolynomialCHolInvariantMemNonZeroDivisorsStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsArchOne", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolynomialCHolInvariantMemNonZeroDivisorsStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LactMemDomOfIsom", "via": ["statement"]}
@@ -64757,25 +64757,25 @@
 {"parent": "PositivityTheory.Rg.Rsw.L.LPartFT.cT_sub", "child": "GlobalTheory.Core.Rk.IwArch.cT_sub", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFreeGeneratorTopFormsOfFormallyUnramified", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NadelVanishingCanonicalAddBoundary", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFreeGeneratorTopFormsOfFormallyUnramified", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FunctionFieldMapCompConstFn", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousFlatMapWeilRepresentationJoint", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnfoldingBasePointFourierJacobiGroup", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselMeanPeriodConvergesContinuous", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Formalism.L2.Indef.IndefCols.height", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryAdelicHeightOrthogonalEmbeddingLePow", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RapidDecRTrans", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryAdelicHeightWittEmbeddingLeConstMul", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Formalism.L2.DIV.DivClauses.height", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatThetaMapsConvergeThetaFunctions", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryQuotientHeightComparableWittDecompositionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselToJacobiFlatMapEquivariant", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsotropicUnipotentRadicalsRationalCocompact", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WittAnisotropicGroupNormalizesFlagUnipotent", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LintegralLeOfTsum", "via": ["statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousFlatMapWeilRepresentationJoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnfoldingBasePointFourierJacobiGroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselMeanPeriodConvergesContinuous", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Formalism.L2.Indef.IndefCols.height", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryAdelicHeightOrthogonalEmbeddingLePow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RapidDecRTrans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryAdelicHeightWittEmbeddingLeConstMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Formalism.L2.DIV.DivClauses.height", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatThetaMapsConvergeThetaFunctions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryQuotientHeightComparableWittDecompositionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselToJacobiFlatMapEquivariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsotropicUnipotentRadicalsRationalCocompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WittAnisotropicGroupNormalizesFlagUnipotent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.ker_le_quot", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LintegralLeOfTsum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KerValRat.lamTG_add_sSharp", "child": "Formalism_LocalToGlobal_KernelLattices_TopPin", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KerValRat.lamTG_add_sSharp", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UpwardOperatorPreservesRationality", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KerValRat.lamTG_add_sSharp", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FixedVectorEqOfStandardData", "via": ["solution", "statement"]}

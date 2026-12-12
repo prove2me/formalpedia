@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b1.Thm_GlobalTheory_CompanionTheory_Conc_TorusDeriv_hasDerivAt_aInf
 -- name    : GlobalTheory.CompanionTheory.Conc.TorusDeriv.hasDerivAt_aInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:47.379198+00:00
 -- url     : https://prove2.me/theorems/8eb1f507-a7ba-59e8-9a62-99f18caba2a8

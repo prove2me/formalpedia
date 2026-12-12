@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_7a.Thm_GlobalTheory_TorusRM_TransFrame_unitValue_ne_zero
 -- name    : GlobalTheory.TorusRM.TransFrame.unitValue_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:42:46.406517+00:00
 -- url     : https://prove2.me/theorems/6e7ad41e-606e-514f-81fc-683152a7734f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c9.Thm_GlobalTheory_RowVal_topEmb_rat
 -- name    : GlobalTheory.RowVal.topEmb_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:33:18.850432+00:00
 -- url     : https://prove2.me/theorems/47c998f9-718b-5843-84f1-3e27065ce94d

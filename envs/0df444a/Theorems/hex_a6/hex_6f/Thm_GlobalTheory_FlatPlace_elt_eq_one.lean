@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_6f.Thm_GlobalTheory_FlatPlace_elt_eq_one
 -- name    : GlobalTheory.FlatPlace.elt_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:16:43.853869+00:00
 -- url     : https://prove2.me/theorems/a66f068f-6596-5168-87de-9b6ad5fc699f

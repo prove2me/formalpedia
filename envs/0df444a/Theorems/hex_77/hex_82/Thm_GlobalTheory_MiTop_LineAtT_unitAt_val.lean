@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_82.Thm_GlobalTheory_MiTop_LineAtT_unitAt_val
 -- name    : GlobalTheory.MiTop.LineAtT.unitAt_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:11:56.542227+00:00
 -- url     : https://prove2.me/theorems/7782f172-eab5-56bb-9765-ec4902f37df1

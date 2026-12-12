@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_70.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_SmSum_smInt_sum_coset
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.SmSum.smInt_sum_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:03.035633+00:00
 -- url     : https://prove2.me/theorems/c970b85d-db95-55af-9b10-886e373acc87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_4f.Thm_GlobalTheory_AscFin_OneOrbitAt_mem_idOff_iff_pr
 -- name    : GlobalTheory.AscFin.OneOrbitAt.mem_idOff_iff_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:50.085746+00:00
 -- url     : https://prove2.me/theorems/cd4fc2cc-865a-590a-a8cb-3567c11f8f27

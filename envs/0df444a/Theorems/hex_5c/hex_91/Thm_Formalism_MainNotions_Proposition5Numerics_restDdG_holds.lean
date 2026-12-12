@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_91.Thm_Formalism_MainNotions_Proposition5Numerics_restDdG_holds
 -- name    : Formalism.MainNotions.Proposition5Numerics.restDdG_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:47:32.912492+00:00
 -- url     : https://prove2.me/theorems/5c91556d-e6da-5375-989b-bf2a812b191e

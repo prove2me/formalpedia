@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_bf.Thm_GlobalTheory_DblUnitaryBox_integral_mul_star_eq
 -- name    : GlobalTheory.DblUnitaryBox.integral_mul_star_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:04:01.049546+00:00
 -- url     : https://prove2.me/theorems/bfbf8a7a-424c-5b97-b9d7-d9fd2e0176b1

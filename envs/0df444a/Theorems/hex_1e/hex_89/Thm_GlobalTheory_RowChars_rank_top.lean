@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_89.Thm_GlobalTheory_RowChars_rank_top
 -- name    : GlobalTheory.RowChars.rank_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:39:06.429641+00:00
 -- url     : https://prove2.me/theorems/1e897f40-0f63-5987-9118-7452f9bcdc8d

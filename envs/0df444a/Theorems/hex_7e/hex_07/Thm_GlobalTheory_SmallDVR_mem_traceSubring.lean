@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_07.Thm_GlobalTheory_SmallDVR_mem_traceSubring
 -- name    : GlobalTheory.SmallDVR.mem_traceSubring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:44:08.444042+00:00
 -- url     : https://prove2.me/theorems/7e071b98-38fc-5ebc-aee8-29cecc9a308a

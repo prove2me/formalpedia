@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c3.Thm_GlobalTheory_Poinc_MinSys_finite_of_pos
 -- name    : GlobalTheory.Poinc.MinSys.finite_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:51.687488+00:00
 -- url     : https://prove2.me/theorems/e0c3f3b4-35e0-57b9-bc45-77cb35c8b0bd

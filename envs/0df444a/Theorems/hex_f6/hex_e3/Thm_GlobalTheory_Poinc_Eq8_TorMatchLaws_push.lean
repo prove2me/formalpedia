@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_e3.Thm_GlobalTheory_Poinc_Eq8_TorMatchLaws_push
 -- name    : GlobalTheory.Poinc.Eq8.TorMatchLaws.push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:29:48.370999+00:00
 -- url     : https://prove2.me/theorems/f6e323db-9b5b-5287-bbf3-96c7847f179c

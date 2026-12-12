@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ec.Thm_GlobalTheory_CharRoot_sigR_sigR
 -- name    : GlobalTheory.CharRoot.sigR_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:22.66569+00:00
 -- url     : https://prove2.me/theorems/7aec430d-e255-5b99-a245-0f2be8c0cde8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_89.Thm_GlobalTheory_CompanionTheory_LimV_norm_det_unitary_at
 -- name    : GlobalTheory.CompanionTheory.LimV.norm_det_unitary_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:51:46.585586+00:00
 -- url     : https://prove2.me/theorems/a5895491-5c56-5415-8660-c1484350b209

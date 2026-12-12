@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_5d.Thm_GlobalTheory_RealMult_tensorEval_tmul
 -- name    : GlobalTheory.RealMult.tensorEval_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:14:18.866891+00:00
 -- url     : https://prove2.me/theorems/c55d8dce-27db-5a28-965c-b9476cea2d91

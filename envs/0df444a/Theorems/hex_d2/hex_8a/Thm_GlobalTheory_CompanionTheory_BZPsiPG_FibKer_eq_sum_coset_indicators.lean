@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8a.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_eq_sum_coset_indicators
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.eq_sum_coset_indicators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:26.176627+00:00
 -- url     : https://prove2.me/theorems/d28a15ca-eb51-507d-bbfc-a6c8ce715ab6

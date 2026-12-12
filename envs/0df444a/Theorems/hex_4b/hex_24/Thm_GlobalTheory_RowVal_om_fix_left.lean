@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_24.Thm_GlobalTheory_RowVal_om_fix_left
 -- name    : GlobalTheory.RowVal.om_fix_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:17:34.854577+00:00
 -- url     : https://prove2.me/theorems/4b24ee1d-2104-5ed3-b508-63be6c034dd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d6.Thm_GlobalTheory_RealMult_Obj_lieCorr_of_isLieImage
 -- name    : GlobalTheory.RealMult.Obj.lieCorr_of_isLieImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:17:45.337143+00:00
 -- url     : https://prove2.me/theorems/e8d64b64-84ac-533e-b09d-9ab840343c11

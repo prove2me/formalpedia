@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b0.Thm_HiddenCodeSampling_eq_75
 -- name    : HiddenCodeSampling.eq_75
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:36.358493+00:00
 -- url     : https://prove2.me/theorems/1fb043e9-f015-55e6-b1a3-78be4a41ebbc

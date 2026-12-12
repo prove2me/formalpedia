@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_29.Thm_GlobalTheory_CechKS_LinTan_exists_linComb
 -- name    : GlobalTheory.CechKS.LinTan.exists_linComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:34.960776+00:00
 -- url     : https://prove2.me/theorems/5b29751b-d0e3-5a17-94ac-d73f1928e44c

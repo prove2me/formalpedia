@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_0e.Thm_GlobalTheory_FinPl_SuppShift_mul_diag
 -- name    : GlobalTheory.FinPl.SuppShift.mul_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:17:01.501561+00:00
 -- url     : https://prove2.me/theorems/660ed8e0-87a5-5407-ac07-b5d4c3db36d0

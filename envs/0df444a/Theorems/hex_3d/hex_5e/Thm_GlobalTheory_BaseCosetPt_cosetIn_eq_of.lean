@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_5e.Thm_GlobalTheory_BaseCosetPt_cosetIn_eq_of
 -- name    : GlobalTheory.BaseCosetPt.cosetIn_eq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:06.074698+00:00
 -- url     : https://prove2.me/theorems/3d5e09ce-471b-5c9e-8a68-6ffd403e3d48

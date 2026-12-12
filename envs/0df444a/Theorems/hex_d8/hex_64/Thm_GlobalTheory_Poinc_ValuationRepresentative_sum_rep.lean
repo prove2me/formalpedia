@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_64.Thm_GlobalTheory_Poinc_ValuationRepresentative_sum_rep
 -- name    : GlobalTheory.Poinc.ValuationRepresentative.sum_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:36:27.233348+00:00
 -- url     : https://prove2.me/theorems/d864b6c1-1c34-57dd-b2a8-6d05925fac89

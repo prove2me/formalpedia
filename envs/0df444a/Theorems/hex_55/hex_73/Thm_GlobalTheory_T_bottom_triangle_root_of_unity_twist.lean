@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_73.Thm_GlobalTheory_T_bottom_triangle_root_of_unity_twist
 -- name    : GlobalTheory.T.bottom_triangle_root_of_unity_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:55.820658+00:00
 -- url     : https://prove2.me/theorems/5573f6a1-9b23-55df-99fb-9fbfd5f27385

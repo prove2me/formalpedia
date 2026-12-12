@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ab.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_seven_family_properties
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.seven_family_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:30:17.286246+00:00
 -- url     : https://prove2.me/theorems/e5ab7675-d4a4-56cd-982d-615a2e33f374

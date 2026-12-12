@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3f.Thm_GlobalTheory_CechKS_LiftTriv_pv_lift
 -- name    : GlobalTheory.CechKS.LiftTriv.pv_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:03:00.538494+00:00
 -- url     : https://prove2.me/theorems/f03f1048-fe0b-500f-ace5-aadafebd3edb

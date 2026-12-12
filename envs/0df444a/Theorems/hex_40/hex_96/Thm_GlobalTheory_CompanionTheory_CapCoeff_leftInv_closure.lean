@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_96.Thm_GlobalTheory_CompanionTheory_CapCoeff_leftInv_closure
 -- name    : GlobalTheory.CompanionTheory.CapCoeff.leftInv_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:15.892552+00:00
 -- url     : https://prove2.me/theorems/4096c03c-e640-5dec-94e9-ac3591da701a

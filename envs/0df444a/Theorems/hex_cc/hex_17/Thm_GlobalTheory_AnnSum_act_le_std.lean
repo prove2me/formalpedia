@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_17.Thm_GlobalTheory_AnnSum_act_le_std
 -- name    : GlobalTheory.AnnSum.act_le_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:53.425041+00:00
 -- url     : https://prove2.me/theorems/cc174972-ddd9-5e8c-b453-3ee0a6d9bbdb

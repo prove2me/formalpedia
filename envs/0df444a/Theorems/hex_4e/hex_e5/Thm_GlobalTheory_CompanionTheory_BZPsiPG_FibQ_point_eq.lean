@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e5.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibQ_point_eq
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibQ.point_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:03.149263+00:00
 -- url     : https://prove2.me/theorems/4ee5e219-f768-543a-9b44-76fa4df6606b

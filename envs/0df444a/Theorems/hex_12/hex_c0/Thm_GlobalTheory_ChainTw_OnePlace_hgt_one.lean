@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c0.Thm_GlobalTheory_ChainTw_OnePlace_hgt_one
 -- name    : GlobalTheory.ChainTw.OnePlace.hgt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:15.838619+00:00
 -- url     : https://prove2.me/theorems/12c0a84a-41dd-5355-8a13-092200a21ddf

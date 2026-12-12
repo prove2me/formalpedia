@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_58.Thm_Formalism_MainNotions_NormalSetCounting_lowest_weight_nonpos_off_set
 -- name    : Formalism.MainNotions.NormalSetCounting.lowest_weight_nonpos_off_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:54.655537+00:00
 -- url     : https://prove2.me/theorems/e358b42f-5782-55c7-8009-7ee17ce3c245

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6f.Thm_GlobalTheory_CompanionTheory_CapScal_topFirst
 -- name    : GlobalTheory.CompanionTheory.CapScal.topFirst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:44:10.502484+00:00
 -- url     : https://prove2.me/theorems/0c6f46e0-6e98-5bda-a0f8-cee8abadf566

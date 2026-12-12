@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c5.Thm_GlobalTheory_BigOn_Exp_exists_adForm_levelTrace
 -- name    : GlobalTheory.BigOn.Exp.exists_adForm_levelTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:12:37.404633+00:00
 -- url     : https://prove2.me/theorems/f9c5fd71-1103-5564-ba68-e288e9e09cbb

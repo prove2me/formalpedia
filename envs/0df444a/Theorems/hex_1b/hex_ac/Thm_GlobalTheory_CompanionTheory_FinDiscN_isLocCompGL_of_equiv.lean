@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ac.Thm_GlobalTheory_CompanionTheory_FinDiscN_isLocCompGL_of_equiv
 -- name    : GlobalTheory.CompanionTheory.FinDiscN.isLocCompGL_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:27:12.109+00:00
 -- url     : https://prove2.me/theorems/1bacb2b5-9703-5ff5-8437-cfad8e6f9489

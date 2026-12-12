@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_26.Thm_GlobalTheory_ArchWeil_at_eE_mul
 -- name    : GlobalTheory.ArchWeil.at_eE_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:05.076067+00:00
 -- url     : https://prove2.me/theorems/ab26d745-4e6c-5ccc-bfea-e89c99ee2706

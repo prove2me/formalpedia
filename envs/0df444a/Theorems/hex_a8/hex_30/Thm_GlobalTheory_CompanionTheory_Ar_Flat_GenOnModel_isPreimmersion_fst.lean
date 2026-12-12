@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_30.Thm_GlobalTheory_CompanionTheory_Ar_Flat_GenOnModel_isPreimmersion_fst
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.GenOnModel.isPreimmersion_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:00.621433+00:00
 -- url     : https://prove2.me/theorems/a830fa7a-753d-58e2-83ea-e92bd12b56e0

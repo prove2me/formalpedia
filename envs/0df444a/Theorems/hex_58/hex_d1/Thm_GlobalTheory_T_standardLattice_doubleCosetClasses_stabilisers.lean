@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d1.Thm_GlobalTheory_T_standardLattice_doubleCosetClasses_stabilisers
 -- name    : GlobalTheory.T.standardLattice_doubleCosetClasses_stabilisers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:43:48.244023+00:00
 -- url     : https://prove2.me/theorems/58d1c47a-7e59-5011-a264-621a31545279

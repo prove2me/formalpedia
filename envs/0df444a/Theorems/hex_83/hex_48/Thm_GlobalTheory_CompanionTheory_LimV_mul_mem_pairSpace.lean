@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_48.Thm_GlobalTheory_CompanionTheory_LimV_mul_mem_pairSpace
 -- name    : GlobalTheory.CompanionTheory.LimV.mul_mem_pairSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:55.849577+00:00
 -- url     : https://prove2.me/theorems/83484e26-5d31-5030-b302-99b80fbe42ed

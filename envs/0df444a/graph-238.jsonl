@@ -66083,8 +66083,8 @@
 {"parent": "GRHLean.gaussianTheta_poisson_summation", "child": "GRHLeanT001", "via": ["solution", "statement"]}
 {"parent": "GRHLean.gaussianTheta_poisson_summation", "child": "GRHLeanT370", "via": ["solution", "statement"]}
 {"parent": "GRHLean.gaussianTheta_poisson_summation", "child": "GRHLeanT377", "via": ["solution", "statement"]}
-{"parent": "GaussRepeaterNoGo.lemma_3", "child": "GaussRepeaterNoGo_PhaseSpace", "via": ["statement"]}
-{"parent": "GaussRepeaterNoGo.lemma_3", "child": "GaussRepeaterNoGo_FracExt", "via": ["statement"]}
+{"parent": "GaussRepeaterNoGo.lemma_3", "child": "GaussRepeaterNoGo_PhaseSpace", "via": ["solution", "statement"]}
+{"parent": "GaussRepeaterNoGo.lemma_3", "child": "GaussRepeaterNoGo_FracExt", "via": ["solution", "statement"]}
 {"parent": "LoeffenRenaud2010.Bridges.actual_avram_original_discounted_jump_envelope", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Data.triangleOrder_eq_mul_levelIndex", "child": "GRHLeanT366", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Data.triangleOrder_eq_mul_levelIndex", "child": "GRHLeanT376", "via": ["solution", "statement"]}

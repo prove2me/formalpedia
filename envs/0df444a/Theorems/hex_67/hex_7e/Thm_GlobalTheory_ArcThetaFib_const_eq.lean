@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_7e.Thm_GlobalTheory_ArcThetaFib_const_eq
 -- name    : GlobalTheory.ArcThetaFib.const_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:14:17.311901+00:00
 -- url     : https://prove2.me/theorems/677e869c-22b3-5c40-a22c-8fe7d16278f2

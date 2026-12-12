@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_6c.Thm_GlobalTheory_LevelUnif_elem_mem_unipCol
 -- name    : GlobalTheory.LevelUnif.elem_mem_unipCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:10:27.686492+00:00
 -- url     : https://prove2.me/theorems/846c6ea4-00d5-5550-8237-adae4729f40f

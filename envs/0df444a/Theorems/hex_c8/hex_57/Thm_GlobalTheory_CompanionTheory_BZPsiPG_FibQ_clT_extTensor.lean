@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_57.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibQ_clT_extTensor
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibQ.clT_extTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:45.761161+00:00
 -- url     : https://prove2.me/theorems/c857a8b5-8b1a-513f-8d72-75ddd3a9ced5

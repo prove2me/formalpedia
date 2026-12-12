@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e3.Thm_GlobalTheory_MiTop_redFn_scalar_eq_one
 -- name    : GlobalTheory.MiTop.redFn_scalar_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:12:09.511064+00:00
 -- url     : https://prove2.me/theorems/ade37d70-6c8e-5d0b-a1b8-2719a741d573

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_fc.Thm_GlobalTheory_CompanionTheory_LimV_BlockTy_type_transfer
 -- name    : GlobalTheory.CompanionTheory.LimV.BlockTy.type_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:03.693947+00:00
 -- url     : https://prove2.me/theorems/21fcdb66-4ff1-504b-9874-acac83f6452f

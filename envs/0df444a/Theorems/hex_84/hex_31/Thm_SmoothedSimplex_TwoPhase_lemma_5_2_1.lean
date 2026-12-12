@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_31.Thm_SmoothedSimplex_TwoPhase_lemma_5_2_1
 -- name    : SmoothedSimplex.TwoPhase.lemma_5_2_1
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-04T14:29:32.680336+00:00
 -- url     : https://prove2.me/theorems/8431079f-402d-454f-ab88-13d775025ee7

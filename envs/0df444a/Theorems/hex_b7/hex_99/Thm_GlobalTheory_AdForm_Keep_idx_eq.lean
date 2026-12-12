@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_99.Thm_GlobalTheory_AdForm_Keep_idx_eq
 -- name    : GlobalTheory.AdForm.Keep.idx_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:41:06.787306+00:00
 -- url     : https://prove2.me/theorems/b799ad80-e4e1-5b9e-998f-a171bc0d0b4a

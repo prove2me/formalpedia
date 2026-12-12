@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_82.Thm_GlobalTheory_CompanionTheory_CapScal_qdetNext
 -- name    : GlobalTheory.CompanionTheory.CapScal.qdetNext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:52.520867+00:00
 -- url     : https://prove2.me/theorems/5b820fda-656f-583c-9e54-7d8012e0b32d

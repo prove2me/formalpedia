@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c4.Thm_QAlgorithms_Papers_Independent_Support50_P12_corollary_3_10
 -- name    : QAlgorithms.Papers.Independent.Support50.P12.corollary_3_10
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-23T19:28:36.553314+00:00
 -- url     : https://prove2.me/theorems/6fc4ab8e-0037-400c-864c-ed2c4041ac8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_22.Thm_GlobalTheory_CentredDiscreteRead_exists_dvr
 -- name    : GlobalTheory.CentredDiscreteRead.exists_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:26:43.281305+00:00
 -- url     : https://prove2.me/theorems/7c2243de-7fa6-5ad0-a81b-a6c04e0c9b19

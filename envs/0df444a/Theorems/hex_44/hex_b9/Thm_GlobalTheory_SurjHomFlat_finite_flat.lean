@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b9.Thm_GlobalTheory_SurjHomFlat_finite_flat
 -- name    : GlobalTheory.SurjHomFlat.finite_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:35:47.931572+00:00
 -- url     : https://prove2.me/theorems/44b9e51f-a7a3-543f-9e5f-c6232af761f7

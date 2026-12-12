@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f9.Thm_GlobalTheory_DblUnitaryBox_lintegral_eq_ofReal
 -- name    : GlobalTheory.DblUnitaryBox.lintegral_eq_ofReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:29.253996+00:00
 -- url     : https://prove2.me/theorems/22f95296-5b83-5473-be1d-de7118808b43

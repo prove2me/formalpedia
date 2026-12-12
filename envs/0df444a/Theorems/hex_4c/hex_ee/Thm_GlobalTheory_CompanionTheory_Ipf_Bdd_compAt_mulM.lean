@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ee.Thm_GlobalTheory_CompanionTheory_Ipf_Bdd_compAt_mulM
 -- name    : GlobalTheory.CompanionTheory.Ipf.Bdd.compAt_mulM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:28.919064+00:00
 -- url     : https://prove2.me/theorems/4ceeb973-5732-5498-a75a-1a7bfb4062b9

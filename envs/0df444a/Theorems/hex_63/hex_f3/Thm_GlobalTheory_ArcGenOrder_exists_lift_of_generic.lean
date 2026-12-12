@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f3.Thm_GlobalTheory_ArcGenOrder_exists_lift_of_generic
 -- name    : GlobalTheory.ArcGenOrder.exists_lift_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:17.785528+00:00
 -- url     : https://prove2.me/theorems/63f39926-43a5-5241-8b24-1d16eb37ee7b

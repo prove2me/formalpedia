@@ -48530,16 +48530,16 @@
 {"parent": "GlobalTheory.ExpFrame.Eigenform.mem_of_ann", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinIndMapRangeField", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k3752", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ProjectiveCayleyBacharachRicci.canonical_edge_involution_iff", "child": "ProjectiveCayleyBacharachRicci_8R5AY7", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_SelfDual", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_Smooth", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism.ELL.FormalGroupQuadraticJets.hb", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_IsAdmissibleFlagPairOfUnitriangularLeftAutomorph", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_BaseExP", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_ExampleLayerExistsGenerators", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalToGlobal_PairingIndexBounds_HalvesRecursion_RecursiveLatticeMembership_MemLamOfIff", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_StdOKP", "via": ["statement"]}
+{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_SelfDual", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_Smooth", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism.ELL.FormalGroupQuadraticJets.hb", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_IsAdmissibleFlagPairOfUnitriangularLeftAutomorph", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_BaseExP", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_ExampleLayerExistsGenerators", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalToGlobal_PairingIndexBounds_HalvesRecursion_RecursiveLatticeMembership_MemLamOfIff", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.ambOf_eSmooth", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_StdOKP", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.levelPacking_sameCarrier", "child": "Formalism_LocalToGlobal_Columns_TiedXp", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.levelPacking_sameCarrier", "child": "Formalism_LocalToGlobal_Columns_LevPackPSameCar", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.levelPacking_sameCarrier", "child": "Formalism_LocalToGlobal_Columns_CharactersLevelZeroAgree", "via": ["solution", "statement"]}

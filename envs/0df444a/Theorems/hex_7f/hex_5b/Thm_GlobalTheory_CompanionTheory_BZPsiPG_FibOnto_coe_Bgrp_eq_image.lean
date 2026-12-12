@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5b.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibOnto_coe_Bgrp_eq_image
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibOnto.coe_Bgrp_eq_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:08.4537+00:00
 -- url     : https://prove2.me/theorems/7f5bbff3-4043-5b0a-9508-5337733f56ae

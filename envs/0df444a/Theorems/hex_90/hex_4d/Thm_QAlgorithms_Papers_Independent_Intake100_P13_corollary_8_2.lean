@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_4d.Thm_QAlgorithms_Papers_Independent_Intake100_P13_corollary_8_2
 -- name    : QAlgorithms.Papers.Independent.Intake100.P13.corollary_8_2
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T13:11:46.895347+00:00
 -- url     : https://prove2.me/theorems/904dec3a-af4d-4c9d-917d-8b1e8033708e

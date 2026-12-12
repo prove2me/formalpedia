@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_4c.Thm_GlobalTheory_BaseChangeDeg_exists_baseChange
 -- name    : GlobalTheory.BaseChangeDeg.exists_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:39.264886+00:00
 -- url     : https://prove2.me/theorems/5a4c0a75-2d92-52a1-a792-1c8a46262cd8

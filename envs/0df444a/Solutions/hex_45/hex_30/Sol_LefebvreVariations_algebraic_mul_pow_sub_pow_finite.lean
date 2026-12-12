@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for LefebvreVariations.algebraic_mul_pow_sub_pow_finite
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shiv__0
 -- created : 2026-11-27T06:45:16.456141+00:00
 -- url     : https://prove2.me/submissions/ac5ad58d-0faa-4839-b605-34e4d3295892
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.NumberTheory.Real.Irrational
 import Mathlib.RingTheory.Algebraic.Basic

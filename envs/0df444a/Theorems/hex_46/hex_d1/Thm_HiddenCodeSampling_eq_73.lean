@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d1.Thm_HiddenCodeSampling_eq_73
 -- name    : HiddenCodeSampling.eq_73
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:18:48.876511+00:00
 -- url     : https://prove2.me/theorems/46d1edb2-24ed-5dd4-b017-ca8224b5dbb1

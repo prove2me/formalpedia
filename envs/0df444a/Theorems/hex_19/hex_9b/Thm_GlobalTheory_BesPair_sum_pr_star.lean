@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_9b.Thm_GlobalTheory_BesPair_sum_pr_star
 -- name    : GlobalTheory.BesPair.sum_pr_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:40.077827+00:00
 -- url     : https://prove2.me/theorems/199bfd65-5f4b-57b0-8658-25c52fbe3f62

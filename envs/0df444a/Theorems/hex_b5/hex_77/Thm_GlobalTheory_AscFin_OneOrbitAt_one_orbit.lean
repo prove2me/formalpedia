@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_77.Thm_GlobalTheory_AscFin_OneOrbitAt_one_orbit
 -- name    : GlobalTheory.AscFin.OneOrbitAt.one_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:34.006726+00:00
 -- url     : https://prove2.me/theorems/b577d00b-6983-5641-be8b-22e593b0583b

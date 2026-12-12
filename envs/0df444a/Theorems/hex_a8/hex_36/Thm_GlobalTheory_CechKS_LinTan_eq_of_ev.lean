@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_36.Thm_GlobalTheory_CechKS_LinTan_eq_of_ev
 -- name    : GlobalTheory.CechKS.LinTan.eq_of_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:58.393022+00:00
 -- url     : https://prove2.me/theorems/a836bd98-b59c-501c-b346-772f97c15a17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_41.Thm_GlobalTheory_TranslateEvenTriv_comp_translate
 -- name    : GlobalTheory.TranslateEvenTriv.comp_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:42:52.097021+00:00
 -- url     : https://prove2.me/theorems/6b419ebf-4df7-567d-a670-9e798835758c

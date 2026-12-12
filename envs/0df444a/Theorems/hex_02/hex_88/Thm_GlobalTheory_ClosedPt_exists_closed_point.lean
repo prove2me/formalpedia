@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_88.Thm_GlobalTheory_ClosedPt_exists_closed_point
 -- name    : GlobalTheory.ClosedPt.exists_closed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:49.945752+00:00
 -- url     : https://prove2.me/theorems/02880b5b-9850-56bc-b276-af2643ac2ab6

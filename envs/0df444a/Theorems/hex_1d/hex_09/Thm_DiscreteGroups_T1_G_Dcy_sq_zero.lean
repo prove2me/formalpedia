@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_09.Thm_DiscreteGroups_T1_G_Dcy_sq_zero
 -- name    : DiscreteGroups.T1.G.Dcy.sq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:05:39.828685+00:00
 -- url     : https://prove2.me/theorems/1d09b3b0-969c-543c-a7de-fa4c7375a08a

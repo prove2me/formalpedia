@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c1.Thm_P2M_GlobalTheory_LatJet_JetRing___algebraMap_25a3056f84ae
 -- name    : P2M_GlobalTheory_LatJet_JetRing___algebraMap_25a3056f84ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:16:05.631653+00:00
 -- url     : https://prove2.me/theorems/37c180f8-0541-5df9-9679-42c8c775521d

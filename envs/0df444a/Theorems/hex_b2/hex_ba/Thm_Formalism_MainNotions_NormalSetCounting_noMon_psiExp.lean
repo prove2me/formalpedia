@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ba.Thm_Formalism_MainNotions_NormalSetCounting_noMon_psiExp
 -- name    : Formalism.MainNotions.NormalSetCounting.noMon_psiExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:48:44.641187+00:00
 -- url     : https://prove2.me/theorems/b2baf796-be7b-5052-8117-e12a33bc92e3

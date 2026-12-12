@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_1d.Thm_GlobalTheory_RowVal_NIterLin_congr
 -- name    : GlobalTheory.RowVal.NIterLin.congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:17:20.046289+00:00
 -- url     : https://prove2.me/theorems/aa1d8030-c682-5854-a84b-e20e4a8ff6cb

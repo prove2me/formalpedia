@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for syracuse_primitive_word_six_changes
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @FormallyCorrect
 -- created : 2026-12-12T03:23:09.948005+00:00
 -- url     : https://prove2.me/submissions/76699640-d4ce-4774-b648-2362e85c59bd
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_86.hex_45.Def_syracuseOffsetMod

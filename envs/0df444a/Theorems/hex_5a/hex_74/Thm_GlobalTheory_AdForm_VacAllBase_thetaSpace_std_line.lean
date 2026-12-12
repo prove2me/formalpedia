@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_74.Thm_GlobalTheory_AdForm_VacAllBase_thetaSpace_std_line
 -- name    : GlobalTheory.AdForm.VacAllBase.thetaSpace_std_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:12.278502+00:00
 -- url     : https://prove2.me/theorems/5a747b1d-5338-5815-959c-3f44f960243a

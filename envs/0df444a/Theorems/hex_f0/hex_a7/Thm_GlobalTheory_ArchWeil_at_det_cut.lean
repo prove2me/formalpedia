@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a7.Thm_GlobalTheory_ArchWeil_at_det_cut
 -- name    : GlobalTheory.ArchWeil.at_det_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:40.726411+00:00
 -- url     : https://prove2.me/theorems/f0a7939d-1281-59d5-9603-71bd2a2117ed

@@ -72835,9 +72835,9 @@
 {"parent": "GlobalTheory.CompanionTheory.WcB.ContNe.continuousOn_wS", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TemperedBoundGL2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WcB.ContNe.continuousOn_wS", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WcEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WcB.ContNe.continuousOn_wS", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WeilCharacterTwistNontrivialGaloisStatement", "via": ["solution", "statement"]}
-{"parent": "GaloisQudits.Review.ccz_levels", "child": "GaloisQudits_Review_FieldTrace", "via": ["statement"]}
-{"parent": "GaloisQudits.Review.ccz_levels", "child": "GaloisQudits_Review_Pauli", "via": ["statement"]}
-{"parent": "GaloisQudits.Review.ccz_levels", "child": "GaloisQudits_Review_Gates", "via": ["statement"]}
+{"parent": "GaloisQudits.Review.ccz_levels", "child": "GaloisQudits_Review_FieldTrace", "via": ["solution", "statement"]}
+{"parent": "GaloisQudits.Review.ccz_levels", "child": "GaloisQudits_Review_Pauli", "via": ["solution", "statement"]}
+{"parent": "GaloisQudits.Review.ccz_levels", "child": "GaloisQudits_Review_Gates", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k4902", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k1833", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.GJStandardL.integrable_zetaIntegrand_coeff_inv", "child": "GroundTheory_AutomorphicForms_GL2_GJStandardL", "via": ["solution", "statement"]}
@@ -77869,7 +77869,7 @@
 {"parent": "GlobalTheory.T.weil_whittaker_lower_left_nonzero", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteThetaLifts_RationalPrimesBelowPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.weil_whittaker_lower_left_nonzero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetInd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.weil_whittaker_lower_left_nonzero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WeilWhittakerLowerLeftNonzeroStatement", "via": ["solution", "statement"]}
-{"parent": "GaloisQudits.Review.claim_4", "child": "GaloisQudits_Review_FieldTrace", "via": ["statement"]}
+{"parent": "GaloisQudits.Review.claim_4", "child": "GaloisQudits_Review_FieldTrace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.baseLevelW_orthogonalSum_of_parts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseLevelWOrthogonalSumOfParts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.baseLevelW_orthogonalSum_of_parts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinRepApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.baseLevelW_orthogonalSum_of_parts", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}

@@ -81851,7 +81851,7 @@
 {"parent": "GlobalTheory.LKLoc.GLOneUnit.nv_inv", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_MaxWeightGL1EqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LKLoc.GLOneUnit.nv_inv", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_UnrExtC", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LKLoc.GLOneUnit.nv_inv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NvEqOneOfIsCompact", "via": ["solution", "statement"]}
-{"parent": "SubspaceTheorem.fixed_weight_penultimate_hyperplanes_finite", "child": "SubspaceTheorem_compound_lattice", "via": ["statement"]}
+{"parent": "SubspaceTheorem.fixed_weight_penultimate_hyperplanes_finite", "child": "SubspaceTheorem_compound_lattice", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_SeparatingAlgebras_CodimPf", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_SeparatingAlgebras_GroupDetAlt", "via": ["statement"]}
 {"parent": "LateralTheory.E.LeafTwInjPf.aux", "child": "Development_EtaleCohomology_EtaleSheaves_LeafTwInjPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.LeafTwInjPf.aux", "child": "Development_EtaleCohomology_EtaleSheaves_LeafTwSecPf", "via": ["solution", "statement"]}

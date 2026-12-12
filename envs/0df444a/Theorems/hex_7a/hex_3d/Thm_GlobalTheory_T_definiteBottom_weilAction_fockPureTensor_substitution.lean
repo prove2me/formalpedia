@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_3d.Thm_GlobalTheory_T_definiteBottom_weilAction_fockPureTensor_substitution
 -- name    : GlobalTheory.T.definiteBottom_weilAction_fockPureTensor_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:38:30.934105+00:00
 -- url     : https://prove2.me/theorems/7a3dafa6-e443-59bf-ae19-377fa7193d70

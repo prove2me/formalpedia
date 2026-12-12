@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_b6.Thm_GlobalTheory_GrpPullPow_isMonHom_of_mul_pts
 -- name    : GlobalTheory.GrpPullPow.isMonHom_of_mul_pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:21:00.707484+00:00
 -- url     : https://prove2.me/theorems/30b600ab-1e4e-5517-940b-9a06139f64aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_35.Thm_GlobalTheory_AdForm_level_col_sub_one_mem
 -- name    : GlobalTheory.AdForm.level_col_sub_one_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:38.719725+00:00
 -- url     : https://prove2.me/theorems/cc3512c8-745a-5b53-8c7a-59a3c58eabd7

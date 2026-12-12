@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a4.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_HInterior_isNoetherianRing_chart
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.HInterior.isNoetherianRing_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:49.660416+00:00
 -- url     : https://prove2.me/theorems/dda4f168-449d-576e-b97b-7b1306eb4e16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_16.Thm_GlobalTheory_LocMod_PinEx_exists_unif
 -- name    : GlobalTheory.LocMod.PinEx.exists_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:02:41.579836+00:00
 -- url     : https://prove2.me/theorems/c6164f37-6929-5781-9e8f-c0770212a8fc

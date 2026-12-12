@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_72.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_SmTop_stabSub_add_le
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.SmTop.stabSub_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:31.994035+00:00
 -- url     : https://prove2.me/theorems/1472d6e1-89ad-5b67-8f4a-5306730093bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_4a.Thm_GlobalTheory_Mem_Col2_QChi_prCat_last_le_GLint
 -- name    : GlobalTheory.Mem.Col2.QChi.prCat_last_le_GLint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:18:31.319105+00:00
 -- url     : https://prove2.me/theorems/954a1d34-b2d9-5b0c-ab8b-f9f38d24df89

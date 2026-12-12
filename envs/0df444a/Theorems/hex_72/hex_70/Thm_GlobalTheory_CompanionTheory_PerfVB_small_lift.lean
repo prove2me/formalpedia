@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_70.Thm_GlobalTheory_CompanionTheory_PerfVB_small_lift
 -- name    : GlobalTheory.CompanionTheory.PerfVB.small_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:27.218223+00:00
 -- url     : https://prove2.me/theorems/7270ca7a-17e0-557d-9cf9-23308669d451

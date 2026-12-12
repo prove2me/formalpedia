@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HiddenCodeSampling.corollary_D_3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Soumik Ghosh
 -- created : 2026-12-12T07:43:13.360464+00:00
 -- url     : https://prove2.me/submissions/93271178-1b2b-4af3-b9a5-207470534998
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_50.hex_c3.Def_HiddenCodeSampling_FourierFishing
 import Theorems.hex_84.hex_60.Thm_HiddenCodeSampling_lemma_D_2

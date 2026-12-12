@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_0b.Thm_GlobalTheory_BotBigLevel_stdFst_actO
 -- name    : GlobalTheory.BotBigLevel.stdFst_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:56:06.508664+00:00
 -- url     : https://prove2.me/theorems/640b42a0-0ec3-5202-8653-1c0fd319c684

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_66.Thm_GlobalTheory_RowVal_om_fix_right
 -- name    : GlobalTheory.RowVal.om_fix_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:18:27.320343+00:00
 -- url     : https://prove2.me/theorems/f56602f4-eba6-57ea-964c-2d4f84895785

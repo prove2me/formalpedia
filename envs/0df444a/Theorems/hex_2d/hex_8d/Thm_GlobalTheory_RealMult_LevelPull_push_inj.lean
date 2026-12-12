@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_8d.Thm_GlobalTheory_RealMult_LevelPull_push_inj
 -- name    : GlobalTheory.RealMult.LevelPull.push_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:34:04.586621+00:00
 -- url     : https://prove2.me/theorems/2d8df3e3-3597-51d8-bfa4-3b7a18fd6cdd

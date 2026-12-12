@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_83.Thm_Formalism_MainNotions_NormalSetCounting_levN_Psi
 -- name    : Formalism.MainNotions.NormalSetCounting.levN_Psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:45:19.572341+00:00
 -- url     : https://prove2.me/theorems/d683798d-468a-552e-a988-7af0ce5d9012

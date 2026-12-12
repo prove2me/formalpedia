@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_fe.Thm_GlobalTheory_LatConjOne_exists_perm
 -- name    : GlobalTheory.LatConjOne.exists_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:29:22.083634+00:00
 -- url     : https://prove2.me/theorems/e1fe9568-7db5-5a7b-a493-94fb6c0a95b8

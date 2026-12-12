@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_76.Thm_GlobalTheory_TorusRM_ahFactor_im_int_chart
 -- name    : GlobalTheory.TorusRM.ahFactor_im_int_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:21:46.474998+00:00
 -- url     : https://prove2.me/theorems/6a766d46-d1c4-5bbc-9863-994d8747ff46

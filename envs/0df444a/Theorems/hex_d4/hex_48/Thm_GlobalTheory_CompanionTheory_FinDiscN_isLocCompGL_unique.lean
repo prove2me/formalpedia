@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_48.Thm_GlobalTheory_CompanionTheory_FinDiscN_isLocCompGL_unique
 -- name    : GlobalTheory.CompanionTheory.FinDiscN.isLocCompGL_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:19:49.322327+00:00
 -- url     : https://prove2.me/theorems/d448c905-0535-55a7-84bb-e8a5426c6f27

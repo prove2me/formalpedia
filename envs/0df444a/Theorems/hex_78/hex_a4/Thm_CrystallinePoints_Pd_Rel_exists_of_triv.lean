@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a4.Thm_CrystallinePoints_Pd_Rel_exists_of_triv
 -- name    : CrystallinePoints.Pd.Rel.exists_of_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:20:51.526939+00:00
 -- url     : https://prove2.me/theorems/78a45562-995a-57c3-8060-50063457d51e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_df.Thm_GlobalTheory_QuadGenerator_sq_root
 -- name    : GlobalTheory.QuadGenerator.sq_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:22:56.939429+00:00
 -- url     : https://prove2.me/theorems/5cdf418e-ed67-5a8b-ae66-1a8fbaae64ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_6c.Thm_GlobalTheory_CechKS_h1_mk_mem_f1_of_isRep_zero
 -- name    : GlobalTheory.CechKS.h1_mk_mem_f1_of_isRep_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:31:03.596837+00:00
 -- url     : https://prove2.me/theorems/ac6cb001-d475-56c4-9215-5b064b7f393c

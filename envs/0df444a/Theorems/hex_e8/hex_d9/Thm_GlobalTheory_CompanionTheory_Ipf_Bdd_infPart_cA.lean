@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d9.Thm_GlobalTheory_CompanionTheory_Ipf_Bdd_infPart_cA
 -- name    : GlobalTheory.CompanionTheory.Ipf.Bdd.infPart_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:57.878586+00:00
 -- url     : https://prove2.me/theorems/e8d9937b-83a8-5f4d-a2c6-6bef60bf4bee

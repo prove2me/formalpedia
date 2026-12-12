@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_2c.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_SquareSplitPairs_osmul
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.SquareSplitPairs.osmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:14:07.866476+00:00
 -- url     : https://prove2.me/theorems/1c2cb3d7-dfb8-5de5-b0f0-804b43fa3e1e

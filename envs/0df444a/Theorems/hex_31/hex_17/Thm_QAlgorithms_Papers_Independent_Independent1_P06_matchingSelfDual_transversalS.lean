@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_17.Thm_QAlgorithms_Papers_Independent_Independent1_P06_matchingSelfDual_transversalS
 -- name    : QAlgorithms.Papers.Independent.Independent1.P06.matchingSelfDual_transversalS
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-18T19:44:47.217293+00:00
 -- url     : https://prove2.me/theorems/311794d2-c016-4da2-bb18-734ae4ff0f95

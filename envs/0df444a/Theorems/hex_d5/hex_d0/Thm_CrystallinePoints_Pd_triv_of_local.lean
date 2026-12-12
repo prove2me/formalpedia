@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d0.Thm_CrystallinePoints_Pd_triv_of_local
 -- name    : CrystallinePoints.Pd.triv_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:18:46.310635+00:00
 -- url     : https://prove2.me/theorems/d5d0a60c-6856-5bf9-8aa0-927b5b3f9f58

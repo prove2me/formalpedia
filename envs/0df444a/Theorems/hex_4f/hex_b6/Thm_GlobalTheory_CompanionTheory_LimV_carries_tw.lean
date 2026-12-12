@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b6.Thm_GlobalTheory_CompanionTheory_LimV_carries_tw
 -- name    : GlobalTheory.CompanionTheory.LimV.carries_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:05.66267+00:00
 -- url     : https://prove2.me/theorems/4fb648ec-eb0c-580b-baaf-33af4c2dbc9d

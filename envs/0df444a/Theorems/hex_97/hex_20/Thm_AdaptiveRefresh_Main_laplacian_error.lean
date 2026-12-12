@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_20.Thm_AdaptiveRefresh_Main_laplacian_error
 -- name    : AdaptiveRefresh.Main.laplacian_error
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-11-09T07:03:17.018096+00:00
 -- url     : https://prove2.me/theorems/97201906-dfbf-4f3f-9e77-76bf4b6284c4

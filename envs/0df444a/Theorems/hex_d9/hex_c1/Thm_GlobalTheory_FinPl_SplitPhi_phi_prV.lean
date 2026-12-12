@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c1.Thm_GlobalTheory_FinPl_SplitPhi_phi_prV
 -- name    : GlobalTheory.FinPl.SplitPhi.phi_prV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:24.316258+00:00
 -- url     : https://prove2.me/theorems/d9c11d16-88b5-51e8-9798-62251ba155f1

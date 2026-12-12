@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e1.Thm_Formalism_MainNotions_NormalSetCounting_psiExpP_apply
 -- name    : Formalism.MainNotions.NormalSetCounting.psiExpP_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:59:13.422187+00:00
 -- url     : https://prove2.me/theorems/90e1ede8-69ef-58ce-aaaa-c79eaf8c59d2

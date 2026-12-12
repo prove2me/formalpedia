@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f1.Thm_GlobalTheory_DescRank_extForm_apply
 -- name    : GlobalTheory.DescRank.extForm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:35.728625+00:00
 -- url     : https://prove2.me/theorems/8af1ed94-9963-51b0-80f2-0af9a9d73f0a

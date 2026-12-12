@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_49.Thm_GlobalTheory_CompanionTheory_Ar_Rec_FinRd_Roots_fib_eq_lieEig_rf
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.FinRd.Roots.fib_eq_lieEig_rf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:33:00.025843+00:00
 -- url     : https://prove2.me/theorems/eb49c8f0-78cb-551f-a4dd-ff53c6998acf

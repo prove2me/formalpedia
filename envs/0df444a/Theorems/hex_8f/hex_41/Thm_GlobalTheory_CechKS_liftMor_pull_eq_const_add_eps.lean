@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_41.Thm_GlobalTheory_CechKS_liftMor_pull_eq_const_add_eps
 -- name    : GlobalTheory.CechKS.liftMor_pull_eq_const_add_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:18.279543+00:00
 -- url     : https://prove2.me/theorems/8f416082-e7b3-51fb-ab4f-0f35bdac8909

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ed.Thm_GlobalTheory_AdForm_SplitMove_inter_zero
 -- name    : GlobalTheory.AdForm.SplitMove.inter_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:50.41334+00:00
 -- url     : https://prove2.me/theorems/34ed830a-3876-548b-bada-b93bca2b98c4

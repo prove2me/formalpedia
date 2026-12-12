@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_18.Thm_GlobalTheory_CharKerSub_schr_zero_fst
 -- name    : GlobalTheory.CharKerSub.schr_zero_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:07.246519+00:00
 -- url     : https://prove2.me/theorems/9d186b1a-5ed4-54c8-b882-7356a916ab3e

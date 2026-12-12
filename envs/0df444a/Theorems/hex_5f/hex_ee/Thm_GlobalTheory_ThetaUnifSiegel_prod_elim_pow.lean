@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ee.Thm_GlobalTheory_ThetaUnifSiegel_prod_elim_pow
 -- name    : GlobalTheory.ThetaUnifSiegel.prod_elim_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:42:49.574702+00:00
 -- url     : https://prove2.me/theorems/5fee35c2-be97-559d-883b-64af6d73216e

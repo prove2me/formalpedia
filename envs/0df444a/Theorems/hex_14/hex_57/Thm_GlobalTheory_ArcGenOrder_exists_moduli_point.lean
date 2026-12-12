@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_57.Thm_GlobalTheory_ArcGenOrder_exists_moduli_point
 -- name    : GlobalTheory.ArcGenOrder.exists_moduli_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:30.545902+00:00
 -- url     : https://prove2.me/theorems/145715b5-3780-5b3e-b9db-db36961f2466

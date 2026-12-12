@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f9.Thm_P2M_GlobalTheory_Mum_DescKP_embL_fst__2d8dc2f99386
 -- name    : P2M_GlobalTheory_Mum_DescKP_embL_fst__2d8dc2f99386
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:22:44.947826+00:00
 -- url     : https://prove2.me/theorems/87f93666-3cd5-5385-a80a-988bbf80edaf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_fe.Thm_GlobalTheory_AmplePoint_exists_of_mem_map
 -- name    : GlobalTheory.AmplePoint.exists_of_mem_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:52.541857+00:00
 -- url     : https://prove2.me/theorems/ecfe052f-265f-586e-9271-e8564e0e2a22

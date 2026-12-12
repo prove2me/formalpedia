@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_90.Thm_GlobalTheory_AdForm_JetRead_aPlus_read
 -- name    : GlobalTheory.AdForm.JetRead.aPlus_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:11:44.594535+00:00
 -- url     : https://prove2.me/theorems/e2909be9-4208-5751-aa66-48d6f1eafbaf

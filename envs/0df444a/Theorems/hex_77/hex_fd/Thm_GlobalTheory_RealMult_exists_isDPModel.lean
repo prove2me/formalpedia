@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_fd.Thm_GlobalTheory_RealMult_exists_isDPModel
 -- name    : GlobalTheory.RealMult.exists_isDPModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:42.056483+00:00
 -- url     : https://prove2.me/theorems/77fda568-d3fe-51a2-a888-ed4f37720f21

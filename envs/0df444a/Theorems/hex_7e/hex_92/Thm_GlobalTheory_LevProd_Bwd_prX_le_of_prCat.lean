@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_92.Thm_GlobalTheory_LevProd_Bwd_prX_le_of_prCat
 -- name    : GlobalTheory.LevProd.Bwd.prX_le_of_prCat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:59.60331+00:00
 -- url     : https://prove2.me/theorems/7e9217c8-e038-5598-bb77-a3b9da1304e9

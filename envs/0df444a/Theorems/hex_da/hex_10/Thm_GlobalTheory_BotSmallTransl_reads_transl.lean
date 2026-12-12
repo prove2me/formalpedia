@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_10.Thm_GlobalTheory_BotSmallTransl_reads_transl
 -- name    : GlobalTheory.BotSmallTransl.reads_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:34:52.492906+00:00
 -- url     : https://prove2.me/theorems/da10d40b-67ac-5ab7-b243-83e8bd1231c4

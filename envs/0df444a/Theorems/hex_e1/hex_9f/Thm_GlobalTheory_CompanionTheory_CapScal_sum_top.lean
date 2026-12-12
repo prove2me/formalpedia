@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_9f.Thm_GlobalTheory_CompanionTheory_CapScal_sum_top
 -- name    : GlobalTheory.CompanionTheory.CapScal.sum_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:22.759653+00:00
 -- url     : https://prove2.me/theorems/e19f841f-1369-5d0e-8d77-47f9902289cb

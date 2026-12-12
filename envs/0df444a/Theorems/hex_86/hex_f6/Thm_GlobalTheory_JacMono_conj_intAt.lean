@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f6.Thm_GlobalTheory_JacMono_conj_intAt
 -- name    : GlobalTheory.JacMono.conj_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:58:29.435243+00:00
 -- url     : https://prove2.me/theorems/86f6cd4d-172f-52a7-8fe2-ea3f2b3251d6

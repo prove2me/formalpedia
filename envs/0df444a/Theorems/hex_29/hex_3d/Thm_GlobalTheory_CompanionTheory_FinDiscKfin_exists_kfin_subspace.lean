@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_3d.Thm_GlobalTheory_CompanionTheory_FinDiscKfin_exists_kfin_subspace
 -- name    : GlobalTheory.CompanionTheory.FinDiscKfin.exists_kfin_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:05:58.159098+00:00
 -- url     : https://prove2.me/theorems/293d1934-f34e-5476-8fb3-b1680eab60ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_cb.Thm_GlobalTheory_ClosedFibreDvd_mem_span_of_forall_pow
 -- name    : GlobalTheory.ClosedFibreDvd.mem_span_of_forall_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:38:36.315521+00:00
 -- url     : https://prove2.me/theorems/b4cbaf7c-5940-565a-941f-a0f7c3b43d0e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_e8.Thm_GlobalTheory_UPoinc_UOrdGe_add
 -- name    : GlobalTheory.UPoinc.UOrdGe.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:14:16.274975+00:00
 -- url     : https://prove2.me/theorems/dee8b131-37d6-5832-b179-7d0fad696fdd

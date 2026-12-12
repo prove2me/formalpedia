@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_4a.Thm_GlobalTheory_CentTorus_AdelicSplit_adele_split
 -- name    : GlobalTheory.CentTorus.AdelicSplit.adele_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:26:06.284733+00:00
 -- url     : https://prove2.me/theorems/de4a646c-617d-57ba-b208-70da9a38def4

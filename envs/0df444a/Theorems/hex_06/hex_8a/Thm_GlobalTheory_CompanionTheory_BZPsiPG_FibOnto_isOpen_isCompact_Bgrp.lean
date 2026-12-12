@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_8a.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibOnto_isOpen_isCompact_Bgrp
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibOnto.isOpen_isCompact_Bgrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:23.646109+00:00
 -- url     : https://prove2.me/theorems/068a8c64-acd3-5bed-a37e-b05279afc060

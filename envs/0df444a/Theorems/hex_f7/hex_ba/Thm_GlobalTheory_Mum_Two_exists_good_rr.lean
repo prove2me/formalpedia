@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ba.Thm_GlobalTheory_Mum_Two_exists_good_rr
 -- name    : GlobalTheory.Mum.Two.exists_good_rr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:11:43.439911+00:00
 -- url     : https://prove2.me/theorems/f7ba4a76-c91c-5c95-bd31-ec7755ea6e1a

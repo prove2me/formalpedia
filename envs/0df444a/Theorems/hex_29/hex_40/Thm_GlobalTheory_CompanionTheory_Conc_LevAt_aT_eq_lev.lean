@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_40.Thm_GlobalTheory_CompanionTheory_Conc_LevAt_aT_eq_lev
 -- name    : GlobalTheory.CompanionTheory.Conc.LevAt.aT_eq_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:45.19006+00:00
 -- url     : https://prove2.me/theorems/2940cd3f-bae6-5937-ad27-a76ccb0f7d08

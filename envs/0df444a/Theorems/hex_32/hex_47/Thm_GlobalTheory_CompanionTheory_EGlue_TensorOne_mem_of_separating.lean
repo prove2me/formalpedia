@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_47.Thm_GlobalTheory_CompanionTheory_EGlue_TensorOne_mem_of_separating
 -- name    : GlobalTheory.CompanionTheory.EGlue.TensorOne.mem_of_separating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:49.245027+00:00
 -- url     : https://prove2.me/theorems/32479d45-b578-5c14-978a-f5eae453010a

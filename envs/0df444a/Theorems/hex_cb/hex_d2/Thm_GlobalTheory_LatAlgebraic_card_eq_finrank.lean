@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d2.Thm_GlobalTheory_LatAlgebraic_card_eq_finrank
 -- name    : GlobalTheory.LatAlgebraic.card_eq_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:34:09.505703+00:00
 -- url     : https://prove2.me/theorems/cbd2b0c5-709e-58fa-8040-596c737ee88a

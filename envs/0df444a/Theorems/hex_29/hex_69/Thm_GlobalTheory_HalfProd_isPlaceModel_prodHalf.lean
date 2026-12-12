@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_69.Thm_GlobalTheory_HalfProd_isPlaceModel_prodHalf
 -- name    : GlobalTheory.HalfProd.isPlaceModel_prodHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:17:00.986611+00:00
 -- url     : https://prove2.me/theorems/2969bd92-9c22-5ed9-8ce1-2dbd3c5ce068

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_2a.Thm_GlobalTheory_CompanionTheory_ActTr_hint_lin
 -- name    : GlobalTheory.CompanionTheory.ActTr.hint_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:43:35.450363+00:00
 -- url     : https://prove2.me/theorems/de2aa91a-6516-58d0-9a17-8e97e9521835

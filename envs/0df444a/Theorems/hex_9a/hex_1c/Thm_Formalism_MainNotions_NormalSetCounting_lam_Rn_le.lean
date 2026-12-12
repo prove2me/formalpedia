@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_1c.Thm_Formalism_MainNotions_NormalSetCounting_lam_Rn_le
 -- name    : Formalism.MainNotions.NormalSetCounting.lam_Rn_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:21:09.345459+00:00
 -- url     : https://prove2.me/theorems/9a1c646b-6e7c-5727-bb54-fdcee8b1445c

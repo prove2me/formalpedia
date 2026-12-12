@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_53.Thm_GlobalTheory_BiActCont_continuous_biAct
 -- name    : GlobalTheory.BiActCont.continuous_biAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:37:22.244507+00:00
 -- url     : https://prove2.me/theorems/8753a37b-f6ad-54eb-95a6-45ee0cddbdfd

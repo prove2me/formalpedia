@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c9.Thm_GlobalTheory_MovedKappaDec_eqAt_refl
 -- name    : GlobalTheory.MovedKappaDec.eqAt_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:20:27.28867+00:00
 -- url     : https://prove2.me/theorems/c9c9e7b5-8327-5789-b3b8-aa6a0cddf928

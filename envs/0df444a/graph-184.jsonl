@@ -56406,7 +56406,7 @@
 {"parent": "PositivityTheory.ThKH.Locrep.acts_res", "child": "GlobalTheory.EmbChart.atPlace_mul_right", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKH.Locrep.acts_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicSchrodingerTensorEqLocalOfSupportedAt", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKH.Locrep.acts_res", "child": "Development_AutomorphicSpectrum_Proofs_MembershipProofs_ThetaSumAdmissibility", "via": ["solution", "statement"]}
-{"parent": "GaloisQudits.Review.dual_basis_props", "child": "GaloisQudits_Review_FieldTrace", "via": ["statement"]}
+{"parent": "GaloisQudits.Review.dual_basis_props", "child": "GaloisQudits_Review_FieldTrace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.matched_pair_theta_vanishing", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HoweDualityReal_e92bbcc59ed05d18", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.matched_pair_theta_vanishing", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MatchedPairThetaVanishing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.matched_pair_theta_vanishing", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsMaxThOne", "via": ["solution", "statement"]}
@@ -59383,8 +59383,8 @@
 {"parent": "GlobalTheory.ChainTw.VolScale.idxQ_pos", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RelIndexMulMeasureAdelicLevelSetStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainTw.VolScale.idxQ_pos", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainTw.VolScale.idxQ_pos", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
-{"parent": "CoupledLayerProduct.coupled_layer_tensor", "child": "CoupledLayerProduct_Tensor", "via": ["statement"]}
-{"parent": "CoupledLayerProduct.coupled_layer_tensor", "child": "CoupledLayerProduct_Basic", "via": ["statement"]}
+{"parent": "CoupledLayerProduct.coupled_layer_tensor", "child": "CoupledLayerProduct_Tensor", "via": ["solution", "statement"]}
+{"parent": "CoupledLayerProduct.coupled_layer_tensor", "child": "CoupledLayerProduct_Basic", "via": ["solution", "statement"]}
 {"parent": "SqueezeSense.lemma_22", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
 {"parent": "SqueezeSense.lemma_22", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "SqueezeSense.lemma_22", "child": "SqueezeSense_GaussProtocol", "via": ["solution", "statement"]}
@@ -99296,7 +99296,7 @@
 {"parent": "GlobalTheory.CompanionTheory.IwaHaar.lintegral_coset", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IwasawaHaarMeasureDecomposition", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.IwaHaar.lintegral_coset", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_Th", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.IwaHaar.lintegral_coset", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_LocalWhittakerDuality_WhittakerFunctionalEquationAdditive", "via": ["solution", "statement"]}
-{"parent": "WalkingCat.proposition_4", "child": "WalkingCat_SyncSECTime", "via": ["statement"]}
+{"parent": "WalkingCat.proposition_4", "child": "WalkingCat_SyncSECTime", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_coprime_to_six_4588568576_to_4601151488", "child": "syracuseStep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKReal.coeff_iterate_derivative_descFactorial", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExistsIterateDerivative", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKReal.coeff_iterate_derivative_descFactorial", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DescNEqXPowMulIterateDerivative", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_31.Thm_GlobalTheory_CompanionTheory_CapScal_capCoeffs
 -- name    : GlobalTheory.CompanionTheory.CapScal.capCoeffs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:55.572166+00:00
 -- url     : https://prove2.me/theorems/4d316b68-eaf8-5953-bc9f-5bbc49fc1eb7

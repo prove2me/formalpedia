@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_6b.Thm_GlobalTheory_Mum_SecRatioEq_comp
 -- name    : GlobalTheory.Mum.SecRatioEq.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:10:47.312079+00:00
 -- url     : https://prove2.me/theorems/b26b3c31-6a33-568c-8850-1703abd062ac

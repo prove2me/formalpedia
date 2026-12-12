@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_75.Thm_SubspaceTheorem_fixed_weight_penultimate_hyperplanes_finite
 -- name    : SubspaceTheorem.fixed_weight_penultimate_hyperplanes_finite
--- status  : Open
+-- status  : Proved
 -- author  : @Shiv__0
 -- created : 2026-11-28T15:12:45.071176+00:00
 -- url     : https://prove2.me/theorems/e9754e80-116f-513f-94fe-1c1750bb86f9

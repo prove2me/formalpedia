@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_1d.Thm_GlobalTheory_CompPart_eq_closure_generizations
 -- name    : GlobalTheory.CompPart.eq_closure_generizations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:06:11.557943+00:00
 -- url     : https://prove2.me/theorems/301d4cbb-2d59-5ab3-9ef3-46e21f1d9d8f

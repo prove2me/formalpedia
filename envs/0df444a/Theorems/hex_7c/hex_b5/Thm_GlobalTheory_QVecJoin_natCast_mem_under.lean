@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b5.Thm_GlobalTheory_QVecJoin_natCast_mem_under
 -- name    : GlobalTheory.QVecJoin.natCast_mem_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:44:47.136922+00:00
 -- url     : https://prove2.me/theorems/7cb5dfe2-7bbe-52ad-85e5-12f276efaf67

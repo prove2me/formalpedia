@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c0.Thm_GlobalTheory_MemMatch_reductionBlock_injective_of_eq
 -- name    : GlobalTheory.MemMatch.reductionBlock_injective_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:12:07.139402+00:00
 -- url     : https://prove2.me/theorems/82c0d5be-943e-50fb-9160-2a5f9db657e6

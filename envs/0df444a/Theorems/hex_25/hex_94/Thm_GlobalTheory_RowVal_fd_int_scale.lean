@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_94.Thm_GlobalTheory_RowVal_fd_int_scale
 -- name    : GlobalTheory.RowVal.fd_int_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:41:26.948122+00:00
 -- url     : https://prove2.me/theorems/2594c590-4596-5f2f-9a8b-bb83b0610c73

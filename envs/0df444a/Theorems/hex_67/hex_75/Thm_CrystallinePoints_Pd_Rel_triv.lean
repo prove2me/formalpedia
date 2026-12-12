@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_75.Thm_CrystallinePoints_Pd_Rel_triv
 -- name    : CrystallinePoints.Pd.Rel.triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:37.034465+00:00
 -- url     : https://prove2.me/theorems/67759c11-6e32-5b63-b045-edbd800d4cd3

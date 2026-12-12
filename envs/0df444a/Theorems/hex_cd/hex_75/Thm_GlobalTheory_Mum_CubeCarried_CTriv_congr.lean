@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_75.Thm_GlobalTheory_Mum_CubeCarried_CTriv_congr
 -- name    : GlobalTheory.Mum.CubeCarried.CTriv.congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:16:37.046683+00:00
 -- url     : https://prove2.me/theorems/cd7510c9-06fd-5e2a-9905-0b0f7df71fda

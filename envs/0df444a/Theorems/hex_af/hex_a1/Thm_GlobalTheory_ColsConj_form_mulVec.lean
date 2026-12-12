@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a1.Thm_GlobalTheory_ColsConj_form_mulVec
 -- name    : GlobalTheory.ColsConj.form_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:21.281845+00:00
 -- url     : https://prove2.me/theorems/afa15720-9e41-5f1d-b810-5ce4e44402a4

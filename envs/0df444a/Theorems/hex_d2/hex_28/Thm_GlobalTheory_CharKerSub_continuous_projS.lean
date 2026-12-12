@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_28.Thm_GlobalTheory_CharKerSub_continuous_projS
 -- name    : GlobalTheory.CharKerSub.continuous_projS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:48.319637+00:00
 -- url     : https://prove2.me/theorems/d22875c6-994c-5f75-abd6-e11c21c225ee

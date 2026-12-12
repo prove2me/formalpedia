@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6a.Thm_GlobalTheory_CompanionTheory_CapScal_sum_fin_cast
 -- name    : GlobalTheory.CompanionTheory.CapScal.sum_fin_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:14.663579+00:00
 -- url     : https://prove2.me/theorems/6d6abf29-17fb-535c-b5b1-fe3808a7b488

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d0.Thm_GlobalTheory_CompleteDvrToComplex_norm_natCast_prime_lt_one
 -- name    : GlobalTheory.CompleteDvrToComplex.norm_natCast_prime_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:57.378557+00:00
 -- url     : https://prove2.me/theorems/6ad02a5a-a2f2-531b-9300-74b6c06ea8cf

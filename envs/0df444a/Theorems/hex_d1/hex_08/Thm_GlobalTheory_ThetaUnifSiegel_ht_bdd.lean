@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_08.Thm_GlobalTheory_ThetaUnifSiegel_ht_bdd
 -- name    : GlobalTheory.ThetaUnifSiegel.ht_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:41:53.345554+00:00
 -- url     : https://prove2.me/theorems/d1087c4c-236f-532d-8eab-3d8155d1f648

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f7.Thm_Formalism_MainNotions_NormalSetCounting_NSet_le
 -- name    : Formalism.MainNotions.NormalSetCounting.NSet_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:04.842115+00:00
 -- url     : https://prove2.me/theorems/3df7c17c-651a-5f09-906e-a38100844bf6

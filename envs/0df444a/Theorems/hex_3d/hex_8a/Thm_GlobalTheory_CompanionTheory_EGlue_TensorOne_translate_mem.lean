@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_8a.Thm_GlobalTheory_CompanionTheory_EGlue_TensorOne_translate_mem
 -- name    : GlobalTheory.CompanionTheory.EGlue.TensorOne.translate_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:01.737382+00:00
 -- url     : https://prove2.me/theorems/3d8a2ca8-b5e3-5146-9d4d-5f80602e7301

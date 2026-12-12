@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_6a.Thm_GlobalTheory_AscFin_CoreSum_besselCoreVertexLattice_splitsAlongOrthDecomposition
 -- name    : GlobalTheory.AscFin.CoreSum.besselCoreVertexLattice_splitsAlongOrthDecomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:46:49.580485+00:00
 -- url     : https://prove2.me/theorems/fb6a6ca5-c6f4-5ff4-9feb-9e3b03cf7f34

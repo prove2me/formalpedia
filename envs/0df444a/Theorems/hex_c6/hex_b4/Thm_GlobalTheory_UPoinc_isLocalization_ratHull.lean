@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b4.Thm_GlobalTheory_UPoinc_isLocalization_ratHull
 -- name    : GlobalTheory.UPoinc.isLocalization_ratHull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:14:52.698131+00:00
 -- url     : https://prove2.me/theorems/c6b4f46b-2cd2-5e18-afe9-bcb48fab038c

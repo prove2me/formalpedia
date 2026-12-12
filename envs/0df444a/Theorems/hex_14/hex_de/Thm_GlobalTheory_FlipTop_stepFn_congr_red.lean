@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_de.Thm_GlobalTheory_FlipTop_stepFn_congr_red
 -- name    : GlobalTheory.FlipTop.stepFn_congr_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:43:25.749037+00:00
 -- url     : https://prove2.me/theorems/14de1aea-0e1d-5fc3-bee4-75ac927adfbf

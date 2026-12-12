@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_75.Thm_GlobalTheory_LevProd_Bwd_grpAt_empty
 -- name    : GlobalTheory.LevProd.Bwd.grpAt_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:30:24.965188+00:00
 -- url     : https://prove2.me/theorems/fc75d729-4d2c-5314-9c04-45493febd411

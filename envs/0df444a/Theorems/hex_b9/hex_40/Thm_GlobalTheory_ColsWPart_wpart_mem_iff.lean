@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_40.Thm_GlobalTheory_ColsWPart_wpart_mem_iff
 -- name    : GlobalTheory.ColsWPart.wpart_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:05.246702+00:00
 -- url     : https://prove2.me/theorems/b9409e0d-a8d1-5968-b754-e8a34f60aab4

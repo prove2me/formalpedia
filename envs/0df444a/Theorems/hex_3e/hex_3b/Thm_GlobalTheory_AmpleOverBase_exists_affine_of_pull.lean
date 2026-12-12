@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_3b.Thm_GlobalTheory_AmpleOverBase_exists_affine_of_pull
 -- name    : GlobalTheory.AmpleOverBase.exists_affine_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:48:39.494588+00:00
 -- url     : https://prove2.me/theorems/3e3b7c7e-eb8c-5e57-a54a-bc7fa58f596d

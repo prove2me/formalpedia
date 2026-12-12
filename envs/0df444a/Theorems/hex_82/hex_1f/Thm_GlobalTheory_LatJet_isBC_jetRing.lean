@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_1f.Thm_GlobalTheory_LatJet_isBC_jetRing
 -- name    : GlobalTheory.LatJet.isBC_jetRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:04.046788+00:00
 -- url     : https://prove2.me/theorems/821f0919-a460-5450-bc4a-fe57595e8355

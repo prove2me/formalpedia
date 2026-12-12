@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_f2.Thm_GlobalTheory_ClosedFibreDvd_ker_stalkMap_le
 -- name    : GlobalTheory.ClosedFibreDvd.ker_stalkMap_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:38:11.81061+00:00
 -- url     : https://prove2.me/theorems/f8f2a868-f3b6-56ae-b8fb-bfce9d432647

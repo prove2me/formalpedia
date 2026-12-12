@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7b.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_eigen_linkage_holds
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.eigen_linkage_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T06:34:00.047817+00:00
 -- url     : https://prove2.me/theorems/927baab1-6276-5085-a9a7-e7b1b84849d5

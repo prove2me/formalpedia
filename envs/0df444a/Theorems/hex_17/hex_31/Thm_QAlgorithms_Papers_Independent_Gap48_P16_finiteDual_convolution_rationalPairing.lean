@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_31.Thm_QAlgorithms_Papers_Independent_Gap48_P16_finiteDual_convolution_rationalPairing
 -- name    : QAlgorithms.Papers.Independent.Gap48.P16.finiteDual_convolution_rationalPairing
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:56:07.180559+00:00
 -- url     : https://prove2.me/theorems/17315248-cea5-4bd4-9ea5-fe114145182a

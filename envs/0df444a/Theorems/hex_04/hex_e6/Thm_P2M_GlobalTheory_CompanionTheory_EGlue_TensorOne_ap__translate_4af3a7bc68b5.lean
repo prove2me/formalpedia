@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e6.Thm_P2M_GlobalTheory_CompanionTheory_EGlue_TensorOne_ap__translate_4af3a7bc68b5
 -- name    : P2M_GlobalTheory_CompanionTheory_EGlue_TensorOne_ap__translate_4af3a7bc68b5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:09:07.371802+00:00
 -- url     : https://prove2.me/theorems/04e608d3-8c5d-5777-a723-ea4a440f5e8e

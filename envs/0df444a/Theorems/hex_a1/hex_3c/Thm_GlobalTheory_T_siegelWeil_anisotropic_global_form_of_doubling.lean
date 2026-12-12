@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_3c.Thm_GlobalTheory_T_siegelWeil_anisotropic_global_form_of_doubling
 -- name    : GlobalTheory.T.siegelWeil_anisotropic_global_form_of_doubling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:50:42.503572+00:00
 -- url     : https://prove2.me/theorems/a13cf9db-d114-5c2d-a3f4-85fae028e352

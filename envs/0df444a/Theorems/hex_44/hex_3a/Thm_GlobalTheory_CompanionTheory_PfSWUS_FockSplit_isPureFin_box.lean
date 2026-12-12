@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_3a.Thm_GlobalTheory_CompanionTheory_PfSWUS_FockSplit_isPureFin_box
 -- name    : GlobalTheory.CompanionTheory.PfSWUS.FockSplit.isPureFin_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:45.365037+00:00
 -- url     : https://prove2.me/theorems/443ab194-36f2-5009-b84c-a6cc5d259301

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_99.Thm_AnalyticReference_periodChart
 -- name    : AnalyticReference.periodChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:20:20.840306+00:00
 -- url     : https://prove2.me/theorems/1a99081b-b3c1-51fa-9dac-d22020f7ea36

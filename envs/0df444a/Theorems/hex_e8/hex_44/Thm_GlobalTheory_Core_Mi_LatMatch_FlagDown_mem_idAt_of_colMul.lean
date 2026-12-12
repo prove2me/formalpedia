@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_44.Thm_GlobalTheory_Core_Mi_LatMatch_FlagDown_mem_idAt_of_colMul
 -- name    : GlobalTheory.Core.Mi.LatMatch.FlagDown.mem_idAt_of_colMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:05.718804+00:00
 -- url     : https://prove2.me/theorems/e8440701-369e-5809-8d4e-a6705ad7ded7

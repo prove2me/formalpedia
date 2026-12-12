@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_98.Thm_GlobalTheory_CompanionTheory_HullExp_isStable_bdSub
 -- name    : GlobalTheory.CompanionTheory.HullExp.isStable_bdSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:22:52.81737+00:00
 -- url     : https://prove2.me/theorems/339882df-de3e-54a3-ab7e-7ebaa339acda

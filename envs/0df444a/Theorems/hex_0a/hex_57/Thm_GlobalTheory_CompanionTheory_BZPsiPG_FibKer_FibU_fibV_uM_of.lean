@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_57.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_FibU_fibV_uM_of
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.FibU.fibV_uM_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:45.437404+00:00
 -- url     : https://prove2.me/theorems/0a570d58-b529-5f43-8101-6e9c87c7a0b2

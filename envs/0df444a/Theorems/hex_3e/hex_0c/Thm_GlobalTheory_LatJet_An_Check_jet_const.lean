@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_0c.Thm_GlobalTheory_LatJet_An_Check_jet_const
 -- name    : GlobalTheory.LatJet.An.Check.jet_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:33:26.800279+00:00
 -- url     : https://prove2.me/theorems/3e0ce250-c5be-5948-a68d-9f5b68707895

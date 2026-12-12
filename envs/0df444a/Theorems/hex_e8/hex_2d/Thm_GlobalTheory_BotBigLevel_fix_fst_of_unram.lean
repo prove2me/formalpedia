@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_2d.Thm_GlobalTheory_BotBigLevel_fix_fst_of_unram
 -- name    : GlobalTheory.BotBigLevel.fix_fst_of_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:12:58.43327+00:00
 -- url     : https://prove2.me/theorems/e82d1d28-d1ac-5838-bb1e-09376cbbf764

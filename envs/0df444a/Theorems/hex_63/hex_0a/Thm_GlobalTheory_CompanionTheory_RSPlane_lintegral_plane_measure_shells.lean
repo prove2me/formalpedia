@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_0a.Thm_GlobalTheory_CompanionTheory_RSPlane_lintegral_plane_measure_shells
 -- name    : GlobalTheory.CompanionTheory.RSPlane.lintegral_plane_measure_shells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:55:27.499237+00:00
 -- url     : https://prove2.me/theorems/630ab1f1-9832-5f83-b38a-f814f5659716

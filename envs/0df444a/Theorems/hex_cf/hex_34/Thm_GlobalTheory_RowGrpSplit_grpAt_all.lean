@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_34.Thm_GlobalTheory_RowGrpSplit_grpAt_all
 -- name    : GlobalTheory.RowGrpSplit.grpAt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:20:27.394483+00:00
 -- url     : https://prove2.me/theorems/cf34f926-db8f-5843-9f7a-aab7d3bd323b

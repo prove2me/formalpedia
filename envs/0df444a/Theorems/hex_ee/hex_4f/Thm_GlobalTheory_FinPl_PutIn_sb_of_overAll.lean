@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_4f.Thm_GlobalTheory_FinPl_PutIn_sb_of_overAll
 -- name    : GlobalTheory.FinPl.PutIn.sb_of_overAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:11:14.962824+00:00
 -- url     : https://prove2.me/theorems/ee4f480a-16fb-5ad4-b3c4-4821443f61a1

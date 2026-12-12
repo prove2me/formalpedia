@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_35.Thm_Formalism_MainNotions_NormalSetCounting_Rn_vars
 -- name    : Formalism.MainNotions.NormalSetCounting.Rn_vars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:03:55.359526+00:00
 -- url     : https://prove2.me/theorems/a135c8cf-7489-59b4-887e-7a93e9639ff8

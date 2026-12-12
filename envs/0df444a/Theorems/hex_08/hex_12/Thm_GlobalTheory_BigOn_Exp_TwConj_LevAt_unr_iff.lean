@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_12.Thm_GlobalTheory_BigOn_Exp_TwConj_LevAt_unr_iff
 -- name    : GlobalTheory.BigOn.Exp.TwConj.LevAt.unr_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:29.980953+00:00
 -- url     : https://prove2.me/theorems/0812fbe9-f665-57ce-89e9-d108838f67a6

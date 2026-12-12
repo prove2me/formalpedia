@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_13.Thm_GlobalTheory_FinPl_SuppShift_inK_mul
 -- name    : GlobalTheory.FinPl.SuppShift.inK_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:21:49.774098+00:00
 -- url     : https://prove2.me/theorems/7213cba2-6554-5b8d-b310-34fce4047fe3

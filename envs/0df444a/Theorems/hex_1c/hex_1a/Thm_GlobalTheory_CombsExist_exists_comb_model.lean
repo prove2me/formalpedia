@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_1a.Thm_GlobalTheory_CombsExist_exists_comb_model
 -- name    : GlobalTheory.CombsExist.exists_comb_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:28:39.861144+00:00
 -- url     : https://prove2.me/theorems/1c1adeaa-8cb0-5c5e-b446-22374d36924c

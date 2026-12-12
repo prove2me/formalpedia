@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_bf.Thm_GlobalTheory_CompareOff_natCast_not_mem
 -- name    : GlobalTheory.CompareOff.natCast_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:51:39.84162+00:00
 -- url     : https://prove2.me/theorems/a9bfd2dd-a9ca-5685-a688-ab3cc5e22113

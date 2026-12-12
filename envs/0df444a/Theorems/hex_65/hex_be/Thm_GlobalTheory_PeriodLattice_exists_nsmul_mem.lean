@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_be.Thm_GlobalTheory_PeriodLattice_exists_nsmul_mem
 -- name    : GlobalTheory.PeriodLattice.exists_nsmul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:36:19.325961+00:00
 -- url     : https://prove2.me/theorems/65be9183-414a-5c07-a416-f94c2681f02e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_65.Thm_PositivityTheory_PfSWUS_HUnfold_countable_ratHerm
 -- name    : PositivityTheory.PfSWUS.HUnfold.countable_ratHerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:48.282486+00:00
 -- url     : https://prove2.me/theorems/06658e77-9174-5ff0-a4a0-a4844315ef28

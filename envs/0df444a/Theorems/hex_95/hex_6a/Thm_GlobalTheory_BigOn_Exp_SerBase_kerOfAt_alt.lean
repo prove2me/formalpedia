@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6a.Thm_GlobalTheory_BigOn_Exp_SerBase_kerOfAt_alt
 -- name    : GlobalTheory.BigOn.Exp.SerBase.kerOfAt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:16.915367+00:00
 -- url     : https://prove2.me/theorems/956aedee-0d18-5729-84b8-f94826ad0c21

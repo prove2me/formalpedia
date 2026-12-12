@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_da.Thm_GlobalTheory_CechKS_EpsDiff_specMap_epsFibreProductSnd_surjective
 -- name    : GlobalTheory.CechKS.EpsDiff.specMap_epsFibreProductSnd_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:32.456486+00:00
 -- url     : https://prove2.me/theorems/e0da1231-6f2c-5bf7-a803-23553f321c09

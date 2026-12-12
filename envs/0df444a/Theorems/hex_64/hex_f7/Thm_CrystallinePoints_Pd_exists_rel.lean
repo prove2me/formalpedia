@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f7.Thm_CrystallinePoints_Pd_exists_rel
 -- name    : CrystallinePoints.Pd.exists_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:09.280831+00:00
 -- url     : https://prove2.me/theorems/64f75c14-9aeb-5727-b286-a192cb3e6170

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_40.Thm_GlobalTheory_RowVal_int_scale
 -- name    : GlobalTheory.RowVal.int_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:17:22.885665+00:00
 -- url     : https://prove2.me/theorems/ec40738d-7e72-5ffc-a935-c27b53418a0d

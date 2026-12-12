@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_54.Thm_GlobalTheory_ApproxZero_exists_K1_element_local_support
 -- name    : GlobalTheory.ApproxZero.exists_K1_element_local_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:33.46017+00:00
 -- url     : https://prove2.me/theorems/cb54e2c8-56db-5074-943d-3b681b5b2228

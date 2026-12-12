@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_7f.Thm_GlobalTheory_BaseTransl_toBase_injective
 -- name    : GlobalTheory.BaseTransl.toBase_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:16.329189+00:00
 -- url     : https://prove2.me/theorems/e57f3677-4e2e-5d13-9c7f-71db50a55a0b

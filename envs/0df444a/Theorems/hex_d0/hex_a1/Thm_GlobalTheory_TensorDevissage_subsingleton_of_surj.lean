@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_a1.Thm_GlobalTheory_TensorDevissage_subsingleton_of_surj
 -- name    : GlobalTheory.TensorDevissage.subsingleton_of_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:38:10.485712+00:00
 -- url     : https://prove2.me/theorems/d0a193ad-ac3d-50b4-ab0b-c69573a01892

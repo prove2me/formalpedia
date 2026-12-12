@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_9c.Thm_GlobalTheory_AnnSum_hat_le_std
 -- name    : GlobalTheory.AnnSum.hat_le_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:25.403178+00:00
 -- url     : https://prove2.me/theorems/359ca29f-8fef-55f8-bf4d-6e942718a298

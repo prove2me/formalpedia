@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_4f.Thm_GlobalTheory_FockBottom_low_stab
 -- name    : GlobalTheory.FockBottom.low_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:26:35.509177+00:00
 -- url     : https://prove2.me/theorems/d84fe9ed-6bdb-549e-844b-054018931cae

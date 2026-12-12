@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_74.Thm_GlobalTheory_CompanionTheory_CapCoeff_Eop_mem_of_lie
 -- name    : GlobalTheory.CompanionTheory.CapCoeff.Eop_mem_of_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:33.48481+00:00
 -- url     : https://prove2.me/theorems/c374d3f4-a457-5e2b-b167-321d3aad4276

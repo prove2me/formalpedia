@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_01.Thm_GlobalTheory_MiTop_LineAtT_UnitScal_cancel
 -- name    : GlobalTheory.MiTop.LineAtT.UnitScal.cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:14:06.718815+00:00
 -- url     : https://prove2.me/theorems/0501a50e-32f9-5c18-af17-4a19572c0852

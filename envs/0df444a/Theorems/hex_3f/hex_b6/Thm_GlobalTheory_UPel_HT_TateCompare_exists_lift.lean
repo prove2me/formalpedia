@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b6.Thm_GlobalTheory_UPel_HT_TateCompare_exists_lift
 -- name    : GlobalTheory.UPel.HT.TateCompare.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:01:20.774842+00:00
 -- url     : https://prove2.me/theorems/3fb6f7b8-3688-5331-90fe-9dbef2061255

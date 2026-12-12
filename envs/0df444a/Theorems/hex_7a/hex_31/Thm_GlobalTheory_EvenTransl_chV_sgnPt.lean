@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_31.Thm_GlobalTheory_EvenTransl_chV_sgnPt
 -- name    : GlobalTheory.EvenTransl.chV_sgnPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:38.804493+00:00
 -- url     : https://prove2.me/theorems/7a312cc0-4863-554d-a057-b9c29431d30d

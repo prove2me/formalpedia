@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_01.Thm_GlobalTheory_CechKS_EpsDiff_pt_ext
 -- name    : GlobalTheory.CechKS.EpsDiff.pt_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:24.729499+00:00
 -- url     : https://prove2.me/theorems/a701d3e4-1ff1-5a78-806f-258b6013a15c

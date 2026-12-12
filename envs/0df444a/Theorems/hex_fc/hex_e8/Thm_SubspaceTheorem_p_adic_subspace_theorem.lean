@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e8.Thm_SubspaceTheorem_p_adic_subspace_theorem
 -- name    : SubspaceTheorem.p_adic_subspace_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @Shiv__0
 -- created : 2026-11-27T06:43:53.45345+00:00
 -- url     : https://prove2.me/theorems/fce873f8-d594-4fb4-8f8a-e6c58c6ee72d

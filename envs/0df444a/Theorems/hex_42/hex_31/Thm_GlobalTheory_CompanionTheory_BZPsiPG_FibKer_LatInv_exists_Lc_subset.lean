@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_31.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_LatInv_exists_Lc_subset
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.LatInv.exists_Lc_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:26.109069+00:00
 -- url     : https://prove2.me/theorems/42317ec4-0216-532d-8286-e62740181edc

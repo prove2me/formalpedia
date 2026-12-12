@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c6.Thm_GlobalTheory_AAUnit_aa_unit
 -- name    : GlobalTheory.AAUnit.aa_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:24:26.664482+00:00
 -- url     : https://prove2.me/theorems/2fc61780-a9fc-59de-b6a3-af6bbdaf4424

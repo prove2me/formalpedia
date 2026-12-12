@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_81.Thm_GlobalTheory_ClosedPt_fromSpec_mem
 -- name    : GlobalTheory.ClosedPt.fromSpec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:07.99159+00:00
 -- url     : https://prove2.me/theorems/3e816cd6-bfd3-552f-985d-42264132ae3e

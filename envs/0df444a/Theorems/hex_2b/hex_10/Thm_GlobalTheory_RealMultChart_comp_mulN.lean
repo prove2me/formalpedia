@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_10.Thm_GlobalTheory_RealMultChart_comp_mulN
 -- name    : GlobalTheory.RealMultChart.comp_mulN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:41:58.306017+00:00
 -- url     : https://prove2.me/theorems/2b1057f8-3e36-572e-abcc-452ab7c0307a

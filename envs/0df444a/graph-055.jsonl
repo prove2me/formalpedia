@@ -60448,7 +60448,7 @@
 {"parent": "Formalism.L2.Pj.quotSupp_of", "child": "Formalism_LocalToGlobal_GlobalTheory_GL5_FamilyMassVolumeIdentityOfClassDecomp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DSSU.Triv.eq_zero_of_sum_fin_one", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ExistsIsHaarMeasureSUJ", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DSSU.Triv.eq_zero_of_sum_fin_one", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ClassificationRankOne", "via": ["solution", "statement"]}
-{"parent": "OpenProblems.QEDE179.claim", "child": "QED_E179", "via": ["statement"]}
+{"parent": "OpenProblems.QEDE179.claim", "child": "QED_E179", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MinorShiftJet.restr_eq_killCompl", "child": "Formalism_LocalToGlobal_CharacterGerms_ContentZeroAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MinorShiftJet.restr_eq_killCompl", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_BlockOfNormalForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MinorShiftJet.restr_eq_killCompl", "child": "Formalism_LocalToGlobal_CharacterGerms_LatticeInclusionFormsInjective", "via": ["solution", "statement"]}

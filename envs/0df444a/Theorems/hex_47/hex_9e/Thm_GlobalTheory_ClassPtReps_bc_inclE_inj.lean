@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_9e.Thm_GlobalTheory_ClassPtReps_bc_inclE_inj
 -- name    : GlobalTheory.ClassPtReps.bc_inclE_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:11:13.893676+00:00
 -- url     : https://prove2.me/theorems/479ea96b-9f59-57dd-917c-0711043acdf9

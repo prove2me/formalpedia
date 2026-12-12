@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_eb.Thm_QAlgorithms_Papers_Independent_Intake100_P55_corollary_3_18
 -- name    : QAlgorithms.Papers.Independent.Intake100.P55.corollary_3_18
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T13:56:36.723425+00:00
 -- url     : https://prove2.me/theorems/78ebc56c-c9f2-4d54-b48b-cd5f8505a03b

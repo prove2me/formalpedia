@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ac.Thm_GlobalTheory_CompanionTheory_Ar_exists_hermMetric_hodge
 -- name    : GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:41:38.511598+00:00
 -- url     : https://prove2.me/theorems/66ac8b89-3811-5532-8fc4-894f731e739c

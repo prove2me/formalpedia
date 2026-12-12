@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f7.Thm_GlobalTheory_Mum_Two_act_val_frac
 -- name    : GlobalTheory.Mum.Two.act_val_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:18:24.269799+00:00
 -- url     : https://prove2.me/theorems/eff7f7b6-15cc-5779-99d8-ada4123b5f51

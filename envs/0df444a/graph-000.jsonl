@@ -19408,7 +19408,7 @@
 {"parent": "AdaptiveRefresh.Main.decremental_additive", "child": "AdaptiveRefresh_Main_OnlineMachine", "via": ["statement"]}
 {"parent": "AdaptiveRefresh.Main.estimated_counter", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["solution", "statement"]}
 {"parent": "AdaptiveRefresh.Main.fully_dynamic_spectral_sparsifier", "child": "AdaptiveRefresh_Main_OnlineMachine", "via": ["statement"]}
-{"parent": "AdaptiveRefresh.Main.laplacian_error", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["statement"]}
+{"parent": "AdaptiveRefresh.Main.laplacian_error", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["solution", "statement"]}
 {"parent": "AdaptiveRefresh.Main.refresh_count", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["statement"]}
 {"parent": "AdaptiveRefresh.Main.termination_steps", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["solution", "statement"]}
 {"parent": "AdaptiveRefresh.Main.true_counter", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["solution", "statement"]}

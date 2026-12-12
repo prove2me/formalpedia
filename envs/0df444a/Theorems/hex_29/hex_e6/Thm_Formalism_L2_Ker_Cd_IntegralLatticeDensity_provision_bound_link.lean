@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e6.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_provision_bound_link
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.provision_bound_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:20:34.295262+00:00
 -- url     : https://prove2.me/theorems/29e623dd-2359-5677-9b17-92028a917b21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e5.Thm_GlobalTheory_Poinc_Trait_beta_pos
 -- name    : GlobalTheory.Poinc.Trait.beta_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:20:20.626359+00:00
 -- url     : https://prove2.me/theorems/9ae5214e-13b2-50d4-baa9-0fdd35888fbe

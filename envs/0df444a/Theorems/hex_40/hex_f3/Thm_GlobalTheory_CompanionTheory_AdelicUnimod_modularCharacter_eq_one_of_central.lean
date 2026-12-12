@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f3.Thm_GlobalTheory_CompanionTheory_AdelicUnimod_modularCharacter_eq_one_of_central
 -- name    : GlobalTheory.CompanionTheory.AdelicUnimod.modularCharacter_eq_one_of_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:06:09.842816+00:00
 -- url     : https://prove2.me/theorems/40f3dc1a-5d1d-5f90-bb97-c3bd4a4fa6d8

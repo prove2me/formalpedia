@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a4.Thm_GlobalTheory_CompanionTheory_RgStart_scalar_of_commute
 -- name    : GlobalTheory.CompanionTheory.RgStart.scalar_of_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:17.523821+00:00
 -- url     : https://prove2.me/theorems/daa49f2e-4c72-56a0-acf6-85714c0a0df6

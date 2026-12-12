@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_52.Thm_GlobalTheory_CompanionTheory_ActTr_act_lev
 -- name    : GlobalTheory.CompanionTheory.ActTr.act_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:58.432767+00:00
 -- url     : https://prove2.me/theorems/cb52a621-a023-5a27-b0b6-6f12becfee3c

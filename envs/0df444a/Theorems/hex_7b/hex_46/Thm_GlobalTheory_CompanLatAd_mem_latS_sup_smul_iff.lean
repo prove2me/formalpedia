@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_46.Thm_GlobalTheory_CompanLatAd_mem_latS_sup_smul_iff
 -- name    : GlobalTheory.CompanLatAd.mem_latS_sup_smul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:52.327239+00:00
 -- url     : https://prove2.me/theorems/7b462a88-c7e8-5a70-93a3-75b27ef46e10

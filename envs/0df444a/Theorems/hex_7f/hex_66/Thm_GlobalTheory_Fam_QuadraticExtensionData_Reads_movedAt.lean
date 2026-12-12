@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_66.Thm_GlobalTheory_Fam_QuadraticExtensionData_Reads_movedAt
 -- name    : GlobalTheory.Fam.QuadraticExtensionData.Reads.movedAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:30:19.295464+00:00
 -- url     : https://prove2.me/theorems/7f6632f8-7805-559c-b7c5-252a0356155d

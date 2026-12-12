@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_29.Thm_GlobalTheory_CompanionTheory_LimV_SliceL_slice_typeF
 -- name    : GlobalTheory.CompanionTheory.LimV.SliceL.slice_typeF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:59.102847+00:00
 -- url     : https://prove2.me/theorems/8829d84b-71a0-58bc-ab17-c5b5f5afe203

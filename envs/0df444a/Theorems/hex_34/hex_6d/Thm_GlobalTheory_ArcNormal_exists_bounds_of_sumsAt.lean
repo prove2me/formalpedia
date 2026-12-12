@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_6d.Thm_GlobalTheory_ArcNormal_exists_bounds_of_sumsAt
 -- name    : GlobalTheory.ArcNormal.exists_bounds_of_sumsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:00.169202+00:00
 -- url     : https://prove2.me/theorems/346de4aa-1b86-5cfc-9d69-af396dcf3c4f

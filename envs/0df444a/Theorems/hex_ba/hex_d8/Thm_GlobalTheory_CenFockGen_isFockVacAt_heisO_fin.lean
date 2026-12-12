@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d8.Thm_GlobalTheory_CenFockGen_isFockVacAt_heisO_fin
 -- name    : GlobalTheory.CenFockGen.isFockVacAt_heisO_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:33:25.906712+00:00
 -- url     : https://prove2.me/theorems/bad8221e-cce6-58e1-9f5d-2e493f14169d

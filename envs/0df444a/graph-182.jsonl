@@ -72811,7 +72811,7 @@
 {"parent": "GlobalTheory.T.lower_zeta_integral_boundary_relation", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ModuleCpowDetInverseTwist", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.lower_zeta_integral_boundary_relation", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LowerZetaIntegralBoundaryRelationStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k2149", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "HiddenCodeSampling.eq_71", "child": "HiddenCodeSampling_StructuredOracles", "via": ["statement"]}
+{"parent": "HiddenCodeSampling.eq_71", "child": "HiddenCodeSampling_StructuredOracles", "via": ["solution", "statement"]}
 {"parent": "AdessoEoF.eq_16", "child": "AdessoEoF_Gaussian", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DenseRationalHomPointsIdealCompletionStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DenseRationalHomPointsIdealCompletion", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DenseRationalHomPointsIdealCompletionStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IpEqZeroOfHeisEigen", "via": ["statement"]}
@@ -75283,7 +75283,7 @@
 {"parent": "UpperTheory.GalStar.Row0.row0b", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_TypeConditions_WeightsConjAlt", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.GalStar.Row0.row0b", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.GalStar.Row0.row0b", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_TypeConditions_WeightsConjBis", "via": ["solution", "statement"]}
-{"parent": "HiddenCodeSampling.eq_75", "child": "HiddenCodeSampling_CoherentNoise", "via": ["statement"]}
+{"parent": "HiddenCodeSampling.eq_75", "child": "HiddenCodeSampling_CoherentNoise", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.levi_inf_unipotent_le_hermitian_part", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.levi_inf_unipotent_le_hermitian_part", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_RestrictedAutomorphicInvarianceStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.levi_inf_unipotent_le_hermitian_part", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_CTFrameMatMulGram", "via": ["solution", "statement"]}
@@ -91267,7 +91267,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsRealThetaIntertwinerExchangedPairStatement", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsRealThetaIntertwinerExchangedPairStatement", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsRealThetaIntertwinerExchangedPair", "via": ["statement"]}
 {"parent": "WalkingCat.proposition_6", "child": "LeanPool_K5MinorFreeChoosability_Planar_Embedding", "via": ["statement"]}
-{"parent": "WalkingCat.proposition_6", "child": "WalkingCat_TannerThickness", "via": ["statement"]}
+{"parent": "WalkingCat.proposition_6", "child": "WalkingCat_TannerThickness", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemidirectHaarMeasureProduct", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StabAtPair", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RankinSelbergEulerProduct.e6a", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RankinSelbergEulerProductPartial", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RankinSelbergEulerProduct.e6a", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_VerticalStrips_UnramifiedEulerProductIntegral", "via": ["solution", "statement"]}

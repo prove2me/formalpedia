@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_53.Thm_GlobalTheory_AdForm_JetScales_exists_jetS
 -- name    : GlobalTheory.AdForm.JetScales.exists_jetS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:13:23.131909+00:00
 -- url     : https://prove2.me/theorems/b153440e-ea36-5f94-930b-aa8296946f2c

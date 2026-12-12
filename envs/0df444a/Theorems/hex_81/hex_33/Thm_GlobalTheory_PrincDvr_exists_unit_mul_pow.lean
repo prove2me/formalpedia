@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_33.Thm_GlobalTheory_PrincDvr_exists_unit_mul_pow
 -- name    : GlobalTheory.PrincDvr.exists_unit_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:19.664033+00:00
 -- url     : https://prove2.me/theorems/81330709-c21a-51ce-ab64-51e9e2d2b8aa

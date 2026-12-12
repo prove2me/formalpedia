@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e0.Thm_GlobalTheory_E8AdjointPairing_lamC_apply
 -- name    : GlobalTheory.E8AdjointPairing.lamC_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:31:28.580205+00:00
 -- url     : https://prove2.me/theorems/8fe02f02-e9d2-5f50-97f1-7b925d3f339e

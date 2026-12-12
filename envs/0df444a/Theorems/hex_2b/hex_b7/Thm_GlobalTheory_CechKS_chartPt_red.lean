@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_b7.Thm_GlobalTheory_CechKS_chartPt_red
 -- name    : GlobalTheory.CechKS.chartPt_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:28.74759+00:00
 -- url     : https://prove2.me/theorems/2bb78958-da49-5d62-81e1-37640adc716a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c6.Thm_GlobalTheory_CompanionTheory_Conc_TorusDeriv_hasDerivAt_aT_right
 -- name    : GlobalTheory.CompanionTheory.Conc.TorusDeriv.hasDerivAt_aT_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:16:28.5628+00:00
 -- url     : https://prove2.me/theorems/b3c6fe23-e658-5ebf-98b0-b5aa326a50a4

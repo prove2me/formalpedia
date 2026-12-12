@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5c.Thm_GlobalTheory_ApproxZero_conj_small
 -- name    : GlobalTheory.ApproxZero.conj_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:23.752797+00:00
 -- url     : https://prove2.me/theorems/705c01c1-dee8-5c88-b482-09f62c216be4

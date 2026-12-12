@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d6.Thm_QAlgorithms_Papers_Independent_Extend50_P34_uniform_central_character_expectation
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.uniform_central_character_expectation
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T16:52:49.021485+00:00
 -- url     : https://prove2.me/theorems/6bd66d62-fdc1-4932-8157-4a37ef21a497

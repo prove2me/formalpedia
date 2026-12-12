@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ce.Thm_GaloisQudits_Review_clifford_gates
 -- name    : GaloisQudits.Review.clifford_gates
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:30.773712+00:00
 -- url     : https://prove2.me/theorems/f8ced522-9746-53cf-9b90-e5855a271ff1

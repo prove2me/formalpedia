@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e5.Thm_GlobalTheory_LevelUnif_exists_res
 -- name    : GlobalTheory.LevelUnif.exists_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:12:53.931332+00:00
 -- url     : https://prove2.me/theorems/ace5b3d0-035f-5f76-8176-da0c2c544ba4

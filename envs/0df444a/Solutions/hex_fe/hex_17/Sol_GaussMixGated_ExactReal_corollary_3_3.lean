@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GaussMixGated.ExactReal.corollary_3_3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @mathandai2026
 -- created : 2026-12-10T13:28:07.175125+00:00
 -- url     : https://prove2.me/submissions/a80c9416-b313-440f-880c-9f12182aba38
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_d2.hex_07.Def_GaussMixGated_ExactReal_Jet

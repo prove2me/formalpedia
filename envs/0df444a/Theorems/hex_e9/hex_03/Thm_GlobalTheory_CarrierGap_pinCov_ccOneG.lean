@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_03.Thm_GlobalTheory_CarrierGap_pinCov_ccOneG
 -- name    : GlobalTheory.CarrierGap.pinCov_ccOneG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:01:58.804706+00:00
 -- url     : https://prove2.me/theorems/e903651b-d01f-52a7-a5e9-b7e8b5622b48

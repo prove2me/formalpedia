@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_72.Thm_GlobalTheory_AdForm_RdLaw_continuous_infM
 -- name    : GlobalTheory.AdForm.RdLaw.continuous_infM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:16:11.618283+00:00
 -- url     : https://prove2.me/theorems/06724f77-90cf-5f95-b32f-524988efd974

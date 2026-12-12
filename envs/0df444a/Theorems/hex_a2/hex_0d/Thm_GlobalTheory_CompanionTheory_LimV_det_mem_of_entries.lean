@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_0d.Thm_GlobalTheory_CompanionTheory_LimV_det_mem_of_entries
 -- name    : GlobalTheory.CompanionTheory.LimV.det_mem_of_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:30.255039+00:00
 -- url     : https://prove2.me/theorems/a20defe7-d555-5313-92e2-a22004bc7c8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e0.Thm_EulerianLE_lemma_25
 -- name    : EulerianLE.lemma_25
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T17:02:42.258834+00:00
 -- url     : https://prove2.me/theorems/97e0c35b-78eb-4f70-adb9-4a7f1860e412

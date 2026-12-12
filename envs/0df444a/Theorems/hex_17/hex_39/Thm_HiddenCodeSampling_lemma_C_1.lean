@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_39.Thm_HiddenCodeSampling_lemma_C_1
 -- name    : HiddenCodeSampling.lemma_C_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:34.662379+00:00
 -- url     : https://prove2.me/theorems/17393157-6193-5441-bc04-2ebf5c755246

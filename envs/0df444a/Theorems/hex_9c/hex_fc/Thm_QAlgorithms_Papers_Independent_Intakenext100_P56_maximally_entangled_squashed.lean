@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_fc.Thm_QAlgorithms_Papers_Independent_Intakenext100_P56_maximally_entangled_squashed
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P56.maximally_entangled_squashed
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:48:30.447127+00:00
 -- url     : https://prove2.me/theorems/9cfcf390-f2b8-4e65-9ea4-ce3d24387eb6

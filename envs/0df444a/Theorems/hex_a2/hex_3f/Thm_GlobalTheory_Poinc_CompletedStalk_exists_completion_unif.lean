@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_3f.Thm_GlobalTheory_Poinc_CompletedStalk_exists_completion_unif
 -- name    : GlobalTheory.Poinc.CompletedStalk.exists_completion_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:20:52.855717+00:00
 -- url     : https://prove2.me/theorems/a23f2cec-7491-5115-8e20-96efe02f65f9

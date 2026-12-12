@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_4d.Thm_GlobalTheory_CechKS_LinTan_exists_glue
 -- name    : GlobalTheory.CechKS.LinTan.exists_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:53.391891+00:00
 -- url     : https://prove2.me/theorems/094d435d-8a98-58ce-b2a2-ec6ab40fa793

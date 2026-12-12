@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ee.Thm_GlobalTheory_AdForm_chi_std_trivial
 -- name    : GlobalTheory.AdForm.chi_std_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:35.87842+00:00
 -- url     : https://prove2.me/theorems/37ee2c76-725b-58a1-b6eb-30b16b6ae34f

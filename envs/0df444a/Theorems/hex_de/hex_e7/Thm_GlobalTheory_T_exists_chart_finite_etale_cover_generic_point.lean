@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_e7.Thm_GlobalTheory_T_exists_chart_finite_etale_cover_generic_point
 -- name    : GlobalTheory.T.exists_chart_finite_etale_cover_generic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:46:36.397386+00:00
 -- url     : https://prove2.me/theorems/dee7c1a5-c848-5537-bba6-e49279846267

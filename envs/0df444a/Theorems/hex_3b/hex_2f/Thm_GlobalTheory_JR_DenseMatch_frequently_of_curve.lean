@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2f.Thm_GlobalTheory_JR_DenseMatch_frequently_of_curve
 -- name    : GlobalTheory.JR.DenseMatch.frequently_of_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:14:48.566964+00:00
 -- url     : https://prove2.me/theorems/3b2f6be9-6ded-5f19-8157-42bbf804d811

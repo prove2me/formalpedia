@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_47.Thm_QAlgorithms_Papers_Independent_Gap50repair_P01_symplectic_fundamental_group
 -- name    : QAlgorithms.Papers.Independent.Gap50repair.P01.symplectic_fundamental_group
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T06:16:23.445632+00:00
 -- url     : https://prove2.me/theorems/f8472932-8544-47e7-80a5-892137ca12ad

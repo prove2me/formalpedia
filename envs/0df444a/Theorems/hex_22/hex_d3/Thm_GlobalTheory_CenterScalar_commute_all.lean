@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_d3.Thm_GlobalTheory_CenterScalar_commute_all
 -- name    : GlobalTheory.CenterScalar.commute_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:22:37.905721+00:00
 -- url     : https://prove2.me/theorems/22d3da8c-25e2-5a30-af1a-10ff1809c7a0

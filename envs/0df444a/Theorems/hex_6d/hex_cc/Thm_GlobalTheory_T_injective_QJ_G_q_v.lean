@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_cc.Thm_GlobalTheory_T_injective_QJ_G_q_v
 -- name    : GlobalTheory.T.injective_QJ_G_q_v
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:32:14.586663+00:00
 -- url     : https://prove2.me/theorems/6dccdb27-0029-51c9-8b5c-2029785500d9

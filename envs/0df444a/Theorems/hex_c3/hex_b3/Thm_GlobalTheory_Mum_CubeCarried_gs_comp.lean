@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b3.Thm_GlobalTheory_Mum_CubeCarried_gs_comp
 -- name    : GlobalTheory.Mum.CubeCarried.gs_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:36:36.207696+00:00
 -- url     : https://prove2.me/theorems/c3b3b43c-abbd-594b-8d69-3cfb8c936225

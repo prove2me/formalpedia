@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_49.Thm_GlobalTheory_BotSpanSnd_level_right
 -- name    : GlobalTheory.BotSpanSnd.level_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:17:43.920188+00:00
 -- url     : https://prove2.me/theorems/db49a928-d483-595d-9125-a6434fa29889

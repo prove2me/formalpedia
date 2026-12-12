@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_95.Thm_GlobalTheory_ThetaUnifSiegel_fix_moved
 -- name    : GlobalTheory.ThetaUnifSiegel.fix_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:45:19.582932+00:00
 -- url     : https://prove2.me/theorems/0295715c-d157-5cff-86cd-df9603e56c04

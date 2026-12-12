@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f5.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_exists_mem_twKer_Lc
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.exists_mem_twKer_Lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:45.790119+00:00
 -- url     : https://prove2.me/theorems/93f5debc-da6f-54da-9cc1-61c88ac68c52

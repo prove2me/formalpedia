@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d5.Thm_CompanionTheory_D_gk_HC_print_harishChandraModules
 -- name    : CompanionTheory.D.gk.HC.print_harishChandraModules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:06:34.031017+00:00
 -- url     : https://prove2.me/theorems/d1d55959-006c-5e3f-ae8d-0b74920005d7

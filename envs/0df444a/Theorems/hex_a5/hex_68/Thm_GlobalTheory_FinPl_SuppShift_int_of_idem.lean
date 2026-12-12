@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_68.Thm_GlobalTheory_FinPl_SuppShift_int_of_idem
 -- name    : GlobalTheory.FinPl.SuppShift.int_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:21:22.043004+00:00
 -- url     : https://prove2.me/theorems/a5681ecf-172f-5ec7-8250-5e09d3b965a0

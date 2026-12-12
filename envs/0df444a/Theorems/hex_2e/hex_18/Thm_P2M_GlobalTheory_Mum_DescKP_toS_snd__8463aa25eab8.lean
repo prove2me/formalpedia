@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_18.Thm_P2M_GlobalTheory_Mum_DescKP_toS_snd__8463aa25eab8
 -- name    : P2M_GlobalTheory_Mum_DescKP_toS_snd__8463aa25eab8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:22.620535+00:00
 -- url     : https://prove2.me/theorems/2e188fbf-4d51-51ce-8854-87075594cdd2

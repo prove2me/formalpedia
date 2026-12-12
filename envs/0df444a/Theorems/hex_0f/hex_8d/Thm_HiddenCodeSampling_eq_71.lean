@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_8d.Thm_HiddenCodeSampling_eq_71
 -- name    : HiddenCodeSampling.eq_71
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:18:40.91848+00:00
 -- url     : https://prove2.me/theorems/0f8d98f1-6793-5635-8bb1-4682ce88fc45

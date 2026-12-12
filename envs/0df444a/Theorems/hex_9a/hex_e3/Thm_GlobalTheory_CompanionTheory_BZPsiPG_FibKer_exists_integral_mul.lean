@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e3.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_exists_integral_mul
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.exists_integral_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:30.461725+00:00
 -- url     : https://prove2.me/theorems/9ae3f937-db94-5b95-8993-0bee9b01b628

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_65.Thm_Formalism_MainNotions_ColumnSystems_Pf_order_sum_eq_order_family
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.order_sum_eq_order_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:51.097486+00:00
 -- url     : https://prove2.me/theorems/0e65f721-0de1-5495-957a-60b9bd00825f

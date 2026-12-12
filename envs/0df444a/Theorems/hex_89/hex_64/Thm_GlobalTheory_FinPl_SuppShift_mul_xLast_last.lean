@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_64.Thm_GlobalTheory_FinPl_SuppShift_mul_xLast_last
 -- name    : GlobalTheory.FinPl.SuppShift.mul_xLast_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:16.534598+00:00
 -- url     : https://prove2.me/theorems/896460e6-838a-56e9-9511-1e0801872f34

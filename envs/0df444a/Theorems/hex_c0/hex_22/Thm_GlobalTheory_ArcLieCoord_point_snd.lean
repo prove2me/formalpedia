@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_22.Thm_GlobalTheory_ArcLieCoord_point_snd
 -- name    : GlobalTheory.ArcLieCoord.point_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:58.469418+00:00
 -- url     : https://prove2.me/theorems/c0228ea9-c870-535f-8c27-be5941cf93ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f2.Thm_GlobalTheory_CompanionTheory_CapScal_lev_blkE
 -- name    : GlobalTheory.CompanionTheory.CapScal.lev_blkE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:55.759705+00:00
 -- url     : https://prove2.me/theorems/60f2f44d-32d4-58c4-8f69-56941e6fe536

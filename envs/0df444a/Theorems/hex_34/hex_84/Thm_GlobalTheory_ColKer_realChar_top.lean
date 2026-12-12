@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_84.Thm_GlobalTheory_ColKer_realChar_top
 -- name    : GlobalTheory.ColKer.realChar_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:13:00.147747+00:00
 -- url     : https://prove2.me/theorems/3484eddb-a62f-5fac-8732-87fc2985270b

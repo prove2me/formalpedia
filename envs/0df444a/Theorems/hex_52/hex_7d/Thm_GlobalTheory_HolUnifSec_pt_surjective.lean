@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_7d.Thm_GlobalTheory_HolUnifSec_pt_surjective
 -- name    : GlobalTheory.HolUnifSec.pt_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:20:18.967666+00:00
 -- url     : https://prove2.me/theorems/527d0a60-4ad4-5b7f-820b-dfa6a9aa4660

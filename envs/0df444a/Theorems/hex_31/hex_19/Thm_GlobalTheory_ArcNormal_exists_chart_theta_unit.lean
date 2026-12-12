@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_19.Thm_GlobalTheory_ArcNormal_exists_chart_theta_unit
 -- name    : GlobalTheory.ArcNormal.exists_chart_theta_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:06.258563+00:00
 -- url     : https://prove2.me/theorems/311939b7-4979-53e5-9136-369e0f21407a

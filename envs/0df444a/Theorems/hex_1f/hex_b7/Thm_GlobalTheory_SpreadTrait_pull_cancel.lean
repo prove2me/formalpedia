@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b7.Thm_GlobalTheory_SpreadTrait_pull_cancel
 -- name    : GlobalTheory.SpreadTrait.pull_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:15:36.231877+00:00
 -- url     : https://prove2.me/theorems/1fb78d20-ab38-533b-8f2a-2617f346ec4d

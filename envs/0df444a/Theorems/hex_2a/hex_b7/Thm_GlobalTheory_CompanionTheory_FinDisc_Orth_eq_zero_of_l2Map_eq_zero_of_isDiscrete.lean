@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b7.Thm_GlobalTheory_CompanionTheory_FinDisc_Orth_eq_zero_of_l2Map_eq_zero_of_isDiscrete
 -- name    : GlobalTheory.CompanionTheory.FinDisc.Orth.eq_zero_of_l2Map_eq_zero_of_isDiscrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:08.736875+00:00
 -- url     : https://prove2.me/theorems/2ab76577-e6b3-5830-b2b4-9e8e53f04519

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_26.Thm_GlobalTheory_Mum_DescHom_surjective_near
 -- name    : GlobalTheory.Mum.DescHom.surjective_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:43.194009+00:00
 -- url     : https://prove2.me/theorems/1026fe71-67f4-5e97-8794-7ef8c54d48dc

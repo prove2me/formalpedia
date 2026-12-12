@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b2.Thm_GlobalTheory_CompanionTheory_FinDiscRepr_representing_vector
 -- name    : GlobalTheory.CompanionTheory.FinDiscRepr.representing_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:27:37.80463+00:00
 -- url     : https://prove2.me/theorems/06b2d4bc-1649-5e1a-aa28-f82868530b14

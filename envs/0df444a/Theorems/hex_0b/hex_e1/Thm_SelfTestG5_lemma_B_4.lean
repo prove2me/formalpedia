@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e1.Thm_SelfTestG5_lemma_B_4
 -- name    : SelfTestG5.lemma_B_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:59:24.967551+00:00
 -- url     : https://prove2.me/theorems/0be1813f-9998-59f4-bc05-3c30e75a42cc

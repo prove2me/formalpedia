@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_2c.Thm_GlobalTheory_AdForm_DatumFour_xi_sub_halfB
 -- name    : GlobalTheory.AdForm.DatumFour.xi_sub_halfB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:45:36.093184+00:00
 -- url     : https://prove2.me/theorems/842c6c86-f822-5c0e-b1f7-b0a9af5bed28

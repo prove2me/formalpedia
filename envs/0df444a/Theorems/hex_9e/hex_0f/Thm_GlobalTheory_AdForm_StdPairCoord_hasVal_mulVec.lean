@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_0f.Thm_GlobalTheory_AdForm_StdPairCoord_hasVal_mulVec
 -- name    : GlobalTheory.AdForm.StdPairCoord.hasVal_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:34.125375+00:00
 -- url     : https://prove2.me/theorems/9e0feef0-922c-59df-b808-8f27d06426be

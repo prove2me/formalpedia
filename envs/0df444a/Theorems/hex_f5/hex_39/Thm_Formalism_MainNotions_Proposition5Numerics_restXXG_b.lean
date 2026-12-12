@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_39.Thm_Formalism_MainNotions_Proposition5Numerics_restXXG_b
 -- name    : Formalism.MainNotions.Proposition5Numerics.restXXG_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:51:32.388463+00:00
 -- url     : https://prove2.me/theorems/f53902ac-760d-5021-bebb-6a7de749d771

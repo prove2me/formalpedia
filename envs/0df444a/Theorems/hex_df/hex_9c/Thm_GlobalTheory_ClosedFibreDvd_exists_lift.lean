@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_9c.Thm_GlobalTheory_ClosedFibreDvd_exists_lift
 -- name    : GlobalTheory.ClosedFibreDvd.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:23.887387+00:00
 -- url     : https://prove2.me/theorems/df9cd4c0-f0e8-5deb-8c3a-7e4630636dc0

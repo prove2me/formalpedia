@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_57.Thm_GlobalTheory_BigOn_rankLocSt_of_max_geo_runs
 -- name    : GlobalTheory.BigOn.rankLocSt_of_max_geo_runs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:56:35.7462+00:00
 -- url     : https://prove2.me/theorems/ab57b58c-b739-57fb-844e-3b5dd5ff97db

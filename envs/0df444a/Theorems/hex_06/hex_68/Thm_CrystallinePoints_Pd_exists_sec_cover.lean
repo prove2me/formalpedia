@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_68.Thm_CrystallinePoints_Pd_exists_sec_cover
 -- name    : CrystallinePoints.Pd.exists_sec_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:44.937639+00:00
 -- url     : https://prove2.me/theorems/06685721-325e-5f50-b5a5-bbe8ab86c3c9

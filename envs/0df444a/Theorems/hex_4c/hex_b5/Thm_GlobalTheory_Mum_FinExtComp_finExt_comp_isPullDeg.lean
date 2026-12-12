@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b5.Thm_GlobalTheory_Mum_FinExtComp_finExt_comp_isPullDeg
 -- name    : GlobalTheory.Mum.FinExtComp.finExt_comp_isPullDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:35:55.567732+00:00
 -- url     : https://prove2.me/theorems/4cb553fa-518e-5905-a7b2-0c0f0f220ebd

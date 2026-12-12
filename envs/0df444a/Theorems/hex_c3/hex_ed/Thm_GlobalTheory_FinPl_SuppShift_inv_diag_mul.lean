@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ed.Thm_GlobalTheory_FinPl_SuppShift_inv_diag_mul
 -- name    : GlobalTheory.FinPl.SuppShift.inv_diag_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:30.273484+00:00
 -- url     : https://prove2.me/theorems/c3edcfad-6bad-5178-b57c-eebdd7e569af

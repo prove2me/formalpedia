@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_67.Thm_NonAbelianSidonDichotomy_a4_s4_spsidon_certified
 -- name    : NonAbelianSidonDichotomy.a4_s4_spsidon_certified
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T04:44:27.534848+00:00
 -- url     : https://prove2.me/theorems/0b675cbe-295a-5761-9edf-1f4e44aace4d

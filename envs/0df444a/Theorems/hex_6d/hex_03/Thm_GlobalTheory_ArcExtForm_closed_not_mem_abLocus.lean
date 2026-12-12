@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_03.Thm_GlobalTheory_ArcExtForm_closed_not_mem_abLocus
 -- name    : GlobalTheory.ArcExtForm.closed_not_mem_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:31.346679+00:00
 -- url     : https://prove2.me/theorems/6d032ff3-f4ff-591a-a760-4df63e929792

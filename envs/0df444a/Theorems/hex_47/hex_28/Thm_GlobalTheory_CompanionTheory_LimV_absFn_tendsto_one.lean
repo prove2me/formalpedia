@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_28.Thm_GlobalTheory_CompanionTheory_LimV_absFn_tendsto_one
 -- name    : GlobalTheory.CompanionTheory.LimV.absFn_tendsto_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:24.861158+00:00
 -- url     : https://prove2.me/theorems/4728729f-519e-5a1d-9f92-73233358fde8

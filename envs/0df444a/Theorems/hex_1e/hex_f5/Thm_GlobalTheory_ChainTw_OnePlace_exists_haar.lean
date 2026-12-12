@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f5.Thm_GlobalTheory_ChainTw_OnePlace_exists_haar
 -- name    : GlobalTheory.ChainTw.OnePlace.exists_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:56:57.701092+00:00
 -- url     : https://prove2.me/theorems/1ef5505e-5f62-543f-aab1-be83db8b9cab

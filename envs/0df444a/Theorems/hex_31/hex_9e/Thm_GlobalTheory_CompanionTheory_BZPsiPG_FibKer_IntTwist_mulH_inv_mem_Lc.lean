@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_9e.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_IntTwist_mulH_inv_mem_Lc
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.IntTwist.mulH_inv_mem_Lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:15.042851+00:00
 -- url     : https://prove2.me/theorems/319eff31-e663-5535-ae2e-1158e0d33be6

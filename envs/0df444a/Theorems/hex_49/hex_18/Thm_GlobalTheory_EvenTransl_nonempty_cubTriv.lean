@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_18.Thm_GlobalTheory_EvenTransl_nonempty_cubTriv
 -- name    : GlobalTheory.EvenTransl.nonempty_cubTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:17.836438+00:00
 -- url     : https://prove2.me/theorems/4918008c-2613-53de-bb5b-cb1bdba80e31

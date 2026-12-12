@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_36.Thm_GaloisQudits_Review_u7_levels
 -- name    : GaloisQudits.Review.u7_levels
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:36.609487+00:00
 -- url     : https://prove2.me/theorems/3836c00c-9987-5036-88be-1e7fccf9f024

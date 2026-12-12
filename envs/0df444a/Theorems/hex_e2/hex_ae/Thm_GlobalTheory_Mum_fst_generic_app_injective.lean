@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ae.Thm_GlobalTheory_Mum_fst_generic_app_injective
 -- name    : GlobalTheory.Mum.fst_generic_app_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:36:31.557478+00:00
 -- url     : https://prove2.me/theorems/e2ae0425-5360-50e5-80e8-9ae3d1bdb709

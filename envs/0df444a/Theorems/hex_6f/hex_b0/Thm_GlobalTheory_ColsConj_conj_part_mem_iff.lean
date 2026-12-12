@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b0.Thm_GlobalTheory_ColsConj_conj_part_mem_iff
 -- name    : GlobalTheory.ColsConj.conj_part_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:38:22.871631+00:00
 -- url     : https://prove2.me/theorems/6fb0b7eb-e853-5845-8bf9-6bfd772659c8

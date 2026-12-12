@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_54.Thm_GlobalTheory_BottomAct_om_pureTensorO_bottom
 -- name    : GlobalTheory.BottomAct.om_pureTensorO_bottom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:05:44.243502+00:00
 -- url     : https://prove2.me/theorems/5b541617-8664-5439-9327-2d7f6c1c8ac7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ce.Thm_Formalism_MainNotions_TraceSpectra_valFilt
 -- name    : Formalism.MainNotions.TraceSpectra.valFilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:55.108579+00:00
 -- url     : https://prove2.me/theorems/35ce1323-a678-5f20-b975-8141583741a8

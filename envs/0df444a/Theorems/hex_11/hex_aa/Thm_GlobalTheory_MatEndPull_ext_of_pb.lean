@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_aa.Thm_GlobalTheory_MatEndPull_ext_of_pb
 -- name    : GlobalTheory.MatEndPull.ext_of_pb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:10.229065+00:00
 -- url     : https://prove2.me/theorems/11aa55f0-5ea5-58a9-8510-6f562bed3086

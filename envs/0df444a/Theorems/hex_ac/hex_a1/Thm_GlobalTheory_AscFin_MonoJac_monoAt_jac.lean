@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_a1.Thm_GlobalTheory_AscFin_MonoJac_monoAt_jac
 -- name    : GlobalTheory.AscFin.MonoJac.monoAt_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:10.28639+00:00
 -- url     : https://prove2.me/theorems/aca1591b-9de4-5ff2-ac70-5674aab74474

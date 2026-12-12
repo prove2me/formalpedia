@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ca.Thm_GlobalTheory_PairFourier_tsum_natCast_eq
 -- name    : GlobalTheory.PairFourier.tsum_natCast_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:43:15.161001+00:00
 -- url     : https://prove2.me/theorems/0eca7e11-521a-5a53-a34b-d19777510108

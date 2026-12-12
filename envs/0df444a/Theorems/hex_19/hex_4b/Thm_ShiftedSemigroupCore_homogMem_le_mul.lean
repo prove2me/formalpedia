@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_4b.Thm_ShiftedSemigroupCore_homogMem_le_mul
 -- name    : ShiftedSemigroupCore.homogMem_le_mul
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T07:06:09.270716+00:00
 -- url     : https://prove2.me/theorems/194bed5e-e117-5a36-ad9c-e6c03af8d75f

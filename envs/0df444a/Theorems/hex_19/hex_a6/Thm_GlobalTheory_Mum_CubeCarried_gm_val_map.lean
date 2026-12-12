@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a6.Thm_GlobalTheory_Mum_CubeCarried_gm_val_map
 -- name    : GlobalTheory.Mum.CubeCarried.gm_val_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:36:19.159467+00:00
 -- url     : https://prove2.me/theorems/19a6d8cd-cc27-541d-aff7-fb2b666368cb

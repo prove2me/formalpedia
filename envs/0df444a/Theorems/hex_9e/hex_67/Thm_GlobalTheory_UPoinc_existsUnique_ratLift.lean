@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_67.Thm_GlobalTheory_UPoinc_existsUnique_ratLift
 -- name    : GlobalTheory.UPoinc.existsUnique_ratLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:10:59.130549+00:00
 -- url     : https://prove2.me/theorems/9e673bd9-a6f8-5ef4-a8d5-e54958f3dabc

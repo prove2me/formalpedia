@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_4a.Thm_GlobalTheory_BaseChain_stepY_isIo_alt
 -- name    : GlobalTheory.BaseChain.stepY_isIo_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:09:09.198863+00:00
 -- url     : https://prove2.me/theorems/2b4af86b-653f-5422-b530-5f066d0eceee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_9a.Thm_GlobalTheory_ToricTorsionUnif_exists_torsion_toG
 -- name    : GlobalTheory.ToricTorsionUnif.exists_torsion_toG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:21:51.294816+00:00
 -- url     : https://prove2.me/theorems/c69a2fd7-cc5a-55b1-8b3e-8dc37383f89f

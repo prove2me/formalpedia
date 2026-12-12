@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_7a.Thm_GlobalTheory_CechPic_res_res
 -- name    : GlobalTheory.CechPic.res_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:26.010341+00:00
 -- url     : https://prove2.me/theorems/997aa657-eef7-5a72-a57e-c758f24b7369

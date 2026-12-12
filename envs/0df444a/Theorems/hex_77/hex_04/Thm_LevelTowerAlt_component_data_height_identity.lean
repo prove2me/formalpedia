@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_04.Thm_LevelTowerAlt_component_data_height_identity
 -- name    : LevelTowerAlt.component_data_height_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:29:26.829409+00:00
 -- url     : https://prove2.me/theorems/7704908a-a7b6-554f-9cb3-c0fe19806894

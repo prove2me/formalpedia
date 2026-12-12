@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_09.Thm_GlobalTheory_LevelUnif_single_mem
 -- name    : GlobalTheory.LevelUnif.single_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:13:09.872125+00:00
 -- url     : https://prove2.me/theorems/4909abe8-1b29-590a-909b-b7916e13800e

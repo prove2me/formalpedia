@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_5d.Thm_GlobalTheory_CompanionTheory_EGlue_Restrict_slice_mem
 -- name    : GlobalTheory.CompanionTheory.EGlue.Restrict.slice_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:38:44.456438+00:00
 -- url     : https://prove2.me/theorems/ab5deaf9-7fef-5e04-9700-2a61e90040e4

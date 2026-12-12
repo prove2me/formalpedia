@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_41.Thm_GlobalTheory_FinPl_SuppShift_eps_int
 -- name    : GlobalTheory.FinPl.SuppShift.eps_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:24:23.256091+00:00
 -- url     : https://prove2.me/theorems/3a41a52c-2fa6-5d97-a07f-b2de5c9dff7d

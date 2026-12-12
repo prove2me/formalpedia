@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_57.Thm_GlobalTheory_LatAlgebraic_exists_list_count
 -- name    : GlobalTheory.LatAlgebraic.exists_list_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:26:52.901662+00:00
 -- url     : https://prove2.me/theorems/cb573fd3-8b5f-5397-8c61-0ab8f4e632bf

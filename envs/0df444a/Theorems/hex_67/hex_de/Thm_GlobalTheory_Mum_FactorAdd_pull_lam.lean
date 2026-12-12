@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_de.Thm_GlobalTheory_Mum_FactorAdd_pull_lam
 -- name    : GlobalTheory.Mum.FactorAdd.pull_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:47.458962+00:00
 -- url     : https://prove2.me/theorems/67de86a9-6fd1-5e83-aa93-dc4eb5d78aa8

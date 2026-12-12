@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_cf.Thm_GlobalTheory_Mum_Tens_act_pr
 -- name    : GlobalTheory.Mum.Tens.act_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:39:35.636474+00:00
 -- url     : https://prove2.me/theorems/62cfab8c-696f-5a33-8d28-30a8adf208bd

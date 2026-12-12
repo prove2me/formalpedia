@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f8.Thm_GlobalTheory_AdForm_TopTranslate_top_translate
 -- name    : GlobalTheory.AdForm.TopTranslate.top_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:45:23.978401+00:00
 -- url     : https://prove2.me/theorems/14f808e9-c74c-50a1-8549-3644b91ea561

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f3.Thm_GlobalTheory_InertLagChar_one_sub_smul_of_at
 -- name    : GlobalTheory.InertLagChar.one_sub_smul_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:26:01.703236+00:00
 -- url     : https://prove2.me/theorems/90f3644b-be50-57a7-8a93-190547ad8ae1

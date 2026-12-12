@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_76.Thm_GlobalTheory_CoefBase_xPt_inv
 -- name    : GlobalTheory.CoefBase.xPt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:28.366114+00:00
 -- url     : https://prove2.me/theorems/6976a538-d4e1-5531-9bd8-1896010447fe

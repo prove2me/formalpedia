@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_1e.Thm_Formalism_MainNotions_ColumnSystems_Pf_total_product_mem_polynomials
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.total_product_mem_polynomials
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:06.148798+00:00
 -- url     : https://prove2.me/theorems/991e5491-71a7-512b-92fb-1ae030a584c3

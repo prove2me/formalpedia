@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_34.Thm_GlobalTheory_CompanionTheory_LimV_act_fin_val
 -- name    : GlobalTheory.CompanionTheory.LimV.act_fin_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:31.765195+00:00
 -- url     : https://prove2.me/theorems/14348829-9114-5550-a5dc-789caa6ba634

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a3.Thm_GlobalTheory_CombsExist_exists_isCombOf
 -- name    : GlobalTheory.CombsExist.exists_isCombOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:30:07.619679+00:00
 -- url     : https://prove2.me/theorems/83a3ae8d-af19-565b-a41e-a749168e1f3c

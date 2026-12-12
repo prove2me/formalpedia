@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_57.Thm_GlobalTheory_Mum_Two_HomConst_torusHomOf_iff_appTop
 -- name    : GlobalTheory.Mum.Two.HomConst.torusHomOf_iff_appTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:59.636096+00:00
 -- url     : https://prove2.me/theorems/bc57367d-215b-5ec8-84d0-d64dfc509cce

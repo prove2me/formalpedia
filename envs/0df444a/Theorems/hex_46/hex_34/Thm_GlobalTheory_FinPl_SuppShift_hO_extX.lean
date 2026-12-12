@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_34.Thm_GlobalTheory_FinPl_SuppShift_hO_extX
 -- name    : GlobalTheory.FinPl.SuppShift.hO_extX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:31:59.064983+00:00
 -- url     : https://prove2.me/theorems/463484b6-837f-5536-af30-aa5c10fbfb5a

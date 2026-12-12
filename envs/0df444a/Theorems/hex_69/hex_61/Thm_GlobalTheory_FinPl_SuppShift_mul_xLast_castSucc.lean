@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_61.Thm_GlobalTheory_FinPl_SuppShift_mul_xLast_castSucc
 -- name    : GlobalTheory.FinPl.SuppShift.mul_xLast_castSucc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:27:46.092017+00:00
 -- url     : https://prove2.me/theorems/69615db2-8b14-5262-a900-e6d1616fa3ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_3a.Thm_GlobalTheory_T_irreducibleSpace_fibre_semiAbelian_fieldPoint
 -- name    : GlobalTheory.T.irreducibleSpace_fibre_semiAbelian_fieldPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:41.215377+00:00
 -- url     : https://prove2.me/theorems/ef3af4dd-1c7b-5ddd-89e5-927b3354c800

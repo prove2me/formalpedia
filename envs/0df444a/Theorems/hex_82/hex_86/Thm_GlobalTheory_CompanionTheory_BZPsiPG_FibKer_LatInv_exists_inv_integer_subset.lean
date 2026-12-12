@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_86.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_LatInv_exists_inv_integer_subset
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.LatInv.exists_inv_integer_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:45.379386+00:00
 -- url     : https://prove2.me/theorems/8286fc2c-f4c7-505a-8598-60d050438245

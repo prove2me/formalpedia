@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_df.Thm_GlobalTheory_RealMapsChars_acts_of_eqOn
 -- name    : GlobalTheory.RealMapsChars.acts_of_eqOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:31:44.895748+00:00
 -- url     : https://prove2.me/theorems/c6df3637-4347-5476-80c0-98e93ea7e3d5

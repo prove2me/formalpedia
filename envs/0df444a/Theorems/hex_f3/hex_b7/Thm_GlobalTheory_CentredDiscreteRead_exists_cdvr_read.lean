@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b7.Thm_GlobalTheory_CentredDiscreteRead_exists_cdvr_read
 -- name    : GlobalTheory.CentredDiscreteRead.exists_cdvr_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:17:29.583439+00:00
 -- url     : https://prove2.me/theorems/f3b7cc93-e634-5c93-b571-6c053b69d78b

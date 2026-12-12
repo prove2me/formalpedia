@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_99.Thm_GlobalTheory_QVecJoin_isWeilDatum_cast
 -- name    : GlobalTheory.QVecJoin.isWeilDatum_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:40:20.929848+00:00
 -- url     : https://prove2.me/theorems/d6998680-ab94-52c1-9345-f9676558ac76

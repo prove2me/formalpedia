@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_3d.Thm_syracuse_primitive_word_sparse_rotation_subgroup
 -- name    : syracuse_primitive_word_sparse_rotation_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @FormallyCorrect
 -- created : 2026-12-12T05:52:30.063881+00:00
 -- url     : https://prove2.me/theorems/933dc7cd-d423-5c88-91ab-f3cedcd5de66

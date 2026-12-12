@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_51.Thm_GlobalTheory_EvenTransl_sgn_inv
 -- name    : GlobalTheory.EvenTransl.sgn_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:20:16.893766+00:00
 -- url     : https://prove2.me/theorems/545160d0-fa2e-58f2-9db1-87058df00aac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_13.Thm_GlobalTheory_CechKS_EpsDiff_top_le_preimage_of_epsFibreSnd_comp
 -- name    : GlobalTheory.CechKS.EpsDiff.top_le_preimage_of_epsFibreSnd_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:47.106098+00:00
 -- url     : https://prove2.me/theorems/5513b0a5-3769-5dcc-9493-b92d13923662

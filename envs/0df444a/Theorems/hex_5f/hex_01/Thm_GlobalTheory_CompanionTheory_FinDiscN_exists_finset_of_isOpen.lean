@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_01.Thm_GlobalTheory_CompanionTheory_FinDiscN_exists_finset_of_isOpen
 -- name    : GlobalTheory.CompanionTheory.FinDiscN.exists_finset_of_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:25:29.168506+00:00
 -- url     : https://prove2.me/theorems/5f01b490-b47d-5785-aa56-6c64a4e41370

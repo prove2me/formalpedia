@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ba.Thm_GlobalTheory_LevProd_Bwd_adAt_eq_of_pr
 -- name    : GlobalTheory.LevProd.Bwd.adAt_eq_of_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:30:03.474679+00:00
 -- url     : https://prove2.me/theorems/c3ba79b5-0ff2-55b1-9d05-e1be98ebdfb8

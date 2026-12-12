@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_8a.Thm_GlobalTheory_CharKerSub_projH_apply
 -- name    : GlobalTheory.CharKerSub.projH_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:07.57038+00:00
 -- url     : https://prove2.me/theorems/4b8ae12e-df7f-5bd4-8798-15cf854890fd

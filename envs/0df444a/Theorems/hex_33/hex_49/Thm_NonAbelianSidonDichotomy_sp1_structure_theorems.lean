@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_49.Thm_NonAbelianSidonDichotomy_sp1_structure_theorems
 -- name    : NonAbelianSidonDichotomy.sp1_structure_theorems
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T04:45:26.598872+00:00
 -- url     : https://prove2.me/theorems/3349a708-b84b-5d2d-ba6c-b315037ad220

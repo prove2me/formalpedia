@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_3d.Thm_GlobalTheory_CharRoot_exists_idF_eq_mul_sigR
 -- name    : GlobalTheory.CharRoot.exists_idF_eq_mul_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:19.278771+00:00
 -- url     : https://prove2.me/theorems/033d68e3-cd02-5943-afec-b7dc67a01c7f

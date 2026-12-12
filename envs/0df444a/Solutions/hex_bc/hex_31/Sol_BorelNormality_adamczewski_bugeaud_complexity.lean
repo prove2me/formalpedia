@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BorelNormality.adamczewski_bugeaud_complexity
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Secousses
 -- created : 2026-11-24T22:04:11.360163+00:00
 -- url     : https://prove2.me/submissions/ce932ce5-a67a-4998-9a00-92a15308b6a4
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_ef.hex_41.Def_Normal_Core

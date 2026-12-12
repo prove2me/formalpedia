@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a4.Thm_GlobalTheory_AdForm_HalfASign_char_symplO_halfA
 -- name    : GlobalTheory.AdForm.HalfASign.char_symplO_halfA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:06:26.64912+00:00
 -- url     : https://prove2.me/theorems/07a465e7-c57e-589d-a626-4f2b9279689c

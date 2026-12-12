@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_09.Thm_GlobalTheory_BotInert_toUD_mem_KD
 -- name    : GlobalTheory.BotInert.toUD_mem_KD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:51.473398+00:00
 -- url     : https://prove2.me/theorems/820931f5-1587-5984-b038-2cf0d424520b

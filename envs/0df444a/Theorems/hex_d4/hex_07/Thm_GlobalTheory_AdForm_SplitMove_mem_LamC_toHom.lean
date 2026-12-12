@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_07.Thm_GlobalTheory_AdForm_SplitMove_mem_LamC_toHom
 -- name    : GlobalTheory.AdForm.SplitMove.mem_LamC_toHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:01.74327+00:00
 -- url     : https://prove2.me/theorems/d4079b7e-754b-5150-a5fe-92c843a166de

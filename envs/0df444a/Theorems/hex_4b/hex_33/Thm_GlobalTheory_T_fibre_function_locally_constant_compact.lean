@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_33.Thm_GlobalTheory_T_fibre_function_locally_constant_compact
 -- name    : GlobalTheory.T.fibre_function_locally_constant_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:11:55.216561+00:00
 -- url     : https://prove2.me/theorems/4b33f50f-9c45-59f4-82c3-7450c39a8943

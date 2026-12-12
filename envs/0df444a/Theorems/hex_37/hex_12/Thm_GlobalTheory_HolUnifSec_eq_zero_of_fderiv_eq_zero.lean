@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_12.Thm_GlobalTheory_HolUnifSec_eq_zero_of_fderiv_eq_zero
 -- name    : GlobalTheory.HolUnifSec.eq_zero_of_fderiv_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:29:33.080748+00:00
 -- url     : https://prove2.me/theorems/37122b2e-bd69-5a6c-b579-acc40e5e68f1

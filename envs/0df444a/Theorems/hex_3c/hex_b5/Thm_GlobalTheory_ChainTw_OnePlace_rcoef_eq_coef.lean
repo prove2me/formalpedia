@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b5.Thm_GlobalTheory_ChainTw_OnePlace_rcoef_eq_coef
 -- name    : GlobalTheory.ChainTw.OnePlace.rcoef_eq_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:12.500609+00:00
 -- url     : https://prove2.me/theorems/3cb5436b-319e-5d5d-bdfd-5838d2d523eb

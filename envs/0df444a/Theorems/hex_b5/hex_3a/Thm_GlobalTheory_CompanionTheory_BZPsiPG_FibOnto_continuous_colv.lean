@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3a.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibOnto_continuous_colv
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibOnto.continuous_colv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:17.155553+00:00
 -- url     : https://prove2.me/theorems/b53a9e54-d70f-5e8c-856e-6a55e1983ec5

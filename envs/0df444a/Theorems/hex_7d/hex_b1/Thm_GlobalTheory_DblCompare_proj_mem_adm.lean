@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b1.Thm_GlobalTheory_DblCompare_proj_mem_adm
 -- name    : GlobalTheory.DblCompare.proj_mem_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:17:46.195557+00:00
 -- url     : https://prove2.me/theorems/7db1e510-599f-50b4-a9ce-d05dfc7d4f63

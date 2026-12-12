@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c8.Thm_GlobalTheory_Poinc_GalAct_exists_galLab
 -- name    : GlobalTheory.Poinc.GalAct.exists_galLab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:55:07.303824+00:00
 -- url     : https://prove2.me/theorems/f3c8e47b-8d09-508b-9f37-418442243c59

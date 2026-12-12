@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_19.Thm_GlobalTheory_CompleteDvrToComplex_norm_lt_one_of_mem_maximalIdeal
 -- name    : GlobalTheory.CompleteDvrToComplex.norm_lt_one_of_mem_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:56:43.256543+00:00
 -- url     : https://prove2.me/theorems/001925bb-aa24-5999-84d4-ff2f887993c0

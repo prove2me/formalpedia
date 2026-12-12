@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_65.Thm_GlobalTheory_CompanionTheory_CapCoeff_capR_mul_capS
 -- name    : GlobalTheory.CompanionTheory.CapCoeff.capR_mul_capS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:36.264205+00:00
 -- url     : https://prove2.me/theorems/4f6589d7-707a-5baa-970f-a1987352b4e9

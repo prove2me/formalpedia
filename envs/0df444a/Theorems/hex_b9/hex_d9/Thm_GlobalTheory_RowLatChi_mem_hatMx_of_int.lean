@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d9.Thm_GlobalTheory_RowLatChi_mem_hatMx_of_int
 -- name    : GlobalTheory.RowLatChi.mem_hatMx_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:22:04.903625+00:00
 -- url     : https://prove2.me/theorems/b9d9055b-0ab8-5902-8629-f1f419fcbd11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a0.Thm_GlobalTheory_BesPair_col_pair
 -- name    : GlobalTheory.BesPair.col_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:57.405671+00:00
 -- url     : https://prove2.me/theorems/c9a0f446-ae3a-5d56-ac0d-fda955485b44

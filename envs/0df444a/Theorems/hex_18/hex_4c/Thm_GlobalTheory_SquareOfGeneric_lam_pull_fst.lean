@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_4c.Thm_GlobalTheory_SquareOfGeneric_lam_pull_fst
 -- name    : GlobalTheory.SquareOfGeneric.lam_pull_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:44:13.846642+00:00
 -- url     : https://prove2.me/theorems/184c19af-65c5-568e-b427-5fae08068bd5

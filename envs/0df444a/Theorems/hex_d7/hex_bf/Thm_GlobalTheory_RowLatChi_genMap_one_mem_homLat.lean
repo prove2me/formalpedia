@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_bf.Thm_GlobalTheory_RowLatChi_genMap_one_mem_homLat
 -- name    : GlobalTheory.RowLatChi.genMap_one_mem_homLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:20:17.114833+00:00
 -- url     : https://prove2.me/theorems/d7bf3639-2a2c-5a28-83e5-6c013affb324

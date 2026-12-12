@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_58.Thm_GlobalTheory_BaseCosetPt_lat_eq_of_carries
 -- name    : GlobalTheory.BaseCosetPt.lat_eq_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:53.803862+00:00
 -- url     : https://prove2.me/theorems/54586317-c98a-58f8-a3e3-037d277069f0

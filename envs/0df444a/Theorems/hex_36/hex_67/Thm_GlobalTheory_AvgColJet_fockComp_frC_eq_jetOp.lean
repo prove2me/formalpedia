@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_67.Thm_GlobalTheory_AvgColJet_fockComp_frC_eq_jetOp
 -- name    : GlobalTheory.AvgColJet.fockComp_frC_eq_jetOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:15:01.081151+00:00
 -- url     : https://prove2.me/theorems/366770d7-6044-5203-8f74-6c4777befb6f

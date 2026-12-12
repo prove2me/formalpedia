@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_75.Thm_GlobalTheory_CompanionTheory_LimV_BlockTy_slice_first
 -- name    : GlobalTheory.CompanionTheory.LimV.BlockTy.slice_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:55.748648+00:00
 -- url     : https://prove2.me/theorems/6a757895-5d4a-5a76-babd-614bae904718

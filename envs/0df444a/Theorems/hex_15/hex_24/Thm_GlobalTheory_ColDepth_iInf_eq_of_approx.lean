@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_24.Thm_GlobalTheory_ColDepth_iInf_eq_of_approx
 -- name    : GlobalTheory.ColDepth.iInf_eq_of_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:05:48.417748+00:00
 -- url     : https://prove2.me/theorems/15245944-3f81-5074-bf00-9a4cba2d7967

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d9.Thm_HiddenCodeSampling_corollary_D_3
 -- name    : HiddenCodeSampling.corollary_D_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:52.521247+00:00
 -- url     : https://prove2.me/theorems/87d978e6-4fdb-5fcf-afb7-ad903d6cb3f5

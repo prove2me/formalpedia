@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_9e.Thm_GlobalTheory_CarrierGap_xLeafAt_of_pinsG
 -- name    : GlobalTheory.CarrierGap.xLeafAt_of_pinsG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:14:25.19755+00:00
 -- url     : https://prove2.me/theorems/539e1d11-8920-5b26-bcc9-98bcaea4260b

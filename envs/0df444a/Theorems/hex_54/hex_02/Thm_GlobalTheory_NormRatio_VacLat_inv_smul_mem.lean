@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_02.Thm_GlobalTheory_NormRatio_VacLat_inv_smul_mem
 -- name    : GlobalTheory.NormRatio.VacLat.inv_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:12:46.688531+00:00
 -- url     : https://prove2.me/theorems/540213e8-105f-5385-938b-414badfc4671

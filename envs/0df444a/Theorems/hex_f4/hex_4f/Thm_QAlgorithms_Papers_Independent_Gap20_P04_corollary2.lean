@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4f.Thm_QAlgorithms_Papers_Independent_Gap20_P04_corollary2
 -- name    : QAlgorithms.Papers.Independent.Gap20.P04.corollary2
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T06:49:46.854425+00:00
 -- url     : https://prove2.me/theorems/f44fbcbe-d0b5-4e7c-8157-f267ba1383ca

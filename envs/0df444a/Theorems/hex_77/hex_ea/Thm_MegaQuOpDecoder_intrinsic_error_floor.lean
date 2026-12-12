@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ea.Thm_MegaQuOpDecoder_intrinsic_error_floor
 -- name    : MegaQuOpDecoder.intrinsic_error_floor
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:26:08.017143+00:00
 -- url     : https://prove2.me/theorems/77ea697a-8c92-5eb3-a125-ee4c8eb5ab6f

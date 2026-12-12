@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_d0.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_LV_sep_left
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.LV.sep_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:00:12.323863+00:00
 -- url     : https://prove2.me/theorems/3dd0c051-3523-5aff-b5c0-924a58446227

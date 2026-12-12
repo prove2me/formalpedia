@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ac.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_twKer_Lc_mono
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.twKer_Lc_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:16:50.519155+00:00
 -- url     : https://prove2.me/theorems/07ac1181-cec8-55b4-a989-dc9da1e6e81b

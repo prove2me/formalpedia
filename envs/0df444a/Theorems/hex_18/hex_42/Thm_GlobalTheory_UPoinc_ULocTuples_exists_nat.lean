@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_42.Thm_GlobalTheory_UPoinc_ULocTuples_exists_nat
 -- name    : GlobalTheory.UPoinc.ULocTuples.exists_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:21:09.067461+00:00
 -- url     : https://prove2.me/theorems/1842604b-2379-52b3-814c-c0859de80da9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_8a.Thm_GlobalTheory_CompanionTheory_FactorAction_pair_maximal_compact_open_compact
 -- name    : GlobalTheory.CompanionTheory.FactorAction.pair_maximal_compact_open_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:38.272269+00:00
 -- url     : https://prove2.me/theorems/3e8a3186-41cd-5a63-9866-c2d644ae876c

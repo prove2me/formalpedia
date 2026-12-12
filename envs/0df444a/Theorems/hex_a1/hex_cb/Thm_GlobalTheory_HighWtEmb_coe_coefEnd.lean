@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_cb.Thm_GlobalTheory_HighWtEmb_coe_coefEnd
 -- name    : GlobalTheory.HighWtEmb.coe_coefEnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:24:06.984243+00:00
 -- url     : https://prove2.me/theorems/a1cbadf1-f4a5-5220-94f5-deb2b4ba1d1a

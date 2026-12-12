@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2e.Thm_GlobalTheory_T_tupLe_traceSt
 -- name    : GlobalTheory.T.tupLe_traceSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:07.395455+00:00
 -- url     : https://prove2.me/theorems/972efb4e-a95d-5308-85da-e64ba013ea2a

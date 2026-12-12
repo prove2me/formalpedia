@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_be.Thm_GlobalTheory_TensorDevissage_zero_of_mem_range
 -- name    : GlobalTheory.TensorDevissage.zero_of_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:38:13.141759+00:00
 -- url     : https://prove2.me/theorems/53be265c-8418-55a0-882d-1b5677a1fb14

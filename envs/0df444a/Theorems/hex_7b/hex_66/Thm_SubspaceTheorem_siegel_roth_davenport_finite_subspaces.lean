@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_66.Thm_SubspaceTheorem_siegel_roth_davenport_finite_subspaces
 -- name    : SubspaceTheorem.siegel_roth_davenport_finite_subspaces
--- status  : Open
+-- status  : Proved
 -- author  : @Shiv__0
 -- created : 2026-11-27T11:39:42.637499+00:00
 -- url     : https://prove2.me/theorems/7b66a341-050a-49c4-bd05-809f4e81e520

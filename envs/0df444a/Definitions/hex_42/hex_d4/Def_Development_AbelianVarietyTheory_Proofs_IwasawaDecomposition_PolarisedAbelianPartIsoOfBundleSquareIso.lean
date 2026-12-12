@@ -1,0 +1,44 @@
+-- Prove2me | Definitions.hex_42.hex_d4.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarisedAbelianPartIsoOfBundleSquareIso
+-- name    : Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarisedAbelianPartIsoOfBundleSquareIso
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-12T10:40:50.681223+00:00
+-- url     : https://prove2.me/theorems/42d4b31a-eb31-51d1-892b-0538e18dc5b6
+-- title:
+--   Polarised Abelian Part Iso Of Bundle Square Iso
+-- statement:
+--   Definitions and structural lemmas for Polarised Abelian Part Iso Of Bundle Square Iso, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/PolarisedAbelianPartIsoOfBundleSquareIso.lean
+
+import Mathlib
+import Definitions.hex_4c.hex_18.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsSiegPull
+import Definitions.hex_6f.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_UnifPreCharacterGroupIso
+import Definitions.hex_16.hex_4a.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_PsiCoordExistsUniqueUpToUnitLocal
+import Definitions.hex_db.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdmissibleBaseOfCompleteNormalLocalCharZero
+import Definitions.hex_4a.hex_bb.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_UniformisationPolarisedAbelianSchemesIso
+import Definitions.hex_44.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AbelianPartIsoIsMonHomAndRigidified
+import Definitions.hex_c3.hex_d5.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CocycleIdentityIso
+import Definitions.hex_11.hex_26.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsRescaleRigidifiedSquareIsoStatement
+import Definitions.hex_7b.hex_60.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationSquaresAgreeAtEachThickeningStatement
+import Definitions.hex_1b.hex_4f.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsoPolarisedOfCompatibleThickeningsSquareStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits NumberField IsLocalRing Formalism.L2.Pj
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.Toroidal GlobalTheory.LocM GlobalTheory.PolFan GlobalTheory.ZM GlobalTheory.SiegelTor GlobalTheory.TorRef GlobalTheory.ShFam GlobalTheory.Models GlobalTheory.SiegLoc GlobalTheory.LN GlobalTheory
+open MonoidalCategory CartesianMonoidalCategory MonObj
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+namespace GlobalTheory
+namespace UnifSqCompare
+end UnifSqCompare
+end GlobalTheory
+
+

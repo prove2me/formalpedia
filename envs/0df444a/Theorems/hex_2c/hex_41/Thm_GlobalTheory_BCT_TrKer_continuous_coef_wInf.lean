@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_41.Thm_GlobalTheory_BCT_TrKer_continuous_coef_wInf
 -- name    : GlobalTheory.BCT.TrKer.continuous_coef_wInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:33:36.767959+00:00
 -- url     : https://prove2.me/theorems/2c41b2fb-f756-5ecd-b51b-8ec2a75eb247

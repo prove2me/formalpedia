@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d2.Thm_GlobalTheory_CompanionTheory_CapScal_coeff_prod_top
 -- name    : GlobalTheory.CompanionTheory.CapScal.coeff_prod_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:17.610312+00:00
 -- url     : https://prove2.me/theorems/70d29f47-c7df-50e0-89e5-c07c918908c1

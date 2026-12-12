@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_8d.Thm_GlobalTheory_PolFan_TameZ_isCone_of_agree
 -- name    : GlobalTheory.PolFan.TameZ.isCone_of_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:30:22.058396+00:00
 -- url     : https://prove2.me/theorems/228d6cbf-b455-57c1-8425-c28162e8dac5

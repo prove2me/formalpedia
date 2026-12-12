@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b8.Thm_GlobalTheory_TwV_FnlAwayCpl_exists_place
 -- name    : GlobalTheory.TwV.FnlAwayCpl.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:41:09.571144+00:00
 -- url     : https://prove2.me/theorems/62b8f928-1f92-5a71-a4de-fa6cceab3223

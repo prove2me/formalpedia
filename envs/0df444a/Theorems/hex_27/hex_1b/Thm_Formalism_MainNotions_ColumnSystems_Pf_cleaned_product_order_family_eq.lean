@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1b.Thm_Formalism_MainNotions_ColumnSystems_Pf_cleaned_product_order_family_eq
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.cleaned_product_order_family_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:59.116631+00:00
 -- url     : https://prove2.me/theorems/271b50d4-c078-5103-9f2d-800ba2a84439

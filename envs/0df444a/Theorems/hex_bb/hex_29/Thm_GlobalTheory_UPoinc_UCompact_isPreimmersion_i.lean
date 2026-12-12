@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_29.Thm_GlobalTheory_UPoinc_UCompact_isPreimmersion_i
 -- name    : GlobalTheory.UPoinc.UCompact.isPreimmersion_i
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:12:18.003496+00:00
 -- url     : https://prove2.me/theorems/bb294caa-43fe-5818-8da8-0b11a4b48672
