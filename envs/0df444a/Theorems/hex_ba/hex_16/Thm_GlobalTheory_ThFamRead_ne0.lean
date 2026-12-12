@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_16.Thm_GlobalTheory_ThFamRead_ne0
 -- name    : GlobalTheory.ThFamRead.ne0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:20.329879+00:00
 -- url     : https://prove2.me/theorems/ba16619d-7d87-5a57-a02f-d39ff610a083

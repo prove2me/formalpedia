@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0e.Thm_GlobalTheory_GlueLoc_of_cover_openImmersions
 -- name    : GlobalTheory.GlueLoc.of_cover_openImmersions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:25:04.114215+00:00
 -- url     : https://prove2.me/theorems/e90e4b2e-2e3b-5536-a384-3ccc26da4e23

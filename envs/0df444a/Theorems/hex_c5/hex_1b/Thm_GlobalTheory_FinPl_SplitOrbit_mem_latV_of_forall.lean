@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_1b.Thm_GlobalTheory_FinPl_SplitOrbit_mem_latV_of_forall
 -- name    : GlobalTheory.FinPl.SplitOrbit.mem_latV_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:17.609508+00:00
 -- url     : https://prove2.me/theorems/c51b9b82-3ede-5513-a0f0-090ac46a258d

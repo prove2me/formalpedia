@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_46.Thm_GlobalTheory_T_existsUnique_fieldExtension
 -- name    : GlobalTheory.T.existsUnique_fieldExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:35:25.059676+00:00
 -- url     : https://prove2.me/theorems/f2462e1e-4904-5d7a-9971-72743520e9cb

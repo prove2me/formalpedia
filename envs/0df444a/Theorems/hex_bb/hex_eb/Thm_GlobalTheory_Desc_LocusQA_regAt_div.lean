@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_eb.Thm_GlobalTheory_Desc_LocusQA_regAt_div
 -- name    : GlobalTheory.Desc.LocusQA.regAt_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:30.140962+00:00
 -- url     : https://prove2.me/theorems/bbebf387-5794-52d4-b036-8d9a6845a7f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7b.Thm_GlobalTheory_AmpleRigid_constSt
 -- name    : GlobalTheory.AmpleRigid.constSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:37.467965+00:00
 -- url     : https://prove2.me/theorems/2d7b76ab-4690-5d1a-8195-6cc640099c23

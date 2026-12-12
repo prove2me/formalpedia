@@ -1,0 +1,81 @@
+-- Prove2me | solution 1 for GlobalTheory.BotKerLevel.finPart_one
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-12T11:03:36.689538+00:00
+-- url     : https://prove2.me/submissions/b8a3f73e-29a3-48aa-9ded-cd671ce7ca6d
+
+import Mathlib
+import Definitions.hex_21.hex_cf.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_TwistPlacesOffPrimeQZero
+import Definitions.hex_4f.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_BottomExistsIntegrable
+import Definitions.hex_cf.hex_00.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique
+import Definitions.hex_82.hex_5c.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_NormSmall
+import Definitions.hex_f1.hex_51.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_DictAt
+import Definitions.hex_69.hex_84.Def_Development_AbelianVarietyTheory_Statements_HeckeThetaIntegrals_ThetaIntegralsAgree
+import Definitions.hex_05.hex_20.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels
+import Definitions.hex_ef.hex_77.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_CuspAlongSmoothRows
+import Definitions.hex_ea.hex_c6.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_ToricSymbols
+import Definitions.hex_bc.hex_e7.Def_Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm
+import Definitions.hex_b9.hex_71.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_MeasurePreservingMulRightOfMem
+import Definitions.hex_94.hex_de.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegralEqFinClSumAvg
+import Definitions.hex_0c.hex_6a.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_CompAtMtOfMemGfC
+import Definitions.hex_f8.hex_37.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsCompactParahoricLevelAndContainsLifts
+import Definitions.hex_30.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaIntegrandIntegrable
+import Definitions.hex_23.hex_95.Def_Formalism_LocalToGlobal_IndefiniteReal_TopMult
+import Definitions.hex_5b.hex_b7.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnitaryAdelicInfFinSplitPeriodsUnimodular
+import Definitions.hex_3f.hex_4a.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_DefiniteBottomFiniteVectorEqFiniteHeisenbergCombStatement
+import Definitions.hex_7a.hex_5e.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsOpenSubgroupFixesVacuumDefiniteBottomStatement
+import Definitions.hex_41.hex_fe.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsOpenFixingVacuumTranslateSourceStatement
+import Definitions.hex_88.hex_72.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsOpenCompactLevelThetaKernelBottomTriple
+import Theorems.hex_1c.hex_d0.Thm_Formalism_FourierDecayAlt_P_A6x6_inv_mem
+import Theorems.hex_d2.hex_bc.Thm_Formalism_FourierDecayAlt_P_A6x7_Ind_inv_mem
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_08.hex_46.Thm_Formalism_FourierDecayAlt_P_Qx2_PolyFam_at
+import Theorems.hex_4b.hex_6a.Thm_Formalism_IndefR_Cx_CxCore_h2
+import Theorems.hex_93.hex_0e.Thm_Formalism_NormUnitaryCountingLemmas_Final_h1
+import Theorems.hex_13.hex_10.Thm_Formalism_NormUnitaryCountingLemmas_Final_h2
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_df.hex_e3.Thm_GlobalTheory_DefiniteClassAvg_finPart_mem
+import Theorems.hex_a3.hex_a1.Thm_GlobalTheory_DefiniteClassAvg_finPart_mul_realPart
+import Theorems.hex_80.hex_8d.Thm_GlobalTheory_DefiniteClassAvg_realPart_mem
+import Theorems.hex_0d.hex_f8.Thm_GlobalTheory_IdemPrime_finPart_mem
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_85.hex_1c.Thm_GlobalTheory_IndefiniteRowSideFullHecke_UnusedSlot36_NoCommonZero_at
+import Theorems.hex_ba.hex_76.Thm_GlobalTheory_IndefiniteRowSideFullHecke_WordMatrixSeminorms_ThetaGrowth_at
+import Theorems.hex_9f.hex_4b.Thm_GlobalTheory_Orb_IsGroupCoord_inv_mem
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_1d.hex_c1.Thm_P2M_Formalism_IndefR_TopMult_inf_GinfC_GfC__6d882feb9501
+import Theorems.hex_19.hex_32.Thm_PI_PolynomialProperness_GN_inv_mem
+import Theorems.hex_2a.hex_32.Thm_ReciprocityTheory_PGsh_L2_h1
+import Theorems.hex_b5.hex_f6.Thm_ReciprocityTheory_PGsh_L2_h2
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links Formalism.L2.DIV
+open IsDedekindDomain NumberField GlobalTheory.ChiGrid GlobalTheory.FunObj GlobalTheory.RowTest GlobalTheory.RowClaim
+open Formalism.L2.Host (HChar)
+open GlobalTheory.IndefiniteRowSideFullHecke.UnitCharTriangle (Tri)
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.RowEx MeasureTheory
+noncomputable section
+open GlobalTheory GlobalTheory.BotKerLevel
+variable {D : D7} {T : Type} {L : LevCh D T} {sc : Consts} {G : GridData L sc} {W : G.Weil} {i j : Fin D.R.m}
+    {A A' WW : HSp D} {X : Tri T A A' WW}
+namespace GlobalTheory.BotKerLevel
+theorem _root_.solution (V : HSp D) : GlobalTheory.DefiniteClassAvg.finPart V 1 = 1 := by
+  have h1 := GlobalTheory.DefiniteClassAvg.finPart_mul_realPart V 1
+  have h2 : GlobalTheory.DefiniteClassAvg.finPart V 1 ∈ GinfC V ⊓ GfC V := by
+    refine ⟨?_, GlobalTheory.DefiniteClassAvg.finPart_mem V 1⟩
+    have : GlobalTheory.DefiniteClassAvg.finPart V 1 = (GlobalTheory.DefiniteClassAvg.realPart V 1)⁻¹ := eq_inv_of_mul_eq_one_left h1
+    rw [this]
+    exact (GinfC V).inv_mem (GlobalTheory.DefiniteClassAvg.realPart_mem V 1)
+  rw [Formalism.IndefR.TopMult.inf_GinfC_GfC', Subgroup.mem_bot] at h2
+  exact h2
+end GlobalTheory.BotKerLevel

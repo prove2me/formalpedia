@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_82.Thm_GlobalTheory_FlatThreeSteps_isSBHalf_dat
 -- name    : GlobalTheory.FlatThreeSteps.isSBHalf_dat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:30:22.309759+00:00
 -- url     : https://prove2.me/theorems/038292f2-75dd-5fa0-a342-94313edad7c3

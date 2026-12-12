@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_85.Thm_GlobalTheory_HalfBC_half_baseChange
 -- name    : GlobalTheory.HalfBC.half_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:44.068719+00:00
 -- url     : https://prove2.me/theorems/a7852eb6-6527-528f-9e7b-535b34190574

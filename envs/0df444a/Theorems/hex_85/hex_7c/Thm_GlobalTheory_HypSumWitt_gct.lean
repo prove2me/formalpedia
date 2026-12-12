@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_7c.Thm_GlobalTheory_HypSumWitt_gct
 -- name    : GlobalTheory.HypSumWitt.gct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:45:10.40122+00:00
 -- url     : https://prove2.me/theorems/857c2f2d-5692-5ffb-9f78-ad5c7361abc2

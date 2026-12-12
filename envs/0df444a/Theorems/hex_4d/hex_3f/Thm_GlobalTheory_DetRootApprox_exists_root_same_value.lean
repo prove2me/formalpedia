@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_3f.Thm_GlobalTheory_DetRootApprox_exists_root_same_value
 -- name    : GlobalTheory.DetRootApprox.exists_root_same_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:23.933269+00:00
 -- url     : https://prove2.me/theorems/4d3ff84d-dede-5b85-b54e-68abd1bc6b1d

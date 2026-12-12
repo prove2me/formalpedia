@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_99.Thm_HardyCarlemanHilbertOpial_sum1_sub_mul
 -- name    : HardyCarlemanHilbertOpial.sum1_sub_mul
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:39:34.375707+00:00
 -- url     : https://prove2.me/theorems/fa99d0f2-99ef-5cf3-b023-5f74f79b8937

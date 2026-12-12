@@ -4060,7 +4060,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Renew46.P08.propositionNine", "child": "QAlgorithms_Papers_Independent_Renew46_P08", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Renew46.P08.propositionSix", "child": "QAlgorithms_Papers_Independent_Renew46_P08", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Renew46.P08.propositionTwo", "child": "QAlgorithms_Papers_Independent_Renew46_P08", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Renew46.P08.qcmiMixing", "child": "QAlgorithms_Papers_Independent_Renew46_P08", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Renew46.P08.qcmiMixing", "child": "QAlgorithms_Papers_Independent_Renew46_P08", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Renew46.P08.qcmiUpperBound", "child": "QAlgorithms_Papers_Independent_Renew46_P08", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Renew46.P08.qqcHolevoLoss", "child": "QAlgorithms_Papers_Independent_Renew46_P08", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Renew46.P08.remarkEight", "child": "QAlgorithms_Papers_Independent_Renew46_P08", "via": ["statement"]}
@@ -8764,7 +8764,7 @@
 {"parent": "QApproxCount.Counting.eqs_68_74", "child": "QApproxCount_Counting_Algorithm", "via": ["solution", "statement"]}
 {"parent": "QApproxCount.Counting.eqs_7_12", "child": "QApproxCount_Counting_Algorithm", "via": ["solution", "statement"]}
 {"parent": "QApproxCount.Counting.lemma_2", "child": "QApproxCount_Counting_Algorithm", "via": ["solution", "statement"]}
-{"parent": "QApproxCount.Counting.theorem_1", "child": "QApproxCount_Counting_Algorithm", "via": ["statement"]}
+{"parent": "QApproxCount.Counting.theorem_1", "child": "QApproxCount_Counting_Algorithm", "via": ["solution", "statement"]}
 {"parent": "QApproxCount.Counting.theorem_1", "child": "QApproxCount_Counting_Grover", "via": ["statement"]}
 {"parent": "QApproxCount_Counting_Algorithm", "child": "QApproxCount_Counting_Grover", "via": ["statement"]}
 {"parent": "QBFBackdoor.corollary_5_8", "child": "OptimalQueuingComplexity_Restless_PSPACEComplete", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_c8.Thm_GlobalTheory_FinPl_LocProd_idAt_le_idOff
 -- name    : GlobalTheory.FinPl.LocProd.idAt_le_idOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:01.388894+00:00
 -- url     : https://prove2.me/theorems/53c8a0e8-4ba4-5329-a1b5-29be2700e332

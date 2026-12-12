@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_51.Thm_GlobalTheory_Poinc_finite_stalk_quot_integral
 -- name    : GlobalTheory.Poinc.finite_stalk_quot_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:28:09.000398+00:00
 -- url     : https://prove2.me/theorems/f751a197-3a54-584a-bf54-60718244705b

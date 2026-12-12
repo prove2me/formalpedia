@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2f.Thm_GlobalTheory_Fam_ChiZero_redAt_eq_one_of_congAt
 -- name    : GlobalTheory.Fam.ChiZero.redAt_eq_one_of_congAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:14.348923+00:00
 -- url     : https://prove2.me/theorems/322ff828-5d87-5848-9702-fdd735393ccf

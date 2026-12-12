@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_46.Thm_GlobalTheory_TensEven_chart_leE
 -- name    : GlobalTheory.TensEven.chart_leE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:52.391569+00:00
 -- url     : https://prove2.me/theorems/0d46803e-6955-593a-bb25-ac48cdfb801d

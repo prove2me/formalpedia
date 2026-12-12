@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f4.Thm_GlobalTheory_CovTop_MeasUp_kapQ_inl
 -- name    : GlobalTheory.CovTop.MeasUp.kapQ_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:55.09605+00:00
 -- url     : https://prove2.me/theorems/67f4a68b-9281-5869-813a-977d322ba75f

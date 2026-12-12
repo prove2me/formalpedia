@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d8.Thm_HardyCarlemanHilbertOpial_sum1_rising_falling_count
 -- name    : HardyCarlemanHilbertOpial.sum1_rising_falling_count
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:41:53.85416+00:00
 -- url     : https://prove2.me/theorems/41d8307a-5169-532b-9d7d-2444cfdcf857

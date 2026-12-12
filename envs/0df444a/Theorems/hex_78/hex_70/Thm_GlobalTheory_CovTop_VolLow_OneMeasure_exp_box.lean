@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_70.Thm_GlobalTheory_CovTop_VolLow_OneMeasure_exp_box
 -- name    : GlobalTheory.CovTop.VolLow.OneMeasure.exp_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:22:49.202342+00:00
 -- url     : https://prove2.me/theorems/7870b4ca-cd11-51e8-bff9-d3597aca51df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f5.Thm_GlobalTheory_AwayFr_monoidHom_mul_mul_congr_middle
 -- name    : GlobalTheory.AwayFr.monoidHom_mul_mul_congr_middle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:45:05.175537+00:00
 -- url     : https://prove2.me/theorems/50f52f5b-46fd-5d8e-8981-4da1b69bedcf

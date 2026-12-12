@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_6e.Thm_GlobalTheory_FinDecomp_comb_sum_single
 -- name    : GlobalTheory.FinDecomp.comb_sum_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:01.247125+00:00
 -- url     : https://prove2.me/theorems/0d6ec3ba-ebc3-5a97-80a0-7859e37fe731

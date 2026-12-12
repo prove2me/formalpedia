@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_30.Thm_GlobalTheory_EvzVal_lamT_eq_lamT_hcW
 -- name    : GlobalTheory.EvzVal.lamT_eq_lamT_hcW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:19:59.618813+00:00
 -- url     : https://prove2.me/theorems/84301cdd-bb8d-5d0b-975d-572f83bc64e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_73.Thm_GlobalTheory_Desc_GenGlue_exists_glue
 -- name    : GlobalTheory.Desc.GenGlue.exists_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:18.270191+00:00
 -- url     : https://prove2.me/theorems/1973badf-77ca-51b2-a172-e8732c4c8bde

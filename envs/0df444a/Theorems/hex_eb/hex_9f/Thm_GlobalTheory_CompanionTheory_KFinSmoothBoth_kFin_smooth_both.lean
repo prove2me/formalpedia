@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_9f.Thm_GlobalTheory_CompanionTheory_KFinSmoothBoth_kFin_smooth_both
 -- name    : GlobalTheory.CompanionTheory.KFinSmoothBoth.kFin_smooth_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:59.987584+00:00
 -- url     : https://prove2.me/theorems/eb9f24b4-1b28-5803-b8c5-2e79cc86876d

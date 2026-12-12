@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_4e.Thm_GlobalTheory_Desc_GaussComp_mem_spanBy_iff
 -- name    : GlobalTheory.Desc.GaussComp.mem_spanBy_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:59.518368+00:00
 -- url     : https://prove2.me/theorems/fa4ec354-1e0e-5c96-91a4-9ee98b9d4ae1

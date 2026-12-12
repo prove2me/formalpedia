@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_bb.Thm_GlobalTheory_FactorAndSection_exists_factor
 -- name    : GlobalTheory.FactorAndSection.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:48.041906+00:00
 -- url     : https://prove2.me/theorems/a9bb62fb-72fe-5e22-b503-baed6e4ee566

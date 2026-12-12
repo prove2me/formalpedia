@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_2c.Thm_GlobalTheory_FinDecomp_map_infPart_add_neg
 -- name    : GlobalTheory.FinDecomp.map_infPart_add_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:59.418404+00:00
 -- url     : https://prove2.me/theorems/df2cd7fe-a2af-5ab6-8f7f-18721e9abdf0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_9e.Thm_GlobalTheory_Desc_exists_regAt_mul_pow_affine
 -- name    : GlobalTheory.Desc.exists_regAt_mul_pow_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:31.752361+00:00
 -- url     : https://prove2.me/theorems/399ede0c-b9ac-5523-b07e-c4b06e41b1a3

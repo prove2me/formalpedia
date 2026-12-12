@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_4b.Thm_GlobalTheory_CompanionTheory_WhitAdd_sb_of_pure
 -- name    : GlobalTheory.CompanionTheory.WhitAdd.sb_of_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:01:58.936909+00:00
 -- url     : https://prove2.me/theorems/7b4b49d5-6cf9-5210-9457-f1f92bc24eb0

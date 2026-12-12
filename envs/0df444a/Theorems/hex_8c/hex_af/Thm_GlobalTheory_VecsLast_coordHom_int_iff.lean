@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_af.Thm_GlobalTheory_VecsLast_coordHom_int_iff
 -- name    : GlobalTheory.VecsLast.coordHom_int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:52.549729+00:00
 -- url     : https://prove2.me/theorems/8caf5dbd-fe9b-5927-a9e7-265d25368f0d

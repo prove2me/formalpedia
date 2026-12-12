@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a7.Thm_GlobalTheory_Fam_RatDec_quad_mulVec
 -- name    : GlobalTheory.Fam.RatDec.quad_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:14.797626+00:00
 -- url     : https://prove2.me/theorems/7ca76ae5-03c9-5fc7-a2cc-2017ab4408b6

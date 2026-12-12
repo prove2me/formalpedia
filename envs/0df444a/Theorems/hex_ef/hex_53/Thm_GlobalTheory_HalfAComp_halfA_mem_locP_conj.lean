@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_53.Thm_GlobalTheory_HalfAComp_halfA_mem_locP_conj
 -- name    : GlobalTheory.HalfAComp.halfA_mem_locP_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:51.528151+00:00
 -- url     : https://prove2.me/theorems/ef5358da-508c-565d-9353-815a35029ef4

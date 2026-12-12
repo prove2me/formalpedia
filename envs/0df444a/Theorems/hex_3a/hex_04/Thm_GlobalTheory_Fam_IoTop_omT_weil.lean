@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_04.Thm_GlobalTheory_Fam_IoTop_omT_weil
 -- name    : GlobalTheory.Fam.IoTop.omT_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:18:08.093942+00:00
 -- url     : https://prove2.me/theorems/3a043eb6-2b80-53de-91da-8983b6d8d714

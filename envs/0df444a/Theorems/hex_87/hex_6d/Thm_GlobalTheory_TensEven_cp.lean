@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_6d.Thm_GlobalTheory_TensEven_cp
 -- name    : GlobalTheory.TensEven.cp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:24.03323+00:00
 -- url     : https://prove2.me/theorems/876d9533-f18e-5e07-9e6b-99932421e4b4

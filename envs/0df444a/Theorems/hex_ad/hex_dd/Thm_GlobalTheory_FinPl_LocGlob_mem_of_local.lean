@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_dd.Thm_GlobalTheory_FinPl_LocGlob_mem_of_local
 -- name    : GlobalTheory.FinPl.LocGlob.mem_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:34.43328+00:00
 -- url     : https://prove2.me/theorems/addd3ccb-8313-58a1-a625-eab6931206b2

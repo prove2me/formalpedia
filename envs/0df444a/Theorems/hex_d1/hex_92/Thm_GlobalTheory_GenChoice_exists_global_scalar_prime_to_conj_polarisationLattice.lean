@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_92.Thm_GlobalTheory_GenChoice_exists_global_scalar_prime_to_conj_polarisationLattice
 -- name    : GlobalTheory.GenChoice.exists_global_scalar_prime_to_conj_polarisationLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:18:37.96129+00:00
 -- url     : https://prove2.me/theorems/d19273c5-cb67-5c87-ba35-e5edfcf032f3

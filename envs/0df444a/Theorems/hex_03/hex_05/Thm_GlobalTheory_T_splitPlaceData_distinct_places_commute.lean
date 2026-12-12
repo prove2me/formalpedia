@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_05.Thm_GlobalTheory_T_splitPlaceData_distinct_places_commute
 -- name    : GlobalTheory.T.splitPlaceData_distinct_places_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:53:31.348083+00:00
 -- url     : https://prove2.me/theorems/030531a6-d3cc-59fe-8ec4-4c07645c02f1

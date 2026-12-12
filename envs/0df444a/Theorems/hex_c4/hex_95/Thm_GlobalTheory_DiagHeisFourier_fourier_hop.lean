@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_95.Thm_GlobalTheory_DiagHeisFourier_fourier_hop
 -- name    : GlobalTheory.DiagHeisFourier.fourier_hop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:58.708475+00:00
 -- url     : https://prove2.me/theorems/c495980d-4904-50d2-b0d6-aa36f31464ec

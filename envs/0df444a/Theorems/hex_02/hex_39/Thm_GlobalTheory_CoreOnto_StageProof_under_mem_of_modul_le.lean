@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_39.Thm_GlobalTheory_CoreOnto_StageProof_under_mem_of_modul_le
 -- name    : GlobalTheory.CoreOnto.StageProof.under_mem_of_modul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:56:30.654179+00:00
 -- url     : https://prove2.me/theorems/02395b05-f589-579f-acd1-874e2d45d583

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_02.Thm_GlobalTheory_FinDecomp_symplO_self
 -- name    : GlobalTheory.FinDecomp.symplO_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:36.609573+00:00
 -- url     : https://prove2.me/theorems/02028c91-bf70-5868-ba24-cd44308078b2

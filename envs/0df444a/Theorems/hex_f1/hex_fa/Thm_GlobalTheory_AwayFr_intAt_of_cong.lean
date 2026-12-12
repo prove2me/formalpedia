@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_fa.Thm_GlobalTheory_AwayFr_intAt_of_cong
 -- name    : GlobalTheory.AwayFr.intAt_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:43:50.939919+00:00
 -- url     : https://prove2.me/theorems/f1fada72-7f39-5b7c-bcd7-342f544ae0e9

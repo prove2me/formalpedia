@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ff.Thm_GlobalTheory_FieldBaseChange_inv_left_comp
 -- name    : GlobalTheory.FieldBaseChange.inv_left_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:12.127776+00:00
 -- url     : https://prove2.me/theorems/8efffe53-aa08-5f42-ac3a-d6b08c181ffc

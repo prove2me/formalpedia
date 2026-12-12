@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_3b.Thm_GlobalTheory_FamTrace_Rows_idAt_le
 -- name    : GlobalTheory.FamTrace.Rows.idAt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:21.326537+00:00
 -- url     : https://prove2.me/theorems/cb3b29e2-6c24-5935-8f36-d597ca6de5dc

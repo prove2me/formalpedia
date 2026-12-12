@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_4f.Thm_GlobalTheory_Desc_ChartPart_exists_pff_of_flat
 -- name    : GlobalTheory.Desc.ChartPart.exists_pff_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:17.254302+00:00
 -- url     : https://prove2.me/theorems/674f8413-2075-543f-aea7-5bcac1dc2db5

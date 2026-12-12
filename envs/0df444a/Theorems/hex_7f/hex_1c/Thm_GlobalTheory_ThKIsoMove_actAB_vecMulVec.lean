@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_1c.Thm_GlobalTheory_ThKIsoMove_actAB_vecMulVec
 -- name    : GlobalTheory.ThKIsoMove.actAB_vecMulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:25:35.656488+00:00
 -- url     : https://prove2.me/theorems/7f1cdb3a-d982-5c50-831a-bf8cde73ee14

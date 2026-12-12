@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_96.Thm_GlobalTheory_DefiniteRealZeta_real_zeta_small
 -- name    : GlobalTheory.DefiniteRealZeta.real_zeta_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:05:10.077072+00:00
 -- url     : https://prove2.me/theorems/b496ec29-09bf-585b-bbc9-c924ab217b27

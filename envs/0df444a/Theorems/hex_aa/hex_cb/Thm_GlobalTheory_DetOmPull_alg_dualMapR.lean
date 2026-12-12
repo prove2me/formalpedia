@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_cb.Thm_GlobalTheory_DetOmPull_alg_dualMapR
 -- name    : GlobalTheory.DetOmPull.alg_dualMapR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:51.17548+00:00
 -- url     : https://prove2.me/theorems/aacbde5f-1df9-5f62-80a6-a92374b6846c

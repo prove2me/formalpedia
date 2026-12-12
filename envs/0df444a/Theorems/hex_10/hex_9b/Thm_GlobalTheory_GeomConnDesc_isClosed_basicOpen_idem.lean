@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9b.Thm_GlobalTheory_GeomConnDesc_isClosed_basicOpen_idem
 -- name    : GlobalTheory.GeomConnDesc.isClosed_basicOpen_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:59.030805+00:00
 -- url     : https://prove2.me/theorems/109b8ba6-02b5-5c1e-b593-887ec6511598

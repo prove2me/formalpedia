@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_80.Thm_GlobalTheory_HTSympCover_piScalarRight_tmul_one
 -- name    : GlobalTheory.HTSympCover.piScalarRight_tmul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:48.392249+00:00
 -- url     : https://prove2.me/theorems/9280d264-8f72-53ae-a40d-73670a1f7df5

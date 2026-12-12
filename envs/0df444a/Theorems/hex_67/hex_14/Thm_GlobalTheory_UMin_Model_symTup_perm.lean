@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_14.Thm_GlobalTheory_UMin_Model_symTup_perm
 -- name    : GlobalTheory.UMin.Model.symTup_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:37:46.952437+00:00
 -- url     : https://prove2.me/theorems/6714fb05-48bf-5d4b-8a78-805439e86101

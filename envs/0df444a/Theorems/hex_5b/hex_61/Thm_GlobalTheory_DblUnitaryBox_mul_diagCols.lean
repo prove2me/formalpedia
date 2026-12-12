@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_61.Thm_GlobalTheory_DblUnitaryBox_mul_diagCols
 -- name    : GlobalTheory.DblUnitaryBox.mul_diagCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:03.316128+00:00
 -- url     : https://prove2.me/theorems/5b613404-628c-5b73-b98a-0352ed21c549

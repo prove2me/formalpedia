@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_9f.Thm_GlobalTheory_CycLift_exists_hom_to_field
 -- name    : GlobalTheory.CycLift.exists_hom_to_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:01.417109+00:00
 -- url     : https://prove2.me/theorems/2a9fbf78-4b0a-5613-8527-70230d796e4b

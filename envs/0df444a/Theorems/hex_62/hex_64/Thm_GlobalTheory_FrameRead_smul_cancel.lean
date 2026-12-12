@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_64.Thm_GlobalTheory_FrameRead_smul_cancel
 -- name    : GlobalTheory.FrameRead.smul_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:49.647477+00:00
 -- url     : https://prove2.me/theorems/6264a751-4773-5d32-a0df-ac66ececc3eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b8.Thm_GlobalTheory_DvrAnyChar_qkToAkU_level_any
 -- name    : GlobalTheory.DvrAnyChar.qkToAkU_level_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:37.245923+00:00
 -- url     : https://prove2.me/theorems/cdb84333-ef07-5fa7-94ea-405503ab2f72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a5.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_exists_Lc_finite_twKer
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.exists_Lc_finite_twKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:53.524297+00:00
 -- url     : https://prove2.me/theorems/b3a5536d-d938-52c1-b481-b2f420aacac5

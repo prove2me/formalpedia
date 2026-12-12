@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5f.Thm_QAlgorithms_Papers_Independent_Dependency50_P09_randomness_finite_regularized
 -- name    : QAlgorithms.Papers.Independent.Dependency50.P09.randomness_finite_regularized
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T18:04:33.805991+00:00
 -- url     : https://prove2.me/theorems/e55fbc7e-9868-4ec7-bc18-925abe45e7d1

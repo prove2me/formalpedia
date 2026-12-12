@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_23.Thm_GlobalTheory_Desc_exists_desc_specStalk
 -- name    : GlobalTheory.Desc.exists_desc_specStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:43.797563+00:00
 -- url     : https://prove2.me/theorems/74233b4d-6fb5-5716-b4ba-8c3806d89e88

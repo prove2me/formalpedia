@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_74.Thm_GlobalTheory_HSApp_val_fromSpecStalk
 -- name    : GlobalTheory.HSApp.val_fromSpecStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:13.951004+00:00
 -- url     : https://prove2.me/theorems/92745834-d29c-588f-b844-cc88d6d5db1a

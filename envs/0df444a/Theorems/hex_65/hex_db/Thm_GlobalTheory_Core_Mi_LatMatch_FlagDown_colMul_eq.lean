@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_db.Thm_GlobalTheory_Core_Mi_LatMatch_FlagDown_colMul_eq
 -- name    : GlobalTheory.Core.Mi.LatMatch.FlagDown.colMul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:45.870306+00:00
 -- url     : https://prove2.me/theorems/65db286d-7864-5339-914c-ad234c07ad2f

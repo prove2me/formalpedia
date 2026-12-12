@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c9.Thm_GlobalTheory_DivSpread_dvd_everywhere
 -- name    : GlobalTheory.DivSpread.dvd_everywhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:22.386844+00:00
 -- url     : https://prove2.me/theorems/ddc98a7f-8521-5d2d-bf58-69a395739785

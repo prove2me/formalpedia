@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b0.Thm_GlobalTheory_Core_Mi_LatMatch_mem_hermitianCoordinateLattice_iff
 -- name    : GlobalTheory.Core.Mi.LatMatch.mem_hermitianCoordinateLattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:46.582347+00:00
 -- url     : https://prove2.me/theorems/73b0d629-d46f-565c-8d9d-ec50128df86b

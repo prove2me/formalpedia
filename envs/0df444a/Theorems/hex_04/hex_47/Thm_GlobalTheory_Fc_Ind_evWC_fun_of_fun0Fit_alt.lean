@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_47.Thm_GlobalTheory_Fc_Ind_evWC_fun_of_fun0Fit_alt
 -- name    : GlobalTheory.Fc.Ind.evWC_fun_of_fun0Fit_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:56.032987+00:00
 -- url     : https://prove2.me/theorems/0447af3d-2f44-595a-83db-fd865e80fcb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_00.Thm_GlobalTheory_FinDecomp_mem_of_compl_smul
 -- name    : GlobalTheory.FinDecomp.mem_of_compl_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:28:39.575913+00:00
 -- url     : https://prove2.me/theorems/ca00a71a-1037-589d-9525-3c7ce797895d

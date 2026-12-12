@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_36.Thm_UpperTheory_exists_clopRep_pullback
 -- name    : UpperTheory.exists_clopRep_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:45:19.018852+00:00
 -- url     : https://prove2.me/theorems/c9360fab-6d6e-56ee-9700-b6a379704325

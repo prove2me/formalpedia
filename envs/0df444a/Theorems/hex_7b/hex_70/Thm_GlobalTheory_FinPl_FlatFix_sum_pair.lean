@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_70.Thm_GlobalTheory_FinPl_FlatFix_sum_pair
 -- name    : GlobalTheory.FinPl.FlatFix.sum_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:25:47.262178+00:00
 -- url     : https://prove2.me/theorems/7b701a26-d700-5d04-a0bb-cdd5ec70846b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a7.Thm_GlobalTheory_HTSheaf_pbMod_omegaMap
 -- name    : GlobalTheory.HTSheaf.pbMod_omegaMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:04.259123+00:00
 -- url     : https://prove2.me/theorems/b7a7b57d-448b-5d08-978c-88037b0cbe9d

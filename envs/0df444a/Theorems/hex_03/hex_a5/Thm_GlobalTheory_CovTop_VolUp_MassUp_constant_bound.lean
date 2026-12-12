@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a5.Thm_GlobalTheory_CovTop_VolUp_MassUp_constant_bound
 -- name    : GlobalTheory.CovTop.VolUp.MassUp.constant_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:49.904261+00:00
 -- url     : https://prove2.me/theorems/03a5c6d1-b594-5635-8c08-65404a86a46f

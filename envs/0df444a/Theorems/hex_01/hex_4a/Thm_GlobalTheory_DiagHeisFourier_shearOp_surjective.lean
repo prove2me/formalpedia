@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_4a.Thm_GlobalTheory_DiagHeisFourier_shearOp_surjective
 -- name    : GlobalTheory.DiagHeisFourier.shearOp_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:28.666107+00:00
 -- url     : https://prove2.me/theorems/014a4ee4-0d08-59a1-a97d-729510b60364

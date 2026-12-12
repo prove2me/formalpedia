@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f7.Thm_GlobalTheory_ThetaRatPair_det_ne_of_hasSig
 -- name    : GlobalTheory.ThetaRatPair.det_ne_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:24:05.388294+00:00
 -- url     : https://prove2.me/theorems/99f758f8-c7ee-530b-ba23-57a15b13a6bd

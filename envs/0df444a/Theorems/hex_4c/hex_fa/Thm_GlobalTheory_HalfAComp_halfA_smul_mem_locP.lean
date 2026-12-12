@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_fa.Thm_GlobalTheory_HalfAComp_halfA_smul_mem_locP
 -- name    : GlobalTheory.HalfAComp.halfA_smul_mem_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:43.208008+00:00
 -- url     : https://prove2.me/theorems/4cfa7868-f80f-53a4-b63a-68668ea31ca6

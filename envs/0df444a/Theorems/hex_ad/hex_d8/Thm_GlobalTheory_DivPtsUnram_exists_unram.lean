@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d8.Thm_GlobalTheory_DivPtsUnram_exists_unram
 -- name    : GlobalTheory.DivPtsUnram.exists_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:42.080886+00:00
 -- url     : https://prove2.me/theorems/add8370f-59a5-5c9c-b412-8a404c668356

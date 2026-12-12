@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_dd.Thm_GlobalTheory_FinPl_SelfDualIdeal_intAt_mul
 -- name    : GlobalTheory.FinPl.SelfDualIdeal.intAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:20:08.478509+00:00
 -- url     : https://prove2.me/theorems/70dd8263-9856-58c6-92e9-b746c74cac59

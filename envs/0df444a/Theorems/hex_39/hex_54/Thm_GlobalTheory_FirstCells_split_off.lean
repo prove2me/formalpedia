@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_54.Thm_GlobalTheory_FirstCells_split_off
 -- name    : GlobalTheory.FirstCells.split_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:43:49.799558+00:00
 -- url     : https://prove2.me/theorems/3954534d-6bd6-5fd4-badd-43fafd872434

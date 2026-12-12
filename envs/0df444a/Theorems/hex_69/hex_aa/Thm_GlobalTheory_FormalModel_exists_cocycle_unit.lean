@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_aa.Thm_GlobalTheory_FormalModel_exists_cocycle_unit
 -- name    : GlobalTheory.FormalModel.exists_cocycle_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:36.889425+00:00
 -- url     : https://prove2.me/theorems/69aac10b-287a-5878-ad38-c956d4c9d005

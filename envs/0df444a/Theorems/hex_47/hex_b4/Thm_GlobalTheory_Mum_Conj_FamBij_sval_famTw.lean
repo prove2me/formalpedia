@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b4.Thm_GlobalTheory_Mum_Conj_FamBij_sval_famTw
 -- name    : GlobalTheory.Mum.Conj.FamBij.sval_famTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:29.793304+00:00
 -- url     : https://prove2.me/theorems/47b4cbbe-ec0d-5050-b023-ca35d2f5d66d

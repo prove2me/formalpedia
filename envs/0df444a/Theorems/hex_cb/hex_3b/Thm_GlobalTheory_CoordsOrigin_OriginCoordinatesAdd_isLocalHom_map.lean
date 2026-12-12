@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_3b.Thm_GlobalTheory_CoordsOrigin_OriginCoordinatesAdd_isLocalHom_map
 -- name    : GlobalTheory.CoordsOrigin.OriginCoordinatesAdd.isLocalHom_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:01.624695+00:00
 -- url     : https://prove2.me/theorems/cb3bf0e2-8c3e-5824-bcd4-eb33cdcd9240

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_9b.Thm_GlobalTheory_AltLattice_main
 -- name    : GlobalTheory.AltLattice.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:20:16.350052+00:00
 -- url     : https://prove2.me/theorems/be9b7b8f-e448-5353-9267-2a43bcee8c18

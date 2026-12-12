@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ee.Thm_GlobalTheory_Desc_GrSpec_isIntegral
 -- name    : GlobalTheory.Desc.GrSpec.isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:00.312095+00:00
 -- url     : https://prove2.me/theorems/efee76f5-fc71-52c6-a4d1-d414e2a48c6d

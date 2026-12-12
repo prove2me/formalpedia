@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_14.Thm_GlobalTheory_CplCosetPt_intAt_of_val_le
 -- name    : GlobalTheory.CplCosetPt.intAt_of_val_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:13.732476+00:00
 -- url     : https://prove2.me/theorems/a914da9e-5fe8-547c-b643-c18bcb757996

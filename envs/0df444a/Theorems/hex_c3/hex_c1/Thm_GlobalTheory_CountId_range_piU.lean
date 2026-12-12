@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c1.Thm_GlobalTheory_CountId_range_piU
 -- name    : GlobalTheory.CountId.range_piU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:17:42.230277+00:00
 -- url     : https://prove2.me/theorems/c3c10e33-a498-591f-9d2b-1d52e47f9cc4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f3.Thm_GlobalTheory_SemiProd_tensorHom_prop
 -- name    : GlobalTheory.SemiProd.tensorHom_prop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:16:10.449525+00:00
 -- url     : https://prove2.me/theorems/c0f3a5c1-107d-5b15-93c3-c53de690b501

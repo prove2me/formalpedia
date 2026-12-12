@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d1.Thm_GlobalTheory_Desc_GaussComp_exists_mul_mem
 -- name    : GlobalTheory.Desc.GaussComp.exists_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:13.926297+00:00
 -- url     : https://prove2.me/theorems/36d17bb6-52d5-58d8-bc9d-d630d3bde2bb

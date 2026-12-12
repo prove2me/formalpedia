@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f4.Thm_GlobalTheory_CongStdLoc_intAtA_nat
 -- name    : GlobalTheory.CongStdLoc.intAtA_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:28.814539+00:00
 -- url     : https://prove2.me/theorems/a9f48983-fcc9-5e57-af3a-afc6ab53eb05

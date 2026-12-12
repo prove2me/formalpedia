@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a9.Thm_GlobalTheory_EigSplit_eig_zero
 -- name    : GlobalTheory.EigSplit.eig_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:29:32.677257+00:00
 -- url     : https://prove2.me/theorems/29a9fbda-9aaa-505f-8de7-c05d2b776da3

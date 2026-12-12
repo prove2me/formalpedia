@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_41.Thm_P2M_GlobalTheory_FlatPlaceLoc_suppAt_iff__a61952c581e0
 -- name    : P2M_GlobalTheory_FlatPlaceLoc_suppAt_iff__a61952c581e0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:07.333786+00:00
 -- url     : https://prove2.me/theorems/de413ddd-5fa4-5f75-b8a9-5c1cf7bb2b07

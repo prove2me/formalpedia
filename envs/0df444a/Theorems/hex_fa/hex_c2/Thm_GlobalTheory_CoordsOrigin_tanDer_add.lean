@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c2.Thm_GlobalTheory_CoordsOrigin_tanDer_add
 -- name    : GlobalTheory.CoordsOrigin.tanDer_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:27.552641+00:00
 -- url     : https://prove2.me/theorems/fac262a1-0778-58fa-9b7a-454eab9c9fc6

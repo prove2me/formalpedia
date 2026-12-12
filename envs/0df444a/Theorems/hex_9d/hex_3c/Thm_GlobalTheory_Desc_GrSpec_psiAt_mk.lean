@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_3c.Thm_GlobalTheory_Desc_GrSpec_psiAt_mk
 -- name    : GlobalTheory.Desc.GrSpec.psiAt_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:52:11.283092+00:00
 -- url     : https://prove2.me/theorems/9d3c638e-55ee-5d70-95ff-2961336ce52f

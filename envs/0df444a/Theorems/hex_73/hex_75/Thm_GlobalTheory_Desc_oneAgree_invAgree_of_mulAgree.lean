@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_75.Thm_GlobalTheory_Desc_oneAgree_invAgree_of_mulAgree
 -- name    : GlobalTheory.Desc.oneAgree_invAgree_of_mulAgree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:37.986972+00:00
 -- url     : https://prove2.me/theorems/737548c7-c477-5d98-87ff-8fd2327827c8

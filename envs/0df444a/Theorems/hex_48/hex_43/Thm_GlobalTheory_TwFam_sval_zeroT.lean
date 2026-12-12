@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_43.Thm_GlobalTheory_TwFam_sval_zeroT
 -- name    : GlobalTheory.TwFam.sval_zeroT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:23.812892+00:00
 -- url     : https://prove2.me/theorems/4843a8ee-b4d9-537c-bdd9-75e086882b84

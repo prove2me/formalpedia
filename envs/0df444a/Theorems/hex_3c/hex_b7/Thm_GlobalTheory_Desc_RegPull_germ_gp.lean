@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b7.Thm_GlobalTheory_Desc_RegPull_germ_gp
 -- name    : GlobalTheory.Desc.RegPull.germ_gp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:44.60764+00:00
 -- url     : https://prove2.me/theorems/3cb77fee-642b-53e8-a695-a0b27f4ae9e2

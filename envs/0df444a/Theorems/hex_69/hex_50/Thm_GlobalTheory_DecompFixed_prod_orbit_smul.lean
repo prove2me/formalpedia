@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_50.Thm_GlobalTheory_DecompFixed_prod_orbit_smul
 -- name    : GlobalTheory.DecompFixed.prod_orbit_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:50.847964+00:00
 -- url     : https://prove2.me/theorems/6950c2d4-d5cd-5ee1-b26d-74756ea6f3f8

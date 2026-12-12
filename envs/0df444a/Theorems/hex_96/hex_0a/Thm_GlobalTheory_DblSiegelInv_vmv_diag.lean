@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_0a.Thm_GlobalTheory_DblSiegelInv_vmv_diag
 -- name    : GlobalTheory.DblSiegelInv.vmv_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:58.729943+00:00
 -- url     : https://prove2.me/theorems/960a929c-e7c5-5ea3-bbc2-5435ca01d9c9

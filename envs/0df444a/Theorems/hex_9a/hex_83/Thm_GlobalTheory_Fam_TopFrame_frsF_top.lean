@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_83.Thm_GlobalTheory_Fam_TopFrame_frsF_top
 -- name    : GlobalTheory.Fam.TopFrame.frsF_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:23:54.500386+00:00
 -- url     : https://prove2.me/theorems/9a831ca2-7266-5455-9ec8-40f434986d53

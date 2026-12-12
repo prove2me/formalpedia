@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a2.Thm_CrystallinePoints_Pd_eq_one_of_isRep
 -- name    : CrystallinePoints.Pd.eq_one_of_isRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:43.018317+00:00
 -- url     : https://prove2.me/theorems/29a2af7c-1a23-5d5a-b849-88204af84544

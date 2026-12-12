@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_26.Thm_GlobalTheory_UPoinc_ClosedPt_isLocalHom_of_isCpl
 -- name    : GlobalTheory.UPoinc.ClosedPt.isLocalHom_of_isCpl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:35:31.796648+00:00
 -- url     : https://prove2.me/theorems/be263151-e37b-5aee-83b5-2cf1210cffaf

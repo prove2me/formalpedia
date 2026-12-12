@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_7e.Thm_GlobalTheory_Fam_kom_weil_unram_alt
 -- name    : GlobalTheory.Fam.kom_weil_unram_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:26:47.409333+00:00
 -- url     : https://prove2.me/theorems/db7e9510-e3a0-5b3b-963e-a45d199e5aeb

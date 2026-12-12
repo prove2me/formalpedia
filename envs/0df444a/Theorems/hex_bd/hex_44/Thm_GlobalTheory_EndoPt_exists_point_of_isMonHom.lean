@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_44.Thm_GlobalTheory_EndoPt_exists_point_of_isMonHom
 -- name    : GlobalTheory.EndoPt.exists_point_of_isMonHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:35.810049+00:00
 -- url     : https://prove2.me/theorems/bd446be0-042d-5d9f-be06-7717900b1251

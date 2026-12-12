@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a0.Thm_GlobalTheory_SumDeg_val_psi
 -- name    : GlobalTheory.SumDeg.val_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:32.56964+00:00
 -- url     : https://prove2.me/theorems/a2a047bf-523c-5886-9f57-b1b1325595a8

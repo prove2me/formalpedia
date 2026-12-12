@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_1e.Thm_GlobalTheory_FinPl_SuppShift_stable_of_prim
 -- name    : GlobalTheory.FinPl.SuppShift.stable_of_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:27:41.711214+00:00
 -- url     : https://prove2.me/theorems/1d1e1e56-0b80-585b-8586-5c5d40291e72

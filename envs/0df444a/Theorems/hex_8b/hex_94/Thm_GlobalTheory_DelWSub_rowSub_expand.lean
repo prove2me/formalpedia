@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_94.Thm_GlobalTheory_DelWSub_rowSub_expand
 -- name    : GlobalTheory.DelWSub.rowSub_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:20:04.696506+00:00
 -- url     : https://prove2.me/theorems/8b94a2ae-1775-5458-a084-1f62b6b08284

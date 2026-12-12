@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fb.Thm_GlobalTheory_CompanionTheory_LimV_logNorm_det_cf
 -- name    : GlobalTheory.CompanionTheory.LimV.logNorm_det_cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:38.923299+00:00
 -- url     : https://prove2.me/theorems/fbfb13d5-089d-5417-a4f7-22be31d33ef0

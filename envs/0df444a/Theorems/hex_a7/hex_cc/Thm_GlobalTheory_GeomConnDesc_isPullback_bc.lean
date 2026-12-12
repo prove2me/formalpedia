@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_cc.Thm_GlobalTheory_GeomConnDesc_isPullback_bc
 -- name    : GlobalTheory.GeomConnDesc.isPullback_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:21:35.780639+00:00
 -- url     : https://prove2.me/theorems/a7ccbb30-da65-5309-90e1-0d89affa64e9

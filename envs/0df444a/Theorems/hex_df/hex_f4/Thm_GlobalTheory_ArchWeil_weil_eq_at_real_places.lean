@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f4.Thm_GlobalTheory_ArchWeil_weil_eq_at_real_places
 -- name    : GlobalTheory.ArchWeil.weil_eq_at_real_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:43.909455+00:00
 -- url     : https://prove2.me/theorems/dff48f82-ce1a-51b3-a627-1131ea6a3120

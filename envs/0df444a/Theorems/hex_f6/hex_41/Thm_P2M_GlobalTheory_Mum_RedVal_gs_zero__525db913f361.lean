@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_41.Thm_P2M_GlobalTheory_Mum_RedVal_gs_zero__525db913f361
 -- name    : P2M_GlobalTheory_Mum_RedVal_gs_zero__525db913f361
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:32:20.515587+00:00
 -- url     : https://prove2.me/theorems/f6416da5-fe6b-5a36-9150-162045fa8ded

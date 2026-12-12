@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_97.Thm_GlobalTheory_FactorPull_factor_pull
 -- name    : GlobalTheory.FactorPull.factor_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:28.360135+00:00
 -- url     : https://prove2.me/theorems/8497f389-cabb-5cc3-a01d-acad2715b428

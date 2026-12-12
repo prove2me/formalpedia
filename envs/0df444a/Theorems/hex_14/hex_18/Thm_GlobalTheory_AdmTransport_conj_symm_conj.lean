@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_18.Thm_GlobalTheory_AdmTransport_conj_symm_conj
 -- name    : GlobalTheory.AdmTransport.conj_symm_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:44:27.998479+00:00
 -- url     : https://prove2.me/theorems/1418709b-5765-53ba-a010-85b5cfb3fb30

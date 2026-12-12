@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_72.Thm_GlobalTheory_FockBottom_cen_conjTranspose
 -- name    : GlobalTheory.FockBottom.cen_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:31.800346+00:00
 -- url     : https://prove2.me/theorems/8d723352-b4df-5f9f-a2d9-4e133772a1fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c8.Thm_GlobalTheory_CongStdLoc_exists_approx
 -- name    : GlobalTheory.CongStdLoc.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:34:45.476019+00:00
 -- url     : https://prove2.me/theorems/03c8128b-d26c-5d8e-86e5-4bdf2fd2e1f6

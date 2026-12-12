@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_bd.Thm_GlobalTheory_AbCoh_WedgeSq_symm_of_prim
 -- name    : GlobalTheory.AbCoh.WedgeSq.symm_of_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:00.665513+00:00
 -- url     : https://prove2.me/theorems/c6bd94e0-d182-562b-ae19-3b75b298346e

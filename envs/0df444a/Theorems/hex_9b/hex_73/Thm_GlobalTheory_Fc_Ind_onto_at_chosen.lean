@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_73.Thm_GlobalTheory_Fc_Ind_onto_at_chosen
 -- name    : GlobalTheory.Fc.Ind.onto_at_chosen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:23:27.598259+00:00
 -- url     : https://prove2.me/theorems/9b73c29e-ffa0-5aba-aa63-b664d5f0f5c9

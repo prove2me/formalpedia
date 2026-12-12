@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a7.Thm_GlobalTheory_FinPl_allComb
 -- name    : GlobalTheory.FinPl.allComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:11:19.47125+00:00
 -- url     : https://prove2.me/theorems/88a71da0-a698-515c-b034-334034b64000

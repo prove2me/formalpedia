@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_46.Thm_GlobalTheory_Desc_UAgree_ext_generic
 -- name    : GlobalTheory.Desc.UAgree.ext_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:15:15.396322+00:00
 -- url     : https://prove2.me/theorems/8746ac61-8294-58de-a020-75df382a75e6

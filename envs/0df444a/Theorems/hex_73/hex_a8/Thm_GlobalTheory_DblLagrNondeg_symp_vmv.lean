@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a8.Thm_GlobalTheory_DblLagrNondeg_symp_vmv
 -- name    : GlobalTheory.DblLagrNondeg.symp_vmv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:54:17.13363+00:00
 -- url     : https://prove2.me/theorems/73a863eb-6e57-53b8-a4e2-87156af6c7b6

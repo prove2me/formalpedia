@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_53.Thm_GlobalTheory_Poinc_FibLat_exists_common_pullback_dvr
 -- name    : GlobalTheory.Poinc.FibLat.exists_common_pullback_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:11:46.652922+00:00
 -- url     : https://prove2.me/theorems/fb53df41-5d54-53b4-9e20-b4768b690991

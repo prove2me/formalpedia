@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0d.Thm_GlobalTheory_FockTransl_Jet_fmR_coordX_self
 -- name    : GlobalTheory.FockTransl.Jet.fmR_coordX_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:27:36.676994+00:00
 -- url     : https://prove2.me/theorems/e40d91ad-a166-5eb6-bf79-0889a36b1773

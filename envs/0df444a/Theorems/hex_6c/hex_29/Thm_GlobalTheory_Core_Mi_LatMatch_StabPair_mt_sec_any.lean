@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_29.Thm_GlobalTheory_Core_Mi_LatMatch_StabPair_mt_sec_any
 -- name    : GlobalTheory.Core.Mi.LatMatch.StabPair.mt_sec_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:32.447289+00:00
 -- url     : https://prove2.me/theorems/6c29dbff-8bcc-5938-be3d-25ddd472d32e

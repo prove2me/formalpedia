@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_9c.Thm_GlobalTheory_FinPl_SplitOrbit_hermAt_unitary
 -- name    : GlobalTheory.FinPl.SplitOrbit.hermAt_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:11.15474+00:00
 -- url     : https://prove2.me/theorems/429c0847-9ccf-5850-b237-1a804a540598

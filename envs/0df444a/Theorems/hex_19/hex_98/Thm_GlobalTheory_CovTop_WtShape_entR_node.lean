@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_98.Thm_GlobalTheory_CovTop_WtShape_entR_node
 -- name    : GlobalTheory.CovTop.WtShape.entR_node
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:19:20.698935+00:00
 -- url     : https://prove2.me/theorems/199845a8-9d54-5daf-aa73-0f77c72ddba1

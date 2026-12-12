@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a6.Thm_GlobalTheory_HSApp_top_le_fromSpecStalk
 -- name    : GlobalTheory.HSApp.top_le_fromSpecStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:33:25.554084+00:00
 -- url     : https://prove2.me/theorems/33a6c4d1-3917-5c07-9fec-50736ef85989

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ca.Thm_GlobalTheory_FinPl_IdeleChange_exists_change_one
 -- name    : GlobalTheory.FinPl.IdeleChange.exists_change_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:03:07.012576+00:00
 -- url     : https://prove2.me/theorems/87ca11a1-3fa8-52a9-a36a-14c2d739b342

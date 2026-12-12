@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_49.Thm_GlobalTheory_FlatCM_HomLat_exists_isGram_det_ne_zero
 -- name    : GlobalTheory.FlatCM.HomLat.exists_isGram_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:26:17.491934+00:00
 -- url     : https://prove2.me/theorems/5f496a3a-36ef-5765-9cf8-3dff6bfc62ad

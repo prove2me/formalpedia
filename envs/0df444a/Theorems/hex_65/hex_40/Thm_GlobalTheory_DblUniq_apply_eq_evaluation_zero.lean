@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_40.Thm_GlobalTheory_DblUniq_apply_eq_evaluation_zero
 -- name    : GlobalTheory.DblUniq.apply_eq_evaluation_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:44.783965+00:00
 -- url     : https://prove2.me/theorems/654055cc-d856-51fb-8ab5-464cf44f31df

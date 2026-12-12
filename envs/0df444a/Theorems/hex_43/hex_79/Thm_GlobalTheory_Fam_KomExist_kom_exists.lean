@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_79.Thm_GlobalTheory_Fam_KomExist_kom_exists
 -- name    : GlobalTheory.Fam.KomExist.kom_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:11.357598+00:00
 -- url     : https://prove2.me/theorems/43790753-0bca-59d2-9523-48dafa899d39

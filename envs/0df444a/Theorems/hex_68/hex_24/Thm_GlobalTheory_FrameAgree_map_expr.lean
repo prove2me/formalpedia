@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_24.Thm_GlobalTheory_FrameAgree_map_expr
 -- name    : GlobalTheory.FrameAgree.map_expr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:15:02.303742+00:00
 -- url     : https://prove2.me/theorems/6824a845-8233-5271-af66-8eb77573e949

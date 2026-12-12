@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_32.Thm_GlobalTheory_AHWeilFactor_weilIs_exp_riemannForm
 -- name    : GlobalTheory.AHWeilFactor.weilIs_exp_riemannForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:08:04.755069+00:00
 -- url     : https://prove2.me/theorems/ae32bf3f-9aad-5a47-b575-3a9b9923c261

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ae.Thm_GlobalTheory_AmpleFiniteOrder_finiteOrder_of_const_of_cube
 -- name    : GlobalTheory.AmpleFiniteOrder.finiteOrder_of_const_of_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:22:54.824822+00:00
 -- url     : https://prove2.me/theorems/daaedc1d-90aa-50d3-adb1-b1662bf51488

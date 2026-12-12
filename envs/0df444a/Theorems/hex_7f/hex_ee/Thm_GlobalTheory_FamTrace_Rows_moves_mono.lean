@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ee.Thm_GlobalTheory_FamTrace_Rows_moves_mono
 -- name    : GlobalTheory.FamTrace.Rows.moves_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:57:23.308529+00:00
 -- url     : https://prove2.me/theorems/7fee68ea-a65c-5502-aedc-547e4c6f56a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_48.Thm_GlobalTheory_HSApp_ready_data_mulStable_mulBound
 -- name    : GlobalTheory.HSApp.ready_data_mulStable_mulBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:46:30.336918+00:00
 -- url     : https://prove2.me/theorems/3248cb5d-c7a0-5077-9b74-106988e1fb7d

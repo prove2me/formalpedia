@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_7d.Thm_GlobalTheory_Desc_isAbelianScheme_generic_of_injective
 -- name    : GlobalTheory.Desc.isAbelianScheme_generic_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:23.753377+00:00
 -- url     : https://prove2.me/theorems/b67d0889-3c20-5829-8b60-166f3c3d8378

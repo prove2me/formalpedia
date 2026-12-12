@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_8e.Thm_GlobalTheory_ThFamRead_unitAt_inj
 -- name    : GlobalTheory.ThFamRead.unitAt_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:25.59912+00:00
 -- url     : https://prove2.me/theorems/038eaf0d-336f-5abf-b291-2e5d92c73c00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_48.Thm_GlobalTheory_CompanionTheory_LimV_logFin_det_of_mem
 -- name    : GlobalTheory.CompanionTheory.LimV.logFin_det_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:36.076435+00:00
 -- url     : https://prove2.me/theorems/4c488595-9185-5559-9add-76acc7162f48

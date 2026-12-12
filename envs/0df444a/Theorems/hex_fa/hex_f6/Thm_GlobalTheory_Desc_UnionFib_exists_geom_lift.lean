@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f6.Thm_GlobalTheory_Desc_UnionFib_exists_geom_lift
 -- name    : GlobalTheory.Desc.UnionFib.exists_geom_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:26.872597+00:00
 -- url     : https://prove2.me/theorems/faf6fd3a-a629-5165-bedc-d6d7e23a1dc2

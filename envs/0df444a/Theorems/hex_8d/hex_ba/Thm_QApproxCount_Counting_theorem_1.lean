@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ba.Thm_QApproxCount_Counting_theorem_1
 -- name    : QApproxCount.Counting.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T22:12:35.434736+00:00
 -- url     : https://prove2.me/theorems/8dba0cbf-cb7d-4717-b720-6444ee110033

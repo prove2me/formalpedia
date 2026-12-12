@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_1f.Thm_GlobalTheory_DblSchr_dblD_rho_eq
 -- name    : GlobalTheory.DblSchr.dblD_rho_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:05.834389+00:00
 -- url     : https://prove2.me/theorems/731f2b65-7650-51e7-9af4-3059ba13e6b2

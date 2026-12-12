@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ed.Thm_GlobalTheory_GeomConnDesc_mem_of_isPushout
 -- name    : GlobalTheory.GeomConnDesc.mem_of_isPushout
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:00.635961+00:00
 -- url     : https://prove2.me/theorems/50ed12e2-1fe4-5a48-b8d3-5e6b66b8d45d

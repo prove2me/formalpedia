@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_90.Thm_GlobalTheory_GenRealFock_pureTensor_add
 -- name    : GlobalTheory.GenRealFock.pureTensor_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:21:21.087708+00:00
 -- url     : https://prove2.me/theorems/c3907a40-7da4-565f-b0f8-fc9ea05b1d6c

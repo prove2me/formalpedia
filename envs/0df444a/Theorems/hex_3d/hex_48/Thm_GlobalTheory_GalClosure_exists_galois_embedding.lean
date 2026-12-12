@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_48.Thm_GlobalTheory_GalClosure_exists_galois_embedding
 -- name    : GlobalTheory.GalClosure.exists_galois_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:22.291854+00:00
 -- url     : https://prove2.me/theorems/3d487802-2c02-5e12-ac30-1c2569a846dd

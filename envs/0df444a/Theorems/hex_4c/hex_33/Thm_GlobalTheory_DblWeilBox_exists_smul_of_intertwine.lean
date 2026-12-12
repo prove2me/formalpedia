@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_33.Thm_GlobalTheory_DblWeilBox_exists_smul_of_intertwine
 -- name    : GlobalTheory.DblWeilBox.exists_smul_of_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:46.565983+00:00
 -- url     : https://prove2.me/theorems/4c331d4b-8562-5918-a6f4-ea9040709f52

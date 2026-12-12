@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_03.Thm_GlobalTheory_T_isTangent_of_fibre_pullback_tangent_at_chart
 -- name    : GlobalTheory.T.isTangent_of_fibre_pullback_tangent_at_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:25:51.726726+00:00
 -- url     : https://prove2.me/theorems/99032712-c872-5aec-9fdd-4c9d957079ed

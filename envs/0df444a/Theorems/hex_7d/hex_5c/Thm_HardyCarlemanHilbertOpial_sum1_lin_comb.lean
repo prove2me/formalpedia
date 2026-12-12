@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5c.Thm_HardyCarlemanHilbertOpial_sum1_lin_comb
 -- name    : HardyCarlemanHilbertOpial.sum1_lin_comb
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:41:32.343868+00:00
 -- url     : https://prove2.me/theorems/7d5c41cb-3ee4-51f2-b5b0-b38d4df9c706

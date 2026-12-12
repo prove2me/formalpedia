@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e1.Thm_GlobalTheory_FinCharInt_exists_nsmul_kill_forms
 -- name    : GlobalTheory.FinCharInt.exists_nsmul_kill_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:32:22.872206+00:00
 -- url     : https://prove2.me/theorems/f8e12482-8b76-514f-8575-4099f3f6ae34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_9d.Thm_GlobalTheory_ChartQuot_isDetRoot_prod
 -- name    : GlobalTheory.ChartQuot.isDetRoot_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:16:13.523472+00:00
 -- url     : https://prove2.me/theorems/d19dfeb6-771d-5de9-8c77-eff8047aba4e

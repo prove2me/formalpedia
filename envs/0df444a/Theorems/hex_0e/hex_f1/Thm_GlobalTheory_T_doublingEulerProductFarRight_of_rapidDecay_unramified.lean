@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f1.Thm_GlobalTheory_T_doublingEulerProductFarRight_of_rapidDecay_unramified
 -- name    : GlobalTheory.T.doublingEulerProductFarRight_of_rapidDecay_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:45:18.149672+00:00
 -- url     : https://prove2.me/theorems/0ef13cdc-1be6-5a99-ac3c-0877933e7a0e

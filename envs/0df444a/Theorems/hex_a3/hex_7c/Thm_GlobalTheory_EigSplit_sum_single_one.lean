@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_7c.Thm_GlobalTheory_EigSplit_sum_single_one
 -- name    : GlobalTheory.EigSplit.sum_single_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:16:04.15949+00:00
 -- url     : https://prove2.me/theorems/a37cd197-da49-5072-b7b4-39bce5c4c4a5

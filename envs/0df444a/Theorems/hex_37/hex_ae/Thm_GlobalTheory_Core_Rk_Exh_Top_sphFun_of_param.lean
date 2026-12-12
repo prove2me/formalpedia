@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ae.Thm_GlobalTheory_Core_Rk_Exh_Top_sphFun_of_param
 -- name    : GlobalTheory.Core.Rk.Exh.Top.sphFun_of_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:29:27.45365+00:00
 -- url     : https://prove2.me/theorems/37ae8c11-9538-5692-bdec-030557ee3666

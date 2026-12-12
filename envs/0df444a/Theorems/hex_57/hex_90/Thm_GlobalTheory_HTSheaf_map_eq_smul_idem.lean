@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_90.Thm_GlobalTheory_HTSheaf_map_eq_smul_idem
 -- name    : GlobalTheory.HTSheaf.map_eq_smul_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:00.899912+00:00
 -- url     : https://prove2.me/theorems/57905621-b9d2-5d32-aa62-c7d3ddb20f1c

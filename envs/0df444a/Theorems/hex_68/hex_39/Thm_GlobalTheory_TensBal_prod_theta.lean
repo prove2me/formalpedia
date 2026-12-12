@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_39.Thm_GlobalTheory_TensBal_prod_theta
 -- name    : GlobalTheory.TensBal.prod_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:41.10589+00:00
 -- url     : https://prove2.me/theorems/6839f274-72c9-5e4c-9fa9-403d50efa473

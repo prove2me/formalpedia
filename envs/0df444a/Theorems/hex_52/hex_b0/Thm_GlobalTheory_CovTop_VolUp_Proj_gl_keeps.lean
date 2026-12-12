@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b0.Thm_GlobalTheory_CovTop_VolUp_Proj_gl_keeps
 -- name    : GlobalTheory.CovTop.VolUp.Proj.gl_keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:21:20.68056+00:00
 -- url     : https://prove2.me/theorems/52b00599-29ac-5460-9927-b1c616d6612b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e9.Thm_GlobalTheory_CompanionTheory_Ar_Fan_sublevel_finite
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.sublevel_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:06:18.624331+00:00
 -- url     : https://prove2.me/theorems/ace93931-a976-5151-9899-5de567b6223f

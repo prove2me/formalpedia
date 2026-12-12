@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_52.Thm_GlobalTheory_FamTrace_RedAt_val_lt_of_pr
 -- name    : GlobalTheory.FamTrace.RedAt.val_lt_of_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:28.268031+00:00
 -- url     : https://prove2.me/theorems/ca52395a-0f27-59b9-a19e-78e93d01df43

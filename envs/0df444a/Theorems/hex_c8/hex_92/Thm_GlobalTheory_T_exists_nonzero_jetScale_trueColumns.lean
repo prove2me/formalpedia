@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_92.Thm_GlobalTheory_T_exists_nonzero_jetScale_trueColumns
 -- name    : GlobalTheory.T.exists_nonzero_jetScale_trueColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:38:25.289508+00:00
 -- url     : https://prove2.me/theorems/c8926815-68b9-554b-b391-30238b4d75ad

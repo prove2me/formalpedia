@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_5d.Thm_GlobalTheory_FinPl_SplitOrbit_exists_eq_smul
 -- name    : GlobalTheory.FinPl.SplitOrbit.exists_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:04.971518+00:00
 -- url     : https://prove2.me/theorems/835d3a30-cad3-5da7-bcb7-c6e9165a2a70

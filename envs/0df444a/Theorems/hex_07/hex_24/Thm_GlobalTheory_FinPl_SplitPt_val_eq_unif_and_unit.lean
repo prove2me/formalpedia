@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_24.Thm_GlobalTheory_FinPl_SplitPt_val_eq_unif_and_unit
 -- name    : GlobalTheory.FinPl.SplitPt.val_eq_unif_and_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:13:49.760479+00:00
 -- url     : https://prove2.me/theorems/0724b3ea-1945-594f-a2be-01f2ea0449d7

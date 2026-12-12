@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_11.Thm_GlobalTheory_Desc_FlatLin_fnOf_algX
 -- name    : GlobalTheory.Desc.FlatLin.fnOf_algX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:24.401712+00:00
 -- url     : https://prove2.me/theorems/4e114b41-dfdc-593f-b7a2-d4246b60f153

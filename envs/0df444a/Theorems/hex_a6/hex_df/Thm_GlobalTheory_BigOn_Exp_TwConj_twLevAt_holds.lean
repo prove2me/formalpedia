@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_df.Thm_GlobalTheory_BigOn_Exp_TwConj_twLevAt_holds
 -- name    : GlobalTheory.BigOn.Exp.TwConj.twLevAt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:33:03.207316+00:00
 -- url     : https://prove2.me/theorems/a6df42a5-01f8-5774-8138-2ea803db5c5d

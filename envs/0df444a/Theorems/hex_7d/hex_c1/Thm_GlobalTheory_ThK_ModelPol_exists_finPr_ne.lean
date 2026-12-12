@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c1.Thm_GlobalTheory_ThK_ModelPol_exists_finPr_ne
 -- name    : GlobalTheory.ThK.ModelPol.exists_finPr_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:25:33.854475+00:00
 -- url     : https://prove2.me/theorems/7dc193bb-5682-5671-a956-685240b6eb4d

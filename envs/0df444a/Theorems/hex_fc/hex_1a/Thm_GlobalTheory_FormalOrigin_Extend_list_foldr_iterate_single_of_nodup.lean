@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_1a.Thm_GlobalTheory_FormalOrigin_Extend_list_foldr_iterate_single_of_nodup
 -- name    : GlobalTheory.FormalOrigin.Extend.list_foldr_iterate_single_of_nodup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:08.047268+00:00
 -- url     : https://prove2.me/theorems/fc1ab234-2218-54da-ae3d-583f1b62cc51

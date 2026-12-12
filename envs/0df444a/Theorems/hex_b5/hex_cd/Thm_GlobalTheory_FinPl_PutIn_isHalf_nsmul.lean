@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_cd.Thm_GlobalTheory_FinPl_PutIn_isHalf_nsmul
 -- name    : GlobalTheory.FinPl.PutIn.isHalf_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:21:16.863994+00:00
 -- url     : https://prove2.me/theorems/b5cde7e8-e0eb-5b0d-afca-9c89544335ad

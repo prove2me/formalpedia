@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_05.Thm_GlobalTheory_MumProd_torusHomOf_torusMap
 -- name    : GlobalTheory.MumProd.torusHomOf_torusMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:11:38.37172+00:00
 -- url     : https://prove2.me/theorems/8c05c0ef-cad5-592a-b9b8-352b4c5b4c28

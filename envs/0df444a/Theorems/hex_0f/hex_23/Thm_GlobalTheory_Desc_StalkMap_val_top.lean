@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_23.Thm_GlobalTheory_Desc_StalkMap_val_top
 -- name    : GlobalTheory.Desc.StalkMap.val_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:08.531579+00:00
 -- url     : https://prove2.me/theorems/0f237ff3-c0e0-54ee-84b1-a2598bb02279

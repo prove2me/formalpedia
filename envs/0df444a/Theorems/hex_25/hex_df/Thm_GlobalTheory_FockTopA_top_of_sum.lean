@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_df.Thm_GlobalTheory_FockTopA_top_of_sum
 -- name    : GlobalTheory.FockTopA.top_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:33.060398+00:00
 -- url     : https://prove2.me/theorems/25dfa917-0184-566f-a1e9-298e40fa8a8b

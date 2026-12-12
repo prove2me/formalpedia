@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_54.Thm_GlobalTheory_TwFac_exists_norm
 -- name    : GlobalTheory.TwFac.exists_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:27:35.656308+00:00
 -- url     : https://prove2.me/theorems/0e54df80-9233-5414-9c78-b933301141b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_05.Thm_GlobalTheory_DecompFixed_mem_decompFixed
 -- name    : GlobalTheory.DecompFixed.mem_decompFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:20.621317+00:00
 -- url     : https://prove2.me/theorems/d405db9b-d342-59ac-a8fd-20fbb68f762e

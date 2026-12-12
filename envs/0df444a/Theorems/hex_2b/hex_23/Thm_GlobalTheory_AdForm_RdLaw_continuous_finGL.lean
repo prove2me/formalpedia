@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_23.Thm_GlobalTheory_AdForm_RdLaw_continuous_finGL
 -- name    : GlobalTheory.AdForm.RdLaw.continuous_finGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:21:25.305847+00:00
 -- url     : https://prove2.me/theorems/2b238702-d18c-5bd7-b312-e99c9d97e767

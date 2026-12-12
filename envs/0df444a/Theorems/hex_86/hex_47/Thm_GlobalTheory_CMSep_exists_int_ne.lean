@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_47.Thm_GlobalTheory_CMSep_exists_int_ne
 -- name    : GlobalTheory.CMSep.exists_int_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:47:50.134471+00:00
 -- url     : https://prove2.me/theorems/86474e50-4bed-5a07-8ad0-51383cb93105

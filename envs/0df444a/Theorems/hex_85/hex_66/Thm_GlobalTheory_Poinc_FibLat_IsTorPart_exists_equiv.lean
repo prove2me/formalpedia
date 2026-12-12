@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_66.Thm_GlobalTheory_Poinc_FibLat_IsTorPart_exists_equiv
 -- name    : GlobalTheory.Poinc.FibLat.IsTorPart.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:08:04.753812+00:00
 -- url     : https://prove2.me/theorems/856656d9-ee97-576c-9a16-cda35bf04eb7

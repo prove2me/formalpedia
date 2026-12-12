@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c7.Thm_GlobalTheory_DblSiegelInv_pm_inj
 -- name    : GlobalTheory.DblSiegelInv.pm_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:22.968901+00:00
 -- url     : https://prove2.me/theorems/35c72e95-eca1-5ec2-858a-d2369e3dc7f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_fa.Thm_GlobalTheory_TensCub_chart_le
 -- name    : GlobalTheory.TensCub.chart_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:31.325128+00:00
 -- url     : https://prove2.me/theorems/2bfabf1e-554f-5649-9908-dca0bfb181b1

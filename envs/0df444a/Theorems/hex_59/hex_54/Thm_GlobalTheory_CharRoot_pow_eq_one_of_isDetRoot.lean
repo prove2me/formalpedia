@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_54.Thm_GlobalTheory_CharRoot_pow_eq_one_of_isDetRoot
 -- name    : GlobalTheory.CharRoot.pow_eq_one_of_isDetRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:25.302066+00:00
 -- url     : https://prove2.me/theorems/5954bbd0-f5db-5882-85eb-819a6a38dd7e

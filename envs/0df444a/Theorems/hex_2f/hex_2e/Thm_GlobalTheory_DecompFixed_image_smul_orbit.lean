@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_2e.Thm_GlobalTheory_DecompFixed_image_smul_orbit
 -- name    : GlobalTheory.DecompFixed.image_smul_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:17.782125+00:00
 -- url     : https://prove2.me/theorems/2f2e21a4-59d0-5934-9234-5aec867c43a4

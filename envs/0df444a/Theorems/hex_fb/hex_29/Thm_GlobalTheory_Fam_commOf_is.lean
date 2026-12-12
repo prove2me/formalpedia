@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_29.Thm_GlobalTheory_Fam_commOf_is
 -- name    : GlobalTheory.Fam.commOf_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:28.586159+00:00
 -- url     : https://prove2.me/theorems/fb296e6d-69ac-5a31-89a5-20cda3038fc9

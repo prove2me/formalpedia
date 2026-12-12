@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d2.Thm_GlobalTheory_GenPt_generic_factors_dense
 -- name    : GlobalTheory.GenPt.generic_factors_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:40:27.039476+00:00
 -- url     : https://prove2.me/theorems/ecd26043-7f1a-503e-b564-b91883be68f1

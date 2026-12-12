@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_3d.Thm_GlobalTheory_Desc_StalkMap_val_gp
 -- name    : GlobalTheory.Desc.StalkMap.val_gp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:18.832635+00:00
 -- url     : https://prove2.me/theorems/ae3df62a-c82e-5561-a9a6-6a2a43b040ce

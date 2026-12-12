@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d7.Thm_GlobalTheory_Desc_GrSpec_psi_fracAt
 -- name    : GlobalTheory.Desc.GrSpec.psi_fracAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:14.320312+00:00
 -- url     : https://prove2.me/theorems/25d7e788-6ba5-5b34-bde9-da6203aa0131

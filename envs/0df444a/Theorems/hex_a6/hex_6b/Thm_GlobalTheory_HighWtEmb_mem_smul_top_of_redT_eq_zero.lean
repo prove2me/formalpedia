@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_6b.Thm_GlobalTheory_HighWtEmb_mem_smul_top_of_redT_eq_zero
 -- name    : GlobalTheory.HighWtEmb.mem_smul_top_of_redT_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:49:06.963502+00:00
 -- url     : https://prove2.me/theorems/a66b8865-af8a-587e-b038-752f1f6f846e

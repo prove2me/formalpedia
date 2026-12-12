@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2c.Thm_GlobalTheory_CompanionTheory_LimV_chiDet_absC_cf
 -- name    : GlobalTheory.CompanionTheory.LimV.chiDet_absC_cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:02:45.898567+00:00
 -- url     : https://prove2.me/theorems/f32c84fd-b012-582d-bba6-fbd314e2ac84

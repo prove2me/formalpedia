@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_42.Thm_GlobalTheory_TopFlip_StdLoc_cpt_twist_mem
 -- name    : GlobalTheory.TopFlip.StdLoc.cpt_twist_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:28:34.275635+00:00
 -- url     : https://prove2.me/theorems/4e421223-43fc-5299-b472-45750414d444

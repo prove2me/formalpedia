@@ -65679,10 +65679,10 @@
 {"parent": "GeomRescale.theorem_2_3", "child": "GeomRescale_norm2", "via": ["solution", "statement"]}
 {"parent": "GeomRescale.theorem_2_3", "child": "NonmonotoneSubmod_Shared_Submodular", "via": ["solution", "statement"]}
 {"parent": "GeomRescale.theorem_2_3", "child": "SchrijverSFM_Alg_Setting", "via": ["solution", "statement"]}
-{"parent": "GeomRescale.theorem_3_6", "child": "GeomRescale_IsRun", "via": ["statement"]}
+{"parent": "GeomRescale.theorem_3_6", "child": "GeomRescale_IsRun", "via": ["solution", "statement"]}
 {"parent": "GeomRescale.theorem_3_6", "child": "GeomRescale_Ltwo", "via": ["statement"]}
 {"parent": "GeomRescale.theorem_3_6", "child": "GeomRescale_Reachable", "via": ["statement"]}
-{"parent": "GeomRescale.theorem_3_6", "child": "GeomRescale_ell", "via": ["statement"]}
+{"parent": "GeomRescale.theorem_3_6", "child": "GeomRescale_ell", "via": ["solution", "statement"]}
 {"parent": "GeomRescale.theorem_3_6", "child": "GeomRescale_fR", "via": ["statement"]}
 {"parent": "GeomRescale.theorem_3_6", "child": "GeomRescale_numRounds", "via": ["statement"]}
 {"parent": "GeomRescale.theorem_3_6", "child": "NonmonotoneSubmod_Shared_Submodular", "via": ["statement"]}

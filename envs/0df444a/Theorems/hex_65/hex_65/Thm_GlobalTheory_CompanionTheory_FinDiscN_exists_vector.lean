@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_65.Thm_GlobalTheory_CompanionTheory_FinDiscN_exists_vector
 -- name    : GlobalTheory.CompanionTheory.FinDiscN.exists_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:22:04.257202+00:00
 -- url     : https://prove2.me/theorems/6565f62f-55f5-5af1-a240-fdc32d453342

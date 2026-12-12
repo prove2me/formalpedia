@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_2d.Thm_GlobalTheory_DblUniq_main
 -- name    : GlobalTheory.DblUniq.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:10:41.7193+00:00
 -- url     : https://prove2.me/theorems/372d788a-4738-590a-8a21-73160ed3aaff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_43.Thm_GlobalTheory_CompleteDvrToComplex_exists_complete_closed_field
 -- name    : GlobalTheory.CompleteDvrToComplex.exists_complete_closed_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:43.35872+00:00
 -- url     : https://prove2.me/theorems/f043f34b-49e8-5795-8cec-eae35d1f329a

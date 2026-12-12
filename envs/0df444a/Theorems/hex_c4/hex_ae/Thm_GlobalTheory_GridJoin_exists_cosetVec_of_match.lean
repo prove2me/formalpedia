@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ae.Thm_GlobalTheory_GridJoin_exists_cosetVec_of_match
 -- name    : GlobalTheory.GridJoin.exists_cosetVec_of_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:26:12.203209+00:00
 -- url     : https://prove2.me/theorems/c4aeb36f-e792-5294-a195-46babca84e5b

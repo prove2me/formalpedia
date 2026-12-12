@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b5.Thm_GlobalTheory_HTLocSim_false_of_sympLev_zero
 -- name    : GlobalTheory.HTLocSim.false_of_sympLev_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:06.458009+00:00
 -- url     : https://prove2.me/theorems/abb53f5d-0b22-5864-8560-439ad6300539

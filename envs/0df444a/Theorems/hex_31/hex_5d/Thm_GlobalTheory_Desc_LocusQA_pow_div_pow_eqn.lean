@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_5d.Thm_GlobalTheory_Desc_LocusQA_pow_div_pow_eqn
 -- name    : GlobalTheory.Desc.LocusQA.pow_div_pow_eqn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:43.88454+00:00
 -- url     : https://prove2.me/theorems/315d68dc-e06f-51c3-9579-9c3891fbd1c2

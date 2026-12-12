@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_af.Thm_P2M_GlobalTheory_FlatPlaceLoc_mt_inv_mul__95f321f7e3c1
 -- name    : P2M_GlobalTheory_FlatPlaceLoc_mt_inv_mul__95f321f7e3c1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:09.660977+00:00
 -- url     : https://prove2.me/theorems/c4afba92-2be2-5a8d-a6df-d70761a339e5

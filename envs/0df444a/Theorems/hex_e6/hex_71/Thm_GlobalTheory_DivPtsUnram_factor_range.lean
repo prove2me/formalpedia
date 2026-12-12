@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_71.Thm_GlobalTheory_DivPtsUnram_factor_range
 -- name    : GlobalTheory.DivPtsUnram.factor_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:05.855859+00:00
 -- url     : https://prove2.me/theorems/e6717ab0-c135-5796-a9ba-80a4050bd127

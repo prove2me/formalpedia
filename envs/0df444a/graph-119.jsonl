@@ -45235,20 +45235,20 @@
 {"parent": "GlobalTheory.Weight.IsConj.tens", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_SquareSystemPolarVanishing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "ReciprocityTheory_AnalyticForms_PotentialTheory_LogInt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "GroundTheory.Automorphic.IsHermitianFor.map", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "GroundTheory.Automorphic.IsHermitianFor.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_TsgPolyVolPolyCoeffEven", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_IsC2AtOfIsPotential", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_PtsIntegralLogNormRatEqBaseStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "GroundTheory.Automorphic.SqNorm.map", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "P2M_GroundTheory_Heights__Heights_LogInt_logNormT_b092fe5ed6e3", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "GroundTheory.Automorphic.SqNorm.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "P2M_GroundTheory_Heights__Heights_LogInt_logNormT_b092fe5ed6e3", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PZeroSetNull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRFormula", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "P2M_GroundTheory_Heights__Heights_PlaneSliceMass_line_ae198cc5be7f", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "P2M_GroundTheory_Heights__Heights_PlaneSliceMass_line_ae198cc5be7f", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_RealisationPotentialDegreeCompatibilityStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ArithmeticIntersectionMultilinearPolarStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "GroundTheory.Automorphic.IsCongr.map", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "GroundTheory.Automorphic.IsCongr.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_MongeAmpereIntegralMultilinearExpansion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "ReciprocityTheory_AnalyticForms_PotentialTheory_IntegrableOnTargetOfTsupport", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_AlgebraicSquareBaseIntersectionStatement", "via": ["solution", "statement"]}

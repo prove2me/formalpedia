@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_60.Thm_GlobalTheory_DivSpread_eq_of_specializes_of_coheight_le_one
 -- name    : GlobalTheory.DivSpread.eq_of_specializes_of_coheight_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:24.254771+00:00
 -- url     : https://prove2.me/theorems/24606f0f-fba2-5587-8779-c416f1cf7228

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_6d.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockAssembly_inf_piece
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockAssembly.inf_piece
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:37:38.953739+00:00
 -- url     : https://prove2.me/theorems/2b6d8514-3850-5710-a1f9-4b1c53bbf8b3

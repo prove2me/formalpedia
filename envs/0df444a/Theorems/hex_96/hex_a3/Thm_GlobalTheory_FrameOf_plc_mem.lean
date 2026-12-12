@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a3.Thm_GlobalTheory_FrameOf_plc_mem
 -- name    : GlobalTheory.FrameOf.plc_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:54.551311+00:00
 -- url     : https://prove2.me/theorems/96a33f13-244d-5131-8ad6-2301a0bd3d72

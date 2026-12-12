@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_bc.Thm_CrystallinePoints_Pd_surj_of_gamma
 -- name    : CrystallinePoints.Pd.surj_of_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:02:05.208713+00:00
 -- url     : https://prove2.me/theorems/b1bc2bb5-2a3f-553f-8a7e-672c00ba9a06

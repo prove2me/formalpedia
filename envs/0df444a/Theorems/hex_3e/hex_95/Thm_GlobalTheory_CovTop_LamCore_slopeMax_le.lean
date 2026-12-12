@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_95.Thm_GlobalTheory_CovTop_LamCore_slopeMax_le
 -- name    : GlobalTheory.CovTop.LamCore.slopeMax_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:50.484703+00:00
 -- url     : https://prove2.me/theorems/3e951eb1-5619-5900-b8c2-f7cd9db2686a

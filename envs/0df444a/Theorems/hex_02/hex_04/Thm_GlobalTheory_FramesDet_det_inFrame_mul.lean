@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_04.Thm_GlobalTheory_FramesDet_det_inFrame_mul
 -- name    : GlobalTheory.FramesDet.det_inFrame_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:59.293112+00:00
 -- url     : https://prove2.me/theorems/02040dc6-0bd7-5a25-9d3f-0653374a3412

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_a0.Thm_GlobalTheory_ConjClause_pr_int
 -- name    : GlobalTheory.ConjClause.pr_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:46.309458+00:00
 -- url     : https://prove2.me/theorems/56a08306-4018-5074-ac0f-eb1111b52094

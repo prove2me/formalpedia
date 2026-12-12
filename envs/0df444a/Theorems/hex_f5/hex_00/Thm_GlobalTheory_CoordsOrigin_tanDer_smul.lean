@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_00.Thm_GlobalTheory_CoordsOrigin_tanDer_smul
 -- name    : GlobalTheory.CoordsOrigin.tanDer_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:32.878673+00:00
 -- url     : https://prove2.me/theorems/f50033bf-e525-500b-b875-6d10594381b7

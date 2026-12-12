@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_68.Thm_GlobalTheory_FockTopA_col_le
 -- name    : GlobalTheory.FockTopA.col_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:40.61845+00:00
 -- url     : https://prove2.me/theorems/ed68896f-e7bc-5a66-9de2-e19ff4ecf23c

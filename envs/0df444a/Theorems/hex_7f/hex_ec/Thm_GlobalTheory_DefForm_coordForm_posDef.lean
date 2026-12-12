@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ec.Thm_GlobalTheory_DefForm_coordForm_posDef
 -- name    : GlobalTheory.DefForm.coordForm_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:17.911373+00:00
 -- url     : https://prove2.me/theorems/7fecc61a-e87a-5907-ac35-38cca792792c

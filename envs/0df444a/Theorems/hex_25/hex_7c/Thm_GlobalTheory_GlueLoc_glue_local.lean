@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_7c.Thm_GlobalTheory_GlueLoc_glue_local
 -- name    : GlobalTheory.GlueLoc.glue_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:27:13.512301+00:00
 -- url     : https://prove2.me/theorems/257cbb1d-712c-5c8a-8396-451f47fd2987

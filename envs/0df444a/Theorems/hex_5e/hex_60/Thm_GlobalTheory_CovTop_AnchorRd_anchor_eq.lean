@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_60.Thm_GlobalTheory_CovTop_AnchorRd_anchor_eq
 -- name    : GlobalTheory.CovTop.AnchorRd.anchor_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:25.537323+00:00
 -- url     : https://prove2.me/theorems/5e60b185-d73f-58b7-9aec-dc10b146058b

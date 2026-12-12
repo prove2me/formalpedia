@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_08.Thm_GlobalTheory_FormsSharpTie_formsSharpAt_of_pins
 -- name    : GlobalTheory.FormsSharpTie.formsSharpAt_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:22:29.280561+00:00
 -- url     : https://prove2.me/theorems/3d080f99-6420-5be8-9b41-a55c46a8d4c4

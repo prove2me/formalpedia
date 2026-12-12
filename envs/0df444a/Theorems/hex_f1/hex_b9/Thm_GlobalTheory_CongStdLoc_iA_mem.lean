@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b9.Thm_GlobalTheory_CongStdLoc_iA_mem
 -- name    : GlobalTheory.CongStdLoc.iA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:44.386017+00:00
 -- url     : https://prove2.me/theorems/f1b95238-48e1-596d-a223-22389156e635

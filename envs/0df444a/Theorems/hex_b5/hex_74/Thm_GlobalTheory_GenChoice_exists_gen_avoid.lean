@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_74.Thm_GlobalTheory_GenChoice_exists_gen_avoid
 -- name    : GlobalTheory.GenChoice.exists_gen_avoid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:18:37.008844+00:00
 -- url     : https://prove2.me/theorems/b57452c4-0ff2-59b7-bb34-9a7df3ee9501

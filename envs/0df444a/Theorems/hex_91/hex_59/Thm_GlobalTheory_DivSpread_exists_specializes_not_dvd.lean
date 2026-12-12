@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_59.Thm_GlobalTheory_DivSpread_exists_specializes_not_dvd
 -- name    : GlobalTheory.DivSpread.exists_specializes_not_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:28.972183+00:00
 -- url     : https://prove2.me/theorems/91591f68-0069-5620-b053-8fd91960b349

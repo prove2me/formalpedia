@@ -74927,7 +74927,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Chg.DegBlock.isDegreeOff_of_block", "child": "ReciprocityTheory_AnalyticForms_PotentialTheory_DegreeInhab", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Chg.DegBlock.isDegreeOff_of_block", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LogResolutionReindexed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Chg.DegBlock.isDegreeOff_of_block", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_IsSmoothHermTrivLine", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Chg.DegBlock.isDegreeOff_of_block", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenOnFibres_IsRep_lift_a77fb64b07a2", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Chg.DegBlock.isDegreeOff_of_block", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenOnFibres_IsRep_lift_a77fb64b07a2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Chg.DegBlock.isDegreeOff_of_block", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_MemAbLocusIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Chg.DegBlock.isDegreeOff_of_block", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HomogRelationRatioReindexStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Chg.DegBlock.isDegreeOff_of_block", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin", "via": ["solution", "statement"]}

@@ -68455,18 +68455,18 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k3297", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k2132", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k1422", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepthTie", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsShortSeriesTwistCharOfTwistingIdeleCharStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsFullDataExtension", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_NormComparisonConstants", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Development_AbelianVarietyTheory_Definitions_Jets_EmbShortThLeThetaPlain", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsFullOfXiRec", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FullXi", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_IntUnit", "via": ["statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepthTie", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsShortSeriesTwistCharOfTwistingIdeleCharStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsFullDataExtension", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_NormComparisonConstants", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Development_AbelianVarietyTheory_Definitions_Jets_EmbShortThLeThetaPlain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsFullOfXiRec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FullXi", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_IntUnit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaLevelP.thF_mem_conj", "child": "Formalism_LocalToGlobal_IndefiniteReal_ThetaFireRow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaLevelP.thF_mem_conj", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLiftOfMemLevel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaLevelP.thF_mem_conj", "child": "GlobalTheory.IdemModTwo.SplitAt.conj", "via": ["solution", "statement"]}

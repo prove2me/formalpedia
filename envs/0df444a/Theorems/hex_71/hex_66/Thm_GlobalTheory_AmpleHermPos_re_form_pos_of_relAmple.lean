@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_66.Thm_GlobalTheory_AmpleHermPos_re_form_pos_of_relAmple
 -- name    : GlobalTheory.AmpleHermPos.re_form_pos_of_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:02:46.474489+00:00
 -- url     : https://prove2.me/theorems/71665255-8c4b-52bb-a750-a4b9e0903d8d

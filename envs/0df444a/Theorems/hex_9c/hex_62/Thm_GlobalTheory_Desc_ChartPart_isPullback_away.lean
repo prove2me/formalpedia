@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_62.Thm_GlobalTheory_Desc_ChartPart_isPullback_away
 -- name    : GlobalTheory.Desc.ChartPart.isPullback_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:14.890651+00:00
 -- url     : https://prove2.me/theorems/9c62e303-b00a-5f02-b973-7e2240e8ae0a

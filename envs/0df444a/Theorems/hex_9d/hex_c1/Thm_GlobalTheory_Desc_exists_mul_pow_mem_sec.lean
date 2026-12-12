@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c1.Thm_GlobalTheory_Desc_exists_mul_pow_mem_sec
 -- name    : GlobalTheory.Desc.exists_mul_pow_mem_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:35.030994+00:00
 -- url     : https://prove2.me/theorems/9dc15850-cffc-5a98-b6ba-3a7b4f55d968

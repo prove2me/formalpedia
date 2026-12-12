@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_be.Thm_GlobalTheory_FockTransl_Jet_heisO_eq_exp_rd
 -- name    : GlobalTheory.FockTransl.Jet.heisO_eq_exp_rd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:30:43.921499+00:00
 -- url     : https://prove2.me/theorems/02be3b1b-3e8b-5f73-b4d6-99c7bab54a6b

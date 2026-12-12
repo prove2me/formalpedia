@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_90.Thm_GlobalTheory_FockBottom_eab_lie
 -- name    : GlobalTheory.FockBottom.eab_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:40.257748+00:00
 -- url     : https://prove2.me/theorems/31903035-8428-5fcf-856c-8119adc7f5ad

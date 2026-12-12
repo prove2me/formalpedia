@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_77.Thm_GlobalTheory_CountId_countIdentity_of_unitMatch
 -- name    : GlobalTheory.CountId.countIdentity_of_unitMatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:19:08.001251+00:00
 -- url     : https://prove2.me/theorems/6f779a6c-57e8-50bb-9c18-421e7f1b6831

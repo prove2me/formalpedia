@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_37.Thm_GlobalTheory_CovTop_VolUp_MassUp_perm_conj
 -- name    : GlobalTheory.CovTop.VolUp.MassUp.perm_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:58.939107+00:00
 -- url     : https://prove2.me/theorems/8537c481-3357-5b44-bacd-94d978968db2

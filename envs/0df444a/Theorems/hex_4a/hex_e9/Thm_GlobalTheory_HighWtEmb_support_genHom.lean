@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_e9.Thm_GlobalTheory_HighWtEmb_support_genHom
 -- name    : GlobalTheory.HighWtEmb.support_genHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:30:52.525595+00:00
 -- url     : https://prove2.me/theorems/4ae95b1e-8a9a-5020-b145-5a13d71ba051

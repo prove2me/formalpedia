@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_64.Thm_GlobalTheory_DescAb_abLocus_eq_range_and_relDim
 -- name    : GlobalTheory.DescAb.abLocus_eq_range_and_relDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:10.671276+00:00
 -- url     : https://prove2.me/theorems/28646f37-b246-5c9d-8f3d-8ebb4412993a

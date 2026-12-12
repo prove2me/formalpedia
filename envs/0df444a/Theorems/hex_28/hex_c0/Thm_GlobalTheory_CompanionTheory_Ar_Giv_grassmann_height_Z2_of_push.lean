@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c0.Thm_GlobalTheory_CompanionTheory_Ar_Giv_grassmann_height_Z2_of_push
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T18:55:07.577818+00:00
 -- url     : https://prove2.me/theorems/28c067bb-18dc-5784-9a5c-c947d19180ab

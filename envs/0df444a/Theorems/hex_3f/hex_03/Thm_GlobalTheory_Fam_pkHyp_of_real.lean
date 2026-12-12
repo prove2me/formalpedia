@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_03.Thm_GlobalTheory_Fam_pkHyp_of_real
 -- name    : GlobalTheory.Fam.pkHyp_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:19.14113+00:00
 -- url     : https://prove2.me/theorems/3f03fa86-9b48-5a52-a95c-b1b73edd2939

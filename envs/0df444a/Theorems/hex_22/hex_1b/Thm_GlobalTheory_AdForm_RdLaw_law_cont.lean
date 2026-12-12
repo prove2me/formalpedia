@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_1b.Thm_GlobalTheory_AdForm_RdLaw_law_cont
 -- name    : GlobalTheory.AdForm.RdLaw.law_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:40:22.068019+00:00
 -- url     : https://prove2.me/theorems/221bc588-2d13-51bf-9a24-58b185384579

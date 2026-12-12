@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_12.Thm_GlobalTheory_CycAwayQProj_isQProjOver_of_isFinite_pullback
 -- name    : GlobalTheory.CycAwayQProj.isQProjOver_of_isFinite_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:17.619574+00:00
 -- url     : https://prove2.me/theorems/ec122b5a-70ba-5770-8aae-9757cc4670a4

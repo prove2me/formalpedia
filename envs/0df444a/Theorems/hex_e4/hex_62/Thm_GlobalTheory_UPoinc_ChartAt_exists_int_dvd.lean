@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_62.Thm_GlobalTheory_UPoinc_ChartAt_exists_int_dvd
 -- name    : GlobalTheory.UPoinc.ChartAt.exists_int_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:37:39.881125+00:00
 -- url     : https://prove2.me/theorems/e462751d-7540-5b89-b430-c6a52ca514ee

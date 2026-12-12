@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e2.Thm_GlobalTheory_CongStdLoc_HP_sum
 -- name    : GlobalTheory.CongStdLoc.HP.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:35:04.37269+00:00
 -- url     : https://prove2.me/theorems/5be24638-e37a-5eda-9272-2060749fa190

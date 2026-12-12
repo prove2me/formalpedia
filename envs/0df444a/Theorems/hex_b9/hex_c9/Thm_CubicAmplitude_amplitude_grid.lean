@@ -7,9 +7,7 @@
 -- title:
 --   Amplitude counts in a product grid of two zero-sum triples
 -- statement:
---   Let $v,winmathbb R^3$ each have coordinate sum zero and squared norms $6s$ and $6t$, respectively, with $s,tge0$. Form the nine products $v_iw_j$, counted by their indices. Then at least four have magnitude at least $sqrt{st}$, at least three have magnitude at least $sqrt{3st}$, and at least one has magnitude at least $3sqrt{st}$.
---
---   This is the real three-by-three grid lemma in *Cubic waves at random unit frequencies*, Lean handoff C1. The moments that motivate it arise from classical cubic periods. [Berndt and Evans, *Sums of Gauss, Jacobi, and Jacobsthal*, Theorem 3.6](https://mathweb.ucsd.edu/~revans/GaussJacobi1979.pdf#page=11)
+--   Let $v,w\in\mathbb R^3$ each have coordinate sum zero and squared norms $6s$ and $6t$, with $s,t\ge0$. Among the nine products $v_iw_j$ counted by index, at least four have magnitude at least $\sqrt{st}$, at least three have magnitude at least $\sqrt{3st}$, and at least one has magnitude at least $3\sqrt{st}$.
 -- source:
 --   Cubic waves at random unit frequencies, deterministic three-by-three amplitude grid (Lean handoff C1). Background on cubic periods: Berndt and Evans, Theorem 3.6, https://mathweb.ucsd.edu/~revans/GaussJacobi1979.pdf#page=11
 

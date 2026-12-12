@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_95.Thm_GlobalTheory_DiagHeisFourier_chirp_surjective
 -- name    : GlobalTheory.DiagHeisFourier.chirp_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:53.4336+00:00
 -- url     : https://prove2.me/theorems/f595eaba-c785-5986-b1b2-c50b5cc22673

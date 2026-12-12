@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a5.Thm_GlobalTheory_FrameOf_g_lift
 -- name    : GlobalTheory.FrameOf.g_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:00.371308+00:00
 -- url     : https://prove2.me/theorems/d5a5aaeb-0f2e-5b43-9df8-0f7412926ceb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c5.Thm_GlobalTheory_FinDecomp_lamE_add_of_lattice
 -- name    : GlobalTheory.FinDecomp.lamE_add_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:27:36.362184+00:00
 -- url     : https://prove2.me/theorems/07c5c43c-ea02-5ac1-a4ed-d76984301ca4

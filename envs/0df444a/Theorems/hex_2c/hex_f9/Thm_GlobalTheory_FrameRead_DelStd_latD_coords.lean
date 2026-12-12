@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f9.Thm_GlobalTheory_FrameRead_DelStd_latD_coords
 -- name    : GlobalTheory.FrameRead.DelStd.latD_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:33:02.02123+00:00
 -- url     : https://prove2.me/theorems/2cf936de-9664-5bea-a847-333beb8d5669

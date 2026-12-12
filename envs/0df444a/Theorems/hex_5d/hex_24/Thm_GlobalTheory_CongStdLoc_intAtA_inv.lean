@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_24.Thm_GlobalTheory_CongStdLoc_intAtA_inv
 -- name    : GlobalTheory.CongStdLoc.intAtA_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:16.306043+00:00
 -- url     : https://prove2.me/theorems/5d243158-acdc-560d-8a17-af33fa97b5d1

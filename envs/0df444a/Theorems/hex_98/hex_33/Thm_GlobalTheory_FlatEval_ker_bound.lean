@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_33.Thm_GlobalTheory_FlatEval_ker_bound
 -- name    : GlobalTheory.FlatEval.ker_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:07:02.143587+00:00
 -- url     : https://prove2.me/theorems/98336846-8531-5ad4-9bb1-424d6945a9a5

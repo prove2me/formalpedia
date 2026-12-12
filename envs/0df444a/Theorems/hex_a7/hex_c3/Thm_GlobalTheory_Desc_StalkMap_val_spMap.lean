@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c3.Thm_GlobalTheory_Desc_StalkMap_val_spMap
 -- name    : GlobalTheory.Desc.StalkMap.val_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:05.546033+00:00
 -- url     : https://prove2.me/theorems/a7c31dc5-ed5c-527c-9421-b936c91163a4

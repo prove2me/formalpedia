@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_31.Thm_GlobalTheory_T_finStable_twist
 -- name    : GlobalTheory.T.finStable_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:48.493567+00:00
 -- url     : https://prove2.me/theorems/e5310c18-4df7-5d91-aa6d-eeeca64b684e

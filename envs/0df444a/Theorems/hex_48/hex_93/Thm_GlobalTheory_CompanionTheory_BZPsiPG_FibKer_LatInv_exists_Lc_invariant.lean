@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_93.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_LatInv_exists_Lc_invariant
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.LatInv.exists_Lc_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:28.783961+00:00
 -- url     : https://prove2.me/theorems/489362dc-89eb-5b8e-8ef3-fe1e0a4f8cfb

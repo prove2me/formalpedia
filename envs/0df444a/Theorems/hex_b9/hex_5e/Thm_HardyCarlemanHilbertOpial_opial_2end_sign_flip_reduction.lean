@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_5e.Thm_HardyCarlemanHilbertOpial_opial_2end_sign_flip_reduction
 -- name    : HardyCarlemanHilbertOpial.opial_2end_sign_flip_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:40:02.39765+00:00
 -- url     : https://prove2.me/theorems/b95efbe7-4469-52c7-9f7f-71ff039ebdc6

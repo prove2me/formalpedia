@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b0.Thm_GlobalTheory_CompanionTheory_SphPole_continuous_chart_symm
 -- name    : GlobalTheory.CompanionTheory.SphPole.continuous_chart_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:48.558949+00:00
 -- url     : https://prove2.me/theorems/3ab097d0-f0c9-5f42-81eb-0686d9f70515

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_21.Thm_GlobalTheory_T_row_norm_has_gram
 -- name    : GlobalTheory.T.row_norm_has_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:26:48.241485+00:00
 -- url     : https://prove2.me/theorems/0221982a-3e0b-57b1-beb2-e303c55b2444

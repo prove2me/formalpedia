@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9e.Thm_GlobalTheory_ExtGlue_isDominant_of_isPullback
 -- name    : GlobalTheory.ExtGlue.isDominant_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:38.530128+00:00
 -- url     : https://prove2.me/theorems/f69ebe61-3c10-5d25-83fe-42d1c25e379e

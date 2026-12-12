@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_d3.Thm_GlobalTheory_HTSheaf_pbMod_resM
 -- name    : GlobalTheory.HTSheaf.pbMod_resM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:21:21.083738+00:00
 -- url     : https://prove2.me/theorems/75d348d3-84de-5d09-87bd-d3aec8de3fdb

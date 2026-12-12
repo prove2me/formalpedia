@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ba.Thm_GlobalTheory_UMin_Model_polFib_self
 -- name    : GlobalTheory.UMin.Model.polFib_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:15.7018+00:00
 -- url     : https://prove2.me/theorems/9ebaa501-4c1c-54ad-9a88-337878e44b0b

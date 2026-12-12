@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_9c.Thm_GlobalTheory_ThK_ModelPol_finPr_mem
 -- name    : GlobalTheory.ThK.ModelPol.finPr_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:50.207001+00:00
 -- url     : https://prove2.me/theorems/ac9c4beb-57ae-5f62-bc74-df977deedf12

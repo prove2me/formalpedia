@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_50.Thm_GlobalTheory_FibOpen_universallyOpen_of
 -- name    : GlobalTheory.FibOpen.universallyOpen_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:55.013268+00:00
 -- url     : https://prove2.me/theorems/10507234-c35b-51e2-be27-b8ed2eb5ae8c

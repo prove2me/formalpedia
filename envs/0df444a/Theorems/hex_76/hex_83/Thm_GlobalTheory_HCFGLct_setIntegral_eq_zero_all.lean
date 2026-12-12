@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_83.Thm_GlobalTheory_HCFGLct_setIntegral_eq_zero_all
 -- name    : GlobalTheory.HCFGLct.setIntegral_eq_zero_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:42.601675+00:00
 -- url     : https://prove2.me/theorems/7683ec98-b724-5d1e-bc3d-cccbe0f9faf7

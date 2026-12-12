@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_4c.Thm_GlobalTheory_DegFromMonomial_main
 -- name    : GlobalTheory.DegFromMonomial.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:01.086107+00:00
 -- url     : https://prove2.me/theorems/4e4cd815-dfe0-51f3-8f56-9fd9b50f0a79

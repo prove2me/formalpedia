@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_5d.Thm_GlobalTheory_DecompFixed_exists_mul_mem_map
 -- name    : GlobalTheory.DecompFixed.exists_mul_mem_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:51.685279+00:00
 -- url     : https://prove2.me/theorems/b55ddef2-01bd-55ec-b29c-f36e6ad87c8e

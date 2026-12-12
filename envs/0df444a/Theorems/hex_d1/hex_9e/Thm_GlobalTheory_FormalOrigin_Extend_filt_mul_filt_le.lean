@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_9e.Thm_GlobalTheory_FormalOrigin_Extend_filt_mul_filt_le
 -- name    : GlobalTheory.FormalOrigin.Extend.filt_mul_filt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:06.15775+00:00
 -- url     : https://prove2.me/theorems/d19e0806-e557-50b0-a68c-0eef0d355748

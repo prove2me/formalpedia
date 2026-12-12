@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_32.Thm_GlobalTheory_Desc_LocalDescent_mem_spanBy_of_forall_height_one
 -- name    : GlobalTheory.Desc.LocalDescent.mem_spanBy_of_forall_height_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:03.666894+00:00
 -- url     : https://prove2.me/theorems/4832521c-9622-57d1-a921-44dc8a39e159

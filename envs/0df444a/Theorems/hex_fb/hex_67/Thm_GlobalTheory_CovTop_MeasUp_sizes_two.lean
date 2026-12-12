@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_67.Thm_GlobalTheory_CovTop_MeasUp_sizes_two
 -- name    : GlobalTheory.CovTop.MeasUp.sizes_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:03.353551+00:00
 -- url     : https://prove2.me/theorems/fb67209d-bf09-5b9b-b6c7-c8c363b0b287

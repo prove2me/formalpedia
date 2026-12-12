@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c9.Thm_GlobalTheory_CompanionTheory_EGlue_pairRestrict_holds
 -- name    : GlobalTheory.CompanionTheory.EGlue.pairRestrict_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:11.351146+00:00
 -- url     : https://prove2.me/theorems/afc9bcf5-9912-5807-85c0-d62adc4c7760

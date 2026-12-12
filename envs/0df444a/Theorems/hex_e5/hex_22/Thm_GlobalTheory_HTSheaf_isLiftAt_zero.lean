@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_22.Thm_GlobalTheory_HTSheaf_isLiftAt_zero
 -- name    : GlobalTheory.HTSheaf.isLiftAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:37.873139+00:00
 -- url     : https://prove2.me/theorems/e5228fe8-83d6-53ed-8cc1-3f5b22be00de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_29.Thm_GlobalTheory_FinDecomp_symplOH_lamE_arg
 -- name    : GlobalTheory.FinDecomp.symplOH_lamE_arg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:28:37.867487+00:00
 -- url     : https://prove2.me/theorems/52290216-a7b2-594f-9f72-e34b27fad548

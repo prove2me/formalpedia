@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f3.Thm_P2M_GlobalTheory_RowTest_BottomClassSum_theta__10ec58fe1dd2
 -- name    : P2M_GlobalTheory_RowTest_BottomClassSum_theta__10ec58fe1dd2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:44:04.813582+00:00
 -- url     : https://prove2.me/theorems/cbf3b847-da60-5dd6-ba9a-5cc45d324b35

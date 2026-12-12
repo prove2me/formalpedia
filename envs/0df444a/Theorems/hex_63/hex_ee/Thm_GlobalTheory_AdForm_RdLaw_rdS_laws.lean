@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ee.Thm_GlobalTheory_AdForm_RdLaw_rdS_laws
 -- name    : GlobalTheory.AdForm.RdLaw.rdS_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:16:54.51011+00:00
 -- url     : https://prove2.me/theorems/63ee6167-9f62-55f8-98b2-f4b32780aec5

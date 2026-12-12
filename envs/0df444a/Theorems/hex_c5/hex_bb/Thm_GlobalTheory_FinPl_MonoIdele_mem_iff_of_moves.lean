@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_bb.Thm_GlobalTheory_FinPl_MonoIdele_mem_iff_of_moves
 -- name    : GlobalTheory.FinPl.MonoIdele.mem_iff_of_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:15:37.941228+00:00
 -- url     : https://prove2.me/theorems/c5bb6a81-cbb9-5c18-a762-68209a87d467

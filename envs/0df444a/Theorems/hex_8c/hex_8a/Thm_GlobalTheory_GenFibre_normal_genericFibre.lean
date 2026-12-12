@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_8a.Thm_GlobalTheory_GenFibre_normal_genericFibre
 -- name    : GlobalTheory.GenFibre.normal_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:49:17.947211+00:00
 -- url     : https://prove2.me/theorems/8c8a9a9c-7708-5517-8b7c-87b8f93c3b06

@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_c1.hex_d2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_KGroupTrivialDescendsFlatSurjectiveStatement
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_KGroupTrivialDescendsFlatSurjectiveStatement
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-12T13:18:07.569141+00:00
+-- url     : https://prove2.me/theorems/c1d2c1f2-4b42-5396-8e3b-e55e1c832c83
+-- title:
+--   KGroup Trivial Descends Flat Surjective Statement
+-- statement:
+--   Definitions and structural lemmas for KGroup Trivial Descends Flat Surjective Statement, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/KGroupTrivialDescendsFlatSurjectiveStatement.lean
+
+import Mathlib
+import Definitions.hex_9c.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_KGroupTrivialDescendsFlatSurjective
+import Mathlib
+import Definitions.hex_3f.hex_a1.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SRelOneOneIff
+import Definitions.hex_bc.hex_1b.Def_Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsGaloisCover
+import Definitions.hex_5b.hex_d7.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__SiegelToroidalIntegral_e42d91fa8fb07a06
+import Definitions.hex_29.hex_29.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsSymplecticOfTranslFixed
+import Definitions.hex_98.hex_20.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsInclusionCyclotomicAwayRingFiniteEtale
+import Definitions.hex_ed.hex_e6.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsNoetherianRingCompletedStalkSiegelFibrePower
+import Definitions.hex_f2.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_KTrivOfKTrivNonemptyOpenNormalCharZero
+import Definitions.hex_ac.hex_38.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_PrincipalSiegelOfGenericPrincipalSpecialAmple
+import Definitions.hex_43.hex_43.Def_Development_AbelianVarietyTheory_Proofs_CharacterTheory_W8AddTransposeEqE8
+import Definitions.hex_22.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional
+import Definitions.hex_f5.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_KerAlongIdIff
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.ZM GlobalTheory.SiegLev GlobalTheory.SiegelTor
+open scoped CategoryTheory.Obj
+open GlobalTheory.IndefiniteRowSideFullHecke.SiegelFamilyZetaUnit GlobalTheory.SiegelTypings
+open GlobalTheory.PrincSubring
+
+

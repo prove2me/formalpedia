@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5b.Thm_GlobalTheory_CompanionTheory_RgStart_intWt
 -- name    : GlobalTheory.CompanionTheory.RgStart.intWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:48:01.265328+00:00
 -- url     : https://prove2.me/theorems/ac5bd39d-6928-529d-9c9a-88d27048a011

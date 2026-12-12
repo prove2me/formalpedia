@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e5.Thm_GlobalTheory_ConeSq_eq_sum_sq_sub
 -- name    : GlobalTheory.ConeSq.eq_sum_sq_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:44:08.122372+00:00
 -- url     : https://prove2.me/theorems/e2e526df-9eac-597b-8e04-7eb8c6d3b65e

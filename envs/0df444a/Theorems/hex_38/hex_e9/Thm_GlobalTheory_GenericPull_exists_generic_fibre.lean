@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e9.Thm_GlobalTheory_GenericPull_exists_generic_fibre
 -- name    : GlobalTheory.GenericPull.exists_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:53.296084+00:00
 -- url     : https://prove2.me/theorems/38e99367-e475-56f5-ad78-fbbdcdbf67cb

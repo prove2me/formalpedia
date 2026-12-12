@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ed.Thm_GlobalTheory_CarrierGap_offDiag
 -- name    : GlobalTheory.CarrierGap.offDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:14:37.090357+00:00
 -- url     : https://prove2.me/theorems/ebed2d21-8289-551f-9e66-83f2bb077607

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_8e.Thm_GlobalTheory_riemann_polarised_torus
 -- name    : GlobalTheory.riemann_polarised_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:43.032022+00:00
 -- url     : https://prove2.me/theorems/868ec30f-9b4c-5ac7-a1b3-ccc19a469345

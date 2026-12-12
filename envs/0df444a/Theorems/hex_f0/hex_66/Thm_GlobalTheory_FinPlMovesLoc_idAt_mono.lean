@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_66.Thm_GlobalTheory_FinPlMovesLoc_idAt_mono
 -- name    : GlobalTheory.FinPlMovesLoc.idAt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:13.459509+00:00
 -- url     : https://prove2.me/theorems/f066a01c-05f4-55ba-b756-2733783bbcff

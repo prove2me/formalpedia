@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_53.Thm_GlobalTheory_FinPl_MonoIdele_mem_dualC_one
 -- name    : GlobalTheory.FinPl.MonoIdele.mem_dualC_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:16:03.805565+00:00
 -- url     : https://prove2.me/theorems/6b53174d-03d5-5b04-94f6-d3f91131d1d8

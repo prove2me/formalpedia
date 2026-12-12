@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e8.Thm_GlobalTheory_Desc_GenFibre_isReduced_quot_of_smooth
 -- name    : GlobalTheory.Desc.GenFibre.isReduced_quot_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:05.580431+00:00
 -- url     : https://prove2.me/theorems/51e881b2-80f6-5585-8fc0-874215a459fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_04.Thm_GlobalTheory_CovTop_DefSizes_sizes_at
 -- name    : GlobalTheory.CovTop.DefSizes.sizes_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:05:10.538952+00:00
 -- url     : https://prove2.me/theorems/1b04c5ac-bd16-5866-bdbb-41756f1d5f11

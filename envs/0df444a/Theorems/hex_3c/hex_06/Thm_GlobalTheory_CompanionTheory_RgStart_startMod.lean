@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_06.Thm_GlobalTheory_CompanionTheory_RgStart_startMod
 -- name    : GlobalTheory.CompanionTheory.RgStart.startMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:56:51.038986+00:00
 -- url     : https://prove2.me/theorems/3c06144c-7fcc-5807-a1f1-c564bf0c5fc6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_51.Thm_PositivityTheory_SiegelWeilFormula_KTunit_map_haar_k
 -- name    : PositivityTheory.SiegelWeilFormula.KTunit.map_haar_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:41.017595+00:00
 -- url     : https://prove2.me/theorems/8451b087-c360-5e95-a525-79f28fce0a1a

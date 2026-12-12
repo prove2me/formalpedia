@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f6.Thm_GlobalTheory_Desc_LocalDescent_span_test
 -- name    : GlobalTheory.Desc.LocalDescent.span_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:06.212318+00:00
 -- url     : https://prove2.me/theorems/0df6b700-0454-529b-b79d-257753fa7ed8

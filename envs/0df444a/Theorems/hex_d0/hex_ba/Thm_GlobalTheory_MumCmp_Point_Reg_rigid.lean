@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ba.Thm_GlobalTheory_MumCmp_Point_Reg_rigid
 -- name    : GlobalTheory.MumCmp.Point.Reg.rigid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:07:31.465478+00:00
 -- url     : https://prove2.me/theorems/d0ba1318-41b5-568a-afc5-56792203f0e2

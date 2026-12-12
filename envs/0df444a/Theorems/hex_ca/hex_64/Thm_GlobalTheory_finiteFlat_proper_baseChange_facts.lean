@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_64.Thm_GlobalTheory_finiteFlat_proper_baseChange_facts
 -- name    : GlobalTheory.finiteFlat_proper_baseChange_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:37:59.945117+00:00
 -- url     : https://prove2.me/theorems/ca64423e-e930-5b93-8875-a70cb2347832

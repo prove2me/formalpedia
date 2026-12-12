@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_00.Thm_GlobalTheory_FinPl_sourceExact
 -- name    : GlobalTheory.FinPl.sourceExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:10:18.996374+00:00
 -- url     : https://prove2.me/theorems/98007667-ccf0-5400-bb08-a7581afea9a5

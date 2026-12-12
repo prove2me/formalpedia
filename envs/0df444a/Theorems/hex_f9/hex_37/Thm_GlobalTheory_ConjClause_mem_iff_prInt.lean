@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_37.Thm_GlobalTheory_ConjClause_mem_iff_prInt
 -- name    : GlobalTheory.ConjClause.mem_iff_prInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:48:58.674729+00:00
 -- url     : https://prove2.me/theorems/f937f69b-fcf8-5907-84b6-f43647a3afac

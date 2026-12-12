@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b2.Thm_GlobalTheory_TorusRM_LamAdd_B_add_right
 -- name    : GlobalTheory.TorusRM.LamAdd.B_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:00.530734+00:00
 -- url     : https://prove2.me/theorems/78b20a91-60df-5670-aee3-d803fa368eba

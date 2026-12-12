@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_13.Thm_GlobalTheory_ConjClause_exists_mem_pow
 -- name    : GlobalTheory.ConjClause.exists_mem_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:54:07.281195+00:00
 -- url     : https://prove2.me/theorems/a8137396-4f5e-58cc-93fe-9f28a920ce43

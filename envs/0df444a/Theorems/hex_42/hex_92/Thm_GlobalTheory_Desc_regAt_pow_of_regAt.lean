@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_92.Thm_GlobalTheory_Desc_regAt_pow_of_regAt
 -- name    : GlobalTheory.Desc.regAt_pow_of_regAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:51.332915+00:00
 -- url     : https://prove2.me/theorems/4292e642-4396-5a38-9f8c-7bf00da2da7e

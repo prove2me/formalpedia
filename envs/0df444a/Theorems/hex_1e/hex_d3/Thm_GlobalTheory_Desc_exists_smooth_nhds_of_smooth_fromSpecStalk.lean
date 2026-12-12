@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_d3.Thm_GlobalTheory_Desc_exists_smooth_nhds_of_smooth_fromSpecStalk
 -- name    : GlobalTheory.Desc.exists_smooth_nhds_of_smooth_fromSpecStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:37.330033+00:00
 -- url     : https://prove2.me/theorems/1ed3f895-abbd-5ed4-9ca7-f7c79b3f9d8a

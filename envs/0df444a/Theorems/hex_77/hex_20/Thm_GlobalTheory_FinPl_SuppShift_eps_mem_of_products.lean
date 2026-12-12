@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_20.Thm_GlobalTheory_FinPl_SuppShift_eps_mem_of_products
 -- name    : GlobalTheory.FinPl.SuppShift.eps_mem_of_products
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:31:55.473609+00:00
 -- url     : https://prove2.me/theorems/77209254-0b84-5efe-8b4c-30274370d5ab

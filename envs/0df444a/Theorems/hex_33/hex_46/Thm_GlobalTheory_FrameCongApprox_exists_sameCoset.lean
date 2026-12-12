@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_46.Thm_GlobalTheory_FrameCongApprox_exists_sameCoset
 -- name    : GlobalTheory.FrameCongApprox.exists_sameCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:55:26.866127+00:00
 -- url     : https://prove2.me/theorems/33465ede-8e69-50ba-b3e5-37499ae9fde9

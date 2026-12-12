@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_59.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_SqG_splitPair_of_gen
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.SqG.splitPair_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:10.836996+00:00
 -- url     : https://prove2.me/theorems/9e59eded-e56a-5a0e-b710-79df37dc90e2

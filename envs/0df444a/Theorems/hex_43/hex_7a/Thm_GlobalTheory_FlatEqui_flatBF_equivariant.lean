@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7a.Thm_GlobalTheory_FlatEqui_flatBF_equivariant
 -- name    : GlobalTheory.FlatEqui.flatBF_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:47:34.200131+00:00
 -- url     : https://prove2.me/theorems/437aa0cd-0ce7-535f-9b4f-a5cb528c6575

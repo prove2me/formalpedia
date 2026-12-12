@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_2f.Thm_GlobalTheory_InertLagChar_fromCols_add_fromCols
 -- name    : GlobalTheory.InertLagChar.fromCols_add_fromCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:38.942115+00:00
 -- url     : https://prove2.me/theorems/e92f340f-1aee-5053-b87b-d77c50311557

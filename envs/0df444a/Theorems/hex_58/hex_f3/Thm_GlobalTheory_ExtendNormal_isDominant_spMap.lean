@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f3.Thm_GlobalTheory_ExtendNormal_isDominant_spMap
 -- name    : GlobalTheory.ExtendNormal.isDominant_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:11.157128+00:00
 -- url     : https://prove2.me/theorems/58f30457-93a5-559e-94cf-2a25007ddac2

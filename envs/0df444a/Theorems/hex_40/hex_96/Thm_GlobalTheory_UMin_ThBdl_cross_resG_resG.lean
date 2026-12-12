@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_96.Thm_GlobalTheory_UMin_ThBdl_cross_resG_resG
 -- name    : GlobalTheory.UMin.ThBdl.cross_resG_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:29.762065+00:00
 -- url     : https://prove2.me/theorems/40961750-b9d6-50ad-9e50-d7d393f2e3b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_0a.Thm_GlobalTheory_BesMean_perAll_flBF_cont
 -- name    : GlobalTheory.BesMean.perAll_flBF_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:54:17.371516+00:00
 -- url     : https://prove2.me/theorems/ba0a7f78-38e3-5600-a9f3-8ca31b68fe69

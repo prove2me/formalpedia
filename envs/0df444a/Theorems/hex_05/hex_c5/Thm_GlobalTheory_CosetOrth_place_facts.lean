@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_c5.Thm_GlobalTheory_CosetOrth_place_facts
 -- name    : GlobalTheory.CosetOrth.place_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:56.849485+00:00
 -- url     : https://prove2.me/theorems/05c5f39b-8c4e-57ee-9950-d35ef597497c

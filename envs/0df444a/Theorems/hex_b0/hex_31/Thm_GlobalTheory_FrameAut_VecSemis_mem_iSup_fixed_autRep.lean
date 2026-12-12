@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_31.Thm_GlobalTheory_FrameAut_VecSemis_mem_iSup_fixed_autRep
 -- name    : GlobalTheory.FrameAut.VecSemis.mem_iSup_fixed_autRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:42:09.548817+00:00
 -- url     : https://prove2.me/theorems/b031af1c-bdea-5f8d-ad8d-cb9042804d31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_bc.Thm_QAlgorithms_Papers_Independent_Claimed50_P04_complement_spindler_coordinates
 -- name    : QAlgorithms.Papers.Independent.Claimed50.P04.complement_spindler_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T08:46:19.13298+00:00
 -- url     : https://prove2.me/theorems/95bcb817-0df9-4182-a330-9eb1f3577023

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_60.Thm_GlobalTheory_CycAwayCover_exists_cycAway_cover
 -- name    : GlobalTheory.CycAwayCover.exists_cycAway_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:56.354969+00:00
 -- url     : https://prove2.me/theorems/f360cc98-8661-50d5-aff7-fba31b4718c5

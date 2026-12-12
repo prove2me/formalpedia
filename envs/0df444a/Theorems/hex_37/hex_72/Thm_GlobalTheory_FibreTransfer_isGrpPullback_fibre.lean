@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_72.Thm_GlobalTheory_FibreTransfer_isGrpPullback_fibre
 -- name    : GlobalTheory.FibreTransfer.isGrpPullback_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:55.680792+00:00
 -- url     : https://prove2.me/theorems/3772d370-4a49-57d5-b0de-5d4147bb7683

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_90.Thm_GlobalTheory_Core_Rk_Exh_zeta_eq_integral_integrand
 -- name    : GlobalTheory.Core.Rk.Exh.zeta_eq_integral_integrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:38:33.180038+00:00
 -- url     : https://prove2.me/theorems/59908241-9521-50e2-b405-0124af6343f2

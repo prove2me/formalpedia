@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_42.Thm_GlobalTheory_isMonHom_section_of_prod_trivial
 -- name    : GlobalTheory.isMonHom_section_of_prod_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:46.88617+00:00
 -- url     : https://prove2.me/theorems/01425ccc-1cbb-5020-ab30-f1b2d136fb49

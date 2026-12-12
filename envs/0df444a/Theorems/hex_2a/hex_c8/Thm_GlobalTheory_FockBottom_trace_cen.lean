@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c8.Thm_GlobalTheory_FockBottom_trace_cen
 -- name    : GlobalTheory.FockBottom.trace_cen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:31.839459+00:00
 -- url     : https://prove2.me/theorems/2ac872a8-f77e-5032-8d99-553376ad540b

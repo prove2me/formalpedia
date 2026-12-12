@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a2.Thm_GlobalTheory_EtaleFinitePiece_exists_lift_of_isAlgClosed
 -- name    : GlobalTheory.EtaleFinitePiece.exists_lift_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:38.985335+00:00
 -- url     : https://prove2.me/theorems/04a238e3-5668-59f2-966b-2635bca4d77a

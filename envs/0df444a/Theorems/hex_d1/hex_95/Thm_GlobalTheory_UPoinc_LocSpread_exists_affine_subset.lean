@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_95.Thm_GlobalTheory_UPoinc_LocSpread_exists_affine_subset
 -- name    : GlobalTheory.UPoinc.LocSpread.exists_affine_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:31:05.335486+00:00
 -- url     : https://prove2.me/theorems/d195edf5-0f5c-5401-ae3d-a184e53b4508

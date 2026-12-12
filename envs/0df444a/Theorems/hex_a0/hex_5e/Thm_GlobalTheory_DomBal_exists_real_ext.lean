@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_5e.Thm_GlobalTheory_DomBal_exists_real_ext
 -- name    : GlobalTheory.DomBal.exists_real_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:36.368751+00:00
 -- url     : https://prove2.me/theorems/a05e23a9-b9d8-5c34-914f-374c356a8f49

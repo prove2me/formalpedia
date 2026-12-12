@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_6d.Thm_GlobalTheory_FockTransl_Jet_fmR_add_smul
 -- name    : GlobalTheory.FockTransl.Jet.fmR_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:32:29.600692+00:00
 -- url     : https://prove2.me/theorems/5b6d62a2-7208-5a9c-b841-c1f741f77a4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_84.Thm_GlobalTheory_Desc_UnionFib_exists_ringHom_extend
 -- name    : GlobalTheory.Desc.UnionFib.exists_ringHom_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:26.810066+00:00
 -- url     : https://prove2.me/theorems/188401c0-7d11-503d-a08d-f8682dedf74e

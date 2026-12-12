@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_00.Thm_GlobalTheory_CoordsOrigin_stalkClosedPointTo_localMap_comp
 -- name    : GlobalTheory.CoordsOrigin.stalkClosedPointTo_localMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:21.207302+00:00
 -- url     : https://prove2.me/theorems/dd003e11-e4ac-5a4e-8037-d80aacb33808

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b8.Thm_GlobalTheory_HaarPull_pureA_mulVec_glue
 -- name    : GlobalTheory.HaarPull.pureA_mulVec_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:42.204021+00:00
 -- url     : https://prove2.me/theorems/f4b88e0d-1a5d-5008-bbf5-2007897e9082

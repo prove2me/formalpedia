@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c4.Thm_GlobalTheory_Desc_ToModel_locus_iff
 -- name    : GlobalTheory.Desc.ToModel.locus_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:44.437834+00:00
 -- url     : https://prove2.me/theorems/90c42d85-d286-59ad-8ed7-9be12df2dfb5

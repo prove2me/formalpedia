@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_96.Thm_GlobalTheory_Core_Mi_LatMatch_moves_emb_iff_smul_eq
 -- name    : GlobalTheory.Core.Mi.LatMatch.moves_emb_iff_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:00.395382+00:00
 -- url     : https://prove2.me/theorems/18962ad8-6b32-5690-8855-c1904a1ffb57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ab.Thm_GlobalTheory_DecompFixed_exists_lift
 -- name    : GlobalTheory.DecompFixed.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:44.625618+00:00
 -- url     : https://prove2.me/theorems/dbabd471-a154-5149-bfa1-40d67a5aae59

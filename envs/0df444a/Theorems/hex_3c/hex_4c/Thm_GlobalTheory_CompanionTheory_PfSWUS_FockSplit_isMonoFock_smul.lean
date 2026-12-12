@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_4c.Thm_GlobalTheory_CompanionTheory_PfSWUS_FockSplit_isMonoFock_smul
 -- name    : GlobalTheory.CompanionTheory.PfSWUS.FockSplit.isMonoFock_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:54:33.309733+00:00
 -- url     : https://prove2.me/theorems/3c4cccf5-a0ed-54a7-bc4d-698dd205ef7b

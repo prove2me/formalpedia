@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_74.Thm_GlobalTheory_GlueGrpLaw_inv_compat
 -- name    : GlobalTheory.GlueGrpLaw.inv_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:33.569664+00:00
 -- url     : https://prove2.me/theorems/f37482e0-1909-5fc0-9447-39fad35286ec

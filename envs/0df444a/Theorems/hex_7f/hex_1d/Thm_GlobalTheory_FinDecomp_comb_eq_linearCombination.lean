@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_1d.Thm_GlobalTheory_FinDecomp_comb_eq_linearCombination
 -- name    : GlobalTheory.FinDecomp.comb_eq_linearCombination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:50.863844+00:00
 -- url     : https://prove2.me/theorems/7f1d19e4-ac29-5b3c-83c1-af74aeefc423

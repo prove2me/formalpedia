@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d3.Thm_GlobalTheory_FormalModel_exists_carries
 -- name    : GlobalTheory.FormalModel.exists_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:39.555856+00:00
 -- url     : https://prove2.me/theorems/8bd370ff-0a14-5265-9c88-0443326c3181

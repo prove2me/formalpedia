@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fc.Thm_GlobalTheory_CompanionTheory_LimV_FlatFn_inf_inv
 -- name    : GlobalTheory.CompanionTheory.LimV.FlatFn.inf_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:32.226181+00:00
 -- url     : https://prove2.me/theorems/fbfc5d8b-245f-5f6e-85aa-a16a6f82f8d1

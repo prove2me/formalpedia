@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_08.Thm_GlobalTheory_EigenDecomp_eigen_decomp
 -- name    : GlobalTheory.EigenDecomp.eigen_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:29:07.50984+00:00
 -- url     : https://prove2.me/theorems/8f08e07d-3fa3-5967-8401-aca14f37f2a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_00.Thm_GlobalTheory_Fam_Inhab_packOf_tup
 -- name    : GlobalTheory.Fam.Inhab.packOf_tup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:51.757937+00:00
 -- url     : https://prove2.me/theorems/d400b120-56b3-5175-981e-2eace699f173

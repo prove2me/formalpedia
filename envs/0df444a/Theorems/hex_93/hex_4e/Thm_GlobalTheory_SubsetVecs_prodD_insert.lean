@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_4e.Thm_GlobalTheory_SubsetVecs_prodD_insert
 -- name    : GlobalTheory.SubsetVecs.prodD_insert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:17:42.089382+00:00
 -- url     : https://prove2.me/theorems/934edb43-8cf5-5dca-848d-53df84c3803f

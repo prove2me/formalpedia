@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_06.Thm_Formalism_L2_Ker_Cd_exists_base_ne
 -- name    : Formalism.L2.Ker.Cd.exists_base_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:52.460932+00:00
 -- url     : https://prove2.me/theorems/8206af2c-d802-5e75-994c-0e042c4309b7

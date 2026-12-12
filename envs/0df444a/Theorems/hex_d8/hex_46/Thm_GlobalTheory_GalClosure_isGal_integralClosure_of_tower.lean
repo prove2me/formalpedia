@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_46.Thm_GlobalTheory_GalClosure_isGal_integralClosure_of_tower
 -- name    : GlobalTheory.GalClosure.isGal_integralClosure_of_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:32:10.15712+00:00
 -- url     : https://prove2.me/theorems/d846cf50-900f-533a-ba24-ce3ecf9d0d4e

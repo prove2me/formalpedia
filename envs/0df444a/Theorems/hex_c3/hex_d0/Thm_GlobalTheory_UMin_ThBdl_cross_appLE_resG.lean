@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d0.Thm_GlobalTheory_UMin_ThBdl_cross_appLE_resG
 -- name    : GlobalTheory.UMin.ThBdl.cross_appLE_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:38.206367+00:00
 -- url     : https://prove2.me/theorems/c3d097d9-a06c-5adf-ada3-f372a9cf0b5a

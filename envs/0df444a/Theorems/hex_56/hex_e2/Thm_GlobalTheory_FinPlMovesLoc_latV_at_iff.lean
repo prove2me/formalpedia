@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e2.Thm_GlobalTheory_FinPlMovesLoc_latV_at_iff
 -- name    : GlobalTheory.FinPlMovesLoc.latV_at_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:52.063203+00:00
 -- url     : https://prove2.me/theorems/56e2e6fc-624f-5142-8154-9ac8d64f7bca

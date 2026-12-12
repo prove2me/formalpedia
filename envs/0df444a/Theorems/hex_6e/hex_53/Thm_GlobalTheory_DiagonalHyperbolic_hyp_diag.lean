@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_53.Thm_GlobalTheory_DiagonalHyperbolic_hyp_diag
 -- name    : GlobalTheory.DiagonalHyperbolic.hyp_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:05.237359+00:00
 -- url     : https://prove2.me/theorems/6e53cff0-1e07-5842-9bbc-036a1d4762eb

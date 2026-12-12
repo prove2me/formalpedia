@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_27.Thm_GlobalTheory_FormalModel_Carries_isPullback
 -- name    : GlobalTheory.FormalModel.Carries.isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:31.343666+00:00
 -- url     : https://prove2.me/theorems/4027ac38-2d11-5b8a-a3d2-b7d986102862

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_49.Thm_GlobalTheory_T_doublingSphericalFactorization_of_weilDualPair
 -- name    : GlobalTheory.T.doublingSphericalFactorization_of_weilDualPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:46:06.635083+00:00
 -- url     : https://prove2.me/theorems/634921d6-0649-507c-be1a-e3a268a5c313

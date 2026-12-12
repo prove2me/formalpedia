@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_48.Thm_GlobalTheory_FibreCorr_exists_nonUnit_pow
 -- name    : GlobalTheory.FibreCorr.exists_nonUnit_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:13.481383+00:00
 -- url     : https://prove2.me/theorems/aa48f668-015d-55b5-97bf-9898d1d42a18

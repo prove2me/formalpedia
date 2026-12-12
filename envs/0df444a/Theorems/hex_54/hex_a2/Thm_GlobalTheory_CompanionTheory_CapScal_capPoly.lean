@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a2.Thm_GlobalTheory_CompanionTheory_CapScal_capPoly
 -- name    : GlobalTheory.CompanionTheory.CapScal.capPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:30.339313+00:00
 -- url     : https://prove2.me/theorems/54a2d812-af50-5374-b62a-1a47326d519f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_1d.Thm_GlobalTheory_FinPl_SelfDualIdeal_mul_cA_mem
 -- name    : GlobalTheory.FinPl.SelfDualIdeal.mul_cA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:26:10.471239+00:00
 -- url     : https://prove2.me/theorems/8b1dd40b-a797-5c66-ab09-493513f7b8e4

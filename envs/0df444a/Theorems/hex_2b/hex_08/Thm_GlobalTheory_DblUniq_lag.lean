@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_08.Thm_GlobalTheory_DblUniq_lag
 -- name    : GlobalTheory.DblUniq.lag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:01.363679+00:00
 -- url     : https://prove2.me/theorems/2b088e33-920a-5570-8e14-6742925b076e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_57.Thm_GlobalTheory_GaloisDescentNoetherian_up_injective
 -- name    : GlobalTheory.GaloisDescentNoetherian.up_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:38.791589+00:00
 -- url     : https://prove2.me/theorems/f85711b9-4f33-5fc5-9f54-60abffc1a8c5

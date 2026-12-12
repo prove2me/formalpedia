@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b7.Thm_GlobalTheory_FiniteBirationalIso_main
 -- name    : GlobalTheory.FiniteBirationalIso.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:26:00.046915+00:00
 -- url     : https://prove2.me/theorems/4db70215-ab5d-5406-a2ed-a847e4568c03

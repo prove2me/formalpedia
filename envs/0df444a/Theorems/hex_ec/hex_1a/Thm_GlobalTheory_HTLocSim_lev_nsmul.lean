@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_1a.Thm_GlobalTheory_HTLocSim_lev_nsmul
 -- name    : GlobalTheory.HTLocSim.lev_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:13.039487+00:00
 -- url     : https://prove2.me/theorems/ec1a7d49-c292-5f80-948f-7095cb99c807

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_9d.Thm_GlobalTheory_ConeSq_tendsto_floor_div
 -- name    : GlobalTheory.ConeSq.tendsto_floor_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:48:08.452026+00:00
 -- url     : https://prove2.me/theorems/f29dc623-084b-5fad-9c20-fb56266a6789

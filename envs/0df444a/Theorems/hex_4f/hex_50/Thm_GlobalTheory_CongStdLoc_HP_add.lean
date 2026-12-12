@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_50.Thm_GlobalTheory_CongStdLoc_HP_add
 -- name    : GlobalTheory.CongStdLoc.HP.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:31:59.768413+00:00
 -- url     : https://prove2.me/theorems/4f50b3f6-10ce-553d-93ef-d6d0c356ea65

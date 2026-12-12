@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_71.Thm_GlobalTheory_Core_Mi_LatMatch_StabPair_col_mulVec
 -- name    : GlobalTheory.Core.Mi.LatMatch.StabPair.col_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:51.153936+00:00
 -- url     : https://prove2.me/theorems/fc71b400-f781-5569-82ed-6d43454b5857

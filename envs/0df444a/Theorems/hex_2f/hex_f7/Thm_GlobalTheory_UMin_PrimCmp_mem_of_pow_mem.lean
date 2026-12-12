@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f7.Thm_GlobalTheory_UMin_PrimCmp_mem_of_pow_mem
 -- name    : GlobalTheory.UMin.PrimCmp.mem_of_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:02.254898+00:00
 -- url     : https://prove2.me/theorems/2ff728f0-d599-5c90-b217-ecb176927d59

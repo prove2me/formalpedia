@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_93.Thm_GlobalTheory_FanChartTest_not_hasChartOf_of_min_eq_zero
 -- name    : GlobalTheory.FanChartTest.not_hasChartOf_of_min_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:02.157292+00:00
 -- url     : https://prove2.me/theorems/2793f5c7-aec0-5580-962f-6591e7cd1300

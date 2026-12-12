@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_8e.Thm_GlobalTheory_IdemIota_idemAt_eq_iota_one
 -- name    : GlobalTheory.IdemIota.idemAt_eq_iota_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:13:21.577071+00:00
 -- url     : https://prove2.me/theorems/4f8eb17a-d1e2-5136-9a93-6f5677d29d4a

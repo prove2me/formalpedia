@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_1e.Thm_HardyCarlemanHilbertOpial_lagrange_inner
 -- name    : HardyCarlemanHilbertOpial.lagrange_inner
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:38:46.274067+00:00
 -- url     : https://prove2.me/theorems/421e0dbf-356c-557d-8c6d-981efa43bb4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7d.Thm_GlobalTheory_DecompFixed_exists_unit
 -- name    : GlobalTheory.DecompFixed.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:33.912848+00:00
 -- url     : https://prove2.me/theorems/387d0124-06bf-5585-98a4-e155c7b8ef5b

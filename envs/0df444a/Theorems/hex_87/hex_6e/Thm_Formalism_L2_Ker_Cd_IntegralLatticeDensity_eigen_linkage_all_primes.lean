@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_6e.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_eigen_linkage_all_primes
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.eigen_linkage_all_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:47:05.644505+00:00
 -- url     : https://prove2.me/theorems/876e9f9c-af55-5fca-8cbf-135974ee5cf5

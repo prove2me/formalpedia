@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_8c.Thm_GlobalTheory_Desc_FlatLin_fnOf_appLE
 -- name    : GlobalTheory.Desc.FlatLin.fnOf_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:29.948844+00:00
 -- url     : https://prove2.me/theorems/008c0069-53b9-5f5b-82a2-5db93fc7e20f

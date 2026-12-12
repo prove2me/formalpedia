@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c8.Thm_GlobalTheory_Fam_TopLoc_LocalIdempotentDensity_idem_at
 -- name    : GlobalTheory.Fam.TopLoc.LocalIdempotentDensity.idem_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:14.472601+00:00
 -- url     : https://prove2.me/theorems/bac84478-f63a-5fd1-a580-8ac2cdd26603

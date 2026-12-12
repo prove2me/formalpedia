@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_1c.Thm_GlobalTheory_FrobOrbit_frobOnType_and_orbit
 -- name    : GlobalTheory.FrobOrbit.frobOnType_and_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:10:24.721859+00:00
 -- url     : https://prove2.me/theorems/501c5be5-e6a6-5224-aa96-90cf6b20e784

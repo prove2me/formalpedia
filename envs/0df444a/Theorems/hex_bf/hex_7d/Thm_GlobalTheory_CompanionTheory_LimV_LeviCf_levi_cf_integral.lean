@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_7d.Thm_GlobalTheory_CompanionTheory_LimV_LeviCf_levi_cf_integral
 -- name    : GlobalTheory.CompanionTheory.LimV.LeviCf.levi_cf_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:10.066992+00:00
 -- url     : https://prove2.me/theorems/bf7d1f53-40fc-5d84-aa68-608ba32a3cb5

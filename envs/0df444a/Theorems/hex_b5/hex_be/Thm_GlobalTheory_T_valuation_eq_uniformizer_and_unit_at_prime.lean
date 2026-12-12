@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_be.Thm_GlobalTheory_T_valuation_eq_uniformizer_and_unit_at_prime
 -- name    : GlobalTheory.T.valuation_eq_uniformizer_and_unit_at_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:46:53.720953+00:00
 -- url     : https://prove2.me/theorems/b5beffc4-b093-5031-a7fb-68e029f28d67

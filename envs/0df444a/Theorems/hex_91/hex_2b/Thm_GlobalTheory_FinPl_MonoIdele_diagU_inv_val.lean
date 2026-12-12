@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_2b.Thm_GlobalTheory_FinPl_MonoIdele_diagU_inv_val
 -- name    : GlobalTheory.FinPl.MonoIdele.diagU_inv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:13:46.821165+00:00
 -- url     : https://prove2.me/theorems/912be841-f95c-51c9-b311-08aadb7c3d4d

@@ -43781,12 +43781,12 @@
 {"parent": "GlobalTheory.HeckeUOps.inv_f", "child": "Formalism.L2.Host.HChar.UnrAt.inv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeUOps.inv_f", "child": "Formalism.L2.Host.HChar.IsUnitary.inv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeUOps.inv_f", "child": "GlobalTheory.SplitFlip.IsRightTranslationIsometric.inv", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Link.provHS_of_use", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeIndexOfIntersection", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Link.provHS_of_use", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_HsLinksOfUse", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Link.provHS_of_use", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_ProvHSOfUse", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Link.provHS_of_use", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_SelfIntersectionLeOfBoundedInjectionUse", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Link.provHS_of_use", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_SmallSectionsUpperOfUse", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Link.provHS_of_use", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_ArithmeticHilbertSamuelOfSystems", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Link.provHS_of_use", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeIndexOfIntersection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Link.provHS_of_use", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_HsLinksOfUse", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Link.provHS_of_use", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_ProvHSOfUse", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Link.provHS_of_use", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_SelfIntersectionLeOfBoundedInjectionUse", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Link.provHS_of_use", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_SmallSectionsUpperOfUse", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Link.provHS_of_use", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_ArithmeticHilbertSamuelOfSystems", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PointFormSign.DomCurv.mdel_domForm", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsNegHermitianSquareCurvatureBoundedDomainHodgeG", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PointFormSign.DomCurv.mdel_domForm", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsNegSqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompactCharDual.eq_one_of_pow_close", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsNotRelZero", "via": ["solution", "statement"]}
@@ -60067,20 +60067,20 @@
 {"parent": "Tile_ATAM_Replay_part3", "child": "Tile_ATAM_Replay_part2", "via": ["statement"]}
 {"parent": "Tile_ATAM_Replay_part3", "child": "Tile_Assembly_Configuration_part2", "via": ["statement"]}
 {"parent": "Tile_ATAM_Replay_part3", "child": "Tile_ATAM_LocalAttachment_part3", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_MetricsProjectionFormulaNef", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsPushDown", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_HFl", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_FlagIndices", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "GroundTheory_HeightsAndTheta_Heights_KernelsLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagGrassmannPushOfInputsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsFlagGrassPush", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PFSGeomDegPos", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_GrassmannHeightZ2OfInputsAndZ2", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_MetricsProjectionFormulaNef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsPushDown", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_HFl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_FlagIndices", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "GroundTheory_HeightsAndTheta_Heights_KernelsLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagGrassmannPushOfInputsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsFlagGrassPush", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PFSGeomDegPos", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_GrassmannHeightZ2OfInputsAndZ2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalDarbouxTransfersHaarFundamentalDomainStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemRatPairIff", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalDarbouxTransfersHaarFundamentalDomainStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalDarbouxTransfersHaarFundamentalDomain", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalDarbouxTransfersHaarFundamentalDomainStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsUSplittingInl", "via": ["statement"]}
@@ -87648,17 +87648,17 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueHeckeQuotientReducedBaseStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueHeckeQuotientReducedBaseStatement", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueHeckeQuotientReducedBase", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueHeckeQuotientReducedBaseStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_GrassmannHeightZ2OfInputsAndZ2Statement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_MetricsProjectionFormulaNef", "via": ["statement"]}
-{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsPushDown", "via": ["statement"]}
-{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_FlagIndices", "via": ["statement"]}
-{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "GroundTheory_HeightsAndTheta_Heights_KernelsLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsFlagGrassPush", "via": ["statement"]}
-{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["statement"]}
-{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_GrassmannHeightZ2OfInputsAndZ2", "via": ["statement"]}
+{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_GrassmannHeightZ2OfInputsAndZ2Statement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_MetricsProjectionFormulaNef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsPushDown", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_FlagIndices", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "GroundTheory_HeightsAndTheta_Heights_KernelsLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsFlagGrassPush", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_GrassmannHeightZ2OfInputsAndZ2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StdVacuum.isVac_of_good", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_FinPartIdemMulMemIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StdVacuum.isVac_of_good", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsNotRelZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StdVacuum.isVac_of_good", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoordsAndSymplecticIntegralOnPlaceLatticeStatement", "via": ["solution", "statement"]}

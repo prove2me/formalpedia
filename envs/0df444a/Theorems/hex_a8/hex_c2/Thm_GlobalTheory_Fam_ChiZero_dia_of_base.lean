@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_c2.Thm_GlobalTheory_Fam_ChiZero_dia_of_base
 -- name    : GlobalTheory.Fam.ChiZero.dia_of_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:45.385481+00:00
 -- url     : https://prove2.me/theorems/a8c20639-725c-50dc-a8ca-8f0a61a4550a

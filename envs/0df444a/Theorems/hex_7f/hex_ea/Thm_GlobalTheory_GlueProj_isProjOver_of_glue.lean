@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ea.Thm_GlobalTheory_GlueProj_isProjOver_of_glue
 -- name    : GlobalTheory.GlueProj.isProjOver_of_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:46.411488+00:00
 -- url     : https://prove2.me/theorems/7fea1199-a43f-550e-92a6-e6b48fe76835

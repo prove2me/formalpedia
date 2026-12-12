@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_9c.Thm_GlobalTheory_FinPl_SplitPlace_under_eq
 -- name    : GlobalTheory.FinPl.SplitPlace.under_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:39.134888+00:00
 -- url     : https://prove2.me/theorems/fa9c72e0-f0b6-57b6-b6c2-dfc4d721a5bd

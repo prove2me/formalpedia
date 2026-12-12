@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b8.Thm_GlobalTheory_FieldPair_AdjUnit_mem_of_forall_isPrimeOf
 -- name    : GlobalTheory.FieldPair.AdjUnit.mem_of_forall_isPrimeOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:34:23.251609+00:00
 -- url     : https://prove2.me/theorems/21b8c530-4bd0-5600-a80c-12b76a8223c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_12.Thm_GlobalTheory_FinPl_FrameBack_mem_latV_iff
 -- name    : GlobalTheory.FinPl.FrameBack.mem_latV_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:50.531283+00:00
 -- url     : https://prove2.me/theorems/7912c5c5-895e-539e-8eab-70f58fb1d33c

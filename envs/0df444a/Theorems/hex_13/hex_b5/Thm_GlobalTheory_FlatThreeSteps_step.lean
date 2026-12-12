@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b5.Thm_GlobalTheory_FlatThreeSteps_step
 -- name    : GlobalTheory.FlatThreeSteps.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:32:06.74557+00:00
 -- url     : https://prove2.me/theorems/13b5e012-7ca2-563a-865a-c61049868d23

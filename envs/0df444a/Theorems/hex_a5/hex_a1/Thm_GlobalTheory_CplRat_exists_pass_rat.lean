@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a1.Thm_GlobalTheory_CplRat_exists_pass_rat
 -- name    : GlobalTheory.CplRat.exists_pass_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:54:04.535695+00:00
 -- url     : https://prove2.me/theorems/a5a1e99e-f99b-5ead-b256-47aca55f7550

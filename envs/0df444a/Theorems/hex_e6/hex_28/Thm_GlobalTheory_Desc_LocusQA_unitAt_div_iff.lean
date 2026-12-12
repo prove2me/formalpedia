@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_28.Thm_GlobalTheory_Desc_LocusQA_unitAt_div_iff
 -- name    : GlobalTheory.Desc.LocusQA.unitAt_div_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:25.727573+00:00
 -- url     : https://prove2.me/theorems/e628c064-a5fa-5984-b9dc-a3f615b7be89

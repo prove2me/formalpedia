@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_e8.Thm_GlobalTheory_Desc_Sat_sp_surj
 -- name    : GlobalTheory.Desc.Sat.sp_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:22.981347+00:00
 -- url     : https://prove2.me/theorems/c3e8f1e4-0a3c-5b08-a070-a160b665844c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_92.Thm_GlobalTheory_FrameOf_exists_padicEmbedding_detecting_prime_of_lPlace
 -- name    : GlobalTheory.FrameOf.exists_padicEmbedding_detecting_prime_of_lPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:32.809837+00:00
 -- url     : https://prove2.me/theorems/bc92c43c-340c-5f73-b746-b2196f05e11b

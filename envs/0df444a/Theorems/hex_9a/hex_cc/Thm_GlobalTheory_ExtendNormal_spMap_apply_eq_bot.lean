@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_cc.Thm_GlobalTheory_ExtendNormal_spMap_apply_eq_bot
 -- name    : GlobalTheory.ExtendNormal.spMap_apply_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:55.492311+00:00
 -- url     : https://prove2.me/theorems/9acc27b9-23f1-537d-bcd1-2be991982714

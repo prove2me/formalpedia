@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_8d.Thm_GlobalTheory_ThetaRightTranslate_isMulRightInvariant
 -- name    : GlobalTheory.ThetaRightTranslate.isMulRightInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:28:32.366948+00:00
 -- url     : https://prove2.me/theorems/dc8d5d41-88d8-5c18-aeb4-19358161af09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ed.Thm_GlobalTheory_FinPl_SplitOrbit_isSDAt_pre_unitary
 -- name    : GlobalTheory.FinPl.SplitOrbit.isSDAt_pre_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:29.531993+00:00
 -- url     : https://prove2.me/theorems/b5ed8144-6672-500b-8333-b613c8cce4e0

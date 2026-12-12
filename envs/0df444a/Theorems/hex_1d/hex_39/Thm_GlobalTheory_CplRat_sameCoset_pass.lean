@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_39.Thm_GlobalTheory_CplRat_sameCoset_pass
 -- name    : GlobalTheory.CplRat.sameCoset_pass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:17.313816+00:00
 -- url     : https://prove2.me/theorems/1d3927c7-4d36-57dd-b5a8-4e8442ba8edf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_5b.Thm_GlobalTheory_AdForm_EvzDecomp_mem_GinfC_of_finM
 -- name    : GlobalTheory.AdForm.EvzDecomp.mem_GinfC_of_finM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:39:27.390659+00:00
 -- url     : https://prove2.me/theorems/d65b07bf-3981-5d5c-b53e-a8dc37a91f33

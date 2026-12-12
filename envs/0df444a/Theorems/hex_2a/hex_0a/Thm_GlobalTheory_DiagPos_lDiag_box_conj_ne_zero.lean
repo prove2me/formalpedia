@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0a.Thm_GlobalTheory_DiagPos_lDiag_box_conj_ne_zero
 -- name    : GlobalTheory.DiagPos.lDiag_box_conj_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:13.901613+00:00
 -- url     : https://prove2.me/theorems/2a0a9a97-c66f-54d1-9b72-a7a3a49fb2e4

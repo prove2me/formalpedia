@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a8.Thm_GlobalTheory_CosetApprox_exists_sameCoset
 -- name    : GlobalTheory.CosetApprox.exists_sameCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:20:57.491231+00:00
 -- url     : https://prove2.me/theorems/6fa8cb28-0666-558d-abd7-ce49ba5f279b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_47.Thm_GlobalTheory_HTLocSim_ev_sub
 -- name    : GlobalTheory.HTLocSim.ev_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:15.857913+00:00
 -- url     : https://prove2.me/theorems/594725dd-a70c-55e8-b958-a0d1020c3e73

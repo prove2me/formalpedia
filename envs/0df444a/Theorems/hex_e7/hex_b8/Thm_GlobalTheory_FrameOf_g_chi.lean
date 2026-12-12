@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b8.Thm_GlobalTheory_FrameOf_g_chi
 -- name    : GlobalTheory.FrameOf.g_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:21.086369+00:00
 -- url     : https://prove2.me/theorems/e7b8ce1b-7a3b-58fa-a419-e72223c0ec45

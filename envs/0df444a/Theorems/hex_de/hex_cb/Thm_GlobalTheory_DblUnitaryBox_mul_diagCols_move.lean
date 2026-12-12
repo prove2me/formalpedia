@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_cb.Thm_GlobalTheory_DblUnitaryBox_mul_diagCols_move
 -- name    : GlobalTheory.DblUnitaryBox.mul_diagCols_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:11.200154+00:00
 -- url     : https://prove2.me/theorems/decbea8e-e7cd-57a0-acf7-3b08c9fce148

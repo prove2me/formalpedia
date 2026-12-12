@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_87.Thm_GlobalTheory_FlatUnitProd_exists_unit_sum
 -- name    : GlobalTheory.FlatUnitProd.exists_unit_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:46:52.998206+00:00
 -- url     : https://prove2.me/theorems/8087492a-7754-5bd5-ab7b-a8c97a5d82ea

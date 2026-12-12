@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_9c.Thm_GlobalTheory_CountId_range_piG
 -- name    : GlobalTheory.CountId.range_piG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:23:45.759392+00:00
 -- url     : https://prove2.me/theorems/029c4b1b-ed02-549a-938d-7634e1a911b9

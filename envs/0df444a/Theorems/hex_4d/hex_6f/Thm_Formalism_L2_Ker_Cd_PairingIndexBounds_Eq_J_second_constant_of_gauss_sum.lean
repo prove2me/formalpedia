@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_6f.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_second_constant_of_gauss_sum
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.second_constant_of_gauss_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:59:58.687874+00:00
 -- url     : https://prove2.me/theorems/4d6ff9ba-f651-50a2-8db6-0070bf8bd1e0

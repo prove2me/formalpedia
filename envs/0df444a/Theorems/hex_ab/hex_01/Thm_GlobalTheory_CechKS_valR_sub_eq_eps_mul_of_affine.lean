@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_01.Thm_GlobalTheory_CechKS_valR_sub_eq_eps_mul_of_affine
 -- name    : GlobalTheory.CechKS.valR_sub_eq_eps_mul_of_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:10.84356+00:00
 -- url     : https://prove2.me/theorems/ab01912c-823a-544b-8094-c89c287b1a12

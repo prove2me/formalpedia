@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_1a.Thm_GlobalTheory_AdmTransport_baseChange_inK
 -- name    : GlobalTheory.AdmTransport.baseChange_inK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:40:28.087322+00:00
 -- url     : https://prove2.me/theorems/3e1a4e0d-069c-508a-81ef-dddbff51c6c3

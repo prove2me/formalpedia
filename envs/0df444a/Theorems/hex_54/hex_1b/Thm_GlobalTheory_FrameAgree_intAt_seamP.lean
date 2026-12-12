@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_1b.Thm_GlobalTheory_FrameAgree_intAt_seamP
 -- name    : GlobalTheory.FrameAgree.intAt_seamP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:20:11.712939+00:00
 -- url     : https://prove2.me/theorems/541b6f7d-b1c4-5e44-9cdc-7f379f741e89

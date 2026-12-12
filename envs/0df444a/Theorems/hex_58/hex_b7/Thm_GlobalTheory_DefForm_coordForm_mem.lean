@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b7.Thm_GlobalTheory_DefForm_coordForm_mem
 -- name    : GlobalTheory.DefForm.coordForm_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:02.230251+00:00
 -- url     : https://prove2.me/theorems/58b7afde-acb1-5d2d-a02b-7ed45be259d5

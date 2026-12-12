@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_87.Thm_GlobalTheory_FinPl_FrameBack_mul_sec
 -- name    : GlobalTheory.FinPl.FrameBack.mul_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:01.788853+00:00
 -- url     : https://prove2.me/theorems/2a87a5b0-6db2-5f36-afb5-7c395372c642

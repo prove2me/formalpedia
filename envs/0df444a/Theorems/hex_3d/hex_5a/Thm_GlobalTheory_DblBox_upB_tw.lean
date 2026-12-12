@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_5a.Thm_GlobalTheory_DblBox_upB_tw
 -- name    : GlobalTheory.DblBox.upB_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:15.856113+00:00
 -- url     : https://prove2.me/theorems/3d5ae564-0784-5f22-884e-dba9b5e21b1a

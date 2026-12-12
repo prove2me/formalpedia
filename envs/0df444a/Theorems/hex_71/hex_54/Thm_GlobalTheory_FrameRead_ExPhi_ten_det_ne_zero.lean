@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_54.Thm_GlobalTheory_FrameRead_ExPhi_ten_det_ne_zero
 -- name    : GlobalTheory.FrameRead.ExPhi.ten_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:46:58.794327+00:00
 -- url     : https://prove2.me/theorems/71544571-317d-54b4-bf90-1c3fceec5058

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_0b.Thm_GlobalTheory_FlatSpanInter_free_injective
 -- name    : GlobalTheory.FlatSpanInter.free_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:21:33.030131+00:00
 -- url     : https://prove2.me/theorems/820b75e0-1898-522c-bae7-2cd48205ae75

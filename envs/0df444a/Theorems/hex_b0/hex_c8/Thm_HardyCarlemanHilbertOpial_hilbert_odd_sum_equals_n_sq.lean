@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c8.Thm_HardyCarlemanHilbertOpial_hilbert_odd_sum_equals_n_sq
 -- name    : HardyCarlemanHilbertOpial.hilbert_odd_sum_equals_n_sq
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:38:00.519371+00:00
 -- url     : https://prove2.me/theorems/b0c819a6-ea8a-5eb9-afe0-d1ae6e63a488

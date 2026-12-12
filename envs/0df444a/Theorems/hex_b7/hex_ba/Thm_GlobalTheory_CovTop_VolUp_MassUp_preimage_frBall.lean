@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ba.Thm_GlobalTheory_CovTop_VolUp_MassUp_preimage_frBall
 -- name    : GlobalTheory.CovTop.VolUp.MassUp.preimage_frBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:18:31.879697+00:00
 -- url     : https://prove2.me/theorems/b7ba6088-4500-5350-86d8-453a1bfc1f4e

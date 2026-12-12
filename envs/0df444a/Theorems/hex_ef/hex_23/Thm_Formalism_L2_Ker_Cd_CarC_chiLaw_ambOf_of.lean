@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_23.Thm_Formalism_L2_Ker_Cd_CarC_chiLaw_ambOf_of
 -- name    : Formalism.L2.Ker.Cd.CarC.chiLaw_ambOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:07:22.863067+00:00
 -- url     : https://prove2.me/theorems/ef2303b5-0a70-5f6b-a6d7-ddc2cf5a69ad

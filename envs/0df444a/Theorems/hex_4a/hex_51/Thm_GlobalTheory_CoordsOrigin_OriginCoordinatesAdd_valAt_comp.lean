@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_51.Thm_GlobalTheory_CoordsOrigin_OriginCoordinatesAdd_valAt_comp
 -- name    : GlobalTheory.CoordsOrigin.OriginCoordinatesAdd.valAt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:14.384862+00:00
 -- url     : https://prove2.me/theorems/4a519ce3-34f0-5c7c-9e20-cdcd7ac46d94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_76.Thm_GlobalTheory_FiniteLocalCompleteness_local_complete_of_finite
 -- name    : GlobalTheory.FiniteLocalCompleteness.local_complete_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:35.549059+00:00
 -- url     : https://prove2.me/theorems/3f76e1ea-d94a-5af9-9ba5-8794e66ddd21

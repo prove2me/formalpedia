@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_21.Thm_GlobalTheory_DomBal_main_matrix
 -- name    : GlobalTheory.DomBal.main_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:24.49568+00:00
 -- url     : https://prove2.me/theorems/5b21e602-0074-5ea0-8fd7-c80d3e9de59f

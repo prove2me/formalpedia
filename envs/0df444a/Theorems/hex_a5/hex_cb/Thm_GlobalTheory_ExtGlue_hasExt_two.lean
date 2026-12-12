@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_cb.Thm_GlobalTheory_ExtGlue_hasExt_two
 -- name    : GlobalTheory.ExtGlue.hasExt_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:35.285728+00:00
 -- url     : https://prove2.me/theorems/a5cb62f8-b31e-5a76-b4c6-172ec0e890b2

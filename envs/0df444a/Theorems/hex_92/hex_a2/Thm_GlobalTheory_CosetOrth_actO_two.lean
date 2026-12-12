@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a2.Thm_GlobalTheory_CosetOrth_actO_two
 -- name    : GlobalTheory.CosetOrth.actO_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:51:00.443749+00:00
 -- url     : https://prove2.me/theorems/92a2d23c-c663-5ce2-8fab-cac7eae106d6

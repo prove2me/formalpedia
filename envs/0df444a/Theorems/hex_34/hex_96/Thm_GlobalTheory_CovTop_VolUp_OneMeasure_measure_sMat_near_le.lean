@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_96.Thm_GlobalTheory_CovTop_VolUp_OneMeasure_measure_sMat_near_le
 -- name    : GlobalTheory.CovTop.VolUp.OneMeasure.measure_sMat_near_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:27:35.211283+00:00
 -- url     : https://prove2.me/theorems/349631d7-43c5-5983-ab90-976d36838a00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_3e.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_SquareSplitPairs_bet_phi
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.SquareSplitPairs.bet_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:47:24.469579+00:00
 -- url     : https://prove2.me/theorems/e63edb8e-6fcc-581a-a648-95ee8b1fb693

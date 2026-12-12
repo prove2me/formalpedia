@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_44.Thm_GlobalTheory_MiTop_UnitAtLevel_mem_of_shift
 -- name    : GlobalTheory.MiTop.UnitAtLevel.mem_of_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:26.205523+00:00
 -- url     : https://prove2.me/theorems/d644fe5e-7393-5d48-8496-fcdce87b70bc

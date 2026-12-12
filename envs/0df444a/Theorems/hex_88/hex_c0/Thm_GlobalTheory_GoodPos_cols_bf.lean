@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c0.Thm_GlobalTheory_GoodPos_cols_bf
 -- name    : GlobalTheory.GoodPos.cols_bf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:30:00.463715+00:00
 -- url     : https://prove2.me/theorems/88c05889-3efd-5e68-9be0-910384a3ca68

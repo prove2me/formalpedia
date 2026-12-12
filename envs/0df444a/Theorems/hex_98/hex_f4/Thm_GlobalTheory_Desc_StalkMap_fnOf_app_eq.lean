@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f4.Thm_GlobalTheory_Desc_StalkMap_fnOf_app_eq
 -- name    : GlobalTheory.Desc.StalkMap.fnOf_app_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:41.704169+00:00
 -- url     : https://prove2.me/theorems/98f48f00-a3c7-5e77-8828-8e0dd57eb991

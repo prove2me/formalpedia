@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_cb.Thm_GlobalTheory_DefFree_sup_span_ne_top
 -- name    : GlobalTheory.DefFree.sup_span_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:15:06.71389+00:00
 -- url     : https://prove2.me/theorems/f9cb2ab0-2f65-5dc6-bf7b-fed194a52c1e

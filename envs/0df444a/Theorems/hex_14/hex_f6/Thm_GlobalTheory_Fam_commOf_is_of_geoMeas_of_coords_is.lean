@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f6.Thm_GlobalTheory_Fam_commOf_is_of_geoMeas_of_coords_is
 -- name    : GlobalTheory.Fam.commOf_is_of_geoMeas_of_coords_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:16.047368+00:00
 -- url     : https://prove2.me/theorems/14f651da-d2bb-5b39-831d-34827842040a

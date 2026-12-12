@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_dc.Thm_GlobalTheory_UMin_CrdChart_pCrd_chart
 -- name    : GlobalTheory.UMin.CrdChart.pCrd_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:00.47806+00:00
 -- url     : https://prove2.me/theorems/05dc4a1b-b864-540d-886a-f43d4b7eab1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_47.Thm_GlobalTheory_FlatGenDescent_flat_of_basis
 -- name    : GlobalTheory.FlatGenDescent.flat_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:36.347549+00:00
 -- url     : https://prove2.me/theorems/f8475b82-a2c4-56bc-b6bf-a5ac80b9185d

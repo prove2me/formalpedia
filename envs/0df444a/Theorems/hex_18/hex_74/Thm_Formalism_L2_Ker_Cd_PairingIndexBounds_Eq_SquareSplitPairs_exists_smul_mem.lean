@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_74.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_SquareSplitPairs_exists_smul_mem
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.SquareSplitPairs.exists_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:47.100136+00:00
 -- url     : https://prove2.me/theorems/18742d70-71e8-5c3e-875f-80bb5dca26f6

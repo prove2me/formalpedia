@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_3a.Thm_GlobalTheory_GenRealFock_downInt_smul_f
 -- name    : GlobalTheory.GenRealFock.downInt_smul_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:29:44.447732+00:00
 -- url     : https://prove2.me/theorems/1f3ac36b-d3be-559d-8d5c-eb9a50a65441

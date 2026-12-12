@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_0b.Thm_GlobalTheory_Desc_rat_mem_sec
 -- name    : GlobalTheory.Desc.rat_mem_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:49.040103+00:00
 -- url     : https://prove2.me/theorems/980b574f-2663-5174-b48e-4a2556c44853

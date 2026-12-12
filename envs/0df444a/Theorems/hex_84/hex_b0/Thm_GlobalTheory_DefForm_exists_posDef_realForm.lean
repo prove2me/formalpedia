@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b0.Thm_GlobalTheory_DefForm_exists_posDef_realForm
 -- name    : GlobalTheory.DefForm.exists_posDef_realForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:54:55.875952+00:00
 -- url     : https://prove2.me/theorems/84b069ea-dc6f-5802-b07a-697dbc06b4c5

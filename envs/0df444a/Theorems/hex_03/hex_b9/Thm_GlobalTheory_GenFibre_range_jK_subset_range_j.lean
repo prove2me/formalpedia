@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_b9.Thm_GlobalTheory_GenFibre_range_jK_subset_range_j
 -- name    : GlobalTheory.GenFibre.range_jK_subset_range_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:23:50.492382+00:00
 -- url     : https://prove2.me/theorems/03b9334f-9b97-5de6-bc41-526d735d5a96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_c9.Thm_GlobalTheory_ThK_PureTensIndep_sum_local_eq_zero
 -- name    : GlobalTheory.ThK.PureTensIndep.sum_local_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:25:22.769392+00:00
 -- url     : https://prove2.me/theorems/76c9ca7a-bc74-5f88-9d8f-e5f692906ea2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ec.Thm_GlobalTheory_ThKRatInv_resEtaPow_div
 -- name    : GlobalTheory.ThKRatInv.resEtaPow_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:57.803256+00:00
 -- url     : https://prove2.me/theorems/e9ecbdae-e4d8-580d-9474-f1311ac793c9

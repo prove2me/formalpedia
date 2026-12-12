@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_bb.Thm_GlobalTheory_DblWeilBox_mul_diagCols_transpose
 -- name    : GlobalTheory.DblWeilBox.mul_diagCols_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:58.709912+00:00
 -- url     : https://prove2.me/theorems/aabbb811-acec-5740-8292-f983d0d19262

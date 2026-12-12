@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8d.Thm_GlobalTheory_GalClosure_exists_galois_finExt_isLocalHom
 -- name    : GlobalTheory.GalClosure.exists_galois_finExt_isLocalHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:58.966753+00:00
 -- url     : https://prove2.me/theorems/da8deedb-1274-5f5e-bd93-355835f7889b

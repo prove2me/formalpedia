@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_b2.hex_61.Def_Development_WeilBound_ThetaLifts_Reductions_WeilPairs_WeilPairExistence_ExistsDblTarget
+-- name    : Development_WeilBound_ThetaLifts_Reductions_WeilPairs_WeilPairExistence_ExistsDblTarget
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-12T11:37:25.841572+00:00
+-- url     : https://prove2.me/theorems/b261d626-9dc9-515e-9526-e9b56a1c239f
+-- title:
+--   Exists Dbl Target
+-- statement:
+--   Definitions and structural lemmas for Exists Dbl Target, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/ThetaLifts/Reductions/WeilPairs/WeilPairExistence/ExistsDblTarget.lean
+
+import Mathlib
+import Definitions.hex_1e.hex_dd.Def_Development_WeilBound_ThetaLifts_Reductions_WeilPairs_RowsStackRight
+import Definitions.hex_86.hex_e8.Def_Development_WeilBound_ThetaLifts_Reductions_WeilPairs_WeilPairData_Imports
+import Definitions.hex_8d.hex_8a.Def_Development_WeilBound_ThetaLifts_Reductions_WeilPairs_WeilPairData_ImportsAlt
+import Definitions.hex_15.hex_ad.Def_Development_WeilBound_ThetaLifts_Reductions_WeilPairs_WeilPairExistence_ExistsIsWeilDatumOF
+import Definitions.hex_d7.hex_ea.Def_Development_WeilBound_ThetaLifts_Reductions_WeilPairs_WeilPairData_ExistsWeilTransportAdelicSchwartzCmExtensionImpo
+import Definitions.hex_32.hex_9c.Def_Development_WeilBound_ThetaLifts_Reductions_WeilPairs_WeilPairData_TransportedWeilDatumCMPreservesSchwartzHeisenber
+import Definitions.hex_53.hex_c0.Def_Development_WeilBound_ThetaLifts_Reductions_WeilPairs_WeilPairData_WeilDatumTransportCmPreservesAdmissibleFormsImpo
+import Definitions.hex_70.hex_bd.Def_Development_WeilBound_ThetaLifts_Reductions_WeilPairs_WeilPairData_IsUnitaryOnWeilDatumTransportAdelicSchwartz2
+import Definitions.hex_cb.hex_8a.Def_Development_WeilBound_ThetaLifts_Reductions_WeilPairs_WeilPairData_ContinuousTransportWeilDatumCmExtensionImports
+import Definitions.hex_13.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilDatumDoubledTargetSiegelRuleStatement
+import Definitions.hex_2f.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubledTargetWeilTransportRestrictFirstFactorStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct Matrix
+open NumberField IsDedekindDomain Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels
+noncomputable section
+namespace PositivityTheory.ThKW.S
+end PositivityTheory.ThKW.S
+end
+
+

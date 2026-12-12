@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e9.Thm_GlobalTheory_CongStdLoc_HP_zero
 -- name    : GlobalTheory.CongStdLoc.HP.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:35:30.178705+00:00
 -- url     : https://prove2.me/theorems/fae9fe5d-695d-5828-b564-59f0bc86eb46

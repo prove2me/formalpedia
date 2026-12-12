@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_79.Thm_GlobalTheory_GaloisDescentNoetherian_exists_up
 -- name    : GlobalTheory.GaloisDescentNoetherian.exists_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:54.286021+00:00
 -- url     : https://prove2.me/theorems/4379280b-4a4c-5c3e-8877-2b328974e173

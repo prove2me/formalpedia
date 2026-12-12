@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_cd.Thm_GlobalTheory_CompanionTheory_PfSWUS_FockSplit_fockA_le_span
 -- name    : GlobalTheory.CompanionTheory.PfSWUS.FockSplit.fockA_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:54:55.497283+00:00
 -- url     : https://prove2.me/theorems/9acdb0e5-f87d-5314-9cf1-d13418a51c53

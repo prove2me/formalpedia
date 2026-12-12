@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_69.Thm_GlobalTheory_FinPl_PutIn_datJ_cons
 -- name    : GlobalTheory.FinPl.PutIn.datJ_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:21:17.821172+00:00
 -- url     : https://prove2.me/theorems/256970f5-fb35-5dc1-a2e1-71815e630c3c

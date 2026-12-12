@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_5b.Thm_GlobalTheory_ValCmp_pt_eq_comp
 -- name    : GlobalTheory.ValCmp.pt_eq_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:37:32.244565+00:00
 -- url     : https://prove2.me/theorems/3e5bb2cb-b8cc-5ad8-9a74-db4772d08535

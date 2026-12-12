@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_26.Thm_GlobalTheory_AbCoh_WedgeSq_mixed_injective
 -- name    : GlobalTheory.AbCoh.WedgeSq.mixed_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:19.212493+00:00
 -- url     : https://prove2.me/theorems/4126ec28-0f12-5144-9deb-2ed726a5cbf6

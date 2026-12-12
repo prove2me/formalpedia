@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e4.Thm_GlobalTheory_FinPl_SplitOrbit_ratV_vecB
 -- name    : GlobalTheory.FinPl.SplitOrbit.ratV_vecB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:21:46.665596+00:00
 -- url     : https://prove2.me/theorems/38e4102f-3702-5cc2-a428-d2313765dd24

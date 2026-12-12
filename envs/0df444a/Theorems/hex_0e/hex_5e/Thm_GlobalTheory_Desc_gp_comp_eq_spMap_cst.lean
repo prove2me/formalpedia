@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_5e.Thm_GlobalTheory_Desc_gp_comp_eq_spMap_cst
 -- name    : GlobalTheory.Desc.gp_comp_eq_spMap_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:20.445702+00:00
 -- url     : https://prove2.me/theorems/0e5e168d-46bf-5814-9e7c-f89a66bd636d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b0.Thm_GlobalTheory_DblUnitaryBox_rows_of_fst
 -- name    : GlobalTheory.DblUnitaryBox.rows_of_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:33.423037+00:00
 -- url     : https://prove2.me/theorems/a7b04fd3-24cc-5f85-97c3-5fb36badf371

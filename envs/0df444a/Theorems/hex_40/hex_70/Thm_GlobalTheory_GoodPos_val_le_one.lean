@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_70.Thm_GlobalTheory_GoodPos_val_le_one
 -- name    : GlobalTheory.GoodPos.val_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:13.049702+00:00
 -- url     : https://prove2.me/theorems/4070e4e6-ccfa-58e7-bf38-dcff81b8f958

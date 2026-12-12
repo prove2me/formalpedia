@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_af.Thm_GlobalTheory_T_weilOperators_eq_at_realPlaces_same_exponents
 -- name    : GlobalTheory.T.weilOperators_eq_at_realPlaces_same_exponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:01.162137+00:00
 -- url     : https://prove2.me/theorems/eeaf7a63-e00a-5714-8b2e-e09c4f8c8d04

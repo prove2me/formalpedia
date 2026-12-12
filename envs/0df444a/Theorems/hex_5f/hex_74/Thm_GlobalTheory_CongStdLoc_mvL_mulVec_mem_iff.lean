@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_74.Thm_GlobalTheory_CongStdLoc_mvL_mulVec_mem_iff
 -- name    : GlobalTheory.CongStdLoc.mvL_mulVec_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:23.340317+00:00
 -- url     : https://prove2.me/theorems/5f7404b3-3243-5d25-a971-6310da5cdd5b

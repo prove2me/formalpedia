@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_61.Thm_GlobalTheory_HTSpecTate_transport_algO
 -- name    : GlobalTheory.HTSpecTate.transport_algO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:08.690719+00:00
 -- url     : https://prove2.me/theorems/7e61fc3c-5cb9-5a78-86c7-e60f211f2fdd

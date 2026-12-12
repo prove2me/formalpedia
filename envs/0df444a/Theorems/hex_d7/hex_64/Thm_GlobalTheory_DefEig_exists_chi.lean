@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_64.Thm_GlobalTheory_DefEig_exists_chi
 -- name    : GlobalTheory.DefEig.exists_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:28.203852+00:00
 -- url     : https://prove2.me/theorems/d7647724-c4ff-50e0-8346-a177791f24c9

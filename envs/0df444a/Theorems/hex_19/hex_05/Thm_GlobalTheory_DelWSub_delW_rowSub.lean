@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_05.Thm_GlobalTheory_DelWSub_delW_rowSub
 -- name    : GlobalTheory.DelWSub.delW_rowSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:21:26.762864+00:00
 -- url     : https://prove2.me/theorems/19057737-eab2-523a-9efe-2ace347587d2

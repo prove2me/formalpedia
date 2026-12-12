@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_83.Thm_GlobalTheory_FrameRead_DelStd_linInd_det
 -- name    : GlobalTheory.FrameRead.DelStd.linInd_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:44:40.647059+00:00
 -- url     : https://prove2.me/theorems/0f83708e-914c-5aee-b9b5-f9bb4e8a2ed6

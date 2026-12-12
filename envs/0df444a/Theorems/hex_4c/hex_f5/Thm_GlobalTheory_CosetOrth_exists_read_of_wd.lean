@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f5.Thm_GlobalTheory_CosetOrth_exists_read_of_wd
 -- name    : GlobalTheory.CosetOrth.exists_read_of_wd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:27.986184+00:00
 -- url     : https://prove2.me/theorems/4cf5cd0b-ae70-5d2d-a91a-52ba7783d607

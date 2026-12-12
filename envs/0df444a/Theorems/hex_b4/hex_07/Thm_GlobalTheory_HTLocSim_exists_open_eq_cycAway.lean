@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_07.Thm_GlobalTheory_HTLocSim_exists_open_eq_cycAway
 -- name    : GlobalTheory.HTLocSim.exists_open_eq_cycAway
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:26:41.025858+00:00
 -- url     : https://prove2.me/theorems/b407ef83-104f-57ca-9cf0-ab6747f5453c

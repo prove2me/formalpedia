@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_a1.Thm_GlobalTheory_TwBack_prod_tw
 -- name    : GlobalTheory.TwBack.prod_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:47.246072+00:00
 -- url     : https://prove2.me/theorems/31a1e867-f304-5ada-9a48-697afe2aeb10

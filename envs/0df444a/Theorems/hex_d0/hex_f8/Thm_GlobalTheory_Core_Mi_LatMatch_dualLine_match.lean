@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f8.Thm_GlobalTheory_Core_Mi_LatMatch_dualLine_match
 -- name    : GlobalTheory.Core.Mi.LatMatch.dualLine_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:32:03.428623+00:00
 -- url     : https://prove2.me/theorems/d0f8e279-61e5-5a67-9913-4b4afb4c8311

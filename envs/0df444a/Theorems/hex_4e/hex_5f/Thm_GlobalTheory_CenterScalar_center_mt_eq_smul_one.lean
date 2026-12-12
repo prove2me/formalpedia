@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_5f.Thm_GlobalTheory_CenterScalar_center_mt_eq_smul_one
 -- name    : GlobalTheory.CenterScalar.center_mt_eq_smul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:17:44.578008+00:00
 -- url     : https://prove2.me/theorems/4e5fbac2-3a3d-5e2e-acad-60a453c83e20

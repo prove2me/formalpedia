@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e0.Thm_GlobalTheory_DivSpread_specializes_of_mem_fibre
 -- name    : GlobalTheory.DivSpread.specializes_of_mem_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:18.529653+00:00
 -- url     : https://prove2.me/theorems/14e04883-2c82-584f-8276-7a5a45f48a83

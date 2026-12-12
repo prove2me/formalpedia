@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_2a.Thm_GlobalTheory_Desc_UnionFib_range_subset
 -- name    : GlobalTheory.Desc.UnionFib.range_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:28.988558+00:00
 -- url     : https://prove2.me/theorems/3a2a6176-de2c-5e53-a44a-fd662fa312ab

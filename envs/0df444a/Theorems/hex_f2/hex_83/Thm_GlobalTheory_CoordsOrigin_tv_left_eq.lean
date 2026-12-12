@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_83.Thm_GlobalTheory_CoordsOrigin_tv_left_eq
 -- name    : GlobalTheory.CoordsOrigin.tv_left_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:14:48.621188+00:00
 -- url     : https://prove2.me/theorems/f283b00e-279e-5ebf-b38b-4bd36d1278f3

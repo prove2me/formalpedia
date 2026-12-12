@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_be.Thm_ChiralCurvatureRectification_weyl_heisenberg_n3_barrier_breaking
 -- name    : ChiralCurvatureRectification.weyl_heisenberg_n3_barrier_breaking
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T09:59:23.384699+00:00
 -- url     : https://prove2.me/theorems/c8bea553-511c-5325-ad89-2a6e47df725b

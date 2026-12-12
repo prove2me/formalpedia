@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e5.Thm_GlobalTheory_CovTop_MeasUp_kapQ_inr
 -- name    : GlobalTheory.CovTop.MeasUp.kapQ_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:26.517738+00:00
 -- url     : https://prove2.me/theorems/f9e5c48d-16e5-56f0-ab24-b47b948fa667

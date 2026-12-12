@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_20.Thm_GlobalTheory_FreeBallAt_freeBall_at
 -- name    : GlobalTheory.FreeBallAt.freeBall_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:08:37.842578+00:00
 -- url     : https://prove2.me/theorems/af20af6a-8712-5611-9274-59c3303cb99d

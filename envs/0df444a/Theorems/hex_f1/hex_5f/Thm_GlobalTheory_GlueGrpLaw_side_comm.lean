@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_5f.Thm_GlobalTheory_GlueGrpLaw_side_comm
 -- name    : GlobalTheory.GlueGrpLaw.side_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:26.762261+00:00
 -- url     : https://prove2.me/theorems/f15f1a4f-1064-5425-ae0b-0e7411940ed7

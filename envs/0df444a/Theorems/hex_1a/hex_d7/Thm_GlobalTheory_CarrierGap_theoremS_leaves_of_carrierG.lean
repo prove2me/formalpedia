@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d7.Thm_GlobalTheory_CarrierGap_theoremS_leaves_of_carrierG
 -- name    : GlobalTheory.CarrierGap.theoremS_leaves_of_carrierG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:02:16.926139+00:00
 -- url     : https://prove2.me/theorems/1ad74ece-5dc9-5324-abee-952e5b15fbbc

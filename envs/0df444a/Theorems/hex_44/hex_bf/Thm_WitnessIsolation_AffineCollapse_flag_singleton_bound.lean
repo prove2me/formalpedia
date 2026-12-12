@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_bf.Thm_WitnessIsolation_AffineCollapse_flag_singleton_bound
 -- name    : WitnessIsolation.AffineCollapse.flag_singleton_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:36:50.529574+00:00
 -- url     : https://prove2.me/theorems/44bfe658-081d-428b-b083-00626f9f4b39

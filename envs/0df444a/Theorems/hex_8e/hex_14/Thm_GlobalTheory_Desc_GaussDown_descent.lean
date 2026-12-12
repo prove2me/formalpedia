@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_14.Thm_GlobalTheory_Desc_GaussDown_descent
 -- name    : GlobalTheory.Desc.GaussDown.descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:14.590339+00:00
 -- url     : https://prove2.me/theorems/8e14dc30-2a12-5975-b008-12084ad1af9d

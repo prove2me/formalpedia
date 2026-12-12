@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_04.Thm_GlobalTheory_HTSpecTate_exists_rig_diag
 -- name    : GlobalTheory.HTSpecTate.exists_rig_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:59.406938+00:00
 -- url     : https://prove2.me/theorems/9104fb7a-5ded-5a59-add1-0419e2cb54f8

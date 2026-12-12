@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_8b.Thm_Helfgott_norm_typeII_le_637_book
 -- name    : Helfgott.norm_typeII_le_637_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T02:50:33.320719+00:00
 -- url     : https://prove2.me/theorems/c88bd3a2-b63f-5324-8fce-b210b696cd37

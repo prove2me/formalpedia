@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_9f.Thm_GlobalTheory_FlatThreeSteps_idem_image_conj
 -- name    : GlobalTheory.FlatThreeSteps.idem_image_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:21:36.079967+00:00
 -- url     : https://prove2.me/theorems/d19f7f6f-4d48-511a-b145-2598e1959196

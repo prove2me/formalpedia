@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_96.Thm_GlobalTheory_DomBal_mul_aeval_of_mul_eq
 -- name    : GlobalTheory.DomBal.mul_aeval_of_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:26.655686+00:00
 -- url     : https://prove2.me/theorems/1896687a-a77b-5e0c-ab4c-4b1027a87e16

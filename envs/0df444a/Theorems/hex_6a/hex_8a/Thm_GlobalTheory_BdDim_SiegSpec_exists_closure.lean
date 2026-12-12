@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8a.Thm_GlobalTheory_BdDim_SiegSpec_exists_closure
 -- name    : GlobalTheory.BdDim.SiegSpec.exists_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:50:45.479833+00:00
 -- url     : https://prove2.me/theorems/6a8a84bd-f23d-5bbe-818c-832cbdd8ffcc

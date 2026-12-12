@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_b7.Thm_Formalism_L2_Ker_Cd_CarC_eOmega_ambOf_of
 -- name    : Formalism.L2.Ker.Cd.CarC.eOmega_ambOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:08:19.490304+00:00
 -- url     : https://prove2.me/theorems/32b751d7-8440-5676-8977-8f4361a070ba

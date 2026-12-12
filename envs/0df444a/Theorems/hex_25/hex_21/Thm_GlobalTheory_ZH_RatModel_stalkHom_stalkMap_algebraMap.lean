@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_21.Thm_GlobalTheory_ZH_RatModel_stalkHom_stalkMap_algebraMap
 -- name    : GlobalTheory.ZH.RatModel.stalkHom_stalkMap_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:35:08.666736+00:00
 -- url     : https://prove2.me/theorems/2521bf71-d6d9-5399-8e9a-384205f17cc6

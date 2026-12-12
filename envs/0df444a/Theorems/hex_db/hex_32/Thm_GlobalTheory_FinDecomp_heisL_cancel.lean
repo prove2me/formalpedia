@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_32.Thm_GlobalTheory_FinDecomp_heisL_cancel
 -- name    : GlobalTheory.FinDecomp.heisL_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:33.718944+00:00
 -- url     : https://prove2.me/theorems/db329f66-e8ba-5b15-af73-48b0c35fd4de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ed.Thm_GlobalTheory_DblLagrNondeg_hTens_vmv
 -- name    : GlobalTheory.DblLagrNondeg.hTens_vmv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:57.756591+00:00
 -- url     : https://prove2.me/theorems/c9ed0fe3-d46c-5b5b-98f4-bc8849f1a233

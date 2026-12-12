@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_fa.Thm_GlobalTheory_Desc_FlatLin_linDisj_of_flat
 -- name    : GlobalTheory.Desc.FlatLin.linDisj_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:23.969812+00:00
 -- url     : https://prove2.me/theorems/f0fab8ee-680a-55b9-b69c-302e8c6de6e4

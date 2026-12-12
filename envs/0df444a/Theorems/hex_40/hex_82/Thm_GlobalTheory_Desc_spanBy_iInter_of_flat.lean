@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_82.Thm_GlobalTheory_Desc_spanBy_iInter_of_flat
 -- name    : GlobalTheory.Desc.spanBy_iInter_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:40.533709+00:00
 -- url     : https://prove2.me/theorems/408241a8-5733-516e-9f58-02cf905e405e

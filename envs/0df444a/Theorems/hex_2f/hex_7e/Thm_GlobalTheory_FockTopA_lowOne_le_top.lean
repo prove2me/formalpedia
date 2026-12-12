@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_7e.Thm_GlobalTheory_FockTopA_lowOne_le_top
 -- name    : GlobalTheory.FockTopA.lowOne_le_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:53.814216+00:00
 -- url     : https://prove2.me/theorems/2f7e6564-59ea-5843-9f33-c6cb31802f04

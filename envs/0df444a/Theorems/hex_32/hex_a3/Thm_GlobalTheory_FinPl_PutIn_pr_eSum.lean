@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a3.Thm_GlobalTheory_FinPl_PutIn_pr_eSum
 -- name    : GlobalTheory.FinPl.PutIn.pr_eSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:20:51.877728+00:00
 -- url     : https://prove2.me/theorems/32a37c6e-c461-5106-8940-dd9dc5515481

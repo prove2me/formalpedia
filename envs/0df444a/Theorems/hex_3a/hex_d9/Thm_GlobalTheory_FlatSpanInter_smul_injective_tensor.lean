@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d9.Thm_GlobalTheory_FlatSpanInter_smul_injective_tensor
 -- name    : GlobalTheory.FlatSpanInter.smul_injective_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:48.014657+00:00
 -- url     : https://prove2.me/theorems/3ad99e00-857d-5383-bf65-a928547564e3

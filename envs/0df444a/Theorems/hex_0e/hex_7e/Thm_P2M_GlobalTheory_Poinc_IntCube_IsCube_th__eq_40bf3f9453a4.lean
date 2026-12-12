@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_7e.Thm_P2M_GlobalTheory_Poinc_IntCube_IsCube_th__eq_40bf3f9453a4
 -- name    : P2M_GlobalTheory_Poinc_IntCube_IsCube_th__eq_40bf3f9453a4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:35:14.147591+00:00
 -- url     : https://prove2.me/theorems/0e7e33ec-291d-5cfb-b95b-1109d5d74f1c

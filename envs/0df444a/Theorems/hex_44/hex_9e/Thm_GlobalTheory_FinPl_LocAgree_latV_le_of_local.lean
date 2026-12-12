@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9e.Thm_GlobalTheory_FinPl_LocAgree_latV_le_of_local
 -- name    : GlobalTheory.FinPl.LocAgree.latV_le_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:27:08.679764+00:00
 -- url     : https://prove2.me/theorems/449e1b88-81f9-5c3a-af81-cb1a375f1aee

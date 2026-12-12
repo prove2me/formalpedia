@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c3.Thm_GlobalTheory_Desc_eq_of_specializes
 -- name    : GlobalTheory.Desc.eq_of_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:05.562307+00:00
 -- url     : https://prove2.me/theorems/f5c39a92-ce22-5c6d-a8a8-ef77b917adad

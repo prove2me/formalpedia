@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_30.Thm_GlobalTheory_GlueGrpLaw_side_one
 -- name    : GlobalTheory.GlueGrpLaw.side_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:21:21.468581+00:00
 -- url     : https://prove2.me/theorems/fd3080ba-f152-5ca9-a1a2-ecc09ed00bac

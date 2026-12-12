@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_8d.Thm_GlobalTheory_DStepSupp_split_two
 -- name    : GlobalTheory.DStepSupp.split_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:30:05.628641+00:00
 -- url     : https://prove2.me/theorems/d38dc67a-a3fc-5358-a070-f3902f95c68c

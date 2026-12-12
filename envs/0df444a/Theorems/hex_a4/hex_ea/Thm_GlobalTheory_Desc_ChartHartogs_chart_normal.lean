@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ea.Thm_GlobalTheory_Desc_ChartHartogs_chart_normal
 -- name    : GlobalTheory.Desc.ChartHartogs.chart_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:08.774772+00:00
 -- url     : https://prove2.me/theorems/a4eabfe8-1591-52ef-bd76-02b720b5e38c

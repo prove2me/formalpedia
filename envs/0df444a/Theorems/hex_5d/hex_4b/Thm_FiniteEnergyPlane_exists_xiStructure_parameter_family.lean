@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_4b.Thm_FiniteEnergyPlane_exists_xiStructure_parameter_family
 -- name    : FiniteEnergyPlane.exists_xiStructure_parameter_family
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-12T10:14:56.189184+00:00
 -- url     : https://prove2.me/theorems/5d4b47a8-bf34-5a45-a0c8-5ffcab055f88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_de.Thm_GlobalTheory_Core_Mi_LatMatch_SplitOff_hermAt_mulVec
 -- name    : GlobalTheory.Core.Mi.LatMatch.SplitOff.hermAt_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:23:55.901535+00:00
 -- url     : https://prove2.me/theorems/74de285a-91b0-586a-a924-d00925be38e2

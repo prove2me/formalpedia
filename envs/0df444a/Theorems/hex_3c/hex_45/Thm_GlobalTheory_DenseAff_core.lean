@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_45.Thm_GlobalTheory_DenseAff_core
 -- name    : GlobalTheory.DenseAff.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:10.17185+00:00
 -- url     : https://prove2.me/theorems/3c457b5c-ec20-50d0-b27f-86d0bbab47d6

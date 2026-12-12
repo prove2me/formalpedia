@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_cf.Thm_P2M_GlobalTheory_Mum_PowData_ExpandPf_oneGen_isGen__81fbe4eb66fc
 -- name    : P2M_GlobalTheory_Mum_PowData_ExpandPf_oneGen_isGen__81fbe4eb66fc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:31:35.461973+00:00
 -- url     : https://prove2.me/theorems/c2cf76a9-7479-552a-ac21-1afeb46275c0

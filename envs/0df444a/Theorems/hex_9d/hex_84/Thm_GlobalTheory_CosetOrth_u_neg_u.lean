@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_84.Thm_GlobalTheory_CosetOrth_u_neg_u
 -- name    : GlobalTheory.CosetOrth.u_neg_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:51.770638+00:00
 -- url     : https://prove2.me/theorems/9d84f107-3e5b-5732-85ab-f204898643a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_2f.Thm_GlobalTheory_AdicExt_norm_le_of_mem_smul_top
 -- name    : GlobalTheory.AdicExt.norm_le_of_mem_smul_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:44:25.467162+00:00
 -- url     : https://prove2.me/theorems/482f82a1-828b-5e78-84a2-9eb4625d0407

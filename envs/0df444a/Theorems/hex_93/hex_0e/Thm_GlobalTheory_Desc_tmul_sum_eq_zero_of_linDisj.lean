@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_0e.Thm_GlobalTheory_Desc_tmul_sum_eq_zero_of_linDisj
 -- name    : GlobalTheory.Desc.tmul_sum_eq_zero_of_linDisj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:29.77728+00:00
 -- url     : https://prove2.me/theorems/930e962b-3504-5404-9a43-a3af7bc3ae79

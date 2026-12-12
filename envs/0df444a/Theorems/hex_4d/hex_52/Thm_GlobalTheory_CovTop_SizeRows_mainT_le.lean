@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_52.Thm_GlobalTheory_CovTop_SizeRows_mainT_le
 -- name    : GlobalTheory.CovTop.SizeRows.mainT_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:41.446711+00:00
 -- url     : https://prove2.me/theorems/4d52b9f1-e920-5008-8526-19330b711bec

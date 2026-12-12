@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_33.Thm_GlobalTheory_FamTrace_RedAt_hasRes_of_pr
 -- name    : GlobalTheory.FamTrace.RedAt.hasRes_of_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:43.760118+00:00
 -- url     : https://prove2.me/theorems/0433931e-a6c7-52cb-a9c9-6447f82be7b2

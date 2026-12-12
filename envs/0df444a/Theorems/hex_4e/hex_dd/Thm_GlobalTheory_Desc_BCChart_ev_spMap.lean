@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_dd.Thm_GlobalTheory_Desc_BCChart_ev_spMap
 -- name    : GlobalTheory.Desc.BCChart.ev_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:50.377276+00:00
 -- url     : https://prove2.me/theorems/4edd9889-9f59-5531-a0bf-70e7057ca2bd

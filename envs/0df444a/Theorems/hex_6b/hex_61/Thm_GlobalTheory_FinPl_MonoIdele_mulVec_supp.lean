@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_61.Thm_GlobalTheory_FinPl_MonoIdele_mulVec_supp
 -- name    : GlobalTheory.FinPl.MonoIdele.mulVec_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:24:02.63945+00:00
 -- url     : https://prove2.me/theorems/6b61736f-df25-57cf-96d4-1edfdb46acc7

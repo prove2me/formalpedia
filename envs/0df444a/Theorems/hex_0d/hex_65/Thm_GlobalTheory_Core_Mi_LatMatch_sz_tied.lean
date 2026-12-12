@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_65.Thm_GlobalTheory_Core_Mi_LatMatch_sz_tied
 -- name    : GlobalTheory.Core.Mi.LatMatch.sz_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:20:42.737827+00:00
 -- url     : https://prove2.me/theorems/0d65b327-9671-531c-b837-79313a2f48df

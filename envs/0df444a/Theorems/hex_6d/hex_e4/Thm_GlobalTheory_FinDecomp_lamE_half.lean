@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e4.Thm_GlobalTheory_FinDecomp_lamE_half
 -- name    : GlobalTheory.FinDecomp.lamE_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:20.987289+00:00
 -- url     : https://prove2.me/theorems/6de47058-3c63-5d23-886f-5750d40c2ba9

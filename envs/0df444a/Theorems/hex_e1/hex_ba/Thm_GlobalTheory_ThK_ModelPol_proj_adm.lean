@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ba.Thm_GlobalTheory_ThK_ModelPol_proj_adm
 -- name    : GlobalTheory.ThK.ModelPol.proj_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:27:48.712588+00:00
 -- url     : https://prove2.me/theorems/e1bad91f-054e-552c-8927-420c77aa6e09

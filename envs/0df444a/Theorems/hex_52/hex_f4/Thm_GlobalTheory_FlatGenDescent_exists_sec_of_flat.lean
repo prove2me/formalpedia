@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f4.Thm_GlobalTheory_FlatGenDescent_exists_sec_of_flat
 -- name    : GlobalTheory.FlatGenDescent.exists_sec_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:23.252299+00:00
 -- url     : https://prove2.me/theorems/52f45c73-71fe-589c-bd69-8a00a10f4146

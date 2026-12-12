@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_22.Thm_GlobalTheory_UPoinc_TwCompare_exists_frames
 -- name    : GlobalTheory.UPoinc.TwCompare.exists_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:31:46.826643+00:00
 -- url     : https://prove2.me/theorems/6322c393-5749-5f3d-9aa7-0f568bc061f2

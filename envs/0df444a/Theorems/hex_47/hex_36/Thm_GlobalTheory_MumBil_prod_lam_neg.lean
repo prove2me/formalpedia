@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_36.Thm_GlobalTheory_MumBil_prod_lam_neg
 -- name    : GlobalTheory.MumBil.prod_lam_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:48:51.358722+00:00
 -- url     : https://prove2.me/theorems/473654ec-d0a4-5b46-b9c1-9924d8a52831

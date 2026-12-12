@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ec.Thm_GlobalTheory_FinDecomp_symplO_smul_add_smul_add
 -- name    : GlobalTheory.FinDecomp.symplO_smul_add_smul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:23:15.555265+00:00
 -- url     : https://prove2.me/theorems/b8ec870e-f165-5f40-b8a2-fae7ef674f6a

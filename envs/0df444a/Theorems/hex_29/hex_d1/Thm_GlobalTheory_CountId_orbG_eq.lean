@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d1.Thm_GlobalTheory_CountId_orbG_eq
 -- name    : GlobalTheory.CountId.orbG_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:26:51.298856+00:00
 -- url     : https://prove2.me/theorems/29d1be9c-d262-5e2e-8766-f304531a94bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d2.Thm_GlobalTheory_RescaleLift_gm_fnOn
 -- name    : GlobalTheory.RescaleLift.gm_fnOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:23:28.26315+00:00
 -- url     : https://prove2.me/theorems/d6d235dc-d66e-5c7c-91cf-cf8661848099

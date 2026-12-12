@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7a.Thm_GlobalTheory_Desc_GaussPt_height_le_one
 -- name    : GlobalTheory.Desc.GaussPt.height_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:50.937157+00:00
 -- url     : https://prove2.me/theorems/dc7a1b60-f56f-5151-84bc-5bcb5e640b4c

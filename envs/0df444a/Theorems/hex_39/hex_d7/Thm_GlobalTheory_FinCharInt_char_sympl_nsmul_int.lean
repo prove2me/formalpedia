@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_d7.Thm_GlobalTheory_FinCharInt_char_sympl_nsmul_int
 -- name    : GlobalTheory.FinCharInt.char_sympl_nsmul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:20:25.081804+00:00
 -- url     : https://prove2.me/theorems/39d79b8e-0316-5156-86cc-7eba6251b340

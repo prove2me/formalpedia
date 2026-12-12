@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a7.Thm_GlobalTheory_Desc_SqLin_exists_diag
 -- name    : GlobalTheory.Desc.SqLin.exists_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:55.232073+00:00
 -- url     : https://prove2.me/theorems/89a772f8-d58e-5062-a712-5ff675a47fc6

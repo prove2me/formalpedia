@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_83.Thm_GlobalTheory_CoordsOrigin_specMap_fromSpecStalk_congr
 -- name    : GlobalTheory.CoordsOrigin.specMap_fromSpecStalk_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:48:15.120909+00:00
 -- url     : https://prove2.me/theorems/1983b497-b712-52b6-a9c8-b03502cd944a

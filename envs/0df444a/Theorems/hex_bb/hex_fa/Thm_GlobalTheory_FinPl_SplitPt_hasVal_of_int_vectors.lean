@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_fa.Thm_GlobalTheory_FinPl_SplitPt_hasVal_of_int_vectors
 -- name    : GlobalTheory.FinPl.SplitPt.hasVal_of_int_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:24:47.456864+00:00
 -- url     : https://prove2.me/theorems/bbfab5f1-4d0f-5234-b2a2-20ee5eea25a8

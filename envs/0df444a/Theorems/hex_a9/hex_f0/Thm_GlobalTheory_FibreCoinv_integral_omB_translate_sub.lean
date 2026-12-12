@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f0.Thm_GlobalTheory_FibreCoinv_integral_omB_translate_sub
 -- name    : GlobalTheory.FibreCoinv.integral_omB_translate_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:21:26.066311+00:00
 -- url     : https://prove2.me/theorems/a9f02558-83e6-548a-b07d-06ae1326803a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b1.Thm_GlobalTheory_Fam_RatDec_sbes_norm
 -- name    : GlobalTheory.Fam.RatDec.sbes_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:54:22.036382+00:00
 -- url     : https://prove2.me/theorems/6ab1e67e-8345-5df1-9c24-720567efe006

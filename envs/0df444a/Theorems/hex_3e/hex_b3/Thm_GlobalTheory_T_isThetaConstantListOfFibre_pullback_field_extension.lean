@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b3.Thm_GlobalTheory_T_isThetaConstantListOfFibre_pullback_field_extension
 -- name    : GlobalTheory.T.isThetaConstantListOfFibre_pullback_field_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:48:12.593297+00:00
 -- url     : https://prove2.me/theorems/3eb33fb1-4357-538e-9957-36b8cbd0926c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6a.Thm_GlobalTheory_DblUnitaryBox_det_fstAct
 -- name    : GlobalTheory.DblUnitaryBox.det_fstAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:26.417215+00:00
 -- url     : https://prove2.me/theorems/956a1d96-3f30-5a72-b907-4fde9333b034

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b4.Thm_GlobalTheory_FlagPush_Dbl_num_eq_zero_of_isPull
 -- name    : GlobalTheory.FlagPush.Dbl.num_eq_zero_of_isPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:30:52.631409+00:00
 -- url     : https://prove2.me/theorems/cfb4ae29-0b19-59a9-9f3e-503a6e392a53

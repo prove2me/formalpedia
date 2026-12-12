@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_21.Thm_GlobalTheory_CompanionTheory_Ar_Fan_CMOrd_classes
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.CMOrd.classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:10:30.263166+00:00
 -- url     : https://prove2.me/theorems/c22101ac-d2d2-5561-b9b0-4ba16fd2357d

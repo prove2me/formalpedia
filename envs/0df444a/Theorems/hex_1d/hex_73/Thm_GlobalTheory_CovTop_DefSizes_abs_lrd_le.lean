@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_73.Thm_GlobalTheory_CovTop_DefSizes_abs_lrd_le
 -- name    : GlobalTheory.CovTop.DefSizes.abs_lrd_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:56.66391+00:00
 -- url     : https://prove2.me/theorems/1d73ef2f-7882-59bc-8537-962ff7848b32

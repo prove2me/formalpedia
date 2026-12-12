@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_95.Thm_GlobalTheory_FinPl_SelfDualIdeal_exists_integer_of_forall
 -- name    : GlobalTheory.FinPl.SelfDualIdeal.exists_integer_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:24:23.584019+00:00
 -- url     : https://prove2.me/theorems/fc95b8f0-1049-5e4f-b207-f73bb98dad5e

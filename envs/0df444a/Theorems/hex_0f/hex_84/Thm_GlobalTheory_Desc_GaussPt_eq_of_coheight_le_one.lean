@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_84.Thm_GlobalTheory_Desc_GaussPt_eq_of_coheight_le_one
 -- name    : GlobalTheory.Desc.GaussPt.eq_of_coheight_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:57.59626+00:00
 -- url     : https://prove2.me/theorems/0f84c070-39fa-5865-8f23-1c3407875978

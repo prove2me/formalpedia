@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_99.Thm_GlobalTheory_CosetLoc_congr_of_sub_one
 -- name    : GlobalTheory.CosetLoc.congr_of_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:27:01.164008+00:00
 -- url     : https://prove2.me/theorems/6f99233e-cdb8-58d1-a7a5-7907e14d5b05

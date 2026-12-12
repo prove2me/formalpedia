@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_2c.Thm_GlobalTheory_DStepSuppSecond_grpAt_fin
 -- name    : GlobalTheory.DStepSuppSecond.grpAt_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:23:13.30624+00:00
 -- url     : https://prove2.me/theorems/142c2d29-32d6-5d9e-872e-11d652581bf1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_71.Thm_GlobalTheory_FlatGenDescent_isUnit_gs_iff
 -- name    : GlobalTheory.FlatGenDescent.isUnit_gs_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:20.930676+00:00
 -- url     : https://prove2.me/theorems/8871bb65-bb41-5b57-bcc4-409209fe1eb7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_8c.Thm_GlobalTheory_PlaceChain_idem_sum
 -- name    : GlobalTheory.PlaceChain.idem_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:17:09.481563+00:00
 -- url     : https://prove2.me/theorems/8b8c6312-acaa-5cbb-a098-03bbe2bd5094

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_38.Thm_GlobalTheory_FormalModel_exists_gtPt_up
 -- name    : GlobalTheory.FormalModel.exists_gtPt_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:47.933778+00:00
 -- url     : https://prove2.me/theorems/08385349-689a-59a2-8fdf-29831b77d160

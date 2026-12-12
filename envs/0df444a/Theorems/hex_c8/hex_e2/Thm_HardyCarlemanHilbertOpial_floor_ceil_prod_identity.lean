@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e2.Thm_HardyCarlemanHilbertOpial_floor_ceil_prod_identity
 -- name    : HardyCarlemanHilbertOpial.floor_ceil_prod_identity
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:40:56.859485+00:00
 -- url     : https://prove2.me/theorems/c8e2921b-a8f9-553b-a367-5e4d84a27f29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e4.Thm_GlobalTheory_T_exists_completeDVR_reading_centredValuation
 -- name    : GlobalTheory.T.exists_completeDVR_reading_centredValuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:38:22.185133+00:00
 -- url     : https://prove2.me/theorems/d6e4a833-b16e-5313-80ab-f1f7d050614f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_67.Thm_GlobalTheory_Core_Rk_IP_eulerRight_of_unramifiedDoubling
 -- name    : GlobalTheory.Core.Rk.IP.eulerRight_of_unramifiedDoubling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:32:22.351927+00:00
 -- url     : https://prove2.me/theorems/8a6737d4-9ba9-5402-9a9f-6036bbfac4e4

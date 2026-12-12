@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_cf.Thm_GlobalTheory_T_exists_complexFramedPoint_over_componentGenericPoint
 -- name    : GlobalTheory.T.exists_complexFramedPoint_over_componentGenericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:27:31.085735+00:00
 -- url     : https://prove2.me/theorems/6bcfd13e-a72d-56e1-ac26-53fcce97e6b6

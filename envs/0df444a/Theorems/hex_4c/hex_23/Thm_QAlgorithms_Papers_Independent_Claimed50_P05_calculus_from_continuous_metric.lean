@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_23.Thm_QAlgorithms_Papers_Independent_Claimed50_P05_calculus_from_continuous_metric
 -- name    : QAlgorithms.Papers.Independent.Claimed50.P05.calculus_from_continuous_metric
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T09:16:42.131698+00:00
 -- url     : https://prove2.me/theorems/4c23709f-4c87-491f-99b0-bc478f04a70d

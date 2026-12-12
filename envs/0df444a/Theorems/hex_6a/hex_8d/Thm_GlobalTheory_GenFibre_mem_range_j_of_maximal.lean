@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8d.Thm_GlobalTheory_GenFibre_mem_range_j_of_maximal
 -- name    : GlobalTheory.GenFibre.mem_range_j_of_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:53.167191+00:00
 -- url     : https://prove2.me/theorems/6a8d6ea6-1da0-5f7b-a92f-98ee3117857e

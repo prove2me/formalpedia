@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_bf.Thm_GlobalTheory_FinPl_SelfDualIdeal_mul_incA_mem
 -- name    : GlobalTheory.FinPl.SelfDualIdeal.mul_incA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:18:25.405258+00:00
 -- url     : https://prove2.me/theorems/acbf5bfb-57c0-55be-9854-2627b9650e52

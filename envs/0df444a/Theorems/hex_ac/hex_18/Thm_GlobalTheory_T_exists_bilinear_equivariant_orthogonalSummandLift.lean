@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_18.Thm_GlobalTheory_T_exists_bilinear_equivariant_orthogonalSummandLift
 -- name    : GlobalTheory.T.exists_bilinear_equivariant_orthogonalSummandLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T06:20:55.168301+00:00
 -- url     : https://prove2.me/theorems/ac18a4fc-5f68-5bac-88b9-4d47d5c99a32

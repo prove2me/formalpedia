@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_3f.Thm_GlobalTheory_Fam_RatDec_besF_zero
 -- name    : GlobalTheory.Fam.RatDec.besF_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:08.238421+00:00
 -- url     : https://prove2.me/theorems/d93f5696-6d5e-5fb5-a800-cfda6efe9376

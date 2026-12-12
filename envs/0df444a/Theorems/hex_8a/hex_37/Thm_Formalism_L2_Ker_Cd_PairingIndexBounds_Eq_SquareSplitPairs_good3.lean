@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_37.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_SquareSplitPairs_good3
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.SquareSplitPairs.good3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:24.58539+00:00
 -- url     : https://prove2.me/theorems/8a37885b-a661-50f6-b2a0-3db16726d975

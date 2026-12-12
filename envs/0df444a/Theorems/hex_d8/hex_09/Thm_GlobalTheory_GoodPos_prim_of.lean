@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_09.Thm_GlobalTheory_GoodPos_prim_of
 -- name    : GlobalTheory.GoodPos.prim_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:29:05.341682+00:00
 -- url     : https://prove2.me/theorems/d8096eb0-6315-514b-a010-6f14ec2f6e34

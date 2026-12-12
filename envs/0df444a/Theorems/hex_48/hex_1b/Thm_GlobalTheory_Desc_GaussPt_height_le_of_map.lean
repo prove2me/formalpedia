@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1b.Thm_GlobalTheory_Desc_GaussPt_height_le_of_map
 -- name    : GlobalTheory.Desc.GaussPt.height_le_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:35.488679+00:00
 -- url     : https://prove2.me/theorems/481b0a1f-e590-57ae-8e04-9aec3aafbfb5

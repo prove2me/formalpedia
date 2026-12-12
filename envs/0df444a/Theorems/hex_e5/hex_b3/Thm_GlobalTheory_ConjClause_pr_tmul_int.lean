@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b3.Thm_GlobalTheory_ConjClause_pr_tmul_int
 -- name    : GlobalTheory.ConjClause.pr_tmul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:10:28.443571+00:00
 -- url     : https://prove2.me/theorems/e5b335df-0046-5c00-a141-d3c859d4186a

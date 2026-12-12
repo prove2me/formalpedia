@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_2f.Thm_GlobalTheory_ThFamRead_gm_jK_eq_unitAt
 -- name    : GlobalTheory.ThFamRead.gm_jK_eq_unitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:23:31.101351+00:00
 -- url     : https://prove2.me/theorems/282fd4fd-4fb4-528b-a94a-b431e231fb52

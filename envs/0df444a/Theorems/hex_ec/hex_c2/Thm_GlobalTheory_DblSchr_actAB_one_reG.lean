@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c2.Thm_GlobalTheory_DblSchr_actAB_one_reG
 -- name    : GlobalTheory.DblSchr.actAB_one_reG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:53.063681+00:00
 -- url     : https://prove2.me/theorems/ecc25d33-e9fb-5767-b9ea-32637dc9f275

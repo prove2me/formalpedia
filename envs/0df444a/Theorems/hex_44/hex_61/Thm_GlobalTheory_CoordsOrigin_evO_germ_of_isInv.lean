@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_61.Thm_GlobalTheory_CoordsOrigin_evO_germ_of_isInv
 -- name    : GlobalTheory.CoordsOrigin.evO_germ_of_isInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:43.069731+00:00
 -- url     : https://prove2.me/theorems/44617a26-d3a2-588f-a9da-37ee98a4b1cc

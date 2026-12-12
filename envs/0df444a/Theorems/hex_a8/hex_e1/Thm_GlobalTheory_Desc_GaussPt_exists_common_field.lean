@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e1.Thm_GlobalTheory_Desc_GaussPt_exists_common_field
 -- name    : GlobalTheory.Desc.GaussPt.exists_common_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:26.432065+00:00
 -- url     : https://prove2.me/theorems/a8e1f4a2-4a0c-529d-b96e-009cc15c00c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_15.Thm_GlobalTheory_FlatEval_per_levi
 -- name    : GlobalTheory.FlatEval.per_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:11:05.535833+00:00
 -- url     : https://prove2.me/theorems/e5150615-15cd-5b43-b634-1bf102410990

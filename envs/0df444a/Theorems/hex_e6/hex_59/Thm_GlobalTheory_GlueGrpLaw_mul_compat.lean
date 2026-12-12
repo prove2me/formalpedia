@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_59.Thm_GlobalTheory_GlueGrpLaw_mul_compat
 -- name    : GlobalTheory.GlueGrpLaw.mul_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:29.241257+00:00
 -- url     : https://prove2.me/theorems/e6593008-4be1-5a89-a682-297d0b863372

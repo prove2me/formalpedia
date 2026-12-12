@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_51.Thm_GlobalTheory_FiniteCoverProper_isProper_of_lift_through_finite
 -- name    : GlobalTheory.FiniteCoverProper.isProper_of_lift_through_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:18.883392+00:00
 -- url     : https://prove2.me/theorems/7451a5f7-e3f7-579f-9b04-1279b1ff9f88

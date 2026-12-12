@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ec.Thm_GlobalTheory_FlatThreeSteps_locFn_eq_prod
 -- name    : GlobalTheory.FlatThreeSteps.locFn_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:32:44.662218+00:00
 -- url     : https://prove2.me/theorems/fdec1387-22e2-5b17-8a64-fb66cbfff9de

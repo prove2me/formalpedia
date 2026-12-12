@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_71.Thm_GlobalTheory_DblBox_blocks_of_diagCols
 -- name    : GlobalTheory.DblBox.blocks_of_diagCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:48.403114+00:00
 -- url     : https://prove2.me/theorems/2971a351-31cd-5173-9c10-b43e229b3673

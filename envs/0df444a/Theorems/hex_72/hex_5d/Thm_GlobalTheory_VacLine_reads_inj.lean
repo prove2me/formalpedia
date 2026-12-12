@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5d.Thm_GlobalTheory_VacLine_reads_inj
 -- name    : GlobalTheory.VacLine.reads_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:47.062716+00:00
 -- url     : https://prove2.me/theorems/725d6b91-4cb7-5a60-8c75-101fbfe67b9c

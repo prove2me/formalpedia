@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_4d.Thm_GlobalTheory_FibreTransfer_lbIso_fibre
 -- name    : GlobalTheory.FibreTransfer.lbIso_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:32.201796+00:00
 -- url     : https://prove2.me/theorems/004d6286-18db-5aba-a122-4b6f66fbb70d

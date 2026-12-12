@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f5.Thm_GlobalTheory_DatTransport_homAtP_iff
 -- name    : GlobalTheory.DatTransport.homAtP_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:41:34.400546+00:00
 -- url     : https://prove2.me/theorems/c8f5a063-ef25-5d6f-8fd0-6f0f25ab1fa6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_28.Thm_GlobalTheory_FinPl_VertexAllProof_overAll_cons
 -- name    : GlobalTheory.FinPl.VertexAllProof.overAll_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:28:17.653429+00:00
 -- url     : https://prove2.me/theorems/16288a3b-005c-57de-afd9-cf3866abce30

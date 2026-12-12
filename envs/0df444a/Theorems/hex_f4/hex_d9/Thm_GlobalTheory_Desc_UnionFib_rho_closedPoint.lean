@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_d9.Thm_GlobalTheory_Desc_UnionFib_rho_closedPoint
 -- name    : GlobalTheory.Desc.UnionFib.rho_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:25.105974+00:00
 -- url     : https://prove2.me/theorems/f4d9279b-9dbe-518f-ab54-c2269a48668a

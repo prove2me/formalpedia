@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b7.Thm_GlobalTheory_FrameAway_intAtA_of_intAt
 -- name    : GlobalTheory.FrameAway.intAtA_of_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:20:01.68638+00:00
 -- url     : https://prove2.me/theorems/56b7442e-8e47-540b-a6f2-88d1f9ca88ea

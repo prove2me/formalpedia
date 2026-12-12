@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_8a.Thm_GlobalTheory_FibreCrit_exists_generization_mem
 -- name    : GlobalTheory.FibreCrit.exists_generization_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:10.591045+00:00
 -- url     : https://prove2.me/theorems/ba8af38c-59aa-5502-8755-44f06160fbff

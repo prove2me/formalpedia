@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_73.Thm_GlobalTheory_DetRootApprox_exists_depth
 -- name    : GlobalTheory.DetRootApprox.exists_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:37.217124+00:00
 -- url     : https://prove2.me/theorems/d973cc91-b302-59f6-a75f-6babdb5296ff

@@ -92354,7 +92354,7 @@
 {"parent": "GlobalTheory.IntGaugePull.spMap_comp_spMap", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IntGaugePull.spMap_comp_spMap", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IntGaugePull.spMap_comp_spMap", "child": "GlobalTheory.PerfectPairing.Val.comp", "via": ["solution", "statement"]}
-{"parent": "Ning2026AFK.thm4_iii_i", "child": "Ning2026AFK_Defs", "via": ["statement"]}
+{"parent": "Ning2026AFK.thm4_iii_i", "child": "Ning2026AFK_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotClassFin.exists_reps_of_open", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_DictAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotClassFin.exists_reps_of_open", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotClassFin.exists_reps_of_open", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_TwistPlacesOffPrimeQZero", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ab.Thm_GlobalTheory_ThKRatInv_I_rat_inv
 -- name    : GlobalTheory.ThKRatInv.I_rat_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:12.309628+00:00
 -- url     : https://prove2.me/theorems/f0ab059a-4ae8-550e-b505-ba4935715ed9

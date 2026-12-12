@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ff.Thm_GlobalTheory_CplCosetPt_cosetOf_frames_vG
 -- name    : GlobalTheory.CplCosetPt.cosetOf_frames_vG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:43.585306+00:00
 -- url     : https://prove2.me/theorems/39ff6344-a0f8-5c73-aedc-a097b5786afb

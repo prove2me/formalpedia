@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_b7.Thm_GlobalTheory_FibreCoinv_integrable_omB
 -- name    : GlobalTheory.FibreCoinv.integrable_omB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:38:40.995482+00:00
 -- url     : https://prove2.me/theorems/2bb7efcd-d73f-56bf-8a81-ca955ff37f0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_fe.Thm_GlobalTheory_FieldPair_PolyPlaceEt_isUnit_of_ord_zero
 -- name    : GlobalTheory.FieldPair.PolyPlaceEt.isUnit_of_ord_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:31.031346+00:00
 -- url     : https://prove2.me/theorems/aafea6bf-86e1-5719-bd21-1df1fcf3252d

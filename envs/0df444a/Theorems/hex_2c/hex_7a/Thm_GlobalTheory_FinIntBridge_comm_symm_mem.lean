@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_7a.Thm_GlobalTheory_FinIntBridge_comm_symm_mem
 -- name    : GlobalTheory.FinIntBridge.comm_symm_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:54.204502+00:00
 -- url     : https://prove2.me/theorems/2c7a19f4-b86d-56da-a40b-76b73457238a

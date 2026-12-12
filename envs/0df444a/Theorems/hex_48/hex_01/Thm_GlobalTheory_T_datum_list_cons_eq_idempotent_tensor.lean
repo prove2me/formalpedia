@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_01.Thm_GlobalTheory_T_datum_list_cons_eq_idempotent_tensor
 -- name    : GlobalTheory.T.datum_list_cons_eq_idempotent_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:44:29.410129+00:00
 -- url     : https://prove2.me/theorems/4801ae70-3ec3-5905-94ce-b0068c2cace2

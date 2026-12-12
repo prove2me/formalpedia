@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a4.Thm_GlobalTheory_Desc_GrSpec_ne_zero_of_notMem
 -- name    : GlobalTheory.Desc.GrSpec.ne_zero_of_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:19.022378+00:00
 -- url     : https://prove2.me/theorems/95a412bc-7289-5b0b-9730-41a45befd822

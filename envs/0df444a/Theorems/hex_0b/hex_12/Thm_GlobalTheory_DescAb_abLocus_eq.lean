@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_12.Thm_GlobalTheory_DescAb_abLocus_eq
 -- name    : GlobalTheory.DescAb.abLocus_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:45.635251+00:00
 -- url     : https://prove2.me/theorems/0b129420-a5f5-57f6-a202-addccddb5a83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_89.Thm_GlobalTheory_AdicExt_completion_ringHom_ext
 -- name    : GlobalTheory.AdicExt.completion_ringHom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:40:16.391904+00:00
 -- url     : https://prove2.me/theorems/4689570e-7a87-5a0a-bed7-04cb5c030ee5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_24.Thm_GlobalTheory_Desc_isPullback_of_open_part_eq_preimage
 -- name    : GlobalTheory.Desc.isPullback_of_open_part_eq_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:54.349245+00:00
 -- url     : https://prove2.me/theorems/fc24a8d8-6d54-5d98-9d30-c10a489d1e7e

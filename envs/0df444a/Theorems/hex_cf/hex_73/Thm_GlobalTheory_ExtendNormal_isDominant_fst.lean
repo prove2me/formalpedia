@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_73.Thm_GlobalTheory_ExtendNormal_isDominant_fst
 -- name    : GlobalTheory.ExtendNormal.isDominant_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:16.484102+00:00
 -- url     : https://prove2.me/theorems/cf738dc4-4db9-5197-b827-6f62c95cf5e3

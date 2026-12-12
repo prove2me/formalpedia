@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d1.Thm_GlobalTheory_CosetOrth_finPt_neg
 -- name    : GlobalTheory.CosetOrth.finPt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:24.645247+00:00
 -- url     : https://prove2.me/theorems/55d1e37d-89b5-5e03-a3ab-d000d4ae0f65

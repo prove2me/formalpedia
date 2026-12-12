@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_21.Thm_GlobalTheory_Fam_CommIs_itSpans_of
 -- name    : GlobalTheory.Fam.CommIs.itSpans_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:19:32.624796+00:00
 -- url     : https://prove2.me/theorems/c72131e8-4173-525c-8be4-7693a7b7f764

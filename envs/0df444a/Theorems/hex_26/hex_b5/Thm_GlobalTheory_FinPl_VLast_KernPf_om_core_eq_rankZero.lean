@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b5.Thm_GlobalTheory_FinPl_VLast_KernPf_om_core_eq_rankZero
 -- name    : GlobalTheory.FinPl.VLast.KernPf.om_core_eq_rankZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:47:41.239714+00:00
 -- url     : https://prove2.me/theorems/26b5b00b-e733-56b8-b8db-71d86ef7d307

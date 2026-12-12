@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_38.Thm_HardyCarlemanHilbertOpial_sum1_shift_head
 -- name    : HardyCarlemanHilbertOpial.sum1_shift_head
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:40:38.99548+00:00
 -- url     : https://prove2.me/theorems/a538f6d6-f740-5a98-ac35-35e218e95e26

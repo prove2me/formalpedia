@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_6e.Thm_GlobalTheory_FockBottom_chr_eq
 -- name    : GlobalTheory.FockBottom.chr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:53.848175+00:00
 -- url     : https://prove2.me/theorems/7a6e1b89-829c-5249-a252-0215df853927

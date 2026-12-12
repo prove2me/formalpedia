@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_41.Thm_GlobalTheory_Desc_GaussPt_coheight_le_one_of_flat
 -- name    : GlobalTheory.Desc.GaussPt.coheight_le_one_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:36.063214+00:00
 -- url     : https://prove2.me/theorems/9c417bc4-47a9-5013-b34d-8c473f51b1b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_71.Thm_GlobalTheory_AdForm_EvzDecomp_top_lev_chi
 -- name    : GlobalTheory.AdForm.EvzDecomp.top_lev_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:40:42.081895+00:00
 -- url     : https://prove2.me/theorems/4e71c947-cb13-5022-93d8-80c40ed94d7d

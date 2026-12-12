@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_35.Thm_GlobalTheory_DivPtsUnram_spMap_eq_of_subring
 -- name    : GlobalTheory.DivPtsUnram.spMap_eq_of_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:01.501995+00:00
 -- url     : https://prove2.me/theorems/17355f1e-f4e0-5cda-97ec-845cbc73ad57

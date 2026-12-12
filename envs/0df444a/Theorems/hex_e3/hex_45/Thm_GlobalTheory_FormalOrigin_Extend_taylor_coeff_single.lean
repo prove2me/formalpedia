@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_45.Thm_GlobalTheory_FormalOrigin_Extend_taylor_coeff_single
 -- name    : GlobalTheory.FormalOrigin.Extend.taylor_coeff_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:45.744997+00:00
 -- url     : https://prove2.me/theorems/e3451fc2-3639-5888-b9dc-ea649f37da99

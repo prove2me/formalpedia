@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_14.Thm_GlobalTheory_HTSheaf_pushOm_app
 -- name    : GlobalTheory.HTSheaf.pushOm_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:52.727962+00:00
 -- url     : https://prove2.me/theorems/13144a9a-a05f-5811-8d9e-623d204dfafe

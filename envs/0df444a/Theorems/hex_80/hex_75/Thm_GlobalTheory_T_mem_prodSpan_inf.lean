@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_75.Thm_GlobalTheory_T_mem_prodSpan_inf
 -- name    : GlobalTheory.T.mem_prodSpan_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:52:48.467504+00:00
 -- url     : https://prove2.me/theorems/8075db2b-ca42-5f7a-84e7-256052a3849f

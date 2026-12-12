@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_94.Thm_GlobalTheory_GlueProj_isProper_of_cover
 -- name    : GlobalTheory.GlueProj.isProper_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:06.461723+00:00
 -- url     : https://prove2.me/theorems/5994d0fe-fe19-511b-83df-dfafc7088ad1

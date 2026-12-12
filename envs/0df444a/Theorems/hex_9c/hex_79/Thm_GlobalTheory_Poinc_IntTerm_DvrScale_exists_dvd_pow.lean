@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_79.Thm_GlobalTheory_Poinc_IntTerm_DvrScale_exists_dvd_pow
 -- name    : GlobalTheory.Poinc.IntTerm.DvrScale.exists_dvd_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:11:08.398434+00:00
 -- url     : https://prove2.me/theorems/9c7999c8-beff-5a5f-afdb-9a901ec2e38a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_69.Thm_GlobalTheory_SumDeg_gm_extAt
 -- name    : GlobalTheory.SumDeg.gm_extAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:28:54.567372+00:00
 -- url     : https://prove2.me/theorems/45697dc8-a40d-53ec-8be8-0276886d363f

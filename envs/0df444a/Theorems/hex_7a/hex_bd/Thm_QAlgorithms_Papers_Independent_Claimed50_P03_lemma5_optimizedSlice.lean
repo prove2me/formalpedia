@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_bd.Thm_QAlgorithms_Papers_Independent_Claimed50_P03_lemma5_optimizedSlice
 -- name    : QAlgorithms.Papers.Independent.Claimed50.P03.lemma5_optimizedSlice
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T08:48:03.554796+00:00
 -- url     : https://prove2.me/theorems/7abd883e-8f45-4e95-b1f9-4a643ae69130

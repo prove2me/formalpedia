@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_0d.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibUnip_fibInt_unip
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibUnip.fibInt_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:33:03.753242+00:00
 -- url     : https://prove2.me/theorems/700d0dea-9f32-5813-82a2-b9b5aeba3403

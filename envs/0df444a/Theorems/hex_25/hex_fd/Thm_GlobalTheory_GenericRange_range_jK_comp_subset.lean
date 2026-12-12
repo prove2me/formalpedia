@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_fd.Thm_GlobalTheory_GenericRange_range_jK_comp_subset
 -- name    : GlobalTheory.GenericRange.range_jK_comp_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:21:49.270366+00:00
 -- url     : https://prove2.me/theorems/25fd8ae3-76da-560c-96ab-25edf41df789

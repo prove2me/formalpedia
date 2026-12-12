@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_fb.Thm_GlobalTheory_FamTrace_RedAt_inJ_red
 -- name    : GlobalTheory.FamTrace.RedAt.inJ_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:38.29205+00:00
 -- url     : https://prove2.me/theorems/82fb5eea-b4af-555b-be3c-18d3da543d08

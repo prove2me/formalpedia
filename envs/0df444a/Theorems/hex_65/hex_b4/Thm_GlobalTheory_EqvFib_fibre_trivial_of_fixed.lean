@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b4.Thm_GlobalTheory_EqvFib_fibre_trivial_of_fixed
 -- name    : GlobalTheory.EqvFib.fibre_trivial_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:43:00.298946+00:00
 -- url     : https://prove2.me/theorems/65b4d2d7-b05c-591f-b576-660ca088a11b

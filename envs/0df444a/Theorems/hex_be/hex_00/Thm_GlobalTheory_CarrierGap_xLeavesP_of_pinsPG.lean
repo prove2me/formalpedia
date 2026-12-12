@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_00.Thm_GlobalTheory_CarrierGap_xLeavesP_of_pinsPG
 -- name    : GlobalTheory.CarrierGap.xLeavesP_of_pinsPG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:09:56.013327+00:00
 -- url     : https://prove2.me/theorems/be00dd70-ecab-5270-908d-c1b76d9cd4e4

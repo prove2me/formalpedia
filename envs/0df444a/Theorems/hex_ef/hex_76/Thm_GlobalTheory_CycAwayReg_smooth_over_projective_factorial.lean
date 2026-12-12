@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_76.Thm_GlobalTheory_CycAwayReg_smooth_over_projective_factorial
 -- name    : GlobalTheory.CycAwayReg.smooth_over_projective_factorial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:23:10.374057+00:00
 -- url     : https://prove2.me/theorems/ef766445-d41b-58ff-82e5-cf1389511ee2

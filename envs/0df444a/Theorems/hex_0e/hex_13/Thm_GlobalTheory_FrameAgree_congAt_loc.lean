@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_13.Thm_GlobalTheory_FrameAgree_congAt_loc
 -- name    : GlobalTheory.FrameAgree.congAt_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:18:21.658631+00:00
 -- url     : https://prove2.me/theorems/0e139df4-2420-5b2a-a6eb-8ded7b6c55d3

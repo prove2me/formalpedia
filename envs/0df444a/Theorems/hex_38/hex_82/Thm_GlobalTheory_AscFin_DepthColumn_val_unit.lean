@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_82.Thm_GlobalTheory_AscFin_DepthColumn_val_unit
 -- name    : GlobalTheory.AscFin.DepthColumn.val_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:58:42.626631+00:00
 -- url     : https://prove2.me/theorems/388224a0-46fc-59a3-8d34-da4d45bcd33d

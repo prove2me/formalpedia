@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ea.Thm_GlobalTheory_GyLat_latLayer_of_eq
 -- name    : GlobalTheory.GyLat.latLayer_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:31:03.524304+00:00
 -- url     : https://prove2.me/theorems/1bea4337-96b3-51ba-8105-8418466ee134

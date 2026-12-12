@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_51.Thm_DynApproxIdx_Main_native_good_prepared_canonical_names_stable
 -- name    : DynApproxIdx.Main.native_good_prepared_canonical_names_stable
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-12T10:42:38.15189+00:00
 -- url     : https://prove2.me/theorems/9e51a9c6-0cda-5df4-a1d9-d5f9490aa320

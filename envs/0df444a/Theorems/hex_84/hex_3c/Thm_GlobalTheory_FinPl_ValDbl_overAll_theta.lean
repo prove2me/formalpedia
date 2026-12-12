@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_3c.Thm_GlobalTheory_FinPl_ValDbl_overAll_theta
 -- name    : GlobalTheory.FinPl.ValDbl.overAll_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:28:28.170538+00:00
 -- url     : https://prove2.me/theorems/843c711d-feee-55d5-92ab-b89394616328

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_42.Thm_GlobalTheory_CosetOrth_inHat_of_char_dual
 -- name    : GlobalTheory.CosetOrth.inHat_of_char_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:24:05.151399+00:00
 -- url     : https://prove2.me/theorems/11428cce-18bd-507b-b6eb-274fef0b7dcb

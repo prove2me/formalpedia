@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_28.Thm_GlobalTheory_CarrierGap_carrierP
 -- name    : GlobalTheory.CarrierGap.carrierP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:08:45.546669+00:00
 -- url     : https://prove2.me/theorems/dd2839c0-bd34-562a-822b-5e88c640690e

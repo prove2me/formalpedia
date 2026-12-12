@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_76.Thm_GlobalTheory_T_grassmann_height_Z2_of_inputs_and_Z2
 -- name    : GlobalTheory.T.grassmann_height_Z2_of_inputs_and_Z2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:08:16.996981+00:00
 -- url     : https://prove2.me/theorems/9176311f-670e-50ff-9f36-4f73f952eed5

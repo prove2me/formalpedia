@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_01.Thm_GlobalTheory_FinPl_RebaseProof_overAll_self
 -- name    : GlobalTheory.FinPl.RebaseProof.overAll_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:22:12.980158+00:00
 -- url     : https://prove2.me/theorems/75012b8a-dd61-5b05-a1ea-9e538de5d32c

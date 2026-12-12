@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_55.Thm_GlobalTheory_GlueModel_range_iso_hom_comp
 -- name    : GlobalTheory.GlueModel.range_iso_hom_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:33:52.354924+00:00
 -- url     : https://prove2.me/theorems/8d5572ab-8417-5e32-965b-e63473271a0c

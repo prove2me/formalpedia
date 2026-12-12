@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_1f.Thm_GlobalTheory_Fam_TopLocFac_isLocFac_xiStd
 -- name    : GlobalTheory.Fam.TopLocFac.isLocFac_xiStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:45.832925+00:00
 -- url     : https://prove2.me/theorems/111f3c8f-a1af-51a1-b350-474f169fb928

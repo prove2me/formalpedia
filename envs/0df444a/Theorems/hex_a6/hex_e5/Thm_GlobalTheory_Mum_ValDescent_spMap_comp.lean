@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e5.Thm_GlobalTheory_Mum_ValDescent_spMap_comp
 -- name    : GlobalTheory.Mum.ValDescent.spMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:33.985785+00:00
 -- url     : https://prove2.me/theorems/a6e57110-34d3-59f4-82b0-aee8e86a42d0

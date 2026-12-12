@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_fd.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Mu_right_move_triangles_hold
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.right_move_triangles_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:13:16.524348+00:00
 -- url     : https://prove2.me/theorems/d7fd0ab8-1437-5849-a65c-b683c35af7b7

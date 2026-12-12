@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_0b.Thm_P2M_GlobalTheory_Mum_TensRig_oneGen_isGen__08bb01194fdb
 -- name    : P2M_GlobalTheory_Mum_TensRig_oneGen_isGen__08bb01194fdb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:36.3135+00:00
 -- url     : https://prove2.me/theorems/980bc0b8-0d92-5354-b792-65e914333685

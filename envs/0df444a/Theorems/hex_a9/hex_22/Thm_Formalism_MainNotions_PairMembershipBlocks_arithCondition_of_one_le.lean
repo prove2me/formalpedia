@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_22.Thm_Formalism_MainNotions_PairMembershipBlocks_arithCondition_of_one_le
 -- name    : Formalism.MainNotions.PairMembershipBlocks.arithCondition_of_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:21:08.996352+00:00
 -- url     : https://prove2.me/theorems/a922d2c2-0b88-5501-952e-089ab09a5155

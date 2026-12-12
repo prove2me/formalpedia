@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_a3.Thm_GlobalTheory_FrameRead_ExPhi_ssB_mem
 -- name    : GlobalTheory.FrameRead.ExPhi.ssB_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:40:16.353605+00:00
 -- url     : https://prove2.me/theorems/f5a3e20d-5327-50f0-956b-0c20189a4a36

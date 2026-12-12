@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_70.Thm_GlobalTheory_HaarPull_integrable_SB
 -- name    : GlobalTheory.HaarPull.integrable_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:51.29058+00:00
 -- url     : https://prove2.me/theorems/1670b9e8-162c-57f1-9241-b410d34fd298

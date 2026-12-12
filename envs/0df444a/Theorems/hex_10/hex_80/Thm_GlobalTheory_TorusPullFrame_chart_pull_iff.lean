@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_80.Thm_GlobalTheory_TorusPullFrame_chart_pull_iff
 -- name    : GlobalTheory.TorusPullFrame.chart_pull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:27:42.245646+00:00
 -- url     : https://prove2.me/theorems/1080e37d-0024-58f0-8478-19a8ad8c3f8f

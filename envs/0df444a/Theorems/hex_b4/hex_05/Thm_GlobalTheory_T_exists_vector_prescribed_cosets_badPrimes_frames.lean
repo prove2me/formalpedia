@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_05.Thm_GlobalTheory_T_exists_vector_prescribed_cosets_badPrimes_frames
 -- name    : GlobalTheory.T.exists_vector_prescribed_cosets_badPrimes_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:42:15.096478+00:00
 -- url     : https://prove2.me/theorems/b40543e2-a0b3-54b3-a5e0-d03c0c364443

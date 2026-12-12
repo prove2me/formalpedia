@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_12.Thm_GlobalTheory_Fam_ChiZero_stepZeroColumnLevelType_eq_of_congruent_typePrimes
 -- name    : GlobalTheory.Fam.ChiZero.stepZeroColumnLevelType_eq_of_congruent_typePrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:45.821259+00:00
 -- url     : https://prove2.me/theorems/18120298-5296-54ba-bb4c-acdcbad471fc

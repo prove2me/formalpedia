@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_cb.Thm_P2M_GlobalTheory_Mum_TensCube_lift_cube__abc64f31b73e
 -- name    : P2M_GlobalTheory_Mum_TensCube_lift_cube__abc64f31b73e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:32:51.231988+00:00
 -- url     : https://prove2.me/theorems/b6cb4ea1-9b37-5f54-acf8-5324fe177aaa

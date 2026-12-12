@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_18.Thm_GlobalTheory_UPoinc_UTrait_balanced_posDef_lattice
 -- name    : GlobalTheory.UPoinc.UTrait.balanced_posDef_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:33.297428+00:00
 -- url     : https://prove2.me/theorems/33186868-0498-5e61-9437-19b2d6e1e023

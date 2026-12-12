@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d8.Thm_GlobalTheory_FrameGlInt_prF_finM
 -- name    : GlobalTheory.FrameGlInt.prF_finM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:46.344171+00:00
 -- url     : https://prove2.me/theorems/a5d8d37c-fde3-550b-b0a9-b476052446de

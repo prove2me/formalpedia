@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_e9.Thm_GlobalTheory_GridJoin_isFrame_col
 -- name    : GlobalTheory.GridJoin.isFrame_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:30:21.473849+00:00
 -- url     : https://prove2.me/theorems/afe994a5-c7ab-514d-aeeb-8b3b1cd03bb1

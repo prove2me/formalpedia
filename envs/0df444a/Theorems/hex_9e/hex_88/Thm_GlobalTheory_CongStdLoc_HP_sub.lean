@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_88.Thm_GlobalTheory_CongStdLoc_HP_sub
 -- name    : GlobalTheory.CongStdLoc.HP.sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:12.860949+00:00
 -- url     : https://prove2.me/theorems/9e88f967-ea9f-5c09-ba4d-35f634597483

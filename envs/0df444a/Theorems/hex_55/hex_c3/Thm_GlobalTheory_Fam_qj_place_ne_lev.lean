@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c3.Thm_GlobalTheory_Fam_qj_place_ne_lev
 -- name    : GlobalTheory.Fam.qj_place_ne_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:45.273681+00:00
 -- url     : https://prove2.me/theorems/55c3ce27-4839-5d2a-ba37-6b37ace5cba9

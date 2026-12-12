@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_8f.Thm_GlobalTheory_TorusPullFrame_le_left
 -- name    : GlobalTheory.TorusPullFrame.le_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:23:14.649768+00:00
 -- url     : https://prove2.me/theorems/fb8f7fb2-f470-5266-b410-f189e53d08d4

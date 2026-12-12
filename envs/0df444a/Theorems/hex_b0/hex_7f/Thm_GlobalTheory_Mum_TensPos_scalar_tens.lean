@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_7f.Thm_GlobalTheory_Mum_TensPos_scalar_tens
 -- name    : GlobalTheory.Mum.TensPos.scalar_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:53:34.445049+00:00
 -- url     : https://prove2.me/theorems/b07fbf30-4b44-5972-90ae-5e8b12bcf3e4

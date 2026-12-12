@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_96.Thm_GlobalTheory_Core_Mi_LatMatch_mem_latS
 -- name    : GlobalTheory.Core.Mi.LatMatch.mem_latS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:56:43.302058+00:00
 -- url     : https://prove2.me/theorems/f496fc0a-380d-5433-82de-266aadb643bc

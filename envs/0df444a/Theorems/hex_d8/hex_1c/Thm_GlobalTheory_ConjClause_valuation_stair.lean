@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_1c.Thm_GlobalTheory_ConjClause_valuation_stair
 -- name    : GlobalTheory.ConjClause.valuation_stair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:49.676017+00:00
 -- url     : https://prove2.me/theorems/d81cdda7-321a-50e6-aae7-560fa026330b

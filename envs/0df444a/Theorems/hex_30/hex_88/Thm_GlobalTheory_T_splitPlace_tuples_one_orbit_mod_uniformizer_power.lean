@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_88.Thm_GlobalTheory_T_splitPlace_tuples_one_orbit_mod_uniformizer_power
 -- name    : GlobalTheory.T.splitPlace_tuples_one_orbit_mod_uniformizer_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:17.924711+00:00
 -- url     : https://prove2.me/theorems/30884dcb-773e-519c-896b-8e460b70d296

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b2.Thm_GlobalTheory_FibreCrit_finite_fibre_of_isFinite
 -- name    : GlobalTheory.FibreCrit.finite_fibre_of_isFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:11.844547+00:00
 -- url     : https://prove2.me/theorems/abb26457-dce0-5179-8a82-cb5f2152ab40

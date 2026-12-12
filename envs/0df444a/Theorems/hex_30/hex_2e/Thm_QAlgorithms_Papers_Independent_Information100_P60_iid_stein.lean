@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_2e.Thm_QAlgorithms_Papers_Independent_Information100_P60_iid_stein
 -- name    : QAlgorithms.Papers.Independent.Information100.P60.iid_stein
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:33:15.34417+00:00
 -- url     : https://prove2.me/theorems/302ecb79-ca96-4917-8d6b-af179ea7cc7a

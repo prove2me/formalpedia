@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_dd.Thm_GlobalTheory_GeomConnDesc_appTop_spMap_inv
 -- name    : GlobalTheory.GeomConnDesc.appTop_spMap_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:36.082063+00:00
 -- url     : https://prove2.me/theorems/33dd867e-df84-5c42-86fc-9c51c5e70a2d

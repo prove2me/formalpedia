@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_36.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_sum_crdB
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.sum_crdB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:37:13.184571+00:00
 -- url     : https://prove2.me/theorems/4f361af4-b65a-5561-8031-24af2da91459

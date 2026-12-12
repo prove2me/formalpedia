@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c4.Thm_GlobalTheory_HTTransport_lieAt_iff
 -- name    : GlobalTheory.HTTransport.lieAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:34.295739+00:00
 -- url     : https://prove2.me/theorems/b8c44898-ed20-551d-b38a-d8cf2cf3a5d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_17.Thm_GlobalTheory_Desc_Emb_fst_mem_U_iff
 -- name    : GlobalTheory.Desc.Emb.fst_mem_U_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:57:38.942083+00:00
 -- url     : https://prove2.me/theorems/c7170dec-216a-5fbd-9a4b-b2f462a4cbbd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e4.Thm_GlobalTheory_DblLagrNondeg_sum_vmv
 -- name    : GlobalTheory.DblLagrNondeg.sum_vmv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:25.261421+00:00
 -- url     : https://prove2.me/theorems/d1e46317-87f9-5fa0-b0d4-1013e8968157

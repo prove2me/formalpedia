@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_fd.Thm_GlobalTheory_DblBox_tw_diag_mem
 -- name    : GlobalTheory.DblBox.tw_diag_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:01.857753+00:00
 -- url     : https://prove2.me/theorems/e1fd5b8c-a31a-556f-a4e5-f9071ec4f036

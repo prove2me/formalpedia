@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_8c.Thm_Helfgott_sum_vonMangoldt_nonprime_lt_book
 -- name    : Helfgott.sum_vonMangoldt_nonprime_lt_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T03:28:15.786621+00:00
 -- url     : https://prove2.me/theorems/7d8c163f-7cbe-5565-b3c6-87508bc4186d

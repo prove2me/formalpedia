@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_2e.Thm_GlobalTheory_AdmTransport_admissible_transport_equiv
 -- name    : GlobalTheory.AdmTransport.admissible_transport_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:39:27.858071+00:00
 -- url     : https://prove2.me/theorems/292ed1ca-123a-5928-8e85-31f320757887

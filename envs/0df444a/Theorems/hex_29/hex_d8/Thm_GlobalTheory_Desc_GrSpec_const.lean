@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d8.Thm_GlobalTheory_Desc_GrSpec_const
 -- name    : GlobalTheory.Desc.GrSpec.const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:53.036487+00:00
 -- url     : https://prove2.me/theorems/29d86763-9f99-5ca4-b311-742db662ff3e

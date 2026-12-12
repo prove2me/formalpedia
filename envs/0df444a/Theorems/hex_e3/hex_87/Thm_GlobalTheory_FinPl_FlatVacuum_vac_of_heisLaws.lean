@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_87.Thm_GlobalTheory_FinPl_FlatVacuum_vac_of_heisLaws
 -- name    : GlobalTheory.FinPl.FlatVacuum.vac_of_heisLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:13:42.951083+00:00
 -- url     : https://prove2.me/theorems/e3879d10-a4de-5bfe-bb9c-22c458aa2c89

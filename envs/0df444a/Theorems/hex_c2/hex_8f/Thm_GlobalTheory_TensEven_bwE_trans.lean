@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_8f.Thm_GlobalTheory_TensEven_bwE_trans
 -- name    : GlobalTheory.TensEven.bwE_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:30.582499+00:00
 -- url     : https://prove2.me/theorems/c28f4981-7b95-5a99-a925-1b1eaea2973b

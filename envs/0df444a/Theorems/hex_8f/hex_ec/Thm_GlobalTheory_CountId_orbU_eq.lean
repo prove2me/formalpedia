@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ec.Thm_GlobalTheory_CountId_orbU_eq
 -- name    : GlobalTheory.CountId.orbU_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:18:01.15892+00:00
 -- url     : https://prove2.me/theorems/8fecf8f4-f07d-585e-87f9-60589280456d

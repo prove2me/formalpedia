@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_fa.Thm_GlobalTheory_FramePerm_permSt
 -- name    : GlobalTheory.FramePerm.permSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:28:47.703486+00:00
 -- url     : https://prove2.me/theorems/02faf830-c96e-5e20-bc04-a462a16e0b96

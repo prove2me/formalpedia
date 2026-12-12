@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_be.Thm_GlobalTheory_EtaleFinitePiece_exists_finite_piece
 -- name    : GlobalTheory.EtaleFinitePiece.exists_finite_piece
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:21.240295+00:00
 -- url     : https://prove2.me/theorems/06bece10-d3cc-50aa-b80c-3c03d49769c9

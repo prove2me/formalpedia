@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d4.Thm_GlobalTheory_HTSheaf_resM_pbMod
 -- name    : GlobalTheory.HTSheaf.resM_pbMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:21:53.382704+00:00
 -- url     : https://prove2.me/theorems/4bd4d4c4-eed5-5e1a-ad0d-1a29a96904c8

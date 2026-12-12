@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_6e.Thm_GlobalTheory_Desc_SpreadGrp_grpObj_of_agree
 -- name    : GlobalTheory.Desc.SpreadGrp.grpObj_of_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:56.146635+00:00
 -- url     : https://prove2.me/theorems/226e4cd0-13c5-5588-ba60-1e045198b67d

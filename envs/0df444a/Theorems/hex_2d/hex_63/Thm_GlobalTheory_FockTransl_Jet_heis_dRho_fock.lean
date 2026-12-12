@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_63.Thm_GlobalTheory_FockTransl_Jet_heis_dRho_fock
 -- name    : GlobalTheory.FockTransl.Jet.heis_dRho_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:28:16.562521+00:00
 -- url     : https://prove2.me/theorems/2d630de6-da9e-59ac-9517-8d421d89d69b

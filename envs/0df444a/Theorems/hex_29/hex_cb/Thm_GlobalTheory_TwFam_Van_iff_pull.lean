@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_cb.Thm_GlobalTheory_TwFam_Van_iff_pull
 -- name    : GlobalTheory.TwFam.Van.iff_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:06.472371+00:00
 -- url     : https://prove2.me/theorems/29cb316a-1122-5e33-9404-043e15c1a1da

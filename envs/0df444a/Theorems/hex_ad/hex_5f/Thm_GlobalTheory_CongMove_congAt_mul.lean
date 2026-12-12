@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_5f.Thm_GlobalTheory_CongMove_congAt_mul
 -- name    : GlobalTheory.CongMove.congAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:29:20.940905+00:00
 -- url     : https://prove2.me/theorems/ad5f80f9-d367-53d0-ba91-ae66f4926673

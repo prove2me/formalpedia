@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_65.Thm_GlobalTheory_AdicExt_exists_bound
 -- name    : GlobalTheory.AdicExt.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:44:28.149556+00:00
 -- url     : https://prove2.me/theorems/ae650e06-5194-5137-8ba4-9d5e9df2e3f7

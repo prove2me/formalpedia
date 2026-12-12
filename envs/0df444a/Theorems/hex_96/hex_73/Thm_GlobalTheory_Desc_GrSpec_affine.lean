@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_73.Thm_GlobalTheory_Desc_GrSpec_affine
 -- name    : GlobalTheory.Desc.GrSpec.affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:46.178934+00:00
 -- url     : https://prove2.me/theorems/967300d5-f0c3-58e2-a43f-c9d5b2bb619d

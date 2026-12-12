@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c2.Thm_GlobalTheory_CoordsOrigin_tanM_eq_of_tanDer
 -- name    : GlobalTheory.CoordsOrigin.tanM_eq_of_tanDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:36.605614+00:00
 -- url     : https://prove2.me/theorems/c5c2ea0b-91c5-53da-b90d-2903ec4c4c33

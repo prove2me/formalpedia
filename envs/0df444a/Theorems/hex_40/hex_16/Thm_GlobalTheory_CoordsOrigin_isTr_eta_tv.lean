@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_16.Thm_GlobalTheory_CoordsOrigin_isTr_eta_tv
 -- name    : GlobalTheory.CoordsOrigin.isTr_eta_tv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:48:18.210066+00:00
 -- url     : https://prove2.me/theorems/4016d739-00f2-5940-baec-56f6552925a1

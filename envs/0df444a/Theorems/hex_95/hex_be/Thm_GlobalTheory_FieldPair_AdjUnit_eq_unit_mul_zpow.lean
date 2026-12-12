@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_be.Thm_GlobalTheory_FieldPair_AdjUnit_eq_unit_mul_zpow
 -- name    : GlobalTheory.FieldPair.AdjUnit.eq_unit_mul_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:31:14.62017+00:00
 -- url     : https://prove2.me/theorems/95be5af7-9746-5747-8fb0-b2eb0e21f845

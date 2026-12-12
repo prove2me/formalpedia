@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_93.Thm_GlobalTheory_EvZeroUniqOfHyp_main
 -- name    : GlobalTheory.EvZeroUniqOfHyp.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:10:41.679147+00:00
 -- url     : https://prove2.me/theorems/a593173a-ecae-5c12-be66-3c11678d44e4

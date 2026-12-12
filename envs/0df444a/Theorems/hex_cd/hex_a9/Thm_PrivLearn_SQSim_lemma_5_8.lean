@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a9.Thm_PrivLearn_SQSim_lemma_5_8
 -- name    : PrivLearn.SQSim.lemma_5_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T06:48:18.175619+00:00
 -- url     : https://prove2.me/theorems/cda97acc-e126-446a-b85a-7c2f0965e196

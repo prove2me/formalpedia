@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a1.Thm_GlobalTheory_PolFan_SmoothEnd_eq_of_isPrim
 -- name    : GlobalTheory.PolFan.SmoothEnd.eq_of_isPrim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:09:04.644982+00:00
 -- url     : https://prove2.me/theorems/72a13304-ca79-5e3c-9da5-2bed6165b6a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_68.Thm_GlobalTheory_FormalModel_Carries_succ
 -- name    : GlobalTheory.FormalModel.Carries.succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:13.556159+00:00
 -- url     : https://prove2.me/theorems/206816ec-0287-5aed-86d4-9e0f1eba0066

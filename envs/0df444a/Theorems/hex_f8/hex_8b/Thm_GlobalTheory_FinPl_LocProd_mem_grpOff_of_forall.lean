@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8b.Thm_GlobalTheory_FinPl_LocProd_mem_grpOff_of_forall
 -- name    : GlobalTheory.FinPl.LocProd.mem_grpOff_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:17.073324+00:00
 -- url     : https://prove2.me/theorems/f88bf164-f110-5d9d-a1c3-a26dc893f079

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_16.Thm_GlobalTheory_HalfLiftRed_idem_smul_mem_latO
 -- name    : GlobalTheory.HalfLiftRed.idem_smul_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:31:47.344686+00:00
 -- url     : https://prove2.me/theorems/7516d4d3-f0ba-55a7-9fbc-d88fb1e80925

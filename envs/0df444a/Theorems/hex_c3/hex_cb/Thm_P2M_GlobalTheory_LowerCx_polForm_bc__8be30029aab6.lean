@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_cb.Thm_P2M_GlobalTheory_LowerCx_polForm_bc__8be30029aab6
 -- name    : P2M_GlobalTheory_LowerCx_polForm_bc__8be30029aab6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:59.64002+00:00
 -- url     : https://prove2.me/theorems/c3cbd67b-efa1-55a1-8c56-2aedb0ae1cf4

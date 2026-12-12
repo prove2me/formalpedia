@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_de.Thm_P2M_PositivityTheory_Rg_BcB_F_RS_muLoc_holds__c79c4a3a359d
 -- name    : P2M_PositivityTheory_Rg_BcB_F_RS_muLoc_holds__c79c4a3a359d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:12.41749+00:00
 -- url     : https://prove2.me/theorems/eade662f-383e-5fc5-bea2-6d201c0d1cc7

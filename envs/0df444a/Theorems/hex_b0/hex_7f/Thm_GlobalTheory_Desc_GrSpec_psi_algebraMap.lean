@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_7f.Thm_GlobalTheory_Desc_GrSpec_psi_algebraMap
 -- name    : GlobalTheory.Desc.GrSpec.psi_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:22:52.595731+00:00
 -- url     : https://prove2.me/theorems/b07f2344-9d4c-5e4f-b30e-a042d95109f6

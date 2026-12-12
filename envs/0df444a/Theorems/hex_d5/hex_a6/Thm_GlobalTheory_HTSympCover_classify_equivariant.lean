@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a6.Thm_GlobalTheory_HTSympCover_classify_equivariant
 -- name    : GlobalTheory.HTSympCover.classify_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:26:02.46366+00:00
 -- url     : https://prove2.me/theorems/d5a6632e-e261-506b-bfef-35507716d776

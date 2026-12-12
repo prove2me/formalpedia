@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_cc.Thm_GlobalTheory_Mum_Conj_twK_comp_eq_id
 -- name    : GlobalTheory.Mum.Conj.twK_comp_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:37:37.556005+00:00
 -- url     : https://prove2.me/theorems/97cc97a3-8faf-575a-95e5-0c85d7d328d0

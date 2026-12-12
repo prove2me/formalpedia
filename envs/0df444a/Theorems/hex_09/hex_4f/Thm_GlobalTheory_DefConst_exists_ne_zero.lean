@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_4f.Thm_GlobalTheory_DefConst_exists_ne_zero
 -- name    : GlobalTheory.DefConst.exists_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:18:54.624483+00:00
 -- url     : https://prove2.me/theorems/094f68b2-d8e7-50f8-b11a-af048a8b86ae

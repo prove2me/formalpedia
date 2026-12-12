@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_00.Thm_GlobalTheory_UMin_Model_symTup_map
 -- name    : GlobalTheory.UMin.Model.symTup_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:03.356554+00:00
 -- url     : https://prove2.me/theorems/5500cf7f-d047-5fec-aecd-4b62636e5369

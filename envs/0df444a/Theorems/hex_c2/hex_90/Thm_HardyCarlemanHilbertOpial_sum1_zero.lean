@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_90.Thm_HardyCarlemanHilbertOpial_sum1_zero
 -- name    : HardyCarlemanHilbertOpial.sum1_zero
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:31:48.117685+00:00
 -- url     : https://prove2.me/theorems/c290f32a-31eb-54e8-a428-c925db6cdc65

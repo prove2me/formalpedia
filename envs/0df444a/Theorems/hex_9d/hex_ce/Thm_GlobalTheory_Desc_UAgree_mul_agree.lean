@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ce.Thm_GlobalTheory_Desc_UAgree_mul_agree
 -- name    : GlobalTheory.Desc.UAgree.mul_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:22.210847+00:00
 -- url     : https://prove2.me/theorems/9dcee492-504e-5c88-ba04-7415f73a316b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ed.Thm_GlobalTheory_Desc_GenFibre_maximalIdeal_eq_span_of_isReduced
 -- name    : GlobalTheory.Desc.GenFibre.maximalIdeal_eq_span_of_isReduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:44.105304+00:00
 -- url     : https://prove2.me/theorems/d1ed8c0f-15e2-58e4-b32e-84991fcc7f86

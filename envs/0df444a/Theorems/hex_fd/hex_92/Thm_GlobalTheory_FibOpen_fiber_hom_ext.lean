@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_92.Thm_GlobalTheory_FibOpen_fiber_hom_ext
 -- name    : GlobalTheory.FibOpen.fiber_hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:29.87707+00:00
 -- url     : https://prove2.me/theorems/fd92cf1e-70e0-5405-983b-39e137031eac

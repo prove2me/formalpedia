@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d4.Thm_GlobalTheory_Desc_RegPull_regAt_map
 -- name    : GlobalTheory.Desc.RegPull.regAt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:28.315566+00:00
 -- url     : https://prove2.me/theorems/29d40a6e-75a0-5b19-afe2-62da45ddaa4b

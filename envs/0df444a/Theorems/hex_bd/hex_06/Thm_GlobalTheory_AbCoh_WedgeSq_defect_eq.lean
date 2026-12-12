@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_06.Thm_GlobalTheory_AbCoh_WedgeSq_defect_eq
 -- name    : GlobalTheory.AbCoh.WedgeSq.defect_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:33.844814+00:00
 -- url     : https://prove2.me/theorems/bd060e57-db1f-5928-9b6a-3368f5d7d2d3

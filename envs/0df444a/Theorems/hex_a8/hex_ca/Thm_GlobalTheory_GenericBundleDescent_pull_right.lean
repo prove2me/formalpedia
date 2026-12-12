@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ca.Thm_GlobalTheory_GenericBundleDescent_pull_right
 -- name    : GlobalTheory.GenericBundleDescent.pull_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:56.705669+00:00
 -- url     : https://prove2.me/theorems/a8cae49e-2e56-5802-918a-63d635fc33de

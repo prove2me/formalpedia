@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_02.Thm_GlobalTheory_FrameOf_conj_submatrix_map_one_eq_one
 -- name    : GlobalTheory.FrameOf.conj_submatrix_map_one_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:22.391749+00:00
 -- url     : https://prove2.me/theorems/6502c4cc-4822-5f38-9249-07c43260b40d

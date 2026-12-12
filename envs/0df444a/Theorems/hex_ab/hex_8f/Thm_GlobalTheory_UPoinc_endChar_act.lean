@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8f.Thm_GlobalTheory_UPoinc_endChar_act
 -- name    : GlobalTheory.UPoinc.endChar_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:31:40.101007+00:00
 -- url     : https://prove2.me/theorems/ab8fb9f5-762c-51a3-ad76-7a8ab2ef5a10

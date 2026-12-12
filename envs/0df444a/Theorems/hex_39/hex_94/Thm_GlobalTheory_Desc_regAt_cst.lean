@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_94.Thm_GlobalTheory_Desc_regAt_cst
 -- name    : GlobalTheory.Desc.regAt_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:11.472054+00:00
 -- url     : https://prove2.me/theorems/3994fe8c-2892-5cfb-8f11-69d6581d4c74

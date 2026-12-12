@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_9b.Thm_GlobalTheory_AdForm_rd_charts
 -- name    : GlobalTheory.AdForm.rd_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T08:58:20.241482+00:00
 -- url     : https://prove2.me/theorems/ae9b36e5-2637-50fa-ad71-30f54efa8eb8

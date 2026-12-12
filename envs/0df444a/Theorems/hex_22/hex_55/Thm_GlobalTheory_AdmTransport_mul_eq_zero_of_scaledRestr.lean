@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_55.Thm_GlobalTheory_AdmTransport_mul_eq_zero_of_scaledRestr
 -- name    : GlobalTheory.AdmTransport.mul_eq_zero_of_scaledRestr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:39:53.250497+00:00
 -- url     : https://prove2.me/theorems/2255f12e-a7b1-5253-b271-04874a5de7e2

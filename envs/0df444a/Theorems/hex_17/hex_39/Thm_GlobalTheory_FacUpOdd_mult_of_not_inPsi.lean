@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_39.Thm_GlobalTheory_FacUpOdd_mult_of_not_inPsi
 -- name    : GlobalTheory.FacUpOdd.mult_of_not_inPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:51.165761+00:00
 -- url     : https://prove2.me/theorems/1739b269-318a-5a2b-ac06-e882b4717918

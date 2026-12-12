@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_b1.Thm_GlobalTheory_DiagHeisFourier_q_add_right
 -- name    : GlobalTheory.DiagHeisFourier.q_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:03.139105+00:00
 -- url     : https://prove2.me/theorems/d9b1dfec-7e1f-5bc2-a99d-5f33b16c82dc

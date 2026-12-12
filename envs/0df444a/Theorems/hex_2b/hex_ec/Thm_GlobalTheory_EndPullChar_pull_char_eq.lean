@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ec.Thm_GlobalTheory_EndPullChar_pull_char_eq
 -- name    : GlobalTheory.EndPullChar.pull_char_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:28:03.105536+00:00
 -- url     : https://prove2.me/theorems/2bec5e5b-7e01-5cd6-b906-2805dfbb4895

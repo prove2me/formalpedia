@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_5f.Thm_GlobalTheory_FrameOf_kapMat_one
 -- name    : GlobalTheory.FrameOf.kapMat_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:46.039062+00:00
 -- url     : https://prove2.me/theorems/865fbab3-680a-5b1a-8243-7d9a7e9a1178

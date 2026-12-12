@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_27.Thm_GlobalTheory_CompanionTheory_LimV_Slices_mem_prodSpan_inf_left
 -- name    : GlobalTheory.CompanionTheory.LimV.Slices.mem_prodSpan_inf_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:23.607154+00:00
 -- url     : https://prove2.me/theorems/b4272f72-b048-585f-b605-726f26d062dd

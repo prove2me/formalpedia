@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_25.Thm_P2M_GlobalTheory_Mum_ZeroFam_gs_zero__6794cf25bb04
 -- name    : P2M_GlobalTheory_Mum_ZeroFam_gs_zero__6794cf25bb04
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:32:40.540202+00:00
 -- url     : https://prove2.me/theorems/4025ec5b-d141-51af-97da-f75c99d9a3a2

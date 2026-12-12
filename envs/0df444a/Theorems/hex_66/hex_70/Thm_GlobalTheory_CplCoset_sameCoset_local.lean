@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_70.Thm_GlobalTheory_CplCoset_sameCoset_local
 -- name    : GlobalTheory.CplCoset.sameCoset_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:05.143782+00:00
 -- url     : https://prove2.me/theorems/6670bf8c-13e3-56c5-b20d-b011d0966528

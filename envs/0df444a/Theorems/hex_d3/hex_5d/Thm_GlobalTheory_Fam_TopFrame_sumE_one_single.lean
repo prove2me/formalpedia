@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_5d.Thm_GlobalTheory_Fam_TopFrame_sumE_one_single
 -- name    : GlobalTheory.Fam.TopFrame.sumE_one_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:53.303106+00:00
 -- url     : https://prove2.me/theorems/d35d2f6b-8198-5ee8-ad9f-c7175ba7b487

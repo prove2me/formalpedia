@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_39.Thm_GlobalTheory_DivPtsUnram_exists_lift_finset
 -- name    : GlobalTheory.DivPtsUnram.exists_lift_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:10.010341+00:00
 -- url     : https://prove2.me/theorems/a3396610-33bc-5ca3-9f2b-85c29f57701c

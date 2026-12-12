@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ed.Thm_GlobalTheory_HTLocSim_omegaMod_reduceMod
 -- name    : GlobalTheory.HTLocSim.omegaMod_reduceMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:09.076723+00:00
 -- url     : https://prove2.me/theorems/eaed9788-7498-5ac6-b851-7a674b25613c

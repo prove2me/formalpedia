@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b6.Thm_GlobalTheory_FinMComp_eq_zero_of_le_exp
 -- name    : GlobalTheory.FinMComp.eq_zero_of_le_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:32.342851+00:00
 -- url     : https://prove2.me/theorems/89b67ae9-7c2e-56d6-8d77-c463e9e4d275

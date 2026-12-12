@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d0.Thm_GlobalTheory_CompanionTheory_WhitAdd_exists_schwartz_polyGauss
 -- name    : GlobalTheory.CompanionTheory.WhitAdd.exists_schwartz_polyGauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:05:30.172345+00:00
 -- url     : https://prove2.me/theorems/dbd0836d-dce9-54b9-975b-fbb2c077f38c

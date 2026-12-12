@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_2d.Thm_GlobalTheory_AdForm_EvzDecomp_isBlock_one
 -- name    : GlobalTheory.AdForm.EvzDecomp.isBlock_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:43:52.249935+00:00
 -- url     : https://prove2.me/theorems/912dfd29-270d-56f2-b955-d423aa19ab0a

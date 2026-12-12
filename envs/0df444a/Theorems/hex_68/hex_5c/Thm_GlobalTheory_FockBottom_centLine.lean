@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_5c.Thm_GlobalTheory_FockBottom_centLine
 -- name    : GlobalTheory.FockBottom.centLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:08.80549+00:00
 -- url     : https://prove2.me/theorems/685c4a6d-52f7-5ecd-ad43-ac59bfbc55db

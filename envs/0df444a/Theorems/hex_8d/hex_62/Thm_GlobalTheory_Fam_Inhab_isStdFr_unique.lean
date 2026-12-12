@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_62.Thm_GlobalTheory_Fam_Inhab_isStdFr_unique
 -- name    : GlobalTheory.Fam.Inhab.isStdFr_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:17.230531+00:00
 -- url     : https://prove2.me/theorems/8d62af1c-007d-520f-9d4a-fc45b9aeaf37

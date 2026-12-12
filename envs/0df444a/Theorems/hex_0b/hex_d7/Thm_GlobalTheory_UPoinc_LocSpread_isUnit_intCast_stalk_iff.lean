@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d7.Thm_GlobalTheory_UPoinc_LocSpread_isUnit_intCast_stalk_iff
 -- name    : GlobalTheory.UPoinc.LocSpread.isUnit_intCast_stalk_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:37:33.020662+00:00
 -- url     : https://prove2.me/theorems/0bd739dc-c655-5369-93bc-7652b08687e4

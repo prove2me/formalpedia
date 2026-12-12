@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6a.Thm_GlobalTheory_SymmetricJacobianSignature_mem_cj
 -- name    : GlobalTheory.SymmetricJacobianSignature.mem_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:23:15.615345+00:00
 -- url     : https://prove2.me/theorems/d26ad807-8472-5f6f-ab54-de02666cd8cb

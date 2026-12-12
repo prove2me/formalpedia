@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a1.Thm_GlobalTheory_GenRealFock_exists_bilin
 -- name    : GlobalTheory.GenRealFock.exists_bilin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:54.644435+00:00
 -- url     : https://prove2.me/theorems/7fa1fec2-a79d-518d-9d83-245ba2beda3d

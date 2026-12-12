@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_47.Thm_GlobalTheory_FinPl_liftExact
 -- name    : GlobalTheory.FinPl.liftExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:35:55.475157+00:00
 -- url     : https://prove2.me/theorems/4e47d8a8-e2ad-5667-a417-71315f2ec4eb

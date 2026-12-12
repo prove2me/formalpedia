@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e0.Thm_GlobalTheory_FinPl_FlatUnitPf_psiE_add
 -- name    : GlobalTheory.FinPl.FlatUnitPf.psiE_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:14:25.895396+00:00
 -- url     : https://prove2.me/theorems/84e0d471-1020-5dee-87bf-251227e81de9

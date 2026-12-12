@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_2c.Thm_GlobalTheory_Core_Mi_LatMatch_SplitOff_hermAt_ratV
 -- name    : GlobalTheory.Core.Mi.LatMatch.SplitOff.hermAt_ratV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:19:38.50556+00:00
 -- url     : https://prove2.me/theorems/562cff30-b99b-5c08-b347-8eac774110ef

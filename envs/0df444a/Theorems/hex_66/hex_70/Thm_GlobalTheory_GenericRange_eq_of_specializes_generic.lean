@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_70.Thm_GlobalTheory_GenericRange_eq_of_specializes_generic
 -- name    : GlobalTheory.GenericRange.eq_of_specializes_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:14:10.662114+00:00
 -- url     : https://prove2.me/theorems/6670d0f3-8432-5268-8642-142442b6cd42

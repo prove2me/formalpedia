@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_6f.Thm_GlobalTheory_CoordsOrigin_valR_eq_germ
 -- name    : GlobalTheory.CoordsOrigin.valR_eq_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:41.612284+00:00
 -- url     : https://prove2.me/theorems/486f21ec-67f4-5186-b77a-6c8bad58a49e

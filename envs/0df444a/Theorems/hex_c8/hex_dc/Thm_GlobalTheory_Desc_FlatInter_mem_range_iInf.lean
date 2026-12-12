@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_dc.Thm_GlobalTheory_Desc_FlatInter_mem_range_iInf
 -- name    : GlobalTheory.Desc.FlatInter.mem_range_iInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:29.866035+00:00
 -- url     : https://prove2.me/theorems/c8dcf945-dcca-5879-81b8-3f65bdcc02f0

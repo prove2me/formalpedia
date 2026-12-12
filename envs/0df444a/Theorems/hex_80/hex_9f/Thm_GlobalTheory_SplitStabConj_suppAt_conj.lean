@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_9f.Thm_GlobalTheory_SplitStabConj_suppAt_conj
 -- name    : GlobalTheory.SplitStabConj.suppAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:28:12.852375+00:00
 -- url     : https://prove2.me/theorems/809f6bf1-c52b-5400-bad0-ee3c14563249

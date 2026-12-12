@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_e1.Thm_GlobalTheory_DetRootApprox_natCast_le_one
 -- name    : GlobalTheory.DetRootApprox.natCast_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:24.321922+00:00
 -- url     : https://prove2.me/theorems/9ee15745-9ae4-59ca-b1ed-820c8d2914af

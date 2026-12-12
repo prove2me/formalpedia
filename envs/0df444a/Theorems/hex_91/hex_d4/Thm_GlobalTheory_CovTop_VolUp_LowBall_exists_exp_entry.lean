@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d4.Thm_GlobalTheory_CovTop_VolUp_LowBall_exists_exp_entry
 -- name    : GlobalTheory.CovTop.VolUp.LowBall.exists_exp_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:17:10.014512+00:00
 -- url     : https://prove2.me/theorems/91d44b2c-6f47-57c4-a0ea-478a71556488

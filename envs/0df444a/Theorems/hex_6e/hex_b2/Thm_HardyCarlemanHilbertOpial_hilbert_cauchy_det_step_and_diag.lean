@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b2.Thm_HardyCarlemanHilbertOpial_hilbert_cauchy_det_step_and_diag
 -- name    : HardyCarlemanHilbertOpial.hilbert_cauchy_det_step_and_diag
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:38:17.830097+00:00
 -- url     : https://prove2.me/theorems/6eb24d18-6edd-593d-91bc-e69f459c44be

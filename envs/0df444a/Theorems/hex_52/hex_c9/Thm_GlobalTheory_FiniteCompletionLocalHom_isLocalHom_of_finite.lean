@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c9.Thm_GlobalTheory_FiniteCompletionLocalHom_isLocalHom_of_finite
 -- name    : GlobalTheory.FiniteCompletionLocalHom.isLocalHom_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:07.883613+00:00
 -- url     : https://prove2.me/theorems/52c9b102-099d-5550-b6bc-3ec8c9ef271b

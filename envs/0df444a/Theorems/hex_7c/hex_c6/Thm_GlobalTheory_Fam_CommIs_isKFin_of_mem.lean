@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c6.Thm_GlobalTheory_Fam_CommIs_isKFin_of_mem
 -- name    : GlobalTheory.Fam.CommIs.isKFin_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:06.258716+00:00
 -- url     : https://prove2.me/theorems/7cc69c54-6299-5662-869f-00eb1f697e00

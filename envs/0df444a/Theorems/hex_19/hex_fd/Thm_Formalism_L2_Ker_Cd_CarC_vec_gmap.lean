@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_fd.Thm_Formalism_L2_Ker_Cd_CarC_vec_gmap
 -- name    : Formalism.L2.Ker.Cd.CarC.vec_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:00.915741+00:00
 -- url     : https://prove2.me/theorems/19fd831c-44ff-569b-9ad5-ae13fe7e730a

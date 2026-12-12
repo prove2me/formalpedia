@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_56.Thm_GlobalTheory_HTSheaf_exists_ann_eq_span
 -- name    : GlobalTheory.HTSheaf.exists_ann_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:13.744014+00:00
 -- url     : https://prove2.me/theorems/a656eafc-aaf3-52c2-b5e5-bf4e09846f0f

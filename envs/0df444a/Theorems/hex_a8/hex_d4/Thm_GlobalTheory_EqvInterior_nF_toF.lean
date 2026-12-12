@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d4.Thm_GlobalTheory_EqvInterior_nF_toF
 -- name    : GlobalTheory.EqvInterior.nF_toF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:23:29.248035+00:00
 -- url     : https://prove2.me/theorems/a8d45537-4032-5d34-a20c-d4008ee4790b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b2.Thm_GlobalTheory_FiniteCompletionLocalHom_exists_extension
 -- name    : GlobalTheory.FiniteCompletionLocalHom.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:07.628572+00:00
 -- url     : https://prove2.me/theorems/f6b2369e-5caf-5bfb-81ab-161d72694a6f

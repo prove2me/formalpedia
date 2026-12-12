@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_99.Thm_GlobalTheory_FrameOf_inRange_imp
 -- name    : GlobalTheory.FrameOf.inRange_imp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:56.815201+00:00
 -- url     : https://prove2.me/theorems/469990c3-0f3e-5dac-bb1f-07ed5b4791aa

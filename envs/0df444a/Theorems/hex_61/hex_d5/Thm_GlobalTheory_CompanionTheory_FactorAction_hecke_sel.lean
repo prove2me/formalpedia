@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d5.Thm_GlobalTheory_CompanionTheory_FactorAction_hecke_sel
 -- name    : GlobalTheory.CompanionTheory.FactorAction.hecke_sel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:56.018561+00:00
 -- url     : https://prove2.me/theorems/61d59479-c6f2-5b16-aeb4-b82c63f72ac3

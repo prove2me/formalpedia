@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_41.Thm_GlobalTheory_FrameOf_inRange_and
 -- name    : GlobalTheory.FrameOf.inRange_and
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:13.96086+00:00
 -- url     : https://prove2.me/theorems/3b41111b-864e-5b49-a03f-16abc13975ef

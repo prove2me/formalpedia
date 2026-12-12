@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_9e.Thm_GlobalTheory_GoodPos_last_of
 -- name    : GlobalTheory.GoodPos.last_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:33.494687+00:00
 -- url     : https://prove2.me/theorems/d59e8f9c-db67-5989-b434-81a9b2022636

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ac.Thm_GlobalTheory_DomBal_trace_mul_bar_pos
 -- name    : GlobalTheory.DomBal.trace_mul_bar_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:35.998552+00:00
 -- url     : https://prove2.me/theorems/a4ac6a50-8a16-5171-9e3e-a56ba4679b13

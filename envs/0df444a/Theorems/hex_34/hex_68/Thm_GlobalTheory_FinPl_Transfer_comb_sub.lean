@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_68.Thm_GlobalTheory_FinPl_Transfer_comb_sub
 -- name    : GlobalTheory.FinPl.Transfer.comb_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:13.137741+00:00
 -- url     : https://prove2.me/theorems/346889fd-0362-5be0-9fbf-c1c51d48206c

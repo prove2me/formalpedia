@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4f.Thm_GlobalTheory_FiniteLocalCompleteness_precomplete_of_finite
 -- name    : GlobalTheory.FiniteLocalCompleteness.precomplete_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:52.779573+00:00
 -- url     : https://prove2.me/theorems/fd4f19df-e42c-54c0-ac2e-681b262527c0

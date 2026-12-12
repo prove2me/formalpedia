@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_64.Thm_GlobalTheory_Desc_exists_hom_of_regAt_fnOf
 -- name    : GlobalTheory.Desc.exists_hom_of_regAt_fnOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:00.311544+00:00
 -- url     : https://prove2.me/theorems/9e64bac5-32cd-5812-a4f3-e5e3a895a40f

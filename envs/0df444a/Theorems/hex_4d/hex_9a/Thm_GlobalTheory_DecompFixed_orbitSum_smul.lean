@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_9a.Thm_GlobalTheory_DecompFixed_orbitSum_smul
 -- name    : GlobalTheory.DecompFixed.orbitSum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:21.00801+00:00
 -- url     : https://prove2.me/theorems/4d9a1d37-0446-55b5-9ec9-681d7aae9be5

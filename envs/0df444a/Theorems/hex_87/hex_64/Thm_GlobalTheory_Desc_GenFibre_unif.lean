@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_64.Thm_GlobalTheory_Desc_GenFibre_unif
 -- name    : GlobalTheory.Desc.GenFibre.unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:47.852284+00:00
 -- url     : https://prove2.me/theorems/8764d81a-3055-5bde-b347-392874a795be

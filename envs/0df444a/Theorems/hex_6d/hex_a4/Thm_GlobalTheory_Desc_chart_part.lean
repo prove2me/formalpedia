@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a4.Thm_GlobalTheory_Desc_chart_part
 -- name    : GlobalTheory.Desc.chart_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:56.636077+00:00
 -- url     : https://prove2.me/theorems/6da454af-5076-59ed-bd25-210e549ce11d

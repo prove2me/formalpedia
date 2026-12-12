@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_54.Thm_GlobalTheory_AdForm_RdLaw_law_real
 -- name    : GlobalTheory.AdForm.RdLaw.law_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:43:31.739476+00:00
 -- url     : https://prove2.me/theorems/7a54ddd6-bb5c-53d5-9d5d-a29712303485

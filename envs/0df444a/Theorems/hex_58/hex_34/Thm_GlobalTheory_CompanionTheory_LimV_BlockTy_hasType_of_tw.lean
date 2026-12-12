@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_34.Thm_GlobalTheory_CompanionTheory_LimV_BlockTy_hasType_of_tw
 -- name    : GlobalTheory.CompanionTheory.LimV.BlockTy.hasType_of_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:08.502407+00:00
 -- url     : https://prove2.me/theorems/5834074e-2091-5747-918d-35660dd204d8

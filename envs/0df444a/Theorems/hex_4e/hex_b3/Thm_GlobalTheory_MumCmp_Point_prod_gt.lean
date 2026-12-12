@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b3.Thm_GlobalTheory_MumCmp_Point_prod_gt
 -- name    : GlobalTheory.MumCmp.Point.prod_gt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:29:17.654473+00:00
 -- url     : https://prove2.me/theorems/4eb31ff9-cc65-520c-8f1b-06e98cde5c10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b3.Thm_GlobalTheory_FlipFixSum_heisO_translate
 -- name    : GlobalTheory.FlipFixSum.heisO_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:16:33.63251+00:00
 -- url     : https://prove2.me/theorems/6bb3e731-731e-5a9d-b7c2-5ab7455eeb9f

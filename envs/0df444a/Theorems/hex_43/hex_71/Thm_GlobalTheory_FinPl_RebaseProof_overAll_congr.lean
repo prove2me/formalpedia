@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_71.Thm_GlobalTheory_FinPl_RebaseProof_overAll_congr
 -- name    : GlobalTheory.FinPl.RebaseProof.overAll_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:22:46.915488+00:00
 -- url     : https://prove2.me/theorems/4371f30e-86e7-52c2-a723-e38ff542bca0

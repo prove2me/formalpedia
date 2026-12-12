@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_16.Thm_GlobalTheory_FormalModel_Carries_exists_lift
 -- name    : GlobalTheory.FormalModel.Carries.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:56.247318+00:00
 -- url     : https://prove2.me/theorems/6316a37c-c2d9-5fce-941b-fb0ef8aa8095

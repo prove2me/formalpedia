@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ef.Thm_QAlgorithms_Papers_Independent_Claimed50_P05_spectral_general
 -- name    : QAlgorithms.Papers.Independent.Claimed50.P05.spectral_general
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T09:19:56.094806+00:00
 -- url     : https://prove2.me/theorems/f3efb17e-7f38-4d49-a3d5-e5be82b32d11

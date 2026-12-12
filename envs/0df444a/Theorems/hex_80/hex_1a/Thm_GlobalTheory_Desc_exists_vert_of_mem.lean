@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_1a.Thm_GlobalTheory_Desc_exists_vert_of_mem
 -- name    : GlobalTheory.Desc.exists_vert_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:13.377404+00:00
 -- url     : https://prove2.me/theorems/801ad262-2e25-5e21-a53a-286637be059f

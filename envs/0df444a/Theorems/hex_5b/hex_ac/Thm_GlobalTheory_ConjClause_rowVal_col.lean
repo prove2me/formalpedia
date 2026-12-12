@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ac.Thm_GlobalTheory_ConjClause_rowVal_col
 -- name    : GlobalTheory.ConjClause.rowVal_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:56:14.230001+00:00
 -- url     : https://prove2.me/theorems/5bacbf6b-5916-576b-8917-30caf2af29fb

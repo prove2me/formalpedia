@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_98.Thm_GlobalTheory_Fam_kom_weil_unram
 -- name    : GlobalTheory.Fam.kom_weil_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:24:58.719497+00:00
 -- url     : https://prove2.me/theorems/f1982df0-bc3a-5bd7-82f4-5aa5acfe9c2f

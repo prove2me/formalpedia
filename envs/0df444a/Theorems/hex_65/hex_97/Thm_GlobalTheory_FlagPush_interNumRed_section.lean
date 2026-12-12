@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_97.Thm_GlobalTheory_FlagPush_interNumRed_section
 -- name    : GlobalTheory.FlagPush.interNumRed_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:22:21.892418+00:00
 -- url     : https://prove2.me/theorems/6597bece-0474-5471-bd08-a9dce68e26ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a0.Thm_GlobalTheory_FinMComp_indicatorAdele_mul_eq_zero
 -- name    : GlobalTheory.FinMComp.indicatorAdele_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:12.288956+00:00
 -- url     : https://prove2.me/theorems/7ca0c3d4-c26f-5824-bee3-0eeeed628bc3

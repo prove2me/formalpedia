@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_42.Thm_GlobalTheory_Core_Mi_LastLine_cancel
 -- name    : GlobalTheory.Core.Mi.LastLine.cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:44.303974+00:00
 -- url     : https://prove2.me/theorems/25429f6d-48fa-52ce-bfdf-95aa4f3225d6

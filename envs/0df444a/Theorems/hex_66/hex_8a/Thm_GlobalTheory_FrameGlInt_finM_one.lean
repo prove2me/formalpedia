@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_8a.Thm_GlobalTheory_FrameGlInt_finM_one
 -- name    : GlobalTheory.FrameGlInt.finM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:39.000304+00:00
 -- url     : https://prove2.me/theorems/668ac16d-62b5-5b76-93bd-864ce34dcbdd

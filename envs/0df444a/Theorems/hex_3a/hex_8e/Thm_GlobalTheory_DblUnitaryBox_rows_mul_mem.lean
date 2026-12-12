@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_8e.Thm_GlobalTheory_DblUnitaryBox_rows_mul_mem
 -- name    : GlobalTheory.DblUnitaryBox.rows_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:31.097804+00:00
 -- url     : https://prove2.me/theorems/3a8e26c7-4f22-5ade-a632-f010f72c39c8

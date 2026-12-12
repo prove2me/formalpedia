@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e8.Thm_GlobalTheory_FlatThreeSteps_tensorHalf_dat
 -- name    : GlobalTheory.FlatThreeSteps.tensorHalf_dat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:24:03.71543+00:00
 -- url     : https://prove2.me/theorems/f0e85692-46a9-5f11-ae5e-1b05d556da24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_97.Thm_GlobalTheory_T_schwartzBruhat_half_tensor_orthogonal_idempotents
 -- name    : GlobalTheory.T.schwartzBruhat_half_tensor_orthogonal_idempotents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:44:02.571819+00:00
 -- url     : https://prove2.me/theorems/6997e497-ba16-542f-af06-e4d751fd31b7

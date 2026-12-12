@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_8f.Thm_GlobalTheory_FinPlMovesLoc_mulVec_idAt
 -- name    : GlobalTheory.FinPlMovesLoc.mulVec_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:13.554479+00:00
 -- url     : https://prove2.me/theorems/c38f0014-fb78-57b9-aa07-4b465605da98

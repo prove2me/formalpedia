@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_55.Thm_GlobalTheory_Desc_GaussPt_preimage_regSet
 -- name    : GlobalTheory.Desc.GaussPt.preimage_regSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:50.903129+00:00
 -- url     : https://prove2.me/theorems/3755918a-3b5f-5423-896b-d584ac0cd790

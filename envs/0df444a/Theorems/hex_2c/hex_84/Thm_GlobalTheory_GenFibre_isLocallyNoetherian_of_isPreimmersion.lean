@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_84.Thm_GlobalTheory_GenFibre_isLocallyNoetherian_of_isPreimmersion
 -- name    : GlobalTheory.GenFibre.isLocallyNoetherian_of_isPreimmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:41:01.536572+00:00
 -- url     : https://prove2.me/theorems/2c8484b4-9850-5827-a66e-57d1581e7165

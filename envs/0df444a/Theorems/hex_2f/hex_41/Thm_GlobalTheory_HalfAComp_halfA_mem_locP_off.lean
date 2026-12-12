@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_41.Thm_GlobalTheory_HalfAComp_halfA_mem_locP_off
 -- name    : GlobalTheory.HalfAComp.halfA_mem_locP_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:30:12.63517+00:00
 -- url     : https://prove2.me/theorems/2f41d149-bb6c-5883-a617-0e9721a8a4d9

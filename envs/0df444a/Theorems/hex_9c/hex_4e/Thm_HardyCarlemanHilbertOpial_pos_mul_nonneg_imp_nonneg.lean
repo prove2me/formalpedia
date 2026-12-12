@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4e.Thm_HardyCarlemanHilbertOpial_pos_mul_nonneg_imp_nonneg
 -- name    : HardyCarlemanHilbertOpial.pos_mul_nonneg_imp_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:25:01.095102+00:00
 -- url     : https://prove2.me/theorems/9c4e0c5b-7e18-50d4-be01-a3797d1682d0

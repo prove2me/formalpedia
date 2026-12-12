@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_67.Thm_GlobalTheory_HTSheaf_IsVal_isLiftAt
 -- name    : GlobalTheory.HTSheaf.IsVal.isLiftAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:18.495671+00:00
 -- url     : https://prove2.me/theorems/a2675a21-e562-5729-abd5-433e564f1987

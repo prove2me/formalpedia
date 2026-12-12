@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9f.Thm_GlobalTheory_EndoPt_exists_mulEquiv_points
 -- name    : GlobalTheory.EndoPt.exists_mulEquiv_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:52.993281+00:00
 -- url     : https://prove2.me/theorems/519fb9b1-be12-557a-a77e-d503c488f501

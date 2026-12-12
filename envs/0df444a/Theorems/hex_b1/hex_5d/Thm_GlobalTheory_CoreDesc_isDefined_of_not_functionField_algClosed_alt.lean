@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_5d.Thm_GlobalTheory_CoreDesc_isDefined_of_not_functionField_algClosed_alt
 -- name    : GlobalTheory.CoreDesc.isDefined_of_not_functionField_algClosed_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:26.201313+00:00
 -- url     : https://prove2.me/theorems/b15d8324-52a6-52d8-ba27-dbe903cc4007

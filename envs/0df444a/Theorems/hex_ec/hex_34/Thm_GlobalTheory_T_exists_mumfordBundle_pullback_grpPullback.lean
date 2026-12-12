@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_34.Thm_GlobalTheory_T_exists_mumfordBundle_pullback_grpPullback
 -- name    : GlobalTheory.T.exists_mumfordBundle_pullback_grpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:17:15.55331+00:00
 -- url     : https://prove2.me/theorems/ec348b4e-93c8-55e2-80ed-2475e5efead7

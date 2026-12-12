@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b3.Thm_GlobalTheory_DataDetNormal_isMonHom_generic
 -- name    : GlobalTheory.DataDetNormal.isMonHom_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:19.664412+00:00
 -- url     : https://prove2.me/theorems/dab3f29a-0db7-53e5-8443-50940d429317

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9f.Thm_GlobalTheory_CompanionTheory_Ipf_Bdd_exists_den_matrix
 -- name    : GlobalTheory.CompanionTheory.Ipf.Bdd.exists_den_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:51.559589+00:00
 -- url     : https://prove2.me/theorems/789f9120-b384-5e25-bf9d-df1e40f475f9

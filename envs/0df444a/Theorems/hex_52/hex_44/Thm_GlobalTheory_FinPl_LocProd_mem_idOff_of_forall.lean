@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_44.Thm_GlobalTheory_FinPl_LocProd_mem_idOff_of_forall
 -- name    : GlobalTheory.FinPl.LocProd.mem_idOff_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:47.926989+00:00
 -- url     : https://prove2.me/theorems/52448b42-2b39-501f-ad72-55f73210cdd7

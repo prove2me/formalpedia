@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_da.Thm_GlobalTheory_CompanionTheory_Ar_Link_provHS_of_use
 -- name    : GlobalTheory.CompanionTheory.Ar.Link.provHS_of_use
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T18:53:48.300776+00:00
 -- url     : https://prove2.me/theorems/33dab457-adc2-5d45-b617-b0a2fc7de260

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f7.Thm_GlobalTheory_FinPl_VertexAllProof_over_self
 -- name    : GlobalTheory.FinPl.VertexAllProof.over_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:22:52.468871+00:00
 -- url     : https://prove2.me/theorems/b4f72647-c304-5634-b948-522cb584e821

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_bf.Thm_P2M_GlobalTheory_LatJet_An_ZetaNonvanishing__mem_Fil_fibre_6443f9a1df3c
 -- name    : P2M_GlobalTheory_LatJet_An_ZetaNonvanishing__mem_Fil_fibre_6443f9a1df3c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:41:26.560014+00:00
 -- url     : https://prove2.me/theorems/7fbfc1ec-3b8e-568d-aa26-2ae4a135b690

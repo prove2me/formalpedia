@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_3e.Thm_GlobalTheory_GenRealFock_pureTensor_smul
 -- name    : GlobalTheory.GenRealFock.pureTensor_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:42.036091+00:00
 -- url     : https://prove2.me/theorems/663e67a9-fb92-5810-b631-a1ea6b243b40

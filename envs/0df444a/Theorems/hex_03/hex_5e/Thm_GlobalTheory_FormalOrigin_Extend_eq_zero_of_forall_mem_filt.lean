@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_5e.Thm_GlobalTheory_FormalOrigin_Extend_eq_zero_of_forall_mem_filt
 -- name    : GlobalTheory.FormalOrigin.Extend.eq_zero_of_forall_mem_filt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:19:27.189916+00:00
 -- url     : https://prove2.me/theorems/035e69d8-f63e-559e-8f18-d031e22ae6cc

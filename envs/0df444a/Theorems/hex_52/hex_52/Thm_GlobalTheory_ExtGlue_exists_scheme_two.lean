@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_52.Thm_GlobalTheory_ExtGlue_exists_scheme_two
 -- name    : GlobalTheory.ExtGlue.exists_scheme_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:26.797077+00:00
 -- url     : https://prove2.me/theorems/5252a28f-c596-5a86-a68c-07eb1cff5c2b

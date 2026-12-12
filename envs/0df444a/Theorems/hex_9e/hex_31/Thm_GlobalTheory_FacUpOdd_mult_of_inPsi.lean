@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_31.Thm_GlobalTheory_FacUpOdd_mult_of_inPsi
 -- name    : GlobalTheory.FacUpOdd.mult_of_inPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:47.558754+00:00
 -- url     : https://prove2.me/theorems/9e3143b2-249f-5783-aef5-0517e3c278b8

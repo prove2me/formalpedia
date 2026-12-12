@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f1.Thm_GlobalTheory_UMin_ThPull_thList_pull
 -- name    : GlobalTheory.UMin.ThPull.thList_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:21:10.195662+00:00
 -- url     : https://prove2.me/theorems/62f1b1a4-dc4d-5547-a5b0-1037a7880978

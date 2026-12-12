@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_3a.Thm_GlobalTheory_EigSplit_transport
 -- name    : GlobalTheory.EigSplit.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:19:57.524488+00:00
 -- url     : https://prove2.me/theorems/d33a744d-4845-5857-84ed-edf253e28097

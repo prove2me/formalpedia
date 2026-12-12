@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_eb.Thm_Formalism_L2_Ker_repN_sd
 -- name    : Formalism.L2.Ker.repN_sd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:36.430889+00:00
 -- url     : https://prove2.me/theorems/95eb05cf-44bc-5971-abb7-377dc22488a4

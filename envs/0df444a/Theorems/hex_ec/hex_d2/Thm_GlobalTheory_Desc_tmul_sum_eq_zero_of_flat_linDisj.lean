@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d2.Thm_GlobalTheory_Desc_tmul_sum_eq_zero_of_flat_linDisj
 -- name    : GlobalTheory.Desc.tmul_sum_eq_zero_of_flat_linDisj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:13.016232+00:00
 -- url     : https://prove2.me/theorems/ecd25a62-80d3-5920-8000-d6c1e799fc72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b0.Thm_GlobalTheory_GeomConnDesc_Lc_le_append_left
 -- name    : GlobalTheory.GeomConnDesc.Lc_le_append_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:26:12.701349+00:00
 -- url     : https://prove2.me/theorems/43b08ef6-9803-5a4f-b260-d9506dd191a3

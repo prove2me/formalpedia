@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Claimed50.P03.corollary9_expansionSlice
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @bhiaibogf
 -- created : 2026-12-12T08:54:16.713047+00:00
 -- url     : https://prove2.me/submissions/eb9ff5f1-0b00-452c-a629-8b8ef0e50652
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_7a.hex_bd.Thm_QAlgorithms_Papers_Independent_Claimed50_P03_lemma5_optimizedSlice
 import Theorems.hex_f6.hex_4d.Thm_QAlgorithms_Papers_Independent_Claimed50_P03_lemma7_expansionNorm

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_7c.Thm_GlobalTheory_unif_determined_by_data_normal
 -- name    : GlobalTheory.unif_determined_by_data_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:41.612933+00:00
 -- url     : https://prove2.me/theorems/2e7cfc52-354e-5699-9b4d-b3857691f812

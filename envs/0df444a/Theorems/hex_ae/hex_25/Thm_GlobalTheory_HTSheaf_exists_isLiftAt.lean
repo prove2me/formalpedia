@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_25.Thm_GlobalTheory_HTSheaf_exists_isLiftAt
 -- name    : GlobalTheory.HTSheaf.exists_isLiftAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:21.606762+00:00
 -- url     : https://prove2.me/theorems/ae256f80-25af-5ca5-9d12-e6ac7f8b1534

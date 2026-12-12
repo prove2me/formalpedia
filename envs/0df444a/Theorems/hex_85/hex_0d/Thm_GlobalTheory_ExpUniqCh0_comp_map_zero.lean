@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_0d.Thm_GlobalTheory_ExpUniqCh0_comp_map_zero
 -- name    : GlobalTheory.ExpUniqCh0.comp_map_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:28:22.23259+00:00
 -- url     : https://prove2.me/theorems/850de90b-a298-50fe-a48c-d4f5adac6613

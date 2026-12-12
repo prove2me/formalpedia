@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_17.Thm_GlobalTheory_ConeSq_bsum_symm
 -- name    : GlobalTheory.ConeSq.bsum_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:44:07.136763+00:00
 -- url     : https://prove2.me/theorems/d517e6b0-f9b0-588a-80a0-64aab0a1a434

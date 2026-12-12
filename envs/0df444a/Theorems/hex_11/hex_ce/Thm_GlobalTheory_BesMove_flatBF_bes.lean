@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ce.Thm_GlobalTheory_BesMove_flatBF_bes
 -- name    : GlobalTheory.BesMove.flatBF_bes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:38:57.213407+00:00
 -- url     : https://prove2.me/theorems/11ce49e4-6198-5540-8aeb-d1cee755c5f7

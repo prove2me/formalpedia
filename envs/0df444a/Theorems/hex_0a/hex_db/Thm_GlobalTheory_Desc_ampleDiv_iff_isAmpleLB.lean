@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_db.Thm_GlobalTheory_Desc_ampleDiv_iff_isAmpleLB
 -- name    : GlobalTheory.Desc.ampleDiv_iff_isAmpleLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:22:25.833707+00:00
 -- url     : https://prove2.me/theorems/0adb6286-6fd8-5fdc-8f04-db62d8d5a36b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_05.Thm_GlobalTheory_FrameAut_VecSemis_mem_iSup_of_form
 -- name    : GlobalTheory.FrameAut.VecSemis.mem_iSup_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:41:09.253286+00:00
 -- url     : https://prove2.me/theorems/1905b59a-101f-560b-a604-f49327d02832

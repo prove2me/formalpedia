@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_40.Thm_GlobalTheory_ExtendNormal_exists_nhds_specializes
 -- name    : GlobalTheory.ExtendNormal.exists_nhds_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:11.755411+00:00
 -- url     : https://prove2.me/theorems/3b403e7d-118b-5ba4-9142-19f7b2e0e378

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_20.Thm_GlobalTheory_AdjPullFrame_ex_twistRight
 -- name    : GlobalTheory.AdjPullFrame.ex_twistRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:44:35.798485+00:00
 -- url     : https://prove2.me/theorems/c6209c51-4ebe-5b48-a208-3900d446b2a5

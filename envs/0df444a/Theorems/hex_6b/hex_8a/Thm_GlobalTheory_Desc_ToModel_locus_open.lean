@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_8a.Thm_GlobalTheory_Desc_ToModel_locus_open
 -- name    : GlobalTheory.Desc.ToModel.locus_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:13.427229+00:00
 -- url     : https://prove2.me/theorems/6b8a7843-2314-53a1-87b7-56a29ffa4d77

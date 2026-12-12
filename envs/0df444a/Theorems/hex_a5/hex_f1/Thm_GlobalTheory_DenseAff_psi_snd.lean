@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f1.Thm_GlobalTheory_DenseAff_psi_snd
 -- name    : GlobalTheory.DenseAff.psi_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:18.571677+00:00
 -- url     : https://prove2.me/theorems/a5f14ce2-5208-5d9f-b880-58037dd10902

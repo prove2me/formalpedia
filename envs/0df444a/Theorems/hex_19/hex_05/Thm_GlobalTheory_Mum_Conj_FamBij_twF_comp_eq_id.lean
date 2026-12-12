@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_05.Thm_GlobalTheory_Mum_Conj_FamBij_twF_comp_eq_id
 -- name    : GlobalTheory.Mum.Conj.FamBij.twF_comp_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:37:42.05899+00:00
 -- url     : https://prove2.me/theorems/1905c674-422c-5804-8614-c87e8bfb88f8

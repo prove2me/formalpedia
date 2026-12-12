@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_94.Thm_GlobalTheory_AdmTransport_inK_injective
 -- name    : GlobalTheory.AdmTransport.inK_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:40:25.014833+00:00
 -- url     : https://prove2.me/theorems/ea94b09c-cfd5-5036-ad6f-d89def22ea31

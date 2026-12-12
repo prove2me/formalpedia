@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_7a.Thm_GlobalTheory_DiagHeisFourier_exists_traceDot_eq
 -- name    : GlobalTheory.DiagHeisFourier.exists_traceDot_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:22.815031+00:00
 -- url     : https://prove2.me/theorems/6b7a5740-0659-5f22-b1a2-0e83c0d2cc3e

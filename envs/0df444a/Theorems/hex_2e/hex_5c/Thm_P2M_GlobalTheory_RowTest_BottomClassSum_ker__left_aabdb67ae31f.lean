@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_5c.Thm_P2M_GlobalTheory_RowTest_BottomClassSum_ker__left_aabdb67ae31f
 -- name    : P2M_GlobalTheory_RowTest_BottomClassSum_ker__left_aabdb67ae31f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:47.284545+00:00
 -- url     : https://prove2.me/theorems/2e5c1ba4-b509-5278-abfb-4dbe5946187d

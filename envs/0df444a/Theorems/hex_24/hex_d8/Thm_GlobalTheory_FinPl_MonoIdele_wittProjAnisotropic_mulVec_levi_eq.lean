@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_d8.Thm_GlobalTheory_FinPl_MonoIdele_wittProjAnisotropic_mulVec_levi_eq
 -- name    : GlobalTheory.FinPl.MonoIdele.wittProjAnisotropic_mulVec_levi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:26:05.115595+00:00
 -- url     : https://prove2.me/theorems/24d840a1-83d2-5153-9fff-29d249e9e849

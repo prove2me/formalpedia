@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_3b.Thm_GlobalTheory_EqvInterior_nF_cart
 -- name    : GlobalTheory.EqvInterior.nF_cart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:15:27.931388+00:00
 -- url     : https://prove2.me/theorems/4c3b583e-2c75-5e78-9360-2e4403d45ece

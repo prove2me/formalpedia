@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_3f.Thm_Formalism_MainNotions_NormalSetCounting_lam_prod_le
 -- name    : Formalism.MainNotions.NormalSetCounting.lam_prod_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:10.090961+00:00
 -- url     : https://prove2.me/theorems/f73fbd4c-d083-58c9-93dc-0e4b22455ed6

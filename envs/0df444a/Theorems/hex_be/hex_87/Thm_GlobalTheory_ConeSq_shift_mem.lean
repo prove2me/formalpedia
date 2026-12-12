@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_87.Thm_GlobalTheory_ConeSq_shift_mem
 -- name    : GlobalTheory.ConeSq.shift_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:35.071165+00:00
 -- url     : https://prove2.me/theorems/be872413-028b-5470-9988-dc3194483dd1

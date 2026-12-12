@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_22.Thm_GlobalTheory_AwayFr_mem_stdAt_of_int
 -- name    : GlobalTheory.AwayFr.mem_stdAt_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:44:11.470834+00:00
 -- url     : https://prove2.me/theorems/b5222085-705d-51d0-93f5-bdaa2d52c405

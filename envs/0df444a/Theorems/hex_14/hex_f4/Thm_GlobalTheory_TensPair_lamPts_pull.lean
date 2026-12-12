@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f4.Thm_GlobalTheory_TensPair_lamPts_pull
 -- name    : GlobalTheory.TensPair.lamPts_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:06:42.834432+00:00
 -- url     : https://prove2.me/theorems/14f4140d-a0ab-504c-aef0-c96df244cd44

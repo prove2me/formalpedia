@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_6a.Thm_QAlgorithms_Papers_Independent_Information100_P60_product_stein
 -- name    : QAlgorithms.Papers.Independent.Information100.P60.product_stein
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:35:41.470995+00:00
 -- url     : https://prove2.me/theorems/386afd34-f5ab-4567-b839-d095b1e3d31c

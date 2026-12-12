@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_90.Thm_GlobalTheory_Desc_flat_stalkClosedPointTo
 -- name    : GlobalTheory.Desc.flat_stalkClosedPointTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:03.500748+00:00
 -- url     : https://prove2.me/theorems/df908c0a-255a-5527-a240-66f7a4a63c2d

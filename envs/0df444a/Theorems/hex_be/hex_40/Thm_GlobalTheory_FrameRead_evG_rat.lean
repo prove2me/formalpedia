@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_40.Thm_GlobalTheory_FrameRead_evG_rat
 -- name    : GlobalTheory.FrameRead.evG_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:04.279158+00:00
 -- url     : https://prove2.me/theorems/be40498b-2414-5c77-a517-ef3be5c2e9c0

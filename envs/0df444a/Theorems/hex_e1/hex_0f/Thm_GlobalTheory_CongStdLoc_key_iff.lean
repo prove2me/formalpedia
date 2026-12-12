@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_0f.Thm_GlobalTheory_CongStdLoc_key_iff
 -- name    : GlobalTheory.CongStdLoc.key_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:02.808142+00:00
 -- url     : https://prove2.me/theorems/e10f47af-87c2-5c41-a9e5-dc1159c6af75

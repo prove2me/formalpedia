@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_92.Thm_GlobalTheory_FinPl_PutIn_isSBHalf_tens
 -- name    : GlobalTheory.FinPl.PutIn.isSBHalf_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:27:24.887293+00:00
 -- url     : https://prove2.me/theorems/ca925a06-8e16-5966-8f27-b60a67b4050b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_63.Thm_GlobalTheory_Desc_StalkMap_val_congr
 -- name    : GlobalTheory.Desc.StalkMap.val_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:52.302998+00:00
 -- url     : https://prove2.me/theorems/db63abf0-97f9-53c2-bf9e-bb5e6e265aaa

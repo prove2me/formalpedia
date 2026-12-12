@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_fc.Thm_GlobalTheory_GenericDec_lbIso_of_generic
 -- name    : GlobalTheory.GenericDec.lbIso_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:23:23.204928+00:00
 -- url     : https://prove2.me/theorems/5dfcfc87-74ad-5a36-815d-8ed2fc423cdd

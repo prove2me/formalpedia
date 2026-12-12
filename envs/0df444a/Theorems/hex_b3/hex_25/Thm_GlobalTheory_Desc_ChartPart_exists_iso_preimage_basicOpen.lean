@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_25.Thm_GlobalTheory_Desc_ChartPart_exists_iso_preimage_basicOpen
 -- name    : GlobalTheory.Desc.ChartPart.exists_iso_preimage_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:08.577203+00:00
 -- url     : https://prove2.me/theorems/b3256f73-62cc-57dc-b657-4336f8a688c4

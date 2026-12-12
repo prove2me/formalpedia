@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b9.Thm_GlobalTheory_Desc_StalkMap_appLE_fromSpecStalk
 -- name    : GlobalTheory.Desc.StalkMap.appLE_fromSpecStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:53.995954+00:00
 -- url     : https://prove2.me/theorems/20b90e11-01e7-57d2-8748-a66cb61b604a

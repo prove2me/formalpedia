@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_65.Thm_GlobalTheory_Desc_UAgree_schDom_away
 -- name    : GlobalTheory.Desc.UAgree.schDom_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:18.578427+00:00
 -- url     : https://prove2.me/theorems/3f65e62b-342d-5307-b06e-211d07ca2a66

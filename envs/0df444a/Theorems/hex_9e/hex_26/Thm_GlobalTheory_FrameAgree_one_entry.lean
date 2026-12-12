@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_26.Thm_GlobalTheory_FrameAgree_one_entry
 -- name    : GlobalTheory.FrameAgree.one_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:23:03.665348+00:00
 -- url     : https://prove2.me/theorems/9e263758-d1ea-5b50-a808-e33acb107e04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_b8.Thm_GlobalTheory_VecsLast_natDatum_props
 -- name    : GlobalTheory.VecsLast.natDatum_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:30.714135+00:00
 -- url     : https://prove2.me/theorems/f8b819b4-083d-5ba4-8e27-3deb220293d7

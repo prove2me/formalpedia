@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_05.Thm_GlobalTheory_ExtGlue_exists_semiAbelian_two
 -- name    : GlobalTheory.ExtGlue.exists_semiAbelian_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:20.555556+00:00
 -- url     : https://prove2.me/theorems/e105da84-77ad-5932-9901-d04342bc5101

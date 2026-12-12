@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_fc.Thm_GlobalTheory_GlueGrpLaw_push_inv
 -- name    : GlobalTheory.GlueGrpLaw.push_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:12.407226+00:00
 -- url     : https://prove2.me/theorems/8ffc2f93-0ed6-5106-aa11-cb43d8205827

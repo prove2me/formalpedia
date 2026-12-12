@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a6.Thm_GlobalTheory_UMin_PrimCmp_symTup_mul
 -- name    : GlobalTheory.UMin.PrimCmp.symTup_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:37:50.265491+00:00
 -- url     : https://prove2.me/theorems/06a638f1-20b3-5870-a08a-1d5144cecc69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_7c.Thm_GlobalTheory_CompanionTheory_SmallLift_main
 -- name    : GlobalTheory.CompanionTheory.SmallLift.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:10:00.536733+00:00
 -- url     : https://prove2.me/theorems/ee7c7b06-6277-5c05-a48a-f38fa7bd2f5e

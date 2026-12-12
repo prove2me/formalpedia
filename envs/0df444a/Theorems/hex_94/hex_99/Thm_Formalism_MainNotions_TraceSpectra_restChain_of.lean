@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_99.Thm_Formalism_MainNotions_TraceSpectra_restChain_of
 -- name    : Formalism.MainNotions.TraceSpectra.restChain_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T08:51:34.967901+00:00
 -- url     : https://prove2.me/theorems/94997228-fdc9-51a2-b6fc-d4c797dbf793

@@ -1,0 +1,46 @@
+-- Prove2me | Definitions.hex_59.hex_25.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosedPointMemAbelianLocusOfFixedTorsion
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosedPointMemAbelianLocusOfFixedTorsion
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-12T12:11:39.972513+00:00
+-- url     : https://prove2.me/theorems/59259ee9-2a9d-506d-8566-4c8b99145cf2
+-- title:
+--   Closed Point Mem Abelian Locus Of Fixed Torsion
+-- statement:
+--   Definitions and structural lemmas for Closed Point Mem Abelian Locus Of Fixed Torsion, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ClosedPointMemAbelianLocusOfFixedTorsion.lean
+
+import Mathlib
+import Definitions.hex_d9.hex_08.Def_Development_AbelianVarietyTheory_Definitions_Divisors_TateProductRigidificationTrivial
+import Definitions.hex_09.hex_3f.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__MumfordConstruction_21e99bcdbc2b8b99
+import Definitions.hex_3b.hex_18.Def_Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr
+import Definitions.hex_1d.hex_f0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsProperUniformisedSemiAbelianOverOpenInAbLocus
+import Definitions.hex_12.hex_4c.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsAbelianSchemeOfUnifOfSubsingleton
+import Definitions.hex_6b.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllUniformizationLawsHold
+import Definitions.hex_00.hex_70.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_OneArc
+import Definitions.hex_71.hex_4d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AbProj
+import Definitions.hex_7f.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAbelianSchemeGeneric
+import Definitions.hex_52.hex_5c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DegenerationExtensionLocalDomainStatement
+import Definitions.hex_ee.hex_83.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharacterGroupSubsingletonOfBoundedRamificationStatement
+import Definitions.hex_00.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDvrAlgClosureOverFiniteDvrExtensionStatement
+import Definitions.hex_13.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FixedTorsionTransferJointlyMonicHomsStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj IsLocalRing NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory.Mum
+noncomputable section
+namespace GlobalTheory.FixedTorsionTrait
+end GlobalTheory.FixedTorsionTrait
+end
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_1d.Thm_GlobalTheory_TopFlip_StdSnd_hom_prod
 -- name    : GlobalTheory.TopFlip.StdSnd.hom_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:12.982582+00:00
 -- url     : https://prove2.me/theorems/1f1d7930-f4a5-56a6-92f7-8f666a90efce

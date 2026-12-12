@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_32.Thm_GlobalTheory_FibreCoinv_exists_mul_eq_one_of_rank
 -- name    : GlobalTheory.FibreCoinv.exists_mul_eq_one_of_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:28:21.193135+00:00
 -- url     : https://prove2.me/theorems/0f32518b-d71a-5fa4-b60d-47694bf4784e

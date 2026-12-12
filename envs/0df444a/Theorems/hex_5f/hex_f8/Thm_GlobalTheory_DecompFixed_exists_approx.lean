@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f8.Thm_GlobalTheory_DecompFixed_exists_approx
 -- name    : GlobalTheory.DecompFixed.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:51.329125+00:00
 -- url     : https://prove2.me/theorems/5ff8b2eb-332b-5dd8-b2f4-5d4985c775ba

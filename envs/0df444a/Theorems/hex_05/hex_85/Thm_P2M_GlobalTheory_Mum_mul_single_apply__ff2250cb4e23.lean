@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_85.Thm_P2M_GlobalTheory_Mum_mul_single_apply__ff2250cb4e23
 -- name    : P2M_GlobalTheory_Mum_mul_single_apply__ff2250cb4e23
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:32:56.852033+00:00
 -- url     : https://prove2.me/theorems/0585e751-d3f9-5f44-8fac-da7674c81d45

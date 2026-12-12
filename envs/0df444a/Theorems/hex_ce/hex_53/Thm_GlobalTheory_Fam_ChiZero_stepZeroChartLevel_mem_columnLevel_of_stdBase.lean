@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_53.Thm_GlobalTheory_Fam_ChiZero_stepZeroChartLevel_mem_columnLevel_of_stdBase
 -- name    : GlobalTheory.Fam.ChiZero.stepZeroChartLevel_mem_columnLevel_of_stdBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:32.896907+00:00
 -- url     : https://prove2.me/theorems/ce533e1c-d122-5657-af52-9f4214ee3198

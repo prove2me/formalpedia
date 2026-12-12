@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_1d.Thm_GlobalTheory_HTSpecTate_tateCond_congr
 -- name    : GlobalTheory.HTSpecTate.tateCond_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:31:45.726677+00:00
 -- url     : https://prove2.me/theorems/c51d312b-2505-558a-a942-f82b438edfbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c2.Thm_GlobalTheory_FinPl_MovesEntries_coord_int
 -- name    : GlobalTheory.FinPl.MovesEntries.coord_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:06.098217+00:00
 -- url     : https://prove2.me/theorems/26c2fbb9-2a3b-5ba7-881e-e564c14052e2

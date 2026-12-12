@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_71.Thm_GlobalTheory_CosetOrth_heis_two_finPt
 -- name    : GlobalTheory.CosetOrth.heis_two_finPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:51:28.018952+00:00
 -- url     : https://prove2.me/theorems/517188a5-eef9-5807-9bd3-f8e50391b13e

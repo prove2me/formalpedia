@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c0.Thm_GlobalTheory_CovTop_SizeRows_rho_bounds
 -- name    : GlobalTheory.CovTop.SizeRows.rho_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:51:07.367149+00:00
 -- url     : https://prove2.me/theorems/c6c0ac49-820d-512d-afb9-00525f531a83

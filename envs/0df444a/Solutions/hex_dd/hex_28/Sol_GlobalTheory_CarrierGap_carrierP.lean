@@ -1,0 +1,57 @@
+-- Prove2me | solution 1 for GlobalTheory.CarrierGap.carrierP
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-12T11:23:16.787427+00:00
+-- url     : https://prove2.me/submissions/0dee6395-be69-49e7-92df-738565799bec
+
+import Mathlib
+import Definitions.hex_81.hex_75.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_TheoremSConclusion
+import Definitions.hex_7a.hex_26.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_CarrierXVIndepP
+import Definitions.hex_19.hex_53.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_WeightedGaugeFactors_FactsDS
+import Definitions.hex_8e.hex_8e.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_WeightedGaugeFactors_FactsCC
+import Definitions.hex_88.hex_a9.Def_CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_MultiplicityOneUnitaryBranchingOfGapHyp
+import Definitions.hex_d6.hex_41.Def_CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_DoubleCosetBesselBoundOfGapConstantLe
+import Definitions.hex_7d.hex_6c.Def_CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_RealObjInInfinityXJsz
+import Definitions.hex_92.hex_57.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_LinkSFinalP
+import Definitions.hex_a9.hex_49.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_WeightedGaugeFactors_FactsFD
+import Definitions.hex_97.hex_4c.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_WeightedGaugeFactors_FactsGV
+import Definitions.hex_83.hex_14.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermRepUnram
+import Definitions.hex_25.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_KFinDenseMain
+import Definitions.hex_7d.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_RhsWLimOfLeaves
+import Definitions.hex_26.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_CarrierNeedsFromD
+import Definitions.hex_52.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_OffK0Closed
+import Theorems.hex_be.hex_00.Thm_GlobalTheory_CarrierGap_xLeavesP_of_pinsPG
+import Theorems.hex_4d.hex_c2.Thm_GlobalTheory_CarrierGap_xPinsP_ofG
+import Theorems.hex_e1.hex_a7.Thm_CompanionTheory_Lime_BM_uniqGap_holds
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_e2.hex_c2.Thm_Formalism_FourierDecayAlt_P_lemma_model
+import Theorems.hex_01.hex_35.Thm_Formalism_L2_SG_Pf_CarrierXAll_carrierXSideP_of_leaves
+import Theorems.hex_b3.hex_89.Thm_Formalism_L2_SG_Pf_CarrierXAll_kFinDense_holds
+import Theorems.hex_bb.hex_0f.Thm_Formalism_L2_SG_Pf_CarrierXAll_kFinNZ_of
+import Theorems.hex_c0.hex_e4.Thm_Formalism_L2_SG_Pf_CarrierXAll_liftAt3_exists
+import Theorems.hex_3c.hex_f6.Thm_Formalism_L2_SG_SpectralTiesReal_carrierP_of_compact_model
+import Theorems.hex_9e.hex_e8.Thm_GlobalTheory_carrierNeedsFromD
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option linter.unusedVariables false
+noncomputable section
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.S Formalism.L2.SG.ThmSOwn
+open GlobalTheory GlobalTheory.CarrierGap
+namespace GlobalTheory.CarrierGap
+theorem _root_.solution : Formalism.L2.SG.PoincareAmplitudeLowerBounds.CarrierP := by
+  obtain ⟨hPA, hMP, hBB⟩ := GlobalTheory.carrierNeedsFromD
+  obtain ⟨Cb, hL⟩ := Formalism.L2.SG.Pf.CarrierXAll.liftAt3_exists
+  exact Formalism.L2.SG.SpectralTiesReal.carrierP_of_compact_model hPA Formalism.FourierDecayAlt.P.lemma_model hMP hBB Cb
+    (Formalism.L2.SG.Pf.CarrierXAll.carrierXSideP_of_leaves Cb hL (xLeavesP_of_pinsPG CompanionTheory.Lime.BM.uniqGap_holds
+      (xPinsP_ofG CompanionTheory.Lime.BM.uniqGap_holds
+        (Formalism.L2.SG.Pf.CarrierXAll.kFinNZ_of Formalism.L2.SG.Pf.CarrierXAll.kFinDense_holds))))
+end GlobalTheory.CarrierGap

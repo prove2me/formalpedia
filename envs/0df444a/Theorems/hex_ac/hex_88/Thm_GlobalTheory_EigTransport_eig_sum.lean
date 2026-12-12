@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_88.Thm_GlobalTheory_EigTransport_eig_sum
 -- name    : GlobalTheory.EigTransport.eig_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:13:31.28669+00:00
 -- url     : https://prove2.me/theorems/ac884f7b-7f07-563c-8006-daf83490213b

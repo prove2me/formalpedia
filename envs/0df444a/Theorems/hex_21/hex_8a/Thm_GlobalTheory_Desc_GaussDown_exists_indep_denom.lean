@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_8a.Thm_GlobalTheory_Desc_GaussDown_exists_indep_denom
 -- name    : GlobalTheory.Desc.GaussDown.exists_indep_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:37.054119+00:00
 -- url     : https://prove2.me/theorems/218a9c58-3420-5506-afd0-90c20e7c2f73

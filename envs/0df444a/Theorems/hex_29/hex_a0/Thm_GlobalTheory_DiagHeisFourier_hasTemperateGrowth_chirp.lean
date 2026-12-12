@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a0.Thm_GlobalTheory_DiagHeisFourier_hasTemperateGrowth_chirp
 -- name    : GlobalTheory.DiagHeisFourier.hasTemperateGrowth_chirp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:02.528362+00:00
 -- url     : https://prove2.me/theorems/29a0e0ed-cd35-5b36-80fe-90347531d056

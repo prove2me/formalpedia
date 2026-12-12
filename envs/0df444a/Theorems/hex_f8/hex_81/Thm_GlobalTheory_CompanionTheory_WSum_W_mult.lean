@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_81.Thm_GlobalTheory_CompanionTheory_WSum_W_mult
 -- name    : GlobalTheory.CompanionTheory.WSum.W_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:42:49.728234+00:00
 -- url     : https://prove2.me/theorems/f8819488-bbfc-549c-bd7c-26ff2dcb0b47

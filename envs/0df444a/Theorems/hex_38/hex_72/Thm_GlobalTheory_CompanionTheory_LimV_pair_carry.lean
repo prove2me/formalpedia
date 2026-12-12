@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_72.Thm_GlobalTheory_CompanionTheory_LimV_pair_carry
 -- name    : GlobalTheory.CompanionTheory.LimV.pair_carry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:45.25983+00:00
 -- url     : https://prove2.me/theorems/38721f0e-1c3a-5c03-bf72-e15c7b2b6d76

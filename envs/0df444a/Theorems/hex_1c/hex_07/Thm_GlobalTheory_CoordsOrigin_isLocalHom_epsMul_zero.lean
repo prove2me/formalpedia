@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_07.Thm_GlobalTheory_CoordsOrigin_isLocalHom_epsMul_zero
 -- name    : GlobalTheory.CoordsOrigin.isLocalHom_epsMul_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:03.262258+00:00
 -- url     : https://prove2.me/theorems/1c079c30-072d-5f6a-bf88-a8d243cd7d0c

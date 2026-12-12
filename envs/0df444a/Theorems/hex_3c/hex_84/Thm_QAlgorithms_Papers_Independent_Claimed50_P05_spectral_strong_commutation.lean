@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_84.Thm_QAlgorithms_Papers_Independent_Claimed50_P05_spectral_strong_commutation
 -- name    : QAlgorithms.Papers.Independent.Claimed50.P05.spectral_strong_commutation
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T09:20:49.883683+00:00
 -- url     : https://prove2.me/theorems/3c841745-fc15-40b7-8462-7c44215c1c97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_25.Thm_GlobalTheory_Desc_GrSpec_cover
 -- name    : GlobalTheory.Desc.GrSpec.cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:19.953129+00:00
 -- url     : https://prove2.me/theorems/5225d28f-b51b-58fc-b880-32f908b24d8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_aa.Thm_GlobalTheory_DiagHeisFourier_shearOp_hop
 -- name    : GlobalTheory.DiagHeisFourier.shearOp_hop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:05.250978+00:00
 -- url     : https://prove2.me/theorems/4caaaad7-2b09-5325-be9c-169eefbc4a50

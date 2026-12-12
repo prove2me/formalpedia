@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_c5.Thm_GlobalTheory_FinPl_IdeleChange_exists_change_list
 -- name    : GlobalTheory.FinPl.IdeleChange.exists_change_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:02:18.410256+00:00
 -- url     : https://prove2.me/theorems/18c5f3c9-da8e-50cb-80f6-f9b515c6b71f

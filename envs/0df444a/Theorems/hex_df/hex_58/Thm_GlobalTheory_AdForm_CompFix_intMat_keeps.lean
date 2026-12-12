@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_58.Thm_GlobalTheory_AdForm_CompFix_intMat_keeps
 -- name    : GlobalTheory.AdForm.CompFix.intMat_keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:29.393311+00:00
 -- url     : https://prove2.me/theorems/df58780f-a90a-50fc-b3c5-f9fbb148b112

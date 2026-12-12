@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_69.Thm_GlobalTheory_FinPl_overSwap
 -- name    : GlobalTheory.FinPl.overSwap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:17:01.947388+00:00
 -- url     : https://prove2.me/theorems/ed69b7d7-3868-54d4-ab1a-05f4fb0c9ba1

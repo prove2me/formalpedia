@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_4a.Thm_GlobalTheory_ColFockRed_measX_haar_fd
 -- name    : GlobalTheory.ColFockRed.measX_haar_fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:14:02.973409+00:00
 -- url     : https://prove2.me/theorems/fe4a7496-6b1e-5d3f-9d87-2c0614c3fe90

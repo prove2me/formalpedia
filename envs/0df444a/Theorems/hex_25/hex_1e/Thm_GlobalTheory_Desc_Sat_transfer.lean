@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_1e.Thm_GlobalTheory_Desc_Sat_transfer
 -- name    : GlobalTheory.Desc.Sat.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:55:02.531711+00:00
 -- url     : https://prove2.me/theorems/251e1b45-9671-57c5-ab40-13d0ce9f13ea

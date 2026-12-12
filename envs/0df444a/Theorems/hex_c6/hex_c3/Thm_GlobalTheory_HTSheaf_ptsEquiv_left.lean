@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c3.Thm_GlobalTheory_HTSheaf_ptsEquiv_left
 -- name    : GlobalTheory.HTSheaf.ptsEquiv_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:59.300022+00:00
 -- url     : https://prove2.me/theorems/c6c3032b-5cd9-5e0b-87a3-04b08b2bf795

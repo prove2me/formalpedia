@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_0a.Thm_GlobalTheory_CovTop_AnchorRd_abs_anchor_sub_le
 -- name    : GlobalTheory.CovTop.AnchorRd.abs_anchor_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:14.119906+00:00
 -- url     : https://prove2.me/theorems/d50a1f5a-7faf-55ee-8840-656d8d796109

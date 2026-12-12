@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_aa.Thm_GlobalTheory_EffCartierData_idealSheaf_le_of_closedPoints
 -- name    : GlobalTheory.EffCartierData.idealSheaf_le_of_closedPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:23.787562+00:00
 -- url     : https://prove2.me/theorems/e9aa5917-ca5d-5d1a-96a2-5b5d0e7ac157

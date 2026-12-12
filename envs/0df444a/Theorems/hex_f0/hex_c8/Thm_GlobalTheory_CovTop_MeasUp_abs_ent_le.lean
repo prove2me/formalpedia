@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c8.Thm_GlobalTheory_CovTop_MeasUp_abs_ent_le
 -- name    : GlobalTheory.CovTop.MeasUp.abs_ent_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:16.02249+00:00
 -- url     : https://prove2.me/theorems/f0c8af8c-6e7e-5f7f-86f1-1575cb3632b9

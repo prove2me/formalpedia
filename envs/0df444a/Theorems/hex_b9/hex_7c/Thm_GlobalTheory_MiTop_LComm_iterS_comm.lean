@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_7c.Thm_GlobalTheory_MiTop_LComm_iterS_comm
 -- name    : GlobalTheory.MiTop.LComm.iterS_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:48.561253+00:00
 -- url     : https://prove2.me/theorems/b97c20fa-70e9-50a6-9654-5a39a176f2bf

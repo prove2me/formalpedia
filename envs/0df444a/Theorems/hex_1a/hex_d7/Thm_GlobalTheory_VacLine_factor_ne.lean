@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d7.Thm_GlobalTheory_VacLine_factor_ne
 -- name    : GlobalTheory.VacLine.factor_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:35:49.55111+00:00
 -- url     : https://prove2.me/theorems/1ad7e37a-0b9e-5440-9158-1f0ab4bf5239

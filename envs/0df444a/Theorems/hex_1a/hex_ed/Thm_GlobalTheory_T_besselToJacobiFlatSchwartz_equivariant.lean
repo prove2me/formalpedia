@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ed.Thm_GlobalTheory_T_besselToJacobiFlatSchwartz_equivariant
 -- name    : GlobalTheory.T.besselToJacobiFlatSchwartz_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:44:38.24104+00:00
 -- url     : https://prove2.me/theorems/1aedf4ff-c8b7-5a5f-a40f-9d4759fa5f10

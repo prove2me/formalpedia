@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c5.Thm_GlobalTheory_Desc_LocalDescent_exists_basis_of_finite
 -- name    : GlobalTheory.Desc.LocalDescent.exists_basis_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:10.820584+00:00
 -- url     : https://prove2.me/theorems/15c56e5e-e73a-5fca-bbbe-fb20a8c451cc

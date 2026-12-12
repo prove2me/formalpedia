@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_7f.Thm_GlobalTheory_FinPl_SplitPt_val_lt_of_mem_idS_of_forall
 -- name    : GlobalTheory.FinPl.SplitPt.val_lt_of_mem_idS_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:27:52.541151+00:00
 -- url     : https://prove2.me/theorems/b67f5c4a-d2ed-56b2-a272-4bf439b7a8b0

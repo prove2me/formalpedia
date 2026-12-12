@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_7d.Thm_GlobalTheory_DetRootApprox_fin_mem_iff
 -- name    : GlobalTheory.DetRootApprox.fin_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:43.685312+00:00
 -- url     : https://prove2.me/theorems/237d4531-6fdf-5af4-892d-d114314b8a29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_5c.Thm_GlobalTheory_CovTop_VolUp_FrameBox_norm_boxVec
 -- name    : GlobalTheory.CovTop.VolUp.FrameBox.norm_boxVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:16:13.536151+00:00
 -- url     : https://prove2.me/theorems/925cde67-8c0f-5f63-9ef9-2d62eef1cbda

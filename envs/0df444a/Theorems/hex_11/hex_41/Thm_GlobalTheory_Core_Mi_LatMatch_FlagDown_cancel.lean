@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_41.Thm_GlobalTheory_Core_Mi_LatMatch_FlagDown_cancel
 -- name    : GlobalTheory.Core.Mi.LatMatch.FlagDown.cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:54:08.252948+00:00
 -- url     : https://prove2.me/theorems/11412567-3973-5337-84c4-6baa52ec4ec3

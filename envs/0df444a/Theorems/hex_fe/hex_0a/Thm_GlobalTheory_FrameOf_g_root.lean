@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_0a.Thm_GlobalTheory_FrameOf_g_root
 -- name    : GlobalTheory.FrameOf.g_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:24.250773+00:00
 -- url     : https://prove2.me/theorems/fe0aed3f-1838-5016-8d32-c24d63d305a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_fd.Thm_GlobalTheory_AbCoh_WedgeSq_exists_fin_affine_cover
 -- name    : GlobalTheory.AbCoh.WedgeSq.exists_fin_affine_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:37:57.490078+00:00
 -- url     : https://prove2.me/theorems/d4fd1333-ffea-5a2f-9f54-5974ebf10813

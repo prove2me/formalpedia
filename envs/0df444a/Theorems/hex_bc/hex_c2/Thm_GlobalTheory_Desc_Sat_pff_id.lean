@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c2.Thm_GlobalTheory_Desc_Sat_pff_id
 -- name    : GlobalTheory.Desc.Sat.pff_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:15.21725+00:00
 -- url     : https://prove2.me/theorems/bcc2ee7e-6b0b-5cec-b9fa-52e0461a457a

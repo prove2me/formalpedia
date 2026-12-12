@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_2d.Thm_GlobalTheory_DetRootApprox_det_sub_one_le
 -- name    : GlobalTheory.DetRootApprox.det_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:56.089732+00:00
 -- url     : https://prove2.me/theorems/fe2d5e62-ad2d-5e54-bc9b-a00221977034

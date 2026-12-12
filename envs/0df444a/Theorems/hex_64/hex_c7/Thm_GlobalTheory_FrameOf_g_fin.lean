@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c7.Thm_GlobalTheory_FrameOf_g_fin
 -- name    : GlobalTheory.FrameOf.g_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:29:06.192306+00:00
 -- url     : https://prove2.me/theorems/64c720a5-72ad-5b95-a079-5339f0acc957

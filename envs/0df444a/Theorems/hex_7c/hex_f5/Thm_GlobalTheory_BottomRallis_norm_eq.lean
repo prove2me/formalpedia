@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f5.Thm_GlobalTheory_BottomRallis_norm_eq
 -- name    : GlobalTheory.BottomRallis.norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:00:53.635261+00:00
 -- url     : https://prove2.me/theorems/7cf5ab4b-4b7a-562d-a5b9-c91341009fcb

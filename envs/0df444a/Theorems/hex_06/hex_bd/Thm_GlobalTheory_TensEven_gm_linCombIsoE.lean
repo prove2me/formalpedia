@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_bd.Thm_GlobalTheory_TensEven_gm_linCombIsoE
 -- name    : GlobalTheory.TensEven.gm_linCombIsoE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:30.633749+00:00
 -- url     : https://prove2.me/theorems/06bd61fb-35f6-57cc-9018-9108a5badf8e

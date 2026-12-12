@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ab.Thm_GlobalTheory_Desc_RegPull_fnOf_map
 -- name    : GlobalTheory.Desc.RegPull.fnOf_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:32.792997+00:00
 -- url     : https://prove2.me/theorems/7cab1890-04d9-5372-aebd-fe79d24902d0

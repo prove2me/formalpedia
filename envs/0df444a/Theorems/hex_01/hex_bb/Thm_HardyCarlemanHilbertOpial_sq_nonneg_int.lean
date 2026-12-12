@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_bb.Thm_HardyCarlemanHilbertOpial_sq_nonneg_int
 -- name    : HardyCarlemanHilbertOpial.sq_nonneg_int
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:23:43.006923+00:00
 -- url     : https://prove2.me/theorems/01bb2142-77a8-5cd2-8a5a-6a20a5137471

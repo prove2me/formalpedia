@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_24.Thm_GlobalTheory_CompanionTheory_LimV_Slices_swap_mem_prodSpan
 -- name    : GlobalTheory.CompanionTheory.LimV.Slices.swap_mem_prodSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:33.276163+00:00
 -- url     : https://prove2.me/theorems/35245952-ba79-5fcc-a572-fa3b7de58fae

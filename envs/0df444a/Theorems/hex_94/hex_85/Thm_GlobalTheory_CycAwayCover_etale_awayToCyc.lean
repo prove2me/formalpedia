@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_85.Thm_GlobalTheory_CycAwayCover_etale_awayToCyc
 -- name    : GlobalTheory.CycAwayCover.etale_awayToCyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:26.26426+00:00
 -- url     : https://prove2.me/theorems/94856709-6bcc-582a-a3e2-27f6a7e749a7

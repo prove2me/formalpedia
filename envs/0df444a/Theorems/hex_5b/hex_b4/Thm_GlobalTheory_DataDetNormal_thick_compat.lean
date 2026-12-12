@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b4.Thm_GlobalTheory_DataDetNormal_thick_compat
 -- name    : GlobalTheory.DataDetNormal.thick_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:45.187985+00:00
 -- url     : https://prove2.me/theorems/5bb44965-6a8d-5c29-a0a1-e905d5a90c54

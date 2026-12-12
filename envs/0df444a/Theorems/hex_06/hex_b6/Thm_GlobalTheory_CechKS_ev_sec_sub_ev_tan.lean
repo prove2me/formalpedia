@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b6.Thm_GlobalTheory_CechKS_ev_sec_sub_ev_tan
 -- name    : GlobalTheory.CechKS.ev_sec_sub_ev_tan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:57:16.502115+00:00
 -- url     : https://prove2.me/theorems/06b6a58e-9491-5913-9151-e546467420c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_7d.Thm_GlobalTheory_FibOpen_fibre_universallyOpen
 -- name    : GlobalTheory.FibOpen.fibre_universallyOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:59.909919+00:00
 -- url     : https://prove2.me/theorems/7c7d8d47-edf7-5977-9c01-ce4e37b3e64d

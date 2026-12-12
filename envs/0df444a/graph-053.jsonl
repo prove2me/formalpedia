@@ -13977,14 +13977,14 @@
 {"parent": "WitnessIsolation.AffineCollapse.Supplement.two_point_threshold", "child": "WitnessIsolation_AffineCollapse_Supplement_filter", "via": ["statement"]}
 {"parent": "WitnessIsolation.AffineCollapse.Supplement.two_point_threshold", "child": "WitnessIsolation_AffineCollapse_Supplement_success", "via": ["statement"]}
 {"parent": "WitnessIsolation.AffineCollapse.exhaustive_search", "child": "WitnessIsolation_AffineCollapse_model", "via": ["statement"]}
-{"parent": "WitnessIsolation.AffineCollapse.flag_singleton_bound", "child": "WitnessIsolation_AffineCollapse_regions", "via": ["statement"]}
+{"parent": "WitnessIsolation.AffineCollapse.flag_singleton_bound", "child": "WitnessIsolation_AffineCollapse_regions", "via": ["solution", "statement"]}
 {"parent": "WitnessIsolation.AffineCollapse.hybrid", "child": "WitnessIsolation_AffineCollapse_probability", "via": ["statement"]}
 {"parent": "WitnessIsolation.AffineCollapse.main_iff", "child": "WitnessIsolation_AffineCollapse_model", "via": ["statement"]}
 {"parent": "WitnessIsolation.AffineCollapse.region_test_by_sat", "child": "WitnessIsolation_AffineCollapse_regions", "via": ["statement"]}
 {"parent": "WitnessIsolation.AffineCollapse.sat_checker_transfer", "child": "WitnessIsolation_AffineCollapse_model", "via": ["statement"]}
 {"parent": "WitnessIsolation.AffineCollapse.two_distribution_minimax", "child": "WitnessIsolation_AffineCollapse_probability", "via": ["statement"]}
 {"parent": "WitnessIsolation.AffineCollapse.witness_length_recurrence", "child": "WitnessIsolation_AffineCollapse_model", "via": ["statement"]}
-{"parent": "WitnessIsolation.AffineCollapse.witness_preserving_promise_transfer", "child": "WitnessIsolation_AffineCollapse_model", "via": ["statement"]}
+{"parent": "WitnessIsolation.AffineCollapse.witness_preserving_promise_transfer", "child": "WitnessIsolation_AffineCollapse_model", "via": ["solution", "statement"]}
 {"parent": "WitnessIsolation_AffineCollapse_Supplement_bounds", "child": "WitnessIsolation_AffineCollapse_model", "via": ["statement"]}
 {"parent": "WitnessIsolation_AffineCollapse_Supplement_filter", "child": "WitnessIsolation_AffineCollapse_model", "via": ["statement"]}
 {"parent": "WitnessIsolation_AffineCollapse_Supplement_fractional_log", "child": "WitnessIsolation_AffineCollapse_model", "via": ["statement"]}

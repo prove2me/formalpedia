@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_55.Thm_GlobalTheory_GenericIsoConst_exists_iso_const_of_generic
 -- name    : GlobalTheory.GenericIsoConst.exists_iso_const_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:35.149513+00:00
 -- url     : https://prove2.me/theorems/bd55e105-6f53-53d8-ba7d-ebf56c552c45

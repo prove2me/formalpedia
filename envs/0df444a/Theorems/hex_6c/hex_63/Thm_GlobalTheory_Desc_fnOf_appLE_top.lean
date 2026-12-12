@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_63.Thm_GlobalTheory_Desc_fnOf_appLE_top
 -- name    : GlobalTheory.Desc.fnOf_appLE_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:47.121189+00:00
 -- url     : https://prove2.me/theorems/6c6367ae-1f8e-5a3b-b04b-ef8548209a86

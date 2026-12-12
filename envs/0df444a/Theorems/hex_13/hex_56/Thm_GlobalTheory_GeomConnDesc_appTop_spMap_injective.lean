@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_56.Thm_GlobalTheory_GeomConnDesc_appTop_spMap_injective
 -- name    : GlobalTheory.GeomConnDesc.appTop_spMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:21:03.301718+00:00
 -- url     : https://prove2.me/theorems/1356f297-2d38-5139-8087-616c4d3c0b50

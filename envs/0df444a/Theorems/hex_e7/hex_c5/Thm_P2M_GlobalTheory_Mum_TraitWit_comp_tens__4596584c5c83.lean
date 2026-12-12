@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c5.Thm_P2M_GlobalTheory_Mum_TraitWit_comp_tens__4596584c5c83
 -- name    : P2M_GlobalTheory_Mum_TraitWit_comp_tens__4596584c5c83
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:32:39.108171+00:00
 -- url     : https://prove2.me/theorems/e7c593c1-5596-54dc-bed4-1c4ec5ae32ef

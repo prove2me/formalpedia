@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a1.Thm_GlobalTheory_CplRat_coset_mem_ybSet
 -- name    : GlobalTheory.CplRat.coset_mem_ybSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:45.735632+00:00
 -- url     : https://prove2.me/theorems/72a127ce-58aa-5b5e-8826-232f778a0907

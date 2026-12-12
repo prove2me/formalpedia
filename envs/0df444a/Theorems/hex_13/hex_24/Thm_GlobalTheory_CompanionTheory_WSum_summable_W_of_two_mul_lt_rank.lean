@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_24.Thm_GlobalTheory_CompanionTheory_WSum_summable_W_of_two_mul_lt_rank
 -- name    : GlobalTheory.CompanionTheory.WSum.summable_W_of_two_mul_lt_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:36:11.566579+00:00
 -- url     : https://prove2.me/theorems/1324e97a-92d4-59d6-9b50-7c8feeff210a

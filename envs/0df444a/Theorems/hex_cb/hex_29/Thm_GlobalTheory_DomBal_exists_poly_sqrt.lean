@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_29.Thm_GlobalTheory_DomBal_exists_poly_sqrt
 -- name    : GlobalTheory.DomBal.exists_poly_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:20.368453+00:00
 -- url     : https://prove2.me/theorems/cb2998a7-75c6-5507-971b-d1bf0a1f2d4d

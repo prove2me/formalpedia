@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3b.Thm_GlobalTheory_CplCosetPt_exists_approx_at
 -- name    : GlobalTheory.CplCosetPt.exists_approx_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:56:11.247117+00:00
 -- url     : https://prove2.me/theorems/953b9091-d7e3-5cc7-a820-8be7ab398891

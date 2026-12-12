@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ac.Thm_GlobalTheory_HTSheaf_evPt_smul
 -- name    : GlobalTheory.HTSheaf.evPt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:28:20.293328+00:00
 -- url     : https://prove2.me/theorems/ccac52cd-0c15-5077-bdae-7d6f2756dc11

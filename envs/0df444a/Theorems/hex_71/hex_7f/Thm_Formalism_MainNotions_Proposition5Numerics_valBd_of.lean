@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_7f.Thm_Formalism_MainNotions_Proposition5Numerics_valBd_of
 -- name    : Formalism.MainNotions.Proposition5Numerics.valBd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:43.732974+00:00
 -- url     : https://prove2.me/theorems/717ff966-3cca-554c-b185-80f23a221a8f

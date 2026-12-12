@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6c.Thm_Helfgott_psi_cert_gap
 -- name    : Helfgott.psi_cert_gap
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T05:46:16.458282+00:00
 -- url     : https://prove2.me/theorems/476ce567-4ddf-53a1-9a36-5e9bf5807a60

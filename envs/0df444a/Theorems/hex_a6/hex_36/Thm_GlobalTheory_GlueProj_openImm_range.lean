@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_36.Thm_GlobalTheory_GlueProj_openImm_range
 -- name    : GlobalTheory.GlueProj.openImm_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:21.849675+00:00
 -- url     : https://prove2.me/theorems/a636113d-911c-5679-bde5-65fd11c3f980

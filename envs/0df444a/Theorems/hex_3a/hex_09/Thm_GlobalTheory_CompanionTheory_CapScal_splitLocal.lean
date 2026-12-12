@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_09.Thm_GlobalTheory_CompanionTheory_CapScal_splitLocal
 -- name    : GlobalTheory.CompanionTheory.CapScal.splitLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:13.311175+00:00
 -- url     : https://prove2.me/theorems/3a09b1f0-ff35-5bdb-9130-a573d66880db

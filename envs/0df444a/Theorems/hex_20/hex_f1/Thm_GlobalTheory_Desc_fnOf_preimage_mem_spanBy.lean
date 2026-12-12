@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f1.Thm_GlobalTheory_Desc_fnOf_preimage_mem_spanBy
 -- name    : GlobalTheory.Desc.fnOf_preimage_mem_spanBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:22.431779+00:00
 -- url     : https://prove2.me/theorems/20f1691c-38b3-5801-b452-8329ea78360b

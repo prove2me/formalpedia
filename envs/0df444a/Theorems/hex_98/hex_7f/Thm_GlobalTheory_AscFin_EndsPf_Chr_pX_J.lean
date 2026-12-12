@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_7f.Thm_GlobalTheory_AscFin_EndsPf_Chr_pX_J
 -- name    : GlobalTheory.AscFin.EndsPf.Chr.pX_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:17:42.509793+00:00
 -- url     : https://prove2.me/theorems/987f685a-f407-51e5-8329-8bd74f81f431

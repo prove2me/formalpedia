@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_40.Thm_ChiralCurvatureRectification_weyl_heisenberg_n3_witness_construction
 -- name    : ChiralCurvatureRectification.weyl_heisenberg_n3_witness_construction
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:00:55.164639+00:00
 -- url     : https://prove2.me/theorems/5940a6e7-b8af-5288-9765-0a4700dc79b3

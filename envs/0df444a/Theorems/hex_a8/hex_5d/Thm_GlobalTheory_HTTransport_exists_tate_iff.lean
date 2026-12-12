@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_5d.Thm_GlobalTheory_HTTransport_exists_tate_iff
 -- name    : GlobalTheory.HTTransport.exists_tate_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:26:01.593874+00:00
 -- url     : https://prove2.me/theorems/a85dfdc3-2d9b-5036-9141-8772d02971c6

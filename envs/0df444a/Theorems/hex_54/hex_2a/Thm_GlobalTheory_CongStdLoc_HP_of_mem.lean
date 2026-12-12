@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_2a.Thm_GlobalTheory_CongStdLoc_HP_of_mem
 -- name    : GlobalTheory.CongStdLoc.HP.of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:36:15.944864+00:00
 -- url     : https://prove2.me/theorems/542a3a27-7877-5f43-8619-ced38c22a73c

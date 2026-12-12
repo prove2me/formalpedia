@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a6.Thm_GlobalTheory_DblBox_continuous_renumU
 -- name    : GlobalTheory.DblBox.continuous_renumU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:55.033412+00:00
 -- url     : https://prove2.me/theorems/80a613c1-c56d-557a-b3d1-b38f3b940926

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_85.Thm_GlobalTheory_AdForm_RdLaw_continuous_comm
 -- name    : GlobalTheory.AdForm.RdLaw.continuous_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:43:12.360481+00:00
 -- url     : https://prove2.me/theorems/b6856c43-fb76-5265-bf50-1928704020e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6d.Thm_GlobalTheory_SumDeg_groupObj_lift3_comp_tensorCube_monHom
 -- name    : GlobalTheory.SumDeg.groupObj_lift3_comp_tensorCube_monHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:28:51.205237+00:00
 -- url     : https://prove2.me/theorems/a86d443d-c680-5a4d-b53b-0f0f22574d46

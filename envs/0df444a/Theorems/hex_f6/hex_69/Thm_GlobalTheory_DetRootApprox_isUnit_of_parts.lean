@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_69.Thm_GlobalTheory_DetRootApprox_isUnit_of_parts
 -- name    : GlobalTheory.DetRootApprox.isUnit_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:47.794822+00:00
 -- url     : https://prove2.me/theorems/f669a519-1028-54be-ad0c-cbeacd4a1843

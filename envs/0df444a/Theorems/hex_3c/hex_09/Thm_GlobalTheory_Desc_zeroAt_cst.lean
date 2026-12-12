@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_09.Thm_GlobalTheory_Desc_zeroAt_cst
 -- name    : GlobalTheory.Desc.zeroAt_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:32.040242+00:00
 -- url     : https://prove2.me/theorems/3c094f47-c6dd-5564-8e76-6acd243df029

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_0b.Thm_GlobalTheory_Poinc_sharpOver_pullback_end
 -- name    : GlobalTheory.Poinc.sharpOver_pullback_end
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:29:57.056368+00:00
 -- url     : https://prove2.me/theorems/140be4f1-4b73-590f-9882-ba7bc868b77f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_da.Thm_GlobalTheory_Core_Mi_LatMatch_smul_eX_mem_iff
 -- name    : GlobalTheory.Core.Mi.LatMatch.smul_eX_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:34.061217+00:00
 -- url     : https://prove2.me/theorems/d1dac2ca-cda2-5128-8564-565483b200ad

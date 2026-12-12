@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_26.Thm_GlobalTheory_FinPl_LocGlob_mem_of_mem_latV_all
 -- name    : GlobalTheory.FinPl.LocGlob.mem_of_mem_latV_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:28.82913+00:00
 -- url     : https://prove2.me/theorems/24261f68-1051-5f75-9aac-40c4b08917eb

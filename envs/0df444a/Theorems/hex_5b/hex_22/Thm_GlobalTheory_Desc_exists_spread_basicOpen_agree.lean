@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_22.Thm_GlobalTheory_Desc_exists_spread_basicOpen_agree
 -- name    : GlobalTheory.Desc.exists_spread_basicOpen_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:07.860958+00:00
 -- url     : https://prove2.me/theorems/5b22b53a-d1af-5f19-b2aa-2ec92eb742cb

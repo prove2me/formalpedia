@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_2f.Thm_GlobalTheory_FinMComp_afIso_indP
 -- name    : GlobalTheory.FinMComp.afIso_indP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:37.935737+00:00
 -- url     : https://prove2.me/theorems/8c2f7ef5-8200-5a7f-adc2-8c023aaf96fd

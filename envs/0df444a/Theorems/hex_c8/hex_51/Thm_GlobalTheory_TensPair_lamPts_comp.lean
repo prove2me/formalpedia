@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_51.Thm_GlobalTheory_TensPair_lamPts_comp
 -- name    : GlobalTheory.TensPair.lamPts_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:53.415079+00:00
 -- url     : https://prove2.me/theorems/c851b335-7f38-5564-a831-af4975a4603d

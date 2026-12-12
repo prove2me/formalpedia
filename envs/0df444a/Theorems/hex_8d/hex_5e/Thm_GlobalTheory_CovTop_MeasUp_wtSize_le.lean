@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_5e.Thm_GlobalTheory_CovTop_MeasUp_wtSize_le
 -- name    : GlobalTheory.CovTop.MeasUp.wtSize_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:42.633762+00:00
 -- url     : https://prove2.me/theorems/8d5ecf49-3de3-5831-941c-066215c0e4ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_99.Thm_GlobalTheory_CompanionTheory_TwY_ThInv_star_atEmb
 -- name    : GlobalTheory.CompanionTheory.TwY.ThInv.star_atEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:54.154358+00:00
 -- url     : https://prove2.me/theorems/a9993de4-7e14-5d65-87d3-16490c0095f6

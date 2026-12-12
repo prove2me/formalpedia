@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_db.Thm_GlobalTheory_TensRos_prod_single
 -- name    : GlobalTheory.TensRos.prod_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:37.477176+00:00
 -- url     : https://prove2.me/theorems/c3dbd995-c707-5371-b32d-dc801c65fd4f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_bc.Thm_GlobalTheory_Desc_SqLin_exists_sum_sq
 -- name    : GlobalTheory.Desc.SqLin.exists_sum_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:10.541953+00:00
 -- url     : https://prove2.me/theorems/44bc212e-2c04-5026-a701-c089ae889e17

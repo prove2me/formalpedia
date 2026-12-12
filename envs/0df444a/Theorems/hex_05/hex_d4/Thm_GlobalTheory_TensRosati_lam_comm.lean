@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d4.Thm_GlobalTheory_TensRosati_lam_comm
 -- name    : GlobalTheory.TensRosati.lam_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:23:35.821069+00:00
 -- url     : https://prove2.me/theorems/05d47f84-4793-597c-bb1e-71defb607c7b

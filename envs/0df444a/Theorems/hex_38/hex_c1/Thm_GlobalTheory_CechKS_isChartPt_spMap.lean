@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c1.Thm_GlobalTheory_CechKS_isChartPt_spMap
 -- name    : GlobalTheory.CechKS.isChartPt_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:56.33523+00:00
 -- url     : https://prove2.me/theorems/38c14951-1026-5474-94dd-f79ed7262deb

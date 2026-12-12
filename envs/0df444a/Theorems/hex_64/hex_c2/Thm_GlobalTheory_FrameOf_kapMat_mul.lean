@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c2.Thm_GlobalTheory_FrameOf_kapMat_mul
 -- name    : GlobalTheory.FrameOf.kapMat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:27.565816+00:00
 -- url     : https://prove2.me/theorems/64c28099-0953-54ce-9b58-016f060a9c7e

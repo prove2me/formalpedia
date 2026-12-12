@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a3.Thm_GlobalTheory_CubeCoc_ext_of_basis
 -- name    : GlobalTheory.CubeCoc.ext_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:28.666615+00:00
 -- url     : https://prove2.me/theorems/4da32f55-97b2-50ec-8509-82478d81c0d4

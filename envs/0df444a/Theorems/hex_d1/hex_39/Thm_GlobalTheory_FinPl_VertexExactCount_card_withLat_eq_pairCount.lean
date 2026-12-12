@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_39.Thm_GlobalTheory_FinPl_VertexExactCount_card_withLat_eq_pairCount
 -- name    : GlobalTheory.FinPl.VertexExactCount.card_withLat_eq_pairCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:28:32.307091+00:00
 -- url     : https://prove2.me/theorems/d139ba94-ff15-5121-93c8-613aa40b12cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_26.Thm_GlobalTheory_Fam_TopFrame_baseFr_top_eq
 -- name    : GlobalTheory.Fam.TopFrame.baseFr_top_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:17.247616+00:00
 -- url     : https://prove2.me/theorems/bf2664d2-9763-5096-bb1c-f760f45f122d

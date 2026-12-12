@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_9d.Thm_GlobalTheory_StabFnLev_lb_eq_latT
 -- name    : GlobalTheory.StabFnLev.lb_eq_latT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:18:54.84309+00:00
 -- url     : https://prove2.me/theorems/419d716e-fbd8-5805-acbf-199fa76f7c6c

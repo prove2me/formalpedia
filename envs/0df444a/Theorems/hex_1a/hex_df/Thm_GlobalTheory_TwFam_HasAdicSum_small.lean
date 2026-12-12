@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_df.Thm_GlobalTheory_TwFam_HasAdicSum_small
 -- name    : GlobalTheory.TwFam.HasAdicSum.small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:35.584933+00:00
 -- url     : https://prove2.me/theorems/1adf9b2e-93c7-5266-971f-3e52e05d3e04

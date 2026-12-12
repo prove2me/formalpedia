@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ba.Thm_GlobalTheory_EtaleAtDescent_notMem_support_of_flat
 -- name    : GlobalTheory.EtaleAtDescent.notMem_support_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:26.049134+00:00
 -- url     : https://prove2.me/theorems/53baed93-c2fa-5018-b705-4540cce5ce4d

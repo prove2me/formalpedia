@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_e6.Thm_GlobalTheory_CompanionTheory_RSPlane_measure_plane_eq_rows
 -- name    : GlobalTheory.CompanionTheory.RSPlane.measure_plane_eq_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:56:50.207787+00:00
 -- url     : https://prove2.me/theorems/1be607c7-260a-5763-995a-776a7a0cdd96

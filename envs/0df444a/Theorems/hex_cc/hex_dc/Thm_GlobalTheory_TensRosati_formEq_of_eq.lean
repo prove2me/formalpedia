@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_dc.Thm_GlobalTheory_TensRosati_formEq_of_eq
 -- name    : GlobalTheory.TensRosati.formEq_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:28:43.955726+00:00
 -- url     : https://prove2.me/theorems/ccdc0b55-0781-54c6-a5dc-e64180fd5bfc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_60.Thm_GlobalTheory_FockFrameChange_subst_change
 -- name    : GlobalTheory.FockFrameChange.subst_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:37:08.47012+00:00
 -- url     : https://prove2.me/theorems/b860dfa5-9a6c-5cb3-9a66-cb3b11d6d58e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7e.Thm_GlobalTheory_Desc_SqLin_exists_casimir
 -- name    : GlobalTheory.Desc.SqLin.exists_casimir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:35.41101+00:00
 -- url     : https://prove2.me/theorems/397e0447-d615-5552-9395-5b0478a059f3

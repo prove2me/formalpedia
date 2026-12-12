@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_27.Thm_GlobalTheory_FinPl_PutIn_orth_and_eq_eSum
 -- name    : GlobalTheory.FinPl.PutIn.orth_and_eq_eSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:20:11.753334+00:00
 -- url     : https://prove2.me/theorems/8d27f524-8fb3-5fae-9e20-bcf1b7af77a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_db.Thm_Formalism_L2_Ker_Cd_CarC_prod_emb
 -- name    : Formalism.L2.Ker.Cd.CarC.prod_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:56.14428+00:00
 -- url     : https://prove2.me/theorems/77dbd9f5-3f2c-5007-93ba-6424299c72e9

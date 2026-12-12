@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ba.Thm_HardyCarlemanHilbertOpial_pos_neg_decomposition
 -- name    : HardyCarlemanHilbertOpial.pos_neg_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:40:16.941389+00:00
 -- url     : https://prove2.me/theorems/27ba7b60-e985-557f-bb59-5dc272cc723b

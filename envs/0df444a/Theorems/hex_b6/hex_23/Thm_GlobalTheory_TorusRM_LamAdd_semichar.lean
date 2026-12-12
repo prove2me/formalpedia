@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_23.Thm_GlobalTheory_TorusRM_LamAdd_semichar
 -- name    : GlobalTheory.TorusRM.LamAdd.semichar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:09:16.225147+00:00
 -- url     : https://prove2.me/theorems/b6238e11-7e28-5166-b8db-e1e5e644acb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_68.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_thZeroSpans
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.thZeroSpans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:05:34.271983+00:00
 -- url     : https://prove2.me/theorems/6b68fc65-3e79-5b24-8b9f-c1bee55e7718

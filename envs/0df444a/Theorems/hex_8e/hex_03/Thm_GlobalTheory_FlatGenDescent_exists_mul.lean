@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_03.Thm_GlobalTheory_FlatGenDescent_exists_mul
 -- name    : GlobalTheory.FlatGenDescent.exists_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:59.149514+00:00
 -- url     : https://prove2.me/theorems/8e033a01-4352-5b14-9604-9813976979cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ef.Thm_GlobalTheory_FinalJoin2_FullExt_exists_full_of_xiRec
 -- name    : GlobalTheory.FinalJoin2.FullExt.exists_full_of_xiRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:04:58.350383+00:00
 -- url     : https://prove2.me/theorems/3eefeff4-79c6-52dc-898c-20fcff3c6d6f

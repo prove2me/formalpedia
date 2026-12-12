@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_2f.Thm_GlobalTheory_FlatSpanInter_spanBy_image_eq_map
 -- name    : GlobalTheory.FlatSpanInter.spanBy_image_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:11.414036+00:00
 -- url     : https://prove2.me/theorems/d22f96e0-9166-534b-8d85-251ea9e5f584

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_9a.Thm_GlobalTheory_EvZeroUniqOfHyp_proj_zero_mem_adm
 -- name    : GlobalTheory.EvZeroUniqOfHyp.proj_zero_mem_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:55.255707+00:00
 -- url     : https://prove2.me/theorems/fa9a0787-4bd5-5f82-9882-aba69f251e27

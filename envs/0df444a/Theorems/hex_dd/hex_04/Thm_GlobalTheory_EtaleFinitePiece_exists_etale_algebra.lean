@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_04.Thm_GlobalTheory_EtaleFinitePiece_exists_etale_algebra
 -- name    : GlobalTheory.EtaleFinitePiece.exists_etale_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:08.406064+00:00
 -- url     : https://prove2.me/theorems/dd04820a-3504-5d4d-a2c0-5ddb3ba6ea83

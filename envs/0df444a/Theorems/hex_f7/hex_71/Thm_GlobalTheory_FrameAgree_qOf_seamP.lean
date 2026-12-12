@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_71.Thm_GlobalTheory_FrameAgree_qOf_seamP
 -- name    : GlobalTheory.FrameAgree.qOf_seamP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:14:38.612672+00:00
 -- url     : https://prove2.me/theorems/f771c550-1e82-5b86-bb4a-3b0bbe0f8254

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ae.Thm_GlobalTheory_DblSiegelInv_mul_diagCols_transpose_eq_fromCols
 -- name    : GlobalTheory.DblSiegelInv.mul_diagCols_transpose_eq_fromCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:11.357587+00:00
 -- url     : https://prove2.me/theorems/15ae8db4-3149-501f-81db-58f8a45031c3

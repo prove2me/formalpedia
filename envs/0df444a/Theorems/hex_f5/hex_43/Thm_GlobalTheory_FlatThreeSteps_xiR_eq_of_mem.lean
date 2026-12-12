@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_43.Thm_GlobalTheory_FlatThreeSteps_xiR_eq_of_mem
 -- name    : GlobalTheory.FlatThreeSteps.xiR_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:19:51.875499+00:00
 -- url     : https://prove2.me/theorems/f543cb87-17bb-549e-b653-487e6d15972d

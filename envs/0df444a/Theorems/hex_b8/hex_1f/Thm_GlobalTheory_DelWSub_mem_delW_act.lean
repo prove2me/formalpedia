@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_1f.Thm_GlobalTheory_DelWSub_mem_delW_act
 -- name    : GlobalTheory.DelWSub.mem_delW_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:19:26.20086+00:00
 -- url     : https://prove2.me/theorems/b81f9207-191c-5a8b-a8e9-19cc58497995

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_22.Thm_GlobalTheory_CubTrivComp_exists_even_comp
 -- name    : GlobalTheory.CubTrivComp.exists_even_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:34.262225+00:00
 -- url     : https://prove2.me/theorems/7522b1b3-c161-5e0c-be04-1d74f3930c38

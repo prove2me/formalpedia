@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b4.Thm_GlobalTheory_HalfAComp_conjP_not_mem
 -- name    : GlobalTheory.HalfAComp.conjP_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:48.67485+00:00
 -- url     : https://prove2.me/theorems/adb48e17-99a0-567f-9c5b-df86bd29b786

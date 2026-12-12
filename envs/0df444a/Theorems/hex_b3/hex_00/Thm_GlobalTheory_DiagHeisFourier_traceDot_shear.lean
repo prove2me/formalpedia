@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_00.Thm_GlobalTheory_DiagHeisFourier_traceDot_shear
 -- name    : GlobalTheory.DiagHeisFourier.traceDot_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:23.456774+00:00
 -- url     : https://prove2.me/theorems/b3005f73-e8cd-5066-8c4d-88ead6c1ff8d

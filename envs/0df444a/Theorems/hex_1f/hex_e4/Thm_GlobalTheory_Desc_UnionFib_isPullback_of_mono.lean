@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e4.Thm_GlobalTheory_Desc_UnionFib_isPullback_of_mono
 -- name    : GlobalTheory.Desc.UnionFib.isPullback_of_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:49.264813+00:00
 -- url     : https://prove2.me/theorems/1fe48083-b947-5184-afb6-c03ec27fd0ed

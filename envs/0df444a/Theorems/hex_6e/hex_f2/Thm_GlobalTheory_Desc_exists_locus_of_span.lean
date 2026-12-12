@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f2.Thm_GlobalTheory_Desc_exists_locus_of_span
 -- name    : GlobalTheory.Desc.exists_locus_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:40.394013+00:00
 -- url     : https://prove2.me/theorems/6ef2cb2f-885c-5d23-b883-5362faa03125

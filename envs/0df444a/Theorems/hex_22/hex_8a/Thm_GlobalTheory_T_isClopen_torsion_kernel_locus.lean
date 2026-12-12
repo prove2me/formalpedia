@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_8a.Thm_GlobalTheory_T_isClopen_torsion_kernel_locus
 -- name    : GlobalTheory.T.isClopen_torsion_kernel_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:20:28.445157+00:00
 -- url     : https://prove2.me/theorems/228a9b46-7da3-5bdd-868d-fd494aaa0c84

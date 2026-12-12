@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f7.Thm_GlobalTheory_Core_Rk_IP_globalFormAt_frameLat_nc
 -- name    : GlobalTheory.Core.Rk.IP.globalFormAt_frameLat_nc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:03:19.074596+00:00
 -- url     : https://prove2.me/theorems/cbf77d48-2658-5572-bcbd-baec852bdccd

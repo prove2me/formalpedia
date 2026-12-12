@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_47.Thm_Formalism_L2_Ker_AmbIn_ok_of
 -- name    : Formalism.L2.Ker.AmbIn.ok_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:39:43.079795+00:00
 -- url     : https://prove2.me/theorems/4247d071-019a-5bf8-ae2c-067646e4f897

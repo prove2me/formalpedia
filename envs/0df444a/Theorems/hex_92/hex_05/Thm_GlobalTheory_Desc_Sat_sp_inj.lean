@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_05.Thm_GlobalTheory_Desc_Sat_sp_inj
 -- name    : GlobalTheory.Desc.Sat.sp_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:00.267851+00:00
 -- url     : https://prove2.me/theorems/9205d46a-7977-57a8-bace-6fa3a8d1e825

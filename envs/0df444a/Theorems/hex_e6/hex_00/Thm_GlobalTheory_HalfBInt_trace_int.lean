@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_00.Thm_GlobalTheory_HalfBInt_trace_int
 -- name    : GlobalTheory.HalfBInt.trace_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:38:40.914681+00:00
 -- url     : https://prove2.me/theorems/e600bff5-5aeb-5b78-9919-b21f9a775817

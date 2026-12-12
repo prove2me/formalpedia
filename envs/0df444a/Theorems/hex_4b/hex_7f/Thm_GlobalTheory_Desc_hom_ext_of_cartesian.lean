@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_7f.Thm_GlobalTheory_Desc_hom_ext_of_cartesian
 -- name    : GlobalTheory.Desc.hom_ext_of_cartesian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:22.848851+00:00
 -- url     : https://prove2.me/theorems/4b7f1f26-3d4a-5516-a6eb-e1320583eb88

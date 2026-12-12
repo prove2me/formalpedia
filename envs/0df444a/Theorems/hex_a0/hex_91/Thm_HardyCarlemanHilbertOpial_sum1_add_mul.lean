@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_91.Thm_HardyCarlemanHilbertOpial_sum1_add_mul
 -- name    : HardyCarlemanHilbertOpial.sum1_add_mul
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:39:48.639481+00:00
 -- url     : https://prove2.me/theorems/a0914d39-227f-50fb-935d-a587cb35a84d

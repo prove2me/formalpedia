@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c7.Thm_GlobalTheory_QVal_Inv_idem_sq
 -- name    : GlobalTheory.QVal.Inv.idem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:14:28.915007+00:00
 -- url     : https://prove2.me/theorems/57c75fa7-8aae-5c1d-87e3-989e1b0d6bf2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_12.Thm_GlobalTheory_CoordsOrigin_free_finite_cotangent_of_eq
 -- name    : GlobalTheory.CoordsOrigin.free_finite_cotangent_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:06.804811+00:00
 -- url     : https://prove2.me/theorems/8f127769-0136-5682-a299-25080c056934

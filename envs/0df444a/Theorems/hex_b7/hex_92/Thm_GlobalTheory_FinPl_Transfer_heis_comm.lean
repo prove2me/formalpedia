@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_92.Thm_GlobalTheory_FinPl_Transfer_heis_comm
 -- name    : GlobalTheory.FinPl.Transfer.heis_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:21.135525+00:00
 -- url     : https://prove2.me/theorems/b79223a2-7b9a-5188-b900-f1c8afb4a98a

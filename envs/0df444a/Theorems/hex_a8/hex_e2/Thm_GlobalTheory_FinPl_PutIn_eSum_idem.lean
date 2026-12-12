@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e2.Thm_GlobalTheory_FinPl_PutIn_eSum_idem
 -- name    : GlobalTheory.FinPl.PutIn.eSum_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:29:32.686614+00:00
 -- url     : https://prove2.me/theorems/a8e2c4bc-fe24-5a7f-b8c4-fc0e306e6b85

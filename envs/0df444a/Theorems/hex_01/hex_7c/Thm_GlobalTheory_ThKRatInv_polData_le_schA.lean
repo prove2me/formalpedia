@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_7c.Thm_GlobalTheory_ThKRatInv_polData_le_schA
 -- name    : GlobalTheory.ThKRatInv.polData_le_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:28:12.317481+00:00
 -- url     : https://prove2.me/theorems/017cb40a-bfe6-5fcd-8d80-7cb6692d5a86

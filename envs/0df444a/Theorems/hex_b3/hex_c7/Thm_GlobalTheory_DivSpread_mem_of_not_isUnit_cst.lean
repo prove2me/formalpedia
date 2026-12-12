@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c7.Thm_GlobalTheory_DivSpread_mem_of_not_isUnit_cst
 -- name    : GlobalTheory.DivSpread.mem_of_not_isUnit_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:30.20927+00:00
 -- url     : https://prove2.me/theorems/b3c766e6-435d-5de0-af2c-91d8552d9497

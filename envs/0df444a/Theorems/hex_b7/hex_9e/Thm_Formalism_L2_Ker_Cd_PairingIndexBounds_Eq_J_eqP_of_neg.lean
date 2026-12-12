@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_9e.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_eqP_of_neg
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.eqP_of_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:05:57.157673+00:00
 -- url     : https://prove2.me/theorems/b79e8b81-4713-56f6-a492-871ff32fa04b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ee.Thm_GlobalTheory_DenseSec_key
 -- name    : GlobalTheory.DenseSec.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:10:14.222322+00:00
 -- url     : https://prove2.me/theorems/35ee77aa-d620-5db7-802b-969e4cffd4b8

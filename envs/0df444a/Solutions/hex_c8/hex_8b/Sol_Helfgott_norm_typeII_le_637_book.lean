@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.norm_typeII_le_637_book
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-12T03:44:21.828003+00:00
 -- url     : https://prove2.me/submissions/e8d48c4b-a43c-4fd4-9462-996d676f3113
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_73.hex_41.Def_V2T38h_TIIReduction

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_52.Thm_GlobalTheory_GlueAb_surjective_spec_map
 -- name    : GlobalTheory.GlueAb.surjective_spec_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:32.862195+00:00
 -- url     : https://prove2.me/theorems/f9526ae4-f212-540f-a1ff-14ef15fe56d8

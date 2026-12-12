@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_17.Thm_GlobalTheory_HTSheaf_lv_zero
 -- name    : GlobalTheory.HTSheaf.lv_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:05.848129+00:00
 -- url     : https://prove2.me/theorems/d817efe9-5530-5d07-b740-4396b2612136

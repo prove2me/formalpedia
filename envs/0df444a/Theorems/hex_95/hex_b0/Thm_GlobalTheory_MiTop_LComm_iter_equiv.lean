@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b0.Thm_GlobalTheory_MiTop_LComm_iter_equiv
 -- name    : GlobalTheory.MiTop.LComm.iter_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:29.179126+00:00
 -- url     : https://prove2.me/theorems/95b0cea5-7767-53cc-933c-d318cbd6301f

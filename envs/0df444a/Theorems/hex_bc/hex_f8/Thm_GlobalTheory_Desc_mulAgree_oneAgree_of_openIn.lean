@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f8.Thm_GlobalTheory_Desc_mulAgree_oneAgree_of_openIn
 -- name    : GlobalTheory.Desc.mulAgree_oneAgree_of_openIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:29.694659+00:00
 -- url     : https://prove2.me/theorems/bcf8f712-220f-5a55-ae06-24f1c88e52bc

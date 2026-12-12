@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_43.Thm_GlobalTheory_CompanionTheory_LimV_Slices_span_eval_eq_top
 -- name    : GlobalTheory.CompanionTheory.LimV.Slices.span_eval_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:13.802+00:00
 -- url     : https://prove2.me/theorems/d9432166-3183-5250-b757-3c8801c902d9

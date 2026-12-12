@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_77.Thm_GlobalTheory_GenericRange_mem_range_of_mem_closure
 -- name    : GlobalTheory.GenericRange.mem_range_of_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:16:47.52898+00:00
 -- url     : https://prove2.me/theorems/737798dc-3a14-5be4-82e1-3a7769043c40

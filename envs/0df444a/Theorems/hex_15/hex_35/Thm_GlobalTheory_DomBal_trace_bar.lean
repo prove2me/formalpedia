@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_35.Thm_GlobalTheory_DomBal_trace_bar
 -- name    : GlobalTheory.DomBal.trace_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:09.977373+00:00
 -- url     : https://prove2.me/theorems/15356d0d-77f0-5b87-b68b-9ce6d2abf3a2

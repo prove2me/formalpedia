@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_cb.Thm_GlobalTheory_Desc_exists_open_of_saturated_stalkBaseChange
 -- name    : GlobalTheory.Desc.exists_open_of_saturated_stalkBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:34.848971+00:00
 -- url     : https://prove2.me/theorems/c3cbb3a0-545a-50e4-8e03-1cebe7ef2606

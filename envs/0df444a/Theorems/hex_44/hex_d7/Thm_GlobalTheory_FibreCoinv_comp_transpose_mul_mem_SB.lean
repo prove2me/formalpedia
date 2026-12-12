@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d7.Thm_GlobalTheory_FibreCoinv_comp_transpose_mul_mem_SB
 -- name    : GlobalTheory.FibreCoinv.comp_transpose_mul_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:30:58.154164+00:00
 -- url     : https://prove2.me/theorems/44d72262-beb8-599c-8114-c4a763f9d4ce

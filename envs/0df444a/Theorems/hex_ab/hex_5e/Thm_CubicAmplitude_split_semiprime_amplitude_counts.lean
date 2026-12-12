@@ -7,17 +7,17 @@
 -- title:
 --   Three amplitude bounds for complete cubic sums on a split semiprime
 -- statement:
---   Let $p$ and $q$ be distinct primes congruent to $1$ modulo $3$ and put $n=pq$. Let $C(t)$ count the unit frequencies $amod n$ for which the magnitude of
+--   Let $p,q$ be distinct primes congruent to $1$ modulo $3$, and put $n=pq$. Let $C(t)$ count the unit frequencies $a$ modulo $n$ at which the magnitude of
 --   $$
---   W_n(a)=sum_{xmod n}exp(2pi i ax^3/n)
+--   W_n(a)=\sum_{x\bmod n}\exp(2\pi i ax^3/n)
 --   $$
 --   is at least $t$. Then
 --   $$
---   9C(sqrt n)ge 4arphi(n),qquad
---   3C(sqrt{3n})gearphi(n),qquad
---   9C(3sqrt n)gearphi(n).
+--   9C(\sqrt n)\ge4\varphi(n),\qquad
+--   3C(\sqrt{3n})\ge\varphi(n),\qquad
+--   9C(3\sqrt n)\ge\varphi(n).
 --   $$
---   These exact finite inequalities give lower bounds for the three corresponding proportions of unit frequencies. [Deterministic amplitude grid](https://prove2.me/theorems/b9c9bf6d-b18f-5835-b621-51d5f4706049) · [Classical cubic period background](https://mathweb.ucsd.edu/~revans/GaussJacobi1979.pdf#page=11)
+--   [Berndt and Evans, Theorem 3.6](https://mathweb.ucsd.edu/~revans/GaussJacobi1979.pdf#page=11)
 -- source:
 --   A cubic wave at a random unit frequency, amplitude theorem (Lean handoff C1). Classical local periods: Berndt and Evans, Theorem 3.6, https://mathweb.ucsd.edu/~revans/GaussJacobi1979.pdf#page=11
 

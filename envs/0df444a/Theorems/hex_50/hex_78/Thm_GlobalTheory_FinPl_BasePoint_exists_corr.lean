@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_78.Thm_GlobalTheory_FinPl_BasePoint_exists_corr
 -- name    : GlobalTheory.FinPl.BasePoint.exists_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:57:44.086509+00:00
 -- url     : https://prove2.me/theorems/50789fe0-3e02-57b8-9662-7411f0b5671f

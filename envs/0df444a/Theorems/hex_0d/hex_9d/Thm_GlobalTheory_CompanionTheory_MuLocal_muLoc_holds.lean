@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_9d.Thm_GlobalTheory_CompanionTheory_MuLocal_muLoc_holds
 -- name    : GlobalTheory.CompanionTheory.MuLocal.muLoc_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:54:08.126424+00:00
 -- url     : https://prove2.me/theorems/0d9d7654-df8b-5626-b184-f35fab8850af

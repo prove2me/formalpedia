@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2d.Thm_GlobalTheory_FlipTranslate_conjK_mk
 -- name    : GlobalTheory.FlipTranslate.conjK_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:29:59.983833+00:00
 -- url     : https://prove2.me/theorems/f32d8361-48a2-5cd6-8863-e1e74d5c7e6c

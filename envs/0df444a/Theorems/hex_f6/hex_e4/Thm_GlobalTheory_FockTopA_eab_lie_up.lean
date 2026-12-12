@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_e4.Thm_GlobalTheory_FockTopA_eab_lie_up
 -- name    : GlobalTheory.FockTopA.eab_lie_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:21:27.739653+00:00
 -- url     : https://prove2.me/theorems/f6e4708f-64ab-54a6-b588-fdaaa2f7798e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ff.Thm_GlobalTheory_CompanionTheory_SwUnf_countable_mat
 -- name    : GlobalTheory.CompanionTheory.SwUnf.countable_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:16:50.61101+00:00
 -- url     : https://prove2.me/theorems/82ff5829-9a8f-5bf3-b9f6-4603ab663ba9

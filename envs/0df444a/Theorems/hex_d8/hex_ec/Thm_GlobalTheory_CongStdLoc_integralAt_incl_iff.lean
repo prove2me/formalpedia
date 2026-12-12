@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ec.Thm_GlobalTheory_CongStdLoc_integralAt_incl_iff
 -- name    : GlobalTheory.CongStdLoc.integralAt_incl_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:00.265994+00:00
 -- url     : https://prove2.me/theorems/d8ec29ea-bfc6-5eea-9090-fb2599455ad0

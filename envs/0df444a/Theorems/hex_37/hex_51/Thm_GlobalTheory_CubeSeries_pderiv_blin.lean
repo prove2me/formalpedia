@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_51.Thm_GlobalTheory_CubeSeries_pderiv_blin
 -- name    : GlobalTheory.CubeSeries.pderiv_blin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:27:18.601767+00:00
 -- url     : https://prove2.me/theorems/375145cd-bf49-5619-8f3f-19e2f4f17053

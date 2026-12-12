@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_3b.Thm_GlobalTheory_FrameGal_SystemOf_weights
 -- name    : GlobalTheory.FrameGal.SystemOf.weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:00:21.18397+00:00
 -- url     : https://prove2.me/theorems/a53be0ab-21cf-5f01-91f3-a2f3078a1160

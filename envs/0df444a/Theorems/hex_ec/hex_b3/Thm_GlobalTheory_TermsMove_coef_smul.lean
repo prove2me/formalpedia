@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b3.Thm_GlobalTheory_TermsMove_coef_smul
 -- name    : GlobalTheory.TermsMove.coef_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:12:57.274879+00:00
 -- url     : https://prove2.me/theorems/ecb35cce-3dce-5917-98a3-25243c52d2fa

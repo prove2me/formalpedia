@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_91.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_ptX_add_smul
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.ptX_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:39:06.509776+00:00
 -- url     : https://prove2.me/theorems/dd91a4e9-8dc9-58c6-aaac-d8cad3cf040a

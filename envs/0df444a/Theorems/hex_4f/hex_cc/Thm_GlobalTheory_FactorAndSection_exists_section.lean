@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_cc.Thm_GlobalTheory_FactorAndSection_exists_section
 -- name    : GlobalTheory.FactorAndSection.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:41.703828+00:00
 -- url     : https://prove2.me/theorems/4fcc0db3-4185-57b6-9c0f-7d7a2a997e55

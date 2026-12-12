@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_22.Thm_GlobalTheory_TwFam_AdicSum_thickMap_fst
 -- name    : GlobalTheory.TwFam.AdicSum.thickMap_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:21.023026+00:00
 -- url     : https://prove2.me/theorems/cc2235a6-b2e7-541f-97e0-e63e046e9fd6

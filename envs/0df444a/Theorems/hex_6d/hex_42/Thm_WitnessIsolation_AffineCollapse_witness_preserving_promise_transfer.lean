@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_42.Thm_WitnessIsolation_AffineCollapse_witness_preserving_promise_transfer
 -- name    : WitnessIsolation.AffineCollapse.witness_preserving_promise_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:32:51.186439+00:00
 -- url     : https://prove2.me/theorems/6d42a6ee-15f3-49af-88dd-b7f54743ae1f

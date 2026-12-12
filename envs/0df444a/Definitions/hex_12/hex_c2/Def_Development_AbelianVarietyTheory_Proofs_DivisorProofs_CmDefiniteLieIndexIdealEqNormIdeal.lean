@@ -1,0 +1,40 @@
+-- Prove2me | Definitions.hex_12.hex_c2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CmDefiniteLieIndexIdealEqNormIdeal
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_CmDefiniteLieIndexIdealEqNormIdeal
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-12T13:33:16.911356+00:00
+-- url     : https://prove2.me/theorems/12c23b66-c3b5-5aad-8776-676ce0372327
+-- title:
+--   Cm Definite Lie Index Ideal Eq Norm Ideal
+-- statement:
+--   Definitions and structural lemmas for Cm Definite Lie Index Ideal Eq Norm Ideal, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CmDefiniteLieIndexIdealEqNormIdeal.lean
+
+import Mathlib
+import Definitions.hex_41.hex_3d.Def_Development_AbelianVarietyTheory_Definitions_Divisors_PointShiftSt
+import Definitions.hex_67.hex_74.Def_Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_InjectiveOfSumEq
+import Definitions.hex_bf.hex_cd.Def_Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_NonemptyPolAVGenericFibreWithLieBasis
+import Definitions.hex_a0.hex_36.Def_Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsUniqueDifferentialMonHomLieBasis
+import Definitions.hex_91.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsUniqueExtendRingOfIntegersHom
+import Definitions.hex_22.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional
+import Definitions.hex_0f.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ThetaUniformisationComplexAbelianVariety
+import Definitions.hex_cf.hex_86.Def_Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_LieAlgebraEigenDecompositionCMSignature
+import Definitions.hex_52.hex_54.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSelfDualLatticeCmHomomorphismsDefiniteStatement
+import Definitions.hex_d0.hex_3d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndexIdealRankOneTensorImageEqMapStatement
+import Definitions.hex_b5.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndexIdealMulConjEqGramDetSelfDualStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory NumberField IsDedekindDomain ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.GeometryOfNumbersTheory GlobalTheory GlobalTheory.CM GlobalTheory.FlatCM
+noncomputable section
+namespace GlobalTheory.FlatCM.IdealZero
+end GlobalTheory.FlatCM.IdealZero
+end
+
+

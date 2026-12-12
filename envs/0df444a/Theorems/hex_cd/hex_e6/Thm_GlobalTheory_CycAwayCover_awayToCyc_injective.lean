@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_e6.Thm_GlobalTheory_CycAwayCover_awayToCyc_injective
 -- name    : GlobalTheory.CycAwayCover.awayToCyc_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:32.332883+00:00
 -- url     : https://prove2.me/theorems/cde69333-5d75-5d31-94e4-598658de5f83

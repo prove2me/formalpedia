@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_31.Thm_GlobalTheory_FibreCorr_mem_fibreIdeal
 -- name    : GlobalTheory.FibreCorr.mem_fibreIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:50.595811+00:00
 -- url     : https://prove2.me/theorems/24311d32-d204-5865-b92a-f8b6bb411c19

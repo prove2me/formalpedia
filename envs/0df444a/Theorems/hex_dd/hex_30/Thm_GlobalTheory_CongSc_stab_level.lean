@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_30.Thm_GlobalTheory_CongSc_stab_level
 -- name    : GlobalTheory.CongSc.stab_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:07.320805+00:00
 -- url     : https://prove2.me/theorems/dd303ed6-d0fe-5000-8a55-31789f1cf204

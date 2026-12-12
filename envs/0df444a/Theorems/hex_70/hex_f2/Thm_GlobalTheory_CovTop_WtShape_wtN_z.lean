@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f2.Thm_GlobalTheory_CovTop_WtShape_wtN_z
 -- name    : GlobalTheory.CovTop.WtShape.wtN_z
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:02:56.786996+00:00
 -- url     : https://prove2.me/theorems/70f276c4-baa3-5629-adc2-9371149dbc75

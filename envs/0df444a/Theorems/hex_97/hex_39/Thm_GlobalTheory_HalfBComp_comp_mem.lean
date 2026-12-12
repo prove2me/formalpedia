@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_39.Thm_GlobalTheory_HalfBComp_comp_mem
 -- name    : GlobalTheory.HalfBComp.comp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:04.502678+00:00
 -- url     : https://prove2.me/theorems/97399a5e-24db-5610-8ff9-a1721e73a10a

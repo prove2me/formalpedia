@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e2.Thm_GlobalTheory_AbCoh_one_tmul_injective_field
 -- name    : GlobalTheory.AbCoh.one_tmul_injective_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:26.241584+00:00
 -- url     : https://prove2.me/theorems/0ee280e1-befa-5a04-ba89-a94c313ab03f

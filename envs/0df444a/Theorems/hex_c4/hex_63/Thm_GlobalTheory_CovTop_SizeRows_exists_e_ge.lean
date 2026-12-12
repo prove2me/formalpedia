@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_63.Thm_GlobalTheory_CovTop_SizeRows_exists_e_ge
 -- name    : GlobalTheory.CovTop.SizeRows.exists_e_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:35.59328+00:00
 -- url     : https://prove2.me/theorems/c4637c0f-ac56-5146-849e-3ae7037cbcb0

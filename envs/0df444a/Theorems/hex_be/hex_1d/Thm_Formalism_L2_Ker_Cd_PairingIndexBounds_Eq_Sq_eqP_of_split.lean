@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_1d.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Sq_eqP_of_split
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Sq.eqP_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:32.889485+00:00
 -- url     : https://prove2.me/theorems/be1da875-8677-50f8-9d48-fe8aaf75602c

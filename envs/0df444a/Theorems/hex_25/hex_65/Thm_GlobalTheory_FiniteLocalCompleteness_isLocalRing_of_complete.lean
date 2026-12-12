@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_65.Thm_GlobalTheory_FiniteLocalCompleteness_isLocalRing_of_complete
 -- name    : GlobalTheory.FiniteLocalCompleteness.isLocalRing_of_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:16.393061+00:00
 -- url     : https://prove2.me/theorems/2565af85-d3de-5c02-b7ee-3e4942f360fc

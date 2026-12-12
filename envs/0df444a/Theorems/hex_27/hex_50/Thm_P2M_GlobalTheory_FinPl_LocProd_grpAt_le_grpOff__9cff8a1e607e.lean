@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_50.Thm_P2M_GlobalTheory_FinPl_LocProd_grpAt_le_grpOff__9cff8a1e607e
 -- name    : P2M_GlobalTheory_FinPl_LocProd_grpAt_le_grpOff__9cff8a1e607e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:28.05002+00:00
 -- url     : https://prove2.me/theorems/2750a300-716e-537c-ac2f-6726dde453a1

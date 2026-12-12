@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_52.Thm_GlobalTheory_Desc_GenGlue_isDominant_of_spec
 -- name    : GlobalTheory.Desc.GenGlue.isDominant_of_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:12.276397+00:00
 -- url     : https://prove2.me/theorems/7c52cbbb-26b9-5430-8afe-835ea9752dc3

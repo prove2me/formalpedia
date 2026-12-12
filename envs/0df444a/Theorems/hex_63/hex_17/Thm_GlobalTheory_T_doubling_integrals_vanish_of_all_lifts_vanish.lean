@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_17.Thm_GlobalTheory_T_doubling_integrals_vanish_of_all_lifts_vanish
 -- name    : GlobalTheory.T.doubling_integrals_vanish_of_all_lifts_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:34:31.784498+00:00
 -- url     : https://prove2.me/theorems/63171917-437e-5b04-83b7-3895f96a6995

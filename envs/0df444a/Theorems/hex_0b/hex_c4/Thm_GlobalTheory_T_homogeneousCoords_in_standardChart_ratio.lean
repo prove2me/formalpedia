@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c4.Thm_GlobalTheory_T_homogeneousCoords_in_standardChart_ratio
 -- name    : GlobalTheory.T.homogeneousCoords_in_standardChart_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:28:54.029323+00:00
 -- url     : https://prove2.me/theorems/0bc46822-be71-5ab4-90d7-2e9ccc0e0c3e

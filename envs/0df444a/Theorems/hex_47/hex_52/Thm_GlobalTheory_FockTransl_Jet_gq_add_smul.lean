@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_52.Thm_GlobalTheory_FockTransl_Jet_gq_add_smul
 -- name    : GlobalTheory.FockTransl.Jet.gq_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:28:35.825981+00:00
 -- url     : https://prove2.me/theorems/4752a42e-1859-58ce-9ef9-90040a545904

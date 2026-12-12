@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a9.Thm_GlobalTheory_EtaleAtDescent_mem_etaleLocus_of_flat
 -- name    : GlobalTheory.EtaleAtDescent.mem_etaleLocus_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:30.715242+00:00
 -- url     : https://prove2.me/theorems/aea9db0b-29f0-5489-bee4-e3a19d5eebb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_89.Thm_GlobalTheory_FrameLat_seamGL_stdAt
 -- name    : GlobalTheory.FrameLat.seamGL_stdAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:59:06.57302+00:00
 -- url     : https://prove2.me/theorems/688992b5-d8be-5f82-a6dc-a7af714e29ab

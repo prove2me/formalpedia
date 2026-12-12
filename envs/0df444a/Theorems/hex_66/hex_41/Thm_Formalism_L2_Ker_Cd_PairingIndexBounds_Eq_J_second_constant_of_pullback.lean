@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_41.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_second_constant_of_pullback
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.second_constant_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:05:34.797266+00:00
 -- url     : https://prove2.me/theorems/6641e2fe-7ff1-537a-9135-c7d1c15ef804

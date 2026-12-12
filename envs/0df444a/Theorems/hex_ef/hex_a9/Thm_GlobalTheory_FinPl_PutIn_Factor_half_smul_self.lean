@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a9.Thm_GlobalTheory_FinPl_PutIn_Factor_half_smul_self
 -- name    : GlobalTheory.FinPl.PutIn.Factor.half_smul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:19:39.052371+00:00
 -- url     : https://prove2.me/theorems/efa9fa83-9a4f-57fb-a508-e3d5cdb3f677

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e3.Thm_GlobalTheory_CosetOrth_valued_finMat_le_one_of_mem_openOff
 -- name    : GlobalTheory.CosetOrth.valued_finMat_le_one_of_mem_openOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:40:36.915179+00:00
 -- url     : https://prove2.me/theorems/2ce39700-9127-5009-ad88-9b93e482ea8d

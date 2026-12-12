@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_29.Thm_GlobalTheory_EigSplit_alongEig
 -- name    : GlobalTheory.EigSplit.alongEig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:27:21.731104+00:00
 -- url     : https://prove2.me/theorems/7429a0e3-7fa8-5ae7-a025-775bd6f27ceb

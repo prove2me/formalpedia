@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b0.Thm_GlobalTheory_DblBox_loB_tw
 -- name    : GlobalTheory.DblBox.loB_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:00.91251+00:00
 -- url     : https://prove2.me/theorems/62b01bc0-80a1-54fc-9202-755e12e818a9

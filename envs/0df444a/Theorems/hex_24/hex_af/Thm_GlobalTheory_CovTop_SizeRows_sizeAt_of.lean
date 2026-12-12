@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_af.Thm_GlobalTheory_CovTop_SizeRows_sizeAt_of
 -- name    : GlobalTheory.CovTop.SizeRows.sizeAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:51:44.443157+00:00
 -- url     : https://prove2.me/theorems/24af3468-847d-5eae-aac6-65ae0919d047

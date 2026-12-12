@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_5e.Thm_GlobalTheory_T_birigidified_lift_pullback_one_prod_endomorphism
 -- name    : GlobalTheory.T.birigidified_lift_pullback_one_prod_endomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:17:40.278305+00:00
 -- url     : https://prove2.me/theorems/dc5ee6e7-1d17-5ebe-8a78-1396081cb9e7

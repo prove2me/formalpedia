@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_93.Thm_GlobalTheory_CompanionTheory_TwY_ThInv_adjH_sg
 -- name    : GlobalTheory.CompanionTheory.TwY.ThInv.adjH_sg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:48:23.705418+00:00
 -- url     : https://prove2.me/theorems/63933965-326f-50c7-9d47-114739496096

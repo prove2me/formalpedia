@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_6c.Thm_GlobalTheory_Desc_CommonChart_exists_ff
 -- name    : GlobalTheory.Desc.CommonChart.exists_ff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:25:45.507288+00:00
 -- url     : https://prove2.me/theorems/416cde0b-bc33-53c7-b75e-fd8cb8dc22bb

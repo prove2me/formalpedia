@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a8.Thm_GlobalTheory_Desc_UAgree_one_agree
 -- name    : GlobalTheory.Desc.UAgree.one_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:18.575564+00:00
 -- url     : https://prove2.me/theorems/8ca8b734-0e86-56dd-b111-b8b5f353210f

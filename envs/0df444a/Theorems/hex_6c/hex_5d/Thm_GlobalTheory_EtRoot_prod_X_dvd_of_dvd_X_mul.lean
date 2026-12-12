@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_5d.Thm_GlobalTheory_EtRoot_prod_X_dvd_of_dvd_X_mul
 -- name    : GlobalTheory.EtRoot.prod_X_dvd_of_dvd_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:24:20.574241+00:00
 -- url     : https://prove2.me/theorems/6c5d4f9b-aca4-5f76-8bc1-339b430a03ab

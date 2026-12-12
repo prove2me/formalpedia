@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_aa.Thm_GlobalTheory_MumCmp_Point_cK_add
 -- name    : GlobalTheory.MumCmp.Point.cK_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:37:29.142185+00:00
 -- url     : https://prove2.me/theorems/08aaa00d-f4a7-53c8-b17d-9841142270bc

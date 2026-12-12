@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_02.Thm_GlobalTheory_HalfBComp_halfB_mem_locP
 -- name    : GlobalTheory.HalfBComp.halfB_mem_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:10.955183+00:00
 -- url     : https://prove2.me/theorems/ce026d72-126c-509d-b03b-b853855e8b53

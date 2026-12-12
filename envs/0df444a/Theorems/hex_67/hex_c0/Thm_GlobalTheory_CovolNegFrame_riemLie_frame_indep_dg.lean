@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c0.Thm_GlobalTheory_CovolNegFrame_riemLie_frame_indep_dg
 -- name    : GlobalTheory.CovolNegFrame.riemLie_frame_indep_dg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:37:03.900614+00:00
 -- url     : https://prove2.me/theorems/67c08be2-fd0c-592c-bf6d-f4b83821db48

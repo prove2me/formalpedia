@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ce.Thm_GlobalTheory_Desc_FlatLin_gen_map
 -- name    : GlobalTheory.Desc.FlatLin.gen_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:24.093149+00:00
 -- url     : https://prove2.me/theorems/12cef3c8-8f99-5a92-b013-91a0c9c9355a

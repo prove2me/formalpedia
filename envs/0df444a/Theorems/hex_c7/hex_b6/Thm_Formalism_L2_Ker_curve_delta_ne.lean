@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b6.Thm_Formalism_L2_Ker_curve_delta_ne
 -- name    : Formalism.L2.Ker.curve_delta_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:32.098094+00:00
 -- url     : https://prove2.me/theorems/c7b6c38c-6b1e-511a-977e-02ec4e8b8c89

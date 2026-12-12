@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_1b.Thm_GlobalTheory_FinPl_MovesEntries_infPart_pair
 -- name    : GlobalTheory.FinPl.MovesEntries.infPart_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:10.251549+00:00
 -- url     : https://prove2.me/theorems/cb1b52af-eaea-5cad-afcf-95a73c2a45cf

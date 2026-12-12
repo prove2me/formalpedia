@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_7a.Thm_GlobalTheory_EtaleAtDescent_exists_etale_spec
 -- name    : GlobalTheory.EtaleAtDescent.exists_etale_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:02.83578+00:00
 -- url     : https://prove2.me/theorems/c57a6643-dd28-58b0-9e07-a91b577c31a0

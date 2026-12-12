@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_76.Thm_GlobalTheory_CoordsOrigin_OriginCoordinatesAdd_isLocalRing_tsz
 -- name    : GlobalTheory.CoordsOrigin.OriginCoordinatesAdd.isLocalRing_tsz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:48:43.639172+00:00
 -- url     : https://prove2.me/theorems/b3763cbb-6a81-5d57-9547-43837545f44f

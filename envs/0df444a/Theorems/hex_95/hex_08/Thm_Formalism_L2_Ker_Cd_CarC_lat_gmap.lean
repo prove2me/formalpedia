@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_08.Thm_Formalism_L2_Ker_Cd_CarC_lat_gmap
 -- name    : Formalism.L2.Ker.Cd.CarC.lat_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:08:33.215172+00:00
 -- url     : https://prove2.me/theorems/95087252-c82a-57ba-a668-027a66e56b47

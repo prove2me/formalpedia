@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c8.Thm_GlobalTheory_Desc_UAgree_gen_mul
 -- name    : GlobalTheory.Desc.UAgree.gen_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:10.612131+00:00
 -- url     : https://prove2.me/theorems/5dc8202f-6a79-5bba-b4c2-269c08158108

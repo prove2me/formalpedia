@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_79.Thm_GlobalTheory_Desc_SqLin_main
 -- name    : GlobalTheory.Desc.SqLin.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:53:40.291728+00:00
 -- url     : https://prove2.me/theorems/c8791e0a-d2b2-593b-9c85-b7810eec6740

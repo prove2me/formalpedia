@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_2c.Thm_GlobalTheory_GlueProj_cls_polShape
 -- name    : GlobalTheory.GlueProj.cls_polShape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:04.478062+00:00
 -- url     : https://prove2.me/theorems/1f2c592e-54d3-51f1-8a52-671a2e61e399

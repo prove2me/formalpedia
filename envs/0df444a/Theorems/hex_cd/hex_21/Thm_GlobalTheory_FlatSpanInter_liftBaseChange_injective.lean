@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_21.Thm_GlobalTheory_FlatSpanInter_liftBaseChange_injective
 -- name    : GlobalTheory.FlatSpanInter.liftBaseChange_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:48.987057+00:00
 -- url     : https://prove2.me/theorems/cd213870-c166-52a0-9111-06a4e0bab630

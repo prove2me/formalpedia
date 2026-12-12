@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_d7.Thm_GlobalTheory_GermSpread_exists_basicOpen_germ_ne_zero
 -- name    : GlobalTheory.GermSpread.exists_basicOpen_germ_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:30.490881+00:00
 -- url     : https://prove2.me/theorems/aed737f6-604b-53f7-bbb7-c5f1d79e30c4

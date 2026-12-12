@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_3c.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_exists_integral_finite_twKer_Lc
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.exists_integral_finite_twKer_Lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:18.445968+00:00
 -- url     : https://prove2.me/theorems/673cd388-7bf3-532d-afc7-8cd750f5afbc

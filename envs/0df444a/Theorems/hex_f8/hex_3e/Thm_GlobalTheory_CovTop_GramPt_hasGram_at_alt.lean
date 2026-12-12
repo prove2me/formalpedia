@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_3e.Thm_GlobalTheory_CovTop_GramPt_hasGram_at_alt
 -- name    : GlobalTheory.CovTop.GramPt.hasGram_at_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:41:11.020563+00:00
 -- url     : https://prove2.me/theorems/f83e0e1b-9e65-53c1-921b-fb3dac41b402

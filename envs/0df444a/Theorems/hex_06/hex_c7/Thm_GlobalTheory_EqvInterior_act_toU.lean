@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_c7.Thm_GlobalTheory_EqvInterior_act_toU
 -- name    : GlobalTheory.EqvInterior.act_toU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:16:14.187814+00:00
 -- url     : https://prove2.me/theorems/06c7e170-6075-5ab0-b5cc-2a76c6b7f02d

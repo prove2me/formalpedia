@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_de.Thm_GlobalTheory_FinPlMovesLoc_latV_mono
 -- name    : GlobalTheory.FinPlMovesLoc.latV_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:45.331336+00:00
 -- url     : https://prove2.me/theorems/6cdebc5c-a667-5e36-984f-bc1d0f17e93d

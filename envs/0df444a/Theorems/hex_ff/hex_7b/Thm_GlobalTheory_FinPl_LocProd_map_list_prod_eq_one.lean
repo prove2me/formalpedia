@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_7b.Thm_GlobalTheory_FinPl_LocProd_map_list_prod_eq_one
 -- name    : GlobalTheory.FinPl.LocProd.map_list_prod_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:22.807373+00:00
 -- url     : https://prove2.me/theorems/ff7b33c9-fb14-50ec-a9b2-947a2bc09238

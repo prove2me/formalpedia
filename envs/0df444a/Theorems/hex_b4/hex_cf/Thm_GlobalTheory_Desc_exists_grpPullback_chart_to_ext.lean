@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_cf.Thm_GlobalTheory_Desc_exists_grpPullback_chart_to_ext
 -- name    : GlobalTheory.Desc.exists_grpPullback_chart_to_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:45.148679+00:00
 -- url     : https://prove2.me/theorems/b4cf08da-c9c0-523f-8974-95c9d35bb4b9

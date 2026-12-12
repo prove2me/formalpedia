@@ -66203,9 +66203,9 @@
 {"parent": "GRHLean.IsPartner.right_mul", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "GRHLean.IsPartner.right_mul", "child": "GRHLeanT370", "via": ["solution", "statement"]}
 {"parent": "GRHLean.IsPartner.right_mul", "child": "GRHLeanT377", "via": ["solution", "statement"]}
-{"parent": "GaussRepeaterNoGo.lemma_5", "child": "GaussEITomo_Phase", "via": ["statement"]}
-{"parent": "GaussRepeaterNoGo.lemma_5", "child": "GaussRepeaterNoGo_FracExt", "via": ["statement"]}
-{"parent": "GaussRepeaterNoGo.lemma_5", "child": "GaussRepeaterNoGo_PhaseSpace", "via": ["statement"]}
+{"parent": "GaussRepeaterNoGo.lemma_5", "child": "GaussEITomo_Phase", "via": ["solution", "statement"]}
+{"parent": "GaussRepeaterNoGo.lemma_5", "child": "GaussRepeaterNoGo_FracExt", "via": ["solution", "statement"]}
+{"parent": "GaussRepeaterNoGo.lemma_5", "child": "GaussRepeaterNoGo_PhaseSpace", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4665", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GRHLean.relLength_iInf_le", "child": "GRHLeanT366", "via": ["solution", "statement"]}
 {"parent": "GRHLean.relLength_iInf_le", "child": "GRHLeanT339", "via": ["solution", "statement"]}
@@ -69102,8 +69102,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4799", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2309", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "FermiLindbladLearn.proposition_F_3", "child": "FermiLindbladLearn_Generator", "via": ["statement"]}
-{"parent": "GaussRepeaterNoGo.lemma_4", "child": "GaussRepeaterNoGo_FracExt", "via": ["statement"]}
-{"parent": "GaussRepeaterNoGo.lemma_4", "child": "GaussRepeaterNoGo_GaussOpQCM", "via": ["statement"]}
+{"parent": "GaussRepeaterNoGo.lemma_4", "child": "GaussRepeaterNoGo_FracExt", "via": ["solution", "statement"]}
+{"parent": "GaussRepeaterNoGo.lemma_4", "child": "GaussRepeaterNoGo_GaussOpQCM", "via": ["solution", "statement"]}
 {"parent": "DeFinettiAnyDist.theorem_1", "child": "DeFinettiAnyDist_AlmostIID", "via": ["statement"]}
 {"parent": "DeFinettiAnyDist.theorem_1", "child": "DeFinettiAnyDist_Basic", "via": ["statement"]}
 {"parent": "DeFinettiAnyDist.theorem_1", "child": "DeFinettiAnyDist_PureSetting", "via": ["statement"]}

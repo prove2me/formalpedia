@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f3.Thm_P2M_GlobalTheory_GenericHomField_map_mul__461d4ea84bcc
 -- name    : P2M_GlobalTheory_GenericHomField_map_mul__461d4ea84bcc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:01.94027+00:00
 -- url     : https://prove2.me/theorems/d5f3db84-8694-51bb-b2b1-7abbe2c9c083

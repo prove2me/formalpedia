@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a1.Thm_GlobalTheory_CongStdLoc_one_notMem
 -- name    : GlobalTheory.CongStdLoc.one_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:58.423218+00:00
 -- url     : https://prove2.me/theorems/5aa12ac7-72e3-5e7b-8f83-426783722016

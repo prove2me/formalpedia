@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b3.Thm_GlobalTheory_FrameAut_VecProj_exists_autRep_projection
 -- name    : GlobalTheory.FrameAut.VecProj.exists_autRep_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:01:10.651626+00:00
 -- url     : https://prove2.me/theorems/c0b39f73-eb5d-5a4f-a153-61b1f052dffd

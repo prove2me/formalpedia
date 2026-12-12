@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a5.Thm_GlobalTheory_FrameRead_scalar_eq
 -- name    : GlobalTheory.FrameRead.scalar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:54.24167+00:00
 -- url     : https://prove2.me/theorems/17a51ca6-8150-5d22-af95-fabe5766f9ce

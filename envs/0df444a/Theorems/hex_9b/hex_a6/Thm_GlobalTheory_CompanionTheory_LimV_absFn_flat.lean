@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a6.Thm_GlobalTheory_CompanionTheory_LimV_absFn_flat
 -- name    : GlobalTheory.CompanionTheory.LimV.absFn_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:39.581239+00:00
 -- url     : https://prove2.me/theorems/9ba62afe-221e-596e-abc3-4a83d080a7aa

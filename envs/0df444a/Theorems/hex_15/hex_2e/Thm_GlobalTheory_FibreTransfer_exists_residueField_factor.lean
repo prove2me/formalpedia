@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_2e.Thm_GlobalTheory_FibreTransfer_exists_residueField_factor
 -- name    : GlobalTheory.FibreTransfer.exists_residueField_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:15.810616+00:00
 -- url     : https://prove2.me/theorems/152eceb4-6225-5a94-b882-7ee3392a467e

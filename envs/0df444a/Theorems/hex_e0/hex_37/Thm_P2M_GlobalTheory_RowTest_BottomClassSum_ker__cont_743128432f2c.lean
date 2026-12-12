@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_37.Thm_P2M_GlobalTheory_RowTest_BottomClassSum_ker__cont_743128432f2c
 -- name    : P2M_GlobalTheory_RowTest_BottomClassSum_ker__cont_743128432f2c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:09.362672+00:00
 -- url     : https://prove2.me/theorems/e0375838-9467-5654-88a6-3fe1d77afaf7

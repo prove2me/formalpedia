@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_06.Thm_GlobalTheory_CycAwayQProj_isQProjOver_comp_spMap
 -- name    : GlobalTheory.CycAwayQProj.isQProjOver_comp_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:42.191007+00:00
 -- url     : https://prove2.me/theorems/ab06c5f4-c873-5da9-abd6-86542c9ebb35

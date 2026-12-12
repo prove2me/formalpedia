@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_67.Thm_GlobalTheory_FlatSpanInter_spanBy_algebraMap_eq
 -- name    : GlobalTheory.FlatSpanInter.spanBy_algebraMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:57.910116+00:00
 -- url     : https://prove2.me/theorems/8c67c107-327b-5e66-9640-35e9cd1883e7

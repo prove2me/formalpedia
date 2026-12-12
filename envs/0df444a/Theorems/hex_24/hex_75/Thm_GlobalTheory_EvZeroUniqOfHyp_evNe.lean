@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_75.Thm_GlobalTheory_EvZeroUniqOfHyp_evNe
 -- name    : GlobalTheory.EvZeroUniqOfHyp.evNe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:43.765169+00:00
 -- url     : https://prove2.me/theorems/247528ea-54ba-58ad-b05f-cadcdb534b41

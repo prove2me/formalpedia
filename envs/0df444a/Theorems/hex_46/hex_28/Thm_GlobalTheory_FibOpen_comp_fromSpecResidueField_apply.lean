@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_28.Thm_GlobalTheory_FibOpen_comp_fromSpecResidueField_apply
 -- name    : GlobalTheory.FibOpen.comp_fromSpecResidueField_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:47.71747+00:00
 -- url     : https://prove2.me/theorems/4628d931-2820-5790-98d6-4e7f086b006b

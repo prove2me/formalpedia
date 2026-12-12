@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_58.Thm_GlobalTheory_DiagHeisFourier_trace_dot_pairing_eq_quadratic
 -- name    : GlobalTheory.DiagHeisFourier.trace_dot_pairing_eq_quadratic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:02.269276+00:00
 -- url     : https://prove2.me/theorems/f658b5ce-a884-5e39-bfa9-0b927cf4b574

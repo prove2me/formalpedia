@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_cb.Thm_GlobalTheory_Desc_UnionFib_alpha_comp
 -- name    : GlobalTheory.Desc.UnionFib.alpha_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:58.767136+00:00
 -- url     : https://prove2.me/theorems/8bcb5d44-1869-5462-9258-92179551f819

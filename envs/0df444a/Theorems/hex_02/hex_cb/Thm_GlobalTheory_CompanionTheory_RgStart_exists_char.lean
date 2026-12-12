@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_cb.Thm_GlobalTheory_CompanionTheory_RgStart_exists_char
 -- name    : GlobalTheory.CompanionTheory.RgStart.exists_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:12.354728+00:00
 -- url     : https://prove2.me/theorems/02cbbb77-ce5a-5967-ab94-1f36418ed519

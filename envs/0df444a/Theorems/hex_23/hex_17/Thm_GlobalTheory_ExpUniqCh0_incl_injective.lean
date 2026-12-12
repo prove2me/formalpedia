@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_17.Thm_GlobalTheory_ExpUniqCh0_incl_injective
 -- name    : GlobalTheory.ExpUniqCh0.incl_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:19:36.684504+00:00
 -- url     : https://prove2.me/theorems/2317d3c1-dc06-5930-b864-0c794153adfc

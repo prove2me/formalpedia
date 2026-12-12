@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6f.Thm_GlobalTheory_GenCxPt_exists_frPt_ptF_eq_genPt
 -- name    : GlobalTheory.GenCxPt.exists_frPt_ptF_eq_genPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:51:34.055172+00:00
 -- url     : https://prove2.me/theorems/726fedfb-933e-5d3c-85aa-5df263b7608a

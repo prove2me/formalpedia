@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f8.Thm_GlobalTheory_Desc_GrSpec_genMem
 -- name    : GlobalTheory.Desc.GrSpec.genMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:00.475242+00:00
 -- url     : https://prove2.me/theorems/06f85e99-e084-51ce-b21f-71bda48676b5

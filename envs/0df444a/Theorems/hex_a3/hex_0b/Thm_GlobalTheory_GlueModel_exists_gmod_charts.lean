@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_0b.Thm_GlobalTheory_GlueModel_exists_gmod_charts
 -- name    : GlobalTheory.GlueModel.exists_gmod_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:31:34.149744+00:00
 -- url     : https://prove2.me/theorems/a30b7f1d-8b47-500c-a4cf-81a40c3752bf

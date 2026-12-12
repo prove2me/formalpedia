@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a8.Thm_GlobalTheory_DomBal_exists_pos_form
 -- name    : GlobalTheory.DomBal.exists_pos_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:57.992568+00:00
 -- url     : https://prove2.me/theorems/97a8547d-855e-5a69-a9c4-8a59803f1989

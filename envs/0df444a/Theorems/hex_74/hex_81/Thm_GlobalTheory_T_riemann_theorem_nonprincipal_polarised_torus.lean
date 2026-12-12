@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_81.Thm_GlobalTheory_T_riemann_theorem_nonprincipal_polarised_torus
 -- name    : GlobalTheory.T.riemann_theorem_nonprincipal_polarised_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:05.907948+00:00
 -- url     : https://prove2.me/theorems/7481e9ba-6332-5643-90a9-4129382ec6c2

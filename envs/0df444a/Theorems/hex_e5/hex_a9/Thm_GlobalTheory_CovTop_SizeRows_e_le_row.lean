@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a9.Thm_GlobalTheory_CovTop_SizeRows_e_le_row
 -- name    : GlobalTheory.CovTop.SizeRows.e_le_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:45.176934+00:00
 -- url     : https://prove2.me/theorems/e5a93d03-e25b-5c44-a167-e423f4c4072c

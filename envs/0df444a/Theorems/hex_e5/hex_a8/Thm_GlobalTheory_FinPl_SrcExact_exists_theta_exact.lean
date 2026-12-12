@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a8.Thm_GlobalTheory_FinPl_SrcExact_exists_theta_exact
 -- name    : GlobalTheory.FinPl.SrcExact.exists_theta_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:12:07.951233+00:00
 -- url     : https://prove2.me/theorems/e5a8eda5-77a2-524f-a812-e349146541e7

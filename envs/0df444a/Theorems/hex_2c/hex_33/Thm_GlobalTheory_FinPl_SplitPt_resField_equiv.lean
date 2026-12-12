@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_33.Thm_GlobalTheory_FinPl_SplitPt_resField_equiv
 -- name    : GlobalTheory.FinPl.SplitPt.resField_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:32:12.195479+00:00
 -- url     : https://prove2.me/theorems/2c33c14b-d6d4-5153-bf85-cabf8376dc90

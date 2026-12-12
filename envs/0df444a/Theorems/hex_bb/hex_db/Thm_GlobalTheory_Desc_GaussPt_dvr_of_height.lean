@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_db.Thm_GlobalTheory_Desc_GaussPt_dvr_of_height
 -- name    : GlobalTheory.Desc.GaussPt.dvr_of_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:30.417336+00:00
 -- url     : https://prove2.me/theorems/bbdb8e74-f396-53b4-8cc5-fe2f980f1b0d

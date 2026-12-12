@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_cf.Thm_Formalism_MainNotions_Proposition5Numerics_restValBdG
 -- name    : Formalism.MainNotions.Proposition5Numerics.restValBdG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:14:18.150261+00:00
 -- url     : https://prove2.me/theorems/98cf9b1a-7996-514c-b170-8061a7296ba8

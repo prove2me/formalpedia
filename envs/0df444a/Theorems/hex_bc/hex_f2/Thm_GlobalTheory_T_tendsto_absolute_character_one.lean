@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f2.Thm_GlobalTheory_T_tendsto_absolute_character_one
 -- name    : GlobalTheory.T.tendsto_absolute_character_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:48:22.711802+00:00
 -- url     : https://prove2.me/theorems/bcf211e0-e70c-5849-89e9-26448566dc53

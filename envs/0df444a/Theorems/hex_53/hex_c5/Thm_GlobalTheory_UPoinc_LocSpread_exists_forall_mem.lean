@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_c5.Thm_GlobalTheory_UPoinc_LocSpread_exists_forall_mem
 -- name    : GlobalTheory.UPoinc.LocSpread.exists_forall_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:18.154873+00:00
 -- url     : https://prove2.me/theorems/53c530e0-6e29-560b-8bd1-46b847c03df7

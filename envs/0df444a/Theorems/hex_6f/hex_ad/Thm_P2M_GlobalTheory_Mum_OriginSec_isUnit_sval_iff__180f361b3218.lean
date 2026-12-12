@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ad.Thm_P2M_GlobalTheory_Mum_OriginSec_isUnit_sval_iff__180f361b3218
 -- name    : P2M_GlobalTheory_Mum_OriginSec_isUnit_sval_iff__180f361b3218
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:40:00.520384+00:00
 -- url     : https://prove2.me/theorems/6fadc6ea-3f0d-55d0-af5e-5e7339611e2e

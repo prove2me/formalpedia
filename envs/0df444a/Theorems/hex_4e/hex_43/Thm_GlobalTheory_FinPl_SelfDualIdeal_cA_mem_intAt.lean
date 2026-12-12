@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_43.Thm_GlobalTheory_FinPl_SelfDualIdeal_cA_mem_intAt
 -- name    : GlobalTheory.FinPl.SelfDualIdeal.cA_mem_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:24:11.683432+00:00
 -- url     : https://prove2.me/theorems/4e43e36e-9add-507a-8a3a-2cf5a57686c8

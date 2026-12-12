@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_fa.Thm_GlobalTheory_FibreCorr_pow_le_approxIdeal
 -- name    : GlobalTheory.FibreCorr.pow_le_approxIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:23.453903+00:00
 -- url     : https://prove2.me/theorems/34fa23df-bbb4-52e8-99d5-c3d508044be9

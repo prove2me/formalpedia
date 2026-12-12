@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f1.Thm_GlobalTheory_ArchWeil_pair_eq_of_arch
 -- name    : GlobalTheory.ArchWeil.pair_eq_of_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:55.198981+00:00
 -- url     : https://prove2.me/theorems/3bf15fa6-d91d-56a6-b5c8-1fff512c4005

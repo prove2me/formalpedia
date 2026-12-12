@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_4a.Thm_GlobalTheory_Fam_Inhab_not_isStdFr_neg
 -- name    : GlobalTheory.Fam.Inhab.not_isStdFr_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:54.503711+00:00
 -- url     : https://prove2.me/theorems/714a7adf-4e2a-5e8a-82a8-22207b8ef599

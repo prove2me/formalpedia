@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_bc.Thm_GlobalTheory_SubsetVecs_prodD_empty
 -- name    : GlobalTheory.SubsetVecs.prodD_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:25:48.0221+00:00
 -- url     : https://prove2.me/theorems/69bc3246-9d77-5fb4-8e81-77237021f537

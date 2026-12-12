@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_28.Thm_GlobalTheory_FinPl_MovesEntries_map_mulVec_single
 -- name    : GlobalTheory.FinPl.MovesEntries.map_mulVec_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:15.469408+00:00
 -- url     : https://prove2.me/theorems/79284969-6d03-506b-9716-b4bc6fcde68f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_da.Thm_GlobalTheory_HTLocSim_exists_sympLev_pull
 -- name    : GlobalTheory.HTLocSim.exists_sympLev_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:55.248786+00:00
 -- url     : https://prove2.me/theorems/28da9343-188c-5182-971c-4bdf6617eac0

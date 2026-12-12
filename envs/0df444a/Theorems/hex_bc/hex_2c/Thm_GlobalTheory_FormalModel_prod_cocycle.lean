@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_2c.Thm_GlobalTheory_FormalModel_prod_cocycle
 -- name    : GlobalTheory.FormalModel.prod_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:45.389582+00:00
 -- url     : https://prove2.me/theorems/bc2c9a58-a3df-58e2-9f6d-49129041ec2c

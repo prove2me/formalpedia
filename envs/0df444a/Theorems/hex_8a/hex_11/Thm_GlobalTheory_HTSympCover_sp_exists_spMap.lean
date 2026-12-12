@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_11.Thm_GlobalTheory_HTSympCover_sp_exists_spMap
 -- name    : GlobalTheory.HTSympCover.sp_exists_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:19.565989+00:00
 -- url     : https://prove2.me/theorems/8a11b188-2b4d-505c-8b56-53bc2085ce89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d2.Thm_GlobalTheory_UMin_PrimCmp_esymm_map_mul
 -- name    : GlobalTheory.UMin.PrimCmp.esymm_map_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:31:10.773751+00:00
 -- url     : https://prove2.me/theorems/1bd23eb2-6bf4-596f-b5c5-0411c903e9a1

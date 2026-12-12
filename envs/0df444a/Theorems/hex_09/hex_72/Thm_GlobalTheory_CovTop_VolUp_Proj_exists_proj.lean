@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_72.Thm_GlobalTheory_CovTop_VolUp_Proj_exists_proj
 -- name    : GlobalTheory.CovTop.VolUp.Proj.exists_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:26:48.087855+00:00
 -- url     : https://prove2.me/theorems/0972cc7b-8907-5296-a459-e9b3777049c6

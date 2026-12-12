@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_42.Thm_GlobalTheory_EigSplit_twist_eq
 -- name    : GlobalTheory.EigSplit.twist_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:20:15.163134+00:00
 -- url     : https://prove2.me/theorems/6342a674-67c8-5b8f-90e5-42e96a7d7606

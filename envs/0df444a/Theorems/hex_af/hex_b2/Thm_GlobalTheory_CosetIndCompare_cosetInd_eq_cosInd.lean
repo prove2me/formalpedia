@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b2.Thm_GlobalTheory_CosetIndCompare_cosetInd_eq_cosInd
 -- name    : GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:49:06.432537+00:00
 -- url     : https://prove2.me/theorems/afb293c7-bf34-52e6-978a-f2b183d87c0f

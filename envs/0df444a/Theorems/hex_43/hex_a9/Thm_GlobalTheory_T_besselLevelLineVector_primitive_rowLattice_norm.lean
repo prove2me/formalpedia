@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a9.Thm_GlobalTheory_T_besselLevelLineVector_primitive_rowLattice_norm
 -- name    : GlobalTheory.T.besselLevelLineVector_primitive_rowLattice_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:08:56.437645+00:00
 -- url     : https://prove2.me/theorems/43a94f8b-8d19-5011-8cf8-fd82eae7547b

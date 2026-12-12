@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_55.Thm_GlobalTheory_GlueGrpLaw_unit_compat
 -- name    : GlobalTheory.GlueGrpLaw.unit_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:17.987691+00:00
 -- url     : https://prove2.me/theorems/7c5514ca-cf39-5e1a-b405-15d155c00f51

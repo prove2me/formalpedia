@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_fc.Thm_GlobalTheory_CechKS_tanFn_eq
 -- name    : GlobalTheory.CechKS.tanFn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:24.571033+00:00
 -- url     : https://prove2.me/theorems/c8fcc220-fac9-5a3f-95c2-766752619ba3

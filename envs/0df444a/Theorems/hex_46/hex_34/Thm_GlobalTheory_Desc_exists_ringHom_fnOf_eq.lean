@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_34.Thm_GlobalTheory_Desc_exists_ringHom_fnOf_eq
 -- name    : GlobalTheory.Desc.exists_ringHom_fnOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:03.412209+00:00
 -- url     : https://prove2.me/theorems/4634118a-c75a-572e-8a81-afe399c8c0f9

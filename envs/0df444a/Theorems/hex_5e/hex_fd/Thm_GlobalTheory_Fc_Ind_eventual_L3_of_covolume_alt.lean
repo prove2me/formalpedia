@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_fd.Thm_GlobalTheory_Fc_Ind_eventual_L3_of_covolume_alt
 -- name    : GlobalTheory.Fc.Ind.eventual_L3_of_covolume_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:00.960199+00:00
 -- url     : https://prove2.me/theorems/5efd836c-9c12-5747-a2d9-aa50884abd8b

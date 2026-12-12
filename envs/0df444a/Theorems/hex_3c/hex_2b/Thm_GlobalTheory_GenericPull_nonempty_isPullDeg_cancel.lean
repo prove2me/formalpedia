@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_2b.Thm_GlobalTheory_GenericPull_nonempty_isPullDeg_cancel
 -- name    : GlobalTheory.GenericPull.nonempty_isPullDeg_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:41.716675+00:00
 -- url     : https://prove2.me/theorems/3c2b73bd-e817-5cc4-9592-422ca3db8431

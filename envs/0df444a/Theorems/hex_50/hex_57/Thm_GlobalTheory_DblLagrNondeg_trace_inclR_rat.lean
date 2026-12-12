@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_57.Thm_GlobalTheory_DblLagrNondeg_trace_inclR_rat
 -- name    : GlobalTheory.DblLagrNondeg.trace_inclR_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:55.878868+00:00
 -- url     : https://prove2.me/theorems/5057bbad-f4cf-5cc6-9eec-1bf1fa3e8554

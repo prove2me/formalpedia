@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_95.Thm_GlobalTheory_HTSheaf_exists_omVal_eq
 -- name    : GlobalTheory.HTSheaf.exists_omVal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:02.394535+00:00
 -- url     : https://prove2.me/theorems/f5950715-fb34-5901-bac2-094e0139a17c

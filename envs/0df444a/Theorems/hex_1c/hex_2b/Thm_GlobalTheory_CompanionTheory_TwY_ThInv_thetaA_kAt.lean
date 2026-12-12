@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_2b.Thm_GlobalTheory_CompanionTheory_TwY_ThInv_thetaA_kAt
 -- name    : GlobalTheory.CompanionTheory.TwY.ThInv.thetaA_kAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:20.858817+00:00
 -- url     : https://prove2.me/theorems/1c2bfbb0-7c49-5cb9-9eac-0353e9c8e1c8

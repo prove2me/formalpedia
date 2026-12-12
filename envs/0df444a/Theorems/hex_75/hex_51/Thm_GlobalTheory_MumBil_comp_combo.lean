@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_51.Thm_GlobalTheory_MumBil_comp_combo
 -- name    : GlobalTheory.MumBil.comp_combo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:12:58.594307+00:00
 -- url     : https://prove2.me/theorems/75516904-59e3-52bf-976b-7c55f6a1dbca

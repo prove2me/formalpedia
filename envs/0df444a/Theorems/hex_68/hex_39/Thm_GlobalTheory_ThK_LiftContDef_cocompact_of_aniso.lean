@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_39.Thm_GlobalTheory_ThK_LiftContDef_cocompact_of_aniso
 -- name    : GlobalTheory.ThK.LiftContDef.cocompact_of_aniso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:31:24.005355+00:00
 -- url     : https://prove2.me/theorems/68391a81-eae8-5c60-b700-d82a788992e9

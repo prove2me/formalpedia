@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f2.Thm_GlobalTheory_FamChars_eta_unr_alt
 -- name    : GlobalTheory.FamChars.eta_unr_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:10.200482+00:00
 -- url     : https://prove2.me/theorems/43f25736-1c46-5517-a60c-0894b4020dfd

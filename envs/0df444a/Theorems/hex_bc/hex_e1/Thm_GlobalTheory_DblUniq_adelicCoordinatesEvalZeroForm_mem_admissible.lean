@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e1.Thm_GlobalTheory_DblUniq_adelicCoordinatesEvalZeroForm_mem_admissible
 -- name    : GlobalTheory.DblUniq.adelicCoordinatesEvalZeroForm_mem_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:51.605152+00:00
 -- url     : https://prove2.me/theorems/bce114fb-39dc-5e77-b9e2-e35a6fcd4fa5

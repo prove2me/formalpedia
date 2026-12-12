@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ca.Thm_GlobalTheory_CovTop_DefSizes_spread_le
 -- name    : GlobalTheory.CovTop.DefSizes.spread_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:35.753363+00:00
 -- url     : https://prove2.me/theorems/40ca8302-ff92-5c7d-81cb-3461736291d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_cb.Thm_GlobalTheory_Desc_locus_rat
 -- name    : GlobalTheory.Desc.locus_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:25.449389+00:00
 -- url     : https://prove2.me/theorems/82cbc21b-8f92-50ee-bf33-be0c0464576f

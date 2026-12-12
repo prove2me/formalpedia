@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_08.Thm_GlobalTheory_DivPtsUnram_unramSub_range
 -- name    : GlobalTheory.DivPtsUnram.unramSub_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:25.38375+00:00
 -- url     : https://prove2.me/theorems/760806c6-4c83-5c21-b1a2-df7b305f15cc

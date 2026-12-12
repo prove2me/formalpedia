@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_de.Thm_GlobalTheory_FinPl_PutIn_HalfOff_tens_modul
 -- name    : GlobalTheory.FinPl.PutIn.HalfOff.tens_modul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:04.215546+00:00
 -- url     : https://prove2.me/theorems/cadee7ee-d458-5bdc-9c09-8e3a1124b5f6

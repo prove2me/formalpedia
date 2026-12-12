@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_3f.Thm_GlobalTheory_FamTraceChiColSide_psi_unif_mul_congr
 -- name    : GlobalTheory.FamTraceChiColSide.psi_unif_mul_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:35:52.502776+00:00
 -- url     : https://prove2.me/theorems/d13fb725-8838-5184-8412-0247dc0b63cf

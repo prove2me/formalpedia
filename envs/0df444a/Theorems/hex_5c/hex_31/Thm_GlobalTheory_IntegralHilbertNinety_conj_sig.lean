@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_31.Thm_GlobalTheory_IntegralHilbertNinety_conj_sig
 -- name    : GlobalTheory.IntegralHilbertNinety.conj_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:39.160228+00:00
 -- url     : https://prove2.me/theorems/5c318f27-85e3-5540-9d4b-a2fc659b10d2

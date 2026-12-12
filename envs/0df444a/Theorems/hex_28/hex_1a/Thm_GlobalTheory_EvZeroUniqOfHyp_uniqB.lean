@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1a.Thm_GlobalTheory_EvZeroUniqOfHyp_uniqB
 -- name    : GlobalTheory.EvZeroUniqOfHyp.uniqB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:16.879045+00:00
 -- url     : https://prove2.me/theorems/281a02e4-f9f0-58b5-a2a5-3725e247395a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ae.Thm_GlobalTheory_Core_Mi_LatMatch_star_smul_dotProduct
 -- name    : GlobalTheory.Core.Mi.LatMatch.star_smul_dotProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:08.988961+00:00
 -- url     : https://prove2.me/theorems/6dae35b8-1c03-5c8e-b23d-5f4335d78189

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_44.Thm_GlobalTheory_DiagLoc_isFreeGen_dForm_graph
 -- name    : GlobalTheory.DiagLoc.isFreeGen_dForm_graph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:23.751271+00:00
 -- url     : https://prove2.me/theorems/8944bc52-295c-5250-8336-109d07dd5142

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_66.Thm_GlobalTheory_EtaleFinitePiece_exists_etale_point
 -- name    : GlobalTheory.EtaleFinitePiece.exists_etale_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:25.239032+00:00
 -- url     : https://prove2.me/theorems/e86613ac-6b14-581c-894b-7caa6f8ac29a

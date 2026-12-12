@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_88.Thm_GlobalTheory_CompanionTheory_LimV_SliceR_slice_right
 -- name    : GlobalTheory.CompanionTheory.LimV.SliceR.slice_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:18.034063+00:00
 -- url     : https://prove2.me/theorems/4288b239-336e-5f05-af00-7802bea7d841

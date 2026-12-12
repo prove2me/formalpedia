@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_87.Thm_GlobalTheory_FinPl_SplitOrbit_hermAt_jB
 -- name    : GlobalTheory.FinPl.SplitOrbit.hermAt_jB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:43.95872+00:00
 -- url     : https://prove2.me/theorems/8c878898-1573-5c6d-a0b6-b11d8ff22131

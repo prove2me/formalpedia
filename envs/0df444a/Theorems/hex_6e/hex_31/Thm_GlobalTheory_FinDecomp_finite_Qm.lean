@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_31.Thm_GlobalTheory_FinDecomp_finite_Qm
 -- name    : GlobalTheory.FinDecomp.finite_Qm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:43.669938+00:00
 -- url     : https://prove2.me/theorems/6e314f0e-e87c-5af5-89bb-e1b3e3a4112f

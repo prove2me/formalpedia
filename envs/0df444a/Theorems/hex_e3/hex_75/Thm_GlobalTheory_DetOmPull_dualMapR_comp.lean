@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_75.Thm_GlobalTheory_DetOmPull_dualMapR_comp
 -- name    : GlobalTheory.DetOmPull.dualMapR_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:59.099551+00:00
 -- url     : https://prove2.me/theorems/e3759b6c-92d9-56ca-bfad-51df76427b09

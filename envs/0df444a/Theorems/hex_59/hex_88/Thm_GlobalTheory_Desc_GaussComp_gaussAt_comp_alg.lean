@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_88.Thm_GlobalTheory_Desc_GaussComp_gaussAt_comp_alg
 -- name    : GlobalTheory.Desc.GaussComp.gaussAt_comp_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:56:02.890355+00:00
 -- url     : https://prove2.me/theorems/5988b302-3cdd-59f4-bd98-7318c0bf668b

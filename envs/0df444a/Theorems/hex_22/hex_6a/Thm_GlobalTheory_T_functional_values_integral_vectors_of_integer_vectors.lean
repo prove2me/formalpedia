@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_6a.Thm_GlobalTheory_T_functional_values_integral_vectors_of_integer_vectors
 -- name    : GlobalTheory.T.functional_values_integral_vectors_of_integer_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:43:56.708861+00:00
 -- url     : https://prove2.me/theorems/226aebf2-11fd-50ae-a7d5-ff73bce64d3a

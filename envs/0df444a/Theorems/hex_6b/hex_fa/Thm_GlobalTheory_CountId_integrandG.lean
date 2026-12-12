@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_fa.Thm_GlobalTheory_CountId_integrandG
 -- name    : GlobalTheory.CountId.integrandG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:19:39.44009+00:00
 -- url     : https://prove2.me/theorems/6bfabbc4-2a0d-5f42-b155-3bcd6c9d12b0

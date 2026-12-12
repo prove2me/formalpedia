@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_61.Thm_HardyCarlemanHilbertOpial_partial_sum_left_sq_identity
 -- name    : HardyCarlemanHilbertOpial.partial_sum_left_sq_identity
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:39:24.619451+00:00
 -- url     : https://prove2.me/theorems/bf6188f5-7c9d-5e0a-9637-789090e2eab8

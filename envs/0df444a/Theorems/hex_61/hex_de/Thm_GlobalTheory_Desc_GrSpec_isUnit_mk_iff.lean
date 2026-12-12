@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_de.Thm_GlobalTheory_Desc_GrSpec_isUnit_mk_iff
 -- name    : GlobalTheory.Desc.GrSpec.isUnit_mk_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:44.864953+00:00
 -- url     : https://prove2.me/theorems/61de303e-468c-52ff-9c09-a734ecef7abc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_6b.Thm_GlobalTheory_CosetOrth_count_coe_eq_zero_iff
 -- name    : GlobalTheory.CosetOrth.count_coe_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:43.318868+00:00
 -- url     : https://prove2.me/theorems/306b04ea-1231-5a73-ac25-b33a461ff9d7

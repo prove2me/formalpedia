@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_45.Thm_GlobalTheory_DblUniq_evAt_zero_comp_eq_of_exp_phase_mul
 -- name    : GlobalTheory.DblUniq.evAt_zero_comp_eq_of_exp_phase_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:07.272995+00:00
 -- url     : https://prove2.me/theorems/28457529-a046-5bbf-ae9b-d45caa1a4505

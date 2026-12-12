@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_0c.Thm_GlobalTheory_FinPl_SplitPlace_v_eq_of_isIdemAt
 -- name    : GlobalTheory.FinPl.SplitPlace.v_eq_of_isIdemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:15.889663+00:00
 -- url     : https://prove2.me/theorems/4b0c84e2-11ae-5526-b11e-f9ddd08cbc08

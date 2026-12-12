@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_10.Thm_GlobalTheory_CoordsOrigin_noetherian_free_cotangent
 -- name    : GlobalTheory.CoordsOrigin.noetherian_free_cotangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:48:45.285754+00:00
 -- url     : https://prove2.me/theorems/c410261d-a945-5058-a7e6-141d1649b67f

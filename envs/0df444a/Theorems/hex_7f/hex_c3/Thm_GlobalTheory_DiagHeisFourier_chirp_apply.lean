@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c3.Thm_GlobalTheory_DiagHeisFourier_chirp_apply
 -- name    : GlobalTheory.DiagHeisFourier.chirp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:27:46.988488+00:00
 -- url     : https://prove2.me/theorems/7fc32441-2036-5c13-b6df-682a9bb3d9b6

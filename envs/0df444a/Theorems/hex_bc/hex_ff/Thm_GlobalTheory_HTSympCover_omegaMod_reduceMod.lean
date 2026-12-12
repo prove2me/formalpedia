@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ff.Thm_GlobalTheory_HTSympCover_omegaMod_reduceMod
 -- name    : GlobalTheory.HTSympCover.omegaMod_reduceMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:52.713115+00:00
 -- url     : https://prove2.me/theorems/bcffd831-50a9-516e-8db8-84221152ad62

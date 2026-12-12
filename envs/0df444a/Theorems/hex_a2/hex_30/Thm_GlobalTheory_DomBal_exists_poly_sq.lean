@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_30.Thm_GlobalTheory_DomBal_exists_poly_sq
 -- name    : GlobalTheory.DomBal.exists_poly_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:44.946972+00:00
 -- url     : https://prove2.me/theorems/a2303265-85fd-58f6-969b-d3dca72550f3

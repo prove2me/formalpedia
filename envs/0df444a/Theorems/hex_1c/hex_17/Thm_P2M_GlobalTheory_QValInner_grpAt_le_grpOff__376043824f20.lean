@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_17.Thm_P2M_GlobalTheory_QValInner_grpAt_le_grpOff__376043824f20
 -- name    : P2M_GlobalTheory_QValInner_grpAt_le_grpOff__376043824f20
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:32.463972+00:00
 -- url     : https://prove2.me/theorems/1c17130a-9bbd-5fd1-bb1b-95e4127d89bf

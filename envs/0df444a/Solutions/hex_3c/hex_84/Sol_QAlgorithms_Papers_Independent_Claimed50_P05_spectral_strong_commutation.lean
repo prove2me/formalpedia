@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Claimed50.P05.spectral_strong_commutation
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @bhiaibogf
 -- created : 2026-12-12T05:03:40.845949+00:00
 -- url     : https://prove2.me/submissions/00edc642-0879-4a51-aea7-2332a1dcca44
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_f3.hex_ef.Thm_QAlgorithms_Papers_Independent_Claimed50_P05_spectral_general
 import Theorems.hex_49.hex_aa.Thm_QAlgorithms_Papers_Independent_Claimed50_P05_calculus_coordinate_uniqueness

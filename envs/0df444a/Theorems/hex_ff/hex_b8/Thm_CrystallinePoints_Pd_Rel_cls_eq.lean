@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b8.Thm_CrystallinePoints_Pd_Rel_cls_eq
 -- name    : CrystallinePoints.Pd.Rel.cls_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:11:44.384539+00:00
 -- url     : https://prove2.me/theorems/ffb8ea30-c023-5c3e-8fd9-848b78ffe13e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_0b.Thm_Helfgott_nonprime_lt_large_book
 -- name    : Helfgott.nonprime_lt_large_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T07:50:20.132384+00:00
 -- url     : https://prove2.me/theorems/2e0bd940-3b08-5770-b779-3c29ee1c241b

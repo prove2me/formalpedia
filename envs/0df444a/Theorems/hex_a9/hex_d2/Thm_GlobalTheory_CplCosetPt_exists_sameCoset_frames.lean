@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d2.Thm_GlobalTheory_CplCosetPt_exists_sameCoset_frames
 -- name    : GlobalTheory.CplCosetPt.exists_sameCoset_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:56:14.282073+00:00
 -- url     : https://prove2.me/theorems/a9d28ca6-854e-543e-ab71-621689072c79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a7.Thm_GlobalTheory_DiagUniq_diagL_injective
 -- name    : GlobalTheory.DiagUniq.diagL_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:12.090923+00:00
 -- url     : https://prove2.me/theorems/13a7f66f-6da2-524b-afe6-1628454e3fd8

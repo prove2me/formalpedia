@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a3.Thm_GlobalTheory_ConjClause_star_pair
 -- name    : GlobalTheory.ConjClause.star_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:04.312671+00:00
 -- url     : https://prove2.me/theorems/0fa3c4ab-448a-5366-946f-db77744006a8

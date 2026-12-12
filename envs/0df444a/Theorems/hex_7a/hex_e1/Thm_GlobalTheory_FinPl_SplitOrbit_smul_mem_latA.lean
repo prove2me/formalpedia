@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_e1.Thm_GlobalTheory_FinPl_SplitOrbit_smul_mem_latA
 -- name    : GlobalTheory.FinPl.SplitOrbit.smul_mem_latA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:43.712534+00:00
 -- url     : https://prove2.me/theorems/7ae18728-3de7-5afb-a441-1445f13c264f

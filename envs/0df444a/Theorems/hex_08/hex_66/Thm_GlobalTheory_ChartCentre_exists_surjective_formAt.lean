@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_66.Thm_GlobalTheory_ChartCentre_exists_surjective_formAt
 -- name    : GlobalTheory.ChartCentre.exists_surjective_formAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:17:22.62371+00:00
 -- url     : https://prove2.me/theorems/08665d6f-b452-5bf4-8aec-bcc7b882154f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_b0.Thm_HardyCarlemanHilbertOpial_sq_le_zero_imp_zero
 -- name    : HardyCarlemanHilbertOpial.sq_le_zero_imp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:40:30.702327+00:00
 -- url     : https://prove2.me/theorems/d9b03ed4-8af3-5cf9-83f7-8d7a12cdb1b2

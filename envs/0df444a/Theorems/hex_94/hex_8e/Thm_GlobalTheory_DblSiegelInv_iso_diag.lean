@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8e.Thm_GlobalTheory_DblSiegelInv_iso_diag
 -- name    : GlobalTheory.DblSiegelInv.iso_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:57.696373+00:00
 -- url     : https://prove2.me/theorems/948e744b-e29c-536b-be5a-53d65a360037

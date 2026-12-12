@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e8.Thm_GlobalTheory_FinPl_PutIn_isHalf_sub_smul
 -- name    : GlobalTheory.FinPl.PutIn.isHalf_sub_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:12:56.096074+00:00
 -- url     : https://prove2.me/theorems/71e89fdb-85e9-5e1e-81a9-9c3be802f883

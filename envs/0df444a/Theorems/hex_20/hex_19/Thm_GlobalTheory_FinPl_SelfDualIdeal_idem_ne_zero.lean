@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_19.Thm_GlobalTheory_FinPl_SelfDualIdeal_idem_ne_zero
 -- name    : GlobalTheory.FinPl.SelfDualIdeal.idem_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:19:22.889907+00:00
 -- url     : https://prove2.me/theorems/20192282-4216-50c8-afef-1d64a454125b

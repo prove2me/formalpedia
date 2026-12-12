@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_23.Thm_GlobalTheory_FinPl_LocAgree_latV_le_finite
 -- name    : GlobalTheory.FinPl.LocAgree.latV_le_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:30:01.305362+00:00
 -- url     : https://prove2.me/theorems/f723c93b-99ca-59ce-a2f5-f94614d2c8fb

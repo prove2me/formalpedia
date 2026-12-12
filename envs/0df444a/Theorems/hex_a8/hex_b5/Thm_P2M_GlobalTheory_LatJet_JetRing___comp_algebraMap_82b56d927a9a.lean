@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b5.Thm_P2M_GlobalTheory_LatJet_JetRing___comp_algebraMap_82b56d927a9a
 -- name    : P2M_GlobalTheory_LatJet_JetRing___comp_algebraMap_82b56d927a9a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:34.012772+00:00
 -- url     : https://prove2.me/theorems/a8b5cbbe-30b9-577e-8b79-e86154e78968

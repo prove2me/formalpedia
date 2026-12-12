@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_77.Thm_GlobalTheory_ValArith_ord_mul
 -- name    : GlobalTheory.ValArith.ord_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:24.809035+00:00
 -- url     : https://prove2.me/theorems/2f77b026-7554-5c36-af08-6b8c61e03486

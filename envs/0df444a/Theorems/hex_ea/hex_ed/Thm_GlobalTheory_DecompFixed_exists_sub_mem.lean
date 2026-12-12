@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ed.Thm_GlobalTheory_DecompFixed_exists_sub_mem
 -- name    : GlobalTheory.DecompFixed.exists_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:52.395691+00:00
 -- url     : https://prove2.me/theorems/eaed8db6-cf04-5d83-8ec2-e57a458df27b

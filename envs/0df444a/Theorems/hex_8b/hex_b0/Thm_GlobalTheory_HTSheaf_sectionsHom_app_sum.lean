@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b0.Thm_GlobalTheory_HTSheaf_sectionsHom_app_sum
 -- name    : GlobalTheory.HTSheaf.sectionsHom_app_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:05.63573+00:00
 -- url     : https://prove2.me/theorems/8bb0366b-bf6d-577c-b5a4-15de077f932b

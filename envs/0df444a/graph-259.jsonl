@@ -58308,25 +58308,25 @@
 {"parent": "GlobalTheory.CosetIndCompare.step_fwd", "child": "Formalism.FG.FormalGroupCoefficients.hs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0168", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1219", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LevAtZ", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNormalFramesAndBasePointSplitPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsCombAt", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacuaStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PlaceIdempotentActsOnSupportedAndOff", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AdelicIsometries", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CorrectionOfTransport", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsBasePointCarryingLatticeAndFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsWeilDatumPowersUnramifiedEtaTilde", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_FlatSpaceComponents", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualImageAdelicPointWittCoreStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MemLatticeCompletionAtPlacesOfFinPartMemHatLattiStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LatticeCompletionAtPlacesMemCompletedHermitianLaStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "GlobalTheory.SplitCentral.hinj", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LineLatAt", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_EmbeddingXiZeroNeZero", "via": ["statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LevAtZ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNormalFramesAndBasePointSplitPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsCombAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacuaStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PlaceIdempotentActsOnSupportedAndOff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AdelicIsometries", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CorrectionOfTransport", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsBasePointCarryingLatticeAndFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsWeilDatumPowersUnramifiedEtaTilde", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_FlatSpaceComponents", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualImageAdelicPointWittCoreStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MemLatticeCompletionAtPlacesOfFinPartMemHatLattiStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LatticeCompletionAtPlacesMemCompletedHermitianLaStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "GlobalTheory.SplitCentral.hinj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LineLatAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.BasePoint.exists_corr", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_EmbeddingXiZeroNeZero", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0504", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0381", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.corollary_6_2_5", "child": "RamanujanLostNotebook_PartI_ch06_ch6MainNum", "via": ["solution", "statement"]}
@@ -59155,13 +59155,13 @@
 {"parent": "GlobalTheory.TwV.ratIsometry_unitary", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_RationalIsometryOrthonormalMatrixUnitary", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0798", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0845", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.row_norm_has_gram", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CovolXOfCovol", "via": ["statement"]}
-{"parent": "GlobalTheory.T.row_norm_has_gram", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.row_norm_has_gram", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowNormHasGram", "via": ["statement"]}
-{"parent": "GlobalTheory.T.row_norm_has_gram", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.row_norm_has_gram", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["statement"]}
-{"parent": "GlobalTheory.T.row_norm_has_gram", "child": "GlobalTheory.Ex.OneGen.UnivBasis.ex", "via": ["statement"]}
-{"parent": "GlobalTheory.T.row_norm_has_gram", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowNormHasGramStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.row_norm_has_gram", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CovolXOfCovol", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.row_norm_has_gram", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.row_norm_has_gram", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowNormHasGram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.row_norm_has_gram", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.row_norm_has_gram", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.row_norm_has_gram", "child": "GlobalTheory.Ex.OneGen.UnivBasis.ex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.row_norm_has_gram", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowNormHasGramStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.valuationSubring_fractions_of_essFiniteType_complex", "child": "GlobalTheory.SS.OrdProd.InSpan.closure", "via": ["statement"]}
 {"parent": "GlobalTheory.T.valuationSubring_fractions_of_essFiniteType_complex", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ValuationSubringFractionsOfEssFiniteTypeComplexStatement", "via": ["statement"]}
 {"parent": "GlobalTheory.T.valuationSubring_fractions_of_essFiniteType_complex", "child": "GlobalTheory.IsGradedMap.codRestrict", "via": ["statement"]}
@@ -60032,13 +60032,13 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1025", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Airr_9SNABH.GaussianSteeringMultimode.finSum_swap", "child": "GaussianSteeringMultimode_9SNABH", "via": ["solution", "statement"]}
 {"parent": "StrassenSpectrumObstruction.adecomp_mul_length", "child": "StrassenSpectrumObstruction_81X8ZP", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FrameCongApprox.exists_sameCoset", "child": "Formalism.L2.Th1.H.IsQuadFn0.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameCongApprox.exists_sameCoset", "child": "Formalism.L2.Col.SameAt.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameCongApprox.exists_sameCoset", "child": "Formalism.L2.Ker.Cong1.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameCongApprox.exists_sameCoset", "child": "Formalism.L2.Th1.H.IsQuadFn.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameCongApprox.exists_sameCoset", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameCongApprox.exists_sameCoset", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameCongApprox.exists_sameCoset", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsVectorSameCouplingCosetAllBadPrimes", "via": ["statement"]}
+{"parent": "GlobalTheory.FrameCongApprox.exists_sameCoset", "child": "Formalism.L2.Th1.H.IsQuadFn0.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameCongApprox.exists_sameCoset", "child": "Formalism.L2.Col.SameAt.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameCongApprox.exists_sameCoset", "child": "Formalism.L2.Ker.Cong1.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameCongApprox.exists_sameCoset", "child": "Formalism.L2.Th1.H.IsQuadFn.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameCongApprox.exists_sameCoset", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameCongApprox.exists_sameCoset", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameCongApprox.exists_sameCoset", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsVectorSameCouplingCosetAllBadPrimes", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx_Main_NativeFringePartitionAgreement", "child": "DynApproxIdx_Main_NativeRunSampledFringePair", "via": ["statement"]}
 {"parent": "DynApproxIdx.Main.native_emit_packed_errata_bucket_copies", "child": "DynApproxIdx_Main_NativeErrataBucketCopies", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousTransportedWeilOperatorGroupVariable", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSummableMajorantAdelicSchwartzLocallyUnifoStatement", "via": ["statement"]}
@@ -60949,11 +60949,11 @@
 {"parent": "P2M_GlobalTheory_TwV_AwayLat_latAd_eq__bae9a2d614f4", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie", "via": ["statement"]}
 {"parent": "P2M_GlobalTheory_TwV_AwayLat_latAd_eq__bae9a2d614f4", "child": "Formalism_SharpRestriction_GrowthBounds_ChartedClasses_ToLEInvApply", "via": ["statement"]}
 {"parent": "P2M_GlobalTheory_TwV_AwayLat_latAd_eq__bae9a2d614f4", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsApprox", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameCongApprox.exists_approx", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.FrameCongApprox.exists_approx", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameCongApprox.exists_approx", "child": "Formalism.L2.GlobalTheoryTheory.FiltrationBoundaryCriterion.CompactFixesLatticeTheory.AdeleIntA.exists_approx", "via": ["statement"]}
 {"parent": "GlobalTheory.FrameCongApprox.exists_approx", "child": "GlobalTheory.AdeleBaseChange.exists_approx", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameCongApprox.exists_approx", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameCongApprox.exists_approx", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsVectorSameCouplingCosetAllBadPrimes", "via": ["statement"]}
+{"parent": "GlobalTheory.FrameCongApprox.exists_approx", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameCongApprox.exists_approx", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsVectorSameCouplingCosetAllBadPrimes", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LogKSDiv.DetChange.emb_rt_cases", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetBlockChangeOfBasisViaTwoFamiliesImplicit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LogKSDiv.DetChange.emb_rt_cases", "child": "GlobalTheory.ZH.TwSec.Fam.move", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LogKSDiv.DetChange.emb_rt_cases", "child": "GlobalTheory.Ex.OneGen.ThG.move", "via": ["solution", "statement"]}
@@ -63367,17 +63367,17 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalFiniteIdeleFactorizationStatement", "child": "Formalism_LocalToGlobal_Divisibility_Tuples", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalFiniteIdeleFactorizationStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalFiniteIdeleFactorization", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1232", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Formalism.L2.Th1.B.Ph.hs", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Formalism.FourierDecayAlt.P.DeterminantVectorSums.star", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsIdeleChangeFinitelyManySplitPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacua", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Formalism.FG.FormalGroupCoefficients.hs", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SmallPair", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LineLatAt", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.star", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualSplitComponentIsLatticeStabilizerEq", "via": ["statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Formalism.L2.Th1.B.Ph.hs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Formalism.FourierDecayAlt.P.DeterminantVectorSums.star", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsIdeleChangeFinitelyManySplitPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacua", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Formalism.FG.FormalGroupCoefficients.hs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SmallPair", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LineLatAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.star", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_list", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualSplitComponentIsLatticeStabilizerEq", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_FlagDeformationsEqOfKodairaSpencerEq", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_TamagawaNumberSpecialUnitary", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_FlagDeformationsEqOfKodairaSpencerEq", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_FlagTangentKodairaSpencerUnique", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_FlagDeformationsEqOfKodairaSpencerEq", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_Hypotheses2", "via": ["statement"]}
@@ -63732,11 +63732,11 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BalancedSymmetricPairMatrixHorizontalSingle", "child": "GlobalTheory.WeierstrassCurve.ofAffinePoint_some", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BalancedSymmetricPairMatrixHorizontalSingle", "child": "GlobalTheory.KuennethOne.rs_appLE", "via": ["statement"]}
 {"parent": "SingularityLab.Scalar.scalar_raychaudhuri_iff", "child": "SingularityLab_Scalar_ThetaExpansion", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FormalOrigin.TaylorDeriv.taylor_deriv_eq_pderiv", "child": "GlobalTheory.EvenTriv.Compat.ev", "via": ["statement"]}
-{"parent": "GlobalTheory.FormalOrigin.TaylorDeriv.taylor_deriv_eq_pderiv", "child": "ReciprocityTheory.AnForm.R.JacobianCriterionAlt.taylor", "via": ["statement"]}
-{"parent": "GlobalTheory.FormalOrigin.TaylorDeriv.taylor_deriv_eq_pderiv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DerivationTaylorPowerSeriesDerivationEqPderiv", "via": ["statement"]}
-{"parent": "GlobalTheory.FormalOrigin.TaylorDeriv.taylor_deriv_eq_pderiv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntDerApply", "via": ["statement"]}
-{"parent": "GlobalTheory.FormalOrigin.TaylorDeriv.taylor_deriv_eq_pderiv", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
+{"parent": "GlobalTheory.FormalOrigin.TaylorDeriv.taylor_deriv_eq_pderiv", "child": "GlobalTheory.EvenTriv.Compat.ev", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormalOrigin.TaylorDeriv.taylor_deriv_eq_pderiv", "child": "ReciprocityTheory.AnForm.R.JacobianCriterionAlt.taylor", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormalOrigin.TaylorDeriv.taylor_deriv_eq_pderiv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DerivationTaylorPowerSeriesDerivationEqPderiv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormalOrigin.TaylorDeriv.taylor_deriv_eq_pderiv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntDerApply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormalOrigin.TaylorDeriv.taylor_deriv_eq_pderiv", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselLevelLineVectorPrimitiveRowLatticeNorm", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselLevelLineVectorPrimitiveRowLatticeNorm", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_NormOneAtOne", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselLevelLineVectorPrimitiveRowLatticeNorm", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_GramEqOfInst", "via": ["statement"]}
@@ -64853,40 +64853,40 @@
 {"parent": "GlobalTheory.T.integral_finiteAdele_of_split_place_components", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RdAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.integral_finiteAdele_of_split_place_components", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ProdDat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.integral_finiteAdele_of_split_place_components", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IntegralFiniteAdeleOfSplitPlaceComponents", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FibreActionTrivialOfFixedPointResidueField", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "GlobalTheory.ZH.TwSec.Fam.move", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux11__5b656cfe231c", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux2__390a7bbeff16", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmallTorsionSetForEndomorphismStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux3__73b85d5b6fef", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "GlobalTheory.TorusUnit.IsCharNear.residueField", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_laurent_T_neg_one_mul_T_one__cb89f582ff5e", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "GlobalTheory.Ex.OneGen.ThG.move", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteCardTorsionQuotSmulTopLePowFinrankStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PowMapsTorsionIntoSmulTopStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_Qe3b_measurePreserving_swapPi__572dad87e320", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux12__47cd1097fb73", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GrpObjPullG", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["statement"]}
-{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FibreActionTrivialOfFixedPointResidueField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "GlobalTheory.ZH.TwSec.Fam.move", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux11__5b656cfe231c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux2__390a7bbeff16", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmallTorsionSetForEndomorphismStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux3__73b85d5b6fef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "GlobalTheory.TorusUnit.IsCharNear.residueField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_laurent_T_neg_one_mul_T_one__cb89f582ff5e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "GlobalTheory.Ex.OneGen.ThG.move", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteCardTorsionQuotSmulTopLePowFinrankStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PowMapsTorsionIntoSmulTopStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_Qe3b_measurePreserving_swapPi__572dad87e320", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux12__47cd1097fb73", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GrpObjPullG", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EqvFib.fib_gen", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LogKSDiv.stalkHom_eq_stalkMap", "child": "GlobalTheory.ZH.TwSec.Fam.move", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LogKSDiv.stalkHom_eq_stalkMap", "child": "GlobalTheory.Ex.OneGen.ThG.move", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LogKSDiv.stalkHom_eq_stalkMap", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AlgebraMapCompStalkAlg", "via": ["solution", "statement"]}
@@ -66110,26 +66110,26 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0685", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.corollary_4_2_2_d", "child": "RamanujanLostNotebook_PartI_ch04_ch04ProductTrunc", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.corollary_4_2_2_d", "child": "RamanujanLostNotebook_PartI_ch04_ch04U", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HypothesesAbsDet_6833bb21ab80e2a5", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearWittModelUnitaryActionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLocalGLEmbeddingUnitary", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaEqB", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLinearWittModelLocalStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Formalism.L2.SG.Pf.unitaryCongruence.SB", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFullRankSubMem", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaActionExistsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsThetaSubGAlgDOne", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpanCharacterTranslatesCoinvariantStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndicatorIntMMemSB", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalUnitaryMatrixSurjectiveStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitPlaceCharacterComponentSmoothUnitaryConductStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HoweDualityUnitary_04890ad4cb16f96d", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HoweDualityReal_e92bbcc59ed05d18", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MatchedMapsGaussianSum", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HypothesesAbsDet_6833bb21ab80e2a5", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearWittModelUnitaryActionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLocalGLEmbeddingUnitary", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaEqB", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLinearWittModelLocalStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Formalism.L2.SG.Pf.unitaryCongruence.SB", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFullRankSubMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaActionExistsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsThetaSubGAlgDOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpanCharacterTranslatesCoinvariantStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndicatorIntMMemSB", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalUnitaryMatrixSurjectiveStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitPlaceCharacterComponentSmoothUnitaryConductStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HoweDualityUnitary_04890ad4cb16f96d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HoweDualityReal_e92bbcc59ed05d18", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MatchedMapsGaussianSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweSplitSmall.thetaSub_eq", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0935", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SinkhornTropicalCore.cut_balanced_potential_unique", "child": "SinkhornTropicalCore_91CR4Z", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwV.coordRat_toLE_inv_apply", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie", "via": ["statement"]}
@@ -69181,9 +69181,9 @@
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_UnipModHalf", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["statement"]}
 {"parent": "HypergraphSreChasm.gl7_alpha2_exact_cross_check", "child": "HypergraphSreChasm_8HBTXD", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0249", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FormalOrigin.TaylorRingHom.iterOp_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDerivationEqIteratePrimeCharP", "via": ["statement"]}
-{"parent": "GlobalTheory.FormalOrigin.TaylorRingHom.iterOp_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TaylorIsRingHom", "via": ["statement"]}
-{"parent": "GlobalTheory.FormalOrigin.TaylorRingHom.iterOp_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntDerApply", "via": ["statement"]}
+{"parent": "GlobalTheory.FormalOrigin.TaylorRingHom.iterOp_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDerivationEqIteratePrimeCharP", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormalOrigin.TaylorRingHom.iterOp_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TaylorIsRingHom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormalOrigin.TaylorRingHom.iterOp_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntDerApply", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0626", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0333", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_KernelLatticeEqAwayFromPrimeOfAgreeOffPlace", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_SameOffRefl", "via": ["statement"]}
@@ -71530,17 +71530,17 @@
 {"parent": "RNotes_PartI_Chapter15_Entry_15_9_1_Real", "child": "RNotes_PartI_Chapter15_Statements", "via": ["statement"]}
 {"parent": "RNotes_PartI_Chapter15_Entry_15_9_1_Real", "child": "RNotes_PartI_Chapter02_ProductDerivative", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0791", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Formalism.L2.Th1.B.Ph.hs", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Formalism.FourierDecayAlt.P.DeterminantVectorSums.star", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsIdeleChangeFinitelyManySplitPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacua", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Formalism.FG.FormalGroupCoefficients.hs", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SmallPair", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LineLatAt", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.star", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualSplitComponentIsLatticeStabilizerEq", "via": ["statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Formalism.L2.Th1.B.Ph.hs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Formalism.FourierDecayAlt.P.DeterminantVectorSums.star", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsIdeleChangeFinitelyManySplitPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacua", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Formalism.FG.FormalGroupCoefficients.hs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SmallPair", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LineLatAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.star", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.IdeleChange.exists_change_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualSplitComponentIsLatticeStabilizerEq", "via": ["solution", "statement"]}
 {"parent": "Mata2024.Bridges.boundedRawUpperReward", "child": "Mata2024_RegimeSwitching_Model", "via": ["solution", "statement"]}
 {"parent": "Mata2024.Bridges.boundedRawUpperReward", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0756", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -71555,8 +71555,8 @@
 {"parent": "GlobalTheory.T.exists_isIdemSum_conj_of_isIdemSum", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "GlobalTheory.T.exists_isIdemSum_conj_of_isIdemSum", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsIsIdemSumConjOfIsIdemSum", "via": ["statement"]}
 {"parent": "GlobalTheory.T.exists_isIdemSum_conj_of_isIdemSum", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TiedAt", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameLat.seamGL_stdAt", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameLat.seamGL_stdAt", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_TransportedFrameStandardLocalEqLocalization", "via": ["statement"]}
+{"parent": "GlobalTheory.FrameLat.seamGL_stdAt", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameLat.seamGL_stdAt", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_TransportedFrameStandardLocalEqLocalization", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0854", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixCondT.mixT_smul", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_InfPartOneSubEInfSmul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixCondT.mixT_smul", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaFunctionDeterminedByMixedCoordinatesStatement", "via": ["solution", "statement"]}
@@ -73855,9 +73855,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothOfRelativeDimensionDescentEtaleCover", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsGaloisCover", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothOfRelativeDimensionDescentEtaleCover", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SmoothOfRelativeDimensionDescendsEtaleCover", "via": ["statement"]}
 {"parent": "ObliviousUnambiguousHierarchy.single_loose_query_guarded", "child": "ObliviousUnambiguousHierarchy_8TES2E", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FormalOrigin.TaylorRingHom.iterOp_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDerivationEqIteratePrimeCharP", "via": ["statement"]}
-{"parent": "GlobalTheory.FormalOrigin.TaylorRingHom.iterOp_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TaylorIsRingHom", "via": ["statement"]}
-{"parent": "GlobalTheory.FormalOrigin.TaylorRingHom.iterOp_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntDerApply", "via": ["statement"]}
+{"parent": "GlobalTheory.FormalOrigin.TaylorRingHom.iterOp_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDerivationEqIteratePrimeCharP", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormalOrigin.TaylorRingHom.iterOp_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TaylorIsRingHom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormalOrigin.TaylorRingHom.iterOp_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntDerApply", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SiegelLevelChangeBySymplecticSimilitude", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SiegelLevelChangeBySymplecticSimilitude", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsGaloisCover", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SiegelLevelChangeBySymplecticSimilitude", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}
@@ -75537,15 +75537,15 @@
 {"parent": "RamanujanLostNotebook.PartI.lemma_6_2_1_iii", "child": "RamanujanLostNotebook_PartI_ch06_ch6P", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.lemma_6_2_1_iii", "child": "RamanujanLostNotebook_PartI_ch06_ch6Term", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.lemma_6_2_1_iii", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Formalism.FourierDecayAlt.P.DeterminantVectorSums.star", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsIdeleChangeFinitelyManySplitPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacua", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SmallPair", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LineLatAt", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.star", "via": ["statement"]}
-{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualSplitComponentIsLatticeStabilizerEq", "via": ["statement"]}
+{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Formalism.FourierDecayAlt.P.DeterminantVectorSums.star", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsIdeleChangeFinitelyManySplitPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacua", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SmallPair", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LineLatAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.star", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinPl.exists_idele_change_split", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualSplitComponentIsLatticeStabilizerEq", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx_Main_NativePrepareSampledLayer", "child": "DynApproxIdx_Main_NativeHalfFringeViewAgreement", "via": ["statement"]}
 {"parent": "YMAdjointStringBreaking.g0_cancellation_su2", "child": "StringBreakingCerts_924BYJ", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwV.cosetOf_eq_yb", "child": "Formalism.MainNotions.G.KapIDef.le", "via": ["statement"]}
@@ -76756,19 +76756,19 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0802", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0779", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.native_group_sorted_numeric_errata_tags", "child": "DynApproxIdx_Main_NativeGroupNumericTags", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IdempotentSumInfPartIntegralOneSubMemStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksLemmas", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsLatticeHomApproxIntegralMatrixModStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HomLatticeCosetIndicatorPrimePowersIntegralCoset", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemHatMxHomLatIff", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_NodeAgree", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DiscreteSeriesUpqExistsIffDsExists_9f0bd1a8d54ec461", "via": ["statement"]}
+{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IdempotentSumInfPartIntegralOneSubMemStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksLemmas", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsLatticeHomApproxIntegralMatrixModStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HomLatticeCosetIndicatorPrimePowersIntegralCoset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemHatMxHomLatIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_NodeAgree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetIndCompare.cosetInd_eq_cosInd", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DiscreteSeriesUpqExistsIffDsExists_9f0bd1a8d54ec461", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DiagUniformizerBlockEqDiagonalPowMulIntegralGL", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SplitPlaceHeckeSatake", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DiagUniformizerBlockEqDiagonalPowMulIntegralGL", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ExistsUniqueVec", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DiagUniformizerBlockEqDiagonalPowMulIntegralGL", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TendstoOneOfSummable", "via": ["statement"]}
@@ -80403,14 +80403,14 @@
 {"parent": "GlobalTheory.LevelMoveRestr.exists_frPt_ptF", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLocalRingTrivSqZeroExt", "via": ["solution", "statement"]}
 {"parent": "OverlapGinspargWilsonCerts.table1_locality_and_topology_certified", "child": "OverlapGinspargWilsonCerts_8PGVM8", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_s52", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CovTop.GramPt.hasGram_at_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_HasGramAt", "via": ["statement"]}
-{"parent": "GlobalTheory.CovTop.GramPt.hasGram_at_alt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.CovTop.GramPt.hasGram_at_alt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowNormHasGram", "via": ["statement"]}
-{"parent": "GlobalTheory.CovTop.GramPt.hasGram_at_alt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.CovTop.GramPt.hasGram_at_alt", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["statement"]}
-{"parent": "GlobalTheory.CovTop.GramPt.hasGram_at_alt", "child": "GlobalTheory.Ex.OneGen.UnivBasis.ex", "via": ["statement"]}
-{"parent": "GlobalTheory.CovTop.GramPt.hasGram_at_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_Realised", "via": ["statement"]}
-{"parent": "GlobalTheory.CovTop.GramPt.hasGram_at_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["statement"]}
+{"parent": "GlobalTheory.CovTop.GramPt.hasGram_at_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_HasGramAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CovTop.GramPt.hasGram_at_alt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CovTop.GramPt.hasGram_at_alt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowNormHasGram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CovTop.GramPt.hasGram_at_alt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CovTop.GramPt.hasGram_at_alt", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CovTop.GramPt.hasGram_at_alt", "child": "GlobalTheory.Ex.OneGen.UnivBasis.ex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CovTop.GramPt.hasGram_at_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_Realised", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CovTop.GramPt.hasGram_at_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0735", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx_Main_NativeFringePhaseTransport", "child": "DynApproxIdx_Main_NativeFringeInvocationFrame", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_AdelicMatrixOneAtPlaceScaledPreservesCompletedLaStatement", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie", "via": ["statement"]}

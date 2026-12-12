@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c9.Thm_GlobalTheory_CompanionTheory_SphPole_exists_compact_nhds_separated
 -- name    : GlobalTheory.CompanionTheory.SphPole.exists_compact_nhds_separated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:13.538328+00:00
 -- url     : https://prove2.me/theorems/6fc93f51-5333-5b2c-90c5-bb596a647a8c

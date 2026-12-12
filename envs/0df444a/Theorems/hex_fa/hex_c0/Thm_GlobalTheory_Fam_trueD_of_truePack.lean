@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c0.Thm_GlobalTheory_Fam_trueD_of_truePack
 -- name    : GlobalTheory.Fam.trueD_of_truePack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:21.276866+00:00
 -- url     : https://prove2.me/theorems/fac078bd-c3fc-5800-aad0-2553c10a6603

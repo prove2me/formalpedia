@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_1e.Thm_GlobalTheory_BotInert_zetaOn_inert
 -- name    : GlobalTheory.BotInert.zetaOn_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:42.660032+00:00
 -- url     : https://prove2.me/theorems/121e2f39-df35-55b9-934b-3bd2a4b583a8

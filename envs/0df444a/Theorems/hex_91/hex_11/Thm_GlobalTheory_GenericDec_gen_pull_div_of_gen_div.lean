@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_11.Thm_GlobalTheory_GenericDec_gen_pull_div_of_gen_div
 -- name    : GlobalTheory.GenericDec.gen_pull_div_of_gen_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:37.007533+00:00
 -- url     : https://prove2.me/theorems/9111da92-391c-5a95-acc0-de2390586d83

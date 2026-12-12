@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ac.Thm_GlobalTheory_Core_Mi_KTwoAwayLevel_k2cong_conj_of_grpAt
 -- name    : GlobalTheory.Core.Mi.KTwoAwayLevel.k2cong_conj_of_grpAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:25:06.249377+00:00
 -- url     : https://prove2.me/theorems/82acac05-e7a7-5473-a842-0826a80c8ff9

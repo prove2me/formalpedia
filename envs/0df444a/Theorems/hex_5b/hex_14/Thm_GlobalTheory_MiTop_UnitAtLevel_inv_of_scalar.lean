@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_14.Thm_GlobalTheory_MiTop_UnitAtLevel_inv_of_scalar
 -- name    : GlobalTheory.MiTop.UnitAtLevel.inv_of_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:31.172733+00:00
 -- url     : https://prove2.me/theorems/5b14965d-a024-576a-865c-28e85caf149e

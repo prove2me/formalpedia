@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_7c.Thm_P2M_GlobalTheory_ThetaRatPair_det_ne_of_sig__7c5a511ef169
 -- name    : P2M_GlobalTheory_ThetaRatPair_det_ne_of_sig__7c5a511ef169
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:09:10.091808+00:00
 -- url     : https://prove2.me/theorems/ad7cf5f5-e1bc-5c25-9d88-5e2ec4adfae3

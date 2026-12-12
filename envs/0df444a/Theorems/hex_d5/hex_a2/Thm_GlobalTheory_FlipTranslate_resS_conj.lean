@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a2.Thm_GlobalTheory_FlipTranslate_resS_conj
 -- name    : GlobalTheory.FlipTranslate.resS_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:34:28.246992+00:00
 -- url     : https://prove2.me/theorems/d5a2f03b-b66f-5a64-8938-f260a928c6da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_04.Thm_GlobalTheory_DblBox_reix_reixRep
 -- name    : GlobalTheory.DblBox.reix_reixRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:17.573203+00:00
 -- url     : https://prove2.me/theorems/5f04d0f4-0b1b-58bb-ba3d-42147855a99f

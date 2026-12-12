@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_02.Thm_GlobalTheory_FinPl_SelfDualIdeal_exists_int_mul
 -- name    : GlobalTheory.FinPl.SelfDualIdeal.exists_int_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:25:29.963183+00:00
 -- url     : https://prove2.me/theorems/8902ee43-5d13-5c84-a957-5b9b39bc68fa

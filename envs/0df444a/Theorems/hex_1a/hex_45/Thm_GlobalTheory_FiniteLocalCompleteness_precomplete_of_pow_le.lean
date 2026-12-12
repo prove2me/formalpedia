@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_45.Thm_GlobalTheory_FiniteLocalCompleteness_precomplete_of_pow_le
 -- name    : GlobalTheory.FiniteLocalCompleteness.precomplete_of_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:06.206483+00:00
 -- url     : https://prove2.me/theorems/1a45a650-c837-5085-9d00-56f5775e60ca

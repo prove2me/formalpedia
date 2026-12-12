@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_da.Thm_GlobalTheory_CompanionTheory_SwUnf_nb_continuous
 -- name    : GlobalTheory.CompanionTheory.SwUnf.nb_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:31:30.908375+00:00
 -- url     : https://prove2.me/theorems/d2da524c-9313-565f-b954-a7af5ff262cf

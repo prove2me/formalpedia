@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_bf.Thm_GlobalTheory_FibreTransfer_relAmple_kTriv_of_same_point
 -- name    : GlobalTheory.FibreTransfer.relAmple_kTriv_of_same_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:09.950701+00:00
 -- url     : https://prove2.me/theorems/40bf7da4-ee47-5df8-aa72-d558b488a2f1

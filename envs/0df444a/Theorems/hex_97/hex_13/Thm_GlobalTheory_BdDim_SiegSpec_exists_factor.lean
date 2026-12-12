@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_13.Thm_GlobalTheory_BdDim_SiegSpec_exists_factor
 -- name    : GlobalTheory.BdDim.SiegSpec.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:55:28.931463+00:00
 -- url     : https://prove2.me/theorems/971357d4-849b-56c2-8d69-cdd772731f36

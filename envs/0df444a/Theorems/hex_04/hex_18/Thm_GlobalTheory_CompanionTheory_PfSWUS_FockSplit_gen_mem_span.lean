@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_18.Thm_GlobalTheory_CompanionTheory_PfSWUS_FockSplit_gen_mem_span
 -- name    : GlobalTheory.CompanionTheory.PfSWUS.FockSplit.gen_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:54:02.104581+00:00
 -- url     : https://prove2.me/theorems/0418b1cb-5b1f-5af0-b91f-d6c6a0cd901e

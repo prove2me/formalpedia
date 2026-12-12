@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_0d.Thm_GlobalTheory_FinDecomp_lamE_two_nsmul
 -- name    : GlobalTheory.FinDecomp.lamE_two_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:12.28632+00:00
 -- url     : https://prove2.me/theorems/320de87c-42ed-5075-a43a-bd441057729b

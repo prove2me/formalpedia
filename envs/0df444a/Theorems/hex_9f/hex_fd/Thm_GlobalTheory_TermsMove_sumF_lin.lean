@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_fd.Thm_GlobalTheory_TermsMove_sumF_lin
 -- name    : GlobalTheory.TermsMove.sumF_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:31.945767+00:00
 -- url     : https://prove2.me/theorems/9ffd973c-6491-5dd7-8b64-13e450921815

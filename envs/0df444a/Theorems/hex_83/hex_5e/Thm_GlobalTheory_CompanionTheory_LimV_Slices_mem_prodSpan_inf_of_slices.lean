@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_5e.Thm_GlobalTheory_CompanionTheory_LimV_Slices_mem_prodSpan_inf_of_slices
 -- name    : GlobalTheory.CompanionTheory.LimV.Slices.mem_prodSpan_inf_of_slices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:22:52.186179+00:00
 -- url     : https://prove2.me/theorems/835e1dc6-4c5d-53e8-a530-aa1a8f764952

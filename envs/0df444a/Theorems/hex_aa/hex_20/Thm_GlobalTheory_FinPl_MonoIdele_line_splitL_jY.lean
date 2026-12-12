@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_20.Thm_GlobalTheory_FinPl_MonoIdele_line_splitL_jY
 -- name    : GlobalTheory.FinPl.MonoIdele.line_splitL_jY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:38:35.562826+00:00
 -- url     : https://prove2.me/theorems/aa201a3e-a4ea-5c91-b52c-05f7b51f7ca6

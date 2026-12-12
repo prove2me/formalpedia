@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_9b.Thm_GlobalTheory_MumFam_Adj_comp
 -- name    : GlobalTheory.MumFam.Adj.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:47:28.50648+00:00
 -- url     : https://prove2.me/theorems/ed9bb07a-faeb-5b14-b00d-f7f079c71452

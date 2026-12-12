@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6a.Thm_GlobalTheory_ApproxZero_approx_zero
 -- name    : GlobalTheory.ApproxZero.approx_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:03.785363+00:00
 -- url     : https://prove2.me/theorems/0f6ab495-97df-5f13-8cb1-e44cc7230784

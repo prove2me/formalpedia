@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_bc.Thm_GlobalTheory_AdicExt_ringHom_ext_of_norm
 -- name    : GlobalTheory.AdicExt.ringHom_ext_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:43:30.628486+00:00
 -- url     : https://prove2.me/theorems/2ebc5d8a-8347-5581-aac3-c2e301040206

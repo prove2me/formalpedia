@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d9.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_eqP_of_paths
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.eqP_of_paths
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:07.826955+00:00
 -- url     : https://prove2.me/theorems/eed98b62-4ca1-5d9b-9f6b-d3271f04c3d7

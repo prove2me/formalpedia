@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_63.Thm_GlobalTheory_FamTraceChiCol_trace_chi_col_factor
 -- name    : GlobalTheory.FamTraceChiCol.trace_chi_col_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:18.627479+00:00
 -- url     : https://prove2.me/theorems/bb63e3ee-0a96-573f-8a92-1477892d2df6

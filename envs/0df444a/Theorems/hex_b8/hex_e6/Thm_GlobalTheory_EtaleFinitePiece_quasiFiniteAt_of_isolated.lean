@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_e6.Thm_GlobalTheory_EtaleFinitePiece_quasiFiniteAt_of_isolated
 -- name    : GlobalTheory.EtaleFinitePiece.quasiFiniteAt_of_isolated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:53.979025+00:00
 -- url     : https://prove2.me/theorems/b8e66662-7d89-561c-84bf-b07a39b37de2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0e.Thm_GlobalTheory_CplRat_levAt_one
 -- name    : GlobalTheory.CplRat.levAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:56:00.903762+00:00
 -- url     : https://prove2.me/theorems/b50e7cf0-a4c7-59a6-a767-88c9dec7faf3

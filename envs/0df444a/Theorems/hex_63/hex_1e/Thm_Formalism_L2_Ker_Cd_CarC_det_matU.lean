@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_1e.Thm_Formalism_L2_Ker_Cd_CarC_det_matU
 -- name    : Formalism.L2.Ker.Cd.CarC.det_matU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:39:22.904529+00:00
 -- url     : https://prove2.me/theorems/631e3f0d-4867-5c7f-a17c-11f61ed855d1

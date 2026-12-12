@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_85.Thm_GlobalTheory_LocMod_pi_e_self
 -- name    : GlobalTheory.LocMod.pi_e_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:24:01.833333+00:00
 -- url     : https://prove2.me/theorems/228505a6-c361-5ff7-b60f-a8ec35745a02

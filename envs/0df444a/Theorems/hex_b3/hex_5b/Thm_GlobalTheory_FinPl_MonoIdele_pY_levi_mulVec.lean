@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_5b.Thm_GlobalTheory_FinPl_MonoIdele_pY_levi_mulVec
 -- name    : GlobalTheory.FinPl.MonoIdele.pY_levi_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:24:25.919029+00:00
 -- url     : https://prove2.me/theorems/b35bdafd-e5ce-59b4-b050-a366a047a880

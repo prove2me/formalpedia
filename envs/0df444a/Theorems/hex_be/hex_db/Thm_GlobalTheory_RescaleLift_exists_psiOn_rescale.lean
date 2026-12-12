@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_db.Thm_GlobalTheory_RescaleLift_exists_psiOn_rescale
 -- name    : GlobalTheory.RescaleLift.exists_psiOn_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:12:09.091637+00:00
 -- url     : https://prove2.me/theorems/bedb59a5-ffb1-5df6-afa8-27e497b5eb12

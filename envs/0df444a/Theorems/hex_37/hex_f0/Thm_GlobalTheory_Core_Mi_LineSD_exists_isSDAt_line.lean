@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f0.Thm_GlobalTheory_Core_Mi_LineSD_exists_isSDAt_line
 -- name    : GlobalTheory.Core.Mi.LineSD.exists_isSDAt_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:30:43.260354+00:00
 -- url     : https://prove2.me/theorems/37f0d9da-a732-5c90-9ffa-0325ed5086fb

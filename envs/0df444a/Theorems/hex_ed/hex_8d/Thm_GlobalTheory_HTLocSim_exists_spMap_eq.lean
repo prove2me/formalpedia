@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_8d.Thm_GlobalTheory_HTLocSim_exists_spMap_eq
 -- name    : GlobalTheory.HTLocSim.exists_spMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:25.262237+00:00
 -- url     : https://prove2.me/theorems/ed8d07d8-e832-56a8-83d2-46e3a49f1f44

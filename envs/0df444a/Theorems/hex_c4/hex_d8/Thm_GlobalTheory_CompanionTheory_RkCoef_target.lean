@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d8.Thm_GlobalTheory_CompanionTheory_RkCoef_target
 -- name    : GlobalTheory.CompanionTheory.RkCoef.target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:17:25.826479+00:00
 -- url     : https://prove2.me/theorems/c4d89b3c-a575-5098-89aa-64cdb2a1ffca

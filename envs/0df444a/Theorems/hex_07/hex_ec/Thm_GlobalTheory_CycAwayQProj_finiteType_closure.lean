@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ec.Thm_GlobalTheory_CycAwayQProj_finiteType_closure
 -- name    : GlobalTheory.CycAwayQProj.finiteType_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:21.936301+00:00
 -- url     : https://prove2.me/theorems/07ec9c1e-f65c-5a68-b682-a92cc74c6356

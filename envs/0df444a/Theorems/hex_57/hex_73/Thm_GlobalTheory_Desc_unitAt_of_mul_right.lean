@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_73.Thm_GlobalTheory_Desc_unitAt_of_mul_right
 -- name    : GlobalTheory.Desc.unitAt_of_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:12.490025+00:00
 -- url     : https://prove2.me/theorems/5773b82f-9d36-56c2-808a-e03739c49620

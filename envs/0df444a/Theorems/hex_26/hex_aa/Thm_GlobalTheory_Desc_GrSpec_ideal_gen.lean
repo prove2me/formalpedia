@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_aa.Thm_GlobalTheory_Desc_GrSpec_ideal_gen
 -- name    : GlobalTheory.Desc.GrSpec.ideal_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:41.09832+00:00
 -- url     : https://prove2.me/theorems/26aa4934-7f76-55b2-9788-e17029df3ba0

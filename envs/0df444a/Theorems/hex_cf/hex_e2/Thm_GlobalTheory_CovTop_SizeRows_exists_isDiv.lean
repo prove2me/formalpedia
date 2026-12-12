@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e2.Thm_GlobalTheory_CovTop_SizeRows_exists_isDiv
 -- name    : GlobalTheory.CovTop.SizeRows.exists_isDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:55.08567+00:00
 -- url     : https://prove2.me/theorems/cfe2e49d-ac6e-5e70-b70a-87a94fdd5a16

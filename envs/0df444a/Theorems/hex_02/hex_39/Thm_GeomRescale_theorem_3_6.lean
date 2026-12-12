@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_39.Thm_GeomRescale_theorem_3_6
 -- name    : GeomRescale.theorem_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T04:21:54.4876+00:00
 -- url     : https://prove2.me/theorems/0239aa6e-3c89-4ef5-b755-d7a104feff4d

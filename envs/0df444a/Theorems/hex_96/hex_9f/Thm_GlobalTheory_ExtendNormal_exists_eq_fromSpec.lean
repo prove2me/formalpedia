@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9f.Thm_GlobalTheory_ExtendNormal_exists_eq_fromSpec
 -- name    : GlobalTheory.ExtendNormal.exists_eq_fromSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:51.483449+00:00
 -- url     : https://prove2.me/theorems/969f7e3e-63cc-5341-9a88-a8cf5af5874a

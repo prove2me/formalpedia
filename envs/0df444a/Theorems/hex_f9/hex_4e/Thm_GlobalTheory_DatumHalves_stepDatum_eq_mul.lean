@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4e.Thm_GlobalTheory_DatumHalves_stepDatum_eq_mul
 -- name    : GlobalTheory.DatumHalves.stepDatum_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:24:23.630229+00:00
 -- url     : https://prove2.me/theorems/f94ecff2-b27e-506d-9975-ece4ee861299

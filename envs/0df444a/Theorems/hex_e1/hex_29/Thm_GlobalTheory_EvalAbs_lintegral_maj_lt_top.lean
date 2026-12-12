@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_29.Thm_GlobalTheory_EvalAbs_lintegral_maj_lt_top
 -- name    : GlobalTheory.EvalAbs.lintegral_maj_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:29:52.340852+00:00
 -- url     : https://prove2.me/theorems/e1296f79-89a7-5813-a930-71e90235afd4

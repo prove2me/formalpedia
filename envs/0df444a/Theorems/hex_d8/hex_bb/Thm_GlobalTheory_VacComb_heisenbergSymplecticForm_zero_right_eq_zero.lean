@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_bb.Thm_GlobalTheory_VacComb_heisenbergSymplecticForm_zero_right_eq_zero
 -- name    : GlobalTheory.VacComb.heisenbergSymplecticForm_zero_right_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:11.204479+00:00
 -- url     : https://prove2.me/theorems/d8bbfc28-69ca-52a5-98b3-d3ef8989bb3a

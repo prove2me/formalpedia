@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_0f.Thm_GlobalTheory_CongSc_zchar_apply
 -- name    : GlobalTheory.CongSc.zchar_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:34.726344+00:00
 -- url     : https://prove2.me/theorems/e10f269c-2861-54e1-9cc0-ea6d3320a615

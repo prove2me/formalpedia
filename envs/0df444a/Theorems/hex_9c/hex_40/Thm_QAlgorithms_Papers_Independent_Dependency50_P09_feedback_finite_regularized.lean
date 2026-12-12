@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_40.Thm_QAlgorithms_Papers_Independent_Dependency50_P09_feedback_finite_regularized
 -- name    : QAlgorithms.Papers.Independent.Dependency50.P09.feedback_finite_regularized
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T18:05:14.67196+00:00
 -- url     : https://prove2.me/theorems/9c409dc2-d7ab-42c1-ba8a-5fb92cb535dc

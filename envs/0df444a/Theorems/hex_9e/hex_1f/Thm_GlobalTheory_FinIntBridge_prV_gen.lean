@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_1f.Thm_GlobalTheory_FinIntBridge_prV_gen
 -- name    : GlobalTheory.FinIntBridge.prV_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:10.441742+00:00
 -- url     : https://prove2.me/theorems/9e1fd57b-72ce-57de-91e6-aa4dd1827ebf

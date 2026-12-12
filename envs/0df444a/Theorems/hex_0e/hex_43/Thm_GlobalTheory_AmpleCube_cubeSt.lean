@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_43.Thm_GlobalTheory_AmpleCube_cubeSt
 -- name    : GlobalTheory.AmpleCube.cubeSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:09:39.019419+00:00
 -- url     : https://prove2.me/theorems/0e43330f-477b-5845-879c-e083f9cdbbc0

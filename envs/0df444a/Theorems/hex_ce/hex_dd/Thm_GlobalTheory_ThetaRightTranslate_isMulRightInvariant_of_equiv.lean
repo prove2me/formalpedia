@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_dd.Thm_GlobalTheory_ThetaRightTranslate_isMulRightInvariant_of_equiv
 -- name    : GlobalTheory.ThetaRightTranslate.isMulRightInvariant_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:32:00.305421+00:00
 -- url     : https://prove2.me/theorems/cedd45e7-2435-5843-a004-61e710d0b7ff

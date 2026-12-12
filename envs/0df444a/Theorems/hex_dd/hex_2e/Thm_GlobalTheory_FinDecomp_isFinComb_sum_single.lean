@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_2e.Thm_GlobalTheory_FinDecomp_isFinComb_sum_single
 -- name    : GlobalTheory.FinDecomp.isFinComb_sum_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:21.303408+00:00
 -- url     : https://prove2.me/theorems/dd2e3ca6-8feb-5a38-8651-7ef240e40a53

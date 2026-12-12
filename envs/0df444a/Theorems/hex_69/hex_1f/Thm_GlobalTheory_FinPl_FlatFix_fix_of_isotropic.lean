@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1f.Thm_GlobalTheory_FinPl_FlatFix_fix_of_isotropic
 -- name    : GlobalTheory.FinPl.FlatFix.fix_of_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:25:43.117951+00:00
 -- url     : https://prove2.me/theorems/691fa39c-bce7-54e0-98d1-631330356809

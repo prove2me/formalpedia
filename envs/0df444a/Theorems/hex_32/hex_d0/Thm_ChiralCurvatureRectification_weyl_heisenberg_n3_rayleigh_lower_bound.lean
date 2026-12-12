@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d0.Thm_ChiralCurvatureRectification_weyl_heisenberg_n3_rayleigh_lower_bound
 -- name    : ChiralCurvatureRectification.weyl_heisenberg_n3_rayleigh_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T09:59:06.985598+00:00
 -- url     : https://prove2.me/theorems/32d0750a-c32f-5049-a2be-91327eadb73c

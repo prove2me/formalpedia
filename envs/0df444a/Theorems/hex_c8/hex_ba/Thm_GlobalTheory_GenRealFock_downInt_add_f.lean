@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ba.Thm_GlobalTheory_GenRealFock_downInt_add_f
 -- name    : GlobalTheory.GenRealFock.downInt_add_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:35.567133+00:00
 -- url     : https://prove2.me/theorems/c8ba6125-fcef-5646-8f20-fe3ffa37411f

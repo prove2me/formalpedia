@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_cb.Thm_GlobalTheory_FlipFixSum_flip_fix
 -- name    : GlobalTheory.FlipFixSum.flip_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:06:52.328748+00:00
 -- url     : https://prove2.me/theorems/07cb4c68-8ed8-5620-b061-7a7b8964cbbb

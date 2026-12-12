@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_0d.Thm_GlobalTheory_FinPl_AllCombProof_exists_comb
 -- name    : GlobalTheory.FinPl.AllCombProof.exists_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:15:04.036169+00:00
 -- url     : https://prove2.me/theorems/4d0d5f03-15a0-537a-97e6-20b43d27acf5

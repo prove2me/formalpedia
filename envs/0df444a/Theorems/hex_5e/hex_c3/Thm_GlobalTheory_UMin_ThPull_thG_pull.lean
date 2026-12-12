@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c3.Thm_GlobalTheory_UMin_ThPull_thG_pull
 -- name    : GlobalTheory.UMin.ThPull.thG_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:35:55.676642+00:00
 -- url     : https://prove2.me/theorems/5ec3e48d-b694-5c45-82e2-7ed6e7d781fb

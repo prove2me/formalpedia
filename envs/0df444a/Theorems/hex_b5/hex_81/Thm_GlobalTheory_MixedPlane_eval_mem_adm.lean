@@ -1,0 +1,42 @@
+-- Prove2me | Theorems.hex_b5.hex_81.Thm_GlobalTheory_MixedPlane_eval_mem_adm
+-- name    : GlobalTheory.MixedPlane.eval_mem_adm
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-12T11:09:20.36013+00:00
+-- url     : https://prove2.me/theorems/b581d27d-d555-5618-9819-251fce2aea55
+-- title:
+--   Mixed Plane: eval mem adm
+-- statement:
+--   The Mixed Plane construction uses the eval mem adm property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LeviScalarEqOne.lean#L19-L26
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LeviScalarEqOne.lean#L19-L26
+
+import Mathlib
+import Definitions.hex_52.hex_3c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian
+import Definitions.hex_03.hex_e3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone
+import Definitions.hex_5f.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenIntertwinerGoodModelsStatement
+import Definitions.hex_11.hex_90.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueLeviElementStatement
+import Definitions.hex_0b.hex_24.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousLeviStatement
+import Definitions.hex_2c.hex_55.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenIntertwinerRestrictionStatement
+import Definitions.hex_2e.hex_99.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SkewAdaptedPairTransferStatement
+import Definitions.hex_2c.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeviScalarEqOne
+import Theorems.hex_8d.hex_09.Thm_PI_VolStabS_IsAdmS_adm
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct NNReal Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK
+open GlobalTheory.Doubling (absE)
+open GlobalTheory GlobalTheory.MixedPlane
+open scoped Classical
+
+theorem GlobalTheory.MixedPlane.eval_mem_adm : ∀ (F : Type) [Field F] [NumberField F] (κ : Type) [Fintype κ] (x : κ → AF F), (LinearMap.proj x : ((κ → AF F) → ℂ) →ₗ[ℂ] ℂ) ∈ (adeleClass F).adm κ := by sorry

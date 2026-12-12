@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_4d.Thm_GlobalTheory_QkClosure_exists_qkExt
 -- name    : GlobalTheory.QkClosure.exists_qkExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:14:13.104648+00:00
 -- url     : https://prove2.me/theorems/be4da757-d275-5391-975f-a13f5995b5d4

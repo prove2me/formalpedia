@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_81.Thm_GlobalTheory_FrameGal_exists_of_half
 -- name    : GlobalTheory.FrameGal.exists_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:56:45.836568+00:00
 -- url     : https://prove2.me/theorems/6c819553-b181-5863-a2e2-6c8d2f9c9fe3

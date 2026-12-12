@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_57.Thm_GlobalTheory_T_relAmple_lift_of_nilpotentDividedPowers_thickening
 -- name    : GlobalTheory.T.relAmple_lift_of_nilpotentDividedPowers_thickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:35:52.953489+00:00
 -- url     : https://prove2.me/theorems/0357e7f0-2480-5600-9a40-7e51b39cb0cc

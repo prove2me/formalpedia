@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_dd.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_incM_b
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.incM_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:37:50.400482+00:00
 -- url     : https://prove2.me/theorems/3fdd4fce-25ec-57e6-9e68-508495cf3362

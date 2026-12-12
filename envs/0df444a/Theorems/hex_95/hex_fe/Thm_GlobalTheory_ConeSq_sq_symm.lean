@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_fe.Thm_GlobalTheory_ConeSq_sq_symm
 -- name    : GlobalTheory.ConeSq.sq_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:02.51097+00:00
 -- url     : https://prove2.me/theorems/95feadb9-aac5-5a07-83d0-dbd844ffcc5f

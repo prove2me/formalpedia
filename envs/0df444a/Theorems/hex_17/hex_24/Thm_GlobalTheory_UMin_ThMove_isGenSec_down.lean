@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_24.Thm_GlobalTheory_UMin_ThMove_isGenSec_down
 -- name    : GlobalTheory.UMin.ThMove.isGenSec_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:35:50.597158+00:00
 -- url     : https://prove2.me/theorems/17241f4b-44ad-5f14-9ddf-813e5604120c

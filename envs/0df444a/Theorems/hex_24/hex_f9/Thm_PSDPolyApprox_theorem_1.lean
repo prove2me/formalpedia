@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f9.Thm_PSDPolyApprox_theorem_1
 -- name    : PSDPolyApprox.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T07:50:47.419983+00:00
 -- url     : https://prove2.me/theorems/24f966cc-5006-419f-971b-174cf794b20b

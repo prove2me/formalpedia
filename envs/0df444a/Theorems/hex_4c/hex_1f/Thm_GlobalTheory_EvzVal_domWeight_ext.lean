@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_1f.Thm_GlobalTheory_EvzVal_domWeight_ext
 -- name    : GlobalTheory.EvzVal.domWeight_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:18:33.327589+00:00
 -- url     : https://prove2.me/theorems/4c1f2607-172f-545f-89f7-8250bee9f7bb

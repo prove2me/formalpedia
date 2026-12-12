@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_00.Thm_GlobalTheory_Desc_GaussDown_gaussAt_descent
 -- name    : GlobalTheory.Desc.GaussDown.gaussAt_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:03.620479+00:00
 -- url     : https://prove2.me/theorems/72008eb9-8534-5444-9476-fc23ba712567

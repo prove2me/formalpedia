@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_54.Thm_GlobalTheory_UnitaryMove_cA_cA
 -- name    : GlobalTheory.UnitaryMove.cA_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:33.789228+00:00
 -- url     : https://prove2.me/theorems/015406d2-1585-5afc-bde0-e376e1155aa8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c5.Thm_GlobalTheory_AdicExt_mem_ballIdeal
 -- name    : GlobalTheory.AdicExt.mem_ballIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:39:52.72938+00:00
 -- url     : https://prove2.me/theorems/7fc5749b-e07f-50a4-829c-9cfab9af2e20

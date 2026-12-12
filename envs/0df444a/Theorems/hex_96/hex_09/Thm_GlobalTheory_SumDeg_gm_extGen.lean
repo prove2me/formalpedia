@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_09.Thm_GlobalTheory_SumDeg_gm_extGen
 -- name    : GlobalTheory.SumDeg.gm_extGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:28:58.408294+00:00
 -- url     : https://prove2.me/theorems/96092065-8bee-5a47-a4b9-f4b05ab56ab2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a8.Thm_GlobalTheory_DnMove_gl_inv_map_mul_map
 -- name    : GlobalTheory.DnMove.gl_inv_map_mul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:12.01388+00:00
 -- url     : https://prove2.me/theorems/f0a84822-67bf-5e6f-8b28-35611e2200eb

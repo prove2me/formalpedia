@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_38.Thm_GlobalTheory_HCFGLct_cont_left_of_mem_span
 -- name    : GlobalTheory.HCFGLct.cont_left_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:38.082542+00:00
 -- url     : https://prove2.me/theorems/5b3812cf-1401-5e8b-b7b5-597efdf1412c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_6a.Thm_GlobalTheory_ThKRatInv_isHecke_div
 -- name    : GlobalTheory.ThKRatInv.isHecke_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:27:08.741509+00:00
 -- url     : https://prove2.me/theorems/5a6a0258-354c-5944-99c5-7be88ef15c40

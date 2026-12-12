@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_68.Thm_GlobalTheory_Desc_exists_faithfullyFlat_factor_localScheme
 -- name    : GlobalTheory.Desc.exists_faithfullyFlat_factor_localScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:05.551049+00:00
 -- url     : https://prove2.me/theorems/a468170c-477d-5b25-a1f5-0f67d8e847b7

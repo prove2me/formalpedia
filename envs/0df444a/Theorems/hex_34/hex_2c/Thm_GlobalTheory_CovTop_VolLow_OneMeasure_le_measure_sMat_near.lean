@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_2c.Thm_GlobalTheory_CovTop_VolLow_OneMeasure_le_measure_sMat_near
 -- name    : GlobalTheory.CovTop.VolLow.OneMeasure.le_measure_sMat_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:33:35.192481+00:00
 -- url     : https://prove2.me/theorems/342c7ec2-63b9-505b-9eb6-6a59857fe789

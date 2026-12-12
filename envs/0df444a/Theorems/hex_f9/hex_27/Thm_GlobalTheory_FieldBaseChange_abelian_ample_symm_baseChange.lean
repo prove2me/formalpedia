@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_27.Thm_GlobalTheory_FieldBaseChange_abelian_ample_symm_baseChange
 -- name    : GlobalTheory.FieldBaseChange.abelian_ample_symm_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:31.550954+00:00
 -- url     : https://prove2.me/theorems/f9271628-72c6-5c06-84f6-b65621264cc2

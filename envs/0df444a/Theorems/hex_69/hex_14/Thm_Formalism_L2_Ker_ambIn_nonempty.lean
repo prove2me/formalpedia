@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_14.Thm_Formalism_L2_Ker_ambIn_nonempty
 -- name    : Formalism.L2.Ker.ambIn_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:30.923006+00:00
 -- url     : https://prove2.me/theorems/6914f8cd-a3d2-583a-bd21-0b3ad761c612

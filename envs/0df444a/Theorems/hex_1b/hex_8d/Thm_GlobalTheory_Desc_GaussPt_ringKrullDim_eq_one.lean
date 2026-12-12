@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_8d.Thm_GlobalTheory_Desc_GaussPt_ringKrullDim_eq_one
 -- name    : GlobalTheory.Desc.GaussPt.ringKrullDim_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:04.420614+00:00
 -- url     : https://prove2.me/theorems/1b8df79d-ca93-5dee-8795-73b6a8b2ac69

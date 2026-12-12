@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d6.Thm_GlobalTheory_TwFam_SumFE_app_eq_of_sval
 -- name    : GlobalTheory.TwFam.SumFE.app_eq_of_sval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:51.213549+00:00
 -- url     : https://prove2.me/theorems/37d61908-fb32-5cff-9ce6-6bc67e103d5a

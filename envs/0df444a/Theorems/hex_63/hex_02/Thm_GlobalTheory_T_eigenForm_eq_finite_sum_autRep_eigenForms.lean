@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_02.Thm_GlobalTheory_T_eigenForm_eq_finite_sum_autRep_eigenForms
 -- name    : GlobalTheory.T.eigenForm_eq_finite_sum_autRep_eigenForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:38:10.585151+00:00
 -- url     : https://prove2.me/theorems/63022ba1-a57c-5e57-a896-ef9475701608

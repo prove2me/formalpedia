@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_67.Thm_GlobalTheory_CovTop_DefSizes_logDim_le
 -- name    : GlobalTheory.CovTop.DefSizes.logDim_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:29.868013+00:00
 -- url     : https://prove2.me/theorems/7d67c4f2-d9bd-5e42-9bc4-ea1efd2931c4

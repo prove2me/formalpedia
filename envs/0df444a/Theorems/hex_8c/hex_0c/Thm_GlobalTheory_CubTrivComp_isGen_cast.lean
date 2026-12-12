@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_0c.Thm_GlobalTheory_CubTrivComp_isGen_cast
 -- name    : GlobalTheory.CubTrivComp.isGen_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:50.970678+00:00
 -- url     : https://prove2.me/theorems/8c0c87ed-6fc5-5f9e-9ee5-8189aa5a026d

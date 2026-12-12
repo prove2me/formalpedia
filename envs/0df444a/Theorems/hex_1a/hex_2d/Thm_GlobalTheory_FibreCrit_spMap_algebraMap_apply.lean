@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_2d.Thm_GlobalTheory_FibreCrit_spMap_algebraMap_apply
 -- name    : GlobalTheory.FibreCrit.spMap_algebraMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:02.832567+00:00
 -- url     : https://prove2.me/theorems/1a2df33f-d289-5261-b7b9-44f4265e6db9

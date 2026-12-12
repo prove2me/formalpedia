@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_63.Thm_GlobalTheory_Fam_RepZero_chr_of_down_eq_one
 -- name    : GlobalTheory.Fam.RepZero.chr_of_down_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:14.364503+00:00
 -- url     : https://prove2.me/theorems/9363cb97-0b9b-536e-b06e-6160161f8380

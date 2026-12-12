@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_43.Thm_GlobalTheory_CosetOrth_heis_two_hatPt
 -- name    : GlobalTheory.CosetOrth.heis_two_hatPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:36.621307+00:00
 -- url     : https://prove2.me/theorems/0a436757-8ff1-5b30-8139-b205ff598051

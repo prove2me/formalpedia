@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_25.Thm_GlobalTheory_CompanionTheory_FactorAction_actS_eq
 -- name    : GlobalTheory.CompanionTheory.FactorAction.actS_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:09.195795+00:00
 -- url     : https://prove2.me/theorems/f8250127-2c0c-552c-a075-1e7c3cbfdcf7

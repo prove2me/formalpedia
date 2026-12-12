@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_da.Thm_GlobalTheory_GenFibreBaseChange_genFibre_pull
 -- name    : GlobalTheory.GenFibreBaseChange.genFibre_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:34.91049+00:00
 -- url     : https://prove2.me/theorems/47da2823-b778-50ca-ad3e-27509cf82718

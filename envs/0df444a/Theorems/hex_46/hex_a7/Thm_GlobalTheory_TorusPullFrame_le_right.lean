@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_a7.Thm_GlobalTheory_TorusPullFrame_le_right
 -- name    : GlobalTheory.TorusPullFrame.le_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:32:35.639667+00:00
 -- url     : https://prove2.me/theorems/46a776b8-9efd-5ce8-9a6b-2438c9b6c22c

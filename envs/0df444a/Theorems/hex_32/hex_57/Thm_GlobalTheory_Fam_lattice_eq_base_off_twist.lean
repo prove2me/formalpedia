@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_57.Thm_GlobalTheory_Fam_lattice_eq_base_off_twist
 -- name    : GlobalTheory.Fam.lattice_eq_base_off_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:48.875434+00:00
 -- url     : https://prove2.me/theorems/32571bf8-b13a-5914-b47c-af774ab13b27

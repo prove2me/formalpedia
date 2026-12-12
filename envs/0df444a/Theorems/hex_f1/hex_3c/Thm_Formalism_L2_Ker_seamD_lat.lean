@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_3c.Thm_Formalism_L2_Ker_seamD_lat
 -- name    : Formalism.L2.Ker.seamD_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:25.143927+00:00
 -- url     : https://prove2.me/theorems/f13c8d96-0b92-5d6b-9e65-bd301c2e636c

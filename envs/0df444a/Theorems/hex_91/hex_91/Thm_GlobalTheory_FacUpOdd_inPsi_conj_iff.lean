@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_91.Thm_GlobalTheory_FacUpOdd_inPsi_conj_iff
 -- name    : GlobalTheory.FacUpOdd.inPsi_conj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:20.3785+00:00
 -- url     : https://prove2.me/theorems/91911243-2f26-55c5-9766-9460e56e466e

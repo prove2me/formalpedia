@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_dc.Thm_GlobalTheory_FrameAway_intAtA_pow
 -- name    : GlobalTheory.FrameAway.intAtA_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:12:00.209205+00:00
 -- url     : https://prove2.me/theorems/ffdc12a3-599a-5371-b56d-bd1b603cbc5e

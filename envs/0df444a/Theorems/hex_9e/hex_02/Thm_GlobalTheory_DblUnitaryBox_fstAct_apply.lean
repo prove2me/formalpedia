@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_02.Thm_GlobalTheory_DblUnitaryBox_fstAct_apply
 -- name    : GlobalTheory.DblUnitaryBox.fstAct_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:00.55065+00:00
 -- url     : https://prove2.me/theorems/9e029f79-4fee-5165-92db-6d985d2782f1

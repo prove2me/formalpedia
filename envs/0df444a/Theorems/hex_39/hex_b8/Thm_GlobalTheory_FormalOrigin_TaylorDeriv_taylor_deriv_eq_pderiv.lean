@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b8.Thm_GlobalTheory_FormalOrigin_TaylorDeriv_taylor_deriv_eq_pderiv
 -- name    : GlobalTheory.FormalOrigin.TaylorDeriv.taylor_deriv_eq_pderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:04:18.496057+00:00
 -- url     : https://prove2.me/theorems/39b88a35-de78-5763-8153-8c5577d295e4

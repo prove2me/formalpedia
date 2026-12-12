@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e9.Thm_GlobalTheory_ValPt_exists_unique_stalk_hom
 -- name    : GlobalTheory.ValPt.exists_unique_stalk_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:19.790468+00:00
 -- url     : https://prove2.me/theorems/18e975ba-9162-51ee-ba9c-db416bcd29d5

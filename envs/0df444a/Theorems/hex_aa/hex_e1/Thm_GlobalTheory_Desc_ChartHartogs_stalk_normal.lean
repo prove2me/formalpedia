@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e1.Thm_GlobalTheory_Desc_ChartHartogs_stalk_normal
 -- name    : GlobalTheory.Desc.ChartHartogs.stalk_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:07.782096+00:00
 -- url     : https://prove2.me/theorems/aae16cd6-eca5-5457-a948-7a0c500e346d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_db.Thm_GlobalTheory_CongStdLoc_intAtA_zero
 -- name    : GlobalTheory.CongStdLoc.intAtA_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:55.175985+00:00
 -- url     : https://prove2.me/theorems/97dbe2b9-167e-5afd-aa39-20837db761bf

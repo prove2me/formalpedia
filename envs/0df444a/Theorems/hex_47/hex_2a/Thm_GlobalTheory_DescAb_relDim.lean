@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_2a.Thm_GlobalTheory_DescAb_relDim
 -- name    : GlobalTheory.DescAb.relDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:27.380839+00:00
 -- url     : https://prove2.me/theorems/472a6ebc-a7b4-5e5c-8236-80d7e8d693b4

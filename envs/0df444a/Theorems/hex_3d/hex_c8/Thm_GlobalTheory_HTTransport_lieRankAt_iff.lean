@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c8.Thm_GlobalTheory_HTTransport_lieRankAt_iff
 -- name    : GlobalTheory.HTTransport.lieRankAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:37.615471+00:00
 -- url     : https://prove2.me/theorems/3dc85dc9-8c73-53b1-82d0-9442d13be349

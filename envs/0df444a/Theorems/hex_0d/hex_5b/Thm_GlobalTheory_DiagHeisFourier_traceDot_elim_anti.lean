@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_5b.Thm_GlobalTheory_DiagHeisFourier_traceDot_elim_anti
 -- name    : GlobalTheory.DiagHeisFourier.traceDot_elim_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:14.086957+00:00
 -- url     : https://prove2.me/theorems/0d5b1266-484c-5ec0-876a-35566269c190

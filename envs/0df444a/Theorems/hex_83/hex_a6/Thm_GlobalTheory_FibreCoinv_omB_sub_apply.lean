@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a6.Thm_GlobalTheory_FibreCoinv_omB_sub_apply
 -- name    : GlobalTheory.FibreCoinv.omB_sub_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:29:49.759463+00:00
 -- url     : https://prove2.me/theorems/83a66429-c6e2-567c-b9c7-ddaf632130e0

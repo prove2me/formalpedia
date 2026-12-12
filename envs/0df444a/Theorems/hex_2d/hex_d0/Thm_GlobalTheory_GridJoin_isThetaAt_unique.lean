@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d0.Thm_GlobalTheory_GridJoin_isThetaAt_unique
 -- name    : GlobalTheory.GridJoin.isThetaAt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:25:08.107289+00:00
 -- url     : https://prove2.me/theorems/2dd08961-c146-59cd-a0a9-64205101f508

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_8f.Thm_P2M_GlobalTheory_LatJet_JetRing___surjective_146c1c7ec0a3
 -- name    : P2M_GlobalTheory_LatJet_JetRing___surjective_146c1c7ec0a3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:07:38.654939+00:00
 -- url     : https://prove2.me/theorems/378fb719-92fb-587a-b49c-469250ce03f9

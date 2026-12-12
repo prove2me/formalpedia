@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_3d.Thm_P2M_GlobalTheory_SpreadTorSection_spMap_id__e43f4ce0eb09
 -- name    : P2M_GlobalTheory_SpreadTorSection_spMap_id__e43f4ce0eb09
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:35:56.915457+00:00
 -- url     : https://prove2.me/theorems/f63d3a93-49e0-5556-8ec2-312c01737b98

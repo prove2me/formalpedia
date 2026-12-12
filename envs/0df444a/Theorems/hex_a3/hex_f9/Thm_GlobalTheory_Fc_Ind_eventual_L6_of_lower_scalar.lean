@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f9.Thm_GlobalTheory_Fc_Ind_eventual_L6_of_lower_scalar
 -- name    : GlobalTheory.Fc.Ind.eventual_L6_of_lower_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:32:37.907716+00:00
 -- url     : https://prove2.me/theorems/a3f9cec1-19c2-5920-b2d4-cd77c7f6b193

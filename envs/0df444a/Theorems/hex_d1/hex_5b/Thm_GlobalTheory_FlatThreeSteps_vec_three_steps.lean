@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_5b.Thm_GlobalTheory_FlatThreeSteps_vec_three_steps
 -- name    : GlobalTheory.FlatThreeSteps.vec_three_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:34:52.622617+00:00
 -- url     : https://prove2.me/theorems/d15bfa61-e0a6-52c7-b5ca-0ea4f9c2f924

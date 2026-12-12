@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_37.Thm_GlobalTheory_CompanionTheory_CapScal_polyTopLocal
 -- name    : GlobalTheory.CompanionTheory.CapScal.polyTopLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:03.353909+00:00
 -- url     : https://prove2.me/theorems/bf37e522-471c-52b7-bfd4-672b23e5b904

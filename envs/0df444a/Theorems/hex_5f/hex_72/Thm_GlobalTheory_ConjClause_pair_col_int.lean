@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_72.Thm_GlobalTheory_ConjClause_pair_col_int
 -- name    : GlobalTheory.ConjClause.pair_col_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:50.664642+00:00
 -- url     : https://prove2.me/theorems/5f72c7b7-e7b5-57c4-9594-efcb5359157c

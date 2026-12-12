@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_62.Thm_GlobalTheory_T_heisenbergInvariant_admissibleForm_eq_mul_diagonalIntegral
 -- name    : GlobalTheory.T.heisenbergInvariant_admissibleForm_eq_mul_diagonalIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:06:17.252363+00:00
 -- url     : https://prove2.me/theorems/aa624d9b-efa6-5b4a-8ea5-fb0668d0670f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_10.Thm_GlobalTheory_FlatEval_ker_left
 -- name    : GlobalTheory.FlatEval.ker_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:16:32.889151+00:00
 -- url     : https://prove2.me/theorems/3f102a7e-867a-5ae2-a47f-0403b5966f93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_76.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_map_cA_mul
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.map_cA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:01.523455+00:00
 -- url     : https://prove2.me/theorems/40762200-079f-5a63-8537-ed85a10bb5a4

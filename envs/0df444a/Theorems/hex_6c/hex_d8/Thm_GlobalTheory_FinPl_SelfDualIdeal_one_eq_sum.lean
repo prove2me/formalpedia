@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d8.Thm_GlobalTheory_FinPl_SelfDualIdeal_one_eq_sum
 -- name    : GlobalTheory.FinPl.SelfDualIdeal.one_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:14:17.920138+00:00
 -- url     : https://prove2.me/theorems/6cd8d8a8-10de-5444-8809-5e2dff685700

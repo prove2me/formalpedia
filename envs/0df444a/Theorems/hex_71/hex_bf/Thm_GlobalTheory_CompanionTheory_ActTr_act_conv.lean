@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_bf.Thm_GlobalTheory_CompanionTheory_ActTr_act_conv
 -- name    : GlobalTheory.CompanionTheory.ActTr.act_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:01.908151+00:00
 -- url     : https://prove2.me/theorems/71bf45e7-d0a0-54e0-a3e5-aa531691a323

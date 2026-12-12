@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5f.Thm_GlobalTheory_Mum_ZeroFam_sval_eq_zero
 -- name    : GlobalTheory.Mum.ZeroFam.sval_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:10:01.456012+00:00
 -- url     : https://prove2.me/theorems/fc5f5eb0-9e42-5379-a918-f7365d95dee0

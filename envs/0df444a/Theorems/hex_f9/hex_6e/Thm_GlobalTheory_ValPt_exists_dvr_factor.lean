@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_6e.Thm_GlobalTheory_ValPt_exists_dvr_factor
 -- name    : GlobalTheory.ValPt.exists_dvr_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:40.25689+00:00
 -- url     : https://prove2.me/theorems/f96eb01c-8f95-5cd0-883c-ce08ad3e843e

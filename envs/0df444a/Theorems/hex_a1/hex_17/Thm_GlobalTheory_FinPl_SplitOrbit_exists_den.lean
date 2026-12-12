@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_17.Thm_GlobalTheory_FinPl_SplitOrbit_exists_den
 -- name    : GlobalTheory.FinPl.SplitOrbit.exists_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:39.928339+00:00
 -- url     : https://prove2.me/theorems/a1171950-c3b1-5a57-9a15-14085f7dc5f9

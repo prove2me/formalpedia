@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_89.Thm_GlobalTheory_FinPl_VertexAllProof_overAll_nil
 -- name    : GlobalTheory.FinPl.VertexAllProof.overAll_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:17:28.366102+00:00
 -- url     : https://prove2.me/theorems/0c89b8e4-a746-517f-b43f-455a84f8c4db

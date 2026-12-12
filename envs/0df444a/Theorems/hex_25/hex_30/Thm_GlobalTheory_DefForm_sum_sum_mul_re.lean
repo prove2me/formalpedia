@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_30.Thm_GlobalTheory_DefForm_sum_sum_mul_re
 -- name    : GlobalTheory.DefForm.sum_sum_mul_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:16.340677+00:00
 -- url     : https://prove2.me/theorems/2530bde9-b700-531f-a903-7a270fa7e7e5

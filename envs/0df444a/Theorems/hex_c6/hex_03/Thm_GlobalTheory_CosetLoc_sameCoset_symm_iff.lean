@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_03.Thm_GlobalTheory_CosetLoc_sameCoset_symm_iff
 -- name    : GlobalTheory.CosetLoc.sameCoset_symm_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:23:48.376363+00:00
 -- url     : https://prove2.me/theorems/c603f515-b3c5-5d6a-9951-18755a291908

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ce.Thm_GlobalTheory_DivPtsUnram_pow_b
 -- name    : GlobalTheory.DivPtsUnram.pow_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:21.096505+00:00
 -- url     : https://prove2.me/theorems/2cce3b70-d4ae-570a-a112-2057cbed0bea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ab.Thm_GlobalTheory_Mum_Conj_FamBij_famMapTw_eq
 -- name    : GlobalTheory.Mum.Conj.FamBij.famMapTw_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:14.234586+00:00
 -- url     : https://prove2.me/theorems/fdab7f25-6f2b-5886-86c5-3be6544c7339

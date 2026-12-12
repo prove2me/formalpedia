@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d3.Thm_GlobalTheory_Desc_SqLin_aeval_map_eq
 -- name    : GlobalTheory.Desc.SqLin.aeval_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:01.668975+00:00
 -- url     : https://prove2.me/theorems/8ed3024e-c521-5bf2-b0a1-406e1754ca28

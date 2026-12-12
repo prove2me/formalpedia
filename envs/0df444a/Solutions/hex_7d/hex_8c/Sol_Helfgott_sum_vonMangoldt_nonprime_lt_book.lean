@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.sum_vonMangoldt_nonprime_lt_book
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-12T08:41:30.192773+00:00
 -- url     : https://prove2.me/submissions/6634655b-d294-4962-b5f0-f4c5d4489f12
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_e2.hex_8e.Def_TernaryGoldbach_PlattGRH

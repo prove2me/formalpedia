@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_49.Thm_GlobalTheory_Poinc_Spread_spread_fibre
 -- name    : GlobalTheory.Poinc.Spread.spread_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:11:51.477015+00:00
 -- url     : https://prove2.me/theorems/4a49c942-60a6-535a-b7e4-596786f5f91b

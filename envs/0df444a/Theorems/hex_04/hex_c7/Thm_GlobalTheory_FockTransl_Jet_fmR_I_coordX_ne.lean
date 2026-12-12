@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c7.Thm_GlobalTheory_FockTransl_Jet_fmR_I_coordX_ne
 -- name    : GlobalTheory.FockTransl.Jet.fmR_I_coordX_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:20:18.63487+00:00
 -- url     : https://prove2.me/theorems/04c733d5-e15d-5532-a800-d572c12e29d2

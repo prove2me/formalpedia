@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_83.Thm_GlobalTheory_DiagUniq_eq_mul_diagInt
 -- name    : GlobalTheory.DiagUniq.eq_mul_diagInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:30:31.699425+00:00
 -- url     : https://prove2.me/theorems/74837a2a-d72b-58a5-ad84-a9322282b901

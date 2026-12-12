@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c4.Thm_GlobalTheory_FinPl_PutIn_isHalf_smul_idem
 -- name    : GlobalTheory.FinPl.PutIn.isHalf_smul_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:13:03.114643+00:00
 -- url     : https://prove2.me/theorems/d1c46dd6-2e73-572e-81f9-597dd497e3f1

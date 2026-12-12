@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_34.Thm_GlobalTheory_DblBox_mat_renumU
 -- name    : GlobalTheory.DblBox.mat_renumU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:09.471489+00:00
 -- url     : https://prove2.me/theorems/d33421d3-44cb-56bb-aad9-7fb881764be6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_0f.Thm_GlobalTheory_CovTop_LamCore_latW_ne_bot
 -- name    : GlobalTheory.CovTop.LamCore.latW_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:09:29.125485+00:00
 -- url     : https://prove2.me/theorems/b80ff7e1-c85b-5eae-a668-b861604ad079

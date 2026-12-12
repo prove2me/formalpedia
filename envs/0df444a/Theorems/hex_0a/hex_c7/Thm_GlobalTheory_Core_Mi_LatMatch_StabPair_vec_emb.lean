@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c7.Thm_GlobalTheory_Core_Mi_LatMatch_StabPair_vec_emb
 -- name    : GlobalTheory.Core.Mi.LatMatch.StabPair.vec_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:50.747882+00:00
 -- url     : https://prove2.me/theorems/0ac77fab-45cf-5d9c-97c4-858c0590ff73

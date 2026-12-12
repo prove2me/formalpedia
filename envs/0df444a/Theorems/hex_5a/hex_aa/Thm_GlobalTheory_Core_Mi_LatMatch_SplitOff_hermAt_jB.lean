@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_aa.Thm_GlobalTheory_Core_Mi_LatMatch_SplitOff_hermAt_jB
 -- name    : GlobalTheory.Core.Mi.LatMatch.SplitOff.hermAt_jB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:19:01.17717+00:00
 -- url     : https://prove2.me/theorems/5aaa37f4-2e95-54e2-873a-080f17bc1e43

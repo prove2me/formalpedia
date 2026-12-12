@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_30.Thm_Formalism_L2_Ker_Cd_CarC_ambOf_conj
 -- name    : Formalism.L2.Ker.Cd.CarC.ambOf_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:14.35871+00:00
 -- url     : https://prove2.me/theorems/c73059c2-a507-5a58-a559-fa11c10c50f0

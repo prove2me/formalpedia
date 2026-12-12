@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_eb.Thm_GlobalTheory_CongSc_sum_roots
 -- name    : GlobalTheory.CongSc.sum_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:07.037816+00:00
 -- url     : https://prove2.me/theorems/2febcd57-ed49-516a-8ed3-59309bf3db2d

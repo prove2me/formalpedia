@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_1e.Thm_GlobalTheory_EigTransport_tSet_dc
 -- name    : GlobalTheory.EigTransport.tSet_dc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:27.110105+00:00
 -- url     : https://prove2.me/theorems/bb1eddbf-8a6c-5d6b-832f-adf16c9cc04c

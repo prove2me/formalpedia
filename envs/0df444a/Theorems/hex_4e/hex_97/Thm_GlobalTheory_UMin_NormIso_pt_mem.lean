@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_97.Thm_GlobalTheory_UMin_NormIso_pt_mem
 -- name    : GlobalTheory.UMin.NormIso.pt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:06.468645+00:00
 -- url     : https://prove2.me/theorems/4e97493b-88c8-5cbd-904a-e3525d248010

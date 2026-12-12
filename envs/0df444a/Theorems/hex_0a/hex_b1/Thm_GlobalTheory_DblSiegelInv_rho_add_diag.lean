@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b1.Thm_GlobalTheory_DblSiegelInv_rho_add_diag
 -- name    : GlobalTheory.DblSiegelInv.rho_add_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:07.767044+00:00
 -- url     : https://prove2.me/theorems/0ab170e5-3d9e-5741-8f3f-5a8b55eee71e

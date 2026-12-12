@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a0.Thm_GlobalTheory_FinIntBridge_mem_intLoc_of_finM
 -- name    : GlobalTheory.FinIntBridge.mem_intLoc_of_finM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:54.626585+00:00
 -- url     : https://prove2.me/theorems/c3a04e40-8c6d-5403-85f5-aac13fb504ad

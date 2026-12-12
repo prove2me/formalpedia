@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9f.Thm_HardyCarlemanHilbertOpial_sum1_sq_inc_split
 -- name    : HardyCarlemanHilbertOpial.sum1_sq_inc_split
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:44:26.415754+00:00
 -- url     : https://prove2.me/theorems/ce9f6473-16e7-50b4-ae49-188fb5f9a819

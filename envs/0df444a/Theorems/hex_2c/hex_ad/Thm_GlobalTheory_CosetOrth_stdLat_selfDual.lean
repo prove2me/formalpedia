@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ad.Thm_GlobalTheory_CosetOrth_stdLat_selfDual
 -- name    : GlobalTheory.CosetOrth.stdLat_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:28.739648+00:00
 -- url     : https://prove2.me/theorems/2cad0d7f-fd6f-5093-934b-83c98c576c31

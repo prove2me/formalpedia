@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3e.Thm_GlobalTheory_FrameAgree_core
 -- name    : GlobalTheory.FrameAgree.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:07:33.839312+00:00
 -- url     : https://prove2.me/theorems/b53e1de8-3bf7-5d6b-833b-f926ea84183f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_50.Thm_GlobalTheory_Desc_ChartHartogs_mem_sec_iff
 -- name    : GlobalTheory.Desc.ChartHartogs.mem_sec_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:05.038603+00:00
 -- url     : https://prove2.me/theorems/00500a95-94db-56c3-aac6-c073c155dfdd

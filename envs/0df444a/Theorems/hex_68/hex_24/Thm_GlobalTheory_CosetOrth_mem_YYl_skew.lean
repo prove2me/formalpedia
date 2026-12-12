@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_24.Thm_GlobalTheory_CosetOrth_mem_YYl_skew
 -- name    : GlobalTheory.CosetOrth.mem_YYl_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:54.276459+00:00
 -- url     : https://prove2.me/theorems/6824ecb6-2981-598e-bc95-617efb143487

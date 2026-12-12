@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_68.Thm_GlobalTheory_CovTop_MeasUp_abs_wt_le
 -- name    : GlobalTheory.CovTop.MeasUp.abs_wt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:47.665126+00:00
 -- url     : https://prove2.me/theorems/3a6857f9-fa9f-5cf8-92f5-1e4ef9efb392

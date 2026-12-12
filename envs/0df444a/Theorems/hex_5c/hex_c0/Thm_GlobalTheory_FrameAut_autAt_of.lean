@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c0.Thm_GlobalTheory_FrameAut_autAt_of
 -- name    : GlobalTheory.FrameAut.autAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:18:39.72849+00:00
 -- url     : https://prove2.me/theorems/5cc09862-0200-511d-b9d0-b5714d6e0cc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_8d.Thm_GlobalTheory_FactorPull_lam_down
 -- name    : GlobalTheory.FactorPull.lam_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:23.409095+00:00
 -- url     : https://prove2.me/theorems/938dd30b-b4b1-5d3b-b43a-e3576599db63

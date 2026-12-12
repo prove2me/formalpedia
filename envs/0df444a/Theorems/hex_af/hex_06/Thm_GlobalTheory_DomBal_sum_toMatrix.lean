@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_06.Thm_GlobalTheory_DomBal_sum_toMatrix
 -- name    : GlobalTheory.DomBal.sum_toMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:53.050006+00:00
 -- url     : https://prove2.me/theorems/af06d629-8364-56b6-8835-96997267d058

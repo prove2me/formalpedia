@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_bf.Thm_GlobalTheory_FlatThreeSteps_eq_of_mul_ne_zero
 -- name    : GlobalTheory.FlatThreeSteps.eq_of_mul_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:22:04.70416+00:00
 -- url     : https://prove2.me/theorems/97bfff9d-2723-5408-931f-ab5a80bf2424

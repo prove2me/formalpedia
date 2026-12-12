@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5f.Thm_GlobalTheory_FinPl_SplitOrbit_split_of_le
 -- name    : GlobalTheory.FinPl.SplitOrbit.split_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:44:43.906117+00:00
 -- url     : https://prove2.me/theorems/725f5a88-6b77-5ba6-8087-1612a4ee31d1

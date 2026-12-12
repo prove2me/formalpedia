@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f4.Thm_GlobalTheory_AmpleRigid_separatedSt_of_const_cube
 -- name    : GlobalTheory.AmpleRigid.separatedSt_of_const_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:32:54.194112+00:00
 -- url     : https://prove2.me/theorems/2ff4ace4-8cd7-5a14-a57e-a641a322b977

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ea.Thm_GlobalTheory_CarrierGap_vIndepAtAllP_ofG
 -- name    : GlobalTheory.CarrierGap.vIndepAtAllP_ofG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:02:17.019483+00:00
 -- url     : https://prove2.me/theorems/cdea00f1-46be-57a9-8e5a-90cfa529dc57

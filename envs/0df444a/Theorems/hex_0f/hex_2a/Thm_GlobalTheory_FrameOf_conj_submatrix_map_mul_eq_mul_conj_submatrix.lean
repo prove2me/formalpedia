@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_2a.Thm_GlobalTheory_FrameOf_conj_submatrix_map_mul_eq_mul_conj_submatrix
 -- name    : GlobalTheory.FrameOf.conj_submatrix_map_mul_eq_mul_conj_submatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:31.089757+00:00
 -- url     : https://prove2.me/theorems/0f2aee22-8a90-5d0e-bd07-28e0659e817c

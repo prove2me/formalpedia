@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_96.Thm_GlobalTheory_TwFac_prod_t
 -- name    : GlobalTheory.TwFac.prod_t
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:03.451551+00:00
 -- url     : https://prove2.me/theorems/8796e475-8ffc-5364-9800-a77b79948309

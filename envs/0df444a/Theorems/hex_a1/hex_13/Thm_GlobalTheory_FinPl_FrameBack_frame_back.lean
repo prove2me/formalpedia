@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_13.Thm_GlobalTheory_FinPl_FrameBack_frame_back
 -- name    : GlobalTheory.FinPl.FrameBack.frame_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:38.421215+00:00
 -- url     : https://prove2.me/theorems/a113d5d6-34d7-51f3-96e0-1091517ec68a

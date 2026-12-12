@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b5.Thm_GlobalTheory_Desc_UAgree_gen_one
 -- name    : GlobalTheory.Desc.UAgree.gen_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:08.973514+00:00
 -- url     : https://prove2.me/theorems/c4b56158-c6b5-5b3f-a01d-87d599593562

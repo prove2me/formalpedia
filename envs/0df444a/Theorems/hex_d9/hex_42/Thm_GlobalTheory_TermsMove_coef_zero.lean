@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_42.Thm_GlobalTheory_TermsMove_coef_zero
 -- name    : GlobalTheory.TermsMove.coef_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:13.855641+00:00
 -- url     : https://prove2.me/theorems/d94259a2-5ef8-5343-84a2-ba9c70fd3109

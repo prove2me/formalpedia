@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d5.Thm_GlobalTheory_FockTopA_omE_off
 -- name    : GlobalTheory.FockTopA.omE_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:48.231097+00:00
 -- url     : https://prove2.me/theorems/33d57f7f-5e4e-5fbc-bf2c-c0a8d23062e7

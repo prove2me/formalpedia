@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_6b.Thm_GlobalTheory_Desc_ToModel_reg_div
 -- name    : GlobalTheory.Desc.ToModel.reg_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:53.679369+00:00
 -- url     : https://prove2.me/theorems/976b2c6c-647e-5a48-ae7d-bcc96a828127

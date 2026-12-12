@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_1e.Thm_GlobalTheory_FinDecomp_symplO_split_two
 -- name    : GlobalTheory.FinDecomp.symplO_split_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:18:40.28581+00:00
 -- url     : https://prove2.me/theorems/551e57c0-45bc-51bd-8393-f5305489f67a

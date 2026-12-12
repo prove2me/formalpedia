@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a0.Thm_GlobalTheory_FinPl_MonoIdele_levi_colMul_jX
 -- name    : GlobalTheory.FinPl.MonoIdele.levi_colMul_jX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:20:27.344577+00:00
 -- url     : https://prove2.me/theorems/78a0b2c3-3b86-511d-9b41-8e6056d9dd3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_6b.Thm_GlobalTheory_ConeSq_local_step
 -- name    : GlobalTheory.ConeSq.local_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:44:09.227144+00:00
 -- url     : https://prove2.me/theorems/466b1c8b-8689-5813-97b2-f232d826295f

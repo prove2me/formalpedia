@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ee.Thm_GlobalTheory_DblSiegelInv_pm_mulVec
 -- name    : GlobalTheory.DblSiegelInv.pm_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:49.784482+00:00
 -- url     : https://prove2.me/theorems/f4eef189-fecc-5ca8-808f-4ff19012fdad

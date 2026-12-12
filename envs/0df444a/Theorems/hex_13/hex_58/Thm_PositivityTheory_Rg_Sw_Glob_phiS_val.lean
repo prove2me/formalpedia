@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_58.Thm_PositivityTheory_Rg_Sw_Glob_phiS_val
 -- name    : PositivityTheory.Rg.Sw.Glob.phiS_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:43:31.948433+00:00
 -- url     : https://prove2.me/theorems/135885a6-266d-5e3f-b007-699e613e434f

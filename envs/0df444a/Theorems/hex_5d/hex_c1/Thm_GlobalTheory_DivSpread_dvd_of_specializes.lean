@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c1.Thm_GlobalTheory_DivSpread_dvd_of_specializes
 -- name    : GlobalTheory.DivSpread.dvd_of_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:54.69994+00:00
 -- url     : https://prove2.me/theorems/5dc1c92b-e693-53bf-96ba-8295b0e7ba7b

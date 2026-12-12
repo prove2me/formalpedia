@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_34.Thm_GlobalTheory_CubTrivComp_val_cast
 -- name    : GlobalTheory.CubTrivComp.val_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:43.009599+00:00
 -- url     : https://prove2.me/theorems/bf344270-94dd-55df-bc0e-8cd3e439df33

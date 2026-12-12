@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_00.Thm_GlobalTheory_Desc_ToModel_gp_dom
 -- name    : GlobalTheory.Desc.ToModel.gp_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:23.566491+00:00
 -- url     : https://prove2.me/theorems/5500cf8b-d1ad-542a-8fee-dff65b057671

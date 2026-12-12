@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_25.Thm_GlobalTheory_GermSpread_exists_isRegularFn_germ_eq
 -- name    : GlobalTheory.GermSpread.exists_isRegularFn_germ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:46.738642+00:00
 -- url     : https://prove2.me/theorems/9925ade6-b856-52ec-91a2-fde00009debb

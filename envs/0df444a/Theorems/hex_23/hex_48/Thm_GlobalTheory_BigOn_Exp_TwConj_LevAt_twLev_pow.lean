@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_48.Thm_GlobalTheory_BigOn_Exp_TwConj_LevAt_twLev_pow
 -- name    : GlobalTheory.BigOn.Exp.TwConj.LevAt.twLev_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:23:22.147363+00:00
 -- url     : https://prove2.me/theorems/23486426-05e6-5018-be7e-dc11932835c6

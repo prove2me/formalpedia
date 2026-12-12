@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_aa.Thm_GlobalTheory_CoordsOrigin_tvStalk_fst
 -- name    : GlobalTheory.CoordsOrigin.tvStalk_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:35.912711+00:00
 -- url     : https://prove2.me/theorems/2eaa3068-6271-5bdc-a076-f764ac3adf51

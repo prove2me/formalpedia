@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_00.Thm_GlobalTheory_CovTop_WtShape_len_ge
 -- name    : GlobalTheory.CovTop.WtShape.len_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:22:11.822491+00:00
 -- url     : https://prove2.me/theorems/3a004ef4-0b5b-5543-8440-99d6cb2584d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_dd.Thm_GlobalTheory_AwayFr_intAt_single
 -- name    : GlobalTheory.AwayFr.intAt_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:45:12.402812+00:00
 -- url     : https://prove2.me/theorems/29dd4232-8cf6-5402-83fa-b44accf57758

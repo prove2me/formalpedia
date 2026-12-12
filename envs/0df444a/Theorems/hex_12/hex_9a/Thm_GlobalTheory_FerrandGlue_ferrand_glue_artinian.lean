@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9a.Thm_GlobalTheory_FerrandGlue_ferrand_glue_artinian
 -- name    : GlobalTheory.FerrandGlue.ferrand_glue_artinian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:35:23.930785+00:00
 -- url     : https://prove2.me/theorems/129aa3b4-13fc-5173-831f-5ffd31d2393a

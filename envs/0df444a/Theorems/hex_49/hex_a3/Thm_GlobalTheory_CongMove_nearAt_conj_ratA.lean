@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a3.Thm_GlobalTheory_CongMove_nearAt_conj_ratA
 -- name    : GlobalTheory.CongMove.nearAt_conj_ratA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:17:51.830295+00:00
 -- url     : https://prove2.me/theorems/49a3ce05-54a0-5f9c-a946-80c3f4c37e97

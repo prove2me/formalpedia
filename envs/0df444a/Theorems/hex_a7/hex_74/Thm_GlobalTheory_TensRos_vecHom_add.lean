@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_74.Thm_GlobalTheory_TensRos_vecHom_add
 -- name    : GlobalTheory.TensRos.vecHom_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:14.670225+00:00
 -- url     : https://prove2.me/theorems/a774f4e7-d24f-56dd-8e50-00bbedd14984

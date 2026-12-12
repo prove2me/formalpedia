@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_68.Thm_GlobalTheory_UMin_Model_thG_pull
 -- name    : GlobalTheory.UMin.Model.thG_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:14.404519+00:00
 -- url     : https://prove2.me/theorems/b5680afe-f59a-5ad7-908a-19cf31a99923

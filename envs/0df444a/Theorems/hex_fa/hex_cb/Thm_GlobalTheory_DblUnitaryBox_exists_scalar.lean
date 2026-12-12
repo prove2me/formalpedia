@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_cb.Thm_GlobalTheory_DblUnitaryBox_exists_scalar
 -- name    : GlobalTheory.DblUnitaryBox.exists_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:28.266954+00:00
 -- url     : https://prove2.me/theorems/facb321f-a4aa-5eef-a5db-cd49fd07af82

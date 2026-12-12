@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_6e.Thm_GlobalTheory_TensRosati_flat_eq
 -- name    : GlobalTheory.TensRosati.flat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:27:48.043065+00:00
 -- url     : https://prove2.me/theorems/146e6a5b-9c4a-534e-be4b-4a70ab8cf403

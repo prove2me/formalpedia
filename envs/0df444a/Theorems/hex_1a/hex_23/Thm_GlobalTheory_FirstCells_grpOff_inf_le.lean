@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_23.Thm_GlobalTheory_FirstCells_grpOff_inf_le
 -- name    : GlobalTheory.FirstCells.grpOff_inf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:31:17.351305+00:00
 -- url     : https://prove2.me/theorems/1a23d7c5-d473-5e80-bf74-49b9815a3ff2

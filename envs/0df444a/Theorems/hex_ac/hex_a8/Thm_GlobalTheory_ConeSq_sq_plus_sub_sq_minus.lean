@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_a8.Thm_GlobalTheory_ConeSq_sq_plus_sub_sq_minus
 -- name    : GlobalTheory.ConeSq.sq_plus_sub_sq_minus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:34.053726+00:00
 -- url     : https://prove2.me/theorems/aca8b869-79a1-5aaa-a267-3c1f02a9f768

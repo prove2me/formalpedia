@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ac.Thm_GlobalTheory_DomBal_quad_pos_real
 -- name    : GlobalTheory.DomBal.quad_pos_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:54.12121+00:00
 -- url     : https://prove2.me/theorems/0cac5e15-0963-52a7-8ad2-a680114b7711

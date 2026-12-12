@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_1c.Thm_GlobalTheory_Desc_UAgree_flat_of_openIn
 -- name    : GlobalTheory.Desc.UAgree.flat_of_openIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:03.88734+00:00
 -- url     : https://prove2.me/theorems/7e1ccdd0-917d-5890-9aef-25fa8c3e6c66

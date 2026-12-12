@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_00.Thm_GlobalTheory_TopFlip_StdLoc_cpt_locIdele
 -- name    : GlobalTheory.TopFlip.StdLoc.cpt_locIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:20.079658+00:00
 -- url     : https://prove2.me/theorems/e300c87e-2d58-52d5-9ba1-609d69bba427

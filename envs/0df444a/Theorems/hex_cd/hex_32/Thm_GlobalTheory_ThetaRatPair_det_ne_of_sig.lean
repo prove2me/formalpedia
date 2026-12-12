@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_32.Thm_GlobalTheory_ThetaRatPair_det_ne_of_sig
 -- name    : GlobalTheory.ThetaRatPair.det_ne_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:02:36.94043+00:00
 -- url     : https://prove2.me/theorems/cd32113e-9018-56d0-bef5-c60d4f30c542

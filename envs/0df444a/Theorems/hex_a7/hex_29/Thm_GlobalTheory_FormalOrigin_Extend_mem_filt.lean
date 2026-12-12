@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_29.Thm_GlobalTheory_FormalOrigin_Extend_mem_filt
 -- name    : GlobalTheory.FormalOrigin.Extend.mem_filt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:19:36.227116+00:00
 -- url     : https://prove2.me/theorems/a7291a8b-4626-51d6-aa1a-16bdc023c3a6

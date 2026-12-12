@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_4d.Thm_GlobalTheory_ConjClause_comp_mul_three
 -- name    : GlobalTheory.ConjClause.comp_mul_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:34.908319+00:00
 -- url     : https://prove2.me/theorems/c94d24e8-0280-5829-a27e-cd2bcd103268

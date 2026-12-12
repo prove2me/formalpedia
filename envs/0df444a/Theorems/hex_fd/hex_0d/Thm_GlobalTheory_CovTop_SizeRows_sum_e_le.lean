@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_0d.Thm_GlobalTheory_CovTop_SizeRows_sum_e_le
 -- name    : GlobalTheory.CovTop.SizeRows.sum_e_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:42.319121+00:00
 -- url     : https://prove2.me/theorems/fd0d6082-2f81-5d67-ae27-a695fcdca713

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_95.Thm_GlobalTheory_FinPl_PutIn_Factor_isPlaceModel_tensR
 -- name    : GlobalTheory.FinPl.PutIn.Factor.isPlaceModel_tensR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:37:24.339368+00:00
 -- url     : https://prove2.me/theorems/79959668-ea6d-55e8-9beb-d0546933d7fc

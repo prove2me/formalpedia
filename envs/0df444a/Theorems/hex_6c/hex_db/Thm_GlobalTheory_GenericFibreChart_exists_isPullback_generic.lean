@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_db.Thm_GlobalTheory_GenericFibreChart_exists_isPullback_generic
 -- name    : GlobalTheory.GenericFibreChart.exists_isPullback_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:59.226987+00:00
 -- url     : https://prove2.me/theorems/6cdba3cf-5800-54c0-9b41-b84685dc9fac

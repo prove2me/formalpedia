@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_9e.Thm_Ning2026AFK_thm4_iii_i
 -- name    : Ning2026AFK.thm4_iii_i
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:18:14.55416+00:00
 -- url     : https://prove2.me/theorems/699e378d-6f7f-513c-9d55-c487a02ab241

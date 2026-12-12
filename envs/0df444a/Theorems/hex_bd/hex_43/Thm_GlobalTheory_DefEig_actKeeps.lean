@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_43.Thm_GlobalTheory_DefEig_actKeeps
 -- name    : GlobalTheory.DefEig.actKeeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:30.892027+00:00
 -- url     : https://prove2.me/theorems/bd438898-2c42-5198-bb2e-38e45575f3ef

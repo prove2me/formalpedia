@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_73.Thm_GlobalTheory_CovTop_SizeRows_prod_near_one
 -- name    : GlobalTheory.CovTop.SizeRows.prod_near_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:56:07.486719+00:00
 -- url     : https://prove2.me/theorems/b873ae79-91a7-5564-9491-1d990843827d

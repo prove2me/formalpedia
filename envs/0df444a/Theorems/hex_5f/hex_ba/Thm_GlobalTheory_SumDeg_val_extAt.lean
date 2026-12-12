@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ba.Thm_GlobalTheory_SumDeg_val_extAt
 -- name    : GlobalTheory.SumDeg.val_extAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:20.811989+00:00
 -- url     : https://prove2.me/theorems/5fba935b-1ee3-5eab-9f3c-52ebcc4cae39

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_96.Thm_GlobalTheory_FibOpen_range_comp_fromSpecResidueField
 -- name    : GlobalTheory.FibOpen.range_comp_fromSpecResidueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:56.663815+00:00
 -- url     : https://prove2.me/theorems/d496947e-5afd-57e4-834d-909117f2ade0

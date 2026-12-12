@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c5.Thm_GlobalTheory_Desc_Sat_sp_comp
 -- name    : GlobalTheory.Desc.Sat.sp_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:15.950381+00:00
 -- url     : https://prove2.me/theorems/61c5cc94-79f9-5954-8811-6801752cb873

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_11.Thm_GlobalTheory_CompanionTheory_Ar_Fan_posDef_of_int_pos
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.posDef_of_int_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:10.912831+00:00
 -- url     : https://prove2.me/theorems/df110551-1136-5c4b-b22a-905dd9e3a900

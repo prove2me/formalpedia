@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f1.Thm_GlobalTheory_DblUniq_rho_zero_first
 -- name    : GlobalTheory.DblUniq.rho_zero_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:58.693119+00:00
 -- url     : https://prove2.me/theorems/cdf11959-8316-55fb-9ba9-8bcf9ccdf76b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_08.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Mu_muOneR_of
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.muOneR_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:46:33.399104+00:00
 -- url     : https://prove2.me/theorems/2308bc80-9fca-559a-945e-3a6f174e2cba

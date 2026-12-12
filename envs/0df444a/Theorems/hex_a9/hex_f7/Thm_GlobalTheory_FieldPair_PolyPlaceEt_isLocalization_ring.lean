@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f7.Thm_GlobalTheory_FieldPair_PolyPlaceEt_isLocalization_ring
 -- name    : GlobalTheory.FieldPair.PolyPlaceEt.isLocalization_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:00.733849+00:00
 -- url     : https://prove2.me/theorems/a9f744db-cbf4-5749-bb5e-42ebdcc70e7e

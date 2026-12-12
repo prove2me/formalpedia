@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ab.Thm_GlobalTheory_UPoinc_ExactWeight_coef_sum
 -- name    : GlobalTheory.UPoinc.ExactWeight.coef_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:35.574894+00:00
 -- url     : https://prove2.me/theorems/58abce78-5cf1-520d-a64b-c5787c648901

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a6.Thm_HardyCarlemanHilbertOpial_sum1_abs_inc_split
 -- name    : HardyCarlemanHilbertOpial.sum1_abs_inc_split
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T10:42:35.177064+00:00
 -- url     : https://prove2.me/theorems/00a6208e-22bf-57e9-935f-7aa13faabbc9

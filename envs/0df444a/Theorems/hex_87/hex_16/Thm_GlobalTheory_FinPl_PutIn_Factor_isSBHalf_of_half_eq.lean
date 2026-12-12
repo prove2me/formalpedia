@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_16.Thm_GlobalTheory_FinPl_PutIn_Factor_isSBHalf_of_half_eq
 -- name    : GlobalTheory.FinPl.PutIn.Factor.isSBHalf_of_half_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:25:39.740028+00:00
 -- url     : https://prove2.me/theorems/8716b7e0-25bf-514f-8f36-1a20fabc733c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_dc.Thm_GlobalTheory_GenericFibreChart_isPullback_of_comp_mono
 -- name    : GlobalTheory.GenericFibreChart.isPullback_of_comp_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:32.07475+00:00
 -- url     : https://prove2.me/theorems/28dc57f4-0bf7-58a5-8696-b29eb3272e8d

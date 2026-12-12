@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f0.Thm_GlobalTheory_DomBal_transpose_aeval
 -- name    : GlobalTheory.DomBal.transpose_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:31.625425+00:00
 -- url     : https://prove2.me/theorems/a5f0cb59-155c-518e-9ede-f9177142e8c5

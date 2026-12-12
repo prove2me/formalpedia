@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f2.Thm_GlobalTheory_HCFGLct_exists_haar_fd_one
 -- name    : GlobalTheory.HCFGLct.exists_haar_fd_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:22.741946+00:00
 -- url     : https://prove2.me/theorems/b3f22484-2f36-53ec-b998-bb02766d8b5c

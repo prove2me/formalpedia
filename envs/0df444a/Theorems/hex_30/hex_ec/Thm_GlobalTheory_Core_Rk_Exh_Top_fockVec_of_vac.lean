@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ec.Thm_GlobalTheory_Core_Rk_Exh_Top_fockVec_of_vac
 -- name    : GlobalTheory.Core.Rk.Exh.Top.fockVec_of_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:26:05.636253+00:00
 -- url     : https://prove2.me/theorems/30ecb0c7-1790-5223-96ff-8875d91cae00

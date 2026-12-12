@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_4a.Thm_GlobalTheory_CoordsOrigin_exists_tan_of_derivation
 -- name    : GlobalTheory.CoordsOrigin.exists_tan_of_derivation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:04.961009+00:00
 -- url     : https://prove2.me/theorems/694a3cc3-20ab-54b3-9b17-644f41ece689

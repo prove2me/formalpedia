@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_3e.Thm_GlobalTheory_Core_Rk_Kill_kills_of_noLift
 -- name    : GlobalTheory.Core.Rk.Kill.kills_of_noLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:37:43.068265+00:00
 -- url     : https://prove2.me/theorems/0c3e9165-d083-5af6-925d-2c1df1f1c842

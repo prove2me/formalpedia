@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_67.Thm_GlobalTheory_FrameOf_g_io
 -- name    : GlobalTheory.FrameOf.g_io
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:47.925525+00:00
 -- url     : https://prove2.me/theorems/476760be-047d-5bd1-97fd-6a8a33facf6a

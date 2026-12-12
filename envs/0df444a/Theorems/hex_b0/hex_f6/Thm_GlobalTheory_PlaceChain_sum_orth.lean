@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f6.Thm_GlobalTheory_PlaceChain_sum_orth
 -- name    : GlobalTheory.PlaceChain.sum_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:43:19.042662+00:00
 -- url     : https://prove2.me/theorems/b0f64121-5e20-50a9-b48e-7b4b352c2c6c

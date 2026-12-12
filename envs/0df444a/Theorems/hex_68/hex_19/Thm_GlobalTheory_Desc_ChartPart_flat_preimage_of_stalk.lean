@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_19.Thm_GlobalTheory_Desc_ChartPart_flat_preimage_of_stalk
 -- name    : GlobalTheory.Desc.ChartPart.flat_preimage_of_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:12.211174+00:00
 -- url     : https://prove2.me/theorems/68197470-4aa6-5408-be06-87ec1c881191

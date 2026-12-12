@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_2e.Thm_GlobalTheory_Core_Mi_LatMatch_mem_rowLatticeYZeroFrame_iff_basis_sum
 -- name    : GlobalTheory.Core.Mi.LatMatch.mem_rowLatticeYZeroFrame_iff_basis_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:46.601451+00:00
 -- url     : https://prove2.me/theorems/542e9793-43ab-50ff-b9f5-665ab01ac8b1

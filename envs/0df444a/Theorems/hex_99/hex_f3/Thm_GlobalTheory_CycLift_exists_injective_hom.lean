@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f3.Thm_GlobalTheory_CycLift_exists_injective_hom
 -- name    : GlobalTheory.CycLift.exists_injective_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:16:39.546431+00:00
 -- url     : https://prove2.me/theorems/99f35a49-14bf-5ca4-b833-bab07d6ef7c8

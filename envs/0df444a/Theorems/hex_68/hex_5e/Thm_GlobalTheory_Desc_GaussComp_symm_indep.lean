@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_5e.Thm_GlobalTheory_Desc_GaussComp_symm_indep
 -- name    : GlobalTheory.Desc.GaussComp.symm_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:33.264215+00:00
 -- url     : https://prove2.me/theorems/685e6c81-bc33-528c-aa7b-0e148a14bb84

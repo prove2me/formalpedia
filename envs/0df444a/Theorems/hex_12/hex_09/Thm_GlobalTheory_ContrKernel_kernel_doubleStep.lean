@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_09.Thm_GlobalTheory_ContrKernel_kernel_doubleStep
 -- name    : GlobalTheory.ContrKernel.kernel_doubleStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:44:08.865821+00:00
 -- url     : https://prove2.me/theorems/1209c18a-c941-54a6-a4a1-895e75ad1d17

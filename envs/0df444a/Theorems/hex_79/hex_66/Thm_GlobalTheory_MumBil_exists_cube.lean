@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_66.Thm_GlobalTheory_MumBil_exists_cube
 -- name    : GlobalTheory.MumBil.exists_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:08:54.728765+00:00
 -- url     : https://prove2.me/theorems/79661817-c729-5124-ad21-acdbb6bde559

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_21.Thm_GlobalTheory_FinPl_SrcTheta_exists_theta
 -- name    : GlobalTheory.FinPl.SrcTheta.exists_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:17:45.108454+00:00
 -- url     : https://prove2.me/theorems/be21555c-18be-537b-85da-9b93c5ccaef9

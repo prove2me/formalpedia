@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c4.Thm_GlobalTheory_CplRat_coset_image
 -- name    : GlobalTheory.CplRat.coset_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:57.170595+00:00
 -- url     : https://prove2.me/theorems/4fc47a4d-8b6f-5165-a729-253ec1a0af99

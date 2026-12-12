@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_15.Thm_GlobalTheory_FlatThreeSteps_conj_notMem
 -- name    : GlobalTheory.FlatThreeSteps.conj_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:21:46.009758+00:00
 -- url     : https://prove2.me/theorems/3b15240d-c929-545f-bfb2-5285808a3fd3

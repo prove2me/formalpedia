@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_81.Thm_QAlgorithms_Papers_Independent_Renew46_P08_qcmiMixing
 -- name    : QAlgorithms.Papers.Independent.Renew46.P08.qcmiMixing
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T02:49:03.598511+00:00
 -- url     : https://prove2.me/theorems/60813761-3f40-44a2-abb0-b6d0249451f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_54.Thm_GlobalTheory_CovTop_AnchorRd_anchorAt_of
 -- name    : GlobalTheory.CovTop.AnchorRd.anchorAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:06:58.275361+00:00
 -- url     : https://prove2.me/theorems/26545009-980e-56ad-89fb-f73798be4e30

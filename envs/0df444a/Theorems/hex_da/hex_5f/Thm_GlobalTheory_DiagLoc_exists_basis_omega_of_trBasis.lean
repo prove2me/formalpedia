@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_5f.Thm_GlobalTheory_DiagLoc_exists_basis_omega_of_trBasis
 -- name    : GlobalTheory.DiagLoc.exists_basis_omega_of_trBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:14.194537+00:00
 -- url     : https://prove2.me/theorems/da5fd5a9-50b4-5645-a6f9-90cc5bab0bbb

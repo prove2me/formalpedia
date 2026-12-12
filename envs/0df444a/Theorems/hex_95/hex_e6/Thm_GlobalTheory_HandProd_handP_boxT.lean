@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_e6.Thm_GlobalTheory_HandProd_handP_boxT
 -- name    : GlobalTheory.HandProd.handP_boxT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:36:40.452619+00:00
 -- url     : https://prove2.me/theorems/95e636de-7884-50ab-96a5-eb32b9737d86

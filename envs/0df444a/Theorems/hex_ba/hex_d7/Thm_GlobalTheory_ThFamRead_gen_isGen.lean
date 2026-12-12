@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d7.Thm_GlobalTheory_ThFamRead_gen_isGen
 -- name    : GlobalTheory.ThFamRead.gen_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:32:40.498835+00:00
 -- url     : https://prove2.me/theorems/bad70fe5-90b8-5f7d-b7b4-6285065998a7

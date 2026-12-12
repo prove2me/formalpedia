@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f0.Thm_GlobalTheory_DiagHeisFourier_shear_apply
 -- name    : GlobalTheory.DiagHeisFourier.shear_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:21.976431+00:00
 -- url     : https://prove2.me/theorems/7af08f6c-6ab2-5d55-81dc-541ff1ac150f

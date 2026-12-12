@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_47.Thm_GlobalTheory_ExpUniqCh0_map_zero_eq
 -- name    : GlobalTheory.ExpUniqCh0.map_zero_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:21:26.598082+00:00
 -- url     : https://prove2.me/theorems/ba471b67-bc86-525a-b827-abc40b9dd1bd

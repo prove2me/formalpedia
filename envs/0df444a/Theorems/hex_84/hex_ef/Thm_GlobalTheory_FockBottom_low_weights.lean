@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ef.Thm_GlobalTheory_FockBottom_low_weights
 -- name    : GlobalTheory.FockBottom.low_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:13.600648+00:00
 -- url     : https://prove2.me/theorems/84ef7001-8daf-5568-b7d6-9af2c4d2c09d

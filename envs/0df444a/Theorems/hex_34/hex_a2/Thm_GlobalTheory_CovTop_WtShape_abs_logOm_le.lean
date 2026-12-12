@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a2.Thm_GlobalTheory_CovTop_WtShape_abs_logOm_le
 -- name    : GlobalTheory.CovTop.WtShape.abs_logOm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:26:50.420334+00:00
 -- url     : https://prove2.me/theorems/34a2ddf2-5c62-571a-b2b1-8cb94bf347bc

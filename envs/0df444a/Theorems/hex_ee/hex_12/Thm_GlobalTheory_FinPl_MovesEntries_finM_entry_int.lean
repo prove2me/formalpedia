@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_12.Thm_GlobalTheory_FinPl_MovesEntries_finM_entry_int
 -- name    : GlobalTheory.FinPl.MovesEntries.finM_entry_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:20.240344+00:00
 -- url     : https://prove2.me/theorems/ee122566-0553-5dc1-b408-f0ff81276ad6

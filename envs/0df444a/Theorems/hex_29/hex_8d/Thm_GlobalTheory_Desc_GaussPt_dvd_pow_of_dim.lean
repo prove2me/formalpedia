@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_8d.Thm_GlobalTheory_Desc_GaussPt_dvd_pow_of_dim
 -- name    : GlobalTheory.Desc.GaussPt.dvd_pow_of_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:51.299936+00:00
 -- url     : https://prove2.me/theorems/298d29f1-4815-5232-af37-99c4611048bd

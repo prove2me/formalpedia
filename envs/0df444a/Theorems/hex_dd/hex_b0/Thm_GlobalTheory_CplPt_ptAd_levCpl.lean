@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b0.Thm_GlobalTheory_CplPt_ptAd_levCpl
 -- name    : GlobalTheory.CplPt.ptAd_levCpl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:17:52.789739+00:00
 -- url     : https://prove2.me/theorems/ddb06387-58ef-55c6-8d19-52c95e943912

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_55.Thm_GlobalTheory_FibreCorr_nonUnitAt_of_not_isUnit
 -- name    : GlobalTheory.FibreCorr.nonUnitAt_of_not_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:17.44221+00:00
 -- url     : https://prove2.me/theorems/e1556869-af8f-5700-9447-987e069dcee5

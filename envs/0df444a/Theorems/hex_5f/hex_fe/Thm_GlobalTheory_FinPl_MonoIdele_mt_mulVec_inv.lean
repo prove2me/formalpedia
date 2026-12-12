@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_fe.Thm_GlobalTheory_FinPl_MonoIdele_mt_mulVec_inv
 -- name    : GlobalTheory.FinPl.MonoIdele.mt_mulVec_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:25:13.246985+00:00
 -- url     : https://prove2.me/theorems/5ffe5800-7c9e-5f5c-a526-5aa600b7c450

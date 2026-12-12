@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_83.Thm_GlobalTheory_CovTop_VolUp_FrameBox_skewCond_boxVec
 -- name    : GlobalTheory.CovTop.VolUp.FrameBox.skewCond_boxVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:20:12.631874+00:00
 -- url     : https://prove2.me/theorems/8c836fcc-27d9-5c85-a537-679b32034778

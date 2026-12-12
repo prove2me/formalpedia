@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_18.Thm_GlobalTheory_HodgeQuotRank_isVB_cokernel_hodgeSub
 -- name    : GlobalTheory.HodgeQuotRank.isVB_cokernel_hodgeSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:48:09.918434+00:00
 -- url     : https://prove2.me/theorems/d51814b7-eff9-575a-9b59-9eb77740a7cc

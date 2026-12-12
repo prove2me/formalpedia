@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_76.Thm_GlobalTheory_DataDetNormal_exists_iso_extending
 -- name    : GlobalTheory.DataDetNormal.exists_iso_extending
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:36.598504+00:00
 -- url     : https://prove2.me/theorems/9476201c-6055-5167-9df3-b14817bd4474

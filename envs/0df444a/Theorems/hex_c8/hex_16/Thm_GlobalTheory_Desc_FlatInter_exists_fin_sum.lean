@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_16.Thm_GlobalTheory_Desc_FlatInter_exists_fin_sum
 -- name    : GlobalTheory.Desc.FlatInter.exists_fin_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:06.047362+00:00
 -- url     : https://prove2.me/theorems/c816a942-ab13-5682-83b1-f8383508489e

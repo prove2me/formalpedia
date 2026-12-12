@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_67.Thm_GlobalTheory_Desc_ChartPart_injective_of_flat
 -- name    : GlobalTheory.Desc.ChartPart.injective_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:04.257599+00:00
 -- url     : https://prove2.me/theorems/7d6729ff-0fa6-50f6-9ba2-6513fe6f7fbf

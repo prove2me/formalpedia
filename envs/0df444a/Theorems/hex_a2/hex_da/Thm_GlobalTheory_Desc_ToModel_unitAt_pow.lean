@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_da.Thm_GlobalTheory_Desc_ToModel_unitAt_pow
 -- name    : GlobalTheory.Desc.ToModel.unitAt_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:06.107983+00:00
 -- url     : https://prove2.me/theorems/a2dae9c3-30d9-520f-9a78-87208be4acc1

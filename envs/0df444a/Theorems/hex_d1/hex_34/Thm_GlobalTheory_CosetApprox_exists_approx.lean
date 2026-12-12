@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_34.Thm_GlobalTheory_CosetApprox_exists_approx
 -- name    : GlobalTheory.CosetApprox.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:25:06.222426+00:00
 -- url     : https://prove2.me/theorems/d134de0e-c478-53b2-9a8b-99c000eae7ed

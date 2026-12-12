@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1f.Thm_GlobalTheory_FinPl_exists_idele_change_split
 -- name    : GlobalTheory.FinPl.exists_idele_change_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:52:14.20193+00:00
 -- url     : https://prove2.me/theorems/ad1fbc38-f912-59a4-b9c5-812caeffc05d

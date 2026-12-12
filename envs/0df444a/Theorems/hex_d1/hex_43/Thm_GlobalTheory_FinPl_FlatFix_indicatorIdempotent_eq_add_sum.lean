@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_43.Thm_GlobalTheory_FinPl_FlatFix_indicatorIdempotent_eq_add_sum
 -- name    : GlobalTheory.FinPl.FlatFix.indicatorIdempotent_eq_add_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:41:14.195152+00:00
 -- url     : https://prove2.me/theorems/d143588f-b5b8-5a23-a44e-45f9ae3daff0

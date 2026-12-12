@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_4d.Thm_GlobalTheory_DblSchr_continuous_reG
 -- name    : GlobalTheory.DblSchr.continuous_reG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:19.227996+00:00
 -- url     : https://prove2.me/theorems/224d3a42-4a0c-593a-9733-1109bfe76238

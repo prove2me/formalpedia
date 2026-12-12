@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_0b.Thm_GlobalTheory_T_coords_statement
 -- name    : GlobalTheory.T.coords_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:39:57.44351+00:00
 -- url     : https://prove2.me/theorems/7a0b438c-b552-5d24-a968-318331ad1a0b

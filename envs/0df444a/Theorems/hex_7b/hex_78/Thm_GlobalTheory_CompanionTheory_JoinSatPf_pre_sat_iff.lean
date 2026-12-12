@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_78.Thm_GlobalTheory_CompanionTheory_JoinSatPf_pre_sat_iff
 -- name    : GlobalTheory.CompanionTheory.JoinSatPf.pre_sat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:23:10.638482+00:00
 -- url     : https://prove2.me/theorems/7b7892de-c940-5f65-9f65-6fad6099e2d1

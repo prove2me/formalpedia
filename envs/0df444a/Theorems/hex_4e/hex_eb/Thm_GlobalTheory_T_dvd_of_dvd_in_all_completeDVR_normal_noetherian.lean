@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_eb.Thm_GlobalTheory_T_dvd_of_dvd_in_all_completeDVR_normal_noetherian
 -- name    : GlobalTheory.T.dvd_of_dvd_in_all_completeDVR_normal_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:56:29.587155+00:00
 -- url     : https://prove2.me/theorems/4eeb81bd-00f4-5e4e-baa8-b52abd2761b9
