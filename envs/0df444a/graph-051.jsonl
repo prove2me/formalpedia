@@ -37226,7 +37226,7 @@
 {"parent": "VehShare.MultiNet.static_stationary_unique", "child": "VehShare_MultiNet_IsFeasible2", "via": ["statement"]}
 {"parent": "VehShare.MultiNet.static_stationary_unique", "child": "VehShare_MultiNet_IsStationary", "via": ["statement"]}
 {"parent": "VehShare.MultiNet.static_stationary_unique", "child": "VehShare_MultiNet_staticPolicy", "via": ["statement"]}
-{"parent": "VehShare.MultiNet.stationary_flow_balance", "child": "VehShare_MultiNet_IsStationary", "via": ["statement"]}
+{"parent": "VehShare.MultiNet.stationary_flow_balance", "child": "VehShare_MultiNet_IsStationary", "via": ["solution", "statement"]}
 {"parent": "VehShare.SeqBounds.Bseq_antitone_workload", "child": "VehShare_SeqBounds_Bseq", "via": ["solution", "statement"]}
 {"parent": "VehShare.SeqBounds.Bseq_antitone_workload", "child": "VehShare_SeqBounds_IsFeasible2", "via": ["solution", "statement"]}
 {"parent": "VehShare.SeqBounds.Bseq_antitone_workload", "child": "VehShare_SeqBounds_LamOverMu", "via": ["solution", "statement"]}
@@ -37280,7 +37280,7 @@
 {"parent": "VehShare.SeqBounds.static_stationary_unique", "child": "VehShare_SeqBounds_IsFeasible2", "via": ["statement"]}
 {"parent": "VehShare.SeqBounds.static_stationary_unique", "child": "VehShare_SeqBounds_IsStationary", "via": ["statement"]}
 {"parent": "VehShare.SeqBounds.static_stationary_unique", "child": "VehShare_SeqBounds_staticPolicy", "via": ["statement"]}
-{"parent": "VehShare.SeqBounds.stationary_flow_balance", "child": "VehShare_SeqBounds_IsStationary", "via": ["statement"]}
+{"parent": "VehShare.SeqBounds.stationary_flow_balance", "child": "VehShare_SeqBounds_IsStationary", "via": ["solution", "statement"]}
 {"parent": "VehShare_MultiNet_ConcentratedOn", "child": "VehShare_MultiNet_OnAllocation", "via": ["statement"]}
 {"parent": "VehShare_MultiNet_IsFeasible2", "child": "VehShare_MultiNet_workload", "via": ["statement"]}
 {"parent": "VehShare_MultiNet_IsOptimal2", "child": "VehShare_MultiNet_IsFeasible2", "via": ["statement"]}

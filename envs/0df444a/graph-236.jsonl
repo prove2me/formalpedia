@@ -62877,7 +62877,7 @@
 {"parent": "GlobalTheory.T.rationalGL_boundedSize_compactFinite_polynomialCount", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.rationalGL_boundedSize_compactFinite_polynomialCount", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalGLBoundedSizeCompactFinitePolynomialCoun", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.rationalGL_boundedSize_compactFinite_polynomialCount", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ContinuousIntegralInvMulOfLocallyIntegrable", "via": ["solution", "statement"]}
-{"parent": "HighOrderDD.eq_20", "child": "HighOrderDD_Magnus", "via": ["statement"]}
+{"parent": "HighOrderDD.eq_20", "child": "HighOrderDD_Magnus", "via": ["solution", "statement"]}
 {"parent": "HastingsSuperadd_RandomChannel", "child": "QAdvFew_PoQOracle_Supplement_haarU", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HeisenbergCharacterIntegralVanishesStatement", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasWeil", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HeisenbergCharacterIntegralVanishesStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HeisenbergCharacterIntegralVanishes", "via": ["statement"]}
@@ -74058,7 +74058,7 @@
 {"parent": "RenyiGapFreeGirth.remark_4_2", "child": "RenyiGapFreeGirth_FreeModel", "via": ["statement"]}
 {"parent": "RenyiGapFreeGirth.remark_4_2", "child": "RenyiGapFreeGirth_Quantum", "via": ["statement"]}
 {"parent": "CloningCopy.theorem_S1", "child": "MixedCloning_Optimal_Model", "via": ["statement"]}
-{"parent": "HighOrderDD.eq_22", "child": "HighOrderDD_Magnus", "via": ["statement"]}
+{"parent": "HighOrderDD.eq_22", "child": "HighOrderDD_Magnus", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS6542", "child": "TCS500_B_Learning", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3806", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IdeleAA.finPart_incA", "child": "GlobalTheory.SelfDualAt.algebraMap_placeIdempotent_mul", "via": ["solution", "statement"]}
@@ -85077,9 +85077,9 @@
 {"parent": "OrderTrotter.lemma_4", "child": "OrderTrotter_Chain", "via": ["statement"]}
 {"parent": "OrderTrotter.lemma_4", "child": "OrderTrotter_Pattern", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3375", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "HighOrderDD.eq_S46", "child": "HighOrderDD_Filter", "via": ["statement"]}
-{"parent": "HighOrderDD.eq_S46", "child": "HighOrderDD_Switching", "via": ["statement"]}
-{"parent": "HighOrderDD.eq_S46", "child": "QThermalClassical_pauliOp", "via": ["statement"]}
+{"parent": "HighOrderDD.eq_S46", "child": "HighOrderDD_Filter", "via": ["solution", "statement"]}
+{"parent": "HighOrderDD.eq_S46", "child": "HighOrderDD_Switching", "via": ["solution", "statement"]}
+{"parent": "HighOrderDD.eq_S46", "child": "QThermalClassical_pauliOp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.eisenstein_vanishing", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinVanishing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.eisenstein_vanishing", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_WeilSiegelTheta_HeisSch", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.eisenstein_vanishing", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinVanishingStatement", "via": ["solution", "statement"]}
@@ -86820,8 +86820,8 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalIndexLocalNormNormalizingFactorEqPartialStatement", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalIndexLocalNormNormalizingFactorEqPartialStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalIndexLocalNormNormalizingFactorEqPartial", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalIndexLocalNormNormalizingFactorEqPartialStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodModModT", "via": ["statement"]}
-{"parent": "HighOrderDD.theorem_1", "child": "HighOrderDD_Switching", "via": ["statement"]}
-{"parent": "HighOrderDD.theorem_1", "child": "HighOrderDD_SystemBath", "via": ["statement"]}
+{"parent": "HighOrderDD.theorem_1", "child": "HighOrderDD_Switching", "via": ["solution", "statement"]}
+{"parent": "HighOrderDD.theorem_1", "child": "HighOrderDD_SystemBath", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2168", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotMatch.hTens_half", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchroedingerFixedFunctionsProportionalOfSelfDualStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotMatch.hTens_half", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoxGraphGraphHeis", "via": ["solution", "statement"]}
@@ -88592,9 +88592,9 @@
 {"parent": "GlobalTheory.Unf.FlatForm.enorm_flatFun_le", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unf.FlatForm.enorm_flatFun_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeisenbergSupSobolevSeminormThetaLawsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unf.FlatForm.enorm_flatFun_le", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["solution", "statement"]}
-{"parent": "HighOrderDD.eq_26", "child": "HighOrderDD_Switching", "via": ["statement"]}
-{"parent": "HighOrderDD.eq_26", "child": "HighOrderDD_SystemBath", "via": ["statement"]}
-{"parent": "HighOrderDD.eq_26", "child": "HighOrderDD_Consensus", "via": ["statement"]}
+{"parent": "HighOrderDD.eq_26", "child": "HighOrderDD_Switching", "via": ["solution", "statement"]}
+{"parent": "HighOrderDD.eq_26", "child": "HighOrderDD_SystemBath", "via": ["solution", "statement"]}
+{"parent": "HighOrderDD.eq_26", "child": "HighOrderDD_Consensus", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3138", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FinActS.actS_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RelIndexNeZeroOfIsOpen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FinActS.actS_eq", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SlotLevelSubgroupsExistStatement", "via": ["solution", "statement"]}

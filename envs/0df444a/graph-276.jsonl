@@ -66371,7 +66371,6 @@
 {"parent": "GlobalTheory.ChartCentre.exists_surjective_formAt", "child": "GlobalTheory.AddLaw.Represents.ne_zero", "via": ["solution"]}
 {"parent": "SP4Compression.cellCompressible_sphereMap_nullhomotopic", "child": "SP4Compression.cellCompressible_all_basepoints", "via": ["solution"]}
 {"parent": "SP4Compression.cellCompressible_sphereMap_nullhomotopic", "child": "SP4Compression.cellCompressible_pathConnected", "via": ["solution"]}
-{"parent": "SP4Compression.cellCompressible_sphereMap_nullhomotopic", "child": "SP4Compression.sphereMap_nullhomotopic_of_cellCompressible_all", "via": ["solution"]}
 {"parent": "GlobalTheory.AdForm.RdLaw.continuous_finGL", "child": "Formalism.FourierDecayAlt.P.B2x6.dual_base_vector_first_eq_zero", "via": ["solution"]}
 {"parent": "GlobalTheory.AdForm.RdLaw.continuous_finGL", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["solution"]}
 {"parent": "GlobalTheory.AdForm.RdLaw.continuous_finGL", "child": "Reformulated.AutPerF.BdR.map_refl", "via": ["solution"]}

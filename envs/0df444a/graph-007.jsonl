@@ -56574,7 +56574,7 @@
 {"parent": "FairDivisionGraph.TreeMMS.lemma_5_2", "child": "FairDivisionGraph_TreeMMS_Encoding", "via": ["solution"]}
 {"parent": "FairDivisionGraph.TreeMMS.lemma_5_3", "child": "FairDivisionGraph_TreeMMS_Encoding", "via": ["statement"]}
 {"parent": "FairDivisionGraph.TreeMMS.proposition_5_1", "child": "FairDivisionGraph_TreeMMS_Encoding", "via": ["statement"]}
-{"parent": "FairDivisionGraph.TreeMMS.theorem_5_4", "child": "FairDivisionGraph_TreeMMS_Encoding", "via": ["statement"]}
+{"parent": "FairDivisionGraph.TreeMMS.theorem_5_4", "child": "FairDivisionGraph_TreeMMS_Encoding", "via": ["solution", "statement"]}
 {"parent": "FairDivisionGraph_TreeMMS_Algorithm", "child": "FairDivisionGraph_TreeMMS_MMS", "via": ["statement"]}
 {"parent": "FairDivisionGraph_TreeMMS_Encoding", "child": "FairDivisionGraph_TreeMMS_MMS", "via": ["statement"]}
 {"parent": "FairDivisionGraph_TreeMMS_Encoding", "child": "Grunbaum2003_ContainmentPolyTime", "via": ["statement"]}

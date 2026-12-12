@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_2d.Thm_HighOrderDD_eq_22
 -- name    : HighOrderDD.eq_22
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:23:58.354214+00:00
 -- url     : https://prove2.me/theorems/652d983b-5c69-5384-904e-f997c3db154c

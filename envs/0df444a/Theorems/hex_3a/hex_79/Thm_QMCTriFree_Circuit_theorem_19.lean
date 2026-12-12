@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_79.Thm_QMCTriFree_Circuit_theorem_19
 -- name    : QMCTriFree.Circuit.theorem_19
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:30:45.971404+00:00
 -- url     : https://prove2.me/theorems/3a797eb9-2731-4fcb-9659-311789fffc35

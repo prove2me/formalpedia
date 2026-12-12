@@ -43937,21 +43937,21 @@
 {"parent": "PopRAM.Supplement.theorem_4", "child": "PopRAM_SimProtocol", "via": ["statement"]}
 {"parent": "PopRAM.expected_time_B1", "child": "PopRAM_Protocol", "via": ["solution", "statement"]}
 {"parent": "PopRAM.fact_2", "child": "PopRAM_PProgram", "via": ["solution", "statement"]}
-{"parent": "PopRAM.fact_3", "child": "PopRAM_Reductions", "via": ["statement"]}
+{"parent": "PopRAM.fact_3", "child": "PopRAM_Reductions", "via": ["solution", "statement"]}
 {"parent": "PopRAM.fact_4_meeting", "child": "PopRAM_Meeting", "via": ["solution", "statement"]}
-{"parent": "PopRAM.lemma_1", "child": "PopRAM_Epidemic", "via": ["statement"]}
-{"parent": "PopRAM.lemma_1", "child": "PopRAM_Protocol", "via": ["statement"]}
+{"parent": "PopRAM.lemma_1", "child": "PopRAM_Epidemic", "via": ["solution", "statement"]}
+{"parent": "PopRAM.lemma_1", "child": "PopRAM_Protocol", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_10_race", "child": "PopRAM_Meeting", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_11_counter", "child": "PopRAM_Countdown", "via": ["solution", "statement"]}
-{"parent": "PopRAM.lemma_2", "child": "PopRAM_Protocol", "via": ["statement"]}
-{"parent": "PopRAM.lemma_2", "child": "PopRAM_RegInit", "via": ["statement"]}
+{"parent": "PopRAM.lemma_2", "child": "PopRAM_Protocol", "via": ["solution", "statement"]}
+{"parent": "PopRAM.lemma_2", "child": "PopRAM_RegInit", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_3", "child": "PopRAM_Protocol", "via": ["statement"]}
 {"parent": "PopRAM.lemma_3", "child": "PopRAM_WeightCreation", "via": ["statement"]}
 {"parent": "PopRAM.lemma_6_invariant", "child": "PopRAM_Greedy", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_7", "child": "PopRAM_OutProtocol", "via": ["solution", "statement"]}
 {"parent": "PopRAM.lemma_7", "child": "PopRAM_Protocol", "via": ["solution", "statement"]}
-{"parent": "PopRAM.lemma_9", "child": "PopRAM_Duels", "via": ["statement"]}
-{"parent": "PopRAM.lemma_9", "child": "PopRAM_Protocol", "via": ["statement"]}
+{"parent": "PopRAM.lemma_9", "child": "PopRAM_Duels", "via": ["solution", "statement"]}
+{"parent": "PopRAM.lemma_9", "child": "PopRAM_Protocol", "via": ["solution", "statement"]}
 {"parent": "PopRAM.theorem_1", "child": "PopRAM_SimProtocol", "via": ["statement"]}
 {"parent": "PopRAM.theorem_3", "child": "PopRAM_SimProtocol", "via": ["statement"]}
 {"parent": "PopRAM.theorem_5", "child": "PopRAM_SimProtocol", "via": ["statement"]}
@@ -79216,10 +79216,10 @@
 {"parent": "PrivLearn.SQSim.eq_5", "child": "PrivLearn_SQSim_Privacy", "via": ["solution", "statement"]}
 {"parent": "PrivLearn.SQSim.iteration_analysis", "child": "PrivLearn_SQSim_Estimate", "via": ["solution", "statement"]}
 {"parent": "PrivLearn.SQSim.iteration_analysis", "child": "PrivLearn_SQSim_LocalAlg", "via": ["solution", "statement"]}
-{"parent": "PrivLearn.SQSim.lemma_5_8", "child": "PrivLearn_SQSim_Estimate", "via": ["statement"]}
-{"parent": "PrivLearn.SQSim.lemma_5_8", "child": "PrivLearn_SQSim_LocalAlg", "via": ["statement"]}
-{"parent": "PrivLearn.SQSim.lemma_5_8", "child": "PrivLearn_SQSim_Privacy", "via": ["statement"]}
-{"parent": "PrivLearn.SQSim.lemma_5_8", "child": "PrivLearn_SQSim_SQAlg", "via": ["statement"]}
+{"parent": "PrivLearn.SQSim.lemma_5_8", "child": "PrivLearn_SQSim_Estimate", "via": ["solution", "statement"]}
+{"parent": "PrivLearn.SQSim.lemma_5_8", "child": "PrivLearn_SQSim_LocalAlg", "via": ["solution", "statement"]}
+{"parent": "PrivLearn.SQSim.lemma_5_8", "child": "PrivLearn_SQSim_Privacy", "via": ["solution", "statement"]}
+{"parent": "PrivLearn.SQSim.lemma_5_8", "child": "PrivLearn_SQSim_SQAlg", "via": ["solution", "statement"]}
 {"parent": "PrivLearn_LocalSim_Privacy", "child": "PrivLearn_Generic_Privacy", "via": ["statement"]}
 {"parent": "PrivLearn_LocalSim_Simulation", "child": "PrivLearn_LocalSim_Privacy", "via": ["statement"]}
 {"parent": "PrivLearn_MaskedParity_AMP", "child": "PrivLearn_MaskedParity_Model", "via": ["statement"]}
@@ -89718,7 +89718,7 @@
 {"parent": "ProphetBipartite_IsOptSelector", "child": "ProphetBipartite_IsMatching", "via": ["statement"]}
 {"parent": "ProphetBipartite_IsOptSelector", "child": "ProphetBipartite_optValue", "via": ["statement"]}
 {"parent": "ProphetBipartite_optValue", "child": "ProphetBipartite_IsMatching", "via": ["statement"]}
-{"parent": "ProphetMatchingEFGT.edge_arrival_prophet_inequality", "child": "ProphetMatchingEFGT_EdgeArrival", "via": ["statement"]}
+{"parent": "ProphetMatchingEFGT.edge_arrival_prophet_inequality", "child": "ProphetMatchingEFGT_EdgeArrival", "via": ["solution", "statement"]}
 {"parent": "ProphetMatchingEFGT.eq_10_11", "child": "ProphetMatchingEFGT_ActiveProcess", "via": ["solution", "statement"]}
 {"parent": "ProphetMatchingEFGT.eq_12", "child": "ProphetMatchingEFGT_ActiveProcess", "via": ["solution", "statement"]}
 {"parent": "ProphetMatchingEFGT.eq_13", "child": "ProphetMatchingEFGT_ActiveProcess", "via": ["solution", "statement"]}

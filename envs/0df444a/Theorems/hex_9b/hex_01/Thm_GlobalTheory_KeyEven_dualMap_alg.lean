@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_01.Thm_GlobalTheory_KeyEven_dualMap_alg
 -- name    : GlobalTheory.KeyEven.dualMap_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:30:31.068506+00:00
 -- url     : https://prove2.me/theorems/9b01048e-37be-5164-be27-e5304088550b

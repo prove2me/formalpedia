@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_82.Thm_MVBlossoms_theorem_3
 -- name    : MVBlossoms.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T11:47:19.316565+00:00
 -- url     : https://prove2.me/theorems/98821989-8de0-4910-b9a4-41555d8412b4

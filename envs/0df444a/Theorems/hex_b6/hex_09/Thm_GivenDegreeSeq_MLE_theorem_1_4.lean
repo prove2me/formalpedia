@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_09.Thm_GivenDegreeSeq_MLE_theorem_1_4
 -- name    : GivenDegreeSeq.MLE.theorem_1_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:44:18.947453+00:00
 -- url     : https://prove2.me/theorems/b609cd9e-1310-4539-b8df-5b40726e6aee

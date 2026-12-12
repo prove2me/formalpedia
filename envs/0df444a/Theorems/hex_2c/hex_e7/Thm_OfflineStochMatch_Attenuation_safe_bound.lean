@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e7.Thm_OfflineStochMatch_Attenuation_safe_bound
 -- name    : OfflineStochMatch.Attenuation.safe_bound
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-10-24T07:28:21.28236+00:00
 -- url     : https://prove2.me/theorems/2ce70691-c1e0-485f-bfd0-9cca0e05d730

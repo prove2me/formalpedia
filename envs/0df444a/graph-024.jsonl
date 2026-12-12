@@ -99846,7 +99846,7 @@
 {"parent": "NeedPersuasion.FullInfo.leave_fi_neg", "child": "NeedPersuasion_FullInfo_Model", "via": ["statement"]}
 {"parent": "NeedPersuasion.FullInfo.lemma_2", "child": "NeedPersuasion_FullInfo_Model", "via": ["statement"]}
 {"parent": "NeedPersuasion.FullInfo.lemma_3", "child": "NeedPersuasion_FullInfo_Model", "via": ["solution", "statement"]}
-{"parent": "NeedPersuasion.FullInfo.lemma_5_1", "child": "NeedPersuasion_FullInfo_Model", "via": ["statement"]}
+{"parent": "NeedPersuasion.FullInfo.lemma_5_1", "child": "NeedPersuasion_FullInfo_Model", "via": ["solution", "statement"]}
 {"parent": "NeedPersuasion.FullInfo.lemma_5_2", "child": "NeedPersuasion_FullInfo_Model", "via": ["statement"]}
 {"parent": "NeedPersuasion.FullInfo.proposition_3", "child": "NeedPersuasion.FullInfo.f_equivalence", "via": ["solution"]}
 {"parent": "NeedPersuasion.FullInfo.proposition_3", "child": "NeedPersuasion.FullInfo.leave_fi_neg", "via": ["solution"]}

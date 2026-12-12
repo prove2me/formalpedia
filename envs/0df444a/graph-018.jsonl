@@ -26309,7 +26309,7 @@
 {"parent": "InputSparsity.Embed.lemma_6", "child": "InputSparsity_Embed_SparseEmbedding", "via": ["solution", "statement"]}
 {"parent": "InputSparsity.Embed.lemma_7", "child": "InputSparsity_Embed_SparseEmbedding", "via": ["statement"]}
 {"parent": "InputSparsity.Embed.lemma_8", "child": "InputSparsity_Embed_SparseEmbedding", "via": ["solution", "statement"]}
-{"parent": "InputSparsity.Embed.theorem_11", "child": "InputSparsity_Embed_SparseEmbedding", "via": ["statement"]}
+{"parent": "InputSparsity.Embed.theorem_11", "child": "InputSparsity_Embed_SparseEmbedding", "via": ["solution", "statement"]}
 {"parent": "InputSparsity.Regress.fact_34", "child": "InputSparsity_Regress_Basic", "via": ["solution", "statement"]}
 {"parent": "InputSparsity.Regress.fact_35", "child": "InputSparsity_Regress_Basic", "via": ["solution", "statement"]}
 {"parent": "InputSparsity.Regress.lemma_37", "child": "InputSparsity_Regress_Basic", "via": ["solution", "statement"]}
@@ -42429,7 +42429,7 @@
 {"parent": "IsingLTL.FreeEntropy.theorem_2_4_free_entropy", "child": "IsingLTL_FreeEntropy_LocalConvergence", "via": ["statement"]}
 {"parent": "IsingLTL.FreeEntropy.theorem_2_4_free_entropy", "child": "IsingLTL_FreeEntropy_PartitionFunction", "via": ["statement"]}
 {"parent": "IsingLTL.FreeEntropy.theorem_3_1_griffiths", "child": "IsingLTL_FreeEntropy_IsingModel", "via": ["solution", "statement"]}
-{"parent": "IsingLTL.FreeEntropy.theorem_3_2_ghs", "child": "IsingLTL_FreeEntropy_IsingModel", "via": ["statement"]}
+{"parent": "IsingLTL.FreeEntropy.theorem_3_2_ghs", "child": "IsingLTL_FreeEntropy_IsingModel", "via": ["solution", "statement"]}
 {"parent": "IsingLTL_BeliefProp_BPIteration", "child": "IsingLTL_BeliefProp_IsingModel", "via": ["statement"]}
 {"parent": "IsingLTL_BeliefProp_BallApprox", "child": "IsingLTL_BeliefProp_IsingModel", "via": ["statement"]}
 {"parent": "IsingLTL_BeliefProp_CondIndepTree", "child": "IsingLTL_BeliefProp_UlamHarrisTree", "via": ["statement"]}

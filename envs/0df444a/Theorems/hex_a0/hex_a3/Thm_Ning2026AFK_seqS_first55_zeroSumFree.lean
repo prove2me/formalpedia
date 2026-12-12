@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a3.Thm_Ning2026AFK_seqS_first55_zeroSumFree
 -- name    : Ning2026AFK.seqS_first55_zeroSumFree
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-10T07:29:38.699168+00:00
 -- url     : https://prove2.me/theorems/a0a314e6-68c7-5486-b00b-f7c32f466af0

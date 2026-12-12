@@ -56273,8 +56273,8 @@
 {"parent": "GlobalTheory.T.tensorTorusValueCorrespondence_mul", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsProjOverWeierstrass", "via": ["statement"]}
 {"parent": "GlobalTheory.T.tensorTorusValueCorrespondence_mul", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__MumfordConstruction_21e99bcdbc2b8b99", "via": ["statement"]}
 {"parent": "Helfgott_PZL2_190", "child": "Helfgott_PZL1_1", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.exists_fredholm_cover_puncturedDisk_of_family", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.exists_fredholm_cover_puncturedDisk_of_family", "child": "FredholmBanach_Setting", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.exists_fredholm_cover_puncturedDisk_of_family", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
+{"parent": "FiniteEnergyPlane.exists_fredholm_cover_puncturedDisk_of_family", "child": "FredholmBanach_Setting", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPsiOnRescale", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsPullDegCompData", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPsiOnRescale", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_IsScalarFormTraceForm", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPsiOnRescale", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_EvenDefect", "via": ["statement"]}
@@ -61935,7 +61935,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormalisedTwistedFactorValueAtLatticePoint", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_GlobalFnsHolds", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteEtaleSymplecticLevelSchemeStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteEtaleSymplecticLevelScheme", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteEtaleSymplecticLevelSchemeStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ZetaAwayPowSelf", "via": ["statement"]}
-{"parent": "MindUploadOpen.DirectionalGluing.directional_component_supports", "child": "MOP_DirectionalGluing", "via": ["statement"]}
+{"parent": "MindUploadOpen.DirectionalGluing.directional_component_supports", "child": "MOP_DirectionalGluing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.OrbTrace.sum_comp_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ApproxOrbitSumsOfGaloisClassSums", "via": ["statement"]}
 {"parent": "GlobalTheory.Poinc.OrbTrace.sum_comp_eq", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
 {"parent": "GlobalTheory.Poinc.OrbTrace.sum_comp_eq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ThetaSetupStructureMapComp", "via": ["statement"]}
@@ -66768,7 +66768,7 @@
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.orbSpan_le", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_PBlocksFg", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.orbSpan_le", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_PBlocksFgE", "via": ["solution", "statement"]}
 {"parent": "YuHalf_Cert_Data_C2_B11_Base", "child": "YuHalf_Cert_Check2Eval", "via": ["statement"]}
-{"parent": "MindUploadOpen.DirectionalGluing.all_component_supports_glue_conjecture", "child": "MOP_DirectionalGluing", "via": ["statement"]}
+{"parent": "MindUploadOpen.DirectionalGluing.all_component_supports_glue_conjecture", "child": "MOP_DirectionalGluing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MumFam.AdjSwap.gm_pullInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChartPullPerm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MumFam.AdjSwap.gm_pullInv", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MumFam.AdjSwap.gm_pullInv", "child": "GlobalTheory.SS.FrobLB.Fix.gm", "via": ["solution", "statement"]}

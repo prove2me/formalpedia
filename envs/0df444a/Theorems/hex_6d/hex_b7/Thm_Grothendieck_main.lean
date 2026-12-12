@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b7.Thm_Grothendieck_main
 -- name    : Grothendieck.main
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-02T04:19:45.016251+00:00
 -- url     : https://prove2.me/theorems/6db7441a-e1d5-4bbe-bd1c-4c6eef79d945

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_f7.Thm_OfflineStochMatch_Attenuation_side_majorization
 -- name    : OfflineStochMatch.Attenuation.side_majorization
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-01T03:57:41.850416+00:00
 -- url     : https://prove2.me/theorems/54f78dd7-edfd-5884-aa04-64dc5bece540

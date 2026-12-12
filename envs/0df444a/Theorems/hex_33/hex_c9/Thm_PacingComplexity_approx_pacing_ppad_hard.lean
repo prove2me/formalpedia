@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c9.Thm_PacingComplexity_approx_pacing_ppad_hard
 -- name    : PacingComplexity.approx_pacing_ppad_hard
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T13:29:03.594985+00:00
 -- url     : https://prove2.me/theorems/33c989bb-2ecc-443e-9e14-63e758722818

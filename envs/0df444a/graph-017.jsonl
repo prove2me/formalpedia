@@ -25607,7 +25607,7 @@
 {"parent": "HeilmanPropeller_MaximizesAmong", "child": "GaussianPropeller", "via": ["statement"]}
 {"parent": "HeisenbergRep.Knill.anticommute_conj_neg", "child": "QAlgorithms_Defs_QECC", "via": ["solution", "statement"]}
 {"parent": "HeisenbergRep.Knill.heisenberg_update", "child": "QAlgorithms_Defs_Stabilizer", "via": ["solution", "statement"]}
-{"parent": "HeisenbergRep.Knill.knill_theorem", "child": "HeisenbergRep_Knill_GKFamily", "via": ["statement"]}
+{"parent": "HeisenbergRep.Knill.knill_theorem", "child": "HeisenbergRep_Knill_GKFamily", "via": ["solution", "statement"]}
 {"parent": "HeisenbergRep.Knill.measurement_correction", "child": "QAlgorithms_Defs_QECC", "via": ["solution", "statement"]}
 {"parent": "HeisenbergRep.Knill.measurement_update", "child": "QAlgorithms_Defs_QECC", "via": ["solution", "statement"]}
 {"parent": "HeisenbergRep.Knill.pauli_commute_square_eigen", "child": "QAlgorithms_Defs_Stabilizer", "via": ["solution", "statement"]}

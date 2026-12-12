@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_5f.Thm_CloudAlloc_MWU_theorem_1_work_and_sla
 -- name    : CloudAlloc.MWU.theorem_1_work_and_sla
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:47:37.773368+00:00
 -- url     : https://prove2.me/theorems/2b5fb633-9bf6-4cd5-a231-8d2648d8e2a6

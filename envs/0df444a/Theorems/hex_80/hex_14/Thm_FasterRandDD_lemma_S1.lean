@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_14.Thm_FasterRandDD_lemma_S1
 -- name    : FasterRandDD.lemma_S1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:17:27.279381+00:00
 -- url     : https://prove2.me/theorems/80149f03-3da3-5ac8-b539-bbd129a03931

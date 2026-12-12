@@ -31705,18 +31705,18 @@
 {"parent": "GreedyReusableNet.rew_GRD_R_eq_integral", "child": "GreedyReusableNet_GRDbar_R", "via": ["solution", "statement"]}
 {"parent": "GreedyReusableNet.rew_GRD_R_eq_integral", "child": "GreedyReusableNet_Rew", "via": ["solution", "statement"]}
 {"parent": "GreedyReusableNet.rew_GRD_R_eq_integral", "child": "GreedyReusableNet_thresholdLaw", "via": ["solution", "statement"]}
-{"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_ActivatesWithinAction", "via": ["statement"]}
+{"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_ActivatesWithinAction", "via": ["solution", "statement"]}
 {"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_DecayingAvailability", "via": ["statement"]}
-{"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_DecayingProbability", "via": ["statement"]}
-{"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_DecayingReward", "via": ["statement"]}
+{"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_DecayingProbability", "via": ["solution", "statement"]}
+{"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_DecayingReward", "via": ["solution", "statement"]}
 {"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_GRD_R", "via": ["statement"]}
 {"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_GRDbar_R", "via": ["statement"]}
-{"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_IndepSystemAssumption", "via": ["statement"]}
-{"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_IsAdmissible", "via": ["statement"]}
-{"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_IsApproxOracle", "via": ["statement"]}
+{"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_IndepSystemAssumption", "via": ["solution", "statement"]}
+{"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_IsAdmissible", "via": ["solution", "statement"]}
+{"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_IsApproxOracle", "via": ["solution", "statement"]}
 {"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_NonOverlappingActivation", "via": ["statement"]}
-{"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_Rew", "via": ["statement"]}
-{"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_Substitutability", "via": ["statement"]}
+{"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_Rew", "via": ["solution", "statement"]}
+{"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_Substitutability", "via": ["solution", "statement"]}
 {"parent": "GreedyReusableNet.theorem_2", "child": "GreedyReusableNet_avgReward", "via": ["statement"]}
 {"parent": "GreedyReusableNet.threshold_average", "child": "GreedyReusableNet_thresholdLaw", "via": ["solution", "statement"]}
 {"parent": "GreedyReusableNet_ActivatesWithinAction", "child": "GreedyReusableNet_ProblemInstance", "via": ["statement"]}
@@ -32613,14 +32613,14 @@
 {"parent": "Grothendieck.integral_reducedLaw_row", "child": "Grothendieck_Series", "via": ["solution"]}
 {"parent": "Grothendieck.invCoeff_is_taylor_of_inverse", "child": "Grothendieck_Gaussian", "via": ["solution"]}
 {"parent": "Grothendieck.invCoeff_is_taylor_of_inverse", "child": "Grothendieck_Series", "via": ["solution", "statement"]}
-{"parent": "Grothendieck.inv_series_converges", "child": "Grothendieck_Beta", "via": ["statement"]}
+{"parent": "Grothendieck.inv_series_converges", "child": "Grothendieck_Beta", "via": ["solution", "statement"]}
 {"parent": "Grothendieck.inv_series_radius", "child": "Grothendieck_Series", "via": ["statement"]}
-{"parent": "Grothendieck.inv_series_radius_ge_cr", "child": "Grothendieck_Series", "via": ["statement"]}
+{"parent": "Grothendieck.inv_series_radius_ge_cr", "child": "Grothendieck_Series", "via": ["solution", "statement"]}
 {"parent": "Grothendieck.laplace_integral_mul_norm_eq_pi", "child": "Grothendieck_Reduced", "via": ["solution", "statement"]}
 {"parent": "Grothendieck.large_theta_bound", "child": "Grothendieck_Sdp", "via": ["statement"]}
 {"parent": "Grothendieck.large_theta_bound", "child": "Grothendieck_Theta", "via": ["statement"]}
-{"parent": "Grothendieck.main", "child": "Grothendieck_Beta", "via": ["statement"]}
-{"parent": "Grothendieck.main", "child": "Grothendieck_Sdp", "via": ["statement"]}
+{"parent": "Grothendieck.main", "child": "Grothendieck_Beta", "via": ["solution", "statement"]}
+{"parent": "Grothendieck.main", "child": "Grothendieck_Sdp", "via": ["solution", "statement"]}
 {"parent": "Grothendieck.matrix_grothendieck_identity", "child": "Grothendieck.Er_one", "via": ["solution"]}
 {"parent": "Grothendieck.matrix_grothendieck_identity", "child": "Grothendieck.grothendieckExpectation_eq_reduced", "via": ["solution"]}
 {"parent": "Grothendieck.matrix_grothendieck_identity", "child": "Grothendieck.grothendieckExpectation_self", "via": ["solution"]}
@@ -32648,7 +32648,7 @@
 {"parent": "Grothendieck.sdpRank_mono", "child": "Grothendieck_Sdp", "via": ["solution", "statement"]}
 {"parent": "Grothendieck.thetaFeasible_thetaComplement", "child": "Grothendieck_Theta", "via": ["solution", "statement"]}
 {"parent": "Grothendieck.theta_ge_two", "child": "Grothendieck_Theta", "via": ["solution", "statement"]}
-{"parent": "Grothendieck.vector_construction", "child": "Grothendieck_Beta", "via": ["statement"]}
+{"parent": "Grothendieck.vector_construction", "child": "Grothendieck_Beta", "via": ["solution", "statement"]}
 {"parent": "Grothendieck.vector_construction_of_theta", "child": "Grothendieck_Beta", "via": ["solution", "statement"]}
 {"parent": "Grothendieck.vector_construction_of_theta", "child": "Grothendieck_Series", "via": ["solution"]}
 {"parent": "Grothendieck.vector_construction_of_theta", "child": "Grothendieck_Theta", "via": ["solution"]}

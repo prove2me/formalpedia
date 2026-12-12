@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_cd.Thm_MindUploadOpen_DirectionalGluing_all_component_supports_glue_conjecture
 -- name    : MindUploadOpen.DirectionalGluing.all_component_supports_glue_conjecture
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T09:53:58.707375+00:00
 -- url     : https://prove2.me/theorems/2fcd3e3f-f2f3-59d1-9b1d-11cffba24bc1

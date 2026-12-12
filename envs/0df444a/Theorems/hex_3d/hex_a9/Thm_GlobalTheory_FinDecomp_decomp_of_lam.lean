@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a9.Thm_GlobalTheory_FinDecomp_decomp_of_lam
 -- name    : GlobalTheory.FinDecomp.decomp_of_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:54.954179+00:00
 -- url     : https://prove2.me/theorems/3da9dc2e-cd08-5bab-9852-9f47e8681c69

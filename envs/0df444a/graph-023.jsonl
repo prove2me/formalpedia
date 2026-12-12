@@ -1342,22 +1342,22 @@
 {"parent": "MVBlossoms.theorem_2", "child": "MVBlossoms_minLevel", "via": ["solution", "statement"]}
 {"parent": "MVBlossoms.theorem_2", "child": "MVBlossoms_tenacity", "via": ["solution", "statement"]}
 {"parent": "MVBlossoms.theorem_2", "child": "MVBlossoms_tm", "via": ["solution", "statement"]}
-{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsBFSHonestWrt", "via": ["statement"]}
-{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsBase", "via": ["statement"]}
-{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsBlossomBase", "via": ["statement"]}
-{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsBridge", "via": ["statement"]}
-{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsEligible", "via": ["statement"]}
-{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsEvenLevelFromPath", "via": ["statement"]}
-{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsEvenLevelPath", "via": ["statement"]}
-{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsLaminar", "via": ["statement"]}
-{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsMaxLevelPath", "via": ["statement"]}
-{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsOddLevelFromPath", "via": ["statement"]}
-{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsOddLevelPath", "via": ["statement"]}
-{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_baseSet", "via": ["statement"]}
-{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_blossom", "via": ["statement"]}
-{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_blossomsUpTo", "via": ["statement"]}
-{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_edgeTenacity", "via": ["statement"]}
-{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_tenacity", "via": ["statement"]}
+{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsBFSHonestWrt", "via": ["solution", "statement"]}
+{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsBase", "via": ["solution", "statement"]}
+{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsBlossomBase", "via": ["solution", "statement"]}
+{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsBridge", "via": ["solution", "statement"]}
+{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsEligible", "via": ["solution", "statement"]}
+{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsEvenLevelFromPath", "via": ["solution", "statement"]}
+{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsEvenLevelPath", "via": ["solution", "statement"]}
+{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsLaminar", "via": ["solution", "statement"]}
+{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsMaxLevelPath", "via": ["solution", "statement"]}
+{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsOddLevelFromPath", "via": ["solution", "statement"]}
+{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_IsOddLevelPath", "via": ["solution", "statement"]}
+{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_baseSet", "via": ["solution", "statement"]}
+{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_blossom", "via": ["solution", "statement"]}
+{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_blossomsUpTo", "via": ["solution", "statement"]}
+{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_edgeTenacity", "via": ["solution", "statement"]}
+{"parent": "MVBlossoms.theorem_3", "child": "MVBlossoms_tenacity", "via": ["solution", "statement"]}
 {"parent": "MVBlossoms_IsAltPathFromBase", "child": "BergeMatching_Core_AlternatingChain", "via": ["statement"]}
 {"parent": "MVBlossoms_IsAltPathFromUnmatched", "child": "BergeMatching_Core_AlternatingChain", "via": ["statement"]}
 {"parent": "MVBlossoms_IsBFSHonest", "child": "MVBlossoms_evenLevel", "via": ["statement"]}

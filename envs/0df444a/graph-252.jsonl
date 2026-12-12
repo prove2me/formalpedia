@@ -54667,7 +54667,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cusp.phMu_eq_ballPot_half", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ComponentDataHodgeFourth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cusp.phMu_eq_ballPot_half", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_SncChartLocalNormalForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cusp.phMu_eq_ballPot_half", "child": "GlobalTheory.SS.FrobLB.Fix.gm", "via": ["solution", "statement"]}
-{"parent": "MindUploadOpen.TopOne.criticalDimension_isLeast", "child": "MOP_TopOne", "via": ["statement"]}
+{"parent": "MindUploadOpen.TopOne.criticalDimension_isLeast", "child": "MOP_TopOne", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UsedRunCuspFormReadingMemModelCuspForms", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UsedRunCuspFormReadingMemModelCuspForms", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsExtEmbedding", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UsedRunCuspFormReadingMemModelCuspForms", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}

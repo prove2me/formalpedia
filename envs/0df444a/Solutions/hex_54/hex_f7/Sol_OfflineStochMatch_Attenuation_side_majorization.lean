@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OfflineStochMatch.Attenuation.side_majorization
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-01T04:21:09.370076+00:00
 -- url     : https://prove2.me/submissions/96ac3212-a345-4362-b453-e1046b91d0f5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_20.hex_28.Def_OfflineStochMatch_Attenuation_Setting

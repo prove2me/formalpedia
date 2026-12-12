@@ -89436,9 +89436,9 @@
 {"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "HarksKlimm_Consistency_privateCost", "via": ["statement"]}
 {"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_AlgStep", "via": ["statement"]}
 {"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_Config", "via": ["statement"]}
-{"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_IsGroupEq", "via": ["statement"]}
-{"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_IsRatInstance", "via": ["statement"]}
-{"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_IsRun", "via": ["statement"]}
+{"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_IsGroupEq", "via": ["solution", "statement"]}
+{"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_IsRatInstance", "via": ["solution", "statement"]}
+{"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_IsRun", "via": ["solution", "statement"]}
 {"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_RatData", "via": ["statement"]}
 {"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_Reach", "via": ["statement"]}
 {"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_alphaC", "via": ["statement"]}
@@ -89446,12 +89446,12 @@
 {"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_cmax", "via": ["statement"]}
 {"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_cmin", "via": ["statement"]}
 {"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_gConst", "via": ["statement"]}
-{"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_moveBound", "via": ["statement"]}
-{"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_numMoves", "via": ["statement"]}
+{"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_moveBound", "via": ["solution", "statement"]}
+{"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_numMoves", "via": ["solution", "statement"]}
 {"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_pConst", "via": ["statement"]}
-{"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_rhoBar", "via": ["statement"]}
-{"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_runTime", "via": ["statement"]}
-{"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_sigmaSize", "via": ["statement"]}
+{"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_rhoBar", "via": ["solution", "statement"]}
+{"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_runTime", "via": ["solution", "statement"]}
+{"parent": "WeightedCongestionBR.algorithm1_polytime_approx_equilibrium", "child": "WeightedCongestionBR_sigmaSize", "via": ["solution", "statement"]}
 {"parent": "WeightedCongestionBR.lemma_1", "child": "CongestionApproxPNE_IsPolyGame", "via": ["solution", "statement"]}
 {"parent": "WeightedCongestionBR.lemma_1", "child": "HarksKlimm_Consistency_privateCost", "via": ["solution", "statement"]}
 {"parent": "WeightedCongestionBR.lemma_1", "child": "WeightedCongestionBR_IsGroupEq", "via": ["solution", "statement"]}
@@ -94073,11 +94073,11 @@
 {"parent": "WiesemannRMDP.SRect.eq_10", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
 {"parent": "WiesemannRMDP.SRect.eq_10", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
 {"parent": "WiesemannRMDP.SRect.eq_10", "child": "WiesemannRMDP_SRect_Model", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.fixed_point_assembled", "child": "FoundationsML_ReinforcementLearning_InducedReward", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.fixed_point_assembled", "child": "FoundationsML_ReinforcementLearning_InducedTransition", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.fixed_point_assembled", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.fixed_point_assembled", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.fixed_point_assembled", "child": "WiesemannRMDP_SRect_Model", "via": ["statement"]}
+{"parent": "WiesemannRMDP.SRect.fixed_point_assembled", "child": "FoundationsML_ReinforcementLearning_InducedReward", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.fixed_point_assembled", "child": "FoundationsML_ReinforcementLearning_InducedTransition", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.fixed_point_assembled", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.fixed_point_assembled", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.fixed_point_assembled", "child": "WiesemannRMDP_SRect_Model", "via": ["solution", "statement"]}
 {"parent": "WiesemannRMDP.SRect.phiEval_contraction", "child": "FoundationsML_ReinforcementLearning_InducedReward", "via": ["statement"]}
 {"parent": "WiesemannRMDP.SRect.phiEval_contraction", "child": "FoundationsML_ReinforcementLearning_InducedTransition", "via": ["statement"]}
 {"parent": "WiesemannRMDP.SRect.phiEval_contraction", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}

@@ -66244,11 +66244,11 @@
 {"parent": "GibbsCongestion.proposition_4_1", "child": "DiscreteConvex_ConjugacyDualityD_MExchangeAxiom", "via": ["solution", "statement"]}
 {"parent": "GibbsCongestion.proposition_4_1", "child": "GibbsCongestion_IsEPFamily", "via": ["solution", "statement"]}
 {"parent": "GibbsCongestion.proposition_4_1", "child": "GibbsCongestion_loadPotential", "via": ["solution", "statement"]}
-{"parent": "GibbsCongestion.relaxed_logit_mixing", "child": "GibbsCongestion_IsEPFamily", "via": ["statement"]}
-{"parent": "GibbsCongestion.relaxed_logit_mixing", "child": "GibbsCongestion_gibbs", "via": ["statement"]}
+{"parent": "GibbsCongestion.relaxed_logit_mixing", "child": "GibbsCongestion_IsEPFamily", "via": ["solution", "statement"]}
+{"parent": "GibbsCongestion.relaxed_logit_mixing", "child": "GibbsCongestion_gibbs", "via": ["solution", "statement"]}
 {"parent": "GibbsCongestion.relaxed_logit_mixing", "child": "GibbsCongestion_potentialMax", "via": ["statement"]}
-{"parent": "GibbsCongestion.relaxed_logit_mixing", "child": "GibbsCongestion_relaxedLogit", "via": ["statement"]}
-{"parent": "GibbsCongestion.relaxed_logit_mixing", "child": "mm_mixing", "via": ["statement"]}
+{"parent": "GibbsCongestion.relaxed_logit_mixing", "child": "GibbsCongestion_relaxedLogit", "via": ["solution", "statement"]}
+{"parent": "GibbsCongestion.relaxed_logit_mixing", "child": "mm_mixing", "via": ["solution", "statement"]}
 {"parent": "GibbsCongestion.relaxed_logit_mlsi", "child": "GibbsCongestion_IsEPFamily", "via": ["statement"]}
 {"parent": "GibbsCongestion.relaxed_logit_mlsi", "child": "GibbsCongestion_gibbs", "via": ["statement"]}
 {"parent": "GibbsCongestion.relaxed_logit_mlsi", "child": "GibbsCongestion_mlsiConst", "via": ["statement"]}
@@ -67388,7 +67388,7 @@
 {"parent": "GivenDegreeSeq.MLE.lemma_4_1", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MLE.lemma_4_2", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MLE.theorem_1_3", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["solution", "statement"]}
-{"parent": "GivenDegreeSeq.MLE.theorem_1_4", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["statement"]}
+{"parent": "GivenDegreeSeq.MLE.theorem_1_4", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MLE.theorem_1_5", "child": "GivenDegreeSeq_FixedPoint_Basic", "via": ["solution"]}
 {"parent": "GivenDegreeSeq.MLE.theorem_1_5", "child": "GivenDegreeSeq_MLE_Basic", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.MLE.x0_sub_x1_at_beta", "child": "GivenDegreeSeq_MLE_Basic", "via": ["solution", "statement"]}

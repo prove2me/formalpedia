@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_cc.Thm_Grothendieck_inv_series_radius_ge_cr
 -- name    : Grothendieck.inv_series_radius_ge_cr
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-02T04:16:41.047514+00:00
 -- url     : https://prove2.me/theorems/25cc2bb6-bb87-4e38-8df9-525fa90fe9f5

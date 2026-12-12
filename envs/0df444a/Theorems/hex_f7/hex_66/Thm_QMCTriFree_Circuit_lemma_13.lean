@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_66.Thm_QMCTriFree_Circuit_lemma_13
 -- name    : QMCTriFree.Circuit.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:30:47.147322+00:00
 -- url     : https://prove2.me/theorems/f7667120-a0a0-438d-b627-88ea3c35a15e

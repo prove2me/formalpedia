@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_9c.Thm_WeightedCongestionBR_algorithm1_polytime_approx_equilibrium
 -- name    : WeightedCongestionBR.algorithm1_polytime_approx_equilibrium
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-03T05:21:58.036575+00:00
 -- url     : https://prove2.me/theorems/169c280f-9f50-4d9a-91d1-48a7e9885d9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_1e.Thm_Figure8_chenciner_montgomery
 -- name    : Figure8.chenciner_montgomery
--- status  : Open
+-- status  : Proved
 -- author  : @xuanji
 -- created : 2026-12-11T22:46:30.832483+00:00
 -- url     : https://prove2.me/theorems/f21e8a10-6346-53d3-a2e3-a429546ef84a

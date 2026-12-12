@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3c.Thm_VehShare_MultiNet_stationary_flow_balance
 -- name    : VehShare.MultiNet.stationary_flow_balance
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:51:21.945906+00:00
 -- url     : https://prove2.me/theorems/f03c08d9-327d-48d6-a891-b89fb11fdf76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_10.Thm_Grothendieck_inv_series_converges
 -- name    : Grothendieck.inv_series_converges
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-02T04:19:07.526834+00:00
 -- url     : https://prove2.me/theorems/72109dab-6fd3-40a1-ad71-84b1c5caf36f

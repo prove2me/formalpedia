@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_1c.Thm_FibAnyon_Approx_theorem_21
 -- name    : FibAnyon.Approx.theorem_21
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:46:34.76376+00:00
 -- url     : https://prove2.me/theorems/6d1ccab6-a819-4a6b-9810-1518898f6f60

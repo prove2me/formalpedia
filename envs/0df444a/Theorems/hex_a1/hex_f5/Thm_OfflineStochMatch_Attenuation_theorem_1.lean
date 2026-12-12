@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_f5.Thm_OfflineStochMatch_Attenuation_theorem_1
 -- name    : OfflineStochMatch.Attenuation.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:30:34.44312+00:00
 -- url     : https://prove2.me/theorems/a1f58de4-590d-4e82-afb5-65e2aadcd5f9

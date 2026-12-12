@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OfflineStochMatch.Attenuation.safe_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @kmehltretter82
 -- created : 2026-11-16T08:23:10.517914+00:00
 -- url     : https://prove2.me/submissions/76ab5694-87ed-4c9e-a4d9-3a264917bd07
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_20.hex_28.Def_OfflineStochMatch_Attenuation_Setting

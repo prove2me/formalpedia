@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e3.Thm_TwinWidthI_GridThm_theorem_5_4
 -- name    : TwinWidthI.GridThm.theorem_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:44:14.439499+00:00
 -- url     : https://prove2.me/theorems/c2e3812e-f293-4c45-b7f1-71d6b3fb98eb

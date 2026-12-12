@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_9f.Thm_GlobalTheory_EvzVal_evz_mem_valC
 -- name    : GlobalTheory.EvzVal.evz_mem_valC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:27:29.122137+00:00
 -- url     : https://prove2.me/theorems/0a9f35da-0a2e-5089-bae8-1c91481a9004

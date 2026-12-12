@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_2b.Thm_BudgetCoreExchange_theorem_2_coreWelfare_sigma2Hard
 -- name    : BudgetCoreExchange.theorem_2_coreWelfare_sigma2Hard
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T11:26:17.864012+00:00
 -- url     : https://prove2.me/theorems/3e2bfc7b-cfab-4796-87c7-d9c78f37e897

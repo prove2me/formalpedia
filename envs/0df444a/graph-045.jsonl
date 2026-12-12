@@ -21571,8 +21571,8 @@
 {"parent": "RandomOrderCRS.theorem_3", "child": "RandomOrderCRS_FractionalMatching", "via": ["statement"]}
 {"parent": "RandomOrderCRS.theorem_3", "child": "RandomOrderCRS_Policy", "via": ["statement"]}
 {"parent": "RandomOrderCRS.theorem_3_all_inputs", "child": "RandomOrderCRS_Attenuation", "via": ["statement"]}
-{"parent": "RandomOrderCRS.theorem_3_all_inputs", "child": "RandomOrderCRS_FractionalMatching", "via": ["statement"]}
-{"parent": "RandomOrderCRS.theorem_3_all_inputs", "child": "RandomOrderCRS_Policy", "via": ["statement"]}
+{"parent": "RandomOrderCRS.theorem_3_all_inputs", "child": "RandomOrderCRS_FractionalMatching", "via": ["solution", "statement"]}
+{"parent": "RandomOrderCRS.theorem_3_all_inputs", "child": "RandomOrderCRS_Policy", "via": ["solution", "statement"]}
 {"parent": "RandomOrderCRS_ArrivalModel", "child": "RandomOrderCRS_Attenuation", "via": ["statement"]}
 {"parent": "RandomOrderCRS_ArrivalModel", "child": "RandomOrderCRS_Policy", "via": ["statement"]}
 {"parent": "RandomOrderCRS_AttenuateROM", "child": "RandomOrderCRS_FractionalMatching", "via": ["statement"]}

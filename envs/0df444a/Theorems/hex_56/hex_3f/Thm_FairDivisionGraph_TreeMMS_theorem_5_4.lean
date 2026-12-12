@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_3f.Thm_FairDivisionGraph_TreeMMS_theorem_5_4
 -- name    : FairDivisionGraph.TreeMMS.theorem_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T02:21:16.691742+00:00
 -- url     : https://prove2.me/theorems/563f9ef6-da2e-4961-87c9-00c4382cc239

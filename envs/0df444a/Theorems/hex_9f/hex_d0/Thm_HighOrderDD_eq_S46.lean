@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d0.Thm_HighOrderDD_eq_S46
 -- name    : HighOrderDD.eq_S46
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:23:57.348573+00:00
 -- url     : https://prove2.me/theorems/9fd03ffb-7359-588a-ab13-a307b6827830

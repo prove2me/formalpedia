@@ -96297,7 +96297,7 @@
 {"parent": "Euler_Orientation", "child": "Euler_Trail", "via": ["statement"]}
 {"parent": "Euler_Petersen", "child": "Euler_Orientation", "via": ["statement"]}
 {"parent": "Euler_Trail", "child": "Euler_Basic", "via": ["statement"]}
-{"parent": "EulerianLE.Supplement.theorem_18", "child": "EulerianLE_Supplement_IsLEAlgorithm", "via": ["statement"]}
+{"parent": "EulerianLE.Supplement.theorem_18", "child": "EulerianLE_Supplement_IsLEAlgorithm", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.Supplement.theorem_38", "child": "EulerianLE_Run", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.Supplement.theorem_38", "child": "EulerianLE_Supplement_IsOrientedRing", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.Supplement.theorem_38", "child": "EulerianLE_Supplement_orProtocol", "via": ["solution", "statement"]}

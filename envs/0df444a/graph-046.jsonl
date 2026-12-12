@@ -55081,8 +55081,8 @@
 {"parent": "SatiationFisherNSW.lemma_B_3", "child": "SatiationFisherNSW_RoundingRun", "via": ["solution", "statement"]}
 {"parent": "SatiationFisherNSW.lemma_B_4", "child": "SatiationFisherNSW_NSWInstance", "via": ["statement"]}
 {"parent": "SatiationFisherNSW.lemma_B_4", "child": "SatiationFisherNSW_RoundingRun", "via": ["statement"]}
-{"parent": "SatiationFisherNSW.rounding_nsw_approx", "child": "SatiationFisherNSW_NSWInstance", "via": ["statement"]}
-{"parent": "SatiationFisherNSW.rounding_nsw_approx", "child": "SatiationFisherNSW_RoundingRun", "via": ["statement"]}
+{"parent": "SatiationFisherNSW.rounding_nsw_approx", "child": "SatiationFisherNSW_NSWInstance", "via": ["solution", "statement"]}
+{"parent": "SatiationFisherNSW.rounding_nsw_approx", "child": "SatiationFisherNSW_RoundingRun", "via": ["solution", "statement"]}
 {"parent": "SatiationFisherNSW.theorem_4_1", "child": "SatiationFisherNSW_NSWInstance", "via": ["solution", "statement"]}
 {"parent": "SatiationFisherNSW_NSWInstance", "child": "SatiationFisherNSW_FisherMarket", "via": ["statement"]}
 {"parent": "SatiationFisherNSW_RoundingRun", "child": "SatiationFisherNSW_FisherMarket", "via": ["statement"]}

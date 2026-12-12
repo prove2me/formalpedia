@@ -10648,13 +10648,13 @@
 {"parent": "NonsmoothQN.Secant.theorem_5_2_secant_iterates", "child": "NonsmoothQN_Secant_Expansion", "via": ["solution", "statement"]}
 {"parent": "NonstatNV.lemma_1", "child": "NonstatNV_Model_LipschitzCost", "via": ["solution", "statement"]}
 {"parent": "NonstatNV.lemma_1", "child": "NonstatNV_Model_Standing", "via": ["solution", "statement"]}
-{"parent": "NonstatNV.lemma_3", "child": "NonstatNV_IsTailSubGaussian", "via": ["statement"]}
+{"parent": "NonstatNV.lemma_3", "child": "NonstatNV_IsTailSubGaussian", "via": ["solution", "statement"]}
 {"parent": "NonstatNV.lemma_4", "child": "NonstatNV_demandVariation", "via": ["solution", "statement"]}
 {"parent": "NonstatNV.lemma_4", "child": "NonstatNV_windowSize", "via": ["solution", "statement"]}
-{"parent": "NonstatNV.lemma_5", "child": "NonstatNV_Model_NoiseMGFBound", "via": ["statement"]}
-{"parent": "NonstatNV.lemma_5", "child": "NonstatNV_Model_Standing", "via": ["statement"]}
-{"parent": "NonstatNV.lemma_5", "child": "NonstatNV_Model_demandLaw", "via": ["statement"]}
-{"parent": "NonstatNV.lemma_5", "child": "NonstatNV_windowSize", "via": ["statement"]}
+{"parent": "NonstatNV.lemma_5", "child": "NonstatNV_Model_NoiseMGFBound", "via": ["solution", "statement"]}
+{"parent": "NonstatNV.lemma_5", "child": "NonstatNV_Model_Standing", "via": ["solution", "statement"]}
+{"parent": "NonstatNV.lemma_5", "child": "NonstatNV_Model_demandLaw", "via": ["solution", "statement"]}
+{"parent": "NonstatNV.lemma_5", "child": "NonstatNV_windowSize", "via": ["solution", "statement"]}
 {"parent": "NonstatNV.observation_1a", "child": "NonstatNV_Model_IsArgminSelection", "via": ["solution", "statement"]}
 {"parent": "NonstatNV.observation_1a", "child": "NonstatNV_Model_IsInstance", "via": ["solution", "statement"]}
 {"parent": "NonstatNV.observation_1a", "child": "NonstatNV_Model_LipschitzCost", "via": ["solution", "statement"]}
@@ -10672,14 +10672,14 @@
 {"parent": "NonstatNV.observation_3", "child": "NonstatNV_Model_LipschitzCost", "via": ["solution", "statement"]}
 {"parent": "NonstatNV.observation_3", "child": "NonstatNV_Model_Standing", "via": ["solution", "statement"]}
 {"parent": "NonstatNV.observation_3", "child": "NonstatNV_Model_intervalRegret", "via": ["solution", "statement"]}
-{"parent": "NonstatNV.theorem_2", "child": "NonstatNV_Model_IsArgminSelection", "via": ["statement"]}
-{"parent": "NonstatNV.theorem_2", "child": "NonstatNV_Model_IsInstance", "via": ["statement"]}
-{"parent": "NonstatNV.theorem_2", "child": "NonstatNV_Model_LipschitzCost", "via": ["statement"]}
-{"parent": "NonstatNV.theorem_2", "child": "NonstatNV_Model_NoiseMGFBound", "via": ["statement"]}
-{"parent": "NonstatNV.theorem_2", "child": "NonstatNV_Model_Standing", "via": ["statement"]}
-{"parent": "NonstatNV.theorem_2", "child": "NonstatNV_Model_intervalRegret", "via": ["statement"]}
-{"parent": "NonstatNV.theorem_2", "child": "NonstatNV_Model_perpPolicy", "via": ["statement"]}
-{"parent": "NonstatNV.theorem_2", "child": "NonstatNV_demandVariation", "via": ["statement"]}
+{"parent": "NonstatNV.theorem_2", "child": "NonstatNV_Model_IsArgminSelection", "via": ["solution", "statement"]}
+{"parent": "NonstatNV.theorem_2", "child": "NonstatNV_Model_IsInstance", "via": ["solution", "statement"]}
+{"parent": "NonstatNV.theorem_2", "child": "NonstatNV_Model_LipschitzCost", "via": ["solution", "statement"]}
+{"parent": "NonstatNV.theorem_2", "child": "NonstatNV_Model_NoiseMGFBound", "via": ["solution", "statement"]}
+{"parent": "NonstatNV.theorem_2", "child": "NonstatNV_Model_Standing", "via": ["solution", "statement"]}
+{"parent": "NonstatNV.theorem_2", "child": "NonstatNV_Model_intervalRegret", "via": ["solution", "statement"]}
+{"parent": "NonstatNV.theorem_2", "child": "NonstatNV_Model_perpPolicy", "via": ["solution", "statement"]}
+{"parent": "NonstatNV.theorem_2", "child": "NonstatNV_demandVariation", "via": ["solution", "statement"]}
 {"parent": "NonstatNV_Model_IsArgminSelection", "child": "NonstatNV_Model_cost", "via": ["statement"]}
 {"parent": "NonstatNV_Model_IsInstance", "child": "NonstatNV_Model", "via": ["statement"]}
 {"parent": "NonstatNV_Model_IsPolicy", "child": "NonstatNV_Model", "via": ["statement"]}

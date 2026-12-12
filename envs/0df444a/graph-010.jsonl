@@ -82401,10 +82401,10 @@
 {"parent": "FoundationsML.MultiClass.margin_bound_kernel_multiclass_v2", "child": "FoundationsML_MultiClass_GeneralizationError_v2", "via": ["solution", "statement"]}
 {"parent": "FoundationsML.MultiClass.margin_bound_kernel_multiclass_v2", "child": "FoundationsML_MultiClass_IsPDS", "via": ["solution", "statement"]}
 {"parent": "FoundationsML.MultiClass.margin_bound_kernel_multiclass_v2", "child": "FoundationsML_MultiClass_KernelHypothesisClass", "via": ["solution", "statement"]}
-{"parent": "FoundationsML.MultiClass.margin_bound_multiclass_v2", "child": "FoundationsML_MultiClass_EmpiricalMarginLoss_v2", "via": ["statement"]}
-{"parent": "FoundationsML.MultiClass.margin_bound_multiclass_v2", "child": "FoundationsML_MultiClass_GeneralizationError_v2", "via": ["statement"]}
-{"parent": "FoundationsML.MultiClass.margin_bound_multiclass_v2", "child": "FoundationsML_MultiClass_Proj1", "via": ["statement"]}
-{"parent": "FoundationsML.MultiClass.margin_bound_multiclass_v2", "child": "FoundationsML_MultiClass_RademacherComplexity_v2", "via": ["statement"]}
+{"parent": "FoundationsML.MultiClass.margin_bound_multiclass_v2", "child": "FoundationsML_MultiClass_EmpiricalMarginLoss_v2", "via": ["solution", "statement"]}
+{"parent": "FoundationsML.MultiClass.margin_bound_multiclass_v2", "child": "FoundationsML_MultiClass_GeneralizationError_v2", "via": ["solution", "statement"]}
+{"parent": "FoundationsML.MultiClass.margin_bound_multiclass_v2", "child": "FoundationsML_MultiClass_Proj1", "via": ["solution", "statement"]}
+{"parent": "FoundationsML.MultiClass.margin_bound_multiclass_v2", "child": "FoundationsML_MultiClass_RademacherComplexity_v2", "via": ["solution", "statement"]}
 {"parent": "FoundationsML.MultiClass.margin_loss_rademacher_le_proj1", "child": "FoundationsML.MultiClass.max_hypothesis_sets_rademacher_bound_v2", "via": ["solution"]}
 {"parent": "FoundationsML.MultiClass.margin_loss_rademacher_le_proj1", "child": "FoundationsML.SVM.talagrands_lemma_v2", "via": ["solution"]}
 {"parent": "FoundationsML.MultiClass.margin_loss_rademacher_le_proj1", "child": "FoundationsML_MultiClass_EmpiricalRademacherComplexity_v2", "via": ["solution", "statement"]}

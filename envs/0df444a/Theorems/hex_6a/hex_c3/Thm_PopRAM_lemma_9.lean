@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c3.Thm_PopRAM_lemma_9
 -- name    : PopRAM.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T03:28:30.623825+00:00
 -- url     : https://prove2.me/theorems/6ac324fb-6a7a-44f1-9bf0-d0321d90e9f3

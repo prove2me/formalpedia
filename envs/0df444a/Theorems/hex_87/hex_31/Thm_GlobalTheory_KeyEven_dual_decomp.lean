@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_31.Thm_GlobalTheory_KeyEven_dual_decomp
 -- name    : GlobalTheory.KeyEven.dual_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:12.694033+00:00
 -- url     : https://prove2.me/theorems/8731805f-2dbf-573b-8cdb-b75635ad2954

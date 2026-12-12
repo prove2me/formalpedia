@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_6a.Thm_TwinWidthI_MinorFree_theorem_6_3
 -- name    : TwinWidthI.MinorFree.theorem_6_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T08:39:39.173826+00:00
 -- url     : https://prove2.me/theorems/796a7286-060c-432c-a82d-339ff29030d4

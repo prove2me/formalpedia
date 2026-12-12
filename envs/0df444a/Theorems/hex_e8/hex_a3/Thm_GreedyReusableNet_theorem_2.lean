@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a3.Thm_GreedyReusableNet_theorem_2
 -- name    : GreedyReusableNet.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T13:38:29.418982+00:00
 -- url     : https://prove2.me/theorems/e8a3bec1-27f1-4468-952a-bceb05f6cf3d

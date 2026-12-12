@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_85.Thm_MindUpload_JointSubjectCap_exactTwoSplitCountsUnderJointCap
 -- name    : MindUpload.JointSubjectCap.exactTwoSplitCountsUnderJointCap
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T10:39:41.010542+00:00
 -- url     : https://prove2.me/theorems/1b85c4d7-74ae-5a05-a7e0-8513c97a88d4

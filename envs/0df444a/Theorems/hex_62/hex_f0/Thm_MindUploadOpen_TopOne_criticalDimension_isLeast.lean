@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f0.Thm_MindUploadOpen_TopOne_criticalDimension_isLeast
 -- name    : MindUploadOpen.TopOne.criticalDimension_isLeast
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-10T12:59:17.171485+00:00
 -- url     : https://prove2.me/theorems/62f0fc46-8b11-5739-a33f-bde9970d278d

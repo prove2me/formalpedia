@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_50.Thm_TwinWidthI_MinorFree_theorem_5_8
 -- name    : TwinWidthI.MinorFree.theorem_5_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T08:39:42.813991+00:00
 -- url     : https://prove2.me/theorems/d850aed3-9ef7-4bbc-bd91-e4a8958fa66e

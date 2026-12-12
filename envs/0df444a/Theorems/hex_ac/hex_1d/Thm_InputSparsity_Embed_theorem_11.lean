@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_1d.Thm_InputSparsity_Embed_theorem_11
 -- name    : InputSparsity.Embed.theorem_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T10:18:14.322189+00:00
 -- url     : https://prove2.me/theorems/ac1dfc6f-5297-4ddc-a448-efe3f376cd7f

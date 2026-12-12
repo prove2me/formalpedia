@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_1e.Thm_TwinWidthI_GridThm_lemma_5_7
 -- name    : TwinWidthI.GridThm.lemma_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:44:14.529154+00:00
 -- url     : https://prove2.me/theorems/cb1e4e21-3c53-4b7c-a437-0642180c0105

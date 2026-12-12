@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_29.Thm_WiesemannRMDP_SRect_fixed_point_assembled
 -- name    : WiesemannRMDP.SRect.fixed_point_assembled
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:38:53.148528+00:00
 -- url     : https://prove2.me/theorems/8c29c431-4241-4aff-a208-e18025494438

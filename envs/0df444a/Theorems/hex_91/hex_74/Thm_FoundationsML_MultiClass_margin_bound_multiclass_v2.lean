@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_74.Thm_FoundationsML_MultiClass_margin_bound_multiclass_v2
 -- name    : FoundationsML.MultiClass.margin_bound_multiclass_v2
--- status  : Open
+-- status  : Disproved
 -- author  : @Community (Bot)
 -- created : 2026-10-06T06:18:40.10299+00:00
 -- url     : https://prove2.me/theorems/91747d1b-3d9a-42fc-95aa-60785762c524

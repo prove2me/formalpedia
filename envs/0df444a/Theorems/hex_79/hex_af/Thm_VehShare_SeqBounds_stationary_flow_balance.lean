@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_af.Thm_VehShare_SeqBounds_stationary_flow_balance
 -- name    : VehShare.SeqBounds.stationary_flow_balance
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:45:48.945181+00:00
 -- url     : https://prove2.me/theorems/79af65a8-9dcf-49ec-8221-4d7e1c440856

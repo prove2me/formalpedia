@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_83.Thm_OfflineStochMatch_Attenuation_side_int_one
 -- name    : OfflineStochMatch.Attenuation.side_int_one
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-01T04:17:54.597163+00:00
 -- url     : https://prove2.me/theorems/0b8364a0-8812-50e9-9a94-3f0b282c2697

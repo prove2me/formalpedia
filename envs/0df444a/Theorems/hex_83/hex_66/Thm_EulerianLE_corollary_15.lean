@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_66.Thm_EulerianLE_corollary_15
 -- name    : EulerianLE.corollary_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T17:00:21.731205+00:00
 -- url     : https://prove2.me/theorems/8366f9b2-bd0f-4d7e-819d-d6b47060e71a

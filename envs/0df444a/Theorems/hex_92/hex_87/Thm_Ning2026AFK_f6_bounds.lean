@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_87.Thm_Ning2026AFK_f6_bounds
 -- name    : Ning2026AFK.f6_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:15:11.326369+00:00
 -- url     : https://prove2.me/theorems/92871b3f-b780-5a00-945f-63e3be5b0cbb

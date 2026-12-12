@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_72.Thm_GlobalTheory_KeyEven_ringHom_dual_ext
 -- name    : GlobalTheory.KeyEven.ringHom_dual_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:32:19.375511+00:00
 -- url     : https://prove2.me/theorems/ec7249bc-7332-52da-a207-e6b3f6ce29b3

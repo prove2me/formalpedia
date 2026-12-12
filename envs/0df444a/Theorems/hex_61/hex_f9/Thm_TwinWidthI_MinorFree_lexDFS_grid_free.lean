@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f9.Thm_TwinWidthI_MinorFree_lexDFS_grid_free
 -- name    : TwinWidthI.MinorFree.lexDFS_grid_free
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T08:39:58.488981+00:00
 -- url     : https://prove2.me/theorems/61f949e2-9b74-4e61-9f82-6574291ec05e

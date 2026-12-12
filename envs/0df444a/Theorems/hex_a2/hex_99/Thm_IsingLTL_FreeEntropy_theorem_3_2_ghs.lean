@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_99.Thm_IsingLTL_FreeEntropy_theorem_3_2_ghs
 -- name    : IsingLTL.FreeEntropy.theorem_3_2_ghs
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:11:08.299029+00:00
 -- url     : https://prove2.me/theorems/a2995fea-4a20-4d32-94af-d1df9e6a3a84

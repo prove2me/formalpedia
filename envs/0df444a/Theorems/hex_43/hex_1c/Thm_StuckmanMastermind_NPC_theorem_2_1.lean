@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1c.Thm_StuckmanMastermind_NPC_theorem_2_1
 -- name    : StuckmanMastermind.NPC.theorem_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-31T00:53:20.805384+00:00
 -- url     : https://prove2.me/theorems/431c77be-0edd-4f59-9cae-c320bdd7be97

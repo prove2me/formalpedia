@@ -14809,12 +14809,12 @@
 {"parent": "QMCTriFree.Circuit.corollary_8", "child": "QMCTriFree_Circuit_Lasserre", "via": ["solution", "statement"]}
 {"parent": "QMCTriFree.Circuit.display_p18", "child": "QMCTriFree_Circuit_Algorithm", "via": ["solution", "statement"]}
 {"parent": "QMCTriFree.Circuit.lemma_10", "child": "QMCTriFree_Circuit_Algorithm", "via": ["solution", "statement"]}
-{"parent": "QMCTriFree.Circuit.lemma_11", "child": "QMCTriFree_Circuit_Algorithm", "via": ["statement"]}
-{"parent": "QMCTriFree.Circuit.lemma_12", "child": "QMCTriFree_Circuit_Algorithm", "via": ["statement"]}
-{"parent": "QMCTriFree.Circuit.lemma_13", "child": "QMCTriFree_Circuit_Algorithm", "via": ["statement"]}
-{"parent": "QMCTriFree.Circuit.lemma_18", "child": "QMCTriFree_Circuit_Algorithm", "via": ["statement"]}
+{"parent": "QMCTriFree.Circuit.lemma_11", "child": "QMCTriFree_Circuit_Algorithm", "via": ["solution", "statement"]}
+{"parent": "QMCTriFree.Circuit.lemma_12", "child": "QMCTriFree_Circuit_Algorithm", "via": ["solution", "statement"]}
+{"parent": "QMCTriFree.Circuit.lemma_13", "child": "QMCTriFree_Circuit_Algorithm", "via": ["solution", "statement"]}
+{"parent": "QMCTriFree.Circuit.lemma_18", "child": "QMCTriFree_Circuit_Algorithm", "via": ["solution", "statement"]}
 {"parent": "QMCTriFree.Circuit.lemma_7", "child": "QMCTriFree_Circuit_Lasserre", "via": ["solution", "statement"]}
-{"parent": "QMCTriFree.Circuit.theorem_19", "child": "QMCTriFree_Circuit_Algorithm", "via": ["statement"]}
+{"parent": "QMCTriFree.Circuit.theorem_19", "child": "QMCTriFree_Circuit_Algorithm", "via": ["solution", "statement"]}
 {"parent": "QMCTriFree.Circuit.theorem_6", "child": "QMCTriFree_Circuit_Lasserre", "via": ["solution", "statement"]}
 {"parent": "QMCTriFree_Circuit_Algorithm", "child": "QMCTriFree_Circuit_Lasserre", "via": ["statement"]}
 {"parent": "QMCTriFree_Circuit_Lasserre", "child": "QMCProduct_HalfApprox_Basic", "via": ["statement"]}

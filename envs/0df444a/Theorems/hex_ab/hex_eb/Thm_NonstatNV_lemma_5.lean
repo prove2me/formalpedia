@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_eb.Thm_NonstatNV_lemma_5
 -- name    : NonstatNV.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T14:03:53.170336+00:00
 -- url     : https://prove2.me/theorems/abeb2f2e-3147-4d35-90e7-3955d9665be6

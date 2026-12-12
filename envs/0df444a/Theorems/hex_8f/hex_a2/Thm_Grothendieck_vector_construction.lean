@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a2.Thm_Grothendieck_vector_construction
 -- name    : Grothendieck.vector_construction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-02T04:18:38.692455+00:00
 -- url     : https://prove2.me/theorems/8fa286a5-7677-4e2c-881c-cfe5d004004f

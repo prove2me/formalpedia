@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_e4.Thm_NeedPersuasion_FullInfo_lemma_5_1
 -- name    : NeedPersuasion.FullInfo.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-16T01:05:08.731105+00:00
 -- url     : https://prove2.me/theorems/e3e47793-64d7-40ac-ab93-09fd8804c994

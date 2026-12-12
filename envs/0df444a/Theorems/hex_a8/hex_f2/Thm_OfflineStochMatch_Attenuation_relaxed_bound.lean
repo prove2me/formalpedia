@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f2.Thm_OfflineStochMatch_Attenuation_relaxed_bound
 -- name    : OfflineStochMatch.Attenuation.relaxed_bound
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-11-16T08:22:51.75922+00:00
 -- url     : https://prove2.me/theorems/a8f2c32c-cf30-4898-9bbe-3a3449cd74ee

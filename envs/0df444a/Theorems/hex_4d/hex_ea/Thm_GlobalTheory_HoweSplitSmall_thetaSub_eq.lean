@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ea.Thm_GlobalTheory_HoweSplitSmall_thetaSub_eq
 -- name    : GlobalTheory.HoweSplitSmall.thetaSub_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:23:58.179156+00:00
 -- url     : https://prove2.me/theorems/4dea0fe2-1870-5fb6-b90b-398c93ff0179

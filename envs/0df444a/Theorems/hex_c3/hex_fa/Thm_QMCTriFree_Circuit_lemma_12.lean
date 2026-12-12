@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_fa.Thm_QMCTriFree_Circuit_lemma_12
 -- name    : QMCTriFree.Circuit.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:30:50.069552+00:00
 -- url     : https://prove2.me/theorems/c3fa678d-4938-4c00-82f7-f226f6b54c61

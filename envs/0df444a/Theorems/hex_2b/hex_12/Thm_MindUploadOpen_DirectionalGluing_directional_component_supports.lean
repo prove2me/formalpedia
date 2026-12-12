@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_12.Thm_MindUploadOpen_DirectionalGluing_directional_component_supports
 -- name    : MindUploadOpen.DirectionalGluing.directional_component_supports
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T09:53:47.119831+00:00
 -- url     : https://prove2.me/theorems/2b125ff6-2885-5498-a524-55ba9e24cb4e

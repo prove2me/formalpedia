@@ -20761,9 +20761,9 @@
 {"parent": "ZeroOneSimplex.lemma_6", "child": "ZeroOneSimplex_IsEdge", "via": ["statement"]}
 {"parent": "ZeroOneSimplex.lemma_6", "child": "ZeroOneSimplex_LPData_IsPivot", "via": ["statement"]}
 {"parent": "ZeroOneSimplex.lemma_7", "child": "ZeroOneSimplex_LPData_IsPivot", "via": ["statement"]}
-{"parent": "ZeroOneSimplex.orderedShadowPivotRule_nonDegeneratePivots_le_dim", "child": "ZeroOneSimplex_IsEdge", "via": ["statement"]}
+{"parent": "ZeroOneSimplex.orderedShadowPivotRule_nonDegeneratePivots_le_dim", "child": "ZeroOneSimplex_IsEdge", "via": ["solution", "statement"]}
 {"parent": "ZeroOneSimplex.orderedShadowPivotRule_nonDegeneratePivots_le_dim", "child": "ZeroOneSimplex_LPData", "via": ["statement"]}
-{"parent": "ZeroOneSimplex.orderedShadowPivotRule_nonDegeneratePivots_le_dim", "child": "ZeroOneSimplex_LPData_IsRun", "via": ["statement"]}
+{"parent": "ZeroOneSimplex.orderedShadowPivotRule_nonDegeneratePivots_le_dim", "child": "ZeroOneSimplex_LPData_IsRun", "via": ["solution", "statement"]}
 {"parent": "ZeroOneSimplex.theorem_6", "child": "ZeroOneSimplex_IsLemma5Path", "via": ["statement"]}
 {"parent": "ZeroOneSimplex.theorem_6", "child": "ZeroOneSimplex_IsShadowPath", "via": ["statement"]}
 {"parent": "ZeroOneSimplex.theorem_6", "child": "ZeroOneSimplex_LPData", "via": ["statement"]}

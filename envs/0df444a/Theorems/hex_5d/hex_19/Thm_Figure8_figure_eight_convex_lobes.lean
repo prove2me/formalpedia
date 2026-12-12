@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_19.Thm_Figure8_figure_eight_convex_lobes
 -- name    : Figure8.figure_eight_convex_lobes
--- status  : Open
+-- status  : Proved
 -- author  : @xuanji
 -- created : 2026-12-11T22:46:54.941355+00:00
 -- url     : https://prove2.me/theorems/5d193c8c-919b-505a-be7b-58c1d336fefe

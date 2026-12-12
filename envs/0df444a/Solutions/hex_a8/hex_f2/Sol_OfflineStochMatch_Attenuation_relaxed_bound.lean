@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OfflineStochMatch.Attenuation.relaxed_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-01T03:58:00.197536+00:00
 -- url     : https://prove2.me/submissions/4904e1c4-34bf-45aa-82d6-0aec7995b214
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_54.hex_f7.Thm_OfflineStochMatch_Attenuation_side_majorization
 import Theorems.hex_0b.hex_6e.Thm_OfflineStochMatch_Attenuation_poisson_majorization

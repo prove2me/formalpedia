@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_3d.Thm_WeightedCongestionBR_theorem_5
 -- name    : WeightedCongestionBR.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-03T05:21:22.286458+00:00
 -- url     : https://prove2.me/theorems/163d9857-d82b-47c5-a998-8a1144791ee6

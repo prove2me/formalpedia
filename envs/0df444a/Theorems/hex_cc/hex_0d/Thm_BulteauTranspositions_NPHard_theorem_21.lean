@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0d.Thm_BulteauTranspositions_NPHard_theorem_21
 -- name    : BulteauTranspositions.NPHard.theorem_21
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T21:55:18.702428+00:00
 -- url     : https://prove2.me/theorems/cc0d464d-76b5-4145-9135-6ed8fcdf05c1

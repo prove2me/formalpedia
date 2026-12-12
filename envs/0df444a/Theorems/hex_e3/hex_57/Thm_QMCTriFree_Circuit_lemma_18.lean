@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_57.Thm_QMCTriFree_Circuit_lemma_18
 -- name    : QMCTriFree.Circuit.lemma_18
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:30:46.627656+00:00
 -- url     : https://prove2.me/theorems/e3572275-0d8e-46e4-bb36-d1bb4446defe

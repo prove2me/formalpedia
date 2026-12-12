@@ -91974,7 +91974,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CanonicalProjection", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CanonicalProjection", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FractionFieldEmbeddingCompat", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CanonicalProjection", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LevelOfOfSameBut", "via": ["statement"]}
-{"parent": "Ning2026AFK.seqS_first55_zeroSumFree", "child": "Ning2026AFK_Defs", "via": ["statement"]}
+{"parent": "Ning2026AFK.seqS_first55_zeroSumFree", "child": "Ning2026AFK_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigOn.Exp.levelOf_exportTie", "child": "Formalism_LocalToGlobal_IndefiniteReal_OneMapT", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigOn.Exp.levelOf_exportTie", "child": "Formalism.FourierDecayAlt.P.GeometricRayBounds.nexp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigOn.Exp.levelOf_exportTie", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsRatScalarMulIff", "via": ["solution", "statement"]}

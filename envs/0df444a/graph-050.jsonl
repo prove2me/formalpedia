@@ -69675,9 +69675,9 @@
 {"parent": "TwinWidthI.GridThm.lemma_5_2", "child": "TwinWidthI_GridThm_Setting", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.GridThm.lemma_5_5", "child": "TwinWidthI_GridThm_Setting", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.GridThm.lemma_5_6", "child": "TwinWidthI_GridThm_Setting", "via": ["solution", "statement"]}
-{"parent": "TwinWidthI.GridThm.lemma_5_7", "child": "TwinWidthI_GridThm_Setting", "via": ["statement"]}
+{"parent": "TwinWidthI.GridThm.lemma_5_7", "child": "TwinWidthI_GridThm_Setting", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.GridThm.row_types_le", "child": "TwinWidthI_GridThm_Setting", "via": ["solution", "statement"]}
-{"parent": "TwinWidthI.GridThm.theorem_5_3", "child": "TwinWidthI_GridThm_Setting", "via": ["statement"]}
+{"parent": "TwinWidthI.GridThm.theorem_5_3", "child": "TwinWidthI_GridThm_Setting", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.GridThm.theorem_5_4", "child": "TwinWidthI_GridThm_Setting", "via": ["statement"]}
 {"parent": "TwinWidthI.GridThm.theorem_5_4_first", "child": "TwinWidthI_GridThm_Setting", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.MinorFree.indep_mul_clique_ge", "child": "GavrilSubtree_Chordal_Setting", "via": ["solution", "statement"]}
@@ -69686,13 +69686,13 @@
 {"parent": "TwinWidthI.MinorFree.lemma_6_5", "child": "TwinWidthI_MinorFree_LexDFS", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.MinorFree.lemma_6_6", "child": "TwinWidthI_MinorFree_LexDFS", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.MinorFree.lexDFS_exists", "child": "TwinWidthI_MinorFree_LexDFS", "via": ["solution", "statement"]}
-{"parent": "TwinWidthI.MinorFree.lexDFS_grid_free", "child": "RobertsonSeymour1986_GM5_IsMinor", "via": ["statement"]}
-{"parent": "TwinWidthI.MinorFree.lexDFS_grid_free", "child": "TwinWidthI_MinorFree_LexDFS", "via": ["statement"]}
-{"parent": "TwinWidthI.MinorFree.lexDFS_grid_free", "child": "TwinWidthI_MinorFree_Setting", "via": ["statement"]}
+{"parent": "TwinWidthI.MinorFree.lexDFS_grid_free", "child": "RobertsonSeymour1986_GM5_IsMinor", "via": ["solution", "statement"]}
+{"parent": "TwinWidthI.MinorFree.lexDFS_grid_free", "child": "TwinWidthI_MinorFree_LexDFS", "via": ["solution", "statement"]}
+{"parent": "TwinWidthI.MinorFree.lexDFS_grid_free", "child": "TwinWidthI_MinorFree_Setting", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.MinorFree.mixedFree_of_gridFree", "child": "TwinWidthI_MinorFree_Setting", "via": ["solution", "statement"]}
-{"parent": "TwinWidthI.MinorFree.theorem_5_8", "child": "TwinWidthI_MinorFree_Setting", "via": ["statement"]}
-{"parent": "TwinWidthI.MinorFree.theorem_6_3", "child": "RobertsonSeymour1986_GM5_IsMinor", "via": ["statement"]}
-{"parent": "TwinWidthI.MinorFree.theorem_6_3", "child": "TwinWidthI_MinorFree_Setting", "via": ["statement"]}
+{"parent": "TwinWidthI.MinorFree.theorem_5_8", "child": "TwinWidthI_MinorFree_Setting", "via": ["solution", "statement"]}
+{"parent": "TwinWidthI.MinorFree.theorem_6_3", "child": "RobertsonSeymour1986_GM5_IsMinor", "via": ["solution", "statement"]}
+{"parent": "TwinWidthI.MinorFree.theorem_6_3", "child": "TwinWidthI_MinorFree_Setting", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.MinorFree.twinWidth_components", "child": "TwinWidthI_MinorFree_Setting", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI_BallGraph_Setting", "child": "TwinWidthI_BoolWidth_Setting", "via": ["statement"]}
 {"parent": "TwinWidthI_FOInterp_MorphismTree", "child": "TwinWidthI_FOInterp_Setting", "via": ["statement"]}
