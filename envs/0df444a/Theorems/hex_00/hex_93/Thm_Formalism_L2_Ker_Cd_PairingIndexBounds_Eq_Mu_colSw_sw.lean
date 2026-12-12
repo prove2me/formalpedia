@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_93.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Mu_colSw_sw
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.colSw_sw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:00.266366+00:00
 -- url     : https://prove2.me/theorems/00938264-b072-5bf5-b70a-dd750bd8cf46

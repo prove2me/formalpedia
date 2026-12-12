@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b3.Thm_GlobalTheory_PolFan_LinOn_mean_pos
 -- name    : GlobalTheory.PolFan.LinOn.mean_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:57.411204+00:00
 -- url     : https://prove2.me/theorems/4cb3e079-2b72-5a15-916d-541f9427346a

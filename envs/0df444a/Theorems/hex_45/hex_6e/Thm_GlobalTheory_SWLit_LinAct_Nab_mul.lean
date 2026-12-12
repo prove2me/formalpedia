@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6e.Thm_GlobalTheory_SWLit_LinAct_Nab_mul
 -- name    : GlobalTheory.SWLit.LinAct.Nab.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:24.800357+00:00
 -- url     : https://prove2.me/theorems/456e8d1b-fc2b-58a2-a948-ed8a7a39bea9

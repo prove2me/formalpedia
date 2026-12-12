@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_32.Thm_Formalism_MainNotions_tCV_of_ties
 -- name    : Formalism.MainNotions.tCV_of_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:09:50.687497+00:00
 -- url     : https://prove2.me/theorems/74323055-b6dc-5e19-949f-72baf080b66e

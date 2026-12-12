@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_06.Thm_GlobalTheory_PlaneCoordAt_middle_index_inj
 -- name    : GlobalTheory.PlaneCoordAt.middle_index_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:14:03.154746+00:00
 -- url     : https://prove2.me/theorems/8a067544-3cfe-558e-828d-ec9f40f612e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_cd.Thm_GlobalTheory_Mum_Two_snd_surjective
 -- name    : GlobalTheory.Mum.Two.snd_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:51:46.190817+00:00
 -- url     : https://prove2.me/theorems/c7cdb87e-01ee-5336-be7b-1869311ad70b

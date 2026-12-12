@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e0.Thm_GlobalTheory_FactorPull_polAct_pull
 -- name    : GlobalTheory.FactorPull.polAct_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:21.98832+00:00
 -- url     : https://prove2.me/theorems/53e0c2e5-9581-5509-af86-d0c7e6a308f9

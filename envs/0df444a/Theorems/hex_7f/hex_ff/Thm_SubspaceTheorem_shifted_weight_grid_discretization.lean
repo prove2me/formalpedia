@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ff.Thm_SubspaceTheorem_shifted_weight_grid_discretization
 -- name    : SubspaceTheorem.shifted_weight_grid_discretization
--- status  : Open
+-- status  : Disproved
 -- author  : @Shiv__0
 -- created : 2026-11-28T15:12:39.888749+00:00
 -- url     : https://prove2.me/theorems/7fff1c98-7430-409f-85dc-ea23fc91433a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_51.Thm_DiscreteGroups_T1_G_Dcy_conj_self
 -- name    : DiscreteGroups.T1.G.Dcy.conj_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:05:12.925718+00:00
 -- url     : https://prove2.me/theorems/0e51aa9f-ce66-5a08-b093-b564e97fd103

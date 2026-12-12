@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_7d.Thm_GlobalTheory_Mem_Col2_TypeRead_redV_qsmul_of_mem
 -- name    : GlobalTheory.Mem.Col2.TypeRead.redV_qsmul_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:52.006235+00:00
 -- url     : https://prove2.me/theorems/e47dec8f-4241-519d-a0f7-4876becbef89

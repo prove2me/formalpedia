@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_9b.Thm_GlobalTheory_Poinc_Trait_finrank_le_of_three_le
 -- name    : GlobalTheory.Poinc.Trait.finrank_le_of_three_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:14:46.034465+00:00
 -- url     : https://prove2.me/theorems/4c9bab50-0607-5a3f-96e3-eea507492f59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f4.Thm_ExPostPrivacy_pure_dp_renyi
 -- name    : ExPostPrivacy.pure_dp_renyi
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:34:18.934483+00:00
 -- url     : https://prove2.me/theorems/d4f410b6-a4df-5bdc-a70a-699667f42477

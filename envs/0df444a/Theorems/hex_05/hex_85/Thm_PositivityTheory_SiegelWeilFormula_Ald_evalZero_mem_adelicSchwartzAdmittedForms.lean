@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_85.Thm_PositivityTheory_SiegelWeilFormula_Ald_evalZero_mem_adelicSchwartzAdmittedForms
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.evalZero_mem_adelicSchwartzAdmittedForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:31:48.1714+00:00
 -- url     : https://prove2.me/theorems/0585060c-f59c-5fc2-aad8-e1410cdae2be

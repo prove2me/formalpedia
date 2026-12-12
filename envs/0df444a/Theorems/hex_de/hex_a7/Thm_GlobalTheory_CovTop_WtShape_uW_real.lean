@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a7.Thm_GlobalTheory_CovTop_WtShape_uW_real
 -- name    : GlobalTheory.CovTop.WtShape.uW_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:25:47.992604+00:00
 -- url     : https://prove2.me/theorems/dea72790-ed71-586c-af08-dec42b5f12da

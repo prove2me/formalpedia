@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_eb.Thm_GlobalTheory_BadOnRec_bad_rec_alt
 -- name    : GlobalTheory.BadOnRec.bad_rec_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:35.38099+00:00
 -- url     : https://prove2.me/theorems/f2eb96ba-13ae-5104-8c9b-b79b3df37295

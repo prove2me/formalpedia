@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ce.Thm_GlobalTheory_AdForm_VacSplit_mem_LamC_toHom
 -- name    : GlobalTheory.AdForm.VacSplit.mem_LamC_toHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:23:59.04508+00:00
 -- url     : https://prove2.me/theorems/11cec8c3-367f-5239-9dc1-5dc97001b65d

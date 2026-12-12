@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_90.Thm_GlobalTheory_VecProd_prodDat_zero
 -- name    : GlobalTheory.VecProd.prodDat_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:23.004397+00:00
 -- url     : https://prove2.me/theorems/8d903884-027a-5be9-962c-d876d34c60cd

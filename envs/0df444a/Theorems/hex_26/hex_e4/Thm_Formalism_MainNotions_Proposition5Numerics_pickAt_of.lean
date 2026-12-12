@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e4.Thm_Formalism_MainNotions_Proposition5Numerics_pickAt_of
 -- name    : Formalism.MainNotions.Proposition5Numerics.pickAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:59:09.402368+00:00
 -- url     : https://prove2.me/theorems/26e47fcc-6410-56d8-a051-893ad6c7c4de

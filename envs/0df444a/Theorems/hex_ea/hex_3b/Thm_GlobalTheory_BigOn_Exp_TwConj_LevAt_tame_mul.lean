@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_3b.Thm_GlobalTheory_BigOn_Exp_TwConj_LevAt_tame_mul
 -- name    : GlobalTheory.BigOn.Exp.TwConj.LevAt.tame_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:17.268841+00:00
 -- url     : https://prove2.me/theorems/ea3b5089-ba39-59e7-8444-753b1ea6000a

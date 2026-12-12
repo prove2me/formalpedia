@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_97.Thm_ExPostPrivacy_vector_brownian_scaling
 -- name    : ExPostPrivacy.vector_brownian_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:40:54.501574+00:00
 -- url     : https://prove2.me/theorems/869759fb-f52d-5a01-85f4-c6f81eb9173c

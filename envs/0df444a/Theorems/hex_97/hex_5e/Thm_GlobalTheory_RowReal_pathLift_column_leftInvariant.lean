@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_5e.Thm_GlobalTheory_RowReal_pathLift_column_leftInvariant
 -- name    : GlobalTheory.RowReal.pathLift_column_leftInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:48:49.2204+00:00
 -- url     : https://prove2.me/theorems/975e0c6c-8893-5edc-a0f4-e5af02f2b46a

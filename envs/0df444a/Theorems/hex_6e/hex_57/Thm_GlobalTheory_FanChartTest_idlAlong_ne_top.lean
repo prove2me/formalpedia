@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_57.Thm_GlobalTheory_FanChartTest_idlAlong_ne_top
 -- name    : GlobalTheory.FanChartTest.idlAlong_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:19:37.169406+00:00
 -- url     : https://prove2.me/theorems/6e57048e-1b48-59b8-b8d7-73897e0f1d81

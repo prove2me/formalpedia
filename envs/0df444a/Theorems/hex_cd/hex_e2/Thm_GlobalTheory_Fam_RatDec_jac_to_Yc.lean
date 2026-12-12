@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_e2.Thm_GlobalTheory_Fam_RatDec_jac_to_Yc
 -- name    : GlobalTheory.Fam.RatDec.jac_to_Yc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:57:35.420468+00:00
 -- url     : https://prove2.me/theorems/cde2df8f-e98e-5d30-9e7c-efb006c00a36

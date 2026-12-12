@@ -61022,7 +61022,7 @@
 {"parent": "Scott1980.Neighborhood.Exercise221.isTotal_singletonElt", "child": "Scott1980_Neighborhood_ApproximableExercises", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleChainsDiscBiprodDescIsIso", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleChainsDiscBiprodDescIsIso", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["statement"]}
-{"parent": "SubspaceTheorem.davenport_compound_weight_shifting", "child": "SubspaceTheorem_compound_lattice", "via": ["statement"]}
+{"parent": "SubspaceTheorem.davenport_compound_weight_shifting", "child": "SubspaceTheorem_compound_lattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Pass.LocDual.height_map_span_le_of_finset", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsSummandTw", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Pass.LocDual.height_map_span_le_of_finset", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LengthModuloSpanLeOfForallFinset", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.Loss.rank_count_scaled_bounds", "child": "Formalism_LocalRingCardinality_HostCls", "via": ["solution", "statement"]}

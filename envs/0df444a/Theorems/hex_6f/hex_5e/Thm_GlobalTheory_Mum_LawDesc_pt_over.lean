@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_5e.Thm_GlobalTheory_Mum_LawDesc_pt_over
 -- name    : GlobalTheory.Mum.LawDesc.pt_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:24:41.398991+00:00
 -- url     : https://prove2.me/theorems/6f5eb98b-3760-579e-9400-612a84a41f04

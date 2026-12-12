@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_cd.Thm_P2M_GlobalTheory_TwoTors_TripleProd_comp___fst_c590bde81bc8
 -- name    : P2M_GlobalTheory_TwoTors_TripleProd_comp___fst_c590bde81bc8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:51.384555+00:00
 -- url     : https://prove2.me/theorems/31cd522b-0be2-5aba-bfd5-de8e97d82507

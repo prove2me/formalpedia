@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_a8.Thm_Formalism_MainNotions_ColumnSystems_Pf_rigid_factor_product
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.rigid_factor_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:02:27.298489+00:00
 -- url     : https://prove2.me/theorems/b2a870af-9c59-5f0f-91b8-a51b6f2262a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_9d.Thm_Formalism_MainNotions_NormalSetCounting_lowest_weight_congr
 -- name    : Formalism.MainNotions.NormalSetCounting.lowest_weight_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:12:31.351468+00:00
 -- url     : https://prove2.me/theorems/7c9dcdaa-8bd6-5f6f-96df-2f5ecd750411

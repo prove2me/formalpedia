@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_52.Thm_GlobalTheory_AdForm_SplitMove_inter_const_mul
 -- name    : GlobalTheory.AdForm.SplitMove.inter_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:06.06953+00:00
 -- url     : https://prove2.me/theorems/d552fade-5670-5fc5-86a4-3e8723ff3747

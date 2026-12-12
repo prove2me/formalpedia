@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_13.Thm_GlobalTheory_LocMod_PinEx_prO_eq_one
 -- name    : GlobalTheory.LocMod.PinEx.prO_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:00:02.880221+00:00
 -- url     : https://prove2.me/theorems/f6139a70-5bca-5f5f-a150-3f9d60acbb7c

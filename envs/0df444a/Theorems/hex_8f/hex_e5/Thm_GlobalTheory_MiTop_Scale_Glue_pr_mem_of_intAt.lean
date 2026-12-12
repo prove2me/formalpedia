@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e5.Thm_GlobalTheory_MiTop_Scale_Glue_pr_mem_of_intAt
 -- name    : GlobalTheory.MiTop.Scale.Glue.pr_mem_of_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:18:15.559051+00:00
 -- url     : https://prove2.me/theorems/8fe5d608-f969-5503-9d8e-9b9fc7bcd56d

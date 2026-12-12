@@ -76987,23 +76987,23 @@
 {"parent": "GlobalTheory.Mem.R3.OkVals.isConjAt_embLL", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LargeCoefficientFieldContainsTwistValues", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.OkVals.isConjAt_embLL", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FieldValuesMemFixedField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.OkVals.isConjAt_embLL", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsAlgebraicRootsCoeffFieldContainsTwistValueStatement", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.FG.InjVAux.HasOrd.mono", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.L2.Col.MapsI.mono", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.theta_norm_unitary_invariant_of_bounds", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.FG.InvIntVAux.Low.mono", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.theta_norm_independent_of_bounds", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.MainNotions.GL3Theta.TwistedThetaTheorem.mono", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.LT.InvIntP.Low.mono", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ProvisionExtensionLink", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.BasicNotions.Loc.GoodCoef.mono", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.MainNotions.FamP.Large.mono", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.theta_norm_unitary_invariant_of_bounds", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.G.LogCR.Agree.mono", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.MainNotions.FormalGroupSystem.Pend.LowAt.mono", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.LT.CoeffP.Bd.mono", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.L2.Col.ZSubHasBlocks.mono", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_StdOKP", "via": ["statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.FG.InjVAux.HasOrd.mono", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.L2.Col.MapsI.mono", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.theta_norm_unitary_invariant_of_bounds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.FG.InvIntVAux.Low.mono", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.theta_norm_independent_of_bounds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.MainNotions.GL3Theta.TwistedThetaTheorem.mono", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.LT.InvIntP.Low.mono", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ProvisionExtensionLink", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.BasicNotions.Loc.GoodCoef.mono", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.MainNotions.FamP.Large.mono", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.theta_norm_unitary_invariant_of_bounds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.G.LogCR.Agree.mono", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.MainNotions.FormalGroupSystem.Pend.LowAt.mono", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.LT.CoeffP.Bd.mono", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism.L2.Col.ZSubHasBlocks.mono", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.vector_bound_link", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_StdOKP", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeCharacterConjHalfIdeleEqProdLocal", "child": "Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_ActsLinOfSplitLin", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeCharacterConjHalfIdeleEqProdLocal", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NabBaseChange", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeCharacterConjHalfIdeleEqProdLocal", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
@@ -79606,15 +79606,15 @@
 {"parent": "GlobalTheory.LocusPull.pull_eq_zero_of_isLocus", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsAmpleLBOfRelAmpleOfIsAffine", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocusPull.pull_eq_zero_of_isLocus", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocusPull.pull_eq_zero_of_isLocus", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_SelfDual", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_Smooth", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_IsAdmissibleFlagPairOfUnitriangularLeftAutomorph", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_BaseExP", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_ExampleLayerExistsGenerators", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalToGlobal_PairingIndexBounds_HalvesRecursion_RecursiveLatticeMembership_MemLamOfIff", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_StdOKP", "via": ["statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_SelfDual", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_Smooth", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_IsAdmissibleFlagPairOfUnitriangularLeftAutomorph", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_BaseExP", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_ExampleLayerExistsGenerators", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalToGlobal_PairingIndexBounds_HalvesRecursion_RecursiveLatticeMembership_MemLamOfIff", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.eNat_contDiff", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_StdOKP", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealTwistKer.exists_idele_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsMkTauE", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealTwistKer.exists_idele_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterIdeleCharacterMatchUnique", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealTwistKer.exists_idele_all", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetCharIffExp", "via": ["solution", "statement"]}

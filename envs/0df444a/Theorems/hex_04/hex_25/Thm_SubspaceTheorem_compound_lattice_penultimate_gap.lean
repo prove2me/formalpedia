@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_25.Thm_SubspaceTheorem_compound_lattice_penultimate_gap
 -- name    : SubspaceTheorem.compound_lattice_penultimate_gap
--- status  : Open
+-- status  : Proved
 -- author  : @Shiv__0
 -- created : 2026-11-28T15:12:45.326826+00:00
 -- url     : https://prove2.me/theorems/04259a3d-6139-5225-9e4a-5810b76aea53

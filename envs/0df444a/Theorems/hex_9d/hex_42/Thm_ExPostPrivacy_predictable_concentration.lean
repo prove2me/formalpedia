@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_42.Thm_ExPostPrivacy_predictable_concentration
 -- name    : ExPostPrivacy.predictable_concentration
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:31:02.349109+00:00
 -- url     : https://prove2.me/theorems/9d42211f-20af-5b81-bd32-afb16ebd4bc3

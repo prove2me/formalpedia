@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_a5.Thm_Formalism_MainNotions_Proposition5Numerics_dec_identity
 -- name    : Formalism.MainNotions.Proposition5Numerics.dec_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:31.437732+00:00
 -- url     : https://prove2.me/theorems/eda56449-463e-50c8-b52b-195153ecbe00

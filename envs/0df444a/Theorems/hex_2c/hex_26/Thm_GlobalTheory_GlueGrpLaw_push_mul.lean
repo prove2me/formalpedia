@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_26.Thm_GlobalTheory_GlueGrpLaw_push_mul
 -- name    : GlobalTheory.GlueGrpLaw.push_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:57:10.629645+00:00
 -- url     : https://prove2.me/theorems/2c26f67c-5c17-5dd9-a1f7-82307771502c

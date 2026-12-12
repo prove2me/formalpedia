@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_4c.Thm_GlobalTheory_CechKS_LinTan_spMap_comp_spMap
 -- name    : GlobalTheory.CechKS.LinTan.spMap_comp_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:53.502136+00:00
 -- url     : https://prove2.me/theorems/8a4c28d6-867f-5f73-bc97-bbc60bb46fb3

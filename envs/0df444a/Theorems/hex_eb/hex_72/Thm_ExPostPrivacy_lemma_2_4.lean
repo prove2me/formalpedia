@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_72.Thm_ExPostPrivacy_lemma_2_4
 -- name    : ExPostPrivacy.lemma_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:05:07.971472+00:00
 -- url     : https://prove2.me/theorems/eb721096-a052-5cff-a455-e9113ad57004

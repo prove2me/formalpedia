@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_a7.Thm_GlobalTheory_StdRead_IdealDict_toE_bijective
 -- name    : GlobalTheory.StdRead.IdealDict.toE_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:29.254203+00:00
 -- url     : https://prove2.me/theorems/c7a7f1ec-7361-5e10-9c24-d3b053de8178

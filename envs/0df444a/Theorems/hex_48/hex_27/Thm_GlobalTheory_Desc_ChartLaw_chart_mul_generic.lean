@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_27.Thm_GlobalTheory_Desc_ChartLaw_chart_mul_generic
 -- name    : GlobalTheory.Desc.ChartLaw.chart_mul_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:58:24.037845+00:00
 -- url     : https://prove2.me/theorems/482796ec-162a-5f6e-b81e-11414c851102

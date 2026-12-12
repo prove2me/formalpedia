@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_57.Thm_GlobalTheory_FacUpOdd_rpow_neg_succ
 -- name    : GlobalTheory.FacUpOdd.rpow_neg_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:56.56812+00:00
 -- url     : https://prove2.me/theorems/0457e54d-703e-53e3-8862-7415f0b31586

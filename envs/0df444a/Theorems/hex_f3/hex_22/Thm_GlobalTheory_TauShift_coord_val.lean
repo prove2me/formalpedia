@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_22.Thm_GlobalTheory_TauShift_coord_val
 -- name    : GlobalTheory.TauShift.coord_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:39.370337+00:00
 -- url     : https://prove2.me/theorems/f32218cf-0225-5613-93e3-9e35525b0ecd

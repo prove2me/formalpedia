@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ef.Thm_Formalism_MainNotions_ColumnSystems_Pf_rig_factor_weighted_homogeneous_total
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.rig_factor_weighted_homogeneous_total
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:49.298746+00:00
 -- url     : https://prove2.me/theorems/c0ef3347-ab53-5222-973e-ef6c80e09b9e

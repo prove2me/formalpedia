@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_88.Thm_GlobalTheory_FinPl_SplitOrbit_emb_mem_grpAt
 -- name    : GlobalTheory.FinPl.SplitOrbit.emb_mem_grpAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:38.983651+00:00
 -- url     : https://prove2.me/theorems/d2887160-f067-5365-bbb4-3d6ccba02d6a

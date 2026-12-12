@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_5b.Thm_GlobalTheory_AdForm_RowModPrime_row_of_smul_eq
 -- name    : GlobalTheory.AdForm.RowModPrime.row_of_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:46.679268+00:00
 -- url     : https://prove2.me/theorems/ca5bf3fc-f7dc-576d-9c22-9b01b0ebdc1f

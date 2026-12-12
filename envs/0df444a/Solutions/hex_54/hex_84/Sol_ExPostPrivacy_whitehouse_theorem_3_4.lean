@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.whitehouse_theorem_3_4
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:31:03.129253+00:00
 -- url     : https://prove2.me/submissions/96eb1f7a-8b0f-481e-a9cd-c820a4ea3833
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_ff.hex_ba.Thm_ExPostPrivacy_whitehouse_lemma_3_3
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Independence

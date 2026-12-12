@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_70.Thm_GlobalTheory_LatStdStab_latAt_mul_inv_eq_stdL
 -- name    : GlobalTheory.LatStdStab.latAt_mul_inv_eq_stdL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:42.5203+00:00
 -- url     : https://prove2.me/theorems/e970209e-0635-549e-8d93-b801f7fc985c

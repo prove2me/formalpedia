@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ac.Thm_GlobalTheory_BesFrameCols_cols_pair
 -- name    : GlobalTheory.BesFrameCols.cols_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:17.535221+00:00
 -- url     : https://prove2.me/theorems/58aca264-5b93-5cb1-9b6a-bb53583b18e6

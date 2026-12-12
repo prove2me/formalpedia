@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_2e.Thm_SubspaceTheorem_davenport_compound_weight_shifting
 -- name    : SubspaceTheorem.davenport_compound_weight_shifting
--- status  : Open
+-- status  : Proved
 -- author  : @Shiv__0
 -- created : 2026-11-28T15:12:44.664077+00:00
 -- url     : https://prove2.me/theorems/952ed9d5-f577-5739-a999-b8b20770221a

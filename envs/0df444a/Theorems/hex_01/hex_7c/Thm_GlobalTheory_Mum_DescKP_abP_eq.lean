@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_7c.Thm_GlobalTheory_Mum_DescKP_abP_eq
 -- name    : GlobalTheory.Mum.DescKP.abP_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:32:09.719751+00:00
 -- url     : https://prove2.me/theorems/017c1db2-2540-542b-8627-f99cabe98f8e

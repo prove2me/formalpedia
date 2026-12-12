@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_76.Thm_GlobalTheory_TorsCount_red_injective
 -- name    : GlobalTheory.TorsCount.red_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:19.151882+00:00
 -- url     : https://prove2.me/theorems/66761582-e51b-5b28-960b-588f0bde00e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_4a.Thm_GlobalTheory_BdDim_SameFibre_refl
 -- name    : GlobalTheory.BdDim.SameFibre.refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:26.661928+00:00
 -- url     : https://prove2.me/theorems/914a5f99-06c8-553e-85a8-85af70e36705

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_80.Thm_GlobalTheory_BigOn_Exp_TwConj_LevAt_cP_cP
 -- name    : GlobalTheory.BigOn.Exp.TwConj.LevAt.cP_cP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:17:49.392049+00:00
 -- url     : https://prove2.me/theorems/cb800e97-60ff-5eff-81d3-67cb7be06571

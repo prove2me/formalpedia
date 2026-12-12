@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_7b.Thm_GlobalTheory_ArcLieCoord_sep
 -- name    : GlobalTheory.ArcLieCoord.sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:13:40.395701+00:00
 -- url     : https://prove2.me/theorems/4b7bbb54-c4c2-5c0c-9230-293ab6ece352

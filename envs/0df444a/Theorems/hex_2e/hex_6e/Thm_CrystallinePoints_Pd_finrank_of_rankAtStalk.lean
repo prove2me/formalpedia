@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_6e.Thm_CrystallinePoints_Pd_finrank_of_rankAtStalk
 -- name    : CrystallinePoints.Pd.finrank_of_rankAtStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:12:49.682514+00:00
 -- url     : https://prove2.me/theorems/2e6eecab-9474-5b8e-9fad-65a17d8e1eb1

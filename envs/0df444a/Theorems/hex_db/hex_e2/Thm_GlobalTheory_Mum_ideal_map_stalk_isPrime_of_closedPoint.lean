@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_e2.Thm_GlobalTheory_Mum_ideal_map_stalk_isPrime_of_closedPoint
 -- name    : GlobalTheory.Mum.ideal_map_stalk_isPrime_of_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:27.22803+00:00
 -- url     : https://prove2.me/theorems/dbe2967a-239d-566f-92af-4f9e157645cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_7a.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__CentreOver_isIntegral_of_seq_30e9e5ad30d4
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__CentreOver_isIntegral_of_seq_30e9e5ad30d4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:00.30827+00:00
 -- url     : https://prove2.me/theorems/087ab9af-48a9-59ed-b5e0-928ce8bfe51f

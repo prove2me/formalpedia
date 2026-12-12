@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1d.Thm_GlobalTheory_AdForm_Keep_reference_tuple_off_primes_empty
 -- name    : GlobalTheory.AdForm.Keep.reference_tuple_off_primes_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:28.457566+00:00
 -- url     : https://prove2.me/theorems/ad1d1649-e90f-52f9-a62d-79e6cf9690e1

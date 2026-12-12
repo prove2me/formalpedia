@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_bd.Thm_GlobalTheory_Fam_QJ_Reads_movedAt
 -- name    : GlobalTheory.Fam.QJ.Reads.movedAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:12:40.514369+00:00
 -- url     : https://prove2.me/theorems/a1bd6194-5850-55f6-afe5-13375fd66ed6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a1.Thm_ExPostPrivacy_laplace_difference_tail
 -- name    : ExPostPrivacy.laplace_difference_tail
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:37:06.616825+00:00
 -- url     : https://prove2.me/theorems/82a1c086-76e0-5389-af47-7c0daa3e00c6

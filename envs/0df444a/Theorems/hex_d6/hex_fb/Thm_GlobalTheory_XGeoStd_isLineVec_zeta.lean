@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_fb.Thm_GlobalTheory_XGeoStd_isLineVec_zeta
 -- name    : GlobalTheory.XGeoStd.isLineVec_zeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:05:26.730979+00:00
 -- url     : https://prove2.me/theorems/d6fb4fc6-bc59-5da4-80ee-38413edb846f

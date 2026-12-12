@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_bc.Thm_GlobalTheory_Poinc_Eq8_sharpOver_iff
 -- name    : GlobalTheory.Poinc.Eq8.sharpOver_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:08.47903+00:00
 -- url     : https://prove2.me/theorems/8cbcdec3-55df-5933-9938-61a2899cc2a3

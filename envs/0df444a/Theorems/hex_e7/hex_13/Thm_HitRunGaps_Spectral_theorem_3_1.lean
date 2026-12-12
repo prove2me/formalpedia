@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_13.Thm_HitRunGaps_Spectral_theorem_3_1
 -- name    : HitRunGaps.Spectral.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T09:16:54.65636+00:00
 -- url     : https://prove2.me/theorems/e7130a1a-3971-4525-a764-534a7d822791

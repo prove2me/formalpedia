@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d2.Thm_GlobalTheory_QCells_gl_mem_off
 -- name    : GlobalTheory.QCells.gl_mem_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:50:55.247138+00:00
 -- url     : https://prove2.me/theorems/cfd2835b-775b-5db9-b050-16bbb0152d72

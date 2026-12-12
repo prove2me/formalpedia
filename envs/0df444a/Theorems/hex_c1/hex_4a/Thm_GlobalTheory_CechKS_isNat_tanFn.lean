@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_4a.Thm_GlobalTheory_CechKS_isNat_tanFn
 -- name    : GlobalTheory.CechKS.isNat_tanFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:33:57.511785+00:00
 -- url     : https://prove2.me/theorems/c14a2c24-e3e4-5a58-823b-b736af54ef0f

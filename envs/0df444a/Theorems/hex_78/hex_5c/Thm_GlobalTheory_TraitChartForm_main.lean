@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_5c.Thm_GlobalTheory_TraitChartForm_main
 -- name    : GlobalTheory.TraitChartForm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:05:03.80495+00:00
 -- url     : https://prove2.me/theorems/785c1f3a-f4b3-5b19-8d14-f3c7130e6c4d

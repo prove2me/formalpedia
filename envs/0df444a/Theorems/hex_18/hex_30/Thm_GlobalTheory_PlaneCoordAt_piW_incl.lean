@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_30.Thm_GlobalTheory_PlaneCoordAt_piW_incl
 -- name    : GlobalTheory.PlaneCoordAt.piW_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:40.186589+00:00
 -- url     : https://prove2.me/theorems/18308ee6-739e-586f-809c-a1f5470c978a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_83.Thm_Formalism_MainNotions_PairMembershipBlocks_valS_congr_supp
 -- name    : Formalism.MainNotions.PairMembershipBlocks.valS_congr_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:42.407563+00:00
 -- url     : https://prove2.me/theorems/e783f22f-7bd7-52a0-9113-cf0a45f71f35

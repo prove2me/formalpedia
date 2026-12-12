@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_40.Thm_PositivityTheory_Rg_BcB_F_RS_JetMatrixAlgebra_Tj_fx
 -- name    : PositivityTheory.Rg.BcB.F.RS.JetMatrixAlgebra.Tj_fx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:57:54.220133+00:00
 -- url     : https://prove2.me/theorems/8f4053ef-77e9-5f04-a68f-7bae849a7cc3

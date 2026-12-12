@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_9d.Thm_GlobalTheory_DblSiegelInv_form_swap
 -- name    : GlobalTheory.DblSiegelInv.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:17.538296+00:00
 -- url     : https://prove2.me/theorems/ca9ddb37-37a0-5688-8010-bf9c5676b5c4

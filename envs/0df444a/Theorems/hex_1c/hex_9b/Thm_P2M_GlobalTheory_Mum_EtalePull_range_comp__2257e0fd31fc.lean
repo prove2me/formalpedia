@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_9b.Thm_P2M_GlobalTheory_Mum_EtalePull_range_comp__2257e0fd31fc
 -- name    : P2M_GlobalTheory_Mum_EtalePull_range_comp__2257e0fd31fc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:26.284306+00:00
 -- url     : https://prove2.me/theorems/1c9b8a00-4dec-5b8b-b095-87e75c5af38c

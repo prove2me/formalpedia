@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_9d.Thm_Formalism_MainNotions_ColumnSystems_Pf_sym_family_eq_sigma_product
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.sym_family_eq_sigma_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:58:58.130045+00:00
 -- url     : https://prove2.me/theorems/669d88fa-6f1c-5cc4-a9c5-66e4454524bc

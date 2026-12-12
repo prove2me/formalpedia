@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ba.Thm_GlobalTheory_Mum_LawDesc_pt_comp
 -- name    : GlobalTheory.Mum.LawDesc.pt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:17:50.684061+00:00
 -- url     : https://prove2.me/theorems/b6ba6329-d743-597a-9478-2ca53ec0a40a

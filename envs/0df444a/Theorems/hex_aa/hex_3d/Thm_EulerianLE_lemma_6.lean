@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_3d.Thm_EulerianLE_lemma_6
 -- name    : EulerianLE.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T16:57:54.441405+00:00
 -- url     : https://prove2.me/theorems/aa3d0c80-550e-4a84-882a-ff4c5b85e0aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_8f.Thm_GlobalTheory_PsiDoubleCoord_alg
 -- name    : GlobalTheory.PsiDoubleCoord.alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:43.426417+00:00
 -- url     : https://prove2.me/theorems/f48fcc31-a3fe-50cf-84c2-b39ffa825749

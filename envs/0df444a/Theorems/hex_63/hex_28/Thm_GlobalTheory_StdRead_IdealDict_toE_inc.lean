@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_28.Thm_GlobalTheory_StdRead_IdealDict_toE_inc
 -- name    : GlobalTheory.StdRead.IdealDict.toE_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:57.205926+00:00
 -- url     : https://prove2.me/theorems/63288f21-66f9-5912-9953-fb7838b2250a

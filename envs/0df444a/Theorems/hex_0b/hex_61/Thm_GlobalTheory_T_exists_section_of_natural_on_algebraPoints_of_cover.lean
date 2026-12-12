@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_61.Thm_GlobalTheory_T_exists_section_of_natural_on_algebraPoints_of_cover
 -- name    : GlobalTheory.T.exists_section_of_natural_on_algebraPoints_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:53:49.784681+00:00
 -- url     : https://prove2.me/theorems/0b612030-4a1f-5e89-a88c-737e25ba3d6c

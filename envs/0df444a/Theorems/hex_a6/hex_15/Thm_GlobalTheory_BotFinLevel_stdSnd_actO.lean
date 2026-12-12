@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_15.Thm_GlobalTheory_BotFinLevel_stdSnd_actO
 -- name    : GlobalTheory.BotFinLevel.stdSnd_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:17:02.72693+00:00
 -- url     : https://prove2.me/theorems/a6152c5d-c594-5350-97d8-46fe812535b2

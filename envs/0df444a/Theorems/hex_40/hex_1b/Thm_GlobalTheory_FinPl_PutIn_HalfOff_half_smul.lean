@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1b.Thm_GlobalTheory_FinPl_PutIn_HalfOff_half_smul
 -- name    : GlobalTheory.FinPl.PutIn.HalfOff.half_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:51:40.452229+00:00
 -- url     : https://prove2.me/theorems/401b2d2a-2191-52ad-a4f9-b34e780e4db0

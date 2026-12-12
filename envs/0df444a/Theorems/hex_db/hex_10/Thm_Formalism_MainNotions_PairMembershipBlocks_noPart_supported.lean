@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_10.Thm_Formalism_MainNotions_PairMembershipBlocks_noPart_supported
 -- name    : Formalism.MainNotions.PairMembershipBlocks.noPart_supported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:33.365313+00:00
 -- url     : https://prove2.me/theorems/db10dec8-90e8-5fc3-90a0-cb26f675c4c2

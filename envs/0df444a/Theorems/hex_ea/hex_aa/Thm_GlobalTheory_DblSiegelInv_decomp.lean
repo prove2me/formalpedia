@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_aa.Thm_GlobalTheory_DblSiegelInv_decomp
 -- name    : GlobalTheory.DblSiegelInv.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:08.953702+00:00
 -- url     : https://prove2.me/theorems/eaaa460e-e2ee-53f1-84ee-aebe3206a5f0

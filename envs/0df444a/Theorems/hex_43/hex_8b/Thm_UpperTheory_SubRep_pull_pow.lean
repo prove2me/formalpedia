@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_8b.Thm_UpperTheory_SubRep_pull_pow
 -- name    : UpperTheory.SubRep.pull_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:11:44.499995+00:00
 -- url     : https://prove2.me/theorems/438b7cd2-6678-5d95-a62d-ab154705814e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e6.Thm_ExPostPrivacy_masked_renyi
 -- name    : ExPostPrivacy.masked_renyi
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:39:34.197102+00:00
 -- url     : https://prove2.me/theorems/cce67155-f52d-5063-8bd1-ad3268db983c

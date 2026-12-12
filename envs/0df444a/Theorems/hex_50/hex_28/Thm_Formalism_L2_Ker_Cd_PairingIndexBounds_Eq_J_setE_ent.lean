@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_28.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_setE_ent
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.setE_ent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:03:51.031911+00:00
 -- url     : https://prove2.me/theorems/50283966-9dcf-518c-8ac9-aec124d97933

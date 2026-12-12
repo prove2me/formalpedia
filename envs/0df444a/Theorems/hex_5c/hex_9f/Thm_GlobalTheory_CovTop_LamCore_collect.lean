@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_9f.Thm_GlobalTheory_CovTop_LamCore_collect
 -- name    : GlobalTheory.CovTop.LamCore.collect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:17:41.854115+00:00
 -- url     : https://prove2.me/theorems/5c9fd9e0-9483-5c56-b281-c79546be2e6b

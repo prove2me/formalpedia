@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_81.Thm_Ning2026AFK_thm_3
 -- name    : Ning2026AFK.thm_3
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:13:25.987214+00:00
 -- url     : https://prove2.me/theorems/0381e850-61a4-5820-b36f-68930e19b14d

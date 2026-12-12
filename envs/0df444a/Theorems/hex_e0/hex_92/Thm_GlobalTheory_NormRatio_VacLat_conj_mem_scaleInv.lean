@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_92.Thm_GlobalTheory_NormRatio_VacLat_conj_mem_scaleInv
 -- name    : GlobalTheory.NormRatio.VacLat.conj_mem_scaleInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:55:40.329162+00:00
 -- url     : https://prove2.me/theorems/e09250ce-db91-5dca-adcb-a282e167fca8

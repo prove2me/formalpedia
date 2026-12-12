@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_96.Thm_Formalism_MainNotions_PairMembershipBlocks_sl_le_g2mg
 -- name    : Formalism.MainNotions.PairMembershipBlocks.sl_le_g2mg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:11.936621+00:00
 -- url     : https://prove2.me/theorems/be96d5b3-ad44-5990-8f7a-538c5b8c9e75

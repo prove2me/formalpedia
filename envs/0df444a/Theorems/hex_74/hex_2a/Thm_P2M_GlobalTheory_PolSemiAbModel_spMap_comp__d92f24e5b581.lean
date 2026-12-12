@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_2a.Thm_P2M_GlobalTheory_PolSemiAbModel_spMap_comp__d92f24e5b581
 -- name    : P2M_GlobalTheory_PolSemiAbModel_spMap_comp__d92f24e5b581
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:37.654576+00:00
 -- url     : https://prove2.me/theorems/742a4c36-1b49-5c87-af91-f862bcddfed1

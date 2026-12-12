@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_80.Thm_GaussProcSparsify_Optimal_Supplement_lemma_22
 -- name    : GaussProcSparsify.Optimal.Supplement.lemma_22
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T12:25:08.656205+00:00
 -- url     : https://prove2.me/theorems/32804803-5edf-4529-9fca-7c14727b33af

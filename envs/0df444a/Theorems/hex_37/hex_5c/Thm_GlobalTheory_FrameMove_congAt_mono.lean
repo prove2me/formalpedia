@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_5c.Thm_GlobalTheory_FrameMove_congAt_mono
 -- name    : GlobalTheory.FrameMove.congAt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:17:13.292345+00:00
 -- url     : https://prove2.me/theorems/375cd0ee-4fdb-5e3c-bd23-751083c01149

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_65.Thm_GlobalTheory_AbCoh_nonempty_equiv_homology_of_baseChange_self
 -- name    : GlobalTheory.AbCoh.nonempty_equiv_homology_of_baseChange_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:12:38.742692+00:00
 -- url     : https://prove2.me/theorems/5d65005a-0617-5ce7-a688-9b1151a90d95

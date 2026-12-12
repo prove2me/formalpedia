@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e6.Thm_GlobalTheory_Mum_InvFun_le_iSup_affine
 -- name    : GlobalTheory.Mum.InvFun.le_iSup_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:23:38.688281+00:00
 -- url     : https://prove2.me/theorems/2de6af4e-6795-5e98-8185-af4f76b1b742

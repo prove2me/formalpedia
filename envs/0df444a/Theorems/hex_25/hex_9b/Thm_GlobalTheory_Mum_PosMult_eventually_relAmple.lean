@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9b.Thm_GlobalTheory_Mum_PosMult_eventually_relAmple
 -- name    : GlobalTheory.Mum.PosMult.eventually_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:44:42.270127+00:00
 -- url     : https://prove2.me/theorems/259bac17-90ef-56aa-963d-36bc88852dbe

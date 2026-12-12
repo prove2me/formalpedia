@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_80.Thm_DiscreteGroups_T1_G_ldet_mul_aS
 -- name    : DiscreteGroups.T1.G.ldet_mul_aS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:13:39.48462+00:00
 -- url     : https://prove2.me/theorems/e1803c13-d4ba-52fb-9526-502d41fbcc78

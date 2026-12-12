@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_9b.Thm_GlobalTheory_PolFan_TameZ_cutFun_of
 -- name    : GlobalTheory.PolFan.TameZ.cutFun_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:35.170859+00:00
 -- url     : https://prove2.me/theorems/e49b73ae-bcb1-5b0b-bf8c-b4963d715798

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a8.Thm_Formalism_MainNotions_PairMembershipBlocks_compD_eq_homComp
 -- name    : Formalism.MainNotions.PairMembershipBlocks.compD_eq_homComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:31.127556+00:00
 -- url     : https://prove2.me/theorems/dca87503-e1fd-5d17-8bf0-ba55f2858a2e

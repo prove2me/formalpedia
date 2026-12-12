@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_4e.Thm_GlobalTheory_AnyChartExtend_extend
 -- name    : GlobalTheory.AnyChartExtend.extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:12:59.512587+00:00
 -- url     : https://prove2.me/theorems/0b4e3a8f-ddd1-5a33-95b0-0c93305b10b1

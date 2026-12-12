@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e6.Thm_GlobalTheory_FamTrace_Rows_mem_rJ_iff_finE_mem_St_and_block_mem
 -- name    : GlobalTheory.FamTrace.Rows.mem_rJ_iff_finE_mem_St_and_block_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:53.602706+00:00
 -- url     : https://prove2.me/theorems/e4e627ce-4744-5b1a-a3ec-3881308e076b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_24.Thm_GlobalTheory_UnitaryEmbeddingLattice_qM_mul_a
 -- name    : GlobalTheory.UnitaryEmbeddingLattice.qM_mul_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:14:37.498672+00:00
 -- url     : https://prove2.me/theorems/b824a383-d0bf-5096-b9b5-0a32f1c1fc0c

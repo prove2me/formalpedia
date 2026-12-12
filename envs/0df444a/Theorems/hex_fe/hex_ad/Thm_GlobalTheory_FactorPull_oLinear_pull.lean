@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ad.Thm_GlobalTheory_FactorPull_oLinear_pull
 -- name    : GlobalTheory.FactorPull.oLinear_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:47.672287+00:00
 -- url     : https://prove2.me/theorems/fead1231-0e05-5a7a-bc48-20b4dee52fc2

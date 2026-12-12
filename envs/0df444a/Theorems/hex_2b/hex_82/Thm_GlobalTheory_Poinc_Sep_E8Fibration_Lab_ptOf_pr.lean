@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_82.Thm_GlobalTheory_Poinc_Sep_E8Fibration_Lab_ptOf_pr
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.Lab.ptOf_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:14:16.172215+00:00
 -- url     : https://prove2.me/theorems/2b827bfd-87c3-55ff-bd75-cc082e46a5e4

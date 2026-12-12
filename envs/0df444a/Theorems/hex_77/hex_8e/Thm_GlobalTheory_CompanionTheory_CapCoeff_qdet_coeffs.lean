@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_8e.Thm_GlobalTheory_CompanionTheory_CapCoeff_qdet_coeffs
 -- name    : GlobalTheory.CompanionTheory.CapCoeff.qdet_coeffs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:17:34.326262+00:00
 -- url     : https://prove2.me/theorems/778e569f-7313-5f25-9902-9773853663e5

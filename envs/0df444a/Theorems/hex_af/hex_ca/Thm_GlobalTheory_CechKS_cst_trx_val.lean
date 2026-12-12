@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ca.Thm_GlobalTheory_CechKS_cst_trx_val
 -- name    : GlobalTheory.CechKS.cst_trx_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:08:16.245597+00:00
 -- url     : https://prove2.me/theorems/afca3c3d-fefb-5df8-bcf4-ec78af246d91

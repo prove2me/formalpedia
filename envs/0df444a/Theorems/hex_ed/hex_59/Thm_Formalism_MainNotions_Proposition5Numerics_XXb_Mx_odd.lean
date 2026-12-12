@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_59.Thm_Formalism_MainNotions_Proposition5Numerics_XXb_Mx_odd
 -- name    : Formalism.MainNotions.Proposition5Numerics.XXb.Mx_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:51:29.104323+00:00
 -- url     : https://prove2.me/theorems/ed59566e-25c7-5eef-bafe-cf7186ccf350

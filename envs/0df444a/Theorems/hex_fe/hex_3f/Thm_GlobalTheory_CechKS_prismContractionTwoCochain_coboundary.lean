@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_3f.Thm_GlobalTheory_CechKS_prismContractionTwoCochain_coboundary
 -- name    : GlobalTheory.CechKS.prismContractionTwoCochain_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:27.309213+00:00
 -- url     : https://prove2.me/theorems/fe3f9346-0f1d-5ab2-a4b7-06875ffa12c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_76.Thm_GlobalTheory_T_rationalFunction_app_of_preservesGenericPoint
 -- name    : GlobalTheory.T.rationalFunction_app_of_preservesGenericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:58:00.812213+00:00
 -- url     : https://prove2.me/theorems/e376b583-aef2-5f0c-aa0c-ffff3e2c109a

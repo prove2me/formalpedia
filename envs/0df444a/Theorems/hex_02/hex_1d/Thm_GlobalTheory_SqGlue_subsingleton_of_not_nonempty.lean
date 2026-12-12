@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_1d.Thm_GlobalTheory_SqGlue_subsingleton_of_not_nonempty
 -- name    : GlobalTheory.SqGlue.subsingleton_of_not_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:46.79712+00:00
 -- url     : https://prove2.me/theorems/021d8e04-5b1c-51b0-89b4-b8921fbca78a

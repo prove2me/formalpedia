@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.whitehouse_lemma_B_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:41:59.256708+00:00
 -- url     : https://prove2.me/submissions/aaa1e863-8511-45d7-b924-d9749d12cae3
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_fb.hex_02.Thm_ExPostPrivacy_pinned_covariance
 import Theorems.hex_87.hex_50.Thm_ExPostPrivacy_gaussian_pinned_segment

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_31.Thm_GlobalTheory_GenFan_exists_chart
 -- name    : GlobalTheory.GenFan.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:02:14.816349+00:00
 -- url     : https://prove2.me/theorems/fd310a9c-51bd-5eeb-9c09-eae113800473

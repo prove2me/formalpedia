@@ -28051,7 +28051,7 @@
 {"parent": "GlobalTheory.T.residueCharacter_twist_universalChar_at_chosen_place", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TameTwistFamilySpecializationGood", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.residueCharacter_twist_universalChar_at_chosen_place", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.residueCharacter_twist_universalChar_at_chosen_place", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ResidueCharacterTwistUniversalCharAtChosenPlace", "via": ["solution", "statement"]}
-{"parent": "GaloisQudits.Review.measure_examples", "child": "GaloisQudits_Review_FieldTrace", "via": ["statement"]}
+{"parent": "GaloisQudits.Review.measure_examples", "child": "GaloisQudits_Review_FieldTrace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.TrKer.mem_span_values", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ContinuousMapPFin", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.TrKer.mem_span_values", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryAutFormsWeightLevelLeTensorRange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.TrKer.mem_span_values", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpanInfinitePlacesWeightRepresentationEqTopStatement", "via": ["solution", "statement"]}

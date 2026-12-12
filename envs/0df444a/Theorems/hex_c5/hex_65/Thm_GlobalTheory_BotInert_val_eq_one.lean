@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_65.Thm_GlobalTheory_BotInert_val_eq_one
 -- name    : GlobalTheory.BotInert.val_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:43.326399+00:00
 -- url     : https://prove2.me/theorems/c565cd70-7eda-53dc-b5b4-40abce1e3de2

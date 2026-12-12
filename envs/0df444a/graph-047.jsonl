@@ -24111,8 +24111,8 @@
 {"parent": "SmoothedSimplex.TwoPhase.lemma_5_1_7", "child": "SmoothedSimplex_TwoPhase_shadowBoundD", "via": ["statement"]}
 {"parent": "SmoothedSimplex.TwoPhase.lemma_5_1_8", "child": "SmoothedSimplex_TwoPhase_kappaZero", "via": ["statement"]}
 {"parent": "SmoothedSimplex.TwoPhase.lemma_5_1_8", "child": "SmoothedSimplex_TwoPhase_shadowBoundD", "via": ["statement"]}
-{"parent": "SmoothedSimplex.TwoPhase.lemma_5_2_1", "child": "SmoothedSimplex_TwoPhase_kappaZero", "via": ["statement"]}
-{"parent": "SmoothedSimplex.TwoPhase.lemma_5_2_1", "child": "SmoothedSimplex_TwoPhase_shadowBoundD", "via": ["statement"]}
+{"parent": "SmoothedSimplex.TwoPhase.lemma_5_2_1", "child": "SmoothedSimplex_TwoPhase_kappaZero", "via": ["solution", "statement"]}
+{"parent": "SmoothedSimplex.TwoPhase.lemma_5_2_1", "child": "SmoothedSimplex_TwoPhase_shadowBoundD", "via": ["solution", "statement"]}
 {"parent": "SmoothedSimplex.TwoPhase.lemma_5_2_4", "child": "SmoothedSimplex_TwoPhase_kappaZero", "via": ["statement"]}
 {"parent": "SmoothedSimplex.TwoPhase.lemma_5_2_4", "child": "SmoothedSimplex_TwoPhase_shadowBoundD", "via": ["statement"]}
 {"parent": "SmoothedSimplex.TwoPhase.lemma_5_2_5", "child": "SmoothedSimplex_TwoPhase_kappaZero", "via": ["statement"]}

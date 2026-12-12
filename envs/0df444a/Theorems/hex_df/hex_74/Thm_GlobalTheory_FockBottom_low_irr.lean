@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_74.Thm_GlobalTheory_FockBottom_low_irr
 -- name    : GlobalTheory.FockBottom.low_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:24:34.609792+00:00
 -- url     : https://prove2.me/theorems/df74c62f-5ebf-5453-a837-e8b8cc0212cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_14.Thm_SubspaceTheorem_compound_matrix_plucker_duality
 -- name    : SubspaceTheorem.compound_matrix_plucker_duality
--- status  : Open
+-- status  : Proved
 -- author  : @Shiv__0
 -- created : 2026-11-28T15:12:37.555844+00:00
 -- url     : https://prove2.me/theorems/7e14447c-110a-4195-9dbd-b4f93d73ed01

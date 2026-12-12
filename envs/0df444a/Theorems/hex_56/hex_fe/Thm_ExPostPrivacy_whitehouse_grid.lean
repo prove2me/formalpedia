@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_fe.Thm_ExPostPrivacy_whitehouse_grid
 -- name    : ExPostPrivacy.whitehouse_grid
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T03:57:15.333242+00:00
 -- url     : https://prove2.me/theorems/56fe5c55-b731-5b2e-996f-7b16134eca3f

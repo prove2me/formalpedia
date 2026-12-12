@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_8e.Thm_Formalism_MainNotions_NormalSetCounting_ll_between
 -- name    : Formalism.MainNotions.NormalSetCounting.ll_between
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:32.089556+00:00
 -- url     : https://prove2.me/theorems/858e3a1f-ab7f-5f39-9397-aaf9fbe5afaa

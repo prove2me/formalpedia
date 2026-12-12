@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d1.Thm_GlobalTheory_HalfBC_isGen_lamIso
 -- name    : GlobalTheory.HalfBC.isGen_lamIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:53:15.805389+00:00
 -- url     : https://prove2.me/theorems/6cd19065-5b65-56f6-888e-13d31eb41e09

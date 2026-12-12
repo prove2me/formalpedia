@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f4.Thm_GlobalTheory_CompanionTheory_FactorAction_thF_loc
 -- name    : GlobalTheory.CompanionTheory.FactorAction.thF_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:03.367304+00:00
 -- url     : https://prove2.me/theorems/3af44a4f-8c9d-55c0-ae09-47202d105a62

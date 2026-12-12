@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_cb.Thm_PositivityTheory_ThKW_LagrangianIntegralFactorisation_mtF_mul
 -- name    : PositivityTheory.ThKW.LagrangianIntegralFactorisation.mtF_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:38:47.977397+00:00
 -- url     : https://prove2.me/theorems/a8cbc835-2cd5-505b-8e70-b78edbc98351

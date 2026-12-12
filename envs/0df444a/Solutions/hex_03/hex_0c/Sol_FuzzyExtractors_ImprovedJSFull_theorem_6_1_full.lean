@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FuzzyExtractors.ImprovedJSFull.theorem_6_1_full
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Jie Luo
 -- created : 2026-12-12T02:14:11.642064+00:00
 -- url     : https://prove2.me/submissions/3522131e-a17a-4bad-a27c-1688c02c5a40
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_20.hex_7e.Def_FuzzyExtractors_ImprovedJSFull_Refinement

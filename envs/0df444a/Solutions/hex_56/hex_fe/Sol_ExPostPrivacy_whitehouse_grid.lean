@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.whitehouse_grid
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:33:24.973522+00:00
 -- url     : https://prove2.me/submissions/de45deb9-2742-437a-b22a-3e03daf1b727
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_29.hex_e4.Thm_ExPostPrivacy_vector_brownian_grid
 open MeasureTheory ProbabilityTheory ExPostPrivacy

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_70.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_AdmDiscPf_cont_rS
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.AdmDiscPf.cont_rS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:50:23.242978+00:00
 -- url     : https://prove2.me/theorems/2070b670-510c-5742-ae6c-380b9826d650

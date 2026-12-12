@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d5.Thm_P2M_GlobalTheory_QRed_loc__96b952a5f1f4
 -- name    : P2M_GlobalTheory_QRed_loc__96b952a5f1f4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:54:38.419652+00:00
 -- url     : https://prove2.me/theorems/71d5776a-84b4-5e7c-bb63-a68970e93b16

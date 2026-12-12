@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d6.Thm_GlobalTheory_Mum_Near_chart_some
 -- name    : GlobalTheory.Mum.Near.chart_some
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:17:52.368084+00:00
 -- url     : https://prove2.me/theorems/18d6a759-247d-544d-bb96-ad37802d8cd6

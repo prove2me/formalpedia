@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_bf.Thm_ExPostPrivacy_above_threshold
 -- name    : ExPostPrivacy.above_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T03:52:59.531784+00:00
 -- url     : https://prove2.me/theorems/edbf45c3-f33b-585a-bb1f-4b2105fc2f9f

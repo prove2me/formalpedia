@@ -4561,23 +4561,23 @@
 {"parent": "GlobalTheory.Pinch.SemiLoc.exists_germ_eq_pow_mul", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Pinch.SemiLoc.exists_germ_eq_pow_mul", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Pinch.SemiLoc.exists_germ_eq_pow_mul", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousFlatMapWeilRepresentationJoint", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnfoldingBasePointFourierJacobiGroup", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselMeanPeriodConvergesContinuous", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WittAnisotropicGroupNormalizesFlagUnipotent", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Formalism.HermitianLattices.CumulantEstimateDefs.CumulantEstimates.inner", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryAdelicHeightWittEmbeddingLeConstMul", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LintegralLeOfTsum", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatThetaMapsConvergeThetaFunctions", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryQuotientHeightComparableWittDecompositionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselToJacobiFlatMapEquivariant", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsotropicUnipotentRadicalsRationalCocompact", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RapidDecRTrans", "via": ["statement"]}
-{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryAdelicHeightOrthogonalEmbeddingLePow", "via": ["statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousFlatMapWeilRepresentationJoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnfoldingBasePointFourierJacobiGroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselMeanPeriodConvergesContinuous", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WittAnisotropicGroupNormalizesFlagUnipotent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Formalism.HermitianLattices.CumulantEstimateDefs.CumulantEstimates.inner", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryAdelicHeightWittEmbeddingLeConstMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LintegralLeOfTsum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatThetaMapsConvergeThetaFunctions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryQuotientHeightComparableWittDecompositionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselToJacobiFlatMapEquivariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsotropicUnipotentRadicalsRationalCocompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RapidDecRTrans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BesMean.fjAllFun_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryAdelicHeightOrthogonalEmbeddingLePow", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameRelationIntegerExponentSectionBaseChange", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__DenseInterior_23def473f6482931", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameRelationIntegerExponentSectionBaseChange", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameRelationIntegerExponentSectionBaseChange", "child": "Development_AbelianVarietyTheory_Definitions_CMLattices_IntegralOf", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_6c.Thm_GlobalTheory_Poinc_Sep_Frames_grep_cubProd
 -- name    : GlobalTheory.Poinc.Sep.Frames.grep_cubProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:57:26.068438+00:00
 -- url     : https://prove2.me/theorems/da6c7953-8e54-59ae-aad5-53f7d209cfe0

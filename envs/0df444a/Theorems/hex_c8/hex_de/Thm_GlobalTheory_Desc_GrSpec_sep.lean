@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_de.Thm_GlobalTheory_Desc_GrSpec_sep
 -- name    : GlobalTheory.Desc.GrSpec.sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:51.535234+00:00
 -- url     : https://prove2.me/theorems/c8de79c8-ae4b-552b-ac9a-8fbffe371b5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_02.Thm_Formalism_MainNotions_Proposition5Numerics_pre_chain
 -- name    : Formalism.MainNotions.Proposition5Numerics.pre_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:21:29.222064+00:00
 -- url     : https://prove2.me/theorems/11028e49-ca0c-53c7-ab11-be43bcb8cc31

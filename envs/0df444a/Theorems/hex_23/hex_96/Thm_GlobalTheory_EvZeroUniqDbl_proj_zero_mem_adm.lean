@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_96.Thm_GlobalTheory_EvZeroUniqDbl_proj_zero_mem_adm
 -- name    : GlobalTheory.EvZeroUniqDbl.proj_zero_mem_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:33:55.844992+00:00
 -- url     : https://prove2.me/theorems/2396d743-ab3b-5331-a0ec-ac6f2a6c04d3

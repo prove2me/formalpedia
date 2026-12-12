@@ -1,0 +1,49 @@
+-- Prove2me | Definitions.hex_66.hex_99.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsConstMovedVacuumAllTuples
+-- name    : Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsConstMovedVacuumAllTuples
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-12T07:38:45.369285+00:00
+-- url     : https://prove2.me/theorems/66998d41-7530-563f-9587-91e32cda31f1
+-- title:
+--   Exists Const Moved Vacuum All Tuples
+-- statement:
+--   Definitions and structural lemmas for Exists Const Moved Vacuum All Tuples, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/ExistsConstMovedVacuumAllTuples.lean
+
+import Mathlib
+import Definitions.hex_dd.hex_88.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_SplitPart
+import Definitions.hex_48.hex_6f.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_NotIsCompactUnivFv
+import Definitions.hex_49.hex_08.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_LevChiEqOne
+import Definitions.hex_01.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_VacTIff
+import Definitions.hex_f6.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TrueColumnStepsAreStandardHermitianPairs
+import Definitions.hex_0c.hex_01.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDataDifferBySplittingFactorQuotient
+import Definitions.hex_c9.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_StrongApproximationDecomposition
+import Definitions.hex_35.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitInduction
+import Definitions.hex_dc.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MovedVacuumAtIdentityNonzeroConstantStatement
+import Definitions.hex_3b.hex_cd.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MovedVacuumInvariantUnderSingleSplitPlaceStatement
+import Definitions.hex_07.hex_4d.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MovedVacuumInvariantUnderStdLatticeStabilizersStatement
+import Definitions.hex_73.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MovedVacuumInvariantRationalFinitePartsStatement
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links Formalism.L2.Forms Formalism.UG
+open NumberField IsDedekindDomain Matrix MeasureTheory GlobalTheory.Mem GlobalTheory.Mem.Col2 GlobalTheory.MixPer GlobalTheory.Core.Rk GlobalTheory.AdForm
+open scoped TensorProduct Classical
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.KJInf Formalism.L2.Ker
+open GlobalTheory.SeeSaw GlobalTheory.Unf
+namespace GlobalTheory.AdForm.VacAll
+end GlobalTheory.AdForm.VacAll
+namespace GlobalTheory.AdForm.VacAll
+end GlobalTheory.AdForm.VacAll
+
+

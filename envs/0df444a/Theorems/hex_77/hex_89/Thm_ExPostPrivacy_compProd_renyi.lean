@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_89.Thm_ExPostPrivacy_compProd_renyi
 -- name    : ExPostPrivacy.compProd_renyi
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:34:19.242574+00:00
 -- url     : https://prove2.me/theorems/7789bb8b-f3ca-5cc6-aaeb-69991ea87283

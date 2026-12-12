@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_14.Thm_GlobalTheory_StdRead_CharVal_rho_hat
 -- name    : GlobalTheory.StdRead.CharVal.rho_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:50:36.007614+00:00
 -- url     : https://prove2.me/theorems/fa14b294-0efc-50ec-a54b-605e2e64244a

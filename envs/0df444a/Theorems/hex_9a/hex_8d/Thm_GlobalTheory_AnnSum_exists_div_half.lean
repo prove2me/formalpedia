@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_8d.Thm_GlobalTheory_AnnSum_exists_div_half
 -- name    : GlobalTheory.AnnSum.exists_div_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:01.893867+00:00
 -- url     : https://prove2.me/theorems/9a8d8ffa-f4b6-5bee-8881-4efab1797405

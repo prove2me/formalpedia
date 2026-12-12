@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e8.Thm_GlobalTheory_ArchWeil_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.ArchWeil.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:42.084242+00:00
 -- url     : https://prove2.me/theorems/98e8a77c-add6-5031-8805-403127845cca

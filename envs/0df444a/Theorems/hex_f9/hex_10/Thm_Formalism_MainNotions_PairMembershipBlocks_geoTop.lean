@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_10.Thm_Formalism_MainNotions_PairMembershipBlocks_geoTop
 -- name    : Formalism.MainNotions.PairMembershipBlocks.geoTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:05:29.584376+00:00
 -- url     : https://prove2.me/theorems/f910ab08-206d-576f-8d95-f2b4ac572072

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_78.Thm_GlobalTheory_VacInertMove_exists_prime_mem
 -- name    : GlobalTheory.VacInertMove.exists_prime_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:38.320864+00:00
 -- url     : https://prove2.me/theorems/54786827-e99e-5a18-8484-b4b28c296c70

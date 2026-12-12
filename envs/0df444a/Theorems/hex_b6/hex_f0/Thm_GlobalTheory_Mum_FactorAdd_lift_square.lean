@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f0.Thm_GlobalTheory_Mum_FactorAdd_lift_square
 -- name    : GlobalTheory.Mum.FactorAdd.lift_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:09.874143+00:00
 -- url     : https://prove2.me/theorems/b6f02a32-d87e-507d-8f6f-c6fa65a3712b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_af.Thm_GlobalTheory_AdForm_GenOver_natCast_mem_place
 -- name    : GlobalTheory.AdForm.GenOver.natCast_mem_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:49:48.520766+00:00
 -- url     : https://prove2.me/theorems/1aaf7565-d6df-555f-a55a-42d587192e6e

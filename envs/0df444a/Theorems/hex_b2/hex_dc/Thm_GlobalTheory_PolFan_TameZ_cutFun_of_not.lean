@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_dc.Thm_GlobalTheory_PolFan_TameZ_cutFun_of_not
 -- name    : GlobalTheory.PolFan.TameZ.cutFun_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:11.777177+00:00
 -- url     : https://prove2.me/theorems/b2dcd703-0770-53a2-929a-7b1539b1dfe7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_44.Thm_GlobalTheory_Mem_Col2_LevLiftPt_isRed_of_red
 -- name    : GlobalTheory.Mem.Col2.LevLiftPt.isRed_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:27.970158+00:00
 -- url     : https://prove2.me/theorems/a044ae91-221c-5d13-a384-7ff06564a7bb

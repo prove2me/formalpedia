@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_46.Thm_GlobalTheory_TauShift_val_add
 -- name    : GlobalTheory.TauShift.val_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:02:38.180112+00:00
 -- url     : https://prove2.me/theorems/7246aa52-35b0-5efa-ae38-39e4368ee2bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a0.Thm_GlobalTheory_CechKS_fst_comp_tangent_eq_one
 -- name    : GlobalTheory.CechKS.fst_comp_tangent_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:12.100815+00:00
 -- url     : https://prove2.me/theorems/77a0e966-b07a-5602-a438-cbe8aadc1432

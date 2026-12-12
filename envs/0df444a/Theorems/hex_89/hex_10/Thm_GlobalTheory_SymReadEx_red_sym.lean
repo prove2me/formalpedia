@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_10.Thm_GlobalTheory_SymReadEx_red_sym
 -- name    : GlobalTheory.SymReadEx.red_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:24.552792+00:00
 -- url     : https://prove2.me/theorems/8910bd2e-b2af-5ef1-bd22-74b48ea6e970

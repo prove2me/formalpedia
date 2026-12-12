@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_f0.Thm_GlobalTheory_Mem_Col2_TypeRead_redV_sub_of_mem
 -- name    : GlobalTheory.Mem.Col2.TypeRead.redV_sub_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:18.912653+00:00
 -- url     : https://prove2.me/theorems/0cf06699-f3e1-5d56-885d-8283bad08075

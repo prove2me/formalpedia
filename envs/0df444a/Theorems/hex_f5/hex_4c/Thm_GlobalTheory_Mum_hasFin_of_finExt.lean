@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_4c.Thm_GlobalTheory_Mum_hasFin_of_finExt
 -- name    : GlobalTheory.Mum.hasFin_of_finExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:41:26.2547+00:00
 -- url     : https://prove2.me/theorems/f54c676e-412b-57b1-81ff-255553bc0b7b

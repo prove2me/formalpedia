@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_03.Thm_GlobalTheory_Poinc_Eq8_isCpl_self
 -- name    : GlobalTheory.Poinc.Eq8.isCpl_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:28.921888+00:00
 -- url     : https://prove2.me/theorems/b503de58-665e-5cc1-9c00-ddfdd185867b

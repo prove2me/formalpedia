@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6b.Thm_GlobalTheory_BaseTransl_toBase_one
 -- name    : GlobalTheory.BaseTransl.toBase_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:39.161095+00:00
 -- url     : https://prove2.me/theorems/d26bee80-e59c-5c81-8b45-bacfbb1fd091

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c8.Thm_GlobalTheory_NormBlowupInt_dense_preimage_of_blowup
 -- name    : GlobalTheory.NormBlowupInt.dense_preimage_of_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:25.358398+00:00
 -- url     : https://prove2.me/theorems/abc84fd1-aeaf-5fed-9760-c666b550e25f

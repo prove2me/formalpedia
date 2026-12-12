@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_52.Thm_GlobalTheory_Poinc_Sep_mem_of_finite_conj
 -- name    : GlobalTheory.Poinc.Sep.mem_of_finite_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:58:16.751489+00:00
 -- url     : https://prove2.me/theorems/2452760f-a310-5361-a387-013189f84698

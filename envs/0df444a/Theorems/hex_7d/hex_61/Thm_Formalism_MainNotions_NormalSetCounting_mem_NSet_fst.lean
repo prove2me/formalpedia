@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_61.Thm_Formalism_MainNotions_NormalSetCounting_mem_NSet_fst
 -- name    : Formalism.MainNotions.NormalSetCounting.mem_NSet_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:13.839335+00:00
 -- url     : https://prove2.me/theorems/7d6121e6-a4cf-5b79-abf8-352f2b2559f9

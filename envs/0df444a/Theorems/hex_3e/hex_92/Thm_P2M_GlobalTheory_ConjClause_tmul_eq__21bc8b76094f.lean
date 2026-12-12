@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_92.Thm_P2M_GlobalTheory_ConjClause_tmul_eq__21bc8b76094f
 -- name    : P2M_GlobalTheory_ConjClause_tmul_eq__21bc8b76094f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:49.800186+00:00
 -- url     : https://prove2.me/theorems/3e928149-3735-5327-9e8e-1c550a856bac

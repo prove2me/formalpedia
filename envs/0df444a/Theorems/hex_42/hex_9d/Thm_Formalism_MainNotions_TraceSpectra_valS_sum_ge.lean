@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_9d.Thm_Formalism_MainNotions_TraceSpectra_valS_sum_ge
 -- name    : Formalism.MainNotions.TraceSpectra.valS_sum_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:34.772818+00:00
 -- url     : https://prove2.me/theorems/429d14d1-5236-5099-a217-2fc5247892c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_79.Thm_GlobalTheory_CovTop_DeepExist_size_le
 -- name    : GlobalTheory.CovTop.DeepExist.size_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:14:58.581033+00:00
 -- url     : https://prove2.me/theorems/ff796a90-6c0c-5333-b949-3ae7b264b83f

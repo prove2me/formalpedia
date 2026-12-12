@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_14.Thm_GlobalTheory_HTWeilLocus_exists_weilIs_root
 -- name    : GlobalTheory.HTWeilLocus.exists_weilIs_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:14:18.089588+00:00
 -- url     : https://prove2.me/theorems/b0141213-f6f7-5562-a756-b2ef168d248e

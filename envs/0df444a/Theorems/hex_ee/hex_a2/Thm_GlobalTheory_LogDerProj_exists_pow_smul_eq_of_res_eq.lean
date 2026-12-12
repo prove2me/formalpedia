@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a2.Thm_GlobalTheory_LogDerProj_exists_pow_smul_eq_of_res_eq
 -- name    : GlobalTheory.LogDerProj.exists_pow_smul_eq_of_res_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:52.278689+00:00
 -- url     : https://prove2.me/theorems/eea2fc90-2b30-598a-81bf-c771416152b6

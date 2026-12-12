@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.whitehouse_lemma_B_5
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:39:03.662546+00:00
 -- url     : https://prove2.me/submissions/1c988e2c-92bb-4785-891d-4c6ec21e6559
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_d4.hex_da.Thm_ExPostPrivacy_brownian_start_density
 import Theorems.hex_8a.hex_8c.Thm_ExPostPrivacy_adaptive_bridge_step

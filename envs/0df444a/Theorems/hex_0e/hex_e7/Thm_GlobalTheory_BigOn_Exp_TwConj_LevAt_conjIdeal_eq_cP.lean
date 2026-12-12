@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e7.Thm_GlobalTheory_BigOn_Exp_TwConj_LevAt_conjIdeal_eq_cP
 -- name    : GlobalTheory.BigOn.Exp.TwConj.LevAt.conjIdeal_eq_cP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:00.276523+00:00
 -- url     : https://prove2.me/theorems/0ee7c941-aab7-5f0c-8616-6d60a5f2d6d9

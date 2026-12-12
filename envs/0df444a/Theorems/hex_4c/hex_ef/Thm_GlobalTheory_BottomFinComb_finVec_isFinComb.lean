@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ef.Thm_GlobalTheory_BottomFinComb_finVec_isFinComb
 -- name    : GlobalTheory.BottomFinComb.finVec_isFinComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:16:11.957503+00:00
 -- url     : https://prove2.me/theorems/4cefaddd-d328-5259-9f48-a33dda3bdb97

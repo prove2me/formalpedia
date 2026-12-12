@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_37.Thm_GlobalTheory_BesPair_pr_one
 -- name    : GlobalTheory.BesPair.pr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:07.568521+00:00
 -- url     : https://prove2.me/theorems/69371462-9d48-573e-bc0a-06c7c62dab02

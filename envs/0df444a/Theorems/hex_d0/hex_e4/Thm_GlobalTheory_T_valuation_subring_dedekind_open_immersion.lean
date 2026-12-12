@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e4.Thm_GlobalTheory_T_valuation_subring_dedekind_open_immersion
 -- name    : GlobalTheory.T.valuation_subring_dedekind_open_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:11:09.986457+00:00
 -- url     : https://prove2.me/theorems/d0e495f7-0ee0-5faf-af6f-975ec15a5d45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_32.Thm_GlobalTheory_Fam_FinData_isFinComb_smul
 -- name    : GlobalTheory.Fam.FinData.isFinComb_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:48:24.688788+00:00
 -- url     : https://prove2.me/theorems/4932a92a-6481-535c-929c-5bd12fa04540

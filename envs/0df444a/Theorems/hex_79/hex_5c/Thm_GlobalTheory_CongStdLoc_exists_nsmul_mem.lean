@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5c.Thm_GlobalTheory_CongStdLoc_exists_nsmul_mem
 -- name    : GlobalTheory.CongStdLoc.exists_nsmul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:28:45.741785+00:00
 -- url     : https://prove2.me/theorems/795cab1f-5c62-5dda-b3dc-85b29613cf93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_bf.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_isLat_lamM
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.isLat_lamM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:41:36.010889+00:00
 -- url     : https://prove2.me/theorems/6abf3e8f-2268-51c3-a810-679e3a4cfdfd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_2d.Thm_Formalism_MainNotions_Proposition5Numerics_ml_mem_letters
 -- name    : Formalism.MainNotions.Proposition5Numerics.ml_mem_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:30.277934+00:00
 -- url     : https://prove2.me/theorems/7a2d81e1-dc0b-5f23-8a61-2040135a6b00

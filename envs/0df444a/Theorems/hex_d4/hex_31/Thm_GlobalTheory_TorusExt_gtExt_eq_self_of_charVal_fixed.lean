@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_31.Thm_GlobalTheory_TorusExt_gtExt_eq_self_of_charVal_fixed
 -- name    : GlobalTheory.TorusExt.gtExt_eq_self_of_charVal_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:33.842852+00:00
 -- url     : https://prove2.me/theorems/d431ae5a-96ee-5c95-a2e9-4df5dc426a24

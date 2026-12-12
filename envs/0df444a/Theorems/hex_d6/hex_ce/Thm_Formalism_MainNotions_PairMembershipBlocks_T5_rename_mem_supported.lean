@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ce.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_rename_mem_supported
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.rename_mem_supported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:14.205005+00:00
 -- url     : https://prove2.me/theorems/d6ce33af-7242-573c-9c73-fab141e97e8a

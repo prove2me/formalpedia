@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_0a.Thm_CompanionTheory_D_gk_HC_dictD
 -- name    : CompanionTheory.D.gk.HC.dictD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:48:51.765049+00:00
 -- url     : https://prove2.me/theorems/720a9621-a2c7-5e77-b5d2-d7125f26799e

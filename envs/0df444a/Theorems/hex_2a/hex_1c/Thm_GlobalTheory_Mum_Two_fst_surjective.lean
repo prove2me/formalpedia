@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_1c.Thm_GlobalTheory_Mum_Two_fst_surjective
 -- name    : GlobalTheory.Mum.Two.fst_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:53:46.018958+00:00
 -- url     : https://prove2.me/theorems/2a1cc61b-f7bf-54e8-af70-9167a56aa906

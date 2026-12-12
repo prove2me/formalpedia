@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_bf.Thm_GlobalTheory_BaseCosetPt_frsF_mem
 -- name    : GlobalTheory.BaseCosetPt.frsF_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:40.59298+00:00
 -- url     : https://prove2.me/theorems/ffbfa1f9-ce19-5556-8315-1e98626409d0

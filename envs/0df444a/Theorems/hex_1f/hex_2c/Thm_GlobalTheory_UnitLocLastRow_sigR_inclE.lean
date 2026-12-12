@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_2c.Thm_GlobalTheory_UnitLocLastRow_sigR_inclE
 -- name    : GlobalTheory.UnitLocLastRow.sigR_inclE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:52:55.437953+00:00
 -- url     : https://prove2.me/theorems/1f2c56b1-8270-5da9-9e74-88962da00b04

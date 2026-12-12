@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_49.Thm_GlobalTheory_TopVol_volLev_ne_zero_of_isCompact
 -- name    : GlobalTheory.TopVol.volLev_ne_zero_of_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:29.688699+00:00
 -- url     : https://prove2.me/theorems/0a495711-3ad4-58d0-afcf-3d3891ff9cc3

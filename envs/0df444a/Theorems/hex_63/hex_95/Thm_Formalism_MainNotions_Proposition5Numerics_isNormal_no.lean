@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_95.Thm_Formalism_MainNotions_Proposition5Numerics_isNormal_no
 -- name    : Formalism.MainNotions.Proposition5Numerics.isNormal_no
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:13:08.677941+00:00
 -- url     : https://prove2.me/theorems/639569fb-d61d-526f-a9e0-7543da731262

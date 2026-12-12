@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_35.Thm_GlobalTheory_PtTrans_ptTrans
 -- name    : GlobalTheory.PtTrans.ptTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:18.946896+00:00
 -- url     : https://prove2.me/theorems/e635a050-3205-5505-b6d9-501d21552fe7

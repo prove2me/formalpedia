@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_df.Thm_CrystallinePoints_Pd_Rel_congr
 -- name    : CrystallinePoints.Pd.Rel.congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:18:28.974086+00:00
 -- url     : https://prove2.me/theorems/61df55b8-75a2-550f-8e05-b8a4f4d52fda

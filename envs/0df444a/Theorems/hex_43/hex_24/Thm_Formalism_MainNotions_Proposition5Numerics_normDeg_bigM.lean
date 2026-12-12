@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_24.Thm_Formalism_MainNotions_Proposition5Numerics_normDeg_bigM
 -- name    : Formalism.MainNotions.Proposition5Numerics.normDeg_bigM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:20:12.521017+00:00
 -- url     : https://prove2.me/theorems/4324d939-07c4-590f-af22-6fefbf106676

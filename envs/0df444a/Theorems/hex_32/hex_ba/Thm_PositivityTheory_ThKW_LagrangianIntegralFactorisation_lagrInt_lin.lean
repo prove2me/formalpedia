@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ba.Thm_PositivityTheory_ThKW_LagrangianIntegralFactorisation_lagrInt_lin
 -- name    : PositivityTheory.ThKW.LagrangianIntegralFactorisation.lagrInt_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:43.009346+00:00
 -- url     : https://prove2.me/theorems/32bab2f1-ba1b-5f7e-b32e-58c6652b7e44

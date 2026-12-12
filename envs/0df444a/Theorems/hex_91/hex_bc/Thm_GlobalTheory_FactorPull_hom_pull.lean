@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_bc.Thm_GlobalTheory_FactorPull_hom_pull
 -- name    : GlobalTheory.FactorPull.hom_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:22.805801+00:00
 -- url     : https://prove2.me/theorems/91bcde60-f0a0-5fe9-b2f8-a8c3f8753524

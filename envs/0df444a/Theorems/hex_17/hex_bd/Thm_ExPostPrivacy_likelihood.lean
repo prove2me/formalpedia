@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_bd.Thm_ExPostPrivacy_likelihood
 -- name    : ExPostPrivacy.likelihood
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:01:14.055268+00:00
 -- url     : https://prove2.me/theorems/17bd6a09-4ba1-5a26-8278-8049fbc6f304

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_23.Thm_GlobalTheory_TopVol_mem_level_twist_iff_conj_mem_levS_datXP
 -- name    : GlobalTheory.TopVol.mem_level_twist_iff_conj_mem_levS_datXP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:18:26.049274+00:00
 -- url     : https://prove2.me/theorems/a623708a-4d31-5d6e-b2db-dc119e370b6d

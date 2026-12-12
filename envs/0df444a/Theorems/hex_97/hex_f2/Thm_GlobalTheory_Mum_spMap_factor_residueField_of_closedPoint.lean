@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f2.Thm_GlobalTheory_Mum_spMap_factor_residueField_of_closedPoint
 -- name    : GlobalTheory.Mum.spMap_factor_residueField_of_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:11.779706+00:00
 -- url     : https://prove2.me/theorems/97f22a9a-aaf2-5a5b-b8b7-74ca8825fed9

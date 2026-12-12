@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_2e.Thm_ExPostPrivacy_whitehouse_proposition_4_2
 -- name    : ExPostPrivacy.whitehouse_proposition_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T03:59:07.897106+00:00
 -- url     : https://prove2.me/theorems/6e2e2963-0459-5e89-aa98-0a399e8b9740

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_71.Thm_Formalism_MainNotions_NormalSetCounting_mlOf_lab
 -- name    : Formalism.MainNotions.NormalSetCounting.mlOf_lab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:25.719112+00:00
 -- url     : https://prove2.me/theorems/89719d58-a463-5f76-8081-7356f622ea11

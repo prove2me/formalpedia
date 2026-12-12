@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_fd.Thm_GlobalTheory_finite_projective_int_of_ringOfIntegers
 -- name    : GlobalTheory.finite_projective_int_of_ringOfIntegers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:32.372537+00:00
 -- url     : https://prove2.me/theorems/2afdaeb9-587b-5b28-906c-b4a01505416b

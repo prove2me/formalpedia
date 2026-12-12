@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_bd.Thm_GlobalTheory_SiegelTor_arBase_cycAway
 -- name    : GlobalTheory.SiegelTor.arBase_cycAway
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:12:19.501576+00:00
 -- url     : https://prove2.me/theorems/0dbd3e0d-a3b3-5b95-9c3f-90f9f7fd33f4

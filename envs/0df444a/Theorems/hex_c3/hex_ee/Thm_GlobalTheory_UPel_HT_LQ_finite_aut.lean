@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ee.Thm_GlobalTheory_UPel_HT_LQ_finite_aut
 -- name    : GlobalTheory.UPel.HT.LQ.finite_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:57:23.730856+00:00
 -- url     : https://prove2.me/theorems/c3eee8ce-0e21-50e8-a098-bbfdfbe20ff2

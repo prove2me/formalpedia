@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_2a.Thm_GlobalTheory_EvZeroUniqDbl_dblLagr
 -- name    : GlobalTheory.EvZeroUniqDbl.dblLagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:30.848542+00:00
 -- url     : https://prove2.me/theorems/392a1088-3659-53ee-b1cd-13f0d2bffa91

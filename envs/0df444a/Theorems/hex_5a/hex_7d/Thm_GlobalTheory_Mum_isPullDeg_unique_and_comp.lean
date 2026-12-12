@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_7d.Thm_GlobalTheory_Mum_isPullDeg_unique_and_comp
 -- name    : GlobalTheory.Mum.isPullDeg_unique_and_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:11.099011+00:00
 -- url     : https://prove2.me/theorems/5a7d995b-37df-548f-a8a4-3eb4f43aa0e0

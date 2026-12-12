@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.above_threshold
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:36:38.436147+00:00
 -- url     : https://prove2.me/submissions/5894a8ab-7716-4f37-8979-59a07c57f531
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_2f.hex_b8.Thm_ExPostPrivacy_selected_prefix_density
 import Theorems.hex_46.hex_fd.Thm_ExPostPrivacy_laplace_test_mass

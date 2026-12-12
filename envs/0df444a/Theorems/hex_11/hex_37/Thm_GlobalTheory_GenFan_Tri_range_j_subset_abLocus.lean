@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_37.Thm_GlobalTheory_GenFan_Tri_range_j_subset_abLocus
 -- name    : GlobalTheory.GenFan.Tri.range_j_subset_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:05:37.222861+00:00
 -- url     : https://prove2.me/theorems/1137323d-1dff-5822-8433-2f9b0eb99358

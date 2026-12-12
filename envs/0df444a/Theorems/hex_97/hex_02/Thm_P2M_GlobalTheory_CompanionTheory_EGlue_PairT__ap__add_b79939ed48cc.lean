@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_02.Thm_P2M_GlobalTheory_CompanionTheory_EGlue_PairT__ap__add_b79939ed48cc
 -- name    : P2M_GlobalTheory_CompanionTheory_EGlue_PairT__ap__add_b79939ed48cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:43.629646+00:00
 -- url     : https://prove2.me/theorems/9702e31a-69ac-52a6-845a-a88ab227856f

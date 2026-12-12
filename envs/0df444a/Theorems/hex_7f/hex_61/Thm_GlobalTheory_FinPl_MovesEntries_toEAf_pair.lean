@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_61.Thm_GlobalTheory_FinPl_MovesEntries_toEAf_pair
 -- name    : GlobalTheory.FinPl.MovesEntries.toEAf_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:56.07143+00:00
 -- url     : https://prove2.me/theorems/7f61e6a7-659e-5645-ab57-36660b2766ac

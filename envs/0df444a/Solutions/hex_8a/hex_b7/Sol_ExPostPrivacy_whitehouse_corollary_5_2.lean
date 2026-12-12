@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.whitehouse_corollary_5_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:31:58.839838+00:00
 -- url     : https://prove2.me/submissions/a66dd3a2-7ff3-435c-b545-4f47ea23e992
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_3e.hex_fe.Thm_ExPostPrivacy_whitehouse_theorem_5_1
 import Theorems.hex_15.hex_8a.Thm_ExPostPrivacy_whitehouse_theorem_D_1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_2e.Thm_GlobalTheory_FactorPull_ext_pull
 -- name    : GlobalTheory.FactorPull.ext_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:24.207751+00:00
 -- url     : https://prove2.me/theorems/952ece40-fb75-598c-8f35-ec3b561b43b3

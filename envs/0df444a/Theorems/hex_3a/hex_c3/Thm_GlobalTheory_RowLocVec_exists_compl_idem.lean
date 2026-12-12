@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c3.Thm_GlobalTheory_RowLocVec_exists_compl_idem
 -- name    : GlobalTheory.RowLocVec.exists_compl_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:26:49.340675+00:00
 -- url     : https://prove2.me/theorems/3ac3d6c0-4fb4-59a6-95ec-3cce84c4cac1

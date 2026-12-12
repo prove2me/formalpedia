@@ -96793,7 +96793,7 @@
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_SmoothCore", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_VectorComplexifiedDerivativeCommutator", "via": ["statement"]}
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_SmoothCore", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_LieOperatorConjHolds", "via": ["statement"]}
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_SmoothCore", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_SmoothDefs", "via": ["statement"]}
-{"parent": "SubspaceTheorem.compound_matrix_plucker_duality", "child": "SubspaceTheorem_compound_lattice", "via": ["statement"]}
+{"parent": "SubspaceTheorem.compound_matrix_plucker_duality", "child": "SubspaceTheorem_compound_lattice", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.Model.Corr.equiv_symm_comp", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_TransportBC", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.Model.Corr.equiv_symm_comp", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_NormOpen", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.Model.Corr.equiv_symm_comp", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_GabLim", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_50.Thm_ExPostPrivacy_conditional_mgf_product
 -- name    : ExPostPrivacy.conditional_mgf_product
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:30:28.586232+00:00
 -- url     : https://prove2.me/theorems/ed508c74-a741-5a52-a9ed-58e1efc0f165

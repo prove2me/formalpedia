@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_50.Thm_GlobalTheory_Poinc_Sep_ConjPt_pb_pow
 -- name    : GlobalTheory.Poinc.Sep.ConjPt.pb_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:26:23.933393+00:00
 -- url     : https://prove2.me/theorems/4c50322e-d9e2-5c27-bbcc-8ee7b757309a

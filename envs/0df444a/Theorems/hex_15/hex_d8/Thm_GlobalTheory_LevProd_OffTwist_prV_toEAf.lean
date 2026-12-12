@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d8.Thm_GlobalTheory_LevProd_OffTwist_prV_toEAf
 -- name    : GlobalTheory.LevProd.OffTwist.prV_toEAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:17.687794+00:00
 -- url     : https://prove2.me/theorems/15d80fdd-29d2-55d7-9a33-8966b1e0ef61

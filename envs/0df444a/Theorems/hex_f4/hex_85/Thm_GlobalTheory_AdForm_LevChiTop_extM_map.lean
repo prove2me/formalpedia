@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_85.Thm_GlobalTheory_AdForm_LevChiTop_extM_map
 -- name    : GlobalTheory.AdForm.LevChiTop.extM_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:20:52.565551+00:00
 -- url     : https://prove2.me/theorems/f485246d-b2f7-5ad7-9d00-e22e71ad1ac9

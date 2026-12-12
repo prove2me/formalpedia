@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_43.Thm_FuzzyExtractors_ImprovedJSFull_decoder_tape
 -- name    : FuzzyExtractors.ImprovedJSFull.decoder_tape
--- status  : Open
+-- status  : Proved
 -- author  : @Jie Luo
 -- created : 2026-12-12T02:13:50.464017+00:00
 -- url     : https://prove2.me/theorems/45431025-06c5-55a0-9abb-238b6ee44f62

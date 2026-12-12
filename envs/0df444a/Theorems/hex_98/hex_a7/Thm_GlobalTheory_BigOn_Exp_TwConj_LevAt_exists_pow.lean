@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a7.Thm_GlobalTheory_BigOn_Exp_TwConj_LevAt_exists_pow
 -- name    : GlobalTheory.BigOn.Exp.TwConj.LevAt.exists_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:12:49.89975+00:00
 -- url     : https://prove2.me/theorems/98a7d550-67cd-53a0-a7f8-1db8d1439d26

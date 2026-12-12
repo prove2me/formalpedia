@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_0c.Thm_GlobalTheory_T_big_cell_cosets_hermitian_param
 -- name    : GlobalTheory.T.big_cell_cosets_hermitian_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:54:40.448368+00:00
 -- url     : https://prove2.me/theorems/ce0c691f-3eb7-59c2-b7e0-8aab7412b658

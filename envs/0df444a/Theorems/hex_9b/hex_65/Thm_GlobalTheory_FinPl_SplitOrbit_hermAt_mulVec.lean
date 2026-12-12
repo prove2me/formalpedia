@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_65.Thm_GlobalTheory_FinPl_SplitOrbit_hermAt_mulVec
 -- name    : GlobalTheory.FinPl.SplitOrbit.hermAt_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:34.220716+00:00
 -- url     : https://prove2.me/theorems/9b6549d7-2150-57d8-826d-912aae8bf59d

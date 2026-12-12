@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_bc.Thm_GlobalTheory_T_app_bijective_of_flat_baseChange_globalFunctions
 -- name    : GlobalTheory.T.app_bijective_of_flat_baseChange_globalFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:59.268006+00:00
 -- url     : https://prove2.me/theorems/febc6a08-890b-5196-9d3a-21224a539e5c

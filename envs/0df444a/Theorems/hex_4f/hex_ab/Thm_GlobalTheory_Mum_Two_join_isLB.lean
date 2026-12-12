@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ab.Thm_GlobalTheory_Mum_Two_join_isLB
 -- name    : GlobalTheory.Mum.Two.join_isLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:53:54.759066+00:00
 -- url     : https://prove2.me/theorems/4fab84d5-6bad-567f-b9b3-9aff13e26dab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b8.Thm_GlobalTheory_AdForm_RowModPrime_resS_eq_rho
 -- name    : GlobalTheory.AdForm.RowModPrime.resS_eq_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:23:09.138154+00:00
 -- url     : https://prove2.me/theorems/c6b856e3-36a5-5f19-9645-760682db2695

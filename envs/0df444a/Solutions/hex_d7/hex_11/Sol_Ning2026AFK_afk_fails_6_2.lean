@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for Ning2026AFK.afk_fails_6
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Secousses
 -- created : 2026-12-12T01:01:59.98968+00:00
 -- url     : https://prove2.me/submissions/ad5364b6-3c85-4b7e-ab62-a27de61f044a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_7b.hex_97.Def_Ning2026AFK_Defs
 import Mathlib

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_9c.Thm_GlobalTheory_HalfProd_isSBHalf_prodHalf
 -- name    : GlobalTheory.HalfProd.isSBHalf_prodHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:10:15.436956+00:00
 -- url     : https://prove2.me/theorems/cd9c690b-eb9f-5d84-a30e-088ed53edb85

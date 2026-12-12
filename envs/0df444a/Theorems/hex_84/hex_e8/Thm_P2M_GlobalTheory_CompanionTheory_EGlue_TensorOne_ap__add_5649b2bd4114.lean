@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e8.Thm_P2M_GlobalTheory_CompanionTheory_EGlue_TensorOne_ap__add_5649b2bd4114
 -- name    : P2M_GlobalTheory_CompanionTheory_EGlue_TensorOne_ap__add_5649b2bd4114
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:25.527326+00:00
 -- url     : https://prove2.me/theorems/84e88576-85fa-501b-bc3c-407a197777a5

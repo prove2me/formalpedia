@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_db.Thm_GlobalTheory_PlaneCoordAt_det_one_one
 -- name    : GlobalTheory.PlaneCoordAt.det_one_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:13:55.001725+00:00
 -- url     : https://prove2.me/theorems/25dbeb13-d68b-5f97-ba44-75f3f7213ad4

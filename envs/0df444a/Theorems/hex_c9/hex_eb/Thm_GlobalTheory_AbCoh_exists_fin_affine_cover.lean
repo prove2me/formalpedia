@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_eb.Thm_GlobalTheory_AbCoh_exists_fin_affine_cover
 -- name    : GlobalTheory.AbCoh.exists_fin_affine_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:20:56.861833+00:00
 -- url     : https://prove2.me/theorems/c9eb87a8-ffd1-5630-b144-9b32de63ac7b

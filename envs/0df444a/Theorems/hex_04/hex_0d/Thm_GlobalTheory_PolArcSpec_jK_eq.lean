@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0d.Thm_GlobalTheory_PolArcSpec_jK_eq
 -- name    : GlobalTheory.PolArcSpec.jK_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:36.104796+00:00
 -- url     : https://prove2.me/theorems/040d8d3d-40fe-5384-96ea-04ea351435b5

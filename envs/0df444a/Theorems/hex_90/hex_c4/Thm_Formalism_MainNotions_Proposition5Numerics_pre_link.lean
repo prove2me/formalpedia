@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c4.Thm_Formalism_MainNotions_Proposition5Numerics_pre_link
 -- name    : Formalism.MainNotions.Proposition5Numerics.pre_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:13:38.987014+00:00
 -- url     : https://prove2.me/theorems/90c43316-af7d-5a38-ac0c-3a063c187590

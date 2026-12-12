@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.lemma_2_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:34:58.831844+00:00
 -- url     : https://prove2.me/submissions/58f099b6-1e3b-4996-b199-8c0f24ee0f40
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_b3.hex_cc.Thm_ExPostPrivacy_renyi_gaussian_shift
 import Theorems.hex_da.hex_5d.Thm_ExPostPrivacy_renyi_pi

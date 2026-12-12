@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_41.Thm_GlobalTheory_HenselLift_exists_lift_mem_open
 -- name    : GlobalTheory.HenselLift.exists_lift_mem_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:21.770488+00:00
 -- url     : https://prove2.me/theorems/f341b8be-b866-5db8-bf27-0e0aaa654c81

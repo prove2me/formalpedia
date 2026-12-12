@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_22.Thm_GlobalTheory_PolArcSpec_ext_of_generic
 -- name    : GlobalTheory.PolArcSpec.ext_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:54:01.483078+00:00
 -- url     : https://prove2.me/theorems/c02261c8-823c-55a0-a853-71de80f79d0e

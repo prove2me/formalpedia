@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f1.Thm_GlobalTheory_AffinePointLift_specMap_appLE_fromSpec
 -- name    : GlobalTheory.AffinePointLift.specMap_appLE_fromSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:17.500965+00:00
 -- url     : https://prove2.me/theorems/5ff1f967-b7af-51bf-9ff6-d313b70816b6

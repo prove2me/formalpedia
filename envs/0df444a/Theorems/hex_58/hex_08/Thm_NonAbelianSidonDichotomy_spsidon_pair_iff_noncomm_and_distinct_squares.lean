@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_08.Thm_NonAbelianSidonDichotomy_spsidon_pair_iff_noncomm_and_distinct_squares
 -- name    : NonAbelianSidonDichotomy.spsidon_pair_iff_noncomm_and_distinct_squares
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T04:45:20.157469+00:00
 -- url     : https://prove2.me/theorems/58085f71-21ca-5314-958a-3bb509b782f9

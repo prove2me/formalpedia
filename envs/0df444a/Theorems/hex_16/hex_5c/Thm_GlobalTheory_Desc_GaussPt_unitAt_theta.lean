@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_5c.Thm_GlobalTheory_Desc_GaussPt_unitAt_theta
 -- name    : GlobalTheory.Desc.GaussPt.unitAt_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:23:21.74598+00:00
 -- url     : https://prove2.me/theorems/165c6c24-738d-5374-bb5d-0cfe4e9dced9

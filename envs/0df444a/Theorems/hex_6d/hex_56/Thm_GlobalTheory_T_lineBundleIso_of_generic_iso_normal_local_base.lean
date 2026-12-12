@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_56.Thm_GlobalTheory_T_lineBundleIso_of_generic_iso_normal_local_base
 -- name    : GlobalTheory.T.lineBundleIso_of_generic_iso_normal_local_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:36.50771+00:00
 -- url     : https://prove2.me/theorems/6d564e4d-197b-517f-8df4-92990cd9a52a

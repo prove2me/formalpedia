@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_68.Thm_GlobalTheory_ClassPtReps_inclE_inj
 -- name    : GlobalTheory.ClassPtReps.inclE_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:07:55.593246+00:00
 -- url     : https://prove2.me/theorems/76685f8c-5091-5417-af49-42d4fd6dba38

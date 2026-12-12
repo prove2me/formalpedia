@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_46.Thm_GlobalTheory_Poinc_Sep_E8Fibration_PrimPic_cechPicard_pullback_e8Bundle_class
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.cechPicard_pullback_e8Bundle_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:20:59.400313+00:00
 -- url     : https://prove2.me/theorems/c5469be5-8a65-55d3-929b-d4470dc1ca3a

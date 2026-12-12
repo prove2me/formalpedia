@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_7a.Thm_GlobalTheory_StdRead_CharVal_eps_int
 -- name    : GlobalTheory.StdRead.CharVal.eps_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:48:58.003127+00:00
 -- url     : https://prove2.me/theorems/d57aa71e-a6f3-52c4-a5d5-b0b46e886398

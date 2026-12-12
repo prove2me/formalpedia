@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_10.Thm_GlobalTheory_HTSheaf_pb_smul
 -- name    : GlobalTheory.HTSheaf.pb_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:23:55.322572+00:00
 -- url     : https://prove2.me/theorems/02100d75-3c21-595d-92ea-8b3b7088c96d

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.eq_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:31:03.092155+00:00
 -- url     : https://prove2.me/submissions/bb90e699-fa08-4d25-a735-0f50cffd7b63
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_ed.hex_50.Thm_ExPostPrivacy_conditional_mgf_product
 import Theorems.hex_d9.hex_0a.Thm_ExPostPrivacy_tilt

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0d.Thm_GlobalTheory_VecProd_half_conj_add_of_right
 -- name    : GlobalTheory.VecProd.half_conj_add_of_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:31.44368+00:00
 -- url     : https://prove2.me/theorems/280d2204-c892-502a-b2c8-fc18532e3d00

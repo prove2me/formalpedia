@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e3.Thm_CrystallinePoints_Pd_sec_ext_cover
 -- name    : CrystallinePoints.Pd.sec_ext_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:19:16.850379+00:00
 -- url     : https://prove2.me/theorems/39e3e3ed-857d-5311-a78f-c2252440ae15

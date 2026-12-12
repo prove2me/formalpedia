@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ac.Thm_Formalism_MainNotions_ColumnSystems_Pf_sym_family_word_ne_zero
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.sym_family_word_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:07:48.998323+00:00
 -- url     : https://prove2.me/theorems/aaacfc38-5ba3-51c7-9824-32494523b03a

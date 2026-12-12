@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_10.Thm_GlobalTheory_AdForm_ChiStd_finM_gl_map_prV
 -- name    : GlobalTheory.AdForm.ChiStd.finM_gl_map_prV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:13:21.616953+00:00
 -- url     : https://prove2.me/theorems/9f1017b5-7d4d-5334-beaa-e09f6ee7ae93

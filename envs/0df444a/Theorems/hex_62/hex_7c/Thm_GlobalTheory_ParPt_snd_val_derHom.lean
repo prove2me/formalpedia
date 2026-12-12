@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_7c.Thm_GlobalTheory_ParPt_snd_val_derHom
 -- name    : GlobalTheory.ParPt.snd_val_derHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:37:44.953958+00:00
 -- url     : https://prove2.me/theorems/627c14a6-3055-574a-8956-cb2d26ea61de

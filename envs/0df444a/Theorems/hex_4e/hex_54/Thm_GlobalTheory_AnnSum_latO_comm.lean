@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_54.Thm_GlobalTheory_AnnSum_latO_comm
 -- name    : GlobalTheory.AnnSum.latO_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:26.212956+00:00
 -- url     : https://prove2.me/theorems/4e548089-a26f-5a59-b4ea-7b5c9aaea2a7

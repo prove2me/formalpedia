@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a2.Thm_ExPostPrivacy_certificate_succ
 -- name    : ExPostPrivacy.certificate_succ
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:30:47.555937+00:00
 -- url     : https://prove2.me/theorems/17a22eda-ae52-5a31-88a1-a58030933527

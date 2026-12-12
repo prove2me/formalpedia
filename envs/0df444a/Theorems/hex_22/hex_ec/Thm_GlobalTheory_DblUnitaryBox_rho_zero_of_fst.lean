@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ec.Thm_GlobalTheory_DblUnitaryBox_rho_zero_of_fst
 -- name    : GlobalTheory.DblUnitaryBox.rho_zero_of_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:29:39.387439+00:00
 -- url     : https://prove2.me/theorems/22ecca0c-5008-5114-bbc9-a1e02a584569

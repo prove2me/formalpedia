@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_2b.Thm_GlobalTheory_AdForm_LevChiTop_mem_GfC_iff
 -- name    : GlobalTheory.AdForm.LevChiTop.mem_GfC_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:48.212235+00:00
 -- url     : https://prove2.me/theorems/e02b1bfd-a31a-5db8-a2b9-8245b8c28b27

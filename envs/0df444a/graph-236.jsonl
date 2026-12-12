@@ -63328,7 +63328,7 @@
 {"parent": "GRHLean.Lift.rankPart_mulMu_mul_constOne", "child": "GRHLeanT370", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Lift.rankPart_mulMu_mul_constOne", "child": "GRHLeanT377", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Lift.rankPart_mulMu_mul_constOne", "child": "GRHLeanT366", "via": ["solution", "statement"]}
-{"parent": "ColourCodeMWD.separated_observation", "child": "ColourCodeMWD_Lattice", "via": ["statement"]}
+{"parent": "ColourCodeMWD.separated_observation", "child": "ColourCodeMWD_Lattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_algebraicInvariantForm_vacuum_splitPlace", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_DictAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_algebraicInvariantForm_vacuum_splitPlace", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.IsPol.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_algebraicInvariantForm_vacuum_splitPlace", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f8.Thm_GlobalTheory_AnnSum_stdHom_eq
 -- name    : GlobalTheory.AnnSum.stdHom_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:23.059522+00:00
 -- url     : https://prove2.me/theorems/d7f8d075-aef8-5d34-8c4d-fcf128415662

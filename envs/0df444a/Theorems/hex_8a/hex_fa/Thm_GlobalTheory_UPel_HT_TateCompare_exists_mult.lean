@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_fa.Thm_GlobalTheory_UPel_HT_TateCompare_exists_mult
 -- name    : GlobalTheory.UPel.HT.TateCompare.exists_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:12:22.127855+00:00
 -- url     : https://prove2.me/theorems/8afa6bee-f515-588f-a1a3-194309a4b057

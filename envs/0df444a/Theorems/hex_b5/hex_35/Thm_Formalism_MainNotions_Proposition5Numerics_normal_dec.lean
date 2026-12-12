@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_35.Thm_Formalism_MainNotions_Proposition5Numerics_normal_dec
 -- name    : Formalism.MainNotions.Proposition5Numerics.normal_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:34.787116+00:00
 -- url     : https://prove2.me/theorems/b5355265-a483-54f0-8e95-f83739555fe3

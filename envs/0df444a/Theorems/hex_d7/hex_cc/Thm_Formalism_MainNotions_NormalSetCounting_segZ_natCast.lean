@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_cc.Thm_Formalism_MainNotions_NormalSetCounting_segZ_natCast
 -- name    : Formalism.MainNotions.NormalSetCounting.segZ_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:13:29.428825+00:00
 -- url     : https://prove2.me/theorems/d7cc724c-eea2-5c99-a26b-689cc3077986

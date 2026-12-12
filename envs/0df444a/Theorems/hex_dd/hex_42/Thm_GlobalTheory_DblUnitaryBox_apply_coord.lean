@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_42.Thm_GlobalTheory_DblUnitaryBox_apply_coord
 -- name    : GlobalTheory.DblUnitaryBox.apply_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:32.277235+00:00
 -- url     : https://prove2.me/theorems/dd42dd32-56b9-54e3-971f-4ae2e652e698

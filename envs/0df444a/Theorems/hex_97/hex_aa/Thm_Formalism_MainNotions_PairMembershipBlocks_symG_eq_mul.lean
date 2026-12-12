@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_aa.Thm_Formalism_MainNotions_PairMembershipBlocks_symG_eq_mul
 -- name    : Formalism.MainNotions.PairMembershipBlocks.symG_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:17.303854+00:00
 -- url     : https://prove2.me/theorems/97aa96af-71e0-5743-9a2e-a23f70ecae6c

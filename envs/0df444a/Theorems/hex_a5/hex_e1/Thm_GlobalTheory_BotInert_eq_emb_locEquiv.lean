@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e1.Thm_GlobalTheory_BotInert_eq_emb_locEquiv
 -- name    : GlobalTheory.BotInert.eq_emb_locEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:24:28.436737+00:00
 -- url     : https://prove2.me/theorems/a5e12159-6e72-557a-8bc5-4710305d51f4

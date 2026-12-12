@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_3f.Thm_GlobalTheory_T_matched_harmonic_polynomial_integral
 -- name    : GlobalTheory.T.matched_harmonic_polynomial_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:22.367749+00:00
 -- url     : https://prove2.me/theorems/d03f5543-d1a1-5599-9d98-5254ad55c9f3

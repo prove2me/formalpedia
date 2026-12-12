@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e4.Thm_GlobalTheory_CechKS_transl_spMap
 -- name    : GlobalTheory.CechKS.transl_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:16:29.82302+00:00
 -- url     : https://prove2.me/theorems/84e4ef69-6aa1-533f-bb10-ff98679b6219

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_01.Thm_GlobalTheory_AscFin_MonoJac_sumLat_proj
 -- name    : GlobalTheory.AscFin.MonoJac.sumLat_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:38.256298+00:00
 -- url     : https://prove2.me/theorems/61015f49-d214-5d1c-bdaf-a7ecdf8abab5

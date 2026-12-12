@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.whitehouse_proposition_4_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:37:45.843976+00:00
 -- url     : https://prove2.me/submissions/152f8fab-a02e-4908-a722-5bcdf92ef62e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_15.hex_8a.Thm_ExPostPrivacy_whitehouse_theorem_D_1
 import Theorems.hex_6a.hex_81.Thm_ExPostPrivacy_jump_prefix_change

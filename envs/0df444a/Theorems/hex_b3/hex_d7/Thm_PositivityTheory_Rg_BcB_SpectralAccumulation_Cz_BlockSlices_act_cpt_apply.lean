@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d7.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockSlices_act_cpt_apply
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.act_cpt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:58:00.837202+00:00
 -- url     : https://prove2.me/theorems/b3d763c9-5647-56d5-a614-53a9329eefcd

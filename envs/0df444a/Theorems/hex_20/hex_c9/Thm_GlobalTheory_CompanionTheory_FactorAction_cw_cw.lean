@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c9.Thm_GlobalTheory_CompanionTheory_FactorAction_cw_cw
 -- name    : GlobalTheory.CompanionTheory.FactorAction.cw_cw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:53.523051+00:00
 -- url     : https://prove2.me/theorems/20c9588a-fa31-5319-9c10-f249c2cea7ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d2.Thm_P2M_GlobalTheory_QRed_loc__0c310a5bff34
 -- name    : P2M_GlobalTheory_QRed_loc__0c310a5bff34
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:53:18.199733+00:00
 -- url     : https://prove2.me/theorems/c2d2215b-4257-5fbb-85d6-b3009e5efaee

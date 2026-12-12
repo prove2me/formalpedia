@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c3.Thm_GlobalTheory_Mum_Two_exists_iso_of_gen
 -- name    : GlobalTheory.Mum.Two.exists_iso_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:00:55.731292+00:00
 -- url     : https://prove2.me/theorems/8dc3aa80-6896-5202-97cd-4c1ef31a2738

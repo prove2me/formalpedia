@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a3.Thm_ExPostPrivacy_gaussian_test_process
 -- name    : ExPostPrivacy.gaussian_test_process
--- status  : Open
+-- status  : Disproved
 -- author  : @madhavs
 -- created : 2026-12-12T04:37:11.811058+00:00
 -- url     : https://prove2.me/theorems/6ba3e7fa-c5eb-5788-b6dc-040b1fb46ba4

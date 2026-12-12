@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a1.Thm_ExPostPrivacy_jump_hit_mass
 -- name    : ExPostPrivacy.jump_hit_mass
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:36:28.56012+00:00
 -- url     : https://prove2.me/theorems/dba16459-d721-555e-9b30-58d6c20c0cea

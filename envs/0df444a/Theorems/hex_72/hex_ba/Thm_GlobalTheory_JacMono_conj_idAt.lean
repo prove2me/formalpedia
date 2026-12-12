@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ba.Thm_GlobalTheory_JacMono_conj_idAt
 -- name    : GlobalTheory.JacMono.conj_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:27:54.524906+00:00
 -- url     : https://prove2.me/theorems/72ba97af-fc0d-5577-94a2-ba24b438e3ae

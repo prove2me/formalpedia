@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_50.Thm_GlobalTheory_VacMove_isThetaAt_moveLat
 -- name    : GlobalTheory.VacMove.isThetaAt_moveLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:00:45.991375+00:00
 -- url     : https://prove2.me/theorems/af5015f2-64f0-5213-88bd-db02033fd210

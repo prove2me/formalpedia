@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a2.Thm_GlobalTheory_AdForm_StabInv_reading_stab_inv
 -- name    : GlobalTheory.AdForm.StabInv.reading_stab_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:07:18.773619+00:00
 -- url     : https://prove2.me/theorems/c5a2f117-36bf-5f86-9bf8-5a8ef5a3ec34

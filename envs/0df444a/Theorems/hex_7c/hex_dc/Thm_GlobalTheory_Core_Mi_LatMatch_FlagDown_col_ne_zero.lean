@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_dc.Thm_GlobalTheory_Core_Mi_LatMatch_FlagDown_col_ne_zero
 -- name    : GlobalTheory.Core.Mi.LatMatch.FlagDown.col_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:11:57.311637+00:00
 -- url     : https://prove2.me/theorems/7cdc1ace-6587-501d-aa65-a509ace5fcca

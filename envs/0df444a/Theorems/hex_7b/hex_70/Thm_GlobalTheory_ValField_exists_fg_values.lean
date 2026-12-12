@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_70.Thm_GlobalTheory_ValField_exists_fg_values
 -- name    : GlobalTheory.ValField.exists_fg_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:05.772697+00:00
 -- url     : https://prove2.me/theorems/7b70138c-8d6c-5c20-b67d-c77c1bb4b1fa

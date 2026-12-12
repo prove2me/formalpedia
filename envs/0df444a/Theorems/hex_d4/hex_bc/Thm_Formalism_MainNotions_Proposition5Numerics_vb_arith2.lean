@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_bc.Thm_Formalism_MainNotions_Proposition5Numerics_vb_arith2
 -- name    : Formalism.MainNotions.Proposition5Numerics.vb_arith2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:14:40.616509+00:00
 -- url     : https://prove2.me/theorems/d4bc1055-a2aa-58c3-918f-dc71e58b48b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e0.Thm_GlobalTheory_Mum_EndModel_thickMap_map
 -- name    : GlobalTheory.Mum.EndModel.thickMap_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:31.78249+00:00
 -- url     : https://prove2.me/theorems/52e07adb-1986-5f0b-b5fe-a0a4666e0bc2

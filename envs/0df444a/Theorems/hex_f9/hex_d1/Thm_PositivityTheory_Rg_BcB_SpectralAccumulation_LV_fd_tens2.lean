@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d1.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_LV_fd_tens2
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.LV.fd_tens2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:59:06.71306+00:00
 -- url     : https://prove2.me/theorems/f9d13289-5f9e-5d14-9d62-e436b593ae72

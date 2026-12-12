@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_30.Thm_GlobalTheory_Mum_exists_gen_pull_pull_iff
 -- name    : GlobalTheory.Mum.exists_gen_pull_pull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:06.33162+00:00
 -- url     : https://prove2.me/theorems/f530ce33-d2a0-5185-8630-3cd070838e5c

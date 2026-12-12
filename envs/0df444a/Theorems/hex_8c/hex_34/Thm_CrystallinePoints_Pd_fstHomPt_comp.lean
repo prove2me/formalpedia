@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_34.Thm_CrystallinePoints_Pd_fstHomPt_comp
 -- name    : CrystallinePoints.Pd.fstHomPt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:24:59.441296+00:00
 -- url     : https://prove2.me/theorems/8c340c73-1519-5934-b2c1-deafc1dfbb13

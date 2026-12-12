@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_fb.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_Adp_card_ix
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.Adp.card_ix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:10:50.42407+00:00
 -- url     : https://prove2.me/theorems/9afb5d6a-70ac-568b-a104-609dd2377209

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_92.Thm_Formalism_MainNotions_Proposition5Numerics_vb_arith1
 -- name    : Formalism.MainNotions.Proposition5Numerics.vb_arith1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:01.134267+00:00
 -- url     : https://prove2.me/theorems/6f92c408-2975-52c7-a961-3f14771baeee

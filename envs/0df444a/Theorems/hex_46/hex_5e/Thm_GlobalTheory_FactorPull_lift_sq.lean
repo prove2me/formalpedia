@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_5e.Thm_GlobalTheory_FactorPull_lift_sq
 -- name    : GlobalTheory.FactorPull.lift_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:07.169981+00:00
 -- url     : https://prove2.me/theorems/465e3298-910c-5247-bf2d-70c701cf4960

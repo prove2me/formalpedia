@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_15.Thm_GlobalTheory_AbLocusOpenGlobal_isOpen_connectedComponent_of_noetherian
 -- name    : GlobalTheory.AbLocusOpenGlobal.isOpen_connectedComponent_of_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:23:39.49696+00:00
 -- url     : https://prove2.me/theorems/da15912c-38ed-5c23-bd5e-a0f5abc8b0c9

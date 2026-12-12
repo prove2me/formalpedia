@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f2.Thm_GlobalTheory_AscFin_MonoJac_eq_idempotent_mul_add_of_mul_sub_eq
 -- name    : GlobalTheory.AscFin.MonoJac.eq_idempotent_mul_add_of_mul_sub_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:54.254715+00:00
 -- url     : https://prove2.me/theorems/65f2c24f-9d86-5676-971c-a1a03fc91c20

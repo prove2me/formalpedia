@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_72.Thm_PositivityTheory_ThKW_PhaseFourierInjectivity_mem_UG
 -- name    : PositivityTheory.ThKW.PhaseFourierInjectivity.mem_UG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:01:42.670421+00:00
 -- url     : https://prove2.me/theorems/b47211bb-1b8d-5640-a60c-638664a7853f

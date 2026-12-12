@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_6c.Thm_Formalism_MainNotions_ColumnSystems_Pf_soft_height_bound_segment_power
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.soft_height_bound_segment_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:41.827319+00:00
 -- url     : https://prove2.me/theorems/ad6c49db-192a-5b49-add3-bc40c568cf45

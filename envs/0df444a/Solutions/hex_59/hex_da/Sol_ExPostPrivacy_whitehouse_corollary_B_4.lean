@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.whitehouse_corollary_B_4
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:36:42.506703+00:00
 -- url     : https://prove2.me/submissions/955fb9ff-f70d-4d91-8d6a-5c0b19e0c622
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_fe.hex_ff.Thm_ExPostPrivacy_whitehouse_lemma_B_3
 import Theorems.hex_dc.hex_dd.Thm_ExPostPrivacy_stopped_mark_substitution

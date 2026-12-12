@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_9d.Thm_GlobalTheory_MovedHomLat_movedLat_eq
 -- name    : GlobalTheory.MovedHomLat.movedLat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:13:48.497061+00:00
 -- url     : https://prove2.me/theorems/cf9daca8-839e-5432-8c99-5c67f7977a41

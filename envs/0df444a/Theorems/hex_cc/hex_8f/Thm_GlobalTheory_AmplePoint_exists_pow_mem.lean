@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_8f.Thm_GlobalTheory_AmplePoint_exists_pow_mem
 -- name    : GlobalTheory.AmplePoint.exists_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:20.472178+00:00
 -- url     : https://prove2.me/theorems/cc8fff35-3667-5cf4-968f-74909019ff3c

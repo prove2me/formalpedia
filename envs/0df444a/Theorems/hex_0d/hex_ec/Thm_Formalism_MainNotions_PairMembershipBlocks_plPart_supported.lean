@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ec.Thm_Formalism_MainNotions_PairMembershipBlocks_plPart_supported
 -- name    : Formalism.MainNotions.PairMembershipBlocks.plPart_supported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:38.143924+00:00
 -- url     : https://prove2.me/theorems/0dec714b-f3b0-5f23-9bbc-32ec9023bde1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_6b.Thm_GlobalTheory_CechKS_dlogAt_spMap
 -- name    : GlobalTheory.CechKS.dlogAt_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:15.090563+00:00
 -- url     : https://prove2.me/theorems/926bed37-29a7-5506-8941-2bfecdf2bbfa

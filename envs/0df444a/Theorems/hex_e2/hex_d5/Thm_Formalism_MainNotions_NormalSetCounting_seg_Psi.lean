@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d5.Thm_Formalism_MainNotions_NormalSetCounting_seg_Psi
 -- name    : Formalism.MainNotions.NormalSetCounting.seg_Psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:59:16.512666+00:00
 -- url     : https://prove2.me/theorems/e2d5411e-77fd-5cd3-b611-5c743174506d

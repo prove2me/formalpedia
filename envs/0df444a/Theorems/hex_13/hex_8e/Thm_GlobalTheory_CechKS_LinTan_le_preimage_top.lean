@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_8e.Thm_GlobalTheory_CechKS_LinTan_le_preimage_top
 -- name    : GlobalTheory.CechKS.LinTan.le_preimage_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:03.262141+00:00
 -- url     : https://prove2.me/theorems/138e62fd-c56a-5d06-8e50-026f8e17ead6

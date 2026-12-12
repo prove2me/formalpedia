@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.laplace_prefix
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:28:57.970988+00:00
 -- url     : https://prove2.me/submissions/f190cc8d-db3c-427c-8f24-0c8995fc7208
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_4b.hex_2f.Thm_ExPostPrivacy_lemma_A_1
 import Theorems.hex_6b.hex_a1.Thm_ExPostPrivacy_cap

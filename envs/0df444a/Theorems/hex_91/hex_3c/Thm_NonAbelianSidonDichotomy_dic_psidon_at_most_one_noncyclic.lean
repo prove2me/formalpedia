@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_3c.Thm_NonAbelianSidonDichotomy_dic_psidon_at_most_one_noncyclic
 -- name    : NonAbelianSidonDichotomy.dic_psidon_at_most_one_noncyclic
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T04:44:59.662135+00:00
 -- url     : https://prove2.me/theorems/913cd3b7-f2e4-5f4d-b832-c5e8d88975c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_4a.Thm_ExPostPrivacy_theorem_1
 -- name    : ExPostPrivacy.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:05:37.097162+00:00
 -- url     : https://prove2.me/theorems/7a4a364a-63c5-5352-b5be-238ddddeb145

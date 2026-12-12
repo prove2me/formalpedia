@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a5.Thm_ExPostPrivacy_laplace_extension
 -- name    : ExPostPrivacy.laplace_extension
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:33:40.774416+00:00
 -- url     : https://prove2.me/theorems/15a54564-7c01-5042-89b8-69de92678bdd

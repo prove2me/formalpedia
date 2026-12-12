@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_20.Thm_GlobalTheory_Desc_ChartLaw_chart_mul_flat
 -- name    : GlobalTheory.Desc.ChartLaw.chart_mul_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:02:30.839461+00:00
 -- url     : https://prove2.me/theorems/0520f628-a5b1-59cc-b888-33b318dac820

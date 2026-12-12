@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_33.Thm_GlobalTheory_MiTop_topPrim_iff
 -- name    : GlobalTheory.MiTop.topPrim_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:18:43.813502+00:00
 -- url     : https://prove2.me/theorems/66334569-7551-58e2-af9f-02c07bc561dc

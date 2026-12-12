@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_30.Thm_GlobalTheory_FockBottom_fockOp_mem
 -- name    : GlobalTheory.FockBottom.fockOp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:18:30.619585+00:00
 -- url     : https://prove2.me/theorems/fa30e8fc-969b-51e8-bd8f-b74525d7ab42

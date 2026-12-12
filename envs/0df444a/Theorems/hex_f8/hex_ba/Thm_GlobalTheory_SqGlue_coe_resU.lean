@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ba.Thm_GlobalTheory_SqGlue_coe_resU
 -- name    : GlobalTheory.SqGlue.coe_resU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:52.036062+00:00
 -- url     : https://prove2.me/theorems/f8baa64c-c8bd-530c-bf4f-01936baeede1

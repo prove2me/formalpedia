@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_7f.Thm_GlobalTheory_T_adelicStoneVonNeumann_lagrangian_uniqueness
 -- name    : GlobalTheory.T.adelicStoneVonNeumann_lagrangian_uniqueness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:55:28.573627+00:00
 -- url     : https://prove2.me/theorems/3c7f19de-e46d-51fc-987e-67440a38227c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_dd.Thm_Formalism_MainNotions_TraceSpectra_filtQ_eq_sum
 -- name    : Formalism.MainNotions.TraceSpectra.filtQ_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:11.336939+00:00
 -- url     : https://prove2.me/theorems/31dd1827-7a61-543e-9a27-46545e25ade4

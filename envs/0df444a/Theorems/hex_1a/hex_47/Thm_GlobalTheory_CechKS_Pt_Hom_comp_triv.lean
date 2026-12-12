@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_47.Thm_GlobalTheory_CechKS_Pt_Hom_comp_triv
 -- name    : GlobalTheory.CechKS.Pt.Hom.comp_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:55.655791+00:00
 -- url     : https://prove2.me/theorems/1a47f174-1e13-5590-829d-f426fdd8655e

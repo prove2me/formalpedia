@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_72.Thm_GlobalTheory_BesPair_mulVec_col
 -- name    : GlobalTheory.BesPair.mulVec_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:33:45.348196+00:00
 -- url     : https://prove2.me/theorems/0b723cc7-ecf3-5a6a-a08c-e6caaf5310c3

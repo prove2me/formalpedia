@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c4.Thm_GlobalTheory_VecProd_symplO_sub
 -- name    : GlobalTheory.VecProd.symplO_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:48:43.769075+00:00
 -- url     : https://prove2.me/theorems/52c4927e-ce18-5d06-a92b-95e8bfe3ca4c

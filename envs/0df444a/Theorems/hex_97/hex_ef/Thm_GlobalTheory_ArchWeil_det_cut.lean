@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ef.Thm_GlobalTheory_ArchWeil_det_cut
 -- name    : GlobalTheory.ArchWeil.det_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:02.61727+00:00
 -- url     : https://prove2.me/theorems/97ef50b1-1c50-50ff-90cf-852763c67ee9

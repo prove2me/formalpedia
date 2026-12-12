@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_b1.Thm_GlobalTheory_CovTop_WtShape_anchor_real
 -- name    : GlobalTheory.CovTop.WtShape.anchor_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:58:44.564956+00:00
 -- url     : https://prove2.me/theorems/2bb1b2d2-d9c2-53ce-a511-7a497acca937

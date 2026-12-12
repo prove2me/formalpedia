@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b7.Thm_ExPostPrivacy_whitehouse_corollary_5_2
 -- name    : ExPostPrivacy.whitehouse_corollary_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:00:23.999379+00:00
 -- url     : https://prove2.me/theorems/8ab73011-cf10-590a-a2de-6ce73fa75f6d

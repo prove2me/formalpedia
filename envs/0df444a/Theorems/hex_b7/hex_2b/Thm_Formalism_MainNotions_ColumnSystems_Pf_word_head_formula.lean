@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2b.Thm_Formalism_MainNotions_ColumnSystems_Pf_word_head_formula
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.word_head_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:05:20.106214+00:00
 -- url     : https://prove2.me/theorems/b72b6fc4-782b-5ac8-ac6e-7cef0ad734a3

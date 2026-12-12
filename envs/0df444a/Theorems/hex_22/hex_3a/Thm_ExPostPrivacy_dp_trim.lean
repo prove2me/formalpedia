@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_3a.Thm_ExPostPrivacy_dp_trim
 -- name    : ExPostPrivacy.dp_trim
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:34:04.321506+00:00
 -- url     : https://prove2.me/theorems/223a888f-f03f-5948-a3b4-2f5feaa812dc

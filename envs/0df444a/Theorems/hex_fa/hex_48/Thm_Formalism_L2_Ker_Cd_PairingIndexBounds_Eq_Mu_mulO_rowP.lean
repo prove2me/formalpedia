@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_48.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Mu_mulO_rowP
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.mulO_rowP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:37.328579+00:00
 -- url     : https://prove2.me/theorems/fa489e9b-345d-542c-abf4-372c109288ee

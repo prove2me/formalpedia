@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_27.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockFiniteGeneration_par_low
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.par_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:55.437375+00:00
 -- url     : https://prove2.me/theorems/24270c92-4f70-572a-ba79-0f6b9d76ecd6

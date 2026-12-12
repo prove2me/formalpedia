@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e7.Thm_GlobalTheory_CechKS_IsTransl_isTranslate_comp
 -- name    : GlobalTheory.CechKS.IsTransl.isTranslate_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:47:57.893363+00:00
 -- url     : https://prove2.me/theorems/75e73d3a-2357-5b1e-b62f-e9024e964912

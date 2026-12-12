@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_bc.Thm_Formalism_MainNotions_Proposition5Numerics_digFacts
 -- name    : Formalism.MainNotions.Proposition5Numerics.digFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:45:40.769153+00:00
 -- url     : https://prove2.me/theorems/82bc7a6c-ceea-5c54-b1eb-cabdd1977dc3

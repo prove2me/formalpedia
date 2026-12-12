@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_04.Thm_GlobalTheory_FamTrace_TraceBwd_colGroup_of_embX
 -- name    : GlobalTheory.FamTrace.TraceBwd.colGroup_of_embX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:14.955912+00:00
 -- url     : https://prove2.me/theorems/b204e5cb-7018-56f6-820b-9e19ec61fd57

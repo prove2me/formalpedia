@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_6c.Thm_ExPostPrivacy_positive_moment_boundary
 -- name    : ExPostPrivacy.positive_moment_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:30:16.944242+00:00
 -- url     : https://prove2.me/theorems/196c8777-28f9-5242-99e2-f49267257595

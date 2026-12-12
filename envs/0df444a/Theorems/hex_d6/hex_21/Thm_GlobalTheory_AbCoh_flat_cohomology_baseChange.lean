@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_21.Thm_GlobalTheory_AbCoh_flat_cohomology_baseChange
 -- name    : GlobalTheory.AbCoh.flat_cohomology_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:19:17.029562+00:00
 -- url     : https://prove2.me/theorems/d621e989-292b-5002-bc26-d8546bca285f

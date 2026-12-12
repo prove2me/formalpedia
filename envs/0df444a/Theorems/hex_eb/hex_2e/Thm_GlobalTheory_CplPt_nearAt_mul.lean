@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_2e.Thm_GlobalTheory_CplPt_nearAt_mul
 -- name    : GlobalTheory.CplPt.nearAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:04:52.177168+00:00
 -- url     : https://prove2.me/theorems/eb2e2020-4e9e-559b-be1e-c8595cb1cbd7

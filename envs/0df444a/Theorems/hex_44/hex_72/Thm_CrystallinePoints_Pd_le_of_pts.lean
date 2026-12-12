@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_72.Thm_CrystallinePoints_Pd_le_of_pts
 -- name    : CrystallinePoints.Pd.le_of_pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:17:48.30322+00:00
 -- url     : https://prove2.me/theorems/44726ae8-5ad7-5d0a-82d0-5a55d5e9e1ce

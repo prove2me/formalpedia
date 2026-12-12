@@ -45358,23 +45358,23 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k3645", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k3479", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k2995", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_MatrixFormFourfoldBlock", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_LogarithmEquivalence", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism.L2.Ker.Cd.Inhab.single_mem_stdL", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ThIndep", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_MatrixFormFourfoldBlockFirstBlockEmb", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_DetIdealsKernelNormOne", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism.MainNotions.GlobalTheoryTheory.Inhab.single_mem_stdL", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_StdLat", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_IsAdmissibleFlagPairOfUnitriangularLeftAutomorph", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism.L2.Ker.Cd.Inhab.mem_stdL", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_CayleyGaussianIntegralsCongrFact", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_SharpRestriction_GlobalSchurBounds_StandardIntegralLatticeExists", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_Th0CharMulOpUTh0HalfPeriodEq", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_QuasiPeriodConstUniqueOf", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_LocalComponentGL", "via": ["statement"]}
-{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism.MainNotions.GlobalTheoryTheory.Inhab.mem_stdL", "via": ["statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_MatrixFormFourfoldBlock", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_LogarithmEquivalence", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism.L2.Ker.Cd.Inhab.single_mem_stdL", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ThIndep", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_MatrixFormFourfoldBlockFirstBlockEmb", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_DetIdealsKernelNormOne", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism.MainNotions.GlobalTheoryTheory.Inhab.single_mem_stdL", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_StdLat", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_IsAdmissibleFlagPairOfUnitriangularLeftAutomorph", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism.L2.Ker.Cd.Inhab.mem_stdL", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_CayleyGaussianIntegralsCongrFact", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_SharpRestriction_GlobalSchurBounds_StandardIntegralLatticeExists", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_Th0CharMulOpUTh0HalfPeriodEq", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_QuasiPeriodConstUniqueOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_LocalComponentGL", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Ker.Cd.Base.th_U", "child": "Formalism.MainNotions.GlobalTheoryTheory.Inhab.mem_stdL", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Proposition5Numerics.slice_support", "child": "Formalism_SharpRestriction_GrowthBounds_DiagonalSupport_TwistSliceCoeff", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Proposition5Numerics.slice_support", "child": "Formalism_SharpRestriction_GrowthBounds_DiagonalSupport_MemSupportSumMonomial", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k3619", "child": "GoldbachSieve", "via": ["solution", "statement"]}

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.whitehouse_theorem_D_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:40:07.239571+00:00
 -- url     : https://prove2.me/submissions/ea62ecd7-fbb7-4bea-b755-6c1e3d2567d4
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_8a.hex_b8.Thm_ExPostPrivacy_jump_scalar_increments
 open MeasureTheory ProbabilityTheory ExPostPrivacy

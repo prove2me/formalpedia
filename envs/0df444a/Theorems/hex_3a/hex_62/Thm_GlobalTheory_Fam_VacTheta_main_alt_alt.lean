@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_62.Thm_GlobalTheory_Fam_VacTheta_main_alt_alt
 -- name    : GlobalTheory.Fam.VacTheta.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:56.474007+00:00
 -- url     : https://prove2.me/theorems/3a629440-b990-5e7a-a686-70b23fb0c4a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_65.Thm_ExPostPrivacy_laplace_prefix_unique
 -- name    : ExPostPrivacy.laplace_prefix_unique
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:33:40.434541+00:00
 -- url     : https://prove2.me/theorems/ec65aadd-1b6f-5b24-b00c-dbcedd1ddd5f

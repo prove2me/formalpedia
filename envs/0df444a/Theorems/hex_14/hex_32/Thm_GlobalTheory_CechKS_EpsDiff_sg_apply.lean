@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_32.Thm_GlobalTheory_CechKS_EpsDiff_sg_apply
 -- name    : GlobalTheory.CechKS.EpsDiff.sg_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:52.118204+00:00
 -- url     : https://prove2.me/theorems/14325552-24e7-519d-8ed7-4076524a1374

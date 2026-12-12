@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_fb.Thm_GlobalTheory_UPel_HT_SympAct_lev_eq_of_reduce
 -- name    : GlobalTheory.UPel.HT.SympAct.lev_eq_of_reduce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:01:53.778394+00:00
 -- url     : https://prove2.me/theorems/61fb41d9-1754-5db3-b42d-f760100bfb0b

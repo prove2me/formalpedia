@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_0e.Thm_GlobalTheory_Transport_Entry_xiAt_inFr
 -- name    : GlobalTheory.Transport.Entry.xiAt_inFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:40:30.533187+00:00
 -- url     : https://prove2.me/theorems/b00ea291-d584-5987-b9af-a37a04a61e45

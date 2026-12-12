@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_55.Thm_ExPostPrivacy_reverse_optional
 -- name    : ExPostPrivacy.reverse_optional
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:33:48.597916+00:00
 -- url     : https://prove2.me/theorems/3455bc3a-b000-5ed4-8186-622b88a5c080

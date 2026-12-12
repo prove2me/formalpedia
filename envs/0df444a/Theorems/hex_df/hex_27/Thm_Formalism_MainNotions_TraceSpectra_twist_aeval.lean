@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_27.Thm_Formalism_MainNotions_TraceSpectra_twist_aeval
 -- name    : Formalism.MainNotions.TraceSpectra.twist_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:26.549842+00:00
 -- url     : https://prove2.me/theorems/df27fa91-6c9d-5b6b-b085-7057d4ac675b

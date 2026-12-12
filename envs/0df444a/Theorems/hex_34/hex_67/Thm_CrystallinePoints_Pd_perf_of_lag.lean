@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_67.Thm_CrystallinePoints_Pd_perf_of_lag
 -- name    : CrystallinePoints.Pd.perf_of_lag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:11:47.034912+00:00
 -- url     : https://prove2.me/theorems/34677868-9972-58b5-8d38-4f39cbfacd5a

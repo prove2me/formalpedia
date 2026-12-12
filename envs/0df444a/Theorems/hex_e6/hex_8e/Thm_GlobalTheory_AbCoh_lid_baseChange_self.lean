@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_8e.Thm_GlobalTheory_AbCoh_lid_baseChange_self
 -- name    : GlobalTheory.AbCoh.lid_baseChange_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:20:54.739482+00:00
 -- url     : https://prove2.me/theorems/e68e29b8-7f48-5516-9fb0-d9978cf13a37

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.post_filter
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:33:21.765782+00:00
 -- url     : https://prove2.me/submissions/7674c707-1ed6-4ef9-8484-eac157bcf566
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_72.hex_35.Thm_ExPostPrivacy_post_filter_front_certificate
 import Theorems.hex_6b.hex_a1.Thm_ExPostPrivacy_cap

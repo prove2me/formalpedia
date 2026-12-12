@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ad.Thm_GlobalTheory_Mum_DiagPic_pull_one
 -- name    : GlobalTheory.Mum.DiagPic.pull_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:03.671498+00:00
 -- url     : https://prove2.me/theorems/84add0cc-c984-5782-a2a7-522074f605a1

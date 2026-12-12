@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_21.Thm_GlobalTheory_EqvAct_exists_isGrpPullback_extend
 -- name    : GlobalTheory.EqvAct.exists_isGrpPullback_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:08.334179+00:00
 -- url     : https://prove2.me/theorems/ce21b003-82f4-5a8e-bbf6-f6a852c67aaf

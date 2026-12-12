@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_2c.Thm_GlobalTheory_FamTraceChiCol_colLam_ne_zero
 -- name    : GlobalTheory.FamTraceChiCol.colLam_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:20.096852+00:00
 -- url     : https://prove2.me/theorems/4b2cf288-f356-53c6-b604-3bc6368b6dc6

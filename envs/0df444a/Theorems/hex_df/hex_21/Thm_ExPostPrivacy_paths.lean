@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_21.Thm_ExPostPrivacy_paths
 -- name    : ExPostPrivacy.paths
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T03:51:19.986364+00:00
 -- url     : https://prove2.me/theorems/df2188f5-cdda-5029-b76a-0de778ec8cde

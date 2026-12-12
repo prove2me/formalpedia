@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a2.Thm_P2M_GlobalTheory_T_latSmallGen__c738a0a98591
 -- name    : P2M_GlobalTheory_T_latSmallGen__c738a0a98591
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:58:33.165549+00:00
 -- url     : https://prove2.me/theorems/bfa28b14-4962-55bc-aca9-29b33001713e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_30.Thm_GlobalTheory_QFinLaw_combAt_aconv
 -- name    : GlobalTheory.QFinLaw.combAt_aconv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:29:05.970225+00:00
 -- url     : https://prove2.me/theorems/0a30b508-0e86-5e1b-934b-5d69e48544dc

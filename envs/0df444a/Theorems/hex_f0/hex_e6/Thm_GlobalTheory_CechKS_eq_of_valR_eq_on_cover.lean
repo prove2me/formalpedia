@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e6.Thm_GlobalTheory_CechKS_eq_of_valR_eq_on_cover
 -- name    : GlobalTheory.CechKS.eq_of_valR_eq_on_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:26:47.334748+00:00
 -- url     : https://prove2.me/theorems/f0e6d2f5-ce6d-52e7-9319-59733b96b95a

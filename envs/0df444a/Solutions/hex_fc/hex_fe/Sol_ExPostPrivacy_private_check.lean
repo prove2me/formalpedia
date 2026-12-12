@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.private_check
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:29:22.631865+00:00
 -- url     : https://prove2.me/submissions/6f4baf35-5d1f-446f-83c4-ff10c4c1706f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_35.hex_bb.Thm_ExPostPrivacy_boundaries
 import Theorems.hex_ed.hex_bf.Thm_ExPostPrivacy_above_threshold

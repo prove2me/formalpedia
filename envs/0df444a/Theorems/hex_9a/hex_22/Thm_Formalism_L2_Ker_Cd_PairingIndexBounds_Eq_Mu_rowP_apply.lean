@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_22.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Mu_rowP_apply
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowP_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:23.961475+00:00
 -- url     : https://prove2.me/theorems/9a22e0a0-096c-5265-94dd-4a4984be55a9

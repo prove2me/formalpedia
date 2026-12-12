@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_3f.Thm_ExPostPrivacy_concurrent_front
 -- name    : ExPostPrivacy.concurrent_front
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:30:58.740845+00:00
 -- url     : https://prove2.me/theorems/db3f86f6-3b73-5d44-87d3-5d753a81bb99

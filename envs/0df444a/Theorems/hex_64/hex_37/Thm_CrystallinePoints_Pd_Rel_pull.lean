@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_37.Thm_CrystallinePoints_Pd_Rel_pull
 -- name    : CrystallinePoints.Pd.Rel.pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:29.301779+00:00
 -- url     : https://prove2.me/theorems/64379dae-db51-5e97-b209-cf61e7750fff

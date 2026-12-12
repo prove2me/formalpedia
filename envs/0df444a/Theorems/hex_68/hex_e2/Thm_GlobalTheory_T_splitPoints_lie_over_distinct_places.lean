@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e2.Thm_GlobalTheory_T_splitPoints_lie_over_distinct_places
 -- name    : GlobalTheory.T.splitPoints_lie_over_distinct_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:39:18.372908+00:00
 -- url     : https://prove2.me/theorems/68e21fd5-ed63-5eaf-bc23-2ae09d55c9bf

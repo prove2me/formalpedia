@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0c.Thm_FuzzyExtractors_ImprovedJSFull_theorem_6_1_full
 -- name    : FuzzyExtractors.ImprovedJSFull.theorem_6_1_full
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T14:36:00.46508+00:00
 -- url     : https://prove2.me/theorems/030c1ab8-bcd1-41dd-8ed9-53513f28f5bc

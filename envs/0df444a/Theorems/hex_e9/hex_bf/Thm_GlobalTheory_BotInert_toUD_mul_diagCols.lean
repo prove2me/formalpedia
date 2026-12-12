@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_bf.Thm_GlobalTheory_BotInert_toUD_mul_diagCols
 -- name    : GlobalTheory.BotInert.toUD_mul_diagCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:02.407319+00:00
 -- url     : https://prove2.me/theorems/e9bfcf76-35f6-5d1b-a77b-cc969c7430e0

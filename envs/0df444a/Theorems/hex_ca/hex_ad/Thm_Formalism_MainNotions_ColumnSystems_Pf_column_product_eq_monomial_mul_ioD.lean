@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ad.Thm_Formalism_MainNotions_ColumnSystems_Pf_column_product_eq_monomial_mul_ioD
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.column_product_eq_monomial_mul_ioD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:04:20.729885+00:00
 -- url     : https://prove2.me/theorems/caad9c5d-9adf-5bc4-926f-cf57ae07ec5a

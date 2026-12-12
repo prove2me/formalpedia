@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_bb.Thm_GlobalTheory_BottomRebase_frame_change
 -- name    : GlobalTheory.BottomRebase.frame_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:33.169134+00:00
 -- url     : https://prove2.me/theorems/03bbf146-a622-5770-9ea7-bb7da500c263

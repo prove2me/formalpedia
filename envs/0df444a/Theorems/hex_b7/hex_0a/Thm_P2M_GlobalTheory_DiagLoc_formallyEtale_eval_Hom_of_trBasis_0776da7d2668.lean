@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_0a.Thm_P2M_GlobalTheory_DiagLoc_formallyEtale_eval_Hom_of_trBasis_0776da7d2668
 -- name    : P2M_GlobalTheory_DiagLoc_formallyEtale_eval_Hom_of_trBasis_0776da7d2668
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:11.78771+00:00
 -- url     : https://prove2.me/theorems/b70a62b5-3751-599f-b234-a65c95e3740b

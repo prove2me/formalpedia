@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_02.Thm_ExPostPrivacy_pinned_covariance
 -- name    : ExPostPrivacy.pinned_covariance
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:40:53.740048+00:00
 -- url     : https://prove2.me/theorems/fb024e3d-81c5-5df5-8f38-de3798abf274

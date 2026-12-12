@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_13.Thm_P2M_GlobalTheory_TwoTors_TripleProd_comp___snd_f180593d5eac
 -- name    : P2M_GlobalTheory_TwoTors_TripleProd_comp___snd_f180593d5eac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:10.491407+00:00
 -- url     : https://prove2.me/theorems/64138260-8d1a-5689-ba7d-e264fdb34351

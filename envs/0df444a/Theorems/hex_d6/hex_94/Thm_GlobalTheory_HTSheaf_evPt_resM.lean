@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_94.Thm_GlobalTheory_HTSheaf_evPt_resM
 -- name    : GlobalTheory.HTSheaf.evPt_resM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:45:20.233512+00:00
 -- url     : https://prove2.me/theorems/d694186b-aa69-5487-ba97-cc630c1dc694

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_af.Thm_GlobalTheory_Mum_GalMul_isPullUnif_comp
 -- name    : GlobalTheory.Mum.GalMul.isPullUnif_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:40.177486+00:00
 -- url     : https://prove2.me/theorems/9dafe6ba-9550-520a-bd3f-231c2e18d634

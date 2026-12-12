@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_84.Thm_ExPostPrivacy_whitehouse_theorem_3_4
 -- name    : ExPostPrivacy.whitehouse_theorem_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T03:57:04.861298+00:00
 -- url     : https://prove2.me/theorems/548473ef-a2ca-502c-822a-a92edda869b1

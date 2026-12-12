@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6e.Thm_ExPostPrivacy_two_filters
 -- name    : ExPostPrivacy.two_filters
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:06:50.129667+00:00
 -- url     : https://prove2.me/theorems/476eeb02-7783-516f-8640-cd5d8e390b9d

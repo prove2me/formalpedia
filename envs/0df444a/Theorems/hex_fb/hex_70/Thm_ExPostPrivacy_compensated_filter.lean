@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_70.Thm_ExPostPrivacy_compensated_filter
 -- name    : ExPostPrivacy.compensated_filter
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:30:04.796469+00:00
 -- url     : https://prove2.me/theorems/fb704199-1427-5dc9-918b-7a57119d8bc8

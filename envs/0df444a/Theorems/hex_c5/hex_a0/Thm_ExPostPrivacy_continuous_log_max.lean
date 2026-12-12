@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a0.Thm_ExPostPrivacy_continuous_log_max
 -- name    : ExPostPrivacy.continuous_log_max
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:37:12.027187+00:00
 -- url     : https://prove2.me/theorems/c5a05438-e234-5abb-9d05-d6258d4edaa8

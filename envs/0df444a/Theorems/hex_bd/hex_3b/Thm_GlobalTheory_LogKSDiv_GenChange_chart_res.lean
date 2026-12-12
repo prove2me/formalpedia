@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_3b.Thm_GlobalTheory_LogKSDiv_GenChange_chart_res
 -- name    : GlobalTheory.LogKSDiv.GenChange.chart_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:20:01.404476+00:00
 -- url     : https://prove2.me/theorems/bd3bd7fd-f48b-56a4-81f4-4cf3c1aec1d8

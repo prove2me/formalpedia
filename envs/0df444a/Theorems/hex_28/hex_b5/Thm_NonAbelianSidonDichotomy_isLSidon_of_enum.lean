@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b5.Thm_NonAbelianSidonDichotomy_isLSidon_of_enum
 -- name    : NonAbelianSidonDichotomy.isLSidon_of_enum
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T04:44:15.700073+00:00
 -- url     : https://prove2.me/theorems/28b534b7-e01c-5cd9-9793-ac5fe6a3ca17

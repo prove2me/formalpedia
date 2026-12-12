@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.lemma_4_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:26:17.337635+00:00
 -- url     : https://prove2.me/submissions/c117491a-7cc8-49eb-8e88-40e3732db7a7
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_56.hex_fe.Thm_ExPostPrivacy_whitehouse_grid
 import Theorems.hex_6e.hex_d6.Thm_ExPostPrivacy_whitehouse_proposition_B_1

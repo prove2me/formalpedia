@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d8.Thm_GlobalTheory_BaseChangeSpan_exists_sum_mul_of_closure
 -- name    : GlobalTheory.BaseChangeSpan.exists_sum_mul_of_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:23:46.737021+00:00
 -- url     : https://prove2.me/theorems/2fd8b424-34f9-56e8-9257-edb3b2ba937a

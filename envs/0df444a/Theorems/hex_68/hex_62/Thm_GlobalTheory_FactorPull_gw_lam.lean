@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_62.Thm_GlobalTheory_FactorPull_gw_lam
 -- name    : GlobalTheory.FactorPull.gw_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:55.7314+00:00
 -- url     : https://prove2.me/theorems/6862fbd1-0733-53bd-b8b8-d7221aa6f548

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a0.Thm_GlobalTheory_DblUnitaryBox_rho_zero_of_snd
 -- name    : GlobalTheory.DblUnitaryBox.rho_zero_of_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:27.817035+00:00
 -- url     : https://prove2.me/theorems/b6a0ae94-aead-5c74-9320-b1b9ba6c65f8

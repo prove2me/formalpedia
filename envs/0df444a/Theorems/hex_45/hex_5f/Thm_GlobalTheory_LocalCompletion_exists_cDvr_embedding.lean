@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_5f.Thm_GlobalTheory_LocalCompletion_exists_cDvr_embedding
 -- name    : GlobalTheory.LocalCompletion.exists_cDvr_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:27.796962+00:00
 -- url     : https://prove2.me/theorems/455f27a0-2b73-5460-b300-eb8672e35033

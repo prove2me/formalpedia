@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_67.Thm_GlobalTheory_DblUnitaryBox_exists_split
 -- name    : GlobalTheory.DblUnitaryBox.exists_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:44.882341+00:00
 -- url     : https://prove2.me/theorems/6c678413-b76b-5a47-a65b-96538060fe7e

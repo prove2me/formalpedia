@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_6c.Thm_GlobalTheory_CechKS_EpsDiff_spc
 -- name    : GlobalTheory.CechKS.EpsDiff.spc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:46:53.573361+00:00
 -- url     : https://prove2.me/theorems/386c291d-4d2f-5f14-8302-87e13870941f

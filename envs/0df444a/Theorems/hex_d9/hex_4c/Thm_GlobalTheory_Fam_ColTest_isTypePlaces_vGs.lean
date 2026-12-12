@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_4c.Thm_GlobalTheory_Fam_ColTest_isTypePlaces_vGs
 -- name    : GlobalTheory.Fam.ColTest.isTypePlaces_vGs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:58.682327+00:00
 -- url     : https://prove2.me/theorems/d94c9f02-5814-5f76-b365-72267f13ed9f

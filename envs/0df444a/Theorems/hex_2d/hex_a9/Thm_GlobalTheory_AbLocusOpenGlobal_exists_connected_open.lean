@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_a9.Thm_GlobalTheory_AbLocusOpenGlobal_exists_connected_open
 -- name    : GlobalTheory.AbLocusOpenGlobal.exists_connected_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:18:27.49032+00:00
 -- url     : https://prove2.me/theorems/2da9be98-4c7e-512e-97d1-27d39b07571a

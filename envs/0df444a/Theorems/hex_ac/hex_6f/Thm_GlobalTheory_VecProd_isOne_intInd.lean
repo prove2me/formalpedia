@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_6f.Thm_GlobalTheory_VecProd_isOne_intInd
 -- name    : GlobalTheory.VecProd.isOne_intInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:38:17.770831+00:00
 -- url     : https://prove2.me/theorems/ac6f7b02-06fb-5147-b9b1-471a4aa4db06

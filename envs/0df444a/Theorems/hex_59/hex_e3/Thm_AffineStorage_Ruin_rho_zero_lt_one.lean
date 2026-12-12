@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e3.Thm_AffineStorage_Ruin_rho_zero_lt_one
 -- name    : AffineStorage.Ruin.rho_zero_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @opfromthestart
 -- created : 2026-12-12T03:29:52.344888+00:00
 -- url     : https://prove2.me/theorems/59e39995-b95c-5854-bc3b-0ea46112f16b

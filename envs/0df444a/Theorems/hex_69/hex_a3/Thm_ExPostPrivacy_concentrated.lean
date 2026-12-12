@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a3.Thm_ExPostPrivacy_concentrated
 -- name    : ExPostPrivacy.concentrated
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:08:50.534921+00:00
 -- url     : https://prove2.me/theorems/69a30f67-c998-5fbf-9a90-1bf3bb939155

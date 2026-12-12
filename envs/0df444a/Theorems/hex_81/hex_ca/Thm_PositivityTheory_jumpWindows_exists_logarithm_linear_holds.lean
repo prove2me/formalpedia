@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ca.Thm_PositivityTheory_jumpWindows_exists_logarithm_linear_holds
 -- name    : PositivityTheory.jumpWindows.exists_logarithm_linear_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:13:36.751417+00:00
 -- url     : https://prove2.me/theorems/81ca19e2-2332-5a88-9db2-978590cc7aea

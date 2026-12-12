@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_28.Thm_GlobalTheory_AxisTriv_exists_gen_pull
 -- name    : GlobalTheory.AxisTriv.exists_gen_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:24:19.246701+00:00
 -- url     : https://prove2.me/theorems/852872f4-dd90-5b97-a86f-2958bb7d096f

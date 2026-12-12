@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e2.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Mu_rowProjection_rowProjection
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowProjection_rowProjection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:52.967077+00:00
 -- url     : https://prove2.me/theorems/51e26b1f-f321-5979-b29d-2f0d5e9b866b

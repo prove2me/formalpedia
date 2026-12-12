@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d8.Thm_GlobalTheory_SplitIntComp_mem_intAt_iff
 -- name    : GlobalTheory.SplitIntComp.mem_intAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:53:40.349418+00:00
 -- url     : https://prove2.me/theorems/1bd8b1e3-3ea5-5fd8-815e-6cda8b1d9077

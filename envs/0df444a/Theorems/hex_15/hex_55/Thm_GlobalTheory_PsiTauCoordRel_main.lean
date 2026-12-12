@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_55.Thm_GlobalTheory_PsiTauCoordRel_main
 -- name    : GlobalTheory.PsiTauCoordRel.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:48:17.616416+00:00
 -- url     : https://prove2.me/theorems/155531dc-9bcb-5074-ba57-cc29564b60a3

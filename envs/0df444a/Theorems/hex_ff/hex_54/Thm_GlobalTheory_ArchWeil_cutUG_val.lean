@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_54.Thm_GlobalTheory_ArchWeil_cutUG_val
 -- name    : GlobalTheory.ArchWeil.cutUG_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:21:03.128031+00:00
 -- url     : https://prove2.me/theorems/ff54fe3d-5048-5b4e-8afe-d582bf4060c4

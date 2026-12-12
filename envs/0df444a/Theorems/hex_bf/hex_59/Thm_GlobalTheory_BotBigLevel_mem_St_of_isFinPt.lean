@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_59.Thm_GlobalTheory_BotBigLevel_mem_St_of_isFinPt
 -- name    : GlobalTheory.BotBigLevel.mem_St_of_isFinPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:17:23.015487+00:00
 -- url     : https://prove2.me/theorems/bf59ab78-7755-5b7e-8f73-1d192029729f

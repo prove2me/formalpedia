@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_31.Thm_GlobalTheory_PolFan_LinOn_sum_mul_mean
 -- name    : GlobalTheory.PolFan.LinOn.sum_mul_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:21:11.248039+00:00
 -- url     : https://prove2.me/theorems/d031bdb4-948f-5aa3-9bcb-61b12a1207e8

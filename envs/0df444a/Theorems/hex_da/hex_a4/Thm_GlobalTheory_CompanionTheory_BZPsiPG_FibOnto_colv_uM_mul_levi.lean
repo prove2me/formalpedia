@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a4.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibOnto_colv_uM_mul_levi
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibOnto.colv_uM_mul_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:22.050795+00:00
 -- url     : https://prove2.me/theorems/daa42b15-8fc9-50ac-b6b0-d20907a0962d

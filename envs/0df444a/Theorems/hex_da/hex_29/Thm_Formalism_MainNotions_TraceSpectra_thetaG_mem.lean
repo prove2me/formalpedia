@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_29.Thm_Formalism_MainNotions_TraceSpectra_thetaG_mem
 -- name    : Formalism.MainNotions.TraceSpectra.thetaG_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:11.322372+00:00
 -- url     : https://prove2.me/theorems/da290d30-1c57-5694-bf97-8b41ad942a9b

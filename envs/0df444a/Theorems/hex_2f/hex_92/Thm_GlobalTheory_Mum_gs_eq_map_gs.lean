@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_92.Thm_GlobalTheory_Mum_gs_eq_map_gs
 -- name    : GlobalTheory.Mum.gs_eq_map_gs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:34.059472+00:00
 -- url     : https://prove2.me/theorems/2f92099d-e949-54aa-97ec-0c576a069ccd

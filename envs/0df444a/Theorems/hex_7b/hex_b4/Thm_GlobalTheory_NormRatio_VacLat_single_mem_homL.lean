@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b4.Thm_GlobalTheory_NormRatio_VacLat_single_mem_homL
 -- name    : GlobalTheory.NormRatio.VacLat.single_mem_homL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:04:09.345743+00:00
 -- url     : https://prove2.me/theorems/7bb430dc-2005-56f2-8563-ff01de79813d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_27.Thm_GlobalTheory_XGeoStd_norm_zeta
 -- name    : GlobalTheory.XGeoStd.norm_zeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:23.18759+00:00
 -- url     : https://prove2.me/theorems/b227bc81-b873-5548-9ae6-18f7f43a8efc

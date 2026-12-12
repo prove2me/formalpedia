@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_4e.Thm_GlobalTheory_Desc_GaussPt_spanBy_smul
 -- name    : GlobalTheory.Desc.GaussPt.spanBy_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:00:37.607766+00:00
 -- url     : https://prove2.me/theorems/834e2ee8-4853-5fea-9442-16d67b1c1b4d

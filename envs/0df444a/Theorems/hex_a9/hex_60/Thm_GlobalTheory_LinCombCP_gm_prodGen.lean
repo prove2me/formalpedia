@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_60.Thm_GlobalTheory_LinCombCP_gm_prodGen
 -- name    : GlobalTheory.LinCombCP.gm_prodGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:18.627546+00:00
 -- url     : https://prove2.me/theorems/a960e1b9-e6c4-537a-bfad-e33452b9b427

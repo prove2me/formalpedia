@@ -43316,7 +43316,7 @@
 {"parent": "GaussProcSparsify.Optimal.Supplement.lemma_13", "child": "GaussProcSparsify_Optimal_Gibbs", "via": ["statement"]}
 {"parent": "GaussProcSparsify.Optimal.Supplement.lemma_16", "child": "GaussProcSparsify_Optimal_Supplement_Geometry", "via": ["statement"]}
 {"parent": "GaussProcSparsify.Optimal.Supplement.lemma_20", "child": "GaussProcSparsify_Optimal_Supplement_Approximation", "via": ["statement"]}
-{"parent": "GaussProcSparsify.Optimal.Supplement.lemma_22", "child": "GaussProcSparsify_Optimal_Supplement_Entropy", "via": ["statement"]}
+{"parent": "GaussProcSparsify.Optimal.Supplement.lemma_22", "child": "GaussProcSparsify_Optimal_Supplement_Entropy", "via": ["solution", "statement"]}
 {"parent": "GaussProcSparsify.Optimal.Supplement.theorem_2", "child": "GaussProcSparsify_Optimal_Gaussian", "via": ["statement"]}
 {"parent": "GaussProcSparsify.Optimal.Supplement.theorem_3", "child": "GaussProcSparsify_Optimal_Supplement_Junta", "via": ["statement"]}
 {"parent": "GaussProcSparsify.Optimal.Supplement.theorem_4", "child": "GaussProcSparsify_Optimal_Supplement_Geometry", "via": ["statement"]}

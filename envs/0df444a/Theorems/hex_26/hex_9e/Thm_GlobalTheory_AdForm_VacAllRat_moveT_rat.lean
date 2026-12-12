@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_9e.Thm_GlobalTheory_AdForm_VacAllRat_moveT_rat
 -- name    : GlobalTheory.AdForm.VacAllRat.moveT_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:07:24.428685+00:00
 -- url     : https://prove2.me/theorems/269eea85-c03e-5da9-82af-3110c146323f

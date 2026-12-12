@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_2a.Thm_GlobalTheory_Mum_PushCub_pushPt_lift_cubeTriplePoint_of_isGrpPullback
 -- name    : GlobalTheory.Mum.PushCub.pushPt_lift_cubeTriplePoint_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:55.207552+00:00
 -- url     : https://prove2.me/theorems/a42a321b-c634-553d-a0a8-03ddc5ac73f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_0e.Thm_GlobalTheory_Mum_Two_jn_isLB
 -- name    : GlobalTheory.Mum.Two.jn_isLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:48.665365+00:00
 -- url     : https://prove2.me/theorems/f90e1d30-8901-5e3f-a7a4-3236fce6338b

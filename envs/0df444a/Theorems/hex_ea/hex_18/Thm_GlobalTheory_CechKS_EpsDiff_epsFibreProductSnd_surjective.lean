@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_18.Thm_GlobalTheory_CechKS_EpsDiff_epsFibreProductSnd_surjective
 -- name    : GlobalTheory.CechKS.EpsDiff.epsFibreProductSnd_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:08.80414+00:00
 -- url     : https://prove2.me/theorems/ea188f9d-76d9-53c2-bf3e-0d98645fefa2

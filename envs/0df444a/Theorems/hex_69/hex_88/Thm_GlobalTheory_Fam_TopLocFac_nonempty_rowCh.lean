@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_88.Thm_GlobalTheory_Fam_TopLocFac_nonempty_rowCh
 -- name    : GlobalTheory.Fam.TopLocFac.nonempty_rowCh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:11.899604+00:00
 -- url     : https://prove2.me/theorems/6988007f-9f0b-5267-873f-e0185375ef50

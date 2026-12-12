@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ba.Thm_GlobalTheory_Mum_Two_IsPart_gen_isGen
 -- name    : GlobalTheory.Mum.Two.IsPart.gen_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:53:35.554165+00:00
 -- url     : https://prove2.me/theorems/86bae3ab-5fa3-5fbc-83a2-5aa17c36652d

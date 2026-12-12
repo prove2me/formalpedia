@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_84.Thm_GlobalTheory_TorusLift_exists_coords
 -- name    : GlobalTheory.TorusLift.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:58.106639+00:00
 -- url     : https://prove2.me/theorems/5584853d-aba4-5361-8545-11a7771c88d4

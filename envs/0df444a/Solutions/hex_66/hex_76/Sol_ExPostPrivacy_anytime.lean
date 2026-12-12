@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.anytime
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:31:02.973474+00:00
 -- url     : https://prove2.me/submissions/98023775-fc9a-4b61-a05f-c00d4f695057
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_19.hex_6c.Thm_ExPostPrivacy_positive_moment_boundary
 import Theorems.hex_13.hex_b3.Thm_ExPostPrivacy_moment

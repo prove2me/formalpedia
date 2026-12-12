@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_7c.Thm_GlobalTheory_Poinc_Sep_ConjPt_grep_unit
 -- name    : GlobalTheory.Poinc.Sep.ConjPt.grep_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:21:21.05628+00:00
 -- url     : https://prove2.me/theorems/6e7cbba2-381d-5701-8264-905446cba415

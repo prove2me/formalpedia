@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_0a.Thm_ExPostPrivacy_tilt
 -- name    : ExPostPrivacy.tilt
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:02:16.853243+00:00
 -- url     : https://prove2.me/theorems/d90a3336-b34a-5364-b64e-d1b8b46a8050

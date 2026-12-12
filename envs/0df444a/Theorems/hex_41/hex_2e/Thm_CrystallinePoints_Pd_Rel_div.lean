@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_2e.Thm_CrystallinePoints_Pd_Rel_div
 -- name    : CrystallinePoints.Pd.Rel.div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:17:35.857536+00:00
 -- url     : https://prove2.me/theorems/412e2a41-5e9b-58fa-aa0d-8e1fbd459a1c

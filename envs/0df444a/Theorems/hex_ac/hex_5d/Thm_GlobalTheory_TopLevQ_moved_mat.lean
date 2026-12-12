@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5d.Thm_GlobalTheory_TopLevQ_moved_mat
 -- name    : GlobalTheory.TopLevQ.moved_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:05.426713+00:00
 -- url     : https://prove2.me/theorems/ac5d56ee-2a49-594b-bb73-82edfd3481bd

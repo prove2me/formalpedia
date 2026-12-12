@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_6d.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Mu_rowProjection_mem_lattice
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.rowProjection_mem_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:01.144241+00:00
 -- url     : https://prove2.me/theorems/616d9f78-0813-5af7-8a4b-7a54782c6d04

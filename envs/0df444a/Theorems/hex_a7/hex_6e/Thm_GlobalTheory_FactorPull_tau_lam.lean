@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_6e.Thm_GlobalTheory_FactorPull_tau_lam
 -- name    : GlobalTheory.FactorPull.tau_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:46.135719+00:00
 -- url     : https://prove2.me/theorems/a76e7dc7-7345-5c64-a212-dd9ca899ef62

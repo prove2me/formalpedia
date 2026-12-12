@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f0.Thm_GlobalTheory_QRed_IsLocGrp_intAt_self
 -- name    : GlobalTheory.QRed.IsLocGrp.intAt_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:40:37.130552+00:00
 -- url     : https://prove2.me/theorems/7df06f7d-7c01-5561-80fd-6d2ad89cb489

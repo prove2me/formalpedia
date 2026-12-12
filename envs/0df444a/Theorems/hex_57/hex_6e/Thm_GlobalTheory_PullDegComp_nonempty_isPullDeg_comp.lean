@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_6e.Thm_GlobalTheory_PullDegComp_nonempty_isPullDeg_comp
 -- name    : GlobalTheory.PullDegComp.nonempty_isPullDeg_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:22:43.666347+00:00
 -- url     : https://prove2.me/theorems/576e528e-ff6f-5ca2-868c-ec2bcf3eafd2

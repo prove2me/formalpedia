@@ -75491,7 +75491,7 @@
 {"parent": "UpperTheory.V.Ws.ptOver", "child": "Formalism.MainNotions.WeightFamilies.QBoundFamilyGivenPolynomials.mono", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Ws.ptOver", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_WeakShimuraTheory_PolynomialTori_UnivGr", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Ws.ptOver", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_WeakShimuraTheory_PolynomialTori_ClosedOfSet", "via": ["solution", "statement"]}
-{"parent": "HiddenCodeSampling.corollary_D_3", "child": "HiddenCodeSampling_FourierFishing", "via": ["statement"]}
+{"parent": "HiddenCodeSampling.corollary_D_3", "child": "HiddenCodeSampling_FourierFishing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.RealOcc.pt_ne", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.RealOcc.pt_ne", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TransferOn", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.RealOcc.pt_ne", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}

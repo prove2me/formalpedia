@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_2c.Thm_GlobalTheory_DblUnitaryBox_rows_of_snd
 -- name    : GlobalTheory.DblUnitaryBox.rows_of_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:53.643633+00:00
 -- url     : https://prove2.me/theorems/4a2c5334-d5d9-5a44-b87a-07edc494625d

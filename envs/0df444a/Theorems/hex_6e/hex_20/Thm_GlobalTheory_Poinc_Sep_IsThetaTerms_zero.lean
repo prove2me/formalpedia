@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_20.Thm_GlobalTheory_Poinc_Sep_IsThetaTerms_zero
 -- name    : GlobalTheory.Poinc.Sep.IsThetaTerms.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:35.985257+00:00
 -- url     : https://prove2.me/theorems/6e2082a6-4c0a-5a86-a1e4-312fcae88ade

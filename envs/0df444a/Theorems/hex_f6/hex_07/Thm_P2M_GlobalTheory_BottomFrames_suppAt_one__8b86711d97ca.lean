@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_07.Thm_P2M_GlobalTheory_BottomFrames_suppAt_one__8b86711d97ca
 -- name    : P2M_GlobalTheory_BottomFrames_suppAt_one__8b86711d97ca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:59:19.815827+00:00
 -- url     : https://prove2.me/theorems/f60707e4-0a6b-5519-bf0c-af7191aa9a8d

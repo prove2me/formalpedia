@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_89.Thm_GlobalTheory_Poinc_exists_qkPt_of_utest
 -- name    : GlobalTheory.Poinc.exists_qkPt_of_utest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:46.780212+00:00
 -- url     : https://prove2.me/theorems/5f89fefd-f556-5045-90a9-2273b651f784

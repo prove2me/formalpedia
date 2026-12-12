@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_cf.Thm_GlobalTheory_FrameRat_nearAt_liftFr_smul
 -- name    : GlobalTheory.FrameRat.nearAt_liftFr_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:17:46.494485+00:00
 -- url     : https://prove2.me/theorems/66cfa4be-d29c-5d8a-8e43-9fa42239f7ed

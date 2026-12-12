@@ -96663,7 +96663,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P26.parallel_success_bound", "child": "QAlgorithms_Papers_Independent_Extend50_P26", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P26.table_analytical_optima", "child": "QAlgorithms_Papers_Independent_Extend50_P26", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.corollary13", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P27.corollary15", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P27.corollary15", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.corollary24", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.corollary33", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.corollary36", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
@@ -97027,7 +97027,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.structure_constants_cycle_probability", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.support_testing_classical", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.uniform_biane_l1_convergence", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.uniform_central_character_expectation", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P34.uniform_central_character_expectation", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.uniform_rank_distinguishing_complexity", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.uniform_schur_and_word_count", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P34.unusual_probability", "child": "QAlgorithms_Papers_Independent_Extend50_P34", "via": ["solution", "statement"]}
@@ -97951,7 +97951,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.logarithmic_range_rate", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.logarithmic_stieltjes", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.potential_abel_rate", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.prescribed_rate", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.prescribed_rate", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.rate_characterization", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.rate_laplace_transform", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.sharpness_denominator", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}

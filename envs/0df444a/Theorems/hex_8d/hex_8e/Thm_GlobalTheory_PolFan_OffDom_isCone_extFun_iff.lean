@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_8e.Thm_GlobalTheory_PolFan_OffDom_isCone_extFun_iff
 -- name    : GlobalTheory.PolFan.OffDom.isCone_extFun_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:43:43.97465+00:00
 -- url     : https://prove2.me/theorems/8d8ef646-3ff8-59db-8eb6-09e0f26ad079

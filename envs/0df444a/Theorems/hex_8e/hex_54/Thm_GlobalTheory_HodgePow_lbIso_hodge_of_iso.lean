@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_54.Thm_GlobalTheory_HodgePow_lbIso_hodge_of_iso
 -- name    : GlobalTheory.HodgePow.lbIso_hodge_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:52.057512+00:00
 -- url     : https://prove2.me/theorems/8e54e369-ade4-500e-ae20-1e3a164d495f

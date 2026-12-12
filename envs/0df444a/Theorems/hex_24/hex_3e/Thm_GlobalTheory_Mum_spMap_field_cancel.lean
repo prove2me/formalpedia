@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_3e.Thm_GlobalTheory_Mum_spMap_field_cancel
 -- name    : GlobalTheory.Mum.spMap_field_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:00.728392+00:00
 -- url     : https://prove2.me/theorems/243e48c0-a52d-5cae-baa4-f4465d358de5

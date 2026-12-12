@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_eb.Thm_GlobalTheory_CechInv_pairCocycle_cocycle
 -- name    : GlobalTheory.CechInv.pairCocycle_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:10:08.481919+00:00
 -- url     : https://prove2.me/theorems/c9ebf12e-481b-56f7-91a6-974c76fc4f4c

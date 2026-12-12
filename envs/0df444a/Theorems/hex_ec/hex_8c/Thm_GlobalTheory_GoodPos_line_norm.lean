@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_8c.Thm_GlobalTheory_GoodPos_line_norm
 -- name    : GlobalTheory.GoodPos.line_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:06:12.702121+00:00
 -- url     : https://prove2.me/theorems/ec8cf5b5-bb3e-51d2-9a9d-4c1028ce6010

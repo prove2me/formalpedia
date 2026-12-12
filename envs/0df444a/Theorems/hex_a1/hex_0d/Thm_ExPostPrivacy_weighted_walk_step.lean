@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_0d.Thm_ExPostPrivacy_weighted_walk_step
 -- name    : ExPostPrivacy.weighted_walk_step
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:38:51.94031+00:00
 -- url     : https://prove2.me/theorems/a10def80-c8f4-50df-afbc-0c9cbbd6a5ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_83.Thm_DiscreteGroups_T1_G_Dcy_poly_vanish
 -- name    : DiscreteGroups.T1.G.Dcy.poly_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:04:53.645602+00:00
 -- url     : https://prove2.me/theorems/ae831fca-4ea4-5fe3-ba05-4afc7fb3a46e

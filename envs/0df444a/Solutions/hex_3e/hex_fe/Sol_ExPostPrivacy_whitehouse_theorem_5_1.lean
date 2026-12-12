@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.whitehouse_theorem_5_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:36:38.36546+00:00
 -- url     : https://prove2.me/submissions/1e6d64a2-2bff-4b9d-9aeb-b55025d6133f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_2f.hex_b8.Thm_ExPostPrivacy_selected_prefix_density
 import Theorems.hex_db.hex_a1.Thm_ExPostPrivacy_jump_hit_mass

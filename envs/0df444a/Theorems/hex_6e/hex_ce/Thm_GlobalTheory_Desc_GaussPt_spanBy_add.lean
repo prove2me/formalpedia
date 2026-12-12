@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ce.Thm_GlobalTheory_Desc_GaussPt_spanBy_add
 -- name    : GlobalTheory.Desc.GaussPt.spanBy_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:59:15.098319+00:00
 -- url     : https://prove2.me/theorems/6eceb3e2-59aa-5b49-b99a-39ccae28a230

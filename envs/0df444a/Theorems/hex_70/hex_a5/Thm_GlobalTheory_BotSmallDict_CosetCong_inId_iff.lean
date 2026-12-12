@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a5.Thm_GlobalTheory_BotSmallDict_CosetCong_inId_iff
 -- name    : GlobalTheory.BotSmallDict.CosetCong.inId_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:12:48.876763+00:00
 -- url     : https://prove2.me/theorems/70a5e805-c75e-52aa-a956-2c93d3a8f824

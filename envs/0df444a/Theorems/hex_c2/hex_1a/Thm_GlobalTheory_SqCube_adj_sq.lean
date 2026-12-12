@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_1a.Thm_GlobalTheory_SqCube_adj_sq
 -- name    : GlobalTheory.SqCube.adj_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:36.465922+00:00
 -- url     : https://prove2.me/theorems/c21a77b9-4725-5408-84f3-f06d47fc1446

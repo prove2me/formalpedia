@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_98.Thm_DiscreteGroups_T1_G_avgInt_holds
 -- name    : DiscreteGroups.T1.G.avgInt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:48:54.238723+00:00
 -- url     : https://prove2.me/theorems/b198ffb8-9a71-5e5f-a642-4e4422dcd464

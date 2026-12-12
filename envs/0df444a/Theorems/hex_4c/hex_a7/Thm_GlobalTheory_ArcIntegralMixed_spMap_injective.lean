@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a7.Thm_GlobalTheory_ArcIntegralMixed_spMap_injective
 -- name    : GlobalTheory.ArcIntegralMixed.spMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:08.883862+00:00
 -- url     : https://prove2.me/theorems/4ca79353-b5c4-54df-b93f-5be06a3d9329

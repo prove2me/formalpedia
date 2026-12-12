@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d6.Thm_ExPostPrivacy_whitehouse_proposition_B_1
 -- name    : ExPostPrivacy.whitehouse_proposition_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T03:56:25.552567+00:00
 -- url     : https://prove2.me/theorems/6ed6ddad-5f90-5409-b5db-5dbdbb2b3442

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_78.Thm_Formalism_MainNotions_NormalSetCounting_noVar_inj
 -- name    : Formalism.MainNotions.NormalSetCounting.noVar_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:03:14.566315+00:00
 -- url     : https://prove2.me/theorems/3e78a280-bd7f-537f-93a4-6ae007f2dcca

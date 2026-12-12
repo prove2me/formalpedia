@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f0.Thm_GlobalTheory_Mum_InvFun_app_res
 -- name    : GlobalTheory.Mum.InvFun.app_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:58.449803+00:00
 -- url     : https://prove2.me/theorems/8ff0150e-14a5-52ca-be09-753d8b6cbdcb

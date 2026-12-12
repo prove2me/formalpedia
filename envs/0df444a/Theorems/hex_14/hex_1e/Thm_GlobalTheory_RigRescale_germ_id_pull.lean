@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_1e.Thm_GlobalTheory_RigRescale_germ_id_pull
 -- name    : GlobalTheory.RigRescale.germ_id_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:08.302736+00:00
 -- url     : https://prove2.me/theorems/141e1220-5c74-5fa8-a4d1-126ddbbb1509

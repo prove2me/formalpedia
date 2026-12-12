@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_1e.Thm_GlobalTheory_FamTrace_TraceFwd_exists_red
 -- name    : GlobalTheory.FamTrace.TraceFwd.exists_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:17:37.287118+00:00
 -- url     : https://prove2.me/theorems/d91e0c74-1f6b-5af4-ba12-12a8e135ca71

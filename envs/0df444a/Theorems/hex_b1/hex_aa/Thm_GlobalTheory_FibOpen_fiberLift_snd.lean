@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_aa.Thm_GlobalTheory_FibOpen_fiberLift_snd
 -- name    : GlobalTheory.FibOpen.fiberLift_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:56.519274+00:00
 -- url     : https://prove2.me/theorems/b1aa7762-d605-5618-b3ce-ef90b5ed1d4c

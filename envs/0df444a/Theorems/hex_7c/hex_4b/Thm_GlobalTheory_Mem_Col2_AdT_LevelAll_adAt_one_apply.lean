@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_4b.Thm_GlobalTheory_Mem_Col2_AdT_LevelAll_adAt_one_apply
 -- name    : GlobalTheory.Mem.Col2.AdT.LevelAll.adAt_one_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:29.010342+00:00
 -- url     : https://prove2.me/theorems/7c4b3cbb-3909-58a3-8dcd-627abed8a5af

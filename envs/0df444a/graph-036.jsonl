@@ -308,7 +308,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P12.real_choi_reduction", "child": "QAlgorithms_Papers_Independent_Intake100_P12", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P12.single_use_transposition", "child": "QAlgorithms_Papers_Independent_Intake100_P12", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P12.transpose_learning_equivalence", "child": "QAlgorithms_Papers_Independent_Intake100_P12", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P13.corollary_8_2", "child": "QAlgorithms_Papers_Independent_Intake100_P13", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P13.corollary_8_2", "child": "QAlgorithms_Papers_Independent_Intake100_P13", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P13.lemma_4_5", "child": "QAlgorithms_Papers_Independent_Intake100_P13", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P13.proposition_4_1", "child": "QAlgorithms_Papers_Independent_Intake100_P13", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P13.proposition_4_13", "child": "QAlgorithms_Papers_Independent_Intake100_P13", "via": ["statement"]}
@@ -3685,7 +3685,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Next46.P23.gibbs_constrained_entropy", "child": "QAlgorithms_Papers_Independent_Support50_P21", "via": ["solution"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P23.gibbs_constrained_entropy", "child": "QAlgorithms_Papers_Independent_Support50_P23", "via": ["solution"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P23.gibbs_perturbation_bound", "child": "QAlgorithms_Papers_Independent_Next46_P23", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P23.golden_thompson_family", "child": "QAlgorithms_Papers_Independent_Next46_P23", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P23.golden_thompson_family", "child": "QAlgorithms_Papers_Independent_Next46_P23", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P23.grand_canonical_variational", "child": "QAlgorithms.Papers.Independent.Next46.P23.entropy_properties", "via": ["solution"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P23.grand_canonical_variational", "child": "QAlgorithms.Papers.Independent.Next46.P23.entropy_variational", "via": ["solution"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P23.grand_canonical_variational", "child": "QAlgorithms.Papers.Independent.Next46.P23.kms_iff_gibbs", "via": ["solution"]}
@@ -4960,7 +4960,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Support50.P12.corollary_3_4", "child": "QAlgorithms_Papers_Independent_Support50_P12", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Support50.P12.corollary_4_7", "child": "QAlgorithms_Papers_Independent_Support50_P12", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Support50.P12.corollary_6_10", "child": "QAlgorithms_Papers_Independent_Support50_P12", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Support50.P12.corollary_6_8", "child": "QAlgorithms_Papers_Independent_Support50_P12", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Support50.P12.corollary_6_8", "child": "QAlgorithms_Papers_Independent_Support50_P12", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Support50.P12.corollary_7_4", "child": "QAlgorithms_Papers_Independent_Support50_P12", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Support50.P12.corollary_8_2", "child": "QAlgorithms_Papers_Independent_Support50_P12", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Support50.P12.corollary_A_5", "child": "QAlgorithms_Papers_Independent_Support50_P12", "via": ["solution", "statement"]}

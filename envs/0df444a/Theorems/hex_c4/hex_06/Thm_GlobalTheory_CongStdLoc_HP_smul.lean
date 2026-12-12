@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_06.Thm_GlobalTheory_CongStdLoc_HP_smul
 -- name    : GlobalTheory.CongStdLoc.HP.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:28:49.833979+00:00
 -- url     : https://prove2.me/theorems/c40645ca-cf9a-505c-b4c6-e65670511c6e

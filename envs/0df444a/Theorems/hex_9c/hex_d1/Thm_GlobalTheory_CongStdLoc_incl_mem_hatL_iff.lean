@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_d1.Thm_GlobalTheory_CongStdLoc_incl_mem_hatL_iff
 -- name    : GlobalTheory.CongStdLoc.incl_mem_hatL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:28:39.192207+00:00
 -- url     : https://prove2.me/theorems/9cd1714c-371b-582e-bd7b-cf536a98dc79

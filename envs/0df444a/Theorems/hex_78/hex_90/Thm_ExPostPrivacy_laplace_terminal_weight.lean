@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_90.Thm_ExPostPrivacy_laplace_terminal_weight
 -- name    : ExPostPrivacy.laplace_terminal_weight
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:33:40.995704+00:00
 -- url     : https://prove2.me/theorems/7890085a-c82d-50ca-8783-bf03e32b94bb

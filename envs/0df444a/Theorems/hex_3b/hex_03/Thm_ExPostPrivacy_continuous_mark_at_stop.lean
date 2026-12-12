@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_03.Thm_ExPostPrivacy_continuous_mark_at_stop
 -- name    : ExPostPrivacy.continuous_mark_at_stop
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:40:53.430937+00:00
 -- url     : https://prove2.me/theorems/3b03d298-2e49-5783-842a-9cae24797f94

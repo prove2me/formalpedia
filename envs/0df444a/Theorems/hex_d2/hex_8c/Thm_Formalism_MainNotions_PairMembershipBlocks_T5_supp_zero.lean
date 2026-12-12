@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8c.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_supp_zero
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.supp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:25.752582+00:00
 -- url     : https://prove2.me/theorems/d28ce74b-142a-5547-bcaf-0e8c958fdd2f

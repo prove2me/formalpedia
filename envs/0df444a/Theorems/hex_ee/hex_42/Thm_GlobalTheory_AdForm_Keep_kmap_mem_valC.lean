@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_42.Thm_GlobalTheory_AdForm_Keep_kmap_mem_valC
 -- name    : GlobalTheory.AdForm.Keep.kmap_mem_valC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:13:43.739727+00:00
 -- url     : https://prove2.me/theorems/ee42b30e-e50a-5b87-b733-3a9f0bbff440

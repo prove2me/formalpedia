@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_28.Thm_Formalism_L2_Col_kerEquivC_tw
 -- name    : Formalism.L2.Col.kerEquivC_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:17:51.780013+00:00
 -- url     : https://prove2.me/theorems/712891a8-437a-5dc7-a54a-102633458572

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_bc.Thm_GlobalTheory_BigOn_Exp_TwConj_LevAt_fin_mul
 -- name    : GlobalTheory.BigOn.Exp.TwConj.LevAt.fin_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:37.357119+00:00
 -- url     : https://prove2.me/theorems/d8bca029-3137-5a70-b1d8-4438c8754c29

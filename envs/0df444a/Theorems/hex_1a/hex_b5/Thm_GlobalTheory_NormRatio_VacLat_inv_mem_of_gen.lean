@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b5.Thm_GlobalTheory_NormRatio_VacLat_inv_mem_of_gen
 -- name    : GlobalTheory.NormRatio.VacLat.inv_mem_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:31.004733+00:00
 -- url     : https://prove2.me/theorems/1ab5773a-4c76-5fd4-92f8-df5014bd2d3e

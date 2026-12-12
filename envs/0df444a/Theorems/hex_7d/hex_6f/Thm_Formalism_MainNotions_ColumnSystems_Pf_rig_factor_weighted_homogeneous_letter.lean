@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_6f.Thm_Formalism_MainNotions_ColumnSystems_Pf_rig_factor_weighted_homogeneous_letter
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.rig_factor_weighted_homogeneous_letter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:54:32.713637+00:00
 -- url     : https://prove2.me/theorems/7d6f2425-a218-5504-b0ac-150636255984

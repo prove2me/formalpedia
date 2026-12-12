@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_7c.Thm_GlobalTheory_BesPair_besz_pairings
 -- name    : GlobalTheory.BesPair.besz_pairings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:33:05.051071+00:00
 -- url     : https://prove2.me/theorems/8b7c761a-ab88-5bc6-ae03-fdfafd240224

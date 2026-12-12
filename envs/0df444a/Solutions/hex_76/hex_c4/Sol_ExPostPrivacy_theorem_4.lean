@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.theorem_4
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:28:01.602088+00:00
 -- url     : https://prove2.me/submissions/9256bbe6-1d52-4a2b-b708-007b28484361
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_19.hex_27.Thm_ExPostPrivacy_lemma_4_1
 import Theorems.hex_17.hex_bd.Thm_ExPostPrivacy_likelihood

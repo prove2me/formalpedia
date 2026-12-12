@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ea.Thm_GlobalTheory_Mum_LawDesc_pt_unique
 -- name    : GlobalTheory.Mum.LawDesc.pt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:24:00.380235+00:00
 -- url     : https://prove2.me/theorems/31eac9cd-8fae-5c07-b2ca-a5c519d535e8

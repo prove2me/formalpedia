@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_76.Thm_ExPostPrivacy_anytime
 -- name    : ExPostPrivacy.anytime
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:08:11.304785+00:00
 -- url     : https://prove2.me/theorems/6676ffb2-5338-5531-be85-51d99c639072

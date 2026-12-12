@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_fa.Thm_GlobalTheory_TwistAV_const_fst
 -- name    : GlobalTheory.TwistAV.const_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:10:03.103757+00:00
 -- url     : https://prove2.me/theorems/aefa6a11-a4b8-5a0b-a02f-2b3755bcf64e

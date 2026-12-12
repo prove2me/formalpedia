@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_22.Thm_GlobalTheory_EvZeroUniqOfHyp_schr_mem_schA
 -- name    : GlobalTheory.EvZeroUniqOfHyp.schr_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:05:37.126546+00:00
 -- url     : https://prove2.me/theorems/cc22e4c9-de17-5a8e-ad6f-f7d0b7335494

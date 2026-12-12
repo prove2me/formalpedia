@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_53.Thm_GlobalTheory_ApproxZero_val_lt_one_le
 -- name    : GlobalTheory.ApproxZero.val_lt_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:24:06.316604+00:00
 -- url     : https://prove2.me/theorems/c55382af-b070-52fc-afa0-c2f48d052ef9

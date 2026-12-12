@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d4.Thm_GlobalTheory_Mum_FactorAdd_comp_psum
 -- name    : GlobalTheory.Mum.FactorAdd.comp_psum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:50.063324+00:00
 -- url     : https://prove2.me/theorems/f9d4d929-6e7e-5fce-8bd5-795bf2ad2660

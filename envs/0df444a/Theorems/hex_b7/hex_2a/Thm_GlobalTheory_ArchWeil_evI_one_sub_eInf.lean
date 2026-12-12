@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2a.Thm_GlobalTheory_ArchWeil_evI_one_sub_eInf
 -- name    : GlobalTheory.ArchWeil.evI_one_sub_eInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:31.739901+00:00
 -- url     : https://prove2.me/theorems/b72a0c63-933d-5c4b-a354-a527b76fa447

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_61.Thm_GlobalTheory_GeomConnDesc_flat_spec_field
 -- name    : GlobalTheory.GeomConnDesc.flat_spec_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:08.026855+00:00
 -- url     : https://prove2.me/theorems/cb61957e-5043-5984-88d1-a9edc795001b

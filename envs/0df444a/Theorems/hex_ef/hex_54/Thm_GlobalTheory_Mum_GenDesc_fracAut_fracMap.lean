@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_54.Thm_GlobalTheory_Mum_GenDesc_fracAut_fracMap
 -- name    : GlobalTheory.Mum.GenDesc.fracAut_fracMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:59:21.059102+00:00
 -- url     : https://prove2.me/theorems/ef5477b1-17d4-55ab-85b9-ce9ade0ca332

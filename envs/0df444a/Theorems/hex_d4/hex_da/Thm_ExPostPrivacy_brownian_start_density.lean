@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_da.Thm_ExPostPrivacy_brownian_start_density
 -- name    : ExPostPrivacy.brownian_start_density
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:38:52.016276+00:00
 -- url     : https://prove2.me/theorems/d4da956f-a247-5f81-8aa1-b5502ec0ee8b

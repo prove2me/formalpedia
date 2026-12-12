@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_88.Thm_GlobalTheory_BesPair_pr_zero
 -- name    : GlobalTheory.BesPair.pr_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:04.309904+00:00
 -- url     : https://prove2.me/theorems/7888b1e5-edce-532f-89a1-da87b7c80264

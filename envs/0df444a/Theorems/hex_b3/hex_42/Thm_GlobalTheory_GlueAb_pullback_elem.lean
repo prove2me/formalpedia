@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_42.Thm_GlobalTheory_GlueAb_pullback_elem
 -- name    : GlobalTheory.GlueAb.pullback_elem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:03.414351+00:00
 -- url     : https://prove2.me/theorems/b3425206-7c3f-5e84-a797-620a45a02641

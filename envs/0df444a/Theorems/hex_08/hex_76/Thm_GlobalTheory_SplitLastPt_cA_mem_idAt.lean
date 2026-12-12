@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_76.Thm_GlobalTheory_SplitLastPt_cA_mem_idAt
 -- name    : GlobalTheory.SplitLastPt.cA_mem_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:42.235578+00:00
 -- url     : https://prove2.me/theorems/08763563-4319-5f38-bf7d-8f2ab33442f0

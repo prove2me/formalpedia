@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_0b.Thm_P2M_GlobalTheory_CompanionTheory_EGlue_TensorOne_ap__zero_0026be69361e
 -- name    : P2M_GlobalTheory_CompanionTheory_EGlue_TensorOne_ap__zero_0026be69361e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:09:19.021784+00:00
 -- url     : https://prove2.me/theorems/250b05e7-2f75-51b3-af7c-0df7c0fffc38

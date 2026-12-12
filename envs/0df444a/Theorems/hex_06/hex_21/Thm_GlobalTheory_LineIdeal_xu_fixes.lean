@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_21.Thm_GlobalTheory_LineIdeal_xu_fixes
 -- name    : GlobalTheory.LineIdeal.xu_fixes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:49.092676+00:00
 -- url     : https://prove2.me/theorems/0621b7b6-a71e-5edd-90fb-ef2835ebc924

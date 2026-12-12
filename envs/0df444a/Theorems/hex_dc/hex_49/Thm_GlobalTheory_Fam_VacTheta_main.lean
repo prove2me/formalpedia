@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_49.Thm_GlobalTheory_Fam_VacTheta_main
 -- name    : GlobalTheory.Fam.VacTheta.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:45:46.343587+00:00
 -- url     : https://prove2.me/theorems/dc49a50f-f274-5c39-b27b-adc12e0312f1

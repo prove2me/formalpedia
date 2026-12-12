@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_15.Thm_P2M_GlobalTheory_VecProd_hO_zero__41ac8e99794f
 -- name    : P2M_GlobalTheory_VecProd_hO_zero__41ac8e99794f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:50.289553+00:00
 -- url     : https://prove2.me/theorems/871537ca-975c-5051-aee7-e3c27f719b00

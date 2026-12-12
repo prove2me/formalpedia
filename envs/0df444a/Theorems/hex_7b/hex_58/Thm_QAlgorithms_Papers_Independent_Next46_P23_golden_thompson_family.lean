@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_58.Thm_QAlgorithms_Papers_Independent_Next46_P23_golden_thompson_family
 -- name    : QAlgorithms.Papers.Independent.Next46.P23.golden_thompson_family
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T18:49:21.495488+00:00
 -- url     : https://prove2.me/theorems/7b58ed48-e8c5-4499-810b-ef377d2fc68d

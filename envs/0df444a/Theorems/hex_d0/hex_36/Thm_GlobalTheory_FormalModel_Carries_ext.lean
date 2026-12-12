@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_36.Thm_GlobalTheory_FormalModel_Carries_ext
 -- name    : GlobalTheory.FormalModel.Carries.ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:18.889675+00:00
 -- url     : https://prove2.me/theorems/d0361d8c-ed71-5a07-aa51-e702eeac1b50

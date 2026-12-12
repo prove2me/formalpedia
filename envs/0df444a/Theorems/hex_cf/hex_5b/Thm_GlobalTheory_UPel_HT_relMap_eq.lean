@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_5b.Thm_GlobalTheory_UPel_HT_relMap_eq
 -- name    : GlobalTheory.UPel.HT.relMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:53:00.538399+00:00
 -- url     : https://prove2.me/theorems/cf5b3835-040e-55db-9600-c605f4823e9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c3.Thm_GlobalTheory_PullDegUniq_nonempty_isPullDeg_cancel
 -- name    : GlobalTheory.PullDegUniq.nonempty_isPullDeg_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:09:37.623482+00:00
 -- url     : https://prove2.me/theorems/08c37a8b-5cda-504a-a986-9a24386b0209

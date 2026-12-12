@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_21.Thm_Formalism_MainNotions_Proposition5Numerics_toKK_support
 -- name    : Formalism.MainNotions.Proposition5Numerics.toKK_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:14:33.884911+00:00
 -- url     : https://prove2.me/theorems/fb21bde9-3427-587f-abb2-1cd822d4ef5c

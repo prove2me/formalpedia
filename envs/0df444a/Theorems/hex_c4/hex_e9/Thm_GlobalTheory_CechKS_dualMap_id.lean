@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e9.Thm_GlobalTheory_CechKS_dualMap_id
 -- name    : GlobalTheory.CechKS.dualMap_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:38:45.592293+00:00
 -- url     : https://prove2.me/theorems/c4e9462d-b96e-551f-b227-ca63978bf329

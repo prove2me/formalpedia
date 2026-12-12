@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_47.Thm_GlobalTheory_Poinc_Sep_Frames_gm_top_eq
 -- name    : GlobalTheory.Poinc.Sep.Frames.gm_top_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:57:50.330005+00:00
 -- url     : https://prove2.me/theorems/814726d7-a616-5ec1-ad12-7dc22efd77d2

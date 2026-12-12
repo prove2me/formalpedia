@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_33.Thm_GlobalTheory_MiTop_Scale_Glue_eq_sec_add
 -- name    : GlobalTheory.MiTop.Scale.Glue.eq_sec_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:19:52.055078+00:00
 -- url     : https://prove2.me/theorems/bc330b6a-a0b6-52e9-ad20-5d1f4a1bd8d6

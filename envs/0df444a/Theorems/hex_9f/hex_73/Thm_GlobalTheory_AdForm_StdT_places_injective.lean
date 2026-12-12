@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_73.Thm_GlobalTheory_AdForm_StdT_places_injective
 -- name    : GlobalTheory.AdForm.StdT.places_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:11:27.22536+00:00
 -- url     : https://prove2.me/theorems/9f735430-e8af-5d2b-965f-b26a612ae1cc

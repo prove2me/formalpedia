@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_48.Thm_Formalism_MainNotions_Proposition5Numerics_DdG_fr_lt
 -- name    : Formalism.MainNotions.Proposition5Numerics.DdG.fr_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:08:52.04948+00:00
 -- url     : https://prove2.me/theorems/4048b16c-b45e-5f83-9dc9-e57d91c45d58

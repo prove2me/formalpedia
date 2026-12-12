@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7b.Thm_GlobalTheory_Mem_Col2_StdModel_stdKer_iff
 -- name    : GlobalTheory.Mem.Col2.StdModel.stdKer_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:31.647978+00:00
 -- url     : https://prove2.me/theorems/167bca5e-ec39-5087-86ab-eda3435e665c

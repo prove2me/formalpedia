@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9c.Thm_GlobalTheory_TopVol_TwistPlaces_sel_under
 -- name    : GlobalTheory.TopVol.TwistPlaces.sel_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:12:29.431789+00:00
 -- url     : https://prove2.me/theorems/519c18c5-283f-56c0-988a-7f84330629b3

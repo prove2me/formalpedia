@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_ea.Thm_GlobalTheory_CentTorus_AdelicSplit_tmap_tmul
 -- name    : GlobalTheory.CentTorus.AdelicSplit.tmap_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:01.789525+00:00
 -- url     : https://prove2.me/theorems/61eab8c7-bfca-5d82-a6e2-e22d60dadc2a

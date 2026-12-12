@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e6.Thm_ExPostPrivacy_lemma_6_2
 -- name    : ExPostPrivacy.lemma_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:08:30.295334+00:00
 -- url     : https://prove2.me/theorems/6ae6feb2-dceb-59d3-9ee2-c1871969eaf1

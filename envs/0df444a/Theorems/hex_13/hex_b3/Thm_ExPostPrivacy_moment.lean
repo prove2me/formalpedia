@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b3.Thm_ExPostPrivacy_moment
 -- name    : ExPostPrivacy.moment
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:07:49.544494+00:00
 -- url     : https://prove2.me/theorems/13b3c197-d711-59cd-9b1e-c1dbc8c9dc30

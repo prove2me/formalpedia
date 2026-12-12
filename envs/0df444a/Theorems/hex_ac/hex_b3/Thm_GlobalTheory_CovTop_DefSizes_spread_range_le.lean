@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b3.Thm_GlobalTheory_CovTop_DefSizes_spread_range_le
 -- name    : GlobalTheory.CovTop.DefSizes.spread_range_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:11:50.783906+00:00
 -- url     : https://prove2.me/theorems/acb3ea8b-2844-5b3b-8464-721f65f63d7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ef.Thm_GlobalTheory_TupleBundle_resG_resG
 -- name    : GlobalTheory.TupleBundle.resG_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:22.200378+00:00
 -- url     : https://prove2.me/theorems/5eefe469-d8d4-50d8-bf24-d08696faacba

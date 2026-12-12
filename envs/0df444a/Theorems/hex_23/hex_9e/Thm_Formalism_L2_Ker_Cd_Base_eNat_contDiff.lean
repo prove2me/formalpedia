@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_9e.Thm_Formalism_L2_Ker_Cd_Base_eNat_contDiff
 -- name    : Formalism.L2.Ker.Cd.Base.eNat_contDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:18:29.51554+00:00
 -- url     : https://prove2.me/theorems/239e493b-d71c-560e-95cb-aea7252967bf

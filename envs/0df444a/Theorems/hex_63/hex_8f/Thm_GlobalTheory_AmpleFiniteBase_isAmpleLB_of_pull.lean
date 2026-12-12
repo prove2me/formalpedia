@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_8f.Thm_GlobalTheory_AmpleFiniteBase_isAmpleLB_of_pull
 -- name    : GlobalTheory.AmpleFiniteBase.isAmpleLB_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:24.718041+00:00
 -- url     : https://prove2.me/theorems/638fc2cf-1f01-5ad9-8bb8-8dc1238adbe0

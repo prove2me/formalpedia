@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_44.Thm_GlobalTheory_VecProd_isHalf_add_iff
 -- name    : GlobalTheory.VecProd.isHalf_add_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:54.325628+00:00
 -- url     : https://prove2.me/theorems/9b44f9a2-4229-5c71-8a16-d1ff0d80e348

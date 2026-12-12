@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_11.Thm_Ning2026AFK_afk_fails_6
 -- name    : Ning2026AFK.afk_fails_6
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:14:46.742791+00:00
 -- url     : https://prove2.me/theorems/d7117c84-e769-5587-93c0-bef46eed7fa6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_5c.Thm_GlobalTheory_PolFan_TameZ_toReal_mem_psdCone_int
 -- name    : GlobalTheory.PolFan.TameZ.toReal_mem_psdCone_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:15.831482+00:00
 -- url     : https://prove2.me/theorems/4c5c2a26-ede5-5d73-bb63-a3fd7238205e

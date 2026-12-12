@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_76.Thm_GlobalTheory_Mum_Two_lin_of_endU
 -- name    : GlobalTheory.Mum.Two.lin_of_endU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:36.780167+00:00
 -- url     : https://prove2.me/theorems/2976d299-f6b7-5cdd-bb4d-424c679b0b7b

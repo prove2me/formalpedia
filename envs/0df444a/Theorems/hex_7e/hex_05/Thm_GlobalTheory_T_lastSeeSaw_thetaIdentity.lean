@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_05.Thm_GlobalTheory_T_lastSeeSaw_thetaIdentity
 -- name    : GlobalTheory.T.lastSeeSaw_thetaIdentity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:09:45.838744+00:00
 -- url     : https://prove2.me/theorems/7e05ef26-db31-5b0e-8a4a-952d3b162045

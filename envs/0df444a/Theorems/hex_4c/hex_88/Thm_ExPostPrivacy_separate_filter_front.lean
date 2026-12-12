@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_88.Thm_ExPostPrivacy_separate_filter_front
 -- name    : ExPostPrivacy.separate_filter_front
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:31:08.946819+00:00
 -- url     : https://prove2.me/theorems/4c881c74-eabf-520d-b137-78fa47d113ff

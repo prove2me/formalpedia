@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_dc.Thm_GlobalTheory_lbIso_of_generic_normal_local
 -- name    : GlobalTheory.lbIso_of_generic_normal_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:10:21.244561+00:00
 -- url     : https://prove2.me/theorems/25dc4222-edc4-521d-b294-64c78a649d46

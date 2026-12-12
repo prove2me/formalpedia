@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_7c.Thm_GlobalTheory_SplitLineSim_pr_cA_xi_int
 -- name    : GlobalTheory.SplitLineSim.pr_cA_xi_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:44:49.412699+00:00
 -- url     : https://prove2.me/theorems/ff7ca197-1886-5e87-a385-18feb5979b23

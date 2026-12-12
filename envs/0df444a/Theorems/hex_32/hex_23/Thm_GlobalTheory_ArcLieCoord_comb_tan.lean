@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_23.Thm_GlobalTheory_ArcLieCoord_comb_tan
 -- name    : GlobalTheory.ArcLieCoord.comb_tan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:43.48736+00:00
 -- url     : https://prove2.me/theorems/3223e386-bb42-59b3-aa41-a8fca9f2ec3b

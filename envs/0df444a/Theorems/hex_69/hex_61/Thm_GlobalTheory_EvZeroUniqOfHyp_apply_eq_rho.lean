@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_61.Thm_GlobalTheory_EvZeroUniqOfHyp_apply_eq_rho
 -- name    : GlobalTheory.EvZeroUniqOfHyp.apply_eq_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:12:59.695554+00:00
 -- url     : https://prove2.me/theorems/696106fa-bce3-53c5-988f-7615fb4e1288

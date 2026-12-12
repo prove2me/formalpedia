@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b9.Thm_GlobalTheory_FramesDet_det_congAt
 -- name    : GlobalTheory.FramesDet.det_congAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:08.186023+00:00
 -- url     : https://prove2.me/theorems/abb99efc-15bb-5a54-a4d1-507ec70c57bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_e4.Thm_GlobalTheory_AdForm_VacSplit_inter_ne_zero
 -- name    : GlobalTheory.AdForm.VacSplit.inter_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:24:11.400418+00:00
 -- url     : https://prove2.me/theorems/8de4f8ad-f44f-5b5c-b8a3-f6ace2833f09

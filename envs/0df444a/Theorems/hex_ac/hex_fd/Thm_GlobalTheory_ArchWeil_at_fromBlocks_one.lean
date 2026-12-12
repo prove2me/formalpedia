@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fd.Thm_GlobalTheory_ArchWeil_at_fromBlocks_one
 -- name    : GlobalTheory.ArchWeil.at_fromBlocks_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:24:24.26205+00:00
 -- url     : https://prove2.me/theorems/acfd98cc-d277-5517-b797-7fbd5223fb71

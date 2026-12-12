@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ff.Thm_GlobalTheory_CovTop_VolUp_MassUp_exists_lift
 -- name    : GlobalTheory.CovTop.VolUp.MassUp.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:56.067462+00:00
 -- url     : https://prove2.me/theorems/7dff2dde-ecbb-5e69-a10f-b5dccb4dc6c3

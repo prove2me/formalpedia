@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d3.Thm_GlobalTheory_RefSum_DivWt_le_PP
 -- name    : GlobalTheory.RefSum.DivWt.le_PP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:44:46.816213+00:00
 -- url     : https://prove2.me/theorems/ccd3e8a8-ebde-5513-8630-9d4e4ef33e8b

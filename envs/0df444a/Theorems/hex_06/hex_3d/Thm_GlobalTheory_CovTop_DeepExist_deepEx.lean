@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3d.Thm_GlobalTheory_CovTop_DeepExist_deepEx
 -- name    : GlobalTheory.CovTop.DeepExist.deepEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:09:31.145921+00:00
 -- url     : https://prove2.me/theorems/063dd8eb-d926-5919-b6b0-cd60c888bf90

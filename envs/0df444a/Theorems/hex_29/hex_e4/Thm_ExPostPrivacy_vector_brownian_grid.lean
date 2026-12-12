@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e4.Thm_ExPostPrivacy_vector_brownian_grid
 -- name    : ExPostPrivacy.vector_brownian_grid
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:32:51.945873+00:00
 -- url     : https://prove2.me/theorems/29e44cb3-3309-56c2-91ee-5fbd647dda62

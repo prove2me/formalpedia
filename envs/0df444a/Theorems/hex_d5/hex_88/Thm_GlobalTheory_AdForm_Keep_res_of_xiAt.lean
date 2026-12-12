@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_88.Thm_GlobalTheory_AdForm_Keep_res_of_xiAt
 -- name    : GlobalTheory.AdForm.Keep.res_of_xiAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:45.246421+00:00
 -- url     : https://prove2.me/theorems/d58879bb-eb44-530f-9385-acf127148095

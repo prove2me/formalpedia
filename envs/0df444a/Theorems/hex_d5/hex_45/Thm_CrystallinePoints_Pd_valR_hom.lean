@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_45.Thm_CrystallinePoints_Pd_valR_hom
 -- name    : CrystallinePoints.Pd.valR_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:20:05.487942+00:00
 -- url     : https://prove2.me/theorems/d545c394-2aa6-5bfe-aacb-1935425a13ce

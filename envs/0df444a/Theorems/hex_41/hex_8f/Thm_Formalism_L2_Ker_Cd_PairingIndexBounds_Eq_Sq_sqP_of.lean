@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8f.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Sq_sqP_of
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Sq.sqP_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:02.787917+00:00
 -- url     : https://prove2.me/theorems/418f8dd4-c73e-58df-9c01-28c5737e0e5a

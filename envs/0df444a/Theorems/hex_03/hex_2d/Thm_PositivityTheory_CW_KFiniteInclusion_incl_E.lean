@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2d.Thm_PositivityTheory_CW_KFiniteInclusion_incl_E
 -- name    : PositivityTheory.CW.KFiniteInclusion.incl_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:55.434203+00:00
 -- url     : https://prove2.me/theorems/032da446-6f4e-5968-93dc-fee80f9c6ee0

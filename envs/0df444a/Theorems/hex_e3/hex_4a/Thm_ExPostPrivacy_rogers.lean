@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_4a.Thm_ExPostPrivacy_rogers
 -- name    : ExPostPrivacy.rogers
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:09:00.486844+00:00
 -- url     : https://prove2.me/theorems/e34a185a-9723-55db-a629-9839fa409cc3

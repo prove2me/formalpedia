@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_16.Thm_GlobalTheory_Mum_lbIso_pull_pull_comp
 -- name    : GlobalTheory.Mum.lbIso_pull_pull_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:46.736092+00:00
 -- url     : https://prove2.me/theorems/e416ac71-3bd7-5576-94bc-97a1c5febb22

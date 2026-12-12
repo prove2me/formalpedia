@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_41.Thm_Formalism_MainNotions_Proposition5Numerics_homComp_rename
 -- name    : Formalism.MainNotions.Proposition5Numerics.homComp_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:45:40.871582+00:00
 -- url     : https://prove2.me/theorems/f9417184-7a9a-5ac1-be7e-0891aa199643

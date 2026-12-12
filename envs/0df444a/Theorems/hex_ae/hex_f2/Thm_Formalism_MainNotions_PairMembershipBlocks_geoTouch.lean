@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f2.Thm_Formalism_MainNotions_PairMembershipBlocks_geoTouch
 -- name    : Formalism.MainNotions.PairMembershipBlocks.geoTouch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:08.481433+00:00
 -- url     : https://prove2.me/theorems/aef28423-63be-54de-897f-625605e6d983

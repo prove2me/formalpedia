@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ba.Thm_GlobalTheory_TopLevQ_suppAt_conj
 -- name    : GlobalTheory.TopLevQ.suppAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:28.197534+00:00
 -- url     : https://prove2.me/theorems/4dbadca6-66fa-5419-88ba-32850d8301e6

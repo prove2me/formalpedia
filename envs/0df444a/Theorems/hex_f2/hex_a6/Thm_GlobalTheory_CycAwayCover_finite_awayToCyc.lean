@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a6.Thm_GlobalTheory_CycAwayCover_finite_awayToCyc
 -- name    : GlobalTheory.CycAwayCover.finite_awayToCyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:17.179979+00:00
 -- url     : https://prove2.me/theorems/f2a6e911-b2d1-5ea9-9a5c-cc25441b55ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_bb.Thm_Formalism_MainNotions_Proposition5Numerics_val_of_pre
 -- name    : Formalism.MainNotions.Proposition5Numerics.val_of_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:58.215167+00:00
 -- url     : https://prove2.me/theorems/8cbbf50a-c8f4-5043-aba9-eb529aaff2f8

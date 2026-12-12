@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_fd.Thm_ExPostPrivacy_laplace_test_mass
 -- name    : ExPostPrivacy.laplace_test_mass
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:36:15.275914+00:00
 -- url     : https://prove2.me/theorems/46fd90f5-0f3c-5db5-b528-076c29ef30ce

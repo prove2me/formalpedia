@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d1.Thm_GlobalTheory_FibOpen_fiber_condition
 -- name    : GlobalTheory.FibOpen.fiber_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:52.78825+00:00
 -- url     : https://prove2.me/theorems/26d12840-a514-5db4-b04e-a56340a98980

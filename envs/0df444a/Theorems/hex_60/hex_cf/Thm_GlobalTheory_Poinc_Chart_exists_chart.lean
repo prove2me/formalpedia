@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_cf.Thm_GlobalTheory_Poinc_Chart_exists_chart
 -- name    : GlobalTheory.Poinc.Chart.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:51:39.87349+00:00
 -- url     : https://prove2.me/theorems/60cfcbe1-f7fa-59cf-9784-5b7a1823d42d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b1.Thm_GlobalTheory_ThetaNormal_exists_theta_of_flat
 -- name    : GlobalTheory.ThetaNormal.exists_theta_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:07.496531+00:00
 -- url     : https://prove2.me/theorems/77b15983-dfc5-5e50-85aa-830b52607d17

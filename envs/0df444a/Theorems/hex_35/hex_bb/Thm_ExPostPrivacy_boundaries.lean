@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_bb.Thm_ExPostPrivacy_boundaries
 -- name    : ExPostPrivacy.boundaries
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:01:43.676157+00:00
 -- url     : https://prove2.me/theorems/35bb4822-0210-58c8-96f7-8888b4e0ab97

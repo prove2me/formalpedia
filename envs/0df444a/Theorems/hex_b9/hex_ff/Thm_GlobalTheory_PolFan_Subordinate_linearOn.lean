@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ff.Thm_GlobalTheory_PolFan_Subordinate_linearOn
 -- name    : GlobalTheory.PolFan.Subordinate.linearOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:18.560364+00:00
 -- url     : https://prove2.me/theorems/b9ff36eb-0e10-56bb-8b92-66fdb13b94cc

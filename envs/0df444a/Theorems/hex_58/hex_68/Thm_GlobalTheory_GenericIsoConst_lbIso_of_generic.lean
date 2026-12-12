@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_68.Thm_GlobalTheory_GenericIsoConst_lbIso_of_generic
 -- name    : GlobalTheory.GenericIsoConst.lbIso_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:10.915533+00:00
 -- url     : https://prove2.me/theorems/586816bd-acac-5e84-a367-5529aba2dc73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_a0.Thm_GlobalTheory_Poinc_Sep_ConjPt_comp_transl
 -- name    : GlobalTheory.Poinc.Sep.ConjPt.comp_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:54.88721+00:00
 -- url     : https://prove2.me/theorems/eda046b1-6753-55a3-9aa1-b33f1b862d8b

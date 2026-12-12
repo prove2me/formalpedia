@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5d.Thm_GlobalTheory_TwistCompare_exists_char_of_cub
 -- name    : GlobalTheory.TwistCompare.exists_char_of_cub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:12:37.120145+00:00
 -- url     : https://prove2.me/theorems/ce5dd120-516c-5afc-a3fd-f32423795b46

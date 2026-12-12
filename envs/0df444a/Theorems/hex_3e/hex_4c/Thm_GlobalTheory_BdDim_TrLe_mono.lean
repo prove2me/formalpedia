@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4c.Thm_GlobalTheory_BdDim_TrLe_mono
 -- name    : GlobalTheory.BdDim.TrLe.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:37.957743+00:00
 -- url     : https://prove2.me/theorems/3e4c2355-2c03-56ee-9110-b8f32cfee941

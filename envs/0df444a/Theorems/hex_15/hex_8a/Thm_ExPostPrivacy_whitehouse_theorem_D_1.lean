@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_8a.Thm_ExPostPrivacy_whitehouse_theorem_D_1
 -- name    : ExPostPrivacy.whitehouse_theorem_D_1
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T03:58:45.766617+00:00
 -- url     : https://prove2.me/theorems/158a024b-313e-5c7b-8edf-3bc5c774998c

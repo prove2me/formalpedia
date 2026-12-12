@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_69.Thm_Formalism_MainNotions_PairMembershipBlocks_T5_algHom_mem_supported
 -- name    : Formalism.MainNotions.PairMembershipBlocks.T5.algHom_mem_supported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:30.565787+00:00
 -- url     : https://prove2.me/theorems/a36938f1-c278-5e68-86e9-973517add1c4

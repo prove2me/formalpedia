@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_33.Thm_GlobalTheory_FramesDet_det_seamGL
 -- name    : GlobalTheory.FramesDet.det_seamGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:11.140653+00:00
 -- url     : https://prove2.me/theorems/ed3349e9-6b96-504b-a25a-b85566e92e68

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.predictable_concentration
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:38:21.048238+00:00
 -- url     : https://prove2.me/submissions/fcea2dd2-aed7-4939-a4de-b546e845048a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_fb.hex_70.Thm_ExPostPrivacy_compensated_filter
 import Definitions.hex_e9.hex_87.Def_ExPostPrivacy_Filters

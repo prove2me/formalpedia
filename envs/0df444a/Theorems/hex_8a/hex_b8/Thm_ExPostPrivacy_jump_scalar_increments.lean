@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b8.Thm_ExPostPrivacy_jump_scalar_increments
 -- name    : ExPostPrivacy.jump_scalar_increments
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:38:24.972769+00:00
 -- url     : https://prove2.me/theorems/8ab85f1f-d038-5fcb-9ce2-1d0412e9f387

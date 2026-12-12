@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_8c.Thm_ExPostPrivacy_adaptive_bridge_step
 -- name    : ExPostPrivacy.adaptive_bridge_step
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:38:51.771039+00:00
 -- url     : https://prove2.me/theorems/8a8c12b1-4c79-58c3-9f3f-37c4e391c256

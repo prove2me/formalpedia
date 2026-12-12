@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_1c.Thm_GlobalTheory_Poinc_exists_eq_div_of_mem_O_affine
 -- name    : GlobalTheory.Poinc.exists_eq_div_of_mem_O_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:19:31.449663+00:00
 -- url     : https://prove2.me/theorems/a41cd4ac-5256-5524-b6ab-b71111b4121b

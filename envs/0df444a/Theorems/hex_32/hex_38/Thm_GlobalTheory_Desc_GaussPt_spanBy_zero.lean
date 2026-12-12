@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_38.Thm_GlobalTheory_Desc_GaussPt_spanBy_zero
 -- name    : GlobalTheory.Desc.GaussPt.spanBy_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:09:45.929662+00:00
 -- url     : https://prove2.me/theorems/32383c18-a1ff-59f8-b6ba-01c758934cdd

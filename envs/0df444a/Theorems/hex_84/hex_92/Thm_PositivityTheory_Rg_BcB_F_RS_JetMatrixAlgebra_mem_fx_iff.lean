@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_92.Thm_PositivityTheory_Rg_BcB_F_RS_JetMatrixAlgebra_mem_fx_iff
 -- name    : PositivityTheory.Rg.BcB.F.RS.JetMatrixAlgebra.mem_fx_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:04:05.040594+00:00
 -- url     : https://prove2.me/theorems/84926c62-069a-598f-a602-da361b841cb9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_cf.Thm_Formalism_L2_Ker_Cd_Base_th_U
 -- name    : Formalism.L2.Ker.Cd.Base.th_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:06:53.979301+00:00
 -- url     : https://prove2.me/theorems/fccfe2f8-7349-5b8e-8317-9925a42f5f8a

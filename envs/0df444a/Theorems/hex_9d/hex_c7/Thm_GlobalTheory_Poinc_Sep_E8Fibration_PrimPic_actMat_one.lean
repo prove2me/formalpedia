@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c7.Thm_GlobalTheory_Poinc_Sep_E8Fibration_PrimPic_actMat_one
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.actMat_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:46.987025+00:00
 -- url     : https://prove2.me/theorems/9dc765a9-839d-54c2-bf97-ba2c14f4de70

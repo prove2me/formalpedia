@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ed.Thm_ExPostPrivacy_eq_2
 -- name    : ExPostPrivacy.eq_2
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:07:36.884367+00:00
 -- url     : https://prove2.me/theorems/6ced5a4f-0f1b-5468-932d-968024a8dec5

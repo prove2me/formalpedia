@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_fd.Thm_Formalism_MainNotions_NormalSetCounting_plVar_inj
 -- name    : Formalism.MainNotions.NormalSetCounting.plVar_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:59:04.935523+00:00
 -- url     : https://prove2.me/theorems/e5fd8894-279d-54d1-9b5f-dd3c5ca5953b

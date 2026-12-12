@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_4f.Thm_GlobalTheory_PolArcSpec_spMap_comp_eq
 -- name    : GlobalTheory.PolArcSpec.spMap_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:07.547343+00:00
 -- url     : https://prove2.me/theorems/2d4fddea-c4db-509f-ac07-fa5c0209f544

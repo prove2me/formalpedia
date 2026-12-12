@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_1d.Thm_GlobalTheory_Fam_KomExist_even_rankX
 -- name    : GlobalTheory.Fam.KomExist.even_rankX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:34.587611+00:00
 -- url     : https://prove2.me/theorems/c61dc45b-1a00-5703-97f1-f2035ae450de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_3a.Thm_GlobalTheory_NormBlowupInt_exists_normBl
 -- name    : GlobalTheory.NormBlowupInt.exists_normBl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:50.800814+00:00
 -- url     : https://prove2.me/theorems/383ada44-06ce-595f-b8a0-408ab8d26f6a

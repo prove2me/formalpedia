@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_83.Thm_PositivityTheory_SiegelWeilFormula_tweyl_siegel_factor_ne
 -- name    : PositivityTheory.SiegelWeilFormula.tweyl.siegel_factor_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:17.80264+00:00
 -- url     : https://prove2.me/theorems/e383e318-642a-5944-b401-494623822e3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_50.Thm_ExPostPrivacy_gaussian_pinned_segment
 -- name    : ExPostPrivacy.gaussian_pinned_segment
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:40:53.395078+00:00
 -- url     : https://prove2.me/theorems/875074ea-52a0-513b-8de4-0015ee76d83e

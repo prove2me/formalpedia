@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d3.Thm_GlobalTheory_DblSiegelInv_sigma_sigma
 -- name    : GlobalTheory.DblSiegelInv.sigma_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:21.534532+00:00
 -- url     : https://prove2.me/theorems/5fd3d32b-3864-52da-a17d-1cb690433a7f

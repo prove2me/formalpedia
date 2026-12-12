@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_fa.Thm_GlobalTheory_T_finite_torsion_and_descent_abelianVariety_algClosed
 -- name    : GlobalTheory.T.finite_torsion_and_descent_abelianVariety_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:47.813698+00:00
 -- url     : https://prove2.me/theorems/6ffa305c-be28-5215-800b-f297f7252545

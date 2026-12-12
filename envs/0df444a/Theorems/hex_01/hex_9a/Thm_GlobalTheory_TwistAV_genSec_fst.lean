@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_9a.Thm_GlobalTheory_TwistAV_genSec_fst
 -- name    : GlobalTheory.TwistAV.genSec_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:17:53.850505+00:00
 -- url     : https://prove2.me/theorems/019a9780-ee20-54d9-a014-13dedca5d3ef

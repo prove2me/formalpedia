@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_dd.Thm_UpperTheory_SubRep_pull_inv
 -- name    : UpperTheory.SubRep.pull_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:04:02.383893+00:00
 -- url     : https://prove2.me/theorems/baddcea4-924c-53fe-9cb3-9876a403095a

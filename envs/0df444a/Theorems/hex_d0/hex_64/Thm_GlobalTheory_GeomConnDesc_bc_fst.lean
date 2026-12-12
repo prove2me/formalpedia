@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_64.Thm_GlobalTheory_GeomConnDesc_bc_fst
 -- name    : GlobalTheory.GeomConnDesc.bc_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:03.988414+00:00
 -- url     : https://prove2.me/theorems/d064cbe8-f4ac-505c-9211-589af0685936

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e7.Thm_GlobalTheory_AdForm_ChiStd_not_both_mem
 -- name    : GlobalTheory.AdForm.ChiStd.not_both_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:19:17.302821+00:00
 -- url     : https://prove2.me/theorems/5ce72b8c-8071-5e81-ac1b-f940387ba166

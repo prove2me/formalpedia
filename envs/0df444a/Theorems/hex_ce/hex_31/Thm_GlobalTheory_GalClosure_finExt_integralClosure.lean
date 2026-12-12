@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_31.Thm_GlobalTheory_GalClosure_finExt_integralClosure
 -- name    : GlobalTheory.GalClosure.finExt_integralClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:46.533569+00:00
 -- url     : https://prove2.me/theorems/ce31b19a-452b-56c4-8f7e-831057484b8e

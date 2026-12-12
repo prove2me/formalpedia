@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_99.Thm_GlobalTheory_VacShapeCl_map_piW_smul
 -- name    : GlobalTheory.VacShapeCl.map_piW_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:56:58.722779+00:00
 -- url     : https://prove2.me/theorems/d999d319-dbfe-5173-a529-2c937b2c98aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_eb.Thm_GlobalTheory_BesMean_fjAllFun_eq
 -- name    : GlobalTheory.BesMean.fjAllFun_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:56:57.65079+00:00
 -- url     : https://prove2.me/theorems/dfeb53cc-ccf2-52a5-9b46-68dbf5048e96

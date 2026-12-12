@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_e5.Thm_GlobalTheory_PhiOneVal_exists_last_of_pair
 -- name    : GlobalTheory.PhiOneVal.exists_last_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:13:36.684763+00:00
 -- url     : https://prove2.me/theorems/dfe503d1-1272-5adb-8775-f65df15978b0

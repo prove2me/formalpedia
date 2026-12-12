@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_5d.Thm_GlobalTheory_UPel_HT_ES_IsQuasiInv_id
 -- name    : GlobalTheory.UPel.HT.ES.IsQuasiInv.id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:31:55.959647+00:00
 -- url     : https://prove2.me/theorems/445dc279-9858-556f-8f19-dcdac5070103

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e8.Thm_GlobalTheory_FrameOf_g_ring
 -- name    : GlobalTheory.FrameOf.g_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:00.6315+00:00
 -- url     : https://prove2.me/theorems/c5e8a37a-85cc-5ad2-af94-460b4b51966d

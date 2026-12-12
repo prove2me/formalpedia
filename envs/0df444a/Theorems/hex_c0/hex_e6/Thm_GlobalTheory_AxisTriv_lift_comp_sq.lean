@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e6.Thm_GlobalTheory_AxisTriv_lift_comp_sq
 -- name    : GlobalTheory.AxisTriv.lift_comp_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:35.920172+00:00
 -- url     : https://prove2.me/theorems/c0e6dc81-a5d6-5d72-8e90-04b405d1b2f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b3.Thm_AnalyticReference_An_root_data
 -- name    : AnalyticReference.An.root_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:31:53.079438+00:00
 -- url     : https://prove2.me/theorems/6fb3fabe-53be-55d4-8906-909c86c65bec

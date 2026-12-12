@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ea.Thm_GlobalTheory_Poinc_exists_univBasis_affineChart
 -- name    : GlobalTheory.Poinc.exists_univBasis_affineChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:38.843186+00:00
 -- url     : https://prove2.me/theorems/45eaa12d-18a3-50ac-86a1-e45bc8620a40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_02.Thm_UpperTheory_clopProj_finite_etale_of_isClosed
 -- name    : UpperTheory.clopProj_finite_etale_of_isClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:26:09.796772+00:00
 -- url     : https://prove2.me/theorems/e702d5be-a3d9-5980-a4c4-ef7c85e39c69

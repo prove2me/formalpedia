@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_25.Thm_GlobalTheory_InvAlg_Levels_red_red
 -- name    : GlobalTheory.InvAlg.Levels.red_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:14.035275+00:00
 -- url     : https://prove2.me/theorems/7b255dca-15bd-5181-bcb2-7ef4fbb23836

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_47.Thm_NonAbelianSidonDichotomy_q8_sidon_dichotomy_certified
 -- name    : NonAbelianSidonDichotomy.q8_sidon_dichotomy_certified
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-12T04:44:09.702403+00:00
 -- url     : https://prove2.me/theorems/c0478001-e6ff-50ee-86ac-830a8cc1c4d5

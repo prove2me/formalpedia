@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_44.Thm_GlobalTheory_Poinc_Sep_Frames_exists_unit_of_triv
 -- name    : GlobalTheory.Poinc.Sep.Frames.exists_unit_of_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:50:21.339283+00:00
 -- url     : https://prove2.me/theorems/3244b523-8bf8-560a-9923-928099a29d7c

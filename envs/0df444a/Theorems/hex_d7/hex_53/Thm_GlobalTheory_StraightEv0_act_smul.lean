@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_53.Thm_GlobalTheory_StraightEv0_act_smul
 -- name    : GlobalTheory.StraightEv0.act_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:59.850677+00:00
 -- url     : https://prove2.me/theorems/d753b156-628d-527c-a18a-e0597196fa90

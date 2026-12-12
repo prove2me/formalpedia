@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2f.Thm_GlobalTheory_XGeoStd_Frames_oTop_iB
 -- name    : GlobalTheory.XGeoStd.Frames.oTop_iB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:51.989867+00:00
 -- url     : https://prove2.me/theorems/782fa308-de0e-5bb7-89f0-f6b46a14bbb7

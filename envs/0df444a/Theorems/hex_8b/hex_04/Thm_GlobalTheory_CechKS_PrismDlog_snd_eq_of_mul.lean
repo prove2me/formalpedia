@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_04.Thm_GlobalTheory_CechKS_PrismDlog_snd_eq_of_mul
 -- name    : GlobalTheory.CechKS.PrismDlog.snd_eq_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:01:45.921315+00:00
 -- url     : https://prove2.me/theorems/8b0435ea-fa05-5673-8666-28746ed6fe24

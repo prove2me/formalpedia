@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c6.Thm_GlobalTheory_CechKS_exists_sec_of_isNat
 -- name    : GlobalTheory.CechKS.exists_sec_of_isNat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:10:46.942838+00:00
 -- url     : https://prove2.me/theorems/b5c6ac7f-4499-5f18-9301-25c143649a6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b7.Thm_GlobalTheory_LamRigid_lam_iso_laws
 -- name    : GlobalTheory.LamRigid.lam_iso_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:53:04.807918+00:00
 -- url     : https://prove2.me/theorems/dab7056e-33aa-5918-a798-a3dec9d35e46

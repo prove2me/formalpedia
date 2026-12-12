@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_54.Thm_GlobalTheory_XGeoStd_Frames_entry_inl
 -- name    : GlobalTheory.XGeoStd.Frames.entry_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:03:50.777313+00:00
 -- url     : https://prove2.me/theorems/2b5460a9-f0b0-56a8-9321-2c98a216deb6

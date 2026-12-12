@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_cb.Thm_ExPostPrivacy_masked_domination
 -- name    : ExPostPrivacy.masked_domination
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:39:33.74748+00:00
 -- url     : https://prove2.me/theorems/decb6c89-e376-5fbe-9ccb-874307e42489

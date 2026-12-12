@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_69.Thm_GlobalTheory_NormBlowupInt_isFinite_fromNormalization_int_of_isReduced
 -- name    : GlobalTheory.NormBlowupInt.isFinite_fromNormalization_int_of_isReduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:55.374644+00:00
 -- url     : https://prove2.me/theorems/55691feb-1273-56a1-aa61-3c5c640d5301

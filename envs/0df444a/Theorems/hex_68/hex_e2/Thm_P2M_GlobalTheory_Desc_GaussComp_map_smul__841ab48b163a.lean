@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e2.Thm_P2M_GlobalTheory_Desc_GaussComp_map_smul__841ab48b163a
 -- name    : P2M_GlobalTheory_Desc_GaussComp_map_smul__841ab48b163a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:57.562102+00:00
 -- url     : https://prove2.me/theorems/68e261bf-7cce-5310-ab0e-e6c3d95d7c71

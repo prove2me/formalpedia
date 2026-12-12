@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_00.Thm_ExPostPrivacy_theorem_2
 -- name    : ExPostPrivacy.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:05:59.823453+00:00
 -- url     : https://prove2.me/theorems/fc007206-32be-5600-b03f-199901b4739e

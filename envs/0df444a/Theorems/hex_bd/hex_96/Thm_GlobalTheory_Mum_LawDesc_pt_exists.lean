@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_96.Thm_GlobalTheory_Mum_LawDesc_pt_exists
 -- name    : GlobalTheory.Mum.LawDesc.pt_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:17:40.479018+00:00
 -- url     : https://prove2.me/theorems/bd963d11-ed1f-5388-9cb6-701026de628a

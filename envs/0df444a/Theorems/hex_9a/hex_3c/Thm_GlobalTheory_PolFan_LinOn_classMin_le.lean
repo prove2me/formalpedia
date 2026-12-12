@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_3c.Thm_GlobalTheory_PolFan_LinOn_classMin_le
 -- name    : GlobalTheory.PolFan.LinOn.classMin_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:11.47849+00:00
 -- url     : https://prove2.me/theorems/9a3c050d-8db8-5562-861d-44fbb06f4d20

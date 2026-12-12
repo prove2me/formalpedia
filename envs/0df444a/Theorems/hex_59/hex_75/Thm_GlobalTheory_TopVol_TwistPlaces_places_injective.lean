@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_75.Thm_GlobalTheory_TopVol_TwistPlaces_places_injective
 -- name    : GlobalTheory.TopVol.TwistPlaces.places_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:14:25.5902+00:00
 -- url     : https://prove2.me/theorems/59752679-829f-59ad-98cf-bb8db9363898

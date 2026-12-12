@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_34.Thm_GlobalTheory_LevProd_loc_level
 -- name    : GlobalTheory.LevProd.loc_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:51:44.861427+00:00
 -- url     : https://prove2.me/theorems/9134a9b5-e00c-5dd8-887a-c833ed24c3c5

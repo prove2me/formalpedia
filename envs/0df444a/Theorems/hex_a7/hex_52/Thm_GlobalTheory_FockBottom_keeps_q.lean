@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_52.Thm_GlobalTheory_FockBottom_keeps_q
 -- name    : GlobalTheory.FockBottom.keeps_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:08:43.375938+00:00
 -- url     : https://prove2.me/theorems/a7528bce-5320-5044-8420-114324fb305c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a9.Thm_GlobalTheory_XGeoStd_Frames_oTop_iA
 -- name    : GlobalTheory.XGeoStd.Frames.oTop_iA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:01.116707+00:00
 -- url     : https://prove2.me/theorems/13a9d760-4e3c-502f-ba59-01c9c9375683

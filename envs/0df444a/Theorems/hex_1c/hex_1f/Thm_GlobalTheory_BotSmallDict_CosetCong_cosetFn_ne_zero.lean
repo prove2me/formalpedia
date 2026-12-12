@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_1f.Thm_GlobalTheory_BotSmallDict_CosetCong_cosetFn_ne_zero
 -- name    : GlobalTheory.BotSmallDict.CosetCong.cosetFn_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:13:05.336108+00:00
 -- url     : https://prove2.me/theorems/1c1f50fe-8112-577c-bb81-6ee3528787b7

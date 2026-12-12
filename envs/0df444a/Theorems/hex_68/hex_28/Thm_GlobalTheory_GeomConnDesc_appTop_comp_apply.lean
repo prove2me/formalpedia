@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_28.Thm_GlobalTheory_GeomConnDesc_appTop_comp_apply
 -- name    : GlobalTheory.GeomConnDesc.appTop_comp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:44.830993+00:00
 -- url     : https://prove2.me/theorems/6828fe29-fd4c-505a-973a-31d4c08d2958

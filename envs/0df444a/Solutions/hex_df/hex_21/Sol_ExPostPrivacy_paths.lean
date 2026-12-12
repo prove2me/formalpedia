@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.paths
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:35:30.300582+00:00
 -- url     : https://prove2.me/submissions/7e984a28-1465-4660-9aa5-e3701f1688a7
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_15.hex_a5.Thm_ExPostPrivacy_laplace_extension
 import Theorems.hex_29.hex_e4.Thm_ExPostPrivacy_vector_brownian_grid

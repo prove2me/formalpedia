@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0b.Thm_GlobalTheory_CompanionTheory_FactorAction_locGL_comm
 -- name    : GlobalTheory.CompanionTheory.FactorAction.locGL_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:38:41.68696+00:00
 -- url     : https://prove2.me/theorems/bd0b4b9e-c634-5754-b164-79f620dbe1cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a4.Thm_GlobalTheory_BdDim_TrLe_of_ringHom
 -- name    : GlobalTheory.BdDim.TrLe.of_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:06.82925+00:00
 -- url     : https://prove2.me/theorems/cda4fc8d-d40f-5acb-9c34-960b51fec313

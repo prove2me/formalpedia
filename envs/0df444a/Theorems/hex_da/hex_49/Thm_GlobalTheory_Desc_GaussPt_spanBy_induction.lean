@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_49.Thm_GlobalTheory_Desc_GaussPt_spanBy_induction
 -- name    : GlobalTheory.Desc.GaussPt.spanBy_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:00:21.541301+00:00
 -- url     : https://prove2.me/theorems/da4935ce-922f-5668-9319-32e4b0dad6de

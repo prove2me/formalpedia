@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_18.Thm_UpperTheory_SubRep_pull_one
 -- name    : UpperTheory.SubRep.pull_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:05:31.583906+00:00
 -- url     : https://prove2.me/theorems/a118e9a8-9ba6-59e5-8d71-a75066623e66

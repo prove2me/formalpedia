@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_6e.Thm_GlobalTheory_AdForm_CocycleSS_rhs_eq
 -- name    : GlobalTheory.AdForm.CocycleSS.rhs_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:09:39.167703+00:00
 -- url     : https://prove2.me/theorems/2d6eb599-5527-5ad4-9335-93c94e647aac

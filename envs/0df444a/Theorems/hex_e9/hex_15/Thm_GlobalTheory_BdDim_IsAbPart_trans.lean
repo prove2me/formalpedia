@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_15.Thm_GlobalTheory_BdDim_IsAbPart_trans
 -- name    : GlobalTheory.BdDim.IsAbPart.trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:46.707529+00:00
 -- url     : https://prove2.me/theorems/e915ce67-ff2b-5fb2-9c1e-ba71663689c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_df.Thm_GlobalTheory_T_exists_normal_model_normalisation_dedekind
 -- name    : GlobalTheory.T.exists_normal_model_normalisation_dedekind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:06.113939+00:00
 -- url     : https://prove2.me/theorems/f4dfb7fe-a2af-5026-9bd8-3b8feee682e9

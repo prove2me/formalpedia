@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_4e.Thm_PositivityTheory_ThKW_PhaseFourierInjectivity_inv_herm
 -- name    : PositivityTheory.ThKW.PhaseFourierInjectivity.inv_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:56:52.888104+00:00
 -- url     : https://prove2.me/theorems/204ef3cf-b79e-5591-b942-151850e0a65d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_04.Thm_GlobalTheory_TwistCoef_datum_inv_conj
 -- name    : GlobalTheory.TwistCoef.datum_inv_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:40:32.186477+00:00
 -- url     : https://prove2.me/theorems/8d0471e5-7df9-5910-be7b-6b34236cff89

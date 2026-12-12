@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d9.Thm_ColourCodeMWD_separated_observation
 -- name    : ColourCodeMWD.separated_observation
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:16:07.233642+00:00
 -- url     : https://prove2.me/theorems/19d9caa5-ac7e-5b3f-b9fd-f8bfcafdc00d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0c.Thm_WassMMSE_Sandwich_proposition_A_3
 -- name    : WassMMSE.Sandwich.proposition_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T18:19:12.201469+00:00
 -- url     : https://prove2.me/theorems/db0cceb4-ea94-48ff-b0bb-9b907a5736a2

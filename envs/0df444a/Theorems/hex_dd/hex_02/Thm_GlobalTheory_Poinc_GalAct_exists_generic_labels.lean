@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_02.Thm_GlobalTheory_Poinc_GalAct_exists_generic_labels
 -- name    : GlobalTheory.Poinc.GalAct.exists_generic_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:55:11.196526+00:00
 -- url     : https://prove2.me/theorems/dd02bd1c-ca0f-5f2f-8041-255ee66ed454

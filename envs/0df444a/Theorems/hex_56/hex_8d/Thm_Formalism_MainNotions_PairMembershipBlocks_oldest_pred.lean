@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_8d.Thm_Formalism_MainNotions_PairMembershipBlocks_oldest_pred
 -- name    : Formalism.MainNotions.PairMembershipBlocks.oldest_pred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:13.10273+00:00
 -- url     : https://prove2.me/theorems/568daa17-2764-5e81-a927-24f1e79cb32a

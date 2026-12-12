@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_99.Thm_ExPostPrivacy_fixed_bridge_residual
 -- name    : ExPostPrivacy.fixed_bridge_residual
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:40:53.486164+00:00
 -- url     : https://prove2.me/theorems/0c990ecf-f8a4-5dd0-9b35-c5a285ff5c52

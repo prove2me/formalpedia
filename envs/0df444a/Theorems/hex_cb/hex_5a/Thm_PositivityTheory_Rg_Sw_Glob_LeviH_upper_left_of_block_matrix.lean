@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_5a.Thm_PositivityTheory_Rg_Sw_Glob_LeviH_upper_left_of_block_matrix
 -- name    : PositivityTheory.Rg.Sw.Glob.LeviH.upper_left_of_block_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:49.446333+00:00
 -- url     : https://prove2.me/theorems/cb5abb38-167c-5cb2-81bc-176dfa8e183d

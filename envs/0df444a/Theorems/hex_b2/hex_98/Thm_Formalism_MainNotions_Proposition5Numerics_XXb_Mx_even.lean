@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_98.Thm_Formalism_MainNotions_Proposition5Numerics_XXb_Mx_even
 -- name    : Formalism.MainNotions.Proposition5Numerics.XXb.Mx_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:51:29.273331+00:00
 -- url     : https://prove2.me/theorems/b298cb58-2ef5-5b43-a9b4-d2338668ea57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c0.Thm_ExPostPrivacy_laplace_prefix
 -- name    : ExPostPrivacy.laplace_prefix
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T03:51:43.588665+00:00
 -- url     : https://prove2.me/theorems/66c03ccc-5364-5499-a460-4c4da7f6217f

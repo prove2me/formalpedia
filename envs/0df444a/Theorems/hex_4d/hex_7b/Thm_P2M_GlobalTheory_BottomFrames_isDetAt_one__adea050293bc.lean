@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_7b.Thm_P2M_GlobalTheory_BottomFrames_isDetAt_one__adea050293bc
 -- name    : P2M_GlobalTheory_BottomFrames_isDetAt_one__adea050293bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:58:59.777573+00:00
 -- url     : https://prove2.me/theorems/4d7bb503-07f4-5d89-b59f-f3ded6d8bfd1

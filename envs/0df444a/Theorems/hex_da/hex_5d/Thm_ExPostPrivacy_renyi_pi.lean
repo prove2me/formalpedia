@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_5d.Thm_ExPostPrivacy_renyi_pi
 -- name    : ExPostPrivacy.renyi_pi
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:34:04.265602+00:00
 -- url     : https://prove2.me/theorems/da5d4338-1dfb-5325-9db7-a3d441a024e4

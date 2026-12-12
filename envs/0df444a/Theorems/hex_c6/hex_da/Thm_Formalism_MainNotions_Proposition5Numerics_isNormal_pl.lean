@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_da.Thm_Formalism_MainNotions_Proposition5Numerics_isNormal_pl
 -- name    : Formalism.MainNotions.Proposition5Numerics.isNormal_pl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:01.830214+00:00
 -- url     : https://prove2.me/theorems/c6dae3c1-727e-53a8-88b4-e21d4f57865b

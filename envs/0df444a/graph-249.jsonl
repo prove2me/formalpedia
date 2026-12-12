@@ -6872,14 +6872,14 @@
 {"parent": "GlobalTheory.T.rank_one_theta_total", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FockTranslateSchwartzMajorant", "via": ["statement"]}
 {"parent": "GlobalTheory.T.rank_one_theta_total", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RankOneThetaTotal", "via": ["statement"]}
 {"parent": "FixedEntropy20261210.quadratic_coordinate_lower", "child": "FixedEntropy20261210_Oracle", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.kerEquivC_tw", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.kerEquivC_tw", "child": "Formalism_LocalToGlobal_Columns_ChainTwKer", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.kerEquivC_tw", "child": "Formalism.FG.FormalGroupCoefficients.hs", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.kerEquivC_tw", "child": "Formalism.L2.Th1.B.Ph.hs", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.kerEquivC_tw", "child": "Formalism_LocalToGlobal_Columns_ChainLawXiQF", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.kerEquivC_tw", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.kerEquivC_tw", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_KerHypAll", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.kerEquivC_tw", "child": "Formalism_LocalToGlobal_Columns_UnfoldingNonvanishingDoubleCosetHolds", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.kerEquivC_tw", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Col.kerEquivC_tw", "child": "Formalism_LocalToGlobal_Columns_ChainTwKer", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Col.kerEquivC_tw", "child": "Formalism.FG.FormalGroupCoefficients.hs", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Col.kerEquivC_tw", "child": "Formalism.L2.Th1.B.Ph.hs", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Col.kerEquivC_tw", "child": "Formalism_LocalToGlobal_Columns_ChainLawXiQF", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Col.kerEquivC_tw", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Col.kerEquivC_tw", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_KerHypAll", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Col.kerEquivC_tw", "child": "Formalism_LocalToGlobal_Columns_UnfoldingNonvanishingDoubleCosetHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.smoothPresentation_relations_combination_normal", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.smoothPresentation_relations_combination_normal", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbelianUnobstructed_55743af30dda75ff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.smoothPresentation_relations_combination_normal", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__BijectiveCechDeRhamComparisonDegreeOne_e66aab1df6bb4c3a", "via": ["solution", "statement"]}

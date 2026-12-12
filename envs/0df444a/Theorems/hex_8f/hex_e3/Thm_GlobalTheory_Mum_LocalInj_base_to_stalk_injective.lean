@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e3.Thm_GlobalTheory_Mum_LocalInj_base_to_stalk_injective
 -- name    : GlobalTheory.Mum.LocalInj.base_to_stalk_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:48:45.200143+00:00
 -- url     : https://prove2.me/theorems/8fe31595-9439-57b1-9791-5700fa819f1f

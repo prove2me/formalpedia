@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_cd.Thm_GlobalTheory_LamRigid_pw_eq
 -- name    : GlobalTheory.LamRigid.pw_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:54:22.70858+00:00
 -- url     : https://prove2.me/theorems/dacd7376-1fd4-529e-85b7-7cc5d5d60669

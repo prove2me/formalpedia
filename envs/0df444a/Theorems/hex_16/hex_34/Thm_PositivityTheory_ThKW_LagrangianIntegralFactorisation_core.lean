@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_34.Thm_PositivityTheory_ThKW_LagrangianIntegralFactorisation_core
 -- name    : PositivityTheory.ThKW.LagrangianIntegralFactorisation.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:18.546911+00:00
 -- url     : https://prove2.me/theorems/16345698-2235-5734-8f41-fa8033e024d5

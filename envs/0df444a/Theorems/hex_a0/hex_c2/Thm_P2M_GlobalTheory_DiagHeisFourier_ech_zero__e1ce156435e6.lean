@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c2.Thm_P2M_GlobalTheory_DiagHeisFourier_ech_zero__e1ce156435e6
 -- name    : P2M_GlobalTheory_DiagHeisFourier_ech_zero__e1ce156435e6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:29.590439+00:00
 -- url     : https://prove2.me/theorems/a0c27b53-6bc5-5bd1-9e19-19bcc8312214

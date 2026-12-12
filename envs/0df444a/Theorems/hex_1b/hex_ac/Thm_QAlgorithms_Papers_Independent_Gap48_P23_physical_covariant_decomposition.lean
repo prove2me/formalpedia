@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ac.Thm_QAlgorithms_Papers_Independent_Gap48_P23_physical_covariant_decomposition
 -- name    : QAlgorithms.Papers.Independent.Gap48.P23.physical_covariant_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T22:41:38.30319+00:00
 -- url     : https://prove2.me/theorems/1bacd20d-e564-448b-b220-4313a2b97547

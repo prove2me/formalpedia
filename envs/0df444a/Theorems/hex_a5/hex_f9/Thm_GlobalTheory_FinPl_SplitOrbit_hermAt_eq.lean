@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f9.Thm_GlobalTheory_FinPl_SplitOrbit_hermAt_eq
 -- name    : GlobalTheory.FinPl.SplitOrbit.hermAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:21.441168+00:00
 -- url     : https://prove2.me/theorems/a5f952d6-c976-5f06-b581-c54b6a294dc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_eb.Thm_GlobalTheory_Mum_Two_IsPart_exists_gen
 -- name    : GlobalTheory.Mum.Two.IsPart.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:01:34.169555+00:00
 -- url     : https://prove2.me/theorems/c5eb2b8e-36a9-58a3-9147-00f99b2a9dd7

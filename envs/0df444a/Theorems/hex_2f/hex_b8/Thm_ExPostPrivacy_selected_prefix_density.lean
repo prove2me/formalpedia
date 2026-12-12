@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b8.Thm_ExPostPrivacy_selected_prefix_density
 -- name    : ExPostPrivacy.selected_prefix_density
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:36:14.785075+00:00
 -- url     : https://prove2.me/theorems/2fb85db8-f034-5edd-812d-816fd3464a89

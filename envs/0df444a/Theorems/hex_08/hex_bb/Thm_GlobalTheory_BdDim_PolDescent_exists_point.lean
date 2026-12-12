@@ -1,0 +1,75 @@
+-- Prove2me | Theorems.hex_08.hex_bb.Thm_GlobalTheory_BdDim_PolDescent_exists_point
+-- name    : GlobalTheory.BdDim.PolDescent.exists_point
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-12T05:18:29.445534+00:00
+-- url     : https://prove2.me/theorems/08bbb2a7-5892-5463-9aaa-9e95a5e98a37
+-- title:
+--   Pol Descent: exists point
+-- statement:
+--   The Pol Descent construction uses the exists point property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AbelianFibreDescendsAlgClosed.lean#L50-L57
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AbelianFibreDescendsAlgClosed.lean#L50-L57
+
+import Mathlib
+import Definitions.hex_7b.hex_73.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OfRingHom
+import Definitions.hex_c6.hex_23.Def_Development_AbelianVarietyTheory_Proofs_ThetaLawProofs_ExistsRefinementOfIsLimit
+import Definitions.hex_71.hex_a9.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsIsAffineOpenPreimageBasicOpen
+import Definitions.hex_d1.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_AbelianSchemeDescentSmoothDimension
+import Definitions.hex_92.hex_28.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_RelAmpleOfFieldExtensionBaseChange
+import Definitions.hex_33.hex_25.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_RigidifiedSymmetricKernelTrivialDescendFieldExt
+import Definitions.hex_be.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsAbelianSchemeOfIsGrpPullback
+import Definitions.hex_2f.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsRigidificationSpreadFromGenericFibre
+import Definitions.hex_07.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsSymmetricSpreadOutLineBundleAbelianScheme
+import Definitions.hex_c3.hex_67.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsKernelPolarisationTrivialSpreadLocalisatio
+import Definitions.hex_23.hex_11.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsAlgHomOfFiniteTypeOfIsAlgClosed
+import Definitions.hex_d8.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsProjectiveOverRingByChartsAbelianVariety
+import Definitions.hex_22.hex_da.Def_Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_AbelianProjectiveBaseChange
+import Definitions.hex_06.hex_e1.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_PolBaseChangeOfRelAmpleLocal
+import Definitions.hex_98.hex_56.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_GlobalFnsHolds
+import Definitions.hex_c5.hex_88.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AmplePt
+import Definitions.hex_ff.hex_19.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianFibreDescendsAlgClosed
+import Theorems.hex_51.hex_56.Thm_GlobalTheory_AbelianProjective_exists_point
+import Theorems.hex_ce.hex_92.Thm_GlobalTheory_AlgGroup_exists_point
+import Theorems.hex_c9.hex_e8.Thm_GlobalTheory_ArcPoint_exists_point
+import Theorems.hex_ca.hex_b1.Thm_GlobalTheory_BoxSection_exists_point
+import Theorems.hex_66.hex_cc.Thm_GlobalTheory_FormalPoint_exists_point
+import Theorems.hex_5b.hex_12.Thm_GlobalTheory_GradedBezoutCount_exists_point
+import Theorems.hex_05.hex_28.Thm_GlobalTheory_LocTriv_exists_point
+import Theorems.hex_1f.hex_86.Thm_GlobalTheory_OpenSubgroupScheme_exists_point
+import Theorems.hex_4e.hex_b3.Thm_GlobalTheory_PowerPullback_backward
+import Theorems.hex_d1.hex_07.Thm_GlobalTheory_PullLinear_exists_point
+import Theorems.hex_c6.hex_90.Thm_GlobalTheory_SS_TorusSlice_exists_point
+import Theorems.hex_bc.hex_5f.Thm_GlobalTheory_ShapePull_exists_point
+import Theorems.hex_c2.hex_e9.Thm_GlobalTheory_SharpAdjoint_exists_point
+import Theorems.hex_0e.hex_19.Thm_GlobalTheory_TorsionZero_exists_point
+import Theorems.hex_d0.hex_b5.Thm_GlobalTheory_TorusGrading_exists_point
+import Theorems.hex_c9.hex_53.Thm_GlobalTheory_UU_UnitCob_exists_point
+import Theorems.hex_1d.hex_b5.Thm_GlobalTheory_UU_UnitRigid_exists_point
+import Theorems.hex_b9.hex_b6.Thm_GlobalTheory_ZH_ConeClosed_exists_point
+import Theorems.hex_32.hex_70.Thm_GlobalTheory_ZH_ConePrime_exists_point
+import Theorems.hex_83.hex_0c.Thm_GlobalTheory_ZH_LocThetaConv_exists_point
+import Theorems.hex_42.hex_75.Thm_GlobalTheory_ZH_SecProp_exists_point
+import Theorems.hex_1d.hex_ce.Thm_GlobalTheory_ZM_PELRep_exists_point
+import Theorems.hex_db.hex_c1.Thm_GlobalTheory_ZM_SFam_exists_point
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory AlgebraicGeometry Limits
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj
+open GlobalTheory GlobalTheory.BdDim GlobalTheory.BdDim.PolDescent
+set_option backward.isDefEq.respectTransparency false
+
+theorem GlobalTheory.BdDim.PolDescent.exists_point {k₀ R : Type} [Field k₀] [IsAlgClosed k₀] [CommRing R] [IsDomain R] [Algebra k₀ R]
+    [Algebra.FiniteType k₀ R] {a : R} (ha : a ≠ 0) : ∃ g : R →ₐ[k₀] k₀, IsUnit (g a) := by sorry

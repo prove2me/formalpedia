@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c3.Thm_GlobalTheory_BaseTransl_isGrpPullback_of_toBase
 -- name    : GlobalTheory.BaseTransl.isGrpPullback_of_toBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:12.557826+00:00
 -- url     : https://prove2.me/theorems/bfc3ab24-e115-54df-ad75-fbed39098a49

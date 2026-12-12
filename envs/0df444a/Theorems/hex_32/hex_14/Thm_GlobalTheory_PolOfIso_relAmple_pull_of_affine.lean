@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_14.Thm_GlobalTheory_PolOfIso_relAmple_pull_of_affine
 -- name    : GlobalTheory.PolOfIso.relAmple_pull_of_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:18.972655+00:00
 -- url     : https://prove2.me/theorems/321403b7-9b82-54cc-a78e-d305dad728b7

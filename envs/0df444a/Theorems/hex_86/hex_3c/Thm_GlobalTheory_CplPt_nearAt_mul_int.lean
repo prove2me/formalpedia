@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_3c.Thm_GlobalTheory_CplPt_nearAt_mul_int
 -- name    : GlobalTheory.CplPt.nearAt_mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:04:51.364579+00:00
 -- url     : https://prove2.me/theorems/863c940c-301f-5702-98fd-04e06e9e5680

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ad.Thm_Formalism_MainNotions_Proposition5Numerics_tl_letters
 -- name    : Formalism.MainNotions.Proposition5Numerics.tl_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:31.074659+00:00
 -- url     : https://prove2.me/theorems/19adfad5-d039-5329-bb57-066900d2eabb

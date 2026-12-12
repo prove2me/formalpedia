@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_5b.Thm_GlobalTheory_T_finiteDimensional_prodSpan
 -- name    : GlobalTheory.T.finiteDimensional_prodSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:09.755754+00:00
 -- url     : https://prove2.me/theorems/525b4481-06f1-56fa-8168-ac3462913de3

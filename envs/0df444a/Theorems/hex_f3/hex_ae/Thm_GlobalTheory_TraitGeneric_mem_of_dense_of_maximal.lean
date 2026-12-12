@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ae.Thm_GlobalTheory_TraitGeneric_mem_of_dense_of_maximal
 -- name    : GlobalTheory.TraitGeneric.mem_of_dense_of_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:17:25.706923+00:00
 -- url     : https://prove2.me/theorems/f3aeffa4-bacd-5a73-b6e0-249b599091f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_1a.Thm_GlobalTheory_BotInert_mem_latD_iff
 -- name    : GlobalTheory.BotInert.mem_latD_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:35.212301+00:00
 -- url     : https://prove2.me/theorems/8e1aa1ac-1821-5207-92cb-62bd0b5a5d73

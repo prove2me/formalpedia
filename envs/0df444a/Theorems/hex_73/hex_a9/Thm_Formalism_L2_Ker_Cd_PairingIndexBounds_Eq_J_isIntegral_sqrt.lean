@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a9.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_isIntegral_sqrt
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.J.isIntegral_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:02:01.756648+00:00
 -- url     : https://prove2.me/theorems/73a9b424-7918-5ee5-8f80-bc5a8742380d

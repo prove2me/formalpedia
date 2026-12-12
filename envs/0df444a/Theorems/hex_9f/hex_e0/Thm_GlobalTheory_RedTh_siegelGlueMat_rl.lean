@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e0.Thm_GlobalTheory_RedTh_siegelGlueMat_rl
 -- name    : GlobalTheory.RedTh.siegelGlueMat_rl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:02.586401+00:00
 -- url     : https://prove2.me/theorems/9fe0e385-e178-5109-bf8c-d04f85bbeca8

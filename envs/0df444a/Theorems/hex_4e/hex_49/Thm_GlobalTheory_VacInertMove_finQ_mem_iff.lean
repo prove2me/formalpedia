@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_49.Thm_GlobalTheory_VacInertMove_finQ_mem_iff
 -- name    : GlobalTheory.VacInertMove.finQ_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:24:46.187188+00:00
 -- url     : https://prove2.me/theorems/4e49cc30-2c6c-58bb-8aec-cd498808de3e

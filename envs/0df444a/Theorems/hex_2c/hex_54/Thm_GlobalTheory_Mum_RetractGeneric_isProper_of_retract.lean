@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_54.Thm_GlobalTheory_Mum_RetractGeneric_isProper_of_retract
 -- name    : GlobalTheory.Mum.RetractGeneric.isProper_of_retract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:38:31.570244+00:00
 -- url     : https://prove2.me/theorems/2c54991c-42c8-55c2-9a88-ddaf972cad4c

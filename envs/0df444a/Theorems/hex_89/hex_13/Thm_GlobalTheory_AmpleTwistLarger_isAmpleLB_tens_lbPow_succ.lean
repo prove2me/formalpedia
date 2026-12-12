@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_13.Thm_GlobalTheory_AmpleTwistLarger_isAmpleLB_tens_lbPow_succ
 -- name    : GlobalTheory.AmpleTwistLarger.isAmpleLB_tens_lbPow_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:54.590284+00:00
 -- url     : https://prove2.me/theorems/8913a2d5-826d-57c7-ae5f-325746b32cab

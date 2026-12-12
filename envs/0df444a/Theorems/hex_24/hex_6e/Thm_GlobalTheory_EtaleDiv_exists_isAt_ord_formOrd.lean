@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_6e.Thm_GlobalTheory_EtaleDiv_exists_isAt_ord_formOrd
 -- name    : GlobalTheory.EtaleDiv.exists_isAt_ord_formOrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:33:56.324394+00:00
 -- url     : https://prove2.me/theorems/246e963f-c431-5854-bd84-0d24813d0934

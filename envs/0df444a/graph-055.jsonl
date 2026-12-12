@@ -3493,7 +3493,7 @@
 {"parent": "GlobalTheory.NormOneChar.pow_mem_ratOne_sup_congOne", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_NormComparisonConstants", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NormOneChar.pow_mem_ratOne_sup_congOne", "child": "Development_AbelianVarietyTheory_Definitions_Jets_EmbShortThLeThetaPlain", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NormOneChar.pow_mem_ratOne_sup_congOne", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_PowClassNumberIntegral", "via": ["solution", "statement"]}
-{"parent": "SubspaceTheorem.compound_lattice_penultimate_gap", "child": "SubspaceTheorem_compound_lattice", "via": ["statement"]}
+{"parent": "SubspaceTheorem.compound_lattice_penultimate_gap", "child": "SubspaceTheorem_compound_lattice", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.LiftingTheory.liftb_aeval_mem", "child": "Formalism_WachLatticeTwists_LagrangeExtensionCocycles_DualWByLettersExtended", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.LiftingTheory.liftb_aeval_mem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_CrystallineLiftingBounds", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.LiftingTheory.liftb_aeval_mem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_BaseChangePreservesUnitaryOf", "via": ["solution", "statement"]}

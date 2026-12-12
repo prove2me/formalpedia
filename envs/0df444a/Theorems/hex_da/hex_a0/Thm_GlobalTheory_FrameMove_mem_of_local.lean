@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a0.Thm_GlobalTheory_FrameMove_mem_of_local
 -- name    : GlobalTheory.FrameMove.mem_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:12:22.616574+00:00
 -- url     : https://prove2.me/theorems/daa0be93-9666-5d15-88d4-c09ca52601b4

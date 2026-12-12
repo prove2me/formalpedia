@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_90.Thm_GlobalTheory_SWLit_LinAct_Del_mul
 -- name    : GlobalTheory.SWLit.LinAct.Del.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:37.053703+00:00
 -- url     : https://prove2.me/theorems/6e909fd8-9aa0-50eb-bf76-8547eded3eb8

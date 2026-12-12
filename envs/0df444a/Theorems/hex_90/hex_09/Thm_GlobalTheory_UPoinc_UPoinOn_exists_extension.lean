@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_09.Thm_GlobalTheory_UPoinc_UPoinOn_exists_extension
 -- name    : GlobalTheory.UPoinc.UPoinOn.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:58.106489+00:00
 -- url     : https://prove2.me/theorems/900937d9-c80f-57df-8ce3-edd426120694

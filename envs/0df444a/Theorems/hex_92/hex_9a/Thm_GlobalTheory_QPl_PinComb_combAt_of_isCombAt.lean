@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_9a.Thm_GlobalTheory_QPl_PinComb_combAt_of_isCombAt
 -- name    : GlobalTheory.QPl.PinComb.combAt_of_isCombAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:48.559267+00:00
 -- url     : https://prove2.me/theorems/929a610d-47f6-5e4c-a8ae-5e6ca765ab7c

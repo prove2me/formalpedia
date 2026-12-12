@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c3.Thm_GlobalTheory_PolFan_LinOn_fineMean_eval
 -- name    : GlobalTheory.PolFan.LinOn.fineMean_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:52.819833+00:00
 -- url     : https://prove2.me/theorems/f6c3d7cf-b14c-5a76-967c-b36b73a4c726

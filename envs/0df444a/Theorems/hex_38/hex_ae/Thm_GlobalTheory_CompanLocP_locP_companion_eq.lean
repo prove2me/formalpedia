@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ae.Thm_GlobalTheory_CompanLocP_locP_companion_eq
 -- name    : GlobalTheory.CompanLocP.locP_companion_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:41:11.342476+00:00
 -- url     : https://prove2.me/theorems/38aea14f-202e-520b-98f3-d3e776d29c55

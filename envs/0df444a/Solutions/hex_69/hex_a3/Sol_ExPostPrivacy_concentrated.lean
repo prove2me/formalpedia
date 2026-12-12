@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.concentrated
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:32:03.731973+00:00
 -- url     : https://prove2.me/submissions/9e0d23dd-20f2-45da-a4f1-11e2486cfcc5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_fb.hex_70.Thm_ExPostPrivacy_compensated_filter
 import Theorems.hex_13.hex_b3.Thm_ExPostPrivacy_moment

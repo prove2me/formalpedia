@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_1a.Thm_P2M_GlobalTheory_FibOpen_fiberLift___aa1f35a6135f
 -- name    : P2M_GlobalTheory_FibOpen_fiberLift___aa1f35a6135f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:57.191945+00:00
 -- url     : https://prove2.me/theorems/d01ad896-2af8-5171-8d1c-fade42d46661

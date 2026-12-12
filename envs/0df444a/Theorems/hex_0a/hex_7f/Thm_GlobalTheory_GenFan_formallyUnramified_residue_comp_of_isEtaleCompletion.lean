@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_7f.Thm_GlobalTheory_GenFan_formallyUnramified_residue_comp_of_isEtaleCompletion
 -- name    : GlobalTheory.GenFan.formallyUnramified_residue_comp_of_isEtaleCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:38.834857+00:00
 -- url     : https://prove2.me/theorems/0a7f332c-03b4-5837-a08b-ee8838aff3d8

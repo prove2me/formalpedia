@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_0f.Thm_GlobalTheory_T_exists_good_cover_over_sized_field
 -- name    : GlobalTheory.T.exists_good_cover_over_sized_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:39:53.829504+00:00
 -- url     : https://prove2.me/theorems/f50f24cf-b701-5093-8bb5-25df1edaa1a6

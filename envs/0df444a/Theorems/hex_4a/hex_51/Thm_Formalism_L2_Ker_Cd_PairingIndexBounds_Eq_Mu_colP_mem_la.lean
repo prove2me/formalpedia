@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_51.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Mu_colP_mem_la
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.colP_mem_la
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:32.24772+00:00
 -- url     : https://prove2.me/theorems/4a51b930-8000-5b01-9bbd-5ec48c44fef2

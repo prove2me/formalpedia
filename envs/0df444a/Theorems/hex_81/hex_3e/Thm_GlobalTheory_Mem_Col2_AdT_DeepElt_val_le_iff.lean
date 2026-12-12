@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_3e.Thm_GlobalTheory_Mem_Col2_AdT_DeepElt_val_le_iff
 -- name    : GlobalTheory.Mem.Col2.AdT.DeepElt.val_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:44:54.975691+00:00
 -- url     : https://prove2.me/theorems/813ec72c-e59a-5554-a54f-5c32c31acd39

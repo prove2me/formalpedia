@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_dc.Thm_GlobalTheory_AscFin_OneOrbitAt_gram_tuple_pr
 -- name    : GlobalTheory.AscFin.OneOrbitAt.gram_tuple_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:38:05.290974+00:00
 -- url     : https://prove2.me/theorems/c6dc5cb6-0823-5fd9-8a08-3783654206d8

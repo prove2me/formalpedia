@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_0f.Thm_GlobalTheory_Mum_ClosedFibreInj_spMap_comp
 -- name    : GlobalTheory.Mum.ClosedFibreInj.spMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:17.485298+00:00
 -- url     : https://prove2.me/theorems/100f4d5f-4dd9-53f9-ba5b-2e4967310974

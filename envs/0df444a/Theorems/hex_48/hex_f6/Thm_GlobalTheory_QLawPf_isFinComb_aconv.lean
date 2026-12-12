@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f6.Thm_GlobalTheory_QLawPf_isFinComb_aconv
 -- name    : GlobalTheory.QLawPf.isFinComb_aconv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:33:39.317469+00:00
 -- url     : https://prove2.me/theorems/48f67f20-1660-5802-bf52-6a547ca36980

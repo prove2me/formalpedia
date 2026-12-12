@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5e.Thm_GlobalTheory_ThetaExtend_exists_real_rechart
 -- name    : GlobalTheory.ThetaExtend.exists_real_rechart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:19:41.563016+00:00
 -- url     : https://prove2.me/theorems/705e0996-1446-5941-b736-10a9568a9ecc

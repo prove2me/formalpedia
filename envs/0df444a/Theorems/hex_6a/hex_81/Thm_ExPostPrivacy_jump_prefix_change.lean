@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_81.Thm_ExPostPrivacy_jump_prefix_change
 -- name    : ExPostPrivacy.jump_prefix_change
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:36:54.22399+00:00
 -- url     : https://prove2.me/theorems/6a81c13e-f9d2-5fb3-bf85-ca474b000b26

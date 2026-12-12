@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_94.Thm_ExPostPrivacy_whitehouse_laplace_grid
 -- name    : ExPostPrivacy.whitehouse_laplace_grid
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T03:59:17.875529+00:00
 -- url     : https://prove2.me/theorems/5f941db7-82fb-5d30-8d4e-553d84cc7811

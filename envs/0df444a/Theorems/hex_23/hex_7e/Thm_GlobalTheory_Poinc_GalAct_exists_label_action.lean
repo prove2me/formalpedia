@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_7e.Thm_GlobalTheory_Poinc_GalAct_exists_label_action
 -- name    : GlobalTheory.Poinc.GalAct.exists_label_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:56:51.812978+00:00
 -- url     : https://prove2.me/theorems/237e5d81-7076-5558-8215-4aac6f183f43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ae.Thm_GlobalTheory_LocM_FJ_powPS_apply
 -- name    : GlobalTheory.LocM.FJ.powPS_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:10:41.802841+00:00
 -- url     : https://prove2.me/theorems/90ae5138-6a08-52ac-a585-34c33ca67894

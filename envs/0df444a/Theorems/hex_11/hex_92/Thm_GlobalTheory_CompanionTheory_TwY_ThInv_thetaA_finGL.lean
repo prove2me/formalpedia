@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_92.Thm_GlobalTheory_CompanionTheory_TwY_ThInv_thetaA_finGL
 -- name    : GlobalTheory.CompanionTheory.TwY.ThInv.thetaA_finGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:23:10.726221+00:00
 -- url     : https://prove2.me/theorems/1192acab-dc8d-5f66-88f3-c94f7e4010a5

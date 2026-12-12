@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_20.Thm_Formalism_MainNotions_PairMembershipBlocks_le_pred_iff
 -- name    : Formalism.MainNotions.PairMembershipBlocks.le_pred_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:34.853033+00:00
 -- url     : https://prove2.me/theorems/1220d3b2-109c-58f0-8c0c-6f8446f0528b

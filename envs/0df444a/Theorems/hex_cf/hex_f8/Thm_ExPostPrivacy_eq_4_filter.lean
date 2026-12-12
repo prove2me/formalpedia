@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f8.Thm_ExPostPrivacy_eq_4_filter
 -- name    : ExPostPrivacy.eq_4_filter
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:08:40.777525+00:00
 -- url     : https://prove2.me/theorems/cff8790b-a9b3-591e-9ade-5a0aaf7373d8

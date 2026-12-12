@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_3b.Thm_GlobalTheory_MixXEvUniq_sp_ix
 -- name    : GlobalTheory.MixXEvUniq.sp_ix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:12:29.954738+00:00
 -- url     : https://prove2.me/theorems/093b68b2-1dde-5eee-b7a6-fc99fc8c94d8

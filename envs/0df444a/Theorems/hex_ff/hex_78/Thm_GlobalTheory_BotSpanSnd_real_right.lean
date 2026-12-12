@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_78.Thm_GlobalTheory_BotSpanSnd_real_right
 -- name    : GlobalTheory.BotSpanSnd.real_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:14:55.732026+00:00
 -- url     : https://prove2.me/theorems/ff780427-e832-5320-93ca-8d29faf546dd

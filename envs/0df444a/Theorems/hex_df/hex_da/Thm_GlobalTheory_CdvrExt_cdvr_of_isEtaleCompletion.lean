@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_da.Thm_GlobalTheory_CdvrExt_cdvr_of_isEtaleCompletion
 -- name    : GlobalTheory.CdvrExt.cdvr_of_isEtaleCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:18:48.710373+00:00
 -- url     : https://prove2.me/theorems/dfdaf2ca-54e1-5ad2-ad41-a539d985e7c6

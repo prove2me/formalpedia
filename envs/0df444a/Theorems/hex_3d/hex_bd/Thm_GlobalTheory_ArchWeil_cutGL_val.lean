@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_bd.Thm_GlobalTheory_ArchWeil_cutGL_val
 -- name    : GlobalTheory.ArchWeil.cutGL_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:21:03.235255+00:00
 -- url     : https://prove2.me/theorems/3dbdd6d5-305d-5aec-a903-a82618418b3e

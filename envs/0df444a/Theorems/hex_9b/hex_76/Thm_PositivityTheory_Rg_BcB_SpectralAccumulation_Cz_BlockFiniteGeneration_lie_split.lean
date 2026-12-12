@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_76.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockFiniteGeneration_lie_split
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.lie_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:53:21.611753+00:00
 -- url     : https://prove2.me/theorems/9b768d77-c24c-5c4d-b332-772cd0993ada

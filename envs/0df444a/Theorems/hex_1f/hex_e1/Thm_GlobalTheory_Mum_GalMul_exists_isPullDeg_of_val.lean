@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e1.Thm_GlobalTheory_Mum_GalMul_exists_isPullDeg_of_val
 -- name    : GlobalTheory.Mum.GalMul.exists_isPullDeg_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:33.499934+00:00
 -- url     : https://prove2.me/theorems/1fe1d0fa-3c3c-5b16-a59d-719a040e30f2

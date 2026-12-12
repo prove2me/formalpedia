@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d9.Thm_GlobalTheory_CovTop_LamCore_absA_le
 -- name    : GlobalTheory.CovTop.LamCore.absA_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:06:59.509737+00:00
 -- url     : https://prove2.me/theorems/ced90ad7-e090-5a4b-9b26-c78681a574fd

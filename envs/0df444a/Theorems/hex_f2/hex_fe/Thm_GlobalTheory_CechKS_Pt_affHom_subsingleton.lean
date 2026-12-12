@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_fe.Thm_GlobalTheory_CechKS_Pt_affHom_subsingleton
 -- name    : GlobalTheory.CechKS.Pt.affHom_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:38:14.826463+00:00
 -- url     : https://prove2.me/theorems/f2fe6f9a-6ffe-59a9-87ac-1e36d6c4f907

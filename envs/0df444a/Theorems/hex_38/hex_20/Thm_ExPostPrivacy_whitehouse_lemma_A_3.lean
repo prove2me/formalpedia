@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_20.Thm_ExPostPrivacy_whitehouse_lemma_A_3
 -- name    : ExPostPrivacy.whitehouse_lemma_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T03:57:48.180264+00:00
 -- url     : https://prove2.me/theorems/38204d40-262f-57c3-8178-4cba0e3264d7

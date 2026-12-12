@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_7b.Thm_GlobalTheory_Mum_Two_exists_good_join
 -- name    : GlobalTheory.Mum.Two.exists_good_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:53:27.481146+00:00
 -- url     : https://prove2.me/theorems/c57baef2-1127-5f5d-8155-346145a6eb2f

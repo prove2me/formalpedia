@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_3a.Thm_GlobalTheory_MixXDblInt_twist
 -- name    : GlobalTheory.MixXDblInt.twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:09:34.119494+00:00
 -- url     : https://prove2.me/theorems/d93a7471-a47d-55b8-abdf-67c21a714ed4

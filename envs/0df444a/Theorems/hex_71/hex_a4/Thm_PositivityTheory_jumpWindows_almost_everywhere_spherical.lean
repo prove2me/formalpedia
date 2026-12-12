@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a4.Thm_PositivityTheory_jumpWindows_almost_everywhere_spherical
 -- name    : PositivityTheory.jumpWindows.almost_everywhere_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:04:11.342377+00:00
 -- url     : https://prove2.me/theorems/71a41333-98a8-55d0-845d-53df3a69159c

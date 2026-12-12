@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_76.Thm_GlobalTheory_ArcIntegral_exists_eq_of_no_pole
 -- name    : GlobalTheory.ArcIntegral.exists_eq_of_no_pole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:47:21.240929+00:00
 -- url     : https://prove2.me/theorems/36769e70-2f39-52f2-b20c-483d29c14b4e

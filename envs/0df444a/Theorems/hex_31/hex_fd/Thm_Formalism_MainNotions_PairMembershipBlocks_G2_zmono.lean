@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_fd.Thm_Formalism_MainNotions_PairMembershipBlocks_G2_zmono
 -- name    : Formalism.MainNotions.PairMembershipBlocks.G2.zmono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:08.784582+00:00
 -- url     : https://prove2.me/theorems/31fd1a75-34e0-527c-aaef-db0ddaa6240e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4e.Thm_GlobalTheory_LevFrame_cols_of_congAt
 -- name    : GlobalTheory.LevFrame.cols_of_congAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:33:37.144834+00:00
 -- url     : https://prove2.me/theorems/7d4ecc2f-984d-5124-8130-279dfcd6286e

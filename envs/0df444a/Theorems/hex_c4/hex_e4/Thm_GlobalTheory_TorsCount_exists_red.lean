@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e4.Thm_GlobalTheory_TorsCount_exists_red
 -- name    : GlobalTheory.TorsCount.exists_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:24:48.352732+00:00
 -- url     : https://prove2.me/theorems/c4e437e4-14ba-597e-86ef-e9e14a852c0a

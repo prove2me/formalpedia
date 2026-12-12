@@ -56908,7 +56908,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EmbRelAtRealPlaceOfUnitaryEmbeddingStatement", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EmbRelAtRealPlaceOfUnitaryEmbeddingStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselPeriodCorankConvergesColumn", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EmbRelAtRealPlaceOfUnitaryEmbeddingStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["statement"]}
-{"parent": "Ning2026AFK.thm_3", "child": "Ning2026AFK_Defs", "via": ["statement"]}
+{"parent": "Ning2026AFK.thm_3", "child": "Ning2026AFK_Defs", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.ConcNWeight.eJk_coeff_one_re_pos", "child": "Formalism_PadicSubsetSums_StableGradedCounts_PropertyWOfEstimates", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.ConcNWeight.eJk_coeff_one_re_pos", "child": "Formalism_PadicSubsetSums_StableGradedCounts_LocalEstimateIVOfTypeSetWeight", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.ConcNWeight.eJk_coeff_one_re_pos", "child": "Formalism_LocalToGlobal_GlobalTheory_IrreducibleOfCountSizes", "via": ["solution", "statement"]}

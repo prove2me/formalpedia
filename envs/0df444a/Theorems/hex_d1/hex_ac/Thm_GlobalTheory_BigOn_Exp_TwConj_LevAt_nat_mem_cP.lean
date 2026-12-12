@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ac.Thm_GlobalTheory_BigOn_Exp_TwConj_LevAt_nat_mem_cP
 -- name    : GlobalTheory.BigOn.Exp.TwConj.LevAt.nat_mem_cP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:04.398614+00:00
 -- url     : https://prove2.me/theorems/d1ac1882-981d-52c1-b546-cbb1239999f7

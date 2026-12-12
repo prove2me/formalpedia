@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_6a.Thm_GlobalTheory_Fam_TopLocFac_nonempty_colCh
 -- name    : GlobalTheory.Fam.TopLocFac.nonempty_colCh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:43.538412+00:00
 -- url     : https://prove2.me/theorems/3a6a2cf6-92d1-5101-8b56-d636b485a36b

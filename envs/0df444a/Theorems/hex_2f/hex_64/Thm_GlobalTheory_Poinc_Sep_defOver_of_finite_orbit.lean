@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_64.Thm_GlobalTheory_Poinc_Sep_defOver_of_finite_orbit
 -- name    : GlobalTheory.Poinc.Sep.defOver_of_finite_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:03:44.10554+00:00
 -- url     : https://prove2.me/theorems/2f64c014-aed4-5fc1-83a8-18b46bc442ab

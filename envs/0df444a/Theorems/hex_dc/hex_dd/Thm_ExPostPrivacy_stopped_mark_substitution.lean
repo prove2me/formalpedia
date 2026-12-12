@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_dd.Thm_ExPostPrivacy_stopped_mark_substitution
 -- name    : ExPostPrivacy.stopped_mark_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:36:23.595722+00:00
 -- url     : https://prove2.me/theorems/dcddc77e-8ed6-5b74-aa0d-986d2b64494e

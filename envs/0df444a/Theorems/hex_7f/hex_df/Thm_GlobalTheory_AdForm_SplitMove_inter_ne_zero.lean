@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_df.Thm_GlobalTheory_AdForm_SplitMove_inter_ne_zero
 -- name    : GlobalTheory.AdForm.SplitMove.inter_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:31.575367+00:00
 -- url     : https://prove2.me/theorems/7fdfce14-a553-5844-8960-0196fef7da64

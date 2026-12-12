@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_52.Thm_CrystallinePoints_Pd_pullP_toP
 -- name    : CrystallinePoints.Pd.pullP_toP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:51:33.113951+00:00
 -- url     : https://prove2.me/theorems/19529a03-1cb7-589e-9d02-afa15b80a48b

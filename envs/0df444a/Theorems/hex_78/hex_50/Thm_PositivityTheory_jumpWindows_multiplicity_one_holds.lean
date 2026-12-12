@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_50.Thm_PositivityTheory_jumpWindows_multiplicity_one_holds
 -- name    : PositivityTheory.jumpWindows.multiplicity_one_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:07:43.130338+00:00
 -- url     : https://prove2.me/theorems/785076f0-157c-5e06-aae0-a6c9e8448095

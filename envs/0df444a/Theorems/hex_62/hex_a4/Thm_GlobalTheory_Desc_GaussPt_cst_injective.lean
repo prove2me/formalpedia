@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a4.Thm_GlobalTheory_Desc_GaussPt_cst_injective
 -- name    : GlobalTheory.Desc.GaussPt.cst_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:06:06.169575+00:00
 -- url     : https://prove2.me/theorems/62a4ccec-5b64-57fa-b6b7-a88637be6cb4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_94.Thm_P2M_GlobalTheory_LogKSDiv_GenChange_spMap_comp__46fcb0e1f65b
 -- name    : P2M_GlobalTheory_LogKSDiv_GenChange_spMap_comp__46fcb0e1f65b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:04.290704+00:00
 -- url     : https://prove2.me/theorems/5f94e003-85f5-50f9-b28f-88e42cffaaf2

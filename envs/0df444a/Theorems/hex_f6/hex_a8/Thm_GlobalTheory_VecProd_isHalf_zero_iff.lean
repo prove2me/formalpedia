@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a8.Thm_GlobalTheory_VecProd_isHalf_zero_iff
 -- name    : GlobalTheory.VecProd.isHalf_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:08.761293+00:00
 -- url     : https://prove2.me/theorems/f6a83196-4022-57d2-81d6-b948f89c7b0f

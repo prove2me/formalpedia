@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_dc.Thm_Formalism_MainNotions_NormalSetCounting_fr_rev_inj
 -- name    : Formalism.MainNotions.NormalSetCounting.fr_rev_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:40.474174+00:00
 -- url     : https://prove2.me/theorems/96dc3289-3f16-58c2-ad4e-626019340e47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1a.Thm_GlobalTheory_LineIdeal_first_vec
 -- name    : GlobalTheory.LineIdeal.first_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:17.725027+00:00
 -- url     : https://prove2.me/theorems/711ae908-b439-513c-b90d-576dc2497dfa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_18.Thm_GlobalTheory_PlaneCoordAt_index_eq_first_of_fst_zero
 -- name    : GlobalTheory.PlaneCoordAt.index_eq_first_of_fst_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:13:54.210636+00:00
 -- url     : https://prove2.me/theorems/a9186cbd-24b0-54e9-abb9-6e49b2d06fc1

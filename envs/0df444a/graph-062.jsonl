@@ -53243,7 +53243,7 @@
 {"parent": "GlobalTheory.MinorJet.hasDerivAt_mul_entry", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_RelevantZeroGramTerms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MinorJet.hasDerivAt_mul_entry", "child": "ReciprocityTheory_GeometryOfNumbers_PluriharmonicAnalysis_LogDetSt", "via": ["solution", "statement"]}
 {"parent": "Formalism_SharpRestriction_GrowthBounds_ScaleEdges_EvensBeforePairwise", "child": "Formalism_SharpRestriction_GrowthBounds_ScaleEdges_FramesOf", "via": ["statement"]}
-{"parent": "SubspaceTheorem.shifted_weight_grid_discretization", "child": "SubspaceTheorem_compound_lattice", "via": ["statement"]}
+{"parent": "SubspaceTheorem.shifted_weight_grid_discretization", "child": "SubspaceTheorem_compound_lattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NormalDescent.mem_of_forall_mem_prime", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsMemBasicOpenOfMemBasicOpenNormCoeff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NormalDescent.mem_of_forall_mem_prime", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsAmpleLBOfRelAmpleOfIsAffine", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NormalDescent.mem_of_forall_mem_prime", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_IsGloballyGeneratedIffGeneratingSections", "via": ["solution", "statement"]}

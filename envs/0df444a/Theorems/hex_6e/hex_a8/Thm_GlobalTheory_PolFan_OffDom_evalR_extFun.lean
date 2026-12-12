@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a8.Thm_GlobalTheory_PolFan_OffDom_evalR_extFun
 -- name    : GlobalTheory.PolFan.OffDom.evalR_extFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:54:28.886889+00:00
 -- url     : https://prove2.me/theorems/6ea8154f-0066-5d97-84c0-0e3281198805

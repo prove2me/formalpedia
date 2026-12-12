@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a8.Thm_GlobalTheory_Mum_lbIso_factor
 -- name    : GlobalTheory.Mum.lbIso_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:30:46.531925+00:00
 -- url     : https://prove2.me/theorems/1ca85f9a-c34e-55bc-8c22-9ff798257ccd

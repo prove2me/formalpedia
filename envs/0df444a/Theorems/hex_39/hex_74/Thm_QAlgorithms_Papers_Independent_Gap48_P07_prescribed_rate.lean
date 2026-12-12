@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_74.Thm_QAlgorithms_Papers_Independent_Gap48_P07_prescribed_rate
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.prescribed_rate
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:20:13.71399+00:00
 -- url     : https://prove2.me/theorems/3974e15d-592f-4027-ba2a-55ae36e9a5bc

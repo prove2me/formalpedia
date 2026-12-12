@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_7e.Thm_GlobalTheory_T_standard_section_exists
 -- name    : GlobalTheory.T.standard_section_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:37:17.629235+00:00
 -- url     : https://prove2.me/theorems/497e27d4-62f7-5bc3-8293-5f09fbaf0551

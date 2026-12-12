@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d2.Thm_GlobalTheory_CovTop_WtShape_spacing_ge
 -- name    : GlobalTheory.CovTop.WtShape.spacing_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:13:28.878281+00:00
 -- url     : https://prove2.me/theorems/b4d2f574-5281-598a-a7d5-ecf49767868b

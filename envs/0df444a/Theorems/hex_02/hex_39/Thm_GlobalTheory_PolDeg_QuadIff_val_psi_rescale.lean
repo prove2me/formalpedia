@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_39.Thm_GlobalTheory_PolDeg_QuadIff_val_psi_rescale
 -- name    : GlobalTheory.PolDeg.QuadIff.val_psi_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:38.169757+00:00
 -- url     : https://prove2.me/theorems/0239fd31-6e57-5616-9a4c-d1eb67fb11af

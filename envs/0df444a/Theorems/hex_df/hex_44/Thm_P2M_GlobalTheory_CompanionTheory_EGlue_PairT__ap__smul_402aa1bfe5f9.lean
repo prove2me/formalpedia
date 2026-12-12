@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_44.Thm_P2M_GlobalTheory_CompanionTheory_EGlue_PairT__ap__smul_402aa1bfe5f9
 -- name    : P2M_GlobalTheory_CompanionTheory_EGlue_PairT__ap__smul_402aa1bfe5f9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:28.849245+00:00
 -- url     : https://prove2.me/theorems/df44ddc9-8390-54d4-a441-4a68d54f8783

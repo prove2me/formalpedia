@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d0.Thm_GlobalTheory_HomExtProOpen_existsUnique_hom_extension_of_dvr
 -- name    : GlobalTheory.HomExtProOpen.existsUnique_hom_extension_of_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:51.638951+00:00
 -- url     : https://prove2.me/theorems/9bd0343c-7957-5bfc-874f-a5c5d766a63e

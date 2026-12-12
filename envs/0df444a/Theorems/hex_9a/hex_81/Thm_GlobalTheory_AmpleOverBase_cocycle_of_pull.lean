@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_81.Thm_GlobalTheory_AmpleOverBase_cocycle_of_pull
 -- name    : GlobalTheory.AmpleOverBase.cocycle_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:52:14.217712+00:00
 -- url     : https://prove2.me/theorems/9a810ac1-357b-51bc-8114-44baa9062b69

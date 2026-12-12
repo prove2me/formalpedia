@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_3a.Thm_GlobalTheory_Mum_DescKP_indicatorIdempotent_eq_add_sum
 -- name    : GlobalTheory.Mum.DescKP.indicatorIdempotent_eq_add_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:51.53967+00:00
 -- url     : https://prove2.me/theorems/ee3a110a-0cf6-50ef-bfb8-bf64f734f284

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.whitehouse_laplace_grid
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:35:43.881421+00:00
 -- url     : https://prove2.me/submissions/d63f4ec3-902d-40b4-9254-e1ae04c2b94c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_15.hex_8a.Thm_ExPostPrivacy_whitehouse_theorem_D_1
 import Theorems.hex_ec.hex_65.Thm_ExPostPrivacy_laplace_prefix_unique

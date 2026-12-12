@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_67.Thm_GlobalTheory_BigOn_Exp_TwConj_LevAt_not_unr
 -- name    : GlobalTheory.BigOn.Exp.TwConj.LevAt.not_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:21:34.699104+00:00
 -- url     : https://prove2.me/theorems/5167947e-2e5b-5a9e-b779-e1c8af169af2

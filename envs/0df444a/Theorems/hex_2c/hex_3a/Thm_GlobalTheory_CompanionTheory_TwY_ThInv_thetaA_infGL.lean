@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_3a.Thm_GlobalTheory_CompanionTheory_TwY_ThInv_thetaA_infGL
 -- name    : GlobalTheory.CompanionTheory.TwY.ThInv.thetaA_infGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:23:40.182813+00:00
 -- url     : https://prove2.me/theorems/2c3a5ad7-e27f-5f3a-b241-9ef632ff0b12

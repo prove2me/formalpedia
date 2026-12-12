@@ -28105,7 +28105,7 @@
 {"parent": "HessianDamping.DINSC.theorem_7_beta_zero", "child": "HessianDamping_DINSC_Setting", "via": ["statement"]}
 {"parent": "HessianDamping.IGAHD.EK_succ_sub_le", "child": "HessianDamping_IGAHD_Setting", "via": ["statement"]}
 {"parent": "HessianDamping.IGAHD.eps_ineq", "child": "HessianDamping_IGAHD_Setting", "via": ["statement"]}
-{"parent": "HessianDamping.IGAHD.eq_18", "child": "HessianDamping_IGAHD_Setting", "via": ["statement"]}
+{"parent": "HessianDamping.IGAHD.eq_18", "child": "HessianDamping_IGAHD_Setting", "via": ["solution", "statement"]}
 {"parent": "HessianDamping.IGAHD.lemma_1", "child": "HessianDamping_IGAHD_Setting", "via": ["solution", "statement"]}
 {"parent": "HessianDamping.IGAHD.tK_facts", "child": "HessianDamping_IGAHD_Setting", "via": ["solution", "statement"]}
 {"parent": "HessianDamping.IGAHD.theorem_6", "child": "HessianDamping_IGAHD_Setting", "via": ["solution", "statement"]}
@@ -30907,7 +30907,7 @@
 {"parent": "HitRunGaps.Spectral.proposition_2_2", "child": "HitRunGaps_Spectral_Samplers", "via": ["statement"]}
 {"parent": "HitRunGaps.Spectral.theorem_1_1", "child": "HitRunGaps_Spectral_Samplers", "via": ["statement"]}
 {"parent": "HitRunGaps.Spectral.theorem_1_4", "child": "HitRunGaps_Spectral_Samplers", "via": ["statement"]}
-{"parent": "HitRunGaps.Spectral.theorem_3_1", "child": "HitRunGaps_Spectral_Samplers", "via": ["statement"]}
+{"parent": "HitRunGaps.Spectral.theorem_3_1", "child": "HitRunGaps_Spectral_Samplers", "via": ["solution", "statement"]}
 {"parent": "HitRunGaps_Spectral_Constants", "child": "HitRunGaps_Spectral_Sobolev", "via": ["statement"]}
 {"parent": "HitRunGaps_Spectral_Samplers", "child": "HitRunGaps_Spectral_Constants", "via": ["statement"]}
 {"parent": "HitRunGaps_Spectral_Samplers", "child": "KLSModular_FunctionalInequalities_Probability_Covariance_Basic", "via": ["statement"]}

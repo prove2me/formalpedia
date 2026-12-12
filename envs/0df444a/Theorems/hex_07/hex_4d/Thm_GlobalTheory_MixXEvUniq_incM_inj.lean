@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4d.Thm_GlobalTheory_MixXEvUniq_incM_inj
 -- name    : GlobalTheory.MixXEvUniq.incM_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:33:41.448799+00:00
 -- url     : https://prove2.me/theorems/074dad98-b9bb-5e5e-907b-8312d7f1517b

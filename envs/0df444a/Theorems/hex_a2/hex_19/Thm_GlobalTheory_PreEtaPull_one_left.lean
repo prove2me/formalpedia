@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_19.Thm_GlobalTheory_PreEtaPull_one_left
 -- name    : GlobalTheory.PreEtaPull.one_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:31.606803+00:00
 -- url     : https://prove2.me/theorems/a21991c6-4a18-5bab-bc61-2963fa3ab0ee

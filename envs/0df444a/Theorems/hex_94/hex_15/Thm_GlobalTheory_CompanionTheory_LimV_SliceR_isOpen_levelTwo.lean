@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_15.Thm_GlobalTheory_CompanionTheory_LimV_SliceR_isOpen_levelTwo
 -- name    : GlobalTheory.CompanionTheory.LimV.SliceR.isOpen_levelTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:21:03.495454+00:00
 -- url     : https://prove2.me/theorems/94157fd7-5f79-547d-a9c3-78a7893d8802

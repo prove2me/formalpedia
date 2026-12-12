@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d2.Thm_GlobalTheory_FramesDet_det_ratA
 -- name    : GlobalTheory.FramesDet.det_ratA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:19.018511+00:00
 -- url     : https://prove2.me/theorems/a4d221d7-b391-5c20-9d98-bba318dc4b0c

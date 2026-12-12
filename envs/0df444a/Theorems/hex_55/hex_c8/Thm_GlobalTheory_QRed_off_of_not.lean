@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c8.Thm_GlobalTheory_QRed_off_of_not
 -- name    : GlobalTheory.QRed.off_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:52:02.793981+00:00
 -- url     : https://prove2.me/theorems/55c81078-4170-5da2-87bf-5aa69fafc0ff

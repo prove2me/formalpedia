@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_e9.Thm_GlobalTheory_AbTorsionGeomDescent_finite_torsion_and_descent
 -- name    : GlobalTheory.AbTorsionGeomDescent.finite_torsion_and_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:27.053512+00:00
 -- url     : https://prove2.me/theorems/cbe9801d-d2e6-53b7-9f96-27f8d638d32b

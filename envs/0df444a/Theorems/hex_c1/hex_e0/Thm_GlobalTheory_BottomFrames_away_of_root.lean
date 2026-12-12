@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_e0.Thm_GlobalTheory_BottomFrames_away_of_root
 -- name    : GlobalTheory.BottomFrames.away_of_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:37.669722+00:00
 -- url     : https://prove2.me/theorems/c1e0ecd6-4a39-5beb-8e9c-267cd1d98a0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e8.Thm_GlobalTheory_QRed_IsLocGrp_exists_equiv
 -- name    : GlobalTheory.QRed.IsLocGrp.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:41:16.539476+00:00
 -- url     : https://prove2.me/theorems/3be8b4c8-34a7-59d6-bc44-8d3864252e23

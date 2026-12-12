@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f6.Thm_P2M_GlobalTheory_CompanionTheory_EGlue_PairT__sl__mem_16be67b93b32
 -- name    : P2M_GlobalTheory_CompanionTheory_EGlue_PairT__sl__mem_16be67b93b32
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:02.561352+00:00
 -- url     : https://prove2.me/theorems/a8f619e8-780f-57f7-9385-a880b39d6115

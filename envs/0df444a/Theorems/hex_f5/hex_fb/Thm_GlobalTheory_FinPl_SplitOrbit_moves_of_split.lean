@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_fb.Thm_GlobalTheory_FinPl_SplitOrbit_moves_of_split
 -- name    : GlobalTheory.FinPl.SplitOrbit.moves_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:56.164907+00:00
 -- url     : https://prove2.me/theorems/f5fbf421-9aa3-5520-a2c8-f3728d6ace3c

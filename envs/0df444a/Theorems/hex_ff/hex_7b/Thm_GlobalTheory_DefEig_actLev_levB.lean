@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_7b.Thm_GlobalTheory_DefEig_actLev_levB
 -- name    : GlobalTheory.DefEig.actLev_levB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:11:55.272245+00:00
 -- url     : https://prove2.me/theorems/ff7b8a01-71ba-5eb8-973e-fa1bdc9c1d68

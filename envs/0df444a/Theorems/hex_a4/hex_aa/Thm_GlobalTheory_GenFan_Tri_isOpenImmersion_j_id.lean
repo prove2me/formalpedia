@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_aa.Thm_GlobalTheory_GenFan_Tri_isOpenImmersion_j_id
 -- name    : GlobalTheory.GenFan.Tri.isOpenImmersion_j_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:58:20.861609+00:00
 -- url     : https://prove2.me/theorems/a4aad8e5-6543-547d-8ac7-a51c33d45856

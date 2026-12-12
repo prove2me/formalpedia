@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExPostPrivacy.whitehouse_proposition_C_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @madhavs
 -- created : 2026-12-12T04:37:45.956018+00:00
 -- url     : https://prove2.me/submissions/7f0600cc-2920-4fda-af68-2c95724896d0
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_15.hex_8a.Thm_ExPostPrivacy_whitehouse_theorem_D_1
 import Theorems.hex_82.hex_a1.Thm_ExPostPrivacy_laplace_difference_tail

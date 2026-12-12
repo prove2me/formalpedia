@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_1c.Thm_P2M_GlobalTheory_CompanionTheory_EGlue_PairT__sl__val_9a4c46f846c4
 -- name    : P2M_GlobalTheory_CompanionTheory_EGlue_PairT__sl__val_9a4c46f846c4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:06.259253+00:00
 -- url     : https://prove2.me/theorems/051c738f-25dd-51ea-af3e-93c48b0cdc79

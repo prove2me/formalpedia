@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_33.Thm_GlobalTheory_Poinc_Sep_ConjPt_grep_const
 -- name    : GlobalTheory.Poinc.Sep.ConjPt.grep_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:17.058102+00:00
 -- url     : https://prove2.me/theorems/98332715-0f9f-551a-aab3-b7b54cd43385

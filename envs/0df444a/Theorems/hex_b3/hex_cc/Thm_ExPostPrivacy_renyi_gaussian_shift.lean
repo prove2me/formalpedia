@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_cc.Thm_ExPostPrivacy_renyi_gaussian_shift
 -- name    : ExPostPrivacy.renyi_gaussian_shift
--- status  : Open
+-- status  : Proved
 -- author  : @madhavs
 -- created : 2026-12-12T04:34:03.815904+00:00
 -- url     : https://prove2.me/theorems/b3cce017-9d54-58f0-a1c6-2e0547608aa3
