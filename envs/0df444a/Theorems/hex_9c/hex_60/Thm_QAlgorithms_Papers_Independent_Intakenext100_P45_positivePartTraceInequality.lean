@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_60.Thm_QAlgorithms_Papers_Independent_Intakenext100_P45_positivePartTraceInequality
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P45.positivePartTraceInequality
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:01:37.708991+00:00
 -- url     : https://prove2.me/theorems/9c60feb7-d4da-497e-b179-79a94625c40c

@@ -33461,9 +33461,6 @@
 {"parent": "Renaud2019.Parisian.Bridges.levyGeneratorScalesTest", "child": "Renaud2019_Parisian_Model", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.actualBandMaskExhaustion", "child": "Renaud2019.Parisian.Bridges.controlledReserveCompactBound", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.actualBandMaskExhaustion", "child": "Renaud2019_Parisian_Model", "via": ["solution", "statement"]}
-{"parent": "Helfgott.totient_ratio_Fr_book", "child": "Helfgott_ArcCounting", "via": ["statement"]}
-{"parent": "Helfgott.totient_ratio_Fr_book", "child": "Helfgott_MinorTotalNumerics", "via": ["solution", "statement"]}
-{"parent": "Helfgott.totient_ratio_Fr_book", "child": "Helfgott_Smoothings", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4763", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "DistanceLaplacianCore.hypercube_dq_even_mult_sum", "child": "DistanceLaplacianSNFCore_9N6RBP", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.actualControlledReserveOneSidedLimits", "child": "Renaud2019.Parisian.Bridges.realProjectedPaymentPaths", "via": ["solution", "statement"]}
@@ -40553,7 +40550,6 @@
 {"parent": "AdvFTQC_AlphabetReduction_DualEncoding", "child": "AdvFTQC_AlphabetReduction_Codes", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k2628", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k1772", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Helfgott.div_totient_Fr_precision_book", "child": "Helfgott_MinorTotalNumerics", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k1630", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k1128", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Hsu2026.ex2_gain", "child": "Hsu2026_Defs", "via": ["solution", "statement"]}
@@ -42625,7 +42621,6 @@
 {"parent": "Helfgott.cor_7_1_3_q_one_book", "child": "Helfgott_Cor713ZetaError", "via": ["solution"]}
 {"parent": "Helfgott.cor_7_1_3_q_one_book", "child": "Helfgott.err933Z_le_book", "via": ["solution"]}
 {"parent": "Helfgott.cor_7_1_3_q_one_book", "child": "Helfgott.cor_7_1_3_zeta_T0_book", "via": ["solution"]}
-{"parent": "Helfgott.totient_ratio_Fr_book", "child": "Helfgott.div_totient_Fr_precision_book", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_s18", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0885", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_s18", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0896", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_s18", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0861", "via": ["solution"]}

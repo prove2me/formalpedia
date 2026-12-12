@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c8.Thm_QAlgorithms_Papers_Independent_Extend50_P34_mixedness_explicit_lower_bound
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.mixedness_explicit_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T16:59:37.82167+00:00
 -- url     : https://prove2.me/theorems/5ec8b5f0-55eb-4fea-ab5f-05159df01403

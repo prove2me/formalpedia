@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_32.Thm_QAlgorithms_Papers_Independent_Gap48_P41_fundamental_error_bound
 -- name    : QAlgorithms.Papers.Independent.Gap48.P41.fundamental_error_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T05:28:44.231592+00:00
 -- url     : https://prove2.me/theorems/c2321e18-6f91-40a7-bff2-93cc5ffa3b7d

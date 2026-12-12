@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_52.Thm_QAlgorithms_Papers_Independent_Intakenext100_P09_corollary_1_8
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P09.corollary_1_8
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T23:12:51.758822+00:00
 -- url     : https://prove2.me/theorems/b052051d-9668-4e75-b7ef-c30021f05957

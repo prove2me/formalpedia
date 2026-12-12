@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_da.Thm_LeeSviridenkoVondrak_LocalSearch_lemma_3_1
 -- name    : LeeSviridenkoVondrak.LocalSearch.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-22T03:49:29.734867+00:00
 -- url     : https://prove2.me/theorems/07da19d7-ff34-45b3-a8e5-6765f0fb4b5f

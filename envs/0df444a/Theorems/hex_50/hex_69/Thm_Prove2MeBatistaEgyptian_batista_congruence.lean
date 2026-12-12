@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_69.Thm_Prove2MeBatistaEgyptian_batista_congruence
 -- name    : Prove2MeBatistaEgyptian.batista_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:33:24.959092+00:00
 -- url     : https://prove2.me/theorems/50691f32-bcc2-5760-bead-ca35188f41c7

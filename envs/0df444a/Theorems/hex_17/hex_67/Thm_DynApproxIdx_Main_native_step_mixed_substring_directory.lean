@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_67.Thm_DynApproxIdx_Main_native_step_mixed_substring_directory
 -- name    : DynApproxIdx.Main.native_step_mixed_substring_directory
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T18:18:07.82991+00:00
 -- url     : https://prove2.me/theorems/176736f8-e1b3-5092-875c-761fdb604210

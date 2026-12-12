@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f7.Thm_DynApproxIdx_Main_native_refresh_sampled_solo
 -- name    : DynApproxIdx.Main.native_refresh_sampled_solo
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T18:03:46.91765+00:00
 -- url     : https://prove2.me/theorems/adf747ca-9f6f-57cc-8474-1450d8ed2322

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_5e.Thm_QAlgorithms_Papers_Independent_Gap48_P18_invariant_information_radius
 -- name    : QAlgorithms.Papers.Independent.Gap48.P18.invariant_information_radius
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T07:39:53.417358+00:00
 -- url     : https://prove2.me/theorems/615e933f-cdec-4e9a-a990-12e215eec850

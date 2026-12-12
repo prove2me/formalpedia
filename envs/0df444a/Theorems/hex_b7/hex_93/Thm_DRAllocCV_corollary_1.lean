@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_93.Thm_DRAllocCV_corollary_1
 -- name    : DRAllocCV.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-03T05:15:29.946224+00:00
 -- url     : https://prove2.me/theorems/b793fbb2-0201-41db-8540-3e1fa132ed80

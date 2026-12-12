@@ -16812,7 +16812,7 @@
 {"parent": "OneRoundORAM.partition_restricted", "child": "OneRoundORAM", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZPhiPG.LocC.avgVanish_cell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsPolyBallOfCompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZPhiPG.LocC.avgVanish_cell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AverageVanishesClosedCell", "via": ["solution", "statement"]}
-{"parent": "ScalablePassiveQRAM.Device.root_energy_per_query", "child": "ScalablePassiveQRAM_Device_Energy", "via": ["statement"]}
+{"parent": "ScalablePassiveQRAM.Device.root_energy_per_query", "child": "ScalablePassiveQRAM_Device_Energy", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.ScalRelRepFree.sg_move", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarRelationReflexive_MapMemSupThree", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.ScalRelRepFree.sg_move", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarRelationReflexive_IsScalarRefl", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBI.ms_neg", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ContDiffAtSecondCoordinate", "via": ["solution", "statement"]}

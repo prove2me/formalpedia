@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.native_step_mixed_substring_directory
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-10T18:18:35.451297+00:00
 -- url     : https://prove2.me/submissions/9d071c7a-705b-4e34-9f1b-a448da205ecd
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_63.hex_ff.Def_DynApproxIdx_Main_NativeMixedFringeStep
 import Theorems.hex_14.hex_49.Thm_DynApproxIdx_Main_native_control_substring_directory_cursor

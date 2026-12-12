@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_a8.Thm_Tatamibari_NPC_wire_parity
 -- name    : Tatamibari.NPC.wire_parity
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T15:34:45.563975+00:00
 -- url     : https://prove2.me/theorems/ffa814bf-2789-4526-b658-65c21aa55121

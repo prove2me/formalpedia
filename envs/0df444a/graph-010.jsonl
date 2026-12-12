@@ -82382,10 +82382,10 @@
 {"parent": "FoundationsML.ModelSelection.cv_vs_srm_v2", "child": "FoundationsML_ModelSelection_RademacherComplexity_v2", "via": ["solution", "statement"]}
 {"parent": "FoundationsML.ModelSelection.erm_bound", "child": "FoundationsML_ModelSelection_EmpiricalError", "via": ["solution", "statement"]}
 {"parent": "FoundationsML.ModelSelection.erm_bound", "child": "FoundationsML_ModelSelection_GeneralizationError", "via": ["solution", "statement"]}
-{"parent": "FoundationsML.ModelSelection.srm_learning_guarantee_v2", "child": "FoundationsML_ModelSelection_EmpiricalError", "via": ["statement"]}
-{"parent": "FoundationsML.ModelSelection.srm_learning_guarantee_v2", "child": "FoundationsML_ModelSelection_GeneralizationError", "via": ["statement"]}
-{"parent": "FoundationsML.ModelSelection.srm_learning_guarantee_v2", "child": "FoundationsML_ModelSelection_LeastIndex", "via": ["statement"]}
-{"parent": "FoundationsML.ModelSelection.srm_learning_guarantee_v2", "child": "FoundationsML_ModelSelection_RademacherComplexity_v2", "via": ["statement"]}
+{"parent": "FoundationsML.ModelSelection.srm_learning_guarantee_v2", "child": "FoundationsML_ModelSelection_EmpiricalError", "via": ["solution", "statement"]}
+{"parent": "FoundationsML.ModelSelection.srm_learning_guarantee_v2", "child": "FoundationsML_ModelSelection_GeneralizationError", "via": ["solution", "statement"]}
+{"parent": "FoundationsML.ModelSelection.srm_learning_guarantee_v2", "child": "FoundationsML_ModelSelection_LeastIndex", "via": ["solution", "statement"]}
+{"parent": "FoundationsML.ModelSelection.srm_learning_guarantee_v2", "child": "FoundationsML_ModelSelection_RademacherComplexity_v2", "via": ["solution", "statement"]}
 {"parent": "FoundationsML.MultiClass.kernel_rademacher_bound", "child": "FoundationsML_MultiClass_EmpiricalRademacherComplexity", "via": ["solution", "statement"]}
 {"parent": "FoundationsML.MultiClass.kernel_rademacher_bound", "child": "FoundationsML_MultiClass_IsPDS", "via": ["solution", "statement"]}
 {"parent": "FoundationsML.MultiClass.kernel_rademacher_bound", "child": "FoundationsML_MultiClass_KernelHypothesisClass", "via": ["solution", "statement"]}

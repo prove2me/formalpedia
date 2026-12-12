@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1d.Thm_FiniteGroupTesting_LinearQuery_Supplement_lemma_5_3
 -- name    : FiniteGroupTesting.LinearQuery.Supplement.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T20:22:38.657205+00:00
 -- url     : https://prove2.me/theorems/e01d7931-faea-445a-be0f-ee15035950d1

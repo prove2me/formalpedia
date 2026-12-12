@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_13.Thm_DynApproxIdx_Main_native_execute_mixed_substring_level
 -- name    : DynApproxIdx.Main.native_execute_mixed_substring_level
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T18:17:09.988423+00:00
 -- url     : https://prove2.me/theorems/cf1375c1-7d5e-5636-81ea-8546ad7e3b88

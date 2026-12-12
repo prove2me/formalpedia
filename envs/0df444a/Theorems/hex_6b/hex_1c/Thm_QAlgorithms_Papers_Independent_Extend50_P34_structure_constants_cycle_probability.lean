@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_1c.Thm_QAlgorithms_Papers_Independent_Extend50_P34_structure_constants_cycle_probability
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.structure_constants_cycle_probability
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T16:53:26.728563+00:00
 -- url     : https://prove2.me/theorems/6b1c60d5-3cf9-4ba4-b10c-88cd6e3a52a1

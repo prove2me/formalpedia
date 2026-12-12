@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_00.Thm_GenEllipPot_Potential_lemma_2_2_potential
 -- name    : GenEllipPot.Potential.lemma_2_2_potential
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T00:27:53.400643+00:00
 -- url     : https://prove2.me/theorems/bc006535-929c-41bf-8937-3a1de166e38c

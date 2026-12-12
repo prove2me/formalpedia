@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f0.Thm_QAlgorithms_Papers_Independent_Gap48_P18_finite_ensemble_capacity_deficit
 -- name    : QAlgorithms.Papers.Independent.Gap48.P18.finite_ensemble_capacity_deficit
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T07:38:30.960719+00:00
 -- url     : https://prove2.me/theorems/d8f089d6-7c10-417d-9851-f425deaf9649

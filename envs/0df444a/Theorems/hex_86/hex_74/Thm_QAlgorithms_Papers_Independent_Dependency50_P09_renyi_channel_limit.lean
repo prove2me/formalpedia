@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_74.Thm_QAlgorithms_Papers_Independent_Dependency50_P09_renyi_channel_limit
 -- name    : QAlgorithms.Papers.Independent.Dependency50.P09.renyi_channel_limit
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T18:10:26.626155+00:00
 -- url     : https://prove2.me/theorems/86749409-f9c4-46df-a78d-c0c457ec5b93

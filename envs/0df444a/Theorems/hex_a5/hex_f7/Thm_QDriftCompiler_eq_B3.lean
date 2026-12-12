@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f7.Thm_QDriftCompiler_eq_B3
 -- name    : QDriftCompiler.eq_B3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:26:48.668644+00:00
 -- url     : https://prove2.me/theorems/a5f74cef-353c-5e60-b9b4-c626cb571066

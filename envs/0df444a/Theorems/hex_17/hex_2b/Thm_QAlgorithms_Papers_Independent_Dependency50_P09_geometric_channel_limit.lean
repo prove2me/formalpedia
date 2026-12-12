@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_2b.Thm_QAlgorithms_Papers_Independent_Dependency50_P09_geometric_channel_limit
 -- name    : QAlgorithms.Papers.Independent.Dependency50.P09.geometric_channel_limit
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T18:11:58.218548+00:00
 -- url     : https://prove2.me/theorems/172b9247-7059-4fba-8454-446994f7f852

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d8.Thm_QAlgorithms_Papers_Independent_Gap48_P18_increasing_union_relatively_compact
 -- name    : QAlgorithms.Papers.Independent.Gap48.P18.increasing_union_relatively_compact
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T07:39:05.311925+00:00
 -- url     : https://prove2.me/theorems/a2d80c9f-f8b6-45af-b50c-d12399b97476

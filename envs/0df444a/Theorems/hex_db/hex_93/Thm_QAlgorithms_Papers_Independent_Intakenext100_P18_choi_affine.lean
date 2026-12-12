@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_93.Thm_QAlgorithms_Papers_Independent_Intakenext100_P18_choi_affine
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P18.choi_affine
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T04:22:59.216741+00:00
 -- url     : https://prove2.me/theorems/db93d0e0-6edc-42b8-b3b5-eed7e2c18821

@@ -79993,7 +79993,7 @@
 {"parent": "DynApproxIdx_Main_NativeSideRequestInput", "child": "DynApproxIdx_Main_NativeSubstringPassInput", "via": ["statement"]}
 {"parent": "DynApproxIdx_Main_NativeSideRequestInput", "child": "DynApproxIdx_Main_NativeAllQuerySides", "via": ["statement"]}
 {"parent": "DynApproxIdx.Main.native_publish_errata_payload", "child": "DynApproxIdx_Main_NativePublishErrataPayload", "via": ["solution", "statement"]}
-{"parent": "DynApproxIdx.Main.native_resume_sampled_fringe_frame", "child": "DynApproxIdx_Main_NativeSampledArmFrame", "via": ["statement"]}
+{"parent": "DynApproxIdx.Main.native_resume_sampled_fringe_frame", "child": "DynApproxIdx_Main_NativeSampledArmFrame", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1167", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0004", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaIsoGood.map_eq_top_of_irr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearWittModelUnitaryActionStatement", "via": ["statement"]}

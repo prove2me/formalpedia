@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_9c.Thm_ScalablePassiveQRAM_Device_root_energy_per_query
 -- name    : ScalablePassiveQRAM.Device.root_energy_per_query
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-28T23:54:13.607762+00:00
 -- url     : https://prove2.me/theorems/9e9c01d2-0a55-5131-9cbd-c8a65b0d328f

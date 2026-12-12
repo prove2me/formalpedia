@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_88.Thm_QAlgorithms_Papers_Independent_Gap48_P18_optimal_measure_capacity_bounded_by_average_entropy
 -- name    : QAlgorithms.Papers.Independent.Gap48.P18.optimal_measure_capacity_bounded_by_average_entropy
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T07:42:33.549394+00:00
 -- url     : https://prove2.me/theorems/51888b7b-d999-44c9-8d92-f12a00bea928

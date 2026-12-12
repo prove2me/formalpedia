@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b0.Thm_QMaxCutBeyond_TwoQubit_theorem_3
 -- name    : QMaxCutBeyond.TwoQubit.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:39:14.275154+00:00
 -- url     : https://prove2.me/theorems/f9b00fbe-a991-4d10-8159-e40d3509bf0d

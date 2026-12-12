@@ -14852,13 +14852,13 @@
 {"parent": "QMatVecLB_ConvexOpt_Supplement_Witness", "child": "QMatVecLB_ConvexOpt_Calculus", "via": ["statement"]}
 {"parent": "QMaxCutBeyond.TwoQubit.eq_10", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["solution", "statement"]}
 {"parent": "QMaxCutBeyond.TwoQubit.eq_24", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["solution", "statement"]}
-{"parent": "QMaxCutBeyond.TwoQubit.eq_25", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["statement"]}
+{"parent": "QMaxCutBeyond.TwoQubit.eq_25", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["solution", "statement"]}
 {"parent": "QMaxCutBeyond.TwoQubit.eq_26", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["solution", "statement"]}
-{"parent": "QMaxCutBeyond.TwoQubit.eq_27", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["statement"]}
+{"parent": "QMaxCutBeyond.TwoQubit.eq_27", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["solution", "statement"]}
 {"parent": "QMaxCutBeyond.TwoQubit.eq_28_29", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["solution", "statement"]}
 {"parent": "QMaxCutBeyond.TwoQubit.lemma_1", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["solution", "statement"]}
 {"parent": "QMaxCutBeyond.TwoQubit.lemma_2", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["solution", "statement"]}
-{"parent": "QMaxCutBeyond.TwoQubit.theorem_3", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["statement"]}
+{"parent": "QMaxCutBeyond.TwoQubit.theorem_3", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["solution", "statement"]}
 {"parent": "QMaxCutBeyond.TwoQubit.weighted_eq_15", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["solution", "statement"]}
 {"parent": "QMaxCutBeyond.TwoQubit.weighted_eq_18_19", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["solution", "statement"]}
 {"parent": "QMaxCutSDP.Rounding.eq_19", "child": "QMaxCutSDP_Rounding_Model", "via": ["solution", "statement"]}

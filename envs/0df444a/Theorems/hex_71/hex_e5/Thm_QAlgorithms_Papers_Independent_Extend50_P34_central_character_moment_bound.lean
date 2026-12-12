@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e5.Thm_QAlgorithms_Papers_Independent_Extend50_P34_central_character_moment_bound
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.central_character_moment_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:11:11.672921+00:00
 -- url     : https://prove2.me/theorems/71e5758a-1e19-4ac7-a881-7f2d30babbe4

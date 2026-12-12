@@ -13289,7 +13289,7 @@
 {"parent": "GlobalTheory.KeyFramePoint.card_eq_of_isLieBasis", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KeyFramePoint.card_eq_of_isLieBasis", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
 {"parent": "Mata2024.Bridges.singleRawPolicyVersion", "child": "Mata2024_RegimeSwitching_Model", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s50", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s50", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1418", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx_Main_NativeErrataTaskDispatch", "child": "DynApproxIdx_Main_NativeErrataTaskStackIO", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1381", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -23793,7 +23793,7 @@
 {"parent": "GRHPackT186", "child": "GRHPackT167", "via": ["statement"]}
 {"parent": "GRHPackT186", "child": "GRHPackT154", "via": ["statement"]}
 {"parent": "GRHPackT186", "child": "GRHPackT129", "via": ["statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s48", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s48", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GRHPackT131", "child": "GRHPackT103", "via": ["statement"]}
 {"parent": "GRHPackT131", "child": "GRHPackT105", "via": ["statement"]}
 {"parent": "GRHPackT131", "child": "GRHPackT102", "via": ["statement"]}
@@ -28326,7 +28326,7 @@
 {"parent": "GlobalTheory.FirstCells.exists_level", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1986", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Mata2024.Bridges.weakBelowShiftAfterDelay", "child": "Mata2024_RegimeSwitching_Model", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s52", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s52", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1691", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ScaleSelfDual.inv_smul_mem", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__SiegelWeilUnitaryConvergent_6cdf70ad939a5ece", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ScaleSelfDual.inv_smul_mem", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}

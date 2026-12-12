@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e5.Thm_GlobalTheory_FockTopA_trace_Eab_off
 -- name    : GlobalTheory.FockTopA.trace_Eab_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:50.383215+00:00
 -- url     : https://prove2.me/theorems/39e5e81a-e2c9-56ec-9d79-1515e114ed27

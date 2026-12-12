@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_1d.Thm_MatchVec3_corollary_5_3
 -- name    : MatchVec3.corollary_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T10:42:04.622494+00:00
 -- url     : https://prove2.me/theorems/b81d9973-fba9-4018-bb68-45fde8ada006

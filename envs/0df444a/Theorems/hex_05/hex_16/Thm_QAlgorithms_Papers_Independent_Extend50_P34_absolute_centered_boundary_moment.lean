@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_16.Thm_QAlgorithms_Papers_Independent_Extend50_P34_absolute_centered_boundary_moment
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.absolute_centered_boundary_moment
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:22:03.981439+00:00
 -- url     : https://prove2.me/theorems/0516794d-cc5b-4edd-9a30-9763bd0d5976

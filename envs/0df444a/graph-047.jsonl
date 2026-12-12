@@ -74775,7 +74775,7 @@
 {"parent": "TailRiskTheory.Generator.lemma_B1_iii", "child": "TailRiskTheory_Generator_Model", "via": ["solution", "statement"]}
 {"parent": "TailRiskTheory.Generator.proposition_1", "child": "TailRiskTheory_Generator_Model", "via": ["solution", "statement"]}
 {"parent": "TailRiskTheory.Generator.theorem_1_i", "child": "TailRiskTheory_Generator_Model", "via": ["solution", "statement"]}
-{"parent": "TailRiskTheory.Generator.theorem_1_ii", "child": "TailRiskTheory_Generator_Model", "via": ["statement"]}
+{"parent": "TailRiskTheory.Generator.theorem_1_ii", "child": "TailRiskTheory_Generator_Model", "via": ["solution", "statement"]}
 {"parent": "TailRiskTheory.Generator.theorem_1_iii", "child": "TailRiskTheory.Generator.theorem_1_i", "via": ["solution"]}
 {"parent": "TailRiskTheory.Generator.theorem_1_iii", "child": "TailRiskTheory.Generator.theorem_1_ii", "via": ["solution"]}
 {"parent": "TailRiskTheory.Generator.theorem_1_iii", "child": "TailRiskTheory.Generator.theorem_3", "via": ["solution"]}
@@ -85821,7 +85821,7 @@
 {"parent": "TarskiQuasiFPT_UpperBound_Supplement_LowerBound", "child": "TarskiQuasiFPT_UpperBound_Grid", "via": ["statement"]}
 {"parent": "Tatamibari.NPC.clause_profile_complete", "child": "Tatamibari_NPC_ClauseSemantics", "via": ["statement"]}
 {"parent": "Tatamibari.NPC.coupler_coverings", "child": "Tatamibari_NPC_ClauseSemantics", "via": ["statement"]}
-{"parent": "Tatamibari.NPC.false_clause", "child": "Tatamibari_NPC_ClauseSemantics", "via": ["statement"]}
+{"parent": "Tatamibari.NPC.false_clause", "child": "Tatamibari_NPC_ClauseSemantics", "via": ["solution", "statement"]}
 {"parent": "Tatamibari.NPC.false_wire_blocks", "child": "Tatamibari_NPC_ClauseSemantics", "via": ["statement"]}
 {"parent": "Tatamibari.NPC.filler_extension", "child": "Tatamibari_NPC_ClauseSemantics", "via": ["statement"]}
 {"parent": "Tatamibari.NPC.inner_sheathing", "child": "Tatamibari_NPC_ClauseSemantics", "via": ["statement"]}
@@ -85831,7 +85831,7 @@
 {"parent": "Tatamibari.NPC.true_clause", "child": "Tatamibari_NPC_ClauseSemantics", "via": ["statement"]}
 {"parent": "Tatamibari.NPC.variable_consistency", "child": "Tatamibari_NPC_ClauseSemantics", "via": ["statement"]}
 {"parent": "Tatamibari.NPC.variable_profile", "child": "Tatamibari_NPC_ClauseSemantics", "via": ["statement"]}
-{"parent": "Tatamibari.NPC.wire_parity", "child": "Tatamibari_NPC_ClauseSemantics", "via": ["statement"]}
+{"parent": "Tatamibari.NPC.wire_parity", "child": "Tatamibari_NPC_ClauseSemantics", "via": ["solution", "statement"]}
 {"parent": "Tatamibari.NPC.wire_squares", "child": "Tatamibari_NPC_ClauseSemantics", "via": ["statement"]}
 {"parent": "Tatamibari_NPC_ClauseSemantics", "child": "Tatamibari_NPC_Reduction", "via": ["statement"]}
 {"parent": "Tatamibari_NPC_Encoding", "child": "Tatamibari_NPC_Puzzle", "via": ["statement"]}

@@ -20017,8 +20017,8 @@
 {"parent": "MatchVec3.corollary_5_3", "child": "MatchVec3_IsMVFamily", "via": ["statement"]}
 {"parent": "MatchVec3.corollary_5_3", "child": "MatchVec3_OffDiagIn", "via": ["statement"]}
 {"parent": "MatchVec3.corollary_5_3", "child": "MatchVec3_ResidueStructure", "via": ["statement"]}
-{"parent": "MatchVec3.corollary_5_3", "child": "MatchVec3_minEntropy", "via": ["statement"]}
-{"parent": "MatchVec3.corollary_5_3", "child": "MatchVec3_sumDist", "via": ["statement"]}
+{"parent": "MatchVec3.corollary_5_3", "child": "MatchVec3_minEntropy", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.corollary_5_3", "child": "MatchVec3_sumDist", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.degree_le_fiberMax", "child": "MatchVec3_fiberMax", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.degree_le_fiberMax", "child": "MatchVec3_maxDegree", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.fiber_recurrence", "child": "MatchVec3_IsMVFamily", "via": ["statement"]}
@@ -20168,7 +20168,7 @@
 {"parent": "MatchingDelays.Linear.offline_equivalence", "child": "MatchingDelays_Linear_Instance", "via": ["statement"]}
 {"parent": "MatchingDelays_Linear_Execution", "child": "MatchingDelays_Linear_Policy", "via": ["statement"]}
 {"parent": "MatchingDelays_Linear_Policy", "child": "MatchingDelays_Linear_Instance", "via": ["statement"]}
-{"parent": "MatchingGFT.TightE.corollary_3_3", "child": "MatchingGFT_TightE_Market", "via": ["statement"]}
+{"parent": "MatchingGFT.TightE.corollary_3_3", "child": "MatchingGFT_TightE_Market", "via": ["solution", "statement"]}
 {"parent": "MatchingGFT.TightE.lemma_4_2", "child": "MatchingGFT_TightE_CappedExp", "via": ["solution", "statement"]}
 {"parent": "MatchingGFT.TightE.lemma_4_2", "child": "MatchingGFT_TightE_Quantile", "via": ["solution", "statement"]}
 {"parent": "MatchingGFT.TightE.lemma_4_2", "child": "MatchingGFT_TightE_Regularity", "via": ["solution", "statement"]}

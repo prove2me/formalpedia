@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c3.Thm_QAlgorithms_Papers_Independent_Gap50repair_P01_robbin_salamon_six_axioms
 -- name    : QAlgorithms.Papers.Independent.Gap50repair.P01.robbin_salamon_six_axioms
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T06:28:12.312774+00:00
 -- url     : https://prove2.me/theorems/54c357ac-4b1f-45ae-8d56-775e2a2b21ac

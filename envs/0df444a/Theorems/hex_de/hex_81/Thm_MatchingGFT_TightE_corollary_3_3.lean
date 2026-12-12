@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_81.Thm_MatchingGFT_TightE_corollary_3_3
 -- name    : MatchingGFT.TightE.corollary_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:50:50.922204+00:00
 -- url     : https://prove2.me/theorems/de81fda6-0074-48b1-982a-f073cd184e48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_45.Thm_QAlgorithms_Papers_Independent_Bridge50_P31_corollary1
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P31.corollary1
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T15:48:22.145918+00:00
 -- url     : https://prove2.me/theorems/87452145-c570-4e11-836b-d2502b8873e7

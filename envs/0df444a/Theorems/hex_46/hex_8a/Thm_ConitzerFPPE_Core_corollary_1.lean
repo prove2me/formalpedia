@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_8a.Thm_ConitzerFPPE_Core_corollary_1
 -- name    : ConitzerFPPE.Core.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T19:02:23.281815+00:00
 -- url     : https://prove2.me/theorems/468ac7b1-fa1f-41fe-b982-72a6b62e618a

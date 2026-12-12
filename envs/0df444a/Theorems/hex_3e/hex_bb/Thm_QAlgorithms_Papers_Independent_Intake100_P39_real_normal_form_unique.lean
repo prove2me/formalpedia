@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_bb.Thm_QAlgorithms_Papers_Independent_Intake100_P39_real_normal_form_unique
 -- name    : QAlgorithms.Papers.Independent.Intake100.P39.real_normal_form_unique
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T12:11:15.991478+00:00
 -- url     : https://prove2.me/theorems/3ebb207b-025a-4b05-b54d-05f265226d66

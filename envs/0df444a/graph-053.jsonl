@@ -85420,8 +85420,8 @@
 {"parent": "weak_approximation_dvr", "child": "PI.WA.big_existence_holds", "via": ["solution"]}
 {"parent": "weak_approximation_dvr", "child": "PI.WA.rho_projection_assembly", "via": ["solution"]}
 {"parent": "weak_approximation_dvr", "child": "PI.WA.weakApproxDVR_of", "via": ["solution"]}
-{"parent": "weaklyContractible_sphereFillable", "child": "OAIQWUFI001", "via": ["statement"]}
-{"parent": "weaklyContractible_sphereFillable", "child": "SP4WeakHomotopy", "via": ["statement"]}
+{"parent": "weaklyContractible_sphereFillable", "child": "OAIQWUFI001", "via": ["solution", "statement"]}
+{"parent": "weaklyContractible_sphereFillable", "child": "SP4WeakHomotopy", "via": ["solution", "statement"]}
 {"parent": "weightedLogMassReal_odd_recip_le_three", "child": "weightedLogMassReal", "via": ["solution", "statement"]}
 {"parent": "weightedRootComponentIntegrals", "child": "keyholeLineIntegral", "via": ["statement"]}
 {"parent": "weightedRootComponentIntegrals", "child": "weightedRootKeyholeIntegrand", "via": ["statement"]}

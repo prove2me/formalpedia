@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.native_refresh_sampled_solo
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-10T18:04:18.847279+00:00
 -- url     : https://prove2.me/submissions/fcd90713-5e37-4dc4-8ad2-8b3938751883
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_37.hex_c5.Def_DynApproxIdx_Main_NativeRefreshSampledSolo
 import Theorems.hex_a2.hex_61.Thm_DynApproxIdx_Main_native_run_sampled_substring_fringe_frame

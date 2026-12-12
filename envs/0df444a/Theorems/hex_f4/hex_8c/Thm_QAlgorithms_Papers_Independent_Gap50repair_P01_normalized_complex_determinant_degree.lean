@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_8c.Thm_QAlgorithms_Papers_Independent_Gap50repair_P01_normalized_complex_determinant_degree
 -- name    : QAlgorithms.Papers.Independent.Gap50repair.P01.normalized_complex_determinant_degree
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T06:24:14.284715+00:00
 -- url     : https://prove2.me/theorems/f48c27e0-2bc0-444b-bfc7-ead357e247c8

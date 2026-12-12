@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c2.Thm_QMaxCutBeyond_TwoQubit_eq_27
 -- name    : QMaxCutBeyond.TwoQubit.eq_27
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:39:16.203234+00:00
 -- url     : https://prove2.me/theorems/17c275b7-37d6-4c3d-a012-2e6170704a86

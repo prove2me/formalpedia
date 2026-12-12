@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e1.Thm_KTaxi_Competitive_Supplement_lemma_C_2
 -- name    : KTaxi.Competitive.Supplement.lemma_C_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T21:32:24.402193+00:00
 -- url     : https://prove2.me/theorems/0ce130c4-70db-4deb-9b3f-c61632fcad34

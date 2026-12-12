@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_2b.Thm_QAlgorithms_Papers_Independent_Intakenext100_P07_trace_young
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P07.trace_young
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T04:57:35.791995+00:00
 -- url     : https://prove2.me/theorems/b12b88ee-14e4-463c-b9e5-917c928b40e3

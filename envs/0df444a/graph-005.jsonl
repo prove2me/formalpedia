@@ -31476,10 +31476,10 @@
 {"parent": "DQIShattered_Supplement_Framework", "child": "DQIShattered_Gibbs", "via": ["statement"]}
 {"parent": "DQIShattered_Supplement_Framework", "child": "IsingLTL_BeliefProp_TVDist", "via": ["statement"]}
 {"parent": "DQI_Imperfect_Setting", "child": "DQI_Semicircle_Setting", "via": ["statement"]}
-{"parent": "DRAllocCV.corollary_1", "child": "DRAllocCV_IsOptimal", "via": ["statement"]}
-{"parent": "DRAllocCV.corollary_1", "child": "DRAllocCV_SolvesScenarioProblem", "via": ["statement"]}
-{"parent": "DRAllocCV.corollary_1", "child": "DRAllocCV_WeaklyParetoDominates", "via": ["statement"]}
-{"parent": "DRAllocCV.corollary_1", "child": "DRAllocCV_typeSpace", "via": ["statement"]}
+{"parent": "DRAllocCV.corollary_1", "child": "DRAllocCV_IsOptimal", "via": ["solution", "statement"]}
+{"parent": "DRAllocCV.corollary_1", "child": "DRAllocCV_SolvesScenarioProblem", "via": ["solution", "statement"]}
+{"parent": "DRAllocCV.corollary_1", "child": "DRAllocCV_WeaklyParetoDominates", "via": ["solution", "statement"]}
+{"parent": "DRAllocCV.corollary_1", "child": "DRAllocCV_typeSpace", "via": ["solution", "statement"]}
 {"parent": "DRAllocCV.favored_agent_feasible", "child": "DRAllocCV_Feasible", "via": ["solution", "statement"]}
 {"parent": "DRAllocCV.favored_agent_feasible", "child": "DRAllocCV_IsFavoredAgent", "via": ["solution", "statement"]}
 {"parent": "DRAllocCV.lemma_1", "child": "DRAllocCV_Feasible", "via": ["solution", "statement"]}

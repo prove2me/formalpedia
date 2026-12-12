@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynApproxIdx.Main.native_execute_sampled_substring_half_level
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @jonas
 -- created : 2026-12-10T18:11:19.546059+00:00
 -- url     : https://prove2.me/submissions/2f42c94c-37c2-47e6-9c64-7d60e43c4598
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_35.hex_85.Def_DynApproxIdx_Main_NativeRunSampledLayer
 import Theorems.hex_13.hex_d5.Thm_DynApproxIdx_Main_native_prepare_sampled_substring_layer

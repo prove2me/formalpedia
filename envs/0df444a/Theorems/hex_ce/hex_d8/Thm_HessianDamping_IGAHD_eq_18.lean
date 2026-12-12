@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d8.Thm_HessianDamping_IGAHD_eq_18
 -- name    : HessianDamping.IGAHD.eq_18
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T20:06:54.50316+00:00
 -- url     : https://prove2.me/theorems/ced8d1f3-245b-4f2d-891e-9b94a2947c03

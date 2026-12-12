@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_aa.Thm_HessianDamping_IGAHD_lemma_1
 -- name    : HessianDamping.IGAHD.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T20:06:50.705726+00:00
 -- url     : https://prove2.me/theorems/edaa8928-4b83-4489-80b0-b18cc919aea0

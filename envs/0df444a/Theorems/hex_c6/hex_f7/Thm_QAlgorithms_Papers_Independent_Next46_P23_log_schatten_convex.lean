@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f7.Thm_QAlgorithms_Papers_Independent_Next46_P23_log_schatten_convex
 -- name    : QAlgorithms.Papers.Independent.Next46.P23.log_schatten_convex
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T18:50:30.990324+00:00
 -- url     : https://prove2.me/theorems/c6f736e6-f795-41cf-8c2a-668c49972d78

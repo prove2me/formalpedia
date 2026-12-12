@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ac.Thm_LindbladQueryOptimal_Simulation_corollary_4
 -- name    : LindbladQueryOptimal.Simulation.corollary_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:02:45.596281+00:00
 -- url     : https://prove2.me/theorems/94acb27a-94bb-4087-90e3-31a5f13b4ad9

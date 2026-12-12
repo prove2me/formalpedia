@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c8.Thm_DynApproxIdx_Main_native_execute_sampled_substring_half_level
 -- name    : DynApproxIdx.Main.native_execute_sampled_substring_half_level
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T18:10:56.396787+00:00
 -- url     : https://prove2.me/theorems/1dc820e4-7636-54a6-9591-5b8d95db56f9

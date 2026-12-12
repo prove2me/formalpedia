@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2b.Thm_QuantumMaxCut_exists_0498_approximation
 -- name    : QuantumMaxCut.exists_0498_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-10-31T22:24:37.093167+00:00
 -- url     : https://prove2.me/theorems/642b0825-0e1f-402c-adc4-da5a6722f8f8

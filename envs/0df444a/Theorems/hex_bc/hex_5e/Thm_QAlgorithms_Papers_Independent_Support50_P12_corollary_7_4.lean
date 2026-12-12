@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_5e.Thm_QAlgorithms_Papers_Independent_Support50_P12_corollary_7_4
 -- name    : QAlgorithms.Papers.Independent.Support50.P12.corollary_7_4
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-23T19:49:54.905356+00:00
 -- url     : https://prove2.me/theorems/bc5e4dea-a5fa-4b1c-8f21-dbc34a98539c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c4.Thm_DynApproxIdx_Main_native_resume_sampled_fringe_frame
 -- name    : DynApproxIdx.Main.native_resume_sampled_fringe_frame
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T17:50:26.415131+00:00
 -- url     : https://prove2.me/theorems/f6c45470-7126-56e5-8e7f-79adf07a260f

@@ -35223,7 +35223,7 @@
 {"parent": "FuzzyExtractors.ImprovedJS.rec_correct", "child": "FuzzyExtractors_ImprovedJS_Basic", "via": ["solution", "statement"]}
 {"parent": "FuzzyExtractors.ImprovedJS.split_agree", "child": "FuzzyExtractors_ImprovedJS_Basic", "via": ["solution", "statement"]}
 {"parent": "FuzzyExtractors.ImprovedJS.theorem_6_1", "child": "FuzzyExtractors_ImprovedJS_Basic", "via": ["solution", "statement"]}
-{"parent": "FuzzyExtractors.ImprovedJSFull.theorem_6_1_full", "child": "FuzzyExtractors_ImprovedJSFull_Refinement", "via": ["statement"]}
+{"parent": "FuzzyExtractors.ImprovedJSFull.theorem_6_1_full", "child": "FuzzyExtractors_ImprovedJSFull_Refinement", "via": ["solution", "statement"]}
 {"parent": "FuzzyExtractors.LowerBound.lemma_C_1", "child": "FuzzyExtractors_LowerBound_Basic", "via": ["solution", "statement"]}
 {"parent": "FuzzyExtractors.LowerBound.lemma_C_1_T_isCode", "child": "FuzzyExtractors_LowerBound_Basic", "via": ["solution", "statement"]}
 {"parent": "FuzzyExtractors.LowerBound.lemma_C_1_good_value", "child": "FuzzyExtractors_LowerBound_Basic", "via": ["solution", "statement"]}
@@ -45032,7 +45032,7 @@
 {"parent": "GenCoupling_Ergodic_Setting", "child": "TotalVariationDist", "via": ["statement"]}
 {"parent": "GenEllipPot.Potential.lemma_2_1", "child": "GenEllipPot_Potential_Model", "via": ["statement"]}
 {"parent": "GenEllipPot.Potential.lemma_2_2_concave", "child": "GenEllipPot_Potential_Model", "via": ["solution", "statement"]}
-{"parent": "GenEllipPot.Potential.lemma_2_2_potential", "child": "GenEllipPot_Potential_Model", "via": ["statement"]}
+{"parent": "GenEllipPot.Potential.lemma_2_2_potential", "child": "GenEllipPot_Potential_Model", "via": ["solution", "statement"]}
 {"parent": "GenEllipPot.Potential.quadratic_bound", "child": "GenEllipPot_Potential_Model", "via": ["statement"]}
 {"parent": "GenEllipPot.Potential.theorem_2_1", "child": "GenEllipPot_Potential_Model", "via": ["statement"]}
 {"parent": "GenEmpLik.Consistency.corollary_1", "child": "GenEmpLik.Consistency.example_5", "via": ["solution"]}

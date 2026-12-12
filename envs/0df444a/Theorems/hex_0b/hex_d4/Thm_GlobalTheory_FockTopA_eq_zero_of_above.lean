@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d4.Thm_GlobalTheory_FockTopA_eq_zero_of_above
 -- name    : GlobalTheory.FockTopA.eq_zero_of_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:00.681282+00:00
 -- url     : https://prove2.me/theorems/0bd40901-d6ef-518f-94b7-3b50ac68e1c7

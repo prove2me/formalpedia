@@ -27089,7 +27089,7 @@
 {"parent": "LIPAlgorithm.Supplement.theorem_8_7", "child": "LIPAlgorithm_Supplement_qProb", "via": ["statement"]}
 {"parent": "LIPAlgorithm.Supplement.theorem_8_7", "child": "LIPAlgorithm_encInst", "via": ["statement"]}
 {"parent": "LIPAlgorithm.corollary_2_12", "child": "LIPAlgorithm_minShell", "via": ["statement"]}
-{"parent": "LIPAlgorithm.corollary_4_7", "child": "LIPAlgorithm_heatDelta", "via": ["statement"]}
+{"parent": "LIPAlgorithm.corollary_4_7", "child": "LIPAlgorithm_heatDelta", "via": ["solution", "statement"]}
 {"parent": "LIPAlgorithm.lemma_2_9", "child": "LIPAlgorithm_GlueCompat", "via": ["statement"]}
 {"parent": "LIPAlgorithm.lemma_3_4", "child": "LIPAlgorithm_Resolved", "via": ["statement"]}
 {"parent": "LIPAlgorithm.lemma_3_5", "child": "LIPAlgorithm_Resolved", "via": ["statement"]}
@@ -27100,7 +27100,7 @@
 {"parent": "LIPAlgorithm.lemma_6_8", "child": "LIPAlgorithm_heatDelta", "via": ["statement"]}
 {"parent": "LIPAlgorithm.theorem_1_1", "child": "LIPAlgorithm_RunsWithin", "via": ["statement"]}
 {"parent": "LIPAlgorithm.theorem_1_1", "child": "LIPAlgorithm_encInst", "via": ["statement"]}
-{"parent": "LIPAlgorithm.theorem_4_6", "child": "LIPAlgorithm_heatDelta", "via": ["statement"]}
+{"parent": "LIPAlgorithm.theorem_4_6", "child": "LIPAlgorithm_heatDelta", "via": ["solution", "statement"]}
 {"parent": "LIPAlgorithm.theorem_5_12", "child": "LIPAlgorithm_RunsWithin", "via": ["statement"]}
 {"parent": "LIPAlgorithm.theorem_5_12", "child": "LIPAlgorithm_encInst", "via": ["statement"]}
 {"parent": "LIPAlgorithm.theorem_5_14", "child": "LIPAlgorithm_ResGlue", "via": ["statement"]}

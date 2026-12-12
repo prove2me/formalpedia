@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f1.Thm_QAlgorithms_Papers_Independent_Gap48_P18_finite_constrained_channel_capacity_compact_image
 -- name    : QAlgorithms.Papers.Independent.Gap48.P18.finite_constrained_channel_capacity_compact_image
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T07:40:32.430702+00:00
 -- url     : https://prove2.me/theorems/a7f11fbd-0717-4ad8-b894-01de66a38ed3

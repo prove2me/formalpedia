@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f6.Thm_QAlgorithms_Papers_Independent_Extend50_P40_qubit_asymmetry
 -- name    : QAlgorithms.Papers.Independent.Extend50.P40.qubit_asymmetry
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T18:05:21.100027+00:00
 -- url     : https://prove2.me/theorems/0df6259f-bfdc-484e-8f7d-a592aba4fde3

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Extend50.P34.error_constants_growth
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @bhiaibogf
 -- created : 2026-12-12T01:34:48.416575+00:00
 -- url     : https://prove2.me/submissions/968ff032-0f81-4e1b-8276-d21cca603845
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0f.hex_a7.Def_QAlgorithms_Papers_Independent_Extend50_P34
 import Theorems.hex_29.hex_dd.Thm_KWSpectrum_Estimator_eq_2_4_projections

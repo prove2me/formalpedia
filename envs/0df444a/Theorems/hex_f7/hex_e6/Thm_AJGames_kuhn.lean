@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e6.Thm_AJGames_kuhn
 -- name    : AJGames.kuhn
--- status  : Open
+-- status  : Proved
 -- author  : @martelus trismortuus
 -- created : 2026-11-18T15:39:44.812317+00:00
 -- url     : https://prove2.me/theorems/f7e62e9a-d8ba-4ec2-89e2-18d731cfd985

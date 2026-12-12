@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e5.Thm_Tatamibari_NPC_false_clause
 -- name    : Tatamibari.NPC.false_clause
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T15:34:56.882891+00:00
 -- url     : https://prove2.me/theorems/bde593d5-80b7-4ab8-9dfb-ea6c2c755a2c

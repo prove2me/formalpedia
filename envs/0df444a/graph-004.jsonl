@@ -31775,10 +31775,10 @@
 {"parent": "ConicQuadIPM_NTScaling_Scaling", "child": "ConicQuadIPM_NTScaling_Setting", "via": ["statement"]}
 {"parent": "ConicQuadIPM_NTScaling_Setting", "child": "ConicQuadIPM_Complementarity_Setting", "via": ["statement"]}
 {"parent": "ConicQuadIPM_NewtonStep_Setting", "child": "ConicQuadIPM_Complementarity_Setting", "via": ["statement"]}
-{"parent": "ConitzerFPPE.Core.corollary_1", "child": "ConitzerFPPE_Core_IsFPPE", "via": ["statement"]}
-{"parent": "ConitzerFPPE.Core.corollary_1", "child": "ConitzerFPPE_Core_IsParetoDominant", "via": ["statement"]}
-{"parent": "ConitzerFPPE.Core.corollary_2", "child": "ConitzerFPPE_Core_IsFPPE", "via": ["statement"]}
-{"parent": "ConitzerFPPE.Core.corollary_2", "child": "ConitzerFPPE_Core_revenue", "via": ["statement"]}
+{"parent": "ConitzerFPPE.Core.corollary_1", "child": "ConitzerFPPE_Core_IsFPPE", "via": ["solution", "statement"]}
+{"parent": "ConitzerFPPE.Core.corollary_1", "child": "ConitzerFPPE_Core_IsParetoDominant", "via": ["solution", "statement"]}
+{"parent": "ConitzerFPPE.Core.corollary_2", "child": "ConitzerFPPE_Core_IsFPPE", "via": ["solution", "statement"]}
+{"parent": "ConitzerFPPE.Core.corollary_2", "child": "ConitzerFPPE_Core_revenue", "via": ["solution", "statement"]}
 {"parent": "ConitzerFPPE.Core.lemma_1", "child": "ConitzerFPPE_Core_IsParetoDominant", "via": ["statement"]}
 {"parent": "ConitzerFPPE.Core.lemma_2", "child": "ConitzerFPPE_Core_IsFPPE", "via": ["solution", "statement"]}
 {"parent": "ConitzerFPPE.Core.lemma_2", "child": "ConitzerFPPE_Core_IsParetoDominant", "via": ["solution", "statement"]}

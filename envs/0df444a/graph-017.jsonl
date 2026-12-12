@@ -28106,7 +28106,7 @@
 {"parent": "HessianDamping.IGAHD.EK_succ_sub_le", "child": "HessianDamping_IGAHD_Setting", "via": ["statement"]}
 {"parent": "HessianDamping.IGAHD.eps_ineq", "child": "HessianDamping_IGAHD_Setting", "via": ["statement"]}
 {"parent": "HessianDamping.IGAHD.eq_18", "child": "HessianDamping_IGAHD_Setting", "via": ["statement"]}
-{"parent": "HessianDamping.IGAHD.lemma_1", "child": "HessianDamping_IGAHD_Setting", "via": ["statement"]}
+{"parent": "HessianDamping.IGAHD.lemma_1", "child": "HessianDamping_IGAHD_Setting", "via": ["solution", "statement"]}
 {"parent": "HessianDamping.IGAHD.tK_facts", "child": "HessianDamping_IGAHD_Setting", "via": ["solution", "statement"]}
 {"parent": "HessianDamping.IGAHD.theorem_6", "child": "HessianDamping_IGAHD_Setting", "via": ["solution", "statement"]}
 {"parent": "HessianDamping.IGAHD.vK_succ_sub", "child": "HessianDamping_IGAHD_Setting", "via": ["solution", "statement"]}

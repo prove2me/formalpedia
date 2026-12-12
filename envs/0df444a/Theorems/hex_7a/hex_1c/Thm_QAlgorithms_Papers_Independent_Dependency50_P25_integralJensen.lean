@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_1c.Thm_QAlgorithms_Papers_Independent_Dependency50_P25_integralJensen
 -- name    : QAlgorithms.Papers.Independent.Dependency50.P25.integralJensen
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T08:17:19.539982+00:00
 -- url     : https://prove2.me/theorems/7a1c94d3-d3bc-44ea-b8e7-9952c9ea046a

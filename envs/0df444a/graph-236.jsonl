@@ -52814,7 +52814,7 @@
 {"parent": "OneGateComplexity.lemma_4", "child": "OneGateComplexity_Selector", "via": ["statement"]}
 {"parent": "NoLowDegTest.fact_3_21", "child": "NoLowDegTest_Degree2", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2595", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "QDriftCompiler.eq_B10", "child": "QDriftCompiler_Channels", "via": ["statement"]}
+{"parent": "QDriftCompiler.eq_B10", "child": "QDriftCompiler_Channels", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PtFieldMain", "child": "Formalism_QuotientMetricDivisors_FinalW", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PtFieldMain", "child": "Formalism_LocalToGlobal_Columns_CoefModAt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PtFieldMain", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_HtPsiLeIffExists", "via": ["statement"]}
@@ -53328,7 +53328,7 @@
 {"parent": "GlobalTheory.StairFrame.gen_of_count", "child": "Formalism.L2.Th1.F.EvenThetaIsogeny.count", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3242", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "RightEntanglement_SelfTest", "child": "RightEntanglement_Games", "via": ["statement"]}
-{"parent": "Prove2MeBatistaEgyptian.batista_congruence", "child": "Prove2MeBatistaEgyptian", "via": ["statement"]}
+{"parent": "Prove2MeBatistaEgyptian.batista_congruence", "child": "Prove2MeBatistaEgyptian", "via": ["solution", "statement"]}
 {"parent": "Prove2MeAlexanderssonFussCatalanSimpleRoots.simple_negative_roots", "child": "Prove2MeAlexanderssonFussCatalanSimpleRoots", "via": ["statement"]}
 {"parent": "Prove2MeAlexanderssonFussCatalanSimpleRoots.constant_boundary", "child": "Prove2MeAlexanderssonFussCatalanSimpleRoots", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_Columns_ChainLawPhiTop", "child": "Formalism_LocalToGlobal_Columns_ChainLawPhiPf", "via": ["statement"]}
@@ -75649,7 +75649,7 @@
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamCol.ColFacts.elim", "child": "Formalism_LocalToGlobal_GlobalTheory_FamCol", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamCol.ColFacts.elim", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_ChainLatticeSizesModelEventually", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamCol.ColFacts.elim", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_AnalyticFirstToLatticeDiscriminant", "via": ["solution", "statement"]}
-{"parent": "QDriftCompiler.eq_B3", "child": "QDriftCompiler_Channels", "via": ["statement"]}
+{"parent": "QDriftCompiler.eq_B3", "child": "QDriftCompiler_Channels", "via": ["solution", "statement"]}
 {"parent": "HirschMoveCore.klee_minty_exp_separation", "child": "HirschMoveCore_9EYT22", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FoldLine.lintegral_fd_le_iwasawa", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FoldLine.lintegral_fd_le_iwasawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnipotentRadicalClosedNonzero", "via": ["solution", "statement"]}
@@ -80999,7 +80999,7 @@
 {"parent": "GlobalTheory.T.surjective_reduction_maximal_compact", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SurjectiveReductionMaximalCompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.surjective_reduction_maximal_compact", "child": "GlobalTheory.SW.TensVac.Good.proj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.surjective_reduction_maximal_compact", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SurjectiveReductionMaximalCompactStatement", "via": ["solution", "statement"]}
-{"parent": "QDriftCompiler.eq_B9_difference", "child": "QDriftCompiler_Channels", "via": ["statement"]}
+{"parent": "QDriftCompiler.eq_B9_difference", "child": "QDriftCompiler_Channels", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2754", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS6603", "child": "TCS500_C_Machines", "via": ["statement"]}
 {"parent": "TCS500.Atlas.TCS6576", "child": "TCS500_C_Circuits", "via": ["statement"]}
@@ -84894,7 +84894,7 @@
 {"parent": "GaussEITomo.theorem_17", "child": "GaussEITomo_Fock", "via": ["statement"]}
 {"parent": "GaussEITomo.theorem_17", "child": "BosonicLearn_traceDist", "via": ["statement"]}
 {"parent": "GaussEITomo.theorem_17", "child": "GaussEITomo_Phase", "via": ["statement"]}
-{"parent": "QDriftCompiler.eq_B5", "child": "QDriftCompiler_Channels", "via": ["statement"]}
+{"parent": "QDriftCompiler.eq_B5", "child": "QDriftCompiler_Channels", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.WeierstrassScaling.scC_uinv", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_RepDict", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.WeierstrassScaling.scC_uinv", "child": "Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_BinomialSeriesCoefficients_CoeffPowEqZeroOfCc", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.WeierstrassScaling.scC_uinv", "child": "Formalism_LocalToGlobal_InertKernelTheory_DefsRepDict", "via": ["solution", "statement"]}
@@ -86148,7 +86148,7 @@
 {"parent": "GlobalTheory.ShFam.Descent.frBor_map", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FrameChangeExistsUniqueOfSamePoint", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.Descent.frBor_map", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsFlagModelBaseChangeIntegralFramedPoint", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.Descent.frBor_map", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegers", "via": ["solution", "statement"]}
-{"parent": "QDriftCompiler.eq_B8", "child": "QDriftCompiler_Channels", "via": ["statement"]}
+{"parent": "QDriftCompiler.eq_B8", "child": "QDriftCompiler_Channels", "via": ["solution", "statement"]}
 {"parent": "Prove2MeMulticolorSteinerSails.linear_threshold", "child": "Prove2MeMulticolorSteinerSails", "via": ["statement"]}
 {"parent": "WSSRobust.proposition_49", "child": "WSSRobust_Observables", "via": ["statement"]}
 {"parent": "WSSRobust.proposition_49", "child": "WSSRobust_RandomNoise", "via": ["statement"]}

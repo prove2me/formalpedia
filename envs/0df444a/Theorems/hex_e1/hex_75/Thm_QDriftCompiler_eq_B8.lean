@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_75.Thm_QDriftCompiler_eq_B8
 -- name    : QDriftCompiler.eq_B8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:26:50.40053+00:00
 -- url     : https://prove2.me/theorems/e1754975-26cc-580d-8e59-7fd00e794dc7

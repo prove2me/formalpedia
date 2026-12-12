@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_81.Thm_QAlgorithms_Papers_Independent_Gap48_P18_entropy_continuous_closed_hull
 -- name    : QAlgorithms.Papers.Independent.Gap48.P18.entropy_continuous_closed_hull
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T07:36:29.591007+00:00
 -- url     : https://prove2.me/theorems/44817eb8-5084-4655-ba33-64d4d3d25126

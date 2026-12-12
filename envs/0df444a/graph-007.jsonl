@@ -67453,7 +67453,7 @@
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_4_5", "child": "FiniteGroupTesting_LinearQuery_Supplement_PartialMaps", "via": ["solution", "statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_4_6", "child": "FiniteGroupTesting_LinearQuery_Supplement_PartialMaps", "via": ["statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_5_2", "child": "FiniteGroupTesting_LinearQuery_Supplement_UpperTester", "via": ["statement"]}
-{"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_5_3", "child": "FiniteGroupTesting_LinearQuery_Supplement_PartialMaps", "via": ["statement"]}
+{"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_5_3", "child": "FiniteGroupTesting_LinearQuery_Supplement_PartialMaps", "via": ["solution", "statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_5_4", "child": "FiniteGroupTesting_LinearQuery_Supplement_UpperTester", "via": ["statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_5_5", "child": "FiniteGroupTesting_LinearQuery_Supplement_UpperTester", "via": ["statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_6_2", "child": "FiniteGroupTesting_LinearQuery_Supplement_TranscriptModel", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_70.Thm_QAlgorithms_Papers_Independent_Claimed50_P05_multiplication_spectral_properties
 -- name    : QAlgorithms.Papers.Independent.Claimed50.P05.multiplication_spectral_properties
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T09:10:28.605693+00:00
 -- url     : https://prove2.me/theorems/f67009ac-64d8-4238-91e5-13f5f95436b1

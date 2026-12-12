@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_44.Thm_QDriftCompiler_eq_B10
 -- name    : QDriftCompiler.eq_B10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:27:04.522213+00:00
 -- url     : https://prove2.me/theorems/3044b179-cd17-5735-8430-32e3f14a229a

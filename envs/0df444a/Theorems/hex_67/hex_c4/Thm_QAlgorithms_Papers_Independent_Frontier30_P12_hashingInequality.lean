@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c4.Thm_QAlgorithms_Papers_Independent_Frontier30_P12_hashingInequality
 -- name    : QAlgorithms.Papers.Independent.Frontier30.P12.hashingInequality
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T17:10:14.20625+00:00
 -- url     : https://prove2.me/theorems/67c41ffe-8d96-49ce-8610-20ee0f7013d8

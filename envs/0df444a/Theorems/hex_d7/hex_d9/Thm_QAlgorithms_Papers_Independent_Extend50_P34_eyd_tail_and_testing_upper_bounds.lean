@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d9.Thm_QAlgorithms_Papers_Independent_Extend50_P34_eyd_tail_and_testing_upper_bounds
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.eyd_tail_and_testing_upper_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T16:54:10.99856+00:00
 -- url     : https://prove2.me/theorems/d7d9fc8e-f480-4e3d-8c18-1be5d586c7cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_74.Thm_QAlgorithms_Papers_Independent_Extend50_P34_central_character_variance
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.central_character_variance
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:16:33.061462+00:00
 -- url     : https://prove2.me/theorems/e27467bd-aeff-4f78-95ea-8de4b8150599

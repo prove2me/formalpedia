@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e8.Thm_QAlgorithms_Papers_Independent_Extend50_P34_star_power_central_expansion
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.star_power_central_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:10:26.938304+00:00
 -- url     : https://prove2.me/theorems/d2e8b629-67d3-424d-a26a-8557b1efb2e3

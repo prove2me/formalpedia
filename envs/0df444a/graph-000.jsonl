@@ -1287,7 +1287,7 @@
 {"parent": "AJGames.dual_dual", "child": "AJGames_Game", "via": ["solution", "statement"]}
 {"parent": "AJGames.imp_alt", "child": "AJGames_Game", "via": ["solution", "statement"]}
 {"parent": "AJGames.imp_alt", "child": "AJGames_Tensor", "via": ["solution", "statement"]}
-{"parent": "AJGames.kuhn", "child": "AJGames_Behaviour", "via": ["statement"]}
+{"parent": "AJGames.kuhn", "child": "AJGames_Behaviour", "via": ["solution", "statement"]}
 {"parent": "AJGames.ofStrategy_playProb", "child": "AJGames_Behaviour", "via": ["solution", "statement"]}
 {"parent": "AJGames.playOut_support_pos", "child": "AJGames_Behaviour", "via": ["solution", "statement"]}
 {"parent": "AJGames.projL_alt", "child": "AJGames_Game", "via": ["solution", "statement"]}
@@ -21715,7 +21715,7 @@
 {"parent": "AffineStorage.Ruin.eq_9", "child": "AffineStorage.Ruin.remark_3", "via": ["solution"]}
 {"parent": "AffineStorage.Ruin.eq_9", "child": "AffineStorage_Ruin_Model", "via": ["solution", "statement"]}
 {"parent": "AffineStorage.Ruin.lemma_1", "child": "AffineStorage_Ruin_Model", "via": ["statement"]}
-{"parent": "AffineStorage.Ruin.phi_infty_eq_rho_zero", "child": "AffineStorage_Ruin_Model", "via": ["statement"]}
+{"parent": "AffineStorage.Ruin.phi_infty_eq_rho_zero", "child": "AffineStorage_Ruin_Model", "via": ["solution", "statement"]}
 {"parent": "AffineStorage.Ruin.proposition_1", "child": "AffineStorage.Ruin.convolution_transform", "via": ["solution"]}
 {"parent": "AffineStorage.Ruin.proposition_1", "child": "AffineStorage.Ruin.drift_transforms", "via": ["solution"]}
 {"parent": "AffineStorage.Ruin.proposition_1", "child": "AffineStorage.Ruin.eq_2", "via": ["solution"]}

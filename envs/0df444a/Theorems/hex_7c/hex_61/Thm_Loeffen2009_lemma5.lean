@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_61.Thm_Loeffen2009_lemma5
 -- name    : Loeffen2009.lemma5
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T23:08:46.33233+00:00
 -- url     : https://prove2.me/theorems/7c6197dc-0b02-543f-97e0-c91a36701bef

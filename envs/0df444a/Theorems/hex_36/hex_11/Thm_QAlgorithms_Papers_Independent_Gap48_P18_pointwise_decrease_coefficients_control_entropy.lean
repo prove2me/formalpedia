@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_11.Thm_QAlgorithms_Papers_Independent_Gap48_P18_pointwise_decrease_coefficients_control_entropy
 -- name    : QAlgorithms.Papers.Independent.Gap48.P18.pointwise_decrease_coefficients_control_entropy
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-22T07:55:34.024128+00:00
 -- url     : https://prove2.me/theorems/3611a918-16ca-453f-8bfe-5fd060fd4ba5

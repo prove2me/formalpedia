@@ -53563,7 +53563,7 @@
 {"parent": "KTUnitary_Synth_vecNorm", "child": "QAlgorithms_Defs_Complexity", "via": ["statement"]}
 {"parent": "KTaxi.Competitive.Supplement.lemma_C_1", "child": "KTaxi_Competitive_Supplement_Memoryless", "via": ["solution", "statement"]}
 {"parent": "KTaxi.Competitive.Supplement.lemma_C_1", "child": "LefebvreVariations.ktaxi_discrepancy_upper_bound", "via": ["solution"]}
-{"parent": "KTaxi.Competitive.Supplement.lemma_C_2", "child": "KTaxi_Competitive_Supplement_Memoryless", "via": ["statement"]}
+{"parent": "KTaxi.Competitive.Supplement.lemma_C_2", "child": "KTaxi_Competitive_Supplement_Memoryless", "via": ["solution", "statement"]}
 {"parent": "KTaxi.Competitive.Supplement.lemma_C_3", "child": "KTaxi_Competitive_Supplement_Memoryless", "via": ["statement"]}
 {"parent": "KTaxi.Competitive.Supplement.theorem_1_3", "child": "KTaxi_Competitive_Supplement_Memoryless", "via": ["statement"]}
 {"parent": "KTaxi.Competitive.Supplement.theorem_A_1", "child": "KTaxi_Competitive_Supplement_Adaptive", "via": ["statement"]}

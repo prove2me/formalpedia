@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_99.Thm_QAlgorithms_Papers_Independent_Support50_P12_corollary_8_2
 -- name    : QAlgorithms.Papers.Independent.Support50.P12.corollary_8_2
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-23T19:52:38.976172+00:00
 -- url     : https://prove2.me/theorems/779924db-654a-4a02-a37b-4dea17fc1489

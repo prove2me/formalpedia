@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c4.Thm_Helfgott_sum_vonMangoldt_div_le_log
 -- name    : Helfgott.sum_vonMangoldt_div_le_log
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-11T12:40:39.627203+00:00
 -- url     : https://prove2.me/theorems/5cc4728d-5534-5583-9028-cf06e6fd2da5

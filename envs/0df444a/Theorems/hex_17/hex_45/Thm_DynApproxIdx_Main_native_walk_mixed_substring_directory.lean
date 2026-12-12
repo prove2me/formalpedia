@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_45.Thm_DynApproxIdx_Main_native_walk_mixed_substring_directory
 -- name    : DynApproxIdx.Main.native_walk_mixed_substring_directory
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-10T18:19:16.295842+00:00
 -- url     : https://prove2.me/theorems/17452404-ab0b-5876-8719-409d23cafdfd

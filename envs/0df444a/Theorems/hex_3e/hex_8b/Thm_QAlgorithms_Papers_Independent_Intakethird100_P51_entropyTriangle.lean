@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_8b.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_entropyTriangle
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.entropyTriangle
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:51:23.067093+00:00
 -- url     : https://prove2.me/theorems/3e8bab3e-a92e-41f9-93d9-e762ff30ff74

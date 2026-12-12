@@ -9093,7 +9093,7 @@
 {"parent": "LinSysAmp_omegaAlg", "child": "OAI_MatrixMultiplication_Arithmetic_omega", "via": ["statement"]}
 {"parent": "LinSysAmp_rankUpdate", "child": "LinSysAmp_lineqSuccess", "via": ["statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.Supplement.theorem_9", "child": "LindbladQueryOptimal_Simulation_Circuits", "via": ["statement"]}
-{"parent": "LindbladQueryOptimal.Simulation.corollary_4", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["statement"]}
+{"parent": "LindbladQueryOptimal.Simulation.corollary_4", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_10", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_11", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_13", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["statement"]}
@@ -17779,9 +17779,9 @@
 {"parent": "LocalBreadth.Supplement.theorem_8_2", "child": "LocalBreadth_Supplement_deltaH", "via": ["statement"]}
 {"parent": "LocalBreadth.Supplement.theorem_9_1", "child": "LocalBreadth_Supplement_GeneratorP", "via": ["statement"]}
 {"parent": "LocalBreadth.Supplement.theorem_9_1", "child": "LocalBreadth_Supplement_deltaH", "via": ["statement"]}
-{"parent": "LocalBreadth.corollary_5_10", "child": "LocalBreadth_History", "via": ["statement"]}
-{"parent": "LocalBreadth.corollary_5_10", "child": "LocalBreadth_IsSafe", "via": ["statement"]}
-{"parent": "LocalBreadth.corollary_5_10", "child": "LocalBreadth_bComb", "via": ["statement"]}
+{"parent": "LocalBreadth.corollary_5_10", "child": "LocalBreadth_History", "via": ["solution", "statement"]}
+{"parent": "LocalBreadth.corollary_5_10", "child": "LocalBreadth_IsSafe", "via": ["solution", "statement"]}
+{"parent": "LocalBreadth.corollary_5_10", "child": "LocalBreadth_bComb", "via": ["solution", "statement"]}
 {"parent": "LocalBreadth.corollary_5_19", "child": "LocalBreadth_ProtectedForest", "via": ["statement"]}
 {"parent": "LocalBreadth.corollary_5_19", "child": "LocalBreadth_genOf", "via": ["statement"]}
 {"parent": "LocalBreadth.lemma_5_12", "child": "LocalBreadth_ProtectedForest", "via": ["statement"]}

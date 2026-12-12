@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ac.Thm_QMaxCutBeyond_TwoQubit_eq_25
 -- name    : QMaxCutBeyond.TwoQubit.eq_25
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:39:29.798161+00:00
 -- url     : https://prove2.me/theorems/d4ac3aa7-4b7f-4cf2-9e6f-c0d47297a94f

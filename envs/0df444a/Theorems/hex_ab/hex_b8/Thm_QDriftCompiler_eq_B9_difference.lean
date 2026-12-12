@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b8.Thm_QDriftCompiler_eq_B9_difference
 -- name    : QDriftCompiler.eq_B9_difference
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:26:51.104937+00:00
 -- url     : https://prove2.me/theorems/abb82149-3273-5453-a400-89a22bd8e227

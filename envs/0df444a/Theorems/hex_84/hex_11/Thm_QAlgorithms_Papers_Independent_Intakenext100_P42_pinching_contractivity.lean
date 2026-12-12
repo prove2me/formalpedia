@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_11.Thm_QAlgorithms_Papers_Independent_Intakenext100_P42_pinching_contractivity
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P42.pinching_contractivity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T05:40:40.016029+00:00
 -- url     : https://prove2.me/theorems/84112a93-f209-4a84-a1dd-3b0b177acc70
