@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_51.Thm_PerishableInventory_three_halves_guarantee_root
 -- name    : PerishableInventory.three_halves_guarantee_root
--- status  : Open
+-- status  : Proved
 -- author  : @Ming Hu
 -- created : 2026-12-13T00:43:47.875325+00:00
 -- url     : https://prove2.me/theorems/e551eded-a16b-52d5-b1da-0bd3a4ced96a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_4f.Thm_Ragel2026DetRank_term_le_of_three_le
 -- name    : Ragel2026DetRank.term_le_of_three_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:07:36.444872+00:00
 -- url     : https://prove2.me/theorems/344fb5e4-14a2-5920-84c7-de5225d11204

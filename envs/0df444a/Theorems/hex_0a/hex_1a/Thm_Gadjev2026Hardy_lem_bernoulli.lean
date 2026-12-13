@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_1a.Thm_Gadjev2026Hardy_lem_bernoulli
 -- name    : Gadjev2026Hardy.lem_bernoulli
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:34.938518+00:00
 -- url     : https://prove2.me/theorems/0a1a6eda-bf23-5ba9-988c-bf5d71e27929

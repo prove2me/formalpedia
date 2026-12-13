@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f3.Thm_ManjiJung2026RS_P_ne_zero
 -- name    : ManjiJung2026RS.P_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:03:46.042571+00:00
 -- url     : https://prove2.me/theorems/b7f39310-8a54-5dd8-9222-b5676d022ffe

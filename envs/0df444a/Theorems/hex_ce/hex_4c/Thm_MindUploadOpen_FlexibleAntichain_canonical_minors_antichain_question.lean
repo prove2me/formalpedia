@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_4c.Thm_MindUploadOpen_FlexibleAntichain_canonical_minors_antichain_question
 -- name    : MindUploadOpen.FlexibleAntichain.canonical_minors_antichain_question
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T22:36:26.816247+00:00
 -- url     : https://prove2.me/theorems/ce4c230e-d563-58f6-9d50-dcf565fd7652

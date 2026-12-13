@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ba.Thm_Zhang2026SptLpt_lemma8_tail
 -- name    : Zhang2026SptLpt.lemma8_tail
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:06:37.376314+00:00
 -- url     : https://prove2.me/theorems/8aba101f-d306-50b4-997e-ae88946a1368

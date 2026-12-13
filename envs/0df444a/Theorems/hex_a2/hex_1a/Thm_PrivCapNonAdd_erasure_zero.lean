@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_1a.Thm_PrivCapNonAdd_erasure_zero
 -- name    : PrivCapNonAdd.erasure_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:36:21.082667+00:00
 -- url     : https://prove2.me/theorems/a21a306d-3343-5ad7-b590-430b82915645

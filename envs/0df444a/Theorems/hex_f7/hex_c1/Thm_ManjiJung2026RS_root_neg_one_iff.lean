@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c1.Thm_ManjiJung2026RS_root_neg_one_iff
 -- name    : ManjiJung2026RS.root_neg_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:06:25.17109+00:00
 -- url     : https://prove2.me/theorems/f7c14cbc-8f06-5acf-a750-059283faa8a6

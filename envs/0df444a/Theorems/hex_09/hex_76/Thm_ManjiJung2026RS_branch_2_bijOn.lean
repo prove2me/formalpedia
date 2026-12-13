@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_76.Thm_ManjiJung2026RS_branch_2_bijOn
 -- name    : ManjiJung2026RS.branch_2_bijOn
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:49.270873+00:00
 -- url     : https://prove2.me/theorems/097602b9-fbd9-5c4d-9fb4-376601666b9c

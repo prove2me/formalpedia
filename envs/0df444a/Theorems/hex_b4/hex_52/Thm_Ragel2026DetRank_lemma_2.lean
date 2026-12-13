@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_52.Thm_Ragel2026DetRank_lemma_2
 -- name    : Ragel2026DetRank.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:08:08.899502+00:00
 -- url     : https://prove2.me/theorems/b452fd1c-2f5b-56e8-aa74-5238263d6569

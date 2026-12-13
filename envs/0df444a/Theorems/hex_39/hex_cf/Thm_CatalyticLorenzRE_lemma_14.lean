@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_cf.Thm_CatalyticLorenzRE_lemma_14
 -- name    : CatalyticLorenzRE.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:18:45.393158+00:00
 -- url     : https://prove2.me/theorems/39cf99ed-8dca-557e-a8be-0b77a777871e

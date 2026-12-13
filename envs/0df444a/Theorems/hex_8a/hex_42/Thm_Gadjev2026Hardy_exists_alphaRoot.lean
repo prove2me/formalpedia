@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_42.Thm_Gadjev2026Hardy_exists_alphaRoot
 -- name    : Gadjev2026Hardy.exists_alphaRoot
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:11.23128+00:00
 -- url     : https://prove2.me/theorems/8a42fbde-ef2c-51f5-bcf9-2eb77ef7ee9f

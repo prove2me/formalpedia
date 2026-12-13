@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_2e.Thm_Zhang2026SptLpt_lemma7_B1
 -- name    : Zhang2026SptLpt.lemma7_B1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:05:25.164611+00:00
 -- url     : https://prove2.me/theorems/702eb8f4-8909-514b-ad4e-52509be0b033

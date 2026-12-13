@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d0.Thm_Ragel2026DetRank_rank_rowsOn
 -- name    : Ragel2026DetRank.rank_rowsOn
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:06:43.907536+00:00
 -- url     : https://prove2.me/theorems/d9d09912-5a86-5e4d-9588-ae0115f8594e

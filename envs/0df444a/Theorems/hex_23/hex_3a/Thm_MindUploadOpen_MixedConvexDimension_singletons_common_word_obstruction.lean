@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_3a.Thm_MindUploadOpen_MixedConvexDimension_singletons_common_word_obstruction
 -- name    : MindUploadOpen.MixedConvexDimension.singletons_common_word_obstruction
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T22:25:02.79259+00:00
 -- url     : https://prove2.me/theorems/233aef17-75cf-5228-a045-3e0377797730

@@ -92090,7 +92090,7 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.Act.C5.nilpotentMap_add", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_UnipotentNilpotentMulEqZero", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Act.C5.nilpotentMap_add", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_BMatK", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k0709", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.lemma_44", "child": "SqueezeSense_Basic", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_44", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PY.LocAlgCrys.mul_mem_D", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsCrysInvAndHodgeTateJumpsNeg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PY.LocAlgCrys.mul_mem_D", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsSumOfIsCrys", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PY.LocAlgCrys.mul_mem_D", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UnramifiedCharIsCrystallineHodgeTateZero", "via": ["solution", "statement"]}

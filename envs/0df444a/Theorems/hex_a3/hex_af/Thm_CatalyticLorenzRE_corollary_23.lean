@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_af.Thm_CatalyticLorenzRE_corollary_23
 -- name    : CatalyticLorenzRE.corollary_23
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:20:59.476751+00:00
 -- url     : https://prove2.me/theorems/a3af5495-832e-50d6-854d-70a29fec4f80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ff.Thm_Zhang2026SptLpt_cor1_isGreatest
 -- name    : Zhang2026SptLpt.cor1_isGreatest
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:38.122051+00:00
 -- url     : https://prove2.me/theorems/d7ff3be8-7b96-59e8-89c5-b0829572259f

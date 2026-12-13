@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b3.Thm_ChachaPolyCt_kernelSealOk
 -- name    : ChachaPolyCt.kernelSealOk
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T15:33:11.448858+00:00
 -- url     : https://prove2.me/theorems/3eb3f3a8-5e37-5311-85d6-31d62678ffa2

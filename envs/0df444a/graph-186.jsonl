@@ -665,9 +665,9 @@
 {"parent": "P2M_GlobalTheory_CompanionTheory_RealWeil_rWR_zero__c5de27c58a08", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteThetaLifts_PureThetaTransfer_REALTH", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_RealWeil_rWR_zero__c5de27c58a08", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RealWeilRepresentationHypothesis", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_RealWeil_rWR_zero__c5de27c58a08", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FourierTransformMatrixSpaceInvolution", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.lemma_40", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_40", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_40", "child": "SqueezeSense_Signal", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_40", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_40", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_40", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k1733", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.DampedZetaMajorant.Iter.mp_inv", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ZetaIntegrandEqIteratedIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.DampedZetaMajorant.Iter.mp_inv", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_LocalWhittakerDuality_WhittakerFunctionalEquationAdditive", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_90.Thm_JezernikReineke2026_second_moment_method
 -- name    : JezernikReineke2026.second_moment_method
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:03:04.196321+00:00
 -- url     : https://prove2.me/theorems/2590edcd-7902-5184-b17c-b34031eddcc6

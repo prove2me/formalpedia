@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c9.Thm_Gadjev2026Hardy_partial_sum_aStar
 -- name    : Gadjev2026Hardy.partial_sum_aStar
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:36.630335+00:00
 -- url     : https://prove2.me/theorems/65c9bc62-b2de-5df0-bd1b-6281d07fa680

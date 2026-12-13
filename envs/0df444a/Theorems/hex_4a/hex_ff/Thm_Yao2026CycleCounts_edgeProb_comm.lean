@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ff.Thm_Yao2026CycleCounts_edgeProb_comm
 -- name    : Yao2026CycleCounts.edgeProb_comm
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:01:40.721851+00:00
 -- url     : https://prove2.me/theorems/4aff448c-a30e-531e-b3f9-9fa010582719

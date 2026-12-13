@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_49.Thm_Lyu2026GHZDepth_not_producible_of_covering
 -- name    : Lyu2026GHZDepth.not_producible_of_covering
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:36.804372+00:00
 -- url     : https://prove2.me/theorems/a34915b2-dd62-578c-b767-925546bbb31a

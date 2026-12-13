@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_7d.Thm_KLP2012_theorem1
 -- name    : KLP2012.theorem1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T18:44:43.197291+00:00
 -- url     : https://prove2.me/theorems/eb7d201f-3582-5937-8cf2-b5ec1aa057b6

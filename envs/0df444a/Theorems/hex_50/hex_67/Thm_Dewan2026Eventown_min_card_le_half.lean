@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_67.Thm_Dewan2026Eventown_min_card_le_half
 -- name    : Dewan2026Eventown.min_card_le_half
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:01:40.46566+00:00
 -- url     : https://prove2.me/theorems/506700e5-bc9e-5102-96e1-5fe307071fa5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8d.Thm_Lyu2026GHZDepth_Ystar_ge_balanced
 -- name    : Lyu2026GHZDepth.Ystar_ge_balanced
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:07:45.555829+00:00
 -- url     : https://prove2.me/theorems/448d1445-8f0b-5a63-b1cc-804f8afee06a

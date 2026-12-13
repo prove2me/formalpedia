@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_71.Thm_Ragel2026DetRank_supports_cover
 -- name    : Ragel2026DetRank.supports_cover
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:09:00.92493+00:00
 -- url     : https://prove2.me/theorems/8e710b54-2523-564f-a0a0-3424d18dea1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_cf.Thm_SqueezeSense_lemma_33
 -- name    : SqueezeSense.lemma_33
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:39:01.700018+00:00
 -- url     : https://prove2.me/theorems/a3cfb3eb-bf8a-5694-a244-e801c21c2f11

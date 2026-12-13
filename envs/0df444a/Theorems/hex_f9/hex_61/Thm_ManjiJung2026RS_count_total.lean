@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_61.Thm_ManjiJung2026RS_count_total
 -- name    : ManjiJung2026RS.count_total
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:07:11.506643+00:00
 -- url     : https://prove2.me/theorems/f96185d4-92c0-5334-9373-edcb325f9a42

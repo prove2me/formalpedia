@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_75.Thm_ManjiJung2026RS_count_pos
 -- name    : ManjiJung2026RS.count_pos
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:07:00.518881+00:00
 -- url     : https://prove2.me/theorems/b37526f8-eb4f-52ca-82d1-c53696c5d49f

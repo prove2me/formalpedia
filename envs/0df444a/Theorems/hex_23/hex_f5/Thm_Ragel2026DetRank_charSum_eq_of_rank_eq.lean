@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_f5.Thm_Ragel2026DetRank_charSum_eq_of_rank_eq
 -- name    : Ragel2026DetRank.charSum_eq_of_rank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:40.913666+00:00
 -- url     : https://prove2.me/theorems/23f591c6-6499-550c-b12a-b93a7e26bf0b

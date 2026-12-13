@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_91.Thm_JezernikReineke2026_numbers_q_two
 -- name    : JezernikReineke2026.numbers_q_two
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:00:26.773761+00:00
 -- url     : https://prove2.me/theorems/0e912530-88d6-55f5-9aa0-3f38984254bf

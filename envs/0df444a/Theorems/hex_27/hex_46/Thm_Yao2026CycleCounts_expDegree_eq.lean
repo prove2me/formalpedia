@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_46.Thm_Yao2026CycleCounts_expDegree_eq
 -- name    : Yao2026CycleCounts.expDegree_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:03:08.952103+00:00
 -- url     : https://prove2.me/theorems/2746912b-cbaa-5574-ab2c-ca52e5fd9454

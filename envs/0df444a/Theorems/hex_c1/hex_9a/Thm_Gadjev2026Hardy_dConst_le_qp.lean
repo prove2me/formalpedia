@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_9a.Thm_Gadjev2026Hardy_dConst_le_qp
 -- name    : Gadjev2026Hardy.dConst_le_qp
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:07:39.987908+00:00
 -- url     : https://prove2.me/theorems/c19a19d8-bd9b-5c1a-8fbd-0e11f3240670

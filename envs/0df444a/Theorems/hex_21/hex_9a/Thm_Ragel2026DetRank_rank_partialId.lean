@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_9a.Thm_Ragel2026DetRank_rank_partialId
 -- name    : Ragel2026DetRank.rank_partialId
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:05:04.032926+00:00
 -- url     : https://prove2.me/theorems/219a3e3a-2d0f-5bb4-b5ab-a56a89fd5611

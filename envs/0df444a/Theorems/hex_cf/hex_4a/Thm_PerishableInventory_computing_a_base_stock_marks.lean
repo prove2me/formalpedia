@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_4a.Thm_PerishableInventory_computing_a_base_stock_marks
 -- name    : PerishableInventory.computing_a_base_stock_marks
--- status  : Open
+-- status  : Proved
 -- author  : @Ming Hu
 -- created : 2026-12-13T00:43:57.882808+00:00
 -- url     : https://prove2.me/theorems/cf4ac5f2-b59b-58d3-907d-a42e8abcdcf3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a2.Thm_Yao2026CycleCounts_rho_eq_zero_iff
 -- name    : Yao2026CycleCounts.rho_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:00:26.473554+00:00
 -- url     : https://prove2.me/theorems/7fa240cb-68fd-536c-a577-29c5093a2a0c

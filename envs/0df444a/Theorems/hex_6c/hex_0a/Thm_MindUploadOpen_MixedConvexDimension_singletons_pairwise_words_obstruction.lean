@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_0a.Thm_MindUploadOpen_MixedConvexDimension_singletons_pairwise_words_obstruction
 -- name    : MindUploadOpen.MixedConvexDimension.singletons_pairwise_words_obstruction
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T22:25:14.038551+00:00
 -- url     : https://prove2.me/theorems/6c0ad7e6-f190-597f-afc6-ad46a7df84b8

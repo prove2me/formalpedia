@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_16.Thm_SqueezeSense_lemma_27
 -- name    : SqueezeSense.lemma_27
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:37:57.205572+00:00
 -- url     : https://prove2.me/theorems/72161e4e-b14f-5aa6-99a0-be559a65ae55

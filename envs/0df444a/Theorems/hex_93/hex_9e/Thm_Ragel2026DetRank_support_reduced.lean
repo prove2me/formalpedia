@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_9e.Thm_Ragel2026DetRank_support_reduced
 -- name    : Ragel2026DetRank.support_reduced
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:07:10.101686+00:00
 -- url     : https://prove2.me/theorems/939e6307-a5ff-5b36-a14f-18e7e360c087

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_1c.Thm_Lyu2026GHZDepth_lemma5_smallcut
 -- name    : Lyu2026GHZDepth.lemma5_smallcut
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:07:33.208684+00:00
 -- url     : https://prove2.me/theorems/421c8b65-3144-5de7-9739-42b665538b3c

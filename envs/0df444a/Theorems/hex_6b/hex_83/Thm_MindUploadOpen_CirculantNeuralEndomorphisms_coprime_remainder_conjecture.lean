@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_83.Thm_MindUploadOpen_CirculantNeuralEndomorphisms_coprime_remainder_conjecture
 -- name    : MindUploadOpen.CirculantNeuralEndomorphisms.coprime_remainder_conjecture
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T22:17:59.058956+00:00
 -- url     : https://prove2.me/theorems/6b83c3e2-16bd-564d-be0c-c44778f47b48

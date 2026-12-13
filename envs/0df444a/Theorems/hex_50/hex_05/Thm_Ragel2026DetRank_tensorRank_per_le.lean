@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_05.Thm_Ragel2026DetRank_tensorRank_per_le
 -- name    : Ragel2026DetRank.tensorRank_per_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:30.910189+00:00
 -- url     : https://prove2.me/theorems/5005a6c5-36c5-5432-98c2-c2fb75c15083

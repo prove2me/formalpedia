@@ -2494,7 +2494,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsStablePrismHomOfLocalizationAwayStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeIntegral_d879f240b77b1e29", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsStablePrismHomOfLocalizationAwayStatement", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsStablePrismHomOfLocalizationAway", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsStablePrismHomOfLocalizationAwayStatement", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AdIPowLe", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_27", "child": "SqueezeSense_Simplified", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_27", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
 {"parent": "SqueezeSense.lemma_27", "child": "SqueezeSense_Basic", "via": ["statement"]}
 {"parent": "SqueezeSense.lemma_27", "child": "SqueezeSense_Signal", "via": ["statement"]}
 {"parent": "GlobalTheory.BSP.psi_nat", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeIntegral_d879f240b77b1e29", "via": ["solution", "statement"]}
@@ -16273,9 +16273,9 @@
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKawayFinTop", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKawayFinTop", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKawayFinSteps", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKawayFinTop", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfockArch", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_42", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_42", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_42", "child": "SqueezeSense_Signal", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_42", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_42", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_42", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSolvableCmExtensionAbelianCompletion", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSolvableCmExtensionAbelianCompletion", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_RegPolOfRepOf", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSolvableCmExtensionAbelianCompletion", "child": "P2M_Formalism_L2_DIV_map_one__d0eedca16a10", "via": ["statement"]}
@@ -27610,9 +27610,9 @@
 {"parent": "PositivityTheory.ThKG.Loc.Cone.Vf.at_conj", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.Loc.Cone.Vf.at_conj", "child": "Development_WeilBound_ThetaLifts_LocalTheory_ConeShifts_ArchCone", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.Loc.Cone.Vf.at_conj", "child": "Development_WeilBound_ThetaLifts_LocalTheory_ConeShifts_PresOfHat", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.lemma_33", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_33", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_33", "child": "SqueezeSense_Signal", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_33", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_33", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_33", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k4563", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.conjugate_places_completion", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjugatePlacesCompletion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.conjugate_places_completion", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjugatePlacesCompletionStatement", "via": ["solution", "statement"]}
@@ -44048,9 +44048,9 @@
 {"parent": "GlobalTheory.CompanionTheory.BZNuPair.jm_contra", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerTwoBlockInjectiveIrreducibleStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZNuPair.jm_contra", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_JacquetThetaReverseBlocksStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k3913", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.lemma_38", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_38", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_38", "child": "SqueezeSense_Signal", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_38", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_38", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_38", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k2933", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k0130", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k0366", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -45031,9 +45031,9 @@
 {"parent": "Kyprianou.Ch10.Levy.mirror_mgf", "child": "LeanLevy_Levy_LevyMeasure", "via": ["statement"]}
 {"parent": "Kyprianou.Ch10.Levy.mirror_mgf", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["statement"]}
 {"parent": "Kyprianou.Ch10.Levy.mirror_mgf", "child": "Kyprianou_Ch08_StageCFoundation_A", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_23", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_23", "child": "SqueezeSense_Signal", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_23", "child": "SqueezeSense_GaussProtocol", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_23", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_23", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_23", "child": "SqueezeSense_GaussProtocol", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KWhit.th_gram_iff_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KWhit.th_gram_iff_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKwhitDict", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KWhit.th_gram_iff_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilDatumProperties", "via": ["solution", "statement"]}
@@ -76400,9 +76400,9 @@
 {"parent": "GlobalTheory.CompanionTheory.RedCov.Simple.hv_rId", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdelicTensorRationalApproximationStatement", "via": ["solution", "statement"]}
 {"parent": "Ad3.K.GA.CtvP.shiftU_c", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteAdelicGaussians_HeisenbergLowerCommuteMiddle", "via": ["solution", "statement"]}
 {"parent": "Ad3.K.GA.CtvP.shiftU_c", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteAdelicGaussians_InverseLowerLeftNeZero", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.lemma_36", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_36", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_36", "child": "SqueezeSense_Signal", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_36", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_36", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_36", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SegZRep.term_single", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IrreducibleAdmissibleGL_69e19a0de021488a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SegZRep.term_single", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SegmentRepSplitIntertwiner", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SegZRep.term_single", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_SegmentRepresentationIff", "via": ["solution", "statement"]}

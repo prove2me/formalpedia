@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ac.Thm_MassartDKW_Tight_proposition_2_i
 -- name    : MassartDKW.Tight.proposition_2_i
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T13:13:09.653395+00:00
 -- url     : https://prove2.me/theorems/22ac79d6-d22e-43c9-9f6f-6c4d9873aaf0

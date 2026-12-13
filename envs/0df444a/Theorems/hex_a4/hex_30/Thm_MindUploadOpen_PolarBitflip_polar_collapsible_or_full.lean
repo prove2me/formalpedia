@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_30.Thm_MindUploadOpen_PolarBitflip_polar_collapsible_or_full
 -- name    : MindUploadOpen.PolarBitflip.polar_collapsible_or_full
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T20:48:10.099864+00:00
 -- url     : https://prove2.me/theorems/a43031f4-e9c1-5d86-b49e-33a46a651c89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_1a.Thm_Yao2026CycleCounts_lam_lt_one_iff
 -- name    : Yao2026CycleCounts.lam_lt_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:00.574034+00:00
 -- url     : https://prove2.me/theorems/961af697-2b50-5106-b654-0f638dcde86c

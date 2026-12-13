@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d3.Thm_Zhang2026SptLpt_UT_bound_chain
 -- name    : Zhang2026SptLpt.UT_bound_chain
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:08.981102+00:00
 -- url     : https://prove2.me/theorems/c7d38213-4023-5f65-aecb-b4692e7d7c23

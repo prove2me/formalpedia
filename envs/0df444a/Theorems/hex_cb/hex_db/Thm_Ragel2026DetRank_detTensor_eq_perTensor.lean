@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_db.Thm_Ragel2026DetRank_detTensor_eq_perTensor
 -- name    : Ragel2026DetRank.detTensor_eq_perTensor
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:03:20.635179+00:00
 -- url     : https://prove2.me/theorems/cbdb40f7-11ac-5093-b455-fb561d27920e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_fb.Thm_Ragel2026DetRank_charSum_recurrence
 -- name    : Ragel2026DetRank.charSum_recurrence
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:06:05.24766+00:00
 -- url     : https://prove2.me/theorems/73fb75ad-8178-53a2-8c68-ac198c9a5e3c

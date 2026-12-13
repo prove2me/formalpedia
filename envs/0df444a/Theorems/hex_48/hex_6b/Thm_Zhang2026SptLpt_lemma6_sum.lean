@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_6b.Thm_Zhang2026SptLpt_lemma6_sum
 -- name    : Zhang2026SptLpt.lemma6_sum
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:05:11.816372+00:00
 -- url     : https://prove2.me/theorems/486bd689-9d4b-56ff-a149-ffe1d1d1011b

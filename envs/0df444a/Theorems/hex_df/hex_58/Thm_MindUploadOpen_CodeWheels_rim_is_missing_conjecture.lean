@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_58.Thm_MindUploadOpen_CodeWheels_rim_is_missing_conjecture
 -- name    : MindUploadOpen.CodeWheels.rim_is_missing_conjecture
--- status  : Open
+-- status  : Disproved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T19:45:05.018231+00:00
 -- url     : https://prove2.me/theorems/df58764f-e40a-58d4-a261-05587dfdcb3a

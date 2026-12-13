@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for KLP2012.lemma6
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-13T16:22:59.894503+00:00
 -- url     : https://prove2.me/submissions/d53611a4-f772-4886-af68-fef6cf1345bb
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_ee.hex_bd.Thm_KLP2012_Bridges_refractionCandidateGenerator

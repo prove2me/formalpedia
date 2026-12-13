@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_cc.Thm_SqueezeSense_lemma_43
 -- name    : SqueezeSense.lemma_43
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:39:35.991808+00:00
 -- url     : https://prove2.me/theorems/7ecc2a15-fef5-5922-9014-863648ab969f

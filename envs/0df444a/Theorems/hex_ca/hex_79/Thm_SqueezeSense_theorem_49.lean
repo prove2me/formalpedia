@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_79.Thm_SqueezeSense_theorem_49
 -- name    : SqueezeSense.theorem_49
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:40:03.520126+00:00
 -- url     : https://prove2.me/theorems/ca79a8d6-ae7e-57d1-898c-51f09635c72d

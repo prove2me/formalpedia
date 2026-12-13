@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_15.Thm_Lyu2026GHZDepth_rhoWN_diag_re
 -- name    : Lyu2026GHZDepth.rhoWN_diag_re
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:11.374316+00:00
 -- url     : https://prove2.me/theorems/f515267f-8185-554b-86cd-4747e8de3486

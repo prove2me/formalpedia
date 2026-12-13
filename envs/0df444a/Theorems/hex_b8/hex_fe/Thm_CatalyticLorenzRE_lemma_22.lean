@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_fe.Thm_CatalyticLorenzRE_lemma_22
 -- name    : CatalyticLorenzRE.lemma_22
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:20:38.714619+00:00
 -- url     : https://prove2.me/theorems/b8fe5038-9666-5770-9320-d3d61680e897

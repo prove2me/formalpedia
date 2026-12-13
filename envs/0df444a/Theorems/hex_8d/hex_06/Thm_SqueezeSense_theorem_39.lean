@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_06.Thm_SqueezeSense_theorem_39
 -- name    : SqueezeSense.theorem_39
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:39:34.192675+00:00
 -- url     : https://prove2.me/theorems/8d0625a2-88d7-5049-a5b1-f4035fa1cbeb

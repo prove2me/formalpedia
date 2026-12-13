@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_98.Thm_Ragel2026DetRank_rank_eq_card_of_card_le_two
 -- name    : Ragel2026DetRank.rank_eq_card_of_card_le_two
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:07:22.963584+00:00
 -- url     : https://prove2.me/theorems/31989f33-bcca-5c97-a79a-283ebb9e759c

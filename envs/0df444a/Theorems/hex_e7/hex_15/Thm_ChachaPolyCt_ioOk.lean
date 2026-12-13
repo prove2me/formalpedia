@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_15.Thm_ChachaPolyCt_ioOk
 -- name    : ChachaPolyCt.ioOk
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T15:30:37.862391+00:00
 -- url     : https://prove2.me/theorems/e715a061-618e-534a-b54d-24a73f1e4efe

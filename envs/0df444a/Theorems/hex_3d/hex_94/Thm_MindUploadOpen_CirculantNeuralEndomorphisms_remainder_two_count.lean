@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_94.Thm_MindUploadOpen_CirculantNeuralEndomorphisms_remainder_two_count
 -- name    : MindUploadOpen.CirculantNeuralEndomorphisms.remainder_two_count
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T22:17:48.410499+00:00
 -- url     : https://prove2.me/theorems/3d941101-1d46-5ba0-b1ec-415fec4ffa2d

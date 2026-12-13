@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SqueezeSense.theorem_15
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Senrui Chen
 -- created : 2026-12-11T20:09:31.758555+00:00
 -- url     : https://prove2.me/submissions/bd127256-1128-4636-8f66-851fba49e76e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_f5.hex_b8.Def_SqueezeSense_Basic

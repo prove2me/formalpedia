@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_fd.Thm_Ragel2026DetRank_evalRows_tprod
 -- name    : Ragel2026DetRank.evalRows_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:08.480632+00:00
 -- url     : https://prove2.me/theorems/f0fd8bf3-4d78-5df4-8dcb-095745e69ce4

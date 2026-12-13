@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_8d.Thm_Zhang2026SptLpt_poaTwo_sqrt_two
 -- name    : Zhang2026SptLpt.poaTwo_sqrt_two
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:25.083152+00:00
 -- url     : https://prove2.me/theorems/4e8d561b-1a5d-5e60-bf87-abce370bc768

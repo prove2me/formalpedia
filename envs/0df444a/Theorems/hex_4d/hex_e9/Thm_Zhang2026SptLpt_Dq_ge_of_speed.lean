@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_e9.Thm_Zhang2026SptLpt_Dq_ge_of_speed
 -- name    : Zhang2026SptLpt.Dq_ge_of_speed
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:05:47.721462+00:00
 -- url     : https://prove2.me/theorems/4de95832-067d-5dfa-b2a2-3b896c51bfc4

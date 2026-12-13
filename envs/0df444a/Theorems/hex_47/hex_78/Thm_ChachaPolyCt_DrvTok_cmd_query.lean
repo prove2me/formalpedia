@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_78.Thm_ChachaPolyCt_DrvTok_cmd_query
 -- name    : ChachaPolyCt.DrvTok.cmd_query
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T16:16:37.641048+00:00
 -- url     : https://prove2.me/theorems/47789461-2ccc-5bbf-8c91-979ceee6fa25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_1d.Thm_PerishableInventory_one_level_ratio_1543
 -- name    : PerishableInventory.one_level_ratio_1543
--- status  : Open
+-- status  : Proved
 -- author  : @Ming Hu
 -- created : 2026-12-13T00:43:44.79879+00:00
 -- url     : https://prove2.me/theorems/8b1d0acb-34b0-52f3-86c3-50ce6045a57b

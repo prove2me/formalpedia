@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_96.Thm_Zhang2026SptLpt_branch_diff
 -- name    : Zhang2026SptLpt.branch_diff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:01:24.121779+00:00
 -- url     : https://prove2.me/theorems/d4966dca-4ff0-537f-9271-576b8447bd73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ea.Thm_PerishableInventory_fixed_block_guarantee_root
 -- name    : PerishableInventory.fixed_block_guarantee_root
--- status  : Open
+-- status  : Proved
 -- author  : @Ming Hu
 -- created : 2026-12-13T00:43:46.06862+00:00
 -- url     : https://prove2.me/theorems/aeea97e3-8e05-57d2-ab33-0940b418caad

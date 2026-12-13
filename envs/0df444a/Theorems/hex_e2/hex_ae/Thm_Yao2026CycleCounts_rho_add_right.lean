@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ae.Thm_Yao2026CycleCounts_rho_add_right
 -- name    : Yao2026CycleCounts.rho_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:00:49.2213+00:00
 -- url     : https://prove2.me/theorems/e2ae1243-acfb-543f-a405-2bb2c39b3803

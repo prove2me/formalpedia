@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_43.Thm_Zhang2026SptLpt_gfun_ge
 -- name    : Zhang2026SptLpt.gfun_ge
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:03:29.881415+00:00
 -- url     : https://prove2.me/theorems/c64391b2-fe1a-562b-a3ef-f92a644a3407

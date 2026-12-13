@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_36.Thm_ManjiJung2026RS_P_zero
 -- name    : ManjiJung2026RS.P_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:47.308884+00:00
 -- url     : https://prove2.me/theorems/903645f0-5619-5b1c-b0db-a6705127a116

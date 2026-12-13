@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_aa.Thm_PrivCapNonAdd_large_example
 -- name    : PrivCapNonAdd.large_example
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:36:35.167979+00:00
 -- url     : https://prove2.me/theorems/eeaa63aa-804c-5eab-a72a-ccb5d206c0dc

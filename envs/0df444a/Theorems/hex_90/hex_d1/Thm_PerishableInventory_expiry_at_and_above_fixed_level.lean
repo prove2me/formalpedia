@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d1.Thm_PerishableInventory_expiry_at_and_above_fixed_level
 -- name    : PerishableInventory.expiry_at_and_above_fixed_level
--- status  : Open
+-- status  : Proved
 -- author  : @Ming Hu
 -- created : 2026-12-13T00:43:53.419772+00:00
 -- url     : https://prove2.me/theorems/90d1e023-edec-540b-bb81-dcbe700e4f6e

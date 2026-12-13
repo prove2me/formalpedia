@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_28.Thm_KLP2012_lemma5
 -- name    : KLP2012.lemma5
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T18:41:00.365682+00:00
 -- url     : https://prove2.me/theorems/39286f79-4b33-5822-a711-bfe6238d548d

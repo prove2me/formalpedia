@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_cf.Thm_SqueezeSense_theorem_51
 -- name    : SqueezeSense.theorem_51
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:40:43.571247+00:00
 -- url     : https://prove2.me/theorems/23cf6790-4127-5d63-9e6c-34dcb4c677bc

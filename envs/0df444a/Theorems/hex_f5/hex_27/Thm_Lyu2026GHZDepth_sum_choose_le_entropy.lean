@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_27.Thm_Lyu2026GHZDepth_sum_choose_le_entropy
 -- name    : Lyu2026GHZDepth.sum_choose_le_entropy
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:09:35.62494+00:00
 -- url     : https://prove2.me/theorems/f527ab52-f241-50e0-84f8-60f45a6c2d70

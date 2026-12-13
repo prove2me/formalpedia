@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e6.Thm_JezernikReineke2026_qBinom_ratio
 -- name    : JezernikReineke2026.qBinom_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:01:23.374246+00:00
 -- url     : https://prove2.me/theorems/79e6db06-353d-5555-8fbe-0f369a76ac62

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_0f.Thm_Lyu2026GHZDepth_choose_ge_entropy
 -- name    : Lyu2026GHZDepth.choose_ge_entropy
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:09:24.181351+00:00
 -- url     : https://prove2.me/theorems/150fd205-c29f-54f1-88fa-7e05edae7b08

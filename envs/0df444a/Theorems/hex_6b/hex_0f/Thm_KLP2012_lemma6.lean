@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_0f.Thm_KLP2012_lemma6
 -- name    : KLP2012.lemma6
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T18:41:11.708195+00:00
 -- url     : https://prove2.me/theorems/6b0f51af-fdd3-5f46-8bc9-d790ba70c11b

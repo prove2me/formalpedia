@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b8.Thm_MindUploadOpen_FanoNerve_not_two_representable_conjecture
 -- name    : MindUploadOpen.FanoNerve.not_two_representable_conjecture
--- status  : Open
+-- status  : Disproved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-11T16:33:04.387919+00:00
 -- url     : https://prove2.me/theorems/60b84e00-a46f-5735-b6b2-9d44a0f111b8

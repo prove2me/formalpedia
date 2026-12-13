@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_97.Thm_MassartDKW_Tight_eta_neg
 -- name    : MassartDKW.Tight.eta_neg
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T13:12:55.100077+00:00
 -- url     : https://prove2.me/theorems/4a97d453-bca6-4276-833c-330c6227e657

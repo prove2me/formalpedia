@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_13.Thm_Yao2026CycleCounts_edgeProb_self
 -- name    : Yao2026CycleCounts.edgeProb_self
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:04.24277+00:00
 -- url     : https://prove2.me/theorems/7b130184-f3e0-5860-ad8e-76fea9d17e5d

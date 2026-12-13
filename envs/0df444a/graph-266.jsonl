@@ -18293,7 +18293,7 @@
 {"parent": "SingularityLab.Geometry.LorentzSpacetimeC2.radial_uniform", "child": "SingularityLab_C2ProofContext_Geometry_ChartChange", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k2464", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k1856", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "MindUploadOpen.SimplicialLift.simplicial_open_closed_in_dimension", "child": "MOP_SimplicialLift", "via": ["statement"]}
+{"parent": "MindUploadOpen.SimplicialLift.simplicial_open_closed_in_dimension", "child": "MOP_SimplicialLift", "via": ["solution", "statement"]}
 {"parent": "ZF209Chunk61_g2u", "child": "ZF209Chunk54_g2u", "via": ["statement"]}
 {"parent": "ZF209Chunk61_g2u", "child": "ZF209Chunk52_g2u", "via": ["statement"]}
 {"parent": "ZF209Chunk61_g2u", "child": "ZF209Chunk55_g2u", "via": ["statement"]}
@@ -45148,7 +45148,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k3409", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k2691", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k3366", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "MindUploadOpen.SimplicialLift.minor_preserves_realizability", "child": "MOP_SimplicialLift", "via": ["statement"]}
+{"parent": "MindUploadOpen.SimplicialLift.minor_preserves_realizability", "child": "MOP_SimplicialLift", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k2782", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "MetricGraphVertexZetaSharp.cd1_sign_classification", "child": "MetricGraphVertexZetaSharp_8PK95F", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k3640", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -49308,7 +49308,7 @@
 {"parent": "SingularityLab.Geometry.SG40Spec.c1CurveAt_of_chart", "child": "SingularityLab_C2Context_Geometry_C2HalfDefs", "via": ["solution", "statement"]}
 {"parent": "SingularityLab.Geometry.SG40Spec.c1CurveAt_of_chart", "child": "SingularityLab_C2ProofContext_Geometry_LocalNormal", "via": ["solution", "statement"]}
 {"parent": "SingularityLab.Geometry.SG40Spec.c1CurveAt_of_chart", "child": "SingularityLab_C2ProofContext_Geometry_SG29Reparam", "via": ["solution", "statement"]}
-{"parent": "MindUploadOpen.LocalMinor.convex_link_representation", "child": "MOP_LocalMinor", "via": ["statement"]}
+{"parent": "MindUploadOpen.LocalMinor.convex_link_representation", "child": "MOP_LocalMinor", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k3659", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "AirrF39SrgSedentariness.sq_eq_one_imp_eq_one", "child": "SrgSedentarinessCore_82691G", "via": ["solution", "statement"]}
 {"parent": "StableMatchingBounds.mul_savingDelta_le_integral_mul_pow_succ_tailDeficitWeight", "child": "StableMatching_Basic_Submarket", "via": ["solution", "statement"]}
@@ -50700,7 +50700,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k2889", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k1937", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k1992", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "MindUploadOpen.SparseDimensions.intersection_complete_closed_comparison", "child": "MOP_SparseDimensions", "via": ["statement"]}
+{"parent": "MindUploadOpen.SparseDimensions.intersection_complete_closed_comparison", "child": "MOP_SparseDimensions", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k2399", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k2183", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k2955", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -62436,8 +62436,8 @@
 {"parent": "WeakTree3.StarSmallOpenings.after_chain_upper", "child": "WeakTree3_branches", "via": ["solution", "statement"]}
 {"parent": "ParityEntropyCodeV3.sumRange_flip_bijection", "child": "ParityEntropyCodeV3_9WDAA5", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k0416", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "MindUploadOpen.FanoNerve.not_two_representable_conjecture", "child": "MOP_UnitDistanceColoring", "via": ["statement"]}
-{"parent": "MindUploadOpen.FanoNerve.not_two_representable_conjecture", "child": "MOP_FanoComplex", "via": ["statement"]}
+{"parent": "MindUploadOpen.FanoNerve.not_two_representable_conjecture", "child": "MOP_UnitDistanceColoring", "via": ["solution", "statement"]}
+{"parent": "MindUploadOpen.FanoNerve.not_two_representable_conjecture", "child": "MOP_FanoComplex", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k0486", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k0337", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp06_k1989", "child": "GoldbachSieve", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f7.Thm_Zhang2026SptLpt_LF_le
 -- name    : Zhang2026SptLpt.LF_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:47.91554+00:00
 -- url     : https://prove2.me/theorems/84f79a23-6285-5a70-b9c1-50b1e354a38d

@@ -3461,9 +3461,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SphericalUnramifiedIntegralValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndicatorIntMMemSB", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SphericalUnramifiedIntegralValue", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsIsParamVecOne", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SphericalUnramifiedIntegralValue", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ZetaOn", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_46", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_46", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_46", "child": "SqueezeSense_Signal", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_46", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_46", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_46", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SourceUnip.mulC_eq_zero_of_symplO", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AdjEqZeroOfSymplO", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SourceUnip.mulC_eq_zero_of_symplO", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnipotentRadicalStabiliserScalesRestriction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SourceUnip.mulC_eq_zero_of_symplO", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsotropicMeanChangesByScalarOfTrivialActionStatement", "via": ["solution", "statement"]}
@@ -20425,9 +20425,9 @@
 {"parent": "GlobalTheory.CompanionTheory.MixZ.Holo.mem_ptsIn_mchart", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HolomorphicLiftGivesHolomorphicSection", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MixZ.Holo.mem_ptsIn_mchart", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsUniqueComplexPointUnder", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch10.LampertiRepair.shared_cumulant_mechanism_gives_same_rational_population_law", "child": "Kyprianou_Ch10_Core01", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.lemma_34", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_34", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_34", "child": "SqueezeSense_Signal", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_34", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_34", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_34", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.NewformLiftCuspidality.diagonal_mul_diagonal_alt", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_VerticalStrips_UnramifiedEulerProductIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.NewformLiftCuspidality.diagonal_mul_diagonal_alt", "child": "GroundTheory_GlobalFields_TateThesis_AdeleScaling", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.NewformLiftCuspidality.diagonal_mul_diagonal_alt", "child": "GroundTheory_AutomorphicForms_CompactAbelianCharacters", "via": ["solution", "statement"]}
@@ -58687,9 +58687,9 @@
 {"parent": "GlobalTheory.VacPairSchur.pT_heisO", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FockCoefficientRealPlaceTwoVacua", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacPairSchur.pT_heisO", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacPairSchur.pT_heisO", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormIntegralStarMulSqLeMul", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.lemma_43", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_43", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_43", "child": "SqueezeSense_Signal", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_43", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_43", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_43", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchRec.CJoint.symm", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_NoThetaTensorIntertwinerLowerTowerMembersStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchRec.CJoint.symm", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaCorrespondencePairingLawOfTensorLawStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchRec.CJoint.symm", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DefiniteSourcePairCentredBlockParametersStatement", "via": ["solution", "statement"]}
@@ -89839,9 +89839,9 @@
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_RationalLatticeSelfDual", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_AdeleRatOfIsGoodK", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_RationalLatticeSelfDual", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalPointsSelfAnnihilatorSymplecticStandardCStatement", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_RationalLatticeSelfDual", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_48", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_48", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_48", "child": "SqueezeSense_Signal", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_48", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_48", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_48", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k4863", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.componentUnionIdeal_support_eq_sUnion", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_MonomialPrincipalization", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.componentUnionIdeal_support_eq_sUnion", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_IntersectionComponents", "via": ["solution", "statement"]}

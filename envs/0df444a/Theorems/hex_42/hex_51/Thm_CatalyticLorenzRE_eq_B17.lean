@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_51.Thm_CatalyticLorenzRE_eq_B17
 -- name    : CatalyticLorenzRE.eq_B17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:17:41.20068+00:00
 -- url     : https://prove2.me/theorems/4251b33a-8e46-5cda-a125-a90a38cc16f0

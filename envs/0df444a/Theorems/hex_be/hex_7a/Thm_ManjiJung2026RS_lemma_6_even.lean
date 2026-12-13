@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7a.Thm_ManjiJung2026RS_lemma_6_even
 -- name    : ManjiJung2026RS.lemma_6_even
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:05:49.865398+00:00
 -- url     : https://prove2.me/theorems/be7a0aea-9852-57fa-b164-7119fe414c93

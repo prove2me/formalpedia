@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_d3.Thm_Gadjev2026Hardy_integral_log_sq
 -- name    : Gadjev2026Hardy.integral_log_sq
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:49.554675+00:00
 -- url     : https://prove2.me/theorems/9ad3896b-0df6-5650-a6bf-a5b0aa769e63

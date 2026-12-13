@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_5b.Thm_Yao2026CycleCounts_edgeProb_nonneg
 -- name    : Yao2026CycleCounts.edgeProb_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:01:14.743607+00:00
 -- url     : https://prove2.me/theorems/935b2ae7-31f1-54b8-aec4-fb7ae18bbab0

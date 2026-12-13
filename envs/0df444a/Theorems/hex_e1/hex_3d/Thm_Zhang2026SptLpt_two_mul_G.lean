@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3d.Thm_Zhang2026SptLpt_two_mul_G
 -- name    : Zhang2026SptLpt.two_mul_G
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:00:34.379565+00:00
 -- url     : https://prove2.me/theorems/e13dbfe9-7a91-5ea1-98a8-c46e12dbea48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_8e.Thm_ManjiJung2026RS_formula_2
 -- name    : ManjiJung2026RS.formula_2
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:22.898258+00:00
 -- url     : https://prove2.me/theorems/1b8e914b-12e7-5b47-b481-6bfcd9874b83

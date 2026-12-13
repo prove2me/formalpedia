@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d6.Thm_Yao2026CycleCounts_edgeProb_le_one
 -- name    : Yao2026CycleCounts.edgeProb_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:01:27.772412+00:00
 -- url     : https://prove2.me/theorems/84d674be-aeec-5207-a14d-4a6fc296f619

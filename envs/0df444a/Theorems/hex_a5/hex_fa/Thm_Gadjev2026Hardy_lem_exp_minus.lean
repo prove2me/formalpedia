@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_fa.Thm_Gadjev2026Hardy_lem_exp_minus
 -- name    : Gadjev2026Hardy.lem_exp_minus
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:57.882586+00:00
 -- url     : https://prove2.me/theorems/a5faf0da-dbdc-524e-bafd-ecc8a9530e90

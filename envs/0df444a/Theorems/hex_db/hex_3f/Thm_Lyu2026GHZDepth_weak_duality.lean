@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_3f.Thm_Lyu2026GHZDepth_weak_duality
 -- name    : Lyu2026GHZDepth.weak_duality
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:57.916915+00:00
 -- url     : https://prove2.me/theorems/db3f063f-1f61-5244-b4bf-1350f797d3f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e9.Thm_MindUploadOpen_SparseDimensions_intersection_complete_closed_comparison
 -- name    : MindUploadOpen.SparseDimensions.intersection_complete_closed_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-11T09:38:06.646029+00:00
 -- url     : https://prove2.me/theorems/cfe96f10-4530-5e07-b4e1-daa80f4d7379

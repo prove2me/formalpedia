@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_a0.Thm_Ragel2026DetRank_perTensor_eq_sum
 -- name    : Ragel2026DetRank.perTensor_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:07.009867+00:00
 -- url     : https://prove2.me/theorems/2aa053d6-2235-5cb7-9dcc-f66db39324f6

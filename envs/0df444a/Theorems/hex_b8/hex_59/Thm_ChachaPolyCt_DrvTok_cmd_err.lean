@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_59.Thm_ChachaPolyCt_DrvTok_cmd_err
 -- name    : ChachaPolyCt.DrvTok.cmd_err
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T16:16:38.697714+00:00
 -- url     : https://prove2.me/theorems/b8597ccf-7a32-5a48-a9d1-feaa809636e1

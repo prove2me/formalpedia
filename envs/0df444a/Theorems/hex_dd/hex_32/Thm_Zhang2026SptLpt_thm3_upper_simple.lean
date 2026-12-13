@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_32.Thm_Zhang2026SptLpt_thm3_upper_simple
 -- name    : Zhang2026SptLpt.thm3_upper_simple
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:22.006857+00:00
 -- url     : https://prove2.me/theorems/dd32a035-6bec-5a39-9bb9-92067e6d324f

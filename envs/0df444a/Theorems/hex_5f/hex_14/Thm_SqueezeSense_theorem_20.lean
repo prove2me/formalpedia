@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_14.Thm_SqueezeSense_theorem_20
 -- name    : SqueezeSense.theorem_20
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:41:02.36619+00:00
 -- url     : https://prove2.me/theorems/5f14bfe0-c1b8-560b-a578-d817757d33d5

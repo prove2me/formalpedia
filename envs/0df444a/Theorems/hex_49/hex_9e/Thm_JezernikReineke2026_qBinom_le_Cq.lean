@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_9e.Thm_JezernikReineke2026_qBinom_le_Cq
 -- name    : JezernikReineke2026.qBinom_le_Cq
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T14:57:15.725419+00:00
 -- url     : https://prove2.me/theorems/499ecb8e-9741-5f7b-9f22-b65ae8f0f0da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d3.Thm_MindUploadOpen_SimplicialLift_minor_preserves_realizability
 -- name    : MindUploadOpen.SimplicialLift.minor_preserves_realizability
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-11T09:39:18.60679+00:00
 -- url     : https://prove2.me/theorems/e6d3f0bc-14ea-557f-9c9c-17846696b00c

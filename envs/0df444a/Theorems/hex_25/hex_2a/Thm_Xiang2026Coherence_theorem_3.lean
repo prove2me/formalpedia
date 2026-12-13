@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_2a.Thm_Xiang2026Coherence_theorem_3
 -- name    : Xiang2026Coherence.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T16:18:06.711104+00:00
 -- url     : https://prove2.me/theorems/252accee-c5b0-572e-a023-3a3e3d5ac844

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_7d.Thm_Lyu2026GHZDepth_thm1_only_if
 -- name    : Lyu2026GHZDepth.thm1_only_if
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:05:12.978118+00:00
 -- url     : https://prove2.me/theorems/427dfcb9-a3f0-59ab-8cff-41267ce884a7

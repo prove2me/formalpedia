@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_06.Thm_ManjiJung2026RS_lemma_6_odd
 -- name    : ManjiJung2026RS.lemma_6_odd
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:05:36.717537+00:00
 -- url     : https://prove2.me/theorems/46069e70-3eb5-5363-bf96-acb6df929254

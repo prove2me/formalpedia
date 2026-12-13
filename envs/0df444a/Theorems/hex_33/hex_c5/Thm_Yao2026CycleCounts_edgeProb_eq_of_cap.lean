@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c5.Thm_Yao2026CycleCounts_edgeProb_eq_of_cap
 -- name    : Yao2026CycleCounts.edgeProb_eq_of_cap
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:16.825891+00:00
 -- url     : https://prove2.me/theorems/33c59393-25cb-5777-b7eb-f7384c2ed09d

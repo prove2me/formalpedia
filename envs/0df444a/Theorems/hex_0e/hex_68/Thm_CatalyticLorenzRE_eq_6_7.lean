@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_68.Thm_CatalyticLorenzRE_eq_6_7
 -- name    : CatalyticLorenzRE.eq_6_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:14:49.286528+00:00
 -- url     : https://prove2.me/theorems/0e68ef49-e7c2-5b81-8095-47a713c8d67f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ef.Thm_JezernikReineke2026_G_bound_vertex
 -- name    : JezernikReineke2026.G_bound_vertex
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:30.898915+00:00
 -- url     : https://prove2.me/theorems/87ef5833-b98f-597d-b0da-1d588e1e33f9

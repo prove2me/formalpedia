@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_53.Thm_Lyu2026GHZDepth_Ystar_one
 -- name    : Lyu2026GHZDepth.Ystar_one
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:06:17.951573+00:00
 -- url     : https://prove2.me/theorems/8c53e600-afb9-519f-9189-9a3712848a46

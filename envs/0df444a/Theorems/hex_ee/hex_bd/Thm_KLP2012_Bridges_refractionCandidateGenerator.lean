@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_bd.Thm_KLP2012_Bridges_refractionCandidateGenerator
 -- name    : KLP2012.Bridges.refractionCandidateGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T16:20:16.244324+00:00
 -- url     : https://prove2.me/theorems/eebd4001-546c-535c-9db6-a686fcbbd546

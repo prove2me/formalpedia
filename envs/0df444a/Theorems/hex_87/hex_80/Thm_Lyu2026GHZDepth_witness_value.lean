@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_80.Thm_Lyu2026GHZDepth_witness_value
 -- name    : Lyu2026GHZDepth.witness_value
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:23.644215+00:00
 -- url     : https://prove2.me/theorems/87807cc5-0e4d-5da4-b15d-4b04209cd2e5

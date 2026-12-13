@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_b8.Thm_ManjiJung2026RS_lemma_2
 -- name    : ManjiJung2026RS.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:03:56.871306+00:00
 -- url     : https://prove2.me/theorems/98b8fd2e-a98c-57d3-8cb0-67d15b72182d

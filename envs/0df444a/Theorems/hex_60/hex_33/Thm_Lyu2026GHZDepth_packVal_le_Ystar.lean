@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_33.Thm_Lyu2026GHZDepth_packVal_le_Ystar
 -- name    : Lyu2026GHZDepth.packVal_le_Ystar
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:07:19.822901+00:00
 -- url     : https://prove2.me/theorems/60332bbe-f677-56a7-8302-a6260df8b42a

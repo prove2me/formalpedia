@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_bb.Thm_JezernikReineke2026_witness_not_expander
 -- name    : JezernikReineke2026.witness_not_expander
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:00:49.868117+00:00
 -- url     : https://prove2.me/theorems/15bb8388-0174-557d-a108-eac02bc0f756

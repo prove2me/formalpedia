@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_24.Thm_MindUploadOpen_MixedConvexDimension_open_dimension_two_conjecture
 -- name    : MindUploadOpen.MixedConvexDimension.open_dimension_two_conjecture
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T22:25:27.398685+00:00
 -- url     : https://prove2.me/theorems/b624b6f0-a92f-5976-82e4-eb27b7ea16be

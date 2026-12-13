@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_3e.Thm_Yao2026CycleCounts_Aconst_pos
 -- name    : Yao2026CycleCounts.Aconst_pos
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:11.14224+00:00
 -- url     : https://prove2.me/theorems/ed3ea38e-b7a9-546e-90e6-a11659a65c97

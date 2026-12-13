@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f7.Thm_JezernikReineke2026_pairs_exponent
 -- name    : JezernikReineke2026.pairs_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:01:55.987681+00:00
 -- url     : https://prove2.me/theorems/43f745f8-f23c-5ffb-a79e-04de20e25b55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_8f.Thm_MindUpload_OrderedMotifs_exactTripleCountFromTwoPairTotals
 -- name    : MindUpload.OrderedMotifs.exactTripleCountFromTwoPairTotals
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-13T10:39:26.294482+00:00
 -- url     : https://prove2.me/theorems/0a8fba1c-5d1f-56e1-bbf2-6c1796b6f625

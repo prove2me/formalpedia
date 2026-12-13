@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_7e.Thm_ManjiJung2026RS_count_neg_one_R
 -- name    : ManjiJung2026RS.count_neg_one_R
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:06:50.578269+00:00
 -- url     : https://prove2.me/theorems/5e7e3bfc-be22-59ee-8e2a-4281dca99a83

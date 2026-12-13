@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_9e.Thm_Ragel2026DetRank_lower_bound
 -- name    : Ragel2026DetRank.lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:09:14.063737+00:00
 -- url     : https://prove2.me/theorems/b19e4e8e-0fd6-5de4-90e4-ec0d8e3e75fc

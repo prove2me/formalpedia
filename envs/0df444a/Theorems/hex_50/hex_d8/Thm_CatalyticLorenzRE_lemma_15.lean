@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d8.Thm_CatalyticLorenzRE_lemma_15
 -- name    : CatalyticLorenzRE.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:18:45.145986+00:00
 -- url     : https://prove2.me/theorems/50d8abf0-965e-512b-8906-ba0e99936051

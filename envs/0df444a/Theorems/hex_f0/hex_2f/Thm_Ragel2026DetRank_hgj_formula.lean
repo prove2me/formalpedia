@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2f.Thm_Ragel2026DetRank_hgj_formula
 -- name    : Ragel2026DetRank.hgj_formula
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:03:43.332048+00:00
 -- url     : https://prove2.me/theorems/f02f89f3-638a-551e-8cf8-a6fe8d6bce95

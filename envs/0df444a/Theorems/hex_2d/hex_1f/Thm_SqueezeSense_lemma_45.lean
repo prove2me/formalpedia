@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_1f.Thm_SqueezeSense_lemma_45
 -- name    : SqueezeSense.lemma_45
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:39:48.308488+00:00
 -- url     : https://prove2.me/theorems/2d1faa4d-2a23-5a02-ab71-f5fd3dac31d5

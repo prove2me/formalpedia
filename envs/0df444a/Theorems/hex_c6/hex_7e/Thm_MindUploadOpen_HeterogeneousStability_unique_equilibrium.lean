@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_7e.Thm_MindUploadOpen_HeterogeneousStability_unique_equilibrium
 -- name    : MindUploadOpen.HeterogeneousStability.unique_equilibrium
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T20:23:30.607803+00:00
 -- url     : https://prove2.me/theorems/c67ea939-6957-5fec-831a-aad7ade44e98

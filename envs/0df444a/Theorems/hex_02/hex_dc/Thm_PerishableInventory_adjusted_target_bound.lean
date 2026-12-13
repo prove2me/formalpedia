@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_dc.Thm_PerishableInventory_adjusted_target_bound
 -- name    : PerishableInventory.adjusted_target_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Ming Hu
 -- created : 2026-12-13T00:43:46.55504+00:00
 -- url     : https://prove2.me/theorems/02dc5e3c-e1cd-5142-a82a-d32eb7bbe650

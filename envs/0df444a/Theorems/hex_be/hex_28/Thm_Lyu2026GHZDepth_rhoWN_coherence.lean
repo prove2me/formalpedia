@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_28.Thm_Lyu2026GHZDepth_rhoWN_coherence
 -- name    : Lyu2026GHZDepth.rhoWN_coherence
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:00.035453+00:00
 -- url     : https://prove2.me/theorems/be284a43-41ea-582a-a1bb-ada550277cb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ef.Thm_Gadjev2026Hardy_bernoulli_ge_one
 -- name    : Gadjev2026Hardy.bernoulli_ge_one
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:03:32.010873+00:00
 -- url     : https://prove2.me/theorems/f8efdfa4-222f-575f-b989-7b89a04fe0f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c8.Thm_Yao2026CycleCounts_expCycles_eq
 -- name    : Yao2026CycleCounts.expCycles_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:55.58537+00:00
 -- url     : https://prove2.me/theorems/84c8a9db-6046-5839-a663-308f4e910b04

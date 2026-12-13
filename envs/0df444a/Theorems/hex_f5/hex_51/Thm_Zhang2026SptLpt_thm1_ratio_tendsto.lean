@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_51.Thm_Zhang2026SptLpt_thm1_ratio_tendsto
 -- name    : Zhang2026SptLpt.thm1_ratio_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:01:11.3395+00:00
 -- url     : https://prove2.me/theorems/f5511e0b-39ad-59dc-b692-ef86b273f2ed

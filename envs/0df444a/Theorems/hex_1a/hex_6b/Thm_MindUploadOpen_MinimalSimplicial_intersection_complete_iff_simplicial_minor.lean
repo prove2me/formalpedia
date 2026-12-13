@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_6b.Thm_MindUploadOpen_MinimalSimplicial_intersection_complete_iff_simplicial_minor
 -- name    : MindUploadOpen.MinimalSimplicial.intersection_complete_iff_simplicial_minor
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T22:09:00.532234+00:00
 -- url     : https://prove2.me/theorems/1a6bd2a9-f3c0-5977-9e4b-60364e035d3f

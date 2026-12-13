@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_cd.Thm_KLP2012_example1
 -- name    : KLP2012.example1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T18:44:56.631055+00:00
 -- url     : https://prove2.me/theorems/91cd6c26-93aa-5c15-a007-c02c70f6dd20

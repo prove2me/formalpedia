@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_0e.Thm_Ragel2026DetRank_tensorRank_det_two
 -- name    : Ragel2026DetRank.tensorRank_det_two
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:08:47.759369+00:00
 -- url     : https://prove2.me/theorems/890e0732-d432-5363-9a7f-9f32dcd400e1

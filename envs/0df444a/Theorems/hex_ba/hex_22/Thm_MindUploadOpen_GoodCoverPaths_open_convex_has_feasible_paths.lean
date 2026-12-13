@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_22.Thm_MindUploadOpen_GoodCoverPaths_open_convex_has_feasible_paths
 -- name    : MindUploadOpen.GoodCoverPaths.open_convex_has_feasible_paths
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T19:39:09.851525+00:00
 -- url     : https://prove2.me/theorems/ba22e14f-793c-5d1c-830d-459aa7c9171f

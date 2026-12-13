@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_38.Thm_Lyu2026GHZDepth_lemma1_block
 -- name    : Lyu2026GHZDepth.lemma1_block
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:01:46.87457+00:00
 -- url     : https://prove2.me/theorems/ed38fcf7-eba6-529e-8eec-df7a43c9ca51

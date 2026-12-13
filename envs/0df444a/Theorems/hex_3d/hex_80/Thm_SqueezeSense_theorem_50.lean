@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_80.Thm_SqueezeSense_theorem_50
 -- name    : SqueezeSense.theorem_50
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:40:18.705324+00:00
 -- url     : https://prove2.me/theorems/3d808410-b4a7-55e8-9e94-7c97d27cc71a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8b.Thm_Lyu2026GHZDepth_xstar_bisep
 -- name    : Lyu2026GHZDepth.xstar_bisep
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:06:53.620377+00:00
 -- url     : https://prove2.me/theorems/8e8bc099-c767-5832-8b48-1a58443ec5df

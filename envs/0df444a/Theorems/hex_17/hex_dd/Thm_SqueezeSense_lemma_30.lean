@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_dd.Thm_SqueezeSense_lemma_30
 -- name    : SqueezeSense.lemma_30
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:00.877338+00:00
 -- url     : https://prove2.me/theorems/17ddda32-871b-58ec-8960-5b9b2160a85d

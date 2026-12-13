@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_43.Thm_Ragel2026DetRank_det_two_not_isRankOne
 -- name    : Ragel2026DetRank.det_two_not_isRankOne
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:08:21.955629+00:00
 -- url     : https://prove2.me/theorems/7a437d82-361c-5371-9c1d-96a651cafa35

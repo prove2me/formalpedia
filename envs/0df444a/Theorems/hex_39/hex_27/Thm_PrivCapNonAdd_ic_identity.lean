@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_27.Thm_PrivCapNonAdd_ic_identity
 -- name    : PrivCapNonAdd.ic_identity
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:36:23.676785+00:00
 -- url     : https://prove2.me/theorems/39271ef9-9c23-5672-ba8f-e301bd81223e

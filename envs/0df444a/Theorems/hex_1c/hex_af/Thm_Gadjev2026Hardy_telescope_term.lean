@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_af.Thm_Gadjev2026Hardy_telescope_term
 -- name    : Gadjev2026Hardy.telescope_term
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:05:10.157974+00:00
 -- url     : https://prove2.me/theorems/1caf8caf-7174-51c6-b9db-17d136d172dc

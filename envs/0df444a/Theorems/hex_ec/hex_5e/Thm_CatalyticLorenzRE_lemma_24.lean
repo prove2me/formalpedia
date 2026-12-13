@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5e.Thm_CatalyticLorenzRE_lemma_24
 -- name    : CatalyticLorenzRE.lemma_24
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:20:22.741693+00:00
 -- url     : https://prove2.me/theorems/ec5e0a0e-060f-5400-b4ac-6814e65b8da1

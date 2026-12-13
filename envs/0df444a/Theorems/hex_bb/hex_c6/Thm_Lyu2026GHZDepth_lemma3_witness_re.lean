@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c6.Thm_Lyu2026GHZDepth_lemma3_witness_re
 -- name    : Lyu2026GHZDepth.lemma3_witness_re
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:03:35.895805+00:00
 -- url     : https://prove2.me/theorems/bbc6a5e3-6783-55e1-836c-ea76b076b445

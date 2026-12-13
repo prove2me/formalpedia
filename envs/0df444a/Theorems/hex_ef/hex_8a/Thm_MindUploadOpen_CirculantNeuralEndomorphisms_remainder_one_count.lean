@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8a.Thm_MindUploadOpen_CirculantNeuralEndomorphisms_remainder_one_count
 -- name    : MindUploadOpen.CirculantNeuralEndomorphisms.remainder_one_count
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T22:17:37.437637+00:00
 -- url     : https://prove2.me/theorems/ef8a3cb3-0363-5f13-be7d-eeb934cdd600

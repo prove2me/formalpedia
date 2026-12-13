@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_0b.Thm_MindUploadOpen_MinimalSimplicial_unique_minimal_question
 -- name    : MindUploadOpen.MinimalSimplicial.unique_minimal_question
--- status  : Open
+-- status  : Disproved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T22:09:14.233715+00:00
 -- url     : https://prove2.me/theorems/2c0b5157-bacb-52db-87fe-f75952ddb794

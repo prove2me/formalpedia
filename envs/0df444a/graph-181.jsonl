@@ -29537,10 +29537,10 @@
 {"parent": "GroundTheory.Global.Elliptic.nsmul_some_congr", "child": "GroundTheory_GlobalFields_ComplexMultiplication_HilbertClassFieldArtin", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Global.Elliptic.nsmul_some_congr", "child": "GroundTheory_GlobalFields_ComplexMultiplication_AutCFixed", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Global.Elliptic.nsmul_some_congr", "child": "GroundTheory_GlobalFields_ComplexMultiplication_MainTheoremFields", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.theorem_51", "child": "SqueezeSense_Protocols", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_51", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_51", "child": "SqueezeSense_Signal", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_51", "child": "SqueezeSense_GaussProtocol", "via": ["statement"]}
+{"parent": "SqueezeSense.theorem_51", "child": "SqueezeSense_Protocols", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_51", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_51", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_51", "child": "SqueezeSense_GaussProtocol", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k3036", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WhitLin.continuous_line", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_SquareIntegrable_SSmooth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WhitLin.continuous_line", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerLinearity", "via": ["solution", "statement"]}
@@ -29946,9 +29946,9 @@
 {"parent": "GlobalTheory.GalBridge.galoisRepOfPolarizedPair_of_polarizedGaloisRep", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__LocalConverseGL_414189254d607d2a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GalBridge.galoisRepOfPolarizedPair_of_polarizedGaloisRep", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GalBridge.galoisRepOfPolarizedPair_of_polarizedGaloisRep", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_GaloisRepOfPolarizedPairOfHyps", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.lemma_35", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_35", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_35", "child": "SqueezeSense_Signal", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_35", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_35", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_35", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TranslationInvariantFunctionalSchwartzStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TranslationInvariantFunctionalSchwartz", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TranslationInvariantFunctionalSchwartzStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsOpenScaledInt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TranslationInvariantFunctionalSchwartzStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
@@ -51644,10 +51644,10 @@
 {"parent": "GlobalTheory.T.trace_character_annihilator_compact", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TraceCharacterAnnihilatorCompactStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.trace_character_annihilator_compact", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TraceCharacterAnnihilatorCompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.trace_character_annihilator_compact", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UAtMemIsoB", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.theorem_58", "child": "SqueezeSense_Protocols", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_58", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_58", "child": "SqueezeSense_Signal", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_58", "child": "SqueezeSense_GaussProtocol", "via": ["statement"]}
+{"parent": "SqueezeSense.theorem_58", "child": "SqueezeSense_Protocols", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_58", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_58", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_58", "child": "SqueezeSense_GaussProtocol", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.twistedOrbitalIntegral_restrictedProduct_finprod", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_T2SpaceFiniteAdeleRing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.twistedOrbitalIntegral_restrictedProduct_finprod", "child": "Formalism.L2.Host.Frame.conj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.twistedOrbitalIntegral_restrictedProduct_finprod", "child": "Formalism.L2.DIV.IsAbsIrrChar.conj", "via": ["solution", "statement"]}
@@ -61546,9 +61546,9 @@
 {"parent": "IntersubjGPT.remark_outcome_counts", "child": "IntersubjGPT_GPTSystem", "via": ["statement"]}
 {"parent": "IntersubjGPT.remark_outcome_counts", "child": "IntersubjGPT_Measurements", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k0736", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.lemma_32", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_32", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_32", "child": "SqueezeSense_Signal", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_32", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_32", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_32", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TateRes.fiber_translate", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_BaseOneSide_PsiSide", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TateRes.fiber_translate", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TateIntegralFormula", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k0794", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -78633,9 +78633,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_InducedMetricShiftElement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ValAtAlgebraMap", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_InducedMetricShiftElement", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_InducedMetricShiftElement", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RingKrullDimIntegers", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_30", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_30", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_30", "child": "SqueezeSense_Signal", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_30", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_30", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_30", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k1657", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LagrFormNZ.mulVec_sum_eq", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LagrFormNZ.mulVec_sum_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ScaledCosetIndicatorSchwartz", "via": ["solution", "statement"]}
@@ -93613,9 +93613,9 @@
 {"parent": "BosonicChannelCLT.Main.eq_10", "child": "BosonicChannelCLT_Main_Operators", "via": ["statement"]}
 {"parent": "BosonicChannelCLT.Main.eq_10", "child": "BosonicChannelCLT_Main_Channels", "via": ["statement"]}
 {"parent": "BosonicChannelCLT.Main.eq_10", "child": "BosonicChannelCLT_Main_Convolution", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_31", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_31", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_31", "child": "SqueezeSense_Signal", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_31", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_31", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_31", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_coprime_to_six_3682598912_to_3695181824", "child": "syracuseStep", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCutOperatorsMirabolicFinitePlaces", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MirabolicCutoffsOfRestrictionCutoffsStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCutOperatorsMirabolicFinitePlaces", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinitePlaceStandardCharLocallyConstantNontrivialStatement", "via": ["statement"]}

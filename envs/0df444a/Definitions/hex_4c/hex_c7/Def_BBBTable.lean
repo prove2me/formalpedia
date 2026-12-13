@@ -1,0 +1,19 @@
+-- Prove2me | Definitions.hex_4c.hex_c7.Def_BBBTable
+-- name    : BBBTable
+-- status  : Definition
+-- author  : @Max Petersen
+-- created : 2026-12-13T19:26:55.400807+00:00
+-- url     : https://prove2.me/theorems/4cc70207-5c60-5a93-b2f0-5f552fca207c
+-- title:
+--   B module BB.Table
+-- statement:
+--   Busy Beaver startup certificate: from a blank tape, the packed 191-state machine reaches the complete PC 22 frame (including unary registers, padding and finite right tail) in 15,940 physical transitions, and the finite window replay identities for the 3,379 live source sites check by kernel reduction. This is a finite simulation certificate only; the implication N_ZFC <= 191 rests on the arithmetic-soundness assumption, kept explicit and not asserted here. mvp593/math busy-beaver-zfc (ZF191, reduction of Chang's ZF192).
+-- source:
+--   mvp593/math busy-beaver-zfc/zf191 kernel (Apache-2.0). Retargeted Lean 4.37.0-rc1 -> v4.33.1 (Mathlib 0df444a); decide proofs unchanged.
+
+import Definitions.hex_d4.hex_5a.Def_BBBReplay
+namespace Replay191
+def t : Nat := 0x22d1c82492f82512f40651bc2252f02ed1742e92e42e11842dd1e826d0280052d80512d40840821982d00712cc1682c80a81642c52c00c81fb2bd2b82b51672b12ac1011341982a82a52a029d1b426d2fc2992941182841651fb29104028d0df28916726928428127c27927417b1d30dd0802591fb23927026d26826526001914025d1d216d04814513825925424925024d1d21f524824524001909c09d1dc01f23c1ff1fe2392221fe20017d1d32352300a522c06522812d22420321b22321c21b1fb1871e01f12161ef1d61b321020d1ac14904806f0a02092041b92021d31fc0cc1fb1bf0f00491f40151ac18916c1f21ee05102c1eb1e41e11801dd1d81a51d41a31d31cd0dc19910819516018d0641c905c10c0481c51c00631be13c1bb1b70d81b11ac0711a80a50241691a40cc1a316108419d1670450470c811010808519118c03118818714818104713d17d19817a0cc19517717001916c1291681600df1600981211671190e011510c16015c10d0681090c815909b15515007d0280e514c1491440a51400ed13c13913413112c0e11281080c50e012412311c0d10c40cd1180c90900c51140901101080d11081041010fc0290f80f50f00a90ec0310e80e70480a10360ca10d0890bc0910cc10c0df0d90d40850d012802e0cc0690c10bc0890b80b50480b10ac0690a80a50a001500c09d04709909411808c08b0c708107c07907410c04707305001906c10c06406105c05105805505003104c04904404103c03903403102c02902402101c01901401100c00d0082ff005
+end Replay191
+
+

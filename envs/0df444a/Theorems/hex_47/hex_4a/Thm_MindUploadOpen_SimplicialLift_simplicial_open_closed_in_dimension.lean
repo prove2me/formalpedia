@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_4a.Thm_MindUploadOpen_SimplicialLift_simplicial_open_closed_in_dimension
 -- name    : MindUploadOpen.SimplicialLift.simplicial_open_closed_in_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-11T09:39:31.095958+00:00
 -- url     : https://prove2.me/theorems/474ad03e-9f00-5807-9f86-9fd9ba43f3cf

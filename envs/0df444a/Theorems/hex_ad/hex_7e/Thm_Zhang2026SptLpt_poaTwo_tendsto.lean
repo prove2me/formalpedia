@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_7e.Thm_Zhang2026SptLpt_poaTwo_tendsto
 -- name    : Zhang2026SptLpt.poaTwo_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:03:04.075238+00:00
 -- url     : https://prove2.me/theorems/ad7e1f9d-a003-5b20-8f92-a2599a3a4d28

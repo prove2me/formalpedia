@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7b.Thm_Ragel2026DetRank_card_rowSpace
 -- name    : Ragel2026DetRank.card_rowSpace
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:05:39.232038+00:00
 -- url     : https://prove2.me/theorems/8c7bacb9-b27c-5c66-a095-c43075c18855

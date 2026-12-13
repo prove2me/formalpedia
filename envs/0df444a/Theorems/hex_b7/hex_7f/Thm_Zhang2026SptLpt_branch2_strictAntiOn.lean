@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_7f.Thm_Zhang2026SptLpt_branch2_strictAntiOn
 -- name    : Zhang2026SptLpt.branch2_strictAntiOn
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:12.244987+00:00
 -- url     : https://prove2.me/theorems/b77f8816-5c4d-5ecb-a0c1-d74c247a3ae0

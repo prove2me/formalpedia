@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_27.Thm_MindUploadOpen_CodeWheels_wheel_precludes_open_convexity
 -- name    : MindUploadOpen.CodeWheels.wheel_precludes_open_convexity
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T19:44:50.404478+00:00
 -- url     : https://prove2.me/theorems/0627fb64-a2cf-5b8f-8a49-9b8a72b219a9

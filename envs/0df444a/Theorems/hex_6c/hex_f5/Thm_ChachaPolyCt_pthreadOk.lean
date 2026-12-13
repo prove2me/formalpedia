@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f5.Thm_ChachaPolyCt_pthreadOk
 -- name    : ChachaPolyCt.pthreadOk
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T15:31:11.604377+00:00
 -- url     : https://prove2.me/theorems/6cf5d148-256d-5e3e-ba70-57069bd0ded4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_cf.Thm_Lyu2026GHZDepth_uniform_isCovering
 -- name    : Lyu2026GHZDepth.uniform_isCovering
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:09:01.077356+00:00
 -- url     : https://prove2.me/theorems/86cf83c6-50fb-5c8f-8afd-d17388638af3

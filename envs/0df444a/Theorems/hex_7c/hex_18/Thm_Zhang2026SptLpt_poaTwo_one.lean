@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_18.Thm_Zhang2026SptLpt_poaTwo_one
 -- name    : Zhang2026SptLpt.poaTwo_one
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:50.520208+00:00
 -- url     : https://prove2.me/theorems/7c18b263-a911-5d81-ae71-0b8abd00851f

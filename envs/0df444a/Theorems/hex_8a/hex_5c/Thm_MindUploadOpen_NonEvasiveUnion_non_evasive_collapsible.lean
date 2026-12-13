@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_5c.Thm_MindUploadOpen_NonEvasiveUnion_non_evasive_collapsible
 -- name    : MindUploadOpen.NonEvasiveUnion.non_evasive_collapsible
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T23:04:15.171977+00:00
 -- url     : https://prove2.me/theorems/8a5cbe9f-b90f-5430-8a34-75bd193aef7c

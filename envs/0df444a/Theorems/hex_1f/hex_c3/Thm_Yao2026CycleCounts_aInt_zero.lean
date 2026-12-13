@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c3.Thm_Yao2026CycleCounts_aInt_zero
 -- name    : Yao2026CycleCounts.aInt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:03:34.620999+00:00
 -- url     : https://prove2.me/theorems/1fc3b70c-159b-5f73-968f-979854c2ef4a

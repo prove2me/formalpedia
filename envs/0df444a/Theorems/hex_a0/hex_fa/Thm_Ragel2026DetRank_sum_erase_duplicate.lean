@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_fa.Thm_Ragel2026DetRank_sum_erase_duplicate
 -- name    : Ragel2026DetRank.sum_erase_duplicate
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:06:56.736788+00:00
 -- url     : https://prove2.me/theorems/a0faf0e6-38a4-52e5-a566-ab8fd02cc5e2

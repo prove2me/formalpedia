@@ -95405,7 +95405,7 @@
 {"parent": "Kyprianou.Ch06.WorkerC3.occupationClockIsContinuousMaximumLocalTime", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k1018", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_s24", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "KLP2012.lemma5", "child": "KLP2012_Model", "via": ["statement"]}
+{"parent": "KLP2012.lemma5", "child": "KLP2012_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0655", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.Bridges.jointPriorTailMeasurableV2", "child": "Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4172", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -96808,7 +96808,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0916", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k1081", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k1240", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "KLP2012.example1", "child": "KLP2012_Model", "via": ["statement"]}
+{"parent": "KLP2012.example1", "child": "KLP2012_Model", "via": ["solution", "statement"]}
 {"parent": "ThreeFlow.Inst.fine_of_erase", "child": "ThreeFlowLib_ThreeFlowSix", "via": ["solution", "statement"]}
 {"parent": "ThreeFlow.Inst.fine_of_erase", "child": "ThreeFlowLib_ThreeFlowFive", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_s98", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -97023,7 +97023,7 @@
 {"parent": "BOLDSelect.Balance.root_unique_of_strictMono", "child": "BOLDSelect_Balance_Algorithm", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.root_unique_of_strictMono", "child": "BOLDSelect_Balance_Assumptions", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity_TreeA", "child": "GreedyUniformity_OneLeaf", "via": ["statement"]}
-{"parent": "KLP2012.lemma7", "child": "KLP2012_Model", "via": ["statement"]}
+{"parent": "KLP2012.lemma7", "child": "KLP2012_Model", "via": ["solution", "statement"]}
 {"parent": "MonotoneMVJump_CE_MV", "child": "MonotoneMVJump_CE_Mom", "via": ["statement"]}
 {"parent": "MonotoneMVJump_CE_MV", "child": "MonotoneMVJump_CE_Cadlag", "via": ["statement"]}
 {"parent": "BOLDSelect.Balance.assumptions_exponential", "child": "BOLDSelect_Balance_Assumptions", "via": ["solution", "statement"]}

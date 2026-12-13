@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_85.Thm_SqueezeSense_lemma_36
 -- name    : SqueezeSense.lemma_36
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:54.052161+00:00
 -- url     : https://prove2.me/theorems/a785c096-53d2-55c4-9fde-d3a001ca1006

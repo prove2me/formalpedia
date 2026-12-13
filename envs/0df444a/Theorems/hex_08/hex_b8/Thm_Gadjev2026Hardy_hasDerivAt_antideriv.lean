@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b8.Thm_Gadjev2026Hardy_hasDerivAt_antideriv
 -- name    : Gadjev2026Hardy.hasDerivAt_antideriv
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:23.85223+00:00
 -- url     : https://prove2.me/theorems/08b8b26e-881a-5cdc-81c5-57f4114f3d44

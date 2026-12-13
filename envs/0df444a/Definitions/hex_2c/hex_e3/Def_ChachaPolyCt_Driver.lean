@@ -14,7 +14,7 @@
 --   - **`TokPre`.** `DrvAt`, credits for `drvReqs` (the token's requests `tokReqs` and the table's growth) and the queue's first use, and an interpreter state the machine represents whose verdict is `v`.
 --   - **Secrets.** `drvSec`: the context objects, the stack below `sp`, the caller-saved registers (with `x0` public at the epilogue), the SIMD/FP registers except the low halves of `v8`–`v15`, the flags. After the process ends, every memory byte (`drvSecOut`).
 --   - **`TokPost`.** While running: memory changed only in `DrvFp`, the operating system only in the standard streams, the trace, the break and the budget (`DrvFrame`); `PSTATE.DIT` unchanged; the table's capacity unchanged or grown as `tableGrowReqs` asks (doubled, or 4 from none); physical, mapping and byte credits conserved up to the blocks kept (`drvUsedPhys`, `drvUsedCount`, `drvUsedBytes`); `DrvMem` at the next parameter; and at the loop head `i + 1`, `DrvAt`, and every represented interpreter state steps on the token to one the new state represents.
---   - **`DrvOk prog HInv EInv CInv`** is `CtRun` from `loopHead` with these; milestone M17 (`drvOk_of_families`) states it under every `KernelOk` kernel for all representations meeting `HeapOk`, `ErrOk`, `OsslOk` and `CtxOk`.
+--   - **`DrvOk prog HInv EInv CInv`** is `CtRun` from `loopHead` with these; milestone M17 ([`drvOk_of_families`](https://prove2.me/theorems/c7bd7765-cc9d-5ab6-9af0-615fedf03321)) states it under every `KernelOk` kernel for all representations meeting `HeapOk`, `ErrOk`, `OsslOk` and `CtxOk`.
 -- source:
 --   the mission's driver, driver/script.c (https://github.com/dbenbenn/chacha20-poly1305-boringssl-ct-public/tree/26e61206), main's loop over the script tokens
 

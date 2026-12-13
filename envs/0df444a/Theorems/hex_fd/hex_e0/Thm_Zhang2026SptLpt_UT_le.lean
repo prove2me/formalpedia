@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e0.Thm_Zhang2026SptLpt_UT_le
 -- name    : Zhang2026SptLpt.UT_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:03:42.868182+00:00
 -- url     : https://prove2.me/theorems/fde029ad-a5ae-5f15-bade-c66b5f2a48e5

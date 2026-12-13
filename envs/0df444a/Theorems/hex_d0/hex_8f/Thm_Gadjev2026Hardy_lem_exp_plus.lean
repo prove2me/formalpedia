@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_8f.Thm_Gadjev2026Hardy_lem_exp_plus
 -- name    : Gadjev2026Hardy.lem_exp_plus
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:03:19.201603+00:00
 -- url     : https://prove2.me/theorems/d08f1291-45ec-58e6-9e60-d970cb9ccbd0

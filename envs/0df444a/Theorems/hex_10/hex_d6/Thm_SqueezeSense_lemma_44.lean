@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d6.Thm_SqueezeSense_lemma_44
 -- name    : SqueezeSense.lemma_44
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:36:27.258842+00:00
 -- url     : https://prove2.me/theorems/10d6e554-6ce6-5ed8-b72f-afb979c2ce09

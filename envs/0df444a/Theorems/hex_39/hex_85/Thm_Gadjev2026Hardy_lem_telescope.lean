@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_85.Thm_Gadjev2026Hardy_lem_telescope
 -- name    : Gadjev2026Hardy.lem_telescope
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:05:22.758393+00:00
 -- url     : https://prove2.me/theorems/3985f77d-8263-585d-91e3-4b31685effaf

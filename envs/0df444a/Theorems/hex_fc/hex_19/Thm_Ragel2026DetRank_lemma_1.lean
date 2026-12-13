@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_19.Thm_Ragel2026DetRank_lemma_1
 -- name    : Ragel2026DetRank.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:06:17.848888+00:00
 -- url     : https://prove2.me/theorems/fc192670-3d29-54c6-a319-fcf4bf6a3984

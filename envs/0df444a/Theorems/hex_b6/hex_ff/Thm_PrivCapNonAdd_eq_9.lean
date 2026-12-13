@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ff.Thm_PrivCapNonAdd_eq_9
 -- name    : PrivCapNonAdd.eq_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:36:12.168823+00:00
 -- url     : https://prove2.me/theorems/b6ff81a7-cdd1-5dae-ab11-0f76ed3cbdb1

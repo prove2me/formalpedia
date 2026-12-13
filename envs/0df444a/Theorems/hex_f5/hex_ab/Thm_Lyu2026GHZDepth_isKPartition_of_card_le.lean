@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ab.Thm_Lyu2026GHZDepth_isKPartition_of_card_le
 -- name    : Lyu2026GHZDepth.isKPartition_of_card_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:24.03889+00:00
 -- url     : https://prove2.me/theorems/f5ab201c-aff3-5f61-aed3-5cc60909a39d

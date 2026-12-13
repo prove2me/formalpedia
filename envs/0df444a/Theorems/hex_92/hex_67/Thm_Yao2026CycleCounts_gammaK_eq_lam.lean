@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_67.Thm_Yao2026CycleCounts_gammaK_eq_lam
 -- name    : Yao2026CycleCounts.gammaK_eq_lam
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:06:26.961322+00:00
 -- url     : https://prove2.me/theorems/92677675-91c0-5cef-b17e-5cfe2ac14948

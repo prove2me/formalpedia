@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_10.Thm_ManjiJung2026RS_P_rec
 -- name    : ManjiJung2026RS.P_rec
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:03:22.801309+00:00
 -- url     : https://prove2.me/theorems/b3106a52-2c95-5529-bff3-e2ca26f6df8f

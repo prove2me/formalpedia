@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ce.Thm_RelaxedPRS_StrongCvx_eq_1_13
 -- name    : RelaxedPRS.StrongCvx.eq_1_13
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T23:11:45.827394+00:00
 -- url     : https://prove2.me/theorems/dace991d-0c3b-49df-83bf-a3ecbcfebe28

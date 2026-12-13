@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_93.Thm_PrivCapNonAdd_depol_gap
 -- name    : PrivCapNonAdd.depol_gap
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:36:36.118504+00:00
 -- url     : https://prove2.me/theorems/bc93f713-63c6-50bb-8892-0085848e3ac3

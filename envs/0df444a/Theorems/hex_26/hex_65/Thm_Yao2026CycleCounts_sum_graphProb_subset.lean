@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_65.Thm_Yao2026CycleCounts_sum_graphProb_subset
 -- name    : Yao2026CycleCounts.sum_graphProb_subset
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:42.878009+00:00
 -- url     : https://prove2.me/theorems/2665d8f7-1bc0-54aa-85dc-46233766049a

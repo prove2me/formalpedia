@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a2.Thm_Gadjev2026Hardy_hardy_finite
 -- name    : Gadjev2026Hardy.hardy_finite
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:07:27.240297+00:00
 -- url     : https://prove2.me/theorems/6ea2d779-7bdb-5021-a39d-9cd5fb61c5b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_78.Thm_ChachaPolyCt_osslOk_of_heapOk
 -- name    : ChachaPolyCt.osslOk_of_heapOk
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T15:32:08.804501+00:00
 -- url     : https://prove2.me/theorems/a378f210-2552-50bd-a920-ceab7b409ad0

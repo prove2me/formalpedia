@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_68.Thm_PerishableInventory_one_level_guarantee_root
 -- name    : PerishableInventory.one_level_guarantee_root
--- status  : Open
+-- status  : Proved
 -- author  : @Ming Hu
 -- created : 2026-12-13T00:43:43.279536+00:00
 -- url     : https://prove2.me/theorems/ab685881-bc16-5923-8795-f009327faeff

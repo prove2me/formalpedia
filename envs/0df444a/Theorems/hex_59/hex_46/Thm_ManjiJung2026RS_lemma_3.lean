@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_46.Thm_ManjiJung2026RS_lemma_3
 -- name    : ManjiJung2026RS.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:09.730889+00:00
 -- url     : https://prove2.me/theorems/5946ae6b-8a8d-549a-b636-766ad8c8941e

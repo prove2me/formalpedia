@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_20.Thm_MindUploadOpen_OrientedCovectors_linear_links_collapsible
 -- name    : MindUploadOpen.OrientedCovectors.linear_links_collapsible
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T20:55:49.272016+00:00
 -- url     : https://prove2.me/theorems/21201c30-775b-5550-a954-4a0ebebef98a

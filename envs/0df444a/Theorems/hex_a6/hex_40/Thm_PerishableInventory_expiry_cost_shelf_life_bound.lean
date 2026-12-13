@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_40.Thm_PerishableInventory_expiry_cost_shelf_life_bound
 -- name    : PerishableInventory.expiry_cost_shelf_life_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Ming Hu
 -- created : 2026-12-13T00:43:47.098772+00:00
 -- url     : https://prove2.me/theorems/a640268b-f3dc-5e78-9df1-7c9a3edad5da

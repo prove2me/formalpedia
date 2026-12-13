@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_1b.Thm_ManjiJung2026RS_lemma_6_simple
 -- name    : ManjiJung2026RS.lemma_6_simple
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:06:02.631825+00:00
 -- url     : https://prove2.me/theorems/d41b4399-44cd-54db-a134-10ca69790bc0

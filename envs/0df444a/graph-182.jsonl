@@ -46807,9 +46807,9 @@
 {"parent": "GlobalTheory.T.mixed_polarization_identity", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsSmoothHermCombLine", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.mixed_polarization_identity", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MixedPolarizationIdentityStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.mixed_polarization_identity", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MixedPolarizationIdentity", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.lemma_45", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_45", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_45", "child": "SqueezeSense_Signal", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_45", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_45", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_45", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SqrtCount.rootCount_zero", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_StripEstimates_FaceMapCompSuccAboveCastSucc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SqrtCount.rootCount_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RootCountOfNotDvdJacobi", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k1160", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -50802,10 +50802,10 @@
 {"parent": "GlobalTheory.CrysFrobCoord.frac_formula", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsPotential", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CrysFrobCoord.frac_formula", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__OneSubPhiOntoOfFilZero_780206c7eb754b4a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CrysFrobCoord.frac_formula", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeCrystallineLattices_f7c19956c6994ea9", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.theorem_50", "child": "SqueezeSense_Protocols", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_50", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_50", "child": "SqueezeSense_Signal", "via": ["statement"]}
-{"parent": "SqueezeSense.theorem_50", "child": "SqueezeSense_GaussProtocol", "via": ["statement"]}
+{"parent": "SqueezeSense.theorem_50", "child": "SqueezeSense_Protocols", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_50", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_50", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.theorem_50", "child": "SqueezeSense_GaussProtocol", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TrueGeo.HtIndep.valAt_of_factor", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ValAtSpMapComp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TrueGeo.HtIndep.valAt_of_factor", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TrueGeo.HtIndep.valAt_of_factor", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
@@ -53370,9 +53370,9 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsOpenStandardLatticeStabilizerStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsClopenCoset", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsOpenStandardLatticeStabilizerStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousMulVec", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsOpenStandardLatticeStabilizerStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ZpowMulVec", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_47", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_47", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_47", "child": "SqueezeSense_Signal", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_47", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_47", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_47", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RealTateLocalFactor", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_RealLocalIntegrals_RealGammaLimits_FunctionalEquationGL2GL1Complex", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RealTateLocalFactor", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ValMeasurableEmbedding", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RealTateLocalFactor", "child": "GroundTheory_GlobalFields_TateThesis_GaussianSchwartz", "via": ["statement"]}
@@ -75860,9 +75860,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AutomorphicTypeFiniteDimStable", "child": "GlobalTheory.FiniteFlatKilled.postcomp_apply", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AutomorphicTypeFiniteDimStable", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AutomorphicTypeFiniteDimStable", "child": "Reformulated.AutPerF.fracWittLift_algebraMap", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_37", "child": "SqueezeSense_Simplified", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_37", "child": "SqueezeSense_Basic", "via": ["statement"]}
-{"parent": "SqueezeSense.lemma_37", "child": "SqueezeSense_Signal", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_37", "child": "SqueezeSense_Simplified", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_37", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
+{"parent": "SqueezeSense.lemma_37", "child": "SqueezeSense_Signal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NegModel.toNeg_mem", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SignedUnitaryGroupCompatStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NegModel.toNeg_mem", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsNegatedSpaceDiscreteSeriesModelTransport", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NegModel.toNeg_mem", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CartFrSgn", "via": ["solution", "statement"]}

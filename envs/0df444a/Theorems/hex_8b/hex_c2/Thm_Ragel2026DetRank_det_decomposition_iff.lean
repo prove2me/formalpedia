@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_c2.Thm_Ragel2026DetRank_det_decomposition_iff
 -- name    : Ragel2026DetRank.det_decomposition_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:59.380384+00:00
 -- url     : https://prove2.me/theorems/8bc27528-b3c7-5873-b45f-e13d7a5027cc

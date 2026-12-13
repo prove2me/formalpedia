@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d3.Thm_Ragel2026DetRank_sum_charSum_updateRow
 -- name    : Ragel2026DetRank.sum_charSum_updateRow
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:05:51.576074+00:00
 -- url     : https://prove2.me/theorems/9dd3bdac-87ea-5a62-9e99-c87f210468c8

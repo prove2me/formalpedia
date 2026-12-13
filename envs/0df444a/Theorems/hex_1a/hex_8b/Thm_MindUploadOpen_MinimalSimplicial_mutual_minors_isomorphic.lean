@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_8b.Thm_MindUploadOpen_MinimalSimplicial_mutual_minors_isomorphic
 -- name    : MindUploadOpen.MinimalSimplicial.mutual_minors_isomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T22:08:48.846874+00:00
 -- url     : https://prove2.me/theorems/1a8be726-e344-592b-8f72-bf92f8be7197

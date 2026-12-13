@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_5d.Thm_MassartDKW_Tight_lemma_2
 -- name    : MassartDKW.Tight.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T12:58:37.331067+00:00
 -- url     : https://prove2.me/theorems/cf5d1473-0832-4b37-9176-51a3d529d750

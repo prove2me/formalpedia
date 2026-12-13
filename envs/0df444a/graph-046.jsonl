@@ -29070,7 +29070,7 @@
 {"parent": "RelaxedPRS.Linear.theorem_4_3", "child": "Gradient.convex_first_order", "via": ["solution"]}
 {"parent": "RelaxedPRS.Linear.theorem_4_3", "child": "Gradient.descent_lemma", "via": ["solution"]}
 {"parent": "RelaxedPRS.Linear.theorem_4_3", "child": "RelaxedPRS_Linear_Setting", "via": ["solution", "statement"]}
-{"parent": "RelaxedPRS.StrongCvx.eq_1_13", "child": "RelaxedPRS_StrongCvx_Setting", "via": ["statement"]}
+{"parent": "RelaxedPRS.StrongCvx.eq_1_13", "child": "RelaxedPRS_StrongCvx_Setting", "via": ["solution", "statement"]}
 {"parent": "RelaxedPRS.StrongCvx.fact_1_2_part6", "child": "RelaxedPRS_StrongCvx_Setting", "via": ["solution", "statement"]}
 {"parent": "RelaxedPRS.StrongCvx.lemma_1_1", "child": "RelaxedPRS_Linear_Setting", "via": ["solution"]}
 {"parent": "RelaxedPRS.StrongCvx.lemma_1_1", "child": "RelaxedPRS_StrongCvx_Setting", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_97.Thm_ChachaPolyCt_memcmpOk
 -- name    : ChachaPolyCt.memcmpOk
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T15:32:40.194618+00:00
 -- url     : https://prove2.me/theorems/31979b6b-cc85-5fe4-8a1b-d9029551f912

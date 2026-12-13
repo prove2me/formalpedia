@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_97.Thm_Gadjev2026Hardy_sum_rpow_le
 -- name    : Gadjev2026Hardy.sum_rpow_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:59.567333+00:00
 -- url     : https://prove2.me/theorems/b5972e25-b2db-5d7c-98cb-beb7c8495276

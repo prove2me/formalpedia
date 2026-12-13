@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_77.Thm_Ragel2026DetRank_support_le
 -- name    : Ragel2026DetRank.support_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:07:48.748006+00:00
 -- url     : https://prove2.me/theorems/3377c492-97c7-527c-b118-24954409a7b1

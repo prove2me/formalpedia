@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_0d.Thm_Zhang2026SptLpt_G_step
 -- name    : Zhang2026SptLpt.G_step
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:00:45.248111+00:00
 -- url     : https://prove2.me/theorems/f10d1c37-f094-58a8-9590-51dcf828a158

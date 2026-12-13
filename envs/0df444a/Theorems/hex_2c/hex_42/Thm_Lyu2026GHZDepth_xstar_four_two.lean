@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_42.Thm_Lyu2026GHZDepth_xstar_four_two
 -- name    : Lyu2026GHZDepth.xstar_four_two
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:08:24.552005+00:00
 -- url     : https://prove2.me/theorems/2c421aa1-e716-5513-a77b-6e7b088f1aa2

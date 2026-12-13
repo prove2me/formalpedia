@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a5.Thm_Zhang2026SptLpt_lemma3
 -- name    : Zhang2026SptLpt.lemma3
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:00:58.030409+00:00
 -- url     : https://prove2.me/theorems/65a5b8af-a22e-56aa-9b2f-c842f7d76622

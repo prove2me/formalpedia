@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e8.Thm_Zhang2026SptLpt_branch1_strictMonoOn
 -- name    : Zhang2026SptLpt.branch1_strictMonoOn
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:01:59.438888+00:00
 -- url     : https://prove2.me/theorems/4ee88462-c04d-5c19-82f4-56517cc930ed

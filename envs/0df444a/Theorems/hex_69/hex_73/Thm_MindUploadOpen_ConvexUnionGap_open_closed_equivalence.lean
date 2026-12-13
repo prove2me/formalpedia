@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_73.Thm_MindUploadOpen_ConvexUnionGap_open_closed_equivalence
 -- name    : MindUploadOpen.ConvexUnionGap.open_closed_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T22:50:45.800594+00:00
 -- url     : https://prove2.me/theorems/6973d572-3d5b-5f28-a380-ffc98fd65e2a

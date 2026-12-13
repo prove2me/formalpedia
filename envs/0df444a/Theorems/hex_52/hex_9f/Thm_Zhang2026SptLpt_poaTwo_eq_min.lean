@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9f.Thm_Zhang2026SptLpt_poaTwo_eq_min
 -- name    : Zhang2026SptLpt.poaTwo_eq_min
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:01:37.307639+00:00
 -- url     : https://prove2.me/theorems/529f1cd9-c506-5d21-a055-db3a8905205f

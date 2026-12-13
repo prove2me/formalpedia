@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_80.Thm_Lyu2026GHZDepth_exists_block_cut
 -- name    : Lyu2026GHZDepth.exists_block_cut
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:34.462232+00:00
 -- url     : https://prove2.me/theorems/74804b99-9750-509a-8252-07cacf63ed24

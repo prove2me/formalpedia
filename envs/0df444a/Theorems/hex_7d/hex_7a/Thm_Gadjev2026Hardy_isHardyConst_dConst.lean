@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_7a.Thm_Gadjev2026Hardy_isHardyConst_dConst
 -- name    : Gadjev2026Hardy.isHardyConst_dConst
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:07:00.650232+00:00
 -- url     : https://prove2.me/theorems/7d7a7873-9e76-53cb-ad58-f65f0a64efb8

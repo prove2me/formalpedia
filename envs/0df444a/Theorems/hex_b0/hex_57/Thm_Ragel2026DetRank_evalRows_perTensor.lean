@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_57.Thm_Ragel2026DetRank_evalRows_perTensor
 -- name    : Ragel2026DetRank.evalRows_perTensor
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:45.866317+00:00
 -- url     : https://prove2.me/theorems/b057aebc-c73a-5858-a506-c74cce6a1487

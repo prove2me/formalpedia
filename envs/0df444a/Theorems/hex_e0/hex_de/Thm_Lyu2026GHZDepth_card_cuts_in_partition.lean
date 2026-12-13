@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_de.Thm_Lyu2026GHZDepth_card_cuts_in_partition
 -- name    : Lyu2026GHZDepth.card_cuts_in_partition
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:08:35.021104+00:00
 -- url     : https://prove2.me/theorems/e0de9189-655f-5d34-a684-51d09bb31bb7

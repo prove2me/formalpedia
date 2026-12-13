@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_8d.Thm_Ragel2026DetRank_support_expansion
 -- name    : Ragel2026DetRank.support_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:06:30.975796+00:00
 -- url     : https://prove2.me/theorems/ce8d44bc-3281-57ba-b055-ac68c787d2e6

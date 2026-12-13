@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_5f.Thm_JezernikReineke2026_lemma_intersection
 -- name    : JezernikReineke2026.lemma_intersection
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:07.173883+00:00
 -- url     : https://prove2.me/theorems/c05f8c48-aa17-50ec-91ea-fb118fe0d931

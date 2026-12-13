@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b5.Thm_Ragel2026DetRank_final_bound
 -- name    : Ragel2026DetRank.final_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:07:58.754401+00:00
 -- url     : https://prove2.me/theorems/c7b50e07-7a04-5e39-951b-98c22be4295c

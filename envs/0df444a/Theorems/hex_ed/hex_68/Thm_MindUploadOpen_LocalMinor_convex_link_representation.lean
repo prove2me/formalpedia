@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_68.Thm_MindUploadOpen_LocalMinor_convex_link_representation
 -- name    : MindUploadOpen.LocalMinor.convex_link_representation
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-11T09:39:28.450814+00:00
 -- url     : https://prove2.me/theorems/ed6824eb-a291-558f-a3c6-3e5a8d05457a
