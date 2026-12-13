@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_dc.Thm_LaborWelfare_PoolSize_theorem_2_h_zero_closed_form
 -- name    : LaborWelfare.PoolSize.theorem_2_h_zero_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:16:58.51914+00:00
 -- url     : https://prove2.me/theorems/1ddc4f8a-056f-4472-a125-064e65db3434

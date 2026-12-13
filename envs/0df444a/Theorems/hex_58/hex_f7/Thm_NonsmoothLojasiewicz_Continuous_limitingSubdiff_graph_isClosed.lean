@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f7.Thm_NonsmoothLojasiewicz_Continuous_limitingSubdiff_graph_isClosed
 -- name    : NonsmoothLojasiewicz.Continuous.limitingSubdiff_graph_isClosed
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T08:51:06.54563+00:00
 -- url     : https://prove2.me/theorems/58f7216b-350e-4691-98b9-996e703317b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e8.Thm_GlobalTheory_LatModel_HalfFormUnit_exists_factor
 -- name    : GlobalTheory.LatModel.HalfFormUnit.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:45:15.043068+00:00
 -- url     : https://prove2.me/theorems/56e8cd3c-0d1c-5700-94e3-58b659a6e961

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f5.Thm_GlobalTheory_QuadGenerator_half_coords
 -- name    : GlobalTheory.QuadGenerator.half_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:34:08.747456+00:00
 -- url     : https://prove2.me/theorems/8df59997-7169-5922-b418-9390867141f9

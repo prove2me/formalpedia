@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c4.Thm_GlobalTheory_TubePack_det_eq_of_intertwine
 -- name    : GlobalTheory.TubePack.det_eq_of_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:41:17.318933+00:00
 -- url     : https://prove2.me/theorems/abc4c2d0-fdd4-55e0-be68-d50dd1b2d467

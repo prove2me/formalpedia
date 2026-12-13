@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_22.Thm_ATG_modular_hyper
 -- name    : ATG.modular_hyper
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-12T23:32:00.952931+00:00
 -- url     : https://prove2.me/theorems/612237da-34f3-5f2d-ad2b-9aad77b53051

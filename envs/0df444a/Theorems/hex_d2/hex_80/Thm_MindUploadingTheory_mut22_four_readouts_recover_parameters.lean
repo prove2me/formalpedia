@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_80.Thm_MindUploadingTheory_mut22_four_readouts_recover_parameters
 -- name    : MindUploadingTheory.mut22_four_readouts_recover_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:26:45.330109+00:00
 -- url     : https://prove2.me/theorems/d28035cc-e548-5fba-b799-a904a4b69a75

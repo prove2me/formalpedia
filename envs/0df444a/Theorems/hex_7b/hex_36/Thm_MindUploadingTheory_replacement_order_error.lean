@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_36.Thm_MindUploadingTheory_replacement_order_error
 -- name    : MindUploadingTheory.replacement_order_error
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T17:55:20.098328+00:00
 -- url     : https://prove2.me/theorems/7b363cca-da52-5e59-a741-33d9abc4f7ae

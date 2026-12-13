@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b6.Thm_MindUploadingTheory_mut22_recovery_time_is_visible
 -- name    : MindUploadingTheory.mut22_recovery_time_is_visible
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:26:11.883836+00:00
 -- url     : https://prove2.me/theorems/89b61241-f098-55c8-8278-2c5755590cb4

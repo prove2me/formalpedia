@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_25.Thm_MindUploadingTheory_joint_shift_lipschitz_certificate
 -- name    : MindUploadingTheory.joint_shift_lipschitz_certificate
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:23:49.043491+00:00
 -- url     : https://prove2.me/theorems/cc25396f-d8dd-5dae-a2d8-37cdf31866b6

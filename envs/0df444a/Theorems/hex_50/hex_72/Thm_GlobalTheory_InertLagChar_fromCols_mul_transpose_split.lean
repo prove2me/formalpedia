@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_72.Thm_GlobalTheory_InertLagChar_fromCols_mul_transpose_split
 -- name    : GlobalTheory.InertLagChar.fromCols_mul_transpose_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:55.696479+00:00
 -- url     : https://prove2.me/theorems/5072c331-6b0e-53ad-a470-5f6d6a16b6c6

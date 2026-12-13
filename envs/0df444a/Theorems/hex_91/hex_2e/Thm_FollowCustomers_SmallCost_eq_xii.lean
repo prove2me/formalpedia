@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_2e.Thm_FollowCustomers_SmallCost_eq_xii
 -- name    : FollowCustomers.SmallCost.eq_xii
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:20:48.039027+00:00
 -- url     : https://prove2.me/theorems/912eda80-b9bc-4911-81f1-9d22cd7bd621

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c1.Thm_MindUpload_TraceArea_exactWeightedTraceArea
 -- name    : MindUpload.TraceArea.exactWeightedTraceArea
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-13T00:34:49.316265+00:00
 -- url     : https://prove2.me/theorems/bbc146de-d5f9-5216-8b55-fe3331aaead9

@@ -70601,17 +70601,17 @@
 {"parent": "SymmetricDepthHierarchy_ConstantDepth_Supplement_Paths", "child": "SymmetricDepthHierarchy_ConstantDepth_Pattern", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy_ConstantDepth_Supplement_Words", "child": "SymmetricDepthHierarchy_ConstantDepth_Supplement_Paths", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy_ConstantDepth_Support", "child": "SymmetricDepthHierarchy_ConstantDepth_Circuit", "via": ["statement"]}
-{"parent": "SymmetricPSM1041.ORLowerBound.Supplement.emaj_alphabet_lower_bound", "child": "SymmetricPSM1041_ORLowerBound_CostsRestrictions", "via": ["statement"]}
-{"parent": "SymmetricPSM1041.ORLowerBound.Supplement.emaj_alphabet_lower_bound", "child": "SymmetricPSM1041_ORLowerBound_Supplement_ExplicitFunctions", "via": ["statement"]}
+{"parent": "SymmetricPSM1041.ORLowerBound.Supplement.emaj_alphabet_lower_bound", "child": "SymmetricPSM1041_ORLowerBound_CostsRestrictions", "via": ["solution", "statement"]}
+{"parent": "SymmetricPSM1041.ORLowerBound.Supplement.emaj_alphabet_lower_bound", "child": "SymmetricPSM1041_ORLowerBound_Supplement_ExplicitFunctions", "via": ["solution", "statement"]}
 {"parent": "SymmetricPSM1041.ORLowerBound.Supplement.emaj_protocol", "child": "SymmetricPSM1041_ORLowerBound_CostsRestrictions", "via": ["statement"]}
 {"parent": "SymmetricPSM1041.ORLowerBound.Supplement.emaj_protocol", "child": "SymmetricPSM1041_ORLowerBound_Supplement_ExplicitFunctions", "via": ["statement"]}
 {"parent": "SymmetricPSM1041.ORLowerBound.Supplement.ishai_or_protocol", "child": "SymmetricPSM1041_ORLowerBound_CostsRestrictions", "via": ["statement"]}
-{"parent": "SymmetricPSM1041.ORLowerBound.Supplement.maj_alphabet_lower_bound", "child": "SymmetricPSM1041_ORLowerBound_CostsRestrictions", "via": ["statement"]}
-{"parent": "SymmetricPSM1041.ORLowerBound.Supplement.maj_alphabet_lower_bound", "child": "SymmetricPSM1041_ORLowerBound_Supplement_ExplicitFunctions", "via": ["statement"]}
+{"parent": "SymmetricPSM1041.ORLowerBound.Supplement.maj_alphabet_lower_bound", "child": "SymmetricPSM1041_ORLowerBound_CostsRestrictions", "via": ["solution", "statement"]}
+{"parent": "SymmetricPSM1041.ORLowerBound.Supplement.maj_alphabet_lower_bound", "child": "SymmetricPSM1041_ORLowerBound_Supplement_ExplicitFunctions", "via": ["solution", "statement"]}
 {"parent": "SymmetricPSM1041.ORLowerBound.Supplement.maj_emaj_mod_total_communication", "child": "SymmetricPSM1041_ORLowerBound_CostsRestrictions", "via": ["statement"]}
 {"parent": "SymmetricPSM1041.ORLowerBound.Supplement.maj_emaj_mod_total_communication", "child": "SymmetricPSM1041_ORLowerBound_Supplement_ExplicitFunctions", "via": ["statement"]}
-{"parent": "SymmetricPSM1041.ORLowerBound.Supplement.mod_alphabet_lower_bound", "child": "SymmetricPSM1041_ORLowerBound_CostsRestrictions", "via": ["statement"]}
-{"parent": "SymmetricPSM1041.ORLowerBound.Supplement.mod_alphabet_lower_bound", "child": "SymmetricPSM1041_ORLowerBound_Supplement_ExplicitFunctions", "via": ["statement"]}
+{"parent": "SymmetricPSM1041.ORLowerBound.Supplement.mod_alphabet_lower_bound", "child": "SymmetricPSM1041_ORLowerBound_CostsRestrictions", "via": ["solution", "statement"]}
+{"parent": "SymmetricPSM1041.ORLowerBound.Supplement.mod_alphabet_lower_bound", "child": "SymmetricPSM1041_ORLowerBound_Supplement_ExplicitFunctions", "via": ["solution", "statement"]}
 {"parent": "SymmetricPSM1041.ORLowerBound.Supplement.mod_prime_protocol", "child": "SymmetricPSM1041_ORLowerBound_CostsRestrictions", "via": ["statement"]}
 {"parent": "SymmetricPSM1041.ORLowerBound.Supplement.mod_prime_protocol", "child": "SymmetricPSM1041_ORLowerBound_Supplement_ExplicitFunctions", "via": ["statement"]}
 {"parent": "SymmetricPSM1041.ORLowerBound.Supplement.nechiporuk_bound", "child": "SymmetricPSM1041_ORLowerBound_CostsRestrictions", "via": ["statement"]}

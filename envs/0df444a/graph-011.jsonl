@@ -64980,7 +64980,7 @@
 {"parent": "GenericBudgetAudit.IdenticalPrefs.theorem_8_1_full", "child": "GenericBudgets_AlmostEqual_Setting", "via": ["solution", "statement"]}
 {"parent": "GenericBudgetAudit_IdenticalPrefs_Model", "child": "GenericBudgets_AlmostEqual_Setting", "via": ["statement"]}
 {"parent": "GenericBudgets.AlmostEqual.case_1_perturbation", "child": "GenericBudgets_AlmostEqual_Setting", "via": ["solution", "statement"]}
-{"parent": "GenericBudgets.AlmostEqual.lemma_4_3", "child": "GenericBudgets_AlmostEqual_Setting", "via": ["statement"]}
+{"parent": "GenericBudgets.AlmostEqual.lemma_4_3", "child": "GenericBudgets_AlmostEqual_Setting", "via": ["solution", "statement"]}
 {"parent": "GenericBudgets.AlmostEqual.lemma_5_5", "child": "GenericBudgets_AlmostEqual_Setting", "via": ["statement"]}
 {"parent": "GenericBudgets.AlmostEqual.lemma_6_3", "child": "GenericBudgets_AlmostEqual_Setting", "via": ["statement"]}
 {"parent": "GenericBudgets.AlmostEqual.not_mem_R_of_almost_equal", "child": "GenericBudgets_AlmostEqual_Setting", "via": ["solution", "statement"]}

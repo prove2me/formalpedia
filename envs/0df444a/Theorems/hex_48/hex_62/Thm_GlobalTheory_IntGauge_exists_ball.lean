@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_62.Thm_GlobalTheory_IntGauge_exists_ball
 -- name    : GlobalTheory.IntGauge.exists_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:54.761337+00:00
 -- url     : https://prove2.me/theorems/48622c1d-c2c8-50b5-8f9d-46b8a9da75f2

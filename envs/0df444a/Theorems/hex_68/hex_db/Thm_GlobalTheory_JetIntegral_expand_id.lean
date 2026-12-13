@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_db.Thm_GlobalTheory_JetIntegral_expand_id
 -- name    : GlobalTheory.JetIntegral.expand_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:15:53.662685+00:00
 -- url     : https://prove2.me/theorems/68db4704-6bfb-5a76-b991-9e8ba5158997

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_de.Thm_GlobalTheory_LatAway_mapRingHom_comp_algebraMap
 -- name    : GlobalTheory.LatAway.mapRingHom_comp_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:39:36.609276+00:00
 -- url     : https://prove2.me/theorems/32de33ba-9540-599b-8151-c10a55f2a581

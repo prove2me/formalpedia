@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_9b.Thm_MindUploadingTheory_conditional_revision_error_budget
 -- name    : MindUploadingTheory.conditional_revision_error_budget
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:11:26.007127+00:00
 -- url     : https://prove2.me/theorems/ab9b29a2-a094-5c6f-bf55-1e06cc7c53d7

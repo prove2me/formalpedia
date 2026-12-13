@@ -50720,7 +50720,7 @@
 {"parent": "KMPMixing.Supplement.theorem_B_7", "child": "KMPMixing_Supplement_labeledParallelKMP", "via": ["statement"]}
 {"parent": "KMPMixing.Supplement.theorem_B_7", "child": "KMPMixing_labeledChain", "via": ["statement"]}
 {"parent": "KMPMixing.fact_2_5", "child": "mm_mixing", "via": ["statement"]}
-{"parent": "KMPMixing.lemma_3_2", "child": "KMPMixing_kmpChain", "via": ["statement"]}
+{"parent": "KMPMixing.lemma_3_2", "child": "KMPMixing_kmpChain", "via": ["solution", "statement"]}
 {"parent": "KMPMixing.lemma_3_4", "child": "KMPMixing_labeledChain", "via": ["statement"]}
 {"parent": "KMPMixing.lemma_3_5", "child": "KMPMixing_labeledChain", "via": ["solution", "statement"]}
 {"parent": "KMPMixing.lemma_4_10", "child": "KMPMixing_kmpChain", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ad.Thm_GlobalTheory_TorRef_BalancedTrait_pow_eq_of_associated
 -- name    : GlobalTheory.TorRef.BalancedTrait.pow_eq_of_associated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:32:34.728945+00:00
 -- url     : https://prove2.me/theorems/36adf862-ced8-5ffe-bd9f-225a84653218

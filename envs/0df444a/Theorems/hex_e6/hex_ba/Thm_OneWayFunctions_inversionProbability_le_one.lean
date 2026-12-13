@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ba.Thm_OneWayFunctions_inversionProbability_le_one
 -- name    : OneWayFunctions.inversionProbability_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-13T01:16:26.456028+00:00
 -- url     : https://prove2.me/theorems/e6bae3b5-288d-5937-b80d-5789452fe73e

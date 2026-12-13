@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c3.Thm_GlobalTheory_EisRuleProof_card_emb
 -- name    : GlobalTheory.EisRuleProof.card_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:29:33.755481+00:00
 -- url     : https://prove2.me/theorems/75c3d185-7646-55b8-aa56-fcd5847bf8f4

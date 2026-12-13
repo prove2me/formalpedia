@@ -10386,7 +10386,7 @@
 {"parent": "NonsmoothLojasiewicz.Continuous.crit_isSubanalytic", "child": "NonsmoothLojasiewicz_Continuous_IsSubanalytic", "via": ["solution", "statement"]}
 {"parent": "NonsmoothLojasiewicz.Continuous.crit_isSubanalytic", "child": "NonsmoothLojasiewicz_Continuous_slope", "via": ["solution", "statement"]}
 {"parent": "NonsmoothLojasiewicz.Continuous.curve_selection", "child": "NonsmoothLojasiewicz_Continuous_IsSubanalytic", "via": ["statement"]}
-{"parent": "NonsmoothLojasiewicz.Continuous.limitingSubdiff_graph_isClosed", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["statement"]}
+{"parent": "NonsmoothLojasiewicz.Continuous.limitingSubdiff_graph_isClosed", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["solution", "statement"]}
 {"parent": "NonsmoothLojasiewicz.Continuous.lojasiewicz_continuous_subanalytic", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["solution"]}
 {"parent": "NonsmoothLojasiewicz.Continuous.lojasiewicz_continuous_subanalytic", "child": "NonsmoothLojasiewicz.Continuous.subanalytic_compl", "via": ["solution"]}
 {"parent": "NonsmoothLojasiewicz.Continuous.lojasiewicz_continuous_subanalytic", "child": "NonsmoothLojasiewicz.Continuous.subanalytic_curve_selection", "via": ["solution"]}

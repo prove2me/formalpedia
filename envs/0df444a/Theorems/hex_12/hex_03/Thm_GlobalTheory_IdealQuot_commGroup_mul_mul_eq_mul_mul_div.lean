@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_03.Thm_GlobalTheory_IdealQuot_commGroup_mul_mul_eq_mul_mul_div
 -- name    : GlobalTheory.IdealQuot.commGroup_mul_mul_eq_mul_mul_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:27:30.306551+00:00
 -- url     : https://prove2.me/theorems/1203b883-9cc6-55d4-b559-b483f8f416a9

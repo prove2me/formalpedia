@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_43.Thm_GlobalTheory_Mem_Col2_DnAdel_grpId2
 -- name    : GlobalTheory.Mem.Col2.DnAdel.grpId2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:46:19.420124+00:00
 -- url     : https://prove2.me/theorems/d343df59-bc9e-59ce-985a-ab2894785927

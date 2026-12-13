@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f5.Thm_GlobalTheory_HilbFam_CondNumber_exists_mul_pow_mem
 -- name    : GlobalTheory.HilbFam.CondNumber.exists_mul_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:45.550689+00:00
 -- url     : https://prove2.me/theorems/c9f5b7ca-81c9-52f7-bc47-c31470f3146e

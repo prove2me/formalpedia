@@ -53700,7 +53700,7 @@
 {"parent": "CharPSComp.eq_10", "child": "CharPSComp_schonhageSum", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.eq_2", "child": "CharPSComp_J", "via": ["statement"]}
 {"parent": "CharPSComp.eq_5", "child": "CharPSComp_rep", "via": ["statement"]}
-{"parent": "CharPSComp.eq_9", "child": "CharPSComp_J", "via": ["statement"]}
+{"parent": "CharPSComp.eq_9", "child": "CharPSComp_J", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.leaf_values_prime", "child": "CharPSComp_J", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.leaf_values_prime_power", "child": "CharPSComp_J", "via": ["statement"]}
 {"parent": "CharPSComp.lemma_1", "child": "CharPSComp_J", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d6.Thm_GlobalTheory_GenCoef_upper_mem_closure_of_parts
 -- name    : GlobalTheory.GenCoef.upper_mem_closure_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:07:42.582557+00:00
 -- url     : https://prove2.me/theorems/14d64b87-6577-50af-8cbb-da7fed835951

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_92.Thm_GlobalTheory_TwV_AwayLat_exists_smul_mem_of_span
 -- name    : GlobalTheory.TwV.AwayLat.exists_smul_mem_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:16:16.453632+00:00
 -- url     : https://prove2.me/theorems/bd927c42-e4c0-5d52-8206-4310f44bcaec

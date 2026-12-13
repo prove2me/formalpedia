@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_93.Thm_GlobalTheory_T_minimal_generators_local_ideal
 -- name    : GlobalTheory.T.minimal_generators_local_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:44:42.120625+00:00
 -- url     : https://prove2.me/theorems/b19358b7-6054-5abb-91cf-a88a4396a693

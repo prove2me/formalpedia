@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_65.Thm_MindUploadingTheory_exponential_memory_realization
 -- name    : MindUploadingTheory.exponential_memory_realization
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:02:22.267884+00:00
 -- url     : https://prove2.me/theorems/2e654c6f-866e-5226-a76f-da093885c583

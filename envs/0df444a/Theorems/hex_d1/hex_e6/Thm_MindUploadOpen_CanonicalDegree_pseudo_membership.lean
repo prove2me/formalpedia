@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e6.Thm_MindUploadOpen_CanonicalDegree_pseudo_membership
 -- name    : MindUploadOpen.CanonicalDegree.pseudo_membership
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T20:17:27.70809+00:00
 -- url     : https://prove2.me/theorems/d1e67666-84d2-5cfe-b7c1-93978a34e25b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_50.Thm_GlobalTheory_Desc_HermComb_common_den
 -- name    : GlobalTheory.Desc.HermComb.common_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:12:53.102639+00:00
 -- url     : https://prove2.me/theorems/63504c77-4eea-58ed-94ca-ad84437cfe09

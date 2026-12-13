@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_4e.Thm_RobustUncLP_WorstCase_exists_infeasible_instance_of_11
 -- name    : RobustUncLP.WorstCase.exists_infeasible_instance_of_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T05:52:15.80646+00:00
 -- url     : https://prove2.me/theorems/184e8365-7a0d-4329-9b48-92b4dc448f3c

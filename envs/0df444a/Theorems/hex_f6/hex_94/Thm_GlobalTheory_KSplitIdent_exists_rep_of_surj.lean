@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_94.Thm_GlobalTheory_KSplitIdent_exists_rep_of_surj
 -- name    : GlobalTheory.KSplitIdent.exists_rep_of_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:25:10.781643+00:00
 -- url     : https://prove2.me/theorems/f6941cea-bf26-5966-bb9c-1b0a0e5000ab

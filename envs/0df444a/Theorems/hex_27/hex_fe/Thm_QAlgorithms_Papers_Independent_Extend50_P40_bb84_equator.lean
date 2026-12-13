@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_fe.Thm_QAlgorithms_Papers_Independent_Extend50_P40_bb84_equator
 -- name    : QAlgorithms.Papers.Independent.Extend50.P40.bb84_equator
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T18:09:42.676516+00:00
 -- url     : https://prove2.me/theorems/27fecf08-2637-4aff-bb4f-c2efe823bf26

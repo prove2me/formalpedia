@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d6.Thm_GlobalTheory_GenCoef_lower_mem_closure_of_parts
 -- name    : GlobalTheory.GenCoef.lower_mem_closure_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:56:57.127489+00:00
 -- url     : https://prove2.me/theorems/e2d6925b-474b-50a9-b158-72a164e8e73f

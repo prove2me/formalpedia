@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_33.Thm_GenericBudgets_AlmostEqual_lemma_4_3
 -- name    : GenericBudgets.AlmostEqual.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T03:33:27.287517+00:00
 -- url     : https://prove2.me/theorems/7633159f-4929-4f2c-8f69-6785995d0e4d

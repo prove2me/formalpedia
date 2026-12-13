@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_37.Thm_MindUploadingTheory_MUT_passive_retention_barrier
 -- name    : MindUploadingTheory.MUT_passive_retention_barrier
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:35:14.828739+00:00
 -- url     : https://prove2.me/theorems/7a372461-085f-5128-abd2-ab769ba7ee66

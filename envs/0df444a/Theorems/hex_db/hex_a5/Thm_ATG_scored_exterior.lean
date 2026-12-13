@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a5.Thm_ATG_scored_exterior
 -- name    : ATG.scored_exterior
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-13T00:33:04.560057+00:00
 -- url     : https://prove2.me/theorems/dba5db07-f09f-507c-9e24-20f7ca109a18

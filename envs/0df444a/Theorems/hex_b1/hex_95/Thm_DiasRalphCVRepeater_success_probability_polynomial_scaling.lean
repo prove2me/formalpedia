@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_95.Thm_DiasRalphCVRepeater_success_probability_polynomial_scaling
 -- name    : DiasRalphCVRepeater.success_probability_polynomial_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:22.7209+00:00
 -- url     : https://prove2.me/theorems/b195b47b-bb91-5c9b-a82e-775cbfe5ca10

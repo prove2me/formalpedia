@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a1.Thm_ATG_cat0_midpoint
 -- name    : ATG.cat0_midpoint
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-12T23:32:21.975916+00:00
 -- url     : https://prove2.me/theorems/26a10155-9ece-52ba-9666-5eb38940df46

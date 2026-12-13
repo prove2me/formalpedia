@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_16.Thm_GlobalTheory_TieAlgValues_le_exp_neg_one
 -- name    : GlobalTheory.TieAlgValues.le_exp_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:11:06.095078+00:00
 -- url     : https://prove2.me/theorems/27167944-3f4c-5469-bdf7-e8e9c593ebc5

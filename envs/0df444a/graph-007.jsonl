@@ -83814,11 +83814,11 @@
 {"parent": "FollowCrowd.Inference.stat_continuous_v", "child": "FollowCrowd_Inference_Model", "via": ["solution", "statement"]}
 {"parent": "FollowCrowd.Inference.theta_mono_v", "child": "FollowCrowd_Inference_Model", "via": ["solution", "statement"]}
 {"parent": "FollowCrowd.Inference.unique_crossing", "child": "FollowCrowd_Inference_Model", "via": ["solution", "statement"]}
-{"parent": "FollowCustomers.SmallCost.eq_14_15", "child": "FollowCustomers_SmallCost_Model", "via": ["statement"]}
+{"parent": "FollowCustomers.SmallCost.eq_14_15", "child": "FollowCustomers_SmallCost_Model", "via": ["solution", "statement"]}
 {"parent": "FollowCustomers.SmallCost.eq_16_17_18", "child": "FollowCustomers_SmallCost_Model", "via": ["statement"]}
-{"parent": "FollowCustomers.SmallCost.eq_x_xi", "child": "FollowCustomers_SmallCost_Model", "via": ["statement"]}
-{"parent": "FollowCustomers.SmallCost.eq_xii", "child": "FollowCustomers_SmallCost_Model", "via": ["statement"]}
-{"parent": "FollowCustomers.SmallCost.eq_xiii", "child": "FollowCustomers_SmallCost_Model", "via": ["statement"]}
+{"parent": "FollowCustomers.SmallCost.eq_x_xi", "child": "FollowCustomers_SmallCost_Model", "via": ["solution", "statement"]}
+{"parent": "FollowCustomers.SmallCost.eq_xii", "child": "FollowCustomers_SmallCost_Model", "via": ["solution", "statement"]}
+{"parent": "FollowCustomers.SmallCost.eq_xiii", "child": "FollowCustomers_SmallCost_Model", "via": ["solution", "statement"]}
 {"parent": "FollowCustomers.SmallCost.eq_xix", "child": "FollowCustomers_SmallCost_Model", "via": ["statement"]}
 {"parent": "FollowCustomers.SmallCost.eq_xviii", "child": "FollowCustomers_SmallCost_Model", "via": ["statement"]}
 {"parent": "FollowCustomers.SmallCost.eq_xx", "child": "FollowCustomers_SmallCost_Model", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_5f.Thm_GlobalTheory_LogKSDiv_derivation_mem_map
 -- name    : GlobalTheory.LogKSDiv.derivation_mem_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:44:50.262285+00:00
 -- url     : https://prove2.me/theorems/095fba05-6aeb-5dc1-bee8-ddcf3aa60b03

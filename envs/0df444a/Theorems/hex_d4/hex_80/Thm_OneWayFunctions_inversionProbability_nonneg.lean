@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_80.Thm_OneWayFunctions_inversionProbability_nonneg
 -- name    : OneWayFunctions.inversionProbability_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-13T01:16:05.792212+00:00
 -- url     : https://prove2.me/theorems/d48027f5-a86b-5aad-b416-99a7a6292667

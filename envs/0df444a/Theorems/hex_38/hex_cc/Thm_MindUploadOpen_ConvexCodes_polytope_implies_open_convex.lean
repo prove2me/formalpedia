@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_cc.Thm_MindUploadOpen_ConvexCodes_polytope_implies_open_convex
 -- name    : MindUploadOpen.ConvexCodes.polytope_implies_open_convex
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T22:30:19.853429+00:00
 -- url     : https://prove2.me/theorems/38ccd8fc-d126-5ea0-9730-bd3b2f4527b6

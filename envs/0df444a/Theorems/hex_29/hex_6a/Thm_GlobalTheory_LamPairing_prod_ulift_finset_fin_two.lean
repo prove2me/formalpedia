@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_6a.Thm_GlobalTheory_LamPairing_prod_ulift_finset_fin_two
 -- name    : GlobalTheory.LamPairing.prod_ulift_finset_fin_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:33:12.113515+00:00
 -- url     : https://prove2.me/theorems/296a199c-4f73-59d9-8895-9e277aa75ee0

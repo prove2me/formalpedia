@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_df.Thm_GlobalTheory_IdealQuot_commRing_rearrange_idempotent_fixed_product
 -- name    : GlobalTheory.IdealQuot.commRing_rearrange_idempotent_fixed_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:22:36.04836+00:00
 -- url     : https://prove2.me/theorems/03dfc856-ecac-5555-b402-8ccbcaa2d04c

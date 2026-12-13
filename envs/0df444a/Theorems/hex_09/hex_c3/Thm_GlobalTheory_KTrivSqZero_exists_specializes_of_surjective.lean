@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c3.Thm_GlobalTheory_KTrivSqZero_exists_specializes_of_surjective
 -- name    : GlobalTheory.KTrivSqZero.exists_specializes_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:04.843196+00:00
 -- url     : https://prove2.me/theorems/09c3e867-8134-566d-a167-8c0fdda1aa3a

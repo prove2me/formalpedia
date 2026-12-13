@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c0.Thm_MindUploadingTheory_replacement_adjacent_swap_bound
 -- name    : MindUploadingTheory.replacement_adjacent_swap_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T17:54:58.034638+00:00
 -- url     : https://prove2.me/theorems/2dc020b4-0f33-504f-b95e-0f4a454d2670

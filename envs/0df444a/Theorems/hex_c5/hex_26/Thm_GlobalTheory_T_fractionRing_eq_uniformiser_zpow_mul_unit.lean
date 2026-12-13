@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_26.Thm_GlobalTheory_T_fractionRing_eq_uniformiser_zpow_mul_unit
 -- name    : GlobalTheory.T.fractionRing_eq_uniformiser_zpow_mul_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:51.681316+00:00
 -- url     : https://prove2.me/theorems/c526446e-d7c1-5a35-9baf-cfd0e9d16671

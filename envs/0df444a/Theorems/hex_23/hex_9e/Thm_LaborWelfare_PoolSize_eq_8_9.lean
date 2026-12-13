@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_9e.Thm_LaborWelfare_PoolSize_eq_8_9
 -- name    : LaborWelfare.PoolSize.eq_8_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:16:55.182119+00:00
 -- url     : https://prove2.me/theorems/239ec920-a62c-46ab-b783-7c83ab4c7eb5

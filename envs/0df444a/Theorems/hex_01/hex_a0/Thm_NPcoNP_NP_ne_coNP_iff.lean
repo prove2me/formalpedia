@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a0.Thm_NPcoNP_NP_ne_coNP_iff
 -- name    : NPcoNP.NP_ne_coNP_iff
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-13T00:56:27.302369+00:00
 -- url     : https://prove2.me/theorems/01a044a2-f959-52da-917e-aacb182af533

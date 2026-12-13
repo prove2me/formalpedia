@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c3.Thm_MindUploadingTheory_MUT_write_deadline_barrier
 -- name    : MindUploadingTheory.MUT_write_deadline_barrier
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:35:26.793419+00:00
 -- url     : https://prove2.me/theorems/98c3177d-cf4c-5f5d-8e61-ff07536e45b8

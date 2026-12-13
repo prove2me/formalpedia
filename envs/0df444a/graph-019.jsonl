@@ -60250,15 +60250,15 @@
 {"parent": "LabelSymmetricCollision215_Collision_Specht", "child": "OAI_RepresentationTheory_PartialPermutation_StandardTableaux", "via": ["statement"]}
 {"parent": "LabelSymmetricCollision215_Collision_Specht", "child": "QAlgorithms_Defs_SpechtModules", "via": ["statement"]}
 {"parent": "LabelSymmetricCollision215_Collision_Tensor", "child": "LabelSymmetricCollision215_Collision_Recording", "via": ["statement"]}
-{"parent": "LaborWelfare.PoolSize.eq_10", "child": "LaborWelfare_PoolSize_Setting", "via": ["statement"]}
+{"parent": "LaborWelfare.PoolSize.eq_10", "child": "LaborWelfare_PoolSize_Setting", "via": ["solution", "statement"]}
 {"parent": "LaborWelfare.PoolSize.eq_17_18", "child": "LaborWelfare_PoolSize_Setting", "via": ["statement"]}
-{"parent": "LaborWelfare.PoolSize.eq_8_9", "child": "LaborWelfare_PoolSize_Setting", "via": ["statement"]}
+{"parent": "LaborWelfare.PoolSize.eq_8_9", "child": "LaborWelfare_PoolSize_Setting", "via": ["solution", "statement"]}
 {"parent": "LaborWelfare.PoolSize.lemma_1", "child": "LaborWelfare_PoolSize_Setting", "via": ["statement"]}
 {"parent": "LaborWelfare.PoolSize.lemma_11", "child": "LaborWelfare_PoolSize_Setting", "via": ["statement"]}
 {"parent": "LaborWelfare.PoolSize.lemma_12", "child": "LaborWelfare_PoolSize_Setting", "via": ["statement"]}
 {"parent": "LaborWelfare.PoolSize.lemma_13", "child": "LaborWelfare_PoolSize_Setting", "via": ["statement"]}
 {"parent": "LaborWelfare.PoolSize.theorem_2", "child": "LaborWelfare_PoolSize_Setting", "via": ["solution", "statement"]}
-{"parent": "LaborWelfare.PoolSize.theorem_2_h_zero_closed_form", "child": "LaborWelfare_PoolSize_Setting", "via": ["statement"]}
+{"parent": "LaborWelfare.PoolSize.theorem_2_h_zero_closed_form", "child": "LaborWelfare_PoolSize_Setting", "via": ["solution", "statement"]}
 {"parent": "LaborWelfare.PoolSize.theorem_2_part_i", "child": "LaborWelfare_PoolSize_Setting", "via": ["statement"]}
 {"parent": "LaborWelfare.PoolSize.theorem_2_part_ii", "child": "LaborWelfare_PoolSize_Setting", "via": ["solution", "statement"]}
 {"parent": "LaborWelfare.PoolSize.theorem_2_part_iii", "child": "LaborWelfare_PoolSize_Setting", "via": ["statement"]}

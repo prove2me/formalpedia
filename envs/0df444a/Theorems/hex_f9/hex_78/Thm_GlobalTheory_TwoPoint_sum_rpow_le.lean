@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_78.Thm_GlobalTheory_TwoPoint_sum_rpow_le
 -- name    : GlobalTheory.TwoPoint.sum_rpow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:08:42.046874+00:00
 -- url     : https://prove2.me/theorems/f9782bd7-519d-5716-be1c-c4ce7f727fe9

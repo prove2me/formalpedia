@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a6.Thm_GlobalTheory_LatJet_count_cons_eq_single_add
 -- name    : GlobalTheory.LatJet.count_cons_eq_single_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:36.832016+00:00
 -- url     : https://prove2.me/theorems/fba6881e-3a91-56ae-813d-832bfefe74ef

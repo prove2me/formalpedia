@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ed.Thm_GlobalTheory_LocBasisBasR_norm_det_le_one
 -- name    : GlobalTheory.LocBasisBasR.norm_det_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:44:16.418395+00:00
 -- url     : https://prove2.me/theorems/41ed9341-1fd2-50ab-a475-eca49a2409fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_cd.Thm_MindUploadingTheory_mut22_known_weight_needs_three_readouts
 -- name    : MindUploadingTheory.mut22_known_weight_needs_three_readouts
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:26:25.023117+00:00
 -- url     : https://prove2.me/theorems/eacd3278-4154-556d-987a-633ecccc3160

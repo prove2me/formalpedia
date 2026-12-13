@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_11.Thm_GlobalTheory_HeckeLevel_add_mul_sub_one
 -- name    : GlobalTheory.HeckeLevel.add_mul_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:22.721511+00:00
 -- url     : https://prove2.me/theorems/a2114fc8-4788-5040-b266-cc63e67c92f8

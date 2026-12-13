@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f3.Thm_GlobalTheory_T_one_add_strictUpper_mem_closure_transvection
 -- name    : GlobalTheory.T.one_add_strictUpper_mem_closure_transvection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:48:22.550907+00:00
 -- url     : https://prove2.me/theorems/e5f37560-b5c2-5783-994c-fe51e0c4a6ea

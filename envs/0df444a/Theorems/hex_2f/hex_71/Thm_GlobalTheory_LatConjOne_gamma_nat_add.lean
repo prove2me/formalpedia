@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_71.Thm_GlobalTheory_LatConjOne_gamma_nat_add
 -- name    : GlobalTheory.LatConjOne.gamma_nat_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:49.287998+00:00
 -- url     : https://prove2.me/theorems/2f71d5a2-963a-5bd4-896e-9aca65df0915

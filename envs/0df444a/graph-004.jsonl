@@ -31601,7 +31601,7 @@
 {"parent": "CongruenceSubgroup.two_mul_index_gamma1_sup_zpowers_neg_one", "child": "P2M_Util", "via": ["solution"]}
 {"parent": "CongruencyTU.lemma_21", "child": "CongruencyTU_Instance", "via": ["statement"]}
 {"parent": "CongruencyTU.lemma_21", "child": "CongruencyTU_Machine", "via": ["statement"]}
-{"parent": "CongruencyTU.lemma_21", "child": "CongruencyTU_Pattern", "via": ["statement"]}
+{"parent": "CongruencyTU.lemma_21", "child": "CongruencyTU_Pattern", "via": ["solution", "statement"]}
 {"parent": "CongruencyTU.lemma_25", "child": "CongruencyTU_Appendable", "via": ["statement"]}
 {"parent": "CongruencyTU.lemma_25", "child": "CongruencyTU_Instance", "via": ["statement"]}
 {"parent": "CongruencyTU.lemma_25", "child": "CongruencyTU_Machine", "via": ["statement"]}

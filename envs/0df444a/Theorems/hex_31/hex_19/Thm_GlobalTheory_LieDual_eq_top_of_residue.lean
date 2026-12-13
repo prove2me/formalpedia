@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_19.Thm_GlobalTheory_LieDual_eq_top_of_residue
 -- name    : GlobalTheory.LieDual.eq_top_of_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:45:55.191839+00:00
 -- url     : https://prove2.me/theorems/311998fd-492f-5e9e-8da7-a28b42951da1

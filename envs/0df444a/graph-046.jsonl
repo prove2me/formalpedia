@@ -42251,7 +42251,7 @@
 {"parent": "RobustUncLP.Ellipsoidal.theorem_3_1", "child": "RobustUncLP_Ellipsoidal_SystemC", "via": ["solution", "statement"]}
 {"parent": "RobustUncLP.Ellipsoidal.uncSet_eq_image_PFeas", "child": "RobustUncLP_Ellipsoidal_Setting", "via": ["solution", "statement"]}
 {"parent": "RobustUncLP.Ellipsoidal.uncSet_eq_image_PFeas", "child": "RobustUncLP_Ellipsoidal_SystemC", "via": ["solution", "statement"]}
-{"parent": "RobustUncLP.WorstCase.exists_infeasible_instance_of_11", "child": "RobustUncLP_WorstCase_Setting", "via": ["statement"]}
+{"parent": "RobustUncLP.WorstCase.exists_infeasible_instance_of_11", "child": "RobustUncLP_WorstCase_Setting", "via": ["solution", "statement"]}
 {"parent": "RobustUncLP.WorstCase.farkas_11", "child": "RobustUncLP_WorstCase_Setting", "via": ["statement"]}
 {"parent": "RobustUncLP.WorstCase.finite_subsystem_infeasible", "child": "RobustUncLP_WorstCase_Setting", "via": ["solution", "statement"]}
 {"parent": "RobustUncLP.WorstCase.proposition_2_1", "child": "RobustUncLP_WorstCase_Setting", "via": ["solution", "statement"]}

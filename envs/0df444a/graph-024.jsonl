@@ -71227,7 +71227,7 @@
 {"parent": "MultiItemRev.Decomp.brev_le_rev", "child": "MultiItemRev_Decomp_Model", "via": ["solution", "statement"]}
 {"parent": "MultiItemRev.Decomp.lemma_10", "child": "MultiItemRev_Decomp_Model", "via": ["statement"]}
 {"parent": "MultiItemRev.Decomp.lemma_8", "child": "MultiItemRev_Decomp_Model", "via": ["statement"]}
-{"parent": "MultiItemRev.Decomp.lemma_9", "child": "MultiItemRev_Decomp_Model", "via": ["statement"]}
+{"parent": "MultiItemRev.Decomp.lemma_9", "child": "MultiItemRev_Decomp_Model", "via": ["solution", "statement"]}
 {"parent": "MultiItemRev.Decomp.proposition_6_iii", "child": "MultiItemRev_Decomp_Model", "via": ["solution", "statement"]}
 {"parent": "MultiItemRev.Decomp.proposition_6_iv", "child": "MultiItemRev_Decomp_Model", "via": ["statement"]}
 {"parent": "MultiItemRev.Decomp.split_by_npt", "child": "MultiItemRev_Decomp_Model", "via": ["statement"]}
@@ -98899,15 +98899,15 @@
 {"parent": "NearestDSM.lemma_3_16", "child": "NearestDSM_equivClass", "via": ["statement"]}
 {"parent": "NearestDSM.lemma_3_2", "child": "NearestDSM_Xmat", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.lemma_3_2", "child": "NearestDSM_equivClass", "via": ["solution", "statement"]}
-{"parent": "NearestDSM.lemma_3_3", "child": "NearestDSM_equivClass", "via": ["statement"]}
-{"parent": "NearestDSM.lemma_3_3", "child": "NearestDSM_solSet", "via": ["statement"]}
-{"parent": "NearestDSM.lemma_3_7", "child": "NearestDSM_blockShift", "via": ["statement"]}
-{"parent": "NearestDSM.lemma_3_7", "child": "NearestDSM_equivClass", "via": ["statement"]}
-{"parent": "NearestDSM.lemma_3_7", "child": "NearestDSM_lastBlock", "via": ["statement"]}
+{"parent": "NearestDSM.lemma_3_3", "child": "NearestDSM_equivClass", "via": ["solution", "statement"]}
+{"parent": "NearestDSM.lemma_3_3", "child": "NearestDSM_solSet", "via": ["solution", "statement"]}
+{"parent": "NearestDSM.lemma_3_7", "child": "NearestDSM_blockShift", "via": ["solution", "statement"]}
+{"parent": "NearestDSM.lemma_3_7", "child": "NearestDSM_equivClass", "via": ["solution", "statement"]}
+{"parent": "NearestDSM.lemma_3_7", "child": "NearestDSM_lastBlock", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.lemma_4_1", "child": "NearestDSM_Fres", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.lemma_4_1", "child": "NearestDSM_Xmat", "via": ["solution", "statement"]}
-{"parent": "NearestDSM.theorem_1_1", "child": "NearestDSM_Fres", "via": ["statement"]}
-{"parent": "NearestDSM.theorem_1_1", "child": "NearestDSM_Xmat", "via": ["statement"]}
+{"parent": "NearestDSM.theorem_1_1", "child": "NearestDSM_Fres", "via": ["solution", "statement"]}
+{"parent": "NearestDSM.theorem_1_1", "child": "NearestDSM_Xmat", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.theorem_3_10", "child": "NearestDSM_IsConnectedMat", "via": ["statement"]}
 {"parent": "NearestDSM.theorem_3_10", "child": "NearestDSM_IsMaximalM", "via": ["statement"]}
 {"parent": "NearestDSM.theorem_3_10", "child": "NearestDSM_equivClass", "via": ["statement"]}

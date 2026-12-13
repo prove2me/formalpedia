@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_12.Thm_GlobalTheory_AbelianHodge_exists_isCompl_ker
 -- name    : GlobalTheory.AbelianHodge.exists_isCompl_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:41.367609+00:00
 -- url     : https://prove2.me/theorems/df1217d7-fa80-50dd-99ac-d7851a96d718

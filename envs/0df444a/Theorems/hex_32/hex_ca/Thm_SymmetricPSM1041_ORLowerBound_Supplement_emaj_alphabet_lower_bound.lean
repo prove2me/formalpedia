@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ca.Thm_SymmetricPSM1041_ORLowerBound_Supplement_emaj_alphabet_lower_bound
 -- name    : SymmetricPSM1041.ORLowerBound.Supplement.emaj_alphabet_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T03:47:17.184656+00:00
 -- url     : https://prove2.me/theorems/32cab193-61b3-4fea-ac46-e950ec0fb6a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_33.Thm_GlobalTheory_LastVertexLoc_rows_of_block
 -- name    : GlobalTheory.LastVertexLoc.rows_of_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:46:21.118741+00:00
 -- url     : https://prove2.me/theorems/c83389a3-2cd9-5684-b4c4-5bcd203266b1

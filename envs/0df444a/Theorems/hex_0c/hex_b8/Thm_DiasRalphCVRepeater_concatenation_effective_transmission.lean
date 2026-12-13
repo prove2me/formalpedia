@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b8.Thm_DiasRalphCVRepeater_concatenation_effective_transmission
 -- name    : DiasRalphCVRepeater.concatenation_effective_transmission
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:36.056001+00:00
 -- url     : https://prove2.me/theorems/0cb8fd88-fc20-5839-b6f0-450f9f1fddde

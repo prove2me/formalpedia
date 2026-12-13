@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_12.Thm_GlobalTheory_LatAlgebraic_gamma_nat_add
 -- name    : GlobalTheory.LatAlgebraic.gamma_nat_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:33.290623+00:00
 -- url     : https://prove2.me/theorems/8712031e-7dcb-570e-b588-77d22bb0eb40

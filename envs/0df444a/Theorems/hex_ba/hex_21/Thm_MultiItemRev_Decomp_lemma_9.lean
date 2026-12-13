@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_21.Thm_MultiItemRev_Decomp_lemma_9
 -- name    : MultiItemRev.Decomp.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:24:24.166988+00:00
 -- url     : https://prove2.me/theorems/ba21ef8d-d889-475b-a712-abaae0ed476b

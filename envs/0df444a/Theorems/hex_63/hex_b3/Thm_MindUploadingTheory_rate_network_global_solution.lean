@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b3.Thm_MindUploadingTheory_rate_network_global_solution
 -- name    : MindUploadingTheory.rate_network_global_solution
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:04:49.553464+00:00
 -- url     : https://prove2.me/theorems/63b3eb18-6093-54fb-9615-a67631a6d9ae

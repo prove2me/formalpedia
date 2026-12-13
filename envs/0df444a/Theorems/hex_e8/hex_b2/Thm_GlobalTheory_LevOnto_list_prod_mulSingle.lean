@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b2.Thm_GlobalTheory_LevOnto_list_prod_mulSingle
 -- name    : GlobalTheory.LevOnto.list_prod_mulSingle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:17:13.318555+00:00
 -- url     : https://prove2.me/theorems/e8b26909-d01d-5a13-bec7-2249d99cacbc

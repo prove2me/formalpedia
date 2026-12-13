@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_58.Thm_GlobalTheory_LatAlgebraic_natAbs_discr_of_finrank_one
 -- name    : GlobalTheory.LatAlgebraic.natAbs_discr_of_finrank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:18.836437+00:00
 -- url     : https://prove2.me/theorems/ad58718a-d996-5c65-93c0-7255d813c108

@@ -1,0 +1,1211 @@
+-- Prove2me | solution 1 for TailRiskTheory.Generator.tail_realize_exists
+-- status  : ACCEPTED   (prove)
+-- author  : @opfromthestart
+-- created : 2026-12-13T04:43:30.54248+00:00
+-- url     : https://prove2.me/submissions/10064fe5-2a0d-48b7-9a7f-0ac6b521cc41
+
+import Mathlib
+import Definitions.hex_4d.hex_f3.Def_TailRiskTheory_Generator_Model
+import Theorems.hex_e2.hex_a9.Thm_TailRiskSharing_VaRTail_exists_quantile_uniform
+
+/-!
+# Direct proof of `TailRiskTheory.Generator.tail_realize_atomless` (corrected `tail_sq_self`)
+
+On an atomless probability space with `0 < p < 1`, every `X ∈ Linf P` has a `p`-tail lift
+`LX ∈ Linf P` with `IsPTailOf P p LX X`.
+
+Route: the platform-Proved quantile-uniform existence theorem supplies a measurable uniform
+`U` (`P.map U = volume.restrict (Icc 0 1)`) on the atomless space; the tail realization is then
+the banked `tailRep` construction (quantile of `P.map X` at the shifted level `p + (1-p)·U`),
+whose cdf computation is `distFn_tailRep`/`exists_tailReal` below. The quantile machinery
+(`TailRiskQ`), the `Linf`/`distFn` infrastructure, and the realization lemmas are inlined
+verbatim from the banked sorry-free developments `attempt_1i/infra/{QuantileChunk,Infra,Realizations}.lean`
+(Mathlib `0df444a`); the glue from the uniform to `exists_tailReal` is the only new code.
+-/
+
+/-!
+# Quantile chunk (inlined slice of the accepted platform file)
+
+This file is an inlined slice of `actuarial_work/superpareto/attempt_lemma1_cew/lemma_1_submittable.lean`
+(an ACCEPTED platform file, compiled against this same mathlib rev 0df444a). Mathlib has no
+quantile/CDF-inverse API, so the generalized inverse CDF is built from scratch via `sInf`, with the
+Galois adjunction `quantile μ u ≤ y ↔ u ≤ cdf μ y` for `u ∈ (0, 1)`.
+
+On top of the chunk we add one new piece of infrastructure needed by the tail-risk mission:
+`quantileTot`, a *globally monotone* representative of `quantile μ` that agrees with it on `(0, 1)`.
+Global monotonicity gives honest measurability (`Monotone.measurable`), which the chunk's
+`AEMeasurable`-only statement does not; this is what makes `quantileTot μ … ∘ U` an element of
+`Linf P` when `U` is measurable.
+-/
+
+open MeasureTheory ProbabilityTheory Set Filter Topology
+
+namespace TailRiskQ
+
+variable {μ : Measure ℝ}
+
+/-- The generalized inverse CDF (quantile) of a real measure. -/
+noncomputable def quantile (μ : Measure ℝ) (u : ℝ) : ℝ :=
+  sInf {y : ℝ | u ≤ cdf μ y}
+
+private lemma bddBelow_superlevel (u : ℝ) (hu : 0 < u) :
+    BddBelow {y : ℝ | u ≤ cdf μ y} := by
+  have hEv : ∀ᶠ x in atBot, cdf μ x ∈ Iio u :=
+    (tendsto_cdf_atBot μ) (isOpen_Iio.mem_nhds hu)
+  rcases (eventually_atBot.1 hEv) with ⟨a, ha⟩
+  refine ⟨a, ?_⟩
+  intro y hy
+  exact le_of_not_gt (fun hya : y < a => by
+    have hcy : cdf μ y < u := ha y (le_of_lt hya)
+    exact (not_le_of_gt hcy) hy)
+
+private lemma nonempty_superlevel (u : ℝ) (hu : u < 1) :
+    ({y : ℝ | u ≤ cdf μ y} : Set ℝ).Nonempty := by
+  have hEv : ∀ᶠ x in atTop, cdf μ x ∈ Ioi u :=
+    (tendsto_cdf_atTop μ) (isOpen_Ioi.mem_nhds hu)
+  rcases (eventually_atTop.1 hEv) with ⟨b, hb⟩
+  refine ⟨b, ?_⟩
+  have hcb : u < cdf μ b := hb b le_rfl
+  exact hcb.le
+
+lemma quantile_le_of_le_cdf (u y : ℝ) (hu : 0 < u) (huy : u ≤ cdf μ y) :
+    quantile μ u ≤ y := by
+  exact csInf_le (bddBelow_superlevel (μ := μ) u hu) huy
+
+lemma le_cdf_of_quantile_le (u y : ℝ) (_hu0 : 0 < u) (hu1 : u < 1)
+    (hy : quantile μ u ≤ y) : u ≤ cdf μ y := by
+  by_contra hnot
+  have hlt : cdf μ y < u := lt_of_not_ge hnot
+  let eps : ℝ := (u - cdf μ y) / 2
+  have heps : 0 < eps := by dsimp [eps]; linarith
+  have hcont : ContinuousWithinAt (cdf μ) (Ici y) y := (cdf μ).right_continuous y
+  rw [Metric.continuousWithinAt_iff] at hcont
+  rcases hcont eps heps with ⟨δ, hδpos, hδ⟩
+  let z : ℝ := y + δ / 2
+  have hzy : y ≤ z := by dsimp [z]; linarith
+  have hzdist : dist z y < δ := by
+    rw [Real.dist_eq]
+    have : |y + δ / 2 - y| = δ / 2 := by rw [add_sub_cancel_left, abs_of_nonneg]; linarith
+    rw [this]
+    linarith
+  have hzcd : dist (cdf μ z) (cdf μ y) < eps := hδ hzy hzdist
+  have hzlt : cdf μ z < u := by
+    rw [Real.dist_eq] at hzcd
+    have habs : |cdf μ z - cdf μ y| < (u - cdf μ y) / 2 := hzcd
+    have : cdf μ z - cdf μ y < (u - cdf μ y) / 2 := lt_of_le_of_lt (le_abs_self _) habs
+    linarith
+  have hsubset : {t : ℝ | u ≤ cdf μ t} ⊆ Ioi z := by
+    intro t ht
+    by_contra hnotzt
+    have htz : t ≤ z := le_of_not_gt hnotzt
+    have hct : cdf μ t ≤ cdf μ z := (monotone_cdf μ) htz
+    exact (not_le_of_gt hzlt) (le_trans ht hct)
+  have hzne : ({t : ℝ | u ≤ cdf μ t} : Set ℝ).Nonempty :=
+    nonempty_superlevel (μ := μ) u hu1
+  have hle : z ≤ sInf {t : ℝ | u ≤ cdf μ t} :=
+    le_csInf hzne (fun t ht => le_of_lt (hsubset ht))
+  change z ≤ quantile μ u at hle
+  have hzgt : y < z := by dsimp [z]; linarith
+  linarith
+
+lemma quantile_le_iff (u y : ℝ) (hu0 : 0 < u) (hu1 : u < 1) :
+    quantile μ u ≤ y ↔ u ≤ cdf μ y :=
+  ⟨le_cdf_of_quantile_le u y hu0 hu1, quantile_le_of_le_cdf u y hu0⟩
+
+lemma monotoneOn_quantile : MonotoneOn (quantile μ) (Ioo (0 : ℝ) 1) := by
+  intro u hu v hv huv
+  exact csInf_le_csInf (bddBelow_superlevel (μ := μ) u hu.1)
+    (nonempty_superlevel (μ := μ) v hv.2) (fun y hy => le_trans huv hy)
+
+/-! ### A globally monotone representative -/
+
+/-- `quantileTot lo hi hlo hhi` is a modification of `quantile μ` that is monotone on all of `ℝ`:
+it equals `quantile μ u` for `u ∈ (0, 1)` (where the superlevel set `{y | u ≤ cdf μ y}` is
+nonempty and bounded below), the constant `lo - 1` for `u ≤ 0`, and the constant `hi + 1` for
+`u ≥ 1`, where `lo`, `hi` bound the quantile values on `(0, 1)`. -/
+noncomputable def quantileTot (lo hi : ℝ)
+    (_hlo : ∀ u ∈ Ioo (0 : ℝ) 1, lo ≤ quantile μ u)
+    (_hhi : ∀ u ∈ Ioo (0 : ℝ) 1, quantile μ u ≤ hi) : ℝ → ℝ :=
+  fun u => if u ≤ 0 then lo - 1 else if u < 1 then quantile μ u else hi + 1
+
+section QuantileTotLemmas
+
+variable {lo hi : ℝ}
+  {hlo : ∀ u ∈ Ioo (0 : ℝ) 1, lo ≤ quantile μ u}
+  {hhi : ∀ u ∈ Ioo (0 : ℝ) 1, quantile μ u ≤ hi}
+
+lemma quantileTot_eq_of_nonpos {u : ℝ} (hu : u ≤ 0) :
+    quantileTot lo hi hlo hhi u = lo - 1 := by
+  dsimp only [quantileTot]
+  exact if_pos hu
+
+lemma quantileTot_eq_of_Ioo {u : ℝ} (hu : u ∈ Ioo (0 : ℝ) 1) :
+    quantileTot lo hi hlo hhi u = quantile μ u := by
+  dsimp only [quantileTot]
+  rw [if_neg (not_le.mpr hu.1), if_pos hu.2]
+
+lemma quantileTot_eq_of_ge_one {u : ℝ} (hu : 1 ≤ u) :
+    quantileTot lo hi hlo hhi u = hi + 1 := by
+  dsimp only [quantileTot]
+  rw [if_neg (by linarith : ¬ u ≤ 0), if_neg (by linarith : ¬ u < 1)]
+
+/-- The representative stays in the interval `[lo - 1, hi + 1]` everywhere. -/
+lemma quantileTot_bounds (hlohi : lo ≤ hi) (u : ℝ) :
+    lo - 1 ≤ quantileTot lo hi hlo hhi u ∧ quantileTot lo hi hlo hhi u ≤ hi + 1 := by
+  by_cases hu0 : u ≤ 0
+  · rw [quantileTot_eq_of_nonpos hu0]
+    exact ⟨le_rfl, by linarith⟩
+  · by_cases hu1 : u < 1
+    · rw [quantileTot_eq_of_Ioo ⟨by linarith, hu1⟩]
+      exact ⟨by linarith [hlo u ⟨by linarith, hu1⟩],
+        by linarith [hhi u ⟨by linarith, hu1⟩]⟩
+    · rw [quantileTot_eq_of_ge_one (by linarith : 1 ≤ u)]
+      exact ⟨by linarith, le_rfl⟩
+
+/-- The representative is monotone on all of `ℝ`. -/
+lemma quantileTot_monotone (hlohi : lo ≤ hi) : Monotone (quantileTot lo hi hlo hhi) := by
+  intro u v huv
+  by_cases hv0 : v ≤ 0
+  · have hu0 : u ≤ 0 := le_trans huv hv0
+    rw [quantileTot_eq_of_nonpos hu0, quantileTot_eq_of_nonpos hv0]
+  · by_cases hv1 : v < 1
+    · -- `v ∈ Ioo 0 1`
+      have hvIoo : v ∈ Ioo (0 : ℝ) 1 := ⟨by linarith, hv1⟩
+      by_cases hu0 : u ≤ 0
+      · rw [quantileTot_eq_of_nonpos hu0, quantileTot_eq_of_Ioo hvIoo]
+        linarith [hlo v hvIoo]
+      · have hu1 : u < 1 := lt_of_le_of_lt huv hv1
+        rw [quantileTot_eq_of_Ioo ⟨by linarith, hu1⟩, quantileTot_eq_of_Ioo hvIoo]
+        exact monotoneOn_quantile ⟨by linarith, hu1⟩ hvIoo huv
+    · -- `1 ≤ v`
+      have hvge : 1 ≤ v := by linarith
+      by_cases hu0 : u ≤ 0
+      · rw [quantileTot_eq_of_nonpos hu0, quantileTot_eq_of_ge_one hvge]
+        linarith
+      · by_cases hu1 : u < 1
+        · rw [quantileTot_eq_of_Ioo ⟨by linarith, hu1⟩, quantileTot_eq_of_ge_one hvge]
+          linarith [hhi u ⟨by linarith, hu1⟩]
+        · rw [quantileTot_eq_of_ge_one (by linarith : 1 ≤ u),
+            quantileTot_eq_of_ge_one hvge]
+
+/-- Hence the representative is measurable (monotone functions on `ℝ` are Borel measurable). -/
+lemma quantileTot_measurable (hlohi : lo ≤ hi) : Measurable (quantileTot lo hi hlo hhi) :=
+  (quantileTot_monotone hlohi).measurable
+
+end QuantileTotLemmas
+
+end TailRiskQ
+
+namespace TailRiskTheory.Generator
+
+/-!
+# Infrastructure for the three-conjunct transfer (Theorem 1(i), items 1–3)
+
+Shared elementary theory: closure of `Linf P` under shifts and positive scalings, algebra of
+`distFn` / `essInfRV` / `tailDistFn` under those operations, and the mixture measure
+`mixMeasure p e Q = p • dirac e + (1 - p) • Q` with its cdf computation.
+
+Everything here is sorry-free and compiled against local mathlib rev 0df444a.
+-/
+
+
+open MeasureTheory ProbabilityTheory Set Filter Topology ENNReal
+open TailRiskSharing.VaRConv (distFn IsAtomless)
+open TailRiskSharing.VaRTail (IsMonotone IsTranslationInvariant IsMonetary IsLawInvariant)
+open TailRiskSharing.TailConv (Linf)
+
+variable {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P] (p : ℝ)
+
+/-! ## Closure properties of `Linf P` -/
+
+section LinfBasics
+
+theorem mem_Linf_const (c : ℝ) : (fun _ : Ω => c) ∈ Linf P := by
+  refine ⟨measurable_const, ⟨|c|, ?_⟩⟩
+  filter_upwards with ω
+  simp
+
+theorem Linf_add {X Y : Ω → ℝ} (hX : X ∈ Linf P) (hY : Y ∈ Linf P) :
+    (fun ω => X ω + Y ω) ∈ Linf P := by
+  obtain ⟨hXm, C, hC⟩ := hX
+  obtain ⟨hYm, D, hD⟩ := hY
+  refine ⟨hXm.add hYm, ⟨C + D, ?_⟩⟩
+  filter_upwards [hC, hD] with ω h1 h2
+  calc |X ω + Y ω| ≤ |X ω| + |Y ω| := abs_add_le _ _
+    _ ≤ C + D := by linarith
+
+theorem Linf_sub_const {X : Ω → ℝ} (hX : X ∈ Linf P) (m : ℝ) :
+    (fun ω => X ω - m) ∈ Linf P := by
+  obtain ⟨hXm, C, hC⟩ := hX
+  refine ⟨hXm.sub measurable_const, ⟨C + |m|, ?_⟩⟩
+  filter_upwards [hC] with ω hω
+  calc |X ω - m| = |X ω + -m| := by rw [sub_eq_add_neg]
+    _ ≤ |X ω| + |-m| := abs_add_le _ _
+    _ = |X ω| + |m| := by rw [abs_neg]
+    _ ≤ C + |m| := by linarith
+
+theorem Linf_const_mul {X : Ω → ℝ} (hX : X ∈ Linf P) (lam : ℝ) :
+    (fun ω => lam * X ω) ∈ Linf P := by
+  obtain ⟨hXm, C, hC⟩ := hX
+  refine ⟨hXm.const_mul lam, ⟨|lam| * C, ?_⟩⟩
+  filter_upwards [hC] with ω hω
+  calc |lam * X ω| = |lam| * |X ω| := abs_mul _ _
+    _ ≤ |lam| * C := mul_le_mul_of_nonneg_left hω (abs_nonneg _)
+
+end LinfBasics
+
+/-! ## Basic facts about `distFn` -/
+
+section DistFn
+
+theorem distFn_mono {X : Ω → ℝ} {x y : ℝ} (h : x ≤ y) : distFn P X x ≤ distFn P X y :=
+  measureReal_mono (Set.ofPred_subset_ofPred.mpr (fun ω hω => le_trans hω h))
+
+theorem distFn_nonneg (X : Ω → ℝ) (x : ℝ) : 0 ≤ distFn P X x := measureReal_nonneg
+
+theorem distFn_le_one (X : Ω → ℝ) (x : ℝ) : distFn P X x ≤ 1 := measureReal_le_one
+
+/-- If `|X| ≤ C` a.e. then `F_X` is already positive at `C`. -/
+theorem distFn_pos_of_ae_abs_le {X : Ω → ℝ} (hXm : Measurable X) {C : ℝ}
+    (hC : ∀ᵐ ω ∂P, |X ω| ≤ C) : 0 < distFn P X C := by
+  set s : Set Ω := {ω | |X ω| ≤ C} with hs
+  have hsm : MeasurableSet s := hXm.abs measurableSet_Iic
+  have hnull : P sᶜ = 0 := by
+    rw [show sᶜ = {ω | ¬ |X ω| ≤ C} from rfl, ← ae_iff]
+    exact hC
+  have hone : P s = 1 := by
+    have h := measure_union (μ := P) (s₁ := s) (s₂ := sᶜ) disjoint_compl_right hsm.compl
+    rw [Set.union_compl_self, hnull, add_zero] at h
+    rw [← h, measure_univ]
+  have hsub : s ⊆ {ω | X ω ≤ C} := by
+    intro ω hω
+    simp only [hs, Set.mem_ofPred_eq] at hω
+    simp only [Set.mem_ofPred_eq]
+    exact (abs_le.mp hω).2
+  have hle : distFn P X C ≥ P.real s := measureReal_mono hsub
+  have h1 : P.real s = 1 := by
+    rw [measureReal_def, hone]
+    norm_num
+  rw [h1] at hle
+  linarith
+
+/-- If `X ≤ C` a.e. then `F_X (C) = 1`. -/
+theorem distFn_eq_one_of_ae_le {X : Ω → ℝ} (hXm : Measurable X) {C : ℝ}
+    (hC : ∀ᵐ ω ∂P, X ω ≤ C) : distFn P X C = 1 := by
+  have hae := ae_iff.mp hC
+  have hnull : P.real {ω | C < X ω} = 0 := by
+    refine measureReal_mono_null (s₂ := {ω | ¬ X ω ≤ C}) ?_ ?_
+    · intro ω hω
+      simp only [Set.mem_ofPred_eq] at hω ⊢
+      linarith
+    · rw [measureReal_eq_zero_iff]
+      exact hae
+  have hset : {ω | X ω ≤ C}ᶜ = {ω | C < X ω} := by
+    ext ω
+    simp only [Set.mem_compl_iff, Set.mem_ofPred_eq, not_le]
+  have hcomp : P.real {ω | X ω ≤ C}ᶜ = 0 := by rw [hset]; exact hnull
+  have hsplit := probReal_add_probReal_compl (μ := P) (s := {ω | X ω ≤ C})
+    (hXm measurableSet_Iic)
+  show P.real {ω | X ω ≤ C} = 1
+  linarith
+
+/-- If `|X| ≤ C` a.e. then `F_X` vanishes strictly below `-C`. -/
+theorem distFn_eq_zero_of_lt_neg {X : Ω → ℝ} {C : ℝ} (hC : ∀ᵐ ω ∂P, |X ω| ≤ C) {x : ℝ}
+    (hx : x < -C) : distFn P X x = 0 := by
+  unfold distFn
+  refine measureReal_mono_null (s₁ := {ω | X ω ≤ x}) (s₂ := {ω | C < |X ω|}) ?_ ?_
+  · intro ω hω
+    simp only [Set.mem_ofPred_eq] at hω ⊢
+    have h2 : X ω < -C := lt_of_le_of_lt hω hx
+    have h5 : -X ω ≤ |X ω| := neg_le_abs (X ω)
+    linarith
+  · have h : P {ω | ¬ |X ω| ≤ C} = 0 := ae_iff.mp hC
+    rw [measureReal_eq_zero_iff]
+    rwa [show {ω | C < |X ω|} = {ω | ¬ |X ω| ≤ C} from by
+      ext ω
+      simp only [Set.mem_ofPred_eq]
+      constructor <;> intro hh <;> linarith]
+
+/-- For an essentially bounded `X` the set `{x : 0 < F_X x}` is bounded below. -/
+theorem bddBelow_distFn_pos {X : Ω → ℝ} {C : ℝ} (hC : ∀ᵐ ω ∂P, |X ω| ≤ C) :
+    BddBelow {x : ℝ | 0 < distFn P X x} := by
+  refine ⟨-C, ?_⟩
+  intro x hx
+  by_contra hlt
+  rw [not_le] at hlt
+  have hx' : 0 < distFn P X x := hx
+  have hz := distFn_eq_zero_of_lt_neg hC hlt
+  rw [hz] at hx'
+  exact lt_irrefl 0 hx'
+
+/-- Any point where the distribution function is positive lies to the right of `essInfRV`. -/
+theorem essInfRV_le_of_pos {X : Ω → ℝ} {C : ℝ} (hC : ∀ᵐ ω ∂P, |X ω| ≤ C) {x : ℝ}
+    (h : 0 < distFn P X x) : essInfRV P X ≤ x :=
+  csInf_le (bddBelow_distFn_pos hC) h
+
+/-- Below `essInfRV` the distribution function vanishes. -/
+theorem distFn_eq_zero_of_lt_essInfRV {X : Ω → ℝ} {C : ℝ} (hC : ∀ᵐ ω ∂P, |X ω| ≤ C) {x : ℝ}
+    (h : x < essInfRV P X) : distFn P X x = 0 := by
+  by_contra hne
+  have hpos : 0 < distFn P X x := lt_of_le_of_ne (distFn_nonneg X x) (Ne.symm hne)
+  exact absurd (essInfRV_le_of_pos hC hpos) (not_le.mpr h)
+
+/-- `essInfRV` is an almost-sure lower bound. -/
+theorem ae_essInfRV_le {X : Ω → ℝ} {C : ℝ} (hC : ∀ᵐ ω ∂P, |X ω| ≤ C) :
+    ∀ᵐ ω ∂P, essInfRV P X ≤ X ω := by
+  have key : ∀ x : ℝ, x < essInfRV P X → distFn P X x = 0 := fun x hx =>
+    distFn_eq_zero_of_lt_essInfRV hC hx
+  rw [ae_iff]
+  have hsub : {ω | ¬ essInfRV P X ≤ X ω}
+      ⊆ ⋃ n : ℕ, {ω | X ω ≤ essInfRV P X - 1 / ((n : ℝ) + 1)} := by
+    intro ω hω
+    simp only [Set.mem_ofPred_eq, not_le] at hω ⊢
+    have hε : 0 < essInfRV P X - X ω := by linarith
+    obtain ⟨N, hN⟩ := exists_nat_one_div_lt (K := ℝ) hε
+    exact Set.mem_iUnion.mpr ⟨N, by
+      simp only [Set.mem_ofPred_eq]
+      linarith⟩
+  refine measure_mono_null hsub ?_
+  rw [measure_iUnion_null_iff]
+  intro n
+  have hlt : essInfRV P X - 1 / ((n : ℝ) + 1) < essInfRV P X := by
+    have hpos : (0:ℝ) < 1 / ((n : ℝ) + 1) := by positivity
+    linarith
+  have hz : distFn P X (essInfRV P X - 1 / ((n : ℝ) + 1)) = 0 := key _ hlt
+  unfold distFn at hz
+  rw [measureReal_eq_zero_iff] at hz
+  exact hz
+
+/-- If `c ≤ Y` a.e. then `F_Y` vanishes strictly below `c`. -/
+theorem distFn_eq_zero_of_ae_ge {Y : Ω → ℝ} {c : ℝ} (h : ∀ᵐ ω ∂P, c ≤ Y ω) (x : ℝ) (hx : x < c) :
+    distFn P Y x = 0 := by
+  have hnull : P {ω | Y ω < c} = 0 :=
+    measure_mono_null (t := {ω | ¬ c ≤ Y ω}) (by
+      intro ω hω
+      simp only [Set.mem_ofPred_eq] at hω ⊢
+      linarith) (ae_iff.mp h)
+  unfold distFn
+  refine measureReal_mono_null (s₂ := {ω | Y ω < c}) ?_ ?_
+  · intro ω hω
+    simp only [Set.mem_ofPred_eq] at hω ⊢
+    linarith
+  · rw [measureReal_eq_zero_iff]
+    exact hnull
+
+/-- Under an a.e. order the distribution functions are reversed pointwise. -/
+theorem distFn_anti_ae {X Y : Ω → ℝ} (hXY : ∀ᵐ ω ∂P, X ω ≤ Y ω) (x : ℝ) :
+    distFn P Y x ≤ distFn P X x := by
+  have hnull : P.real {ω | Y ω ≤ x ∧ ¬ X ω ≤ x} = 0 := by
+    refine measureReal_mono_null (s₂ := {ω | ¬ X ω ≤ Y ω}) ?_ ?_
+    · intro ω hω
+      simp only [Set.mem_ofPred_eq] at hω ⊢
+      linarith [hω.1, hω.2]
+    · rw [measureReal_eq_zero_iff]
+      exact ae_iff.mp hXY
+  calc distFn P Y x
+      = P.real {ω | Y ω ≤ x} := rfl
+    _ ≤ P.real ({ω | X ω ≤ x} ∪ {ω | Y ω ≤ x ∧ ¬ X ω ≤ x}) :=
+        measureReal_mono (by
+          intro ω hω
+          simp only [Set.mem_union, Set.mem_ofPred_eq] at hω ⊢
+          by_cases h : X ω ≤ x
+          · exact Or.inl h
+          · exact Or.inr ⟨hω, h⟩) (by finiteness)
+    _ ≤ P.real {ω | X ω ≤ x} + P.real {ω | Y ω ≤ x ∧ ¬ X ω ≤ x} := measureReal_union_le _ _
+    _ = P.real {ω | X ω ≤ x} := by rw [hnull]; simp
+
+/-- Shift identity for distribution functions. -/
+theorem distFn_sub_const (X : Ω → ℝ) (m x : ℝ) :
+    distFn P (fun ω => X ω - m) x = distFn P X (x + m) := by
+  unfold distFn
+  congr 1
+  ext ω
+  simp only [Set.mem_ofPred_eq]
+  constructor <;> intro h <;> linarith
+
+/-- Positive-scaling identity for distribution functions. -/
+theorem distFn_const_mul {X : Ω → ℝ} {lam : ℝ} (hlam : 0 < lam) (x : ℝ) :
+    distFn P (fun ω => lam * X ω) x = distFn P X (x / lam) := by
+  unfold distFn
+  congr 1
+  ext ω
+  simp only [Set.mem_ofPred_eq]
+  rw [le_div_iff₀ hlam, mul_comm]
+
+end DistFn
+
+/-! ## `tailDistFn` algebra -/
+
+section TailDist
+
+theorem tailDistFn_sub_const (X : Ω → ℝ) (m x : ℝ) :
+    tailDistFn P p (fun ω => X ω - m) x = tailDistFn P p X (x + m) := by
+  unfold tailDistFn
+  rw [distFn_sub_const]
+
+theorem tailDistFn_const_mul {X : Ω → ℝ} {lam : ℝ} (hlam : 0 < lam) (x : ℝ) :
+    tailDistFn P p (fun ω => lam * X ω) x = tailDistFn P p X (x / lam) := by
+  unfold tailDistFn
+  rw [distFn_const_mul hlam]
+
+theorem tailDistFn_bounds (hp0 : 0 < p) (hp1 : p < 1) (X : Ω → ℝ) (x : ℝ) :
+    0 ≤ tailDistFn P p X x ∧ tailDistFn P p X x ≤ 1 := by
+  have hF0 : 0 ≤ distFn P X x := distFn_nonneg X x
+  have hF1 : distFn P X x ≤ 1 := distFn_le_one X x
+  constructor
+  · unfold tailDistFn
+    exact div_nonneg (le_max_right _ _) (by linarith)
+  · unfold tailDistFn
+    have hnum : max (distFn P X x - p) 0 ≤ 1 - p := by
+      apply max_le
+      · linarith
+      · linarith
+    exact (div_le_one (by linarith : (0:ℝ) < 1 - p)).mpr hnum
+
+end TailDist
+
+/-! ## `essInfRV` machinery -/
+
+section EssInfRV
+
+/-- Just above `essInfRV` the distribution function is positive. -/
+theorem zero_lt_distFn_add_essInfRV {X : Ω → ℝ} (hXm : Measurable X) {C : ℝ}
+    (hC : ∀ᵐ ω ∂P, |X ω| ≤ C) {ε : ℝ} (hε : 0 < ε) :
+    0 < distFn P X (essInfRV P X + ε) := by
+  by_contra hnot
+  have hz : distFn P X (essInfRV P X + ε) = 0 :=
+    le_antisymm (le_of_not_gt hnot) (distFn_nonneg X _)
+  have hsub : {x : ℝ | 0 < distFn P X x} ⊆ Set.Ioi (essInfRV P X + ε) := by
+    intro x hx
+    have hx0 : 0 < distFn P X x := hx
+    by_contra hxb
+    have hle : distFn P X x ≤ distFn P X (essInfRV P X + ε) :=
+      distFn_mono (le_of_not_gt hxb)
+    have : distFn P X x ≤ 0 := by linarith
+    linarith
+  have hbdd : BddBelow {x : ℝ | 0 < distFn P X x} := bddBelow_distFn_pos hC
+  have hne : ({x : ℝ | 0 < distFn P X x} : Set ℝ).Nonempty :=
+    ⟨C, distFn_pos_of_ae_abs_le hXm hC⟩
+  have hge : essInfRV P X + ε ≤ essInfRV P X :=
+    le_csInf hne (fun x hx => le_of_lt (hsub hx))
+  linarith
+
+/-- An almost-sure lower bound together with positivity of the cdf arbitrarily close above it
+characterises `essInfRV`. -/
+theorem essInfRV_unique {Y : Ω → ℝ} {C : ℝ} (hC : ∀ᵐ ω ∂P, |Y ω| ≤ C) {c : ℝ}
+    (h1 : ∀ᵐ ω ∂P, c ≤ Y ω) (h2 : ∀ ε : ℝ, 0 < ε → 0 < distFn P Y (c + ε)) :
+    c = essInfRV P Y := by
+  have hSne : ({x : ℝ | 0 < distFn P Y x} : Set ℝ).Nonempty := ⟨c + 1, h2 1 zero_lt_one⟩
+  have hlower : c ≤ essInfRV P Y := by
+    refine le_csInf hSne ?_
+    intro s hs
+    have hs0 : 0 < distFn P Y s := hs
+    by_contra hsc
+    have hs' : s < c := lt_of_not_ge hsc
+    have hz := distFn_eq_zero_of_ae_ge h1 s hs'
+    rw [hz] at hs0
+    exact lt_irrefl 0 hs0
+  have hupper : essInfRV P Y ≤ c := by
+    by_contra hcon
+    have hc : c < essInfRV P Y := lt_of_not_ge hcon
+    have hε : 0 < (essInfRV P Y - c) / 2 := by linarith
+    have hle : essInfRV P Y ≤ c + (essInfRV P Y - c) / 2 :=
+      csInf_le (bddBelow_distFn_pos hC) (h2 _ hε)
+    linarith
+  exact le_antisymm hlower hupper
+
+/-- Monotonicity of `essInfRV` along the a.e. order. -/
+theorem essInfRV_anti_ae {X Y : Ω → ℝ} (hXY : ∀ᵐ ω ∂P, X ω ≤ Y ω) (hX : X ∈ Linf P)
+    (hY : Y ∈ Linf P) : essInfRV P X ≤ essInfRV P Y := by
+  obtain ⟨hXm, CX, hXC⟩ := hX
+  obtain ⟨hYm, CY, hYC⟩ := hY
+  have hsub : {x : ℝ | 0 < distFn P Y x} ⊆ {x : ℝ | 0 < distFn P X x} := by
+    intro x hx
+    exact lt_of_lt_of_le hx (distFn_anti_ae hXY x)
+  exact csInf_le_csInf (bddBelow_distFn_pos hXC) ⟨CY, distFn_pos_of_ae_abs_le hYm hYC⟩ hsub
+
+/-- `essInfRV` commutes with translation. -/
+theorem essInfRV_sub_const {X : Ω → ℝ} (hX : X ∈ Linf P) (m : ℝ) :
+    essInfRV P (fun ω => X ω - m) = essInfRV P X - m := by
+  obtain ⟨hXm, C, hXC⟩ := hX
+  refine (essInfRV_unique (P := P) (C := C + |m|) (Y := fun ω => X ω - m) (c := essInfRV P X - m) ?_ ?_ ?_).symm
+  · filter_upwards [hXC] with ω hω
+    calc |X ω - m| = |X ω + -m| := by rw [sub_eq_add_neg]
+      _ ≤ |X ω| + |-m| := abs_add_le _ _
+      _ = |X ω| + |m| := by rw [abs_neg]
+      _ ≤ C + |m| := by linarith
+  · filter_upwards [ae_essInfRV_le hXC] with ω hω
+    linarith
+  · intro ε hε
+    rw [distFn_sub_const]
+    have harg : essInfRV P X - m + ε + m = essInfRV P X + ε := by ring
+    rw [harg]
+    exact zero_lt_distFn_add_essInfRV hXm hXC hε
+
+/-- `essInfRV` commutes with positive scaling. -/
+theorem essInfRV_const_mul {X : Ω → ℝ} (hX : X ∈ Linf P) {lam : ℝ} (hlam : 0 < lam) :
+    essInfRV P (fun ω => lam * X ω) = lam * essInfRV P X := by
+  obtain ⟨hXm, C, hXC⟩ := hX
+  refine (essInfRV_unique (P := P) (C := lam * C) (Y := fun ω => lam * X ω) (c := lam * essInfRV P X) ?_ ?_ ?_).symm
+  · filter_upwards [hXC] with ω hω
+    calc |lam * X ω| = |lam| * |X ω| := abs_mul _ _
+      _ = lam * |X ω| := by rw [abs_of_pos hlam]
+      _ ≤ lam * C := mul_le_mul_of_nonneg_left hω hlam.le
+  · filter_upwards [ae_essInfRV_le hXC] with ω hω
+    exact mul_le_mul_of_nonneg_left hω hlam.le
+  · intro ε hε
+    rw [distFn_const_mul hlam]
+    have harg : (lam * essInfRV P X + ε) / lam = essInfRV P X + ε / lam := by
+      field_simp
+    rw [harg]
+    exact zero_lt_distFn_add_essInfRV hXm hXC (div_pos hε hlam)
+
+end EssInfRV
+
+/-! ## The mixture measure and its cdf -/
+
+section MixMeasure
+
+/-- The mixture measure `p • dirac e + (1 - p) • Q`, real weights written via `ENNReal.ofReal`. -/
+noncomputable def mixMeasure (p : ℝ) (e : ℝ) (Q : Measure ℝ) : Measure ℝ :=
+  ENNReal.ofReal p • Measure.dirac e + ENNReal.ofReal (1 - p) • Q
+
+private lemma dirac_univ_real (e : ℝ) : (Measure.dirac e).real (Set.univ : Set ℝ) = 1 := by
+  rw [measureReal_def, Measure.dirac_apply' e MeasurableSet.univ,
+    Set.indicator_of_mem (Set.mem_univ e)]
+  simp
+
+private lemma dirac_Iic_real (e x : ℝ) :
+    (Measure.dirac e).real (Set.Iic x) = if e ≤ x then 1 else 0 := by
+  by_cases h : e ≤ x
+  · have hmem : e ∈ Set.Iic x := h
+    rw [if_pos h, measureReal_def, Measure.dirac_apply' e measurableSet_Iic,
+      Set.indicator_of_mem hmem]
+    simp
+  · have hnot : e ∉ Set.Iic x := h
+    rw [if_neg h, measureReal_def, Measure.dirac_apply' e measurableSet_Iic,
+      Set.indicator_of_notMem hnot]
+    simp
+
+theorem mixMeasure_isProb {p : ℝ} (hp0 : 0 < p) (hp1 : p < 1) (e : ℝ) (Q : Measure ℝ)
+    [IsProbabilityMeasure Q] : IsProbabilityMeasure (mixMeasure p e Q) := by
+  rw [isProbabilityMeasure_iff_real]
+  have hfin1 : (ENNReal.ofReal p • Measure.dirac e) (Set.univ : Set ℝ) ≠ ∞ := by
+    have hd : Measure.dirac e (Set.univ : Set ℝ) = 1 := by
+      rw [Measure.dirac_apply' e MeasurableSet.univ,
+        Set.indicator_of_mem (Set.mem_univ e)]
+      rfl
+    have hsm : ENNReal.ofReal p • (1 : ℝ≥0∞) = ENNReal.ofReal p := by simp
+    rw [Measure.smul_apply, hd, hsm]
+    exact ENNReal.ofReal_ne_top
+  have hfin2 : (ENNReal.ofReal (1 - p) • Q) (Set.univ : Set ℝ) ≠ ∞ := by
+    have hsm : ENNReal.ofReal (1 - p) • (1 : ℝ≥0∞) = ENNReal.ofReal (1 - p) := by simp
+    rw [Measure.smul_apply, measure_univ, hsm]
+    exact ENNReal.ofReal_ne_top
+  calc (mixMeasure p e Q).real Set.univ
+      = ((ENNReal.ofReal p • Measure.dirac e) Set.univ +
+          (ENNReal.ofReal (1 - p) • Q) Set.univ).toReal := by
+        rw [mixMeasure, measureReal_def, Measure.add_apply]
+    _ = ((ENNReal.ofReal p • Measure.dirac e) Set.univ).toReal +
+        ((ENNReal.ofReal (1 - p) • Q) Set.univ).toReal :=
+        ENNReal.toReal_add hfin1 hfin2
+    _ = (ENNReal.ofReal p • Measure.dirac e).real Set.univ +
+        (ENNReal.ofReal (1 - p) • Q).real Set.univ := by
+        simp only [measureReal_def]
+    _ = (ENNReal.ofReal p).toReal * (Measure.dirac e).real Set.univ +
+        (ENNReal.ofReal (1 - p)).toReal * Q.real Set.univ := by
+        rw [measureReal_ennreal_smul_apply, measureReal_ennreal_smul_apply]
+    _ = p * 1 + (1 - p) * 1 := by
+        rw [ENNReal.toReal_ofReal hp0.le, ENNReal.toReal_ofReal (by linarith : 0 ≤ 1 - p),
+          dirac_univ_real, probReal_univ]
+    _ = 1 := by ring
+
+theorem cdf_mixMeasure {p : ℝ} (hp0 : 0 < p) (hp1 : p < 1) (e : ℝ) (Q : Measure ℝ)
+    [IsProbabilityMeasure Q] (x : ℝ) :
+    cdf (mixMeasure p e Q) x =
+      p * (if e ≤ x then 1 else 0) + (1 - p) * Q.real (Set.Iic x) := by
+  haveI : IsProbabilityMeasure (mixMeasure p e Q) := mixMeasure_isProb hp0 hp1 e Q
+  rw [ProbabilityTheory.cdf_eq_real]
+  have hfin1 : (ENNReal.ofReal p • Measure.dirac e) (Set.Iic x) ≠ ∞ := by
+    refine ne_of_lt (lt_of_le_of_lt (measure_mono (Set.subset_univ _)) ?_)
+    have hd : Measure.dirac e (Set.univ : Set ℝ) = 1 := by
+      rw [Measure.dirac_apply' e MeasurableSet.univ,
+        Set.indicator_of_mem (Set.mem_univ e)]
+      rfl
+    have hsm : ENNReal.ofReal p • (1 : ℝ≥0∞) = ENNReal.ofReal p := by simp
+    rw [Measure.smul_apply, hd, hsm]
+    exact ENNReal.ofReal_lt_top
+  have hfin2 : (ENNReal.ofReal (1 - p) • Q) (Set.Iic x) ≠ ∞ := by
+    refine ne_of_lt (lt_of_le_of_lt (measure_mono (Set.subset_univ _)) ?_)
+    have hsm : ENNReal.ofReal (1 - p) • (1 : ℝ≥0∞) = ENNReal.ofReal (1 - p) := by simp
+    rw [Measure.smul_apply, measure_univ, hsm]
+    exact ENNReal.ofReal_lt_top
+  calc (mixMeasure p e Q).real (Set.Iic x)
+      = ((ENNReal.ofReal p • Measure.dirac e) (Set.Iic x) +
+          (ENNReal.ofReal (1 - p) • Q) (Set.Iic x)).toReal := by
+        rw [mixMeasure, measureReal_def, Measure.add_apply]
+    _ = (ENNReal.ofReal p • Measure.dirac e).real (Set.Iic x) +
+        (ENNReal.ofReal (1 - p) • Q).real (Set.Iic x) :=
+        ENNReal.toReal_add hfin1 hfin2
+    _ = (ENNReal.ofReal p).toReal * (Measure.dirac e).real (Set.Iic x) +
+        (ENNReal.ofReal (1 - p)).toReal * Q.real (Set.Iic x) := by
+        rw [measureReal_ennreal_smul_apply, measureReal_ennreal_smul_apply]
+    _ = p * (if e ≤ x then 1 else 0) + (1 - p) * Q.real (Set.Iic x) := by
+        rw [ENNReal.toReal_ofReal hp0.le, ENNReal.toReal_ofReal (by linarith : 0 ≤ 1 - p),
+          dirac_Iic_real]
+
+end MixMeasure
+
+/-!
+# Realization machinery for the three-conjunct transfer
+
+Given a uniform random variable `U` with `P.map U = volume.restrict (Icc 0 1)`, we build
+
+* `mixRep p hp0 hp1 U W hWm C hWC` — a realization `M` of the mixture law
+  `p • dirac (essInfRV P W) + (1 - p) • (P.map W)`, so `IsPMixOf P p W M` holds;
+* `tailRep p U W hWm C hWC` — a realization `Z` of the tail law with
+  `distFn P Z x = tailDistFn P p W x`, i.e. `IsPTailOf P p W Z`.
+
+Both are built from the globally monotone representative `TailRiskQ.quantileTot`, so they are
+genuinely measurable elements of `Linf P`. All computations route through
+`map_measureReal_apply` and the quantile–cdf Galois adjunction `quantile_le_iff`; no measure
+extensionality is used.
+-/
+
+
+open MeasureTheory ProbabilityTheory Set Filter Topology ENNReal
+open TailRiskSharing.VaRConv (distFn IsAtomless)
+open TailRiskSharing.VaRTail (IsMonotone IsTranslationInvariant IsMonetary IsLawInvariant)
+open TailRiskSharing.TailConv (Linf)
+open TailRiskQ (quantile quantileTot quantile_le_iff quantile_le_of_le_cdf le_cdf_of_quantile_le
+  quantileTot_eq_of_Ioo quantileTot_eq_of_nonpos quantileTot_eq_of_ge_one quantileTot_monotone
+  quantileTot_measurable quantileTot_bounds monotoneOn_quantile)
+
+variable {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P] (p : ℝ)
+
+/-! ## Volume computations on `[0, 1]` -/
+
+section VolumeBasics
+
+lemma volume_real_Iic_inter_Icc_of_mem {t : ℝ} (ht0 : 0 ≤ t) (ht1 : t ≤ 1) :
+    volume.real (Set.Iic t ∩ Set.Icc (0 : ℝ) 1) = t := by
+  have hset : Set.Iic t ∩ Set.Icc (0 : ℝ) 1 = Set.Icc (0 : ℝ) t := by
+    ext ω
+    simp only [Set.mem_inter_iff, Set.mem_Icc, Set.mem_Iic]
+    constructor
+    · rintro ⟨h1, h2, _⟩
+      exact ⟨h2, h1⟩
+    · rintro ⟨h1, h2⟩
+      exact ⟨h2, h1, le_trans h2 ht1⟩
+  rw [hset, Real.volume_real_Icc, sub_zero, max_eq_left ht0]
+
+lemma volume_real_Iic_inter_Icc_of_neg {t : ℝ} (ht : t < 0) :
+    volume.real (Set.Iic t ∩ Set.Icc (0 : ℝ) 1) = 0 := by
+  have hset : Set.Iic t ∩ Set.Icc (0 : ℝ) 1 = ∅ := by
+    ext ω
+    simp only [Set.mem_inter_iff, Set.mem_Icc, Set.mem_Iic, Set.mem_empty_iff_false]
+    constructor
+    · rintro ⟨h1, h2, _⟩
+      linarith
+    · intro h
+      exact False.elim h
+  rw [hset]
+  exact measureReal_empty
+
+/-- The preimage under `U` of the complement of `(0, 1)` is `P`-null, because
+`P.map U = volume.restrict (Icc 0 1)` puts no mass outside `[0, 1]` and none on `{0, 1}`. -/
+lemma preimage_Ioo_compl_null {U : Ω → ℝ} (hUm : Measurable U)
+    (hUmap : P.map U = volume.restrict (Set.Icc (0 : ℝ) 1)) :
+    P (U ⁻¹' (Set.Ioo (0 : ℝ) 1)ᶜ) = 0 := by
+  rw [← Measure.map_apply hUm measurableSet_Ioo.compl, hUmap,
+    Measure.restrict_apply measurableSet_Ioo.compl]
+  have hset : (Set.Ioo (0 : ℝ) 1)ᶜ ∩ Set.Icc (0 : ℝ) 1 = ({0, 1} : Set ℝ) := by
+    ext ω
+    constructor
+    · rintro ⟨h1, h2⟩
+      simp only [Set.mem_compl_iff, Set.mem_Ioo, Set.mem_Icc] at h1 h2
+      by_cases hlt : ω < 1
+      · have h0 : ¬ 0 < ω := fun ho => h1 ⟨ho, hlt⟩
+        exact Or.inl (le_antisymm (not_lt.mp h0) h2.1)
+      · exact Or.inr (le_antisymm h2.2 (not_lt.mp hlt))
+    · rintro (rfl | rfl)
+      · refine ⟨?_, ⟨by norm_num, by norm_num⟩⟩
+        intro hIn
+        simp only [Set.mem_Ioo] at hIn
+        linarith
+      · refine ⟨?_, ⟨by norm_num, by norm_num⟩⟩
+        intro hIn
+        simp only [Set.mem_Ioo] at hIn
+        linarith
+  have hfinal : volume (({0, 1} : Set ℝ)) = 0 := by
+    have hunion : ({0, 1} : Set ℝ) = ({0} : Set ℝ) ∪ ({1} : Set ℝ) := by
+      ext ω
+      simp only [Set.mem_insert_iff, Set.mem_singleton_iff, Set.mem_union]
+    rw [hunion]
+    refine le_antisymm ?_ zero_le
+    calc volume (({0} : Set ℝ) ∪ ({1} : Set ℝ))
+        ≤ volume ({0} : Set ℝ) + volume ({1} : Set ℝ) := measure_union_le _ _
+      _ = 0 + 0 := by rw [Real.volume_singleton, Real.volume_singleton]
+      _ ≤ 0 := by simp
+  rw [hset, hfinal]
+
+lemma null_notIo {U : Ω → ℝ} (hUm : Measurable U)
+    (hUmap : P.map U = volume.restrict (Set.Icc (0 : ℝ) 1)) :
+    ∀ᵐ ω ∂P, U ω ∈ Set.Ioo (0 : ℝ) 1 := by
+  rw [ae_iff]
+  show P (U ⁻¹' (Set.Ioo (0 : ℝ) 1)ᶜ) = 0
+  exact preimage_Ioo_compl_null hUm hUmap
+
+lemma level_mem_Ioo (hp0 : 0 < p) (hp1 : p < 1) {u : ℝ} (hu : u ∈ Set.Ioo (0 : ℝ) 1) :
+    p + (1 - p) * u ∈ Set.Ioo (0 : ℝ) 1 := by
+  constructor
+  · have h1 : 0 < (1 - p) * u := mul_pos (sub_pos.mpr hp1) hu.1
+    linarith
+  · have h1 : (1 - p) * u < (1 - p) * 1 := mul_lt_mul_of_pos_left hu.2 (sub_pos.mpr hp1)
+    have h2 : (1 - p) * (1 : ℝ) = 1 - p := by ring
+    linarith
+
+lemma preimage_Iic_congr (f : Ω → ℝ) (t : ℝ) :
+    {ω | f ω ≤ t} = f ⁻¹' Set.Iic t := by
+  ext ω
+  simp only [Set.mem_ofPred_eq, Set.mem_preimage, Set.mem_Iic]
+
+end VolumeBasics
+
+/-! ## Bridge between `distFn`, pushforwards and `cdf` -/
+
+section CdfBridge
+
+lemma measure_map_Iic {W : Ω → ℝ} (hWm : Measurable W) (y : ℝ) :
+    (P.map W).real (Set.Iic y) = P.real {ω | W ω ≤ y} := by
+  have h : W ⁻¹' Set.Iic y = {ω | W ω ≤ y} := by
+    ext ω
+    simp only [Set.mem_preimage, Set.mem_Iic, Set.mem_ofPred_eq]
+  rw [measureReal_def,
+    show (P.map W) (Set.Iic y) = P {ω | W ω ≤ y} from by
+      rw [Measure.map_apply hWm measurableSet_Iic, h],
+    measureReal_def]
+
+lemma measure_map_Iic_distFn {W : Ω → ℝ} (hWm : Measurable W) (y : ℝ) :
+    (P.map W).real (Set.Iic y) = distFn P W y := by
+  rw [measure_map_Iic hWm]
+  rfl
+
+lemma cdf_map_distFn {W : Ω → ℝ} (hWm : Measurable W) (x : ℝ) :
+    cdf (P.map W) x = distFn P W x := by
+  haveI : IsProbabilityMeasure (P.map W) := Measure.isProbabilityMeasure_map hWm.aemeasurable
+  rw [ProbabilityTheory.cdf_eq_real, measure_map_Iic hWm]
+  rfl
+
+end CdfBridge
+
+/-! ## Quantile order and bounds -/
+
+section QuantileOrder
+
+/-- Larger cdf ⇒ smaller quantile (pointwise, on `(0, 1)`). -/
+lemma quantile_anti_cdf {μ ν : Measure ℝ} (h : ∀ y, cdf ν y ≤ cdf μ y) {u : ℝ}
+    (hu0 : 0 < u) (hu1 : u < 1) : quantile μ u ≤ quantile ν u := by
+  rw [TailRiskQ.quantile_le_iff u (quantile ν u) hu0 hu1]
+  exact le_trans (TailRiskQ.le_cdf_of_quantile_le u (quantile ν u) hu0 hu1 (le_rfl)) (h _)
+
+/-- If the cdf of `μ` vanishes below `e` and equals `1` at `C` (with `e ≤ C`), then the
+quantile of `μ` on `(0, 1)` stays in `[e, C]`. -/
+lemma quantile_bounds {μ : Measure ℝ} {e C : ℝ} (heC : e ≤ C)
+    (hzero : ∀ y, y < e → cdf μ y = 0) (hone : cdf μ C = 1) {u : ℝ} (hu0 : 0 < u) (hu1 : u < 1) :
+    e ≤ quantile μ u ∧ quantile μ u ≤ C := by
+  have hbdd : BddBelow {y : ℝ | u ≤ cdf μ y} := by
+    refine ⟨e, ?_⟩
+    intro y hy
+    have hy' : u ≤ cdf μ y := hy
+    by_contra hlt
+    have hlt' : y < e := not_le.mp hlt
+    have hz : cdf μ y = 0 := hzero y hlt'
+    rw [hz] at hy'
+    linarith
+  have hne : ({y : ℝ | u ≤ cdf μ y} : Set ℝ).Nonempty :=
+    ⟨C, show u ≤ cdf μ C from by rw [hone]; linarith⟩
+  constructor
+  · exact le_csInf hne (fun y hy => by
+      have hy' : u ≤ cdf μ y := hy
+      by_contra hlt
+      have hlt' : y < e := not_le.mp hlt
+      have hz := hzero y hlt'
+      rw [hz] at hy'
+      linarith)
+  · exact csInf_le hbdd (show u ≤ cdf μ C from by rw [hone]; linarith)
+
+end QuantileOrder
+
+/-! ## Essential-bound facts for `essInfRV` -/
+
+section EssInfBounds
+
+lemma essInfRV_le_bound {W : Ω → ℝ} (hWm : Measurable W) (C : ℝ)
+    (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) : essInfRV P W ≤ C := by
+  by_contra h
+  have hpos := distFn_pos_of_ae_abs_le hWm hWC
+  have hz := distFn_eq_zero_of_lt_essInfRV hWC (by linarith : C < essInfRV P W)
+  linarith
+
+lemma neg_C_le_essInfRV {W : Ω → ℝ} (hWm : Measurable W) (C : ℝ)
+    (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) : -C ≤ essInfRV P W := by
+  refine le_csInf ?_ ?_
+  · exact ⟨C, distFn_pos_of_ae_abs_le hWm hWC⟩
+  · intro x hx
+    by_contra hlt
+    have hz : distFn P W x = 0 :=
+      distFn_eq_zero_of_ae_ge (by filter_upwards [hWC] with ω hω; exact (abs_le.mp hω).1) x
+        (not_le.mp hlt)
+    have hx' : 0 < distFn P W x := hx
+    rw [hz] at hx'
+    exact lt_irrefl 0 hx'
+
+end EssInfBounds
+
+/-! ## cdf values of the mixture and pushforward measures -/
+
+section MixtureCdf
+
+lemma cdf_mixMeasure_zero_below (hp0 : 0 < p) (hp1 : p < 1) {W : Ω → ℝ}
+    (hWm : Measurable W) (C : ℝ) (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) {y : ℝ} (hy : y < essInfRV P W) :
+    cdf (mixMeasure p (essInfRV P W) (P.map W)) y = 0 := by
+  haveI : IsProbabilityMeasure (P.map W) := Measure.isProbabilityMeasure_map hWm.aemeasurable
+  rw [cdf_mixMeasure hp0 hp1 (essInfRV P W) (P.map W) y]
+  have h1 : (if essInfRV P W ≤ y then (1 : ℝ) else 0) = 0 :=
+    if_neg (by linarith : ¬ essInfRV P W ≤ y)
+  have h2 : (P.map W).real (Set.Iic y) = 0 := by
+    rw [measure_map_Iic_distFn hWm]
+    exact distFn_eq_zero_of_ae_ge (ae_essInfRV_le hWC) y hy
+  rw [h1, h2]
+  ring
+
+lemma cdf_mixMeasure_at_top (hp0 : 0 < p) (hp1 : p < 1) {W : Ω → ℝ}
+    (hWm : Measurable W) (C : ℝ) (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) (heC : essInfRV P W ≤ C) :
+    cdf (mixMeasure p (essInfRV P W) (P.map W)) C = 1 := by
+  haveI : IsProbabilityMeasure (P.map W) := Measure.isProbabilityMeasure_map hWm.aemeasurable
+  rw [cdf_mixMeasure hp0 hp1 (essInfRV P W) (P.map W) C]
+  have h1 : (if essInfRV P W ≤ C then (1 : ℝ) else 0) = 1 := if_pos heC
+  have hbound : ∀ᵐ ω ∂P, W ω ≤ C := by
+    filter_upwards [hWC] with ω hω
+    exact (abs_le.mp hω).2
+  have h2 : (P.map W).real (Set.Iic C) = 1 := by
+    rw [measure_map_Iic_distFn hWm]
+    exact distFn_eq_one_of_ae_le hWm hbound
+  rw [h1, h2]
+  ring
+
+lemma cdf_map_zero_below {W : Ω → ℝ} (hWm : Measurable W) (C : ℝ)
+    (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) {y : ℝ} (hy : y < essInfRV P W) :
+    cdf (P.map W) y = 0 := by
+  rw [cdf_map_distFn hWm]
+  exact distFn_eq_zero_of_ae_ge (ae_essInfRV_le hWC) y hy
+
+lemma cdf_map_at_top {W : Ω → ℝ} (hWm : Measurable W) (C : ℝ)
+    (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) : cdf (P.map W) C = 1 := by
+  have hbound : ∀ᵐ ω ∂P, W ω ≤ C := by
+    filter_upwards [hWC] with ω hω
+    exact (abs_le.mp hω).2
+  rw [cdf_map_distFn hWm]
+  exact distFn_eq_one_of_ae_le hWm hbound
+
+end MixtureCdf
+
+/-! ## Quantile bounds on `(0, 1)` for the two realized laws -/
+
+section RepBounds
+
+lemma mixRep_hlo (hp0 : 0 < p) (hp1 : p < 1) {W : Ω → ℝ} (hWm : Measurable W) (C : ℝ)
+    (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) :
+    ∀ u ∈ Set.Ioo (0 : ℝ) 1,
+      essInfRV P W ≤ quantile (mixMeasure p (essInfRV P W) (P.map W)) u := by
+  have heC := essInfRV_le_bound hWm C hWC
+  intro u hu
+  exact (quantile_bounds heC (fun y hy => cdf_mixMeasure_zero_below p hp0 hp1 hWm C hWC hy)
+    (cdf_mixMeasure_at_top p hp0 hp1 hWm C hWC heC) hu.1 hu.2).1
+
+lemma mixRep_hhi (hp0 : 0 < p) (hp1 : p < 1) {W : Ω → ℝ} (hWm : Measurable W) (C : ℝ)
+    (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) :
+    ∀ u ∈ Set.Ioo (0 : ℝ) 1,
+      quantile (mixMeasure p (essInfRV P W) (P.map W)) u ≤ C := by
+  have heC := essInfRV_le_bound hWm C hWC
+  intro u hu
+  exact (quantile_bounds heC (fun y hy => cdf_mixMeasure_zero_below p hp0 hp1 hWm C hWC hy)
+    (cdf_mixMeasure_at_top p hp0 hp1 hWm C hWC heC) hu.1 hu.2).2
+
+lemma tailRep_hlo {W : Ω → ℝ} (hWm : Measurable W) (C : ℝ)
+    (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) :
+    ∀ u ∈ Set.Ioo (0 : ℝ) 1, essInfRV P W ≤ quantile (P.map W) u := by
+  have heC := essInfRV_le_bound hWm C hWC
+  intro u hu
+  exact (quantile_bounds heC (fun y hy => cdf_map_zero_below hWm C hWC hy)
+    (cdf_map_at_top hWm C hWC) hu.1 hu.2).1
+
+lemma tailRep_hhi {W : Ω → ℝ} (hWm : Measurable W) (C : ℝ)
+    (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) :
+    ∀ u ∈ Set.Ioo (0 : ℝ) 1, quantile (P.map W) u ≤ C := by
+  have heC := essInfRV_le_bound hWm C hWC
+  intro u hu
+  exact (quantile_bounds heC (fun y hy => cdf_map_zero_below hWm C hWC hy)
+    (cdf_map_at_top hWm C hWC) hu.1 hu.2).2
+
+end RepBounds
+
+/-! ## The two realizations -/
+
+section Reps
+
+/-- Mixture realization of `W`: `quantileTot` of the mixture law `mixMeasure p (essInfRV P W) (P.map W)`
+evaluated at `U`. -/
+noncomputable def mixRep (hp0 : 0 < p) (hp1 : p < 1) (U : Ω → ℝ) (W : Ω → ℝ)
+    (hWm : Measurable W) (C : ℝ) (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) : Ω → ℝ :=
+  fun ω => quantileTot (essInfRV P W) C (mixRep_hlo p hp0 hp1 hWm C hWC)
+    (mixRep_hhi p hp0 hp1 hWm C hWC) (U ω)
+
+/-- Tail realization of `W`: `quantileTot` of the law `P.map W` evaluated at the shifted level
+`p + (1 - p) * U`. -/
+noncomputable def tailRep (U : Ω → ℝ) (W : Ω → ℝ) (hWm : Measurable W) (C : ℝ)
+    (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) : Ω → ℝ :=
+  fun ω => quantileTot (essInfRV P W) C (tailRep_hlo hWm C hWC) (tailRep_hhi hWm C hWC)
+    (p + (1 - p) * U ω)
+
+lemma mixRep_mem_Linf (hp0 : 0 < p) (hp1 : p < 1) (U : Ω → ℝ) (hUm : Measurable U)
+    (W : Ω → ℝ) (hWm : Measurable W) (C : ℝ) (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) :
+    mixRep p hp0 hp1 U W hWm C hWC ∈ Linf P := by
+  refine ⟨?_, ⟨|C| + 1, ?_⟩⟩
+  · have hgm : Measurable (quantileTot (essInfRV P W) C
+        (mixRep_hlo p hp0 hp1 hWm C hWC) (mixRep_hhi p hp0 hp1 hWm C hWC)) :=
+      quantileTot_measurable (essInfRV_le_bound hWm C hWC)
+    have heq : mixRep p hp0 hp1 U W hWm C hWC =
+        (quantileTot (essInfRV P W) C (mixRep_hlo p hp0 hp1 hWm C hWC)
+          (mixRep_hhi p hp0 hp1 hWm C hWC)) ∘ U := rfl
+    rw [heq]
+    exact hgm.comp hUm
+  · filter_upwards with ω
+    have hb1 : essInfRV P W - 1 ≤ mixRep p hp0 hp1 U W hWm C hWC ω :=
+      (quantileTot_bounds (essInfRV_le_bound hWm C hWC) (U ω)).1
+    have hb2 : mixRep p hp0 hp1 U W hWm C hWC ω ≤ C + 1 :=
+      (quantileTot_bounds (essInfRV_le_bound hWm C hWC) (U ω)).2
+    refine abs_le.mpr ⟨?_, ?_⟩
+    · linarith [neg_C_le_essInfRV hWm C hWC, le_abs_self C]
+    · linarith [le_abs_self C]
+
+lemma tailRep_mem_Linf (U : Ω → ℝ) (hUm : Measurable U) (W : Ω → ℝ) (hWm : Measurable W)
+    (C : ℝ) (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) :
+    tailRep p U W hWm C hWC ∈ Linf P := by
+  have hlev : Measurable (fun ω => p + (1 - p) * U ω) :=
+    measurable_const.add (measurable_const.mul hUm)
+  refine ⟨?_, ⟨|C| + 1, ?_⟩⟩
+  · have hgm : Measurable (quantileTot (essInfRV P W) C
+        (tailRep_hlo hWm C hWC) (tailRep_hhi hWm C hWC)) :=
+      quantileTot_measurable (essInfRV_le_bound hWm C hWC)
+    have heq : tailRep p U W hWm C hWC =
+        (quantileTot (essInfRV P W) C (tailRep_hlo hWm C hWC)
+          (tailRep_hhi hWm C hWC)) ∘ (fun ω => p + (1 - p) * U ω) := rfl
+    rw [heq]
+    exact hgm.comp hlev
+  · filter_upwards with ω
+    have hb1 : essInfRV P W - 1 ≤ tailRep p U W hWm C hWC ω :=
+      (quantileTot_bounds (essInfRV_le_bound hWm C hWC) (p + (1 - p) * U ω)).1
+    have hb2 : tailRep p U W hWm C hWC ω ≤ C + 1 :=
+      (quantileTot_bounds (essInfRV_le_bound hWm C hWC) (p + (1 - p) * U ω)).2
+    refine abs_le.mpr ⟨?_, ?_⟩
+    · linarith [neg_C_le_essInfRV hWm C hWC, le_abs_self C]
+    · linarith [le_abs_self C]
+
+end Reps
+
+/-! ## Distribution functions of the realizations -/
+
+section MainComputations
+
+/-- The mixture realization has the mixture cdf as its distribution function. -/
+theorem distFn_mixRep (hp0 : 0 < p) (hp1 : p < 1) {U : Ω → ℝ} (hUm : Measurable U)
+    (hUmap : P.map U = volume.restrict (Set.Icc (0 : ℝ) 1))
+    (W : Ω → ℝ) (hWm : Measurable W) (C : ℝ) (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) (x : ℝ) :
+    distFn P (mixRep p hp0 hp1 U W hWm C hWC) x =
+      cdf (mixMeasure p (essInfRV P W) (P.map W)) x := by
+  calc distFn P (mixRep p hp0 hp1 U W hWm C hWC) x
+      = P.real {ω | mixRep p hp0 hp1 U W hWm C hWC ω ≤ x} := rfl
+    _ = P.real {ω | U ω ≤ cdf (mixMeasure p (essInfRV P W) (P.map W)) x} := by
+        have hEv : {ω | mixRep p hp0 hp1 U W hWm C hWC ω ≤ x} =ᵐ[P]
+            {ω | U ω ≤ cdf (mixMeasure p (essInfRV P W) (P.map W)) x} := by
+          filter_upwards [null_notIo hUm hUmap] with ω hω
+          have hiff : (mixRep p hp0 hp1 U W hWm C hWC ω ≤ x) ↔
+              (U ω ≤ cdf (mixMeasure p (essInfRV P W) (P.map W)) x) := by
+            dsimp only [mixRep]
+            rw [quantileTot_eq_of_Ioo hω, TailRiskQ.quantile_le_iff (U ω) x hω.1 hω.2]
+          exact propext hiff
+        exact measureReal_congr hEv
+    _ = (P.map U).real (Set.Iic (cdf (mixMeasure p (essInfRV P W) (P.map W)) x)) := by
+        rw [preimage_Iic_congr, ← map_measureReal_apply hUm measurableSet_Iic]
+    _ = (volume.restrict (Set.Icc (0 : ℝ) 1)).real
+        (Set.Iic (cdf (mixMeasure p (essInfRV P W) (P.map W)) x)) := by rw [hUmap]
+    _ = volume.real (Set.Iic (cdf (mixMeasure p (essInfRV P W) (P.map W)) x) ∩
+        Set.Icc (0 : ℝ) 1) := measureReal_restrict_apply measurableSet_Iic
+    _ = cdf (mixMeasure p (essInfRV P W) (P.map W)) x :=
+        volume_real_Iic_inter_Icc_of_mem
+          (cdf_nonneg (mixMeasure p (essInfRV P W) (P.map W)) x)
+          (cdf_le_one (mixMeasure p (essInfRV P W) (P.map W)) x)
+
+/-- The tail realization realizes `tailDistFn P p W`. -/
+theorem distFn_tailRep (hp0 : 0 < p) (hp1 : p < 1) {U : Ω → ℝ} (hUm : Measurable U)
+    (hUmap : P.map U = volume.restrict (Set.Icc (0 : ℝ) 1))
+    (W : Ω → ℝ) (hWm : Measurable W) (C : ℝ) (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) (x : ℝ) :
+    distFn P (tailRep p U W hWm C hWC) x = tailDistFn P p W x := by
+  calc distFn P (tailRep p U W hWm C hWC) x
+      = P.real {ω | tailRep p U W hWm C hWC ω ≤ x} := rfl
+    _ = P.real {ω | U ω ≤ (cdf (P.map W) x - p) / (1 - p)} := by
+        have hEv : {ω | tailRep p U W hWm C hWC ω ≤ x} =ᵐ[P]
+            {ω | U ω ≤ (cdf (P.map W) x - p) / (1 - p)} := by
+          filter_upwards [null_notIo hUm hUmap] with ω hω
+          have hiff : (tailRep p U W hWm C hWC ω ≤ x) ↔
+              (U ω ≤ (cdf (P.map W) x - p) / (1 - p)) := by
+            dsimp only [tailRep]
+            have hlio : p + (1 - p) * U ω ∈ Set.Ioo (0 : ℝ) 1 := level_mem_Ioo p hp0 hp1 hω
+            rw [quantileTot_eq_of_Ioo hlio,
+              TailRiskQ.quantile_le_iff (p + (1 - p) * U ω) x hlio.1 hlio.2]
+            rw [le_div_iff₀ (by linarith : (0 : ℝ) < 1 - p)]
+            constructor <;> intro h <;> linarith
+          exact propext hiff
+        exact measureReal_congr hEv
+    _ = (P.map U).real (Set.Iic ((cdf (P.map W) x - p) / (1 - p))) := by
+        rw [preimage_Iic_congr, ← map_measureReal_apply hUm measurableSet_Iic]
+    _ = (volume.restrict (Set.Icc (0 : ℝ) 1)).real
+        (Set.Iic ((cdf (P.map W) x - p) / (1 - p))) := by rw [hUmap]
+    _ = volume.real (Set.Iic ((cdf (P.map W) x - p) / (1 - p)) ∩ Set.Icc (0 : ℝ) 1) :=
+        measureReal_restrict_apply measurableSet_Iic
+    _ = tailDistFn P p W x := by
+        rw [cdf_map_distFn hWm]
+        by_cases hcase : p ≤ distFn P W x
+        · rw [volume_real_Iic_inter_Icc_of_mem
+            (div_nonneg (by linarith) (by linarith))
+            (div_le_one (by linarith : (0 : ℝ) < 1 - p) |>.mpr
+              (sub_le_sub_right (distFn_le_one W x) p))]
+          unfold tailDistFn
+          rw [max_eq_left (show (0 : ℝ) ≤ distFn P W x - p by linarith)]
+        · have hneg : (distFn P W x - p) / (1 - p) < 0 :=
+            div_neg_of_neg_of_pos (by linarith) (by linarith)
+          rw [volume_real_Iic_inter_Icc_of_neg hneg]
+          unfold tailDistFn
+          rw [max_eq_right (show distFn P W x - p ≤ 0 by linarith), zero_div]
+
+/-- The mixture realization satisfies the mixture equation. -/
+theorem isPMixOf_mixRep (hp0 : 0 < p) (hp1 : p < 1) {U : Ω → ℝ} (hUm : Measurable U)
+    (hUmap : P.map U = volume.restrict (Set.Icc (0 : ℝ) 1))
+    (W : Ω → ℝ) (hWm : Measurable W) (C : ℝ) (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) :
+    IsPMixOf P p W (mixRep p hp0 hp1 U W hWm C hWC) := by
+  haveI : IsProbabilityMeasure (P.map W) := Measure.isProbabilityMeasure_map hWm.aemeasurable
+  intro x
+  rw [distFn_mixRep p hp0 hp1 hUm hUmap W hWm C hWC x]
+  rw [cdf_mixMeasure hp0 hp1 (essInfRV P W) (P.map W) x]
+  rw [measure_map_Iic_distFn hWm]
+
+/-- Existence form of the mixture realization. -/
+theorem exists_mixRep (hp0 : 0 < p) (hp1 : p < 1)
+    (hU : ∃ U : Ω → ℝ, Measurable U ∧ P.map U = volume.restrict (Set.Icc (0 : ℝ) 1))
+    (W : Ω → ℝ) (hW : W ∈ Linf P) :
+    ∃ M ∈ Linf P, IsPMixOf P p W M := by
+  obtain ⟨U, hUm, hUmap⟩ := hU
+  obtain ⟨hWm, C, hWC⟩ := hW
+  exact ⟨mixRep p hp0 hp1 U W hWm C hWC, mixRep_mem_Linf p hp0 hp1 U hUm W hWm C hWC,
+    isPMixOf_mixRep p hp0 hp1 hUm hUmap W hWm C hWC⟩
+
+/-- The tail realization satisfies the tail equation. -/
+theorem isPTailOf_tailRep (hp0 : 0 < p) (hp1 : p < 1) {U : Ω → ℝ} (hUm : Measurable U)
+    (hUmap : P.map U = volume.restrict (Set.Icc (0 : ℝ) 1))
+    (W : Ω → ℝ) (hWm : Measurable W) (C : ℝ) (hWC : ∀ᵐ ω ∂P, |W ω| ≤ C) :
+    IsPTailOf P p W (tailRep p U W hWm C hWC) :=
+  fun x => distFn_tailRep p hp0 hp1 hUm hUmap W hWm C hWC x
+
+/-- Existence form of the tail realization. -/
+theorem exists_tailReal (hp0 : 0 < p) (hp1 : p < 1)
+    (hU : ∃ U : Ω → ℝ, Measurable U ∧ P.map U = volume.restrict (Set.Icc (0 : ℝ) 1))
+    (W : Ω → ℝ) (hW : W ∈ Linf P) :
+    ∃ Z ∈ Linf P, IsPTailOf P p W Z := by
+  obtain ⟨U, hUm, hUmap⟩ := hU
+  obtain ⟨hWm, C, hWC⟩ := hW
+  exact ⟨tailRep p U W hWm C hWC, tailRep_mem_Linf p U hUm W hWm C hWC,
+    isPTailOf_tailRep p hp0 hp1 hUm hUmap W hWm C hWC⟩
+
+end MainComputations
+
+/-! ## Core identity: tails of mixtures are the bases -/
+
+section CoreIdentity
+
+/-- If `M` is a mixture realization of `W`, then the tail distribution of `M` is the distribution
+of `W`. -/
+theorem tailDistFn_of_mixRep (hp0 : 0 < p) (hp1 : p < 1) {W M : Ω → ℝ} (hW : W ∈ Linf P)
+    (hmix : IsPMixOf P p W M) (x : ℝ) :
+    tailDistFn P p M x = distFn P W x := by
+  obtain ⟨hWm, C, hWC⟩ := hW
+  by_cases hx : essInfRV P W ≤ x
+  · have h1 : distFn P M x = p * 1 + (1 - p) * distFn P W x := by
+      rw [hmix x, if_pos hx]
+    unfold tailDistFn
+    rw [h1]
+    have hnonneg : 0 ≤ distFn P W x := distFn_nonneg _ _
+    have hprod : 0 ≤ (1 - p) * distFn P W x := mul_nonneg (by linarith) hnonneg
+    have hmax : max (p * 1 + (1 - p) * distFn P W x - p) 0 =
+        p * 1 + (1 - p) * distFn P W x - p := max_eq_left (by linarith)
+    rw [hmax]
+    have hsimp : p * 1 + (1 - p) * distFn P W x - p = (1 - p) * distFn P W x := by ring
+    rw [hsimp]
+    field_simp [show (1 : ℝ) - p ≠ 0 by linarith]
+  · have hFx : distFn P W x = 0 :=
+      distFn_eq_zero_of_lt_essInfRV hWC (by linarith : x < essInfRV P W)
+    have h2 : distFn P M x = 0 := by
+      rw [hmix x, if_neg (by linarith : ¬ essInfRV P W ≤ x), hFx]
+      ring
+    unfold tailDistFn
+    have hmax : max (0 - p) (0 : ℝ) = 0 := max_eq_right (by linarith)
+    rw [h2, hmax, zero_div]
+    exact hFx.symm
+
+end CoreIdentity
+
+/-- **Glue: a measurable uniform on an atomless space.** Applied to the constant `0`
+risk (in `L0`), the platform-Proved `exists_quantile_uniform` yields `U` with
+`Measurable U` and `P.map U = volume.restrict (Icc 0 1)`; the quantile property is not needed. -/
+theorem exists_uniform (P : Measure Ω) [IsProbabilityMeasure P] (hP : IsAtomless P) :
+    ∃ U : Ω → ℝ, Measurable U ∧ P.map U = volume.restrict (Set.Icc (0 : ℝ) 1) := by
+  have h0 : (fun _ : Ω => (0 : ℝ)) ∈ TailRiskSharing.VaRConv.L0 := measurable_const
+  obtain ⟨U, hUm, hUmap, _hquant⟩ :=
+    TailRiskSharing.VaRTail.exists_quantile_uniform P hP (fun _ => (0 : ℝ)) h0
+  exact ⟨U, hUm, hUmap⟩
+
+/-- **Corrected single-variable tail realization.** On an atomless space with `0 < p < 1`,
+every bounded `X` has a `p`-tail lift in `Linf P`.
+
+Argument-order note: the platform definition is
+`IsPTailOf P p X Z := ∀ x, distFn P Z x = tailDistFn P p X x` (first argument = base risk,
+second = lift), whereas the banked `exists_tailReal` is stated with the reverse order
+`IsPTailOf P p W Z` for the lift `Z` of `W`. Unfolding both definitions, the banked statement
+says `distFn (tailRep) = tailDistFn W` — wait: `IsPTailOf P p W Z` unfolds to
+`distFn Z = tailDistFn W`, which is exactly the platform property for the pair `(W, Z)`.
+The two are reconciled by reading `exists_tailReal`'s conclusion through the definition:
+it provides `Z` with `distFn Z = tailDistFn X`, i.e. `IsPTailOf P p X Z` in platform order. -/
+theorem tail_realize_atomless_proof (P : Measure Ω) [IsProbabilityMeasure P]
+    (hP : IsAtomless P) (p : ℝ) (hp0 : 0 < p) (hp1 : p < 1)
+    (X : Ω → ℝ) (hX : X ∈ Linf P) :
+    ∃ LX ∈ Linf P, IsPTailOf P p X LX := by
+  obtain ⟨Z, hZ, htail⟩ := exists_tailReal p hp0 hp1 (exists_uniform P hP) X hX
+  exact ⟨Z, hZ, htail⟩
+
+end TailRiskTheory.Generator
+
+
+open MeasureTheory ProbabilityTheory
+open TailRiskTheory.Generator
+open TailRiskSharing.VaRConv (distFn IsAtomless)
+open TailRiskSharing.VaRTail (IsMonotone IsTranslationInvariant IsMonetary IsLawInvariant)
+open TailRiskSharing.TailConv (Linf)
+
+/-- **p-tail realization of a bounded risk on an atomless space.** -/
+theorem solution {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω)
+    [IsProbabilityMeasure P] (hP : IsAtomless P) (p : ℝ) (hp0 : 0 < p) (hp1 : p < 1)
+    (X : Ω → ℝ) (hX : X ∈ Linf P) : ∃ LX ∈ Linf P, IsPTailOf P p X LX :=
+  @TailRiskTheory.Generator.tail_realize_atomless_proof Ω _ P _ hP p hp0 hp1 X hX
+
+#print axioms solution

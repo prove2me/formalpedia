@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1d.Thm_FollowCustomers_SmallCost_eq_xiii
 -- name    : FollowCustomers.SmallCost.eq_xiii
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:21:07.406782+00:00
 -- url     : https://prove2.me/theorems/ad1d3048-50b6-465c-8a70-1aecbb875c98

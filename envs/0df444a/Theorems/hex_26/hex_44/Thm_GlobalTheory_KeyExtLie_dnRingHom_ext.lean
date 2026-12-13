@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_44.Thm_GlobalTheory_KeyExtLie_dnRingHom_ext
 -- name    : GlobalTheory.KeyExtLie.dnRingHom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:32:47.710708+00:00
 -- url     : https://prove2.me/theorems/2644b75a-7318-54d7-abae-497e5ff3f419

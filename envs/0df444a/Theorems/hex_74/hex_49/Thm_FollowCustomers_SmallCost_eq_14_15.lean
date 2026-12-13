@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_49.Thm_FollowCustomers_SmallCost_eq_14_15
 -- name    : FollowCustomers.SmallCost.eq_14_15
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:20:47.829582+00:00
 -- url     : https://prove2.me/theorems/7449a774-19e1-4a47-871a-d74bda024a49

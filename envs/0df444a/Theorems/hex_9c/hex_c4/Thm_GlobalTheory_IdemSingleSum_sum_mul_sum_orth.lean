@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_c4.Thm_GlobalTheory_IdemSingleSum_sum_mul_sum_orth
 -- name    : GlobalTheory.IdemSingleSum.sum_mul_sum_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:27.493562+00:00
 -- url     : https://prove2.me/theorems/9cc4ae5d-6182-5613-9a39-5d285183b060

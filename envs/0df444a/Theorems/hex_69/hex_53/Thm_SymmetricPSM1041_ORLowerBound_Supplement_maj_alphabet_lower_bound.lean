@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_53.Thm_SymmetricPSM1041_ORLowerBound_Supplement_maj_alphabet_lower_bound
 -- name    : SymmetricPSM1041.ORLowerBound.Supplement.maj_alphabet_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T03:46:49.158544+00:00
 -- url     : https://prove2.me/theorems/69535937-fcb2-4b38-8909-01a3d227e169

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_2d.Thm_SymmetricPSM1041_ORLowerBound_Supplement_mod_alphabet_lower_bound
 -- name    : SymmetricPSM1041.ORLowerBound.Supplement.mod_alphabet_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T03:47:55.304359+00:00
 -- url     : https://prove2.me/theorems/712de78b-fa37-4355-a567-9d27e029adc9
