@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_44.Thm_MindUploadingTheory_MUT_task_observable_pullback
 -- name    : MindUploadingTheory.MUT_task_observable_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:39:29.78368+00:00
 -- url     : https://prove2.me/theorems/fb44f619-1f45-547e-acf4-b8f958f018da

@@ -68253,7 +68253,7 @@
 {"parent": "ApproxPolySatCH.Main.generic_prescription", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["statement"]}
 {"parent": "ApproxPolySatCH.Main.inCH_three_tagged_union", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["statement"]}
 {"parent": "ApproxPolySatCH.Main.lift_annihilator_roots", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["statement"]}
-{"parent": "ApproxPolySatCH.Main.manyOne_in_ch", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["statement"]}
+{"parent": "ApproxPolySatCH.Main.manyOne_in_ch", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["solution", "statement"]}
 {"parent": "ApproxPolySatCH.Main.minimally_dependent_reduction", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["statement"]}
 {"parent": "ApproxPolySatCH.Main.mrvFinite_of_coefficientZeroFinite", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["statement"]}
 {"parent": "ApproxPolySatCH.Main.mrv_in_ch", "child": "ApproxPolySatCH.Main.coefficient_zero_in_ch", "via": ["solution"]}

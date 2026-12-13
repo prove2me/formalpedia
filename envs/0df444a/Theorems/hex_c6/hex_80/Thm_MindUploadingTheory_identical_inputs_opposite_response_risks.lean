@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_80.Thm_MindUploadingTheory_identical_inputs_opposite_response_risks
 -- name    : MindUploadingTheory.identical_inputs_opposite_response_risks
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:23:59.641995+00:00
 -- url     : https://prove2.me/theorems/c6801378-b3df-5763-8654-5d74b70940c3

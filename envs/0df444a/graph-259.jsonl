@@ -65708,7 +65708,7 @@
 {"parent": "GlobalTheory.ThetaIsoGood.pairPlace_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndicatorIntMMemSB", "via": ["statement"]}
 {"parent": "Mata2024.Bridges.switchBarrierAdaptedExistence", "child": "Mata2024_RegimeSwitching_Model", "via": ["solution", "statement"]}
 {"parent": "Mata2024.Bridges.switchBarrierAdaptedExistence", "child": "Kyprianou_Ch08_StorageSkorokhodCore", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Dependency50.P49.cbNorm_le_two_dilation", "child": "QAlgorithms_Papers_Independent_Dependency50_P49", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Dependency50.P49.cbNorm_le_two_dilation", "child": "QAlgorithms_Papers_Independent_Dependency50_P49", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LocFProdLevelStatement", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LocFProdLevelStatement", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LocalGroupsMatrixReadingStatement", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LocFProdLevelStatement", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_TopReadAt", "via": ["statement"]}

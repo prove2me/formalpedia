@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ef.Thm_MindUploadingTheory_memory_kernel_perturbation_bound
 -- name    : MindUploadingTheory.memory_kernel_perturbation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:02:37.106129+00:00
 -- url     : https://prove2.me/theorems/dbefea3d-6067-5c1b-a66d-1d3f510e7715

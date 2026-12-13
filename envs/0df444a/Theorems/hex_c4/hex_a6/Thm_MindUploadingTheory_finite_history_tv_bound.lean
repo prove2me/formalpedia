@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a6.Thm_MindUploadingTheory_finite_history_tv_bound
 -- name    : MindUploadingTheory.finite_history_tv_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T17:49:00.01384+00:00
 -- url     : https://prove2.me/theorems/c4a60092-0501-5f44-a533-d204541a9a84

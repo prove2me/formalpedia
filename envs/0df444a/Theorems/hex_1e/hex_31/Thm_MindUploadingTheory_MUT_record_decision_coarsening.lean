@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_31.Thm_MindUploadingTheory_MUT_record_decision_coarsening
 -- name    : MindUploadingTheory.MUT_record_decision_coarsening
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:41:55.405116+00:00
 -- url     : https://prove2.me/theorems/1e31b03c-67a7-53e3-a524-1b0f52bf2ef2

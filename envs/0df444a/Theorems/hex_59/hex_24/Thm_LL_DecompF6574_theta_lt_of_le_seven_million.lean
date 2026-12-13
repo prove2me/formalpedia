@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_24.Thm_LL_DecompF6574_theta_lt_of_le_seven_million
 -- name    : LL_DecompF6574.theta_lt_of_le_seven_million
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-12T20:55:16.408165+00:00
 -- url     : https://prove2.me/theorems/5924ff0b-7eba-598e-9635-ab083685b611

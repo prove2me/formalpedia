@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_af.Thm_MindUploadingTheory_mut23_exact_required_spatial_dimension
 -- name    : MindUploadingTheory.mut23_exact_required_spatial_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:31:28.629207+00:00
 -- url     : https://prove2.me/theorems/56af1fcd-ef7b-5752-8db3-c925574edf1f

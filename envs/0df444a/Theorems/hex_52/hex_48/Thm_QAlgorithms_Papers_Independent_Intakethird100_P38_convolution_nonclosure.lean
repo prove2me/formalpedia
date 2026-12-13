@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_48.Thm_QAlgorithms_Papers_Independent_Intakethird100_P38_convolution_nonclosure
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P38.convolution_nonclosure
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T08:29:44.719181+00:00
 -- url     : https://prove2.me/theorems/5248618d-829c-4354-a5b1-9eb8a0be5f00

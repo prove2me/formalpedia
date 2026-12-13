@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_52.Thm_ApproxPolySatCH_Main_manyOne_in_ch
 -- name    : ApproxPolySatCH.Main.manyOne_in_ch
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:20:59.611956+00:00
 -- url     : https://prove2.me/theorems/9c527ca2-3d24-4b78-a4c0-e934ebf90db5

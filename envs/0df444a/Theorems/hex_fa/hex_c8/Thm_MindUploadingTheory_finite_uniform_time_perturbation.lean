@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c8.Thm_MindUploadingTheory_finite_uniform_time_perturbation
 -- name    : MindUploadingTheory.finite_uniform_time_perturbation
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:08:06.907439+00:00
 -- url     : https://prove2.me/theorems/fac87b29-1896-5625-abaf-b8875b003529

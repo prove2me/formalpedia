@@ -2799,7 +2799,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P36.weight_robustness_convexMonotones", "child": "QAlgorithms_Papers_Independent_Intakethird100_P36", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P38.closable_iff_absolute_continuity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P38", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P38.convolution_module", "child": "QAlgorithms_Papers_Independent_Intakethird100_P38", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P38.convolution_nonclosure", "child": "QAlgorithms_Papers_Independent_Intakethird100_P38", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P38.convolution_nonclosure", "child": "QAlgorithms_Papers_Independent_Intakethird100_P38", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P38.dirac_comb_factorization", "child": "QAlgorithms_Papers_Independent_Intakethird100_P38", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P38.distribution_koopman_action", "child": "QAlgorithms_Papers_Independent_Intakethird100_P38", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P38.distributional_adjoint_product", "child": "QAlgorithms_Papers_Independent_Intakethird100_P38", "via": ["statement"]}

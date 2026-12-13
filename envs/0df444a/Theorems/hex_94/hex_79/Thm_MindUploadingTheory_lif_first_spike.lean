@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_79.Thm_MindUploadingTheory_lif_first_spike
 -- name    : MindUploadingTheory.lif_first_spike
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T17:50:48.85314+00:00
 -- url     : https://prove2.me/theorems/94793d53-a1e8-5926-b174-539163dc121c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_72.Thm_FalconerPath_arzela_ascoli_profiles
 -- name    : FalconerPath.arzela_ascoli_profiles
--- status  : Open
+-- status  : Proved
 -- author  : @dangnguyen
 -- created : 2026-11-03T20:20:33.905821+00:00
 -- url     : https://prove2.me/theorems/ef72e282-a9c6-4b9f-a96d-2fd63ce7d250

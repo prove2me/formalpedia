@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_3e.Thm_MindUploadingTheory_memory_energy_strict_descent
 -- name    : MindUploadingTheory.memory_energy_strict_descent
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:06:17.328103+00:00
 -- url     : https://prove2.me/theorems/9a3ef36f-4b42-5055-a89e-cbfeb23b9b37

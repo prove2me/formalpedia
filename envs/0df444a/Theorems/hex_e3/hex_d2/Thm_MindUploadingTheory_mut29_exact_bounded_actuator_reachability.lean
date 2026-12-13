@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d2.Thm_MindUploadingTheory_mut29_exact_bounded_actuator_reachability
 -- name    : MindUploadingTheory.mut29_exact_bounded_actuator_reachability
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:44:43.07203+00:00
 -- url     : https://prove2.me/theorems/e3d23419-4fcc-5813-93f3-e637a5518b81

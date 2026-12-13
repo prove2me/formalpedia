@@ -37259,9 +37259,9 @@
 {"parent": "AdvFTQC_Codes_PolyEvalProductCode", "child": "AdvFTQC_Codes_PolyEvaluation", "via": ["statement"]}
 {"parent": "AdvFTQC_Codes_PolyEvalProductCode", "child": "AdvFTQC_Codes_LinearCode", "via": ["statement"]}
 {"parent": "AdvFTQC_Codes_PolyEvalProductCode", "child": "AdvFTQC_Codes_CSSSubsystemCode", "via": ["statement"]}
-{"parent": "Helfgott.etaTwo_second_case_typeII_book", "child": "Helfgott_ArcCounting", "via": ["statement"]}
-{"parent": "Helfgott.etaTwo_second_case_typeII_book", "child": "Helfgott_MinorArcTypeSums", "via": ["statement"]}
-{"parent": "Helfgott.etaTwo_second_case_typeII_book", "child": "Helfgott_MinorTotalNumerics", "via": ["statement"]}
+{"parent": "Helfgott.etaTwo_second_case_typeII_book", "child": "Helfgott_ArcCounting", "via": ["solution", "statement"]}
+{"parent": "Helfgott.etaTwo_second_case_typeII_book", "child": "Helfgott_MinorArcTypeSums", "via": ["solution", "statement"]}
+{"parent": "Helfgott.etaTwo_second_case_typeII_book", "child": "Helfgott_MinorTotalNumerics", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.theorem_4_2_2_e", "child": "RamanujanLostNotebook_PartI_ch04_ch04ProductTrunc", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.theorem_4_2_2_e", "child": "RamanujanLostNotebook_PartI_ch04_ch04U", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.theorem_4_2_2_e", "child": "RamanujanLostNotebook_PartI_ch04_ch04B", "via": ["solution", "statement"]}

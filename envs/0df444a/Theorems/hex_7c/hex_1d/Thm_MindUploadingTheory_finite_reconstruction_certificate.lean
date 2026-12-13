@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_1d.Thm_MindUploadingTheory_finite_reconstruction_certificate
 -- name    : MindUploadingTheory.finite_reconstruction_certificate
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T17:49:14.620729+00:00
 -- url     : https://prove2.me/theorems/7c1d73fd-da77-5644-9e25-47572194c32a

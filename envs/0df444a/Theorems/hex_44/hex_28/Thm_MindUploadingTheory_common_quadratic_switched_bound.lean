@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_28.Thm_MindUploadingTheory_common_quadratic_switched_bound
 -- name    : MindUploadingTheory.common_quadratic_switched_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:14:11.345551+00:00
 -- url     : https://prove2.me/theorems/4428ade7-b1d7-54a3-b06d-2fd7c05fdcb2

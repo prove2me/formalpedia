@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_5b.Thm_MindUploadingTheory_binary_private_reconstruction_lower_bound
 -- name    : MindUploadingTheory.binary_private_reconstruction_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T17:56:53.570878+00:00
 -- url     : https://prove2.me/theorems/7e5b4433-5353-56cb-8bb0-26036391d5d3

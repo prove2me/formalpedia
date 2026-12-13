@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_cc.Thm_MindUploadingTheory_binary_private_reconstruction_region
 -- name    : MindUploadingTheory.binary_private_reconstruction_region
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T17:57:17.749812+00:00
 -- url     : https://prove2.me/theorems/cfccfac0-411b-57da-867f-9b1290e83390

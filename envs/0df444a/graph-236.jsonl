@@ -66129,7 +66129,7 @@
 {"parent": "BNSNoisyChannel.additivity", "child": "BNSNoisyChannel_Operations", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.vdil_decoRaw_mul", "child": "Formalism_LocalToGlobal_Columns_TiedValDil", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.vdil_decoRaw_mul", "child": "Formalism_LocalToGlobal_Columns_TiedVal", "via": ["solution", "statement"]}
-{"parent": "DiasRalphCVRepeater.concatenation_effective_transmission", "child": "DiasRalphCVRepeater_RepeaterModel", "via": ["statement"]}
+{"parent": "DiasRalphCVRepeater.concatenation_effective_transmission", "child": "DiasRalphCVRepeater_RepeaterModel", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2555", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVacuumEquationsTransferSchroedingerDatumStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVacuumEquationsTransferSchroedingerDatum", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVacuumEquationsTransferSchroedingerDatumStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["statement"]}
@@ -71935,7 +71935,7 @@
 {"parent": "GlobalTheory.ShFam.DatOf.coord_mulAt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSmulMemBase", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.DatOf.coord_mulAt", "child": "Formalism_LocalToGlobal_ProjectiveLattices_MulCMemSec", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3066", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "DiasRalphCVRepeater.success_probability_polynomial_scaling", "child": "DiasRalphCVRepeater_RepeaterModel", "via": ["statement"]}
+{"parent": "DiasRalphCVRepeater.success_probability_polynomial_scaling", "child": "DiasRalphCVRepeater_RepeaterModel", "via": ["solution", "statement"]}
 {"parent": "Prove2MeFiveSpeedSpectrum.exact_value_spectrum", "child": "Prove2MeFiveSpeedSpectrum", "via": ["statement"]}
 {"parent": "Prove2MeKauersKoutschan.alternate_order_thirteen", "child": "Prove2MeKauersKoutschan", "via": ["statement"]}
 {"parent": "GlobalTheory.T.twistPrimes_away_level_and_type_primes", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TwistPrimesAwayLevelAndTypePrimesStatement", "via": ["solution", "statement"]}
@@ -72019,7 +72019,7 @@
 {"parent": "PositivityTheory.Rg.Sw.Glob.thLin_of", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IntegrableStandardPairThetaWeilRange", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.thLin_of", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_SummableOfAbsTheta", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2682", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "DiasRalphCVRepeater.repeater_beats_bare_channel", "child": "DiasRalphCVRepeater_RepeaterModel", "via": ["statement"]}
+{"parent": "DiasRalphCVRepeater.repeater_beats_bare_channel", "child": "DiasRalphCVRepeater_RepeaterModel", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS6577", "child": "TCS500_C_Word", "via": ["statement"]}
 {"parent": "GlobalTheory.MiTop.linkTail_of_topReadAt", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_ExistsIntegralPendingObjectSymmetricFormsLevel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MiTop.linkTail_of_topReadAt", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}

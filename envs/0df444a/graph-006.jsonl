@@ -57237,8 +57237,8 @@
 {"parent": "DynamicAssortment.Separation.lemma1_frequency_concentration", "child": "DynamicAssortment_Separation_ChoiceModel", "via": ["statement"]}
 {"parent": "DynamicAssortment.Separation.lemma1_frequency_concentration", "child": "DynamicAssortment_Separation_History", "via": ["statement"]}
 {"parent": "DynamicAssortment.Separation.lemma1_frequency_concentration", "child": "DynamicAssortment_Separation_SeparationPolicy", "via": ["statement"]}
-{"parent": "DynamicAssortment.Separation.regret_le_sum_prob_nonoptimal", "child": "DynamicAssortment_Separation_ChoiceModel", "via": ["statement"]}
-{"parent": "DynamicAssortment.Separation.regret_le_sum_prob_nonoptimal", "child": "DynamicAssortment_Separation_History", "via": ["statement"]}
+{"parent": "DynamicAssortment.Separation.regret_le_sum_prob_nonoptimal", "child": "DynamicAssortment_Separation_ChoiceModel", "via": ["solution", "statement"]}
+{"parent": "DynamicAssortment.Separation.regret_le_sum_prob_nonoptimal", "child": "DynamicAssortment_Separation_History", "via": ["solution", "statement"]}
 {"parent": "DynamicAssortment.Separation.separation_policy_regret_bound", "child": "DynamicAssortment.Separation.choice_probabilities_sum_to_one", "via": ["solution"]}
 {"parent": "DynamicAssortment.Separation.separation_policy_regret_bound", "child": "DynamicAssortment.Separation.regret_le_sum_prob_nonoptimal", "via": ["solution"]}
 {"parent": "DynamicAssortment.Separation.separation_policy_regret_bound", "child": "DynamicAssortment.Separation.step3_prob_nonoptimal_offer", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f1.Thm_MindUploadingTheory_mut22_complete_behavioral_classification
 -- name    : MindUploadingTheory.mut22_complete_behavioral_classification
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:26:37.673867+00:00
 -- url     : https://prove2.me/theorems/d5f11d3d-28d9-58d3-b948-3fb934b3bcfd

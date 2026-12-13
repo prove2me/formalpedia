@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_5e.Thm_MindUploadingTheory_binary_private_reconstruction_attained
 -- name    : MindUploadingTheory.binary_private_reconstruction_attained
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T17:57:04.499265+00:00
 -- url     : https://prove2.me/theorems/f35eb018-14fb-5550-b786-97b9d5c080cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_8d.Thm_DynamicAssortment_Separation_regret_le_sum_prob_nonoptimal
 -- name    : DynamicAssortment.Separation.regret_le_sum_prob_nonoptimal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T10:24:47.495545+00:00
 -- url     : https://prove2.me/theorems/a38dc989-d505-49a8-8a65-ff12e4973a2c

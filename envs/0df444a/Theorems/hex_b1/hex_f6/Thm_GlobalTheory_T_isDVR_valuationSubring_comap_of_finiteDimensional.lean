@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f6.Thm_GlobalTheory_T_isDVR_valuationSubring_comap_of_finiteDimensional
 -- name    : GlobalTheory.T.isDVR_valuationSubring_comap_of_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:09:09.566417+00:00
 -- url     : https://prove2.me/theorems/b1f66ad3-ad64-5449-b07d-fd04de56a0e3

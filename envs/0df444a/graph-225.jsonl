@@ -42412,7 +42412,7 @@
 {"parent": "GlobalTheory.Unf.Inhab.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeisOApplyZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unf.Inhab.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DefiniteUnitaryCocompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unf.Inhab.exists_chain", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUnitOfCocompact", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Chain.Frames.continuous_emb", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ExistsGLSubmatrix", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Chain.Frames.continuous_emb", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCharOfTrace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Chain.Frames.continuous_emb", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdelicUnitaryUnimodularExistsFundamentalDomain", "via": ["solution", "statement"]}
@@ -72777,7 +72777,7 @@
 {"parent": "GlobalTheory.T.invariant_integral_in_stages_alt", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.invariant_integral_in_stages_alt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_InvariantIntegralInStages", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.invariant_integral_in_stages_alt", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp13", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp13", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SchwartzPure.isOpen_periods", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_SchwartzBruhatMixedFamilies", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SchwartzPure.isOpen_periods", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_HeckeFormNSOfHeckeForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SchwartzPure.isOpen_periods", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LatHatOpenAndContinuous", "via": ["solution", "statement"]}

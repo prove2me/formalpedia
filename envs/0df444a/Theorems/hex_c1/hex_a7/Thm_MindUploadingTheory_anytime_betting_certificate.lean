@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a7.Thm_MindUploadingTheory_anytime_betting_certificate
 -- name    : MindUploadingTheory.anytime_betting_certificate
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:11:10.805767+00:00
 -- url     : https://prove2.me/theorems/c1a71b3b-77f6-58a6-af8b-85cfba9217f1

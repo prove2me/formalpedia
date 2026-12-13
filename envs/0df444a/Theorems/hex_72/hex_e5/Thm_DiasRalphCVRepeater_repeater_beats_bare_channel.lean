@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e5.Thm_DiasRalphCVRepeater_repeater_beats_bare_channel
 -- name    : DiasRalphCVRepeater.repeater_beats_bare_channel
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:24.615665+00:00
 -- url     : https://prove2.me/theorems/72e51d62-0921-5c82-ba39-73afad0664dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_be.Thm_MindUploadingTheory_mut29_viability_and_reachability_preserved
 -- name    : MindUploadingTheory.mut29_viability_and_reachability_preserved
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:44:35.3704+00:00
 -- url     : https://prove2.me/theorems/e0be6ce0-03ac-5018-9324-64c1a972c7d3

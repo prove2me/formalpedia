@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_91.Thm_QAlgorithms_Papers_Independent_Dependency50_P49_cbNorm_le_two_dilation
 -- name    : QAlgorithms.Papers.Independent.Dependency50.P49.cbNorm_le_two_dilation
--- status  : Open
+-- status  : Proved
 -- author  : @Max Petersen
 -- created : 2026-12-10T17:31:58.815381+00:00
 -- url     : https://prove2.me/theorems/3d919c5d-88d1-5f45-9405-b0b21b29a184

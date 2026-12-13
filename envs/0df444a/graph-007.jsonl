@@ -61180,7 +61180,7 @@
 {"parent": "FakeUserRanking_FORC_Supplement_Gamma", "child": "FakeUserRanking_FORC_Model", "via": ["statement"]}
 {"parent": "FakeUserRanking_FORC_Supplement_Gamma", "child": "FakeUserRanking_FORC_Supplement_FAR", "via": ["statement"]}
 {"parent": "FakeUserRanking_FORC_Supplement_UCB", "child": "FakeUserRanking_FORC_Model", "via": ["statement"]}
-{"parent": "FalconerPath.arzela_ascoli_profiles", "child": "FalconerPath_defs", "via": ["statement"]}
+{"parent": "FalconerPath.arzela_ascoli_profiles", "child": "FalconerPath_defs", "via": ["solution", "statement"]}
 {"parent": "FalconerPath.bad_direction_grid_incidence", "child": "FalconerPath_defs", "via": ["statement"]}
 {"parent": "FalconerPath.classical_distance_threshold", "child": "FalconerPath_defs", "via": ["statement"]}
 {"parent": "FalconerPath.coarse_exclusion_heavy_plates", "child": "FalconerPath_defs", "via": ["statement"]}

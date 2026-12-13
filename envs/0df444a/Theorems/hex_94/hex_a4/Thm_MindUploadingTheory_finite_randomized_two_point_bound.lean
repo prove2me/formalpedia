@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a4.Thm_MindUploadingTheory_finite_randomized_two_point_bound
 -- name    : MindUploadingTheory.finite_randomized_two_point_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T17:49:06.4018+00:00
 -- url     : https://prove2.me/theorems/94a46034-c99d-5c65-ac03-f7f1abcf7c2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d9.Thm_MindUploadingTheory_noisy_random_access_storage_bound
 -- name    : MindUploadingTheory.noisy_random_access_storage_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:01:01.733028+00:00
 -- url     : https://prove2.me/theorems/5cd9b48f-9f80-59a5-bd10-ff4cece80b16

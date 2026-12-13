@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e6.Thm_MindUploadingTheory_finite_contracting_stationary_law
 -- name    : MindUploadingTheory.finite_contracting_stationary_law
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:07:57.058844+00:00
 -- url     : https://prove2.me/theorems/59e6a79a-aa5c-5f7a-9c0b-35cad4362190

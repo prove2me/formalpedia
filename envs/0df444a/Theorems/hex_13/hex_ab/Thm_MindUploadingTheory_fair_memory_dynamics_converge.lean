@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ab.Thm_MindUploadingTheory_fair_memory_dynamics_converge
 -- name    : MindUploadingTheory.fair_memory_dynamics_converge
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:06:27.721625+00:00
 -- url     : https://prove2.me/theorems/13abcce7-7617-539c-9ccd-bee5b0c88e09

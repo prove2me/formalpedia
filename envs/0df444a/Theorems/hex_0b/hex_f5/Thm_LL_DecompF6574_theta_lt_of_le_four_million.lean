@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f5.Thm_LL_DecompF6574_theta_lt_of_le_four_million
 -- name    : LL_DecompF6574.theta_lt_of_le_four_million
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-12T20:53:31.798009+00:00
 -- url     : https://prove2.me/theorems/0bf5c7a3-d011-5ce3-9cd5-bde4847ffd1d

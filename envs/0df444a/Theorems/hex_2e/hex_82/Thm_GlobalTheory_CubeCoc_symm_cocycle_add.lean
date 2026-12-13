@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_82.Thm_GlobalTheory_CubeCoc_symm_cocycle_add
 -- name    : GlobalTheory.CubeCoc.symm_cocycle_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:51:52.444924+00:00
 -- url     : https://prove2.me/theorems/2e8266a2-8049-5ad9-a0d7-4bce98ef1056

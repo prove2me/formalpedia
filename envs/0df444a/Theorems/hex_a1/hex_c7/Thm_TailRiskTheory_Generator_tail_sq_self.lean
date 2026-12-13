@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c7.Thm_TailRiskTheory_Generator_tail_sq_self
 -- name    : TailRiskTheory.Generator.tail_sq_self
--- status  : Open
+-- status  : Disproved
 -- author  : @opfromthestart
 -- created : 2026-12-13T04:34:48.707246+00:00
 -- url     : https://prove2.me/theorems/a1c7829b-e48b-5753-87df-c12d8234ad8e

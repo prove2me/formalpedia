@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_55.Thm_MindUploadingTheory_finite_shift_risk_attained_duality
 -- name    : MindUploadingTheory.finite_shift_risk_attained_duality
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:24:08.540805+00:00
 -- url     : https://prove2.me/theorems/4a5575b2-f59e-58d1-9371-3b2cc3c5b348
