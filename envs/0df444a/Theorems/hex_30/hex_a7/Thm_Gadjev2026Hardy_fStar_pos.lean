@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a7.Thm_Gadjev2026Hardy_fStar_pos
 -- name    : Gadjev2026Hardy.fStar_pos
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:03:45.036247+00:00
 -- url     : https://prove2.me/theorems/30a7a0ed-5f2d-55a0-a664-688c81c6b9c6

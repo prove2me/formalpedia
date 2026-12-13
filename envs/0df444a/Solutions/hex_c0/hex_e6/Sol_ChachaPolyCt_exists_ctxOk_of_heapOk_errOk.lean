@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ChachaPolyCt.exists_ctxOk_of_heapOk_errOk
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-13T17:36:40.666727+00:00
 -- url     : https://prove2.me/submissions/3c78a78d-d979-4c09-9f14-38365c857ed4
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Data.List.Basic
 import Mathlib.Order.Basic

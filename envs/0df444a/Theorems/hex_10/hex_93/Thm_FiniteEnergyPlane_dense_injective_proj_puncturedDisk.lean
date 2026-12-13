@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_93.Thm_FiniteEnergyPlane_dense_injective_proj_puncturedDisk
 -- name    : FiniteEnergyPlane.dense_injective_proj_puncturedDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-12T18:05:12.327284+00:00
 -- url     : https://prove2.me/theorems/1093deae-7c91-5178-9aef-16c7f3c79de8

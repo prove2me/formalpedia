@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_fb.Thm_QNonlinSingle_lemma_S21
 -- name    : QNonlinSingle.lemma_S21
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:36:25.473117+00:00
 -- url     : https://prove2.me/theorems/bbfb8323-a73e-5d68-851c-da535229ee5c

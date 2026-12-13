@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_cb.Thm_PauliPureTomo_corollary_23
 -- name    : PauliPureTomo.corollary_23
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:08:05.207379+00:00
 -- url     : https://prove2.me/theorems/17cb5db3-282a-5541-9672-bf46798e3263

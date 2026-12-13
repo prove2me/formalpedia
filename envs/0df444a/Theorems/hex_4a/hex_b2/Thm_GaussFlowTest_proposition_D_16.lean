@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b2.Thm_GaussFlowTest_proposition_D_16
 -- name    : GaussFlowTest.proposition_D_16
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:27:15.114002+00:00
 -- url     : https://prove2.me/theorems/4ab28228-64c3-5755-aae0-93c7fdae35b8

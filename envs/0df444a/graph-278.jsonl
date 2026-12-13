@@ -97376,7 +97376,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3300", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1390", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3861", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.dense_injective_proj_puncturedDisk", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.dense_injective_proj_puncturedDisk", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3713", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3558", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3981", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -97461,7 +97461,7 @@
 {"parent": "Airr_9S1RQJ.SchurGramHouseholderPEnergy.thm3_householder_O4_refutes_13_10", "child": "SchurGramHouseholderPEnergy_9S1RQJ", "via": ["solution", "statement"]}
 {"parent": "MOAIProbabilityMatroidProphetPivotsEncoding", "child": "MOAIProbabilityMatroidProphetPivotsInterleavings", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3764", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s79", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s79", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "VSPSqrt.lemma_5_1", "child": "VSPSqrt_Gaussian", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3957", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_k0040", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -97922,7 +97922,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3883", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "OV99.sq_nonneg", "child": "OV99MajoranaBlochSICMUBFock_98Y83V", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3671", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s74", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s74", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Airr_9TG82R.RegularSemilatticeDesignsT2LPComplete.evalPoly_fallFact", "child": "RegularSemilatticeDesignsT2LPComplete_9TG82R", "via": ["solution", "statement"]}
 {"parent": "Airr_8QKBGF.SchurGramHouseholderPEnergy.thm3_householder_O6_refutes_31_20", "child": "SchurGramHouseholderPEnergy_8QKBGF", "via": ["solution", "statement"]}
 {"parent": "MindUploadingTheory.maximal_policy_preserves_learning_histories", "child": "MUT_MaximalFaithfulUpdates", "via": ["solution", "statement"]}
@@ -97990,7 +97990,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3514", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1357", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3727", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s73", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s73", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3780", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3189", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "MindUploadingTheory.bounded_betting_supermartingale", "child": "MUT_SequentialCertificates", "via": ["solution", "statement"]}
@@ -98067,7 +98067,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3877", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "OptHT.comb_ht_xa", "child": "OblivHT2", "via": ["solution", "statement"]}
 {"parent": "OptHT.comb_ht_xa", "child": "OblivHTXA", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s76", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s76", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "VSPSqrt.lemma_2_2", "child": "VSPSqrt_Component", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s29", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3718", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -98264,7 +98264,7 @@
 {"parent": "P06RupLiftTheorem", "child": "P06RupLift", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1366", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3417", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s75", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s75", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3381", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_k0015", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3410", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -98562,7 +98562,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3792", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3958", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "IsingPottsLadderV4.listSum_append", "child": "IsingPottsLadderV4_80HRKH", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s78", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s78", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "MOAIProbabilityMatroidProphetGreedyOptimal", "child": "MOAIProbabilityMatroidProphetCandidates", "via": ["statement"]}
 {"parent": "MOAIProbabilityMatroidProphetGreedyOptimal", "child": "MOAIProbabilityMatroidProphetDensityBasic", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_k0054", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -98578,7 +98578,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1323", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "DegenerateFlexibleColoring.T18_min_cut_monotone_in_k", "child": "DegenerateFlexibleColoringCert_90NT7R", "via": ["solution", "statement"]}
 {"parent": "AbelianRamsey.Ur_odd_r_parity_witness", "child": "AbelianRamseyCore_9RGA7E", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s80", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s80", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3697", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11_s25", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1327", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -98719,10 +98719,10 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3858", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3920", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx_Main_NativeGoodPreparedPatchRowCount", "child": "DynApproxIdx_Main_NativeGoodPreparedPatchScheduleBounds", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.graphDbarOp_contDiffOn_puncturedDisk", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.graphDbarOp_contDiffOn_puncturedDisk", "child": "FiniteEnergyPlane_ExpC1Close", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.graphDbarOp_contDiffOn_puncturedDisk", "child": "FredholmBanach_Setting", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.graphDbarOp_contDiffOn_puncturedDisk", "child": "FiniteEnergyPlane_GraphChart", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.graphDbarOp_contDiffOn_puncturedDisk", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
+{"parent": "FiniteEnergyPlane.graphDbarOp_contDiffOn_puncturedDisk", "child": "FiniteEnergyPlane_ExpC1Close", "via": ["solution", "statement"]}
+{"parent": "FiniteEnergyPlane.graphDbarOp_contDiffOn_puncturedDisk", "child": "FredholmBanach_Setting", "via": ["solution", "statement"]}
+{"parent": "FiniteEnergyPlane.graphDbarOp_contDiffOn_puncturedDisk", "child": "FiniteEnergyPlane_GraphChart", "via": ["solution", "statement"]}
 {"parent": "MOAIProbabilityMatroidProphetBaseline", "child": "MOAIProbabilityMatroidProphetLayerRank", "via": ["statement"]}
 {"parent": "MOAIProbabilityMatroidProphetBaseline", "child": "MOAIProbabilityMatroidProphetDensityBirth", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_k0018", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -98845,9 +98845,9 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3314", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1421", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp10_k0006", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.isExpC1Close_ends_of_close_puncturedDisk", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.isExpC1Close_ends_of_close_puncturedDisk", "child": "FiniteEnergyPlane_ExpC1Close", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.isExpC1Close_ends_of_close_puncturedDisk", "child": "FredholmBanach_Setting", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.isExpC1Close_ends_of_close_puncturedDisk", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
+{"parent": "FiniteEnergyPlane.isExpC1Close_ends_of_close_puncturedDisk", "child": "FiniteEnergyPlane_ExpC1Close", "via": ["solution", "statement"]}
+{"parent": "FiniteEnergyPlane.isExpC1Close_ends_of_close_puncturedDisk", "child": "FredholmBanach_Setting", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3921", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3625", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "QuadraturePeanoGrussEuler.prod_nonneg_pow", "child": "QuadraturePeanoGrussEuler_9Z99G8", "via": ["solution", "statement"]}
@@ -99058,7 +99058,7 @@
 {"parent": "ExtremalPolynomialGeometry.chebU0_rec", "child": "ExtremalPolynomialGeometry_8ATAFT", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3257", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3924", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s69", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s69", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "TreeCoverHarmonicSharp.optimal_constant_and_compression", "child": "TreeCoverHarmonicSharp_8QCSM9", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3578", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_k0064", "child": "GoldbachSieve", "via": ["solution", "statement"]}

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ChachaPolyCt.glueOpenOk_of_heapOk_errOk
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-13T17:36:26.943511+00:00
 -- url     : https://prove2.me/submissions/d56a80fc-2b04-472b-865c-28c9dce04b83
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_f9.hex_17.Def_ChachaPolyCt_Glue
 import Definitions.hex_84.hex_87.Def_ChachaPolyCt_Leaf

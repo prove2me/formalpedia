@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ad.Thm_BeyondKappaQLS_corollary_4
 -- name    : BeyondKappaQLS.corollary_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:10.736807+00:00
 -- url     : https://prove2.me/theorems/a2ad734f-3f61-5a8a-a550-4f5d37a0a9ca

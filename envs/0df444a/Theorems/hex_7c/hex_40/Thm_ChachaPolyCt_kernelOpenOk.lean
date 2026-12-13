@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_40.Thm_ChachaPolyCt_kernelOpenOk
 -- name    : ChachaPolyCt.kernelOpenOk
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T15:33:43.193125+00:00
 -- url     : https://prove2.me/theorems/7c40ecde-125c-5bc6-8a4d-9c9e946be099

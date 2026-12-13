@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d3.Thm_PauliPureTomo_lemma_19
 -- name    : PauliPureTomo.lemma_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:08:05.215486+00:00
 -- url     : https://prove2.me/theorems/9bd3aab2-8341-5716-9c57-875060254018

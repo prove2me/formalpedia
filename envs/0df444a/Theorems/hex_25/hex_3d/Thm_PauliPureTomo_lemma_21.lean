@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_3d.Thm_PauliPureTomo_lemma_21
 -- name    : PauliPureTomo.lemma_21
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:08:25.809489+00:00
 -- url     : https://prove2.me/theorems/253d53fe-3409-5e7d-825d-5939c7e86e31

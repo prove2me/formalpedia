@@ -77127,7 +77127,7 @@
 {"parent": "SampMinEnt.lemma_6_6", "child": "SampMinEnt_Entropy", "via": ["statement"]}
 {"parent": "SampMinEnt.lemma_6_6", "child": "SampMinEnt_Operators", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3796", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "PauliPureTomo.lemma_21", "child": "PauliPureTomo_levelOf", "via": ["statement"]}
+{"parent": "PauliPureTomo.lemma_21", "child": "PauliPureTomo_levelOf", "via": ["solution", "statement"]}
 {"parent": "Section5Verified_HermitePortableTrace", "child": "Section5Verified_HermiteArithmetic", "via": ["statement"]}
 {"parent": "Section5Verified_HermitePortableTrace", "child": "Section5Verified_HermiteFixedPointProfile", "via": ["statement"]}
 {"parent": "QMAQCMASpecForr.claim_11_1", "child": "QMAQCMASpecForr_Boson", "via": ["statement"]}
@@ -77584,7 +77584,7 @@
 {"parent": "QReadingCap.proposition_4", "child": "WildeQIT_EntManip_IsLOCC", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3981", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ModiDiscord.classical_corr_pos", "child": "ModiDiscord_Discord", "via": ["statement"]}
-{"parent": "PauliPureTomo.corollary_23", "child": "PauliPureTomo_levelOf", "via": ["statement"]}
+{"parent": "PauliPureTomo.corollary_23", "child": "PauliPureTomo_levelOf", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3844", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4324", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Common_PureShimura_Optimal", "child": "Common_PureShimura_defect", "via": ["statement"]}
@@ -78345,7 +78345,7 @@
 {"parent": "EPRPhase.claim_2", "child": "ContinuumCoulombHardness", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4195", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "DecCosetMoE.corollary_4", "child": "DecCosetMoE_CP", "via": ["statement"]}
-{"parent": "GaussFlowTest.proposition_D_16", "child": "GaussFlowTest_Testers", "via": ["statement"]}
+{"parent": "GaussFlowTest.proposition_D_16", "child": "GaussFlowTest_Testers", "via": ["solution", "statement"]}
 {"parent": "SerreUniformityQuestion_GaloisImages_ContainsSpecialLinear_v2", "child": "SerreUniformityQuestion_GaloisImages_arithmeticAction_v2", "via": ["statement"]}
 {"parent": "BPQMLDPC.theorem_30", "child": "QaryBPQM_Measures", "via": ["statement"]}
 {"parent": "BPQMLDPC.theorem_30", "child": "BPQMLDPC_Trees", "via": ["statement"]}
@@ -79104,7 +79104,7 @@
 {"parent": "DCPSim.proposition_B_1", "child": "DCPSim_PhasePoly", "via": ["statement"]}
 {"parent": "DCPSim.proposition_B_1", "child": "DCPSim_Basic", "via": ["statement"]}
 {"parent": "DCPSim.proposition_B_1", "child": "DCPSim_State3PP", "via": ["statement"]}
-{"parent": "PauliPureTomo.lemma_20", "child": "PauliPureTomo_levelOf", "via": ["statement"]}
+{"parent": "PauliPureTomo.lemma_20", "child": "PauliPureTomo_levelOf", "via": ["solution", "statement"]}
 {"parent": "MayersUSQC.lemma_7", "child": "MayersUSQC_Modified", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4200", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ApproxHolevo.lemma_A_1", "child": "ApproxHolevo_Covariance", "via": ["statement"]}
@@ -79202,7 +79202,7 @@
 {"parent": "SharpMordellConjecture_Arithmetic_SmoothCurve_PointedHeight", "child": "SharpMordellConjecture_Arithmetic_SmoothCurve_PointedFamily_HeightAt", "via": ["statement"]}
 {"parent": "SharpMordellConjecture_Arithmetic_SmoothCurve_PointedHeight", "child": "SharpMordellConjecture_Arithmetic_SmoothCurve_IsAmple", "via": ["statement"]}
 {"parent": "LocalInfoDeficit_PseudoClassical", "child": "LocalInfoDeficit_CLOCC", "via": ["statement"]}
-{"parent": "PauliPureTomo.lemma_22", "child": "PauliPureTomo_levelOf", "via": ["statement"]}
+{"parent": "PauliPureTomo.lemma_22", "child": "PauliPureTomo_levelOf", "via": ["solution", "statement"]}
 {"parent": "SymBreakQGT.lemma_H_3", "child": "SymBreakQGT_Basic", "via": ["statement"]}
 {"parent": "FebitNonlocal.lemma_F_1", "child": "FebitNonlocal_Basic", "via": ["statement"]}
 {"parent": "FebitNonlocal.lemma_F_1", "child": "FebitNonlocal_SelfTest", "via": ["statement"]}
@@ -79940,7 +79940,7 @@
 {"parent": "MatDiffQ.lemma_20", "child": "MatDiffQ_TimeDep", "via": ["statement"]}
 {"parent": "MatDiffQ.lemma_20", "child": "MatDiffQ_Basic", "via": ["statement"]}
 {"parent": "MatDiffQ.lemma_20", "child": "MatDiffQ_Circuit", "via": ["statement"]}
-{"parent": "GaussFlowTest.proposition_C_1", "child": "GaussFlowTest_Testers", "via": ["statement"]}
+{"parent": "GaussFlowTest.proposition_C_1", "child": "GaussFlowTest_Testers", "via": ["solution", "statement"]}
 {"parent": "HodgeComputer.DiagonalPermutation.HexD6HevSliceD2", "child": "HodgeComputerDiagonalPermutationHexGridDefs", "via": ["solution", "statement"]}
 {"parent": "HodgeComputer.DiagonalPermutation.HexD6HevSliceD2", "child": "HodgeComputerFormal_PolyEncoding", "via": ["solution", "statement"]}
 {"parent": "GaussFlowTest.theorem_II_2", "child": "GaussFlowTest_Testers", "via": ["statement"]}
@@ -81122,7 +81122,7 @@
 {"parent": "EPRPhase.lemma_7", "child": "EPRPhase_Simulation", "via": ["statement"]}
 {"parent": "EPRPhase.lemma_7", "child": "EPRPhase_SPlus", "via": ["statement"]}
 {"parent": "EPRPhase.lemma_7", "child": "EPRPhase_Complexity", "via": ["statement"]}
-{"parent": "PauliPureTomo.lemma_4", "child": "PauliPureTomo_condState", "via": ["statement"]}
+{"parent": "PauliPureTomo.lemma_4", "child": "PauliPureTomo_condState", "via": ["solution", "statement"]}
 {"parent": "ClassGroupsAndFields.statement", "child": "ClassGroupsAndFields_Statement", "via": ["statement"]}
 {"parent": "LoeffenRenaud2010.Bridges.actual_generator_subtract_affine", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "RenyiNonaddAllP.corollary_IV_2", "child": "RenyiNonaddAllP_Antisym", "via": ["statement"]}
@@ -82036,7 +82036,7 @@
 {"parent": "DCPSim_Stab", "child": "DCPSim_Groups", "via": ["statement"]}
 {"parent": "DCPSim_Stab", "child": "DCPSim_Basic", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4079", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "PauliPureTomo.lemma_19", "child": "PauliPureTomo_levelOf", "via": ["statement"]}
+{"parent": "PauliPureTomo.lemma_19", "child": "PauliPureTomo_levelOf", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3983", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "WitnessExpansion.theorem_10", "child": "WitnessExpansion_Entanglement", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3868", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -84640,7 +84640,7 @@
 {"parent": "AHU_NPComplete_SpaceConstructible", "child": "AHU_NPComplete_NDTM", "via": ["statement"]}
 {"parent": "MittenQLDPC.proposition_5", "child": "MittenQLDPC_TannerThickness", "via": ["statement"]}
 {"parent": "MittenQLDPC.proposition_5", "child": "ZSZLPCodes_BinaryCodes", "via": ["statement"]}
-{"parent": "GaussFlowTest.lemma_D_11", "child": "GaussFlowTest_Basic", "via": ["statement"]}
+{"parent": "GaussFlowTest.lemma_D_11", "child": "GaussFlowTest_Basic", "via": ["solution", "statement"]}
 {"parent": "SerreUniformityQuestion_Statement_v2", "child": "SerreUniformityQuestion_LargeImageAbove_v2", "via": ["statement"]}
 {"parent": "SerreUniformityQuestion_Statement_v2", "child": "SerreUniformityQuestion_SerreUniformity_v2", "via": ["statement"]}
 {"parent": "SerreUniformityQuestion_Statement_v2", "child": "SerreUniformityQuestion_SerreUniformityRatAbove_v2", "via": ["statement"]}

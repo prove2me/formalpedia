@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_2b.Thm_Q791_SealC_seal_c_chacha_q806s
 -- name    : Q791.SealC.seal_c_chacha_q806s
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T17:36:03.261991+00:00
 -- url     : https://prove2.me/theorems/b22bf92d-6446-5ad7-b299-531a4df309ae

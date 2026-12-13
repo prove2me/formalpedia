@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b0.Thm_ChachaPolyCt_chachaOk
 -- name    : ChachaPolyCt.chachaOk
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T15:34:45.749433+00:00
 -- url     : https://prove2.me/theorems/67b0f83b-ab85-5389-b61a-dee943d4150d

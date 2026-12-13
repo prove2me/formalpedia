@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_7d.Thm_PauliPureTomo_lemma_22
 -- name    : PauliPureTomo.lemma_22
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:08:20.573317+00:00
 -- url     : https://prove2.me/theorems/0e7d79d4-4d39-5ab0-a8d0-62dcf20c5295

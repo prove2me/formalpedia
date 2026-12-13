@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Q791.GOpenAsm1.static_asm1_q806s
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-13T17:35:36.083067+00:00
 -- url     : https://prove2.me/submissions/f878052f-e200-4723-b2e6-ab27b1093d79
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_f9.hex_17.Def_ChachaPolyCt_Glue
 import Definitions.hex_84.hex_87.Def_ChachaPolyCt_Leaf

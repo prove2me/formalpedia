@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_f3.Thm_GaussFlowTest_lemma_D_11
 -- name    : GaussFlowTest.lemma_D_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:26:49.11642+00:00
 -- url     : https://prove2.me/theorems/dcf35bad-c410-5c36-b372-28a6a3dc2329

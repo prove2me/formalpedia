@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b0.Thm_Q791_GSealC_gseal_cN_q806s
 -- name    : Q791.GSealC.gseal_cN_q806s
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T17:35:19.276435+00:00
 -- url     : https://prove2.me/theorems/ddb0b6ac-ed92-5878-9860-558ccf1552a5

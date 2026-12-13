@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_94.Thm_LongShortSI_proposition_3
 -- name    : LongShortSI.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T04:26:54.690982+00:00
 -- url     : https://prove2.me/theorems/f7945c1c-b535-4ec4-977e-b63cffa6042d

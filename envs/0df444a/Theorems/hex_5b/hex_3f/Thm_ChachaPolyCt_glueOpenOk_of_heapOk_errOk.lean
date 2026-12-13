@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3f.Thm_ChachaPolyCt_glueOpenOk_of_heapOk_errOk
 -- name    : ChachaPolyCt.glueOpenOk_of_heapOk_errOk
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T15:36:21.997418+00:00
 -- url     : https://prove2.me/theorems/5b3fcfbc-30df-5610-9e1a-a4577fbf78de

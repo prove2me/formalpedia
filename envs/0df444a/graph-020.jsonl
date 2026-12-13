@@ -26635,26 +26635,26 @@
 {"parent": "LongGapsBetweenPrimes.zeroCoverPrimes_subset", "child": "LongGapsBetweenPrimes", "via": ["solution", "statement"]}
 {"parent": "LongGapsBetweenPrimes.zeroSurvivors_prime_or_smooth", "child": "LongGapsBetweenPrimes", "via": ["solution", "statement"]}
 {"parent": "LongGapsBetweenPrimes.zeroSurvivors_prime_or_smooth", "child": "LongGapsBetweenPrimes.prime_or_smooth_of_survives", "via": ["solution"]}
-{"parent": "LongShortSI.hhat_threshold", "child": "LongShortSI_ClosedForms", "via": ["statement"]}
-{"parent": "LongShortSI.hhat_threshold", "child": "LongShortSI_Model", "via": ["statement"]}
+{"parent": "LongShortSI.hhat_threshold", "child": "LongShortSI_ClosedForms", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.hhat_threshold", "child": "LongShortSI_Model", "via": ["solution", "statement"]}
 {"parent": "LongShortSI.lemma_EC_1", "child": "LongShortSI_ClosedForms", "via": ["solution", "statement"]}
 {"parent": "LongShortSI.lemma_EC_1", "child": "LongShortSI_Model", "via": ["solution", "statement"]}
-{"parent": "LongShortSI.lemma_EC_2", "child": "LongShortSI_ClosedForms", "via": ["statement"]}
-{"parent": "LongShortSI.lemma_EC_2", "child": "LongShortSI_Model", "via": ["statement"]}
-{"parent": "LongShortSI.lemma_EC_3", "child": "LongShortSI_ClosedForms", "via": ["statement"]}
-{"parent": "LongShortSI.lemma_EC_3", "child": "LongShortSI_Model", "via": ["statement"]}
-{"parent": "LongShortSI.ll_equilibrium", "child": "LongShortSI_ClosedForms", "via": ["statement"]}
-{"parent": "LongShortSI.ll_equilibrium", "child": "LongShortSI_Model", "via": ["statement"]}
-{"parent": "LongShortSI.proposition_1_i", "child": "LongShortSI_ClosedForms", "via": ["statement"]}
-{"parent": "LongShortSI.proposition_1_i", "child": "LongShortSI_Model", "via": ["statement"]}
-{"parent": "LongShortSI.proposition_1_ii", "child": "LongShortSI_ClosedForms", "via": ["statement"]}
-{"parent": "LongShortSI.proposition_1_ii", "child": "LongShortSI_Model", "via": ["statement"]}
-{"parent": "LongShortSI.proposition_3", "child": "LongShortSI_ClosedForms", "via": ["statement"]}
-{"parent": "LongShortSI.proposition_3", "child": "LongShortSI_Model", "via": ["statement"]}
-{"parent": "LongShortSI.reseller_large_d", "child": "LongShortSI_ClosedForms", "via": ["statement"]}
-{"parent": "LongShortSI.reseller_large_d", "child": "LongShortSI_Model", "via": ["statement"]}
-{"parent": "LongShortSI.ssi_threshold", "child": "LongShortSI_ClosedForms", "via": ["statement"]}
-{"parent": "LongShortSI.ssi_threshold", "child": "LongShortSI_Model", "via": ["statement"]}
+{"parent": "LongShortSI.lemma_EC_2", "child": "LongShortSI_ClosedForms", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.lemma_EC_2", "child": "LongShortSI_Model", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.lemma_EC_3", "child": "LongShortSI_ClosedForms", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.lemma_EC_3", "child": "LongShortSI_Model", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.ll_equilibrium", "child": "LongShortSI_ClosedForms", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.ll_equilibrium", "child": "LongShortSI_Model", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.proposition_1_i", "child": "LongShortSI_ClosedForms", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.proposition_1_i", "child": "LongShortSI_Model", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.proposition_1_ii", "child": "LongShortSI_ClosedForms", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.proposition_1_ii", "child": "LongShortSI_Model", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.proposition_3", "child": "LongShortSI_ClosedForms", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.proposition_3", "child": "LongShortSI_Model", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.reseller_large_d", "child": "LongShortSI_ClosedForms", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.reseller_large_d", "child": "LongShortSI_Model", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.ssi_threshold", "child": "LongShortSI_ClosedForms", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.ssi_threshold", "child": "LongShortSI_Model", "via": ["solution", "statement"]}
 {"parent": "LongShortSI_ClosedForms", "child": "LongShortSI_Model", "via": ["statement"]}
 {"parent": "LongShortSI_Model", "child": "CompetingChains_Cournot_TwoPlayerGame", "via": ["statement"]}
 {"parent": "LoockCVQEC.RepCode.delta_limit", "child": "LoockCVQEC_RepCode_Protocol", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_2e.Thm_GaussFlowTest_proposition_C_1
 -- name    : GaussFlowTest.proposition_C_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:25:30.183298+00:00
 -- url     : https://prove2.me/theorems/a22ea182-9883-5b2c-be75-68930b866610

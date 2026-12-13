@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_9b.Thm_Q791_GOpenC_glueOpen_xchacha_q806s
 -- name    : Q791.GOpenC.glueOpen_xchacha_q806s
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T17:34:48.665255+00:00
 -- url     : https://prove2.me/theorems/039b37e9-14a8-5a20-81f4-313a2e541010

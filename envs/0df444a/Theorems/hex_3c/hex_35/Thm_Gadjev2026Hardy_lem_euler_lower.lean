@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_35.Thm_Gadjev2026Hardy_lem_euler_lower
 -- name    : Gadjev2026Hardy.lem_euler_lower
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:05:35.743275+00:00
 -- url     : https://prove2.me/theorems/3c35f71e-966a-5749-a88a-e6afa3c203b3

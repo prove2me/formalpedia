@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2c.Thm_PauliPureTomo_lemma_4
 -- name    : PauliPureTomo.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:07:13.849652+00:00
 -- url     : https://prove2.me/theorems/782c9977-bb79-5d8c-a1e0-bfc5790595ff

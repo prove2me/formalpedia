@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_3f.Thm_Q791_GOpenAsm1_static_asm1_q806s
 -- name    : Q791.GOpenAsm1.static_asm1_q806s
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T17:35:21.434074+00:00
 -- url     : https://prove2.me/theorems/443f16a4-6525-5d0f-ab31-c3ded6f04177

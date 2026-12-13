@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_0d.Thm_Lyu2026GHZDepth_lemma2_twirl
 -- name    : Lyu2026GHZDepth.lemma2_twirl
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:05:51.511884+00:00
 -- url     : https://prove2.me/theorems/d70dc53d-39c4-55e5-85f9-3f360a798cdf

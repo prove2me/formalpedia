@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_58.Thm_QNonlinSingle_lemma_S7
 -- name    : QNonlinSingle.lemma_S7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:35:48.198969+00:00
 -- url     : https://prove2.me/theorems/7f58a94b-e260-5421-9ed0-d867039ade1c

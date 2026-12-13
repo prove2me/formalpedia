@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_9d.Thm_Q791_OpenC_open_c_chacha_q806s
 -- name    : Q791.OpenC.open_c_chacha_q806s
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T17:35:21.337728+00:00
 -- url     : https://prove2.me/theorems/a99dc5cb-293a-5ee2-9e28-d4599622ebfe

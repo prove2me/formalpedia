@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_9c.Thm_Q791_OpenAsm1_open_asm1_chacha_q806s
 -- name    : Q791.OpenAsm1.open_asm1_chacha_q806s
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T17:35:20.719222+00:00
 -- url     : https://prove2.me/theorems/479c70b7-ea8b-5c7f-aab2-b58e370f61fd

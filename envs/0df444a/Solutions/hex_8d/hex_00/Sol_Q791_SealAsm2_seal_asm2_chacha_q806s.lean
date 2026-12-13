@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Q791.SealAsm2.seal_asm2_chacha_q806s
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-13T17:35:56.561463+00:00
 -- url     : https://prove2.me/submissions/38e49f28-8678-4119-be0e-7f66d815432e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_f9.hex_17.Def_ChachaPolyCt_Glue
 import Definitions.hex_84.hex_87.Def_ChachaPolyCt_Leaf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_45.Thm_Q791_GSeal_Asm2_gseal_asm2N_q806s
 -- name    : Q791.GSeal.Asm2.gseal_asm2N_q806s
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T17:35:21.426777+00:00
 -- url     : https://prove2.me/theorems/6545b338-d24c-5edf-beb9-9f89b72fa98b

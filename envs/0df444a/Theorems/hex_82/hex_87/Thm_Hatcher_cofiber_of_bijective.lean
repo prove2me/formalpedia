@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_87.Thm_Hatcher_cofiber_of_bijective
 -- name    : Hatcher.cofiber_of_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-13T14:41:44.895023+00:00
 -- url     : https://prove2.me/theorems/8287c602-3107-53b7-8bbf-944e3a1533da
