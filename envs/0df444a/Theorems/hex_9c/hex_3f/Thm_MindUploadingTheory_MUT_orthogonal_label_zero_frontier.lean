@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_3f.Thm_MindUploadingTheory_MUT_orthogonal_label_zero_frontier
 -- name    : MindUploadingTheory.MUT_orthogonal_label_zero_frontier
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:42:34.189779+00:00
 -- url     : https://prove2.me/theorems/9c3f0021-6344-5b0f-80cb-f2a1e338a64f

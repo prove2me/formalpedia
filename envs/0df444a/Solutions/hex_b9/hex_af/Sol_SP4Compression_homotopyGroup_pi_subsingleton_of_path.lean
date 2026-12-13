@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SP4Compression.homotopyGroup_pi_subsingleton_of_path
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @loader3229
 -- created : 2026-12-12T15:17:00.924643+00:00
 -- url     : https://prove2.me/submissions/48b3b8f6-6342-461b-a471-80cde8d54767
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Topology.Homotopy.HomotopyGroup
 import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup

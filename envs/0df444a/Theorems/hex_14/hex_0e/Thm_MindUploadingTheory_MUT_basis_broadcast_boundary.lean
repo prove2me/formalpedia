@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_0e.Thm_MindUploadingTheory_MUT_basis_broadcast_boundary
 -- name    : MindUploadingTheory.MUT_basis_broadcast_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:39:41.591769+00:00
 -- url     : https://prove2.me/theorems/140ea414-e8a1-51d0-bd7f-1005de4e3986

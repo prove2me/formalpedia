@@ -1,0 +1,33 @@
+-- Prove2me | solution 2 for Airr_8NDR57.ym93_table3_4d_be_valid
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-13T09:17:22.230382+00:00
+-- url     : https://prove2.me/submissions/3b8e8e6c-0a79-4093-b5e6-b6c00ace4776
+
+import Mathlib
+import Definitions.hex_4c.hex_c0.Def_MagneticPolarizabilityCerts_8NDR57
+
+open Airr_8NDR57
+theorem solution : allCheck check4DB table3 = true := by
+  try intros
+  first
+  | rfl
+  | decide
+  | omega
+  | norm_num
+  | ring
+  | exact mul_self_nonneg _
+  | exact sq_nonneg _
+  | positivity
+  | linarith
+  | nlinarith
+  | (simp only [← sq]; first | positivity | nlinarith | ring | grind)
+  | grind
+  | simp [dvd_mul_left, dvd_mul_right, one_dvd]
+  | ((repeat' constructor) <;> first | rfl | decide | omega | norm_num | ring | exact mul_self_nonneg _ | positivity | linarith | nlinarith | (simp only [← sq]; positivity) | simp [dvd_mul_left, dvd_mul_right, one_dvd] | grind)
+  | (zify at *; first | ring | omega | linarith | nlinarith | (simp only [← sq]; positivity) | grind)
+  | (push_cast; first | ring | omega | linarith | nlinarith | norm_num | grind)
+  | (simp_all; first | rfl | decide | omega | norm_num | ring | positivity | linarith | nlinarith | grind)
+  | (field_simp; first | ring | linarith | nlinarith | norm_num)
+  | (dsimp only; first | rfl | decide | omega | norm_num | ring | linarith | nlinarith | grind)
+  | aesop

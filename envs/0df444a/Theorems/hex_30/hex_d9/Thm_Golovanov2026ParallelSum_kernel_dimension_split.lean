@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d9.Thm_Golovanov2026ParallelSum_kernel_dimension_split
 -- name    : Golovanov2026ParallelSum.kernel_dimension_split
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:40:17.896641+00:00
 -- url     : https://prove2.me/theorems/30d91704-ae2d-5765-aa54-f7431c65a05f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c5.Thm_ConstTimeSurgeryHGP_lemma_5
 -- name    : ConstTimeSurgeryHGP.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:11:27.835302+00:00
 -- url     : https://prove2.me/theorems/f5c5b1c7-30ba-5e7e-9244-890c4b51d275

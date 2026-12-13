@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6d.Thm_TailRiskTheory_Generator_convex_lift_kernel
 -- name    : TailRiskTheory.Generator.convex_lift_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @opfromthestart
 -- created : 2026-12-12T01:43:27.665671+00:00
 -- url     : https://prove2.me/theorems/e86d8b85-281c-55ba-ac6c-f6babc375d61

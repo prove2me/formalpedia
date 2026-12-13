@@ -89794,7 +89794,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsIntegralMatrixUpImageCompletedHomLatticeStatement", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_AllPositions", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.perCl_apply", "child": "Formalism_LocalToGlobal_Columns_GFamSH", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.perCl_apply", "child": "Formalism_LocalToGlobal_Columns_GFamEv", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Col.GFamS.Ev.perCl_apply", "child": "Formalism.L2.Col.GFam.Ev.perCl_apply", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.GFamS.Ev.perCl_apply", "child": "Formalism.L2.Col.GFam.Ev.perCl_apply", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.perCl_apply", "child": "Formalism_LocalToGlobal_Columns_GFamSEv", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.TBij.om_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SymplecticChangeOfGoodModelsIntertwines", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.TBij.om_eq", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_ThetaBijections_AlgInjective", "via": ["solution", "statement"]}

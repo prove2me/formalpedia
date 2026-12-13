@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_1c.Thm_RefractedLevy2010_scalePair
 -- name    : RefractedLevy2010.scalePair
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T12:51:21.967259+00:00
 -- url     : https://prove2.me/theorems/bc1c15a7-b260-5ac1-b4ef-488da43fce72

@@ -58245,17 +58245,17 @@
 {"parent": "AvramDividend.Classical.barrierFutureDividendMeasure_congr_path_values", "child": "AvramDividend.Classical.shiftedSup_dividendMeasure_zero_nonpositive_of_levy", "via": ["statement"]}
 {"parent": "AvramDividend.Classical.barrierFutureDividendMeasure_congr_path_values", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.barrierFutureDividendMeasure_congr_path_values", "child": "AvramDividend_Classical_ReflectionBarrier", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.barrierStrategy_ruinTime_post_firstUpcrossing_add_shifted_badClock", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.barrierValue_self_eq_barrierSupValue", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.dividendValue_barrierStrategy_expected_shifted_stoppedReward", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.firstBadClock_shift_of_no_early_breach", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.levyPath_bddAbove_Icc", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.levy_finiteStopping_killedDiscount_futureReward_factor_rightCont", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.levy_finiteStopping_stoppedFuturePath_measurable", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.riskProcess_post_firstUpcrossing_ruin_iff", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.shiftedSup_dividendMeasure_zero_nonpositive_of_levy", "via": ["statement"]}
+{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.barrierStrategy_ruinTime_post_firstUpcrossing_add_shifted_badClock", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.barrierValue_self_eq_barrierSupValue", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.dividendValue_barrierStrategy_expected_shifted_stoppedReward", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.firstBadClock_shift_of_no_early_breach", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.levyPath_bddAbove_Icc", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.levy_finiteStopping_killedDiscount_futureReward_factor_rightCont", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.levy_finiteStopping_stoppedFuturePath_measurable", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.riskProcess_post_firstUpcrossing_ruin_iff", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend.Classical.shiftedSup_dividendMeasure_zero_nonpositive_of_levy", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
-{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend_Classical_ReflectionBarrier", "via": ["statement"]}
+{"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_measurableSet", "child": "AvramDividend_Classical_ReflectionBarrier", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_mono", "child": "AvramDividend.Classical.barrierStrategy_ruinTime_post_firstUpcrossing_add_shifted_badClock", "via": ["statement"]}
 {"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_mono", "child": "AvramDividend.Classical.barrierValue_self_eq_barrierSupValue", "via": ["statement"]}
 {"parent": "AvramDividend.Classical.barrierFuturePaymentTimes_mono", "child": "AvramDividend.Classical.dividendValue_barrierStrategy_expected_shifted_stoppedReward", "via": ["statement"]}

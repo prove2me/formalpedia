@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_18.Thm_MindUploadingTheory_MUT_joint_memory_tradeoff_optimum
 -- name    : MindUploadingTheory.MUT_joint_memory_tradeoff_optimum
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:35:38.078834+00:00
 -- url     : https://prove2.me/theorems/041863b1-062d-5ab5-b617-29ed88c60cdf

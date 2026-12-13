@@ -35764,7 +35764,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_NormalisedThetaTranslateConstantRigidifiedPullba", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsFrameIff", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_NormalisedThetaTranslateConstantRigidifiedPullba", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
 {"parent": "GroundTheory.Global.restrictScalarsHom_apply", "child": "GroundTheory_GlobalFields_NormResidueSymbol_FunctorialInfinite", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Global.restrictScalarsHom_apply", "child": "GroundTheory.LocalField.restrictScalarsHom_apply", "via": ["statement"]}
+{"parent": "GroundTheory.Global.restrictScalarsHom_apply", "child": "GroundTheory.LocalField.restrictScalarsHom_apply", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Global.restrictScalarsHom_apply", "child": "GroundTheory_GlobalFields_NormResidueSymbol_FunctorialFinite", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Global.restrictScalarsHom_apply", "child": "GroundTheory_GlobalFields_NormResidueSymbol_Functorial", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k0634", "child": "GoldbachSieve", "via": ["solution", "statement"]}

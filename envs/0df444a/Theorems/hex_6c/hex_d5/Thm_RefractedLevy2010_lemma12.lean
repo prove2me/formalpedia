@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d5.Thm_RefractedLevy2010_lemma12
 -- name    : RefractedLevy2010.lemma12
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T12:56:51.418713+00:00
 -- url     : https://prove2.me/theorems/6cd5b9fc-625a-549b-ac39-f99c31085874

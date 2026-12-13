@@ -75632,7 +75632,7 @@
 {"parent": "GlobalTheory.EtC.TensQis.sm_mzero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AcyclicTensorAcyclicFlatEtaleComplexStatement", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Cm.coe_grpEq", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SiegelHeights_InfEmbGrpEq", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Cm.coe_grpEq", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_ArchimedeanCompact_InfEmbGrpEq", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.V.Cm.coe_grpEq", "child": "UpperTheory.V.Fb.coe_grpEq", "via": ["statement"]}
+{"parent": "UpperTheory.V.Cm.coe_grpEq", "child": "UpperTheory.V.Fb.coe_grpEq", "via": ["solution", "statement"]}
 {"parent": "Hlawka320.advB0Span20p0Region1", "child": "Hlawka350ReplayProjections", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPel.HT.EtLev.mk_liftAct", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsEtLevZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPel.HT.EtLev.mk_liftAct", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsEtPlace", "via": ["solution", "statement"]}
@@ -81529,7 +81529,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniversalTorsionFamily", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_UnitOnInjectiveOfCommRing", "via": ["statement"]}
 {"parent": "UpperTheory.V.Cm.coe_lieEq", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SiegelHeights_InfEmbGrpEq", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Cm.coe_lieEq", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_ArchimedeanCompact_InfEmbGrpEq", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.V.Cm.coe_lieEq", "child": "UpperTheory.V.Fb.coe_lieEq", "via": ["statement"]}
+{"parent": "UpperTheory.V.Cm.coe_lieEq", "child": "UpperTheory.V.Fb.coe_lieEq", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k1815", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c315", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c315", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}

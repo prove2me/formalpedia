@@ -12496,7 +12496,7 @@
 {"parent": "GlobalTheory.ClosedDvd.cstHom_apply", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosedDvd.cstHom_apply", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_CstDvdOfCstMulEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosedDvd.cstHom_apply", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ClosedDvd.cstHom_apply", "child": "GlobalTheory.KS.Kunneth.cstHom_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosedDvd.cstHom_apply", "child": "GlobalTheory.KS.Kunneth.cstHom_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosedDvd.cstHom_apply", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsDivOfExpandsAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosedDvd.cstHom_apply", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosedDvd.cstHom_apply", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
@@ -12510,7 +12510,7 @@
 {"parent": "GlobalTheory.ClosedDvd.cstHom_apply", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosedDvd.cstHom_apply", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExpansionScaledSectionCoordinates", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosedDvd.cstHom_apply", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ClosedDvd.cstHom_apply", "child": "GlobalTheory.SecTwist.cstHom_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosedDvd.cstHom_apply", "child": "GlobalTheory.SecTwist.cstHom_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosedDvd.cstHom_apply", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdExpPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosedDvd.cstHom_apply", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosedDvd.cstHom_apply", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}

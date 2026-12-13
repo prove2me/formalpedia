@@ -15837,15 +15837,15 @@
 {"parent": "ActuarialValuation.guaranteedDue_variance_eq_deferred", "child": "actuarial_guaranteedAnnuityImmediatePV", "via": ["statement"]}
 {"parent": "ActuarialValuation.guaranteedDue_variance_eq_deferred", "child": "actuarial_wholeLifeAnnuityDuePV", "via": ["statement"]}
 {"parent": "ActuarialValuation.guaranteedDue_variance_eq_deferred", "child": "actuarial_wholeLifeAnnuityImmediatePV", "via": ["statement"]}
-{"parent": "ActuarialValuation.guaranteedDue_zero", "child": "actuarial_annuityCertainDuePV", "via": ["statement"]}
-{"parent": "ActuarialValuation.guaranteedDue_zero", "child": "actuarial_annuityCertainImmediatePV", "via": ["statement"]}
-{"parent": "ActuarialValuation.guaranteedDue_zero", "child": "actuarial_curtateSurvivalEvent", "via": ["statement"]}
-{"parent": "ActuarialValuation.guaranteedDue_zero", "child": "actuarial_deferredAnnuityDuePV", "via": ["statement"]}
-{"parent": "ActuarialValuation.guaranteedDue_zero", "child": "actuarial_deferredAnnuityImmediatePV", "via": ["statement"]}
+{"parent": "ActuarialValuation.guaranteedDue_zero", "child": "actuarial_annuityCertainDuePV", "via": ["solution", "statement"]}
+{"parent": "ActuarialValuation.guaranteedDue_zero", "child": "actuarial_annuityCertainImmediatePV", "via": ["solution", "statement"]}
+{"parent": "ActuarialValuation.guaranteedDue_zero", "child": "actuarial_curtateSurvivalEvent", "via": ["solution", "statement"]}
+{"parent": "ActuarialValuation.guaranteedDue_zero", "child": "actuarial_deferredAnnuityDuePV", "via": ["solution", "statement"]}
+{"parent": "ActuarialValuation.guaranteedDue_zero", "child": "actuarial_deferredAnnuityImmediatePV", "via": ["solution", "statement"]}
 {"parent": "ActuarialValuation.guaranteedDue_zero", "child": "actuarial_guaranteedAnnuityDuePV", "via": ["solution", "statement"]}
-{"parent": "ActuarialValuation.guaranteedDue_zero", "child": "actuarial_guaranteedAnnuityImmediatePV", "via": ["statement"]}
+{"parent": "ActuarialValuation.guaranteedDue_zero", "child": "actuarial_guaranteedAnnuityImmediatePV", "via": ["solution", "statement"]}
 {"parent": "ActuarialValuation.guaranteedDue_zero", "child": "actuarial_wholeLifeAnnuityDuePV", "via": ["solution", "statement"]}
-{"parent": "ActuarialValuation.guaranteedDue_zero", "child": "actuarial_wholeLifeAnnuityImmediatePV", "via": ["statement"]}
+{"parent": "ActuarialValuation.guaranteedDue_zero", "child": "actuarial_wholeLifeAnnuityImmediatePV", "via": ["solution", "statement"]}
 {"parent": "ActuarialValuation.guaranteedImmediate_eq_certain_add_deferred", "child": "actuarial_annuityCertainDuePV", "via": ["solution", "statement"]}
 {"parent": "ActuarialValuation.guaranteedImmediate_eq_certain_add_deferred", "child": "actuarial_annuityCertainImmediatePV", "via": ["solution", "statement"]}
 {"parent": "ActuarialValuation.guaranteedImmediate_eq_certain_add_deferred", "child": "actuarial_curtateSurvivalEvent", "via": ["statement"]}

@@ -87708,22 +87708,22 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FiniteFourierExpansionHalfSplitPlacesStatement", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FiniteFourierExpansionHalfSplitPlaces", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FiniteFourierExpansionHalfSplitPlacesStatement", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SelfDualLatticePairingDual", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FiniteFourierExpansionHalfSplitPlacesStatement", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_EventuallyFinEqOne", "via": ["statement"]}
-{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.SiegelFromSharp.spMap_id", "via": ["statement"]}
-{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.Frames.ChgBC.spMap_id", "via": ["statement"]}
-{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "ReciprocityTheory.ChartRestriction.G.Chart.spMap_id", "via": ["statement"]}
+{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.SiegelFromSharp.spMap_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.Frames.ChgBC.spMap_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "ReciprocityTheory.ChartRestriction.G.Chart.spMap_id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HasDefect", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.ZM.GoodFibre.spMap_id", "via": ["statement"]}
+{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.ZM.GoodFibre.spMap_id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntDerApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.Frames.Model.spMap_id", "via": ["statement"]}
-{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.ZM.FamOf.spMap_id", "via": ["statement"]}
+{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.Frames.Model.spMap_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.ZM.FamOf.spMap_id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InvariantVectorFieldsCommuteOfCommGroupScheme", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.ZM.FamilyScheme.spMap_id", "via": ["statement"]}
-{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.ZH.PowSec.spMap_id", "via": ["statement"]}
+{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.ZM.FamilyScheme.spMap_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.ZH.PowSec.spMap_id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.SS.FrobLB.Fix.id", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.LevelTheta.spMap_id", "via": ["statement"]}
+{"parent": "GlobalTheory.InvFieldComm.spMap_id", "child": "GlobalTheory.LevelTheta.spMap_id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CechKS.FormLocal.diagLift_inl", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCrystallineFormLiftDifferenceEqSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CechKS.FormLocal.diagLift_inl", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualMapCompDualMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CechKS.FormLocal.diagLift_inl", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}

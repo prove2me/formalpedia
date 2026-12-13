@@ -27523,8 +27523,8 @@
 {"parent": "GlobalTheory.CuspGK.exists_sum_of_mem_multSpan", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RangeSndRel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CuspGK.exists_sum_of_mem_multSpan", "child": "Formalism_LocalToGlobal_IndefiniteReal_MultLemmas", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k0879", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ConstTimeSurgeryHGP.lemma_5", "child": "ConstTimeSurgeryHGP_MappingCone", "via": ["statement"]}
-{"parent": "ConstTimeSurgeryHGP.lemma_5", "child": "ConstTimeSurgeryHGP_TensorProduct", "via": ["statement"]}
+{"parent": "ConstTimeSurgeryHGP.lemma_5", "child": "ConstTimeSurgeryHGP_MappingCone", "via": ["solution", "statement"]}
+{"parent": "ConstTimeSurgeryHGP.lemma_5", "child": "ConstTimeSurgeryHGP_TensorProduct", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAdaptedModelSkewPlaneStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAdaptedModelSkewPlane", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAdaptedModelSkewPlaneStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAdaptedModelSkewPlaneStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["statement"]}
@@ -68024,7 +68024,7 @@
 {"parent": "GlobalTheory.HTLat.KerShape.bLie_mem_W_and_tateGt", "child": "GlobalTheory.IsQuasiRegularSeq.baseChange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RankinTorusVanishing.card_ne_zero", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_VerticalStrips_UnramifiedEulerProductIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RankinTorusVanishing.card_ne_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformTorusVanishing", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaFibMax.iota_apply", "child": "ReciprocityTheory.ChartRestriction.G.FD.TraceIntegralBasis.iota_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaFibMax.iota_apply", "child": "ReciprocityTheory.ChartRestriction.G.FD.TraceIntegralBasis.iota_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaFibMax.iota_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsMaxThOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaFibMax.iota_apply", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaFibMax.iota_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}

@@ -99025,7 +99025,7 @@
 {"parent": "GlobalTheory.ChernReg.cutoff_le", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_EventuallyDifferentiableAtOfContDiffAtTwo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChernReg.cutoff_le", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ContinuousAndSmul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipKill.cc_natCast", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegersAlt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UnipKill.cc_natCast", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_natCast", "via": ["statement"]}
+{"parent": "GlobalTheory.UnipKill.cc_natCast", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_natCast", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipKill.cc_natCast", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneAddSmulVecMulVecMulVec", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsHolomorphicArcSmoothAlgebraNonvanishingStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegersAlt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsHolomorphicArcSmoothAlgebraNonvanishingStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsHolomorphicArcSmoothAlgebraNonvanishing", "via": ["statement"]}

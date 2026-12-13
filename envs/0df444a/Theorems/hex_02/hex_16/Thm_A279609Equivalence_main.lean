@@ -21,7 +21,7 @@
 --
 --   The first assertion is the monotonicity conjecture for [OEIS A279609](https://oeis.org/A279609). The equivalences do not determine the truth of the Riemann hypothesis.
 -- source:
---   Chen Yanxi, The Riemann hypothesis and the Lagarias difference on colossally abundant numbers, version 2, p. 1, Theorem 1 (i)–(iv), equations (1) and (2). https://hexagonmath.org/2612.01228v2 . Lean 4.33.1 sources at https://github.com/yxchen-leo/A279609-RH/tree/73d4a7aa3ce18e2d4f246a3053d3c1aeaf73880f/lean . The OEIS monotonicity formulation follows rantech-za on Left to Solve.
+--   https://github.com/yxchen-leo/A279609-RH/tree/lean4.33.1
 
 import Mathlib.NumberTheory.ArithmeticFunction.Misc
 import Mathlib.NumberTheory.Harmonic.Defs

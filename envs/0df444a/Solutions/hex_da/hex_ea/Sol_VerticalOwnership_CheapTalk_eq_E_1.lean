@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for VerticalOwnership.CheapTalk.eq_E_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-13T04:07:21.543091+00:00
 -- url     : https://prove2.me/submissions/66bf8b11-b17c-4c0d-b0ba-76a6e355ddc8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_9b.hex_43.Def_VerticalOwnership_CheapTalk_Setting

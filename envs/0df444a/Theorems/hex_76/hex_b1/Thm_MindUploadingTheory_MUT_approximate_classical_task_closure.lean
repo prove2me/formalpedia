@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_b1.Thm_MindUploadingTheory_MUT_approximate_classical_task_closure
 -- name    : MindUploadingTheory.MUT_approximate_classical_task_closure
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:37:49.428196+00:00
 -- url     : https://prove2.me/theorems/76b1190d-9039-533a-8635-142531373bf2

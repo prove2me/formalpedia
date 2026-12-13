@@ -58144,7 +58144,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubledVacuumEigenvalueEqOneInertPlace", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DiagonalStabilizerDoubledVacuumEigenvalueEqOne", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubledVacuumEigenvalueEqOneInertPlace", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMemKAt", "via": ["statement"]}
 {"parent": "GlobalTheory.ArchUniq.SchrLip.pairL_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsPairingStdP", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ArchUniq.SchrLip.pairL_apply", "child": "Formalism.LogVandermondeBounds.product_first_zeroth_parts.pairL_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.ArchUniq.SchrLip.pairL_apply", "child": "Formalism.LogVandermondeBounds.product_first_zeroth_parts.pairL_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchUniq.SchrLip.pairL_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchrodingerSmallTranslationContinuity", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpecialFibreNotInClosureBis", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpecialFibreNotInClosureOfValuationRing", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpecialFibreNotInClosureBis", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_EpsilonPairingZeta", "via": ["statement"]}

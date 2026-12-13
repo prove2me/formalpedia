@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SP4Compression.cellCompressible_all_basepoints
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @loader3229
 -- created : 2026-12-12T13:05:47.561794+00:00
 -- url     : https://prove2.me/submissions/ab9d3414-954e-4092-80b3-eeb0d0d0b941
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Topology.Homotopy.HomotopyGroup
 import Definitions.hex_1d.hex_86.Def_SP4Compression

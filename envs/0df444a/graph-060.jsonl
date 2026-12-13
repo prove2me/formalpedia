@@ -5095,7 +5095,7 @@
 {"parent": "NRR.EMP.areaVec_apply", "child": "NRR_ConvexBody", "via": ["solution", "statement"]}
 {"parent": "NRR.EMP.areaVec_apply", "child": "NRR_EMP_WeightSpace", "via": ["solution", "statement"]}
 {"parent": "NRR.EMP.areaVec_apply", "child": "NRR_EMP_EqualAreaWeights", "via": ["solution", "statement"]}
-{"parent": "NRR.EMP.areaVec_apply", "child": "NRR.PowerDiagram.areaVec_apply", "via": ["statement"]}
+{"parent": "NRR.EMP.areaVec_apply", "child": "NRR.PowerDiagram.areaVec_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.haar_volume_thin_tube_unitary_product_asymptotic", "child": "Formalism_PeriodIntegrals_QuotInv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.haar_volume_thin_tube_unitary_product_asymptotic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HaarVolumeThinTubeUnitaryProductAsymptoticStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.haar_volume_thin_tube_unitary_product_asymptotic", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_BlockAnti", "via": ["solution", "statement"]}

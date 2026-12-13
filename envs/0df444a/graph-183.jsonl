@@ -8664,7 +8664,7 @@
 {"parent": "GlobalTheory.Core.RkFamModel.recd_dU", "child": "Formalism_SharpRestriction_FamCore", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.RkFamModel.recd_dU", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_HypOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.RkFamModel.recd_dU", "child": "Formalism_LocalRingCardinality_SpanPowerMembership", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HeisCoords.hfL_apply", "child": "GlobalTheory.SymConst.hfL_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.HeisCoords.hfL_apply", "child": "GlobalTheory.SymConst.hfL_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeisCoords.hfL_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InvApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeisCoords.hfL_apply", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ExistsAuxiliaryPlaceNotMemFinset", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeisCoords.hfL_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHeisenbergCoords", "via": ["solution", "statement"]}

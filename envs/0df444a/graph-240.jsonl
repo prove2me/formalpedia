@@ -2683,7 +2683,7 @@
 {"parent": "GlobalTheory.ResidueEisenstein.ModConj.SkewSplit.split_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WittFrameLeviNormalizesRadicalProperties", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ResidueEisenstein.ModConj.SkewSplit.split_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AddHaarCharSkewHermitianNormScale", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ResidueEisenstein.ModConj.SkewSplit.split_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnipotentRadicalCoordinatesGroupLaw", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ResidueEisenstein.ModConj.SkewSplit.split_apply", "child": "Formalism.L2.Col.GSD.Slice.split_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.ResidueEisenstein.ModConj.SkewSplit.split_apply", "child": "Formalism.L2.Col.GSD.Slice.split_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ResidueEisenstein.ModConj.SkewSplit.split_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsotropicFrameDecompositionSubgroupProperties", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ResidueEisenstein.ModConj.SkewSplit.split_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ScalesBy", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ResidueEisenstein.ModConj.SkewSplit.split_apply", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MulVecCEApply", "via": ["solution", "statement"]}

@@ -60862,8 +60862,8 @@
 {"parent": "GlobalTheory.CxDescent.imForm_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CmLatticeDualIntegralImage", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CxDescent.imForm_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_JetAnalytic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CxDescent.imForm_apply", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_PolarisationModuleIndex", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CxDescent.imForm_apply", "child": "GlobalTheory.FamRigid.imForm_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.CxDescent.imForm_apply", "child": "GlobalTheory.PeriodCoord.imForm_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.CxDescent.imForm_apply", "child": "GlobalTheory.FamRigid.imForm_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CxDescent.imForm_apply", "child": "GlobalTheory.PeriodCoord.imForm_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MiTop.UnitAtLevel.inv_of_scalar", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualLatticeFrameChainStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MiTop.UnitAtLevel.inv_of_scalar", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MiTop.UnitAtLevel.inv_of_scalar", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
@@ -62682,7 +62682,7 @@
 {"parent": "GlobalTheory.SpreadTorSection.powChar_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EndOnId", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SpreadTorSection.powChar_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorusPointSectionAlongSpreadingTrait", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SpreadTorSection.powChar_apply", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ToricTorsionSectionEqPulledTraitPointField", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SpreadTorSection.powChar_apply", "child": "GlobalTheory.GroupRingConst.powChar_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.SpreadTorSection.powChar_apply", "child": "GlobalTheory.GroupRingConst.powChar_apply", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfCompEqOfConnectedSpacePullback", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_QuasiCompact", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NondegenerateCentreCharacterCell", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NondegenerateCentreCharacterCell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetCellInvariantUnipotent", "via": ["statement"]}
@@ -99470,8 +99470,8 @@
 {"parent": "Helfgott_PZL2_310", "child": "Helfgott_PZL1_1", "via": ["statement"]}
 {"parent": "GlobalTheory.SemicharShift.imForm_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsShiftSemicharactersNestedLattices", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SemicharShift.imForm_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAHOfIsFactorAH", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SemicharShift.imForm_apply", "child": "GlobalTheory.FamRigid.imForm_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.SemicharShift.imForm_apply", "child": "GlobalTheory.PeriodCoord.imForm_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.SemicharShift.imForm_apply", "child": "GlobalTheory.FamRigid.imForm_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SemicharShift.imForm_apply", "child": "GlobalTheory.PeriodCoord.imForm_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SemicharShift.imForm_apply", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HilbertKodairaSpencer_8676c4eff2219fde", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaBasicProperties", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAdmissibleFormAdelicThetaSumStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaBasicProperties", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaSumInvariantRationalUnitaryStatement", "via": ["statement"]}

@@ -97490,7 +97490,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3901", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ConjectureCSharpExt.exact_order_degree_and_min_primes_cert", "child": "ConjectureCSharpExt_94DRKF", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1244", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "MindUploadingTheory.MUT_sharp_task_broadcast_criterion", "child": "MUT_TaskBroadcasting", "via": ["statement"]}
+{"parent": "MindUploadingTheory.MUT_sharp_task_broadcast_criterion", "child": "MUT_TaskBroadcasting", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3982", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1527", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3531", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -97595,12 +97595,12 @@
 {"parent": "MUT_SwitchedDynamics", "child": "MUT_QuadraticCovariance", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1231", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3469", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "MindUploadingTheory.MUT_basis_broadcast_boundary", "child": "MUT_TaskBroadcasting", "via": ["statement"]}
+{"parent": "MindUploadingTheory.MUT_basis_broadcast_boundary", "child": "MUT_TaskBroadcasting", "via": ["solution", "statement"]}
 {"parent": "Airr_9TG82R.RegularSemilatticeDesignsT2LPComplete.sumInt_congr", "child": "RegularSemilatticeDesignsT2LPComplete_9TG82R", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3196", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ExtremalPolynomialGeometry.cheb_step1", "child": "ExtremalPolynomialGeometry_8ATAFT", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11_s29", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "MindUploadingTheory.MUT_joint_memory_tradeoff_optimum", "child": "MUT_MemoryBarrierTradeoff", "via": ["statement"]}
+{"parent": "MindUploadingTheory.MUT_joint_memory_tradeoff_optimum", "child": "MUT_MemoryBarrierTradeoff", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1369", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "MTightCornerRecordSignPatterns", "child": "MOAIProbabilityMatroidProphetPivotsSign", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3634", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -97862,7 +97862,7 @@
 {"parent": "P06FrobShiftTheorem", "child": "P06FrobShift", "via": ["solution", "statement"]}
 {"parent": "VSPSqrt.lemma_3_5", "child": "VSPSqrt_Sphere", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3723", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11_s55", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11_s55", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3217", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.native_good_prepared_patch_row_count", "child": "DynApproxIdx_Main_NativeGoodPreparedPatchRowCount", "via": ["solution", "statement"]}
 {"parent": "PlancherelHookResolventSharp.exact_small_n_plancherel_and_Sr_kernel_cert", "child": "PlancherelHookResolventSharp_8QXT96", "via": ["solution", "statement"]}
@@ -98503,7 +98503,7 @@
 {"parent": "ExtremalPolynomialGeometry.legParDiagWeightSum_int", "child": "ExtremalPolynomialGeometry_8ATAFT", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3533", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1624", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11_s54", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11_s54", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3343", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3942", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3909", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -98738,7 +98738,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3529", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "MindUploadingTheory.mut33_channel_delay_matching_iff", "child": "MUT_DelaySynchronization", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1640", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "MindUploadingTheory.MUT_choi_instrument_representation", "child": "MUT_FunctionalAcquisition", "via": ["statement"]}
+{"parent": "MindUploadingTheory.MUT_choi_instrument_representation", "child": "MUT_FunctionalAcquisition", "via": ["solution", "statement"]}
 {"parent": "MOAIProbabilityMatroidProphetReverseHybrid", "child": "MOAIProbabilityMatroidProphetReverseExposure", "via": ["statement"]}
 {"parent": "MOAIProbabilityMatroidProphetPivotsPhases", "child": "MOAIProbabilityMatroidProphetPivotsBlockPatterns", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3851", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -98830,7 +98830,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3589", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "OptORAM.optorama_hard", "child": "OblivRAM", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3839", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11_s56", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11_s56", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "D4TrialityDuality.two_mul_le_sq_add_sq", "child": "D4TrialityDualityAndSymanzikDichotomy_8X7V5N", "via": ["solution", "statement"]}
 {"parent": "Airr_9TG82R.RegularSemilatticeDesignsT2LPComplete.sumInt_add", "child": "RegularSemilatticeDesignsT2LPComplete_9TG82R", "via": ["solution", "statement"]}
 {"parent": "MOAIProbabilityMatroidProphetPivotsInterleavings", "child": "MOAIProbabilityMatroidProphetPivotsCount", "via": ["statement"]}
@@ -98899,7 +98899,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3919", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3498", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3526", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "MindUploadingTheory.MUT_approximate_classical_task_closure", "child": "MUT_QuantumClassicalClosure", "via": ["statement"]}
+{"parent": "MindUploadingTheory.MUT_approximate_classical_task_closure", "child": "MUT_QuantumClassicalClosure", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3853", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1595", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3893", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -99141,7 +99141,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1308", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3661", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3960", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "MindUploadingTheory.mut29_derivative_compatibility_transfers_paths", "child": "MUT_ControlViability", "via": ["statement"]}
+{"parent": "MindUploadingTheory.mut29_derivative_compatibility_transfers_paths", "child": "MUT_ControlViability", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3859", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3786", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "MacWilliamsChi2Coding.choose_log_concave", "child": "MacWilliamsChi2CodingCore_9Y783W", "via": ["solution", "statement"]}
@@ -99338,9 +99338,9 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1630", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3560", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3485", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11_s57", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11_s57", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3472", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "MindUploadingTheory.MUT_orthogonal_label_zero_frontier", "child": "MUT_FunctionalAcquisition", "via": ["statement"]}
+{"parent": "MindUploadingTheory.MUT_orthogonal_label_zero_frontier", "child": "MUT_FunctionalAcquisition", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3680", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "OptORAMReb", "child": "OblivRAM", "via": ["statement"]}
 {"parent": "OptORAMReb", "child": "GirvingAKS_Seiferas", "via": ["statement"]}
@@ -99418,15 +99418,15 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3610", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "PlancherelHookResolventSharp.wn_order5_vanishing_coeff_sum", "child": "PlancherelHookResolventSharp_8QXT96", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3322", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "MindUploadingTheory.test_problem_encodings_injective", "child": "MUT_SuccinctTestProblems", "via": ["statement"]}
-{"parent": "MindUploadingTheory.test_problem_encodings_injective", "child": "MUT_FiniteTestProblems", "via": ["statement"]}
+{"parent": "MindUploadingTheory.test_problem_encodings_injective", "child": "MUT_SuccinctTestProblems", "via": ["solution", "statement"]}
+{"parent": "MindUploadingTheory.test_problem_encodings_injective", "child": "MUT_FiniteTestProblems", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3820", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3371", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3604", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "MindUploadOpen.GoodCoverPaths.good_cover_feasible_paths_question", "child": "MOP_GoodCoverPaths", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3565", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "HKOT23.FiniteSampler.single_local_gate_circuit", "child": "QuantumLTF_Membership_Supplement_thm49_primitives", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11_s52", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11_s52", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1612", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp10_k0024", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_k0013", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -99547,7 +99547,7 @@
 {"parent": "MOAIProbabilityMatroidProphetResidualDeterministic", "child": "MOAIProbabilityMatroidProphetPathRankCost", "via": ["statement"]}
 {"parent": "PlancherelHookResolventSharp.half_integer_r1_r2_vanishing_sums_and_indicial_int", "child": "PlancherelHookResolventSharp_8QXT96", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3436", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11_s53", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11_s53", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3724", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3287", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "DegenerateFlexibleColoring.T09_universal_Gd_is_d_degenerate", "child": "DegenerateFlexibleColoringCert_90NT7R", "via": ["solution", "statement"]}
@@ -99683,7 +99683,7 @@
 {"parent": "MOAIProbabilityMatroidProphetGroupPayoff", "child": "MOAIProbabilityMatroidProphetAlgorithmMean", "via": ["statement"]}
 {"parent": "MOAIProbabilityMatroidProphetGroupPayoff", "child": "MOAIProbabilityMatroidProphetAlgorithmCost", "via": ["statement"]}
 {"parent": "MOAIProbabilityMatroidProphetGroupPayoff", "child": "MOAIProbabilityMatroidProphetGroupTransfer", "via": ["statement"]}
-{"parent": "MindUploadingTheory.MUT_channel_to_classical_kernel", "child": "MUT_QuantumClassicalClosure", "via": ["statement"]}
+{"parent": "MindUploadingTheory.MUT_channel_to_classical_kernel", "child": "MUT_QuantumClassicalClosure", "via": ["solution", "statement"]}
 {"parent": "P06EdgeParityTheorem", "child": "P06EdgeParity", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3786", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3657", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -99691,7 +99691,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_k0007", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_k0124", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3372", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11_s51", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp11_s51", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3326", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3564", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "MindUploadingTheory.mut22_four_readouts_recover_parameters", "child": "MUT_ShortTermSynapse", "via": ["solution", "statement"]}
@@ -99857,7 +99857,7 @@
 {"parent": "MindUploadingTheory.identical_inputs_opposite_response_risks", "child": "MUT_JointEnvironmentShift", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3281", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_s44", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "MindUploadingTheory.mut29_one_way_channels_give_inclusions", "child": "MUT_ControlViability", "via": ["statement"]}
+{"parent": "MindUploadingTheory.mut29_one_way_channels_give_inclusions", "child": "MUT_ControlViability", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1604", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "MindUploadingTheory.mut22_complete_behavioral_classification", "child": "MUT_ShortTermSynapse", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3944", "child": "GoldbachSieve", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e6.Thm_MindUpload_BaselineCollision_exactSharedLogWithShiftedTemplates
 -- name    : MindUpload.BaselineCollision.exactSharedLogWithShiftedTemplates
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-13T04:35:27.198525+00:00
 -- url     : https://prove2.me/theorems/b3e665b1-057b-5b31-9d60-aea3964fdd23

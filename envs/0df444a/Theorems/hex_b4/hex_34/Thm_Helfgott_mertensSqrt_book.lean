@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_34.Thm_Helfgott_mertensSqrt_book
 -- name    : Helfgott.mertensSqrt_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-13T07:08:15.446229+00:00
 -- url     : https://prove2.me/theorems/b434648e-3c96-5ae4-80ec-d25f495ce88f

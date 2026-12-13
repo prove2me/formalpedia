@@ -29542,7 +29542,7 @@
 {"parent": "Formalism.HC.HostRaw.isPrimOf_prim", "child": "Formalism.HC.An.induces_of", "via": ["solution"]}
 {"parent": "Formalism.HC.HostRaw.isPrimOf_prim", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_Analytic", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.HostRaw.isPrimOf_prim", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_PrimePairSizeCondition", "via": ["solution", "statement"]}
-{"parent": "Formalism.HC.HostRaw.jOf_coe", "child": "Formalism.L2.Host.jOf_coe", "via": ["statement"]}
+{"parent": "Formalism.HC.HostRaw.jOf_coe", "child": "Formalism.L2.Host.jOf_coe", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.HostRaw.jOf_coe", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_EqZeroOfNegEq", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.HostRaw.jOf_coe", "child": "Formalism_LocalToGlobal_UnitaryNorms_AdjoinCycZeta", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.HostRaw.jOf_coe", "child": "Formalism_LocalToGlobal_UnitaryNorms_PowValCast", "via": ["solution", "statement"]}

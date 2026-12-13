@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_af.Thm_SP4Compression_homotopyGroup_pi_subsingleton_of_path
 -- name    : SP4Compression.homotopyGroup_pi_subsingleton_of_path
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-12T13:14:11.407961+00:00
 -- url     : https://prove2.me/theorems/b9af7a94-6aa1-54df-ac12-e66fc67ea98d

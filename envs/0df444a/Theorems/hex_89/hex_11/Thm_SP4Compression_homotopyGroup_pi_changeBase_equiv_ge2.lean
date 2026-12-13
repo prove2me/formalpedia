@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_11.Thm_SP4Compression_homotopyGroup_pi_changeBase_equiv_ge2
 -- name    : SP4Compression.homotopyGroup_pi_changeBase_equiv_ge2
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-13T07:37:02.960595+00:00
 -- url     : https://prove2.me/theorems/89116798-88fb-5b18-ad9a-573e7de07457

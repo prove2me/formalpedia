@@ -4978,7 +4978,7 @@
 {"parent": "GlobalTheory.HTSheaf.pb_apply", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HTSheaf.pb_apply", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HTSheaf.pb_apply", "child": "GlobalTheory.FlagMod.resG_resG", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HTSheaf.pb_apply", "child": "GlobalTheory.AmpleLocal.pb_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.HTSheaf.pb_apply", "child": "GlobalTheory.AmpleLocal.pb_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HTSheaf.pb_apply", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HTSheaf.pb_apply", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HTSheaf.pb_apply", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_EpsZeroCompOfIsTanAtG", "via": ["solution", "statement"]}
@@ -26764,9 +26764,9 @@
 {"parent": "GlobalTheory.GeomConnDesc.appTop_comp_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIdempotentOfClopen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GeomConnDesc.appTop_comp_apply", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GeomConnDesc.appTop_comp_apply", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.GeomConnDesc.appTop_comp_apply", "child": "ReciprocityTheory.ChartRestriction.G.Semi.Rosenlicht.appTop_comp_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.GeomConnDesc.appTop_comp_apply", "child": "ReciprocityTheory.ChartRestriction.G.Semi.Rosenlicht.appTop_comp_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GeomConnDesc.appTop_comp_apply", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.GeomConnDesc.appTop_comp_apply", "child": "GlobalTheory.PrimitiveUnitProduct.appTop_comp_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.GeomConnDesc.appTop_comp_apply", "child": "GlobalTheory.PrimitiveUnitProduct.appTop_comp_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GeomConnDesc.appTop_comp_apply", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GeomConnDesc.appTop_comp_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PreconnectedSpaceOfFinGenSubfieldBaseChanges", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GeomConnDesc.appTop_comp_apply", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}

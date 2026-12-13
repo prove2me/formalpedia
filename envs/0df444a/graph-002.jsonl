@@ -39824,7 +39824,7 @@
 {"parent": "BookProof.HermiteCarleman.wave_indefiniteQuadratic_firstOrder_essentiallySelfAdjoint", "child": "ChapterShiftedQuadraticEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteCarleman.wave_indefiniteQuadratic_firstOrder_essentiallySelfAdjoint", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteCarleman.wave_indefiniteQuadratic_firstOrder_essentiallySelfAdjoint", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
-{"parent": "BookProof.HermiteCore.continuous_gaussW", "child": "ChapterHermiteFunctions", "via": ["statement"]}
+{"parent": "BookProof.HermiteCore.continuous_gaussW", "child": "ChapterHermiteFunctions", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteCore.deriv_poly_mul_gaussH", "child": "BookProof.HermiteCore.hasDerivAt_poly_mul_gaussH", "via": ["solution"]}
 {"parent": "BookProof.HermiteCore.deriv_poly_mul_gaussH", "child": "ChapterHermiteFunctions", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteCore.gaussW_pos", "child": "ChapterHermiteFunctions", "via": ["statement"]}
@@ -52817,7 +52817,7 @@
 {"parent": "BookProof.ScalaronWallEsa.wallHam_symmetricOn", "child": "ChapterStrichartzWave", "via": ["solution"]}
 {"parent": "BookProof.ScalaronWallEsa.wallHam_symmetricOn", "child": "ChapterWeakSecondDerivative", "via": ["solution"]}
 {"parent": "BookProof.ScalaronWallEsa.wallHam_weak_eq", "child": "ChapterScalaronWallEsa", "via": ["statement"]}
-{"parent": "BookProof.SchrodingerCutoff.Vexp_continuous", "child": "ChapterSchrodingerCutoffEsa", "via": ["statement"]}
+{"parent": "BookProof.SchrodingerCutoff.Vexp_continuous", "child": "ChapterSchrodingerCutoffEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.SchrodingerCutoff.chi_contDiff", "child": "ChapterSchrodingerCutoffEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.SchrodingerCutoff.chi_continuous", "child": "BookProof.SchrodingerCutoff.chi_contDiff", "via": ["solution"]}
 {"parent": "BookProof.SchrodingerCutoff.chi_continuous", "child": "ChapterParityChirality", "via": ["statement"]}

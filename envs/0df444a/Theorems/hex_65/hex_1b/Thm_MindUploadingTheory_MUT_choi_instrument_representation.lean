@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_1b.Thm_MindUploadingTheory_MUT_choi_instrument_representation
 -- name    : MindUploadingTheory.MUT_choi_instrument_representation
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:42:07.917267+00:00
 -- url     : https://prove2.me/theorems/651b8a1a-4b78-5551-872b-c5f0773f4475

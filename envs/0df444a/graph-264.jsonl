@@ -4697,7 +4697,7 @@
 {"parent": "GlobalTheory.CountId.iota_apply", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CountId.iota_apply", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocallyCompactOfComplete", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CountId.iota_apply", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsPowerBasisOfCharpolySeparable", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CountId.iota_apply", "child": "ReciprocityTheory.ChartRestriction.G.FD.TraceIntegralBasis.iota_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.CountId.iota_apply", "child": "ReciprocityTheory.ChartRestriction.G.FD.TraceIntegralBasis.iota_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CountId.iota_apply", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ValIrreducible", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CountId.iota_apply", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpanSelfDual", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CountId.iota_apply", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_JacquetRallisTransferFactorKrylovDet", "via": ["solution", "statement"]}

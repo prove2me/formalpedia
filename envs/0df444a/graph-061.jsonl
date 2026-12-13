@@ -38594,7 +38594,7 @@
 {"parent": "Formalism.FourierDecayAlt.P.Dx2.VV.uMap_conj", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_PeriodLatticeFactsSplitOfGeneral", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.Dx2.VV.uMap_conj", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianFormFlagVector", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.ArchWhittakerC.KT.coe_compr_apply", "child": "GroundTheory.Automorphic.ArchWhittaker.eq_smul_one_of_commute", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.ArchWhittakerC.KT.coe_compr_apply", "child": "GroundTheory.Automorphic.ArchWhittaker.coe_compr_apply", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.ArchWhittakerC.KT.coe_compr_apply", "child": "GroundTheory.Automorphic.ArchWhittaker.coe_compr_apply", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.ArchWhittakerC.KT.coe_compr_apply", "child": "GroundTheory.Automorphic.ArchWhittaker.topologicalClosure_span_orbit", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.ArchWhittakerC.KT.coe_compr_apply", "child": "GroundTheory_AutomorphicForms_ArchimedeanWhittaker_ComplexWhittaker_MultOneC", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.ArchWhittakerC.KT.coe_compr_apply", "child": "GroundTheory_AutomorphicForms_ArchimedeanWhittaker_ComplexWhittaker_IsClosedDivisorComponent", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_8b.Thm_MindUploadingTheory_test_problem_encodings_injective
 -- name    : MindUploadingTheory.test_problem_encodings_injective
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:19:38.83826+00:00
 -- url     : https://prove2.me/theorems/6f8bec73-c75b-53aa-9adb-1eefe10c0e64

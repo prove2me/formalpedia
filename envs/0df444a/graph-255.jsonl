@@ -63546,12 +63546,12 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdaptedSubstepClosureStatement", "child": "GlobalTheory.PsiAbelian.ev_res", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdaptedSubstepClosureStatement", "child": "GlobalTheory.CxPts.ev_res", "via": ["statement"]}
 {"parent": "GlobalTheory.ConeMono.ev_apply", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ConeMono.ev_apply", "child": "GlobalTheory.ZM.FormsFamily.ev_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.ConeMono.ev_apply", "child": "GlobalTheory.ZM.FormsFamily.ev_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeMono.ev_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TermIdeal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeMono.ev_apply", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_SumMulEqZeroOfSumToReal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeMono.ev_apply", "child": "GlobalTheory.EvenTriv.Compat.ev", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ConeMono.ev_apply", "child": "GlobalTheory.TorsionMatrix.ev_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.ConeMono.ev_apply", "child": "GlobalTheory.FamAlg.ev_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.ConeMono.ev_apply", "child": "GlobalTheory.TorsionMatrix.ev_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConeMono.ev_apply", "child": "GlobalTheory.FamAlg.ev_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.tame_at_of_small_at", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "GlobalTheory.T.tame_at_of_small_at", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_TameStStatement", "via": ["statement"]}
 {"parent": "GlobalTheory.T.tame_at_of_small_at", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_TameSt", "via": ["statement"]}

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for TailRiskTheory.Generator.theorem_1_ii
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @opfromthestart
 -- created : 2026-12-12T02:01:27.303805+00:00
 -- url     : https://prove2.me/submissions/8dd037d8-0d9a-47b6-8c52-e6111c5162a8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_4d.hex_f3.Def_TailRiskTheory_Generator_Model

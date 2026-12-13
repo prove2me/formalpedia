@@ -59664,7 +59664,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1210", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0383", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k2223", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Golovanov2026ParallelSum.kernel_dimension_split", "child": "Golovanov2026ParallelSum_Defs", "via": ["statement"]}
+{"parent": "Golovanov2026ParallelSum.kernel_dimension_split", "child": "Golovanov2026ParallelSum_Defs", "via": ["solution", "statement"]}
 {"parent": "HuKim2026AlternatingSum.branches", "child": "HuKim2026AlternatingSum_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1333", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1687", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -67692,7 +67692,7 @@
 {"parent": "GlobalTheory.LinBarVacZero.sandwich_apply", "child": "GlobalTheory.ToricDistribution.Corr.val", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LinBarVacZero.sandwich_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LinBarVacZero.sandwich_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MeasureFundDomLtTop", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LinBarVacZero.sandwich_apply", "child": "GlobalTheory.MixModel.sandwich_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.LinBarVacZero.sandwich_apply", "child": "GlobalTheory.MixModel.sandwich_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LinBarVacZero.sandwich_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearWeilFunctionalTranslationEquivariant", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LinBarVacZero.sandwich_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearBarFunctionalGoodPlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LinBarVacZero.sandwich_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalUnitaryDeterminedBySplitImage", "via": ["solution", "statement"]}
@@ -92630,7 +92630,7 @@
 {"parent": "GlobalTheory.LocM.At.beLin_apply", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.At.beLin_apply", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RankOneBaseWeightEqCmTheta", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.At.beLin_apply", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_MultiplicationLatticeSecond", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LocM.At.beLin_apply", "child": "Formalism.L2.Pj.DatAt.beLin_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.LocM.At.beLin_apply", "child": "Formalism.L2.Pj.DatAt.beLin_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.At.beLin_apply", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjIsAbelianSchemeDimRigidifiedSym", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k2739", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.conj_mem_K", "child": "Formalism.L2.DIV.IsAbsIrrChar.conj", "via": ["solution", "statement"]}

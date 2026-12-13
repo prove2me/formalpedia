@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a1.Thm_MindUpload_FareyCapacity_exactCommonDenominatorCapacity
 -- name    : MindUpload.FareyCapacity.exactCommonDenominatorCapacity
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-13T06:32:01.483153+00:00
 -- url     : https://prove2.me/theorems/5ba1904b-a1fb-58bf-82e2-75fe15adbe7e

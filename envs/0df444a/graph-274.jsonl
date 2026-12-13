@@ -27047,7 +27047,7 @@
 {"parent": "Formalism.L2.Ker.Cd.oE_symm_coe", "child": "Formalism.L2.Col.SameAt.symm", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.oE_symm_coe", "child": "Formalism.L2.Th1.H.IsQuadFn.symm", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.oE_symm_coe", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Ker.Cd.oE_symm_coe", "child": "Formalism.L2.Ker.oE_symm_coe", "via": ["statement"]}
+{"parent": "Formalism.L2.Ker.Cd.oE_symm_coe", "child": "Formalism.L2.Ker.oE_symm_coe", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.oE_symm_coe", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_OneEntryMem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.oE_symm_coe", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_SqFacts", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.oE_symm_coe", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_StdLat", "via": ["solution", "statement"]}
@@ -32369,7 +32369,7 @@
 {"parent": "GlobalTheory.DiagPolForm.diag_polForm_exists", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaFibMaxG.smul_mk", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HoweDualityReal_e92bbcc59ed05d18", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaFibMaxG.smul_mk", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PureMemPureSpanG", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaFibMaxG.smul_mk", "child": "GlobalTheory.ThetaFibMax.smul_mk", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaFibMaxG.smul_mk", "child": "GlobalTheory.ThetaFibMax.smul_mk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaFibMaxG.smul_mk", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DerivOpSpec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaFibMaxG.smul_mk", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaFibMaxG.smul_mk", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
@@ -33434,7 +33434,7 @@
 {"parent": "GlobalTheory.ExtDatTheta.extL_apply", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SmulMemLatO", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExtDatTheta.extL_apply", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExtDatTheta.extL_apply", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ExtDatTheta.extL_apply", "child": "Formalism.IndefR.Bridge.ClassPres.extL_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.ExtDatTheta.extL_apply", "child": "Formalism.IndefR.Bridge.ClassPres.extL_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExtDatTheta.extL_apply", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_StepVecCongr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExtDatTheta.extL_apply", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaAtSeesawProductDatumEqVacuumCombinations", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ExtDatTheta.extL_apply", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasWeil", "via": ["solution", "statement"]}

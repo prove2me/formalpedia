@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_08.Thm_RefractedLevy2010_convolution
 -- name    : RefractedLevy2010.convolution
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T13:05:00.189439+00:00
 -- url     : https://prove2.me/theorems/50089f08-878a-54f7-89d5-e1e75562cd4f

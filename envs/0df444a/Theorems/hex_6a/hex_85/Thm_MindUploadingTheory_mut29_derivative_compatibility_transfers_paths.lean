@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_85.Thm_MindUploadingTheory_mut29_derivative_compatibility_transfers_paths
 -- name    : MindUploadingTheory.mut29_derivative_compatibility_transfers_paths
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:44:12.099987+00:00
 -- url     : https://prove2.me/theorems/6a853016-3b57-50b6-b81a-57ce8ce487f0

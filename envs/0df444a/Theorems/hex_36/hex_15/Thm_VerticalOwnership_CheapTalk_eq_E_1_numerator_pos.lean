@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_15.Thm_VerticalOwnership_CheapTalk_eq_E_1_numerator_pos
 -- name    : VerticalOwnership.CheapTalk.eq_E_1_numerator_pos
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-13T04:04:55.113347+00:00
 -- url     : https://prove2.me/theorems/3615d597-aa8a-5fa0-bdda-5b024c75a8d5

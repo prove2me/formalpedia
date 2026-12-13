@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_67.Thm_RefractedLevy2010_prop15
 -- name    : RefractedLevy2010.prop15
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T12:58:13.74906+00:00
 -- url     : https://prove2.me/theorems/8267391d-fc0c-590b-8adc-b471ac45ecb9

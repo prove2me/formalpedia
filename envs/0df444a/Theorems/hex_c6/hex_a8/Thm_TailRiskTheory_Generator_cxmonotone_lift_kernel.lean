@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a8.Thm_TailRiskTheory_Generator_cxmonotone_lift_kernel
 -- name    : TailRiskTheory.Generator.cxmonotone_lift_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @opfromthestart
 -- created : 2026-12-12T01:43:11.339042+00:00
 -- url     : https://prove2.me/theorems/c6a8a496-d800-5fa7-bef0-eadb4352c365

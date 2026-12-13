@@ -90210,7 +90210,7 @@
 {"parent": "GlobalTheory.PairIndProd.leviProj_pair_zero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GLTwoHecke.up_val", "child": "Formalism_PeriodIntegrals_CuspInfChar", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GLTwoHecke.up_val", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WittFrameGLTwoDecomposition", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.GLTwoHecke.up_val", "child": "Formalism.L2.Col.DecoSet.up_val", "via": ["statement"]}
+{"parent": "GlobalTheory.GLTwoHecke.up_val", "child": "Formalism.L2.Col.DecoSet.up_val", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GLTwoHecke.up_val", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_Gl2LocalToAdelicEmbedding", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GLTwoHecke.up_val", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsIdTorusEltOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GLTwoHecke.up_val", "child": "Formalism.MainNotions.Lnk.up", "via": ["solution", "statement"]}
@@ -91585,7 +91585,7 @@
 {"parent": "GlobalTheory.T.base_place_character_factor", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.base_place_character_factor", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_CentralInvolutionRing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GLSlice.slice_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TransposeMulIncl", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.GLSlice.slice_apply", "child": "GlobalTheory.Dec.slice_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.GLSlice.slice_apply", "child": "GlobalTheory.Dec.slice_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GLSlice.slice_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteModuleGradedQuantumDet", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GLSlice.slice_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CentralNilGL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GLSlice.slice_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BlkEquivInl", "via": ["solution", "statement"]}

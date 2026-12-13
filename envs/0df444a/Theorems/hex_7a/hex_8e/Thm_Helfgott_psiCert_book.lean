@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_8e.Thm_Helfgott_psiCert_book
 -- name    : Helfgott.psiCert_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-13T07:08:15.430427+00:00
 -- url     : https://prove2.me/theorems/7a8e461f-2a2e-5822-98a9-c220d5e746e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e7.Thm_SP4Compression_cellCompressible_all_basepoints
 -- name    : SP4Compression.cellCompressible_all_basepoints
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-12T11:47:11.573283+00:00
 -- url     : https://prove2.me/theorems/3fe72283-b968-5d7b-a386-986dd5cb6cc4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ac.Thm_TailRiskTheory_Generator_subadditive_lift_kernel
 -- name    : TailRiskTheory.Generator.subadditive_lift_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @opfromthestart
 -- created : 2026-12-12T01:43:10.029513+00:00
 -- url     : https://prove2.me/theorems/f2ac6b1b-c5ec-5d01-8611-14ac66195ddf

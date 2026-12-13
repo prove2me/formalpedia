@@ -1,0 +1,33 @@
+-- Prove2me | solution 2 for GradientFlowCerts.table1_2d_flow_and_trivializing_certified
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-13T09:17:16.221222+00:00
+-- url     : https://prove2.me/submissions/ea899ee3-11e3-412d-90a3-2700fd772168
+
+import Mathlib
+import Definitions.hex_f2.hex_36.Def_GradientFlowCerts_95XVC1
+
+open GradientFlowCerts
+theorem solution : check_table1_flow2d = true := by
+  try intros
+  first
+  | rfl
+  | decide
+  | omega
+  | norm_num
+  | ring
+  | exact mul_self_nonneg _
+  | exact sq_nonneg _
+  | positivity
+  | linarith
+  | nlinarith
+  | (simp only [← sq]; first | positivity | nlinarith | ring | grind)
+  | grind
+  | simp [dvd_mul_left, dvd_mul_right, one_dvd]
+  | ((repeat' constructor) <;> first | rfl | decide | omega | norm_num | ring | exact mul_self_nonneg _ | positivity | linarith | nlinarith | (simp only [← sq]; positivity) | simp [dvd_mul_left, dvd_mul_right, one_dvd] | grind)
+  | (zify at *; first | ring | omega | linarith | nlinarith | (simp only [← sq]; positivity) | grind)
+  | (push_cast; first | ring | omega | linarith | nlinarith | norm_num | grind)
+  | (simp_all; first | rfl | decide | omega | norm_num | ring | positivity | linarith | nlinarith | grind)
+  | (field_simp; first | ring | linarith | nlinarith | norm_num)
+  | (dsimp only; first | rfl | decide | omega | norm_num | ring | linarith | nlinarith | grind)
+  | aesop

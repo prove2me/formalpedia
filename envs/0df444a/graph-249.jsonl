@@ -16726,7 +16726,7 @@
 {"parent": "Formalism.L2.Col.Sc.Fr.extYg_fst", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.Sc.Fr.extYg_fst", "child": "Formalism.FG.FormalGroupCoefficients.hs", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.Sc.Fr.extYg_fst", "child": "Formalism_LocalToGlobal_Columns_StabilizerMapTopIndexAltAlt", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Col.Sc.Fr.extYg_fst", "child": "Formalism.L2.Col.extYg_fst", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.Sc.Fr.extYg_fst", "child": "Formalism.L2.Col.extYg_fst", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.Sc.Fr.extYg_fst", "child": "Formalism_LocalToGlobal_Columns_StabilizerMapTopIndexAlt", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.Sc.Fr.extYg_fst", "child": "Formalism.L2.Th1.B.Ph.hs", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.Sc.Fr.extYg_fst", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}

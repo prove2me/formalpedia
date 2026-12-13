@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_26.Thm_MindUploadingTheory_mut29_one_way_channels_give_inclusions
 -- name    : MindUploadingTheory.mut29_one_way_channels_give_inclusions
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:44:24.013492+00:00
 -- url     : https://prove2.me/theorems/e426bbe4-defd-53b3-ae1a-b7b110bfa944

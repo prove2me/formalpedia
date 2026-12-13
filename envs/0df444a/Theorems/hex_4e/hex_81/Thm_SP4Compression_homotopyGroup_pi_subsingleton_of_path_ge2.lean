@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_81.Thm_SP4Compression_homotopyGroup_pi_subsingleton_of_path_ge2
 -- name    : SP4Compression.homotopyGroup_pi_subsingleton_of_path_ge2
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-12T15:16:53.424635+00:00
 -- url     : https://prove2.me/theorems/4e818a23-b32c-595e-ad85-6555c7422e5f

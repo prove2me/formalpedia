@@ -1,0 +1,40 @@
+-- Prove2me | solution 2 for GroundTheory.ProfCoh.AdditiveFunction.invariantsTensor_apply
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-13T10:44:26.124485+00:00
+-- url     : https://prove2.me/submissions/d35801c1-e8c1-4608-95d0-c029ad89e768
+
+import Mathlib
+import Definitions.hex_ca.hex_9b.Def_GroundTheory_ProfiniteCohomology_LocalEulerCharacteristic_AdditiveDefs
+import Definitions.hex_65.hex_8b.Def_GroundTheory_ProfiniteCohomology_LocalEulerCharacteristic_AdditiveInvariants
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.ProfCoh
+universe u v w
+open Representation TensorProduct
+open GroundTheory.ProfCoh.AdditiveFunction
+theorem solution (l : ℕ) [Fact l.Prime] (Γ : Type v) [Group Γ] [Finite Γ]
+    (hΓ : Nat.Coprime (Nat.card Γ) l) {N : Type w} [AddCommGroup N] [Module (ZMod l) N]
+    [Module.Finite (ZMod l) N] (σ : Representation (ZMod l) Γ N) (X : Type u) [AddCommGroup X]
+    [Module (ZMod l) X] [Finite X] (ρ : Representation (ZMod l) Γ X) :
+    (invariantsTensor.{u} l Γ hΓ σ).toFun X ρ = Module.finrank (ZMod l) (ρ.tprod σ).invariants := by
+  try intros
+  first
+  | rfl
+  | simp
+  | simp_all
+  | (ext; simp_all)
+  | ring
+  | omega
+  | norm_num
+  | decide
+  | grind
+  | aesop
+  | (try unfold invariantsTensor; try unfold toFun; try unfold Module.finrank; first | rfl | simp_all | ring | omega | grind | aesop)

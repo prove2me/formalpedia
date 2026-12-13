@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ea.Thm_VerticalOwnership_CheapTalk_eq_E_1
 -- name    : VerticalOwnership.CheapTalk.eq_E_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:40:33.352026+00:00
 -- url     : https://prove2.me/theorems/daea3eeb-2893-456e-aacd-0c69f201a8d1

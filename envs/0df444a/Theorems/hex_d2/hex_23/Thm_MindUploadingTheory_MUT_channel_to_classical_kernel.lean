@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_23.Thm_MindUploadingTheory_MUT_channel_to_classical_kernel
 -- name    : MindUploadingTheory.MUT_channel_to_classical_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:37:23.346469+00:00
 -- url     : https://prove2.me/theorems/d2233038-e23a-5bc9-ba84-be05f7db7d87

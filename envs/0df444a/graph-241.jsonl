@@ -94077,7 +94077,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.PerSpan.isHolTo_torusExp", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocSW.Lin.trB_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLocallyConstantLinOm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocSW.Lin.trB_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLocallyConstantSplitOm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LocSW.Lin.trB_apply", "child": "GlobalTheory.HypPair.trB_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.LocSW.Lin.trB_apply", "child": "GlobalTheory.HypPair.trB_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocSW.Lin.trB_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_MemKFinOfIsLocallyConstant", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocSW.Lin.trB_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLocallyConstantLinOm", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_FieldAscent_gs_zero__d326795e5c58", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
@@ -98900,7 +98900,7 @@
 {"parent": "GlobalTheory.T.elliptic_trace_from_model", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EllipticTraceFromModel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.elliptic_trace_from_model", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_StandardMaximalParabolic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocSW.Lin.linOm_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLocallyConstantLinOm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LocSW.Lin.linOm_apply", "child": "GlobalTheory.HypPair.linOm_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.LocSW.Lin.linOm_apply", "child": "GlobalTheory.HypPair.linOm_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocSW.Lin.linOm_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLocallyConstantSplitOm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocSW.Lin.linOm_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_MemKFinOfIsLocallyConstant", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocSW.Lin.linOm_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLocallyConstantLinOm", "via": ["solution", "statement"]}

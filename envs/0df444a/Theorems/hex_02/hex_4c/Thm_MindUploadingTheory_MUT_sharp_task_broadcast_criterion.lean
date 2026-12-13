@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_4c.Thm_MindUploadingTheory_MUT_sharp_task_broadcast_criterion
 -- name    : MindUploadingTheory.MUT_sharp_task_broadcast_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:39:53.605104+00:00
 -- url     : https://prove2.me/theorems/024c93a0-8f11-5997-b1c4-cc9f2a32fc15
