@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_62.Thm_Kyprianou_Ch02_bvLevyIsLevyProcessSubLinearV1
 -- name    : Kyprianou.Ch02.bvLevyIsLevyProcessSubLinearV1
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-24T13:40:55.393634+00:00
 -- url     : https://prove2.me/theorems/af62e438-3b55-43e7-9d66-680804f82e7c

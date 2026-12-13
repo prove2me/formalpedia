@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_fb.Thm_WilliamsonShmoys_sequence_from_edge_enumeration__p2m_5afb1874_83c6_4429_86a3_ce5c27512c9e_a1
 -- name    : WilliamsonShmoys.sequence_from_edge_enumeration__p2m_5afb1874_83c6_4429_86a3_ce5c27512c9e_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T00:02:14.075947+00:00
 -- url     : https://prove2.me/theorems/ecfb6812-4e84-4a6d-b68d-ded72d2e3166

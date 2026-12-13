@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for QuantumLTF.Majority.lemma_4_5
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-11-17T16:46:47.060553+00:00
 -- url     : https://prove2.me/submissions/2b14e57a-214c-4c35-822a-f7daa07b2080
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_9a.hex_84.Def_QuantumLTF_Majority_AdversaryModel

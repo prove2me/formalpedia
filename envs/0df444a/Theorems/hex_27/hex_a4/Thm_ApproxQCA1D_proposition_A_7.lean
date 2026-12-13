@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a4.Thm_ApproxQCA1D_proposition_A_7
 -- name    : ApproxQCA1D.proposition_A_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:33.770691+00:00
 -- url     : https://prove2.me/theorems/27a48423-626f-5e7d-8cd9-daa04d2edd68

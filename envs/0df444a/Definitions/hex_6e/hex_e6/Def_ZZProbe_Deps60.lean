@@ -1,0 +1,75 @@
+-- Prove2me | Definitions.hex_6e.hex_e6.Def_ZZProbe_Deps60
+-- name    : ZZProbe_Deps60
+-- status  : Definition
+-- author  : @pageman
+-- created : 2026-12-13T00:46:42.139093+00:00
+-- url     : https://prove2.me/theorems/6ee673f2-0364-557b-951b-685486e87b37
+
+import Definitions.hex_c2.hex_ca.Def_YuHalf_Cert_Data_C2_B10_P15
+import Definitions.hex_f2.hex_40.Def_YuHalf_Cert_Data_C2_B10_P16
+import Definitions.hex_16.hex_21.Def_YuHalf_Cert_Data_C2_B10_P17
+import Definitions.hex_b8.hex_31.Def_YuHalf_Cert_Data_C2_B10_P18
+import Definitions.hex_39.hex_69.Def_YuHalf_Cert_Data_C2_B10_P19
+import Definitions.hex_eb.hex_b4.Def_YuHalf_Cert_Data_C2_B10_P20
+import Definitions.hex_b2.hex_18.Def_YuHalf_Cert_Data_C2_B10_P21
+import Definitions.hex_e9.hex_4b.Def_YuHalf_Cert_Data_C2_B10
+import Definitions.hex_2f.hex_c4.Def_YuHalf_Cert_Data_C2_B11_Base
+import Definitions.hex_ad.hex_17.Def_YuHalf_Cert_Data_C2_B11_P00
+import Definitions.hex_cd.hex_6c.Def_YuHalf_Cert_Data_C2_B11_P01
+import Definitions.hex_f5.hex_07.Def_YuHalf_Cert_Data_C2_B11_P02
+import Definitions.hex_61.hex_3c.Def_YuHalf_Cert_Data_C2_B11_P03
+import Definitions.hex_59.hex_67.Def_YuHalf_Cert_Data_C2_B11_P04
+import Definitions.hex_f5.hex_96.Def_YuHalf_Cert_Data_C2_B11_P05
+import Definitions.hex_24.hex_b5.Def_YuHalf_Cert_Data_C2_B11_P06
+import Definitions.hex_72.hex_2f.Def_YuHalf_Cert_Data_C2_B11_P07
+import Definitions.hex_fc.hex_e2.Def_YuHalf_Cert_Data_C2_B11_P08
+import Definitions.hex_ef.hex_c1.Def_YuHalf_Cert_Data_C2_B11_P09
+import Definitions.hex_ae.hex_1f.Def_YuHalf_Cert_Data_C2_B11_P10
+import Definitions.hex_6b.hex_e8.Def_YuHalf_Cert_Data_C2_B11_P11
+import Definitions.hex_2d.hex_60.Def_YuHalf_Cert_Data_C2_B11_P12
+import Definitions.hex_fb.hex_f8.Def_YuHalf_Cert_Data_C2_B11_P13
+import Definitions.hex_43.hex_2c.Def_YuHalf_Cert_Data_C2_B11_P14
+import Definitions.hex_07.hex_f4.Def_YuHalf_Cert_Data_C2_B11_P15
+import Definitions.hex_96.hex_8f.Def_YuHalf_Cert_Data_C2_B11
+import Definitions.hex_b0.hex_a9.Def_YuHalf_Cert_Data_C2_B12_Base
+import Definitions.hex_14.hex_7a.Def_YuHalf_Cert_Data_C2_B12_P00
+import Definitions.hex_21.hex_5b.Def_YuHalf_Cert_Data_C2_B12_P01
+import Definitions.hex_33.hex_b9.Def_YuHalf_Cert_Data_C2_B12_P02
+import Definitions.hex_02.hex_ac.Def_YuHalf_Cert_Data_C2_B12_P03
+import Definitions.hex_62.hex_77.Def_YuHalf_Cert_Data_C2_B12_P04
+import Definitions.hex_9b.hex_07.Def_YuHalf_Cert_Data_C2_B12_P05
+import Definitions.hex_6e.hex_f4.Def_YuHalf_Cert_Data_C2_B12_P06
+import Definitions.hex_3a.hex_01.Def_YuHalf_Cert_Data_C2_B12_P07
+import Definitions.hex_3b.hex_7f.Def_YuHalf_Cert_Data_C2_B12_P08
+import Definitions.hex_63.hex_79.Def_YuHalf_Cert_Data_C2_B12_P09
+import Definitions.hex_c3.hex_59.Def_YuHalf_Cert_Data_C2_B12_P10
+import Definitions.hex_44.hex_d2.Def_YuHalf_Cert_Data_C2_B12
+import Definitions.hex_03.hex_2b.Def_YuHalf_Cert_Data_C2_B13_Base
+import Definitions.hex_58.hex_4e.Def_YuHalf_Cert_Data_C2_B13_P00
+import Definitions.hex_a1.hex_e4.Def_YuHalf_Cert_Data_C2_B13_P01
+import Definitions.hex_40.hex_45.Def_YuHalf_Cert_Data_C2_B13_P02
+import Definitions.hex_4b.hex_1d.Def_YuHalf_Cert_Data_C2_B13_P03
+import Definitions.hex_a3.hex_4b.Def_YuHalf_Cert_Data_C2_B13_P04
+import Definitions.hex_61.hex_40.Def_YuHalf_Cert_Data_C2_B13_P05
+import Definitions.hex_7c.hex_5e.Def_YuHalf_Cert_Data_C2_B13_P06
+import Definitions.hex_fc.hex_5a.Def_YuHalf_Cert_Data_C2_B13_P07
+import Definitions.hex_af.hex_04.Def_YuHalf_Cert_Data_C2_B13_P08
+import Definitions.hex_0e.hex_37.Def_YuHalf_Cert_Data_C2_B13_P09
+import Definitions.hex_f6.hex_32.Def_YuHalf_Cert_Data_C2_B13
+import Definitions.hex_c3.hex_6d.Def_YuHalf_Cert_Check4Fast
+import Definitions.hex_be.hex_ca.Def_YuHalf_Cert_Data_C4_B0a_Base
+import Definitions.hex_25.hex_d4.Def_YuHalf_Cert_Data_C4_B0a_P00
+import Definitions.hex_b4.hex_0b.Def_YuHalf_Cert_Data_C4_B0a_P01
+import Definitions.hex_80.hex_a4.Def_YuHalf_Cert_Data_C4_B0a_P02
+import Definitions.hex_10.hex_9c.Def_YuHalf_Cert_Data_C4_B0a_P03
+import Definitions.hex_33.hex_d5.Def_YuHalf_Cert_Data_C4_B0a_P04
+import Definitions.hex_34.hex_7a.Def_YuHalf_Cert_Data_C4_B0a_P05
+import Definitions.hex_26.hex_bf.Def_QStab_Stage2_PairExpr
+
+namespace ZZProbe
+
+theorem triv : True := trivial
+
+end ZZProbe
+
+

@@ -96492,7 +96492,7 @@
 {"parent": "EvenCycleTuran.EvenCount.eq_3", "child": "EvenCycleTuran_EvenCount_Setting", "via": ["solution", "statement"]}
 {"parent": "EvenCycleTuran.EvenCount.final_bound", "child": "EvenCycleTuran_EvenCount_Setting", "via": ["statement"]}
 {"parent": "EvenCycleTuran.EvenCount.lower_bound_bipartite", "child": "EvenCycleTuran_EvenCount_Setting", "via": ["solution", "statement"]}
-{"parent": "EvenCycleTuran.EvenCount.lower_bound_blowup", "child": "EvenCycleTuran_EvenCount_Setting", "via": ["statement"]}
+{"parent": "EvenCycleTuran.EvenCount.lower_bound_blowup", "child": "EvenCycleTuran_EvenCount_Setting", "via": ["solution", "statement"]}
 {"parent": "EvenCycleTuran.EvenCount.theorem_10", "child": "EvenCycleTuran_EvenCount_Setting", "via": ["statement"]}
 {"parent": "EvenCycleTuran.EvenCount.theorem_2", "child": "EvenCycleTuran_EvenCount_Setting", "via": ["solution", "statement"]}
 {"parent": "EvenCycleTuran.EvenGirth.claim_12", "child": "EvenCycleTuran_EvenGirth_Setting", "via": ["statement"]}

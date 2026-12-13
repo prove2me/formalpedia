@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b8.Thm_QuantumLTF_Majority_bounded_support_vector_coefficient_witness
 -- name    : QuantumLTF.Majority.bounded_support_vector_coefficient_witness
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-11-17T16:55:53.989895+00:00
 -- url     : https://prove2.me/theorems/9eb8ea72-3894-48d1-81a3-e623ddb8369e

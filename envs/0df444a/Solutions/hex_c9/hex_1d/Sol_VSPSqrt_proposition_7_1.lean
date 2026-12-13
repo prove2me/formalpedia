@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for VSPSqrt.proposition_7_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Chengu Wang
 -- created : 2026-12-12T22:23:49.438897+00:00
 -- url     : https://prove2.me/submissions/5f43b04c-4e9d-41ca-bd57-2142f8cd3371
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_79.hex_e8.Def_VSPSqrt_Bulk

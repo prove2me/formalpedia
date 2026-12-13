@@ -1,0 +1,41 @@
+-- Prove2me | Theorems.hex_99.hex_e2.Thm_SymQStab_Half_Certificate_C2_B6_P06_g01
+-- name    : SymQStab.Half.Certificate.C2_B6_P06_g01
+-- status  : Proved
+-- author  : @bhiaibogf
+-- created : 2026-12-12T22:54:43.863545+00:00
+-- url     : https://prove2.me/theorems/99e2ad50-d2bd-57f7-9a77-9f940a597d24
+-- title:
+--   Exact Check 2 witness trees for B6 P06, group 2
+-- statement:
+--   The outward-rounded interval checker accepts the fixed witness trees for the listed dyadic boxes of the two-point inequality (Appendix F.3). The equalities give the leaves of the corresponding band cover.
+-- source:
+--   https://github.com/google-research/symmetric-q-stability-lean/blob/d891d0d792fccc54fb9d4cd7a61ac6756678141d/YuHalf/Cert/Data/C2_B6_P06.lean#L108-L141
+
+import Definitions.hex_82.hex_1a.Def_YuHalf_Cert_Data_C2_B6_Base
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option maxHeartbeats 0
+set_option maxRecDepth 150000
+set_option Elab.async false
+
+open YuHalf.Cert
+open YuHalf.Cert.KernelEval
+open YuHalf.Cert.Check2Eval
+open YuHalf.Cert.Data
+
+theorem SymQStab.Half.Certificate.C2_B6_P06_g01 :
+    (evalC2Tree fn4b_B6 ⟨6277101735386680763835789423207975901112176789532759293952, 0, true⟩ ⟨6277101735386680763835789423217685993295321491063999299584, 0, true⟩ ⟨6277101735386680763835789423285656638577334401782679339008, 0, true⟩ ⟨6277101735386680763835789423286120866092066419385766510592, 0, true⟩ ⟨6277101735386680763835789423209013294865097938203124760051, 0, true⟩ ⟨6277101735386680763835789423209250979352640731215905391903, 0, true⟩
+      (.spX (.spZ (.spY (.spX (.spX (.spY (.spX (.spY (.lf 3) (.lf 3)) (.spY (.lf 3) (.lf 3))) (.spX (.spY (.spX (.lf 3) (.lf 3)) (.spZ (.lf 3) (.lf 3))) (.spY (.lf 3) (.lf 3)))) (.spY (.lf 3) (.spX (.lf 3) (.lf 3)))) (.spX (.spY (.lf 3) (.lf 3)) (.lf 3))) (.spX (.spX (.spZ (.spY (.spX (.lf 3) (.lf 3)) (.spX (.lf 3) (.lf 3))) (.spY (.lf 3) (.spX (.lf 3) (.lf 3)))) (.spY (.spX (.spY (.lf 3) (.lf 3)) (.lf 3)) (.spX (.spY (.lf 3) (.lf 3)) (.lf 3)))) (.spY (.spX (.lf 3) (.lf 3)) (.spX (.lf 3) (.lf 3))))) (.spY (.spX (.spX (.spY (.spX (.lf 3) (.lf 3)) (.spX (.lf 3) (.lf 3))) (.spY (.lf 3) (.lf 3))) (.spX (.lf 3) (.lf 3))) (.spX (.spX (.spY (.spX (.spY (.lf 3) (.lf 3)) (.lf 3)) (.spX (.spY (.lf 3) (.lf 3)) (.lf 3))) (.spY (.lf 3) (.lf 3))) (.spY (.lf 3) (.lf 3))))) (.spY (.spX (.spX (.spY (.lf 3) (.lf 3)) (.lf 3)) (.lf 3)) (.spX (.spY (.lf 3) (.lf 3)) (.lf 3)))) = true) ∧
+    (evalC2Tree fn4b_B6 ⟨6277101735386680763835789423207975901112176789532759293952, 0, true⟩ ⟨6277101735386680763835789423217685993295321491063999299584, 0, true⟩ ⟨6277101735386680763835789423286120866092066419385766510592, 0, true⟩ ⟨6277101735386680763835789423286585093606798436988853682176, 0, true⟩ ⟨6277101735386680763835789423209013294865097938203124760051, 0, true⟩ ⟨6277101735386680763835789423209250979352640731215905391903, 0, true⟩
+      (.spX (.spZ (.spY (.spX (.spY (.spX (.spZ (.spX (.spY (.lf 3) (.lf 3)) (.lf 3)) (.spX (.lf 3) (.lf 3))) (.spX (.spY (.lf 3) (.lf 3)) (.lf 3))) (.spX (.spZ (.spX (.spY (.lf 3) (.lf 3)) (.spY (.lf 3) (.lf 3))) (.spX (.spY (.lf 3) (.lf 3)) (.lf 3))) (.spY (.spX (.lf 3) (.lf 3)) (.spX (.lf 3) (.lf 3))))) (.spY (.spX (.lf 3) (.lf 3)) (.spX (.lf 3) (.lf 3)))) (.spX (.spY (.spX (.spZ (.spY (.spX (.lf 3) (.lf 3)) (.spX (.lf 3) (.lf 3))) (.spY (.lf 3) (.lf 3))) (.spY (.spX (.spX (.lf 3) (.lf 3)) (.lf 3)) (.spX (.spX (.lf 3) (.lf 3)) (.lf 3)))) (.spX (.spZ (.spY (.spX (.lf 3) (.lf 3)) (.spX (.lf 3) (.lf 3))) (.spY (.lf 3) (.lf 3))) (.spY (.spX (.spY (.lf 3) (.lf 3)) (.lf 3)) (.spX (.spY (.lf 3) (.lf 3)) (.lf 3))))) (.spY (.spX (.spY (.lf 3) (.lf 3)) (.lf 3)) (.spX (.spY (.lf 3) (.lf 3)) (.lf 3))))) (.spY (.spX (.spY (.spX (.spX (.spY (.lf 3) (.spX (.lf 3) (.lf 3))) (.spY (.lf 3) (.lf 3))) (.spX (.lf 3) (.lf 3))) (.spX (.spX (.spY (.spX (.spY (.lf 3) (.lf 3)) (.lf 3)) (.spX (.spZ (.lf 3) (.lf 3)) (.lf 3))) (.spY (.lf 3) (.lf 3))) (.spY (.lf 3) (.lf 3)))) (.spY (.lf 3) (.spX (.lf 3) (.lf 3)))) (.spX (.spY (.spX (.spY (.spX (.spX (.spZ (.lf 3) (.lf 3)) (.lf 3)) (.lf 3)) (.spX (.spX (.spZ (.lf 3) (.lf 3)) (.spY (.lf 3) (.lf 3))) (.lf 3))) (.spY (.lf 3) (.lf 3))) (.spX (.spY (.spX (.spX (.spZ (.lf 3) (.lf 3)) (.spY (.lf 3) (.lf 3))) (.spY (.lf 3) (.lf 3))) (.spX (.spY (.spX (.spZ (.lf 3) (.lf 3)) (.lf 3)) (.spX (.spZ (.lf 3) (.lf 3)) (.lf 3))) (.spY (.lf 3) (.lf 3)))) (.spY (.lf 3) (.lf 3)))) (.spY (.spX (.lf 3) (.lf 3)) (.spX (.lf 3) (.lf 3)))))) (.spY (.spX (.spY (.lf 3) (.spX (.lf 3) (.lf 3))) (.spY (.lf 3) (.lf 3))) (.spY (.spX (.spX (.lf 3) (.lf 3)) (.lf 3)) (.spX (.spX (.spY (.lf 3) (.lf 3)) (.lf 3)) (.lf 3))))) = true) ∧
+    (evalC2Tree fn4b_B6 ⟨6277101735386680763835789423217685993295321491063999299584, 0, true⟩ ⟨6277101735386680763835789423227396085478466192595239305216, 0, true⟩ ⟨6277101735386680763835789423285656638577334401782679339008, 0, true⟩ ⟨6277101735386680763835789423286585093606798436988853682176, 0, true⟩ ⟨6277101735386680763835789423208775610377555145190344128199, 0, true⟩ ⟨6277101735386680763835789423209250979352640731215905391903, 0, true⟩
+      (.spY (.spX (.spY (.spX (.spX (.spY (.lf 3) (.lf 3)) (.lf 3)) (.lf 3)) (.spX (.spY (.lf 3) (.lf 3)) (.lf 3))) (.spY (.lf 3) (.lf 3))) (.spY (.spX (.spX (.spY (.spX (.lf 3) (.lf 3)) (.spX (.lf 3) (.lf 3))) (.spY (.lf 3) (.lf 3))) (.spX (.lf 3) (.lf 3))) (.spX (.spY (.spX (.spX (.spY (.lf 3) (.lf 3)) (.lf 3)) (.lf 3)) (.spX (.spX (.spY (.lf 3) (.lf 3)) (.lf 3)) (.lf 3))) (.spY (.lf 3) (.lf 3))))) = true) ∧
+    (evalC2Tree fn4b_B6 ⟨6277101735386680763835789423227396085478466192595239305216, 0, true⟩ ⟨6277101735386680763835789423246816269844755595657719316480, 0, true⟩ ⟨6277101735386680763835789423285656638577334401782679339008, 0, true⟩ ⟨6277101735386680763835789423286585093606798436988853682176, 0, true⟩ ⟨6277101735386680763835789423208775610377555145190344128199, 0, true⟩ ⟨6277101735386680763835789423209250979352640731215905391903, 0, true⟩
+      (.spY (.spX (.spY (.spX (.lf 3) (.lf 3)) (.spX (.lf 3) (.lf 3))) (.spY (.lf 3) (.lf 3))) (.spX (.spY (.spX (.lf 3) (.lf 3)) (.spX (.lf 3) (.lf 3))) (.spY (.lf 3) (.lf 3)))) = true) ∧
+    (evalC2Tree fn4b_B6 ⟨6277101735386680763835789423246816269844755595657719316480, 0, true⟩ ⟨6277101735386680763835789423266236454211044998720199327744, 0, true⟩ ⟨6277101735386680763835789423285656638577334401782679339008, 0, true⟩ ⟨6277101735386680763835789423286585093606798436988853682176, 0, true⟩ ⟨6277101735386680763835789423208775610377555145190344128199, 0, true⟩ ⟨6277101735386680763835789423209250979352640731215905391903, 0, true⟩
+      (.spY (.spX (.spY (.lf 3) (.lf 3)) (.spY (.spX (.lf 3) (.lf 3)) (.spX (.lf 3) (.lf 3)))) (.spX (.spY (.lf 3) (.lf 3)) (.spY (.spX (.lf 3) (.lf 3)) (.spY (.lf 3) (.lf 3))))) = true) ∧
+    (evalC2Tree fn4b_B6 ⟨6277101735386680763835789423266236454211044998720199327744, 0, true⟩ ⟨6277101735386680763835789423275946546394189700251439333376, 0, true⟩ ⟨6277101735386680763835789423285656638577334401782679339008, 0, true⟩ ⟨6277101735386680763835789423286585093606798436988853682176, 0, true⟩ ⟨6277101735386680763835789423208775610377555145190344128199, 0, true⟩ ⟨6277101735386680763835789423209250979352640731215905391903, 0, true⟩
+      (.spY (.spX (.spY (.lf 3) (.lf 3)) (.spY (.spX (.lf 3) (.lf 3)) (.spX (.lf 3) (.lf 3)))) (.spY (.spX (.lf 3) (.spX (.lf 3) (.spY (.lf 3) (.lf 3)))) (.spX (.spY (.lf 3) (.lf 3)) (.spY (.lf 3) (.lf 3))))) = true) ∧
+    (evalC2Tree fn4b_B6 ⟨6277101735386680763835789423275946546394189700251439333376, 0, true⟩ ⟨6277101735386680763835789423280801592485762051017059336192, 0, true⟩ ⟨6277101735386680763835789423285656638577334401782679339008, 0, true⟩ ⟨6277101735386680763835789423286585093606798436988853682176, 0, true⟩ ⟨6277101735386680763835789423208775610377555145190344128199, 0, true⟩ ⟨6277101735386680763835789423209250979352640731215905391903, 0, true⟩
+      (.spY (.spX (.spY (.spX (.lf 3) (.lf 3)) (.spX (.lf 3) (.lf 3))) (.spY (.spX (.lf 3) (.spX (.lf 3) (.lf 3))) (.spX (.lf 3) (.spY (.lf 3) (.lf 3))))) (.spY (.spX (.spY (.lf 3) (.lf 3)) (.spX (.spY (.lf 3) (.lf 3)) (.spY (.lf 3) (.lf 3)))) (.spX (.spY (.lf 3) (.lf 3)) (.spY (.spX (.lf 3) (.lf 3)) (.spX (.lf 3) (.lf 3)))))) = true) := by sorry

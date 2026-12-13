@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_18.Thm_CPDETrial_argmax_unique
 -- name    : CPDETrial.argmax_unique
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:23:55.694032+00:00
 -- url     : https://prove2.me/theorems/7718542e-3496-4867-bc93-5d33a28136c9

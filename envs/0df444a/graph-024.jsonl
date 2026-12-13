@@ -67007,7 +67007,7 @@
 {"parent": "Moise.polygonal_jordan_curve", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
 {"parent": "Moise.polygonal_schoenflies_2d", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
 {"parent": "Moise.polygonal_schoenflies_2d_disk", "child": "Moise_EuclideanComplex", "via": ["statement"]}
-{"parent": "Moise.simplicialMap_continuous", "child": "Moise_EuclideanComplex", "via": ["statement"]}
+{"parent": "Moise.simplicialMap_continuous", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
 {"parent": "Moise_Ch0_Ch1_Extra", "child": "Moise_EuclideanComplex", "via": ["statement"]}
 {"parent": "MomentAmbiguitySecretary.Secretary.Supplement.binary_all_moments", "child": "MomentAmbiguitySecretary_Secretary_Supplement_Binary", "via": ["statement"]}
 {"parent": "MomentAmbiguitySecretary.Secretary.Supplement.binary_atom_bounds", "child": "MomentAmbiguitySecretary_Secretary_Supplement_Binary", "via": ["statement"]}
@@ -98897,15 +98897,15 @@
 {"parent": "NearestDSM.lemma_3_14", "child": "NearestDSM_shiftVec", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.lemma_3_16", "child": "NearestDSM_Fres", "via": ["statement"]}
 {"parent": "NearestDSM.lemma_3_16", "child": "NearestDSM_equivClass", "via": ["statement"]}
-{"parent": "NearestDSM.lemma_3_2", "child": "NearestDSM_Xmat", "via": ["statement"]}
-{"parent": "NearestDSM.lemma_3_2", "child": "NearestDSM_equivClass", "via": ["statement"]}
+{"parent": "NearestDSM.lemma_3_2", "child": "NearestDSM_Xmat", "via": ["solution", "statement"]}
+{"parent": "NearestDSM.lemma_3_2", "child": "NearestDSM_equivClass", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.lemma_3_3", "child": "NearestDSM_equivClass", "via": ["statement"]}
 {"parent": "NearestDSM.lemma_3_3", "child": "NearestDSM_solSet", "via": ["statement"]}
 {"parent": "NearestDSM.lemma_3_7", "child": "NearestDSM_blockShift", "via": ["statement"]}
 {"parent": "NearestDSM.lemma_3_7", "child": "NearestDSM_equivClass", "via": ["statement"]}
 {"parent": "NearestDSM.lemma_3_7", "child": "NearestDSM_lastBlock", "via": ["statement"]}
-{"parent": "NearestDSM.lemma_4_1", "child": "NearestDSM_Fres", "via": ["statement"]}
-{"parent": "NearestDSM.lemma_4_1", "child": "NearestDSM_Xmat", "via": ["statement"]}
+{"parent": "NearestDSM.lemma_4_1", "child": "NearestDSM_Fres", "via": ["solution", "statement"]}
+{"parent": "NearestDSM.lemma_4_1", "child": "NearestDSM_Xmat", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.theorem_1_1", "child": "NearestDSM_Fres", "via": ["statement"]}
 {"parent": "NearestDSM.theorem_1_1", "child": "NearestDSM_Xmat", "via": ["statement"]}
 {"parent": "NearestDSM.theorem_3_10", "child": "NearestDSM_IsConnectedMat", "via": ["statement"]}

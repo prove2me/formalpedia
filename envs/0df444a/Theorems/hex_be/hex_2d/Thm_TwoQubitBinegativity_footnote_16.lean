@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_2d.Thm_TwoQubitBinegativity_footnote_16
 -- name    : TwoQubitBinegativity.footnote_16
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:41.655012+00:00
 -- url     : https://prove2.me/theorems/be2d1760-33ec-5b70-a81a-b2f7b4cbbe22

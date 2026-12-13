@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_03.Thm_Moise_simplicialMap_continuous
 -- name    : Moise.simplicialMap_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-11-24T17:29:10.942514+00:00
 -- url     : https://prove2.me/theorems/7603a2ca-fcd1-4853-8ca8-cc93440c1594

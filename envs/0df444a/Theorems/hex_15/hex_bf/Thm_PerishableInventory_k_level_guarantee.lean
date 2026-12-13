@@ -16,8 +16,10 @@
 --   Since $B\ge0$, it follows that $C_K\le \Gamma_K(m)\,C^*$. For example, $\Gamma_4(3)<4/3$, and $\Gamma_K(m)\to1$ as $K\to\infty$.
 --
 --   **Formalization Note** $C_K$ is `menuCost μ m h p w K` and $\Gamma_K(m)$ is `menuFactor m K`. For $m\ge2$ and $K\ge2$ one has $m-e^{\omega_K}=m-m^{1/K}>0$, so $\Gamma_K(m)$ is a well-defined nonnegative real number. Differences in $[0,\infty]$ are truncated at $0$; since $B\le C^*\le C_K$ in the model, they are the ordinary ones. The demand assumptions are encoded as in Theorem 1.
+--
+--   In the current version of the paper, this result is Theorem 4; the item title keeps its earlier number.
 -- source:
---   M. Hu (2026), A 1.582 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 5, Theorem 3 (Cost Guarantee with K Base-Stock Levels), p. 19.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 5, Theorem 4 (Cost Guarantee with K Base-Stock Levels), p. 21; proof in Online Appendix C.2, pp. ec16-ec19.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

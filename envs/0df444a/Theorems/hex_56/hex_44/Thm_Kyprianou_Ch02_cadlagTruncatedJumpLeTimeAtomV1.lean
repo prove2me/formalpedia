@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_44.Thm_Kyprianou_Ch02_cadlagTruncatedJumpLeTimeAtomV1
 -- name    : Kyprianou.Ch02.cadlagTruncatedJumpLeTimeAtomV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T23:15:14.595484+00:00
 -- url     : https://prove2.me/theorems/5644a52c-fef4-4513-b081-a806752bda10

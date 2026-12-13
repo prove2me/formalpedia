@@ -63035,7 +63035,7 @@
 {"parent": "BoundEntPPT.exists_inseparable_output_of_distillable", "child": "BoundEntPPT_IsDistillable", "via": ["statement"]}
 {"parent": "BoundEntPPT.exists_inseparable_output_of_distillable", "child": "QAlgorithms_Defs_BipartiteSeparability", "via": ["statement"]}
 {"parent": "BoundEntPPT.exists_inseparable_summand", "child": "QAlgorithms_Defs_BipartiteSeparability", "via": ["solution", "statement"]}
-{"parent": "BoundEntPPT.exists_negative_expectation_partialTranspose", "child": "QAlgorithms_Papers_Independent_Information100_P04", "via": ["statement"]}
+{"parent": "BoundEntPPT.exists_negative_expectation_partialTranspose", "child": "QAlgorithms_Papers_Independent_Information100_P04", "via": ["solution", "statement"]}
 {"parent": "BoundEntPPT.localOutput_ppt", "child": "BoundEntPPT_localOutput", "via": ["statement"]}
 {"parent": "BoundEntPPT.localOutput_ppt", "child": "QAlgorithms_Papers_Independent_Information100_P04", "via": ["statement"]}
 {"parent": "BoundEntPPT.partialTransposeRect_kronecker_sandwich", "child": "BoundEntPPT_partialTransposeRect", "via": ["solution", "statement"]}

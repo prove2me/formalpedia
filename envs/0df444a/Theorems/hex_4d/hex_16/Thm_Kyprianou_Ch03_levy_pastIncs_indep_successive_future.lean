@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_16.Thm_Kyprianou_Ch03_levy_pastIncs_indep_successive_future
 -- name    : Kyprianou.Ch03.levy_pastIncs_indep_successive_future
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-24T22:32:16.564869+00:00
 -- url     : https://prove2.me/theorems/4d168c24-ea9c-4960-9686-4fef15bf92b0

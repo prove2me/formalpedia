@@ -19,7 +19,7 @@
 --
 --   **Formalization Note** The statement is made in a demand environment `S` for any function $W$ that is the limit of $\mathbb E P_n(s)/n$ for every $s\ge0$; the limit exists by Proposition 1, so the hypothesis is satisfiable, and it determines $W$ on $[0,\infty)$. Together with monotonicity, item 3 gives $|W(s')-W(s)|\le|s'-s|/m$. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean; these are the standing assumptions of Section 3 of the paper.
 -- source:
---   M. Hu (2026), A 1.582 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 3.1, paragraph after eq. (2), p. 8.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 3.1, paragraph after eq. (2), p. 8; Online Appendix A.2, p. ec1.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

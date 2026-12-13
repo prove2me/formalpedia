@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SymQStab.Half.highRhoBounded
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-11T03:11:53.791934+00:00
 -- url     : https://prove2.me/submissions/3cbb217c-3479-4abc-b1a9-7537a4235b80
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_c7.hex_6a.Def_SymQStabSpec
 import Definitions.hex_6f.hex_fc.Def_SymQStabStructure

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b7.Thm_MindUploadingTheory_functional_numerical_error_budget
 -- name    : MindUploadingTheory.functional_numerical_error_budget
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:15:36.217639+00:00
 -- url     : https://prove2.me/theorems/26b7e4e4-2cff-5283-9d82-901431cce924

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch03.levy_pastIncs_indep_successive_future
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @pageman
 -- created : 2026-11-28T10:03:37.982896+00:00
 -- url     : https://prove2.me/submissions/7ae0868b-8124-4bc5-bd2c-ab8909ac3c6e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_75.hex_7a.Def_LeanLevy_Processes_LevyProcess

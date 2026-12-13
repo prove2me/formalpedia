@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ec.Thm_EvenCycleTuran_EvenCount_lower_bound_blowup
 -- name    : EvenCycleTuran.EvenCount.lower_bound_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:25:45.751924+00:00
 -- url     : https://prove2.me/theorems/1eecdbc5-d58b-41e7-876c-78ac74de897f

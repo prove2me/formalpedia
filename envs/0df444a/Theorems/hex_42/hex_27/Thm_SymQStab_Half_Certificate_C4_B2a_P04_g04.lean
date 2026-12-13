@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_42.hex_27.Thm_SymQStab_Half_Certificate_C4_B2a_P04_g04
+-- name    : SymQStab.Half.Certificate.C4_B2a_P04_g04
+-- status  : Proved
+-- author  : @bhiaibogf
+-- created : 2026-12-12T23:26:35.113769+00:00
+-- url     : https://prove2.me/theorems/42276e47-ace7-52e7-9046-83c5f09ec248
+-- title:
+--   Exact Check 4 witness trees for B2a P04, group 5
+-- statement:
+--   The outward-rounded interval checker accepts the fixed witness trees for the listed subrectangles of the compact Cauchy–Schwarz comparison (Appendix F.6). These exact Boolean equalities are used as leaves of the corresponding band cover.
+-- source:
+--   https://github.com/google-research/symmetric-q-stability-lean/blob/d891d0d792fccc54fb9d4cd7a61ac6756678141d/YuHalf/Cert/Data/C4_B2a_P04.lean#L736-L824
+
+import Definitions.hex_5b.hex_2f.Def_YuHalf_Cert_Data_C4_B2a_Base
+import Definitions.hex_c3.hex_6d.Def_YuHalf_Cert_Check4Fast
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option maxHeartbeats 0
+set_option maxRecDepth 150000
+set_option Elab.async false
+
+open YuHalf.Cert
+open YuHalf.Cert.KernelEval
+open YuHalf.Cert.ProfileEval
+open YuHalf.Cert.Check4Eval
+open YuHalf.Cert.Check4Fast
+open YuHalf.Cert.Data
+
+theorem SymQStab.Half.Certificate.C4_B2a_P04_g04 :
+    (evalC4Tree fn4_B2a_s1_1 ⟨6277101735386680763835789423218807876455923866938126630912, 0, true⟩ ⟨6277101735386680763835789423219426846475566557075576193024, 0, true⟩ ⟨6277101735386680763835789423207666416102355444464034512896, 0, true⟩ ⟨6277101735386680763835789423208285386121998134601484075008, 0, true⟩
+      (.spC (.spC (.spC (.spT (.spC (.spT (.lf 15957356 15957356) (.lf 21090777 21090777)) (.spT (.lf 15925995 15925995) (.lf 21059699 21059699))) (.spC (.spT (.lf 26224198 26224198) (.lf 27224677 29960416)) (.spT (.lf 26193402 26193402) (.lf 27198065 29933804)))) (.spT (.spC (.spT (.lf 15894858 15894858) (.lf 21028867 21028867)) (.spT (.lf 15863942 15863942) (.lf 20998280 20998280))) (.spC (.spT (.lf 26162876 26162876) (.lf 27171556 29884524)) (.spT (.lf 26132617 26132617) (.lf 27144995 29857963))))) (.spC (.spT (.spC (.spT (.lf 15833244 15833244) (.lf 20967934 20967934)) (.spT (.lf 15802764 15802764) (.lf 20937827 20937827))) (.spC (.spT (.lf 26102623 26102623) (.lf 27118486 29826574)) (.spT (.lf 26072890 26072890) (.lf 27092003 29786850)))) (.spT (.spC (.spT (.lf 15772498 15772498) (.lf 20907957 20907957)) (.spT (.lf 15742444 15742444) (.lf 20878322 20878322))) (.spC (.spT (.lf 26043417 26043417) (.lf 27065572 29753347)) (.spT (.lf 26014200 26014200) (.lf 27039141 29726916)))))) (.spC (.spC (.spT (.spC (.spT (.lf 15712601 15712601) (.lf 20848920 20848920)) (.spT (.lf 14851922 16302435) (.lf 20819748 20819748))) (.spC (.spT (.lf 25985238 25985238) (.lf 27026207 29699735)) (.spT (.lf 25956528 25956528) (.lf 26999840 29660185)))) (.spT (.spC (.spT (.lf 14830177 16277245) (.lf 20790804 20790804)) (.spT (.lf 14815680 16246109) (.lf 20762085 20762085))) (.spC (.spT (.lf 25928068 25928068) (.lf 26973447 29624389)) (.spT (.lf 25899855 25899855) (.lf 26947132 29598074))))) (.spC (.spT (.spC (.spT (.lf 14786828 16214184) (.lf 20733591 20733591)) (.spT (.lf 14765136 16184423) (.lf 20705318 20705318))) (.spC (.spT (.lf 25871887 25871887) (.lf 26924582 29562231)) (.spT (.lf 25844162 25844162) (.lf 26898289 29535938)))) (.spT (.spC (.spT (.lf 14715291 16138047) (.lf 20677265 20677265)) (.spT (.lf 14686634 16109848) (.lf 20649430 20649430))) (.spC (.spT (.lf 25816677 25816677) (.lf 26881452 29508678)) (.spT (.lf 25789430 25789430) (.lf 26855251 29469377))))))) = true) ∧
+    (evalC4Tree fn4_B2a_s1_1 ⟨6277101735386680763835789423219426846475566557075576193024, 0, true⟩ ⟨6277101735386680763835789423220045816495209247213025755136, 0, true⟩ ⟨6277101735386680763835789423207666416102355444464034512896, 0, true⟩ ⟨6277101735386680763835789423208285386121998134601484075008, 0, true⟩
+      (.spC (.spC (.spC (.spT (.spC (.spT (.lf 14665570 16068880) (.lf 20621810 20621810)) (.spT (.lf 14651276 16054814) (.lf 20594403 20594403))) (.spC (.spT (.lf 25762420 25762420) (.lf 26824023 29447691)) (.spT (.lf 25735643 25735643) (.lf 26810913 29408360)))) (.spT (.spC (.spT (.lf 14622702 16014498) (.lf 20567208 20567208)) (.spT (.lf 14575159 16000459) (.lf 20540223 20540223))) (.spC (.spT (.lf 25709098 25709098) (.lf 26784794 29383680)) (.spT (.lf 25682782 25682782) (.lf 26771709 29357510))))) (.spC (.spT (.spC (.spT (.lf 14553757 15969837) (.lf 20513445 20513445)) (.spT (.lf 14525359 15941828) (.lf 20486873 20486873))) (.spC (.spT (.lf 25656694 25656694) (.lf 26745475 29326506)) (.spT (.lf 25630831 25630831) (.lf 26719370 29287347)))) (.spT (.spC (.spT (.lf 14511188 15924021) (.lf 20460506 20460506)) (.spT (.lf 14497017 15893479) (.lf 20434340 20434340))) (.spC (.spT (.lf 25605192 25605192) (.lf 26706317 29265067)) (.spT (.lf 25579774 25579774) (.lf 26680262 29239012)))))) (.spC (.spC (.spT (.spC (.spT (.lf 14468591 15866338) (.lf 20408374 20408374)) (.spT (.lf 14454448 15835855) (.lf 20382607 20382607))) (.spC (.spT (.lf 25554575 25554575) (.lf 26666953 29211707)) (.spT (.lf 25529594 25529594) (.lf 26653951 29185704)))) (.spT (.spC (.spT (.lf 14433302 15753561) (.lf 20357037 20357037)) (.spT (.lf 14412128 15724524) (.lf 20331661 20331661))) (.spC (.spT (.lf 25504828 25504828) (.lf 26627896 29150483)) (.spT (.lf 25480276 25480276) (.lf 26588966 29124530))))) (.spC (.spT (.spC (.spT (.lf 14395885 15701549) (.lf 20306479 20306479)) (.spT (.lf 14367850 15674027) (.lf 20281488 20281488))) (.spC (.spT (.lf 25455935 25455935) (.lf 26576040 29087108)) (.spT (.lf 25431805 25431805) (.lf 26563089 29074157)))) (.spT (.spC (.spT (.lf 14288263 15656350) (.lf 20256687 20256687)) (.spT (.lf 14274336 15626262) (.lf 20232074 20232074))) (.spC (.spT (.lf 25407882 25407882) (.lf 26531123 29026180)) (.spT (.lf 25384165 25384165) (.lf 26518155 29013213))))))) = true) := by sorry

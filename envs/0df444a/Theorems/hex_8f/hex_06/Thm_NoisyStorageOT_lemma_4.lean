@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_06.Thm_NoisyStorageOT_lemma_4
 -- name    : NoisyStorageOT.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:35:51.713137+00:00
 -- url     : https://prove2.me/theorems/8f06f124-79a3-5df1-92c5-cf33e9996693

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AdaptiveRefresh.Main.Reduction.decremental_expander_sparsification
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @diandian
 -- created : 2026-12-12T02:16:36.979662+00:00
 -- url     : https://prove2.me/submissions/65df6007-0ed3-4910-bc0a-9dcf5fe0e371
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_4a.hex_8b.Def_AdaptiveRefresh_Main_ExpanderPhaseExecution
 import Theorems.hex_74.hex_62.Thm_AdaptiveRefresh_Main_Reduction_expander_phase_degree_floor

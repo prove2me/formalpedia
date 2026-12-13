@@ -13,9 +13,9 @@
 --
 --   The reason given in the paper is that each period's demand is independent of the stock chosen before it, so every policy incurs expected holding and lost-sales cost of at least $B$ per period, and expiry charges are nonnegative.
 --
---   **Formalization Note** $B$ is `nvCost μ h p`, embedded in $[0,\infty]$ with `ENNReal.ofReal`, and $C^*$ is `optCost μ m h p w`. Together with $C^*\le C_K$, which holds by definition, this inequality makes the truncated differences in $[0,\infty]$ used in the Lean statements of Theorem 1, Theorem 3 and eq. (6) equal to the ordinary differences. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
+--   **Formalization Note** $B$ is `nvCost μ h p`, embedded in $[0,\infty]$ with `ENNReal.ofReal`, and $C^*$ is `optCost μ m h p w`. Together with $C^*\le C_K$, which holds by definition, this inequality makes the truncated differences in $[0,\infty]$ used in the Lean statements of Theorem 1, Theorem 4 and the block bounds equal to the ordinary differences. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
 -- source:
---   M. Hu (2026), A 1.582 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 3 (model), pp. 6-7, where every policy is shown to incur expected holding and lost-sales cost of at least B per period; Introduction, p. 2.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 3 (model), pp. 6-7, where every policy is shown to incur expected holding and lost-sales cost of at least B per period; Online Appendix A.3, p. ec2.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

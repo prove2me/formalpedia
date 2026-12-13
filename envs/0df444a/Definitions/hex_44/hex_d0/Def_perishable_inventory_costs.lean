@@ -17,11 +17,11 @@
 --   6. **Newsvendor quantities.** $g(y)=h\,\mathbb E(y-D)^++p\,\mathbb E(D-y)^+$ with $D\sim\mu$; the newsvendor target $z^*=\inf\{y\ge0:\mathbb P(D\le y)\ge p/(p+h)\}$; and the one-period newsvendor cost $B=g(z^*)$.
 --   7. **Expiry frequency.** $b(s)=\limsup_{n\to\infty}\frac1n\sum_{t<n}\mathbb P(E_t>0)$ when the store always orders up to $s$: the long-run fraction of periods in which some units expire.
 --   8. **Target of Proposition 4.** $s_0=\inf\{s\ge0:(p+h)\,\mathbb P(D\le s)+w\,\mathbb P(D_0+\cdots+D_{m-1}\le s)\ge p\}$.
---   9. **Factor of Theorem 3.** $\Gamma_K(m)=\frac{m-1}{\omega_K}\log\frac{m-1}{m-e^{\omega_K}}$ with $\omega_K=\frac{\log m}{K}$.
+--   9. **Factor of Theorem 4.** $\Gamma_K(m)=\frac{m-1}{\omega_K}\log\frac{m-1}{m-e^{\omega_K}}$ with $\omega_K=\frac{\log m}{K}$.
 --
 --   **Formalization Note** The environment is the structure `DemandEnv μ` (sample space in `Type`), a policy is `Policy S`, and the quantities above are `avgCost`, `optCost`, `menuCost`, `mismatch`, `nvTarget`, `nvCost`, `expiryFrequency`, `additiveTarget` and `menuFactor`. Costs are embedded in $[0,\infty]$ with `ENNReal.ofReal`, which is exact because the period cost is nonnegative. A policy is described by targets rather than orders, which loses nothing because an order $q_t\ge0$ is the target $I_t+q_t$. The quantities $b(s)$ and $s_0$ are computed in a given environment, and their values depend only on $\mu$ and $m$.
 -- source:
---   M. Hu (2026), A 1.582 Guarantee for Base-Stock Policies in Perishable Inventory Systems with Lost Sales, working paper (manuscript of Nov 2026, not yet posted), Section 3 (model and costs, pp. 5-6), Section 4.3 (b(z), p. 14; Proposition 4, p. 16), Section 5 (Theorem 3, p. 19).
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 3 (model and costs, pp. 6-7), Section 4.4 (b(z*), p. 15; Proposition 4, p. 17) and Section 5 (Theorem 4, p. 21).
 
 import Mathlib
 import Definitions.hex_90.hex_e1.Def_perishable_inventory_dynamics

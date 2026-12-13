@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_48.Thm_Kyprianou_Ch03_supInfDuality_pairLawOfVectorLaw
 -- name    : Kyprianou.Ch03.supInfDuality_pairLawOfVectorLaw
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T11:02:17.517904+00:00
 -- url     : https://prove2.me/theorems/2948e94e-47c5-4d10-b5dc-c2ef59f3af85

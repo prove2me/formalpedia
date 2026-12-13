@@ -11283,8 +11283,8 @@
 {"parent": "SeqLoss.TreeRules.edge_decomposition", "child": "SeqLoss_TreeRules_Axioms", "via": ["solution", "statement"]}
 {"parent": "SeqLoss.TreeRules.edge_decomposition", "child": "SeqLoss_TreeRules_Setting", "via": ["statement"]}
 {"parent": "SeqLoss.TreeRules.fixedFractionTree_isTreeRule", "child": "SeqLoss_TreeRules_Setting", "via": ["solution", "statement"]}
-{"parent": "SeqLoss.TreeRules.off_path_not_liable", "child": "SeqLoss_TreeRules_Axioms", "via": ["statement"]}
-{"parent": "SeqLoss.TreeRules.off_path_not_liable", "child": "SeqLoss_TreeRules_Setting", "via": ["statement"]}
+{"parent": "SeqLoss.TreeRules.off_path_not_liable", "child": "SeqLoss_TreeRules_Axioms", "via": ["solution", "statement"]}
+{"parent": "SeqLoss.TreeRules.off_path_not_liable", "child": "SeqLoss_TreeRules_Setting", "via": ["solution", "statement"]}
 {"parent": "SeqLoss.TreeRules.proposition_2_trees", "child": "SeqLoss_TreeRules_Axioms", "via": ["solution", "statement"]}
 {"parent": "SeqLoss.TreeRules.proposition_2_trees", "child": "SeqLoss_TreeRules_Setting", "via": ["solution", "statement"]}
 {"parent": "SeqLoss.TreeRules.proposition_3", "child": "SeqLoss_TreeRules_Axioms", "via": ["solution", "statement"]}

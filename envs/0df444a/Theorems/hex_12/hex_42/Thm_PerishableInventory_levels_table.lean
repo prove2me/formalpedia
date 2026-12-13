@@ -7,19 +7,19 @@
 -- title:
 --   Table 3: the smallest numbers of levels for $4/3$ and $6/5$ guarantees
 -- statement:
---   Table 1 of the paper gives the smallest number of levels $K\ge2$ for which the factor $\Gamma_K(m)$ of Theorem 3 is at most $4/3$, and at most $6/5$:
+--   Table 1 of the paper gives the smallest number of levels $K\ge2$ for which the factor $\Gamma_K(m)$ of Theorem 4 is at most $4/3$, and at most $6/5$:
 --
 --   - shelf life $m$: $3$, $7$, $14$, $30$, $90$;
 --   - levels for a $4/3$ factor: $4$, $5$, $6$, $7$, $9$;
 --   - levels for a $6/5$ factor: $5$, $7$, $9$, $10$, $13$.
 --
---   That is, for each listed pair $(m,K)$ and its factor $\gamma$, $\Gamma_K(m)\le\gamma$, while $\Gamma_{K'}(m)>\gamma$ for every $K'$ with $2\le K'<K$. By Theorem 3, the listed number of levels guarantees $C_K-B\le\gamma\,(C^*-B)$ for every demand distribution and cost vector covered by that theorem. In particular, four levels keep the cost within a factor $4/3$ of the optimum for a three-period shelf life, and nine levels do so for a ninety-period shelf life.
+--   That is, for each listed pair $(m,K)$ and its factor $\gamma$, $\Gamma_K(m)\le\gamma$, while $\Gamma_{K'}(m)>\gamma$ for every $K'$ with $2\le K'<K$. By Theorem 4, the listed number of levels guarantees $C_K-B\le\gamma\,(C^*-B)$ for every demand distribution and cost vector covered by that theorem. In particular, four levels keep the cost within a factor $4/3$ of the optimum for a three-period shelf life, and nine levels do so for a ninety-period shelf life.
 --
---   **Formalization Note** $\Gamma_K(m)$ is `menuFactor m K`, and the table is encoded as two lists of pairs $(m,K)$. Theorem 3 requires $K\ge2$, and with $K=1$ the guarantee is the base-stock factor $e/(e-1)$, which exceeds both $4/3$ and $6/5$; the Lean statement therefore compares only with $2\le K'<K$.
+--   **Formalization Note** $\Gamma_K(m)$ is `menuFactor m K`, and the table is encoded as two lists of pairs $(m,K)$. Theorem 4 requires $K\ge2$, and with $K=1$ the guarantee is the base-stock factor $\gamma_\star\approx1.5422$ ($e/(e-1)$ in an earlier version), which exceeds both $4/3$ and $6/5$; the Lean statement therefore compares only with $2\le K'<K$.
 --
 --   In the current version of the paper, this is Table 1; the item title keeps its earlier number.
 -- source:
---   M. Hu (2026), A 1.582 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 5, Table 1 and the discussion after Theorem 3, pp. 19-21; Introduction, p. 3.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 5, Table 1 and the discussion after Theorem 4, pp. 22-23; Introduction, p. 3.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

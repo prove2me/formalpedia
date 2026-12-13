@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch02.cadlagSmallJumpMassLeTimeMeasureV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-23T23:16:39.902894+00:00
 -- url     : https://prove2.me/submissions/5d150830-2971-4e25-8e80-f8c003014090
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_56.hex_44.Thm_Kyprianou_Ch02_cadlagTruncatedJumpLeTimeAtomV1
 import Mathlib

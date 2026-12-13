@@ -14,8 +14,10 @@
 --   This is the ratio form of the guarantee in the paper's title, stated in the paper right after Theorem 1: ordering up to the best fixed level every period, using only the total stock on hand, costs at most $e/(e-1)$ times the lowest long-run average cost of any policy, including policies that track the age of every unit.
 --
 --   **Formalization Note** $C_1$ is `menuCost μ m h p w 1` and $C^*$ is `optCost μ m h p w`, both in $[0,\infty]$. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
+--
+--   In the current version of the paper, Theorem 1 gives the smaller factor $\gamma_\star=1.542211\ldots<1.543$; see the item `one_level_ratio_1543`. This item keeps the earlier factor $e/(e-1)$, which follows from the current one.
 -- source:
---   M. Hu (2026), A 1.582 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4, discussion after Theorem 1, p. 9 ("In particular, C_1 <= eC*/(e-1) because B >= 0"); abstract and title.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4, Theorem 1 and the discussion after it, pp. 9-10, of which this is the weaker form with e/(e-1) in place of gamma_star; abstract of an earlier version.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

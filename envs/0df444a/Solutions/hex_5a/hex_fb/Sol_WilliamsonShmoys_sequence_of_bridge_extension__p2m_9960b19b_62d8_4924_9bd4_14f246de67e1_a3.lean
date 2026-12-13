@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WilliamsonShmoys.sequence_of_bridge_extension__p2m_9960b19b_62d8_4924_9bd4_14f246de67e1_a3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-10-30T00:07:15.085011+00:00
 -- url     : https://prove2.me/submissions/991dc709-48b4-4a66-90ac-b5550cada387
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_8e.hex_af.Thm_WilliamsonShmoys_edge_enumeration__p2m_5afb1874_83c6_4429_86a3_ce5c27512c9e_a1

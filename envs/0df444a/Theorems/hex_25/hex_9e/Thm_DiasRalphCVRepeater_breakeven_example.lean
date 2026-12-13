@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9e.Thm_DiasRalphCVRepeater_breakeven_example
 -- name    : DiasRalphCVRepeater.breakeven_example
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:27:58.413686+00:00
 -- url     : https://prove2.me/theorems/259e4e31-de43-5977-a783-d9fa31bbea8d

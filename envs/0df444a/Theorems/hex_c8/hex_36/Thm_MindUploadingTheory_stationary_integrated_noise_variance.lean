@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_36.Thm_MindUploadingTheory_stationary_integrated_noise_variance
 -- name    : MindUploadingTheory.stationary_integrated_noise_variance
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:16:47.332898+00:00
 -- url     : https://prove2.me/theorems/c8360256-0fc3-5beb-98dc-57472e3e2788

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_81.Thm_QuantumLTF_Majority_bounded_support_vector_moment_witness
 -- name    : QuantumLTF.Majority.bounded_support_vector_moment_witness
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-11-17T16:45:28.91451+00:00
 -- url     : https://prove2.me/theorems/37814a99-ccfb-4084-820d-47557148eac0

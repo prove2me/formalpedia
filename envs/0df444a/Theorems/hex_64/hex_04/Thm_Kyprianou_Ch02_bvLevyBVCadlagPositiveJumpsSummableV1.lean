@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_04.Thm_Kyprianou_Ch02_bvLevyBVCadlagPositiveJumpsSummableV1
 -- name    : Kyprianou.Ch02.bvLevyBVCadlagPositiveJumpsSummableV1
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-28T08:43:43.046511+00:00
 -- url     : https://prove2.me/theorems/6404a853-5d35-44a8-9dce-4a60185452f0

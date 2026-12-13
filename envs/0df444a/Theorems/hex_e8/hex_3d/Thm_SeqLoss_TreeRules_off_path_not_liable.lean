@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_3d.Thm_SeqLoss_TreeRules_off_path_not_liable
 -- name    : SeqLoss.TreeRules.off_path_not_liable
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:46:24.562334+00:00
 -- url     : https://prove2.me/theorems/e83decdc-78b8-4644-b72d-4205eb8a6507

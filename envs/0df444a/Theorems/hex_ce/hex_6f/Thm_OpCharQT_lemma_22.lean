@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_6f.Thm_OpCharQT_lemma_22
 -- name    : OpCharQT.lemma_22
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:16:22.821019+00:00
 -- url     : https://prove2.me/theorems/ce6f27f9-8a8d-51a0-97a9-d5301c117881

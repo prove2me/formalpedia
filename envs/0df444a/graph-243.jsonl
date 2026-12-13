@@ -94407,13 +94407,6 @@
 {"parent": "GlobalTheory.TorRef.ZeroPow.sval_oneSec", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["solution"]}
 {"parent": "GlobalTheory.TorRef.ZeroPow.sval_oneSec", "child": "GlobalTheory.FramedBaseChange.trans", "via": ["solution"]}
 {"parent": "GlobalTheory.TorRef.ZeroPow.sval_oneSec", "child": "GlobalTheory.UU.TorusCompat.trans", "via": ["solution"]}
-{"parent": "PerishableInventory.computing_a_base_stock_causal", "child": "PerishableInventory.fifo_expiry_eq_packing", "via": ["solution"]}
-{"parent": "PerishableInventory.computing_a_base_stock_causal", "child": "PerishableInventory.newsvendor_lower_bound", "via": ["solution"]}
-{"parent": "PerishableInventory.computing_a_base_stock_causal", "child": "PerishableInventory.base_stock_average_cost", "via": ["solution"]}
-{"parent": "PerishableInventory.computing_a_base_stock_causal", "child": "perishable_inventory_costs", "via": ["solution"]}
-{"parent": "PerishableInventory.computing_a_base_stock_causal", "child": "PerishableInventory.expiry_rate_shape", "via": ["solution"]}
-{"parent": "PerishableInventory.computing_a_base_stock_causal", "child": "PerishableInventory.one_level_guarantee", "via": ["solution"]}
-{"parent": "PerishableInventory.computing_a_base_stock_causal", "child": "PerishableInventory.packing_recursion", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.ZsVolFib.zv", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.StepA.lift_last", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.ZsVolFib.zv", "child": "PI.GGMirBoundW.colM_cc", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.ZsVolFib.zv", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ad.Thm_Kyprianou_Ch03_supInfDuality_cadlagDyadicExtremaLimit
 -- name    : Kyprianou.Ch03.supInfDuality_cadlagDyadicExtremaLimit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T11:03:44.115951+00:00
 -- url     : https://prove2.me/theorems/edaddf7a-761e-44be-91f5-91803ae38d58

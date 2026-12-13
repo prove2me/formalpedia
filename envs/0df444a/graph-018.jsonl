@@ -50722,7 +50722,7 @@
 {"parent": "KMPMixing.fact_2_5", "child": "mm_mixing", "via": ["statement"]}
 {"parent": "KMPMixing.lemma_3_2", "child": "KMPMixing_kmpChain", "via": ["statement"]}
 {"parent": "KMPMixing.lemma_3_4", "child": "KMPMixing_labeledChain", "via": ["statement"]}
-{"parent": "KMPMixing.lemma_3_5", "child": "KMPMixing_labeledChain", "via": ["statement"]}
+{"parent": "KMPMixing.lemma_3_5", "child": "KMPMixing_labeledChain", "via": ["solution", "statement"]}
 {"parent": "KMPMixing.lemma_4_10", "child": "KMPMixing_kmpChain", "via": ["statement"]}
 {"parent": "KMPMixing.lemma_4_13", "child": "KMPMixing_kmpChain", "via": ["statement"]}
 {"parent": "KMPMixing.lemma_4_5", "child": "KMPMixing_auxMatrix", "via": ["statement"]}
@@ -64924,7 +64924,7 @@
 {"parent": "Kyprianou.Ch02.bvLevyDriftPlusJumpDecompositionV1", "child": "Kyprianou.Ch02.bvLevyJordanSposSnegEqJumpPlusDriftV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.bvLevyDriftPlusJumpDecompositionV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.bvLevyIsLevyProcessOfAEEqV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch02.bvLevyIsLevyProcessSubLinearV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.bvLevyIsLevyProcessSubLinearV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.bvLevyJordanGridIncrementTendstoV1", "child": "Kyprianou.Ch02.bvPathEqualGridJordanSumsTendstoV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.bvLevyJordanGridIncrementTendstoV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.bvLevyJordanJumpIdentityPointwiseV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
@@ -65003,7 +65003,7 @@
 {"parent": "Kyprianou.Ch02.cadlagSmallJumpMassBorelFunctionalV1", "child": "AvramDividend.Classical.avram_bv_jump8_turn9_cadlag_true_mark_measurable", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.cadlagSmallJumpMassLeTimeMeasureV1", "child": "Kyprianou.Ch02.cadlagTruncatedJumpLeTimeAtomV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.cadlagSmallJumpMassLeTimeMeasureV1", "child": "LeanLevy_Processes_Cadlag", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch02.cadlagTruncatedJumpLeTimeAtomV1", "child": "LeanLevy_Processes_Cadlag", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.cadlagTruncatedJumpLeTimeAtomV1", "child": "LeanLevy_Processes_Cadlag", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.cadlagUniformApproxLeftLimCauchyV1", "child": "LeanLevy_Processes_Cadlag", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.cadlagWeightedJumpSumBorelFunctionalV1", "child": "AvramDividend.Classical.avram_bv_jump8_cadlag_mark_weight_lintegral_borel", "via": ["solution"]}
 {"parent": "Kyprianou.Ch02.cadlagWeightedJumpSumBorelFunctionalV1", "child": "AvramDividend.Classical.avram_bv_jump8_turn9_cadlag_true_mark_measurable", "via": ["solution"]}
@@ -68073,7 +68073,7 @@
 {"parent": "Kyprianou.Ch03.supInfCadlagFullRangeBoundsV1", "child": "Kyprianou.Ch01.cadlag_runningSup_bddAbove", "via": ["solution"]}
 {"parent": "Kyprianou.Ch03.supInfCadlagFullRangeBoundsV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch03.supInfCadlagFullRangeBoundsV1", "child": "LevyExtrema_SBA_runSup", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch03.supInfDuality_cadlagDyadicExtremaLimit", "child": "LeanLevy_Processes_Cadlag", "via": ["statement"]}
+{"parent": "Kyprianou.Ch03.supInfDuality_cadlagDyadicExtremaLimit", "child": "LeanLevy_Processes_Cadlag", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch03.supInfDuality_dyadicPairLaw", "child": "Kyprianou.Ch02.levyCoordinateAEMeasurableV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch03.supInfDuality_dyadicPairLaw", "child": "Kyprianou.Ch03.supInfDyadicGridArithmeticV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch03.supInfDuality_dyadicPairLaw", "child": "Kyprianou.Ch03.supInfFiniteVectorPairTransferV1", "via": ["solution"]}
@@ -68087,7 +68087,7 @@
 {"parent": "Kyprianou.Ch03.supInfDuality_of_dyadicPairLaws", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch03.supInfDuality_of_dyadicPairLaws", "child": "LevyExtrema_SBA_runSup", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch03.supInfDuality_orderedVectorLaw", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
-{"parent": "Kyprianou.Ch03.supInfDuality_pairLawOfVectorLaw", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch03.supInfDuality_pairLawOfVectorLaw", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch03.supInfDuality_uniformGridGeometry", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch03.supInfDyadicExtremaAELimitsV1", "child": "Kyprianou.Ch03.supInfCadlagDyadicExtremaLimitsV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch03.supInfDyadicExtremaAELimitsV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}

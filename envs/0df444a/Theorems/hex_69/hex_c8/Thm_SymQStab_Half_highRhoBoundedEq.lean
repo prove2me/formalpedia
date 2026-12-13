@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c8.Thm_SymQStab_Half_highRhoBoundedEq
 -- name    : SymQStab.Half.highRhoBoundedEq
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:26:23.214137+00:00
 -- url     : https://prove2.me/theorems/69c8c375-cc2e-5962-9a88-626aa0b7b9e9

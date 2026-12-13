@@ -99976,7 +99976,7 @@
 {"parent": "GlobalTheory.JumpDictionaryFoundation.eq_of_frob", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_TwistedGLEmbedding", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JumpDictionaryFoundation.eq_of_frob", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_PrimeTypeRows", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JumpDictionaryFoundation.eq_of_frob", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_DeterminantInTorus", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch03.levy_concat_inc_reindex", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch03.levy_concat_inc_reindex", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LoopC.BetaUniq.keeps_orth", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_EncardBiUnionLe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LoopC.BetaUniq.keeps_orth", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsDenominatorOfFg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LoopC.BetaUniq.keeps_orth", "child": "Formalism.ThetaLiftIndependence.FiniteFieldPlancherel.orth", "via": ["solution", "statement"]}

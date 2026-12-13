@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_48.Thm_VSPSqrt_corollary_6_6
 -- name    : VSPSqrt.corollary_6_6
--- status  : Open
+-- status  : Proved
 -- author  : @Chengu Wang
 -- created : 2026-12-12T19:42:49.047095+00:00
 -- url     : https://prove2.me/theorems/1c4817d0-65fe-5d42-b8c5-56a8ec63fecc

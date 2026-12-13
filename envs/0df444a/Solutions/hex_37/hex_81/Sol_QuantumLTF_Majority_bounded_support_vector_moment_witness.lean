@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumLTF.Majority.bounded_support_vector_moment_witness
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @stockfish-soup
 -- created : 2026-11-17T16:57:05.130928+00:00
 -- url     : https://prove2.me/submissions/000e5712-45ff-4b60-ba0e-c6355cc22602
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_9a.hex_84.Def_QuantumLTF_Majority_AdversaryModel

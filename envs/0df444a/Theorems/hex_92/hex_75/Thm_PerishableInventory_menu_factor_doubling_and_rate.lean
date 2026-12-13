@@ -7,7 +7,7 @@
 -- title:
 --   Section 5: how the factor $R_K(m)$ improves as levels are added
 -- statement:
---   For every shelf life $m\ge2$, the factor of Theorem 3,
+--   For every shelf life $m\ge2$, the factor of Theorem 4,
 --   $$\Gamma_K(m)=\frac{m-1}{\omega_K}\log\!\left(\frac{m-1}{m-e^{\omega_K}}\right),\qquad{\omega_K}=\frac{\log m}{K},$$
 --   satisfies, for every number of levels $K\ge2$:
 --
@@ -16,11 +16,11 @@
 --   3. **Rate.** As $K\to\infty$,
 --   $$\Gamma_K(m)-1\sim\frac{m\log m}{2(m-1)K}.$$
 --
---   By Theorem 3, $\Gamma_K(m)-1$ bounds the extra cost above the optimum relative to $C^*-B$, so these statements describe how the guarantee improves as levels are added. The paper derives them from $\Gamma_K(m)-1=\frac1{\omega_K}\int_0^{\omega_K} f(a)\,da$ with $f(a)=m(e^a-1)/(m-e^a)$, which is increasing and convex with $f(0)=0$; in particular $\Gamma_K(m)-1$ is convex in $K$.
+--   By Theorem 4, $\Gamma_K(m)-1$ bounds the extra cost above the optimum relative to $C^*-B$, so these statements describe how the guarantee improves as levels are added. The paper derives them from $\Gamma_K(m)-1=\frac1{\omega_K}\int_0^{\omega_K} f(a)\,da$ with $f(a)=m(e^a-1)/(m-e^a)$, which is increasing and convex with $f(0)=0$; in particular $\Gamma_K(m)-1$ is convex in $K$.
 --
 --   **Formalization Note** $\Gamma_K(m)$ is `menuFactor m K`. For $K\ge2$ one has $m-e^{\omega_K}=m-m^{1/K}>0$, so $\Gamma_K(m)$ is well defined. Convexity in $K$ is stated through its consequence used in the paper, item 2, for integer $K$. The rate is stated as $K\,(\Gamma_K(m)-1)\to m\log m/(2(m-1))$.
 -- source:
---   M. Hu (2026), A 1.582 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 5, discussion after Theorem 3, p. 20; Introduction, p. 3.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 5, discussion after Theorem 4, p. 22; Introduction, p. 3.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

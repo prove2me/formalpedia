@@ -69545,7 +69545,7 @@
 {"parent": "GlobalTheory.FlatUnip.smul_div_one", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatUnip.smul_div_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselFlatMapLocalUnipotentTranslationLaw", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatUnip.smul_div_one", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_SimpleSumRowCol", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp24", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp24", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AmpleAcyclicModel.ell_exactAt_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AmpleLineBundleRelativelyAcyclic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AmpleAcyclicModel.ell_exactAt_one", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IffAmpleVanishing_932a67836d85ffee", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AmpleAcyclicModel.ell_exactAt_one", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbelianAmpleAcyclic_f14d41647592b328", "via": ["solution", "statement"]}

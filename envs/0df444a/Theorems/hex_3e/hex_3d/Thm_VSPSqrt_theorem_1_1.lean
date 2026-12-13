@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_3d.Thm_VSPSqrt_theorem_1_1
 -- name    : VSPSqrt.theorem_1_1
--- status  : Open
+-- status  : Proved
 -- author  : @Chengu Wang
 -- created : 2026-12-12T19:44:47.077334+00:00
 -- url     : https://prove2.me/theorems/3e3d5c0d-7f58-53e4-add2-e8ade3c6724a

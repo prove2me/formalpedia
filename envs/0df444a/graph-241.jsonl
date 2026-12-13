@@ -80605,7 +80605,6 @@
 {"parent": "GlobalTheory.MBLow.key_basis_change", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_TanRel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.key_basis_change", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.key_basis_change", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["solution", "statement"]}
-{"parent": "PerishableInventory.computing_a_base_stock_causal", "child": "perishable_inventory_calibration", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.ZsVolFib.zv", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FibMpr", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.ZsVolFib.zv", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.ZsVolFib.zv", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_MemOrthOf", "via": ["solution", "statement"]}
@@ -83909,7 +83908,7 @@
 {"parent": "Noba2021.Bridges.actualLevySmoothUniformStep", "child": "Noba2021.Bridges.smoothJumpPayoffIntegrable", "via": ["solution", "statement"]}
 {"parent": "Noba2021.Bridges.actualLevySmoothUniformStep", "child": "Noba2021.Bridges.taylorBoundsSmoothPayoff", "via": ["solution", "statement"]}
 {"parent": "Noba2021.Bridges.actualLevySmoothUniformStep", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
-{"parent": "HolmesPeres2026.ex52", "child": "HolmesPeres2026_Defs", "via": ["statement"]}
+{"parent": "HolmesPeres2026.ex52", "child": "HolmesPeres2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitCharCong.nu_eq", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitCharCong.nu_eq", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_DictAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitCharCong.nu_eq", "child": "Formalism_LocalToGlobal_Divisibility_DefGroupLemmas", "via": ["solution", "statement"]}

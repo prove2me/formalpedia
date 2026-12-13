@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_cf.Thm_VSPSqrt_theorem_5_2
 -- name    : VSPSqrt.theorem_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @Chengu Wang
 -- created : 2026-12-12T19:41:32.262875+00:00
 -- url     : https://prove2.me/theorems/cecfb69d-5d84-54eb-9789-b55f15e63ba2

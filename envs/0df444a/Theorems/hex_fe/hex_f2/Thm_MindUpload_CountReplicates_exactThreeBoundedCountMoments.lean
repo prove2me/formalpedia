@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f2.Thm_MindUpload_CountReplicates_exactThreeBoundedCountMoments
 -- name    : MindUpload.CountReplicates.exactThreeBoundedCountMoments
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T22:38:37.064604+00:00
 -- url     : https://prove2.me/theorems/fef2f7da-6465-5def-842c-9cded2d26635

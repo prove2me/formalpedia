@@ -15,9 +15,9 @@
 --
 --   **Formalization Note** $C_1$ is `menuCost μ m h p w 1` and $C^*$ is `optCost μ m h p w`, both in $[0,\infty]$; the factor is a positive real number embedded with `ENNReal.ofReal`. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
 --
---   In the current version of the paper, Proposition 3 is titled Cost Guarantee Depending on the Expiry Cost.
+--   In the current version of the paper, Proposition 3 (Expiry Cost and Shelf Life) gives the smaller factor $(mh+w)/(mh+(1-x_\star)w)$, together with a bound that uses the shelf-life term of Theorem 2; see the item `expiry_cost_shelf_life_bound`. This item keeps the earlier factor, which equals $(mh+w)/(mh+(1-e^{-1})w)$ and follows from the current one because $x_\star<1/e$.
 -- source:
---   M. Hu (2026), A 1.582 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.2, Proposition 3 (Cost Guarantee Depending on the Expiry Cost), p. 11.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.3, Proposition 3 (Expiry Cost and Shelf Life), eq. (12), p. 14, of which this is the earlier form with 1/e in place of x_star.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

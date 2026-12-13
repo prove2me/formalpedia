@@ -33431,7 +33431,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k3758", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k3513", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SymQStab.Half.regime4", "child": "SymQStabStructure", "via": ["statement"]}
-{"parent": "SymQStab.Half.regime4", "child": "SymQStabSpec", "via": ["statement"]}
+{"parent": "SymQStab.Half.regime4", "child": "SymQStabSpec", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0147", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k3035", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "NonAbelianFourierCoxeterRicci.six_chamber_facet_cancellation", "child": "NonAbelianFourierCoxeterRicci_8W0991", "via": ["solution", "statement"]}
@@ -40495,8 +40495,8 @@
 {"parent": "GlobalTheory.FactorSplit.factorIdem_mul_self", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SelfAdjointFactorIdempotentOrthogonalSplittingRa", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FactorSplit.factorIdem_mul_self", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_NonFieldTypeVanishing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FactorSplit.factorIdem_mul_self", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_CuspidalNoRadicalFixed", "via": ["solution", "statement"]}
-{"parent": "SymQStab.Half.highRhoBoundedEq", "child": "SymQStabStructure", "via": ["statement"]}
-{"parent": "SymQStab.Half.highRhoBoundedEq", "child": "SymQStabSpec", "via": ["statement"]}
+{"parent": "SymQStab.Half.highRhoBoundedEq", "child": "SymQStabStructure", "via": ["solution", "statement"]}
+{"parent": "SymQStab.Half.highRhoBoundedEq", "child": "SymQStabSpec", "via": ["solution", "statement"]}
 {"parent": "GRHReadable.New.isClassFunction_of_mem_virtualChars", "child": "GRHReadableT031", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0074", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GRHReadable.New.Selmer.oddClassBound_le", "child": "GRHReadableT185", "via": ["solution", "statement"]}

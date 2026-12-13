@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c9.Thm_AdaptiveRefresh_Main_Reduction_phased_additive_expander_execution
 -- name    : AdaptiveRefresh.Main.Reduction.phased_additive_expander_execution
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-12T02:15:49.214973+00:00
 -- url     : https://prove2.me/theorems/b6c98818-ca06-5c92-a8ef-ff68e8b201da

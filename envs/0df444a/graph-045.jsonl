@@ -8385,7 +8385,7 @@
 {"parent": "RS5.tpow_le_margin", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RSBDDHard.identity_3", "child": "RSBDDHard_recipProd", "via": ["solution", "statement"]}
 {"parent": "RSBDDHard.lemma_3_2", "child": "RSBDDHard_recipProd", "via": ["statement"]}
-{"parent": "RSBDDHard.lemma_3_3", "child": "RSBDDHard_recipProd", "via": ["statement"]}
+{"parent": "RSBDDHard.lemma_3_3", "child": "RSBDDHard_recipProd", "via": ["solution", "statement"]}
 {"parent": "RSBDDHardness.PolyGap.Supplement.theorem_a_2", "child": "RSBDDHardness_PolyGap_Algebra", "via": ["statement"]}
 {"parent": "RSBDDHardness.PolyGap.lemma_6_1", "child": "RSBDDHardness_PolyGap_Algebra", "via": ["solution", "statement"]}
 {"parent": "RSBDDHardness.PolyGap.proposition_3_5", "child": "RSBDDHardness_PolyGap_Algebra", "via": ["solution", "statement"]}

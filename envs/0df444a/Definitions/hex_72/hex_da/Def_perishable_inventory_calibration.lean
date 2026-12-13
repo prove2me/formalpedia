@@ -7,7 +7,7 @@
 -- title:
 --   The simulation procedure of Proposition 2 and the block objective $J_L$
 -- statement:
---   This file defines the procedure of Proposition 2 of the source paper, which computes a base stock from simulated demands, and the block objective of eq. (5), on top of `perishable_inventory_costs`.
+--   This file defines the procedure of Proposition 2 in an earlier version of the source paper, which computes a base stock from simulated demands, and the block objective of eq. (7) of the current version (eq. (5) earlier), on top of `perishable_inventory_costs`. Only a retired item uses the procedure; the current Proposition 2 uses marks of a reversed store, defined in `perishable_inventory_marks`.
 --
 --   **Parameters.** With $F^{-1}(u)=\inf\{y:\mathbb P(D\le y)\ge u\}$ the lower quantile of the demand law, $a=p/(p+h+w)$, $z_w^*=F^{-1}(a)$, the newsvendor target $z^*$, $\alpha_{\min}=h/(p+h)$, $\sigma_{\rm grad}=\sqrt{2/\alpha_{\min}}\,(\max\{h,p\}+w/m)$, $r=e/(e-1)$ and $n=\lceil[\sigma_{\rm grad}/(ha(r-1))]^2\rceil$.
 --
@@ -25,7 +25,7 @@
 --
 --   **Formalization Note** The Lean names are `lowerQuantile`, `calibLow` ($z_w^*$), `calibG` ($\sigma_{\rm grad}$), `calibIterations` ($n$), `cycleLength` ($N$, a least element via `sInf`, which is $0$ for an empty set), `calibStep` ($H_j$), `calibNext` (next position), `calibState` (level and position), `calibratedStock` ($\widehat s$), `calibDraws` (number of draws) and `blockObjective` ($C_L^{\rm blk}$). The window count is a parameter `count`, so the procedure is defined for every choice of maximizing collection.
 -- source:
---   M. Hu (2026), A 1.582 Guarantee for Base-Stock Policies in Perishable Inventory Systems with Lost Sales, working paper (manuscript of Nov 2026, not yet posted), Section 4.1: Proposition 2 (Computing a Base Stock) and the procedure in its proof (pp. 11-12), and eq. (5) (p. 12).
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.1, eq. (7) (block objective), p. 12; the simulation procedure is Proposition 2 of an earlier version of the paper.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

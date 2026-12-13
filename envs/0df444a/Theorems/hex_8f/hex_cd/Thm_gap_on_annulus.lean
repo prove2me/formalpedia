@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_cd.Thm_gap_on_annulus
 -- name    : gap_on_annulus
--- status  : Open
+-- status  : Disproved
 -- author  : @WillR
 -- created : 2026-10-20T12:15:05.658689+00:00
 -- url     : https://prove2.me/theorems/8fcd3251-4e82-4e55-b54d-77c7cbd2c8c4

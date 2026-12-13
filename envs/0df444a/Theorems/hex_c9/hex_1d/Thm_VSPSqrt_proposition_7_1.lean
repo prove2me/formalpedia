@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1d.Thm_VSPSqrt_proposition_7_1
 -- name    : VSPSqrt.proposition_7_1
--- status  : Open
+-- status  : Proved
 -- author  : @Chengu Wang
 -- created : 2026-12-12T19:43:27.782511+00:00
 -- url     : https://prove2.me/theorems/c91d81ce-2b49-5610-a9a5-bbbab1fd8a46

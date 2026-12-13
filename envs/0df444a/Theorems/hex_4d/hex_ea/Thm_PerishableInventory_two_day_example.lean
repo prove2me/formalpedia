@@ -14,11 +14,11 @@
 --   3. the unrestricted optimum is $C^*=15$;
 --   4. ordering one fresh unit each morning attains it: this policy requests $1$ when the store opens empty and $2$ when it opens with one unit left from the previous day, so it uses two targets, and its average cost is $15$. Hence $C_2=C^*=15$ and $C_1/C^*=16/15$.
 --
---   Given $C_1=16$ and $B=1$, Theorem 1 implies only $C^*\ge10.48$, below the actual optimum of $15$.
+--   Given $C_1=16$ and $B=1$, Theorem 1 implies only $C^*\ge16-15x_\star=10.726\ldots$ (the earlier factor $e/(e-1)$ gave $C^*\ge10.48$), below the actual optimum of $15$.
 --
 --   **Formalization Note** The demand law is the measure $\frac14\delta_0+\frac12\delta_1+\frac14\delta_2$. Base-stock costs are asserted in every demand environment `S`, since they do not depend on it. The last claim asserts that some demand environment carries an admissible policy whose targets are always $1$ or $2$ and whose average cost (from an empty store, as in `avgCost`) is $15$; together with $C^*=15$ it says that this two-target policy is optimal. $B$ is `nvCost μ 1 50`, $C_K$ is `menuCost μ 2 1 50 65 K` and $C^*$ is `optCost μ 2 1 50 65`.
 -- source:
---   M. Hu (2026), A 1.582 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.4, "Two targets for an item with a two-day shelf life" and Figure 7, pp. 16-17, verified in Online Appendix B.5, pp. 45-46.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.5, "Two targets for an item with a two-day shelf life" and Figure 7, pp. 18-19, verified in Online Appendix B.6, p. ec12.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

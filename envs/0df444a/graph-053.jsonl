@@ -53209,8 +53209,8 @@
 {"parent": "g_lattice_projection", "child": "Formalism_PeriodIntegrals_DivisionRowsRationalLattice", "via": ["solution", "statement"]}
 {"parent": "g_lattice_projection", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_DvGLatProj", "via": ["solution", "statement"]}
 {"parent": "g_lattice_projection", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ProjectionLattices_CGIntegral", "via": ["solution", "statement"]}
-{"parent": "gap_on_annulus", "child": "ShorNonsmooth_Stochastic_StochasticSubgradientMethod", "via": ["statement"]}
-{"parent": "gap_on_annulus", "child": "ShorNonsmooth_SubgradMethod_SubgradientMethod", "via": ["statement"]}
+{"parent": "gap_on_annulus", "child": "ShorNonsmooth_Stochastic_StochasticSubgradientMethod", "via": ["solution", "statement"]}
+{"parent": "gap_on_annulus", "child": "ShorNonsmooth_SubgradMethod_SubgradientMethod", "via": ["solution", "statement"]}
 {"parent": "gap_semiprime_divisors", "child": "IsCousinSemiprime", "via": ["solution", "statement"]}
 {"parent": "gap_semiprime_divisors", "child": "IsEdenicSemiprime", "via": ["solution", "statement"]}
 {"parent": "gap_semiprime_divisors", "child": "IsGapSemiprime", "via": ["solution", "statement"]}

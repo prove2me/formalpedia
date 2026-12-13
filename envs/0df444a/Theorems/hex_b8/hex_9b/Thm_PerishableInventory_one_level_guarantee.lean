@@ -20,8 +20,10 @@
 --   Since $B\le C^*\le C_1$, this says that tracking ages can save at most a fraction $1/e\approx0.368$ of the best base stock's cost above the newsvendor benchmark, and, because $B\ge0$, that $C_1\le\frac{e}{e-1}\,C^*\approx1.582\,C^*$. The bound holds for every shelf life, every such demand distribution and all such costs.
 --
 --   **Formalization Note** Costs take values in $[0,\infty]$ (`ℝ≥0∞`), where subtraction is truncated at $0$; since $B\le C^*\le C_1$ holds in the model, both differences are the ordinary ones. $C^*$ is `optCost`, an infimum over all demand environments and all policies adapted to their information; $C_1$ is `menuCost … 1`, the same infimum restricted to policies whose targets take a single value. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
+--
+--   In the current version of the paper, Theorem 1 replaces $1/e$ by $x_\star=0.351580\ldots$, the root of $e(1-x)x^{x/(1-x)}=1$, and the factor $e/(e-1)$ by $\gamma_\star=1/(1-x_\star)=1.542211\ldots$; see the goal `one_level_guarantee_root`. This item keeps the earlier bound, which follows from the current one because $x_\star<1/e$, and which the paper derives from the case $r=s$ of Lemma 2 (Section 4).
 -- source:
---   M. Hu (2026), A 1.582 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4, Theorem 1 (One Base-Stock Level), eq. (3), p. 9.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4, Theorem 1 (One Base-Stock Level), eq. (3), p. 9, of which this is the weaker form with 1/e in place of x_star; Section 4, discussion after Figure 4, p. 11, which derives it from the case r = s of Lemma 2.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

@@ -96593,7 +96593,7 @@
 {"parent": "FracColorLocal.KrFree.lemma_5_1", "child": "FracColorLocal_KrFree_Constants", "via": ["statement"]}
 {"parent": "FracColorLocal.KrFree.lemma_5_1", "child": "FracColorLocal_KrFree_Dichotomy", "via": ["statement"]}
 {"parent": "FracColorLocal.KrFree.lemma_5_1", "child": "OAI_Combinatorics_CliqueFree_WeightedGraph", "via": ["statement"]}
-{"parent": "FracColorLocal.KrFree.lemma_5_3", "child": "OAI_Combinatorics_CliqueFree_WeightedGraph", "via": ["statement"]}
+{"parent": "FracColorLocal.KrFree.lemma_5_3", "child": "OAI_Combinatorics_CliqueFree_WeightedGraph", "via": ["solution", "statement"]}
 {"parent": "FracColorLocal.KrFree.lemma_5_4", "child": "FracColorLocal_KrFree_Dichotomy", "via": ["statement"]}
 {"parent": "FracColorLocal.KrFree.lemma_5_4", "child": "FracColorLocal_KrFree_Potential", "via": ["statement"]}
 {"parent": "FracColorLocal.KrFree.lemma_8_1", "child": "FracColorLocal_KrFree_Constants", "via": ["statement"]}

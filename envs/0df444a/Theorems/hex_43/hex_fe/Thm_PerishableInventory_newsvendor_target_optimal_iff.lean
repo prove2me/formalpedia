@@ -17,8 +17,10 @@
 --   The rate $p-(p+h)\mathbb P(D<z^*)$ is the shortage cost saved by the last unit of the target, net of its holding cost. The theorem gives an exact test for when tracking ages has no value at all.
 --
 --   **Formalization Note** The statement is made in an arbitrary demand environment `S`, in which $b(z^*)$ is `expiryFrequency S m z`, defined as $\limsup_n n^{-1}\sum_{t<n}\mathbb P(E_t>0)$ under the constant target $z^*$, and $\mathbb P(Z<z^*)$ is computed from the environment's demands $D_0,\dots,D_{m-1}$. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
+--
+--   In the current version of the paper, this result is Theorem 3; the item title keeps its earlier number.
 -- source:
---   M. Hu (2026), A 1.582 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.3, Theorem 2 (Optimality of the Newsvendor Target), eq. (7), p. 13; b(z*) defined on p. 12.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.4, Theorem 3 (Optimality of the Newsvendor Target), eq. (13), p. 15; b(z*) defined on p. 15; proof in Online Appendix B.5, pp. ec10-ec11.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

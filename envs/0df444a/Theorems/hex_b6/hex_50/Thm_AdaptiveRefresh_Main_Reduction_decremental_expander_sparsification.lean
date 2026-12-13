@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_50.Thm_AdaptiveRefresh_Main_Reduction_decremental_expander_sparsification
 -- name    : AdaptiveRefresh.Main.Reduction.decremental_expander_sparsification
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-12T01:30:05.366289+00:00
 -- url     : https://prove2.me/theorems/b6503165-767a-5917-9a58-a3100bf7ddd7

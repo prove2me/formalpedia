@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d1.Thm_FracColorLocal_KrFree_lemma_5_3
 -- name    : FracColorLocal.KrFree.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T07:11:41.449198+00:00
 -- url     : https://prove2.me/theorems/a8d135c7-2e1c-4ce7-b079-6931815a2056

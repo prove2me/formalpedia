@@ -25532,7 +25532,7 @@
 {"parent": "QuantumLTF.Majority.bounded_support_adversary_upper_bound", "child": "QuantumLTF_Majority_oracle", "via": ["solution", "statement"]}
 {"parent": "QuantumLTF.Majority.bounded_support_adversary_upper_bound", "child": "QuantumLTF_Membership_gates12", "via": ["solution", "statement"]}
 {"parent": "QuantumLTF.Majority.bounded_support_adversary_upper_bound", "child": "QuantumLTF_Sections45_Model", "via": ["solution", "statement"]}
-{"parent": "QuantumLTF.Majority.bounded_support_vector_coefficient_witness", "child": "QuantumLTF_Majority_AdversaryModel", "via": ["statement"]}
+{"parent": "QuantumLTF.Majority.bounded_support_vector_coefficient_witness", "child": "QuantumLTF_Majority_AdversaryModel", "via": ["solution", "statement"]}
 {"parent": "QuantumLTF.Majority.bounded_support_vector_moment_witness", "child": "QuantumLTF.Majority.bounded_support_vector_coefficient_witness", "via": ["solution"]}
 {"parent": "QuantumLTF.Majority.bounded_support_vector_moment_witness", "child": "QuantumLTF.Majority.normalized_intersection_sum", "via": ["solution"]}
 {"parent": "QuantumLTF.Majority.bounded_support_vector_moment_witness", "child": "QuantumLTF_Majority_AdversaryModel", "via": ["solution", "statement"]}

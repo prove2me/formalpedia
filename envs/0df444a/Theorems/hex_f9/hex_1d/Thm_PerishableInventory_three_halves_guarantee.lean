@@ -12,11 +12,13 @@
 --   then the best base-stock cost $C_1$ and the unrestricted optimum $C^*$ satisfy
 --   $$C_1\le\frac32\,C^*.$$
 --
---   This follows from Proposition 3, because the factor $e(mh+w)/(emh+(e-1)w)$ increases with $w/(mh)$ and equals $3/2$ when $w/(mh)=e/(3-e)$. Thus an extra cost above $50\%$ of the optimum requires the expiry charge to exceed about $9.65$ times the holding cost of a unit over its entire life.
+--   This follows from Proposition 3 of an earlier version of the paper (the item `expiry_price_bound`), because the factor $e(mh+w)/(emh+(e-1)w)$ increases with $w/(mh)$ and equals $3/2$ when $w/(mh)=e/(3-e)$. Thus an extra cost above $50\%$ of the optimum requires the expiry charge to exceed about $9.65$ times the holding cost of a unit over its entire life.
 --
 --   **Formalization Note** The condition is written as $w\le\frac{e}{3-e}\,mh$, which is equivalent because $mh>0$. $C_1$ is `menuCost μ m h p w 1` and $C^*$ is `optCost μ m h p w`, both in $[0,\infty]$. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
+--
+--   In the current version of the paper, the $3/2$ guarantee holds whenever $w/(mh)\le1/(3x_\star-1)=18.2677\ldots$; see the item `three_halves_guarantee_root`. This item keeps the earlier condition $w/(mh)\le e/(3-e)$, which implies the current one.
 -- source:
---   M. Hu (2026), A 1.582 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.2, discussion after Proposition 3, p. 11.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.3, discussion after Proposition 3, p. 14, of which this is the earlier form with the condition w/(mh) <= e/(3-e).
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

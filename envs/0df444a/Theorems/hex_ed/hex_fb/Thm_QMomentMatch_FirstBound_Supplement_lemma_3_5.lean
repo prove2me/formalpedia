@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_fb.Thm_QMomentMatch_FirstBound_Supplement_lemma_3_5
 -- name    : QMomentMatch.FirstBound.Supplement.lemma_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:41:40.891964+00:00
 -- url     : https://prove2.me/theorems/edfb1728-e479-423e-983c-9ea032628188

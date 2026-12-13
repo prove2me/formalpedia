@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fa.Thm_FermiLindbladLearn_lemma_4_6
 -- name    : FermiLindbladLearn.lemma_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:36:32.126707+00:00
 -- url     : https://prove2.me/theorems/acfa49c3-4d20-5f43-8da7-d4b10910bf07

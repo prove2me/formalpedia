@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_19.Thm_Kyprianou_Ch03_levy_concat_inc_reindex
 -- name    : Kyprianou.Ch03.levy_concat_inc_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-28T10:02:39.900245+00:00
 -- url     : https://prove2.me/theorems/0419a81a-9813-418d-bdb1-1127fe336acc

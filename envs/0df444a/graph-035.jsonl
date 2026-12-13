@@ -93571,7 +93571,7 @@
 {"parent": "QAlgorithms.Papers.GSLW19.polyEigenvalueTransform_arbitraryParity", "child": "QAlgorithms_Defs_CircuitResources", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.GSLW19.robustBlockHamiltonianSimulation", "child": "QAlgorithms_Defs_CircuitResources", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.GuptaHeODonnell25.certify_single_qubit_measurements", "child": "QAlgorithms_Defs_SingleQubitCert", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Haah19.qsp_product_decomposition", "child": "QAlgorithms_Defs_LaurentQSP", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Haah19.qsp_product_decomposition", "child": "QAlgorithms_Defs_LaurentQSP", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Hanneke16.sampleComplexity_theta", "child": "QAlgorithms_Defs_PACSampleComplexity", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.IQAE21.iqae_clopperPearson_correct", "child": "QAlgorithms_Defs_IQAE", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P01.iid_testingExpansion", "child": "QAlgorithms_Papers_Independent_Advance50_P01", "via": ["statement"]}

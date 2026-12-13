@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_69.Thm_HolmesPeres2026_ex52
 -- name    : HolmesPeres2026.ex52
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:35:27.648229+00:00
 -- url     : https://prove2.me/theorems/6469fcf3-869f-5e5c-9098-5c69584c75d8

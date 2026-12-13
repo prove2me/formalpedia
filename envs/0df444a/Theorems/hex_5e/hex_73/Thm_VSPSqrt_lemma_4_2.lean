@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_73.Thm_VSPSqrt_lemma_4_2
 -- name    : VSPSqrt.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Chengu Wang
 -- created : 2026-12-12T19:40:44.368251+00:00
 -- url     : https://prove2.me/theorems/5e7354bc-72b6-5ad1-8976-6d9ee315d21d

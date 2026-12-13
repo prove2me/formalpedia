@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_3f.Thm_Kyprianou_Ch02_cadlagSmallJumpMassLeTimeMeasureV1
 -- name    : Kyprianou.Ch02.cadlagSmallJumpMassLeTimeMeasureV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T23:15:17.366974+00:00
 -- url     : https://prove2.me/theorems/2f3f024e-7867-45eb-9492-d4b09d593021

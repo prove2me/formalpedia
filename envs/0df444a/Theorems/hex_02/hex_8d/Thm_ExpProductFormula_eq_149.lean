@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_8d.Thm_ExpProductFormula_eq_149
 -- name    : ExpProductFormula.eq_149
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:30:13.138063+00:00
 -- url     : https://prove2.me/theorems/028de60c-c3d9-5138-b2d5-af9d6855f866

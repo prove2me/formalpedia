@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c9.Thm_QAlgorithms_Papers_Haah19_qsp_product_decomposition
 -- name    : QAlgorithms.Papers.Haah19.qsp_product_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-18T19:03:54.622342+00:00
 -- url     : https://prove2.me/theorems/95c9db17-3320-46ee-9516-59aaa86dd50c

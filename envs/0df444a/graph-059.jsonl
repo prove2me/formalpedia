@@ -37124,7 +37124,7 @@
 {"parent": "DirichletTransform.regCarlsonLSlit_eq_integral", "child": "Carlson_L_Continuation", "via": ["solution", "statement"]}
 {"parent": "DirichletTransform.regCarlsonLSlit_eq_integral", "child": "Carlson_R_SlitJointAnalytic", "via": ["solution", "statement"]}
 {"parent": "DirichletTransform.regCarlsonLSlit_eq_integral", "child": "Carlson_L_SlitContinuation", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch02.bvLevyBVCadlagPositiveJumpsSummableV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.bvLevyBVCadlagPositiveJumpsSummableV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QSA.FujisakiQ.nrm_star", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FujisakiDivisionQuaternionAlgebraModCentre", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QSA.FujisakiQ.nrm_star", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_NotIsCompactUnivFv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QSA.FujisakiQ.nrm_star", "child": "GroundTheory_AutomorphicForms_ReductionFinite", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c0.Thm_QBehNSA_lemma_S1
 -- name    : QBehNSA.lemma_S1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:10:44.213912+00:00
 -- url     : https://prove2.me/theorems/b3c02d5b-5794-5259-90f4-aaedd3fa5330
