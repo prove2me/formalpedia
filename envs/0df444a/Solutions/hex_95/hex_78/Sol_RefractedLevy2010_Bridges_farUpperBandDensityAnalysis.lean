@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RefractedLevy2010.Bridges.farUpperBandDensityAnalysis
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-13T13:37:11.182206+00:00
 -- url     : https://prove2.me/submissions/95127acd-a109-435e-b8df-2e82fb57e2cb
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_33.hex_9b.Thm_RefractedLevy2010_Bridges_translateTailLaplace
 import Mathlib

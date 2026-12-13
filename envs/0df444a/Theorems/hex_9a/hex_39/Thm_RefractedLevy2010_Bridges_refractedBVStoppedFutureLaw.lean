@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_39.Thm_RefractedLevy2010_Bridges_refractedBVStoppedFutureLaw
 -- name    : RefractedLevy2010.Bridges.refractedBVStoppedFutureLaw
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T12:45:19.749526+00:00
 -- url     : https://prove2.me/theorems/9a398885-dd17-5f9d-a0ea-ea2a89d7bcbd

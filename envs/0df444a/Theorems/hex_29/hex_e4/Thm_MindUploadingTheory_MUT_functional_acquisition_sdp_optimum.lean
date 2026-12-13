@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e4.Thm_MindUploadingTheory_MUT_functional_acquisition_sdp_optimum
 -- name    : MindUploadingTheory.MUT_functional_acquisition_sdp_optimum
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:42:41.923598+00:00
 -- url     : https://prove2.me/theorems/29e4b71e-ca82-549d-949c-bfb895bca9c9

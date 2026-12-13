@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_0a.Thm_TaoBR_nikodymSetConjecture
 -- name    : TaoBR.nikodymSetConjecture
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-10-29T17:14:06.179278+00:00
 -- url     : https://prove2.me/theorems/a00a89a3-771a-43ab-99fb-56467efa2d3d

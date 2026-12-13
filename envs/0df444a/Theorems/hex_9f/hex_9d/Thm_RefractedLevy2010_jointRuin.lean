@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_9d.Thm_RefractedLevy2010_jointRuin
 -- name    : RefractedLevy2010.jointRuin
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T13:01:52.986526+00:00
 -- url     : https://prove2.me/theorems/9f9dc6f4-5497-569f-a33b-4c9be5695eae

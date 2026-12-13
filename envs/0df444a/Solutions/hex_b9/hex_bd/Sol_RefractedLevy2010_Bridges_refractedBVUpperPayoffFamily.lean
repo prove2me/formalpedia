@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RefractedLevy2010.Bridges.refractedBVUpperPayoffFamily
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-13T12:45:37.554298+00:00
 -- url     : https://prove2.me/submissions/c0247c4b-3b8c-43f6-9f2f-383cf1901279
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_13.hex_2a.Def_RefractedLevy2010_Model
 import Theorems.hex_11.hex_6c.Thm_RefractedLevy2010_Bridges_refractedBVPathValueMarkov

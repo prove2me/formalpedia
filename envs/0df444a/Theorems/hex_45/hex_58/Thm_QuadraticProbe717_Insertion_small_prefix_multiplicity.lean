@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_58.Thm_QuadraticProbe717_Insertion_small_prefix_multiplicity
 -- name    : QuadraticProbe717.Insertion.small_prefix_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T12:21:35.915419+00:00
 -- url     : https://prove2.me/theorems/4558a13d-43d4-4860-b41d-d6834a00094d

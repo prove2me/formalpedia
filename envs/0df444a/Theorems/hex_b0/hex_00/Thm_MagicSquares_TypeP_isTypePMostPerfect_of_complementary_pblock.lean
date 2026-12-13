@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_00.Thm_MagicSquares_TypeP_isTypePMostPerfect_of_complementary_pblock
 -- name    : MagicSquares.TypeP.isTypePMostPerfect_of_complementary_pblock
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxuan Xu
 -- created : 2026-12-13T13:41:41.528777+00:00
 -- url     : https://prove2.me/theorems/b000aed7-aaaf-5494-b84f-885c0952d115

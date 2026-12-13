@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_8d.Thm_RefractedLevy2010_theorem6_up
 -- name    : RefractedLevy2010.theorem6_up
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T12:55:48.942849+00:00
 -- url     : https://prove2.me/theorems/968ddf32-a0b3-593e-a6e7-3b72d5907541

@@ -23030,7 +23030,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k2900", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k1354", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "OpenAISunflowersSharpExt.lemma82_majority_winner_200x_sharp_threshold", "child": "OpenAISunflowersSharpExt_92PT7F", "via": ["solution", "statement"]}
-{"parent": "FeldmanNissan2026.lemma_3_2", "child": "FeldmanNissan2026_Defs", "via": ["statement"]}
+{"parent": "FeldmanNissan2026.lemma_3_2", "child": "FeldmanNissan2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k2889", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DblPolArch.bx_zero_right", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RegFamOfContinuousAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DblPolArch.bx_zero_right", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}

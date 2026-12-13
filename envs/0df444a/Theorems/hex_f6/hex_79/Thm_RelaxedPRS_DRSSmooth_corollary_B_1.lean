@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_79.Thm_RelaxedPRS_DRSSmooth_corollary_B_1
 -- name    : RelaxedPRS.DRSSmooth.corollary_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:22:24.658879+00:00
 -- url     : https://prove2.me/theorems/f6794285-e88b-4827-894a-726b68e0cead

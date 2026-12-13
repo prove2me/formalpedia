@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2e.Thm_BoundInfo_eq_D_11
 -- name    : BoundInfo.eq_D_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T04:21:36.53483+00:00
 -- url     : https://prove2.me/theorems/002e2b67-d226-59da-8edd-5b0202909a81

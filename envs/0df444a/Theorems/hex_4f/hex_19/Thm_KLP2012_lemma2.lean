@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_19.Thm_KLP2012_lemma2
 -- name    : KLP2012.lemma2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T18:36:46.206715+00:00
 -- url     : https://prove2.me/theorems/4f19a47b-20a6-57fe-8fe7-e3c37f59ad41

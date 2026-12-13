@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_2e.Thm_NeutronDiffQ_lemma_1
 -- name    : NeutronDiffQ.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:52.730517+00:00
 -- url     : https://prove2.me/theorems/2e2ee1f1-7b2c-55b4-b803-db82f58721d9

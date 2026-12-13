@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_30.Thm_RefractedLevy2010_theorem5_ruin
 -- name    : RefractedLevy2010.theorem5_ruin
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T12:54:14.740545+00:00
 -- url     : https://prove2.me/theorems/2530672f-f291-51d9-b4d2-ca3a24e19dcb

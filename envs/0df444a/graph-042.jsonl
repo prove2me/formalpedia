@@ -24523,7 +24523,7 @@
 {"parent": "QuadraticProbe717.Insertion.probe_covariance", "child": "QuadraticProbe717_Insertion_arithmetic", "via": ["statement"]}
 {"parent": "QuadraticProbe717.Insertion.probe_covariance", "child": "QuadraticProbe717_Insertion_laws", "via": ["statement"]}
 {"parent": "QuadraticProbe717.Insertion.shift_intersection", "child": "QuadraticProbe717_Insertion_arithmetic", "via": ["statement"]}
-{"parent": "QuadraticProbe717.Insertion.small_prefix_multiplicity", "child": "QuadraticProbe717_Insertion_arithmetic", "via": ["statement"]}
+{"parent": "QuadraticProbe717.Insertion.small_prefix_multiplicity", "child": "QuadraticProbe717_Insertion_arithmetic", "via": ["solution", "statement"]}
 {"parent": "QuadraticProbe717.Insertion.square_difference_multiplicity", "child": "QuadraticProbe717_Insertion_arithmetic", "via": ["statement"]}
 {"parent": "QuadraticProbe717.Insertion.tail_sum_identity", "child": "QuadraticProbe717_Insertion_laws", "via": ["solution", "statement"]}
 {"parent": "QuadraticProbe717.Insertion.total_vacancy_covariance", "child": "QuadraticProbe717_Insertion_laws", "via": ["statement"]}

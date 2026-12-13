@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RefractedLevy2010.Bridges.bvBandBoundaryCases
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-13T13:07:14.8375+00:00
 -- url     : https://prove2.me/submissions/7c955112-2140-4b68-9de1-be18de73ee81
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_13.hex_2a.Def_RefractedLevy2010_Model

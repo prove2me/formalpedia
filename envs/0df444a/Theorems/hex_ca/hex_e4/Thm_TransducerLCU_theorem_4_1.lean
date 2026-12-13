@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e4.Thm_TransducerLCU_theorem_4_1
 -- name    : TransducerLCU.theorem_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:26:35.482483+00:00
 -- url     : https://prove2.me/theorems/cae4a02c-1e2d-5b52-9fcf-4b37659779a0

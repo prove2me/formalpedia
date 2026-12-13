@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c2.Thm_RefractedLevy2010_dividends
 -- name    : RefractedLevy2010.dividends
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T13:01:15.541477+00:00
 -- url     : https://prove2.me/theorems/23c2df50-3f0c-55ff-8adf-1dbc379f8582

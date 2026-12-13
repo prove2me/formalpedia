@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RefractedLevy2010.Bridges.bvTwoSidedUpperExit
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-13T12:59:11.788572+00:00
 -- url     : https://prove2.me/submissions/4bec144f-c00e-460c-a20f-ebfd47f8cfdd
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_13.hex_2a.Def_RefractedLevy2010_Model
 import Theorems.hex_c4.hex_7c.Thm_RefractedLevy2010_Bridges_bvScaleOriginExact

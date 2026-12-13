@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_4e.Thm_MindUploadingTheory_mut23_subspace_width_lower_bound
 -- name    : MindUploadingTheory.mut23_subspace_width_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:31:07.037918+00:00
 -- url     : https://prove2.me/theorems/824eb1c7-f0db-5e1a-81de-3556854c5cec

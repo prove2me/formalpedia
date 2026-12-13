@@ -86772,7 +86772,7 @@
 {"parent": "NKtLB.eq_30", "child": "NKtLB_expBound", "via": ["statement"]}
 {"parent": "NKtLB.eq_30", "child": "NKtLB_nKt", "via": ["statement"]}
 {"parent": "NKtLB.eq_30", "child": "NKtLB_toEReal", "via": ["statement"]}
-{"parent": "NKtLB.exists_nKt_incompressible", "child": "NKtLB_nKt", "via": ["statement"]}
+{"parent": "NKtLB.exists_nKt_incompressible", "child": "NKtLB_nKt", "via": ["solution", "statement"]}
 {"parent": "NKtLB.exists_valid_universal", "child": "NKtLB_IsValidUniversal", "via": ["statement"]}
 {"parent": "NKtLB.lemma_100", "child": "NKtLB_IsValidUniversal", "via": ["statement"]}
 {"parent": "NKtLB.lemma_100", "child": "NKtLB_rK", "via": ["statement"]}

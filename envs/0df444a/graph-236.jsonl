@@ -59729,7 +59729,7 @@
 {"parent": "GlobalTheory.GlobalAllLevels.firstPart_dvd", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllSixAbelianSchemeLawsHold", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GlobalAllLevels.firstPart_dvd", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSysGlobalModels", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GlobalAllLevels.firstPart_dvd", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsModelBaseChangeOverring", "via": ["solution", "statement"]}
-{"parent": "NoLowDegTest.lemma_5_7", "child": "NoLowDegTest_ReedMuller", "via": ["statement"]}
+{"parent": "NoLowDegTest.lemma_5_7", "child": "NoLowDegTest_ReedMuller", "via": ["solution", "statement"]}
 {"parent": "LogNegMonotone.eq_7", "child": "LogNegMonotone_Operations", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsFirstBlockGroupEmbeddingStatement", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_HeckeEta", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsFirstBlockGroupEmbeddingStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PartialConstantTermBound", "via": ["statement"]}
@@ -61022,7 +61022,7 @@
 {"parent": "GlobalTheory.BesselQuot.besGrp_quotient", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BesselQuot.besGrp_quotient", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ChainParSucc", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS7218", "child": "TCS500_C_Machines", "via": ["statement"]}
-{"parent": "ExpProductFormula.eq_139", "child": "ExpProductFormula_Spin", "via": ["statement"]}
+{"parent": "ExpProductFormula.eq_139", "child": "ExpProductFormula_Spin", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.seeSaw_fixedLevel_combination_eq_single_place_on_vacuum", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.seeSaw_fixedLevel_combination_eq_single_place_on_vacuum", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SeeSawFixedLevelCombinationEqSinglePlaceOnVacuumStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.seeSaw_fixedLevel_combination_eq_single_place_on_vacuum", "child": "Formalism.NormUnitaryCountingLemmas.NMul.comb", "via": ["solution", "statement"]}
@@ -84733,9 +84733,9 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3152", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Prove2MeHornakWozniakAVD.admissible_tripods", "child": "Prove2MeHornakWozniakAVD", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3467", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "QBehNSA.proposition_S13", "child": "QBehNSA_LocalSet", "via": ["statement"]}
-{"parent": "QBehNSA.proposition_S13", "child": "QBehNSA_Models", "via": ["statement"]}
-{"parent": "QBehNSA.proposition_S13", "child": "QBehNSA_Curve", "via": ["statement"]}
+{"parent": "QBehNSA.proposition_S13", "child": "QBehNSA_LocalSet", "via": ["solution", "statement"]}
+{"parent": "QBehNSA.proposition_S13", "child": "QBehNSA_Models", "via": ["solution", "statement"]}
+{"parent": "QBehNSA.proposition_S13", "child": "QBehNSA_Curve", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS7216", "child": "TCS500_C_Machines", "via": ["statement"]}
 {"parent": "GlobalTheory.Mass.PrimMeanRow.finrank_E", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LatInIsLattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mass.PrimMeanRow.finrank_E", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsOrthonormalLatticeOfUnimodularLandherrStatement", "via": ["solution", "statement"]}
@@ -90059,7 +90059,7 @@
 {"parent": "GlobalTheory.IkedaSch.trace_rat", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__EisensteinMaximalParabolic_ba70374362366937", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IkedaSch.trace_rat", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DifferentiableOneP", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IkedaSch.trace_rat", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_MeanPair", "via": ["solution", "statement"]}
-{"parent": "NotMicrocrypt.lemma_3_6", "child": "NotMicrocrypt_Dist", "via": ["statement"]}
+{"parent": "NotMicrocrypt.lemma_3_6", "child": "NotMicrocrypt_Dist", "via": ["solution", "statement"]}
 {"parent": "ExpProductFormula.eq_23_31", "child": "ExpProductFormula_Products", "via": ["statement"]}
 {"parent": "GlobalTheory.SphEis.FrameCompl.cT_mul", "child": "Formalism.L2.Pj.OverLa.bc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SphEis.FrameCompl.cT_mul", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLv", "via": ["solution", "statement"]}

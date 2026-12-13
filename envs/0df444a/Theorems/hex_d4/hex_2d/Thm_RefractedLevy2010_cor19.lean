@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_2d.Thm_RefractedLevy2010_cor19
 -- name    : RefractedLevy2010.cor19
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T12:59:01.602128+00:00
 -- url     : https://prove2.me/theorems/d42ddaa1-60a6-53e3-8a7e-83b0101ddac4

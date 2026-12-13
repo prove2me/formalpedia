@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_af.Thm_MagicSquares_TypeP_off_diagonal_magic_of_complementary_pblock
 -- name    : MagicSquares.TypeP.off_diagonal_magic_of_complementary_pblock
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxuan Xu
 -- created : 2026-12-13T13:39:47.063536+00:00
 -- url     : https://prove2.me/theorems/bdaf1dd3-861e-5fcb-ae5a-dc05aaa27a14

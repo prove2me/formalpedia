@@ -24781,11 +24781,11 @@
 {"parent": "BookProof.ChapterAbelianMixture.mixtureMeasure_diffuse_point", "child": "ChapterAbelianMixture", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAbelianMixture.mixtureMeasure_not_atomless", "child": "ChapterAbelianMixture", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAbelianMixture.mixtureMeasure_not_purely_atomic_on_Icc", "child": "ChapterAbelianMixture", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterAbelianMixture.vonNeumann_abelian_class_mixture", "child": "BookProof.ChapterLinftyMultiplication.memLp_top_conj", "via": ["statement"]}
-{"parent": "BookProof.ChapterAbelianMixture.vonNeumann_abelian_class_mixture", "child": "BookProof.ChapterLinftyMultiplication.memLp_top_mul", "via": ["statement"]}
-{"parent": "BookProof.ChapterAbelianMixture.vonNeumann_abelian_class_mixture", "child": "BookProof.ChapterLinftyMultiplication.memLp_top_one", "via": ["statement"]}
-{"parent": "BookProof.ChapterAbelianMixture.vonNeumann_abelian_class_mixture", "child": "ChapterAbelianMixture", "via": ["statement"]}
-{"parent": "BookProof.ChapterAbelianMixture.vonNeumann_abelian_class_mixture", "child": "ChapterLinftyMultiplication", "via": ["statement"]}
+{"parent": "BookProof.ChapterAbelianMixture.vonNeumann_abelian_class_mixture", "child": "BookProof.ChapterLinftyMultiplication.memLp_top_conj", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterAbelianMixture.vonNeumann_abelian_class_mixture", "child": "BookProof.ChapterLinftyMultiplication.memLp_top_mul", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterAbelianMixture.vonNeumann_abelian_class_mixture", "child": "BookProof.ChapterLinftyMultiplication.memLp_top_one", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterAbelianMixture.vonNeumann_abelian_class_mixture", "child": "ChapterAbelianMixture", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterAbelianMixture.vonNeumann_abelian_class_mixture", "child": "ChapterLinftyMultiplication", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAbelianVonNeumannFinite.abelian_commutant_isomorphic_ellInfty", "child": "ChapterAbelianVonNeumannFinite", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAbelianVonNeumannFinite.commutant_eq_range_conjDiagonal", "child": "ChapterAbelianVonNeumannFinite", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAbelianVonNeumannFinite.commutes_diagonal_iff", "child": "ChapterAbelianVonNeumannFinite", "via": ["solution", "statement"]}
@@ -56582,17 +56582,17 @@
 {"parent": "BookProof.TwoParticleSector.derPow_two_tmul", "child": "ChapterReducingSubspaceEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.TwoParticleSector.derPow_two_tmul", "child": "ChapterTensorGraphCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.TwoParticleSector.derPow_two_tmul", "child": "ChapterTwoParticleSectorEsa", "via": ["solution", "statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "BookProof.ReducedEsa.commutes_symProj", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "BookProof.TwoParticleSector.isReducingProjection_bosonicProj", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "BookProof.TwoParticleSector.sectorOp_swapH", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "BookProof.TwoParticleSector.swapH_mem_sectorDom", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "ChapterFarisLavineCore", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "ChapterGraphCoreTransfer", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "ChapterPermutationSectorEsa", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "ChapterReducingSubspaceEsa", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "ChapterTensorGraphCore", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "ChapterTwoParticleSectorEsa", "via": ["statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "BookProof.ReducedEsa.commutes_symProj", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "BookProof.TwoParticleSector.isReducingProjection_bosonicProj", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "BookProof.TwoParticleSector.sectorOp_swapH", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "BookProof.TwoParticleSector.swapH_mem_sectorDom", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "ChapterFarisLavineCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "ChapterGraphCoreTransfer", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "ChapterPermutationSectorEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "ChapterReducingSubspaceEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "ChapterTensorGraphCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic", "child": "ChapterTwoParticleSectorEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic_core", "child": "BookProof.ReducedEsa.commutes_symProj", "via": ["solution", "statement"]}
 {"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic_core", "child": "BookProof.ReducedEsa.essentiallySelfAdjointOn_red", "via": ["solution"]}
 {"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic_core", "child": "BookProof.ReducedEsa.symProj_mem", "via": ["solution"]}
@@ -56611,17 +56611,17 @@
 {"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic_core", "child": "ChapterReducingSubspaceEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic_core", "child": "ChapterTensorGraphCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic_core", "child": "ChapterTwoParticleSectorEsa", "via": ["solution", "statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "BookProof.ReducedEsa.commutes_asymProj", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "BookProof.TwoParticleSector.isReducingProjection_fermionicProj", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "BookProof.TwoParticleSector.sectorOp_swapH", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "BookProof.TwoParticleSector.swapH_mem_sectorDom", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "ChapterFarisLavineCore", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "ChapterGraphCoreTransfer", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "ChapterPermutationSectorEsa", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "ChapterReducingSubspaceEsa", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "ChapterTensorGraphCore", "via": ["statement"]}
-{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "ChapterTwoParticleSectorEsa", "via": ["statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "BookProof.ReducedEsa.commutes_asymProj", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "BookProof.TwoParticleSector.isReducingProjection_fermionicProj", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "BookProof.TwoParticleSector.sectorOp_swapH", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "BookProof.TwoParticleSector.swapH_mem_sectorDom", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "ChapterFarisLavineCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "ChapterGraphCoreTransfer", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "ChapterPermutationSectorEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "ChapterReducingSubspaceEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "ChapterTensorGraphCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic", "child": "ChapterTwoParticleSectorEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic_core", "child": "BookProof.ReducedEsa.asymProj_mem", "via": ["solution"]}
 {"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic_core", "child": "BookProof.ReducedEsa.commutes_asymProj", "via": ["solution", "statement"]}
 {"parent": "BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic_core", "child": "BookProof.ReducedEsa.essentiallySelfAdjointOn_red", "via": ["solution"]}

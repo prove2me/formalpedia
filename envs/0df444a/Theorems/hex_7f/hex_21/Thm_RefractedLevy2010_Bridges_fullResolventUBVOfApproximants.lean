@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_21.Thm_RefractedLevy2010_Bridges_fullResolventUBVOfApproximants
 -- name    : RefractedLevy2010.Bridges.fullResolventUBVOfApproximants
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T10:48:19.365641+00:00
 -- url     : https://prove2.me/theorems/7f211565-5385-5400-8c9d-78e59acbf0c8

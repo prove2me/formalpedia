@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RefractedLevy2010.theorem6_down
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-13T13:21:11.850379+00:00
 -- url     : https://prove2.me/submissions/0347cece-9dd1-47d0-9ccd-a622648ab1bc
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_13.hex_2a.Def_RefractedLevy2010_Model
 import Theorems.hex_f4.hex_91.Thm_RefractedLevy2010_Bridges_lowerDensityFromBandExhaustion

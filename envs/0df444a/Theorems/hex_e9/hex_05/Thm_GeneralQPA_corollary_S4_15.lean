@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_05.Thm_GeneralQPA_corollary_S4_15
 -- name    : GeneralQPA.corollary_S4_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:29:51.223757+00:00
 -- url     : https://prove2.me/theorems/e9057b7b-0774-53cf-9595-e8efc0c3632d

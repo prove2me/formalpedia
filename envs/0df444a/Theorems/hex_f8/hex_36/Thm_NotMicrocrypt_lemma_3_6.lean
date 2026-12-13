@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_36.Thm_NotMicrocrypt_lemma_3_6
 -- name    : NotMicrocrypt.lemma_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:31:04.753609+00:00
 -- url     : https://prove2.me/theorems/f836d6b3-0283-5faf-b7c1-8ef2c7507ceb

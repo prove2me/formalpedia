@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_7f.Thm_RelaxedPRS_DRSSmooth_lemma_B_1
 -- name    : RelaxedPRS.DRSSmooth.lemma_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:22:23.018702+00:00
 -- url     : https://prove2.me/theorems/8e7f17a6-ef62-44eb-99aa-fc8b56876442

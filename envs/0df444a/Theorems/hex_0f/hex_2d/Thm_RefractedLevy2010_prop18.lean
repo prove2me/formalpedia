@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_2d.Thm_RefractedLevy2010_prop18
 -- name    : RefractedLevy2010.prop18
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T12:58:50.783559+00:00
 -- url     : https://prove2.me/theorems/0f2deb30-0eb8-534f-845d-780e802c78e7

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for TransducerLCU.publicOffsetCayleyTemplate
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Yuxin
 -- created : 2026-12-13T13:00:28.697225+00:00
 -- url     : https://prove2.me/submissions/a6c1dbc4-5aef-41d0-b871-1da0a7eb321d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_30.hex_ad.Def_TransducerLCU_CayleyTransducer

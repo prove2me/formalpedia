@@ -8248,7 +8248,7 @@
 {"parent": "SplitPath.first_trans_second_reparam_eq_self", "child": "Lean4_interpolate", "via": ["solution", "statement"]}
 {"parent": "LinearMap.bddAbove_range_rayleighQuotient", "child": "SLT_MatrixInfra_Basic", "via": ["solution", "statement"]}
 {"parent": "LinearMap.bddAbove_range_rayleighQuotient", "child": "SLT_MatrixInfra_CourantFischer", "via": ["solution", "statement"]}
-{"parent": "RefractedLevy2010.theorem6_band", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.theorem6_band", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.lowKMultOne_of_cas", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_RigidityG2_MultOne", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.lowKMultOne_of_cas", "child": "ReciprocityTheory.ChartRestriction.DS.lowKMultOne_of_cas", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.lowKMultOne_of_cas", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_RigidityG2_RigidUniversal", "via": ["solution", "statement"]}
@@ -12955,7 +12955,7 @@
 {"parent": "RMT.abs_inner_toEuclideanLin_le_matrixOperatorNorm_mul_norm_sq", "child": "SLT_HansonWright", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.TRGap.inner_sigD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TraceGap_TsubValInjective", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.TRGap.inner_sigD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TraceGap_ProdModeCharExp", "via": ["solution", "statement"]}
-{"parent": "RefractedLevy2010.theorem7", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.theorem7", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.TransportMapLinear.toL2_congr_on_unitary_bis", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_QuotMA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.TransportMapLinear.toL2_congr_on_unitary_bis", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_RightDerivativeToL2", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.TransportMapLinear.toL2_congr_on_unitary_bis", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_ExistsCommutingProjectionImage", "via": ["solution", "statement"]}
@@ -14793,7 +14793,7 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Base.LieExponentialMajorant.herm_of_inP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_RaisingLoweringNormIdentities", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Base.LieExponentialMajorant.herm_of_inP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_EqZeroOfInPOfNoncompactRankZero", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Base.LieExponentialMajorant.herm_of_inP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_UnipotentExpHaarSqrtBound", "via": ["solution", "statement"]}
-{"parent": "RefractedLevy2010.theorem5_down", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.theorem5_down", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.StableEndpointBridges.sampleBump_le_one", "child": "NRR_PrimePolyhedron_FoxNeuwirth_StableEndpointBridges", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.StableEndpointBridges.sampleBump_le_one", "child": "NRR_PrimePolyhedron_FoxNeuwirth_StableCollarRelativeSubdivisionExact", "via": ["solution", "statement"]}
 {"parent": "Matrix.trace_sub_posDef_spectral_overlap", "child": "SLT_MatrixInfra_MatCalc", "via": ["solution", "statement"]}
@@ -39215,7 +39215,7 @@
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.ExplicitAffineRelativeCollar.HorizontalVertexFixed.upperFacetVertexValuePrimeSmul", "child": "NRR_PrimePolyhedron_FoxNeuwirth_RegularApproximationStability", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.ExplicitAffineRelativeCollar.HorizontalVertexFixed.upperFacetVertexValuePrimeSmul", "child": "NRR_PrimePolyhedron_FoxNeuwirth_ExplicitAffineRelativeCollar", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.ExplicitAffineRelativeCollar.HorizontalVertexFixed.upperFacetVertexValuePrimeSmul", "child": "NRR_PrimePolyhedron_FoxNeuwirth_ExplicitAffineRelativeCollarStokes", "via": ["solution", "statement"]}
-{"parent": "RefractedLevy2010.jointRuin", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.jointRuin", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "HypercubeCanonicalCoefficientsROABPObstruction.candidateTheorem", "child": "Def_HypercubeCanonicalCoefficientsROABPObstruction", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Base.actM_neg", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_InvMulSelfOfMemIndefiniteUnitary", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Base.actM_neg", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_RaisingLoweringNormIdentities", "via": ["solution", "statement"]}

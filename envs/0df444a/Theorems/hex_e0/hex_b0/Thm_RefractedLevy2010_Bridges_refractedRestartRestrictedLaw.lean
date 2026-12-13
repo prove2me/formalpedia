@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b0.Thm_RefractedLevy2010_Bridges_refractedRestartRestrictedLaw
 -- name    : RefractedLevy2010.Bridges.refractedRestartRestrictedLaw
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T12:45:19.570093+00:00
 -- url     : https://prove2.me/theorems/e0b02e3e-d40c-5496-bba2-f6204bf26737

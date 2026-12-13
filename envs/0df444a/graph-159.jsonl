@@ -21123,7 +21123,7 @@
 {"parent": "GlobalTheory.CompanionTheory.GE.Extend.extMap_app_eq_zero_of_disjoint", "child": "GroundTheory.Arith.SchemeCoh.IsBasisOn.restrict", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GE.Extend.extMap_app_eq_zero_of_disjoint", "child": "GlobalTheory.QCoh.IsFlatOver.restrict", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GE.Extend.extMap_app_eq_zero_of_disjoint", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UniformVanishing", "via": ["solution", "statement"]}
-{"parent": "RamseyLB.sunflower_erdos_rado", "child": "ramsey_lb_core", "via": ["statement"]}
+{"parent": "RamseyLB.sunflower_erdos_rado", "child": "ramsey_lb_core", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k4352", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_HalfGaloisOfCompatible", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_CompId", "via": ["statement"]}
 {"parent": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_HalfGaloisOfCompatible", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_ToYIsFirstChernIff", "via": ["statement"]}

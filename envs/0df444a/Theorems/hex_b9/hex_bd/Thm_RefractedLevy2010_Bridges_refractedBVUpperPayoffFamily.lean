@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_bd.Thm_RefractedLevy2010_Bridges_refractedBVUpperPayoffFamily
 -- name    : RefractedLevy2010.Bridges.refractedBVUpperPayoffFamily
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T12:45:19.859954+00:00
 -- url     : https://prove2.me/theorems/b9bd99c2-b403-55f8-a388-3962a30d11cd

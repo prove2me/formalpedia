@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b8.Thm_RTP_erdos_probabilistic_lower_fixed
 -- name    : RTP.erdos_probabilistic_lower_fixed
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-08T22:59:28.803513+00:00
 -- url     : https://prove2.me/theorems/5eb85a39-ad87-5ed8-8d6d-a748cc1040bc

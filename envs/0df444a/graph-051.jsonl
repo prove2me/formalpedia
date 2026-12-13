@@ -40383,7 +40383,7 @@
 {"parent": "WangZahlKakeya.kakeya_maximal_wolff_axioms", "child": "WangZahlKakeya.tube_volume_eq", "via": ["solution"]}
 {"parent": "WangZahlKakeya.kakeya_maximal_wolff_axioms", "child": "WangZahlKakeya.union_volume_KTCW", "via": ["solution"]}
 {"parent": "WangZahlKakeya.kakeya_maximal_wolff_axioms", "child": "WangZahlKakeya_wolff", "via": ["statement"]}
-{"parent": "WangZahlKakeya.kakeya_set_conjecture_R3", "child": "WangZahlKakeya_geometry", "via": ["statement"]}
+{"parent": "WangZahlKakeya.kakeya_set_conjecture_R3", "child": "WangZahlKakeya_geometry", "via": ["solution", "statement"]}
 {"parent": "WangZahlKakeya.tubeSystem_card_le", "child": "WangZahlKakeya_wolff", "via": ["solution", "statement"]}
 {"parent": "WangZahlKakeya.tubeVol_comparable", "child": "WangZahlKakeya_wolff", "via": ["solution", "statement"]}
 {"parent": "WangZahlKakeya.tube_doubling_R3", "child": "WangZahlKakeya_geometry", "via": ["statement"]}

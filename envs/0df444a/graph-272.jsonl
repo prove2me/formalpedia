@@ -2750,20 +2750,20 @@
 {"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LatticesAgreeAlmostEverywhere", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsCompactOpenLatticeStabilizerAtPlaces", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.WeilVacMove.mt_one", "via": ["statement"]}
+{"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.WeilVacMove.mt_one", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_NormOneAtOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualImageAdelicPointWittCoreStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsCentralGlueLocalHomotheties", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacuaStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "Formalism.IndefR.Fin.LevelGroupLemmas.Lat.mt_one", "via": ["statement"]}
-{"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.FinPlLoc.mt_one", "via": ["statement"]}
-{"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.SplitPlace.mt_one", "via": ["statement"]}
+{"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "Formalism.IndefR.Fin.LevelGroupLemmas.Lat.mt_one", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.FinPlLoc.mt_one", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.SplitPlace.mt_one", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsCentralUnitaryScalarOfNormOneIdeleStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.BesselCompare.mt_one", "via": ["statement"]}
+{"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.BesselCompare.mt_one", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.MixModel.mt_one", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.RatSubst.mt_one", "via": ["statement"]}
-{"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.BesselChar.mt_one", "via": ["statement"]}
-{"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.AdelicLatMove.mt_one", "via": ["statement"]}
+{"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.RatSubst.mt_one", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.BesselChar.mt_one", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.AdelicLatMove.mt_one", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mum.Ext.q_props", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SectionPullbackThetaValue", "via": ["statement"]}
 {"parent": "GlobalTheory.Mum.Ext.q_props", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SmoothRayQuotient", "via": ["statement"]}
 {"parent": "GlobalTheory.Mum.Ext.q_props", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_SeriesFrame", "via": ["statement"]}

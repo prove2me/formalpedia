@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_0a.Thm_RTP_frankl_wilson_bounds
 -- name    : RTP.frankl_wilson_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-06T15:52:59.665387+00:00
 -- url     : https://prove2.me/theorems/b80a0da8-0ca3-50ce-b482-6025d7d2f0ed

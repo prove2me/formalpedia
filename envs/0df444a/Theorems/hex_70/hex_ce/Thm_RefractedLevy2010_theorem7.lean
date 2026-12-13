@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ce.Thm_RefractedLevy2010_theorem7
 -- name    : RefractedLevy2010.theorem7
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T12:56:39.488054+00:00
 -- url     : https://prove2.me/theorems/70ce2493-7699-54a0-ae5d-c415b85be19a

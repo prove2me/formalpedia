@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_40.Thm_RefractedLevy2010_Bridges_upperDensityPositive
 -- name    : RefractedLevy2010.Bridges.upperDensityPositive
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T13:26:23.444894+00:00
 -- url     : https://prove2.me/theorems/c0400615-4600-53de-a8dd-b1ff4dec534e

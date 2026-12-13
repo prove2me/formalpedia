@@ -416,7 +416,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4807", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.mixedSpiderNoncenterSet_independent", "child": "GreedyUniformity_MixedSpider", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.mixedSpiderNoncenterSet_independent", "child": "GreedyUniformity_MixedSpiderMIS", "via": ["solution", "statement"]}
-{"parent": "KLP2012.theorem1", "child": "KLP2012_Model", "via": ["statement"]}
+{"parent": "KLP2012.theorem1", "child": "KLP2012_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0144", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.tree_bias_eq_zero_iff_card_eq_one_or_two", "child": "GreedyUniformity_TreeA", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.tree_bias_eq_zero_iff_card_eq_one_or_two", "child": "GreedyUniformity_TheoremA", "via": ["solution", "statement"]}

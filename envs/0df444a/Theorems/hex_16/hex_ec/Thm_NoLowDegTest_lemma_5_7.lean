@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ec.Thm_NoLowDegTest_lemma_5_7
 -- name    : NoLowDegTest.lemma_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:49:08.524487+00:00
 -- url     : https://prove2.me/theorems/16ec6241-b33d-59f9-8514-23fe9d035743

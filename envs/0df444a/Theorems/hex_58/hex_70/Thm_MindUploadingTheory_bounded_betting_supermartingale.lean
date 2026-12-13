@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_70.Thm_MindUploadingTheory_bounded_betting_supermartingale
 -- name    : MindUploadingTheory.bounded_betting_supermartingale
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:10:59.895502+00:00
 -- url     : https://prove2.me/theorems/5870c9b2-8f27-5d00-926c-c2e93c5b520f

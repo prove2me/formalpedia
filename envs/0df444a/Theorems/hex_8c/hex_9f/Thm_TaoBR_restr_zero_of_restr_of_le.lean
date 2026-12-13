@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_9f.Thm_TaoBR_restr_zero_of_restr_of_le
 -- name    : TaoBR.restr_zero_of_restr_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-10-29T17:09:26.829983+00:00
 -- url     : https://prove2.me/theorems/8c9f7a1c-49ce-4855-b690-ab8ff7e538c6

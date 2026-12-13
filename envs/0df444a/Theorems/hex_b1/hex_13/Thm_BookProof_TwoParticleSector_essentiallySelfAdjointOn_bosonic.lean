@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_13.Thm_BookProof_TwoParticleSector_essentiallySelfAdjointOn_bosonic
 -- name    : BookProof.TwoParticleSector.essentiallySelfAdjointOn_bosonic
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-09T17:55:35.129228+00:00
 -- url     : https://prove2.me/theorems/b1135b3c-5bc7-4ae8-a41e-8049c1ba3efa

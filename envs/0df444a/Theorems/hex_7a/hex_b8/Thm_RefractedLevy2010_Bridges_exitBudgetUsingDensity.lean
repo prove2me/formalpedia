@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_b8.Thm_RefractedLevy2010_Bridges_exitBudgetUsingDensity
 -- name    : RefractedLevy2010.Bridges.exitBudgetUsingDensity
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T13:44:42.34513+00:00
 -- url     : https://prove2.me/theorems/7ab826d9-2722-5bf8-87fc-8b4860ac5d3d

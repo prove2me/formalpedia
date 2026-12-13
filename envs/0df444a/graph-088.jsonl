@@ -87837,7 +87837,7 @@
 {"parent": "NRR.AffinePositiveRayBoundary.VertexMap.alternating_facetIndex_sum_eq_zero", "child": "NRR_PrimePolyhedron_FoxNeuwirth_OrderComplexChain", "via": ["solution", "statement"]}
 {"parent": "NRR.AffinePositiveRayBoundary.VertexMap.alternating_facetIndex_sum_eq_zero", "child": "NRR_PrimePolyhedron_FoxNeuwirth_RefinedAffineMap", "via": ["solution", "statement"]}
 {"parent": "NRR.AffinePositiveRayBoundary.VertexMap.alternating_facetIndex_sum_eq_zero", "child": "NRR_PrimePolyhedron_FoxNeuwirth_AffinePositiveRayBoundary", "via": ["solution", "statement"]}
-{"parent": "RefractedLevy2010.example2", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.example2", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.RgDs.Hilb.hq_sqInt", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_SigLamMemLpOfNe", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.RgDs.Hilb.hq_sqInt", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_HilbertSpaceModels_StepSqInt", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.RgDs.Hilb.hq_sqInt", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_HilbertSpaceModels_HilbertSquareIntegrableOfSignature", "via": ["solution", "statement"]}
@@ -93081,7 +93081,7 @@
 {"parent": "RMT.matrixSingularValue_sq_bounds_of_sampleCovarianceDeviationOperatorNorm_le", "child": "SLT_RMT_Basic", "via": ["solution", "statement"]}
 {"parent": "RMT.matrixSingularValue_sq_bounds_of_sampleCovarianceDeviationOperatorNorm_le", "child": "SLT_CoveringNumber", "via": ["solution", "statement"]}
 {"parent": "RMT.matrixSingularValue_sq_bounds_of_sampleCovarianceDeviationOperatorNorm_le", "child": "SLT_HansonWright", "via": ["solution", "statement"]}
-{"parent": "RefractedLevy2010.theorem5_ruin", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.theorem5_ruin", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3962", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "RMT.avg_row_column_norm_le_matrixOperatorNorm", "child": "SLT_RMT_Basic", "via": ["solution", "statement"]}
 {"parent": "RMT.avg_row_column_norm_le_matrixOperatorNorm", "child": "SLT_CoveringNumber", "via": ["solution", "statement"]}

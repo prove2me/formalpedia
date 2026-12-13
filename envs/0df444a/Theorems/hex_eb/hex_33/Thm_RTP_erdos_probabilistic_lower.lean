@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_33.Thm_RTP_erdos_probabilistic_lower
 -- name    : RTP.erdos_probabilistic_lower
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-06T15:20:53.367329+00:00
 -- url     : https://prove2.me/theorems/eb3387e9-4491-5e97-a746-8a64549e8ea1

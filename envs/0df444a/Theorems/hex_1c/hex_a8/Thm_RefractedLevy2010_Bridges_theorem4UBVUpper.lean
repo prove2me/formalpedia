@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a8.Thm_RefractedLevy2010_Bridges_theorem4UBVUpper
 -- name    : RefractedLevy2010.Bridges.theorem4UBVUpper
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T12:51:46.314351+00:00
 -- url     : https://prove2.me/theorems/1ca84e51-8ae1-5071-9099-6db5878b2104

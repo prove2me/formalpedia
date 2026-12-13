@@ -51231,7 +51231,7 @@
 {"parent": "GlobalTheory.CompanionTheory.ZUnf.Rat.adj_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BigCellCosetsHermitianParam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ZUnf.Rat.adj_zero", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_HeckeEta", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ZUnf.Rat.adj_zero", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ZUnf.Rat.adj_zero", "child": "GlobalTheory.HalfDecomp.adj_zero", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ZUnf.Rat.adj_zero", "child": "GlobalTheory.HalfDecomp.adj_zero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ZUnf.Rat.adj_zero", "child": "Formalism.FourierDecayAlt.P.LEx1.adj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ZUnf.Rat.adj_zero", "child": "GlobalTheory.MixModel.adj_zero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ZUnf.Rat.adj_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WeylHeisenbergLeviRational", "via": ["solution", "statement"]}
@@ -51244,7 +51244,7 @@
 {"parent": "GlobalTheory.CompanionTheory.ZUnf.Rat.adj_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnfoldingHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ZUnf.Rat.adj_zero", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_BlockFourMatrices", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ZUnf.Rat.adj_zero", "child": "Formalism.FourierDecayAlt.P.LEx2.adj", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ZUnf.Rat.adj_zero", "child": "GlobalTheory.TowerForm.adj_zero", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ZUnf.Rat.adj_zero", "child": "GlobalTheory.TowerForm.adj_zero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ZUnf.Rat.adj_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SiegelEisensteinConvergent", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RowPeriodSubgroupFinitePointsSemidirect", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RowPeriodSubgroupFinitePointsSemidirect", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}

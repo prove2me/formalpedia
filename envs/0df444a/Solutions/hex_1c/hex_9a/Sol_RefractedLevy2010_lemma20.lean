@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RefractedLevy2010.lemma20
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-13T12:48:17.862394+00:00
 -- url     : https://prove2.me/submissions/27088c85-fb78-4d6d-bb69-b9f2cde9460a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_13.hex_2a.Def_RefractedLevy2010_Model
 import Theorems.hex_d4.hex_2d.Thm_RefractedLevy2010_cor19

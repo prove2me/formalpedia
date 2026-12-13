@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_4b.Thm_RefractedLevy2010_theorem6_full
 -- name    : RefractedLevy2010.theorem6_full
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T12:56:28.393049+00:00
 -- url     : https://prove2.me/theorems/5a4b42ef-f931-5bdc-a5f9-4ec0a5c3d7d3

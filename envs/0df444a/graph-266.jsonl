@@ -53580,7 +53580,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k0336", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k0853", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k0946", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "DynApproxIdx.Main.native_good_handler_core", "child": "DynApproxIdx_Main_NativeGoodHandlerCore", "via": ["statement"]}
+{"parent": "DynApproxIdx.Main.native_good_handler_core", "child": "DynApproxIdx_Main_NativeGoodHandlerCore", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp06_k1231", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k0121", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp06_k1013", "child": "GoldbachSieve", "via": ["solution", "statement"]}

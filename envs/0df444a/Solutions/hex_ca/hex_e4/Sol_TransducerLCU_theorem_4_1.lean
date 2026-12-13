@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for TransducerLCU.theorem_4_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Yuxin
 -- created : 2026-12-13T13:11:46.125236+00:00
 -- url     : https://prove2.me/submissions/efefcd29-6011-4e8a-a57d-12d330d00b3a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_a9.hex_b1.Def_TransducerLCU_Transducer

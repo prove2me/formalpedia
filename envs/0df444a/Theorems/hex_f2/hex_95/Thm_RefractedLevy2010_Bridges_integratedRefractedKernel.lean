@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_95.Thm_RefractedLevy2010_Bridges_integratedRefractedKernel
 -- name    : RefractedLevy2010.Bridges.integratedRefractedKernel
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T13:44:42.080507+00:00
 -- url     : https://prove2.me/theorems/f2951f4d-4d71-5301-824c-075853017800

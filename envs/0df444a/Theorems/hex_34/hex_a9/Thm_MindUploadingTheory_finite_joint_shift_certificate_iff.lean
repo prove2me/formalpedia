@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a9.Thm_MindUploadingTheory_finite_joint_shift_certificate_iff
 -- name    : MindUploadingTheory.finite_joint_shift_certificate_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:23:37.375174+00:00
 -- url     : https://prove2.me/theorems/34a9313e-b937-557e-a26f-86d3faa44180

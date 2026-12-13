@@ -96409,7 +96409,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_s14", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k1136", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "LeanPool_DrossFractionalTriangleDecomposition_Internal_FlowSaturation", "child": "LeanPool_DrossFractionalTriangleDecomposition_Internal_DrossNetwork", "via": ["statement"]}
-{"parent": "KLP2012.lemma2", "child": "KLP2012_Model", "via": ["statement"]}
+{"parent": "KLP2012.lemma2", "child": "KLP2012_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_s55", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0946", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Contrib.MaxFlowMinCut.pairs_rel", "child": "LeanPool_MaxFlowMinCut", "via": ["solution", "statement"]}
@@ -98075,7 +98075,7 @@
 {"parent": "GreedyUniformity.mixedSpider_armPatterns_card", "child": "GreedyUniformity_MixedSpiderFormula", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.mixedSpider_armPatterns_card", "child": "GreedyUniformity_MixedSpiderMIS", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0510", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "KLP2012.lemma6", "child": "KLP2012_Model", "via": ["statement"]}
+{"parent": "KLP2012.lemma6", "child": "KLP2012_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s04", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "PanopticFamilia.pq_es_instancia", "child": "PanopticFamilia", "via": ["solution", "statement"]}
 {"parent": "PanopticFamilia.pq_es_instancia", "child": "PanopticDuplicados", "via": ["solution", "statement"]}
@@ -98807,7 +98807,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_s44", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.mixedSpiderCenterSet_not_mem_noncenter_image", "child": "GreedyUniformity_MixedSpiderProbability", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.mixedSpiderCenterSet_not_mem_noncenter_image", "child": "GreedyUniformity_MixedSpiderBias", "via": ["solution", "statement"]}
-{"parent": "KLP2012.lemma1", "child": "KLP2012_Model", "via": ["statement"]}
+{"parent": "KLP2012.lemma1", "child": "KLP2012_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0182", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0595", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ErdosSimonovits.regularityReduced_cliqueFree", "child": "StabilityLib_StabilityGeneral", "via": ["solution", "statement"]}
@@ -99181,7 +99181,7 @@
 {"parent": "ThreeFlow.Inst.contrW_measure", "child": "ThreeFlowLib_ThreeFlowContract", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4421", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k1190", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "KLP2012.refraction_value", "child": "KLP2012_Model", "via": ["statement"]}
+{"parent": "KLP2012.refraction_value", "child": "KLP2012_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0928", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0055", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_s19", "child": "GoldbachSieve", "via": ["solution", "statement"]}

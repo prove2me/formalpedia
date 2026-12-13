@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_3d.Thm_TaoBR_parabolicBochnerRieszConjecture
 -- name    : TaoBR.parabolicBochnerRieszConjecture
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-10-29T17:11:36.289814+00:00
 -- url     : https://prove2.me/theorems/813defd9-eb50-4256-bec6-7429581f150f

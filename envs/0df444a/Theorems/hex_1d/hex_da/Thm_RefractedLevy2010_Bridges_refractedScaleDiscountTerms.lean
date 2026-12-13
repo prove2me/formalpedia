@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_da.Thm_RefractedLevy2010_Bridges_refractedScaleDiscountTerms
 -- name    : RefractedLevy2010.Bridges.refractedScaleDiscountTerms
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T13:44:53.198818+00:00
 -- url     : https://prove2.me/theorems/1dda1048-9dff-5bad-8888-6346abbcceb9

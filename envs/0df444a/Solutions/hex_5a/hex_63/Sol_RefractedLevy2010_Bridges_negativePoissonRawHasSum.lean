@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for RefractedLevy2010.Bridges.negativePoissonRawHasSum
+-- status  : ACCEPTED   (prove)
+-- author  : @WillR
+-- created : 2026-12-13T15:30:15.021375+00:00
+-- url     : https://prove2.me/submissions/8718fb67-67f6-49b2-8b56-623e2a5e2e0d
+
+import Mathlib
+import Definitions.hex_5b.hex_2a.Def_LeanLevy_RandomMeasure_PoissonCompensated
+import Theorems.hex_46.hex_ed.Thm_ProbabilityTheory_lintegral_poissonRandomMeasure
+
+open MeasureTheory ProbabilityTheory Set Filter
+open scoped ENNReal
+noncomputable section
+
+theorem solution {Ω E : Type} [MeasurableSpace E] [Nonempty E]
+    (K : ℕ → Ω → ℕ) (X : ℕ → ℕ → Ω → E) (ω : Ω)
+    (μ : Measure E) [SigmaFinite μ] (f : E → ℝ)
+    (hm : Measurable f) (hn : ∀ z, f z ≤ 0)
+    (hI : Integrable f (poissonRandomMeasure K X ω)) :
+    HasSum (fun k => pieceSum K X f k ω)
+      (∫ z,f z ∂poissonRandomMeasure K X ω) := by
+  let M := poissonRandomMeasure K X ω
+  let G (z : E) := ENNReal.ofReal (-f z)
+  let s (k : ℕ) := ∑ j ∈ Finset.range (K k ω),G (X k j ω)
+  have hLm : (∫⁻ z,G z ∂M) = ∑' k,s k := lintegral_poissonRandomMeasure hm.neg.ennreal_ofReal ω
+  have hReal : (∫⁻ z,G z ∂M) = ENNReal.ofReal (∫ z, -f z ∂M) :=
+    (ofReal_integral_eq_lintegral_ofReal hI.neg (.of_forall fun x => neg_nonneg.mpr (hn x))).symm
+  have hFin : (∑' k,s k) ≠ ⊤ := by rw [← hLm,hReal]; exact ENNReal.ofReal_ne_top
+  have hPiece (k : ℕ) : pieceSum K X f k ω = -(s k).toReal := by
+    have hf (j : ℕ) : G (X k j ω) ≠ ⊤ := ENNReal.ofReal_ne_top
+    simp only [pieceSum,s,ENNReal.toReal_sum (fun j _ => hf j),G,
+      ENNReal.toReal_ofReal (neg_nonneg.mpr (hn _)),Finset.sum_neg_distrib,neg_neg]
+  have hP : HasSum (fun k => pieceSum K X f k ω) (∫ z,f z ∂M) := by
+    have H := (ENNReal.hasSum_toReal hFin).neg
+    simp_rw [hPiece]
+    rw [← ENNReal.tsum_toReal_eq (fun k => ne_top_of_le_ne_top hFin (ENNReal.le_tsum (f := s) k)),← hLm,hReal,ENNReal.toReal_ofReal (integral_nonneg fun z => neg_nonneg.mpr (hn z)),integral_neg,neg_neg] at H
+    exact H
+  exact hP

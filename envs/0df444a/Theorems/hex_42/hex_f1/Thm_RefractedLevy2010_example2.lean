@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f1.Thm_RefractedLevy2010_example2
 -- name    : RefractedLevy2010.example2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T13:06:17.968959+00:00
 -- url     : https://prove2.me/theorems/42f13e69-bcf1-593d-9287-f235dfe23382

@@ -98696,7 +98696,7 @@
 {"parent": "GlobalTheory.KFormsCmp.Hyp.topM_G", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DatumPeriodicMulLatticeInterior", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KFormsCmp.Hyp.topM_G", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IntegralDivUniformizerOfRedZeroStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KFormsCmp.Hyp.topM_G", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LambdaCharMulInvEqOneStatement", "via": ["solution", "statement"]}
-{"parent": "RTP.erdos_szekeres_upper", "child": "RTP_Ramsey", "via": ["statement"]}
+{"parent": "RTP.erdos_szekeres_upper", "child": "RTP_Ramsey", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.theta_eigen_compatibility_fourth", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.theta_eigen_compatibility_fourth", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ExistsUniqueVec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.theta_eigen_compatibility_fourth", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaEigenCompatibilityFourth", "via": ["solution", "statement"]}

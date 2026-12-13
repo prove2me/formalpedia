@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c3.Thm_RefractedLevy2010_Bridges_smallRootTailLimits
 -- name    : RefractedLevy2010.Bridges.smallRootTailLimits
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T13:45:11.514932+00:00
 -- url     : https://prove2.me/theorems/34c3483e-e044-5e49-820b-ef383946f5f8

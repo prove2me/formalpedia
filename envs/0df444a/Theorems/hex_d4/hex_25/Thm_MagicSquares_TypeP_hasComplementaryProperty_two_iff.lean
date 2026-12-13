@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_25.Thm_MagicSquares_TypeP_hasComplementaryProperty_two_iff
 -- name    : MagicSquares.TypeP.hasComplementaryProperty_two_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxuan Xu
 -- created : 2026-12-13T13:39:03.24959+00:00
 -- url     : https://prove2.me/theorems/d425a20d-c65b-5979-8fc5-50156f1c235e

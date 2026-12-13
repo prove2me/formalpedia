@@ -57374,7 +57374,7 @@
 {"parent": "PositivityTheory.ThKCT.Ker.rho_om", "child": "Development_WeilBound_ThetaLifts_SmallCones_KerUni", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKCT.Ker.rho_om", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKCT.Ker.rho_om", "child": "Development_WeilBound_ThetaLifts_SmallCones_KerGeo", "via": ["solution", "statement"]}
-{"parent": "GeneralQPA.corollary_S4_15", "child": "GeneralQPA_Diagrams", "via": ["statement"]}
+{"parent": "GeneralQPA.corollary_S4_15", "child": "GeneralQPA_Diagrams", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.adapted_basis_hermitian_unique", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdaptedBasisHermitianUniqueStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.adapted_basis_hermitian_unique", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.adapted_basis_hermitian_unique", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdaptedBasisHermitianUnique", "via": ["solution", "statement"]}
@@ -74274,7 +74274,7 @@
 {"parent": "GlobalTheory.CompanionTheory.PerUThree.joint_int", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_RealLocalIntegrals_RealGammaLimits_FunctionalEquationGL2GL1Complex", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.PerUThree.joint_int", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ValMeasurableEmbedding", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.PerUThree.joint_int", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PeriodUnipotentThirdPart", "via": ["solution", "statement"]}
-{"parent": "RTP.erdos_probabilistic_lower", "child": "RTP_Ramsey", "via": ["statement"]}
+{"parent": "RTP.erdos_probabilistic_lower", "child": "RTP_Ramsey", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k4664", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PairSlicesStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PairSlices", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PairSlicesStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RankPosOfLeaves", "via": ["statement"]}

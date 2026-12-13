@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_30.Thm_TransducerLCU_cayleySplitPrivateResolvent
 -- name    : TransducerLCU.cayleySplitPrivateResolvent
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxin
 -- created : 2026-12-13T13:10:38.848963+00:00
 -- url     : https://prove2.me/theorems/39303456-cb0e-5578-8a59-b20602f4f274

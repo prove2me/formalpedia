@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_df.Thm_RefractedLevy2010_Bridges_oneSidedUpperPositive
 -- name    : RefractedLevy2010.Bridges.oneSidedUpperPositive
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T13:26:23.071827+00:00
 -- url     : https://prove2.me/theorems/f1df65dd-6255-5121-8d2e-86d430ab0de4

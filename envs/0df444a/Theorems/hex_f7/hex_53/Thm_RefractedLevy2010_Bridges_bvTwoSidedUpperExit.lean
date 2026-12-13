@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_53.Thm_RefractedLevy2010_Bridges_bvTwoSidedUpperExit
 -- name    : RefractedLevy2010.Bridges.bvTwoSidedUpperExit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T12:49:12.845867+00:00
 -- url     : https://prove2.me/theorems/f7533aba-7744-5e08-b762-b8b765b9e0c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_97.Thm_RefractedLevy2010_Bridges_profitableShiftSmallRoot
 -- name    : RefractedLevy2010.Bridges.profitableShiftSmallRoot
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T13:44:53.026838+00:00
 -- url     : https://prove2.me/theorems/0797cc5d-2262-58f2-ac3e-8e8e71b0d0df

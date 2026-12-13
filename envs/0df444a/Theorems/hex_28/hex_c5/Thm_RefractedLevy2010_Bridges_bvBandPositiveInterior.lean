@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c5.Thm_RefractedLevy2010_Bridges_bvBandPositiveInterior
 -- name    : RefractedLevy2010.Bridges.bvBandPositiveInterior
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T13:06:54.090261+00:00
 -- url     : https://prove2.me/theorems/28c57583-5ed9-5eb9-8842-36cf44a2b6b4

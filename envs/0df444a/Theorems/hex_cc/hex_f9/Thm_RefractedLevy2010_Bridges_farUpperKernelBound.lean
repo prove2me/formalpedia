@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f9.Thm_RefractedLevy2010_Bridges_farUpperKernelBound
 -- name    : RefractedLevy2010.Bridges.farUpperKernelBound
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T13:14:43.116941+00:00
 -- url     : https://prove2.me/theorems/ccf9f355-63c2-5d6b-9d55-871ecf9a04ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f2.Thm_RefractedLevy2010_Bridges_fullResolventFromStrongApproximation
 -- name    : RefractedLevy2010.Bridges.fullResolventFromStrongApproximation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T10:46:46.676359+00:00
 -- url     : https://prove2.me/theorems/7df2a83a-a35d-5c8e-9d0e-02d7052ce456

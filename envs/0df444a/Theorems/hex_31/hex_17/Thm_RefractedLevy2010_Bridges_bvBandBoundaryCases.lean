@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_17.Thm_RefractedLevy2010_Bridges_bvBandBoundaryCases
 -- name    : RefractedLevy2010.Bridges.bvBandBoundaryCases
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T13:06:59.364935+00:00
 -- url     : https://prove2.me/theorems/31175c2d-6e85-55c9-8c69-3b3856f7d60a

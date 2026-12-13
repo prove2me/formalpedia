@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ae.Thm_MagicSquares_TypeP_corner_lemma
 -- name    : MagicSquares.TypeP.corner_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxuan Xu
 -- created : 2026-12-13T13:39:27.393589+00:00
 -- url     : https://prove2.me/theorems/d8aeef4f-e27c-529f-8e25-ae116cd6832e

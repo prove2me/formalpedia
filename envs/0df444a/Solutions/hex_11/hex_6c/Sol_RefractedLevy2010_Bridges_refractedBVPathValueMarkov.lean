@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RefractedLevy2010.Bridges.refractedBVPathValueMarkov
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-13T13:37:11.14214+00:00
 -- url     : https://prove2.me/submissions/b863d7f7-819a-4370-ba35-49291e4b4943
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_b5.hex_29.Thm_RefractedLevy2010_Bridges_rightContinuousProgressive
 import Definitions.hex_13.hex_2a.Def_RefractedLevy2010_Model

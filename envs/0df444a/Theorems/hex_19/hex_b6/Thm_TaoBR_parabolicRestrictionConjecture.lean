@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b6.Thm_TaoBR_parabolicRestrictionConjecture
 -- name    : TaoBR.parabolicRestrictionConjecture
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-10-29T17:12:10.751752+00:00
 -- url     : https://prove2.me/theorems/19b619af-2b60-47ad-ab10-70b49d19141c

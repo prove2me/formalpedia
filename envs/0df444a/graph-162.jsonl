@@ -21524,9 +21524,9 @@
 {"parent": "CompanionTheory.Rg.BcB.G3.factorField_pf", "child": "CompanionTheory_RealGroups_BaseChange_ArchimedeanBaseChange_TensorCompletions_SkewFieldFrames_TensorCompl", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchDecay.word_nil", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchDecay.word_nil", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WordAppend", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ArchDecay.word_nil", "child": "GlobalTheory.SmVec.word_nil", "via": ["statement"]}
+{"parent": "GlobalTheory.ArchDecay.word_nil", "child": "GlobalTheory.SmVec.word_nil", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchDecay.word_nil", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ArchDecay.word_nil", "child": "GlobalTheory.ShuffleAlgebra.word_nil", "via": ["statement"]}
+{"parent": "GlobalTheory.ArchDecay.word_nil", "child": "GlobalTheory.ShuffleAlgebra.word_nil", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BadPlace.disj_supp", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemHatIffOfSelfDual", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BadPlace.disj_supp", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksStage", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BadPlace.disj_supp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelCharacterEmbeddingCompat", "via": ["solution", "statement"]}

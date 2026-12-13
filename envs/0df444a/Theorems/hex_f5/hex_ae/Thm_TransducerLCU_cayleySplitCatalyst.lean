@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ae.Thm_TransducerLCU_cayleySplitCatalyst
 -- name    : TransducerLCU.cayleySplitCatalyst
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxin
 -- created : 2026-12-13T13:10:38.942235+00:00
 -- url     : https://prove2.me/theorems/f5ae1687-a9da-5780-8ddb-ac3e1eeb1acd

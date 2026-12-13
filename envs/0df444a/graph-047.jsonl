@@ -75701,7 +75701,7 @@
 {"parent": "TaoBR.kakeyaMaximalConjecture", "child": "TaoBR", "via": ["statement"]}
 {"parent": "TaoBR.kakeyaMaximalConjecture_iff_nikodymMaximalConjecture", "child": "TaoBR", "via": ["solution", "statement"]}
 {"parent": "TaoBR.kakeyaMaximalConjecture_iff_nikodymMaximalConjecture", "child": "TaoBR.nikodymMaximalEstimate_of_kakeyaMaximalEstimate_and_kakeyaMaximalEstimate_two_mul_of_nikodymMaximalEstimate", "via": ["solution"]}
-{"parent": "TaoBR.kakeyaSetConjecture", "child": "TaoBR", "via": ["statement"]}
+{"parent": "TaoBR.kakeyaSetConjecture", "child": "TaoBR", "via": ["solution", "statement"]}
 {"parent": "TaoBR.linearizedMeasure_fourier_decay_of_oscillatoryOp_le", "child": "TaoBR", "via": ["solution", "statement"]}
 {"parent": "TaoBR.linearizedRestriction_le_of_oscillatoryOp_le", "child": "TaoBR", "via": ["solution", "statement"]}
 {"parent": "TaoBR.linearizedRestriction_le_of_oscillatoryOp_le", "child": "TaoBR.exists_sparse_cover", "via": ["solution"]}
@@ -75711,7 +75711,7 @@
 {"parent": "TaoBR.maximalBochnerRieszConjecture_of_localSmoothingConjecture_and_bochnerRieszConjecture_of_maximalBochnerRieszConjecture", "child": "TaoBR", "via": ["statement"]}
 {"parent": "TaoBR.nikodymMaximalConjecture", "child": "TaoBR", "via": ["statement"]}
 {"parent": "TaoBR.nikodymMaximalEstimate_of_kakeyaMaximalEstimate_and_kakeyaMaximalEstimate_two_mul_of_nikodymMaximalEstimate", "child": "TaoBR", "via": ["solution", "statement"]}
-{"parent": "TaoBR.nikodymSetConjecture", "child": "TaoBR", "via": ["statement"]}
+{"parent": "TaoBR.nikodymSetConjecture", "child": "TaoBR", "via": ["solution", "statement"]}
 {"parent": "TaoBR.nikodymSetConjecture_of_kakeyaSetConjecture", "child": "TaoBR", "via": ["solution", "statement"]}
 {"parent": "TaoBR.not_kakeyaMaximalConjecture_printed", "child": "TaoBR", "via": ["solution", "statement"]}
 {"parent": "TaoBR.not_nikodymMaximalConjecture_printed", "child": "TaoBR", "via": ["solution", "statement"]}
@@ -75719,9 +75719,9 @@
 {"parent": "TaoBR.not_parabolicRestriction_printed", "child": "TaoBR", "via": ["solution", "statement"]}
 {"parent": "TaoBR.not_restr_zero_of_le", "child": "TaoBR", "via": ["solution", "statement"]}
 {"parent": "TaoBR.opNorm_le_of_contDiff", "child": "TaoBR", "via": ["solution", "statement"]}
-{"parent": "TaoBR.parabolicBochnerRieszConjecture", "child": "TaoBR", "via": ["statement"]}
+{"parent": "TaoBR.parabolicBochnerRieszConjecture", "child": "TaoBR", "via": ["solution", "statement"]}
 {"parent": "TaoBR.parabolicBochnerRieszConjecture_of_parabolicRestrictionConjecture", "child": "TaoBR", "via": ["solution", "statement"]}
-{"parent": "TaoBR.parabolicRestrictionConjecture", "child": "TaoBR", "via": ["statement"]}
+{"parent": "TaoBR.parabolicRestrictionConjecture", "child": "TaoBR", "via": ["solution", "statement"]}
 {"parent": "TaoBR.parabolicRestrictionConjecture_iff_parabolicBochnerRieszConjecture", "child": "TaoBR", "via": ["solution", "statement"]}
 {"parent": "TaoBR.parabolicRestrictionConjecture_iff_parabolicBochnerRieszConjecture", "child": "TaoBR.exists_sparse_cover", "via": ["solution"]}
 {"parent": "TaoBR.parabolicRestrictionConjecture_iff_parabolicBochnerRieszConjecture", "child": "TaoBR.opNorm_le_of_contDiff", "via": ["solution"]}
@@ -75742,7 +75742,7 @@
 {"parent": "TaoBR.restr_zero_of_restr", "child": "TaoBR.exists_sparse_cover", "via": ["solution"]}
 {"parent": "TaoBR.restr_zero_of_restr", "child": "TaoBR.restr_sparse_of_restr_uniform", "via": ["solution"]}
 {"parent": "TaoBR.restr_zero_of_restr", "child": "TaoBR.restr_zero_of_cubeUnion_bound", "via": ["solution"]}
-{"parent": "TaoBR.restr_zero_of_restr_of_le", "child": "TaoBR", "via": ["statement"]}
+{"parent": "TaoBR.restr_zero_of_restr_of_le", "child": "TaoBR", "via": ["solution", "statement"]}
 {"parent": "TaoBR.restrictionConjecture_of_bochnerRieszConjecture", "child": "TaoBR", "via": ["solution", "statement"]}
 {"parent": "TaoBR.restrictionConjecture_of_bochnerRieszConjecture", "child": "TaoBR.restr_zero_of_forall_br", "via": ["solution"]}
 {"parent": "TaoBR.restrictionConjectures_imply_kakeyaMaximal_and_maximalConjectures_imply_setConjectures", "child": "TaoBR", "via": ["statement"]}

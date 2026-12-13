@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_db.Thm_TransducerLCU_augmentSharedLCUForCayley
 -- name    : TransducerLCU.augmentSharedLCUForCayley
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxin
 -- created : 2026-12-13T12:57:23.591628+00:00
 -- url     : https://prove2.me/theorems/97db81e7-2538-59a0-872e-6e8cbc056816

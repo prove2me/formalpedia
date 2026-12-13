@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_bc.Thm_KLP2012_refraction_value
 -- name    : KLP2012.refraction_value
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T18:37:10.272195+00:00
 -- url     : https://prove2.me/theorems/c1bc1b58-a0e6-5d05-a950-ebe9f313088c

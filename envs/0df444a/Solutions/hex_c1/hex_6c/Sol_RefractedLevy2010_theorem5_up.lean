@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RefractedLevy2010.theorem5_up
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-13T13:30:49.208871+00:00
 -- url     : https://prove2.me/submissions/15fa3662-51f3-4e2a-a99e-577edb94542b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_13.hex_2a.Def_RefractedLevy2010_Model
 import Theorems.hex_f1.hex_df.Thm_RefractedLevy2010_Bridges_oneSidedUpperPositive

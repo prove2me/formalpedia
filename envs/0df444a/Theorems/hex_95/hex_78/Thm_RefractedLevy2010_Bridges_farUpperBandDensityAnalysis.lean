@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_78.Thm_RefractedLevy2010_Bridges_farUpperBandDensityAnalysis
 -- name    : RefractedLevy2010.Bridges.farUpperBandDensityAnalysis
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T13:14:43.215014+00:00
 -- url     : https://prove2.me/theorems/95788c0f-a4b9-5217-9e39-c4f6934eedeb

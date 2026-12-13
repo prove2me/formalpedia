@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_91.Thm_RefractedLevy2010_Bridges_lowerDensityFromBandExhaustion
 -- name    : RefractedLevy2010.Bridges.lowerDensityFromBandExhaustion
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T13:14:42.791957+00:00
 -- url     : https://prove2.me/theorems/f49195d3-0983-5747-887e-7e8113b0a5ff

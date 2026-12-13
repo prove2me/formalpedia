@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_78.Thm_TransducerLCU_publicOffsetCayleyTemplate
 -- name    : TransducerLCU.publicOffsetCayleyTemplate
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxin
 -- created : 2026-12-13T09:30:28.913278+00:00
 -- url     : https://prove2.me/theorems/8d78315b-b48d-52f0-bdb4-a34bb0f5fd3d

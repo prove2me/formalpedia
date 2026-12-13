@@ -52108,7 +52108,7 @@
 {"parent": "FCP.Kakeya.kakeya_finite_field", "child": "FCP_Kakeya", "via": ["solution", "statement"]}
 {"parent": "FCP.Kakeya.kakeya_finite_field", "child": "FiniteFieldKakeya.mixed_line_jet_detection", "via": ["solution"]}
 {"parent": "FCP.Kakeya.kakeya_finite_field", "child": "KakeyaPolynomialMethods", "via": ["solution"]}
-{"parent": "FCP.Kakeya.kakeya_set_conjecture", "child": "FCP_Kakeya", "via": ["statement"]}
+{"parent": "FCP.Kakeya.kakeya_set_conjecture", "child": "FCP_Kakeya", "via": ["solution", "statement"]}
 {"parent": "FCP.Kakeya.kakeya_two_dim", "child": "FCP_Kakeya", "via": ["solution", "statement"]}
 {"parent": "FCP.Mersenne.catalan_mersenne_conjecture", "child": "FCP_Mersenne", "via": ["statement"]}
 {"parent": "FCP.Mersenne.infinitely_many_mersenne_primes", "child": "MersenneLPW.lenstra_pomerance_wagstaff", "via": ["solution"]}

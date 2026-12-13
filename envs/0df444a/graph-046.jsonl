@@ -29021,12 +29021,12 @@
 {"parent": "RelaxedPRS.BestIter.theorem_A_1", "child": "MoreauProx_Characterization_GammaZero", "via": ["solution", "statement"]}
 {"parent": "RelaxedPRS.BestIter.theorem_A_1", "child": "RelaxedPRS_BestIter_Setting", "via": ["solution", "statement"]}
 {"parent": "RelaxedPRS.BestIter.theorem_A_1", "child": "ThreeOpSplitting_ConvexRates_Problem", "via": ["solution", "statement"]}
-{"parent": "RelaxedPRS.DRSSmooth.corollary_B_1", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["statement"]}
-{"parent": "RelaxedPRS.DRSSmooth.lemma_B_1", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["statement"]}
+{"parent": "RelaxedPRS.DRSSmooth.corollary_B_1", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["solution", "statement"]}
+{"parent": "RelaxedPRS.DRSSmooth.lemma_B_1", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["solution", "statement"]}
 {"parent": "RelaxedPRS.DRSSmooth.lemma_B_2", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["solution", "statement"]}
 {"parent": "RelaxedPRS.DRSSmooth.prop_B_1", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["statement"]}
 {"parent": "RelaxedPRS.DRSSmooth.prop_B_2", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["solution", "statement"]}
-{"parent": "RelaxedPRS.DRSSmooth.prop_B_3", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["statement"]}
+{"parent": "RelaxedPRS.DRSSmooth.prop_B_3", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["solution", "statement"]}
 {"parent": "RelaxedPRS.DRSSmooth.prop_B_4", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["statement"]}
 {"parent": "RelaxedPRS.DRSSmooth.theorem_3_2", "child": "RelaxedPRS_DRSSmooth_Setting", "via": ["solution", "statement"]}
 {"parent": "RelaxedPRS.Feas.eq_5_10", "child": "RandomGradFree_Nonsmooth_IsMetricProjection", "via": ["statement"]}

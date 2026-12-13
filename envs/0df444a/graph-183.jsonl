@@ -26425,7 +26425,7 @@
 {"parent": "GlobalTheory.CompanionTheory.AdelicFourier.continuous_descend", "child": "GroundTheory_AutomorphicForms_CompactAbelianCharacters", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.AdelicFourier.continuous_descend", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ElementarySubgroupInvariance", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.AdelicFourier.continuous_descend", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_AdelicGaussians_UpperRightUnipotentInvariance", "via": ["solution", "statement"]}
-{"parent": "NeutronDiffQ.lemma_3", "child": "NeutronDiffQ_FEM", "via": ["statement"]}
+{"parent": "NeutronDiffQ.lemma_3", "child": "NeutronDiffQ_FEM", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k0831", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.continuous_thetaLift_of_definite", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.continuous_thetaLift_of_definite", "child": "GlobalTheory.SqZero.IsAway.lift", "via": ["solution", "statement"]}
@@ -56003,7 +56003,7 @@
 {"parent": "GlobalTheory.LargeJumps.jump_bound_of_facts_large_family_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LargeJumps.jump_bound_of_facts_large_family_alt", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_JumpBoundFamilyLarge", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LargeJumps.jump_bound_of_facts_large_family_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_JumpBoundOfFactsLargeFamily", "via": ["solution", "statement"]}
-{"parent": "NeutronDiffQ.lemma_9", "child": "NeutronDiffQ_Interp", "via": ["statement"]}
+{"parent": "NeutronDiffQ.lemma_9", "child": "NeutronDiffQ_Interp", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k1058", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEst.sigRapid", "child": "Development_WeilBound_ThetaLifts_FrameEstimates_UMGLin", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEst.sigRapid", "child": "Development_WeilBound_ThetaLifts_FrameEstimates_SigRapid", "via": ["solution", "statement"]}
@@ -86496,8 +86496,8 @@
 {"parent": "GlobalTheory.PairVacLine.transport_right", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMemKAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PairVacLine.transport_right", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PairVacLine.transport_right", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventuallyTwoNotMem", "via": ["solution", "statement"]}
-{"parent": "RTP.frankl_wilson_bounds", "child": "RTP_Explicit", "via": ["statement"]}
-{"parent": "RTP.frankl_wilson_bounds", "child": "RTP_Ramsey", "via": ["statement"]}
+{"parent": "RTP.frankl_wilson_bounds", "child": "RTP_Explicit", "via": ["solution", "statement"]}
+{"parent": "RTP.frankl_wilson_bounds", "child": "RTP_Ramsey", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKGal.mem_DdRE_qlExt", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_ConductorExponents", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKGal.mem_DdRE_qlExt", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsHodgeTateJumpOfGaloisFixedFiltrationVector", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKGal.mem_DdRE_qlExt", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_DeRhamJumpDescent", "via": ["solution", "statement"]}

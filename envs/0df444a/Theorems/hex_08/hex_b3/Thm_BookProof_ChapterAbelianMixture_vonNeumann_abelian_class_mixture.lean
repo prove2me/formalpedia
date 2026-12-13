@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b3.Thm_BookProof_ChapterAbelianMixture_vonNeumann_abelian_class_mixture
 -- name    : BookProof.ChapterAbelianMixture.vonNeumann_abelian_class_mixture
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-05T14:08:40.045204+00:00
 -- url     : https://prove2.me/theorems/08b35e1e-a787-4ef4-9a20-6c0fc62eb96b

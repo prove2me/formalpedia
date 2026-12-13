@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_bb.Thm_RefractedLevy2010_Bridges_bvBandOccupationRestartWide
 -- name    : RefractedLevy2010.Bridges.bvBandOccupationRestartWide
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T12:56:35.865771+00:00
 -- url     : https://prove2.me/theorems/0fbb23de-50ce-554b-b688-021ca04aff6f

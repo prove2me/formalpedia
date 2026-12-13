@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RefractedLevy2010.cor19
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-13T13:23:35.422554+00:00
 -- url     : https://prove2.me/submissions/594126b1-a650-4969-9427-261622c0b68d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_13.hex_2a.Def_RefractedLevy2010_Model
 import Theorems.hex_05.hex_6b.Thm_RefractedLevy2010_Bridges_refractedSpatialShift

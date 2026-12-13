@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_86.Thm_TransducerLCU_padTransducerSelectSandwich
 -- name    : TransducerLCU.padTransducerSelectSandwich
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxin
 -- created : 2026-12-13T12:57:06.41862+00:00
 -- url     : https://prove2.me/theorems/eb86d9fb-e5f9-5f1b-b09a-905a261df011

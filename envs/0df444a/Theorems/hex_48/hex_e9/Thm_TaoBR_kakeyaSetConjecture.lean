@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e9.Thm_TaoBR_kakeyaSetConjecture
 -- name    : TaoBR.kakeyaSetConjecture
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-10-29T17:13:09.72781+00:00
 -- url     : https://prove2.me/theorems/48e9d321-8c96-4a69-bf38-9cc6c161c747

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_6c.Thm_RefractedLevy2010_Bridges_refractedBVPathValueMarkov
 -- name    : RefractedLevy2010.Bridges.refractedBVPathValueMarkov
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T12:45:19.667704+00:00
 -- url     : https://prove2.me/theorems/116cb839-732a-572f-aefd-2eac1fb7c6fd

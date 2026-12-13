@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_38.Thm_CongruencyTU_lemma_7_ram
 -- name    : CongruencyTU.lemma_7_ram
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-12-13T08:33:51.73831+00:00
 -- url     : https://prove2.me/theorems/bf38c13e-e00f-584f-b82c-b4c94c6f0072

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c7.Thm_RefractedLevy2010_theorem5_down
 -- name    : RefractedLevy2010.theorem5_down
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T12:54:03.750205+00:00
 -- url     : https://prove2.me/theorems/71c73cd1-c15c-567b-b9a6-91a564c6721e

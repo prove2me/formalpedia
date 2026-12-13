@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_4a.Thm_RTP_erdos_szekeres_upper
 -- name    : RTP.erdos_szekeres_upper
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-06T14:53:01.364487+00:00
 -- url     : https://prove2.me/theorems/314ae297-2e78-5069-9ad0-2d2e1b7c1114

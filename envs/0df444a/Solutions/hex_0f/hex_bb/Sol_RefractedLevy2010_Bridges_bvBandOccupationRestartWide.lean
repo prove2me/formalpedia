@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RefractedLevy2010.Bridges.bvBandOccupationRestartWide
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-13T12:56:51.184867+00:00
 -- url     : https://prove2.me/submissions/528022af-9cda-4a98-b086-b0e8f194d165
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_13.hex_2a.Def_RefractedLevy2010_Model
 import Theorems.hex_c6.hex_e6.Thm_RefractedLevy2010_Bridges_boundedBandOccupationFunctional

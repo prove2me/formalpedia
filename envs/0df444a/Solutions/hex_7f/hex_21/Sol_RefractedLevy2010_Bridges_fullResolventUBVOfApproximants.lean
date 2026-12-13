@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RefractedLevy2010.Bridges.fullResolventUBVOfApproximants
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-13T10:48:33.748223+00:00
 -- url     : https://prove2.me/submissions/df51da5c-7707-4458-9f5b-b0402e1e7eb7
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_1e.hex_d5.Thm_RefractedLevy2010_Bridges_completeRightFiltration
 import Theorems.hex_7d.hex_f2.Thm_RefractedLevy2010_Bridges_fullResolventFromStrongApproximation

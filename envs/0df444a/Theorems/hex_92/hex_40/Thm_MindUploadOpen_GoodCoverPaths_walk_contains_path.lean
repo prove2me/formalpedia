@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_40.Thm_MindUploadOpen_GoodCoverPaths_walk_contains_path
 -- name    : MindUploadOpen.GoodCoverPaths.walk_contains_path
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T19:39:03.223754+00:00
 -- url     : https://prove2.me/theorems/9240c64c-d429-5e40-a00d-5c251101f1af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_8d.Thm_QBehNSA_proposition_S13
 -- name    : QBehNSA.proposition_S13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:16:54.505374+00:00
 -- url     : https://prove2.me/theorems/8f8d04f0-d387-5f27-9d83-3c0d5a13606e

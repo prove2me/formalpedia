@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c2.Thm_RefractedLevy2010_theorem6_band
 -- name    : RefractedLevy2010.theorem6_band
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T12:54:36.771393+00:00
 -- url     : https://prove2.me/theorems/1dc249c5-a8ee-5d52-94f6-4dff37d7e600

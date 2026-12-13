@@ -58710,7 +58710,7 @@
 {"parent": "GlobalTheory.LetterWindows.lows_cloud_windows", "child": "Formalism_SharpRestriction_LevelLetterCocycles_NEqRZeroMulXPow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LetterWindows.lows_cloud_windows", "child": "Formalism.MainNotions.Lnk.up", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LetterWindows.lows_cloud_windows", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_BoundAtTwoAndThreeForFamily", "via": ["solution", "statement"]}
-{"parent": "NeutronDiffQ.lemma_1", "child": "NeutronDiffQ_FEM", "via": ["statement"]}
+{"parent": "NeutronDiffQ.lemma_1", "child": "NeutronDiffQ_FEM", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PairLift.par_vert", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LowestKTypesJointShapeBlockUnitaryStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PairLift.par_vert", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LowestKTypesJointShapeBlockInUnitarySStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PairLift.par_vert", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["solution", "statement"]}

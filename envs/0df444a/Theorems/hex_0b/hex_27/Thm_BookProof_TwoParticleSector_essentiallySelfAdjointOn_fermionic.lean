@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_27.Thm_BookProof_TwoParticleSector_essentiallySelfAdjointOn_fermionic
 -- name    : BookProof.TwoParticleSector.essentiallySelfAdjointOn_fermionic
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-09T17:55:55.739011+00:00
 -- url     : https://prove2.me/theorems/0b27648a-6fda-427e-a495-313c5cf3951f

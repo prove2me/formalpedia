@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_42.Thm_RefractedLevy2010_Bridges_theorem4Lower
 -- name    : RefractedLevy2010.Bridges.theorem4Lower
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-13T12:51:46.403669+00:00
 -- url     : https://prove2.me/theorems/3f42e9a8-d289-5f5c-a5b5-d0175ce63aaf

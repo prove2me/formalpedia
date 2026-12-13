@@ -64174,7 +64174,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchimedeanUnitaryApproximationStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqZeroOfAtOfPiInf", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchimedeanUnitaryApproximationStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DarbouxAdaptedPlaneEvaluation", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp17", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp17", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.SBesFlagTie.castGA_self", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MemFlagUnipotentRadicalIffSecondModel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.SBesFlagTie.castGA_self", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ThetaIdentityOfMapsAll", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.SBesFlagTie.castGA_self", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LinearIndependentScaledBasisColumnsMatrixTranspoStatement", "via": ["solution", "statement"]}
@@ -82415,7 +82415,7 @@
 {"parent": "WeilConjectures.CurveTrace.Trace.cocone_cocycle_exact", "child": "AlgebraicCurve_DivisorClassGroup", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.CurveTrace.Trace.cocone_cocycle_exact", "child": "WeilConjectures_projectiveSpace", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.CurveTrace.Trace.cocone_cocycle_exact", "child": "AlgebraicCurve_AdelicIndex", "via": ["statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp14", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp14", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DelLocReprContDiffOnTargetStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsTypeIsRealConst_d34033258439b38c", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DelLocReprContDiffOnTargetStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DelAtEqSumDOne", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DelLocReprContDiffOnTargetStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosedFormsMulClosed", "via": ["statement"]}

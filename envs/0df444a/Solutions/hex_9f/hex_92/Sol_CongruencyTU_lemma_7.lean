@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for CongruencyTU.lemma_7
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @kmehltretter82
 -- created : 2026-12-13T08:35:11.385899+00:00
 -- url     : https://prove2.me/submissions/72568eae-bbde-462c-b544-f8b2b50f1206
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_3b.hex_0b.Def_CongruencyTU_Machine

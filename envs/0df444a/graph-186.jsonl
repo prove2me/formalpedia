@@ -3599,7 +3599,7 @@
 {"parent": "GlobalTheory.OEDvr.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BreuilKisinOEModPrimeLaurentFieldStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OEDvr.main", "child": "CrisExtensionUnit.Bridge.CrisLoc.CrisExtensionUnitLemmas.main", "via": ["statement"]}
 {"parent": "GlobalTheory.OEDvr.main", "child": "CrisExtension.Bridge.CrisLoc.CrisExtensionLemmas.main", "via": ["statement"]}
-{"parent": "NeutronDiffQ.observation_3", "child": "NeutronDiffQ_Interp", "via": ["statement"]}
+{"parent": "NeutronDiffQ.observation_3", "child": "NeutronDiffQ_Interp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InertiaChars.coprime_orderOf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AevalEqOfMemDpcris", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InertiaChars.coprime_orderOf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_InertiaThroughOfPoly", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InertiaChars.coprime_orderOf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsRootsOfUnityCharacterHom", "via": ["solution", "statement"]}

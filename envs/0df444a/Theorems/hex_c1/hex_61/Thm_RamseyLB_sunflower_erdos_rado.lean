@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_61.Thm_RamseyLB_sunflower_erdos_rado
 -- name    : RamseyLB.sunflower_erdos_rado
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-04T22:50:52.220706+00:00
 -- url     : https://prove2.me/theorems/c161e929-9b9c-5482-b2dc-d76f60f4e348

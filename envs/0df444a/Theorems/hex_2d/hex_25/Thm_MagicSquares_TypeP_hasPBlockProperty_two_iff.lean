@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_25.Thm_MagicSquares_TypeP_hasPBlockProperty_two_iff
 -- name    : MagicSquares.TypeP.hasPBlockProperty_two_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxuan Xu
 -- created : 2026-12-13T13:38:40.365207+00:00
 -- url     : https://prove2.me/theorems/2d25c3df-f122-53b2-aa5f-ca6636370236

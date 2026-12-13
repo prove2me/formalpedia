@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f6.Thm_DynApproxIdx_Main_native_good_handler_core
 -- name    : DynApproxIdx.Main.native_good_handler_core
--- status  : Open
+-- status  : Disproved
 -- author  : @jonas
 -- created : 2026-12-11T10:53:37.660184+00:00
 -- url     : https://prove2.me/theorems/57f6da64-badc-537b-bfb3-b10674d5ab59

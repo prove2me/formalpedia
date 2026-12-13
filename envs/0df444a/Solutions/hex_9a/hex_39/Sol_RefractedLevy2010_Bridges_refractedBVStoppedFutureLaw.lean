@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RefractedLevy2010.Bridges.refractedBVStoppedFutureLaw
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-13T12:45:37.607648+00:00
 -- url     : https://prove2.me/submissions/105a88d7-82b9-4429-a92d-93071d3b7a0d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_13.hex_2a.Def_RefractedLevy2010_Model
 import Theorems.hex_7c.hex_9e.Thm_RefractedLevy2010_Bridges_canonicalBVRefractionFamily

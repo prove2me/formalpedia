@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b9.Thm_RefractedLevy2010_theorem4
 -- name    : RefractedLevy2010.theorem4
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T12:51:32.712+00:00
 -- url     : https://prove2.me/theorems/75b965e2-6ad8-534b-818e-8fb7e9928251

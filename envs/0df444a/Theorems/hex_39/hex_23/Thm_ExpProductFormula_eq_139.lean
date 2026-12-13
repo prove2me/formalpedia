@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_23.Thm_ExpProductFormula_eq_139
 -- name    : ExpProductFormula.eq_139
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:17.57927+00:00
 -- url     : https://prove2.me/theorems/3923e788-5418-5a69-bebe-052873eb1d55

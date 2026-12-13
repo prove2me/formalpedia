@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_16.Thm_RefractedLevy2010_lemma21
 -- name    : RefractedLevy2010.lemma21
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T12:59:24.923081+00:00
 -- url     : https://prove2.me/theorems/7016e839-0287-50b3-b1d9-df9954c442ef

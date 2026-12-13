@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RefractedLevy2010.Bridges.fullResolventFromStrongApproximation
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-13T10:50:43.471872+00:00
 -- url     : https://prove2.me/submissions/c4b4a4a9-47a6-420f-b333-3ae12e9429b8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_13.hex_2a.Def_RefractedLevy2010_Model
 import Theorems.hex_6c.hex_d5.Thm_RefractedLevy2010_lemma12
