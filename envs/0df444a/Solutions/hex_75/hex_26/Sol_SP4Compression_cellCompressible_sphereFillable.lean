@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SP4Compression.cellCompressible_sphereFillable
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @loader3229
 -- created : 2026-12-12T05:17:54.223429+00:00
 -- url     : https://prove2.me/submissions/b81c0711-7aca-4241-81e9-5fd67f69b984
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Topology.Homotopy.HomotopyGroup
 import Definitions.hex_1d.hex_86.Def_SP4Compression

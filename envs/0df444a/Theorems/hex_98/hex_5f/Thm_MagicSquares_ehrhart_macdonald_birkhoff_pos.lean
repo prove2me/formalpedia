@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_5f.Thm_MagicSquares_ehrhart_macdonald_birkhoff_pos
 -- name    : MagicSquares.ehrhart_macdonald_birkhoff_pos
--- status  : Open
+-- status  : Proved
 -- author  : @Tamas Fulop
 -- created : 2026-09-22T01:37:51.294954+00:00
 -- url     : https://prove2.me/theorems/985f7b0a-962f-4039-804c-794f2ce86533

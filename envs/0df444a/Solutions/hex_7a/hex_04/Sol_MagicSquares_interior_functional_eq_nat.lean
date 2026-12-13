@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for MagicSquares.interior_functional_eq_nat
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @cm_beta
 -- created : 2026-09-22T07:46:23.745553+00:00
 -- url     : https://prove2.me/submissions/764f2e16-1796-4313-a5da-4858f288cc48
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_be.hex_2f.Def_MagicSquares

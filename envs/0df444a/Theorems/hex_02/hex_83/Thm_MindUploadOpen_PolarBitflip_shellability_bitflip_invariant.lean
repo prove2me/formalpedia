@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_83.Thm_MindUploadOpen_PolarBitflip_shellability_bitflip_invariant
 -- name    : MindUploadOpen.PolarBitflip.shellability_bitflip_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T20:47:53.877262+00:00
 -- url     : https://prove2.me/theorems/0283ae40-4fb7-5c13-84db-ecbb135b4f15

@@ -1,0 +1,16 @@
+-- Prove2me | solution 2 for PinwheelDensity.ExactRange.Cover.certOK_m4F9I4_w53
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-13T11:13:26.73595+00:00
+-- url     : https://prove2.me/submissions/2e334742-b2d8-4173-8794-e46f26ec7991
+
+import Mathlib
+import Definitions.hex_89.hex_4a.Def_PinwheelDensity_ExactRange_Schedulable
+import Definitions.hex_a9.hex_b1.Def_PinwheelDensity_ExactRange_CoverCheck
+import Definitions.hex_33.hex_fd.Def_PinwheelDensity_ExactRange_Cert_m4F9I4_w53
+set_option maxRecDepth 50000
+set_option maxHeartbeats 2000000
+open PinwheelDensity.ExactRange.Cover
+theorem solution :
+    btOK certM4F9I4W53 = true := by
+  first | rfl | decide

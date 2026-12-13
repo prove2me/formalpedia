@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f3.Thm_MindUploadingTheory_randomization_cannot_improve_finite_test
 -- name    : MindUploadingTheory.randomization_cannot_improve_finite_test
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:20:05.233055+00:00
 -- url     : https://prove2.me/theorems/6ef3f18e-18bc-535e-b5ce-fbcbd29f9d19

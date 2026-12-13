@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_cb.Thm_SP4WhiteheadSketch_compression_lemma
 -- name    : SP4WhiteheadSketch.compression_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-11-26T10:41:26.03098+00:00
 -- url     : https://prove2.me/theorems/0ecb778a-fc10-5b17-9abd-828588d92240

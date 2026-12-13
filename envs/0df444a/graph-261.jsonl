@@ -1548,12 +1548,12 @@
 {"parent": "RNotes_PartIII_Chapter09_Entry_9_4_2_CircularThreePsiLink", "child": "RNotes_PartIII_Chapter09_Entry_9_4_2_CircularThreeCore", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1901", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1329", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZeroAtPlaces.ev_mul", "child": "GlobalTheory.IdemSupport.ev_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.ZeroAtPlaces.ev_mul", "child": "GlobalTheory.IdemSupport.ev_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZeroAtPlaces.ev_mul", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZeroAtPlaces.ev_mul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardLatticeDoubleCosetClassesStabilisers", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZeroAtPlaces.ev_mul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteWeilRepEqLatticeIntertwinerMulCharacter", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZeroAtPlaces.ev_mul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinitePartRationalTensorZeroAtPrimeIffPlaceIdem", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZeroAtPlaces.ev_mul", "child": "Formalism.FourierDecayAlt.P.JFxE.ev_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.ZeroAtPlaces.ev_mul", "child": "Formalism.FourierDecayAlt.P.JFxE.ev_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZeroAtPlaces.ev_mul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemLsB", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZeroAtPlaces.ev_mul", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZeroAtPlaces.ev_mul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormPeriodSq", "via": ["solution", "statement"]}
@@ -5212,9 +5212,9 @@
 {"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux3__73b85d5b6fef", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "GlobalTheory.CoordAdd.toUnit_left", "via": ["statement"]}
+{"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "GlobalTheory.CoordAdd.toUnit_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "ReciprocityTheory.ChartRestriction.G.Semi.Rosenlicht.toUnit_left", "via": ["statement"]}
+{"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "ReciprocityTheory.ChartRestriction.G.Semi.Rosenlicht.toUnit_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux2__390a7bbeff16", "via": ["solution", "statement"]}
@@ -5233,7 +5233,7 @@
 {"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux12__47cd1097fb73", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__BijectiveCechDeRhamComparisonDegreeOne_e66aab1df6bb4c3a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "GlobalTheory.ZH.LabelKernel.toUnit_left", "via": ["statement"]}
+{"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "GlobalTheory.ZH.LabelKernel.toUnit_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Obs.MulLift.toUnit_left", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_laurent_T_neg_one_mul_T_one__cb89f582ff5e", "via": ["solution", "statement"]}

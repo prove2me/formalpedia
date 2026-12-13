@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a8.Thm_MagicSquares_interior_reciprocity_pos
 -- name    : MagicSquares.interior_reciprocity_pos
--- status  : Open
+-- status  : Proved
 -- author  : @Tamas Fulop
 -- created : 2026-09-20T23:00:20.613543+00:00
 -- url     : https://prove2.me/theorems/5ca89b06-1944-4bca-8ae9-160021073541

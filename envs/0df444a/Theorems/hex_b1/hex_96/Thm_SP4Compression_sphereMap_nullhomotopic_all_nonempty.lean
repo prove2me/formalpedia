@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_96.Thm_SP4Compression_sphereMap_nullhomotopic_all_nonempty
 -- name    : SP4Compression.sphereMap_nullhomotopic_all_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-12T13:54:34.656229+00:00
 -- url     : https://prove2.me/theorems/b1965972-e8a6-5a81-ac82-0b5390a1dba4

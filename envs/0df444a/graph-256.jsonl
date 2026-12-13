@@ -27831,7 +27831,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_TransportedFrameStandardLocalEqLocalization", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_TransportedFrameStandardLocalEqLocalization", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_t_ec1b9c4ed304", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_TransportedFrameStandardLocalEqLocalization", "child": "Reformulated.AutPerF.fracWittLift_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.TwLevPow.val_pow", "child": "ReciprocityTheory.ChartRestriction.G.DVR.val_pow", "via": ["statement"]}
+{"parent": "GlobalTheory.TwLevPow.val_pow", "child": "ReciprocityTheory.ChartRestriction.G.DVR.val_pow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwLevPow.val_pow", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwLevPow.val_pow", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TwLevPow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwLevPow.val_pow", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PowEqOneOfChrEq", "via": ["solution", "statement"]}
@@ -27840,7 +27840,7 @@
 {"parent": "GlobalTheory.TwLevPow.val_pow", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwLevPow.val_pow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasTuplesOfLaws", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwLevPow.val_pow", "child": "GlobalTheory.ToricDistribution.Corr.val", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TwLevPow.val_pow", "child": "Formalism.InvariantFactorPaths.GelfandTsetlinBases.val_pow", "via": ["statement"]}
+{"parent": "GlobalTheory.TwLevPow.val_pow", "child": "Formalism.InvariantFactorPaths.GelfandTsetlinBases.val_pow", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubleThetaLiftLastStepsCouplingCosetOrbitInvariStatement", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubleThetaLiftLastStepsCouplingCosetOrbitInvariStatement", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_CosInj", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubleThetaLiftLastStepsCouplingCosetOrbitInvariStatement", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubleThetaLiftLastStepsCouplingCosetOrbitInvari", "via": ["statement"]}

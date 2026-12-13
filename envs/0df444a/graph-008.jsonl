@@ -68687,7 +68687,7 @@
 {"parent": "Formalism.FourierDecayAlt.P.Qx4.uh_mul_inv", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentHeisenbergDecomposition", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.Qx4.uh_mul_inv", "child": "Formalism_HermitianCurvature_StatementQ", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.Qx4.uh_one", "child": "Formalism.FourierDecayAlt.P.B2x8.al_one_mem", "via": ["solution"]}
-{"parent": "Formalism.FourierDecayAlt.P.Qx4.uh_one", "child": "Formalism.QuantumDeterminants.WeylGroupFacts.uh_one", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.Qx4.uh_one", "child": "Formalism.QuantumDeterminants.WeylGroupFacts.uh_one", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.Qx4.uh_one", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CmHalfIntegralGeneratorMemAlgebraicClosure", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.Qx4.uh_one", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_IsOpenAdelicUnipotentTimesIntegralOutsideSet", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.Qx4.uh_one", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentHeisenbergDecomposition", "via": ["solution", "statement"]}

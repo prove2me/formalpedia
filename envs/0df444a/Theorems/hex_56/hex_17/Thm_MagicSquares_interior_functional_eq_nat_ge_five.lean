@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_17.Thm_MagicSquares_interior_functional_eq_nat_ge_five
 -- name    : MagicSquares.interior_functional_eq_nat_ge_five
--- status  : Open
+-- status  : Proved
 -- author  : @Tamas Fulop
 -- created : 2026-09-21T22:18:28.411762+00:00
 -- url     : https://prove2.me/theorems/561721cd-6a18-422a-83f3-9ef47de790ff

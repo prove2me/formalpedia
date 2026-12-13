@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RefractedLevy2010.smoothFit
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-13T10:42:41.286154+00:00
 -- url     : https://prove2.me/submissions/61cb5489-6f3a-4738-834c-b127e0a7d65d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_f6.hex_6f.Thm_RefractedLevy2010_Bridges_scalePairRootDomains
 import Theorems.hex_4a.hex_f4.Thm_RefractedLevy2010_Bridges_positiveDiscountScaleUnbounded

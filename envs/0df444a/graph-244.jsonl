@@ -21558,7 +21558,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RamifiedThetaLiftCommutesSplitPlaceOperators", "child": "GlobalTheory.restrictPoints_val", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RamifiedThetaLiftCommutesSplitPlaceOperators", "child": "GlobalTheory.UU.IsWt.add", "via": ["statement"]}
 {"parent": "CanonicalStiefelLieSync.polyEval_scale", "child": "CanonicalStiefelLieSync_9GNAQ9", "via": ["solution", "statement"]}
-{"parent": "Suzuki2026.square_law", "child": "Suzuki2026_Defs", "via": ["statement"]}
+{"parent": "Suzuki2026.square_law", "child": "Suzuki2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k2014", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k1584", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DblPolArch.bx_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RegFamOfContinuousAt", "via": ["solution", "statement"]}
@@ -23309,7 +23309,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k2260", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k1491", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k2687", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "IlanSharonWolfson2026.lemma402", "child": "IlanSharonWolfson2026_Defs", "via": ["statement"]}
+{"parent": "IlanSharonWolfson2026.lemma402", "child": "IlanSharonWolfson2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ExistsUniqueIsVal", "child": "GlobalTheory.UU.TorusCompat.trans", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ExistsUniqueIsVal", "child": "GlobalTheory.GenericFreeness.HasBasisAway.trans", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ExistsUniqueIsVal", "child": "P2M_Formalism_L2_Pj_regular__int_b2f6c2b2cf1a", "via": ["statement"]}

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.ramareMoebius_large_book
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-13T07:13:42.94564+00:00
 -- url     : https://prove2.me/submissions/fb85fb1e-5c21-4aa2-a7b0-019e8fc8349c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_11.hex_4e.Def_RSRH1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3f.Thm_Helfgott_psiThetaLog_book
 -- name    : Helfgott.psiThetaLog_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-13T07:09:04.989551+00:00
 -- url     : https://prove2.me/theorems/fa3f9e41-2298-5cdd-bda8-102c8f72d4f9

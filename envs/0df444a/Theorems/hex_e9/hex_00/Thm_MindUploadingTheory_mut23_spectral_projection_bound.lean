@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_00.Thm_MindUploadingTheory_mut23_spectral_projection_bound
 -- name    : MindUploadingTheory.mut23_spectral_projection_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:30:53.801779+00:00
 -- url     : https://prove2.me/theorems/e900e05c-c271-51fc-be09-a3574796411a

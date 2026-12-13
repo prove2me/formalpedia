@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_37.Thm_RefractedLevy2010_smoothFit
 -- name    : RefractedLevy2010.smoothFit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T13:01:41.263592+00:00
 -- url     : https://prove2.me/theorems/6937a3ce-08f4-54d0-bd0c-bb79c62aed8e

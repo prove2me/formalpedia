@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_8f.Thm_IlanSharonWolfson2026_lemma402
 -- name    : IlanSharonWolfson2026.lemma402
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:51:42.682245+00:00
 -- url     : https://prove2.me/theorems/578fb0cf-e7c3-54e7-a941-75bc2eff2309

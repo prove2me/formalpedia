@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_24.Thm_Helfgott_rs110PsiThetaLog_book
 -- name    : Helfgott.rs110PsiThetaLog_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-13T09:42:47.708486+00:00
 -- url     : https://prove2.me/theorems/e6244552-6d66-58dd-8e4c-f4336f2030c7

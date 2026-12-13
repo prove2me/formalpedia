@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SP4Compression.sphereMap_posDim_nullhomotopic
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @loader3229
 -- created : 2026-12-12T15:24:04.015744+00:00
 -- url     : https://prove2.me/submissions/0c7c78ee-c491-45e0-acad-cf87a0efad43
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Topology.Homotopy.HomotopyGroup
 import Definitions.hex_1d.hex_86.Def_SP4Compression

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0c.Thm_Helfgott_b_piece_4_book
 -- name    : Helfgott.b_piece_4_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-13T05:15:31.295416+00:00
 -- url     : https://prove2.me/theorems/730cafcd-eb80-56df-a3e5-0360856ddfc4

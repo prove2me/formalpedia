@@ -87210,7 +87210,7 @@
 {"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.iso_reps_of_keyBound", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PMsKey", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3550", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism_LocalToGlobal_GlobalTheory_GL4_CTEqConjTranspose", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PMsShort", "via": ["statement"]}
-{"parent": "RefractedLevy2010.theorem1", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.theorem1", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CardHermiteDataPowerQ", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IwasawaExponentHnfGL", "via": ["statement"]}
 {"parent": "PositivityTheory.RgHe3.CasimirBoundOperators.bOp_apply", "child": "Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_HarishChandraDescent_Commutant", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgHe3.CasimirBoundOperators.bOp_apply", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_AnalyticVectors_Unitary", "via": ["solution", "statement"]}

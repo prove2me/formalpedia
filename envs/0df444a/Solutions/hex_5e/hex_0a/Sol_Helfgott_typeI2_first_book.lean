@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.typeI2_first_book
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-11T22:48:01.172998+00:00
 -- url     : https://prove2.me/submissions/8a0e7902-8128-4cfd-b41e-0d6f21119ef4
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_39.hex_15.Thm_Helfgott_ramare_moebius_book

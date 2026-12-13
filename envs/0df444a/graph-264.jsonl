@@ -7407,31 +7407,31 @@
 {"parent": "GlobalTheory.Mem.Col2.ChEx.lamExp_of_princ", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MemCutQGrp", "via": ["statement"]}
 {"parent": "GlobalTheory.Mem.Col2.ChEx.lamExp_of_princ", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
 {"parent": "MetabelianHyperfinite.metabelianOrbit_hyperfinite", "child": "HellmanLevy_CBER_IsHyperfinite", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.PowUnif.one_left", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.NormTheta.one_left", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.PowUnif.one_left", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.NormTheta.one_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaCore", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.ZH.TorsFrame.one_left", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.ZH.TorsFrame.one_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGeneratingFrameUnitChangeToChart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ZhangDimensionPushDownGrassmannianHeightBounds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.UT.PullMul.one_left", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.UT.PullMul.one_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_CmTensorSmoothOfRelativeDimension", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_DivCalc", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.DensePol.one_left", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.DensePol.one_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LeWchartOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ThetaFrameExpansionFramedPointGenerator", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_KeyPBOfKeyOver", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.TorsFrame.one_left", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.TorsFrame.one_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_IsCombIdentityMatrix", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.LocLift.one_left", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.LocLift.one_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_IsExcisionNbhdAway", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_KeyBadSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.TorsFrameInt.one_left", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.QuotTriple.one_left", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.TorsFrameInt.one_left", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.QuotTriple.one_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_KeyInputFromPpData", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsThetaMeanSquareNorm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GroundTheory_HeightsAndTheta_Heights_KernelsLattice", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.ZM.NearBuild.Fibre.one_left", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GlobalTheory.ZM.NearBuild.Fibre.one_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "GroundTheory_HeightsAndTheta_Heights_LatticeLemmas_StatementsBundles", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.KeyDatum.one_left", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsIsLieBasisBaseChange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameAgree.qOf_seamP", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_MemIntegralGLAtPrimeOfCongruentOneModPowStatement", "via": ["solution", "statement"]}

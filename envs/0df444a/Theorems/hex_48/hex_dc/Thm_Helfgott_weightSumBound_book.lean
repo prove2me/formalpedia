@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_dc.Thm_Helfgott_weightSumBound_book
 -- name    : Helfgott.weightSumBound_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-13T09:48:27.838483+00:00
 -- url     : https://prove2.me/theorems/48dcd6da-b3d2-5f79-b7ae-5a00cc5499cd

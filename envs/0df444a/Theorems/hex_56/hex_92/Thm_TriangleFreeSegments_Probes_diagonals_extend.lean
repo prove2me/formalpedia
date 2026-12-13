@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_92.Thm_TriangleFreeSegments_Probes_diagonals_extend
 -- name    : TriangleFreeSegments.Probes.diagonals_extend
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T06:27:06.474113+00:00
 -- url     : https://prove2.me/theorems/569246d7-7744-4a8c-906b-20df77f98a9e

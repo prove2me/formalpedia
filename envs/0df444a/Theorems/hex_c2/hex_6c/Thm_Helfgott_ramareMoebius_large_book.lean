@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_6c.Thm_Helfgott_ramareMoebius_large_book
 -- name    : Helfgott.ramareMoebius_large_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-13T05:57:20.922906+00:00
 -- url     : https://prove2.me/theorems/c26cdbb7-a5c1-505b-b5b7-0a87907721d2

@@ -32558,9 +32558,9 @@
 {"parent": "GlobalTheory.FinPl.SuppShift.inK_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualLatticeStabilizersFixWeilVacuumOnPlaceSeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.SuppShift.inK_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_JacobiToBesselFlatMapSupportProof", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.SuppShift.inK_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IwasawaDecompositionSelfDualWittSplitAtPlaceStatement", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.mem_stdL", "child": "Formalism.L2.Ker.Cd.Inhab.mem_stdL", "via": ["statement"]}
+{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.mem_stdL", "child": "Formalism.L2.Ker.Cd.Inhab.mem_stdL", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.mem_stdL", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_IsAdmissibleFlagPairOfUnitriangularLeftAutomorph", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.mem_stdL", "child": "Formalism.MainNotions.GlobalTheoryTheory.Inhab.mem_stdL", "via": ["statement"]}
+{"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.mem_stdL", "child": "Formalism.MainNotions.GlobalTheoryTheory.Inhab.mem_stdL", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.mem_stdL", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_MuConc", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.mem_stdL", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_JArith", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.Mu.mem_stdL", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_SecondConstantHolds", "via": ["solution", "statement"]}

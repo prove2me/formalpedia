@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_59.Thm_Helfgott_typeII_640_book
 -- name    : Helfgott.typeII_640_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T01:46:08.260005+00:00
 -- url     : https://prove2.me/theorems/e459f882-8578-5a93-9b21-a450a6e6ccb5

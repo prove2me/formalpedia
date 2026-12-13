@@ -39400,8 +39400,8 @@
 {"parent": "PinnedAsymmetryQ.omega_is_root", "child": "PinnedAsymmetryQ_omega", "via": ["solution", "statement"]}
 {"parent": "PinnedAsymmetryQ.radicand_flip", "child": "PinnedAsymmetryQ_omega", "via": ["solution", "statement"]}
 {"parent": "PinningSync.Strong.display_3_4", "child": "PinningSync_Strong_Setting", "via": ["statement"]}
-{"parent": "PinningSync.Strong.lemma_2_11", "child": "PinningSync_Strong_Setting", "via": ["statement"]}
-{"parent": "PinningSync.Strong.lemma_2_12", "child": "PinningSync_Strong_Setting", "via": ["statement"]}
+{"parent": "PinningSync.Strong.lemma_2_11", "child": "PinningSync_Strong_Setting", "via": ["solution", "statement"]}
+{"parent": "PinningSync.Strong.lemma_2_12", "child": "PinningSync_Strong_Setting", "via": ["solution", "statement"]}
 {"parent": "PinningSync.Strong.lemma_2_5", "child": "PinningSync_Strong_Setting", "via": ["solution", "statement"]}
 {"parent": "PinningSync.Strong.lemma_2_9", "child": "PinningSync_Strong_Setting", "via": ["solution", "statement"]}
 {"parent": "PinningSync.Tree.display_4_10", "child": "PinningSync_Tree_Setting", "via": ["statement"]}

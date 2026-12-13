@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_fa.Thm_MindUploadingTheory_MUT_functional_acquisition_frontier
 -- name    : MindUploadingTheory.MUT_functional_acquisition_frontier
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:42:20.97176+00:00
 -- url     : https://prove2.me/theorems/6dfac2f5-5793-56fc-bf24-e73567afed66

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.b_piece_asym_book
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-13T05:43:38.502912+00:00
 -- url     : https://prove2.me/submissions/196aa5e7-570a-4c8a-a9bf-6897b7ad2ccb
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_56.hex_ba.Def_TG30d

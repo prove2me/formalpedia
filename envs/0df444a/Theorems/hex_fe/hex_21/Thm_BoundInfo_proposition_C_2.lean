@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_21.Thm_BoundInfo_proposition_C_2
 -- name    : BoundInfo.proposition_C_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T04:21:11.203856+00:00
 -- url     : https://prove2.me/theorems/fe21621d-94c1-5571-a11f-852ecd532186

@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for SP4Mission.whitehead_contractible
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @loader3229
 -- created : 2026-11-26T11:42:11.185432+00:00
 -- url     : https://prove2.me/submissions/3daedc02-8475-45f6-ac51-53a899ee4baa
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Topology.CWComplex.Classical.Basic
 import Definitions.hex_67.hex_1d.Def_SP4WeakHomotopy

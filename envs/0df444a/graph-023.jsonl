@@ -1709,8 +1709,8 @@
 {"parent": "MagicSquares.birkhoff_interior_count_eq_positive", "child": "MagicSquares_positiveInteriorCount", "via": ["solution", "statement"]}
 {"parent": "MagicSquares.center_of_order_three", "child": "MagicSquares", "via": ["solution", "statement"]}
 {"parent": "MagicSquares.comps_card", "child": "MagicSquaresCompositions", "via": ["solution", "statement"]}
-{"parent": "MagicSquares.ehrhart_macdonald_birkhoff_pos", "child": "MagicSquares", "via": ["statement"]}
-{"parent": "MagicSquares.ehrhart_macdonald_birkhoff_pos", "child": "MagicSquares_positiveInteriorCount", "via": ["statement"]}
+{"parent": "MagicSquares.ehrhart_macdonald_birkhoff_pos", "child": "MagicSquares", "via": ["solution", "statement"]}
+{"parent": "MagicSquares.ehrhart_macdonald_birkhoff_pos", "child": "MagicSquares_positiveInteriorCount", "via": ["solution", "statement"]}
 {"parent": "MagicSquares.flipHorizontal_preserves_magic", "child": "MagicSquares", "via": ["solution", "statement"]}
 {"parent": "MagicSquares.flipHorizontal_preserves_magic", "child": "MagicSquaresTransforms", "via": ["solution", "statement"]}
 {"parent": "MagicSquares.flipVertical_preserves_magic", "child": "MagicSquares", "via": ["solution", "statement"]}
@@ -1731,9 +1731,9 @@
 {"parent": "MagicSquares.interior_functional_eq_nat_two", "child": "MagicSquares", "via": ["solution", "statement"]}
 {"parent": "MagicSquares.interior_functional_eq_nat_two", "child": "MagicSquares.semi_magic_count_two", "via": ["solution"]}
 {"parent": "MagicSquares.interior_reciprocity_pos", "child": "MagicSquares", "via": ["statement"]}
-{"parent": "MagicSquares.interior_reciprocity_pos", "child": "MagicSquares_positiveInteriorCount", "via": ["statement"]}
-{"parent": "MagicSquares.interior_reciprocity_pos_ge_five", "child": "MagicSquares", "via": ["statement"]}
-{"parent": "MagicSquares.interior_reciprocity_pos_ge_five", "child": "MagicSquares_positiveInteriorCount", "via": ["statement"]}
+{"parent": "MagicSquares.interior_reciprocity_pos", "child": "MagicSquares_positiveInteriorCount", "via": ["solution", "statement"]}
+{"parent": "MagicSquares.interior_reciprocity_pos_ge_five", "child": "MagicSquares", "via": ["solution", "statement"]}
+{"parent": "MagicSquares.interior_reciprocity_pos_ge_five", "child": "MagicSquares_positiveInteriorCount", "via": ["solution", "statement"]}
 {"parent": "MagicSquares.magic_constant_of_normal", "child": "MagicSquares", "via": ["solution", "statement"]}
 {"parent": "MagicSquares.magic_count_three_divisible", "child": "MagicSquares", "via": ["solution", "statement"]}
 {"parent": "MagicSquares.magic_count_three_divisible", "child": "MagicSquares.magic_three_param_bij", "via": ["solution"]}

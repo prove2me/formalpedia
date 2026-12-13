@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.tail_integral_le_book
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-12T14:47:05.560913+00:00
 -- url     : https://prove2.me/submissions/50a0d20c-3186-4fd7-8ec8-81dbc200cc63
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Mathlib.NumberTheory.ZetaValues

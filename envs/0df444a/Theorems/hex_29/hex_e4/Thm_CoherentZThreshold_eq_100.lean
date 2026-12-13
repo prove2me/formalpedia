@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e4.Thm_CoherentZThreshold_eq_100
 -- name    : CoherentZThreshold.eq_100
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:23:34.672721+00:00
 -- url     : https://prove2.me/theorems/29e49a8a-ca01-56c5-9d49-5bc66bf653f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_04.Thm_MagicSquares_interior_functional_eq_nat
 -- name    : MagicSquares.interior_functional_eq_nat
--- status  : Open
+-- status  : Proved
 -- author  : @Tamas Fulop
 -- created : 2026-09-21T21:01:26.613506+00:00
 -- url     : https://prove2.me/theorems/7a04de6e-94da-4423-add4-d1a79f131d05

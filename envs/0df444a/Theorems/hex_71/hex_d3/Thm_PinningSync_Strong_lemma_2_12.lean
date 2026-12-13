@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d3.Thm_PinningSync_Strong_lemma_2_12
 -- name    : PinningSync.Strong.lemma_2_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T07:24:24.822584+00:00
 -- url     : https://prove2.me/theorems/71d35731-c575-4b7d-8932-3736f7dcd02d

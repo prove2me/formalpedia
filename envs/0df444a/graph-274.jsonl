@@ -29612,7 +29612,7 @@
 {"parent": "GlobalTheory.FlatPlace.MoveModel.sub_mul_sub", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsInvariantForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatPlace.MoveModel.sub_mul_sub", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatPlace.MoveModel.sub_mul_sub", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.id", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FlatPlace.MoveModel.sub_mul_sub", "child": "ReciprocityTheory.ChartRestriction.G.FD.FrameDegreeData.sub_mul_sub", "via": ["statement"]}
+{"parent": "GlobalTheory.FlatPlace.MoveModel.sub_mul_sub", "child": "ReciprocityTheory.ChartRestriction.G.FD.FrameDegreeData.sub_mul_sub", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatPlace.MoveModel.sub_mul_sub", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatPlace.MoveModel.sub_mul_sub", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EpsVEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatPlace.MoveModel.sub_mul_sub", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}

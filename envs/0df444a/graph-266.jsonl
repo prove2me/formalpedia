@@ -70094,7 +70094,7 @@
 {"parent": "GlobalTheory.MixXEvUniq.exists_ratCoord", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianAdaptedPlaneSeesaw", "via": ["statement"]}
 {"parent": "GlobalTheory.MixXEvUniq.exists_ratCoord", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
 {"parent": "GlobalTheory.BigOn.Exp.TwConj.LevAt.loc_pow", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BigOn.Exp.TwConj.LevAt.loc_pow", "child": "GlobalTheory.Mem.PsiExist.loc_pow", "via": ["statement"]}
+{"parent": "GlobalTheory.BigOn.Exp.TwConj.LevAt.loc_pow", "child": "GlobalTheory.Mem.PsiExist.loc_pow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigOn.Exp.TwConj.LevAt.loc_pow", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CharPowPrimeOrderEmbeddingsDifferByCoprimePower", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigOn.Exp.TwConj.LevAt.loc_pow", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SupportedSubgroupSplitCommutePrimeIdempotents", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigOn.Exp.TwConj.LevAt.loc_pow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasTuplesOfLaws", "via": ["solution", "statement"]}
@@ -98962,7 +98962,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_QjPlaceNeLev", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LevOkTwists", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_QjPlaceNeLev", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_Live", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MuLocal.loc_pow", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsNormalisedThetaSub", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.MuLocal.loc_pow", "child": "GlobalTheory.LFun.loc_pow", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.MuLocal.loc_pow", "child": "GlobalTheory.LFun.loc_pow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MuLocal.loc_pow", "child": "GlobalTheory.AmpleLocal.Gen.loc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MuLocal.loc_pow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalSeriesSatakeParameters", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MuLocal.loc_pow", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}

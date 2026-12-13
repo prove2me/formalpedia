@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f1.Thm_CoherentZThreshold_eq_118_119
 -- name    : CoherentZThreshold.eq_118_119
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:24:29.499616+00:00
 -- url     : https://prove2.me/theorems/0af1e1b3-75e4-57e6-9147-cb813ec78049

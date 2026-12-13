@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_63.Thm_HarrowThesis_UnitaryGates_lemma_2_2
 -- name    : HarrowThesis.UnitaryGates.lemma_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T14:39:42.917544+00:00
 -- url     : https://prove2.me/theorems/d3632ca0-6951-52f5-aa59-7f7590f44a75

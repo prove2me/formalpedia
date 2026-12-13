@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_eb.Thm_CoherentZThreshold_lemma_6
 -- name    : CoherentZThreshold.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:24:01.144415+00:00
 -- url     : https://prove2.me/theorems/a5ebd1bd-d44f-57df-bd88-311290938dc4

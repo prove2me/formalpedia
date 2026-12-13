@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_15.Thm_Helfgott_ramare_moebius_book
 -- name    : Helfgott.ramare_moebius_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-11T12:36:35.561184+00:00
 -- url     : https://prove2.me/theorems/391554ed-92b6-5e93-9186-ba2e66b72bd8

@@ -65543,21 +65543,21 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAffineOpenPreimageAddInfPreimageSubGrpSchemeStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAffineOpenPreimageAddInfPreimageSubGrpScheme", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAffineOpenPreimageAddInfPreimageSubGrpSchemeStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsCrystalPairing_2ad229ba9dec169c", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAffineOpenPreimageAddInfPreimageSubGrpSchemeStatement", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_EqOfAgreeOnTorsion", "via": ["statement"]}
-{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.PowUnif.one_left", "via": ["statement"]}
-{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.QuotTriple.one_left", "via": ["statement"]}
+{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.PowUnif.one_left", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.QuotTriple.one_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.LocLift.one_left", "via": ["statement"]}
-{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.NormTheta.one_left", "via": ["statement"]}
-{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.TorsFrame.one_left", "via": ["statement"]}
+{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.LocLift.one_left", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.NormTheta.one_left", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.TorsFrame.one_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ValRConstHom", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TangentLinearCombinationIsTangent", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.TorsFrameInt.one_left", "via": ["statement"]}
-{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.UT.PullMul.one_left", "via": ["statement"]}
-{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.ZM.NearBuild.Fibre.one_left", "via": ["statement"]}
+{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.TorsFrameInt.one_left", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.UT.PullMul.one_left", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.ZM.NearBuild.Fibre.one_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.DensePol.one_left", "via": ["statement"]}
+{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.DensePol.one_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllSixAbelianSchemeLawsHold", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.ZH.TorsFrame.one_left", "via": ["statement"]}
+{"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "GlobalTheory.ZH.TorsFrame.one_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SecJet.Orders.one_left", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetFiltrationSectionCombination", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinHeisenbergSchwartz", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_WeilSiegelFormula_WeilSiegelSchwartz_EcHeisSch", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinHeisenbergSchwartz", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_WeilSiegelTheta_HeisSch", "via": ["statement"]}

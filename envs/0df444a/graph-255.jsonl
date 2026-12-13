@@ -96425,12 +96425,12 @@
 {"parent": "GlobalTheory.FrameOf.kapSt_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameOf.kapSt_alt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.RdLaw.mt_mul", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AdForm.RdLaw.mt_mul", "child": "GlobalTheory.BesselChar.mt_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.AdForm.RdLaw.mt_mul", "child": "GlobalTheory.BesselChar.mt_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.RdLaw.mt_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FiniteAdeleIdempotentOfFMulSelf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.RdLaw.mt_mul", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsCompactAdele", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AdForm.RdLaw.mt_mul", "child": "GlobalTheory.BesselCompare.mt_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.AdForm.RdLaw.mt_mul", "child": "GlobalTheory.BesselCompare.mt_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.RdLaw.mt_mul", "child": "Formalism_LocalToGlobal_GlobalTheory_GL5_FamilyMassVolumeIdentityOfClassDecomp", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AdForm.RdLaw.mt_mul", "child": "GlobalTheory.MixModel.mt_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.AdForm.RdLaw.mt_mul", "child": "GlobalTheory.MixModel.mt_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.RdLaw.mt_mul", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.RdLaw.mt_mul", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsRatDatum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.RdLaw.mt_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnitaryClassRepresentativesBijectiveStatement", "via": ["solution", "statement"]}

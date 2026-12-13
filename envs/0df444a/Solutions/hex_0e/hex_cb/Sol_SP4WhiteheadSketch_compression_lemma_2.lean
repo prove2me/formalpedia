@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for SP4WhiteheadSketch.compression_lemma
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @loader3229
 -- created : 2026-11-26T11:43:18.942513+00:00
 -- url     : https://prove2.me/submissions/72f85b96-86d9-45ab-931d-38d4f9ecc769
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Topology.Homotopy.HomotopyGroup
 import Mathlib.Topology.Homotopy.Basic

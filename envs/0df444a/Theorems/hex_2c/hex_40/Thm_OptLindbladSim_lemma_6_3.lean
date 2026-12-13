@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_40.Thm_OptLindbladSim_lemma_6_3
 -- name    : OptLindbladSim.lemma_6_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:40:26.962498+00:00
 -- url     : https://prove2.me/theorems/2c403a16-bdc0-5270-b22f-efa47014b633

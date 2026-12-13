@@ -1145,7 +1145,7 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Base.SchurOrthogonalityLemmas.eq_smul_highestWeight_of_isWeight", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_Weight", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Base.SchurOrthogonalityLemmas.eq_smul_highestWeight_of_isWeight", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_EqSmulHighestWeightOfIsWeight", "via": ["solution", "statement"]}
 {"parent": "LogSobolev.rothausDefect_zero", "child": "SLT_GaussianLSI_TwoPoint", "via": ["solution", "statement"]}
-{"parent": "RefractedLevy2010.theorem6_full", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.theorem6_full", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.clippedSecantInfimumFromExtendedDerivative", "child": "Kyprianou.Ch04.nonpositiveSecantSlopeIff", "via": ["solution", "statement"]}
 {"parent": "LogSobolev.sqrtTerm_ge_zero", "child": "SLT_GaussianLSI_TwoPoint", "via": ["solution", "statement"]}
 {"parent": "Makespan3.three_job_lower", "child": "Makespan3", "via": ["solution", "statement"]}
@@ -5685,7 +5685,7 @@
 {"parent": "GlobalTheory.CompanionTheory.LevBd.sum_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TwLMulSelf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LevBd.sum_pos", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_LeviCommutantWordReduction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LevBd.sum_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeviStabilityReal", "via": ["solution", "statement"]}
-{"parent": "RefractedLevy2010.lemma20", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.lemma20", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LeviChain.sum_pos", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_FarRegularity_LKTExists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LeviChain.sum_pos", "child": "CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_DifferentialBoundedSupport", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LeviChain.sum_pos", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_CanonicalAnticommutationRelationsConsequenceStatement", "via": ["solution", "statement"]}
@@ -10694,7 +10694,7 @@
 {"parent": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ExistsOrderedCreationList", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_FarRegularity_LKTExists", "via": ["statement"]}
 {"parent": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ExistsOrderedCreationList", "child": "CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_DifferentialBoundedSupport", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3699", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "RefractedLevy2010.prop18", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.prop18", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_dc_isGKEndo_smul__3fc324391e1f", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_BochnerInequality_CasimirGapAtNoncompactWeight", "via": ["solution", "statement"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_dc_isGKEndo_smul__3fc324391e1f", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_DecompB", "via": ["solution", "statement"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_dc_isGKEndo_smul__3fc324391e1f", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_DecompA", "via": ["solution", "statement"]}
@@ -19490,7 +19490,7 @@
 {"parent": "RMT.matrixOperatorNorm_tail_le_of_entrywise_subgaussian", "child": "SLT_RMT_Basic", "via": ["solution", "statement"]}
 {"parent": "RMT.matrixOperatorNorm_tail_le_of_entrywise_subgaussian", "child": "SLT_CoveringNumber", "via": ["solution", "statement"]}
 {"parent": "RMT.matrixOperatorNorm_tail_le_of_entrywise_subgaussian", "child": "SLT_HansonWright", "via": ["solution", "statement"]}
-{"parent": "RefractedLevy2010.theorem6_down", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.theorem6_down", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.k_matrix_columns_orthonormal", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_HidaSetting", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.k_matrix_columns_orthonormal", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_ContinuousUnitaryMatrix", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.k_matrix_columns_orthonormal", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_ExpInPPosDef", "via": ["solution", "statement"]}
@@ -19501,7 +19501,7 @@
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.RelativeSubdivisionCellParameters.sampleVertex_eq_of_slotPoint_eq", "child": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.ExplicitAffineRelativeCollar.Parameters.sampleVertex_eq_of_slotPoint_eq", "via": ["statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.RelativeSubdivisionCellParameters.sampleVertex_eq_of_slotPoint_eq", "child": "NRR_PrimePolyhedron_FoxNeuwirth_EquivariantPrismVertexParameters", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.RelativeSubdivisionCellParameters.sampleVertex_eq_of_slotPoint_eq", "child": "NRR_PrimePolyhedron_FoxNeuwirth_RelativeSubdivisionCellParameters", "via": ["solution", "statement"]}
-{"parent": "RefractedLevy2010.appendix23", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.appendix23", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "TDudley.single_chain_bound", "child": "SLT_TDudley", "via": ["solution", "statement"]}
 {"parent": "TDudley.single_chain_bound", "child": "SLT_SubGaussian", "via": ["solution", "statement"]}
 {"parent": "TDudley.single_chain_bound", "child": "SLT_MetricEntropy", "via": ["solution", "statement"]}
@@ -21016,7 +21016,7 @@
 {"parent": "DiSubtype.subtype_path_class_eq_map", "child": "Lean4_fundamental_category", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.JSBound.exists_unif_pow_mul_mem", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_FormQuasiInvariantMirabolic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.JSBound.exists_unif_pow_mul_mem", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ColumnAverageQuasiInvariant", "via": ["solution", "statement"]}
-{"parent": "RefractedLevy2010.theorem4", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.theorem4", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.ExplicitAffineRelativeCollar.RouteB.continuous_jointMean", "child": "NRR_PrimePolyhedron_FoxNeuwirth_RouteBCanonicalCoordinateSplit", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.ExplicitAffineRelativeCollar.RouteB.continuous_jointMean", "child": "NRR_PrimePolyhedron_FoxNeuwirth_RouteBMixedFaceBadSetMeasurable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_const_mul_unitAt_codimOne_of_factorialBase", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
@@ -21142,7 +21142,7 @@
 {"parent": "Development_AutomorphicArithmetic_Foundations_Convolution_SphericalHeckeOperators_PsDimDecomp", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_SphericalHeckeOperators_SymSum", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.tensor_group_mul_kDiag", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_HasDerivAtInvExpCurveEntry", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.tensor_group_mul_kDiag", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_ContinuousUnitaryMatrix", "via": ["solution", "statement"]}
-{"parent": "RefractedLevy2010.theorem16", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.theorem16", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GradFlag.J_mul_pM", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_FlagFacts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GradFlag.J_mul_pM", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_LineFormulas_LineFacts", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgJS.SkewJacobiTrudiStaircase.factor", "child": "Development_WeilBound_RepresentationTheoryGL_JacquetShalikaBounds_CauchyIdentity_SchurJT", "via": ["solution", "statement"]}
@@ -21689,7 +21689,7 @@
 {"parent": "UpperTheory.Gal.Gen.densCont_pf", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_SeparatingAlgebras_StLocB", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.JSBound.div_extM", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_FormQuasiInvariantMirabolic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.JSBound.div_extM", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ColumnMirabolicHolds", "via": ["solution", "statement"]}
-{"parent": "RefractedLevy2010.theorem6_up", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.theorem6_up", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_SeparatingAlgebras_PairTerm", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_SeparatingAlgebras_StLocB", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.step", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_StepUp", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.step", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_StepDownStatement", "via": ["solution", "statement"]}
@@ -40660,7 +40660,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3123", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3117", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3529", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "RefractedLevy2010.theorem5_up", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.theorem5_up", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "NRR_PrimePolyhedron_FoxNeuwirth_EquivariantPrismGenericityNonzero", "child": "NRR_PrimePolyhedron_FoxNeuwirth_AffineSubdivisionDeterminant", "via": ["statement"]}
 {"parent": "NRR_PrimePolyhedron_FoxNeuwirth_EquivariantPrismGenericityNonzero", "child": "NRR_PrimePolyhedron_FoxNeuwirth_EquivariantPrismGenericityPolynomials", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4046", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -46006,7 +46006,7 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.tf_coe_single", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_HasGelfandCharSigLam", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.tf_coe_single", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_DataGenSubIrred", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.tf_coe_single", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_TensorProductsG2_TraceFormulaG", "via": ["solution", "statement"]}
-{"parent": "RefractedLevy2010.cor19", "child": "RefractedLevy2010_Model", "via": ["statement"]}
+{"parent": "RefractedLevy2010.cor19", "child": "RefractedLevy2010_Model", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismNonhorizontalCancellation.staircase_internal_face_eq", "child": "NRR_PrimePolyhedron_FoxNeuwirth_EquivariantPrismGlobalCancellation", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismNonhorizontalCancellation.staircase_internal_face_eq", "child": "NRR_PrimePolyhedron_FoxNeuwirth_EquivariantPrismNonhorizontalCancellation", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismNonhorizontalCancellation.staircase_internal_face_eq", "child": "NRR_PrimePolyhedron_FoxNeuwirth_RefinedChartCarrierEquivariant", "via": ["solution", "statement"]}

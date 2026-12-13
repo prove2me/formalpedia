@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c8.Thm_CoherentZThreshold_lemma_5
 -- name    : CoherentZThreshold.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:23:49.028031+00:00
 -- url     : https://prove2.me/theorems/98c89ffa-b45f-5b73-9871-7084b6ea1ab7

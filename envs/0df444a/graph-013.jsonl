@@ -67267,7 +67267,7 @@
 {"parent": "GlobalTheory.KS.AdjDlog.pbT_id", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueInvariantVectorFieldOfTangent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KS.AdjDlog.pbT_id", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_InvariantVectorFieldsAlongGroupHom", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KS.AdjDlog.pbT_id", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LeISupInfPreimage", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.KS.AdjDlog.pbT_id", "child": "GlobalTheory.KS.InvField.pbT_id", "via": ["statement"]}
+{"parent": "GlobalTheory.KS.AdjDlog.pbT_id", "child": "GlobalTheory.KS.InvField.pbT_id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KS.AdjDlog.pbT_id", "child": "GlobalTheory.KS.pbT_of_le", "via": ["solution"]}
 {"parent": "GlobalTheory.KS.AdjDlog.pbT_id", "child": "GlobalTheory.KS.rsT_of_le", "via": ["solution"]}
 {"parent": "GlobalTheory.KS.AdjDlog.pbT_id", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AmplePt", "via": ["solution", "statement"]}

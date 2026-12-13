@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_cc.Thm_MagicSquares_interior_reciprocity_pos_ge_five
 -- name    : MagicSquares.interior_reciprocity_pos_ge_five
--- status  : Open
+-- status  : Proved
 -- author  : @Tamas Fulop
 -- created : 2026-09-22T01:08:34.349988+00:00
 -- url     : https://prove2.me/theorems/43ccc9fe-b78d-4f6f-b5e1-a86cd21af25f

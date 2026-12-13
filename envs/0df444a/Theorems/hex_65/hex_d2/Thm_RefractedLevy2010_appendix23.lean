@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d2.Thm_RefractedLevy2010_appendix23
 -- name    : RefractedLevy2010.appendix23
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T13:03:11.154552+00:00
 -- url     : https://prove2.me/theorems/65d29846-974a-5ade-a4ad-fe45cf61b6dc

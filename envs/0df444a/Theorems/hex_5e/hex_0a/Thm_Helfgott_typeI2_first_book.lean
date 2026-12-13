@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_0a.Thm_Helfgott_typeI2_first_book
 -- name    : Helfgott.typeI2_first_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-11T10:14:52.184498+00:00
 -- url     : https://prove2.me/theorems/5e0a44b7-a3e8-58eb-852c-dbc21da062f1

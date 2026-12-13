@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_de.Thm_Helfgott_mobius003_reduction_book
 -- name    : Helfgott.mobius003_reduction_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-13T07:09:39.352341+00:00
 -- url     : https://prove2.me/theorems/7cded075-fb4f-5516-a99f-0b1d2bcbee1e

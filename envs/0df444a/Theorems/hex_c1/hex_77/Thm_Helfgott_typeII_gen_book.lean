@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_77.Thm_Helfgott_typeII_gen_book
 -- name    : Helfgott.typeII_gen_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T02:54:18.677898+00:00
 -- url     : https://prove2.me/theorems/c177e502-fd5f-5eea-989d-09bd8e3ffe31

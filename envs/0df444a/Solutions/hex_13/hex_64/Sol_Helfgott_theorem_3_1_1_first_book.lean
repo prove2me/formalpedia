@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.theorem_3_1_1_first_book
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-12T01:39:23.726815+00:00
 -- url     : https://prove2.me/submissions/5d6b366a-1e91-4a1d-a865-6492a599157e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_c9.hex_3e.Def_Helfgott_Smoothings

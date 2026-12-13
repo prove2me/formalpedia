@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_22.Thm_EisertEntQIT_Negativity_remark_2_2
 -- name    : EisertEntQIT.Negativity.remark_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:07:28.510317+00:00
 -- url     : https://prove2.me/theorems/8e229a6a-d641-516e-bf2e-eda1a54ccb6a

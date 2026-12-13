@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_14.Thm_Helfgott_a1_piece_11_book
 -- name    : Helfgott.a1_piece_11_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-13T05:15:27.307618+00:00
 -- url     : https://prove2.me/theorems/c414135f-899a-58b5-a9fc-b1cd1f753613

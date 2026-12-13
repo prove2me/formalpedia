@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ee.Thm_Suzuki2026_square_law
 -- name    : Suzuki2026.square_law
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T20:01:53.730828+00:00
 -- url     : https://prove2.me/theorems/34eec1bb-027c-5956-835c-a3e196f94bb1

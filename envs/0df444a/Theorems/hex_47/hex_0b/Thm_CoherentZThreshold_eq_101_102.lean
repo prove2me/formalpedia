@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_0b.Thm_CoherentZThreshold_eq_101_102
 -- name    : CoherentZThreshold.eq_101_102
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:23:35.300923+00:00
 -- url     : https://prove2.me/theorems/470beccc-6a89-5f4d-b3fb-c13bfa797d66

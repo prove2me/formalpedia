@@ -59799,7 +59799,7 @@
 {"parent": "GlobalTheory.TorRef.pre_comp", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorRef.pre_comp", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CmHostRootComplexEqPmSqrt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorRef.pre_comp", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TorRef.pre_comp", "child": "GlobalTheory.Serre.Pts.pre_comp", "via": ["statement"]}
+{"parent": "GlobalTheory.TorRef.pre_comp", "child": "GlobalTheory.Serre.Pts.pre_comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorRef.pre_comp", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorRef.pre_comp", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorRef.pre_comp", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
@@ -91265,10 +91265,10 @@
 {"parent": "FullyConnectedAreaLaw.theorem_3", "child": "FullyConnectedAreaLaw_Symmetric", "via": ["statement"]}
 {"parent": "FullyConnectedAreaLaw.theorem_3", "child": "FullyConnectedAreaLaw_Model", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2736", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "TransducerLCU.theorem_4_1", "child": "TransducerLCU_CayleyTransducer", "via": ["statement"]}
-{"parent": "TransducerLCU.theorem_4_1", "child": "TransducerLCU_Transducer", "via": ["statement"]}
-{"parent": "TransducerLCU.theorem_4_1", "child": "TransducerLCU_BlockEncoding", "via": ["statement"]}
-{"parent": "TransducerLCU.theorem_4_1", "child": "TransducerLCU_SharedAccess", "via": ["statement"]}
+{"parent": "TransducerLCU.theorem_4_1", "child": "TransducerLCU_CayleyTransducer", "via": ["solution", "statement"]}
+{"parent": "TransducerLCU.theorem_4_1", "child": "TransducerLCU_Transducer", "via": ["solution", "statement"]}
+{"parent": "TransducerLCU.theorem_4_1", "child": "TransducerLCU_BlockEncoding", "via": ["solution", "statement"]}
+{"parent": "TransducerLCU.theorem_4_1", "child": "TransducerLCU_SharedAccess", "via": ["solution", "statement"]}
 {"parent": "GRHLean.IsChar.isIntegral", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "GRHLean.IsChar.isIntegral", "child": "GRHLeanT370", "via": ["solution", "statement"]}
 {"parent": "GRHLean.IsChar.isIntegral", "child": "GRHLeanT377", "via": ["solution", "statement"]}
@@ -91536,7 +91536,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MixedCoordinateAbsSumWeilTranslateModerateGrowth", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MixedCoordinateAbsSumWeilTranslateModerateGrowth", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2774", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "RightEntanglement.lemma_10", "child": "RightEntanglement_HilbertOps", "via": ["statement"]}
+{"parent": "RightEntanglement.lemma_10", "child": "RightEntanglement_HilbertOps", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS6568", "child": "TCS500_A_Automata", "via": ["statement"]}
 {"parent": "DisjointSubsys.eq_3_26", "child": "DisjointSubsys_States", "via": ["statement"]}
 {"parent": "DisjointSubsys.eq_3_26", "child": "DisjointSubsys_Brickwork", "via": ["statement"]}

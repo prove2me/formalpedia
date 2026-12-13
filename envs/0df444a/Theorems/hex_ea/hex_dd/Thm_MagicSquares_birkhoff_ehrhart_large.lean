@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_dd.Thm_MagicSquares_birkhoff_ehrhart_large
 -- name    : MagicSquares.birkhoff_ehrhart_large
--- status  : Open
+-- status  : Proved
 -- author  : @Tamas Fulop
 -- created : 2026-09-22T09:56:50.221726+00:00
 -- url     : https://prove2.me/theorems/eadd60e3-e65e-4210-bf01-40403ce97746

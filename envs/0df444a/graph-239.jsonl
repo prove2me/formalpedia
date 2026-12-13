@@ -4712,7 +4712,7 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.TBij_k.Adp.coordinates_apply", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.TBij_k.Adp.coordinates_apply", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.TBij_k.Adp.coordinates_apply", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTbijFrame", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.TBij_k.Adp.coordinates_apply", "child": "PositivityTheory.SiegelWeilFormula.TBij.Adp.coordinates_apply", "via": ["statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.TBij_k.Adp.coordinates_apply", "child": "PositivityTheory.SiegelWeilFormula.TBij.Adp.coordinates_apply", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.TBij_k.Adp.coordinates_apply", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_ThetaBijections_SymplecticFormCoordinates", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.fv_psi_pull", "child": "Formalism_LocalToGlobal_Columns_RecLevelLocF", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.fv_psi_pull", "child": "Formalism_LocalToGlobal_Columns_TiedLv", "via": ["solution", "statement"]}
@@ -10272,7 +10272,7 @@
 {"parent": "GlobalTheory.CompanionTheory.MM.NuFin.map_neg_matrix", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdjOne", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k3161", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipKill.cc_zero", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegersAlt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UnipKill.cc_zero", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_zero", "via": ["statement"]}
+{"parent": "GlobalTheory.UnipKill.cc_zero", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_zero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipKill.cc_zero", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneAddSmulVecMulVecMulVec", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.PfSWUS.SwsLstd.lstdStd", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsCompactIsOpenUnitsAt", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.PfSWUS.SwsLstd.lstdStd", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_FockLatticeHeights_HWDefs", "via": ["solution", "statement"]}
@@ -11888,7 +11888,7 @@
 {"parent": "GlobalTheory.CompanionTheory.SwFinM.mem_latV_iff", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_FockLatticeHeights_LatticeNormMatrixConj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SwFinM.mem_latV_iff", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SwFinM.mem_latV_iff", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_FockLatticeHeights_IntAtEventually", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SwFinM.mem_latV_iff", "child": "GlobalTheory.GaugeEx.mem_latV_iff", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SwFinM.mem_latV_iff", "child": "GlobalTheory.GaugeEx.mem_latV_iff", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KirillovSemiLocalMirabolicAbstractStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KirillovSemiLocalMirabolicAbstract", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KirillovSemiLocalMirabolicAbstractStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StrongMultiplicityOne_59bf7b91776426f4", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KirillovSemiLocalMirabolicAbstractStatement", "child": "GroundTheory_AutomorphicForms_MultiplicityOne_Injective", "via": ["statement"]}
@@ -13530,7 +13530,7 @@
 {"parent": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_GapPairings_GapGlue", "child": "Reformulated.AutPerF.Bcris.logTeich_one", "via": ["statement"]}
 {"parent": "GlobalTheory.UnipKill.cc_inv", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneAddSmulVecMulVecMulVec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipKill.cc_inv", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegersAlt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UnipKill.cc_inv", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_inv", "via": ["statement"]}
+{"parent": "GlobalTheory.UnipKill.cc_inv", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_inv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SecGlueInt.val_map", "child": "GlobalTheory.LocTriv.comp_eq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SecGlueInt.val_map", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsSectionOfGenericValuesRegularOnCharts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SecGlueInt.val_map", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}

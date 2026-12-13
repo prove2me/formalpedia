@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7b.Thm_Helfgott_etaTwo_second_case_bridge_book
 -- name    : Helfgott.etaTwo_second_case_bridge_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-09T03:46:04.128132+00:00
 -- url     : https://prove2.me/theorems/117b1b1a-b5c3-580f-9153-09c3c2e89bd7

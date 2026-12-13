@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_31.Thm_BipartiteQS_Classical_corollary_2_22
 -- name    : BipartiteQS.Classical.corollary_2_22
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:02:34.015369+00:00
 -- url     : https://prove2.me/theorems/3b31096d-7e29-5a81-8a0f-64c6b830841c

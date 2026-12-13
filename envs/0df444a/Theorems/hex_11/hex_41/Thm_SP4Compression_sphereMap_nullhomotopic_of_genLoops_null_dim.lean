@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_41.Thm_SP4Compression_sphereMap_nullhomotopic_of_genLoops_null_dim
 -- name    : SP4Compression.sphereMap_nullhomotopic_of_genLoops_null_dim
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-13T07:54:49.197594+00:00
 -- url     : https://prove2.me/theorems/1141c16a-9dbc-5121-844e-fecc8266c377

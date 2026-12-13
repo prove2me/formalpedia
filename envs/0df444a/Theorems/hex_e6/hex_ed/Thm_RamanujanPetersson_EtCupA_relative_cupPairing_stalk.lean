@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ed.Thm_RamanujanPetersson_EtCupA_relative_cupPairing_stalk
 -- name    : RamanujanPetersson.EtCupA.relative_cupPairing_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @Nickrobbins95
 -- created : 2026-12-13T10:23:32.184406+00:00
 -- url     : https://prove2.me/theorems/e6ed0cd5-6cd7-5b8d-8865-d87d2541b4ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_75.Thm_Helfgott_tail_integral_le_book
 -- name    : Helfgott.tail_integral_le_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T05:45:06.625068+00:00
 -- url     : https://prove2.me/theorems/3375edec-4119-5502-a10f-2dc29d2f482d

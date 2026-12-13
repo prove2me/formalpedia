@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_fc.Thm_SP4Compression_sphereMap_nullhomotopic_of_compressAt
 -- name    : SP4Compression.sphereMap_nullhomotopic_of_compressAt
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-12T15:23:51.503567+00:00
 -- url     : https://prove2.me/theorems/58fcb7dc-3f6e-5fc9-bbe5-3af423767238

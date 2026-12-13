@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_46.Thm_CoherentZThreshold_eq_144
 -- name    : CoherentZThreshold.eq_144
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:24:51.951288+00:00
 -- url     : https://prove2.me/theorems/ec463143-4079-5062-8545-82c77f1d5454

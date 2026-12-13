@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_50.Thm_RightEntanglement_lemma_10
 -- name    : RightEntanglement.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:35:07.7596+00:00
 -- url     : https://prove2.me/theorems/cb50061f-be6e-59ae-9037-750fe49d3c21

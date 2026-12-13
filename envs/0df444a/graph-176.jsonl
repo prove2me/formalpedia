@@ -40221,7 +40221,7 @@
 {"parent": "GlobalTheory.LocDescent.trF_comp", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocDescent.trF_comp", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ValCalc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocDescent.trF_comp", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_InvariantFunctionsDescend", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LocDescent.trF_comp", "child": "GlobalTheory.GeomPointSections.trF_comp", "via": ["statement"]}
+{"parent": "GlobalTheory.LocDescent.trF_comp", "child": "GlobalTheory.GeomPointSections.trF_comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocDescent.trF_comp", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocDescent.trF_comp", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocDescent.trF_comp", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}

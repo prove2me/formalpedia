@@ -45374,7 +45374,7 @@
 {"parent": "GlobalTheory.T.isClosedImmersion_fibreOverPointToBaseChange", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsClosedImmersionFibreOverPointToBaseChange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "GlobalTheory.CoordAdd.toUnit_left", "via": ["statement"]}
+{"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "GlobalTheory.CoordAdd.toUnit_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CmIdempotentAddStarEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DvrArcExtensionTate", "via": ["solution", "statement"]}
@@ -45393,10 +45393,10 @@
 {"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "GlobalTheory.ZH.LabelKernel.toUnit_left", "via": ["statement"]}
+{"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "GlobalTheory.ZH.LabelKernel.toUnit_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "ReciprocityTheory.ChartRestriction.G.Semi.Rosenlicht.toUnit_left", "via": ["statement"]}
+{"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "ReciprocityTheory.ChartRestriction.G.Semi.Rosenlicht.toUnit_left", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TateGeneric.toUnit_left", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PullModelLaw.om_apply_eq_smul_pull", "child": "Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_ActsLinOfSplitLin", "via": ["solution", "statement"]}

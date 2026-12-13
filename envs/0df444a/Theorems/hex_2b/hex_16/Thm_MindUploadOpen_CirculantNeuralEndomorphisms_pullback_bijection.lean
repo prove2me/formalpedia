@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_16.Thm_MindUploadOpen_CirculantNeuralEndomorphisms_pullback_bijection
 -- name    : MindUploadOpen.CirculantNeuralEndomorphisms.pullback_bijection
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T22:17:29.180397+00:00
 -- url     : https://prove2.me/theorems/2b166192-def3-5c6e-9b75-2cf7dc276f05

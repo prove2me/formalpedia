@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_db.Thm_weaklyContractible_sphereFillable
 -- name    : weaklyContractible_sphereFillable
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-11-26T11:41:57.127971+00:00
 -- url     : https://prove2.me/theorems/65db9da5-267a-5a62-b1df-b75ce006bf3a

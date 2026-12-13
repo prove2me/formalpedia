@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_62.Thm_TradeCredit_Terms_lemmaC4_C_monotone
 -- name    : TradeCredit.Terms.lemmaC4_C_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T10:09:28.489195+00:00
 -- url     : https://prove2.me/theorems/8762c5a6-fe89-4e00-b2da-04ed79f6cf5b

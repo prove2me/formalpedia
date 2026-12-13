@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_68.Thm_MindUploadingTheory_mut33_scalar_delay_history_wellposed
 -- name    : MindUploadingTheory.mut33_scalar_delay_history_wellposed
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:54:37.645671+00:00
 -- url     : https://prove2.me/theorems/2b68a09b-c44e-53b8-b90d-b0f43ca22d70

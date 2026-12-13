@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b8.Thm_SP4Compression_sphereMap_posDim_nullhomotopic
 -- name    : SP4Compression.sphereMap_posDim_nullhomotopic
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-12T13:53:26.369272+00:00
 -- url     : https://prove2.me/theorems/eeb8c1cd-ec94-519b-a8c8-7941e02160d7

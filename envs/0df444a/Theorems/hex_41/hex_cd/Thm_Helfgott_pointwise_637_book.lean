@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_cd.Thm_Helfgott_pointwise_637_book
 -- name    : Helfgott.pointwise_637_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T02:50:37.861655+00:00
 -- url     : https://prove2.me/theorems/41cd50e8-5fe0-5653-a3d0-069211d7d40b

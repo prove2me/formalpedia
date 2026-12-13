@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a2.Thm_CoherentZThreshold_lemma_3
 -- name    : CoherentZThreshold.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:23:45.594941+00:00
 -- url     : https://prove2.me/theorems/bca2c370-1884-5698-a1ff-0881ed6aaf1d

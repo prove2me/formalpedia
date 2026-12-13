@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_64.Thm_Helfgott_theorem_3_1_1_first_book
 -- name    : Helfgott.theorem_3_1_1_first_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-11T09:48:48.111754+00:00
 -- url     : https://prove2.me/theorems/1364753d-bb73-5baa-aadf-b7156336f44e

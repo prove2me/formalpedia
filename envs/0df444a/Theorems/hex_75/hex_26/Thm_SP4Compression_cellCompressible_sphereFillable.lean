@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_26.Thm_SP4Compression_cellCompressible_sphereFillable
 -- name    : SP4Compression.cellCompressible_sphereFillable
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-12T03:00:50.190605+00:00
 -- url     : https://prove2.me/theorems/7526220f-2b02-5029-987b-6419fd96e2a0

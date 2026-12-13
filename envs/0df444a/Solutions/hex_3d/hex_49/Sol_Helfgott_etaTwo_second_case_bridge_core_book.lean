@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.etaTwo_second_case_bridge_core_book
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-09T04:17:46.163758+00:00
 -- url     : https://prove2.me/submissions/99220a42-fa3c-4f6e-90d6-fdb0e6b37175
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_d8.hex_f2.Def_Helfgott_ArcCounting

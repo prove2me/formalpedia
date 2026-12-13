@@ -35147,7 +35147,7 @@
 {"parent": "GlobalTheory.LowMainTerm.sigW_fst", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToNatFloorLe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LowMainTerm.sigW_fst", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FormalDegreeUpperC", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LowMainTerm.sigW_fst", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LowMainTerm.sigW_fst", "child": "Formalism.L2.DIV.NumDatum.sigW_fst", "via": ["statement"]}
+{"parent": "GlobalTheory.LowMainTerm.sigW_fst", "child": "Formalism.L2.DIV.NumDatum.sigW_fst", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LowMainTerm.sigW_fst", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_RealisedChainTorusEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LowMainTerm.sigW_fst", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LowMainTerm.sigW_fst", "child": "Formalism_LocalToGlobal_Divisibility_RecBridgeNum", "via": ["solution", "statement"]}

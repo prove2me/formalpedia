@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_82.Thm_Helfgott_b_piece_asym_book
 -- name    : Helfgott.b_piece_asym_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-13T05:15:33.513923+00:00
 -- url     : https://prove2.me/theorems/688289c2-42ea-5885-a1c7-5a617df3241f

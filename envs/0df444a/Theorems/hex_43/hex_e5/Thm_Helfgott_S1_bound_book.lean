@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e5.Thm_Helfgott_S1_bound_book
 -- name    : Helfgott.S1_bound_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T03:56:21.77735+00:00
 -- url     : https://prove2.me/theorems/43e57590-10bd-52a3-8ae1-71a0de4a4de0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_fc.Thm_TriangleFreeSegments_Probes_diagonal_meets_iff
 -- name    : TriangleFreeSegments.Probes.diagonal_meets_iff
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T06:28:46.326772+00:00
 -- url     : https://prove2.me/theorems/c3fc0830-47a2-44f0-b9ee-642a0e67b4ad

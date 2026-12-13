@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_54.Thm_RefractedLevy2010_cor22
 -- name    : RefractedLevy2010.cor22
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T13:01:05.228386+00:00
 -- url     : https://prove2.me/theorems/c854c202-a4e3-5232-b192-886c7469b5a6

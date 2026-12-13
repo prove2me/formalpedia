@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b7.Thm_SP4Compression_cellCompressible_sphereMap_nullhomotopic
 -- name    : SP4Compression.cellCompressible_sphereMap_nullhomotopic
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-12T05:17:43.556002+00:00
 -- url     : https://prove2.me/theorems/28b7a37a-42b6-5524-a21f-c0e68de0ea8d

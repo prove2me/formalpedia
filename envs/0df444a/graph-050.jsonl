@@ -47841,7 +47841,7 @@
 {"parent": "TradeAgentNV_expBenefit", "child": "TradeAgentNV_rho", "via": ["statement"]}
 {"parent": "TradeAgentNV_expProfit", "child": "TradeAgentNV_wonProfit", "via": ["statement"]}
 {"parent": "TradeCredit.Terms.corollary3_Q_monotone", "child": "TradeCredit_Terms_Model", "via": ["statement"]}
-{"parent": "TradeCredit.Terms.lemmaC4_C_monotone", "child": "TradeCredit_Terms_Model", "via": ["statement"]}
+{"parent": "TradeCredit.Terms.lemmaC4_C_monotone", "child": "TradeCredit_Terms_Model", "via": ["solution", "statement"]}
 {"parent": "TradeCredit.Terms.lemmaC7_Q_monotone_params", "child": "TradeCredit_Terms_Model", "via": ["statement"]}
 {"parent": "TradeCredit.Terms.lemmaC8_concave_thetab", "child": "TradeCredit_Terms_Model", "via": ["statement"]}
 {"parent": "TradeCredit.Terms.lemmaC9_concave_thetat", "child": "TradeCredit_Terms_Model", "via": ["statement"]}
@@ -55948,8 +55948,8 @@
 {"parent": "TriFreeEst247_Main_LabelConstruction", "child": "TriFreeEst247_Main_Score", "via": ["statement"]}
 {"parent": "TriFreeEst247_Main_Score", "child": "TriFreeEst247_Main_GraphModel", "via": ["statement"]}
 {"parent": "TriangleFreeSegments.Probes.color_count_dichotomy", "child": "TriangleFreeSegments_Probes_Setting", "via": ["solution", "statement"]}
-{"parent": "TriangleFreeSegments.Probes.diagonal_meets_iff", "child": "TriangleFreeSegments_Probes_Setting", "via": ["statement"]}
-{"parent": "TriangleFreeSegments.Probes.diagonals_extend", "child": "TriangleFreeSegments_Probes_Setting", "via": ["statement"]}
+{"parent": "TriangleFreeSegments.Probes.diagonal_meets_iff", "child": "TriangleFreeSegments_Probes_Setting", "via": ["solution", "statement"]}
+{"parent": "TriangleFreeSegments.Probes.diagonals_extend", "child": "TriangleFreeSegments_Probes_Setting", "via": ["solution", "statement"]}
 {"parent": "TriangleFreeSegments.Probes.lemma_2", "child": "TriangleFreeSegments_Probes_Setting", "via": ["statement"]}
 {"parent": "TriangleFreeSegments.Probes.lemma_2_base", "child": "TriangleFreeSegments_Probes_Setting", "via": ["solution", "statement"]}
 {"parent": "TriangleFreeSegments.Probes.lemma_2_step", "child": "TriangleFreeSegments_Probes_Setting", "via": ["statement"]}

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for weaklyContractible_sphereFillable
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @loader3229
 -- created : 2026-12-12T03:00:55.985884+00:00
 -- url     : https://prove2.me/submissions/ce2734aa-7c6a-4b3b-9d68-8f4080496117
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Topology.Homotopy.HomotopyGroup
 import Mathlib.Topology.Homotopy.Basic

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4c.Thm_SP4Mission_whitehead_contractible
 -- name    : SP4Mission.whitehead_contractible
--- status  : Open
+-- status  : Proved
 -- author  : @ryanshin
 -- created : 2026-09-09T02:57:42.958992+00:00
 -- url     : https://prove2.me/theorems/814cbf1f-582e-4d5f-803c-2aad99322d2f

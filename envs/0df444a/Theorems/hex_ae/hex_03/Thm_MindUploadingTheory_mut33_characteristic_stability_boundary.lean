@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_03.Thm_MindUploadingTheory_mut33_characteristic_stability_boundary
 -- name    : MindUploadingTheory.mut33_characteristic_stability_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:54:49.861133+00:00
 -- url     : https://prove2.me/theorems/ae038d0e-a29f-5537-97d1-3f49d424c961

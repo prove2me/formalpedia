@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_85.Thm_DupuisDecoupling_Decoupling_lemma_I_6
 -- name    : DupuisDecoupling.Decoupling.lemma_I_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T12:05:12.547464+00:00
 -- url     : https://prove2.me/theorems/85858960-a4bb-5424-8a57-5ce1d2234a21
