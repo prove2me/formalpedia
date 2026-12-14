@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_4f.Thm_BuenoPerez2026_tau_asymp
 -- name    : BuenoPerez2026.tau_asymp
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:27:16.764127+00:00
 -- url     : https://prove2.me/theorems/cc4f6a41-6887-5d1e-8f57-cb27298cbd92

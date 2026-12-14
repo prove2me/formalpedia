@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_a2.Thm_BuenoPerez2026_tau_four
 -- name    : BuenoPerez2026.tau_four
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:26:41.81593+00:00
 -- url     : https://prove2.me/theorems/bda2a54b-80db-5171-82b3-8a872066246c

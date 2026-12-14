@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d8.Thm_BuenoPerez2026_disc_not_square
 -- name    : BuenoPerez2026.disc_not_square
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:26:16.82652+00:00
 -- url     : https://prove2.me/theorems/67d86f54-c90d-5647-b6db-eed0dc333008

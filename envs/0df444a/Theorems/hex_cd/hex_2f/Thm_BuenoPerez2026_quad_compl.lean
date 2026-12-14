@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_2f.Thm_BuenoPerez2026_quad_compl
 -- name    : BuenoPerez2026.quad_compl
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:27:42.244469+00:00
 -- url     : https://prove2.me/theorems/cd2fe003-582a-560b-b89b-4e4551088633

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c9.Thm_BuenoPerez2026_tau_root
 -- name    : BuenoPerez2026.tau_root
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:25:21.186896+00:00
 -- url     : https://prove2.me/theorems/4dc9d2ec-55c1-5f1b-bbe1-0137da853210

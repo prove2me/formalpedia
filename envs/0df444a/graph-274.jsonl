@@ -78908,7 +78908,7 @@
 {"parent": "GlobalTheory.BotKerLevel.continuous_finPart", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DefiniteBottomFiniteVectorEqFiniteHeisenbergCombStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotKerLevel.continuous_finPart", "child": "Formalism_LocalToGlobal_IndefiniteReal_TopMult", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotKerLevel.continuous_finPart", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BotKerLevel.continuous_finPart", "child": "GlobalTheory.Member.continuous_finPart", "via": ["statement"]}
+{"parent": "GlobalTheory.BotKerLevel.continuous_finPart", "child": "GlobalTheory.Member.continuous_finPart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotKerLevel.continuous_finPart", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CompAtMtOfMemGfC", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotKerLevel.continuous_finPart", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_NormSmall", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotKerLevel.continuous_finPart", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm", "via": ["solution", "statement"]}

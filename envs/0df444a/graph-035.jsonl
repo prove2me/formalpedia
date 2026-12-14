@@ -40706,13 +40706,13 @@
 {"parent": "PochetWolsey_Mixing_Extended", "child": "PochetWolsey_Mixing_Model", "via": ["statement"]}
 {"parent": "PochetWolsey_Mixing_Geometry", "child": "PochetWolsey_Mixing_Model", "via": ["statement"]}
 {"parent": "PochetWolsey_WagnerWhitin_ShortestPath", "child": "PochetWolsey_WagnerWhitin_LotSizing", "via": ["statement"]}
-{"parent": "PoincareFormalization.closed_simplyConnected_threeManifold_homology", "child": "SP4Homology", "via": ["statement"]}
+{"parent": "PoincareFormalization.closed_simplyConnected_threeManifold_homology", "child": "SP4Homology", "via": ["solution", "statement"]}
 {"parent": "PoincareFormalization.exists_map_sphere_homology_isIso", "child": "SP4Homology", "via": ["statement"]}
 {"parent": "PoincareFormalization.exists_map_sphere_homology_isIso", "child": "SP4HomologyMap", "via": ["statement"]}
 {"parent": "PoincareFormalization.ricciFlow_surgery_decomposition", "child": "PoincareFormalization_SmoothSurgery", "via": ["statement"]}
 {"parent": "PoincareFormalization.simplyConnected_sphericalSpaceForm_sdiffeomorph", "child": "PoincareFormalization_SmoothSurgery", "via": ["solution", "statement"]}
 {"parent": "PoincareFormalization.smoothConnectedSum_sdiffeomorph_of_factors", "child": "PoincareFormalization_SmoothSurgery", "via": ["statement"]}
-{"parent": "PoincareFormalization.smoothConnectedSum_simplyConnected_factors", "child": "PoincareFormalization_SmoothSurgery", "via": ["statement"]}
+{"parent": "PoincareFormalization.smoothConnectedSum_simplyConnected_factors", "child": "PoincareFormalization_SmoothSurgery", "via": ["solution", "statement"]}
 {"parent": "PoincareFormalization.whitehead_homology_isIso", "child": "SP4Homology", "via": ["statement"]}
 {"parent": "PoincareFormalization.whitehead_homology_isIso", "child": "SP4HomologyMap", "via": ["statement"]}
 {"parent": "PointRedemption.eq_2", "child": "PointRedemption_Model", "via": ["solution", "statement"]}
@@ -97121,7 +97121,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.bunching_cloner", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.buzek_hillery", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.cascade_bound", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P40.cerf_qubit", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P40.cerf_qubit", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.cerf_qudit", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.collective_rate", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.economic_information", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}

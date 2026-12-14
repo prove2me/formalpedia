@@ -30957,7 +30957,7 @@
 {"parent": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_AdelicGaussians_growthAd", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_AdelicGaussians_growthLoc", "via": ["statement"]}
 {"parent": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_AdelicGaussians_growthAd", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_AdelicGaussians_UpperRightUnipotentInvariance", "via": ["statement"]}
 {"parent": "PositivityTheory.ThKW.LatRepA.cont_coord", "child": "GroundTheory_GlobalFields_Adele_Compact", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.ThKW.LatRepA.cont_coord", "child": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExhB.cont_coord", "via": ["statement"]}
+{"parent": "PositivityTheory.ThKW.LatRepA.cont_coord", "child": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExhB.cont_coord", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.LatRepA.cont_coord", "child": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_LatRepA", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.LatRepA.cont_coord", "child": "GroundTheory_GlobalFields_Adele_Approximation", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.LatRepA.cont_coord", "child": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_GoodLat", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_91.Thm_BuenoPerez2026_tau_irrational
 -- name    : BuenoPerez2026.tau_irrational
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:26:28.545021+00:00
 -- url     : https://prove2.me/theorems/e1919e40-9480-5f9e-adc1-fc05521f20bf

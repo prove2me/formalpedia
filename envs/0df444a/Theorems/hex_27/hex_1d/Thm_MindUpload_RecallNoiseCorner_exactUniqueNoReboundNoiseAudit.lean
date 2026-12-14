@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1d.Thm_MindUpload_RecallNoiseCorner_exactUniqueNoReboundNoiseAudit
 -- name    : MindUpload.RecallNoiseCorner.exactUniqueNoReboundNoiseAudit
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-14T00:33:24.968151+00:00
 -- url     : https://prove2.me/theorems/271d25e1-b088-5719-88d6-891d0dc83d26

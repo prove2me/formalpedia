@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_0d.Thm_BuenoPerez2026_deletion_ineq
 -- name    : BuenoPerez2026.deletion_ineq
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:29:19.795217+00:00
 -- url     : https://prove2.me/theorems/9e0de00e-779e-5e30-b533-ec4d8fb34535

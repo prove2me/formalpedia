@@ -16822,7 +16822,7 @@
 {"parent": "MassartDKW.Tight.display_2_13", "child": "MassartDKW_Tight_Analytic", "via": ["statement"]}
 {"parent": "MassartDKW.Tight.display_2_14", "child": "MassartDKW_Tight_Analytic", "via": ["statement"]}
 {"parent": "MassartDKW.Tight.display_2_15", "child": "MassartDKW_Tight_Analytic", "via": ["statement"]}
-{"parent": "MassartDKW.Tight.display_2_7", "child": "MassartDKW_Tight_Analytic", "via": ["statement"]}
+{"parent": "MassartDKW.Tight.display_2_7", "child": "MassartDKW_Tight_Analytic", "via": ["solution", "statement"]}
 {"parent": "MassartDKW.Tight.dminus_distribution_free", "child": "MassartDKW_Tight_EmpiricalProcess", "via": ["statement"]}
 {"parent": "MassartDKW.Tight.eta_neg", "child": "MassartDKW_Tight_Analytic", "via": ["solution", "statement"]}
 {"parent": "MassartDKW.Tight.integral_csakiDensity", "child": "MassartDKW_Tight_Analytic", "via": ["solution", "statement"]}

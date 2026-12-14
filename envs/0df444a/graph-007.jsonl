@@ -58806,11 +58806,11 @@
 {"parent": "FairSelling.PotTPS.QStage.thr_le_req", "child": "RequestProject_TPSSefxConfig", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.thr_le_req", "child": "RequestProject_TPSSefxPot", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.thr_le_req", "child": "RequestProject_TPSSefxStep", "via": ["solution", "statement"]}
-{"parent": "FairSelling.PotTPS.QStage.toStage_bundle", "child": "FairSelling.ChargeTPS.CStage.toStage_bundle", "via": ["statement"]}
+{"parent": "FairSelling.PotTPS.QStage.toStage_bundle", "child": "FairSelling.ChargeTPS.CStage.toStage_bundle", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_bundle", "child": "RequestProject_TPSSefxConfig", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_bundle", "child": "RequestProject_TPSSefxPot", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_bundle", "child": "RequestProject_TPSSefxStep", "via": ["solution", "statement"]}
-{"parent": "FairSelling.PotTPS.QStage.toStage_cash", "child": "FairSelling.ChargeTPS.CStage.toStage_cash", "via": ["statement"]}
+{"parent": "FairSelling.PotTPS.QStage.toStage_cash", "child": "FairSelling.ChargeTPS.CStage.toStage_cash", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_cash", "child": "RequestProject_TPSSefxConfig", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_cash", "child": "RequestProject_TPSSefxPot", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_cash", "child": "RequestProject_TPSSefxStep", "via": ["solution", "statement"]}
@@ -58818,7 +58818,7 @@
 {"parent": "FairSelling.PotTPS.QStage.toStage_pool", "child": "RequestProject_TPSSefxConfig", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_pool", "child": "RequestProject_TPSSefxPot", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_pool", "child": "RequestProject_TPSSefxStep", "via": ["solution", "statement"]}
-{"parent": "FairSelling.PotTPS.QStage.toStage_served", "child": "FairSelling.ChargeTPS.CStage.toStage_served", "via": ["statement"]}
+{"parent": "FairSelling.PotTPS.QStage.toStage_served", "child": "FairSelling.ChargeTPS.CStage.toStage_served", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_served", "child": "RequestProject_TPSSefxConfig", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_served", "child": "RequestProject_TPSSefxPot", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_served", "child": "RequestProject_TPSSefxStep", "via": ["solution", "statement"]}

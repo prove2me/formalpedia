@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_57.Thm_QAlgorithms_Papers_Independent_Extend50_P40_cerf_qubit
 -- name    : QAlgorithms.Papers.Independent.Extend50.P40.cerf_qubit
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T18:07:25.751255+00:00
 -- url     : https://prove2.me/theorems/4957e334-540b-4fac-ad26-3c0a342d1d45

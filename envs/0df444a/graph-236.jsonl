@@ -55520,7 +55520,7 @@
 {"parent": "P2M_GlobalTheory_SphEis_CoreIsom_cT_add__d818b8ff521e", "child": "Formalism.L2.Pj.OverLa.bc", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_SphEis_CoreIsom_cT_add__d818b8ff521e", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLv", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_SphEis_CoreIsom_cT_add__d818b8ff521e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCoreIsometryOfFixesIsotropicFrame", "via": ["solution", "statement"]}
-{"parent": "FasterRandDD.theorem_S1", "child": "FasterRandDD_Evolution", "via": ["statement"]}
+{"parent": "FasterRandDD.theorem_S1", "child": "FasterRandDD_Evolution", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.latInd_mem_SB_of_selfDual", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.latInd_mem_SB_of_selfDual", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsClopenIsCompactMapsPair", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.latInd_mem_SB_of_selfDual", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IndicatorHomSelfDualComponentsSchwartzBruhat", "via": ["solution", "statement"]}
@@ -58613,9 +58613,9 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2881", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "PerfCompQPS_KMatrix", "child": "PerfCompQPS_Gates", "via": ["statement"]}
 {"parent": "TCS500.Atlas.TCS7264", "child": "TCS500_B_Geometry", "via": ["statement"]}
-{"parent": "CatalyticLorenzRE.appB_remark_1", "child": "CatalyticLorenzRE_Pairs", "via": ["statement"]}
-{"parent": "CatalyticLorenzRE.appB_remark_1", "child": "CatalyticLorenzRE_Functionals", "via": ["statement"]}
-{"parent": "CatalyticLorenzRE.appB_remark_1", "child": "CatalyticLorenzRE_Divergences", "via": ["statement"]}
+{"parent": "CatalyticLorenzRE.appB_remark_1", "child": "CatalyticLorenzRE_Pairs", "via": ["solution", "statement"]}
+{"parent": "CatalyticLorenzRE.appB_remark_1", "child": "CatalyticLorenzRE_Functionals", "via": ["solution", "statement"]}
+{"parent": "CatalyticLorenzRE.appB_remark_1", "child": "CatalyticLorenzRE_Divergences", "via": ["solution", "statement"]}
 {"parent": "QSpeedupDepth.lemma_4_5", "child": "QSpeedupDepth_QueryModel", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2746", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InvariantSpecialisation.exists_extension", "child": "GlobalTheory.GenericExt.exists_extension", "via": ["statement"]}
@@ -68571,9 +68571,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLinearBarModelTriple", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConeIntZero", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLinearBarModelTriple", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLinearBarModelTriple", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfComponentTensorAdelicFunctionEq", "via": ["statement"]}
-{"parent": "CatalyticLorenzRE.appC3_not_additive", "child": "CatalyticLorenzRE_Pairs", "via": ["statement"]}
-{"parent": "CatalyticLorenzRE.appC3_not_additive", "child": "CatalyticLorenzRE_Functionals", "via": ["statement"]}
-{"parent": "CatalyticLorenzRE.appC3_not_additive", "child": "CatalyticLorenzRE_Divergences", "via": ["statement"]}
+{"parent": "CatalyticLorenzRE.appC3_not_additive", "child": "CatalyticLorenzRE_Pairs", "via": ["solution", "statement"]}
+{"parent": "CatalyticLorenzRE.appC3_not_additive", "child": "CatalyticLorenzRE_Functionals", "via": ["solution", "statement"]}
+{"parent": "CatalyticLorenzRE.appC3_not_additive", "child": "CatalyticLorenzRE_Divergences", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2711", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2867", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3151", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -69116,7 +69116,7 @@
 {"parent": "GlobalTheory.SecondBaseChar.val_le_of_mem_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ValuationLeOneOfMem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SecondBaseChar.val_le_of_mem_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FinitePartTraceCharacterIdempotentInverseDiffere", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SecondBaseChar.val_le_of_mem_one", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
-{"parent": "FasterRandDD.remark_2", "child": "FasterRandDD_DD", "via": ["statement"]}
+{"parent": "FasterRandDD.remark_2", "child": "FasterRandDD_DD", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitCharacterValueAlgebraicStatement", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_DictAt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitCharacterValueAlgebraicStatement", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitCharacterValueAlgebraicStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitCharacterValueAlgebraic", "via": ["statement"]}
@@ -73093,7 +73093,7 @@
 {"parent": "TransducerLCU_OracleCircuit", "child": "TransducerLCU_BlockEncoding", "via": ["statement"]}
 {"parent": "FaginSpectra.theorem_36", "child": "FaginSpectra_Classes", "via": ["statement"]}
 {"parent": "FaginSpectra.theorem_36", "child": "FaginSpectra_REAL", "via": ["statement"]}
-{"parent": "FasterRandDD.proposition_S2", "child": "FasterRandDD_Evolution", "via": ["statement"]}
+{"parent": "FasterRandDD.proposition_S2", "child": "FasterRandDD_Evolution", "via": ["solution", "statement"]}
 {"parent": "QAdvOpNorm.theorem_3_4", "child": "QAdvOpNorm_Game", "via": ["statement"]}
 {"parent": "QAdvOpNorm.theorem_3_4", "child": "QAdvOpNorm_Basic", "via": ["statement"]}
 {"parent": "QAdvOpNorm.theorem_3_4", "child": "QAdvOpNorm_Oracle", "via": ["statement"]}
@@ -75136,10 +75136,10 @@
 {"parent": "ColourCodeMWD_ThreeSAT", "child": "MIPRE_Foundations_SAT_Cnf", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_Columns_MtHeckeKv", "child": "Formalism_LocalToGlobal_Columns_TiedUpDnLoc", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_Columns_MtHeckeKv", "child": "Formalism.L2.DIV.IsAbsIrrChar.map_inv", "via": ["statement"]}
-{"parent": "CatalyticLorenzRE.eq_35", "child": "CatalyticLorenzRE_Curves", "via": ["statement"]}
-{"parent": "CatalyticLorenzRE.eq_35", "child": "CatalyticLorenzRE_Pairs", "via": ["statement"]}
-{"parent": "CatalyticLorenzRE.eq_35", "child": "CatalyticLorenzRE_Functionals", "via": ["statement"]}
-{"parent": "CatalyticLorenzRE.eq_35", "child": "CatalyticLorenzRE_Divergences", "via": ["statement"]}
+{"parent": "CatalyticLorenzRE.eq_35", "child": "CatalyticLorenzRE_Curves", "via": ["solution", "statement"]}
+{"parent": "CatalyticLorenzRE.eq_35", "child": "CatalyticLorenzRE_Pairs", "via": ["solution", "statement"]}
+{"parent": "CatalyticLorenzRE.eq_35", "child": "CatalyticLorenzRE_Functionals", "via": ["solution", "statement"]}
+{"parent": "CatalyticLorenzRE.eq_35", "child": "CatalyticLorenzRE_Divergences", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.RatioStep.mul_mem_intAt", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.RatioStep.mul_mem_intAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IntegralOfKeepsSelfDualLatticeLineColonStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.RatioStep.mul_mem_intAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WittLeviTransvectionMemCompactAtPlaceStatement", "via": ["solution", "statement"]}
@@ -86297,7 +86297,7 @@
 {"parent": "GlobalTheory.Mem.Col2.ClsBij.exists_ratAd_eq", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DecoratedPointClassesBijectiveDoubleCosets", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.ClsBij.exists_ratAd_eq", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NeZeroTop", "via": ["solution", "statement"]}
 {"parent": "SuperaddPerm.theorem_2_7", "child": "SuperaddPerm_OperatorAlgebra", "via": ["statement"]}
-{"parent": "FasterRandDD.remark_1", "child": "QAlgorithms_Defs_MatrixDistances", "via": ["statement"]}
+{"parent": "FasterRandDD.remark_1", "child": "QAlgorithms_Defs_MatrixDistances", "via": ["solution", "statement"]}
 {"parent": "HighOrderDD.eq_S40", "child": "HighOrderDD_Filter", "via": ["solution", "statement"]}
 {"parent": "HighOrderDD.eq_S40", "child": "HighOrderDD_Switching", "via": ["solution", "statement"]}
 {"parent": "QObliqueEig.theorem_3", "child": "QObliqueEig_QueryModel", "via": ["statement"]}

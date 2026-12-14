@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_d6.Thm_CatalyticLorenzRE_appC3_not_additive
 -- name    : CatalyticLorenzRE.appC3_not_additive
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:21:23.690486+00:00
 -- url     : https://prove2.me/theorems/0ed6d729-5c59-555c-8455-182130d9ed18

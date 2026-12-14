@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_df.Thm_MassartDKW_Tight_display_2_7
 -- name    : MassartDKW.Tight.display_2_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T12:58:09.358508+00:00
 -- url     : https://prove2.me/theorems/f2df5f60-e52c-4a0b-b409-93dbe2d2db0d

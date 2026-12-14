@@ -73327,7 +73327,7 @@
 {"parent": "GlobalTheory.OrbQuotProd.continuous_rankOneOperator", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_VolPin", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OrbQuotProd.continuous_rankOneOperator", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsHaarMeasureOfSigmaFinite", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OrbQuotProd.continuous_rankOneOperator", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_NGClosed", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.OrbQuotProd.continuous_rankOneOperator", "child": "Formalism.L2.SG.RealObj.RankOneTensors.continuous_rankOneOperator", "via": ["statement"]}
+{"parent": "GlobalTheory.OrbQuotProd.continuous_rankOneOperator", "child": "Formalism.L2.SG.RealObj.RankOneTensors.continuous_rankOneOperator", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OrbQuotProd.continuous_rankOneOperator", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnipotentSubgroupUJHaarRightInvariantStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OrbQuotProd.continuous_rankOneOperator", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_LocWSOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.One.NormalsProof.occurs_iff_generic_corank_one", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_MainEqNml", "via": ["solution", "statement"]}

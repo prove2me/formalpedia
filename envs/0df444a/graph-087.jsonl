@@ -69258,7 +69258,7 @@
 {"parent": "GroundTheory.Automorphic.FourierWhittaker.summable_vecCoeff_of_deriv", "child": "GroundTheory_AutomorphicForms_FourierWhittaker_AdelicCharPairTorusPtSingle", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.FourierWhittaker.summable_vecCoeff_of_deriv", "child": "GroundTheory_AutomorphicForms_FourierWhittaker_AlgebraMapIntegerMemIntegralFiniteAdeles", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.MayerVietorisKummerChernClass.ev_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleCochainEvalOnSimplexDifferentialValuesStatement", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.MayerVietorisKummerChernClass.ev_zero", "child": "GlobalTheory.EtC.CupSpec.ev_zero", "via": ["statement"]}
+{"parent": "UpperTheory.MayerVietorisKummerChernClass.ev_zero", "child": "GlobalTheory.EtC.CupSpec.ev_zero", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.MayerVietorisKummerChernClass.ev_zero", "child": "Development_AutomorphicArithmetic_CupPullbacks_ConstCompSingle", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.MayerVietorisKummerChernClass.ev_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerClassOfUnitCocycleNaturalAdditiveStatement", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.MayerVietorisKummerChernClass.ev_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChosenInjectiveResolutionEtaleSheafSectionsExactStatement", "via": ["solution", "statement"]}
@@ -69267,7 +69267,7 @@
 {"parent": "UpperTheory.MayerVietorisKummerChernClass.ev_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCochainEvEqOfNaturalStatement", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.MayerVietorisKummerChernClass.ev_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleCochainEvalOnSimplexBasicPropertiesStatement", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.MayerVietorisKummerChernClass.ev_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPropertyCalculusRules", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.MayerVietorisKummerChernClass.ev_zero", "child": "GlobalTheory.EtC.ClsSpec.ev_zero", "via": ["statement"]}
+{"parent": "UpperTheory.MayerVietorisKummerChernClass.ev_zero", "child": "GlobalTheory.EtC.ClsSpec.ev_zero", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.MayerVietorisKummerChernClass.ev_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafSectionsExtAndGlueStatement", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.MayerVietorisKummerChernClass.ev_zero", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_KummerCocycleMayerVietorisOfCover", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.MayerVietorisKummerChernClass.ev_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleToSheafifyLocallyBijectiveAndLiftStatement", "via": ["solution", "statement"]}
@@ -86820,7 +86820,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSplittingFw", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_MemUQptsStarCIff", "via": ["statement"]}
 {"parent": "NRR_BodySpace_FullBody", "child": "NRR_BodySpace_PositiveArea", "via": ["statement"]}
 {"parent": "NRR.ConvexSubbody.widthFunction_def", "child": "NRR_Geometry_ConvexBody_SupportFunctionParametric", "via": ["solution", "statement"]}
-{"parent": "NRR.ConvexSubbody.widthFunction_def", "child": "NRR.Geometry.ConvexBody.widthFunction_def", "via": ["statement"]}
+{"parent": "NRR.ConvexSubbody.widthFunction_def", "child": "NRR.Geometry.ConvexBody.widthFunction_def", "via": ["solution", "statement"]}
 {"parent": "NRR.ConvexSubbody.widthFunction_def", "child": "NRR_BodySpace_SupportWidthContinuity", "via": ["solution", "statement"]}
 {"parent": "NRR.ConvexSubbody.widthFunction_def", "child": "NRR_Geometry_ConvexBody_WidthFamilies", "via": ["solution", "statement"]}
 {"parent": "NRR.ConvexSubbody.widthFunction_def", "child": "NRR_BodySpace_PositiveArea", "via": ["solution", "statement"]}

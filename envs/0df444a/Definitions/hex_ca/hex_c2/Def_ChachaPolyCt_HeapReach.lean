@@ -17,6 +17,8 @@
 --   - `HeapMallocOk prog Inv`, `HeapCallocOk`, `HeapReallocNullOk`, `HeapReallocOk`, `HeapFreeNullOk`, `HeapFreeOk`: the six call clauses of the structure `HeapOk prog Inv` (fields `malloc`, `calloc`, `realloc_null`, `realloc`, `free_null`, `free`), copied word for word as separate propositions over `prog` and `Inv`.
 --
 --   M1 follows from the six statements `ChachaPolyCt.heapReach_<call>Ok` (each call clause for `Inv := HeapReach (kernelProgram k)`): `init`, `frame` and `mono` are constructors, and `live` holds by induction, since each call constructor carries `HeapLive`.
+--
+--   **Repaired 2026-12-14.** `HeapEnvOk` keeps the auxv vector and the AT_RANDOM seed off `others` only, so they may lie in writable image memory, which `HeapFrame` lets other code rewrite; the first allocation then faults, and no representation meets `HeapOk` ([`exists_heapOk`](https://prove2.me/theorems/f027d288-c762-5c28-b325-5a0f89310008) is disproved). The reachability invariant with `HeapEnvOk_v2` in its base case is `HeapReach_v2`, bundle [`ChachaPolyCt_HeapReach_v2`](https://prove2.me/theorems/bb23fb01-c64b-5e9c-8888-6d60cc809f70).
 -- source:
 --   the driver of the BoringSSL ChaCha20-Poly1305 constant-time mission, driver/script.c (https://github.com/dbenbenn/chacha20-poly1305-boringssl-ct-public/tree/26e61206), linked statically against musl 1.2.5 (mallocng), the allocator's reachable states and HeapOk's call clauses (a step of the proof of ChachaPolyCt.exists_heapOk)
 

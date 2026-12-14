@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_62.Thm_BuenoPerez2026_dominating_quad
 -- name    : BuenoPerez2026.dominating_quad
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:29:09.297882+00:00
 -- url     : https://prove2.me/theorems/0d62d9c5-d058-54d5-bfbc-4d35de400e7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d1.Thm_BuenoPerez2026_lap_add_compl
 -- name    : BuenoPerez2026.lap_add_compl
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:27:29.574269+00:00
 -- url     : https://prove2.me/theorems/f7d19d49-30bc-5c35-9306-11c1875d4d97

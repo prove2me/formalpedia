@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b9.Thm_CatalyticLorenzRE_appB_remark_1
 -- name    : CatalyticLorenzRE.appB_remark_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:21:29.459137+00:00
 -- url     : https://prove2.me/theorems/15b975e3-b440-537f-b48f-0bd7dc782908

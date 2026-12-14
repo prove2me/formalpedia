@@ -49628,8 +49628,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0170", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0358", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0434", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "PoincareFormalization.exists_map_sphere_homologyMap_eq", "child": "SP4HomologyMap", "via": ["statement"]}
-{"parent": "PoincareFormalization.exists_map_sphere_homologyMap_eq", "child": "SP4Homology", "via": ["statement"]}
+{"parent": "PoincareFormalization.exists_map_sphere_homologyMap_eq", "child": "SP4HomologyMap", "via": ["solution", "statement"]}
+{"parent": "PoincareFormalization.exists_map_sphere_homologyMap_eq", "child": "SP4Homology", "via": ["solution", "statement"]}
 {"parent": "RecoverabilityGeometryV2.delta_regularization_mode_deficit", "child": "RecoverabilityGeometryV2_9A1BWQ", "via": ["solution", "statement"]}
 {"parent": "Noba2021.Bridges.upperReflectedDiscountIntegrable", "child": "Noba2021.Bridges.discountedTwoExitOrder", "via": ["solution", "statement"]}
 {"parent": "Noba2021.Bridges.upperReflectedDiscountIntegrable", "child": "Noba2021.Bridges.strictPassageOrder", "via": ["solution", "statement"]}

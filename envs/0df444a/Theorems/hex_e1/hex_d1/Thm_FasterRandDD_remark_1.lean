@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_d1.Thm_FasterRandDD_remark_1
 -- name    : FasterRandDD.remark_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:19:26.39447+00:00
 -- url     : https://prove2.me/theorems/e1d1149d-a9fe-5569-9968-7d8a2e764278

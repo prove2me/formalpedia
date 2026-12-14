@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f5.Thm_PoincareFormalization_smoothConnectedSum_simplyConnected_factors
 -- name    : PoincareFormalization.smoothConnectedSum_simplyConnected_factors
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-11-24T20:41:22.479806+00:00
 -- url     : https://prove2.me/theorems/4bf54df9-e434-4ff1-a239-0083f1a4b8c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_2f.Thm_CatalyticLorenzRE_classical_product_props
 -- name    : CatalyticLorenzRE.classical_product_props
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:18:55.583862+00:00
 -- url     : https://prove2.me/theorems/f52fac49-1a29-5153-9b39-67e63ec5702f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_4e.Thm_BuenoPerez2026_bull_compl
 -- name    : BuenoPerez2026.bull_compl
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:28:05.834686+00:00
 -- url     : https://prove2.me/theorems/4c4e87ea-d3a2-543e-b9a9-358cb7ad313d

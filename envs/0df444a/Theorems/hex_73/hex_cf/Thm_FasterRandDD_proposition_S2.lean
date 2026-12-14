@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_cf.Thm_FasterRandDD_proposition_S2
 -- name    : FasterRandDD.proposition_S2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:18:32.57037+00:00
 -- url     : https://prove2.me/theorems/73cf139b-98c8-554f-8629-021326586466

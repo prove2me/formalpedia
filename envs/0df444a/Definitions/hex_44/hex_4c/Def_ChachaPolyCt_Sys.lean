@@ -12,6 +12,8 @@
 --   - **`ExitOk prog`.** `exit(code)` from `ExitView` (bundle `ChachaPolyCt_Driver`), the bytes it reads (`ExitBytes`) and `w0` public, `exitStackNeed` = 1024 bytes below `sp` (`StackOk`): the process ends with status `code`, sign-extended from 32 bits.
 --
 --   Addresses are those of `driver/script.elf` (`nm` and disassembly); `mainRet` is the `bl exit` after `main` returns in `libc_start_main_stage2`.
+--
+--   **Repaired 2026-12-14.** `HeapEnvOk` keeps the auxv vector and the AT_RANDOM seed off `others` only, so they may lie in writable image memory, which `HeapFrame` lets other code rewrite; the first allocation then faults, and no representation meets `HeapOk` ([`exists_heapOk`](https://prove2.me/theorems/f027d288-c762-5c28-b325-5a0f89310008) is disproved). The start layout now asks for `HeapEnvOk_v2`: `MainLayout_v2`, `MainEntry_v2` and `StartOk_v2` in bundle [`ChachaPolyCt_Sys_v2`](https://prove2.me/theorems/9bfbf1d0-491f-5da2-aec9-e56ad887f1ba), stated by milestone [`startOk_and_exitOk_v2`](https://prove2.me/theorems/bb588be8-27d9-5ace-b961-3b6a3b616f7f).
 -- source:
 --   musl 1.2.5 (https://musl.libc.org/releases/musl-1.2.5.tar.gz), crt/crt1.c, src/env/__libc_start_main.c, src/exit, src/unistd/read.c, src/unistd/write.c
 

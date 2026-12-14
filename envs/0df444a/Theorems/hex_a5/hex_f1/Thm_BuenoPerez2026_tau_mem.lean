@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f1.Thm_BuenoPerez2026_tau_mem
 -- name    : BuenoPerez2026.tau_mem
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:25:53.215623+00:00
 -- url     : https://prove2.me/theorems/a5f1ec39-223f-5cde-b691-877641d52e84

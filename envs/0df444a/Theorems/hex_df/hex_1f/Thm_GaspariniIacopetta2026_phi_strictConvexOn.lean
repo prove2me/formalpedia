@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_1f.Thm_GaspariniIacopetta2026_phi_strictConvexOn
 -- name    : GaspariniIacopetta2026.phi_strictConvexOn
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T00:05:13.148336+00:00
 -- url     : https://prove2.me/theorems/df1f5292-f4b4-5d78-92fa-71d5bdcf7902

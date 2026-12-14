@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_85.Thm_BuenoPerez2026_lap_mul_compl
 -- name    : BuenoPerez2026.lap_mul_compl
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:27:52.432266+00:00
 -- url     : https://prove2.me/theorems/4385fce8-95b1-55b7-a242-dcb90d649e2e

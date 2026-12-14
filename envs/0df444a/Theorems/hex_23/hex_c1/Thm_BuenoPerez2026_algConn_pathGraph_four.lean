@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c1.Thm_BuenoPerez2026_algConn_pathGraph_four
 -- name    : BuenoPerez2026.algConn_pathGraph_four
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:28:57.537285+00:00
 -- url     : https://prove2.me/theorems/23c12fc4-896b-5cd7-9fa8-50579d715c00
