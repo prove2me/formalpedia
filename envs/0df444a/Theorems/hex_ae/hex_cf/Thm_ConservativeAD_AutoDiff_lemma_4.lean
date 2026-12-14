@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_cf.Thm_ConservativeAD_AutoDiff_lemma_4
 -- name    : ConservativeAD.AutoDiff.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:38:38.396+00:00
 -- url     : https://prove2.me/theorems/aecfb17b-984b-4470-babd-7f907e3d2711

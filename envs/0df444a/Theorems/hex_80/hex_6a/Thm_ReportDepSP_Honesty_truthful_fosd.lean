@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_6a.Thm_ReportDepSP_Honesty_truthful_fosd
 -- name    : ReportDepSP.Honesty.truthful_fosd
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:47:50.121008+00:00
 -- url     : https://prove2.me/theorems/806a2c8d-729d-40fd-97c5-7bb9cfee5bdd

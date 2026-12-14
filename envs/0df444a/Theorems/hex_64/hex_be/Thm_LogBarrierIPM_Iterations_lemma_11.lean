@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_be.Thm_LogBarrierIPM_Iterations_lemma_11
 -- name    : LogBarrierIPM.Iterations.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T14:07:28.021094+00:00
 -- url     : https://prove2.me/theorems/64bef6fd-a545-4113-84dc-48f89d17da50

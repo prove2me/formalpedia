@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b1.Thm_AnalystRanking_Revelation_claim_7_informativeness_monotone
 -- name    : AnalystRanking.Revelation.claim_7_informativeness_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:54:06.13999+00:00
 -- url     : https://prove2.me/theorems/57b19b6e-7d34-42ad-b23d-f00f3838eaf3

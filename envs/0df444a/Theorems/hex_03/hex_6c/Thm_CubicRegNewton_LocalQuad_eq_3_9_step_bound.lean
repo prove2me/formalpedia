@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_6c.Thm_CubicRegNewton_LocalQuad_eq_3_9_step_bound
 -- name    : CubicRegNewton.LocalQuad.eq_3_9_step_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:28:36.13037+00:00
 -- url     : https://prove2.me/theorems/036ce4f9-bdae-4355-838a-34f0374e4cef

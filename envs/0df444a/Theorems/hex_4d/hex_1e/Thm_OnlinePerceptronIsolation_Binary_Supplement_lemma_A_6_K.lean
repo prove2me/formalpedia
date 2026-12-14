@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_1e.Thm_OnlinePerceptronIsolation_Binary_Supplement_lemma_A_6_K
 -- name    : OnlinePerceptronIsolation.Binary.Supplement.lemma_A_6_K
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:11:58.687205+00:00
 -- url     : https://prove2.me/theorems/4d1e417c-1a71-483f-b071-4f0e845f00ee

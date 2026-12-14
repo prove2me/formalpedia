@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_04.Thm_ReportDepSP_Honesty_exists_rho_of_not_condition3
 -- name    : ReportDepSP.Honesty.exists_rho_of_not_condition3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:47:56.93315+00:00
 -- url     : https://prove2.me/theorems/3104be98-478f-4177-81f6-7fcf913934b5

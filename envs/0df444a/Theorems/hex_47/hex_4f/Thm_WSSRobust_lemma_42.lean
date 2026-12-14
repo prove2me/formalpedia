@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_4f.Thm_WSSRobust_lemma_42
 -- name    : WSSRobust.lemma_42
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:51:23.693851+00:00
 -- url     : https://prove2.me/theorems/474f8712-f640-5cd3-98cb-4030ece1a153

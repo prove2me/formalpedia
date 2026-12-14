@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e7.Thm_HaagDuality2D_corollary_3_7_3
 -- name    : HaagDuality2D.corollary_3_7_3
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:41:03.074615+00:00
 -- url     : https://prove2.me/theorems/c7e71e6c-9765-5211-a3a6-02294c80166c

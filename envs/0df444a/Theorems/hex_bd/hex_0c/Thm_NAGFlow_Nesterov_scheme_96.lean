@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0c.Thm_NAGFlow_Nesterov_scheme_96
 -- name    : NAGFlow.Nesterov.scheme_96
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T16:31:19.70799+00:00
 -- url     : https://prove2.me/theorems/bd0c4b13-6018-435a-bb0d-3823d079f7f6

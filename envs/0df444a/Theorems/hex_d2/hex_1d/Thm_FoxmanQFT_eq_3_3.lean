@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_1d.Thm_FoxmanQFT_eq_3_3
 -- name    : FoxmanQFT.eq_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:18:03.060238+00:00
 -- url     : https://prove2.me/theorems/d21de4d6-b127-5347-8705-341cdfeb27da

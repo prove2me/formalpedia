@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_cd.Thm_IPLicense3D_Pooling_lemma_1_iv
 -- name    : IPLicense3D.Pooling.lemma_1_iv
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:25:38.992134+00:00
 -- url     : https://prove2.me/theorems/3bcd413d-a6be-4d95-822f-4fe598161635

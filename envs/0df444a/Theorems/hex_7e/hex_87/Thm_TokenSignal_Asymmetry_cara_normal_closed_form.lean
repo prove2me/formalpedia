@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_87.Thm_TokenSignal_Asymmetry_cara_normal_closed_form
 -- name    : TokenSignal.Asymmetry.cara_normal_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:18:52.36937+00:00
 -- url     : https://prove2.me/theorems/7e87282b-abe9-4536-98ea-4b858d89e476

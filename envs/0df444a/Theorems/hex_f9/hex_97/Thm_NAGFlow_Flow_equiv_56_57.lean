@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_97.Thm_NAGFlow_Flow_equiv_56_57
 -- name    : NAGFlow.Flow.equiv_56_57
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T15:36:26.76845+00:00
 -- url     : https://prove2.me/theorems/f9976ca4-8a57-4c13-ae23-4e14663df8c5

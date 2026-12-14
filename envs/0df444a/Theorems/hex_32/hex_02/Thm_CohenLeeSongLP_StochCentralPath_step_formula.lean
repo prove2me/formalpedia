@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_02.Thm_CohenLeeSongLP_StochCentralPath_step_formula
 -- name    : CohenLeeSongLP.StochCentralPath.step_formula
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T03:26:44.352377+00:00
 -- url     : https://prove2.me/theorems/3202fbdf-27ae-4b2d-b7ea-2ddef4ab7ab3

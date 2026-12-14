@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_63.Thm_ClassifAgg_Aggregation_lemma_2
 -- name    : ClassifAgg.Aggregation.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T03:17:47.872648+00:00
 -- url     : https://prove2.me/theorems/89630320-8d61-4e4b-a80f-1c203c91a3cd

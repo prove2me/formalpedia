@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_3b.Thm_LiuHelsenDesigns_OneD_lemma_19
 -- name    : LiuHelsenDesigns.OneD.lemma_19
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T11:07:40.573757+00:00
 -- url     : https://prove2.me/theorems/ac3bc93b-6a1c-4f51-afee-5b3e75438afb

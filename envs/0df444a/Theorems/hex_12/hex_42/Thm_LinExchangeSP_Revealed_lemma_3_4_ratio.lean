@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_42.Thm_LinExchangeSP_Revealed_lemma_3_4_ratio
 -- name    : LinExchangeSP.Revealed.lemma_3_4_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:45:16.24297+00:00
 -- url     : https://prove2.me/theorems/1242789e-6d5b-48ca-956b-c42cd3099693

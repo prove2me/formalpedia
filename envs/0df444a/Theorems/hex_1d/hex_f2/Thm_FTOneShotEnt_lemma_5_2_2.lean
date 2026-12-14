@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_f2.Thm_FTOneShotEnt_lemma_5_2_2
 -- name    : FTOneShotEnt.lemma_5_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:23:54.878646+00:00
 -- url     : https://prove2.me/theorems/1df2b81e-1cf0-5109-9ee9-22e5b7b82c72

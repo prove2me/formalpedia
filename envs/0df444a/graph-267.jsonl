@@ -46474,13 +46474,13 @@
 {"parent": "GlobalTheory.Mum.LBDesc.gm_compat", "child": "GlobalTheory.SymmetricSemicharacter.exists_chart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mum.LBDesc.gm_compat", "child": "ReciprocityTheory.L2DbarEstimates.exists_chart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mum.LBDesc.gm_compat", "child": "GlobalTheory.FrameGen.Rel.trans", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UnitaryEmbeddingLattice.phiRow_mul_P", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsLatticeOfAdelicPoint", "via": ["statement"]}
-{"parent": "GlobalTheory.UnitaryEmbeddingLattice.phiRow_mul_P", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryEmbeddingContinuousMulRational", "via": ["statement"]}
-{"parent": "GlobalTheory.UnitaryEmbeddingLattice.phiRow_mul_P", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LocalisationEqStdAtOfCongruentOneAtPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.UnitaryEmbeddingLattice.phiRow_mul_P", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LevelHyperspecialTrivialCharacterSplitsOffPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.UnitaryEmbeddingLattice.phiRow_mul_P", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsDecompSmulLatticeEmbedding", "via": ["statement"]}
-{"parent": "GlobalTheory.UnitaryEmbeddingLattice.phiRow_mul_P", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_DepthPays", "via": ["statement"]}
-{"parent": "GlobalTheory.UnitaryEmbeddingLattice.phiRow_mul_P", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
+{"parent": "GlobalTheory.UnitaryEmbeddingLattice.phiRow_mul_P", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsLatticeOfAdelicPoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnitaryEmbeddingLattice.phiRow_mul_P", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryEmbeddingContinuousMulRational", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnitaryEmbeddingLattice.phiRow_mul_P", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LocalisationEqStdAtOfCongruentOneAtPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnitaryEmbeddingLattice.phiRow_mul_P", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LevelHyperspecialTrivialCharacterSplitsOffPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnitaryEmbeddingLattice.phiRow_mul_P", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsDecompSmulLatticeEmbedding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnitaryEmbeddingLattice.phiRow_mul_P", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_DepthPays", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnitaryEmbeddingLattice.phiRow_mul_P", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsIsoFinitePieceFlatConnectedChart", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsIsoOfFiniteEtaleOfExistsUniqueLift", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsIsoFinitePieceFlatConnectedChart", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIdempotentOfClopen", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsIsoFinitePieceFlatConnectedChart", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_FormallyUnramifiedOfTangentMapInjective", "via": ["statement"]}

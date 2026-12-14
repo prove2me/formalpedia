@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_b0.Thm_BSUMM_Det_lemma_2_5_part_1
 -- name    : BSUMM.Det.lemma_2_5_part_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T02:31:56.700292+00:00
 -- url     : https://prove2.me/theorems/76b0d790-2cdc-4ef8-b16b-902f0210ddc2

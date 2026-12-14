@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_32.Thm_Arxiv0810_5751_aic_max_log_lik
 -- name    : Arxiv0810_5751.aic_max_log_lik
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T06:45:19.516322+00:00
 -- url     : https://prove2.me/theorems/51325d83-2bf5-4a77-8d81-9945578421fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_5b.Thm_RobustPCA_Recovery_eq_2_2
 -- name    : RobustPCA.Recovery.eq_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:42:52.447837+00:00
 -- url     : https://prove2.me/theorems/345bacb9-6a9f-4cc0-bdec-1bcdb94d47a9

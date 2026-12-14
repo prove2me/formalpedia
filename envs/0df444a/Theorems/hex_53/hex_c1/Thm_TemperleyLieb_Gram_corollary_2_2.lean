@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_c1.Thm_TemperleyLieb_Gram_corollary_2_2
 -- name    : TemperleyLieb.Gram.corollary_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:45:29.204503+00:00
 -- url     : https://prove2.me/theorems/53c1041a-7ebe-4ab3-b584-0e863b485180

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_23.Thm_CoupledLayerCodes_coupled_layer_surviving
 -- name    : CoupledLayerCodes.coupled_layer_surviving
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:41:31.742041+00:00
 -- url     : https://prove2.me/theorems/7a23adff-b3eb-57c0-8750-8e1c788202b3

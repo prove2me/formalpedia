@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ae.Thm_LinearMDPRL_Misspec_lemma_C_4
 -- name    : LinearMDPRL.Misspec.lemma_C_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T02:35:28.578986+00:00
 -- url     : https://prove2.me/theorems/13aeaec6-0b16-4f79-81ba-078d7deb6332

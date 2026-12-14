@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_32.Thm_ExactEmbezzlement_proposition_2_5
 -- name    : ExactEmbezzlement.proposition_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:23:54.518867+00:00
 -- url     : https://prove2.me/theorems/8432bdef-6e8f-523d-9efb-7b9a9805e18b

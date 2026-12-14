@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_94.Thm_SqueezeSense_lemma_52
 -- name    : SqueezeSense.lemma_52
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:36:31.599374+00:00
 -- url     : https://prove2.me/theorems/4094e83b-f934-5f4b-b443-3d75109db707

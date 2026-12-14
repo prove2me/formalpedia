@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_3d.Thm_QMatVecLB_ConvexOpt_lemma_5_1
 -- name    : QMatVecLB.ConvexOpt.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:12:33.675055+00:00
 -- url     : https://prove2.me/theorems/f43df1e0-9087-4f62-bb20-392d3be4d421

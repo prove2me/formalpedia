@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_20.Thm_ParSparseBlossom_proposition_S9
 -- name    : ParSparseBlossom.proposition_S9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:20:54.920606+00:00
 -- url     : https://prove2.me/theorems/bf20c02a-e7d5-53e8-92e0-d25020810d03

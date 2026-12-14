@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_16.Thm_NetFeePlatform_Competition_gChar_three_pos
 -- name    : NetFeePlatform.Competition.gChar_three_pos
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:31:48.234417+00:00
 -- url     : https://prove2.me/theorems/2816a757-4029-460e-a47e-9386fb6e96bb

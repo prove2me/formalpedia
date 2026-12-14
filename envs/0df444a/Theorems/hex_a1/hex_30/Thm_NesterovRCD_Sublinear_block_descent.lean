@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_30.Thm_NesterovRCD_Sublinear_block_descent
 -- name    : NesterovRCD.Sublinear.block_descent
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T13:23:31.809468+00:00
 -- url     : https://prove2.me/theorems/a130f978-18b3-4424-a05a-120f38a5e297

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_76.Thm_PlatformEntry_Regimes_eq6_eq7_closed_forms
 -- name    : PlatformEntry.Regimes.eq6_eq7_closed_forms
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:22:40.765049+00:00
 -- url     : https://prove2.me/theorems/0376fe53-a4a4-4ded-8d73-166175fca855

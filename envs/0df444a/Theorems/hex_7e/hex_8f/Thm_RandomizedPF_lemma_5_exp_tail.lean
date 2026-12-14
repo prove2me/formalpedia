@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8f.Thm_RandomizedPF_lemma_5_exp_tail
 -- name    : RandomizedPF.lemma_5_exp_tail
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:02:56.679653+00:00
 -- url     : https://prove2.me/theorems/7e8f719a-668a-59dd-ba9c-e52db326c36b

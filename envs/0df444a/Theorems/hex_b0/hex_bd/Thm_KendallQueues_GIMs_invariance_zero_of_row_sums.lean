@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_bd.Thm_KendallQueues_GIMs_invariance_zero_of_row_sums
 -- name    : KendallQueues.GIMs.invariance_zero_of_row_sums
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T12:45:35.37287+00:00
 -- url     : https://prove2.me/theorems/b0bd7e4e-ab92-4ecb-95ff-51923e3a1fbc

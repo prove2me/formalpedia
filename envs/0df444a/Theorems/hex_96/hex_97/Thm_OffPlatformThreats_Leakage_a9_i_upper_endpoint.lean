@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_97.Thm_OffPlatformThreats_Leakage_a9_i_upper_endpoint
 -- name    : OffPlatformThreats.Leakage.a9_i_upper_endpoint
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:42:59.860579+00:00
 -- url     : https://prove2.me/theorems/96972d36-3578-47ab-9dea-7417901527ce

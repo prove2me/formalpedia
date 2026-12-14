@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a2.Thm_VRPTWColGen92_Bound_window_reduction_preserves_paths
 -- name    : VRPTWColGen92.Bound.window_reduction_preserves_paths
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T06:38:59.001993+00:00
 -- url     : https://prove2.me/theorems/71a2212b-fb64-495c-8964-20af6850ee6d

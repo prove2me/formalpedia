@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_cc.Thm_NetFeePlatform_InteropDominance_eq20
 -- name    : NetFeePlatform.InteropDominance.eq20
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T10:12:04.635671+00:00
 -- url     : https://prove2.me/theorems/0accec6c-e59c-4aae-b9a4-71efdddac301

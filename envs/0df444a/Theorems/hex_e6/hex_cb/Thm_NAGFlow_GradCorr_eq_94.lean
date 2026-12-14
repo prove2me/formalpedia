@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_cb.Thm_NAGFlow_GradCorr_eq_94
 -- name    : NAGFlow.GradCorr.eq_94
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T16:31:36.724694+00:00
 -- url     : https://prove2.me/theorems/e6cb0c22-3758-4c3f-88ce-61b7627b35c7

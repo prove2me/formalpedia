@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_59.Thm_DCPSim_lemma_D_1
 -- name    : DCPSim.lemma_D_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:02:28.656182+00:00
 -- url     : https://prove2.me/theorems/8b59e0e5-2b34-519f-995b-e3ed3dc984ce

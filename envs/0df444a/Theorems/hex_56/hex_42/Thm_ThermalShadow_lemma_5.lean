@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_42.Thm_ThermalShadow_lemma_5
 -- name    : ThermalShadow.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:01:29.022285+00:00
 -- url     : https://prove2.me/theorems/56429f65-cf65-54e1-b336-21cd0b041d3d

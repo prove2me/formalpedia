@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4c.Thm_SU2Eposic_Extreme_proposition_2_21
 -- name    : SU2Eposic.Extreme.proposition_2_21
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T09:28:34.461303+00:00
 -- url     : https://prove2.me/theorems/564c5e39-f099-4897-8da9-d8f70ab92da9

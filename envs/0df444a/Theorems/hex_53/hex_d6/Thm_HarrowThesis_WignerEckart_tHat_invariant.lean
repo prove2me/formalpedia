@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d6.Thm_HarrowThesis_WignerEckart_tHat_invariant
 -- name    : HarrowThesis.WignerEckart.tHat_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:15:02.545512+00:00
 -- url     : https://prove2.me/theorems/53d6a507-f222-52f6-b8c7-bd5e5e11e21a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b3.Thm_IncProx_Cyclic_eq30
 -- name    : IncProx.Cyclic.eq30
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:39:23.318972+00:00
 -- url     : https://prove2.me/theorems/5eb37fbc-7961-4601-9719-33e0981bf64f

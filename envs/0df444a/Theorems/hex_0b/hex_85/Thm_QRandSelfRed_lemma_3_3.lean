@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_85.Thm_QRandSelfRed_lemma_3_3
 -- name    : QRandSelfRed.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:25:51.841329+00:00
 -- url     : https://prove2.me/theorems/0b85344d-11d1-53fb-9317-773f1e181154

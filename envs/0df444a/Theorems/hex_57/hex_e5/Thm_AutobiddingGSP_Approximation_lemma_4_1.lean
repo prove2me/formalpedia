@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e5.Thm_AutobiddingGSP_Approximation_lemma_4_1
 -- name    : AutobiddingGSP.Approximation.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:27:33.522192+00:00
 -- url     : https://prove2.me/theorems/57e50c97-7b53-42c2-a667-93cb6074074a

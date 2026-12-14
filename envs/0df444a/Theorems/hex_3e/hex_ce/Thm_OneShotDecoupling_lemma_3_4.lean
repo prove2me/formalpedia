@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ce.Thm_OneShotDecoupling_lemma_3_4
 -- name    : OneShotDecoupling.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:04:25.541019+00:00
 -- url     : https://prove2.me/theorems/3ece1f30-c4d5-566b-b497-358c4eed26c3

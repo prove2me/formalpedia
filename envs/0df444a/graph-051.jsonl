@@ -507,7 +507,7 @@
 {"parent": "UncertainPricing.Superrep.lemma_5_5", "child": "UncertainPricing_Superrep_Setting", "via": ["statement"]}
 {"parent": "UncertainPricing.Superrep.lemma_5_6", "child": "UncertainPricing_Superrep_Compact", "via": ["statement"]}
 {"parent": "UncertainPricing.Superrep.lemma_5_6", "child": "UncertainPricing_Superrep_Setting", "via": ["statement"]}
-{"parent": "UncertainPricing.Superrep.lemma_A_7", "child": "UncertainPricing_Superrep_Setting", "via": ["statement"]}
+{"parent": "UncertainPricing.Superrep.lemma_A_7", "child": "UncertainPricing_Superrep_Setting", "via": ["solution", "statement"]}
 {"parent": "UncertainPricing.Superrep.proposition_2_13", "child": "UncertainPricing_Superrep_Setting", "via": ["statement"]}
 {"parent": "UncertainPricing.Superrep.proposition_2_9", "child": "UncertainPricing_Superrep_Setting", "via": ["statement"]}
 {"parent": "UncertainPricing.Superrep.proposition_5_2", "child": "UncertainPricing_Superrep_Compact", "via": ["statement"]}
@@ -4680,11 +4680,11 @@
 {"parent": "UnitBallK.add_mem", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_NormOneInverseMembership_UnitBallK", "via": ["solution", "statement"]}
 {"parent": "UnitBallK.mul_mem", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_NormOneInverseMembership_UnitBallK", "via": ["solution", "statement"]}
 {"parent": "UnitCapMCF.Excess.lemma3_dlevel_drift", "child": "UnitCapMCF_Excess_Setting", "via": ["solution", "statement"]}
-{"parent": "UnitCapMCF.Excess.lemma4_excess_le_cut", "child": "UnitCapMCF_Excess_Setting", "via": ["statement"]}
-{"parent": "UnitCapMCF.Excess.lemma5_band_is_cut", "child": "UnitCapMCF_Excess_Setting", "via": ["statement"]}
+{"parent": "UnitCapMCF.Excess.lemma4_excess_le_cut", "child": "UnitCapMCF_Excess_Setting", "via": ["solution", "statement"]}
+{"parent": "UnitCapMCF.Excess.lemma5_band_is_cut", "child": "UnitCapMCF_Excess_Setting", "via": ["solution", "statement"]}
 {"parent": "UnitCapMCF.Excess.lemma5_second_phase_excess", "child": "UnitCapMCF_Excess_Setting", "via": ["solution", "statement"]}
 {"parent": "UnitCapMCF.Excess.lemma5_small_band_cube", "child": "UnitCapMCF_Excess_Setting", "via": ["statement"]}
-{"parent": "UnitCapMCF.Excess.lemma5_small_band_sqrt", "child": "UnitCapMCF_Excess_Setting", "via": ["statement"]}
+{"parent": "UnitCapMCF.Excess.lemma5_small_band_sqrt", "child": "UnitCapMCF_Excess_Setting", "via": ["solution", "statement"]}
 {"parent": "UnitCapMCF_Excess_Setting", "child": "CostScaling_Refine_Core", "via": ["statement"]}
 {"parent": "UnitCapMCF_Excess_Setting", "child": "CycleCanceling_MinMean_Network", "via": ["statement"]}
 {"parent": "UnitCircleCyclicAngleArcRealization", "child": "UnitCircle", "via": ["solution", "statement"]}
@@ -5082,7 +5082,7 @@
 {"parent": "UnivAccel.one_phase_endpoint", "child": "UnivAccel_regObj", "via": ["statement"]}
 {"parent": "UnivAccel.phase_cost", "child": "UnivAccel_IsBallOracle", "via": ["statement"]}
 {"parent": "UnivAccel.phase_cost", "child": "UnivAccel_laPhaseStep", "via": ["statement"]}
-{"parent": "UnivAccel.phase_initial_potential", "child": "UnivAccel_regObj", "via": ["statement"]}
+{"parent": "UnivAccel.phase_initial_potential", "child": "UnivAccel_regObj", "via": ["solution", "statement"]}
 {"parent": "UnivAccel.step_duration_exists", "child": "UnivAccel_IsBallOracle", "via": ["statement"]}
 {"parent": "UnivAccel.step_duration_exists", "child": "UnivAccel_IsIERun", "via": ["statement"]}
 {"parent": "UnivAccel.step_duration_exists", "child": "UnivAccel_bisect", "via": ["statement"]}
@@ -14026,13 +14026,13 @@
 {"parent": "VRPTWColGen92.Bound.fig1_solution_spaces", "child": "VRPTWColGen92_Bound_Network", "via": ["solution", "statement"]}
 {"parent": "VRPTWColGen92.Bound.no_overcovering_of_strict_triangle", "child": "VRPTWColGen92_Bound_CoveringLP", "via": ["statement"]}
 {"parent": "VRPTWColGen92.Bound.no_overcovering_of_strict_triangle", "child": "VRPTWColGen92_Bound_Network", "via": ["statement"]}
-{"parent": "VRPTWColGen92.Bound.restricted_optimal_is_optimal", "child": "VRPTWColGen92_Bound_CoveringLP", "via": ["statement"]}
-{"parent": "VRPTWColGen92.Bound.restricted_optimal_is_optimal", "child": "VRPTWColGen92_Bound_Network", "via": ["statement"]}
+{"parent": "VRPTWColGen92.Bound.restricted_optimal_is_optimal", "child": "VRPTWColGen92_Bound_CoveringLP", "via": ["solution", "statement"]}
+{"parent": "VRPTWColGen92.Bound.restricted_optimal_is_optimal", "child": "VRPTWColGen92_Bound_Network", "via": ["solution", "statement"]}
 {"parent": "VRPTWColGen92.Bound.route_isPath3", "child": "VRPTWColGen92_Bound_Network", "via": ["solution", "statement"]}
 {"parent": "VRPTWColGen92.Bound.vrptw_solution_lp_feasible", "child": "VRPTWColGen92_Bound_CoveringLP", "via": ["solution", "statement"]}
 {"parent": "VRPTWColGen92.Bound.vrptw_solution_lp_feasible", "child": "VRPTWColGen92_Bound_Network", "via": ["solution", "statement"]}
-{"parent": "VRPTWColGen92.Bound.window_reduction_preserves_paths", "child": "VRPTWColGen92_Bound_Network", "via": ["statement"]}
-{"parent": "VRPTWColGen92.Bound.window_reduction_preserves_paths", "child": "VRPTWColGen92_Bound_WindowReduction", "via": ["statement"]}
+{"parent": "VRPTWColGen92.Bound.window_reduction_preserves_paths", "child": "VRPTWColGen92_Bound_Network", "via": ["solution", "statement"]}
+{"parent": "VRPTWColGen92.Bound.window_reduction_preserves_paths", "child": "VRPTWColGen92_Bound_WindowReduction", "via": ["solution", "statement"]}
 {"parent": "VRPTWColGen92_Bound_CoveringLP", "child": "VRPTWColGen92_Bound_Network", "via": ["statement"]}
 {"parent": "VRPTWColGen92_Bound_Fig1", "child": "VRPTWColGen92_Bound_Network", "via": ["statement"]}
 {"parent": "VRPTWColGen92_Bound_WindowReduction", "child": "VRPTWColGen92_Bound_Network", "via": ["statement"]}
@@ -14334,7 +14334,7 @@
 {"parent": "ValiantModel.theorem_4_10", "child": "HighDimProb_Chaining_VcDim", "via": ["statement"]}
 {"parent": "ValiantModel.theorem_4_10", "child": "ValiantModel_Learnable", "via": ["statement"]}
 {"parent": "ValiantModel.theorem_4_4", "child": "ValiantModel_Learnable", "via": ["statement"]}
-{"parent": "ValiantModel.theorem_4_5", "child": "ValiantModel_HasUniformSuccess", "via": ["statement"]}
+{"parent": "ValiantModel.theorem_4_5", "child": "ValiantModel_HasUniformSuccess", "via": ["solution", "statement"]}
 {"parent": "ValiantModel.theorem_4_6", "child": "HighDimProb_Chaining_VcDim", "via": ["solution", "statement"]}
 {"parent": "ValiantModel.theorem_4_6", "child": "ValiantModel_IsCompressionScheme", "via": ["solution", "statement"]}
 {"parent": "ValiantModel.theorem_4_6", "child": "ValiantModel_IsWeakScheme", "via": ["solution", "statement"]}
@@ -37465,7 +37465,7 @@
 {"parent": "VehicleSharePricing.DemandFree.availability_ge_beta", "child": "VehicleSharePricing_DemandFree_Beta", "via": ["solution", "statement"]}
 {"parent": "VehicleSharePricing.DemandFree.availability_ge_beta", "child": "VehicleSharePricing_DemandFree_Model", "via": ["solution", "statement"]}
 {"parent": "VehicleSharePricing.DemandFree.beta_increment_le", "child": "VehicleSharePricing_DemandFree_Beta", "via": ["solution", "statement"]}
-{"parent": "VehicleSharePricing.DemandFree.beta_monotone_concave", "child": "VehicleSharePricing_DemandFree_Beta", "via": ["statement"]}
+{"parent": "VehicleSharePricing.DemandFree.beta_monotone_concave", "child": "VehicleSharePricing_DemandFree_Beta", "via": ["solution", "statement"]}
 {"parent": "VehicleSharePricing.DemandFree.beta_quadratic_bound", "child": "VehicleSharePricing_DemandFree_Beta", "via": ["solution", "statement"]}
 {"parent": "VehicleSharePricing.DemandFree.eq_5", "child": "VehicleSharePricing_DemandFree_Model", "via": ["solution", "statement"]}
 {"parent": "VehicleSharePricing.DemandFree.equal_availability", "child": "VehicleSharePricing_DemandFree_Model", "via": ["solution", "statement"]}
@@ -39100,7 +39100,7 @@
 {"parent": "ViceGoals.Personal.eq_10", "child": "ViceGoals_Personal_Model", "via": ["statement"]}
 {"parent": "ViceGoals.Personal.eq_2", "child": "ViceGoals_Personal_Model", "via": ["solution", "statement"]}
 {"parent": "ViceGoals.Personal.eq_3", "child": "ViceGoals_Personal_Model", "via": ["statement"]}
-{"parent": "ViceGoals.Personal.eq_5", "child": "ViceGoals_Personal_Model", "via": ["statement"]}
+{"parent": "ViceGoals.Personal.eq_5", "child": "ViceGoals_Personal_Model", "via": ["solution", "statement"]}
 {"parent": "ViceGoals.Personal.eq_7", "child": "ViceGoals_Personal_Model", "via": ["statement"]}
 {"parent": "ViceGoals.Personal.eq_9", "child": "ViceGoals_Personal_Model", "via": ["statement"]}
 {"parent": "ViceGoals.Personal.proposition_1", "child": "ViceGoals_Personal_Model", "via": ["solution", "statement"]}
@@ -42017,8 +42017,8 @@
 {"parent": "WeakGraphOracles.OneSided.Supplement.lemma_7_1", "child": "WeakGraphOracles_OneSided_Supplement_models", "via": ["statement"]}
 {"parent": "WeakGraphOracles.OneSided.Supplement.lemma_7_2", "child": "WeakGraphOracles_OneSided_Supplement_constructions", "via": ["statement"]}
 {"parent": "WeakGraphOracles.OneSided.Supplement.lemma_7_2", "child": "WeakGraphOracles_OneSided_Supplement_models", "via": ["statement"]}
-{"parent": "WeakGraphOracles.OneSided.Supplement.lemma_7_3", "child": "WeakGraphOracles_OneSided_Supplement_constructions", "via": ["statement"]}
-{"parent": "WeakGraphOracles.OneSided.Supplement.lemma_7_3", "child": "WeakGraphOracles_OneSided_Supplement_models", "via": ["statement"]}
+{"parent": "WeakGraphOracles.OneSided.Supplement.lemma_7_3", "child": "WeakGraphOracles_OneSided_Supplement_constructions", "via": ["solution", "statement"]}
+{"parent": "WeakGraphOracles.OneSided.Supplement.lemma_7_3", "child": "WeakGraphOracles_OneSided_Supplement_models", "via": ["solution", "statement"]}
 {"parent": "WeakGraphOracles.OneSided.Supplement.lemma_7_4", "child": "WeakGraphOracles_OneSided_Supplement_constructions", "via": ["statement"]}
 {"parent": "WeakGraphOracles.OneSided.Supplement.lemma_7_4", "child": "WeakGraphOracles_OneSided_Supplement_models", "via": ["statement"]}
 {"parent": "WeakGraphOracles.OneSided.Supplement.lemma_7_5", "child": "WeakGraphOracles_OneSided_Supplement_constructions", "via": ["statement"]}
@@ -42241,18 +42241,18 @@
 {"parent": "WeakStrongMSR.lemma_3_25", "child": "MinSumRadiiPTAS_Main_Basic", "via": ["statement"]}
 {"parent": "WeakStrongMSR.lemma_3_25", "child": "WeakStrongMSR_Estimates", "via": ["statement"]}
 {"parent": "WeakStrongMSR.lemma_3_25", "child": "WeakStrongMSR_Model", "via": ["statement"]}
-{"parent": "WeakStrongMSR.lemma_3_29", "child": "MinSumClust_IsMetric", "via": ["statement"]}
-{"parent": "WeakStrongMSR.lemma_3_29", "child": "MinSumRadiiPTAS_Main_Basic", "via": ["statement"]}
-{"parent": "WeakStrongMSR.lemma_3_29", "child": "WeakStrongMSR_Estimates", "via": ["statement"]}
-{"parent": "WeakStrongMSR.lemma_3_29", "child": "WeakStrongMSR_Model", "via": ["statement"]}
+{"parent": "WeakStrongMSR.lemma_3_29", "child": "MinSumClust_IsMetric", "via": ["solution", "statement"]}
+{"parent": "WeakStrongMSR.lemma_3_29", "child": "MinSumRadiiPTAS_Main_Basic", "via": ["solution", "statement"]}
+{"parent": "WeakStrongMSR.lemma_3_29", "child": "WeakStrongMSR_Estimates", "via": ["solution", "statement"]}
+{"parent": "WeakStrongMSR.lemma_3_29", "child": "WeakStrongMSR_Model", "via": ["solution", "statement"]}
 {"parent": "WeakStrongMSR.lemma_3_3", "child": "MinSumClust_IsMetric", "via": ["statement"]}
 {"parent": "WeakStrongMSR.lemma_3_3", "child": "MinSumRadiiPTAS_Main_Basic", "via": ["statement"]}
 {"parent": "WeakStrongMSR.lemma_3_3", "child": "WeakStrongMSR_Estimates", "via": ["statement"]}
 {"parent": "WeakStrongMSR.lemma_3_3", "child": "WeakStrongMSR_Model", "via": ["statement"]}
-{"parent": "WeakStrongMSR.lemma_3_32", "child": "MinSumClust_IsMetric", "via": ["statement"]}
-{"parent": "WeakStrongMSR.lemma_3_32", "child": "MinSumRadiiPTAS_Main_Basic", "via": ["statement"]}
-{"parent": "WeakStrongMSR.lemma_3_32", "child": "WeakStrongMSR_Compress", "via": ["statement"]}
-{"parent": "WeakStrongMSR.lemma_3_32", "child": "WeakStrongMSR_Model", "via": ["statement"]}
+{"parent": "WeakStrongMSR.lemma_3_32", "child": "MinSumClust_IsMetric", "via": ["solution", "statement"]}
+{"parent": "WeakStrongMSR.lemma_3_32", "child": "MinSumRadiiPTAS_Main_Basic", "via": ["solution", "statement"]}
+{"parent": "WeakStrongMSR.lemma_3_32", "child": "WeakStrongMSR_Compress", "via": ["solution", "statement"]}
+{"parent": "WeakStrongMSR.lemma_3_32", "child": "WeakStrongMSR_Model", "via": ["solution", "statement"]}
 {"parent": "WeakStrongMSR.lemma_3_33", "child": "MinSumClust_IsMetric", "via": ["statement"]}
 {"parent": "WeakStrongMSR.lemma_3_33", "child": "MinSumRadiiPTAS_Main_Basic", "via": ["statement"]}
 {"parent": "WeakStrongMSR.lemma_3_33", "child": "WeakStrongMSR_Compress", "via": ["statement"]}

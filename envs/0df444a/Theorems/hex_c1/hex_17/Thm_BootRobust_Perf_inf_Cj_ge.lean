@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_17.Thm_BootRobust_Perf_inf_Cj_ge
 -- name    : BootRobust.Perf.inf_Cj_ge
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T20:08:38.869986+00:00
 -- url     : https://prove2.me/theorems/c1175c8a-3d87-4725-9773-b3ee1fb1519e

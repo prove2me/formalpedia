@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b2.Thm_QCQPTightness_MultTight_system_20_feasible
 -- name    : QCQPTightness.MultTight.system_20_feasible
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T18:22:38.292302+00:00
 -- url     : https://prove2.me/theorems/4eb21f2f-5e78-4004-a43d-4271fe4a67e5

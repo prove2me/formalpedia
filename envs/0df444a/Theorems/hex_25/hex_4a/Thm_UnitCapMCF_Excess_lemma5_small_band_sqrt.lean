@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_4a.Thm_UnitCapMCF_Excess_lemma5_small_band_sqrt
 -- name    : UnitCapMCF.Excess.lemma5_small_band_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:22:47.849518+00:00
 -- url     : https://prove2.me/theorems/254ae8b8-e01a-4a75-97c3-4f8446f562f7

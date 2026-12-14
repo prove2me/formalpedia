@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_23.Thm_NonconvexDRS_ImageLsc_rhs_5_5
 -- name    : NonconvexDRS.ImageLsc.rhs_5_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T17:26:39.68338+00:00
 -- url     : https://prove2.me/theorems/992325a3-bee5-47d8-a286-a43f85ddc3d3

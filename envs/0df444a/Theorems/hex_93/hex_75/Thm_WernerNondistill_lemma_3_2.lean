@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_75.Thm_WernerNondistill_lemma_3_2
 -- name    : WernerNondistill.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:45:37.181646+00:00
 -- url     : https://prove2.me/theorems/93755461-dd9f-5978-9119-398b8f118bd4

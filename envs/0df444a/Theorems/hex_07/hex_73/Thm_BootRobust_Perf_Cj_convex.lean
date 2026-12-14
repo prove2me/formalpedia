@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_73.Thm_BootRobust_Perf_Cj_convex
 -- name    : BootRobust.Perf.Cj_convex
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T20:07:12.713929+00:00
 -- url     : https://prove2.me/theorems/0773d200-366f-43d8-ac08-37fe93d30614

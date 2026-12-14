@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e1.Thm_QRandSelfRed_corollary_3_2
 -- name    : QRandSelfRed.corollary_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:25:17.712285+00:00
 -- url     : https://prove2.me/theorems/2de13e67-00dc-5dc5-ae2e-143266033211

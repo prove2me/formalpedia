@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_14.Thm_ProductFraming_Trunc_theorem_2_type_dependent
 -- name    : ProductFraming.Trunc.theorem_2_type_dependent
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T23:16:18.088689+00:00
 -- url     : https://prove2.me/theorems/791451b9-2cd8-4ea9-a1d8-8fd8bd3eb9d6

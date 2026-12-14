@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_90.Thm_P2M_GlobalTheory_MellinEntire_le_inv_of_le_one__b1143e9a535b
 -- name    : P2M_GlobalTheory_MellinEntire_le_inv_of_le_one__b1143e9a535b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:07:37.108317+00:00
 -- url     : https://prove2.me/theorems/ac903d77-7a42-5de5-9cfd-ea7aaddf0f00

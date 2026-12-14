@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_87.Thm_DatkoDelayWave_BoundaryDelay_eq17_18_no_right_half_plane_zeros
 -- name    : DatkoDelayWave.BoundaryDelay.eq17_18_no_right_half_plane_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T02:59:11.531368+00:00
 -- url     : https://prove2.me/theorems/b3875b24-9b49-463c-8896-67090666718b

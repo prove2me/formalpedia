@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d6.Thm_NecoaraNG_Compose_eq_39
 -- name    : NecoaraNG.Compose.eq_39
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T12:42:57.627804+00:00
 -- url     : https://prove2.me/theorems/6ad6da4e-012d-40ec-b63a-fae6998a6632

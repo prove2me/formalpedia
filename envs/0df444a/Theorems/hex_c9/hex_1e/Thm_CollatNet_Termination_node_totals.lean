@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1e.Thm_CollatNet_Termination_node_totals
 -- name    : CollatNet.Termination.node_totals
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:51:01.921117+00:00
 -- url     : https://prove2.me/theorems/c91ea847-21c3-4b51-b089-f7c17ec0aa40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a3.Thm_KAdaptability_ConstrGap_ec5_missing_policy_unbounded
 -- name    : KAdaptability.ConstrGap.ec5_missing_policy_unbounded
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T08:01:49.199977+00:00
 -- url     : https://prove2.me/theorems/b8a35c71-b4e3-4b8a-92f3-58f6b4721bca

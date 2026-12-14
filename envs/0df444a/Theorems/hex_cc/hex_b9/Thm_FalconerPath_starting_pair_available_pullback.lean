@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b9.Thm_FalconerPath_starting_pair_available_pullback
 -- name    : FalconerPath.starting_pair_available_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @dangnguyen
 -- created : 2026-11-03T20:20:42.189979+00:00
 -- url     : https://prove2.me/theorems/ccb9f532-0a2c-4779-b727-767805a895fa

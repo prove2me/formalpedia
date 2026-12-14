@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f6.Thm_LightningNetwork_RateBounds_bidiCost_sub_onChain_eq_symExcess
 -- name    : LightningNetwork.RateBounds.bidiCost_sub_onChain_eq_symExcess
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:52:58.336258+00:00
 -- url     : https://prove2.me/theorems/86f66e57-3260-4db9-8ab0-6dab40e18e1c

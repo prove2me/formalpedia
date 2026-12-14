@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_12.Thm_TBSGStrategyIteration_l1_dist_ge_of_mem
 -- name    : TBSGStrategyIteration.l1_dist_ge_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-02T01:33:28.114358+00:00
 -- url     : https://prove2.me/theorems/911250ce-243b-49f9-9892-81a3e00705a9

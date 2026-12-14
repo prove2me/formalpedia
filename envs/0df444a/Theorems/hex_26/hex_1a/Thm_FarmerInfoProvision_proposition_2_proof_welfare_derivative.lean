@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_1a.Thm_FarmerInfoProvision_proposition_2_proof_welfare_derivative
 -- name    : FarmerInfoProvision.proposition_2_proof_welfare_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:45:57.01714+00:00
 -- url     : https://prove2.me/theorems/261a5c1e-82ce-4a9b-9b68-c52a6af534f9

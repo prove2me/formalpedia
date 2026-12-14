@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_fc.Thm_IdentityMgmt_FIA_gap_identity
 -- name    : IdentityMgmt.FIA.gap_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:19:50.509789+00:00
 -- url     : https://prove2.me/theorems/84fc7eaf-f2bc-4b00-87d7-ebcb4ab8ac6f

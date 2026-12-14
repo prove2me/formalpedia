@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5f.Thm_CatalyticNC2_l1_level_bit
 -- name    : CatalyticNC2.l1_level_bit
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-14T10:24:02.163936+00:00
 -- url     : https://prove2.me/theorems/fb5f088a-dba0-53bd-9b8d-07f069be298a

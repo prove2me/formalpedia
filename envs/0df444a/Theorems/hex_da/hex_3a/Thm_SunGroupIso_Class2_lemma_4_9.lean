@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_3a.Thm_SunGroupIso_Class2_lemma_4_9
 -- name    : SunGroupIso.Class2.lemma_4_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T23:06:20.95161+00:00
 -- url     : https://prove2.me/theorems/da3abd53-4f61-4323-88dd-33969c3d2fc4

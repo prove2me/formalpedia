@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d7.Thm_GeneralQPA_theorem_S5_34
 -- name    : GeneralQPA.theorem_S5_34
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:35:26.477531+00:00
 -- url     : https://prove2.me/theorems/10d7b1d4-91de-582a-be8f-a0b2e2c24d5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_14.Thm_CrowdfundRM_Triangular_corollary_2
 -- name    : CrowdfundRM.Triangular.corollary_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:50:18.330922+00:00
 -- url     : https://prove2.me/theorems/4c14d64f-54ce-46bc-bb0b-6d2ece0847f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_69.Thm_InfoBargaining_Monotone_eq2_surplus_mono_alpha
 -- name    : InfoBargaining.Monotone.eq2_surplus_mono_alpha
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T22:57:49.434421+00:00
 -- url     : https://prove2.me/theorems/4369e2a8-918d-48ad-8175-02cef274c9f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5d.Thm_SteeringCondExp_lemma_25
 -- name    : SteeringCondExp.lemma_25
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:33:11.149521+00:00
 -- url     : https://prove2.me/theorems/e15d6acd-6b8b-5531-a83f-28d43c1eb197

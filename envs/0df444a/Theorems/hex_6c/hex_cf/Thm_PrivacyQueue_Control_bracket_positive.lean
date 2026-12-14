@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_cf.Thm_PrivacyQueue_Control_bracket_positive
 -- name    : PrivacyQueue.Control.bracket_positive
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:22:09.783321+00:00
 -- url     : https://prove2.me/theorems/6ccf2e9d-e7b2-4a52-8820-3da342543605

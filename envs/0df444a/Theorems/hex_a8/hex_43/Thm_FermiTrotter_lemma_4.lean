@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_43.Thm_FermiTrotter_lemma_4
 -- name    : FermiTrotter.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:42:40.106489+00:00
 -- url     : https://prove2.me/theorems/a843c756-3409-559c-9083-b4312acf7835

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8a.Thm_ExpProductFormula_eq_88
 -- name    : ExpProductFormula.eq_88
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:31:37.999764+00:00
 -- url     : https://prove2.me/theorems/458a5ce2-f32c-52b5-af5c-002607f5d28a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a0.Thm_FuzzyGames_TUCore_proposition_2_1
 -- name    : FuzzyGames.TUCore.proposition_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:07:16.631989+00:00
 -- url     : https://prove2.me/theorems/d1a03878-162a-4594-816a-7a9a94763380

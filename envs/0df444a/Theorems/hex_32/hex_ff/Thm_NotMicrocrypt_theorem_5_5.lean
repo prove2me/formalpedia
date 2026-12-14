@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ff.Thm_NotMicrocrypt_theorem_5_5
 -- name    : NotMicrocrypt.theorem_5_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:31:56.100742+00:00
 -- url     : https://prove2.me/theorems/32ff12b9-e7c6-5b78-a80f-b98b64593d67

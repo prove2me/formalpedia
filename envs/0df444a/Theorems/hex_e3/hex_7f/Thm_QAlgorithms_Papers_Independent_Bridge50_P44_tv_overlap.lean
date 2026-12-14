@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_7f.Thm_QAlgorithms_Papers_Independent_Bridge50_P44_tv_overlap
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P44.tv_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T19:08:33.976998+00:00
 -- url     : https://prove2.me/theorems/e37f85f6-bd41-488e-bbe0-b208d5fa3d33

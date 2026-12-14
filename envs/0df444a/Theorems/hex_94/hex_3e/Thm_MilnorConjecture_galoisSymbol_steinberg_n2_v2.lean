@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_3e.Thm_MilnorConjecture_galoisSymbol_steinberg_n2_v2
 -- name    : MilnorConjecture.galoisSymbol_steinberg_n2_v2
--- status  : Open
+-- status  : Proved
 -- author  : @junyihjy
 -- created : 2026-09-26T11:45:05.288993+00:00
 -- url     : https://prove2.me/theorems/943e1bde-6580-4659-b285-146331dda7a4

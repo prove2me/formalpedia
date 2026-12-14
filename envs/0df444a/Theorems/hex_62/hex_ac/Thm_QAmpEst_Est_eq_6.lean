@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ac.Thm_QAmpEst_Est_eq_6
 -- name    : QAmpEst.Est.eq_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T22:57:09.529045+00:00
 -- url     : https://prove2.me/theorems/62acc0c7-8496-4982-a69d-bb4f65f67864

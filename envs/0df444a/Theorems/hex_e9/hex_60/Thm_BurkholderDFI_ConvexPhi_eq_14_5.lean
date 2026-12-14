@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_60.Thm_BurkholderDFI_ConvexPhi_eq_14_5
 -- name    : BurkholderDFI.ConvexPhi.eq_14_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:14:07.919376+00:00
 -- url     : https://prove2.me/theorems/e960c131-2574-455d-a675-3ac12b0c7863

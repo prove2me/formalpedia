@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_70.Thm_PlatformLeakage_Perfect_a9_ii
 -- name    : PlatformLeakage.Perfect.a9_ii
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:41:31.54286+00:00
 -- url     : https://prove2.me/theorems/0f70e089-7f39-4ed5-a6e0-04efd3479304

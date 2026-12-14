@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0e.Thm_ZSZLPCodes_corollary_C_6
 -- name    : ZSZLPCodes.corollary_C_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:33:56.410346+00:00
 -- url     : https://prove2.me/theorems/540e50c1-00ab-5ec6-ae36-d513e7b351b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c1.Thm_OpenPitMIP_Vrhs_theorem_5
 -- name    : OpenPitMIP.Vrhs.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T13:43:19.139992+00:00
 -- url     : https://prove2.me/theorems/e0c17ff0-612f-419b-8a07-a381d8fc4bd7

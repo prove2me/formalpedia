@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c3.Thm_SelfishRouting_Bicriteria_two_cost_le_barCost
 -- name    : SelfishRouting.Bicriteria.two_cost_le_barCost
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:11:52.637785+00:00
 -- url     : https://prove2.me/theorems/9bc3e7a5-6ede-443c-a798-67d8414f5e4d

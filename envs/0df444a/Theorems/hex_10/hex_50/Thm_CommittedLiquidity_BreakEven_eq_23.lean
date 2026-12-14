@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_50.Thm_CommittedLiquidity_BreakEven_eq_23
 -- name    : CommittedLiquidity.BreakEven.eq_23
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:46:29.400285+00:00
 -- url     : https://prove2.me/theorems/1050d59f-894a-43f1-b6bb-0a8ba54b791e

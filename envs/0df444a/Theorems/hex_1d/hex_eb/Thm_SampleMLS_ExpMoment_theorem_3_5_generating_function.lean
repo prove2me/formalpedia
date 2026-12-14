@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_eb.Thm_SampleMLS_ExpMoment_theorem_3_5_generating_function
 -- name    : SampleMLS.ExpMoment.theorem_3_5_generating_function
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:52:06.790243+00:00
 -- url     : https://prove2.me/theorems/1deb6327-4033-45a9-9822-d84650eaf408

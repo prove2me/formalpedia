@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_87.Thm_NAGFlow_Nesterov_lyap_step_bound
 -- name    : NAGFlow.Nesterov.lyap_step_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T16:31:22.605338+00:00
 -- url     : https://prove2.me/theorems/80875eb7-30bc-4842-bef3-8f093c48ff66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_40.Thm_AutLimits_proposition_6
 -- name    : AutLimits.proposition_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:22:07.855852+00:00
 -- url     : https://prove2.me/theorems/5d401e88-a520-5866-a715-c22713bfae52

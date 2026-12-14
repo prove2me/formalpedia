@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_40.Thm_SivanLPTensor_Recovery_rank_one_blocks
 -- name    : SivanLPTensor.Recovery.rank_one_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T05:33:05.679693+00:00
 -- url     : https://prove2.me/theorems/77406065-55e9-4add-b5f6-ec2d60dc6690

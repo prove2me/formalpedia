@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c9.Thm_LightningNetwork_RateBounds_eq_17_lower_bound_min
 -- name    : LightningNetwork.RateBounds.eq_17_lower_bound_min
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:50:05.547762+00:00
 -- url     : https://prove2.me/theorems/67c989f7-4956-49d0-adca-ed332cb74618

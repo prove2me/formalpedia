@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_72.Thm_SharpQCap_claim_S3
 -- name    : SharpQCap.claim_S3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:11:30.50803+00:00
 -- url     : https://prove2.me/theorems/0f727f29-e593-5601-8319-aec3217819ef

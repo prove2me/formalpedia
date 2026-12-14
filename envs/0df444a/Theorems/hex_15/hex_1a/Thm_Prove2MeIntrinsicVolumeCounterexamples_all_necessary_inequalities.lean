@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_1a.Thm_Prove2MeIntrinsicVolumeCounterexamples_all_necessary_inequalities
 -- name    : Prove2MeIntrinsicVolumeCounterexamples.all_necessary_inequalities
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:27:30.608037+00:00
 -- url     : https://prove2.me/theorems/151a24c3-c08a-507e-b3e5-e8cc6ee8f26e

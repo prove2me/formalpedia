@@ -83172,19 +83172,19 @@
 {"parent": "GlobalTheory.TwV.AwayLat.globLat_le_localization_globLat", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
 {"parent": "GlobalTheory.TwV.AwayLat.globLat_le_localization_globLat", "child": "Formalism_SharpRestriction_GrowthBounds_ChartedClasses_ToLEInvApply", "via": ["statement"]}
 {"parent": "GlobalTheory.TwV.AwayLat.globLat_le_localization_globLat", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsApprox", "via": ["statement"]}
-{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Formalism_LocalToGlobal_Columns_XtPhiTopGCongr", "via": ["statement"]}
-{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_MemStabGLAdeleIff", "via": ["statement"]}
-{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsSpan", "via": ["statement"]}
-{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_AdelicLatticeCompletionLocalGlobal", "via": ["statement"]}
-{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsGlob", "via": ["statement"]}
-{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_SplittingProjection", "via": ["statement"]}
-{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_AfsplitB", "via": ["statement"]}
-{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_PointDecorationAgreeBelow", "via": ["statement"]}
-{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_MulVecMemLocLatIffOfFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ImportsTer", "via": ["statement"]}
-{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie", "via": ["statement"]}
-{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Formalism_SharpRestriction_GrowthBounds_ChartedClasses_ToLEInvApply", "via": ["statement"]}
-{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsApprox", "via": ["statement"]}
+{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Formalism_LocalToGlobal_Columns_XtPhiTopGCongr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_MemStabGLAdeleIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsSpan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_AdelicLatticeCompletionLocalGlobal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsGlob", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_SplittingProjection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_AfsplitB", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_PointDecorationAgreeBelow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_MulVecMemLocLatIffOfFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ImportsTer", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Formalism_SharpRestriction_GrowthBounds_ChartedClasses_ToLEInvApply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwV.AwayLat.le_localized_of_transport", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsApprox", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0991", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "N1SymAdjointQcdCerts.table2_free_energy_and_condensate_certified", "child": "N1SymAdjointQcdCerts_9B0RCN", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0994", "child": "GoldbachSieve", "via": ["solution", "statement"]}

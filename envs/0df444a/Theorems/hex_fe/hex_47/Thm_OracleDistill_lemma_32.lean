@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_47.Thm_OracleDistill_lemma_32
 -- name    : OracleDistill.lemma_32
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:48:10.745923+00:00
 -- url     : https://prove2.me/theorems/fe47e964-017f-55dd-8790-657fe445abc7

@@ -60863,21 +60863,21 @@
 {"parent": "GlobalTheory.ToricTorsionSecUnif.exists_torsion_toG", "child": "GlobalTheory.WholeBaseFinitePart.exists_torsion_toG", "via": ["statement"]}
 {"parent": "GlobalTheory.ToricTorsionSecUnif.exists_torsion_toG", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_PointEqOfSubsingleton", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ToricTorsionSecUnif.exists_torsion_toG", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ClassifiedTorusTorsionPointEqUniformisationTorus", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HoweDualityForTransport", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsContOnLocOpsMemberNonsplit", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDblLocal", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HoweDualityForClosure", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFieldTensorOfIsEmptyAlgHom", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosureUAt", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PsiAtContNormNontriv", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsContOnLocOpsNonsplit", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftMatMapSelf", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLocChrOfResEtaPow", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftEMulEq", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralEqOfActs", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CmExistsMoved", "via": ["statement"]}
-{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLocCoLocDarboux", "via": ["statement"]}
+{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HoweDualityForTransport", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsContOnLocOpsMemberNonsplit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDblLocal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HoweDualityForClosure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFieldTensorOfIsEmptyAlgHom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosureUAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PsiAtContNormNontriv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsContOnLocOpsNonsplit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftMatMapSelf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLocChrOfResEtaPow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftEMulEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralEqOfActs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CmExistsMoved", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HoweLocal.dTr_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLocCoLocDarboux", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConnectionLinear.lastLin_one", "child": "Formalism.FourierDecayAlt.P.DeterminantVectorSums.ch", "via": ["statement"]}
 {"parent": "GlobalTheory.ConnectionLinear.lastLin_one", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
 {"parent": "GlobalTheory.ConnectionLinear.lastLin_one", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
@@ -75417,12 +75417,12 @@
 {"parent": "GlobalTheory.ProdUnif.rel_alg", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExpandsFunctional", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ProdUnif.rel_alg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsBoxGenOfSection", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ProdUnif.rel_alg", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ClsLinCombSingle", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.integralModel_value_prod_zpow_localUnits", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsSiegPull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integralModel_value_prod_zpow_localUnits", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralModelValueProdZpowLocalUnitsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integralModel_value_prod_zpow_localUnits", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsUnimodMod", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integralModel_value_prod_zpow_localUnits", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralModelValueProdZpowLocalUnits", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integralModel_value_prod_zpow_localUnits", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_NotOrdGeOfNotMem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integralModel_value_prod_zpow_localUnits", "child": "GlobalTheory.ZH.PowSec.Reg.val", "via": ["statement"]}
+{"parent": "GlobalTheory.T.integralModel_value_prod_zpow_localUnits", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsSiegPull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integralModel_value_prod_zpow_localUnits", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralModelValueProdZpowLocalUnitsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integralModel_value_prod_zpow_localUnits", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsUnimodMod", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integralModel_value_prod_zpow_localUnits", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralModelValueProdZpowLocalUnits", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integralModel_value_prod_zpow_localUnits", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_NotOrdGeOfNotMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integralModel_value_prod_zpow_localUnits", "child": "GlobalTheory.ZH.PowSec.Reg.val", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTorsionTranslateLabelThetaConstantDividesA", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SurjectiveLabelHomLatticeModLevelThetaMember", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTorsionTranslateLabelThetaConstantDividesA", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_RankOneModel", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTorsionTranslateLabelThetaConstantDividesA", "child": "ReciprocityTheory_AnalyticForms_RegularLocalRings_FinalTheorems", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c9.Thm_KUModComp_correctness_congr
 -- name    : KUModComp.correctness_congr
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:59:48.835621+00:00
 -- url     : https://prove2.me/theorems/cfc9664c-8370-4b6b-ab6e-2689021dd1c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_66.Thm_SampMinEnt_lemma_6_15
 -- name    : SampMinEnt.lemma_6_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:10:40.212209+00:00
 -- url     : https://prove2.me/theorems/a0667cd4-bf16-5c12-8bd5-304dd59703ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_44.Thm_RiskyBenefitCost_NthDegree_display_8
 -- name    : RiskyBenefitCost.NthDegree.display_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T07:21:10.956238+00:00
 -- url     : https://prove2.me/theorems/7e448574-54a9-49d2-8056-21f3247bddaa

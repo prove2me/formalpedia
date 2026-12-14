@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_42.Thm_FMMM_TSM_eq_1_edge_count
 -- name    : FMMM.TSM.eq_1_edge_count
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:24:35.630956+00:00
 -- url     : https://prove2.me/theorems/34428c69-c348-491f-ac87-aeaeba78e232

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b9.Thm_PerishBaseStock_Lifetime_eq_15_cumulative_outdating
 -- name    : PerishBaseStock.Lifetime.eq_15_cumulative_outdating
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T23:11:49.442955+00:00
 -- url     : https://prove2.me/theorems/4db98fa3-5603-44f8-bc7d-c27d25b20a52

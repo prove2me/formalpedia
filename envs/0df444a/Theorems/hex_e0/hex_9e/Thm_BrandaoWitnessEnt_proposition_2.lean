@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_9e.Thm_BrandaoWitnessEnt_proposition_2
 -- name    : BrandaoWitnessEnt.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:50:23.402343+00:00
 -- url     : https://prove2.me/theorems/e09ef87d-4b0c-558e-909e-bdbe78fa9c26

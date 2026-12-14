@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ea.Thm_CatalyticMatching_General_Supplement_persistent_deficiency
 -- name    : CatalyticMatching.General.Supplement.persistent_deficiency
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:08:28.876568+00:00
 -- url     : https://prove2.me/theorems/37ea7f3b-1746-4905-8388-f706e7f60c0c

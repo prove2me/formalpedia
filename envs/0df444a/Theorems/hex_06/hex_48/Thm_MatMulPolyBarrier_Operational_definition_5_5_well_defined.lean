@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_48.Thm_MatMulPolyBarrier_Operational_definition_5_5_well_defined
 -- name    : MatMulPolyBarrier.Operational.definition_5_5_well_defined
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T04:08:24.276885+00:00
 -- url     : https://prove2.me/theorems/0648b099-2ee8-41b9-86a3-11e8b32984b6

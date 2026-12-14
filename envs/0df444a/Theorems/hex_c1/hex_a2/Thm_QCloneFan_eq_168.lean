@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a2.Thm_QCloneFan_eq_168
 -- name    : QCloneFan.eq_168
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:03:43.644481+00:00
 -- url     : https://prove2.me/theorems/c1a2efac-ce61-5813-9861-6b708e6461ff

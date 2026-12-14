@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8b.Thm_AccelScal_UCMonopoly_rstar_closed_form_no_accel
 -- name    : AccelScal.UCMonopoly.rstar_closed_form_no_accel
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:47:42.262033+00:00
 -- url     : https://prove2.me/theorems/5d8bd146-9392-447c-bca3-a6947e4e5d36

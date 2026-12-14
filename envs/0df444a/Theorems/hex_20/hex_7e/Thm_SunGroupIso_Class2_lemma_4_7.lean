@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_7e.Thm_SunGroupIso_Class2_lemma_4_7
 -- name    : SunGroupIso.Class2.lemma_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T23:06:07.30458+00:00
 -- url     : https://prove2.me/theorems/207e32d9-e0de-4ffa-b1dc-9c4e8593c293

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_75.Thm_PbitQKD_rhoH_partial_transpose_invariant
 -- name    : PbitQKD.rhoH_partial_transpose_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:08:06.342692+00:00
 -- url     : https://prove2.me/theorems/2f75755b-d0fa-5d20-a88f-ecf8bdfc9d0d

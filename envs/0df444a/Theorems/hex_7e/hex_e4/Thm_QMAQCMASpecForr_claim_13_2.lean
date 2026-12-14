@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_e4.Thm_QMAQCMASpecForr_claim_13_2
 -- name    : QMAQCMASpecForr.claim_13_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:54:15.771873+00:00
 -- url     : https://prove2.me/theorems/7ee4c206-ad8e-5197-9af9-273239ba0351

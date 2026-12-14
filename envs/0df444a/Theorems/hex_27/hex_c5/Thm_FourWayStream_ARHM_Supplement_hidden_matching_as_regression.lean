@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c5.Thm_FourWayStream_ARHM_Supplement_hidden_matching_as_regression
 -- name    : FourWayStream.ARHM.Supplement.hidden_matching_as_regression
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T08:01:32.35718+00:00
 -- url     : https://prove2.me/theorems/27c5a270-67ed-4036-b0c0-2ba362b5b98f

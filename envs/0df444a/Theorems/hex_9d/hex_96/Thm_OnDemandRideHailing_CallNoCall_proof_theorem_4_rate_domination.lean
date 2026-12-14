@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_96.Thm_OnDemandRideHailing_CallNoCall_proof_theorem_4_rate_domination
 -- name    : OnDemandRideHailing.CallNoCall.proof_theorem_4_rate_domination
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:59:58.796334+00:00
 -- url     : https://prove2.me/theorems/9d96bcac-e88b-40d2-82c9-575e13eda721

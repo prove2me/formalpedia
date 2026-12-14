@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4f.Thm_GongMSD_example_5_9
 -- name    : GongMSD.example_5_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:25:58.942472+00:00
 -- url     : https://prove2.me/theorems/304fd718-df62-5928-880d-779cf2b7f014

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ff.Thm_OpenPitMIP_Vrhs_eq_29_30
 -- name    : OpenPitMIP.Vrhs.eq_29_30
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T13:43:25.649446+00:00
 -- url     : https://prove2.me/theorems/ddffd60d-5562-4e74-9985-808c291f04d1

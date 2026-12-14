@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a8.Thm_SuspensionContract_ControlBand_lemma_EC_13
 -- name    : SuspensionContract.ControlBand.lemma_EC_13
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T04:33:24.575385+00:00
 -- url     : https://prove2.me/theorems/24a8753e-5e60-49d9-9c7d-78beda168015

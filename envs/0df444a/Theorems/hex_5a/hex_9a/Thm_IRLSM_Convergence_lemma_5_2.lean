@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9a.Thm_IRLSM_Convergence_lemma_5_2
 -- name    : IRLSM.Convergence.lemma_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T04:52:41.742123+00:00
 -- url     : https://prove2.me/theorems/5a9a5c09-5b33-4c95-a136-d7caa16b5056

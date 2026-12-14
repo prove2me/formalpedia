@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_43.Thm_NestedCollisionTS_claim_8_12
 -- name    : NestedCollisionTS.claim_8_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:10:51.960361+00:00
 -- url     : https://prove2.me/theorems/2a430c6f-a8d2-51d3-b276-24603765e163

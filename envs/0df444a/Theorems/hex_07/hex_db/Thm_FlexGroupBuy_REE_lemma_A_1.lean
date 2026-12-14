@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_db.Thm_FlexGroupBuy_REE_lemma_A_1
 -- name    : FlexGroupBuy.REE.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-19T01:21:39.537351+00:00
 -- url     : https://prove2.me/theorems/07db5b5f-12ae-4bbe-a73e-444d683c0ffe

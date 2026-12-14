@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_6b.Thm_DirectedTreeCovers_Strong_claim_4_1_1
 -- name    : DirectedTreeCovers.Strong.claim_4_1_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:27:46.086629+00:00
 -- url     : https://prove2.me/theorems/a26b9851-1c40-4c73-b1fb-15479284ed10

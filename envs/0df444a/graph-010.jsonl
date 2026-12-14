@@ -83191,8 +83191,8 @@
 {"parent": "FourWayStream.ARHM.Supplement.forest_information_bound", "child": "FourWayStream_ARHM_Protocols", "via": ["statement"]}
 {"parent": "FourWayStream.ARHM.Supplement.forest_information_bound", "child": "FourWayStream_ARHM_Stream", "via": ["statement"]}
 {"parent": "FourWayStream.ARHM.Supplement.forest_information_bound", "child": "FourWayStream_ARHM_Supplement_Simultaneous", "via": ["statement"]}
-{"parent": "FourWayStream.ARHM.Supplement.hidden_matching_as_regression", "child": "FourWayStream_ARHM_Stream", "via": ["statement"]}
-{"parent": "FourWayStream.ARHM.Supplement.hidden_matching_as_regression", "child": "FourWayStream_ARHM_Supplement_Regression", "via": ["statement"]}
+{"parent": "FourWayStream.ARHM.Supplement.hidden_matching_as_regression", "child": "FourWayStream_ARHM_Stream", "via": ["solution", "statement"]}
+{"parent": "FourWayStream.ARHM.Supplement.hidden_matching_as_regression", "child": "FourWayStream_ARHM_Supplement_Regression", "via": ["solution", "statement"]}
 {"parent": "FourWayStream.ARHM.Supplement.linear_mhm_lower_bound", "child": "FourWayStream_ARHM_Information", "via": ["statement"]}
 {"parent": "FourWayStream.ARHM.Supplement.linear_mhm_lower_bound", "child": "FourWayStream_ARHM_Protocols", "via": ["statement"]}
 {"parent": "FourWayStream.ARHM.Supplement.linear_mhm_lower_bound", "child": "FourWayStream_ARHM_Stream", "via": ["statement"]}
@@ -96333,7 +96333,7 @@
 {"parent": "FourierRankQLB.eq_52", "child": "FourierRankQLB_hardBody", "via": ["statement"]}
 {"parent": "FourierRankQLB.eq_52", "child": "FourierRankQLB_padObj", "via": ["statement"]}
 {"parent": "FourierRankQLB.eq_52", "child": "FourierRankQLB_supportFn", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_2_7", "child": "FourierRankQLB_approxSuccess", "via": ["statement"]}
+{"parent": "FourierRankQLB.lemma_2_7", "child": "FourierRankQLB_approxSuccess", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.lemma_3_2", "child": "FourierRankQLB_Wr", "via": ["statement"]}
 {"parent": "FourierRankQLB.lemma_3_4", "child": "FourierRankQLB_Ar", "via": ["statement"]}
 {"parent": "FourierRankQLB.lemma_3_4", "child": "FourierRankQLB_Vr", "via": ["statement"]}

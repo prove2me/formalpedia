@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_99.Thm_ExpConeIPM_Secant_psi_posDef
 -- name    : ExpConeIPM.Secant.psi_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T17:06:09.119867+00:00
 -- url     : https://prove2.me/theorems/a4992982-35cf-456e-8557-7774adbc3b45

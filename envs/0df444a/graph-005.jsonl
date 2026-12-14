@@ -30626,8 +30626,8 @@
 {"parent": "DDMomentDRO.Type2.theorem_2", "child": "MinMax.isLeast_add_isGreatest_iff", "via": ["solution"]}
 {"parent": "DDMomentDRO.Type2.weak_duality_C18", "child": "DDMomentDRO_Type2_Setting", "via": ["solution", "statement"]}
 {"parent": "DDMomentDRO.Type3.dual_function_C22", "child": "DDMomentDRO_Type3_Setting", "via": ["statement"]}
-{"parent": "DDMomentDRO.Type3.lagrangian_C21", "child": "DDMomentDRO_Type3_Setting", "via": ["statement"]}
-{"parent": "DDMomentDRO.Type3.lmi_rewrite_C20d", "child": "DDMomentDRO_Type3_Setting", "via": ["statement"]}
+{"parent": "DDMomentDRO.Type3.lagrangian_C21", "child": "DDMomentDRO_Type3_Setting", "via": ["solution", "statement"]}
+{"parent": "DDMomentDRO.Type3.lmi_rewrite_C20d", "child": "DDMomentDRO_Type3_Setting", "via": ["solution", "statement"]}
 {"parent": "DDMomentDRO.Type3.strong_duality_C22", "child": "DDMomentDRO_Type3_Setting", "via": ["statement"]}
 {"parent": "DDMomentDRO.Type3.theorem_3", "child": "DDMomentDRO_Type3_Setting", "via": ["solution", "statement"]}
 {"parent": "DDMomentDRO.Type3.theorem_3", "child": "Lagrange.exists_multiplier", "via": ["solution"]}
@@ -30792,7 +30792,7 @@
 {"parent": "DDROFB_chenBound", "child": "DDROFB_bwdDev", "via": ["statement"]}
 {"parent": "DDROFB_chenBound", "child": "DDROFB_fwdDev", "via": ["statement"]}
 {"parent": "DDROFB_chenBound", "child": "DDROFB_marginal", "via": ["statement"]}
-{"parent": "DERAggregation.MarketPower.eq_58", "child": "DERAggregation_MarketPower_Setting", "via": ["statement"]}
+{"parent": "DERAggregation.MarketPower.eq_58", "child": "DERAggregation_MarketPower_Setting", "via": ["solution", "statement"]}
 {"parent": "DERAggregation.MarketPower.eq_60_64", "child": "DERAggregation_MarketPower_Setting", "via": ["statement"]}
 {"parent": "DERAggregation.MarketPower.eq_81", "child": "DERAggregation_MarketPower_Setting", "via": ["statement"]}
 {"parent": "DERAggregation.MarketPower.eq_93_95", "child": "DERAggregation_MarketPower_Setting", "via": ["statement"]}
@@ -31134,7 +31134,7 @@
 {"parent": "DLevelNestedLogit.Assortment.root_local_iff_optimal", "child": "DLevelNestedLogit_Assortment_Tree", "via": ["solution", "statement"]}
 {"parent": "DLevelNestedLogit.Assortment.synthesis_child_nodes", "child": "DLevelNestedLogit_Assortment_Choice", "via": ["solution", "statement"]}
 {"parent": "DLevelNestedLogit.Assortment.synthesis_child_nodes", "child": "DLevelNestedLogit_Assortment_Tree", "via": ["solution", "statement"]}
-{"parent": "DLevelNestedLogit.Pricing.gradient_expected_revenue", "child": "DLevelNestedLogit_Pricing_Revenue", "via": ["statement"]}
+{"parent": "DLevelNestedLogit.Pricing.gradient_expected_revenue", "child": "DLevelNestedLogit_Pricing_Revenue", "via": ["solution", "statement"]}
 {"parent": "DLevelNestedLogit.Pricing.pupd_converges_stationary", "child": "DLevelNestedLogit_Pricing_PUPD", "via": ["statement"]}
 {"parent": "DLevelNestedLogit.Pricing.stationary_point_iff", "child": "DLevelNestedLogit_Pricing_Revenue", "via": ["statement"]}
 {"parent": "DLevelNestedLogit_Assortment_Choice", "child": "DLevelNestedLogit_Assortment_Tree", "via": ["statement"]}
@@ -31169,8 +31169,8 @@
 {"parent": "DNNProj.corollary_1_dual_quadratic_growth", "child": "DNNProj_DNN", "via": ["statement"]}
 {"parent": "DNNProj.kkt_iff_optimal", "child": "DNNProj_Basics", "via": ["statement"]}
 {"parent": "DNNProj.kkt_iff_optimal", "child": "DNNProj_Problem9", "via": ["statement"]}
-{"parent": "DNNProj.lemma_1", "child": "DNNProj_Basics", "via": ["statement"]}
-{"parent": "DNNProj.lemma_1", "child": "DNNProj_Problem9", "via": ["statement"]}
+{"parent": "DNNProj.lemma_1", "child": "DNNProj_Basics", "via": ["solution", "statement"]}
+{"parent": "DNNProj.lemma_1", "child": "DNNProj_Problem9", "via": ["solution", "statement"]}
 {"parent": "DNNProj.lemma_2", "child": "DNNProj_Basics", "via": ["statement"]}
 {"parent": "DNNProj.lemma_2", "child": "DNNProj_Problem9", "via": ["statement"]}
 {"parent": "DNNProj.proposition_3", "child": "DNNProj_Basics", "via": ["statement"]}
@@ -31447,7 +31447,7 @@
 {"parent": "DQIShattered.coupling_markov", "child": "DQIShattered_Thresholds", "via": ["statement"]}
 {"parent": "DQIShattered.eq_3_20_3_21", "child": "DQIShattered_Decoding", "via": ["statement"]}
 {"parent": "DQIShattered.eq_3_20_3_21", "child": "DQIShattered_Thresholds", "via": ["statement"]}
-{"parent": "DQIShattered.eq_3_29_3_31", "child": "DQIShattered_Thresholds", "via": ["statement"]}
+{"parent": "DQIShattered.eq_3_29_3_31", "child": "DQIShattered_Thresholds", "via": ["solution", "statement"]}
 {"parent": "DQIShattered.eq_3_7_3_10", "child": "DQIShattered_DQI", "via": ["statement"]}
 {"parent": "DQIShattered.erasure_recovery_iff", "child": "DQIShattered_Decoding", "via": ["solution", "statement"]}
 {"parent": "DQIShattered.post_processing", "child": "DQIShattered_DQI", "via": ["statement"]}
@@ -31822,8 +31822,8 @@
 {"parent": "DROOptimal.Continuous.lemma_3", "child": "DROOptimal_Continuous_Setting", "via": ["statement"]}
 {"parent": "DROOptimal.Continuous.lemma_4", "child": "DROOptimal_Continuous_Appendix", "via": ["statement"]}
 {"parent": "DROOptimal.Continuous.lemma_4", "child": "DROOptimal_Continuous_Setting", "via": ["statement"]}
-{"parent": "DROOptimal.Continuous.proposition_1_ii_general", "child": "DROOptimal_Continuous_Setting", "via": ["statement"]}
-{"parent": "DROOptimal.Continuous.proposition_1_iii_general", "child": "DROOptimal_Continuous_Setting", "via": ["statement"]}
+{"parent": "DROOptimal.Continuous.proposition_1_ii_general", "child": "DROOptimal_Continuous_Setting", "via": ["solution", "statement"]}
+{"parent": "DROOptimal.Continuous.proposition_1_iii_general", "child": "DROOptimal_Continuous_Setting", "via": ["solution", "statement"]}
 {"parent": "DROOptimal.Continuous.proposition_6", "child": "DROOptimal_Continuous_Setting", "via": ["statement"]}
 {"parent": "DROOptimal.Continuous.theorem_10", "child": "DROOptimal.Continuous.eq_41", "via": ["solution"]}
 {"parent": "DROOptimal.Continuous.theorem_10", "child": "DROOptimal.Continuous.proposition_1_ii_general", "via": ["solution"]}
@@ -31860,8 +31860,8 @@
 {"parent": "DROOptimal.Predictor.theorem_4", "child": "DROOptimal_Predictor_Setting", "via": ["solution", "statement"]}
 {"parent": "DROOptimal.Prescriptor.berge_claim", "child": "DROOptimal_Predictor_Setting", "via": ["solution", "statement"]}
 {"parent": "DROOptimal.Prescriptor.berge_claim", "child": "DROOptimal_Prescriptor_Pairs", "via": ["solution", "statement"]}
-{"parent": "DROOptimal.Prescriptor.bledsoe_claim", "child": "DROOptimal_Predictor_Setting", "via": ["statement"]}
-{"parent": "DROOptimal.Prescriptor.bledsoe_claim", "child": "DROOptimal_Prescriptor_Pairs", "via": ["statement"]}
+{"parent": "DROOptimal.Prescriptor.bledsoe_claim", "child": "DROOptimal_Predictor_Setting", "via": ["solution", "statement"]}
+{"parent": "DROOptimal.Prescriptor.bledsoe_claim", "child": "DROOptimal_Prescriptor_Pairs", "via": ["solution", "statement"]}
 {"parent": "DROOptimal.Prescriptor.proposition_4", "child": "DROOptimal_Predictor_Setting", "via": ["statement"]}
 {"parent": "DROOptimal.Prescriptor.proposition_4", "child": "DROOptimal_Prescriptor_Pairs", "via": ["statement"]}
 {"parent": "DROOptimal.Prescriptor.theorem_6", "child": "DROOptimal_Predictor_Setting", "via": ["solution", "statement"]}
@@ -31892,8 +31892,8 @@
 {"parent": "DRORSEquiv.rsValue_antitone", "child": "DRORSEquiv_rsValue", "via": ["solution", "statement"]}
 {"parent": "DRORSEquiv.subdiff_nonempty_bounded", "child": "DRORSEquiv_rsValue", "via": ["statement"]}
 {"parent": "DRORSEquiv.subdiff_nonempty_bounded", "child": "DRORSEquiv_subdiff", "via": ["statement"]}
-{"parent": "DRORSEquiv.subgradient_minimizes_g", "child": "DRORSEquiv_rsValue", "via": ["statement"]}
-{"parent": "DRORSEquiv.subgradient_minimizes_g", "child": "DRORSEquiv_subdiff", "via": ["statement"]}
+{"parent": "DRORSEquiv.subgradient_minimizes_g", "child": "DRORSEquiv_rsValue", "via": ["solution", "statement"]}
+{"parent": "DRORSEquiv.subgradient_minimizes_g", "child": "DRORSEquiv_subdiff", "via": ["solution", "statement"]}
 {"parent": "DRORSEquiv.subgradient_neg", "child": "DRORSEquiv_IsRSOptimal", "via": ["statement"]}
 {"parent": "DRORSEquiv.subgradient_neg", "child": "DRORSEquiv_empiricalOptimum", "via": ["statement"]}
 {"parent": "DRORSEquiv.subgradient_neg", "child": "DRORSEquiv_rsValue", "via": ["statement"]}
@@ -32832,8 +32832,8 @@
 {"parent": "DataMerger.Quality.proposition_2", "child": "DataMerger.Quality.data_comparison", "via": ["solution"]}
 {"parent": "DataMerger.Quality.proposition_2", "child": "DataMerger.Quality.exclusivity", "via": ["solution"]}
 {"parent": "DataMerger.Quality.proposition_2", "child": "DataMerger_Quality_Model", "via": ["solution", "statement"]}
-{"parent": "DataTrackComp.Surplus.F_two_pos", "child": "DataTrackComp_Surplus_AppendixC", "via": ["statement"]}
-{"parent": "DataTrackComp.Surplus.F_two_pos", "child": "DataTrackComp_Surplus_ReducedGame", "via": ["statement"]}
+{"parent": "DataTrackComp.Surplus.F_two_pos", "child": "DataTrackComp_Surplus_AppendixC", "via": ["solution", "statement"]}
+{"parent": "DataTrackComp.Surplus.F_two_pos", "child": "DataTrackComp_Surplus_ReducedGame", "via": ["solution", "statement"]}
 {"parent": "DataTrackComp.Surplus.claim_12", "child": "DataTrackComp_Surplus_Game", "via": ["statement"]}
 {"parent": "DataTrackComp.Surplus.claim_12", "child": "DataTrackComp_Surplus_ReducedGame", "via": ["statement"]}
 {"parent": "DataTrackComp.Surplus.claim_20", "child": "DataTrackComp.Surplus.remark_1", "via": ["solution"]}
@@ -32887,7 +32887,7 @@
 {"parent": "DatkoDelayWave.BoundaryDelay.eq12_15_root_above_threshold", "child": "DatkoDelayWave_BoundaryDelay_DelayedWave", "via": ["solution", "statement"]}
 {"parent": "DatkoDelayWave.BoundaryDelay.eq15_delays_dense", "child": "DatkoDelayWave_BoundaryDelay_DelayedWave", "via": ["solution", "statement"]}
 {"parent": "DatkoDelayWave.BoundaryDelay.eq16_characteristic_equation", "child": "DatkoDelayWave_BoundaryDelay_DelayedWave", "via": ["solution", "statement"]}
-{"parent": "DatkoDelayWave.BoundaryDelay.eq17_18_no_right_half_plane_zeros", "child": "DatkoDelayWave_BoundaryDelay_DelayedWave", "via": ["statement"]}
+{"parent": "DatkoDelayWave.BoundaryDelay.eq17_18_no_right_half_plane_zeros", "child": "DatkoDelayWave_BoundaryDelay_DelayedWave", "via": ["solution", "statement"]}
 {"parent": "DatkoDelayWave.BoundaryDelay.eq19_no_imaginary_zeros_at_threshold", "child": "DatkoDelayWave_BoundaryDelay_DelayedWave", "via": ["solution", "statement"]}
 {"parent": "DatkoDelayWave.BoundaryDelay.lemma1_strip_zeros", "child": "DatkoDelayWave_BoundaryDelay_DelayedWave", "via": ["statement"]}
 {"parent": "DatkoDelayWave.BoundaryDelay.lemma2_destabilizing_delays", "child": "DatkoDelayWave_BoundaryDelay_DelayedWave", "via": ["statement"]}
@@ -32897,7 +32897,7 @@
 {"parent": "DatkoDelayWave.BoundaryDelay.theorem_ii_threshold", "child": "DatkoDelayWave_BoundaryDelay_DelayedWave", "via": ["solution", "statement"]}
 {"parent": "DatkoDelayWave.BoundaryDelay.theorem_iii_destabilization", "child": "DatkoDelayWave_BoundaryDelay_DelayedWave", "via": ["solution", "statement"]}
 {"parent": "DatkoDelayWave.BoundaryDelay.threshold_explicit_zero", "child": "DatkoDelayWave_BoundaryDelay_DelayedWave", "via": ["solution", "statement"]}
-{"parent": "DatkoDelayWave.BoundaryDelay.undelayed_real_part", "child": "DatkoDelayWave_BoundaryDelay_DelayedWave", "via": ["statement"]}
+{"parent": "DatkoDelayWave.BoundaryDelay.undelayed_real_part", "child": "DatkoDelayWave_BoundaryDelay_DelayedWave", "via": ["solution", "statement"]}
 {"parent": "DattaDiscord.eq_4", "child": "DattaDiscord_condState", "via": ["statement"]}
 {"parent": "DattaDiscord.eq_4", "child": "DattaDiscord_dilated", "via": ["statement"]}
 {"parent": "DattaDiscord.eq_4_entropies", "child": "DattaDiscord_condState", "via": ["statement"]}
@@ -57949,7 +57949,7 @@
 {"parent": "DecodablePOMDP.lemma_5", "child": "DecodablePOMDP_Update", "via": ["statement"]}
 {"parent": "DecodablePOMDP.lemma_6", "child": "CalibratedCE_Forecast_IsDist", "via": ["statement"]}
 {"parent": "DecodablePOMDP.lemma_6", "child": "DecodablePOMDP_Grid", "via": ["statement"]}
-{"parent": "DecodablePOMDP.lemma_7", "child": "DecodablePOMDP_Admissible", "via": ["statement"]}
+{"parent": "DecodablePOMDP.lemma_7", "child": "DecodablePOMDP_Admissible", "via": ["solution", "statement"]}
 {"parent": "DecodablePOMDP.lemma_8", "child": "DecodablePOMDP_Killed", "via": ["statement"]}
 {"parent": "DecodablePOMDP.section_2_deterministic_suffices", "child": "DecodablePOMDP_Value", "via": ["statement"]}
 {"parent": "DecodablePOMDP.section_4_2_planner_error", "child": "DecodablePOMDP_Planner", "via": ["statement"]}
@@ -72857,7 +72857,7 @@
 {"parent": "DetComplexityPowerSum.Quadratic.claim_3_1", "child": "DetComplexityPowerSum_Quadratic_PolarSlice", "via": ["solution", "statement"]}
 {"parent": "DetComplexityPowerSum.Quadratic.claim_3_13", "child": "DetComplexityPowerSum_Quadratic_AmendedProxySystem", "via": ["statement"]}
 {"parent": "DetComplexityPowerSum.Quadratic.claim_3_13", "child": "PermanentCubic", "via": ["statement"]}
-{"parent": "DetComplexityPowerSum.Quadratic.claim_3_2", "child": "DetComplexityPowerSum_Quadratic_KernelNormalizers", "via": ["statement"]}
+{"parent": "DetComplexityPowerSum.Quadratic.claim_3_2", "child": "DetComplexityPowerSum_Quadratic_KernelNormalizers", "via": ["solution", "statement"]}
 {"parent": "DetComplexityPowerSum.Quadratic.claim_3_5", "child": "DetComplexityPowerSum_Quadratic_KernelNormalizers", "via": ["statement"]}
 {"parent": "DetComplexityPowerSum.Quadratic.claim_3_5", "child": "PermanentCubic", "via": ["statement"]}
 {"parent": "DetComplexityPowerSum.Quadratic.claim_3_6", "child": "DetComplexityPowerSum_Quadratic_KernelNormalizers", "via": ["solution", "statement"]}

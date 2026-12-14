@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_07.Thm_QAlgorithms_Papers_Independent_Intake100_P91_pattern_completeness
 -- name    : QAlgorithms.Papers.Independent.Intake100.P91.pattern_completeness
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T11:12:55.882579+00:00
 -- url     : https://prove2.me/theorems/f2077c88-514e-45cf-8a02-e5bfb79fd46f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_31.Thm_NAGFlow_AFB_diff_identity
 -- name    : NAGFlow.AFB.diff_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T14:44:21.957063+00:00
 -- url     : https://prove2.me/theorems/8b312d50-9872-4489-8469-8b5a6978483a

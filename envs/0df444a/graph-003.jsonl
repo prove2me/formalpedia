@@ -21482,8 +21482,8 @@
 {"parent": "CSPIdealMem.claim_4_2", "child": "CSPIdealMem_RowsAP", "via": ["statement"]}
 {"parent": "CSPIdealMem.lemma_2_1", "child": "CSPIdealMem_GenIdeal", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.lemma_3_1", "child": "CSPIdealMem_Indicator", "via": ["solution", "statement"]}
-{"parent": "CSPIdealMem.lemma_3_2", "child": "CSPIdealMem_Indicator", "via": ["statement"]}
-{"parent": "CSPIdealMem.lemma_3_3", "child": "CSPIdealMem_Indicator", "via": ["statement"]}
+{"parent": "CSPIdealMem.lemma_3_2", "child": "CSPIdealMem_Indicator", "via": ["solution", "statement"]}
+{"parent": "CSPIdealMem.lemma_3_3", "child": "CSPIdealMem_Indicator", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.lemma_3_4", "child": "CSPIdealMem_Indicator", "via": ["statement"]}
 {"parent": "CSPIdealMem.lemma_4_1", "child": "CSPIdealMem_RowsAP", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.lemma_5_1", "child": "CSPIdealMem_EvalSpace", "via": ["solution", "statement"]}
@@ -24172,7 +24172,7 @@
 {"parent": "CascadeCC.observation_6", "child": "CascadeCC_Analysis", "via": ["statement"]}
 {"parent": "CascadeCC.phi2_bound", "child": "CascadeCC_Analysis", "via": ["statement"]}
 {"parent": "CascadeCC.phi_decomposition", "child": "CascadeCC_Analysis", "via": ["statement"]}
-{"parent": "CascadeCC.scaled_value", "child": "CascadeCC_Analysis", "via": ["statement"]}
+{"parent": "CascadeCC.scaled_value", "child": "CascadeCC_Analysis", "via": ["solution", "statement"]}
 {"parent": "CascadeCC.second_moment_sum", "child": "CascadeCC_Analysis", "via": ["statement"]}
 {"parent": "CascadeCC.theorem_3_cc_log_loss", "child": "CascadeCC_Analysis", "via": ["statement"]}
 {"parent": "CascadeCC_Analysis", "child": "CascadeCC_CCPolicy", "via": ["statement"]}
@@ -24332,10 +24332,10 @@
 {"parent": "CatalyticMatching.General.Supplement.few_generators_exact_in_clp", "child": "CatalyticMatching_General_Supplement_Relations", "via": ["statement"]}
 {"parent": "CatalyticMatching.General.Supplement.mixed_rank_completion_in_clp", "child": "CatalyticMatching_General_Supplement_Relations", "via": ["statement"]}
 {"parent": "CatalyticMatching.General.Supplement.mixed_rank_deficiency_test_in_cl", "child": "CatalyticMatching_General_Supplement_Relations", "via": ["statement"]}
-{"parent": "CatalyticMatching.General.Supplement.persistent_deficiency", "child": "CatalyticMatching_General_Supplement_MixedMatrix", "via": ["statement"]}
-{"parent": "CatalyticMatching.General.Supplement.rank_preserving_tuples_card", "child": "CatalyticMatching_General_Supplement_MatrixSpace", "via": ["statement"]}
+{"parent": "CatalyticMatching.General.Supplement.persistent_deficiency", "child": "CatalyticMatching_General_Supplement_MixedMatrix", "via": ["solution", "statement"]}
+{"parent": "CatalyticMatching.General.Supplement.rank_preserving_tuples_card", "child": "CatalyticMatching_General_Supplement_MatrixSpace", "via": ["solution", "statement"]}
 {"parent": "CatalyticMatching.General.Supplement.replacement_rank_bound", "child": "CatalyticMatching_General_Supplement_MixedMatrix", "via": ["solution", "statement"]}
-{"parent": "CatalyticMatching.General.Supplement.unique_rank_increase", "child": "CatalyticMatching_General_Supplement_MixedMatrix", "via": ["statement"]}
+{"parent": "CatalyticMatching.General.Supplement.unique_rank_increase", "child": "CatalyticMatching_General_Supplement_MixedMatrix", "via": ["solution", "statement"]}
 {"parent": "CatalyticMatching.General.deficiency_case_rank_bound", "child": "CatalyticMatching_General_Tutte", "via": ["solution", "statement"]}
 {"parent": "CatalyticMatching.General.matching_size_in_clp", "child": "CatalyticMatching_General_SearchRelations", "via": ["statement"]}
 {"parent": "CatalyticMatching.General.maximum_matching_in_clp", "child": "CatalyticMatching_General_SearchRelations", "via": ["statement"]}
@@ -53698,11 +53698,11 @@
 {"parent": "CharPSComp.crt_components", "child": "CharPSComp_crtIdem", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.eq_1", "child": "CharPSComp_J", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.eq_10", "child": "CharPSComp_schonhageSum", "via": ["solution", "statement"]}
-{"parent": "CharPSComp.eq_2", "child": "CharPSComp_J", "via": ["statement"]}
+{"parent": "CharPSComp.eq_2", "child": "CharPSComp_J", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.eq_5", "child": "CharPSComp_rep", "via": ["statement"]}
 {"parent": "CharPSComp.eq_9", "child": "CharPSComp_J", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.leaf_values_prime", "child": "CharPSComp_J", "via": ["solution", "statement"]}
-{"parent": "CharPSComp.leaf_values_prime_power", "child": "CharPSComp_J", "via": ["statement"]}
+{"parent": "CharPSComp.leaf_values_prime_power", "child": "CharPSComp_J", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.lemma_1", "child": "CharPSComp_J", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.lemma_2", "child": "CharPSComp_Admissible", "via": ["statement"]}
 {"parent": "CharPSComp.lemma_2", "child": "CharPSComp_J", "via": ["statement"]}
@@ -71999,7 +71999,7 @@
 {"parent": "ClassifAgg.Aggregation.lemma_10", "child": "ClassifAgg_Aggregation_Suprema", "via": ["statement"]}
 {"parent": "ClassifAgg.Aggregation.lemma_11", "child": "ClassifAgg_Aggregation_Classes", "via": ["statement"]}
 {"parent": "ClassifAgg.Aggregation.lemma_11", "child": "ClassifAgg_Aggregation_Suprema", "via": ["statement"]}
-{"parent": "ClassifAgg.Aggregation.lemma_2", "child": "ClassifAgg_Aggregation_Setup", "via": ["statement"]}
+{"parent": "ClassifAgg.Aggregation.lemma_2", "child": "ClassifAgg_Aggregation_Setup", "via": ["solution", "statement"]}
 {"parent": "ClassifAgg.Aggregation.lemma_3", "child": "ClassifAgg_Aggregation_Setup", "via": ["statement"]}
 {"parent": "ClassifAgg.Aggregation.lemma_4", "child": "ClassifAgg_Aggregation_Setup", "via": ["statement"]}
 {"parent": "ClassifAgg.Aggregation.lemma_5", "child": "ClassifAgg_Aggregation_Setup", "via": ["statement"]}

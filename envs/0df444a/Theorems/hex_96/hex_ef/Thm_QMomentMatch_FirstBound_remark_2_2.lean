@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ef.Thm_QMomentMatch_FirstBound_remark_2_2
 -- name    : QMomentMatch.FirstBound.remark_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T19:00:54.540411+00:00
 -- url     : https://prove2.me/theorems/96ef9440-7c23-490d-a9be-a095a4b48651

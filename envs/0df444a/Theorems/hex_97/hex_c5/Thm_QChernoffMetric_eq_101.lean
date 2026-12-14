@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c5.Thm_QChernoffMetric_eq_101
 -- name    : QChernoffMetric.eq_101
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:00:00.604582+00:00
 -- url     : https://prove2.me/theorems/97c5b2bd-d606-5132-b97b-1842da3280cf

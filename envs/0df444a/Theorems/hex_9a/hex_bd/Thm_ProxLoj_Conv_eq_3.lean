@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_bd.Thm_ProxLoj_Conv_eq_3
 -- name    : ProxLoj.Conv.eq_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T09:37:19.148983+00:00
 -- url     : https://prove2.me/theorems/9abdf308-5a3b-4490-8725-810ccb6e0318

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_3d.Thm_ProductStateApprox_lemma_18_1
 -- name    : ProductStateApprox.lemma_18_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:52:12.708854+00:00
 -- url     : https://prove2.me/theorems/083d11b8-0d1e-5f85-8726-4a39455c35dc

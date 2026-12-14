@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c1.Thm_DLevelNestedLogit_Pricing_gradient_expected_revenue
 -- name    : DLevelNestedLogit.Pricing.gradient_expected_revenue
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T05:47:29.927644+00:00
 -- url     : https://prove2.me/theorems/88c10c4c-6833-42f8-b191-8ad1ea3c5f1f

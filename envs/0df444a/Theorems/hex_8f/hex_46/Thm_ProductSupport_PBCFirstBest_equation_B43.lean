@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_46.Thm_ProductSupport_PBCFirstBest_equation_B43
 -- name    : ProductSupport.PBCFirstBest.equation_B43
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:46:38.723128+00:00
 -- url     : https://prove2.me/theorems/8f46f908-caef-4a5b-b41b-1afdb0460c04

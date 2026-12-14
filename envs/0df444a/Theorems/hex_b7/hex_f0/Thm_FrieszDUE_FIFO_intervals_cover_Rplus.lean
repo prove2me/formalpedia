@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f0.Thm_FrieszDUE_FIFO_intervals_cover_Rplus
 -- name    : FrieszDUE.FIFO.intervals_cover_Rplus
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T07:21:03.226992+00:00
 -- url     : https://prove2.me/theorems/b7f043bf-0056-41a9-a8a8-319ed11979f5

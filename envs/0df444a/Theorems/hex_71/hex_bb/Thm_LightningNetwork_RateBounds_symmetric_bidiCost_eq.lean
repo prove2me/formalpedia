@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_bb.Thm_LightningNetwork_RateBounds_symmetric_bidiCost_eq
 -- name    : LightningNetwork.RateBounds.symmetric_bidiCost_eq
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:52:15.195878+00:00
 -- url     : https://prove2.me/theorems/71bb6632-20ea-4f16-bb70-b83abd8733aa

@@ -5911,7 +5911,7 @@
 {"parent": "RISRO.lemma_2_spectrum_bounds", "child": "RISRO_normalOp", "via": ["statement"]}
 {"parent": "RISRO.lemma_2_spectrum_bounds", "child": "RISRO_tripleNorm", "via": ["statement"]}
 {"parent": "RISRO.lemma_7_schur_perturbation", "child": "IRLSM_Convergence_Basic", "via": ["solution", "statement"]}
-{"parent": "RISRO.lemma_8_restricted_orthogonality", "child": "IRLSM_Convergence_Basic", "via": ["statement"]}
+{"parent": "RISRO.lemma_8_restricted_orthogonality", "child": "IRLSM_Convergence_Basic", "via": ["solution", "statement"]}
 {"parent": "RISRO.lemma_9_subspace_perturbation", "child": "IRLSM_Convergence_Basic", "via": ["statement"]}
 {"parent": "RISRO.lemma_9_subspace_perturbation", "child": "RISRO_sinTheta", "via": ["statement"]}
 {"parent": "RISRO.proposition_1_iteration_error", "child": "IRLSM_Convergence_Basic", "via": ["statement"]}
@@ -20336,7 +20336,7 @@
 {"parent": "RandLatEnum_rGH", "child": "RandLatEnum_unitBallVol", "via": ["statement"]}
 {"parent": "RandLatEnum_subDet", "child": "KannanLattice_Core_Lattice", "via": ["statement"]}
 {"parent": "RandLatEnum_treeSize", "child": "RandLatEnum_levelCount", "via": ["statement"]}
-{"parent": "RandMatDisc.lemma_3_3", "child": "RandMatDisc_capCount", "via": ["statement"]}
+{"parent": "RandMatDisc.lemma_3_3", "child": "RandMatDisc_capCount", "via": ["solution", "statement"]}
 {"parent": "RandMatDisc.lemma_3_4", "child": "RandMatDisc_capCount", "via": ["solution", "statement"]}
 {"parent": "RandMatDisc.lemma_4_6", "child": "RandMatDisc_unifSphere", "via": ["statement"]}
 {"parent": "RandModSubsetSum.eq_41", "child": "RandModSubsetSum_Kernels", "via": ["statement"]}
@@ -22176,7 +22176,7 @@
 {"parent": "RankCutFacility.Shifted.expected_anchor_base", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
 {"parent": "RankCutFacility.Shifted.expected_high_excess", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
 {"parent": "RankCutFacility.Shifted.increasing_envelope", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
-{"parent": "RankCutFacility.Shifted.later_rank_grid", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
+{"parent": "RankCutFacility.Shifted.later_rank_grid", "child": "RankCutFacility_Shifted_Analysis", "via": ["solution", "statement"]}
 {"parent": "RankCutFacility.Shifted.opening_premium", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
 {"parent": "RankCutFacility.Shifted.permutation_ranks", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
 {"parent": "RankCutFacility.Shifted.rankcut_competitive", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
@@ -22606,7 +22606,7 @@
 {"parent": "RareDisease_ExogOutcome_Setting", "child": "RareDisease_Endogenous_Setting", "via": ["statement"]}
 {"parent": "RaritaSchwinger.massive_constraints", "child": "RaritaSchwinger_core", "via": ["solution", "statement"]}
 {"parent": "RaritaSchwinger.massive_equation_implies_constraints_and_dirac", "child": "RaritaSchwinger_core", "via": ["solution", "statement"]}
-{"parent": "RaritaSchwinger.massive_polarization_count", "child": "RaritaSchwinger_core", "via": ["statement"]}
+{"parent": "RaritaSchwinger.massive_polarization_count", "child": "RaritaSchwinger_core", "via": ["solution", "statement"]}
 {"parent": "RaritaSchwinger.massless_gamma_traceless_gauge", "child": "RaritaSchwinger_core", "via": ["solution", "statement"]}
 {"parent": "RaritaSchwinger.massless_gauge_invariance", "child": "RaritaSchwinger_core", "via": ["solution", "statement"]}
 {"parent": "RaritaSchwinger_core", "child": "DiracEquation_fields", "via": ["statement"]}
@@ -22884,18 +22884,18 @@
 {"parent": "ReadOnceParityBP_LowerBound_IntervalCounts", "child": "ReadOnceParityBP_LowerBound_CanonicalMatching", "via": ["statement"]}
 {"parent": "ReadOnceParityBP_LowerBound_LabelledDAG", "child": "CombOpt_ShortestPath_Digraph", "via": ["statement"]}
 {"parent": "ReadOnceParityBP_LowerBound_ParityProgram", "child": "ReadOnceParityBP_LowerBound_LabelledDAG", "via": ["statement"]}
-{"parent": "ReadTwiceCount.corollary_4_2", "child": "ReadTwiceCount_DTree", "via": ["statement"]}
-{"parent": "ReadTwiceCount.descriptor_deriv", "child": "ReadTwiceCount_Descriptor", "via": ["statement"]}
+{"parent": "ReadTwiceCount.corollary_4_2", "child": "ReadTwiceCount_DTree", "via": ["solution", "statement"]}
+{"parent": "ReadTwiceCount.descriptor_deriv", "child": "ReadTwiceCount_Descriptor", "via": ["solution", "statement"]}
 {"parent": "ReadTwiceCount.lemma_2_1", "child": "HMBinPacking_OutputsWithin", "via": ["statement"]}
 {"parent": "ReadTwiceCount.lemma_2_1", "child": "ReadTwiceCount_UPStep", "via": ["statement"]}
 {"parent": "ReadTwiceCount.lemma_2_1", "child": "ReadTwiceCount_encodeFormula", "via": ["statement"]}
-{"parent": "ReadTwiceCount.lemma_3_1", "child": "ReadTwiceCount_pFalse", "via": ["statement"]}
-{"parent": "ReadTwiceCount.lemma_4_1", "child": "ReadTwiceCount_Descriptor", "via": ["statement"]}
+{"parent": "ReadTwiceCount.lemma_3_1", "child": "ReadTwiceCount_pFalse", "via": ["solution", "statement"]}
+{"parent": "ReadTwiceCount.lemma_4_1", "child": "ReadTwiceCount_Descriptor", "via": ["solution", "statement"]}
 {"parent": "ReadTwiceCount.lemma_6_1", "child": "ReadTwiceCount_IsPositiveBlock", "via": ["statement"]}
 {"parent": "ReadTwiceCount.lemma_7_1", "child": "ReadTwiceCount_SolveRun", "via": ["statement"]}
-{"parent": "ReadTwiceCount.marginal_le_half", "child": "ReadTwiceCount_pFalse", "via": ["statement"]}
-{"parent": "ReadTwiceCount.parent_marginal", "child": "ReadTwiceCount_stateDesc", "via": ["statement"]}
-{"parent": "ReadTwiceCount.prefix_product", "child": "ReadTwiceCount_stateDesc", "via": ["statement"]}
+{"parent": "ReadTwiceCount.marginal_le_half", "child": "ReadTwiceCount_pFalse", "via": ["solution", "statement"]}
+{"parent": "ReadTwiceCount.parent_marginal", "child": "ReadTwiceCount_stateDesc", "via": ["solution", "statement"]}
+{"parent": "ReadTwiceCount.prefix_product", "child": "ReadTwiceCount_stateDesc", "via": ["solution", "statement"]}
 {"parent": "ReadTwiceCount.private_literal", "child": "ReadTwiceCount_pFalse", "via": ["statement"]}
 {"parent": "ReadTwiceCount.theorem_1_1", "child": "HMBinPacking_OutputsWithin", "via": ["statement"]}
 {"parent": "ReadTwiceCount.theorem_1_1", "child": "ReadTwiceCount_encodeFormula", "via": ["statement"]}
@@ -22985,7 +22985,7 @@
 {"parent": "RealAPSP.lemma_7_5", "child": "RealAPSP_Potential", "via": ["statement"]}
 {"parent": "RealAPSP.lemma_7_5", "child": "RealAPSP_Rank", "via": ["statement"]}
 {"parent": "RealAPSP.observation_4_2", "child": "RealAPSP_Rank", "via": ["statement"]}
-{"parent": "RealAPSP.observation_5_3", "child": "RealAPSP_Triangles", "via": ["statement"]}
+{"parent": "RealAPSP.observation_5_3", "child": "RealAPSP_Triangles", "via": ["solution", "statement"]}
 {"parent": "RealAPSP.sec_3_2_reductions", "child": "RealAPSP_Problems", "via": ["statement"]}
 {"parent": "RealAPSP.theorem_1_1", "child": "RealAPSP_Problems", "via": ["statement"]}
 {"parent": "RealAPSP.theorem_4_7", "child": "RealAPSP_Cover", "via": ["statement"]}
@@ -35240,15 +35240,15 @@
 {"parent": "RecMarkovGraph.IndepLB.theorem_2_2", "child": "RecMarkovGraph.IndepLB.lemma_4_2", "via": ["solution"]}
 {"parent": "RecMarkovGraph.IndepLB.theorem_2_2", "child": "RecMarkovGraph_IndepLB_Model", "via": ["solution", "statement"]}
 {"parent": "RecallTesting.Duopoly.corollary_3", "child": "RecallTesting_Duopoly_Model", "via": ["statement"]}
-{"parent": "RecallTesting.Duopoly.eq_A3_no_firm_test", "child": "RecallTesting_Duopoly_Model", "via": ["statement"]}
-{"parent": "RecallTesting.Duopoly.eq_A4_dual_firm_test", "child": "RecallTesting_Duopoly_Model", "via": ["statement"]}
-{"parent": "RecallTesting.Duopoly.lemma_1_equal_quality", "child": "RecallTesting_Duopoly_Model", "via": ["statement"]}
+{"parent": "RecallTesting.Duopoly.eq_A3_no_firm_test", "child": "RecallTesting_Duopoly_Model", "via": ["solution", "statement"]}
+{"parent": "RecallTesting.Duopoly.eq_A4_dual_firm_test", "child": "RecallTesting_Duopoly_Model", "via": ["solution", "statement"]}
+{"parent": "RecallTesting.Duopoly.lemma_1_equal_quality", "child": "RecallTesting_Duopoly_Model", "via": ["solution", "statement"]}
 {"parent": "RecallTesting.Duopoly.lemma_1_mn", "child": "RecallTesting_Duopoly_Model", "via": ["statement"]}
 {"parent": "RecallTesting.Duopoly.lemma_1_nr", "child": "RecallTesting_Duopoly_Model", "via": ["statement"]}
 {"parent": "RecallTesting.Duopoly.payoffs_rival_no_test", "child": "RecallTesting_Duopoly_Model", "via": ["solution", "statement"]}
-{"parent": "RecallTesting.Duopoly.payoffs_rival_tests", "child": "RecallTesting_Duopoly_Model", "via": ["statement"]}
+{"parent": "RecallTesting.Duopoly.payoffs_rival_tests", "child": "RecallTesting_Duopoly_Model", "via": ["solution", "statement"]}
 {"parent": "RecallTesting.Duopoly.proposition_2", "child": "RecallTesting_Duopoly_Model", "via": ["solution", "statement"]}
-{"parent": "RecallTesting.Duopoly.rho_thresholds", "child": "RecallTesting_Duopoly_Model", "via": ["statement"]}
+{"parent": "RecallTesting.Duopoly.rho_thresholds", "child": "RecallTesting_Duopoly_Model", "via": ["solution", "statement"]}
 {"parent": "RecallTesting_Duopoly_Model", "child": "agt_games", "via": ["statement"]}
 {"parent": "ReciprocityTheory.AnForm.A.GreenFunction.contDiff_fderiv1", "child": "ReciprocityTheory_AnalyticForms_PlurisubharmonicFunctions_GreenPolar", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.AnForm.A.GreenFunction.contDiff_fderiv1", "child": "ReciprocityTheory_AnalyticForms_PlurisubharmonicFunctions_GreenSt", "via": ["solution", "statement"]}

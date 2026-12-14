@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_d9.Thm_CommittedLiquidity_BreakEven_VA_decreasing
 -- name    : CommittedLiquidity.BreakEven.VA_decreasing
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:46:24.795564+00:00
 -- url     : https://prove2.me/theorems/c9d9fde7-e14d-4161-9c5c-5a70160602e1

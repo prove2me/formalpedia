@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_37.Thm_HiddenHardCoreColoring_Mixing_lemma_16
 -- name    : HiddenHardCoreColoring.Mixing.lemma_16
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T09:00:51.172479+00:00
 -- url     : https://prove2.me/theorems/07370d03-e9f8-4c9b-8424-060d445cc82d

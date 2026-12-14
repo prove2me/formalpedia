@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c7.Thm_RoslingAssembly_geometric_identity
 -- name    : RoslingAssembly.geometric_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:48:52.198352+00:00
 -- url     : https://prove2.me/theorems/c8c78c18-4e21-4bd4-a055-5871d2470f04

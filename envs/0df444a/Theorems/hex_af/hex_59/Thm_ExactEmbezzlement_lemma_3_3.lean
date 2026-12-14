@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_59.Thm_ExactEmbezzlement_lemma_3_3
 -- name    : ExactEmbezzlement.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:26:02.135485+00:00
 -- url     : https://prove2.me/theorems/af599e06-c305-55b7-a568-03254e83efe4

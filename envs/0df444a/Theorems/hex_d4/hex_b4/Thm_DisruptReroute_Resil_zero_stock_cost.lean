@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b4.Thm_DisruptReroute_Resil_zero_stock_cost
 -- name    : DisruptReroute.Resil.zero_stock_cost
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T04:31:35.978975+00:00
 -- url     : https://prove2.me/theorems/d4b42e18-ee3a-4595-854d-cffabba3c7a6

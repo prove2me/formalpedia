@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_20.Thm_ConstrNestedLogit_Scheme_case_small_optimal
 -- name    : ConstrNestedLogit.Scheme.case_small_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T20:09:00.916911+00:00
 -- url     : https://prove2.me/theorems/e2204173-0fc9-4d90-918d-31bde8456450

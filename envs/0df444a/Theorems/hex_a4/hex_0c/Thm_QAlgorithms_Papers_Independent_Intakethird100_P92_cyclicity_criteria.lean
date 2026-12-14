@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_0c.Thm_QAlgorithms_Papers_Independent_Intakethird100_P92_cyclicity_criteria
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P92.cyclicity_criteria
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:27:04.113092+00:00
 -- url     : https://prove2.me/theorems/a40c1fb5-e732-41d5-8695-ba821095d490

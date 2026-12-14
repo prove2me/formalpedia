@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b0.Thm_ShapleyScarf_CoreExistence_core_point_has_realizable_core_majorant
 -- name    : ShapleyScarf.CoreExistence.core_point_has_realizable_core_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T14:38:58.721801+00:00
 -- url     : https://prove2.me/theorems/9ab0f5b2-f059-4c7e-ae6d-328370efeb12

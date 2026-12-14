@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_bb.Thm_FurrerMinMax_lemma_3
 -- name    : FurrerMinMax.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:05:48.967904+00:00
 -- url     : https://prove2.me/theorems/68bbb692-c737-5f14-91d9-875feaacbd3e

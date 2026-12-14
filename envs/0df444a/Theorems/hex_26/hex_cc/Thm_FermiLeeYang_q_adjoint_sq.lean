@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_cc.Thm_FermiLeeYang_q_adjoint_sq
 -- name    : FermiLeeYang.q_adjoint_sq
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:34:21.907662+00:00
 -- url     : https://prove2.me/theorems/26cce30d-aee3-5170-a00f-9b2398015377

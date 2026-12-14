@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.PiExponent.DeterminantContradiction.eventual_fixed_minor_arithmetic_lower_bound_fixed_height_core
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-10-23T08:53:26.333316+00:00
 -- url     : https://prove2.me/submissions/154bba51-7759-4b5f-8a97-e42ba76ef89c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_84.hex_63.Def_OAI_PiExponent_TruncatedPolynomialJets
 import Theorems.hex_3c.hex_f1.Thm_OAI_PiExponent_DeterminantContradiction_eventual_fixed_minor_arithmetic_lower_bound_fixed_height_core_scaled_denominator_certificate

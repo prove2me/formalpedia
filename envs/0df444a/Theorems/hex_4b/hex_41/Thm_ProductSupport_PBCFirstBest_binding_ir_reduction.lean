@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_41.Thm_ProductSupport_PBCFirstBest_binding_ir_reduction
 -- name    : ProductSupport.PBCFirstBest.binding_ir_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:46:29.239064+00:00
 -- url     : https://prove2.me/theorems/4b41df9b-80ee-4af1-bbb6-9a83926b3812

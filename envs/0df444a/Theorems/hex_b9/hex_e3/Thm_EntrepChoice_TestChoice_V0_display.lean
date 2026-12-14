@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e3.Thm_EntrepChoice_TestChoice_V0_display
 -- name    : EntrepChoice.TestChoice.V0_display
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T22:11:18.926428+00:00
 -- url     : https://prove2.me/theorems/b9e384b7-a7e9-43c8-95b9-0e160baea456

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_99.Thm_CompactRouting_Labeled_lemma_8
 -- name    : CompactRouting.Labeled.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:07:44.651275+00:00
 -- url     : https://prove2.me/theorems/ff99f871-42bf-4d3b-893e-9b97e05ab311

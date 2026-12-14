@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_5f.Thm_IRLSM_RIP_lemma_6_9
 -- name    : IRLSM.RIP.lemma_6_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:43:17.18299+00:00
 -- url     : https://prove2.me/theorems/eb5f35ab-2912-47b6-a184-7e495f684c85

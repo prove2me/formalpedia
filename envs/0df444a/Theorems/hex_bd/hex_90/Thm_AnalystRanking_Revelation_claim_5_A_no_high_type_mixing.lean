@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_90.Thm_AnalystRanking_Revelation_claim_5_A_no_high_type_mixing
 -- name    : AnalystRanking.Revelation.claim_5_A_no_high_type_mixing
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:50:17.840453+00:00
 -- url     : https://prove2.me/theorems/bd90884d-5baf-4b74-a8ae-829294c80066

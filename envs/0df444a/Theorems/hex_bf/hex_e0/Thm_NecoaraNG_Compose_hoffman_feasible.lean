@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e0.Thm_NecoaraNG_Compose_hoffman_feasible
 -- name    : NecoaraNG.Compose.hoffman_feasible
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T12:43:21.394295+00:00
 -- url     : https://prove2.me/theorems/bfe0c400-aec1-4821-b550-f9535185e666

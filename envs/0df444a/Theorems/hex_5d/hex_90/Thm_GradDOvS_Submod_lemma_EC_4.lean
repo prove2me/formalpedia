@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_90.Thm_GradDOvS_Submod_lemma_EC_4
 -- name    : GradDOvS.Submod.lemma_EC_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:18:04.475619+00:00
 -- url     : https://prove2.me/theorems/5d901f70-d5a5-4254-bdf1-9e0d70c06da6

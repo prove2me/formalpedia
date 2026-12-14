@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_1f.Thm_CoupledLayerCodes_balanced_surviving
 -- name    : CoupledLayerCodes.balanced_surviving
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:42:50.185341+00:00
 -- url     : https://prove2.me/theorems/0d1f21a7-4bb3-5b24-8d4c-581eb9ba6a0c

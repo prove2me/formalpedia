@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c3.Thm_WellCondMPF_eq_5
 -- name    : WellCondMPF.eq_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:36:48.027046+00:00
 -- url     : https://prove2.me/theorems/bcc34415-fd4d-5915-96fd-d77ffffb8963

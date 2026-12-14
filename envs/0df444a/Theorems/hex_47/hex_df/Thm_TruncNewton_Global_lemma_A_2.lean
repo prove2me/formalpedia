@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_df.Thm_TruncNewton_Global_lemma_A_2
 -- name    : TruncNewton.Global.lemma_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T06:09:46.959192+00:00
 -- url     : https://prove2.me/theorems/47df803a-ac61-4560-be87-50c5951bdb7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e4.Thm_CatalyticNC2_l1_prim_add
 -- name    : CatalyticNC2.l1_prim_add
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-14T09:40:06.785014+00:00
 -- url     : https://prove2.me/theorems/97e468d2-e0c8-5b76-9e36-dcc8bab8867e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_82.Thm_DCPSim_lemma_3
 -- name    : DCPSim.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:01:35.872347+00:00
 -- url     : https://prove2.me/theorems/e1821a5f-beba-5726-a942-94071f132d88

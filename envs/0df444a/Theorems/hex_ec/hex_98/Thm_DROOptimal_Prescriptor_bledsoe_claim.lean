@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_98.Thm_DROOptimal_Prescriptor_bledsoe_claim
 -- name    : DROOptimal.Prescriptor.bledsoe_claim
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T21:13:01.695985+00:00
 -- url     : https://prove2.me/theorems/ec9836b5-f6b0-4f7f-99a7-6fbd733a4f1e

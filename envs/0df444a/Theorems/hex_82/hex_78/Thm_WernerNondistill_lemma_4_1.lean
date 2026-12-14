@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_78.Thm_WernerNondistill_lemma_4_1
 -- name    : WernerNondistill.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:40:23.598393+00:00
 -- url     : https://prove2.me/theorems/8278a63b-b5d6-51db-bdec-13b7b387e612

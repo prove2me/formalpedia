@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_fe.Thm_AtomicOrbitalSim_endmatter_pointwise_decay
 -- name    : AtomicOrbitalSim.endmatter_pointwise_decay
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:06:29.393408+00:00
 -- url     : https://prove2.me/theorems/92fef6f7-efec-5982-b19d-9a5d19b13a0d

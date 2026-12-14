@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a5.Thm_LightningNetwork_RateBounds_uniExcess_unique_minimizer
 -- name    : LightningNetwork.RateBounds.uniExcess_unique_minimizer
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:49:14.975633+00:00
 -- url     : https://prove2.me/theorems/70a588e2-70b4-4339-8db8-502f40a7594f

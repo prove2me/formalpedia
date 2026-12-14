@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_50.Thm_NAGFlow_PredCorr_lemma_5_1
 -- name    : NAGFlow.PredCorr.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T16:32:54.550673+00:00
 -- url     : https://prove2.me/theorems/5e502613-6c6e-4fb9-ba72-42bd8b95fb83

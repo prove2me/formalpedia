@@ -16058,8 +16058,8 @@
 {"parent": "AvgCostLP.eq_5_9", "child": "AvgCostLP_IsPrimalFeasible", "via": ["statement"]}
 {"parent": "AvgCostLP.eq_5_9", "child": "AvgCostLP_TendstoWeakly", "via": ["statement"]}
 {"parent": "AvgCostLP.lemma_5_1", "child": "AvgCostLP_Model", "via": ["statement"]}
-{"parent": "AvgCostLP.lemma_5_2", "child": "AvgCostLP_IsDualFeasible", "via": ["statement"]}
-{"parent": "AvgCostLP.lemma_5_2", "child": "AvgCostLP_IsPrimalFeasible", "via": ["statement"]}
+{"parent": "AvgCostLP.lemma_5_2", "child": "AvgCostLP_IsDualFeasible", "via": ["solution", "statement"]}
+{"parent": "AvgCostLP.lemma_5_2", "child": "AvgCostLP_IsPrimalFeasible", "via": ["solution", "statement"]}
 {"parent": "AvgCostLP.lemma_5_3", "child": "AvgCostLP_IsPrimalFeasible", "via": ["statement"]}
 {"parent": "AvgCostLP.lemma_5_3", "child": "AvgCostLP_TendstoWeakly", "via": ["statement"]}
 {"parent": "AvgCostLP.lemma_5_4", "child": "AvgCostLP_Assumption21", "via": ["statement"]}
@@ -87254,7 +87254,7 @@
 {"parent": "BSUMM.Det.lemma_2_1", "child": "BSUMM_Det_Setting", "via": ["statement"]}
 {"parent": "BSUMM.Det.lemma_2_3_part_1", "child": "BSUMM_Det_Setting", "via": ["statement"]}
 {"parent": "BSUMM.Det.lemma_2_4_part_1", "child": "BSUMM_Det_Setting", "via": ["statement"]}
-{"parent": "BSUMM.Det.lemma_2_5_part_1", "child": "BSUMM_Det_Setting", "via": ["statement"]}
+{"parent": "BSUMM.Det.lemma_2_5_part_1", "child": "BSUMM_Det_Setting", "via": ["solution", "statement"]}
 {"parent": "BSUMM.Det.lemma_2_6_part_1", "child": "BSUMM_Det_Setting", "via": ["statement"]}
 {"parent": "BSUMM.Det.theorem_2_1_part_1", "child": "BSUMM_Det_Setting", "via": ["statement"]}
 {"parent": "BSUMM.Rand.eq_2_25", "child": "BSUMM_Rand_RBSUMM", "via": ["statement"]}
@@ -96445,10 +96445,10 @@
 {"parent": "BartlettNN.FatNet.theorem17_fat_combos_bound", "child": "BartlettNN_FatNet_combos", "via": ["solution", "statement"]}
 {"parent": "BartlettNN.FatNet.theorem17_fat_combos_bound", "child": "BartlettNN_FatNet_coverNum", "via": ["solution"]}
 {"parent": "BartlettNN.FatNet.theorem17_fat_combos_bound", "child": "BartlettNN_Margin_FatShattering", "via": ["solution", "statement"]}
-{"parent": "BartlettNN.Margin.Minf_squash_le_Minf_quantized", "child": "BartlettNN_Margin_Classification", "via": ["statement"]}
-{"parent": "BartlettNN.Margin.Minf_squash_le_Minf_quantized", "child": "BartlettNN_Margin_Covering", "via": ["statement"]}
-{"parent": "BartlettNN.Margin.Minf_squash_le_Minf_quantized", "child": "BartlettNN_Margin_FatShattering", "via": ["statement"]}
-{"parent": "BartlettNN.Margin.Minf_squash_le_Minf_quantized", "child": "BartlettNN_Margin_Squash", "via": ["statement"]}
+{"parent": "BartlettNN.Margin.Minf_squash_le_Minf_quantized", "child": "BartlettNN_Margin_Classification", "via": ["solution", "statement"]}
+{"parent": "BartlettNN.Margin.Minf_squash_le_Minf_quantized", "child": "BartlettNN_Margin_Covering", "via": ["solution", "statement"]}
+{"parent": "BartlettNN.Margin.Minf_squash_le_Minf_quantized", "child": "BartlettNN_Margin_FatShattering", "via": ["solution", "statement"]}
+{"parent": "BartlettNN.Margin.Minf_squash_le_Minf_quantized", "child": "BartlettNN_Margin_Squash", "via": ["solution", "statement"]}
 {"parent": "BartlettNN.Margin.Ninf_squash_le_Ninf_quantized", "child": "BartlettNN_Margin_Classification", "via": ["solution", "statement"]}
 {"parent": "BartlettNN.Margin.Ninf_squash_le_Ninf_quantized", "child": "BartlettNN_Margin_Covering", "via": ["solution", "statement"]}
 {"parent": "BartlettNN.Margin.Ninf_squash_le_Ninf_quantized", "child": "BartlettNN_Margin_FatShattering", "via": ["solution", "statement"]}

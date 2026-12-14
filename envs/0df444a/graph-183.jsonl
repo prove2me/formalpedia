@@ -9417,7 +9417,7 @@
 {"parent": "GlobalTheory.BSP.DiscSer.aPre_DPre", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsGaussNormCoeffWittDisc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BSP.DiscSer.aPre_DPre", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsDiscMaps", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BSP.DiscSer.aPre_DPre", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BreuilKisinDiscExistsConstAddXMul", "via": ["solution", "statement"]}
-{"parent": "QCatCVQC.lemma_12", "child": "QCatCVQC_Repair_Defs", "via": ["statement"]}
+{"parent": "QCatCVQC.lemma_12", "child": "QCatCVQC_Repair_Defs", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormalizedUnramifiedHypothesis", "child": "GroundTheory_LocalFields_UnramifiedNormSurj", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormalizedUnramifiedHypothesis", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteThetaLifts_PureThetaTransfer_REALTH", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormalizedUnramifiedHypothesis", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WeilModulusHypothesis", "via": ["statement"]}
@@ -26392,7 +26392,7 @@
 {"parent": "GlobalTheory.CompanionTheory.FexSupport.ord_eq_zero_of_mem", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TwistedLocalThetaBoundedIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FexSupport.ord_eq_zero_of_mem", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsReps", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FexSupport.ord_eq_zero_of_mem", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitPlaceEmbeddingPropertiesStatement", "via": ["solution", "statement"]}
-{"parent": "FoxmanQFT.lemma_A_4", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}
+{"parent": "FoxmanQFT.lemma_A_4", "child": "SemisimpleQFT_Fourier", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitEmbeddingValuedEqIntValuationInteger", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitEmbeddingValuedEqIntValuationInteger", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsInertTop", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitEmbeddingValuedEqIntValuationInteger", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsThetaFunOOfIsVacO", "via": ["statement"]}
@@ -32475,7 +32475,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GenericPointNotMemSupportCokernelOfNeZero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ResidueDegreeOfIsOpenImmersion", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GenericPointNotMemSupportCokernelOfNeZero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BcDensEqOfGram", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GenericPointNotMemSupportCokernelOfNeZero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdjacentRefl", "via": ["statement"]}
-{"parent": "ExactEmbezzlement.proposition_2_5", "child": "ExactEmbezzlement_Protocol", "via": ["statement"]}
+{"parent": "ExactEmbezzlement.proposition_2_5", "child": "ExactEmbezzlement_Protocol", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.lintegral_adelicHaar_split_archimedean_finite", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralAdelicHaarSplitArchimedeanFiniteStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.lintegral_adelicHaar_split_archimedean_finite", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LcscAdelicUnitaryGroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.lintegral_adelicHaar_split_archimedean_finite", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_OfInfProjInfMulOfFinProjFin", "via": ["solution", "statement"]}
@@ -42303,9 +42303,9 @@
 {"parent": "P2M_PositivityTheory_SiegelWeilFormula_KK_evI_add__10ff5be0106e", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_KFiniteVectors_KFinOfMem", "via": ["solution", "statement"]}
 {"parent": "P2M_PositivityTheory_SiegelWeilFormula_KK_evI_add__10ff5be0106e", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_KFiniteVectors_CharacterQuadraticDerivativeZero", "via": ["solution", "statement"]}
 {"parent": "P2M_PositivityTheory_SiegelWeilFormula_KK_evI_add__10ff5be0106e", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
-{"parent": "ExactEmbezzlement.lemma_4_3", "child": "ExactEmbezzlement_Classification", "via": ["statement"]}
-{"parent": "ExactEmbezzlement.lemma_4_3", "child": "ExactEmbezzlement_Support", "via": ["statement"]}
-{"parent": "ExactEmbezzlement.lemma_4_3", "child": "ExactEmbezzlement_Protocol", "via": ["statement"]}
+{"parent": "ExactEmbezzlement.lemma_4_3", "child": "ExactEmbezzlement_Classification", "via": ["solution", "statement"]}
+{"parent": "ExactEmbezzlement.lemma_4_3", "child": "ExactEmbezzlement_Support", "via": ["solution", "statement"]}
+{"parent": "ExactEmbezzlement.lemma_4_3", "child": "ExactEmbezzlement_Protocol", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k1595", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MuC.smul_lowC_mul_right", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MuC.smul_lowC_mul_right", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InCell", "via": ["solution", "statement"]}

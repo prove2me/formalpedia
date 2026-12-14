@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for CatalyticNC2.l1_prim_add
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-14T10:34:53.851249+00:00
 -- url     : https://prove2.me/submissions/4e12ded3-5462-4605-8810-c4273fae1640
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_13.hex_1d.Def_CatalyticNC2_Circuit

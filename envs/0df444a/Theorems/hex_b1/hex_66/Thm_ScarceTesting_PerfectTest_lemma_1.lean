@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_66.Thm_ScarceTesting_PerfectTest_lemma_1
 -- name    : ScarceTesting.PerfectTest.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T20:10:25.371985+00:00
 -- url     : https://prove2.me/theorems/b1661354-861e-4621-8674-7dcbbcada901

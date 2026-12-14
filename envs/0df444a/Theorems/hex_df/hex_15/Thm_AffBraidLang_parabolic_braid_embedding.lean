@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_15.Thm_AffBraidLang_parabolic_braid_embedding
 -- name    : AffBraidLang.parabolic_braid_embedding
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-07T10:37:31.203712+00:00
 -- url     : https://prove2.me/theorems/df15bbe3-4d19-5541-b047-1607b41e51f5

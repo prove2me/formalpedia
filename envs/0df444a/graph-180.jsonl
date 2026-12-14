@@ -91562,7 +91562,7 @@
 {"parent": "GlobalTheory.BKReal.toW_apply", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_RealisesUnitPow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKReal.toW_apply", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_CrisToODToOCr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKReal.toW_apply", "child": "GlobalTheory.BK.mem_tot", "via": ["solution", "statement"]}
-{"parent": "SqueezeSense.lemma_52", "child": "SqueezeSense_Basic", "via": ["statement"]}
+{"parent": "SqueezeSense.lemma_52", "child": "SqueezeSense_Basic", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Lit.Drps.exists_beta", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_TiltedDrinfeld_CoeUntiltIterateLFlat", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Lit.Drps.exists_beta", "child": "Development_WeilBound_RepresentationTheoryGL_PeriodRingBases_FixedBaseSurjectivity_GaloisPeriodCyclotomic", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Lit.Drps.exists_beta", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_TiltedDrinfeld_TieQB", "via": ["solution", "statement"]}
@@ -92126,7 +92126,7 @@
 {"parent": "GlobalTheory.MajTransport.transport", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MajTransport.transport", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MajTransport.transport", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
-{"parent": "GeneralQPA.theorem_S5_34", "child": "GeneralQPA_Channels", "via": ["statement"]}
+{"parent": "GeneralQPA.theorem_S5_34", "child": "GeneralQPA_Channels", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k3965", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k4642", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMModel.natCast_notMem_pow_three_of_quadratic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NatPrimeNotMemPrimeCubeOfIsUnramifiedAtStatement", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_60.Thm_FastBestSubset_PSI_lemma_1
 -- name    : FastBestSubset.PSI.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T20:06:56.920992+00:00
 -- url     : https://prove2.me/theorems/a560f576-03fc-4b04-826f-7291756105db

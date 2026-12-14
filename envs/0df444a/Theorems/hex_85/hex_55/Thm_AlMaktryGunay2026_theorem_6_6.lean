@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_55.Thm_AlMaktryGunay2026_theorem_6_6
 -- name    : AlMaktryGunay2026.theorem_6_6
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T00:06:02.743201+00:00
 -- url     : https://prove2.me/theorems/8555edad-1f02-5862-9fec-8f6370e81d73

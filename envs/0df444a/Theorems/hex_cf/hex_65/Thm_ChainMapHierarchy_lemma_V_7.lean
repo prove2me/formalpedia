@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_65.Thm_ChainMapHierarchy_lemma_V_7
 -- name    : ChainMapHierarchy.lemma_V_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:46:54.477362+00:00
 -- url     : https://prove2.me/theorems/cf651112-fbd0-5765-85e2-55d61053d02d

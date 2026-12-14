@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_01.Thm_PolynomialPackingMM_IntegerRecursion_role_exchanges
 -- name    : PolynomialPackingMM.IntegerRecursion.role_exchanges
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:06:05.461224+00:00
 -- url     : https://prove2.me/theorems/c501342d-5c09-40b2-bb76-38123ef290a4

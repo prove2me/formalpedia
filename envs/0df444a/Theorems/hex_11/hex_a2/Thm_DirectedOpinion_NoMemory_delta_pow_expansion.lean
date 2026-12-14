@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a2.Thm_DirectedOpinion_NoMemory_delta_pow_expansion
 -- name    : DirectedOpinion.NoMemory.delta_pow_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:31:24.869484+00:00
 -- url     : https://prove2.me/theorems/11a2d0be-d502-4bb2-905c-4957126e8c68

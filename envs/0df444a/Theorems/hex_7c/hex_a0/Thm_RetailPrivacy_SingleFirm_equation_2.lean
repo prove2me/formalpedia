@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a0.Thm_RetailPrivacy_SingleFirm_equation_2
 -- name    : RetailPrivacy.SingleFirm.equation_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T04:13:40.537526+00:00
 -- url     : https://prove2.me/theorems/7ca0175a-8619-49f0-a785-632d8610eeca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_11.Thm_FurrerMinMax_lemma_4
 -- name    : FurrerMinMax.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:05:50.360365+00:00
 -- url     : https://prove2.me/theorems/59113d5b-338a-5fa1-bd4a-f8ccba090d18

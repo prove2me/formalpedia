@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_27.Thm_SAGFiniteSum_Rate_eq_12
 -- name    : SAGFiniteSum.Rate.eq_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T08:17:35.523165+00:00
 -- url     : https://prove2.me/theorems/12270397-e5a2-4a44-b39f-70f3dac8062e

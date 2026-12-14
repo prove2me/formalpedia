@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e6.Thm_QCloneFan_eq_230
 -- name    : QCloneFan.eq_230
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:15:26.680491+00:00
 -- url     : https://prove2.me/theorems/8fe60340-e102-5260-b6bb-caba3c21ed95

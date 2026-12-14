@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_0e.Thm_QEntropyRemainder_eq_2_4
 -- name    : QEntropyRemainder.eq_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:27:08.939815+00:00
 -- url     : https://prove2.me/theorems/ea0e9a3e-9b19-55f8-a110-718bd3429811

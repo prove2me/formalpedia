@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d5.Thm_SpectralAmpFQ_eq_48_49_lambdaT_lambdaOut_scaling
 -- name    : SpectralAmpFQ.eq_48_49_lambdaT_lambdaOut_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:30:55.706211+00:00
 -- url     : https://prove2.me/theorems/38d52717-dae5-5583-8482-4e9a03650d4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c2.Thm_ProxAlg_NormProx_conj_norm_eq_indicator
 -- name    : ProxAlg.NormProx.conj_norm_eq_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T18:06:31.903547+00:00
 -- url     : https://prove2.me/theorems/97c21bbd-a869-4ab3-bbfa-0f23a1589a6a

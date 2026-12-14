@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4b.Thm_CatalyticNC2_l1_cut_scan
 -- name    : CatalyticNC2.l1_cut_scan
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-14T10:23:35.514667+00:00
 -- url     : https://prove2.me/theorems/5e4b9d19-ecf7-5315-85b7-c4d9d76e49be

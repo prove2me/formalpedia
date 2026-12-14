@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_15.Thm_ConstrNestedLogit_Pricing_selection_rule_optimal
 -- name    : ConstrNestedLogit.Pricing.selection_rule_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T18:03:49.350979+00:00
 -- url     : https://prove2.me/theorems/31156e46-80cb-4f08-99ac-7e142e928527

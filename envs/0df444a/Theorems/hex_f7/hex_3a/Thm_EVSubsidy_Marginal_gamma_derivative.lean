@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_3a.Thm_EVSubsidy_Marginal_gamma_derivative
 -- name    : EVSubsidy.Marginal.gamma_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:51:42.988581+00:00
 -- url     : https://prove2.me/theorems/f73afe74-144c-49b0-ac1a-97bb1f184e46

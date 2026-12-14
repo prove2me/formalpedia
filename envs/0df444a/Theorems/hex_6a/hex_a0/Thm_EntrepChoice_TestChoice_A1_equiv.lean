@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a0.Thm_EntrepChoice_TestChoice_A1_equiv
 -- name    : EntrepChoice.TestChoice.A1_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T22:11:16.464231+00:00
 -- url     : https://prove2.me/theorems/6aa09a9a-a5e4-4d87-8c36-6061bbe2eee8

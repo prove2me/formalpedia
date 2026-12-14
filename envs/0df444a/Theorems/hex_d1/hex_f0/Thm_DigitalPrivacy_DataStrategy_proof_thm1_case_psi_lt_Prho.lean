@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f0.Thm_DigitalPrivacy_DataStrategy_proof_thm1_case_psi_lt_Prho
 -- name    : DigitalPrivacy.DataStrategy.proof_thm1_case_psi_lt_Prho
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:11:09.45947+00:00
 -- url     : https://prove2.me/theorems/d1f097bd-fd4b-4325-87c1-e402ad7842a3

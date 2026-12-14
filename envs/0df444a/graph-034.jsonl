@@ -28377,8 +28377,8 @@
 {"parent": "PDASNewton.NormCone.inactive_update", "child": "RobinsonSR_Schur_Setting", "via": ["statement"]}
 {"parent": "PDASNewton.NormCone.merit_bound_3_7", "child": "PDASNewton_NormCone_Setting", "via": ["statement"]}
 {"parent": "PDASNewton.NormCone.merit_bound_3_7", "child": "RobinsonSR_Schur_Setting", "via": ["statement"]}
-{"parent": "PDASNewton.NormCone.sign_facts", "child": "PDASNewton_NormCone_Setting", "via": ["statement"]}
-{"parent": "PDASNewton.NormCone.sign_facts", "child": "RobinsonSR_Schur_Setting", "via": ["statement"]}
+{"parent": "PDASNewton.NormCone.sign_facts", "child": "PDASNewton_NormCone_Setting", "via": ["solution", "statement"]}
+{"parent": "PDASNewton.NormCone.sign_facts", "child": "RobinsonSR_Schur_Setting", "via": ["solution", "statement"]}
 {"parent": "PDASNewton.NormCone.solution_of_inactive_repeat", "child": "PDASNewton_NormCone_Setting", "via": ["solution", "statement"]}
 {"parent": "PDASNewton.NormCone.solution_of_inactive_repeat", "child": "RobinsonSR_Schur_Setting", "via": ["solution", "statement"]}
 {"parent": "PDASNewton.NormCone.sum_decrease_3_6", "child": "PDASNewton_NormCone_Setting", "via": ["statement"]}
@@ -92580,7 +92580,7 @@
 {"parent": "PTCommutant.OperatorBasis.eq_139", "child": "PTCommutant_OperatorBasis_Model", "via": ["statement"]}
 {"parent": "PTCommutant.OperatorBasis.eq_21", "child": "PTCommutant_OperatorBasis_Model", "via": ["statement"]}
 {"parent": "PTCommutant.OperatorBasis.eq_86_E", "child": "PTCommutant_OperatorBasis_Model", "via": ["statement"]}
-{"parent": "PTCommutant.OperatorBasis.eq_86_V", "child": "PTCommutant_OperatorBasis_Model", "via": ["statement"]}
+{"parent": "PTCommutant.OperatorBasis.eq_86_V", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}
 {"parent": "PTCommutant.OperatorBasis.eq_9", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}
 {"parent": "PTCommutant.OperatorBasis.lemma_26", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}
 {"parent": "PTCommutant.OperatorBasis.ptLast_invariance", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}

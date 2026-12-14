@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6c.Thm_RegAggregation_Posterior_fisher_det
 -- name    : RegAggregation.Posterior.fisher_det
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-19T01:24:46.73678+00:00
 -- url     : https://prove2.me/theorems/a86ca1e2-8067-4ba5-bdda-7dc2766f6548

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_9e.Thm_PerishBaseStock_Lifetime_eq_19_outdating_recursion
 -- name    : PerishBaseStock.Lifetime.eq_19_outdating_recursion
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T23:11:52.772987+00:00
 -- url     : https://prove2.me/theorems/749e680d-98c3-435e-9b59-69fa506ed8c5

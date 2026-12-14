@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_8b.Thm_QAlgorithms_Papers_Independent_Extend50_P47_bose_channel_preserves
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.bose_channel_preserves
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:37:28.926851+00:00
 -- url     : https://prove2.me/theorems/338b64ae-ab50-441a-91e8-0a89e4d69101

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c6.Thm_ShortWDRODual_IP_lemma_4
 -- name    : ShortWDRODual.IP.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T06:31:25.741851+00:00
 -- url     : https://prove2.me/theorems/0ac62291-658e-46ac-9b42-7a47099e5bdb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_07.Thm_UnitCapMCF_Excess_lemma4_excess_le_cut
 -- name    : UnitCapMCF.Excess.lemma4_excess_le_cut
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T18:31:35.647991+00:00
 -- url     : https://prove2.me/theorems/210762bd-6be9-4987-9bb8-cb86b14de624

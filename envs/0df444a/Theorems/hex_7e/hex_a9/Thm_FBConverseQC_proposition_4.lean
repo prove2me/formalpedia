@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_a9.Thm_FBConverseQC_proposition_4
 -- name    : FBConverseQC.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:25:01.23264+00:00
 -- url     : https://prove2.me/theorems/7ea995d4-76b0-5523-85f8-cd55b627005a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c6.Thm_QAlgorithms_Papers_Independent_Intakethird100_P36_forgetting_outcome
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P36.forgetting_outcome
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T08:21:24.934256+00:00
 -- url     : https://prove2.me/theorems/abc66826-4f88-43aa-9503-7cd3d8909791

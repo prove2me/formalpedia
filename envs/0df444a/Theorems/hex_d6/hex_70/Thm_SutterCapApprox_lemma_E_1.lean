@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_70.Thm_SutterCapApprox_lemma_E_1
 -- name    : SutterCapApprox.lemma_E_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:37:22.917255+00:00
 -- url     : https://prove2.me/theorems/d6704285-c4fa-5888-bf05-2f438e1f2c18

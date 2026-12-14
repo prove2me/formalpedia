@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_90.Thm_UCConvexHull_OneUC_proposition_1
 -- name    : UCConvexHull.OneUC.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:14:51.476642+00:00
 -- url     : https://prove2.me/theorems/b890549e-dcb7-47d9-8163-1537390e80f3

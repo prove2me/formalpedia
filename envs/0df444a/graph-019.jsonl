@@ -60231,7 +60231,7 @@
 {"parent": "LabelSymmetricCollision215.Collision.collision_time_space_lower_bounds", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.corollary_4_16", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.corollary_4_18", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.fact_4_14", "child": "LabelSymmetricCollision215_Collision_Specht", "via": ["statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.fact_4_14", "child": "LabelSymmetricCollision215_Collision_Specht", "via": ["solution", "statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.lemma_3_2", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.lemma_3_3", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.lemma_3_4", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
@@ -80544,7 +80544,7 @@
 {"parent": "LariviereIGFR.Moments.cond_usualOrder_pareto_of_le_failureRate", "child": "LariviereIGFR_Moments_Setting", "via": ["statement"]}
 {"parent": "LariviereIGFR.Moments.cond_usualOrder_pareto_of_le_failureRate", "child": "StochasticOrders_Usual_UsualOrder", "via": ["statement"]}
 {"parent": "LariviereIGFR.Moments.finite_mean_genFailureRate_gt_one", "child": "LariviereIGFR_Moments_Setting", "via": ["statement"]}
-{"parent": "LariviereIGFR.Moments.nthMoment_lt_top_iff_tail", "child": "LariviereIGFR_Moments_Setting", "via": ["statement"]}
+{"parent": "LariviereIGFR.Moments.nthMoment_lt_top_iff_tail", "child": "LariviereIGFR_Moments_Setting", "via": ["solution", "statement"]}
 {"parent": "LariviereIGFR.Moments.nthMoment_mono_of_usualOrder", "child": "LariviereIGFR_Moments_Setting", "via": ["statement"]}
 {"parent": "LariviereIGFR.Moments.nthMoment_mono_of_usualOrder", "child": "StochasticOrders_Usual_UsualOrder", "via": ["statement"]}
 {"parent": "LariviereIGFR.Moments.pareto_genFailureRate", "child": "LariviereIGFR_Moments_Setting", "via": ["solution", "statement"]}
@@ -97143,7 +97143,7 @@
 {"parent": "LeaseModular.JointChoice.pi_LM_closed_form", "child": "LeaseModular_JointChoice_Setting", "via": ["solution", "statement"]}
 {"parent": "LeaseModular.JointChoice.pi_SI_closed_form", "child": "LeaseModular_JointChoice_Setting", "via": ["solution", "statement"]}
 {"parent": "LeaseModular.JointChoice.pi_SM_closed_form", "child": "LeaseModular_JointChoice_Setting", "via": ["solution", "statement"]}
-{"parent": "LeaseModular.JointChoice.proposition_2", "child": "LeaseModular_JointChoice_Setting", "via": ["statement"]}
+{"parent": "LeaseModular.JointChoice.proposition_2", "child": "LeaseModular_JointChoice_Setting", "via": ["solution", "statement"]}
 {"parent": "LeaseModular.JointChoice.proposition_3", "child": "LeaseModular_JointChoice_Setting", "via": ["solution", "statement"]}
 {"parent": "LeaseModular.JointChoice.threshold_monotonicity", "child": "LeaseModular_JointChoice_Setting", "via": ["statement"]}
 {"parent": "LeaseModular.JointChoice.threshold_order", "child": "LeaseModular_JointChoice_Setting", "via": ["statement"]}
@@ -97712,8 +97712,8 @@
 {"parent": "LegalAssign.lemma_4_3", "child": "LegalAssign_Rotation", "via": ["statement"]}
 {"parent": "LegalAssign.lemma_A_1", "child": "LegalAssign_Instance", "via": ["solution", "statement"]}
 {"parent": "LegalAssign.lemma_A_1", "child": "LegalAssign_legalSeq", "via": ["solution", "statement"]}
-{"parent": "LegalAssign.lemma_A_3", "child": "LegalAssign_Instance", "via": ["statement"]}
-{"parent": "LegalAssign.lemma_A_3", "child": "LegalAssign_legalSeq", "via": ["statement"]}
+{"parent": "LegalAssign.lemma_A_3", "child": "LegalAssign_Instance", "via": ["solution", "statement"]}
+{"parent": "LegalAssign.lemma_A_3", "child": "LegalAssign_legalSeq", "via": ["solution", "statement"]}
 {"parent": "LegalAssign.lemma_A_4", "child": "LegalAssign_Instance", "via": ["solution", "statement"]}
 {"parent": "LegalAssign.lemma_A_5", "child": "LegalAssign_Instance", "via": ["statement"]}
 {"parent": "LegalAssign.lemma_A_6", "child": "LegalAssign_Instance", "via": ["statement"]}
@@ -98606,7 +98606,7 @@
 {"parent": "LenstraIP.Hyperplanes.latDet_eq_hgt_mul", "child": "LenstraIP_Hyperplanes_LatticeData", "via": ["solution", "statement"]}
 {"parent": "LenstraIP.Hyperplanes.radius_lt_of_disjoint", "child": "KannanLattice_Core_Lattice", "via": ["statement"]}
 {"parent": "LenstraIP.Hyperplanes.radius_lt_of_disjoint", "child": "LenstraIP_Hyperplanes_LatticeData", "via": ["statement"]}
-{"parent": "LenstraIP.Rounding.ball_subset_model_simplex", "child": "LenstraIP_Rounding_SimplexData", "via": ["statement"]}
+{"parent": "LenstraIP.Rounding.ball_subset_model_simplex", "child": "LenstraIP_Rounding_SimplexData", "via": ["solution", "statement"]}
 {"parent": "LenstraIP.Rounding.cond16_iff_subset_T", "child": "LenstraIP_Rounding_SimplexData", "via": ["statement"]}
 {"parent": "LenstraIP.Rounding.lemma_balls_around_T", "child": "LenstraIP_Rounding_SimplexData", "via": ["statement"]}
 {"parent": "LenstraIP.Rounding.modelT_eq_convexHull", "child": "LenstraIP_Rounding_SimplexData", "via": ["statement"]}

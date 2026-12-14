@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_50.Thm_ArapostathisAC_CanonicalPolicy_JN_canonical_le
 -- name    : ArapostathisAC.CanonicalPolicy.JN_canonical_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T07:42:31.763147+00:00
 -- url     : https://prove2.me/theorems/18507117-50c3-46ab-bcb2-8fc03c51272b

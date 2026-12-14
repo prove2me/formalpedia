@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_18.Thm_LindbladReach_MinDiss_ampDamp_semigroup_qubit
 -- name    : LindbladReach.MinDiss.ampDamp_semigroup_qubit
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T23:04:41.406499+00:00
 -- url     : https://prove2.me/theorems/7e18f736-a20b-4068-a9bb-428807618e67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_05.Thm_CatalyticMatching_General_Supplement_unique_rank_increase
 -- name    : CatalyticMatching.General.Supplement.unique_rank_increase
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:07:26.522818+00:00
 -- url     : https://prove2.me/theorems/1e0587cb-a698-4f5e-ad93-f53dbaee4d5b

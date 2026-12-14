@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_62.Thm_PlatformEntry_Regimes_lemma2_denominator_pos
 -- name    : PlatformEntry.Regimes.lemma2_denominator_pos
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:22:48.524794+00:00
 -- url     : https://prove2.me/theorems/2d62a7a1-f5f8-493c-8a0c-c4f34005e5ed

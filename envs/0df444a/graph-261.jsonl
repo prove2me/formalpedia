@@ -7128,10 +7128,10 @@
 {"parent": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_OpGenC", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_OpGenB", "via": ["statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_OpGenC", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_OpGenC", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelTor.cycAway_galois", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCycAwayHomComplex", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelTor.cycAway_galois", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SRelOneOneIff", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelTor.cycAway_galois", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__SiegelToroidalIntegral_e42d91fa8fb07a06", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelTor.cycAway_galois", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsGaloisCover", "via": ["statement"]}
+{"parent": "GlobalTheory.SiegelTor.cycAway_galois", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCycAwayHomComplex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelTor.cycAway_galois", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SRelOneOneIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelTor.cycAway_galois", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__SiegelToroidalIntegral_e42d91fa8fb07a06", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelTor.cycAway_galois", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsGaloisCover", "via": ["solution", "statement"]}
 {"parent": "GRHPackT252", "child": "GRHPackT235", "via": ["statement"]}
 {"parent": "GRHPackT252", "child": "GRHPackT216", "via": ["statement"]}
 {"parent": "GRHPackT252", "child": "GRHPackT236", "via": ["statement"]}

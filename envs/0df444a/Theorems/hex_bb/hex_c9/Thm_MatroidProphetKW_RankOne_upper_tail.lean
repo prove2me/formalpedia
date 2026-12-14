@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c9.Thm_MatroidProphetKW_RankOne_upper_tail
 -- name    : MatroidProphetKW.RankOne.upper_tail
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:25:02.976309+00:00
 -- url     : https://prove2.me/theorems/bbc9dcc3-ae4a-4da4-8d20-bd7c7319f9fd

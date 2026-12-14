@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_56.Thm_CSPIdealMem_lemma_3_2
 -- name    : CSPIdealMem.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T08:29:52.919356+00:00
 -- url     : https://prove2.me/theorems/b6560761-d015-4218-8499-8af6c4775ccf

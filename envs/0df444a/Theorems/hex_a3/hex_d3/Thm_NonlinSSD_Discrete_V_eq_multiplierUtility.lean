@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d3.Thm_NonlinSSD_Discrete_V_eq_multiplierUtility
 -- name    : NonlinSSD.Discrete.V_eq_multiplierUtility
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T21:03:26.718984+00:00
 -- url     : https://prove2.me/theorems/a3d328fc-3376-4b51-9e62-9298a7b65aa1

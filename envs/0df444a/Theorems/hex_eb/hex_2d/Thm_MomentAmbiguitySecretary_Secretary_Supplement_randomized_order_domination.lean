@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_2d.Thm_MomentAmbiguitySecretary_Secretary_Supplement_randomized_order_domination
 -- name    : MomentAmbiguitySecretary.Secretary.Supplement.randomized_order_domination
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:54:08.352952+00:00
 -- url     : https://prove2.me/theorems/eb2d1c3c-cf3e-4f0b-a5e1-3f6e7e633ed4

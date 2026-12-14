@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_3d.Thm_AlgCoverage_OddOrder_eq_7_1_7_2
 -- name    : AlgCoverage.OddOrder.eq_7_1_7_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T04:46:25.93276+00:00
 -- url     : https://prove2.me/theorems/2f3d3fc0-e189-4b51-b72f-12deaffb0bc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e2.Thm_SampleComplexityRL_ApproxDP_backup_contraction
 -- name    : SampleComplexityRL.ApproxDP.backup_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T02:13:28.963438+00:00
 -- url     : https://prove2.me/theorems/51e2392f-2c5d-4a5f-b94b-e4a86f569643

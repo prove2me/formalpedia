@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_3d.Thm_ExpConeIPM_Corrector_barrier_sum_tau
 -- name    : ExpConeIPM.Corrector.barrier_sum_tau
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T17:06:29.244271+00:00
 -- url     : https://prove2.me/theorems/053d751d-ec2d-44dc-bba0-c9df328866b2

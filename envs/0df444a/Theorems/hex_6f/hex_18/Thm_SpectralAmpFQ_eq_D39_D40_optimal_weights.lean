@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_18.Thm_SpectralAmpFQ_eq_D39_D40_optimal_weights
 -- name    : SpectralAmpFQ.eq_D39_D40_optimal_weights
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:31:49.715047+00:00
 -- url     : https://prove2.me/theorems/6f18152a-f8ff-5700-a878-97f208a3331e

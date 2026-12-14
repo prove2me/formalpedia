@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_51.Thm_DataTrackComp_Surplus_F_two_pos
 -- name    : DataTrackComp.Surplus.F_two_pos
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T00:25:34.783306+00:00
 -- url     : https://prove2.me/theorems/28513449-493c-485e-9549-645ec80abcb4

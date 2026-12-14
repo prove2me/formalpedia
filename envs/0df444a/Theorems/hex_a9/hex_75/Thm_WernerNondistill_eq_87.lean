@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_75.Thm_WernerNondistill_eq_87
 -- name    : WernerNondistill.eq_87
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:41:26.966855+00:00
 -- url     : https://prove2.me/theorems/a975c2fc-5d31-5e22-9e8a-965650be3d47

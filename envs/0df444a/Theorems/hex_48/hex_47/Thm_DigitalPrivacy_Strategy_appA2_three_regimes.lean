@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_47.Thm_DigitalPrivacy_Strategy_appA2_three_regimes
 -- name    : DigitalPrivacy.Strategy.appA2_three_regimes
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T02:29:40.972584+00:00
 -- url     : https://prove2.me/theorems/4847d4d3-e8bb-43df-b60f-95364f3e545a

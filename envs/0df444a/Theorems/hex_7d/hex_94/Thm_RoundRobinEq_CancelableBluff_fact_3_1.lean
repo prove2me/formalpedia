@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_94.Thm_RoundRobinEq_CancelableBluff_fact_3_1
 -- name    : RoundRobinEq.CancelableBluff.fact_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:29:19.137779+00:00
 -- url     : https://prove2.me/theorems/7d949de0-c825-4395-80e1-3f98916c438e

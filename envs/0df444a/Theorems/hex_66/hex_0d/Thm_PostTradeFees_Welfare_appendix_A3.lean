@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_0d.Thm_PostTradeFees_Welfare_appendix_A3
 -- name    : PostTradeFees.Welfare.appendix_A3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:17:02.31726+00:00
 -- url     : https://prove2.me/theorems/660d3500-33d2-4785-be8f-108e1ce67066

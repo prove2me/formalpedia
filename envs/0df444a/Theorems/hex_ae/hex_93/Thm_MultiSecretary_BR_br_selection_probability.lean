@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_93.Thm_MultiSecretary_BR_br_selection_probability
 -- name    : MultiSecretary.BR.br_selection_probability
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T08:18:34.081603+00:00
 -- url     : https://prove2.me/theorems/ae93ad40-71e7-4390-b494-d120949b4297

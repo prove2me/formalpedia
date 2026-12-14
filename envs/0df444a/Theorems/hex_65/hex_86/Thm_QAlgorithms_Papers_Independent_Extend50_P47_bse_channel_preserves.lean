@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_86.Thm_QAlgorithms_Papers_Independent_Extend50_P47_bse_channel_preserves
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.bse_channel_preserves
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:42:57.167989+00:00
 -- url     : https://prove2.me/theorems/65863f2f-9883-49eb-be02-9370fe893a35

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c2.Thm_TSTutorial_InfoRatio_expRegret_eq_sum_periodRegret
 -- name    : TSTutorial.InfoRatio.expRegret_eq_sum_periodRegret
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T23:14:21.973428+00:00
 -- url     : https://prove2.me/theorems/3fc25ddf-3c10-40b5-85aa-47f2a787aef9

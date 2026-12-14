@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d6.Thm_PTCommutant_OperatorBasis_eq_86_V
 -- name    : PTCommutant.OperatorBasis.eq_86_V
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T09:29:30.883484+00:00
 -- url     : https://prove2.me/theorems/b1d64e1a-fcef-4d0a-8712-83657a812a6f

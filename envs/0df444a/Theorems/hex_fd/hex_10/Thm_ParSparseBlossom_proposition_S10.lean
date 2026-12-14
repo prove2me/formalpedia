@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_10.Thm_ParSparseBlossom_proposition_S10
 -- name    : ParSparseBlossom.proposition_S10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:20:54.434149+00:00
 -- url     : https://prove2.me/theorems/fd10bd37-162a-523b-911b-cd9e1dd415e7

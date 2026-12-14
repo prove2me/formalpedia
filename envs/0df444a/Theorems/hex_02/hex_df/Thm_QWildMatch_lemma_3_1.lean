@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_df.Thm_QWildMatch_lemma_3_1
 -- name    : QWildMatch.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T10:17:03.738243+00:00
 -- url     : https://prove2.me/theorems/02df9066-6f44-44e4-84fb-d1fde96157f9

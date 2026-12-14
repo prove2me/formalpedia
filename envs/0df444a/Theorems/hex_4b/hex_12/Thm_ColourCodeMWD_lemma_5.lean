@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_12.Thm_ColourCodeMWD_lemma_5
 -- name    : ColourCodeMWD.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:16:49.46838+00:00
 -- url     : https://prove2.me/theorems/4b124169-87fe-53e7-957a-f8de9625f994

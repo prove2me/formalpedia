@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_30.Thm_CoupledLayerCodes_eq_B1
 -- name    : CoupledLayerCodes.eq_B1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:41:44.099031+00:00
 -- url     : https://prove2.me/theorems/33300c6f-863e-5255-b1a5-0c5321d5ebe3

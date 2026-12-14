@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_22.Thm_CatalyticNC2_l1_program_nc2
 -- name    : CatalyticNC2.l1_program_nc2
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-14T08:08:53.700833+00:00
 -- url     : https://prove2.me/theorems/de225dd5-487f-5a95-9691-238675a5392d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_50.Thm_ExpProductFormula_eq_92
 -- name    : ExpProductFormula.eq_92
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:31:24.859664+00:00
 -- url     : https://prove2.me/theorems/da508f8a-8432-553f-b4b0-fcbe8f2c66aa

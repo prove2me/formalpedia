@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_4a.Thm_GeneralQPA_lemma_S4_18
 -- name    : GeneralQPA.lemma_S4_18
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:31:22.533166+00:00
 -- url     : https://prove2.me/theorems/124ad6dd-86f2-5804-b538-38fb67313fcf

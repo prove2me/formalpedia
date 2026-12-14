@@ -16714,14 +16714,14 @@
 {"parent": "XOSMax.lemma_8", "child": "XOSMax_Represents", "via": ["statement"]}
 {"parent": "XOSMax.lemma_8", "child": "XOSMax_alg3", "via": ["statement"]}
 {"parent": "XOSMax.lemma_8", "child": "XOSMax_cliqueWrt", "via": ["statement"]}
-{"parent": "XOSMax.lemma_8_oracle_test", "child": "XOSMax_Represents", "via": ["statement"]}
-{"parent": "XOSMax.lemma_8_oracle_test", "child": "XOSMax_activeIndices", "via": ["statement"]}
+{"parent": "XOSMax.lemma_8_oracle_test", "child": "XOSMax_Represents", "via": ["solution", "statement"]}
+{"parent": "XOSMax.lemma_8_oracle_test", "child": "XOSMax_activeIndices", "via": ["solution", "statement"]}
 {"parent": "XOSMax.lemma_9", "child": "XOSMax_IsKXOS", "via": ["statement"]}
 {"parent": "XOSMax.lemma_9", "child": "XOSMax_IsMaximizerApprox", "via": ["statement"]}
 {"parent": "XOSMax.lemma_9", "child": "XOSMax_alg3", "via": ["statement"]}
-{"parent": "XOSMax.section_1_max_formula", "child": "XOSMax_Represents", "via": ["statement"]}
-{"parent": "XOSMax.section_2_removal", "child": "XOSMax_IsKXOS", "via": ["statement"]}
-{"parent": "XOSMax.section_2_removal", "child": "XOSMax_IsMaximizerApprox", "via": ["statement"]}
+{"parent": "XOSMax.section_1_max_formula", "child": "XOSMax_Represents", "via": ["solution", "statement"]}
+{"parent": "XOSMax.section_2_removal", "child": "XOSMax_IsKXOS", "via": ["solution", "statement"]}
+{"parent": "XOSMax.section_2_removal", "child": "XOSMax_IsMaximizerApprox", "via": ["solution", "statement"]}
 {"parent": "XOSMax.theorem_4", "child": "XOSMax_IsKXOS", "via": ["solution", "statement"]}
 {"parent": "XOSMax.theorem_4", "child": "XOSMax_IsMaximizerApprox", "via": ["solution", "statement"]}
 {"parent": "XOSMax.theorem_4", "child": "XOSMax_xosMax", "via": ["solution", "statement"]}

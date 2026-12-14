@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_37.Thm_NAGFlow_AFB_h_term_bound
 -- name    : NAGFlow.AFB.h_term_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T14:43:16.006484+00:00
 -- url     : https://prove2.me/theorems/33370e22-17f3-47f5-b048-ecf668ee4bfb

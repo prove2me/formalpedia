@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_30.Thm_SpectralAmpFQ_eq_3_lambda_eff_phase_sensitivity
 -- name    : SpectralAmpFQ.eq_3_lambda_eff_phase_sensitivity
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:31:07.052348+00:00
 -- url     : https://prove2.me/theorems/81300a4f-e230-5493-9444-316f0d5f4bcd

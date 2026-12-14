@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c6.Thm_AnalystRanking_Revelation_lemma_1_benchmark_most_informative
 -- name    : AnalystRanking.Revelation.lemma_1_benchmark_most_informative
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:43:42.084238+00:00
 -- url     : https://prove2.me/theorems/63c6feb1-123d-4e4f-bbcb-6a81abb1e3c1

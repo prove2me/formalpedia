@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5f.Thm_SellingData_ListsRotation_benchProfit_cross_derivative
 -- name    : SellingData.ListsRotation.benchProfit_cross_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:09:43.716637+00:00
 -- url     : https://prove2.me/theorems/1b5f5e38-25c1-4049-b31e-6b84d19a03e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e3.Thm_DigitalPrivacy_DataStrategy_proof_prop2_psiL_psiH
 -- name    : DigitalPrivacy.DataStrategy.proof_prop2_psiL_psiH
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:14:33.325893+00:00
 -- url     : https://prove2.me/theorems/72e3e6f6-8829-4d30-b578-d2faded23ca2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_6f.Thm_SeedRecyclingDL_Codes_theorem_2_1
 -- name    : SeedRecyclingDL.Codes.theorem_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:08:09.728576+00:00
 -- url     : https://prove2.me/theorems/d06f55b1-6bec-49c0-8043-e530bd3c7d8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_1f.Thm_AnalystRanking_Revelation_claim_3_B1_gl_gt_gh
 -- name    : AnalystRanking.Revelation.claim_3_B1_gl_gt_gh
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:48:05.254548+00:00
 -- url     : https://prove2.me/theorems/a51f6dee-6516-458c-bc67-bba9c4c4e925

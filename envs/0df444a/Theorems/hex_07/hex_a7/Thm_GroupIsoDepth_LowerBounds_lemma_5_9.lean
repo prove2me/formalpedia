@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a7.Thm_GroupIsoDepth_LowerBounds_lemma_5_9
 -- name    : GroupIsoDepth.LowerBounds.lemma_5_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T16:41:21.765143+00:00
 -- url     : https://prove2.me/theorems/07a7e320-64e0-4a7f-bc0a-6ba271852497

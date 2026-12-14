@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_27.Thm_QAlgorithms_Papers_Independent_Intakenext100_P63_conditional_min_actual_marginal
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P63.conditional_min_actual_marginal
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:16:50.555179+00:00
 -- url     : https://prove2.me/theorems/9327fcf0-23a9-44c6-8981-bae22c9a4582

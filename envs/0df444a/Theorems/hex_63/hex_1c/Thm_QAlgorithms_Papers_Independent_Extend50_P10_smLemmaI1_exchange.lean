@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_1c.Thm_QAlgorithms_Papers_Independent_Extend50_P10_smLemmaI1_exchange
 -- name    : QAlgorithms.Papers.Independent.Extend50.P10.smLemmaI1_exchange
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T19:39:24.641546+00:00
 -- url     : https://prove2.me/theorems/631c0291-50c0-42d7-b01f-429b9129d100

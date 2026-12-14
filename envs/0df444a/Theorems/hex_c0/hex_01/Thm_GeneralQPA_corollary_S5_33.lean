@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_01.Thm_GeneralQPA_corollary_S5_33
 -- name    : GeneralQPA.corollary_S5_33
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:35:25.47207+00:00
 -- url     : https://prove2.me/theorems/c001f246-406d-5c0a-8dbb-b7d982c2cf46

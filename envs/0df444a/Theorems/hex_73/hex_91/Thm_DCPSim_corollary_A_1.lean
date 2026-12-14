@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_91.Thm_DCPSim_corollary_A_1
 -- name    : DCPSim.corollary_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:58:33.877482+00:00
 -- url     : https://prove2.me/theorems/7391cdf4-5921-5674-b281-05c3852c4fe5

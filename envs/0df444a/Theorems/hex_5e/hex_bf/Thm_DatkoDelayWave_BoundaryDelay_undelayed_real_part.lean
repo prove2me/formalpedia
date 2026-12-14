@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_bf.Thm_DatkoDelayWave_BoundaryDelay_undelayed_real_part
 -- name    : DatkoDelayWave.BoundaryDelay.undelayed_real_part
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T03:00:57.278646+00:00
 -- url     : https://prove2.me/theorems/5ebf21ab-6dd4-4b79-9a4f-90f79fa95d50

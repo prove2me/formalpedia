@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_35.Thm_RankCutFacility_Shifted_later_rank_grid
 -- name    : RankCutFacility.Shifted.later_rank_grid
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:01:06.404019+00:00
 -- url     : https://prove2.me/theorems/873525f5-47ed-45fd-94df-1e5d6c75f54c

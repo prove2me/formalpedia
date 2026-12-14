@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d1.Thm_NotMicrocrypt_claim_lemma_5_8
 -- name    : NotMicrocrypt.claim_lemma_5_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:31:55.681122+00:00
 -- url     : https://prove2.me/theorems/aad1d496-7d8f-5e50-9456-4bd10ce0737e

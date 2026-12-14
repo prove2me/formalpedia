@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e7.Thm_InterdepSOS_KHL_display_6_7
 -- name    : InterdepSOS.KHL.display_6_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T11:00:43.786444+00:00
 -- url     : https://prove2.me/theorems/65e783e7-da06-4e71-978e-31bdeb134129

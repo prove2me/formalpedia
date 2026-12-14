@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_33.Thm_RestartPD_Adaptive_prop_8
 -- name    : RestartPD.Adaptive.prop_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T17:46:15.560182+00:00
 -- url     : https://prove2.me/theorems/d4333bfc-d0d4-4ba2-8903-4d45a4b94cf1

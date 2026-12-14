@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_16.Thm_DCPSim_proposition_11
 -- name    : DCPSim.proposition_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:02:29.969977+00:00
 -- url     : https://prove2.me/theorems/a0167d79-afae-579c-923c-d7375f7df0a4

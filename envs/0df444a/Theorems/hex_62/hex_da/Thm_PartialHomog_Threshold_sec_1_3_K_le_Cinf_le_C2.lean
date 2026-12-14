@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_da.Thm_PartialHomog_Threshold_sec_1_3_K_le_Cinf_le_C2
 -- name    : PartialHomog.Threshold.sec_1_3_K_le_Cinf_le_C2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:28:21.696815+00:00
 -- url     : https://prove2.me/theorems/62dae8e5-c13c-4897-9e1e-93694203ed3d

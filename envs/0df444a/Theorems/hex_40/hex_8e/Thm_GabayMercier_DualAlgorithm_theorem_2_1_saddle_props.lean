@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8e.Thm_GabayMercier_DualAlgorithm_theorem_2_1_saddle_props
 -- name    : GabayMercier.DualAlgorithm.theorem_2_1_saddle_props
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T10:09:05.544096+00:00
 -- url     : https://prove2.me/theorems/408e0a24-4f9e-4dd4-8f79-87e6414d2dfe

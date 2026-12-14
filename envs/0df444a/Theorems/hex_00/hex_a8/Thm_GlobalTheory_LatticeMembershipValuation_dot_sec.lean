@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a8.Thm_GlobalTheory_LatticeMembershipValuation_dot_sec
 -- name    : GlobalTheory.LatticeMembershipValuation.dot_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:31.69139+00:00
 -- url     : https://prove2.me/theorems/00a8715b-0553-53d3-af4a-994ca3460f8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f4.Thm_AutLimits_lemma_14
 -- name    : AutLimits.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:42:24.750567+00:00
 -- url     : https://prove2.me/theorems/2af4a3ba-a6d7-56c0-b0cb-7b6c286100ef

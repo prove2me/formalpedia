@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_43.Thm_IRLSM_RIP_block_decomposition
 -- name    : IRLSM.RIP.block_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:44:01.438403+00:00
 -- url     : https://prove2.me/theorems/2443fd92-6aef-4e23-97b4-0d6014734efe

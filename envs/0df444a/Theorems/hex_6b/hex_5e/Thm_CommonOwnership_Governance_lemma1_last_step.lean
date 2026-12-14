@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_5e.Thm_CommonOwnership_Governance_lemma1_last_step
 -- name    : CommonOwnership.Governance.lemma1_last_step
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:08:49.829877+00:00
 -- url     : https://prove2.me/theorems/6b5e2d33-5dc1-44e3-8ee8-dd3b60c7c0db

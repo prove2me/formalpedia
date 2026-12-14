@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a8.Thm_BousquetElisseeff_KLReg_avgLoss_lipschitz_l1
 -- name    : BousquetElisseeff.KLReg.avgLoss_lipschitz_l1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:44:19.88942+00:00
 -- url     : https://prove2.me/theorems/d3a851b8-bd27-47f5-bf86-5c6c00829ae4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_3f.Thm_LowRankDenoise432_OptimalProjector_Supplement_lemma_3_1
 -- name    : LowRankDenoise432.OptimalProjector.Supplement.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:40:48.030053+00:00
 -- url     : https://prove2.me/theorems/d33f9af3-0f15-4df4-bcff-fd21ea5be3ed

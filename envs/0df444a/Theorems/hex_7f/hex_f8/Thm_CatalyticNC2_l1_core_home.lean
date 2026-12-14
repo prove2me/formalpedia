@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f8.Thm_CatalyticNC2_l1_core_home
 -- name    : CatalyticNC2.l1_core_home
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-14T09:20:42.528007+00:00
 -- url     : https://prove2.me/theorems/7ff809fd-df73-5cd7-8786-a485ccfebb4a

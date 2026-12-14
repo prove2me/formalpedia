@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a0.Thm_CatalyticNC2_nc2_in_almost_catalytic_logspace
 -- name    : CatalyticNC2.nc2_in_almost_catalytic_logspace
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-14T06:42:24.930598+00:00
 -- url     : https://prove2.me/theorems/dfa06b03-32f5-5cd2-a9fb-5852e040cc88

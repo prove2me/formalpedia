@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b8.Thm_Prove2MeAlexanderssonFussCatalanSimpleRoots_constant_boundary
 -- name    : Prove2MeAlexanderssonFussCatalanSimpleRoots.constant_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:24:49.58214+00:00
 -- url     : https://prove2.me/theorems/40b87a1e-42ed-560d-b061-854153575750

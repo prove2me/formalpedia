@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a7.Thm_AugLagLLC_Feas_limit_mem_omega2
 -- name    : AugLagLLC.Feas.limit_mem_omega2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T09:37:16.066985+00:00
 -- url     : https://prove2.me/theorems/b6a7c40f-663d-4a8d-bdf8-38d17298731f

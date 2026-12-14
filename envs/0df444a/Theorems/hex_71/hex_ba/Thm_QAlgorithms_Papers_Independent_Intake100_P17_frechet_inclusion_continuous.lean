@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ba.Thm_QAlgorithms_Papers_Independent_Intake100_P17_frechet_inclusion_continuous
 -- name    : QAlgorithms.Papers.Independent.Intake100.P17.frechet_inclusion_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T16:28:08.7535+00:00
 -- url     : https://prove2.me/theorems/71bac630-6923-4153-8b1d-70749522870e

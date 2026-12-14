@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_da.Thm_ExpProductFormula_eq_73_75
 -- name    : ExpProductFormula.eq_73_75
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:31:20.243454+00:00
 -- url     : https://prove2.me/theorems/82daa0d0-b218-5f13-a75f-43ba1304a29e

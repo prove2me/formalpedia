@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_e2.Thm_EmulationCueReadout_protected_shift_iff
 -- name    : EmulationCueReadout.protected_shift_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-14T10:40:12.898427+00:00
 -- url     : https://prove2.me/theorems/a9e23099-bd7d-5f2b-99f6-2c98ecdaf3ed

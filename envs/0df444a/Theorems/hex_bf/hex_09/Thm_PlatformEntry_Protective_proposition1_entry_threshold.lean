@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_09.Thm_PlatformEntry_Protective_proposition1_entry_threshold
 -- name    : PlatformEntry.Protective.proposition1_entry_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:11:17.313887+00:00
 -- url     : https://prove2.me/theorems/bf094617-c38b-4184-81c2-38868e5a6053

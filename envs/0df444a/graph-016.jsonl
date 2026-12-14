@@ -20671,8 +20671,8 @@
 {"parent": "Gomory69.Asymptotic.theorem_4", "child": "Gomory69.Asymptotic.theorem_3", "via": ["solution"]}
 {"parent": "Gomory69.Asymptotic.theorem_4", "child": "Gomory69_Asymptotic_GroupPolyhedron", "via": ["solution", "statement"]}
 {"parent": "Gomory69.Asymptotic.theorem_4", "child": "Gomory69_Asymptotic_IntegerProgram", "via": ["solution", "statement"]}
-{"parent": "Gomory69.Lifting.Supplement.theorem_20", "child": "Gomory69_Lifting_GroupPolyhedron", "via": ["statement"]}
-{"parent": "Gomory69.Lifting.Supplement.theorem_20", "child": "Gomory69_Lifting_Lift", "via": ["statement"]}
+{"parent": "Gomory69.Lifting.Supplement.theorem_20", "child": "Gomory69_Lifting_GroupPolyhedron", "via": ["solution", "statement"]}
+{"parent": "Gomory69.Lifting.Supplement.theorem_20", "child": "Gomory69_Lifting_Lift", "via": ["solution", "statement"]}
 {"parent": "Gomory69.Lifting.face_iff_independent_tight", "child": "Gomory69_Lifting_GroupPolyhedron", "via": ["solution", "statement"]}
 {"parent": "Gomory69.Lifting.face_iff_independent_tight", "child": "Gomory69_Lifting_Lift", "via": ["solution"]}
 {"parent": "Gomory69.Lifting.liftedPath_minimal", "child": "Gomory69_Lifting_GroupPolyhedron", "via": ["solution", "statement"]}
@@ -20791,7 +20791,7 @@
 {"parent": "GoodQLTC.lemma_4_11", "child": "GoodQLTC_logicalQubits", "via": ["statement"]}
 {"parent": "GoodQLTC.lemma_6_2", "child": "GoodQLTC_HasCollectiveExpansion", "via": ["statement"]}
 {"parent": "GoodQLTC.lemma_6_2", "child": "GoodQLTC_IsProductExpanding", "via": ["statement"]}
-{"parent": "GoodQLTC.lemma_9_2", "child": "GoodQLTC_cobdMat", "via": ["statement"]}
+{"parent": "GoodQLTC.lemma_9_2", "child": "GoodQLTC_cobdMat", "via": ["solution", "statement"]}
 {"parent": "GoodQLTC.main_theorem_good_qltc", "child": "GoodQLTC_IsCSS", "via": ["statement"]}
 {"parent": "GoodQLTC.main_theorem_good_qltc", "child": "GoodQLTC_IsLocallyTestable", "via": ["statement"]}
 {"parent": "GoodQLTC.main_theorem_good_qltc", "child": "GoodQLTC_IsPolyTimeInBlocklength", "via": ["statement"]}
@@ -26893,7 +26893,7 @@
 {"parent": "GradDOvS.Submod.lemma_EC_1", "child": "GradDOvS_Submod_Model", "via": ["statement"]}
 {"parent": "GradDOvS.Submod.lemma_EC_2", "child": "GradDOvS_Submod_Model", "via": ["statement"]}
 {"parent": "GradDOvS.Submod.lemma_EC_3", "child": "GradDOvS_Submod_Model", "via": ["statement"]}
-{"parent": "GradDOvS.Submod.lemma_EC_4", "child": "GradDOvS_Submod_Model", "via": ["statement"]}
+{"parent": "GradDOvS.Submod.lemma_EC_4", "child": "GradDOvS_Submod_Model", "via": ["solution", "statement"]}
 {"parent": "GradDOvS.Submod.lovasz_perm_independent", "child": "GradDOvS_Submod_Model", "via": ["statement"]}
 {"parent": "GradDOvS.Submod.theorem_1", "child": "GradDOvS_Submod_Model", "via": ["statement"]}
 {"parent": "GradDOvS.Submod.theorem_2", "child": "GradDOvS.Submod.eq_6", "via": ["solution"]}
@@ -31130,7 +31130,7 @@
 {"parent": "GraphonGames.Stability.theorem_3_20_stability", "child": "GraphonGames_Stability_Setting", "via": ["solution", "statement"]}
 {"parent": "GraphonGames_Stability_Setting", "child": "GraphonGames_Existence_Setting", "via": ["statement"]}
 {"parent": "GraphonLabelGame.eq_5_1", "child": "GraphonLabelGame_Relaxed", "via": ["statement"]}
-{"parent": "GraphonLabelGame.eq_6_1", "child": "GraphonLabelGame_Kernel", "via": ["statement"]}
+{"parent": "GraphonLabelGame.eq_6_1", "child": "GraphonLabelGame_Kernel", "via": ["solution", "statement"]}
 {"parent": "GraphonLabelGame.eq_6_4", "child": "GraphonLabelGame_Kernel", "via": ["statement"]}
 {"parent": "GraphonLabelGame.eq_7_4", "child": "GraphonLabelGame_Model", "via": ["statement"]}
 {"parent": "GraphonLabelGame.lemma_4_1", "child": "GraphonLabelGame_Kernel", "via": ["statement"]}

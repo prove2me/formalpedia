@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b4.Thm_IntersubjGPT_general_inclusions
 -- name    : IntersubjGPT.general_inclusions
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:15.131938+00:00
 -- url     : https://prove2.me/theorems/04b49736-128b-5da1-bb4b-86df23618f94

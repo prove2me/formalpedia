@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_27.Thm_AdaGradDHS_Diag_lemma_16_composite_md_step
 -- name    : AdaGradDHS.Diag.lemma_16_composite_md_step
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:23:25.294869+00:00
 -- url     : https://prove2.me/theorems/ce275120-f156-4f59-84b6-76f59bd9348b

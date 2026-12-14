@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_86.Thm_LeeHildebrand2026_ex2_all_equilibria
 -- name    : LeeHildebrand2026.ex2_all_equilibria
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:28:13.204613+00:00
 -- url     : https://prove2.me/theorems/58867d12-d2e9-563d-a216-8c8875e3845e

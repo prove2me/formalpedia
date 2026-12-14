@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_41.Thm_SellingData_ListsRotation_payoff_integration_by_parts
 -- name    : SellingData.ListsRotation.payoff_integration_by_parts
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:09:33.286822+00:00
 -- url     : https://prove2.me/theorems/6f41cab9-d921-4654-9ec9-d268ab0f7fed

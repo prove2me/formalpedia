@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_9b.Thm_IncProx_Cyclic_iterate_step_bound
 -- name    : IncProx.Cyclic.iterate_step_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:41:00.449993+00:00
 -- url     : https://prove2.me/theorems/9b9b027e-fc10-4e78-b44d-7eb2e54cf22b

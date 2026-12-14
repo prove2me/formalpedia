@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_11.Thm_Gomory69_Lifting_Supplement_theorem_20
 -- name    : Gomory69.Lifting.Supplement.theorem_20
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-24T01:28:53.648847+00:00
 -- url     : https://prove2.me/theorems/ac118980-daa3-4289-ba21-fb11686a9520

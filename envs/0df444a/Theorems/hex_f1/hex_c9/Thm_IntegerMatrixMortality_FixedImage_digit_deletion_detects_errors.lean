@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c9.Thm_IntegerMatrixMortality_FixedImage_digit_deletion_detects_errors
 -- name    : IntegerMatrixMortality.FixedImage.digit_deletion_detects_errors
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T14:34:02.795949+00:00
 -- url     : https://prove2.me/theorems/f1c9b1fa-0b03-4117-ae0b-e59e2dbf0257

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_64.Thm_LoanInsurance_Liquid_eq_38_price_increasing
 -- name    : LoanInsurance.Liquid.eq_38_price_increasing
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:33:25.799837+00:00
 -- url     : https://prove2.me/theorems/4164bd88-db07-4dd4-908e-da0e941b6aad

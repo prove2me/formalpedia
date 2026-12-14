@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_4c.Thm_P2M_GlobalTheory_Mum_DescKP___mem_6a1008fc0040
 -- name    : P2M_GlobalTheory_Mum_DescKP___mem_6a1008fc0040
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:08:16.896694+00:00
 -- url     : https://prove2.me/theorems/f34cc729-15f3-5309-94da-561887a42a02

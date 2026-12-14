@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_80.Thm_CommittedLiquidity_BreakEven_SYS_decreasing
 -- name    : CommittedLiquidity.BreakEven.SYS_decreasing
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:46:53.74098+00:00
 -- url     : https://prove2.me/theorems/b480ceaf-5407-482a-ac0f-22771bb40e64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_df.Thm_RobustSpecClust_Est_eq_E5
 -- name    : RobustSpecClust.Est.eq_E5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-16T09:43:33.525569+00:00
 -- url     : https://prove2.me/theorems/44dfdf0f-071f-4a93-8a05-712469b318bd

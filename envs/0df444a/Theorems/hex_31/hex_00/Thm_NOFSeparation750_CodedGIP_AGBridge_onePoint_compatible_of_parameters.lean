@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_00.Thm_NOFSeparation750_CodedGIP_AGBridge_onePoint_compatible_of_parameters
 -- name    : NOFSeparation750.CodedGIP.AGBridge.onePoint_compatible_of_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:54:59.806743+00:00
 -- url     : https://prove2.me/theorems/31003303-0739-4d21-b5ac-0406ba044eca

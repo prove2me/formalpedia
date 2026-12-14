@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d5.Thm_QAlgorithms_Papers_Independent_Intakethird100_P93_corollary_3_6
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P93.corollary_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:37:29.442854+00:00
 -- url     : https://prove2.me/theorems/f2d5584f-0ca9-4059-b196-4a4802d66690

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d3.Thm_ExpConeIPM_Secant_expansion_27
 -- name    : ExpConeIPM.Secant.expansion_27
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T17:06:06.869094+00:00
 -- url     : https://prove2.me/theorems/b3d33663-ab0a-450e-a289-05127d98f41f

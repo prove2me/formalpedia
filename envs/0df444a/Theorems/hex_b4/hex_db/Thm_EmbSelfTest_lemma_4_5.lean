@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_db.Thm_EmbSelfTest_lemma_4_5
 -- name    : EmbSelfTest.lemma_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:45:28.018795+00:00
 -- url     : https://prove2.me/theorems/b4dbbc97-f25d-5812-a840-3f8dc0c2524b

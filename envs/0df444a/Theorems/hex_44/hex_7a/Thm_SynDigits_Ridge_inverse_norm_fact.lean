@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_7a.Thm_SynDigits_Ridge_inverse_norm_fact
 -- name    : SynDigits.Ridge.inverse_norm_fact
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-24T04:41:13.298595+00:00
 -- url     : https://prove2.me/theorems/447a713e-b21d-4822-8d1b-a62a2adad977

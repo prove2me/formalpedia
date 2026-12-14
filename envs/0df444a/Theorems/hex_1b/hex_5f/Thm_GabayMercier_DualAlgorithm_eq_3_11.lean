@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5f.Thm_GabayMercier_DualAlgorithm_eq_3_11
 -- name    : GabayMercier.DualAlgorithm.eq_3_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T10:10:05.153626+00:00
 -- url     : https://prove2.me/theorems/1b5f3801-7435-41e5-b03d-eaae1d6efa4c

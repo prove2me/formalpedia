@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_24.Thm_ColourApproxDecode_lemma_9
 -- name    : ColourApproxDecode.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:16:53.09551+00:00
 -- url     : https://prove2.me/theorems/7d24262f-57df-5c51-b338-eb091a026518

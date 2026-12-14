@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1e.Thm_FMMM_TSM_tsm_assigned_iff
 -- name    : FMMM.TSM.tsm_assigned_iff
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:23:55.389734+00:00
 -- url     : https://prove2.me/theorems/281e3479-1ded-417e-b7d3-a4d9402dff06

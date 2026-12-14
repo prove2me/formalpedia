@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f9.Thm_WernerNondistill_gamma_well_defined
 -- name    : WernerNondistill.gamma_well_defined
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:41:29.681744+00:00
 -- url     : https://prove2.me/theorems/e3f98b20-3e7c-5319-9d29-3ebe49d226e3

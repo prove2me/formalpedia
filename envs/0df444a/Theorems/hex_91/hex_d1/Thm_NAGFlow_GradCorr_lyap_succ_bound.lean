@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d1.Thm_NAGFlow_GradCorr_lyap_succ_bound
 -- name    : NAGFlow.GradCorr.lyap_succ_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T16:31:48.121669+00:00
 -- url     : https://prove2.me/theorems/91d1bff2-f071-42e5-8fb4-56b28a49881d

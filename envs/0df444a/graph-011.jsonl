@@ -14480,18 +14480,18 @@
 {"parent": "FriendlyShadow_Gaussian_Model", "child": "SmoothedSimplex_Shadow_gaussian", "via": ["statement"]}
 {"parent": "FrieszDUE.FIFO.first_interval_24", "child": "FrieszDUE_FIFO_Setting", "via": ["statement"]}
 {"parent": "FrieszDUE.FIFO.induction_step_34", "child": "FrieszDUE_FIFO_Setting", "via": ["statement"]}
-{"parent": "FrieszDUE.FIFO.intervals_cover_Rplus", "child": "FrieszDUE_FIFO_Setting", "via": ["statement"]}
+{"parent": "FrieszDUE.FIFO.intervals_cover_Rplus", "child": "FrieszDUE_FIFO_Setting", "via": ["solution", "statement"]}
 {"parent": "FrieszDUE.FIFO.second_interval_28", "child": "FrieszDUE_FIFO_Setting", "via": ["statement"]}
 {"parent": "FrieszDUE.FIFO.theorem_1", "child": "FrieszDUE_FIFO_Setting", "via": ["solution", "statement"]}
 {"parent": "FrieszDUE.PIE.ess_inf_lower_bound_17", "child": "FrieszDUE_PIE_Setting", "via": ["solution", "statement"]}
-{"parent": "FrieszDUE.PIE.failure_set_pos_measure_46", "child": "FrieszDUE_PIE_Setting", "via": ["statement"]}
+{"parent": "FrieszDUE.PIE.failure_set_pos_measure_46", "child": "FrieszDUE_PIE_Setting", "via": ["solution", "statement"]}
 {"parent": "FrieszDUE.PIE.lemma_2", "child": "FrieszDUE_PIE_Setting", "via": ["solution", "statement"]}
 {"parent": "FrieszDUE.PIE.near_min_set_pos_measure_47", "child": "FrieszDUE_PIE_Setting", "via": ["solution", "statement"]}
 {"parent": "FrieszDUE.PIE.necessity_pointwise_42", "child": "FrieszDUE_PIE_Setting", "via": ["solution", "statement"]}
 {"parent": "FrieszDUE.PIE.shifted_mem_Lambda_50", "child": "FrieszDUE_PIE_Setting", "via": ["statement"]}
 {"parent": "FrieszDUE.PIE.theorem_2_necessity", "child": "FrieszDUE_PIE_Setting", "via": ["statement"]}
 {"parent": "FrieszDUE.PIE.theorem_2_sufficiency", "child": "FrieszDUE_PIE_Setting", "via": ["statement"]}
-{"parent": "FrieszDUE.PIE.vi_value_neg_54", "child": "FrieszDUE_PIE_Setting", "via": ["statement"]}
+{"parent": "FrieszDUE.PIE.vi_value_neg_54", "child": "FrieszDUE_PIE_Setting", "via": ["solution", "statement"]}
 {"parent": "FriezeKannan.Continuum.inductive_step", "child": "FriezeKannan_Continuum_Setting", "via": ["solution", "statement"]}
 {"parent": "FriezeKannan.Continuum.l2_drop", "child": "FriezeKannan_Continuum_Setting", "via": ["solution", "statement"]}
 {"parent": "FriezeKannan.Continuum.l2_drop_le", "child": "FriezeKannan_Continuum_Setting", "via": ["solution", "statement"]}
@@ -35260,9 +35260,9 @@
 {"parent": "FuzzyGames.NTUCore.theorem_7_1", "child": "FuzzyGames_NTUCore_Basic", "via": ["solution", "statement"]}
 {"parent": "FuzzyGames.TUCore.balances_support", "child": "FuzzyGames_TUCore_Basic", "via": ["solution", "statement"]}
 {"parent": "FuzzyGames.TUCore.core_eq_superdiff", "child": "FuzzyGames_TUCore_Basic", "via": ["solution", "statement"]}
-{"parent": "FuzzyGames.TUCore.core_piV_nonempty", "child": "FuzzyGames_TUCore_Basic", "via": ["statement"]}
+{"parent": "FuzzyGames.TUCore.core_piV_nonempty", "child": "FuzzyGames_TUCore_Basic", "via": ["solution", "statement"]}
 {"parent": "FuzzyGames.TUCore.piV_smallest", "child": "FuzzyGames_TUCore_Basic", "via": ["statement"]}
-{"parent": "FuzzyGames.TUCore.proposition_2_1", "child": "FuzzyGames_TUCore_Basic", "via": ["statement"]}
+{"parent": "FuzzyGames.TUCore.proposition_2_1", "child": "FuzzyGames_TUCore_Basic", "via": ["solution", "statement"]}
 {"parent": "FuzzyGames.TUCore.proposition_6_1", "child": "FuzzyGames_TUCore_Basic", "via": ["solution", "statement"]}
 {"parent": "FuzzyGames.TUCore.remark_2_1", "child": "FuzzyGames_TUCore_Basic", "via": ["solution", "statement"]}
 {"parent": "FuzzyGames.Values.diag_axioms", "child": "FuzzyGames_Values_Basic", "via": ["solution", "statement"]}
@@ -39294,8 +39294,8 @@
 {"parent": "GabayMercier.Approximation.weak_limit_eq", "child": "InertialFB_IFB_ConvexAnalysis", "via": ["statement"]}
 {"parent": "GabayMercier.DualAlgorithm.P_lam_tendsto_and_v_tendsto", "child": "GabayMercier_DualAlgorithm_Model", "via": ["statement"]}
 {"parent": "GabayMercier.DualAlgorithm.P_lam_tendsto_and_v_tendsto", "child": "InertialFB_IFB_ConvexAnalysis", "via": ["statement"]}
-{"parent": "GabayMercier.DualAlgorithm.eq_3_11", "child": "GabayMercier_DualAlgorithm_Model", "via": ["statement"]}
-{"parent": "GabayMercier.DualAlgorithm.eq_3_11", "child": "InertialFB_IFB_ConvexAnalysis", "via": ["statement"]}
+{"parent": "GabayMercier.DualAlgorithm.eq_3_11", "child": "GabayMercier_DualAlgorithm_Model", "via": ["solution", "statement"]}
+{"parent": "GabayMercier.DualAlgorithm.eq_3_11", "child": "InertialFB_IFB_ConvexAnalysis", "via": ["solution", "statement"]}
 {"parent": "GabayMercier.DualAlgorithm.eq_3_12", "child": "GabayMercier_DualAlgorithm_Model", "via": ["statement"]}
 {"parent": "GabayMercier.DualAlgorithm.eq_3_12", "child": "InertialFB_IFB_ConvexAnalysis", "via": ["statement"]}
 {"parent": "GabayMercier.DualAlgorithm.eq_3_19", "child": "GabayMercier_DualAlgorithm_Model", "via": ["statement"]}
@@ -39312,8 +39312,8 @@
 {"parent": "GabayMercier.DualAlgorithm.proposition_2_1", "child": "InertialFB_IFB_ConvexAnalysis", "via": ["statement"]}
 {"parent": "GabayMercier.DualAlgorithm.theorem_2_1_exists", "child": "GabayMercier_DualAlgorithm_Model", "via": ["statement"]}
 {"parent": "GabayMercier.DualAlgorithm.theorem_2_1_exists", "child": "InertialFB_IFB_ConvexAnalysis", "via": ["statement"]}
-{"parent": "GabayMercier.DualAlgorithm.theorem_2_1_saddle_props", "child": "GabayMercier_DualAlgorithm_Model", "via": ["statement"]}
-{"parent": "GabayMercier.DualAlgorithm.theorem_2_1_saddle_props", "child": "InertialFB_IFB_ConvexAnalysis", "via": ["statement"]}
+{"parent": "GabayMercier.DualAlgorithm.theorem_2_1_saddle_props", "child": "GabayMercier_DualAlgorithm_Model", "via": ["solution", "statement"]}
+{"parent": "GabayMercier.DualAlgorithm.theorem_2_1_saddle_props", "child": "InertialFB_IFB_ConvexAnalysis", "via": ["solution", "statement"]}
 {"parent": "GabayMercier.DualAlgorithm.theorem_2_2", "child": "GabayMercier_DualAlgorithm_Model", "via": ["statement"]}
 {"parent": "GabayMercier.DualAlgorithm.theorem_2_2", "child": "InertialFB_IFB_ConvexAnalysis", "via": ["statement"]}
 {"parent": "GabayMercier.DualAlgorithm.theorem_3_1", "child": "GabayMercier.DualAlgorithm.P_lam_tendsto_and_v_tendsto", "via": ["solution"]}
@@ -43043,8 +43043,8 @@
 {"parent": "GaussMixHH.proposition_19", "child": "GaussMixHH_RadialTransform", "via": ["statement"]}
 {"parent": "GaussMixHH.theorem_1", "child": "GaussMixHH_CenterModel", "via": ["statement"]}
 {"parent": "GaussMixHH.theorem_1", "child": "GaussMixHH_Machine", "via": ["statement"]}
-{"parent": "GaussMixHH.theorem_1_gap", "child": "GaussMixHH_CenterModel", "via": ["statement"]}
-{"parent": "GaussMixHH.theorem_1_gap", "child": "GaussMixHH_Gapped", "via": ["statement"]}
+{"parent": "GaussMixHH.theorem_1_gap", "child": "GaussMixHH_CenterModel", "via": ["solution", "statement"]}
+{"parent": "GaussMixHH.theorem_1_gap", "child": "GaussMixHH_Gapped", "via": ["solution", "statement"]}
 {"parent": "GaussMixHH.theorem_20", "child": "GaussMixHH_CenterModel", "via": ["statement"]}
 {"parent": "GaussMixHH.theorem_20", "child": "GaussMixHH_Gapped", "via": ["statement"]}
 {"parent": "GaussMixHH.theorem_20", "child": "GaussMixHH_Machine", "via": ["statement"]}
@@ -43053,7 +43053,7 @@
 {"parent": "GaussMixHH.thm20_grid", "child": "GaussMixHH_Gapped", "via": ["statement"]}
 {"parent": "GaussMixHH.thm20_grid", "child": "GaussMixHH_GridFit", "via": ["statement"]}
 {"parent": "GaussMixHH.thm20_grid", "child": "GaussMixHH_RadialTransform", "via": ["statement"]}
-{"parent": "GaussMixHH.thm20_kernel_bounds", "child": "GaussMixHH_GridFit", "via": ["statement"]}
+{"parent": "GaussMixHH.thm20_kernel_bounds", "child": "GaussMixHH_GridFit", "via": ["solution", "statement"]}
 {"parent": "GaussMixHH_CenterModel", "child": "GaussMixHH_Machine", "via": ["statement"]}
 {"parent": "GaussMixHH_GridFit", "child": "GaussMixHH_RadialTransform", "via": ["statement"]}
 {"parent": "GaussMixHH_Machine", "child": "SmaleNinth_RealRAM", "via": ["statement"]}

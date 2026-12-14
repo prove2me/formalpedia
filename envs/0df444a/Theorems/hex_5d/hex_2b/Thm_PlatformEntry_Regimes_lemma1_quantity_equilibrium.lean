@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_2b.Thm_PlatformEntry_Regimes_lemma1_quantity_equilibrium
 -- name    : PlatformEntry.Regimes.lemma1_quantity_equilibrium
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:22:48.707456+00:00
 -- url     : https://prove2.me/theorems/5d2b8990-7a22-45ef-bbfa-a9cf5063170d

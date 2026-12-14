@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_66.Thm_GRHLean_IsRootChoice_classInner_eq_fibre_mean
 -- name    : GRHLean.IsRootChoice.classInner_eq_fibre_mean
--- status  : Open
+-- status  : Disproved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:33.626803+00:00
 -- url     : https://prove2.me/theorems/05666212-8e7d-597c-aacb-e48f899e9a2b

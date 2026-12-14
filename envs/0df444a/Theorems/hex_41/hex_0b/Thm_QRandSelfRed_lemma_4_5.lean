@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_0b.Thm_QRandSelfRed_lemma_4_5
 -- name    : QRandSelfRed.lemma_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:26:24.642742+00:00
 -- url     : https://prove2.me/theorems/410b75f3-d05b-5cc6-93a7-00111ba2090b

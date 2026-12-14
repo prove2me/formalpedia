@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_44.Thm_LariviereIGFR_Moments_nthMoment_lt_top_iff_tail
 -- name    : LariviereIGFR.Moments.nthMoment_lt_top_iff_tail
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T10:31:55.537178+00:00
 -- url     : https://prove2.me/theorems/7b44881f-91c2-4548-b7ec-3f742e57a571

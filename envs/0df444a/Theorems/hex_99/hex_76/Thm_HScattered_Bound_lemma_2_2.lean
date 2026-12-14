@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_76.Thm_HScattered_Bound_lemma_2_2
 -- name    : HScattered.Bound.lemma_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T01:24:22.508672+00:00
 -- url     : https://prove2.me/theorems/9976c22c-f06b-49fb-af46-42c60023ceb1

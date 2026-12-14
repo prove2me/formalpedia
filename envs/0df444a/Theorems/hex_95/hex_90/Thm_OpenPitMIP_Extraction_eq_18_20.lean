@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_90.Thm_OpenPitMIP_Extraction_eq_18_20
 -- name    : OpenPitMIP.Extraction.eq_18_20
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T13:43:20.066002+00:00
 -- url     : https://prove2.me/theorems/959035ef-0989-4a33-bf06-c00effa2a253

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c3.Thm_AnalystRanking_Revelation_claim_1_B2_qmin_vs_half
 -- name    : AnalystRanking.Revelation.claim_1_B2_qmin_vs_half
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:46:28.427739+00:00
 -- url     : https://prove2.me/theorems/c6c33df8-7eb2-47c3-a79d-19e8be9360c2

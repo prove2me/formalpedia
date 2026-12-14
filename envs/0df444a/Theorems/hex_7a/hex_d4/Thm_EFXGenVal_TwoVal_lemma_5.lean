@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d4.Thm_EFXGenVal_TwoVal_lemma_5
 -- name    : EFXGenVal.TwoVal.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:47:58.566923+00:00
 -- url     : https://prove2.me/theorems/7ad48e54-3e98-4246-831d-9b91d0ca6e95

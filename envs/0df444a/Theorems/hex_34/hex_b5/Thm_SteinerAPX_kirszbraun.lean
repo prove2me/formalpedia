@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b5.Thm_SteinerAPX_kirszbraun
 -- name    : SteinerAPX.kirszbraun
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T21:33:16.657561+00:00
 -- url     : https://prove2.me/theorems/34b52b49-1c06-4233-9a9e-e3d05e28c624

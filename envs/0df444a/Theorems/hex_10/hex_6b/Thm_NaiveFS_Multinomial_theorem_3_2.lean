@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6b.Thm_NaiveFS_Multinomial_theorem_3_2
 -- name    : NaiveFS.Multinomial.theorem_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:14:53.675117+00:00
 -- url     : https://prove2.me/theorems/106b2b1e-f90a-496f-9752-93678b710fd5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ea.Thm_CatalyticMatching_General_Supplement_rank_preserving_tuples_card
 -- name    : CatalyticMatching.General.Supplement.rank_preserving_tuples_card
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:09:55.3762+00:00
 -- url     : https://prove2.me/theorems/73ead163-3882-4af6-9870-845ec8682bd3

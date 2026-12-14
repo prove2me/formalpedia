@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_33.Thm_StrategyproofMinimax_Tree_sum_dist_level_one_ge
 -- name    : StrategyproofMinimax.Tree.sum_dist_level_one_ge
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-01T22:15:08.952453+00:00
 -- url     : https://prove2.me/theorems/3d33de1e-1ac4-4983-b597-fb2fd140e911

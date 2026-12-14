@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3e.Thm_AdBlocking_Surplus_eq_9
 -- name    : AdBlocking.Surplus.eq_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:21:42.707568+00:00
 -- url     : https://prove2.me/theorems/5b3e9b3b-7738-4285-bfd1-e25bcfd54c93

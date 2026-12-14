@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_38.Thm_CatalyticNC2_main_tradeoff
 -- name    : CatalyticNC2.main_tradeoff
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-14T06:41:33.488861+00:00
 -- url     : https://prove2.me/theorems/5a382d2b-5d44-5c0f-8eb0-5aad68cdd359

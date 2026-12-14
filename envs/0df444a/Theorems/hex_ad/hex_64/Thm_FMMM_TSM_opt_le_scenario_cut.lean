@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_64.Thm_FMMM_TSM_opt_le_scenario_cut
 -- name    : FMMM.TSM.opt_le_scenario_cut
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:27:16.832034+00:00
 -- url     : https://prove2.me/theorems/ad64ed42-56a8-44d5-9ab5-49d36398e988

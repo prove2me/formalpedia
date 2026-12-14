@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_20.Thm_IntegerMatrixMortality_FixedImage_state_merging_preserves_halting
 -- name    : IntegerMatrixMortality.FixedImage.state_merging_preserves_halting
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T14:34:07.644164+00:00
 -- url     : https://prove2.me/theorems/13208154-53a6-45c2-927d-085dfdbc0e47

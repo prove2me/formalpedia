@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_90.Thm_JencovaRuskai_theorem_11
 -- name    : JencovaRuskai.theorem_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:08:57.354693+00:00
 -- url     : https://prove2.me/theorems/4d902d1a-8817-5f54-a907-a709f287a1c7

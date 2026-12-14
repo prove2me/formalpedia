@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f4.Thm_CoupledLayerCodes_cone_gamma_correspondence
 -- name    : CoupledLayerCodes.cone_gamma_correspondence
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:40:12.929355+00:00
 -- url     : https://prove2.me/theorems/99f4e7cf-fa1c-5e73-8779-07d3860d5e35

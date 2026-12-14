@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_3d.Thm_DirectedSearch_Equilibrium_odd_even_monotone
 -- name    : DirectedSearch.Equilibrium.odd_even_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T11:01:12.049449+00:00
 -- url     : https://prove2.me/theorems/443df8ad-953a-4509-9bda-cc294e95debd

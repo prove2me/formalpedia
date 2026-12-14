@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_23.Thm_FRBSplitting_Inertial_eq_43
 -- name    : FRBSplitting.Inertial.eq_43
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T13:43:35.449604+00:00
 -- url     : https://prove2.me/theorems/db239de6-ce29-45d4-b405-0fcd9e525534

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b9.Thm_DROOptimal_Continuous_proposition_1_ii_general
 -- name    : DROOptimal.Continuous.proposition_1_ii_general
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T19:04:35.407401+00:00
 -- url     : https://prove2.me/theorems/57b95704-3c0e-4975-88a7-1dc4ebfdc02a

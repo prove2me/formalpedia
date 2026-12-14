@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_94.Thm_QAlgorithms_Papers_Independent_Extend50_P10_smLemmaV1_orderedPauliDifferences
 -- name    : QAlgorithms.Papers.Independent.Extend50.P10.smLemmaV1_orderedPauliDifferences
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T19:42:39.722057+00:00
 -- url     : https://prove2.me/theorems/949493a3-b2b8-4c56-af60-7dd97be730c4

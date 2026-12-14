@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_cc.Thm_CurbEmissions_ExactStandard_nash_bargaining_reduction
 -- name    : CurbEmissions.ExactStandard.nash_bargaining_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:18:19.458191+00:00
 -- url     : https://prove2.me/theorems/0fcc08c0-8166-42e0-be74-9ac4e3af1a7a

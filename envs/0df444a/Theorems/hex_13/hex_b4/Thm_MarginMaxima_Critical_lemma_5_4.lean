@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b4.Thm_MarginMaxima_Critical_lemma_5_4
 -- name    : MarginMaxima.Critical.lemma_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T23:02:41.165615+00:00
 -- url     : https://prove2.me/theorems/13b42831-b24c-4d61-9d00-90d1ec0fc162

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_02.Thm_GeneralQPA_lemma_S4_20
 -- name    : GeneralQPA.lemma_S4_20
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:29:49.740479+00:00
 -- url     : https://prove2.me/theorems/cf02ee33-5bc5-5fbc-a520-369e37e02465

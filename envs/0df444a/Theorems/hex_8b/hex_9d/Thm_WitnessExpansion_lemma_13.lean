@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_9d.Thm_WitnessExpansion_lemma_13
 -- name    : WitnessExpansion.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:56:52.480081+00:00
 -- url     : https://prove2.me/theorems/8b9dbbb9-6546-531c-932a-9b2eff4fa8b9

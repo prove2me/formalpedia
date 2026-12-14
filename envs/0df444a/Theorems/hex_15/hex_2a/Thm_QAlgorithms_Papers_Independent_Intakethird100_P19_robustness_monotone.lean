@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_2a.Thm_QAlgorithms_Papers_Independent_Intakethird100_P19_robustness_monotone
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P19.robustness_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T07:47:07.259203+00:00
 -- url     : https://prove2.me/theorems/152a6f79-07ae-459f-a6b3-b477c45dc200

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b8.Thm_ReportDepSP_Honesty_delta_v_nonneg
 -- name    : ReportDepSP.Honesty.delta_v_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:47:58.610547+00:00
 -- url     : https://prove2.me/theorems/61b8c925-0408-4c7f-bb4c-070ea891c9a4

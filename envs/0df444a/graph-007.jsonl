@@ -28177,13 +28177,13 @@
 {"parent": "Exits_Runs", "child": "StepMachines_Prog_Range", "via": ["statement"]}
 {"parent": "Exits_Runs", "child": "StepMachines_Prog_Walk", "via": ["statement"]}
 {"parent": "Exits_Tested", "child": "Exits_Defs", "via": ["statement"]}
-{"parent": "ExpBias.OwnBias.frontier_display_kink", "child": "ExpBias_OwnBias_Model", "via": ["statement"]}
-{"parent": "ExpBias.OwnBias.nBiased_responses", "child": "ExpBias_OwnBias_Model", "via": ["statement"]}
+{"parent": "ExpBias.OwnBias.frontier_display_kink", "child": "ExpBias_OwnBias_Model", "via": ["solution", "statement"]}
+{"parent": "ExpBias.OwnBias.nBiased_responses", "child": "ExpBias_OwnBias_Model", "via": ["solution", "statement"]}
 {"parent": "ExpBias.OwnBias.pHat_threshold", "child": "ExpBias_OwnBias_Model", "via": ["solution", "statement"]}
 {"parent": "ExpBias.OwnBias.posteriors", "child": "ExpBias_OwnBias_Model", "via": ["solution", "statement"]}
 {"parent": "ExpBias.OwnBias.proposition_1", "child": "ExpBias_OwnBias_Model", "via": ["solution", "statement"]}
 {"parent": "ExpBias.OwnBias.proposition_1_pairwise", "child": "ExpBias_OwnBias_Model", "via": ["solution", "statement"]}
-{"parent": "ExpBias.OwnBias.wBiased_responses", "child": "ExpBias_OwnBias_Model", "via": ["statement"]}
+{"parent": "ExpBias.OwnBias.wBiased_responses", "child": "ExpBias_OwnBias_Model", "via": ["solution", "statement"]}
 {"parent": "ExpChaotic", "child": "ExpChaotic_Results", "via": ["statement"]}
 {"parent": "ExpChaotic.dense_denseOrbitSet", "child": "ExpChaotic_Normality", "via": ["solution", "statement"]}
 {"parent": "ExpChaotic.dense_denseOrbitSet", "child": "ExpChaotic_PaperConsequences", "via": ["solution", "statement"]}
@@ -28340,8 +28340,8 @@
 {"parent": "ExpConMinimax_SampleModel", "child": "ExpConMinimax_Oracle", "via": ["statement"]}
 {"parent": "ExpConMinimax_Ut", "child": "ExpConMinimax_IsRun", "via": ["statement"]}
 {"parent": "ExpConMinimax_deltaX", "child": "ExpConMinimax_IsRun", "via": ["statement"]}
-{"parent": "ExpConeIPM.Corrector.barrier_sum_tau", "child": "ExpConeIPM_Corrector_HomogeneousModel", "via": ["statement"]}
-{"parent": "ExpConeIPM.Corrector.barrier_sum_tau", "child": "SelfScaledIPM_ShortStep_Setting", "via": ["statement"]}
+{"parent": "ExpConeIPM.Corrector.barrier_sum_tau", "child": "ExpConeIPM_Corrector_HomogeneousModel", "via": ["solution", "statement"]}
+{"parent": "ExpConeIPM.Corrector.barrier_sum_tau", "child": "SelfScaledIPM_ShortStep_Setting", "via": ["solution", "statement"]}
 {"parent": "ExpConeIPM.Corrector.homogeneity_identities", "child": "ExpConeIPM_Corrector_HomogeneousModel", "via": ["solution"]}
 {"parent": "ExpConeIPM.Corrector.homogeneity_identities", "child": "ExpConeIPM_Corrector_SearchDirections", "via": ["solution"]}
 {"parent": "ExpConeIPM.Corrector.homogeneity_identities", "child": "SelfScaledIPM_ShortStep_Setting", "via": ["solution", "statement"]}
@@ -28354,25 +28354,25 @@
 {"parent": "ExpConeIPM.Corrector.lemma_4", "child": "ExpConeIPM_Corrector_HomogeneousModel", "via": ["solution", "statement"]}
 {"parent": "ExpConeIPM.Corrector.lemma_4", "child": "ExpConeIPM_Corrector_SearchDirections", "via": ["solution", "statement"]}
 {"parent": "ExpConeIPM.Corrector.lemma_4", "child": "SelfScaledIPM_ShortStep_Setting", "via": ["solution", "statement"]}
-{"parent": "ExpConeIPM.Curvature.gradient_formula", "child": "ExpConeIPM_Curvature_ExpCone", "via": ["statement"]}
-{"parent": "ExpConeIPM.Curvature.gradient_formula", "child": "ExpConeIPM_Curvature_NegativeCurvature", "via": ["statement"]}
+{"parent": "ExpConeIPM.Curvature.gradient_formula", "child": "ExpConeIPM_Curvature_ExpCone", "via": ["solution", "statement"]}
+{"parent": "ExpConeIPM.Curvature.gradient_formula", "child": "ExpConeIPM_Curvature_NegativeCurvature", "via": ["solution", "statement"]}
 {"parent": "ExpConeIPM.Curvature.hessian_formula", "child": "ExpConeIPM_Curvature_ExpCone", "via": ["statement"]}
 {"parent": "ExpConeIPM.Curvature.hessian_formula", "child": "ExpConeIPM_Curvature_NegativeCurvature", "via": ["statement"]}
 {"parent": "ExpConeIPM.Curvature.not_hasNegativeCurvature", "child": "ExpConeIPM_Curvature_ExpCone", "via": ["solution", "statement"]}
 {"parent": "ExpConeIPM.Curvature.not_hasNegativeCurvature", "child": "ExpConeIPM_Curvature_NegativeCurvature", "via": ["solution", "statement"]}
 {"parent": "ExpConeIPM.Curvature.thirdDeriv_witness_matrix", "child": "ExpConeIPM_Curvature_ExpCone", "via": ["statement"]}
 {"parent": "ExpConeIPM.Curvature.thirdDeriv_witness_matrix", "child": "ExpConeIPM_Curvature_NegativeCurvature", "via": ["statement"]}
-{"parent": "ExpConeIPM.Curvature.thirdDeriv_witness_value", "child": "ExpConeIPM_Curvature_ExpCone", "via": ["statement"]}
-{"parent": "ExpConeIPM.Curvature.thirdDeriv_witness_value", "child": "ExpConeIPM_Curvature_NegativeCurvature", "via": ["statement"]}
+{"parent": "ExpConeIPM.Curvature.thirdDeriv_witness_value", "child": "ExpConeIPM_Curvature_ExpCone", "via": ["solution", "statement"]}
+{"parent": "ExpConeIPM.Curvature.thirdDeriv_witness_value", "child": "ExpConeIPM_Curvature_NegativeCurvature", "via": ["solution", "statement"]}
 {"parent": "ExpConeIPM.Curvature.third_derivative_formula", "child": "ExpConeIPM_Curvature_ExpCone", "via": ["statement"]}
 {"parent": "ExpConeIPM.Curvature.third_derivative_formula", "child": "ExpConeIPM_Curvature_NegativeCurvature", "via": ["statement"]}
 {"parent": "ExpConeIPM.Curvature.witness_mem", "child": "ExpConeIPM_Curvature_ExpCone", "via": ["solution", "statement"]}
 {"parent": "ExpConeIPM.Curvature.witness_mem", "child": "ExpConeIPM_Curvature_NegativeCurvature", "via": ["solution", "statement"]}
-{"parent": "ExpConeIPM.Secant.L_mul_Vt", "child": "ExpConeIPM_Secant_Recursion", "via": ["statement"]}
-{"parent": "ExpConeIPM.Secant.cholesky", "child": "ExpConeIPM_Secant_Recursion", "via": ["statement"]}
-{"parent": "ExpConeIPM.Secant.expansion_27", "child": "ExpConeIPM_Secant_Recursion", "via": ["statement"]}
-{"parent": "ExpConeIPM.Secant.psi_posDef", "child": "ExpConeIPM_Secant_Recursion", "via": ["statement"]}
-{"parent": "ExpConeIPM.Secant.sparsity", "child": "ExpConeIPM_Secant_Recursion", "via": ["statement"]}
+{"parent": "ExpConeIPM.Secant.L_mul_Vt", "child": "ExpConeIPM_Secant_Recursion", "via": ["solution", "statement"]}
+{"parent": "ExpConeIPM.Secant.cholesky", "child": "ExpConeIPM_Secant_Recursion", "via": ["solution", "statement"]}
+{"parent": "ExpConeIPM.Secant.expansion_27", "child": "ExpConeIPM_Secant_Recursion", "via": ["solution", "statement"]}
+{"parent": "ExpConeIPM.Secant.psi_posDef", "child": "ExpConeIPM_Secant_Recursion", "via": ["solution", "statement"]}
+{"parent": "ExpConeIPM.Secant.sparsity", "child": "ExpConeIPM_Secant_Recursion", "via": ["solution", "statement"]}
 {"parent": "ExpConeIPM.Secant.theorem_2", "child": "ExpConeIPM_Secant_Recursion", "via": ["solution", "statement"]}
 {"parent": "ExpConeIPM_Corrector_HomogeneousModel", "child": "SelfScaledIPM_ShortStep_Setting", "via": ["statement"]}
 {"parent": "ExpConeIPM_Corrector_SearchDirections", "child": "ExpConeIPM_Corrector_HomogeneousModel", "via": ["statement"]}
@@ -55110,8 +55110,8 @@
 {"parent": "FMLPricing.BranchBound.theorem_1", "child": "FMLPricing.BranchBound.proposition_2", "via": ["solution"]}
 {"parent": "FMLPricing.BranchBound.theorem_1", "child": "FMLPricing.BranchBound.proposition_7", "via": ["solution"]}
 {"parent": "FMLPricing.BranchBound.theorem_1", "child": "FMLPricing_BranchBound_Model", "via": ["solution", "statement"]}
-{"parent": "FMMM.TSM.colouring_at_impression", "child": "FMMM_TSM_IsMaxTwoMatching", "via": ["statement"]}
-{"parent": "FMMM.TSM.colouring_at_impression", "child": "FMMM_TSM_IsTSMColoring", "via": ["statement"]}
+{"parent": "FMMM.TSM.colouring_at_impression", "child": "FMMM_TSM_IsMaxTwoMatching", "via": ["solution", "statement"]}
+{"parent": "FMMM.TSM.colouring_at_impression", "child": "FMMM_TSM_IsTSMColoring", "via": ["solution", "statement"]}
 {"parent": "FMMM.TSM.copy_reduction", "child": "FMMM_TSM_Copy", "via": ["solution", "statement"]}
 {"parent": "FMMM.TSM.copy_reduction", "child": "FMMM_TSM_copyEdges", "via": ["solution", "statement"]}
 {"parent": "FMMM.TSM.copy_reduction", "child": "FMMM_TSM_realOPT", "via": ["solution", "statement"]}
@@ -55120,9 +55120,9 @@
 {"parent": "FMMM.TSM.cut_observations", "child": "FMMM_TSM_cutAds", "via": ["statement"]}
 {"parent": "FMMM.TSM.cut_observations", "child": "FMMM_TSM_cutImps", "via": ["statement"]}
 {"parent": "FMMM.TSM.cut_observations", "child": "FMMM_TSM_eDelta", "via": ["statement"]}
-{"parent": "FMMM.TSM.eq_1_edge_count", "child": "FMMM_TSM_IsMaxTwoMatching", "via": ["statement"]}
-{"parent": "FMMM.TSM.eq_1_edge_count", "child": "FMMM_TSM_IsTSMColoring", "via": ["statement"]}
-{"parent": "FMMM.TSM.eq_1_edge_count", "child": "FMMM_TSM_adsWith", "via": ["statement"]}
+{"parent": "FMMM.TSM.eq_1_edge_count", "child": "FMMM_TSM_IsMaxTwoMatching", "via": ["solution", "statement"]}
+{"parent": "FMMM.TSM.eq_1_edge_count", "child": "FMMM_TSM_IsTSMColoring", "via": ["solution", "statement"]}
+{"parent": "FMMM.TSM.eq_1_edge_count", "child": "FMMM_TSM_adsWith", "via": ["solution", "statement"]}
 {"parent": "FMMM.TSM.eq_2_alg_lower_bound", "child": "FMMM_TSM_IsMaxTwoMatching", "via": ["statement"]}
 {"parent": "FMMM.TSM.eq_2_alg_lower_bound", "child": "FMMM_TSM_IsTSMColoring", "via": ["statement"]}
 {"parent": "FMMM.TSM.eq_2_alg_lower_bound", "child": "FMMM_TSM_adsWith", "via": ["statement"]}
@@ -55143,11 +55143,11 @@
 {"parent": "FMMM.TSM.lemma_1_edelta_bound", "child": "FMMM_TSM_adsWith", "via": ["statement"]}
 {"parent": "FMMM.TSM.lemma_1_edelta_bound", "child": "FMMM_TSM_eDelta", "via": ["statement"]}
 {"parent": "FMMM.TSM.min_ratio_eq_alpha", "child": "FMMM_TSM_alpha", "via": ["solution", "statement"]}
-{"parent": "FMMM.TSM.opt_le_scenario_cut", "child": "FMMM_TSM_IsMaxTwoMatching", "via": ["statement"]}
-{"parent": "FMMM.TSM.opt_le_scenario_cut", "child": "FMMM_TSM_aStarDelta", "via": ["statement"]}
-{"parent": "FMMM.TSM.opt_le_scenario_cut", "child": "FMMM_TSM_cutAds", "via": ["statement"]}
-{"parent": "FMMM.TSM.opt_le_scenario_cut", "child": "FMMM_TSM_cutImps", "via": ["statement"]}
-{"parent": "FMMM.TSM.opt_le_scenario_cut", "child": "FMMM_TSM_realOPT", "via": ["statement"]}
+{"parent": "FMMM.TSM.opt_le_scenario_cut", "child": "FMMM_TSM_IsMaxTwoMatching", "via": ["solution", "statement"]}
+{"parent": "FMMM.TSM.opt_le_scenario_cut", "child": "FMMM_TSM_aStarDelta", "via": ["solution", "statement"]}
+{"parent": "FMMM.TSM.opt_le_scenario_cut", "child": "FMMM_TSM_cutAds", "via": ["solution", "statement"]}
+{"parent": "FMMM.TSM.opt_le_scenario_cut", "child": "FMMM_TSM_cutImps", "via": ["solution", "statement"]}
+{"parent": "FMMM.TSM.opt_le_scenario_cut", "child": "FMMM_TSM_realOPT", "via": ["solution", "statement"]}
 {"parent": "FMMM.TSM.theorem_5_two_suggested_matchings", "child": "FMMM_TSM_Copy", "via": ["solution", "statement"]}
 {"parent": "FMMM.TSM.theorem_5_two_suggested_matchings", "child": "FMMM_TSM_IsMaxTwoMatching", "via": ["solution", "statement"]}
 {"parent": "FMMM.TSM.theorem_5_two_suggested_matchings", "child": "FMMM_TSM_IsTSMColoring", "via": ["solution", "statement"]}
@@ -55178,9 +55178,9 @@
 {"parent": "FMMM.TSM.tight_flow_is_max", "child": "FMMM_TSM_residReach", "via": ["statement"]}
 {"parent": "FMMM.TSM.tight_flow_is_max", "child": "FMMM_TSM_tightE", "via": ["statement"]}
 {"parent": "FMMM.TSM.tight_flow_is_max", "child": "FMMM_TSM_tightFlow", "via": ["statement"]}
-{"parent": "FMMM.TSM.tsm_assigned_iff", "child": "FMMM_TSM_IsMaxTwoMatching", "via": ["statement"]}
-{"parent": "FMMM.TSM.tsm_assigned_iff", "child": "FMMM_TSM_IsTSMColoring", "via": ["statement"]}
-{"parent": "FMMM.TSM.tsm_assigned_iff", "child": "FMMM_TSM_tsmRun", "via": ["statement"]}
+{"parent": "FMMM.TSM.tsm_assigned_iff", "child": "FMMM_TSM_IsMaxTwoMatching", "via": ["solution", "statement"]}
+{"parent": "FMMM.TSM.tsm_assigned_iff", "child": "FMMM_TSM_IsTSMColoring", "via": ["solution", "statement"]}
+{"parent": "FMMM.TSM.tsm_assigned_iff", "child": "FMMM_TSM_tsmRun", "via": ["solution", "statement"]}
 {"parent": "FMMM_TSM_IsMaxTwoMatching", "child": "FMMM_TSM_IsTwoMatching", "via": ["statement"]}
 {"parent": "FMMM_TSM_IsTSMColoring", "child": "FMMM_TSM_pieceEdge", "via": ["statement"]}
 {"parent": "FMMM_TSM_aStarDelta", "child": "FMMM_TSM_cutImps", "via": ["statement"]}
@@ -55334,8 +55334,8 @@
 {"parent": "FRBSplitting.Inertial.eq_37", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["statement"]}
 {"parent": "FRBSplitting.Inertial.eq_40", "child": "FRBSplitting_Inertial_Setting", "via": ["statement"]}
 {"parent": "FRBSplitting.Inertial.eq_40", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["statement"]}
-{"parent": "FRBSplitting.Inertial.eq_43", "child": "FRBSplitting_Inertial_Setting", "via": ["statement"]}
-{"parent": "FRBSplitting.Inertial.eq_43", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["statement"]}
+{"parent": "FRBSplitting.Inertial.eq_43", "child": "FRBSplitting_Inertial_Setting", "via": ["solution", "statement"]}
+{"parent": "FRBSplitting.Inertial.eq_43", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["solution", "statement"]}
 {"parent": "FRBSplitting.Inertial.lemma_4_1", "child": "FRBSplitting_Inertial_Setting", "via": ["solution", "statement"]}
 {"parent": "FRBSplitting.Inertial.lemma_4_1", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["solution", "statement"]}
 {"parent": "FRBSplitting.Inertial.lemma_4_2", "child": "FRBSplitting_Inertial_Setting", "via": ["statement"]}
@@ -55920,8 +55920,8 @@
 {"parent": "FVRPricing_DecayBalancing_SalesModel", "child": "FVRPricing_DecayBalancing_ReservationLaw", "via": ["statement"]}
 {"parent": "FWIterates.counterexample_3_5", "child": "FWIterates_Assumption23", "via": ["statement"]}
 {"parent": "FWIterates.counterexample_3_5", "child": "FWIterates_IsFWRun", "via": ["statement"]}
-{"parent": "FWIterates.lemma_3_3", "child": "FWIterates_IsInterpolant", "via": ["statement"]}
-{"parent": "FWIterates.lemma_3_3", "child": "FWIterates_IsSketch", "via": ["statement"]}
+{"parent": "FWIterates.lemma_3_3", "child": "FWIterates_IsInterpolant", "via": ["solution", "statement"]}
+{"parent": "FWIterates.lemma_3_3", "child": "FWIterates_IsSketch", "via": ["solution", "statement"]}
 {"parent": "FWIterates.section_3_1_construction", "child": "FWIterates_sketchPoints", "via": ["statement"]}
 {"parent": "FWIterates.section_3_1_direction_choice", "child": "FWIterates_sketchPoints", "via": ["statement"]}
 {"parent": "FWIterates.section_3_1_direction_choice", "child": "FirstOrderOpt_ConvexTheory_normalCone", "via": ["statement"]}
@@ -60991,10 +60991,10 @@
 {"parent": "FairTeamContracts.lemma_3_3", "child": "FairTeamContracts_IsFair", "via": ["statement"]}
 {"parent": "FairTeamContracts.lemma_3_3", "child": "FairTeamContracts_IsSuccessFn", "via": ["statement"]}
 {"parent": "FairTeamContracts.lemma_3_3", "child": "SubsamplingSM_Offline_IsSubmodular", "via": ["statement"]}
-{"parent": "FairTeamContracts.lemma_3_4", "child": "FairTeamContracts_IsFair", "via": ["statement"]}
-{"parent": "FairTeamContracts.lemma_3_4", "child": "FairTeamContracts_IsSuccessFn", "via": ["statement"]}
-{"parent": "FairTeamContracts.lemma_3_4", "child": "FairTeamContracts_marg", "via": ["statement"]}
-{"parent": "FairTeamContracts.lemma_3_4", "child": "SubsamplingSM_Offline_IsSubmodular", "via": ["statement"]}
+{"parent": "FairTeamContracts.lemma_3_4", "child": "FairTeamContracts_IsFair", "via": ["solution", "statement"]}
+{"parent": "FairTeamContracts.lemma_3_4", "child": "FairTeamContracts_IsSuccessFn", "via": ["solution", "statement"]}
+{"parent": "FairTeamContracts.lemma_3_4", "child": "FairTeamContracts_marg", "via": ["solution", "statement"]}
+{"parent": "FairTeamContracts.lemma_3_4", "child": "SubsamplingSM_Offline_IsSubmodular", "via": ["solution", "statement"]}
 {"parent": "FairTeamContracts.lemma_4_4", "child": "FairTeamContracts_IsAdditive", "via": ["statement"]}
 {"parent": "FairTeamContracts.lemma_4_4", "child": "FairTeamContracts_IsFair", "via": ["statement"]}
 {"parent": "FairTeamContracts.lemma_4_4", "child": "FairTeamContracts_IsSuccessFn", "via": ["statement"]}
@@ -61216,7 +61216,7 @@
 {"parent": "FalconerPath.radial_lp", "child": "FalconerPath_defs", "via": ["statement"]}
 {"parent": "FalconerPath.simultaneous_projected_frostman", "child": "FalconerPath_defs", "via": ["statement"]}
 {"parent": "FalconerPath.starting_pair_affine_model", "child": "FalconerPath_defs", "via": ["statement"]}
-{"parent": "FalconerPath.starting_pair_available_pullback", "child": "FalconerPath_defs", "via": ["statement"]}
+{"parent": "FalconerPath.starting_pair_available_pullback", "child": "FalconerPath_defs", "via": ["solution", "statement"]}
 {"parent": "FalconerPath.starting_pair_coarse_partition", "child": "FalconerPath_defs", "via": ["statement"]}
 {"parent": "FalconerPath.starting_pair_measures", "child": "FalconerPath.classical_distance_threshold", "via": ["solution"]}
 {"parent": "FalconerPath.starting_pair_measures", "child": "FalconerPath.coarse_exclusion_heavy_plates", "via": ["solution"]}
@@ -61853,9 +61853,9 @@
 {"parent": "FarmerInfoProvision.proposition_2_proof_one_beats_two", "child": "FarmerInfoProvision_totalWelfare", "via": ["solution", "statement"]}
 {"parent": "FarmerInfoProvision.proposition_2_proof_one_minus_zero", "child": "FarmerInfoProvision_provisionIndex", "via": ["solution", "statement"]}
 {"parent": "FarmerInfoProvision.proposition_2_proof_one_minus_zero", "child": "FarmerInfoProvision_totalWelfare", "via": ["solution", "statement"]}
-{"parent": "FarmerInfoProvision.proposition_2_proof_welfare_derivative", "child": "FarmerInfoProvision_OmegaD", "via": ["statement"]}
-{"parent": "FarmerInfoProvision.proposition_2_proof_welfare_derivative", "child": "FarmerInfoProvision_OmegaN", "via": ["statement"]}
-{"parent": "FarmerInfoProvision.proposition_2_proof_welfare_derivative", "child": "FarmerInfoProvision_totalWelfare", "via": ["statement"]}
+{"parent": "FarmerInfoProvision.proposition_2_proof_welfare_derivative", "child": "FarmerInfoProvision_OmegaD", "via": ["solution", "statement"]}
+{"parent": "FarmerInfoProvision.proposition_2_proof_welfare_derivative", "child": "FarmerInfoProvision_OmegaN", "via": ["solution", "statement"]}
+{"parent": "FarmerInfoProvision.proposition_2_proof_welfare_derivative", "child": "FarmerInfoProvision_totalWelfare", "via": ["solution", "statement"]}
 {"parent": "FarmerInfoProvision_Admissible", "child": "FarmerInfoProvision_obs", "via": ["statement"]}
 {"parent": "FarmerInfoProvision_GaussianPrimitives", "child": "FarmerInfoProvision_Shock", "via": ["statement"]}
 {"parent": "FarmerInfoProvision_IsBNE", "child": "FarmerInfoProvision_Admissible", "via": ["statement"]}
@@ -61894,7 +61894,7 @@
 {"parent": "FastBestSubset.CDSS.lemma_8", "child": "FastBestSubset_CDSS_Setting", "via": ["statement"]}
 {"parent": "FastBestSubset.CDSS.lemma_9", "child": "FastBestSubset_CDSS_Setting", "via": ["statement"]}
 {"parent": "FastBestSubset.CDSS.theorem_2", "child": "FastBestSubset_CDSS_Setting", "via": ["statement"]}
-{"parent": "FastBestSubset.PSI.lemma_1", "child": "FastBestSubset_CDSS_Setting", "via": ["statement"]}
+{"parent": "FastBestSubset.PSI.lemma_1", "child": "FastBestSubset_CDSS_Setting", "via": ["solution", "statement"]}
 {"parent": "FastBestSubset.PSI.lemma_3", "child": "FastBestSubset_CDSS_Setting", "via": ["statement"]}
 {"parent": "FastBestSubset.PSI.same_objective", "child": "FastBestSubset_CDSS_Setting", "via": ["statement"]}
 {"parent": "FastBestSubset.PSI.support_once", "child": "FastBestSubset_CDSS_Setting", "via": ["statement"]}
@@ -62420,7 +62420,7 @@
 {"parent": "FasterSFM.Supplement.theorem_14", "child": "NonmonotoneSubmod_Shared_Submodular", "via": ["statement"]}
 {"parent": "FasterSFM.fact_3", "child": "FasterSFM_BlockDAG", "via": ["statement"]}
 {"parent": "FasterSFM.fact_3", "child": "NonmonotoneSubmod_Shared_Submodular", "via": ["statement"]}
-{"parent": "FasterSFM.lemma_10", "child": "FasterSFM_Barrier", "via": ["statement"]}
+{"parent": "FasterSFM.lemma_10", "child": "FasterSFM_Barrier", "via": ["solution", "statement"]}
 {"parent": "FasterSFM.lemma_11", "child": "FasterSFM_Barrier", "via": ["statement"]}
 {"parent": "FasterSFM.lemma_11", "child": "FasterSFM_Params", "via": ["statement"]}
 {"parent": "FasterSFM.lemma_12", "child": "FasterSFM_Barrier", "via": ["statement"]}
@@ -63128,14 +63128,14 @@
 {"parent": "Fermion.Dirac.isLeast_size_isCliffordFamily", "child": "FermionDirac_gamma", "via": ["solution"]}
 {"parent": "Fermion.Dirac.isLeast_size_isCliffordFamily", "child": "minkowskiMatrix", "via": ["solution", "statement"]}
 {"parent": "FermionDirac_IsCliffordFamily", "child": "minkowskiMatrix", "via": ["statement"]}
-{"parent": "FermionModewise.annihilator_of_fcm", "child": "FermionModewise_fcm", "via": ["statement"]}
+{"parent": "FermionModewise.annihilator_of_fcm", "child": "FermionModewise_fcm", "via": ["solution", "statement"]}
 {"parent": "FermionModewise.clifford", "child": "FermionModewise_IsCAR", "via": ["solution", "statement"]}
 {"parent": "FermionModewise.clifford", "child": "FermionModewise_majorana", "via": ["solution", "statement"]}
-{"parent": "FermionModewise.eq_18", "child": "FermionModewise_J2", "via": ["statement"]}
-{"parent": "FermionModewise.eq_18", "child": "FermionModewise_williamson", "via": ["statement"]}
-{"parent": "FermionModewise.eq_20a", "child": "FermionModewise_williamson", "via": ["statement"]}
+{"parent": "FermionModewise.eq_18", "child": "FermionModewise_J2", "via": ["solution", "statement"]}
+{"parent": "FermionModewise.eq_18", "child": "FermionModewise_williamson", "via": ["solution", "statement"]}
+{"parent": "FermionModewise.eq_20a", "child": "FermionModewise_williamson", "via": ["solution", "statement"]}
 {"parent": "FermionModewise.eq_20b", "child": "FermionModewise_williamson", "via": ["solution", "statement"]}
-{"parent": "FermionModewise.eq_22", "child": "FermionModewise_williamson", "via": ["statement"]}
+{"parent": "FermionModewise.eq_22", "child": "FermionModewise_williamson", "via": ["solution", "statement"]}
 {"parent": "FermionModewise.fcm_real_antisymm", "child": "FermionModewise_fcm", "via": ["solution", "statement"]}
 {"parent": "FermionModewise.isotropic_normal_form", "child": "FermionModewise_normalForm", "via": ["statement"]}
 {"parent": "FermionModewise.kappa_zero_decouple", "child": "FermionModewise_williamson", "via": ["solution", "statement"]}
@@ -63145,15 +63145,15 @@
 {"parent": "FermionModewise.orthogonal_preserves_clifford", "child": "FermionModewise_IsCanonicalFamily", "via": ["statement"]}
 {"parent": "FermionModewise.orthogonal_preserves_clifford", "child": "FermionModewise_fcm", "via": ["statement"]}
 {"parent": "FermionModewise.orthogonal_preserves_clifford", "child": "FermionModewise_majorana", "via": ["statement"]}
-{"parent": "FermionModewise.pure_fcm_sq", "child": "FermionModewise_IsPureGaussian", "via": ["statement"]}
-{"parent": "FermionModewise.pure_fcm_sq", "child": "FermionModewise_fcm", "via": ["statement"]}
-{"parent": "FermionModewise.pure_fcm_sq", "child": "FermionModewise_majorana", "via": ["statement"]}
-{"parent": "FermionModewise.two_mode_squeezed", "child": "FermionModewise_IsCAR", "via": ["statement"]}
-{"parent": "FermionModewise.two_mode_squeezed", "child": "FermionModewise_fcm", "via": ["statement"]}
-{"parent": "FermionModewise.two_mode_squeezed", "child": "FermionModewise_majorana", "via": ["statement"]}
-{"parent": "FermionModewise.two_mode_squeezed", "child": "FermionModewise_pairBlock", "via": ["statement"]}
-{"parent": "FermionModewise.two_mode_squeezed", "child": "FermionModewise_squeezeFactor", "via": ["statement"]}
-{"parent": "FermionModewise.two_mode_squeezed", "child": "FermionModewise_squeezeT", "via": ["statement"]}
+{"parent": "FermionModewise.pure_fcm_sq", "child": "FermionModewise_IsPureGaussian", "via": ["solution", "statement"]}
+{"parent": "FermionModewise.pure_fcm_sq", "child": "FermionModewise_fcm", "via": ["solution", "statement"]}
+{"parent": "FermionModewise.pure_fcm_sq", "child": "FermionModewise_majorana", "via": ["solution", "statement"]}
+{"parent": "FermionModewise.two_mode_squeezed", "child": "FermionModewise_IsCAR", "via": ["solution", "statement"]}
+{"parent": "FermionModewise.two_mode_squeezed", "child": "FermionModewise_fcm", "via": ["solution", "statement"]}
+{"parent": "FermionModewise.two_mode_squeezed", "child": "FermionModewise_majorana", "via": ["solution", "statement"]}
+{"parent": "FermionModewise.two_mode_squeezed", "child": "FermionModewise_pairBlock", "via": ["solution", "statement"]}
+{"parent": "FermionModewise.two_mode_squeezed", "child": "FermionModewise_squeezeFactor", "via": ["solution", "statement"]}
+{"parent": "FermionModewise.two_mode_squeezed", "child": "FermionModewise_squeezeT", "via": ["solution", "statement"]}
 {"parent": "FermionModewise.williamson_form", "child": "FermionModewise_williamson", "via": ["statement"]}
 {"parent": "FermionModewise_IsCanonicalFamily", "child": "FermionModewise_IsCAR", "via": ["statement"]}
 {"parent": "FermionModewise_IsPureGaussian", "child": "FermionModewise_IsCanonicalFamily", "via": ["statement"]}
@@ -81776,8 +81776,8 @@
 {"parent": "FixpNash_DivFree_Map", "child": "agt_games", "via": ["statement"]}
 {"parent": "FixpNash_WeakApprox_NashFunction", "child": "DGPNash_NashMap_nashMap", "via": ["statement"]}
 {"parent": "FixpNash_WeakApprox_NashFunction", "child": "agt_games", "via": ["statement"]}
-{"parent": "FixpReciprocal.SLReduces_trans", "child": "FixpReciprocal_RealSearch", "via": ["statement"]}
-{"parent": "FixpReciprocal.SLReduces_trans", "child": "FixpReciprocal_SLReduces", "via": ["statement"]}
+{"parent": "FixpReciprocal.SLReduces_trans", "child": "FixpReciprocal_RealSearch", "via": ["solution", "statement"]}
+{"parent": "FixpReciprocal.SLReduces_trans", "child": "FixpReciprocal_SLReduces", "via": ["solution", "statement"]}
 {"parent": "FixpReciprocal.Supplement.theorem_5_2", "child": "ExactAutobid_Equilibria_ROIPacing", "via": ["statement"]}
 {"parent": "FixpReciprocal.Supplement.theorem_5_2", "child": "FixpReciprocal_FIXPComplete", "via": ["statement"]}
 {"parent": "FixpReciprocal.Supplement.theorem_5_2", "child": "FixpReciprocal_Supplement_Classes", "via": ["statement"]}
@@ -81916,7 +81916,7 @@
 {"parent": "FlexGroupBuy.REE.Nbar_order", "child": "FlexGroupBuy_REE_Model", "via": ["solution", "statement"]}
 {"parent": "FlexGroupBuy.REE.early_branch", "child": "FlexGroupBuy_REE_Model", "via": ["solution", "statement"]}
 {"parent": "FlexGroupBuy.REE.late_branch", "child": "FlexGroupBuy_REE_Model", "via": ["solution", "statement"]}
-{"parent": "FlexGroupBuy.REE.lemma_A_1", "child": "FlexGroupBuy_REE_Model", "via": ["statement"]}
+{"parent": "FlexGroupBuy.REE.lemma_A_1", "child": "FlexGroupBuy_REE_Model", "via": ["solution", "statement"]}
 {"parent": "FlexGroupBuy.REE.price_switch", "child": "FlexGroupBuy_REE_Model", "via": ["solution", "statement"]}
 {"parent": "FlexGroupBuy.REE.profit_formula", "child": "FlexGroupBuy_REE_Model", "via": ["solution", "statement"]}
 {"parent": "FlexGroupBuy.REE.proposition_1", "child": "FlexGroupBuy_REE_Model", "via": ["solution", "statement"]}

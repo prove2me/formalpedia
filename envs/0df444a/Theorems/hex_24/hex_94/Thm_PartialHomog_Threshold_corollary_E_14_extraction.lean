@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_94.Thm_PartialHomog_Threshold_corollary_E_14_extraction
 -- name    : PartialHomog.Threshold.corollary_E_14_extraction
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:28:30.368199+00:00
 -- url     : https://prove2.me/theorems/24948c32-9322-4039-8d07-5085186ed32f

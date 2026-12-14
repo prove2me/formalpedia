@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_38.Thm_ExpConeIPM_Secant_sparsity
 -- name    : ExpConeIPM.Secant.sparsity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T17:06:06.666985+00:00
 -- url     : https://prove2.me/theorems/d43856c5-4890-4788-b4a7-8118a8f7c3e0

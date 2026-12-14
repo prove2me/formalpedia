@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_41.Thm_ManneLP_Equilibrium_lp_feasible_decodes
 -- name    : ManneLP.Equilibrium.lp_feasible_decodes
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T13:11:39.85448+00:00
 -- url     : https://prove2.me/theorems/58416724-ddce-4237-be50-e1a3ca7a76d6

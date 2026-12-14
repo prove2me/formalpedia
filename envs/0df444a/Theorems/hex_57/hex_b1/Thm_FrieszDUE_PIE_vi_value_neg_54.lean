@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b1.Thm_FrieszDUE_PIE_vi_value_neg_54
 -- name    : FrieszDUE.PIE.vi_value_neg_54
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T07:19:53.139659+00:00
 -- url     : https://prove2.me/theorems/57b1ba1f-945f-4de4-b160-61e4cd577482

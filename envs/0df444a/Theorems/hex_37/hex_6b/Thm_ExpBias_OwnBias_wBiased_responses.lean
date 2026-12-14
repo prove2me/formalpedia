@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_6b.Thm_ExpBias_OwnBias_wBiased_responses
 -- name    : ExpBias.OwnBias.wBiased_responses
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:40:14.518982+00:00
 -- url     : https://prove2.me/theorems/376b5329-9dd4-496e-85d5-5a1ae4fcd3db

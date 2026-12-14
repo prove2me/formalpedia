@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_57.Thm_FBConverseQC_corollary_5
 -- name    : FBConverseQC.corollary_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:24:54.727213+00:00
 -- url     : https://prove2.me/theorems/535774bd-0c81-5d07-b720-309e285bcb1e

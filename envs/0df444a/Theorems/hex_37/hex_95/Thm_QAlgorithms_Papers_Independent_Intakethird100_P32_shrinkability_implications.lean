@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_95.Thm_QAlgorithms_Papers_Independent_Intakethird100_P32_shrinkability_implications
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P32.shrinkability_implications
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:46:42.616035+00:00
 -- url     : https://prove2.me/theorems/37957a90-d463-4cc2-b929-d13638112b93

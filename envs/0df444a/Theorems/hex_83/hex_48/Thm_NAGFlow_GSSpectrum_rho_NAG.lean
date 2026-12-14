@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_48.Thm_NAGFlow_GSSpectrum_rho_NAG
 -- name    : NAGFlow.GSSpectrum.rho_NAG
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T14:41:46.528791+00:00
 -- url     : https://prove2.me/theorems/83484290-d845-4c0f-a85e-ad8dbb14417d

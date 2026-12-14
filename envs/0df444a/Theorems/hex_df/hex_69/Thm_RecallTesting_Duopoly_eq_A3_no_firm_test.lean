@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_69.Thm_RecallTesting_Duopoly_eq_A3_no_firm_test
 -- name    : RecallTesting.Duopoly.eq_A3_no_firm_test
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:44:28.767477+00:00
 -- url     : https://prove2.me/theorems/df69bbd4-cc96-4efa-8a6f-5d422be5d467

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a0.Thm_CoupledLayerCodes_eq_B2
 -- name    : CoupledLayerCodes.eq_B2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:41:41.917512+00:00
 -- url     : https://prove2.me/theorems/8ba08b6c-5c2b-5a06-be51-322a622a87e3

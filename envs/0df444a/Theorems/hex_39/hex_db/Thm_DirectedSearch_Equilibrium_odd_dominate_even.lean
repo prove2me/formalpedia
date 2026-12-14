@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_db.Thm_DirectedSearch_Equilibrium_odd_dominate_even
 -- name    : DirectedSearch.Equilibrium.odd_dominate_even
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T11:01:13.233126+00:00
 -- url     : https://prove2.me/theorems/39db5e0a-c9a2-42d1-b258-f3335532b3c9

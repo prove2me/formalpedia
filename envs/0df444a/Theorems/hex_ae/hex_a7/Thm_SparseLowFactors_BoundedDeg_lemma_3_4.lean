@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a7.Thm_SparseLowFactors_BoundedDeg_lemma_3_4
 -- name    : SparseLowFactors.BoundedDeg.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:23:38.981944+00:00
 -- url     : https://prove2.me/theorems/aea74045-0ae5-4f0f-8484-7088402dc0b4

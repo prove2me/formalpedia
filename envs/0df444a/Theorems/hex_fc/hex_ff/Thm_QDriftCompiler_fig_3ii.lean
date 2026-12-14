@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ff.Thm_QDriftCompiler_fig_3ii
 -- name    : QDriftCompiler.fig_3ii
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:27:22.513007+00:00
 -- url     : https://prove2.me/theorems/fcffe81c-e783-5673-82df-ea9d291942b7

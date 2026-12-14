@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_64.Thm_HodgeComputer_FourPlusTwoResidual_cubic_vertical_pole_degreeTwo_reduction
 -- name    : HodgeComputer.FourPlusTwoResidual.cubic_vertical_pole_degreeTwo_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-11-24T20:39:54.687952+00:00
 -- url     : https://prove2.me/theorems/b264b0cc-40db-4466-8031-650749c7bb1d

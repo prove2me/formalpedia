@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ed.Thm_SpectralAmpFQ_eq_34_38_lambda_sos_closed_form
 -- name    : SpectralAmpFQ.eq_34_38_lambda_sos_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:30:54.17582+00:00
 -- url     : https://prove2.me/theorems/d6ed9a45-8b70-5d2a-bc24-687ed6962bf6

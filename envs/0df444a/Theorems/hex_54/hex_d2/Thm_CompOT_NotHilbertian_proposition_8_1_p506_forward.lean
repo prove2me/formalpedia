@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d2.Thm_CompOT_NotHilbertian_proposition_8_1_p506_forward
 -- name    : CompOT.NotHilbertian.proposition_8_1_p506_forward
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T02:33:21.774908+00:00
 -- url     : https://prove2.me/theorems/54d2862b-15d9-4a5c-8597-adb20e0f7479

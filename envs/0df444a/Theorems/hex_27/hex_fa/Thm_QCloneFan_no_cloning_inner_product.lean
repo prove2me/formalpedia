@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_fa.Thm_QCloneFan_no_cloning_inner_product
 -- name    : QCloneFan.no_cloning_inner_product
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:04:02.701898+00:00
 -- url     : https://prove2.me/theorems/27fafd52-6ba6-5ce4-86dd-f25c10b260c6

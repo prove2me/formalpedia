@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0b.Thm_AutLimits_fact_15
 -- name    : AutLimits.fact_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:20:45.364368+00:00
 -- url     : https://prove2.me/theorems/030beab3-47dd-5386-acdc-aba25f8fbca2

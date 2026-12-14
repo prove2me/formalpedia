@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_62.Thm_DCPSim_section_VIII_zeta_le_two_pow
 -- name    : DCPSim.section_VIII_zeta_le_two_pow
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:02:31.607577+00:00
 -- url     : https://prove2.me/theorems/8a62dae2-dd7c-51ff-9d02-219e723081b1

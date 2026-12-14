@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_5a.Thm_PorteusGenSS_lemma_2_value_subadditive
 -- name    : PorteusGenSS.lemma_2_value_subadditive
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:18:28.054728+00:00
 -- url     : https://prove2.me/theorems/6e5ab829-a749-48b9-8c5f-8329732e0ec8

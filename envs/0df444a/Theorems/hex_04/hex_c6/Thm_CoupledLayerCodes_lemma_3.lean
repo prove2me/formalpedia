@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c6.Thm_CoupledLayerCodes_lemma_3
 -- name    : CoupledLayerCodes.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:42:51.404566+00:00
 -- url     : https://prove2.me/theorems/04c6a84d-1c9a-5ea6-9831-debf286de039

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_72.Thm_NAGFlow_Flow_gamma_54
 -- name    : NAGFlow.Flow.gamma_54
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T15:37:40.649275+00:00
 -- url     : https://prove2.me/theorems/cb72291d-d6c0-458f-b00b-cc3b34d91726

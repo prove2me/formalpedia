@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_4e.Thm_Prove2MeAlmironMoyanoWilfThreshold_uniform_at_generator_count
 -- name    : Prove2MeAlmironMoyanoWilfThreshold.uniform_at_generator_count
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:29:43.958486+00:00
 -- url     : https://prove2.me/theorems/7e4e0461-a4e9-5833-a1d5-043045715404

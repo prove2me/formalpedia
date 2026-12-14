@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8d.Thm_MCAListDecoding_PowersGenerator_lemma_4_2
 -- name    : MCAListDecoding.PowersGenerator.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:18:45.541033+00:00
 -- url     : https://prove2.me/theorems/498d0afa-3101-45d5-8770-56565caf3d78

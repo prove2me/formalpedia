@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1b.Thm_SecretaryAdvice_Samples_best_so_far_reduction
 -- name    : SecretaryAdvice.Samples.best_so_far_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T00:41:53.965508+00:00
 -- url     : https://prove2.me/theorems/811b6199-ad5b-48e5-819b-002c207a7517

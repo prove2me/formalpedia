@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f3.Thm_NAGFlow_GradCorr_lemma_5_1
 -- name    : NAGFlow.GradCorr.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T16:31:42.426121+00:00
 -- url     : https://prove2.me/theorems/e8f37785-8cc6-4811-90be-e5980c676c5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_26.Thm_PolynomialPackingMM_IntegerRecursion_remove_same_left
 -- name    : PolynomialPackingMM.IntegerRecursion.remove_same_left
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:06:03.281247+00:00
 -- url     : https://prove2.me/theorems/3f26d82f-b99b-42dc-ba46-245003415dfe

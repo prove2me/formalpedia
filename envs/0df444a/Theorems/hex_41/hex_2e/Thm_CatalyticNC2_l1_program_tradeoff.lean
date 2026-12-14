@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_2e.Thm_CatalyticNC2_l1_program_tradeoff
 -- name    : CatalyticNC2.l1_program_tradeoff
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-14T08:08:27.06969+00:00
 -- url     : https://prove2.me/theorems/412eb7dd-6a3e-57e3-ba01-15f343facd43

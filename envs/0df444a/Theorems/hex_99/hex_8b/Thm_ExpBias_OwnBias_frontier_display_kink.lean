@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_8b.Thm_ExpBias_OwnBias_frontier_display_kink
 -- name    : ExpBias.OwnBias.frontier_display_kink
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:40:15.267699+00:00
 -- url     : https://prove2.me/theorems/998bca67-b741-4c56-82cc-6c999d053864

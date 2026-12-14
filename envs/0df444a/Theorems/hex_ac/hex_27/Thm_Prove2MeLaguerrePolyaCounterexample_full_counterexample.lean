@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_27.Thm_Prove2MeLaguerrePolyaCounterexample_full_counterexample
 -- name    : Prove2MeLaguerrePolyaCounterexample.full_counterexample
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:16:23.424572+00:00
 -- url     : https://prove2.me/theorems/ac27960e-39fe-50a0-87c6-ac6778e6e855

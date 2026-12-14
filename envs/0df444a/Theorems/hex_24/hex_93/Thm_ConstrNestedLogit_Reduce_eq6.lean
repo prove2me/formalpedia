@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_93.Thm_ConstrNestedLogit_Reduce_eq6
 -- name    : ConstrNestedLogit.Reduce.eq6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T18:05:33.489217+00:00
 -- url     : https://prove2.me/theorems/2493e57e-e320-4aaf-b671-a8fb3a4fe2e9

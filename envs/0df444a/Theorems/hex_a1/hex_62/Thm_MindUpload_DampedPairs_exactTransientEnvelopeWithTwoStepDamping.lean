@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_62.Thm_MindUpload_DampedPairs_exactTransientEnvelopeWithTwoStepDamping
 -- name    : MindUpload.DampedPairs.exactTransientEnvelopeWithTwoStepDamping
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-14T10:30:04.917618+00:00
 -- url     : https://prove2.me/theorems/a16209d3-ff10-52b0-9e7c-41dc7679e7b9

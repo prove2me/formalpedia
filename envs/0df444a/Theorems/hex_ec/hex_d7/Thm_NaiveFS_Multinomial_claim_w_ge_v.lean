@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d7.Thm_NaiveFS_Multinomial_claim_w_ge_v
 -- name    : NaiveFS.Multinomial.claim_w_ge_v
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:15:44.178133+00:00
 -- url     : https://prove2.me/theorems/ecd79751-01a7-4c52-942b-91e8aad99fcd

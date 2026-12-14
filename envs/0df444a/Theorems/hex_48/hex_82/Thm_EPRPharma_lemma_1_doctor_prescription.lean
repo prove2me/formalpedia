@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_82.Thm_EPRPharma_lemma_1_doctor_prescription
 -- name    : EPRPharma.lemma_1_doctor_prescription
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:21:55.651972+00:00
 -- url     : https://prove2.me/theorems/48827a11-124b-449d-897e-08c9afe33b03

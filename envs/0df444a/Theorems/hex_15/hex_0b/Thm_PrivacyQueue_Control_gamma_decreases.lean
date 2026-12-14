@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_0b.Thm_PrivacyQueue_Control_gamma_decreases
 -- name    : PrivacyQueue.Control.gamma_decreases
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:22:05.312015+00:00
 -- url     : https://prove2.me/theorems/150bd606-9228-4acf-923b-a65434f801d4

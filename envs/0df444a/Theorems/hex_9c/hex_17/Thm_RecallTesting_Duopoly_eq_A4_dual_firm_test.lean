@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_17.Thm_RecallTesting_Duopoly_eq_A4_dual_firm_test
 -- name    : RecallTesting.Duopoly.eq_A4_dual_firm_test
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:44:28.638047+00:00
 -- url     : https://prove2.me/theorems/9c177721-95d6-4ace-a0aa-1bb038e15ec5

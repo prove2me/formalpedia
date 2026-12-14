@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_26.Thm_StochGradTrack_Const_lemma_5
 -- name    : StochGradTrack.Const.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T12:44:22.369975+00:00
 -- url     : https://prove2.me/theorems/2f262096-3393-438a-9f88-9767b91a6760

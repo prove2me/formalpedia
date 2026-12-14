@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_18.Thm_HumanAIComp_Bound_eq_6
 -- name    : HumanAIComp.Bound.eq_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-24T04:37:29.960131+00:00
 -- url     : https://prove2.me/theorems/25182cf4-c96d-4aff-b225-6c75a9de2f78

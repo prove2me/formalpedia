@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_9c.Thm_DDMomentDRO_Type3_lagrangian_C21
 -- name    : DDMomentDRO.Type3.lagrangian_C21
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T12:45:23.520987+00:00
 -- url     : https://prove2.me/theorems/dd9cf0ae-438b-46c8-a16e-d1d129aca16b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_12.Thm_CostlyShort_ShortMarket_proposition1_optimal_portfolio
 -- name    : CostlyShort.ShortMarket.proposition1_optimal_portfolio
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:35:28.161054+00:00
 -- url     : https://prove2.me/theorems/c112358b-f6f2-49fa-bd7f-1485df047e0e

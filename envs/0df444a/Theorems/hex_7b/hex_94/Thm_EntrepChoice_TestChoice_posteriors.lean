@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_94.Thm_EntrepChoice_TestChoice_posteriors
 -- name    : EntrepChoice.TestChoice.posteriors
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T22:11:25.130439+00:00
 -- url     : https://prove2.me/theorems/7b94fffa-1b06-4344-8f65-c5ad79cd3573

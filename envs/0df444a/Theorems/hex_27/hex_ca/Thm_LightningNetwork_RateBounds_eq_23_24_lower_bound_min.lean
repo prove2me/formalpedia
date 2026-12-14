@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ca.Thm_LightningNetwork_RateBounds_eq_23_24_lower_bound_min
 -- name    : LightningNetwork.RateBounds.eq_23_24_lower_bound_min
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:55:02.649012+00:00
 -- url     : https://prove2.me/theorems/27ca4fff-2700-4151-91ce-59bd32abb45d

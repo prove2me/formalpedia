@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_2c.Thm_ChachaPolyCt_heapReach_callocOk_v2
 -- name    : ChachaPolyCt.heapReach_callocOk_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T02:23:53.994661+00:00
 -- url     : https://prove2.me/theorems/cd2cde86-6d7d-59bb-a79a-1c245f7c87b1

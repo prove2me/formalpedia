@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_55.Thm_OpenPitMIP_Hourglass_lifted_hourglass_MK
 -- name    : OpenPitMIP.Hourglass.lifted_hourglass_MK
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T10:57:27.926273+00:00
 -- url     : https://prove2.me/theorems/c655966a-5085-482d-abb0-6a9ce6c28a1d

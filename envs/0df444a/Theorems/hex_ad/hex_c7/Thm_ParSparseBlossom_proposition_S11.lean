@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_c7.Thm_ParSparseBlossom_proposition_S11
 -- name    : ParSparseBlossom.proposition_S11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:20:32.38853+00:00
 -- url     : https://prove2.me/theorems/adc72cd7-8d0c-58bf-81b2-de203f169f03

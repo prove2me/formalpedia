@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b2.Thm_GeneralQPA_theorem_S5_32
 -- name    : GeneralQPA.theorem_S5_32
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:35:33.560599+00:00
 -- url     : https://prove2.me/theorems/7bb23ba3-0429-5482-a783-f2d5b438339b

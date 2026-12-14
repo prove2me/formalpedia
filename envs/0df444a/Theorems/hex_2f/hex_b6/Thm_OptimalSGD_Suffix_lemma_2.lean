@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b6.Thm_OptimalSGD_Suffix_lemma_2
 -- name    : OptimalSGD.Suffix.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T13:22:41.252692+00:00
 -- url     : https://prove2.me/theorems/2fb66e70-26a8-4ce4-a199-881eccb858b1

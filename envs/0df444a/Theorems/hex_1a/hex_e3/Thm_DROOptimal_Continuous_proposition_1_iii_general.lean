@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e3.Thm_DROOptimal_Continuous_proposition_1_iii_general
 -- name    : DROOptimal.Continuous.proposition_1_iii_general
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T19:05:23.687972+00:00
 -- url     : https://prove2.me/theorems/1ae3a504-78d5-425d-b397-8c166b392bc6

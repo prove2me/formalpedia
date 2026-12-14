@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_cc.Thm_ViceGoals_Personal_eq_5
 -- name    : ViceGoals.Personal.eq_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:15:36.940862+00:00
 -- url     : https://prove2.me/theorems/64cc6ecf-e3a0-431b-b849-8a00f4eb850a

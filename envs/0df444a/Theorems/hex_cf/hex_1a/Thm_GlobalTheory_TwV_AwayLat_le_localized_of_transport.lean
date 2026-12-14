@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_1a.Thm_GlobalTheory_TwV_AwayLat_le_localized_of_transport
 -- name    : GlobalTheory.TwV.AwayLat.le_localized_of_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:04:51.31399+00:00
 -- url     : https://prove2.me/theorems/cf1a4687-9d82-5c20-9773-cacf61a95d19

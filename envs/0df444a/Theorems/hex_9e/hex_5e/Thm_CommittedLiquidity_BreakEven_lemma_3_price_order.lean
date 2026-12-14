@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_5e.Thm_CommittedLiquidity_BreakEven_lemma_3_price_order
 -- name    : CommittedLiquidity.BreakEven.lemma_3_price_order
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:46:29.461041+00:00
 -- url     : https://prove2.me/theorems/9e5e5478-c266-47f8-b340-a218975e1b26

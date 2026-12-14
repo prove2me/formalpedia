@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c0.Thm_QSVT19_Main_table_2_orthonormal
 -- name    : QSVT19.Main.table_2_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T17:28:24.658984+00:00
 -- url     : https://prove2.me/theorems/ccc0f67a-672a-4ddf-866f-b99007bc1310

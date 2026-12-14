@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_89.Thm_NAGFlow_Nesterov_mu_convexity_bound
 -- name    : NAGFlow.Nesterov.mu_convexity_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T16:31:19.114062+00:00
 -- url     : https://prove2.me/theorems/8889e036-64ec-4b40-8e94-cdcd7dae8cb2

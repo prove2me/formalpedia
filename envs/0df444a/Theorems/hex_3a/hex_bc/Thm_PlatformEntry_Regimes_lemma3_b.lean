@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_bc.Thm_PlatformEntry_Regimes_lemma3_b
 -- name    : PlatformEntry.Regimes.lemma3_b
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:22:49.397982+00:00
 -- url     : https://prove2.me/theorems/3abc1dcf-4666-4a49-8402-92894352fb48

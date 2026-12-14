@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_df.Thm_ConstrNestedLogit_Scheme_fractional_utility_le
 -- name    : ConstrNestedLogit.Scheme.fractional_utility_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T20:08:46.785645+00:00
 -- url     : https://prove2.me/theorems/a3df37a6-99be-45f4-8820-1436f3849146

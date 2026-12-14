@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_87.Thm_NCLpModules_Principal_bestApproximant_orthogonal
 -- name    : NCLpModules.Principal.bestApproximant_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:46:10.281022+00:00
 -- url     : https://prove2.me/theorems/8e87ead8-61e4-4b2e-939c-18439923a7d3

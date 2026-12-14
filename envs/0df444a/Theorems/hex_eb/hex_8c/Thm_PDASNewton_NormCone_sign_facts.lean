@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_8c.Thm_PDASNewton_NormCone_sign_facts
 -- name    : PDASNewton.NormCone.sign_facts
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T03:11:09.174149+00:00
 -- url     : https://prove2.me/theorems/eb8ca7d6-5e20-41fe-aae1-d3f2ba4bd0e2

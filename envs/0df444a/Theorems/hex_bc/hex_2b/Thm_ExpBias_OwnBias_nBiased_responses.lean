@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_2b.Thm_ExpBias_OwnBias_nBiased_responses
 -- name    : ExpBias.OwnBias.nBiased_responses
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:40:09.486456+00:00
 -- url     : https://prove2.me/theorems/bc2b2ba0-f86e-433d-90f9-ed282c2140d9

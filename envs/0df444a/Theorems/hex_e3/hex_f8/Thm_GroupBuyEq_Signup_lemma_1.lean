@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f8.Thm_GroupBuyEq_Signup_lemma_1
 -- name    : GroupBuyEq.Signup.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:20:36.695964+00:00
 -- url     : https://prove2.me/theorems/e3f82e2b-3bff-48e2-8c65-149718e95c03

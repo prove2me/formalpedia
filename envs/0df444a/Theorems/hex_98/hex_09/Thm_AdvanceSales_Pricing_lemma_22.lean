@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_09.Thm_AdvanceSales_Pricing_lemma_22
 -- name    : AdvanceSales.Pricing.lemma_22
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:44:55.769511+00:00
 -- url     : https://prove2.me/theorems/980939f5-492a-4e66-8304-cec894133da1

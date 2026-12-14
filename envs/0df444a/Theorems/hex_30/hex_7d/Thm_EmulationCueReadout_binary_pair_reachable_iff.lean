@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_7d.Thm_EmulationCueReadout_binary_pair_reachable_iff
 -- name    : EmulationCueReadout.binary_pair_reachable_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-14T10:40:12.638225+00:00
 -- url     : https://prove2.me/theorems/307de5af-ed49-5dd6-94bc-1de89efa11e6

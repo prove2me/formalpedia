@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_6c.Thm_MinRankRecovery_Recovery_eq_3_6
 -- name    : MinRankRecovery.Recovery.eq_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:17:23.995007+00:00
 -- url     : https://prove2.me/theorems/5b6ce3a1-9919-42b2-8eda-a5d0e992b04b

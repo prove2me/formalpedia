@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_6e.Thm_InfluencerAuth_Switch_eq_3
 -- name    : InfluencerAuth.Switch.eq_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T04:12:46.005204+00:00
 -- url     : https://prove2.me/theorems/db6e7f56-c304-4a23-8424-ce019754a913

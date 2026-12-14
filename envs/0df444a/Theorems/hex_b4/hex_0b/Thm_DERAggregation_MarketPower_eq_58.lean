@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_0b.Thm_DERAggregation_MarketPower_eq_58
 -- name    : DERAggregation.MarketPower.eq_58
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-16T11:25:01.400181+00:00
 -- url     : https://prove2.me/theorems/b40b61a7-d841-4fa2-ae03-23dac5332422

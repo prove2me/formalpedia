@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_cf.Thm_GreedyRegionGrowing_Layouts_lemma_3_2
 -- name    : GreedyRegionGrowing.Layouts.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T17:31:32.363306+00:00
 -- url     : https://prove2.me/theorems/9acf02bf-76d2-493e-8252-ea5e9bc57124

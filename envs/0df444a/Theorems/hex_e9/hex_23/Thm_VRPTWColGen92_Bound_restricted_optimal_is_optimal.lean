@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_23.Thm_VRPTWColGen92_Bound_restricted_optimal_is_optimal
 -- name    : VRPTWColGen92.Bound.restricted_optimal_is_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T06:37:42.727386+00:00
 -- url     : https://prove2.me/theorems/e9231f87-91ce-4904-81ea-12cb465010f0

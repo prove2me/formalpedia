@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_56.Thm_IncProx_Cyclic_eq37
 -- name    : IncProx.Cyclic.eq37
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:39:36.541358+00:00
 -- url     : https://prove2.me/theorems/d4561636-f2b3-4bb0-993f-95c24b1921b0

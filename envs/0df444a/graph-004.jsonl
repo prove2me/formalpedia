@@ -3169,8 +3169,8 @@
 {"parent": "ClimateImpact.Interaction.prop2_pointwise_optimal", "child": "ClimateImpact_Interaction_TimeFactors", "via": ["statement"]}
 {"parent": "ClimateImpact.Interaction.prop4_interaction_equilibrium", "child": "ClimateImpact_Interaction_Game", "via": ["solution", "statement"]}
 {"parent": "ClimateImpact.Interaction.prop4_interaction_equilibrium", "child": "ClimateImpact_Interaction_TimeFactors", "via": ["solution", "statement"]}
-{"parent": "ClimateImpact.Interaction.stage_nash_iff_foc", "child": "ClimateImpact_Interaction_Game", "via": ["statement"]}
-{"parent": "ClimateImpact.Interaction.stage_nash_iff_foc", "child": "ClimateImpact_Interaction_TimeFactors", "via": ["statement"]}
+{"parent": "ClimateImpact.Interaction.stage_nash_iff_foc", "child": "ClimateImpact_Interaction_Game", "via": ["solution", "statement"]}
+{"parent": "ClimateImpact.Interaction.stage_nash_iff_foc", "child": "ClimateImpact_Interaction_TimeFactors", "via": ["solution", "statement"]}
 {"parent": "ClimateImpact.Uncertainty.gStar_monotone", "child": "ClimateImpact_Uncertainty_FixedPoint", "via": ["solution", "statement"]}
 {"parent": "ClimateImpact.Uncertainty.prop6_ii", "child": "ClimateImpact_Uncertainty_Portfolio", "via": ["solution", "statement"]}
 {"parent": "ClimateImpact.Uncertainty.prop6_iii", "child": "ClimateImpact_Uncertainty_Portfolio", "via": ["solution", "statement"]}
@@ -3918,8 +3918,8 @@
 {"parent": "CloudCostOpt.lemma_2_poisson_states", "child": "CloudCostOpt_stateAt", "via": ["statement"]}
 {"parent": "CloudCostOpt.lemma_3_mu_finite", "child": "CloudCostOpt_Standing", "via": ["statement"]}
 {"parent": "CloudCostOpt.lemma_3_mu_finite", "child": "CloudCostOpt_mu", "via": ["statement"]}
-{"parent": "CloudCostOpt.mu_scaling", "child": "CloudCostOpt_Standing", "via": ["statement"]}
-{"parent": "CloudCostOpt.mu_scaling", "child": "CloudCostOpt_mu", "via": ["statement"]}
+{"parent": "CloudCostOpt.mu_scaling", "child": "CloudCostOpt_Standing", "via": ["solution", "statement"]}
+{"parent": "CloudCostOpt.mu_scaling", "child": "CloudCostOpt_mu", "via": ["solution", "statement"]}
 {"parent": "CloudCostOpt.piStar_stable_finite_cost", "child": "CloudCostOpt_IsStable", "via": ["solution", "statement"]}
 {"parent": "CloudCostOpt.piStar_stable_finite_cost", "child": "CloudCostOpt_Standing", "via": ["solution", "statement"]}
 {"parent": "CloudCostOpt.piStar_stable_finite_cost", "child": "CloudCostOpt_avgCost", "via": ["solution", "statement"]}
@@ -4055,10 +4055,10 @@
 {"parent": "CoCoNet.proposition_4", "child": "CoCoNet_IsAdmissible", "via": ["statement"]}
 {"parent": "CoCoNet.proposition_4", "child": "CoCoNet_IsEquilibrium", "via": ["statement"]}
 {"parent": "CoCoNet.proposition_4", "child": "CoCoNet_Phi", "via": ["statement"]}
-{"parent": "CoCoNet.superfair_shift_identity", "child": "CoCoNet_Hfair", "via": ["statement"]}
-{"parent": "CoCoNet.superfair_shift_identity", "child": "CoCoNet_IsAdmissible", "via": ["statement"]}
-{"parent": "CoCoNet.superfair_shift_identity", "child": "CoCoNet_Phi", "via": ["statement"]}
-{"parent": "CoCoNet.superfair_shift_identity", "child": "CoCoNet_restrictTo", "via": ["statement"]}
+{"parent": "CoCoNet.superfair_shift_identity", "child": "CoCoNet_Hfair", "via": ["solution", "statement"]}
+{"parent": "CoCoNet.superfair_shift_identity", "child": "CoCoNet_IsAdmissible", "via": ["solution", "statement"]}
+{"parent": "CoCoNet.superfair_shift_identity", "child": "CoCoNet_Phi", "via": ["solution", "statement"]}
+{"parent": "CoCoNet.superfair_shift_identity", "child": "CoCoNet_restrictTo", "via": ["solution", "statement"]}
 {"parent": "CoCoNet.theorem_1", "child": "CoCoNet_IsAdmissible", "via": ["statement"]}
 {"parent": "CoCoNet.theorem_1", "child": "CoCoNet_IsEquilibrium", "via": ["statement"]}
 {"parent": "CoCoNet.theorem_1", "child": "CoCoNet_Phi", "via": ["statement"]}
@@ -7957,7 +7957,7 @@
 {"parent": "CohenLeeSongLP.StochCentralPath.potential_expected_decrease", "child": "CohenLeeSongLP.StochCentralPath.potential_basic_properties", "via": ["solution"]}
 {"parent": "CohenLeeSongLP.StochCentralPath.potential_expected_decrease", "child": "CohenLeeSongLP.StochCentralPath.success_probability", "via": ["solution"]}
 {"parent": "CohenLeeSongLP.StochCentralPath.potential_expected_decrease", "child": "CohenLeeSongLP_StochCentralPath_Main", "via": ["solution", "statement"]}
-{"parent": "CohenLeeSongLP.StochCentralPath.step_formula", "child": "CohenLeeSongLP_StochCentralPath_StochasticStep", "via": ["statement"]}
+{"parent": "CohenLeeSongLP.StochCentralPath.step_formula", "child": "CohenLeeSongLP_StochCentralPath_StochasticStep", "via": ["solution", "statement"]}
 {"parent": "CohenLeeSongLP.StochCentralPath.stochastic_step_bounds", "child": "CohenLeeSongLP_StochCentralPath_StochasticStep", "via": ["statement"]}
 {"parent": "CohenLeeSongLP.StochCentralPath.success_probability", "child": "CohenLeeSongLP_StochCentralPath_StochasticStep", "via": ["solution", "statement"]}
 {"parent": "CohenLeeSongLP_StochCentralPath_Main", "child": "CohenLeeSongLP_StochCentralPath_Basic", "via": ["statement"]}
@@ -10768,7 +10768,7 @@
 {"parent": "CollatNet.Termination.eq_67_68", "child": "CollatNet_Termination_Model", "via": ["statement"]}
 {"parent": "CollatNet.Termination.lemma_5_1", "child": "CollatNet_Termination_Model", "via": ["statement"]}
 {"parent": "CollatNet.Termination.netWorth_le_payments", "child": "CollatNet_Termination_Model", "via": ["statement"]}
-{"parent": "CollatNet.Termination.node_totals", "child": "CollatNet_Termination_Model", "via": ["statement"]}
+{"parent": "CollatNet.Termination.node_totals", "child": "CollatNet_Termination_Model", "via": ["solution", "statement"]}
 {"parent": "CollatNet.Termination.proposition_2_1", "child": "CollatNet_Termination_Model", "via": ["statement"]}
 {"parent": "CollatNet.Termination.proposition_4_1", "child": "CollatNet_Termination_Model", "via": ["statement"]}
 {"parent": "CollatNet.Termination.proposition_5_2_i", "child": "CollatNet_Termination_Model", "via": ["solution", "statement"]}
@@ -17314,11 +17314,11 @@
 {"parent": "CommitOpen.Benign.pure_trace_distance", "child": "CommitOpen_Benign_Model", "via": ["solution", "statement"]}
 {"parent": "CommitOpen.Benign.sampling_negligible", "child": "CommitOpen_Benign_Model", "via": ["solution", "statement"]}
 {"parent": "CommitOpen_Benign_Model", "child": "WildeQIT_traceNorm", "via": ["statement"]}
-{"parent": "CommittedLiquidity.BreakEven.SYS_decreasing", "child": "CommittedLiquidity_BreakEven_Model", "via": ["statement"]}
-{"parent": "CommittedLiquidity.BreakEven.VA_decreasing", "child": "CommittedLiquidity_BreakEven_Model", "via": ["statement"]}
-{"parent": "CommittedLiquidity.BreakEven.eq_23", "child": "CommittedLiquidity_BreakEven_Model", "via": ["statement"]}
-{"parent": "CommittedLiquidity.BreakEven.lemma_3_price_order", "child": "CommittedLiquidity_BreakEven_Model", "via": ["statement"]}
-{"parent": "CommittedLiquidity.BreakEven.market_price_signs", "child": "CommittedLiquidity_BreakEven_Model", "via": ["statement"]}
+{"parent": "CommittedLiquidity.BreakEven.SYS_decreasing", "child": "CommittedLiquidity_BreakEven_Model", "via": ["solution", "statement"]}
+{"parent": "CommittedLiquidity.BreakEven.VA_decreasing", "child": "CommittedLiquidity_BreakEven_Model", "via": ["solution", "statement"]}
+{"parent": "CommittedLiquidity.BreakEven.eq_23", "child": "CommittedLiquidity_BreakEven_Model", "via": ["solution", "statement"]}
+{"parent": "CommittedLiquidity.BreakEven.lemma_3_price_order", "child": "CommittedLiquidity_BreakEven_Model", "via": ["solution", "statement"]}
+{"parent": "CommittedLiquidity.BreakEven.market_price_signs", "child": "CommittedLiquidity_BreakEven_Model", "via": ["solution", "statement"]}
 {"parent": "CommittedLiquidity.BreakEven.market_prices_unique", "child": "CommittedLiquidity_BreakEven_Model", "via": ["statement"]}
 {"parent": "CommittedLiquidity.BreakEven.proposition_3", "child": "CommittedLiquidity_BreakEven_Model", "via": ["solution", "statement"]}
 {"parent": "CommitteeVoting.ExpConv.Supplement.theorem_2", "child": "CommitteeVoting_ExpConv_Supplement_Formula", "via": ["solution", "statement"]}
@@ -17405,11 +17405,11 @@
 {"parent": "CommonOwnership.Governance.eqA3_H_signs", "child": "CommonOwnership_Governance_Model", "via": ["solution", "statement"]}
 {"parent": "CommonOwnership.Governance.eqA4_jump", "child": "CommonOwnership_Governance_Model", "via": ["solution", "statement"]}
 {"parent": "CommonOwnership.Governance.eqA5_K_signs", "child": "CommonOwnership_Governance_Model", "via": ["solution", "statement"]}
-{"parent": "CommonOwnership.Governance.lemma1_last_step", "child": "CommonOwnership_Governance_Model", "via": ["statement"]}
-{"parent": "CommonOwnership.Governance.proposition2_partial", "child": "CommonOwnership_Governance_Model", "via": ["statement"]}
+{"parent": "CommonOwnership.Governance.lemma1_last_step", "child": "CommonOwnership_Governance_Model", "via": ["solution", "statement"]}
+{"parent": "CommonOwnership.Governance.proposition2_partial", "child": "CommonOwnership_Governance_Model", "via": ["solution", "statement"]}
 {"parent": "CommonOwnership.Governance.proposition3_monotone", "child": "CommonOwnership_Governance_Model", "via": ["solution", "statement"]}
-{"parent": "CommonOwnership.Governance.proposition9_monotone", "child": "CommonOwnership_Governance_DiversionModel", "via": ["statement"]}
-{"parent": "CommonOwnership.Governance.proposition9_monotone", "child": "CommonOwnership_Governance_Model", "via": ["statement"]}
+{"parent": "CommonOwnership.Governance.proposition9_monotone", "child": "CommonOwnership_Governance_DiversionModel", "via": ["solution", "statement"]}
+{"parent": "CommonOwnership.Governance.proposition9_monotone", "child": "CommonOwnership_Governance_Model", "via": ["solution", "statement"]}
 {"parent": "CommonOwnership_Governance_DiversionModel", "child": "CommonOwnership_Governance_Model", "via": ["statement"]}
 {"parent": "CommunityPrecision.arbitrary_profile_bound", "child": "CommunityPrecision.ceilHalf_mul_bound", "via": ["solution"]}
 {"parent": "CommunityPrecision.arbitrary_profile_bound", "child": "CommunityPrecisionProfile", "via": ["solution", "statement"]}
@@ -20199,8 +20199,8 @@
 {"parent": "CompOT.NotHilbertian.prop_8_2_not_negdef", "child": "WassersteinDRO_Duality_wassersteinDistance", "via": ["statement"]}
 {"parent": "CompOT.NotHilbertian.prop_8_2_reduction", "child": "CompOT_NotHilbertian_Defs", "via": ["statement"]}
 {"parent": "CompOT.NotHilbertian.prop_8_2_reduction", "child": "WassersteinDRO_Duality_wassersteinDistance", "via": ["statement"]}
-{"parent": "CompOT.NotHilbertian.proposition_8_1_p506_forward", "child": "CompOT_NotHilbertian_Defs", "via": ["statement"]}
-{"parent": "CompOT.NotHilbertian.proposition_8_1_p506_forward", "child": "WassersteinDRO_Duality_wassersteinDistance", "via": ["statement"]}
+{"parent": "CompOT.NotHilbertian.proposition_8_1_p506_forward", "child": "CompOT_NotHilbertian_Defs", "via": ["solution", "statement"]}
+{"parent": "CompOT.NotHilbertian.proposition_8_1_p506_forward", "child": "WassersteinDRO_Duality_wassersteinDistance", "via": ["solution", "statement"]}
 {"parent": "CompOT.NotHilbertian.proposition_8_2", "child": "CompOT_NotHilbertian_Defs", "via": ["solution", "statement"]}
 {"parent": "CompOT.NotHilbertian.proposition_8_2", "child": "WassersteinDRO_Duality_wassersteinDistance", "via": ["solution", "statement"]}
 {"parent": "CompOT.NotHilbertian.remark_2_13_discrete", "child": "CompOT_NotHilbertian_Defs", "via": ["statement"]}
@@ -20516,8 +20516,8 @@
 {"parent": "CompactRouting.Labeled.lemma_5", "child": "CompactRouting_Labeled_Scheme", "via": ["solution", "statement"]}
 {"parent": "CompactRouting.Labeled.lemma_7", "child": "CompactRouting_Labeled_Scheme", "via": ["statement"]}
 {"parent": "CompactRouting.Labeled.lemma_7", "child": "CompactRouting_Labeled_Tables", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.lemma_8", "child": "CompactRouting_Labeled_Scheme", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.lemma_8", "child": "CompactRouting_Labeled_Tables", "via": ["statement"]}
+{"parent": "CompactRouting.Labeled.lemma_8", "child": "CompactRouting_Labeled_Scheme", "via": ["solution", "statement"]}
+{"parent": "CompactRouting.Labeled.lemma_8", "child": "CompactRouting_Labeled_Tables", "via": ["solution", "statement"]}
 {"parent": "CompactRouting.Labeled.lemma_9", "child": "CompactRouting_Labeled_LevelLP", "via": ["solution", "statement"]}
 {"parent": "CompactRouting.Labeled.lemma_9", "child": "CompactRouting_Labeled_Scheme", "via": ["solution", "statement"]}
 {"parent": "CompactRouting.Labeled.theorem_1", "child": "CompactRouting_Labeled_Scheme", "via": ["statement"]}
@@ -31030,9 +31030,9 @@
 {"parent": "ConeL2G.claim_4_4", "child": "ConeL2G_unifMass", "via": ["statement"]}
 {"parent": "ConeL2G.claim_4_4", "child": "SpinGirth5_heatBath", "via": ["statement"]}
 {"parent": "ConeL2G.claim_4_4", "child": "mm_spectral", "via": ["statement"]}
-{"parent": "ConeL2G.claim_4_5", "child": "ConeL2G_properColorings", "via": ["statement"]}
-{"parent": "ConeL2G.claim_4_5", "child": "ConeL2G_unifMass", "via": ["statement"]}
-{"parent": "ConeL2G.claim_4_5", "child": "mm_spectral", "via": ["statement"]}
+{"parent": "ConeL2G.claim_4_5", "child": "ConeL2G_properColorings", "via": ["solution", "statement"]}
+{"parent": "ConeL2G.claim_4_5", "child": "ConeL2G_unifMass", "via": ["solution", "statement"]}
+{"parent": "ConeL2G.claim_4_5", "child": "mm_spectral", "via": ["solution", "statement"]}
 {"parent": "ConeL2G.claim_6_3", "child": "ConeL2G_IsCone", "via": ["statement"]}
 {"parent": "ConeL2G.claim_6_3", "child": "ConeL2G_leafGraph", "via": ["statement"]}
 {"parent": "ConeL2G.claim_6_3", "child": "ConeL2G_leafRestrict", "via": ["statement"]}
@@ -31050,9 +31050,9 @@
 {"parent": "ConeL2G.fact_2_2", "child": "ConeL2G_unifMass", "via": ["statement"]}
 {"parent": "ConeL2G.fact_2_2", "child": "SpinGirth5_heatBath", "via": ["statement"]}
 {"parent": "ConeL2G.fact_2_2", "child": "mm_spectral", "via": ["statement"]}
-{"parent": "ConeL2G.fact_5_1", "child": "ConeL2G_avail", "via": ["statement"]}
-{"parent": "ConeL2G.fact_5_1", "child": "ConeL2G_projPi", "via": ["statement"]}
-{"parent": "ConeL2G.fact_5_1", "child": "ConeL2G_properColorings", "via": ["statement"]}
+{"parent": "ConeL2G.fact_5_1", "child": "ConeL2G_avail", "via": ["solution", "statement"]}
+{"parent": "ConeL2G.fact_5_1", "child": "ConeL2G_projPi", "via": ["solution", "statement"]}
+{"parent": "ConeL2G.fact_5_1", "child": "ConeL2G_properColorings", "via": ["solution", "statement"]}
 {"parent": "ConeL2G.lemma_1_4", "child": "ConeL2G_unifMass", "via": ["statement"]}
 {"parent": "ConeL2G.lemma_1_4", "child": "SpinGirth5_heatBath", "via": ["statement"]}
 {"parent": "ConeL2G.lemma_1_4", "child": "mm_spectral", "via": ["statement"]}
@@ -31493,7 +31493,7 @@
 {"parent": "CongestionTaxes.lemma_4", "child": "CongestionTaxes_Assumption1", "via": ["statement"]}
 {"parent": "CongestionTaxes.lemma_4", "child": "CongestionTaxes_poissonValue", "via": ["statement"]}
 {"parent": "CongestionTaxes.lemma_4", "child": "CongestionTaxes_rho", "via": ["statement"]}
-{"parent": "CongestionTaxes.lemma_5", "child": "CongestionTaxes_gRatio", "via": ["statement"]}
+{"parent": "CongestionTaxes.lemma_5", "child": "CongestionTaxes_gRatio", "via": ["solution", "statement"]}
 {"parent": "CongestionTaxes.program_12_convex", "child": "CongestionPoA_AsymSum_Model", "via": ["statement"]}
 {"parent": "CongestionTaxes.program_12_convex", "child": "CongestionTaxes_Assumption1", "via": ["statement"]}
 {"parent": "CongestionTaxes.program_12_convex", "child": "CongestionTaxes_IsFeasible", "via": ["statement"]}
@@ -33215,7 +33215,7 @@
 {"parent": "ConsModCount.finite_arity_test", "child": "ConsModCount_Polymorphism", "via": ["solution", "statement"]}
 {"parent": "ConsModCount.intrinsic_balance_criterion", "child": "ConsModCount_Balance", "via": ["statement"]}
 {"parent": "ConsModCount.intrinsic_balance_criterion", "child": "ConsModCount_Polymorphism", "via": ["statement"]}
-{"parent": "ConsModCount.lemma_4", "child": "ConsModCount_NormalForm", "via": ["statement"]}
+{"parent": "ConsModCount.lemma_4", "child": "ConsModCount_NormalForm", "via": ["solution", "statement"]}
 {"parent": "ConsModCount.minimal_domain_matrix_lemma", "child": "ConsModCount_Balance", "via": ["statement"]}
 {"parent": "ConsModCount.modular_nand_gadget", "child": "ConsModCount_Balance", "via": ["statement"]}
 {"parent": "ConsModCount.modular_nand_gadget", "child": "ConsModCount_Polymorphism", "via": ["statement"]}
@@ -33223,8 +33223,8 @@
 {"parent": "ConsModCount.strongly_balanced_has_maltsev", "child": "ConsModCount_Polymorphism", "via": ["solution", "statement"]}
 {"parent": "ConsModCount.three_state_obstruction_extraction", "child": "ConsModCount_Balance", "via": ["statement"]}
 {"parent": "ConsModCount.three_state_obstruction_extraction", "child": "ConsModCount_Polymorphism", "via": ["statement"]}
-{"parent": "ConsModCount.uniform_fibres", "child": "ConsModCount_Balance", "via": ["statement"]}
-{"parent": "ConsModCount.uniform_fibres", "child": "ConsModCount_Polymorphism", "via": ["statement"]}
+{"parent": "ConsModCount.uniform_fibres", "child": "ConsModCount_Balance", "via": ["solution", "statement"]}
+{"parent": "ConsModCount.uniform_fibres", "child": "ConsModCount_Polymorphism", "via": ["solution", "statement"]}
 {"parent": "ConsModCount.unweighted_binary_obstruction", "child": "ConsModCount_Balance", "via": ["statement"]}
 {"parent": "ConsModCount.unweighted_binary_obstruction", "child": "ConsModCount_Polymorphism", "via": ["statement"]}
 {"parent": "ConsModCount_Balance", "child": "ConsModCount_PP", "via": ["statement"]}
@@ -33528,9 +33528,9 @@
 {"parent": "ConservativeAD.AutoDiff.lemma_2", "child": "ConservativeAD_AutoDiff_ConservativeMap", "via": ["statement"]}
 {"parent": "ConservativeAD.AutoDiff.lemma_3", "child": "ConservativeAD_AutoDiff_ConservativeField", "via": ["statement"]}
 {"parent": "ConservativeAD.AutoDiff.lemma_3", "child": "ConservativeAD_AutoDiff_ConservativeMap", "via": ["statement"]}
-{"parent": "ConservativeAD.AutoDiff.lemma_4", "child": "ConservativeAD_AutoDiff_ConservativeMap", "via": ["statement"]}
+{"parent": "ConservativeAD.AutoDiff.lemma_4", "child": "ConservativeAD_AutoDiff_ConservativeMap", "via": ["solution", "statement"]}
 {"parent": "ConservativeAD.AutoDiff.lemma_5", "child": "ConservativeAD_AutoDiff_ConservativeMap", "via": ["statement"]}
-{"parent": "ConservativeAD.AutoDiff.reverse_eq_forward", "child": "ConservativeAD_AutoDiff_Program", "via": ["statement"]}
+{"parent": "ConservativeAD.AutoDiff.reverse_eq_forward", "child": "ConservativeAD_AutoDiff_Program", "via": ["solution", "statement"]}
 {"parent": "ConservativeAD.AutoDiff.theorem_8", "child": "ConservativeAD_AutoDiff_ConservativeField", "via": ["statement"]}
 {"parent": "ConservativeAD.AutoDiff.theorem_8", "child": "ConservativeAD_AutoDiff_Program", "via": ["statement"]}
 {"parent": "ConservativeAD.GradAE.dirderiv_ae", "child": "ConservativeAD_GradAE_ConservativeField", "via": ["statement"]}
@@ -34701,22 +34701,22 @@
 {"parent": "ConstrNestedLogit.Pricing.optimal_of_same_order", "child": "NestedLogitVariants_LP_Model", "via": ["statement"]}
 {"parent": "ConstrNestedLogit.Pricing.pricing_candidates", "child": "ConstrNestedLogit_Pricing_Model", "via": ["solution", "statement"]}
 {"parent": "ConstrNestedLogit.Pricing.pricing_candidates", "child": "NestedLogitVariants_LP_Model", "via": ["solution", "statement"]}
-{"parent": "ConstrNestedLogit.Pricing.selection_rule_optimal", "child": "ConstrNestedLogit_Pricing_Model", "via": ["statement"]}
-{"parent": "ConstrNestedLogit.Pricing.selection_rule_optimal", "child": "NestedLogitVariants_LP_Model", "via": ["statement"]}
-{"parent": "ConstrNestedLogit.Reduce.eq6", "child": "ConstrNestedLogit_Reduce_Problems", "via": ["statement"]}
-{"parent": "ConstrNestedLogit.Reduce.eq6", "child": "NestedLogitVariants_LP_Model", "via": ["statement"]}
+{"parent": "ConstrNestedLogit.Pricing.selection_rule_optimal", "child": "ConstrNestedLogit_Pricing_Model", "via": ["solution", "statement"]}
+{"parent": "ConstrNestedLogit.Pricing.selection_rule_optimal", "child": "NestedLogitVariants_LP_Model", "via": ["solution", "statement"]}
+{"parent": "ConstrNestedLogit.Reduce.eq6", "child": "ConstrNestedLogit_Reduce_Problems", "via": ["solution", "statement"]}
+{"parent": "ConstrNestedLogit.Reduce.eq6", "child": "NestedLogitVariants_LP_Model", "via": ["solution", "statement"]}
 {"parent": "ConstrNestedLogit.Reduce.lemma3_claim", "child": "ConstrNestedLogit_Reduce_Problems", "via": ["statement"]}
 {"parent": "ConstrNestedLogit.Reduce.lemma3_claim", "child": "NestedLogitVariants_LP_Model", "via": ["statement"]}
 {"parent": "ConstrNestedLogit.Reduce.lemma_3", "child": "ConstrNestedLogit_Reduce_Problems", "via": ["statement"]}
 {"parent": "ConstrNestedLogit.Reduce.lemma_3", "child": "NestedLogitVariants_LP_Model", "via": ["statement"]}
 {"parent": "ConstrNestedLogit.Reduce.theorem_4", "child": "ConstrNestedLogit_Reduce_Problems", "via": ["solution", "statement"]}
 {"parent": "ConstrNestedLogit.Reduce.theorem_4", "child": "NestedLogitVariants_LP_Model", "via": ["solution", "statement"]}
-{"parent": "ConstrNestedLogit.Scheme.case_small_optimal", "child": "ConstrNestedLogit_Scheme_Model", "via": ["statement"]}
-{"parent": "ConstrNestedLogit.Scheme.case_small_optimal", "child": "NestedLogitVariants_LP_Model", "via": ["statement"]}
+{"parent": "ConstrNestedLogit.Scheme.case_small_optimal", "child": "ConstrNestedLogit_Scheme_Model", "via": ["solution", "statement"]}
+{"parent": "ConstrNestedLogit.Scheme.case_small_optimal", "child": "NestedLogitVariants_LP_Model", "via": ["solution", "statement"]}
 {"parent": "ConstrNestedLogit.Scheme.exists_optimal17_one_fractional", "child": "ConstrNestedLogit_Scheme_Model", "via": ["statement"]}
 {"parent": "ConstrNestedLogit.Scheme.exists_optimal17_one_fractional", "child": "NestedLogitVariants_LP_Model", "via": ["statement"]}
-{"parent": "ConstrNestedLogit.Scheme.fractional_utility_le", "child": "ConstrNestedLogit_Scheme_Model", "via": ["statement"]}
-{"parent": "ConstrNestedLogit.Scheme.fractional_utility_le", "child": "NestedLogitVariants_LP_Model", "via": ["statement"]}
+{"parent": "ConstrNestedLogit.Scheme.fractional_utility_le", "child": "ConstrNestedLogit_Scheme_Model", "via": ["solution", "statement"]}
+{"parent": "ConstrNestedLogit.Scheme.fractional_utility_le", "child": "NestedLogitVariants_LP_Model", "via": ["solution", "statement"]}
 {"parent": "ConstrNestedLogit.Scheme.lemma_8", "child": "ConstrNestedLogit_Scheme_Model", "via": ["statement"]}
 {"parent": "ConstrNestedLogit.Scheme.lemma_8", "child": "NestedLogitVariants_LP_Model", "via": ["statement"]}
 {"parent": "ConstrNestedLogit.Scheme.theorem_9", "child": "ConstrNestedLogit_Scheme_Model", "via": ["solution", "statement"]}
@@ -36232,9 +36232,9 @@
 {"parent": "ContractionLemma.lemma_A_3_normal_form", "child": "ContractionLemma_Net_normalForm", "via": ["statement"]}
 {"parent": "ContractionLemma.lemma_A_3_normal_form", "child": "ContractionLemma_RunsWithin", "via": ["statement"]}
 {"parent": "ContractionLemma.lemma_A_3_normal_form", "child": "SubexponentialSAT", "via": ["statement"]}
-{"parent": "ContractionLemma.lemma_A_5_properties_of_Phi", "child": "ContractionLemma_BipNet", "via": ["statement"]}
-{"parent": "ContractionLemma.lemma_A_5_properties_of_Phi", "child": "ContractionLemma_BipNet_Phi", "via": ["statement"]}
-{"parent": "ContractionLemma.lemma_A_5_properties_of_Phi", "child": "ContractionLemma_Net", "via": ["statement"]}
+{"parent": "ContractionLemma.lemma_A_5_properties_of_Phi", "child": "ContractionLemma_BipNet", "via": ["solution", "statement"]}
+{"parent": "ContractionLemma.lemma_A_5_properties_of_Phi", "child": "ContractionLemma_BipNet_Phi", "via": ["solution", "statement"]}
+{"parent": "ContractionLemma.lemma_A_5_properties_of_Phi", "child": "ContractionLemma_Net", "via": ["solution", "statement"]}
 {"parent": "ContractionLemma.lemma_A_7_shift_curve", "child": "ContractionLemma_Placement", "via": ["statement"]}
 {"parent": "ContractionLemma.lemma_A_7_shift_curve", "child": "ContractionLemma_kernel", "via": ["statement"]}
 {"parent": "ContractionLemma.lemma_A_9_packing", "child": "ContractionLemma_Packing", "via": ["statement"]}
@@ -37265,7 +37265,7 @@
 {"parent": "CopylessCRA.lemma_5", "child": "CopylessCRA_IsSplitTorusQ", "via": ["statement"]}
 {"parent": "CopylessCRA.lemma_5", "child": "CopylessCRA_zariskiClosure", "via": ["statement"]}
 {"parent": "CopylessCRA.lemma_6", "child": "CopylessCRA_zariskiClosure", "via": ["statement"]}
-{"parent": "CopylessCRA.lemma_7", "child": "CopylessCRA_zariskiClosure", "via": ["statement"]}
+{"parent": "CopylessCRA.lemma_7", "child": "CopylessCRA_zariskiClosure", "via": ["solution", "statement"]}
 {"parent": "CopylessCRA.lemma_8", "child": "CopylessCRA_CCRA", "via": ["solution", "statement"]}
 {"parent": "CopylessCRA.lemma_8", "child": "CopylessCRA_IsCopylessMap", "via": ["solution", "statement"]}
 {"parent": "CopylessCRA.lemma_9", "child": "CopylessCRA_CCRA", "via": ["statement"]}
@@ -37696,18 +37696,18 @@
 {"parent": "CorrBoundsPoly.ExactDegree.corollary_3_9", "child": "CorrBoundsPoly_ExactDegree_Rho", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.eq_3_10", "child": "CorrBoundsPoly_ExactDegree_ElemSym", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_2_1", "child": "CorrBoundsPoly_ExactDegree_Filtration", "via": ["solution", "statement"]}
-{"parent": "CorrBoundsPoly.ExactDegree.lemma_2_2", "child": "CorrBoundsPoly_ExactDegree_Filtration", "via": ["statement"]}
+{"parent": "CorrBoundsPoly.ExactDegree.lemma_2_2", "child": "CorrBoundsPoly_ExactDegree_Filtration", "via": ["solution", "statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_3_2", "child": "CorrBoundsPoly_ExactDegree_ElemSym", "via": ["solution", "statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_3_2", "child": "CorrBoundsPoly_ExactDegree_Rho", "via": ["solution", "statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_3_3", "child": "CorrBoundsPoly_ExactDegree_Rho", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_3_3", "child": "CorrBoundsPoly_ExactDegree_TruncAlg", "via": ["statement"]}
-{"parent": "CorrBoundsPoly.ExactDegree.lemma_3_4", "child": "CorrBoundsPoly_ExactDegree_TruncAlg", "via": ["statement"]}
+{"parent": "CorrBoundsPoly.ExactDegree.lemma_3_4", "child": "CorrBoundsPoly_ExactDegree_TruncAlg", "via": ["solution", "statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_3_5", "child": "CorrBoundsPoly_ExactDegree_ElemSym", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_3_6", "child": "CorrBoundsPoly_ExactDegree_ElemSym", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_3_8", "child": "CorrBoundsPoly_ExactDegree_ElemSym", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_3_8", "child": "CorrBoundsPoly_ExactDegree_RandomWalk", "via": ["statement"]}
-{"parent": "CorrBoundsPoly.ExactDegree.lemma_4_2", "child": "CorrBoundsPoly_ExactDegree_Rho", "via": ["statement"]}
-{"parent": "CorrBoundsPoly.ExactDegree.lemma_4_2", "child": "CorrBoundsPoly_ExactDegree_TruncAlg", "via": ["statement"]}
+{"parent": "CorrBoundsPoly.ExactDegree.lemma_4_2", "child": "CorrBoundsPoly_ExactDegree_Rho", "via": ["solution", "statement"]}
+{"parent": "CorrBoundsPoly.ExactDegree.lemma_4_2", "child": "CorrBoundsPoly_ExactDegree_TruncAlg", "via": ["solution", "statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_4_3", "child": "CorrBoundsPoly_ExactDegree_Cores", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_4_3", "child": "CorrBoundsPoly_ExactDegree_Rho", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.theorem_2_3", "child": "CorrBoundsPoly_ExactDegree_Filtration", "via": ["statement"]}
@@ -38498,7 +38498,7 @@
 {"parent": "CostlyShort.ShortMarket.eq12_eq13_cost_selection", "child": "CostlyShort_ShortMarket_Setting", "via": ["solution", "statement"]}
 {"parent": "CostlyShort.ShortMarket.eq14_lending_identity", "child": "CostlyShort_ShortMarket_Setting", "via": ["statement"]}
 {"parent": "CostlyShort.ShortMarket.eq15_eq16_shorting_cost", "child": "CostlyShort_ShortMarket_Setting", "via": ["solution", "statement"]}
-{"parent": "CostlyShort.ShortMarket.proposition1_optimal_portfolio", "child": "CostlyShort_ShortMarket_Setting", "via": ["statement"]}
+{"parent": "CostlyShort.ShortMarket.proposition1_optimal_portfolio", "child": "CostlyShort_ShortMarket_Setting", "via": ["solution", "statement"]}
 {"parent": "CotBound", "child": "PHarmonicPoly_CotBound", "via": ["solution", "statement"]}
 {"parent": "CotBound", "child": "PHarmonicPoly_Preamble", "via": ["solution", "statement"]}
 {"parent": "Coulhon.nash_of_heatKernel_le", "child": "DurrettProbability_MarkovChain", "via": ["solution", "statement"]}
@@ -80540,7 +80540,7 @@
 {"parent": "CrowdfundRM.Identical.proposition_3_b", "child": "CrowdfundRM_Identical_Setting", "via": ["statement"]}
 {"parent": "CrowdfundRM.Identical.proposition_6_i", "child": "CrowdfundRM_Identical_Setting", "via": ["statement"]}
 {"parent": "CrowdfundRM.Identical.proposition_6_ii", "child": "CrowdfundRM_Identical_Setting", "via": ["solution", "statement"]}
-{"parent": "CrowdfundRM.Triangular.corollary_2", "child": "CrowdfundRM_Triangular_Setting", "via": ["statement"]}
+{"parent": "CrowdfundRM.Triangular.corollary_2", "child": "CrowdfundRM_Triangular_Setting", "via": ["solution", "statement"]}
 {"parent": "CrowdfundRM.Triangular.eq_22", "child": "CrowdfundRM_Triangular_Setting", "via": ["solution", "statement"]}
 {"parent": "CrowdfundRM.Triangular.proposition_1", "child": "CrowdfundRM_Triangular_Setting", "via": ["statement"]}
 {"parent": "CrowdfundRM.Triangular.proposition_2", "child": "CrowdfundRM_Triangular_Setting", "via": ["statement"]}
@@ -83075,9 +83075,9 @@
 {"parent": "CubicProductLB_targetBit", "child": "ShallowSym_weight", "via": ["statement"]}
 {"parent": "CubicRegNewton.LocalQuad.eq_2_5_first_order_condition", "child": "CubicRegNewton_LocalQuad_StandingAssumptions", "via": ["statement"]}
 {"parent": "CubicRegNewton.LocalQuad.eq_2_5_first_order_condition", "child": "CubicRegNewton_LocalQuad_cubicModel", "via": ["statement"]}
-{"parent": "CubicRegNewton.LocalQuad.eq_3_9_step_bound", "child": "CubicRegNewton_LocalQuad_StandingAssumptions", "via": ["statement"]}
-{"parent": "CubicRegNewton.LocalQuad.eq_3_9_step_bound", "child": "CubicRegNewton_LocalQuad_cubicModel", "via": ["statement"]}
-{"parent": "CubicRegNewton.LocalQuad.eq_3_9_step_bound", "child": "CubicRegNewton_LocalQuad_lamMin", "via": ["statement"]}
+{"parent": "CubicRegNewton.LocalQuad.eq_3_9_step_bound", "child": "CubicRegNewton_LocalQuad_StandingAssumptions", "via": ["solution", "statement"]}
+{"parent": "CubicRegNewton.LocalQuad.eq_3_9_step_bound", "child": "CubicRegNewton_LocalQuad_cubicModel", "via": ["solution", "statement"]}
+{"parent": "CubicRegNewton.LocalQuad.eq_3_9_step_bound", "child": "CubicRegNewton_LocalQuad_lamMin", "via": ["solution", "statement"]}
 {"parent": "CubicRegNewton.LocalQuad.lemma_1", "child": "CubicRegNewton_LocalQuad_StandingAssumptions", "via": ["statement"]}
 {"parent": "CubicRegNewton.LocalQuad.lemma_3", "child": "CubicRegNewton_LocalQuad_StandingAssumptions", "via": ["statement"]}
 {"parent": "CubicRegNewton.LocalQuad.lemma_3", "child": "CubicRegNewton_LocalQuad_cubicModel", "via": ["statement"]}
@@ -83212,10 +83212,10 @@
 {"parent": "CubicTurning_unit_disk", "child": "DerivativeChainPrivate_foundations", "via": ["statement"]}
 {"parent": "CumulativeBlockCode.capacity_and_fidelity", "child": "CumulativeCrossingBlocks", "via": ["solution", "statement"]}
 {"parent": "CurbEmissions.ExactStandard.arbitrator_standard", "child": "CurbEmissions_ExactStandard_Model", "via": ["solution", "statement"]}
-{"parent": "CurbEmissions.ExactStandard.increment", "child": "CurbEmissions_ExactStandard_Model", "via": ["statement"]}
+{"parent": "CurbEmissions.ExactStandard.increment", "child": "CurbEmissions_ExactStandard_Model", "via": ["solution", "statement"]}
 {"parent": "CurbEmissions.ExactStandard.lemma_1", "child": "CurbEmissions_ExactStandard_Model", "via": ["statement"]}
 {"parent": "CurbEmissions.ExactStandard.lemma_A1_1", "child": "CurbEmissions_ExactStandard_Model", "via": ["statement"]}
-{"parent": "CurbEmissions.ExactStandard.nash_bargaining_reduction", "child": "CurbEmissions_ExactStandard_Model", "via": ["statement"]}
+{"parent": "CurbEmissions.ExactStandard.nash_bargaining_reduction", "child": "CurbEmissions_ExactStandard_Model", "via": ["solution", "statement"]}
 {"parent": "CurbEmissions.ExactStandard.optimal_price", "child": "CurbEmissions_ExactStandard_Model", "via": ["solution", "statement"]}
 {"parent": "CurbEmissions.ExactStandard.proposition_2_split", "child": "CurbEmissions_ExactStandard_Model", "via": ["statement"]}
 {"parent": "CurbEmissions.ExactStandard.proposition_3", "child": "CurbEmissions_ExactStandard_Model", "via": ["solution", "statement"]}

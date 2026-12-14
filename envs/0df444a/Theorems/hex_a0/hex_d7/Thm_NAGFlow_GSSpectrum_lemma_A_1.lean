@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d7.Thm_NAGFlow_GSSpectrum_lemma_A_1
 -- name    : NAGFlow.GSSpectrum.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T14:41:38.887784+00:00
 -- url     : https://prove2.me/theorems/a0d71a4b-a7fe-4b73-a525-766030f62c25

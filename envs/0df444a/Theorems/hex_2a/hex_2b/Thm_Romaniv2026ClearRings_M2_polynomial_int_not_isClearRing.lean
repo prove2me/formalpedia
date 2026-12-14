@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_2b.Thm_Romaniv2026ClearRings_M2_polynomial_int_not_isClearRing
 -- name    : Romaniv2026ClearRings.M2_polynomial_int_not_isClearRing
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:33:57.522623+00:00
 -- url     : https://prove2.me/theorems/2a2b8517-8015-590d-ad5f-127364fb6f03

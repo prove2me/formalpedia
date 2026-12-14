@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_95.Thm_EisertEntQIT_Transformations_proposition_3_4
 -- name    : EisertEntQIT.Transformations.proposition_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:11:23.226899+00:00
 -- url     : https://prove2.me/theorems/c59511e3-c56d-5a2a-a3c4-86a3d78dd63f

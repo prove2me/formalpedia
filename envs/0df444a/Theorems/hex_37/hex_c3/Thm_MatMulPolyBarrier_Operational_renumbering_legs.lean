@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c3.Thm_MatMulPolyBarrier_Operational_renumbering_legs
 -- name    : MatMulPolyBarrier.Operational.renumbering_legs
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T04:08:24.153898+00:00
 -- url     : https://prove2.me/theorems/37c372ff-c3d5-4810-a5b2-6855be2b3ad3

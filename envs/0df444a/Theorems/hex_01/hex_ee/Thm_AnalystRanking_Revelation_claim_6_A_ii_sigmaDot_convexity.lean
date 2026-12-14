@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ee.Thm_AnalystRanking_Revelation_claim_6_A_ii_sigmaDot_convexity
 -- name    : AnalystRanking.Revelation.claim_6_A_ii_sigmaDot_convexity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:55:05.638+00:00
 -- url     : https://prove2.me/theorems/01ee01d3-fc9e-480f-ab8d-7eed4a8e7f7e

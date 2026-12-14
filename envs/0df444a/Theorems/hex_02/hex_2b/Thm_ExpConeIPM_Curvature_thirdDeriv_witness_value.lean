@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_2b.Thm_ExpConeIPM_Curvature_thirdDeriv_witness_value
 -- name    : ExpConeIPM.Curvature.thirdDeriv_witness_value
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T17:07:38.711565+00:00
 -- url     : https://prove2.me/theorems/022b5a9a-7e97-4d73-a63f-d0d0d9d0fd6f

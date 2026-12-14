@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_0c.Thm_RiskyBenefitCost_NthDegree_argmax_nonempty
 -- name    : RiskyBenefitCost.NthDegree.argmax_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T07:21:20.14168+00:00
 -- url     : https://prove2.me/theorems/440c80d4-bffe-4466-aee1-92919706537e

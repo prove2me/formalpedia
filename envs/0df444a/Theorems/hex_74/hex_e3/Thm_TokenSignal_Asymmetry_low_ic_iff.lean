@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e3.Thm_TokenSignal_Asymmetry_low_ic_iff
 -- name    : TokenSignal.Asymmetry.low_ic_iff
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:19:01.263976+00:00
 -- url     : https://prove2.me/theorems/74e340c4-f978-4857-9aaa-a980c0df5dce

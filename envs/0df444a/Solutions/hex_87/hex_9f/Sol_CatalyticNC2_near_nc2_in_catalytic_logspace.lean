@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for CatalyticNC2.near_nc2_in_catalytic_logspace
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-14T08:00:19.526534+00:00
 -- url     : https://prove2.me/submissions/94057fe9-4380-4f16-9ddd-fd02f6f05bbe
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_13.hex_1d.Def_CatalyticNC2_Circuit

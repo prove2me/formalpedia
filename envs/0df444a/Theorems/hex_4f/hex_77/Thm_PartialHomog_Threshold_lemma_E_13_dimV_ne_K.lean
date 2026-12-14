@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_77.Thm_PartialHomog_Threshold_lemma_E_13_dimV_ne_K
 -- name    : PartialHomog.Threshold.lemma_E_13_dimV_ne_K
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:28:15.523842+00:00
 -- url     : https://prove2.me/theorems/4f77f593-8185-4822-9869-af8930792bcc

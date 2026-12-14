@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_90.Thm_McFadden1974_MLE_rank_eq_iff_hess_negDef
 -- name    : McFadden1974.MLE.rank_eq_iff_hess_negDef
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T04:28:06.905179+00:00
 -- url     : https://prove2.me/theorems/849019c9-6163-4263-ab3c-2ab355fee937

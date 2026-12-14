@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_78.Thm_PostedPriceLimits_FullRevelation_lemma_5_9
 -- name    : PostedPriceLimits.FullRevelation.lemma_5_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:42:23.326434+00:00
 -- url     : https://prove2.me/theorems/0a7864e7-3e07-4346-9b8b-d300bb8711eb

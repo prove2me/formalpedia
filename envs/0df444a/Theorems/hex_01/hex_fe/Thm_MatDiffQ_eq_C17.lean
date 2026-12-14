@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_fe.Thm_MatDiffQ_eq_C17
 -- name    : MatDiffQ.eq_C17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:32:57.555481+00:00
 -- url     : https://prove2.me/theorems/01fe5427-071d-5b02-b50e-efefc84ed745

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_60.Thm_SunGroupIso_Class2_lemma_3_1
 -- name    : SunGroupIso.Class2.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T23:06:02.687076+00:00
 -- url     : https://prove2.me/theorems/6160be91-1afc-4a83-99eb-36b9eefc573a

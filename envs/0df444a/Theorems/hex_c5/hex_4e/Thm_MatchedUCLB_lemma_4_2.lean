@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_4e.Thm_MatchedUCLB_lemma_4_2
 -- name    : MatchedUCLB.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T01:31:47.998001+00:00
 -- url     : https://prove2.me/theorems/c54edaaf-d92e-4fdc-89f9-58908b304da7

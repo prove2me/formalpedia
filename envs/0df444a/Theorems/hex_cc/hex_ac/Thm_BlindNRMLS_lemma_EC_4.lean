@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ac.Thm_BlindNRMLS_lemma_EC_4
 -- name    : BlindNRMLS.lemma_EC_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:50:23.884957+00:00
 -- url     : https://prove2.me/theorems/ccac1e10-baca-4211-a68f-5f24fa84b17c

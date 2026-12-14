@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e5.Thm_QCloneFan_eq_45
 -- name    : QCloneFan.eq_45
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:03:00.016653+00:00
 -- url     : https://prove2.me/theorems/60e58fda-ce33-5332-bf7a-5c5fbaa8ddab

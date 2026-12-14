@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_12.Thm_HumanAIComp_Bound_eps_one_case
 -- name    : HumanAIComp.Bound.eps_one_case
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-24T04:37:38.286142+00:00
 -- url     : https://prove2.me/theorems/2f12f6d3-e5cd-4af5-bc41-a384c6417360

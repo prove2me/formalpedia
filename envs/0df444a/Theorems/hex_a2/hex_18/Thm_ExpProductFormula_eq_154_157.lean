@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_18.Thm_ExpProductFormula_eq_154_157
 -- name    : ExpProductFormula.eq_154_157
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:18.590175+00:00
 -- url     : https://prove2.me/theorems/a218e2e2-824e-5e49-94de-2900c9e25861

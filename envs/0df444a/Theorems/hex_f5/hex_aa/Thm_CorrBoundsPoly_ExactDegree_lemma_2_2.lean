@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_aa.Thm_CorrBoundsPoly_ExactDegree_lemma_2_2
 -- name    : CorrBoundsPoly.ExactDegree.lemma_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T15:58:04.089143+00:00
 -- url     : https://prove2.me/theorems/f5aad489-fd29-4df1-94a3-6f40ee66dd64

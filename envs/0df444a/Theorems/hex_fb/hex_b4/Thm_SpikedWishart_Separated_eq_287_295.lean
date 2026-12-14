@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b4.Thm_SpikedWishart_Separated_eq_287_295
 -- name    : SpikedWishart.Separated.eq_287_295
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T06:37:17.572092+00:00
 -- url     : https://prove2.me/theorems/fbb49035-67a5-49d2-9423-1ab9bb422841

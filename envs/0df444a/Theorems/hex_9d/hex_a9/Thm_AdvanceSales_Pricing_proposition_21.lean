@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a9.Thm_AdvanceSales_Pricing_proposition_21
 -- name    : AdvanceSales.Pricing.proposition_21
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:44:56.405743+00:00
 -- url     : https://prove2.me/theorems/9da9d617-19cc-4ab4-9f35-96e2d3b8d62f

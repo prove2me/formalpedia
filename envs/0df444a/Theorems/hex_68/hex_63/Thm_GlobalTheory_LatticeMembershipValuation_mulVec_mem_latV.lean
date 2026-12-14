@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_63.Thm_GlobalTheory_LatticeMembershipValuation_mulVec_mem_latV
 -- name    : GlobalTheory.LatticeMembershipValuation.mulVec_mem_latV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:32:53.440491+00:00
 -- url     : https://prove2.me/theorems/68632fd2-35ee-53fe-91c9-b90d155303b5

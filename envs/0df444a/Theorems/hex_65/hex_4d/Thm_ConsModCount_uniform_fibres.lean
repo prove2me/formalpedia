@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_4d.Thm_ConsModCount_uniform_fibres
 -- name    : ConsModCount.uniform_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T07:29:06.612709+00:00
 -- url     : https://prove2.me/theorems/654d8a61-ffa2-4b35-bf71-4b69054dbd77

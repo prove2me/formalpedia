@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_82.Thm_UncertainPricing_Superrep_lemma_A_7
 -- name    : UncertainPricing.Superrep.lemma_A_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T07:49:38.786951+00:00
 -- url     : https://prove2.me/theorems/3b821223-5f7a-4977-a8d1-e5a84f755125

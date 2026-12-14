@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_7b.Thm_GeneralQPA_lemma_S4_13
 -- name    : GeneralQPA.lemma_S4_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:31:08.935613+00:00
 -- url     : https://prove2.me/theorems/197bd96e-532c-51cb-bfba-2b85970a882a

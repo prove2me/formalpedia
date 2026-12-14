@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_65.Thm_QAlgorithms_Papers_Independent_Intakenext100_P07_delta_jointConvex
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P07.delta_jointConvex
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T04:58:11.393295+00:00
 -- url     : https://prove2.me/theorems/bb653859-8fe1-409f-b7fb-7f15ea2dd61c

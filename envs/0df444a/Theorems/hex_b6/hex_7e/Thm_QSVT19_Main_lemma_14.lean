@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_7e.Thm_QSVT19_Main_lemma_14
 -- name    : QSVT19.Main.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T17:28:38.774811+00:00
 -- url     : https://prove2.me/theorems/b67e6255-8543-414a-8e96-43a70a05f464

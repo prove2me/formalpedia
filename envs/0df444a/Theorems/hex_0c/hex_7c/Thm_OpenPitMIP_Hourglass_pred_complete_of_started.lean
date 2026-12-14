@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_7c.Thm_OpenPitMIP_Hourglass_pred_complete_of_started
 -- name    : OpenPitMIP.Hourglass.pred_complete_of_started
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T10:58:48.135171+00:00
 -- url     : https://prove2.me/theorems/0c7cb9c0-c100-4873-8f47-a3dff305b496

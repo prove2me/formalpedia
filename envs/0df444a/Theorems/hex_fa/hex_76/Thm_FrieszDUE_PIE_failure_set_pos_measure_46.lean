@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_76.Thm_FrieszDUE_PIE_failure_set_pos_measure_46
 -- name    : FrieszDUE.PIE.failure_set_pos_measure_46
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T07:19:42.192422+00:00
 -- url     : https://prove2.me/theorems/fa761dfa-6783-4369-a507-0c0a2a11fe3a

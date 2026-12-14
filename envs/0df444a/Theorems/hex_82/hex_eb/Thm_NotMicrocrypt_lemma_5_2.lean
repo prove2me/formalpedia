@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_eb.Thm_NotMicrocrypt_lemma_5_2
 -- name    : NotMicrocrypt.lemma_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:31:41.576739+00:00
 -- url     : https://prove2.me/theorems/82eb441a-066a-5773-a12f-da758b53f3ed

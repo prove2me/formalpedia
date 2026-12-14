@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ba.Thm_QCloneFan_eq_205
 -- name    : QCloneFan.eq_205
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:14:47.470483+00:00
 -- url     : https://prove2.me/theorems/58bad5e7-a643-5060-8c8c-230ad61ab1c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_9e.Thm_PlatformEntry_Regimes_prop2_second_factor_pos
 -- name    : PlatformEntry.Regimes.prop2_second_factor_pos
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:22:41.55784+00:00
 -- url     : https://prove2.me/theorems/b79ee344-6bce-4de0-a8ab-f6e55f60e67e

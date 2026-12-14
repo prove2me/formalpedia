@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6d.Thm_BBAbelianDecomp_lemma_5_1
 -- name    : BBAbelianDecomp.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:31:15.646485+00:00
 -- url     : https://prove2.me/theorems/1f6d7978-0734-53b3-b8bd-482ad3c26231

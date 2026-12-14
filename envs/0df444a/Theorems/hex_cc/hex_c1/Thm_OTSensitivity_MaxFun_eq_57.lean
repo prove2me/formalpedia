@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c1.Thm_OTSensitivity_MaxFun_eq_57
 -- name    : OTSensitivity.MaxFun.eq_57
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:07:27.366382+00:00
 -- url     : https://prove2.me/theorems/ccc1784b-5c44-4583-a708-d511e79323cc

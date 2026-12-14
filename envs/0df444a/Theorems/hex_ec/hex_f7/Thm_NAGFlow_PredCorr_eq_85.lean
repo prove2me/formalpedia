@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f7.Thm_NAGFlow_PredCorr_eq_85
 -- name    : NAGFlow.PredCorr.eq_85
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T16:30:14.810919+00:00
 -- url     : https://prove2.me/theorems/ecf7dc91-9d68-4f27-a008-e6f2158d12c6

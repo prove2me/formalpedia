@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_0b.Thm_IntersubjGPT_lemma_5
 -- name    : IntersubjGPT.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:01.808478+00:00
 -- url     : https://prove2.me/theorems/150b0eee-7a8e-530f-b57a-c3e4819f7f42

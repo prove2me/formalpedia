@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_00.Thm_DualityStability_Stability_eq_4_5
 -- name    : DualityStability.Stability.eq_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T15:44:43.710575+00:00
 -- url     : https://prove2.me/theorems/2f0017d0-4c4f-42c3-a749-c9574d9e4599

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_de.Thm_QCloneFan_cnot_bell_copy
 -- name    : QCloneFan.cnot_bell_copy
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:15:34.978293+00:00
 -- url     : https://prove2.me/theorems/d1de6789-ec62-562f-803a-fb734b16b983

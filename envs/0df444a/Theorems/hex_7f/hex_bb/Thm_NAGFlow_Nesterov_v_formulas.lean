@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_bb.Thm_NAGFlow_Nesterov_v_formulas
 -- name    : NAGFlow.Nesterov.v_formulas
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T16:31:07.846142+00:00
 -- url     : https://prove2.me/theorems/7fbbad5b-b58d-4a96-90ba-0b65cbb8efb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ef.Thm_LenstraIP_Rounding_ball_subset_model_simplex
 -- name    : LenstraIP.Rounding.ball_subset_model_simplex
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T05:05:53.650294+00:00
 -- url     : https://prove2.me/theorems/4defa631-c795-4534-a4cc-50bef21bfbbf

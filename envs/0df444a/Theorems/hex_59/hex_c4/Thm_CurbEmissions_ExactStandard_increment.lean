@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c4.Thm_CurbEmissions_ExactStandard_increment
 -- name    : CurbEmissions.ExactStandard.increment
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:18:17.960956+00:00
 -- url     : https://prove2.me/theorems/59c41ce9-7257-40da-bf82-5b52a24e4287

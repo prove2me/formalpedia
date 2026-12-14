@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_88.Thm_NesterovRCD_Accelerated_ab_growth
 -- name    : NesterovRCD.Accelerated.ab_growth
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T15:14:21.92406+00:00
 -- url     : https://prove2.me/theorems/3a882b50-87f4-4ce7-8409-ca4a513b1803

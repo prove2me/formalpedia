@@ -33805,10 +33805,10 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.Afc.fc_deg_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Afc.fc_deg_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAfcFcS", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Afc.fc_deg_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_EpsEqK", "via": ["solution", "statement"]}
-{"parent": "HaagDuality2D.corollary_3_7_3", "child": "HaagDuality2D_QuasiLocal", "via": ["statement"]}
-{"parent": "HaagDuality2D.corollary_3_7_3", "child": "HaagDuality2D_TensorNetwork", "via": ["statement"]}
-{"parent": "HaagDuality2D.corollary_3_7_3", "child": "HaagDuality2D_Lattice", "via": ["statement"]}
-{"parent": "HaagDuality2D.corollary_3_7_3", "child": "HaagDuality2D_WeakHopf", "via": ["statement"]}
+{"parent": "HaagDuality2D.corollary_3_7_3", "child": "HaagDuality2D_QuasiLocal", "via": ["solution", "statement"]}
+{"parent": "HaagDuality2D.corollary_3_7_3", "child": "HaagDuality2D_TensorNetwork", "via": ["solution", "statement"]}
+{"parent": "HaagDuality2D.corollary_3_7_3", "child": "HaagDuality2D_Lattice", "via": ["solution", "statement"]}
+{"parent": "HaagDuality2D.corollary_3_7_3", "child": "HaagDuality2D_WeakHopf", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_coprime_to_six_1958739968_to_1971322880", "child": "syracuseStep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.XTermSupp.symp_shiftA", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardAdelicCharacterNontrivialAtPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.XTermSupp.symp_shiftA", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RelativelyCompactStabilizerStatement", "via": ["solution", "statement"]}
@@ -49041,7 +49041,7 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.ThetaDictR.relReal", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_ThetaPlaces_Places", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.ThetaDictR.relReal", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_ThetaPlaces_Assemble", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.ThetaDictR.relReal", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_ThetaPlaces_PureProdOf", "via": ["solution", "statement"]}
-{"parent": "GeneralQPA.lemma_S4_21", "child": "GeneralQPA_Diagrams", "via": ["statement"]}
+{"parent": "GeneralQPA.lemma_S4_21", "child": "GeneralQPA_Diagrams", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ParsC.Theta.norm_le_col_left", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormLeColRight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ParsC.Theta.norm_le_col_left", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegrableBoundedMulWeightFive", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeMeas.coneIntegrand_aestronglyMeasurable", "child": "GlobalTheory.LGrp.LeviDatum.IsOpposite.prod", "via": ["solution", "statement"]}
@@ -95914,8 +95914,8 @@
 {"parent": "GlobalTheory.T.exists_weil_pairing_eq_cm_integer_of_pure_type", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_PointShiftSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_weil_pairing_eq_cm_integer_of_pure_type", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HtValOnSubset", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_weil_pairing_eq_cm_integer_of_pure_type", "child": "GlobalTheory.CompHt.PointOver.act", "via": ["solution", "statement"]}
-{"parent": "IntersubjGPT.proposition_S_2", "child": "IntersubjGPT_GPTSystem", "via": ["statement"]}
-{"parent": "IntersubjGPT.proposition_S_2", "child": "IntersubjGPT_Measurements", "via": ["statement"]}
+{"parent": "IntersubjGPT.proposition_S_2", "child": "IntersubjGPT_GPTSystem", "via": ["solution", "statement"]}
+{"parent": "IntersubjGPT.proposition_S_2", "child": "IntersubjGPT_Measurements", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k1325", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.PureSep.exists_finite_subspaces", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ExistsIsAdelicChain", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.PureSep.exists_finite_subspaces", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SmoothPureTensorsSeparateTensorProduct", "via": ["solution", "statement"]}

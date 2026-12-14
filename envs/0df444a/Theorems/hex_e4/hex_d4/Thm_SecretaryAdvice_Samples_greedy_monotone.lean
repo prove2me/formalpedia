@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d4.Thm_SecretaryAdvice_Samples_greedy_monotone
 -- name    : SecretaryAdvice.Samples.greedy_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T00:42:23.466277+00:00
 -- url     : https://prove2.me/theorems/e4d41102-73ef-40b2-bc74-e8d7b9cb5cda

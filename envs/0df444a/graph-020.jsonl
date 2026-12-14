@@ -8558,27 +8558,27 @@
 {"parent": "LightningChannels.SymmetricCosts.unique_symmetric_minimization", "child": "LNChannels_SmallRate_minSymCost", "via": ["statement"]}
 {"parent": "LightningChannels.SymmetricCosts.unique_symmetric_minimization", "child": "LightningChannels_SymmetricCosts_IsGlobalMin", "via": ["statement"]}
 {"parent": "LightningChannels_SymmetricCosts_IsGlobalMin", "child": "LNChannels_RateBounds_ClosedForms", "via": ["statement"]}
-{"parent": "LightningNetwork.RateBounds.bidiCost_sub_onChain_eq_symExcess", "child": "LightningNetwork_RateBounds_alphaPlus", "via": ["statement"]}
-{"parent": "LightningNetwork.RateBounds.bidiCost_sub_onChain_eq_symExcess", "child": "LightningNetwork_RateBounds_bidiCost", "via": ["statement"]}
-{"parent": "LightningNetwork.RateBounds.bidiCost_sub_onChain_eq_symExcess", "child": "LightningNetwork_RateBounds_onChainCost", "via": ["statement"]}
-{"parent": "LightningNetwork.RateBounds.bidiCost_sub_onChain_eq_symExcess", "child": "LightningNetwork_RateBounds_symExcess", "via": ["statement"]}
-{"parent": "LightningNetwork.RateBounds.eq_17_lower_bound_min", "child": "LightningNetwork_RateBounds_uniExcess", "via": ["statement"]}
-{"parent": "LightningNetwork.RateBounds.eq_18_min_positive", "child": "LightningNetwork_RateBounds_uniExcess", "via": ["statement"]}
-{"parent": "LightningNetwork.RateBounds.eq_20_kappa_chain", "child": "LightningNetwork_RateBounds_uniExcess", "via": ["statement"]}
-{"parent": "LightningNetwork.RateBounds.eq_23_24_lower_bound_min", "child": "LightningNetwork_RateBounds_cschLowerBound", "via": ["statement"]}
+{"parent": "LightningNetwork.RateBounds.bidiCost_sub_onChain_eq_symExcess", "child": "LightningNetwork_RateBounds_alphaPlus", "via": ["solution", "statement"]}
+{"parent": "LightningNetwork.RateBounds.bidiCost_sub_onChain_eq_symExcess", "child": "LightningNetwork_RateBounds_bidiCost", "via": ["solution", "statement"]}
+{"parent": "LightningNetwork.RateBounds.bidiCost_sub_onChain_eq_symExcess", "child": "LightningNetwork_RateBounds_onChainCost", "via": ["solution", "statement"]}
+{"parent": "LightningNetwork.RateBounds.bidiCost_sub_onChain_eq_symExcess", "child": "LightningNetwork_RateBounds_symExcess", "via": ["solution", "statement"]}
+{"parent": "LightningNetwork.RateBounds.eq_17_lower_bound_min", "child": "LightningNetwork_RateBounds_uniExcess", "via": ["solution", "statement"]}
+{"parent": "LightningNetwork.RateBounds.eq_18_min_positive", "child": "LightningNetwork_RateBounds_uniExcess", "via": ["solution", "statement"]}
+{"parent": "LightningNetwork.RateBounds.eq_20_kappa_chain", "child": "LightningNetwork_RateBounds_uniExcess", "via": ["solution", "statement"]}
+{"parent": "LightningNetwork.RateBounds.eq_23_24_lower_bound_min", "child": "LightningNetwork_RateBounds_cschLowerBound", "via": ["solution", "statement"]}
 {"parent": "LightningNetwork.RateBounds.symExcess_diagonal_minimizer", "child": "LightningNetwork_RateBounds_symExcess", "via": ["statement"]}
 {"parent": "LightningNetwork.RateBounds.symExcess_strictConvexOn", "child": "LightningNetwork_RateBounds_symExcess", "via": ["statement"]}
-{"parent": "LightningNetwork.RateBounds.symmetric_bidiCost_eq", "child": "LightningNetwork_RateBounds_alphaPlus", "via": ["statement"]}
-{"parent": "LightningNetwork.RateBounds.symmetric_bidiCost_eq", "child": "LightningNetwork_RateBounds_bidiCost", "via": ["statement"]}
+{"parent": "LightningNetwork.RateBounds.symmetric_bidiCost_eq", "child": "LightningNetwork_RateBounds_alphaPlus", "via": ["solution", "statement"]}
+{"parent": "LightningNetwork.RateBounds.symmetric_bidiCost_eq", "child": "LightningNetwork_RateBounds_bidiCost", "via": ["solution", "statement"]}
 {"parent": "LightningNetwork.RateBounds.theorem_2_bounds_on_payment_rates", "child": "LightningNetwork_RateBounds_bidiCost", "via": ["solution", "statement"]}
 {"parent": "LightningNetwork.RateBounds.theorem_2_bounds_on_payment_rates", "child": "LightningNetwork_RateBounds_kappa", "via": ["solution", "statement"]}
 {"parent": "LightningNetwork.RateBounds.theorem_2_bounds_on_payment_rates", "child": "LightningNetwork_RateBounds_onChainCost", "via": ["solution", "statement"]}
 {"parent": "LightningNetwork.RateBounds.theorem_2_bounds_on_payment_rates", "child": "LightningNetwork_RateBounds_uniCost", "via": ["solution", "statement"]}
-{"parent": "LightningNetwork.RateBounds.uniCost_sub_onChainCost_eq_uniExcess", "child": "LightningNetwork_RateBounds_onChainCost", "via": ["statement"]}
-{"parent": "LightningNetwork.RateBounds.uniCost_sub_onChainCost_eq_uniExcess", "child": "LightningNetwork_RateBounds_uniCost", "via": ["statement"]}
-{"parent": "LightningNetwork.RateBounds.uniCost_sub_onChainCost_eq_uniExcess", "child": "LightningNetwork_RateBounds_uniExcess", "via": ["statement"]}
+{"parent": "LightningNetwork.RateBounds.uniCost_sub_onChainCost_eq_uniExcess", "child": "LightningNetwork_RateBounds_onChainCost", "via": ["solution", "statement"]}
+{"parent": "LightningNetwork.RateBounds.uniCost_sub_onChainCost_eq_uniExcess", "child": "LightningNetwork_RateBounds_uniCost", "via": ["solution", "statement"]}
+{"parent": "LightningNetwork.RateBounds.uniCost_sub_onChainCost_eq_uniExcess", "child": "LightningNetwork_RateBounds_uniExcess", "via": ["solution", "statement"]}
 {"parent": "LightningNetwork.RateBounds.uniExcess_convex_diverges", "child": "LightningNetwork_RateBounds_uniExcess", "via": ["statement"]}
-{"parent": "LightningNetwork.RateBounds.uniExcess_unique_minimizer", "child": "LightningNetwork_RateBounds_uniExcess", "via": ["statement"]}
+{"parent": "LightningNetwork.RateBounds.uniExcess_unique_minimizer", "child": "LightningNetwork_RateBounds_uniExcess", "via": ["solution", "statement"]}
 {"parent": "LightningNetwork_RateBounds_bidiCost", "child": "LightningNetwork_RateBounds_alphaMinus", "via": ["statement"]}
 {"parent": "LightningNetwork_RateBounds_bidiCost", "child": "LightningNetwork_RateBounds_alphaPlus", "via": ["statement"]}
 {"parent": "LimitPoA.RegVar.NE_cost_unique", "child": "KellyStochasticNetworks_Wardrop", "via": ["solution", "statement"]}
@@ -8806,8 +8806,8 @@
 {"parent": "LinExchangeSP.Revealed.lemma_3_4_block", "child": "LinExchangeSP_Revealed_Setting", "via": ["statement"]}
 {"parent": "LinExchangeSP.Revealed.lemma_3_4_components", "child": "LinExchangeSP_Revealed_Market", "via": ["statement"]}
 {"parent": "LinExchangeSP.Revealed.lemma_3_4_components", "child": "LinExchangeSP_Revealed_Setting", "via": ["statement"]}
-{"parent": "LinExchangeSP.Revealed.lemma_3_4_ratio", "child": "LinExchangeSP_Revealed_Market", "via": ["statement"]}
-{"parent": "LinExchangeSP.Revealed.lemma_3_4_ratio", "child": "LinExchangeSP_Revealed_Setting", "via": ["statement"]}
+{"parent": "LinExchangeSP.Revealed.lemma_3_4_ratio", "child": "LinExchangeSP_Revealed_Market", "via": ["solution", "statement"]}
+{"parent": "LinExchangeSP.Revealed.lemma_3_4_ratio", "child": "LinExchangeSP_Revealed_Setting", "via": ["solution", "statement"]}
 {"parent": "LinExchangeSP.ZPlus.claim_7_3_iii", "child": "LinExchangeSP_ZPlus_Construction", "via": ["solution", "statement"]}
 {"parent": "LinExchangeSP.ZPlus.claim_7_3_iii", "child": "LinExchangeSP_ZPlus_Setting", "via": ["solution", "statement"]}
 {"parent": "LinExchangeSP.ZPlus.claim_7_5", "child": "LinExchangeSP_ZPlus_Construction", "via": ["solution", "statement"]}
@@ -9115,7 +9115,7 @@
 {"parent": "LindbladQueryOptimal_Simulation_Histories", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["statement"]}
 {"parent": "LindbladQueryOptimal_Simulation_Local", "child": "LindbladQueryOptimal_Simulation_Core", "via": ["statement"]}
 {"parent": "LindbladQueryOptimal_Simulation_Reuse", "child": "LindbladQueryOptimal_Simulation_Core", "via": ["statement"]}
-{"parent": "LindbladReach.MinDiss.ampDamp_semigroup_qubit", "child": "LindbladReach_MinDiss_Setting", "via": ["statement"]}
+{"parent": "LindbladReach.MinDiss.ampDamp_semigroup_qubit", "child": "LindbladReach_MinDiss_Setting", "via": ["solution", "statement"]}
 {"parent": "LindbladReach.MinDiss.dephasing_generator_qubit", "child": "LindbladReach_MinDiss_Setting", "via": ["statement"]}
 {"parent": "LindbladReach.MinDiss.lemma_2_11_ii", "child": "LindbladReach_MinDiss_Setting", "via": ["statement"]}
 {"parent": "LindbladReach.MinDiss.lemma_2_11_iii", "child": "LindbladReach_MinDiss_Setting", "via": ["statement"]}
@@ -15714,7 +15714,7 @@
 {"parent": "LinearMDPRL.Misspec.lemma_C_3", "child": "LinearMDPRL_Linear_Model", "via": ["statement"]}
 {"parent": "LinearMDPRL.Misspec.lemma_C_3", "child": "LinearMDPRL_Misspec_ApproxLinearMDP", "via": ["statement"]}
 {"parent": "LinearMDPRL.Misspec.lemma_C_3", "child": "LinearMDPRL_Misspec_Event", "via": ["statement"]}
-{"parent": "LinearMDPRL.Misspec.lemma_C_4", "child": "LinearMDPRL_Linear_LSVIUCB", "via": ["statement"]}
+{"parent": "LinearMDPRL.Misspec.lemma_C_4", "child": "LinearMDPRL_Linear_LSVIUCB", "via": ["solution", "statement"]}
 {"parent": "LinearMDPRL.Misspec.lemma_C_5", "child": "LinearMDPRL_Linear_LSVIUCB", "via": ["statement"]}
 {"parent": "LinearMDPRL.Misspec.lemma_C_5", "child": "LinearMDPRL_Linear_Model", "via": ["statement"]}
 {"parent": "LinearMDPRL.Misspec.lemma_C_5", "child": "LinearMDPRL_Misspec_ApproxLinearMDP", "via": ["statement"]}
@@ -17187,7 +17187,7 @@
 {"parent": "LipStableCA.observation_4_1", "child": "LipStableCA_randomDiscount", "via": ["statement"]}
 {"parent": "LipStableCA.observation_4_15", "child": "LipStableCA_hardProfile", "via": ["solution", "statement"]}
 {"parent": "LipStableCA.observation_4_17", "child": "LipStableCA_hardProfile", "via": ["statement"]}
-{"parent": "LipStableCA.observation_4_2", "child": "LipStableCA_randomDiscount", "via": ["statement"]}
+{"parent": "LipStableCA.observation_4_2", "child": "LipStableCA_randomDiscount", "via": ["solution", "statement"]}
 {"parent": "LipStableCA.observation_4_7", "child": "LipStableCA_discountIndex", "via": ["statement"]}
 {"parent": "LipStableCA.observation_5_10", "child": "LipStableCA_randomBlock", "via": ["statement"]}
 {"parent": "LipStableCA.observation_5_5", "child": "LipStableCA_Mechanism", "via": ["statement"]}
@@ -17569,7 +17569,7 @@
 {"parent": "LiuHelsenDesigns.OneD.lemma_15", "child": "LiuHelsenDesigns_OneD_permutations", "via": ["statement"]}
 {"parent": "LiuHelsenDesigns.OneD.lemma_16", "child": "LiuHelsenDesigns_OneD_groups", "via": ["statement"]}
 {"parent": "LiuHelsenDesigns.OneD.lemma_17", "child": "LiuHelsenDesigns_OneD_groups", "via": ["statement"]}
-{"parent": "LiuHelsenDesigns.OneD.lemma_19", "child": "LiuHelsenDesigns_OneD_elementary", "via": ["statement"]}
+{"parent": "LiuHelsenDesigns.OneD.lemma_19", "child": "LiuHelsenDesigns_OneD_elementary", "via": ["solution", "statement"]}
 {"parent": "LiuHelsenDesigns.OneD.lemma_2", "child": "LiuHelsenDesigns_OneD_designs", "via": ["statement"]}
 {"parent": "LiuHelsenDesigns.OneD.lemma_21", "child": "LiuHelsenDesigns_OneD_groups", "via": ["statement"]}
 {"parent": "LiuHelsenDesigns.OneD.lemma_22", "child": "LiuHelsenDesigns_OneD_groups", "via": ["statement"]}
@@ -17738,7 +17738,7 @@
 {"parent": "LoanInsurance.Liquid.b3_lamTildeL", "child": "LoanInsurance_Liquid_Model", "via": ["solution", "statement"]}
 {"parent": "LoanInsurance.Liquid.eq_35_insurance_used", "child": "LoanInsurance_Liquid_Model", "via": ["statement"]}
 {"parent": "LoanInsurance.Liquid.eq_37_muTildeI", "child": "LoanInsurance_Liquid_Model", "via": ["statement"]}
-{"parent": "LoanInsurance.Liquid.eq_38_price_increasing", "child": "LoanInsurance_Liquid_Model", "via": ["statement"]}
+{"parent": "LoanInsurance.Liquid.eq_38_price_increasing", "child": "LoanInsurance_Liquid_Model", "via": ["solution", "statement"]}
 {"parent": "LoanInsurance.Liquid.eq_5_threshold", "child": "LoanInsurance_Liquid_Model", "via": ["statement"]}
 {"parent": "LoanInsurance.Liquid.eq_8_indifference", "child": "LoanInsurance_Liquid_Model", "via": ["statement"]}
 {"parent": "LoanInsurance.Liquid.lemma_1", "child": "LoanInsurance_Liquid_Model", "via": ["statement"]}
@@ -25103,8 +25103,8 @@
 {"parent": "LogBarrierIPM.Iterations.Supplement.theorem_19", "child": "LogBarrierIPM_Iterations_Supplement_Specialization", "via": ["statement"]}
 {"parent": "LogBarrierIPM.Iterations.Supplement.theorem_29", "child": "LogBarrierIPM_Iterations_Supplement_TropicalTube", "via": ["statement"]}
 {"parent": "LogBarrierIPM.Iterations.Supplement.theorem_9", "child": "LogBarrierIPM_Iterations_Supplement_PuiseuxGeometry", "via": ["solution", "statement"]}
-{"parent": "LogBarrierIPM.Iterations.lemma_11", "child": "LogBarrierIPM_Iterations_LogMetrics", "via": ["statement"]}
-{"parent": "LogBarrierIPM.Iterations.lemma_11", "child": "LogBarrierIPM_Iterations_MonomialMatrix", "via": ["statement"]}
+{"parent": "LogBarrierIPM.Iterations.lemma_11", "child": "LogBarrierIPM_Iterations_LogMetrics", "via": ["solution", "statement"]}
+{"parent": "LogBarrierIPM.Iterations.lemma_11", "child": "LogBarrierIPM_Iterations_MonomialMatrix", "via": ["solution", "statement"]}
 {"parent": "LogBarrierIPM.Iterations.lemma_5", "child": "LogBarrierIPM_Iterations_TropicalSegment", "via": ["statement"]}
 {"parent": "LogBarrierIPM.Iterations.lemma_8", "child": "LogBarrierIPM_Iterations_LogMetrics", "via": ["statement"]}
 {"parent": "LogBarrierIPM.Iterations.lemma_8", "child": "LogBarrierIPM_Iterations_TropicalSegment", "via": ["statement"]}
@@ -27713,8 +27713,8 @@
 {"parent": "LowRandomnessDP_KNorm_Privacy", "child": "LowRandomnessDP_KNorm_Geometry", "via": ["statement"]}
 {"parent": "LowRandomnessDP_KNorm_Sampling", "child": "LowRandomnessDP_KNorm_Privacy", "via": ["statement"]}
 {"parent": "LowRandomnessDP_KNorm_Supplement_Rounding", "child": "LowRandomnessDP_KNorm_Geometry", "via": ["statement"]}
-{"parent": "LowRankDenoise432.OptimalProjector.Supplement.lemma_3_1", "child": "HighDimStat_SparseLinear_LInftyNorm", "via": ["statement"]}
-{"parent": "LowRankDenoise432.OptimalProjector.Supplement.lemma_3_1", "child": "LowRankDenoise432_OptimalProjector_Supplement_Regret", "via": ["statement"]}
+{"parent": "LowRankDenoise432.OptimalProjector.Supplement.lemma_3_1", "child": "HighDimStat_SparseLinear_LInftyNorm", "via": ["solution", "statement"]}
+{"parent": "LowRankDenoise432.OptimalProjector.Supplement.lemma_3_1", "child": "LowRankDenoise432_OptimalProjector_Supplement_Regret", "via": ["solution", "statement"]}
 {"parent": "LowRankDenoise432.OptimalProjector.Supplement.theorem_3_6", "child": "HighDimStat_SparseLinear_LInftyNorm", "via": ["statement"]}
 {"parent": "LowRankDenoise432.OptimalProjector.Supplement.theorem_3_6", "child": "LowRankDenoise432_OptimalProjector_Model", "via": ["statement"]}
 {"parent": "LowRankDenoise432.OptimalProjector.Supplement.theorem_3_6", "child": "LowRankDenoise432_OptimalProjector_Supplement_Regret", "via": ["statement"]}
@@ -30522,8 +30522,8 @@
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_10", "child": "MCAListDecoding_PowersGenerator_Curves", "via": ["statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_11", "child": "MCAListDecoding_PowersGenerator_Code", "via": ["statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_11", "child": "MCAListDecoding_PowersGenerator_Curves", "via": ["statement"]}
-{"parent": "MCAListDecoding.PowersGenerator.lemma_4_2", "child": "MCAListDecoding_PowersGenerator_Code", "via": ["statement"]}
-{"parent": "MCAListDecoding.PowersGenerator.lemma_4_2", "child": "MCAListDecoding_PowersGenerator_Curves", "via": ["statement"]}
+{"parent": "MCAListDecoding.PowersGenerator.lemma_4_2", "child": "MCAListDecoding_PowersGenerator_Code", "via": ["solution", "statement"]}
+{"parent": "MCAListDecoding.PowersGenerator.lemma_4_2", "child": "MCAListDecoding_PowersGenerator_Curves", "via": ["solution", "statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_3", "child": "MCAListDecoding_PowersGenerator_Code", "via": ["solution", "statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_5", "child": "MCAListDecoding_PowersGenerator_Code", "via": ["statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_5", "child": "MCAListDecoding_PowersGenerator_Curves", "via": ["statement"]}

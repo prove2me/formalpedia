@@ -7132,7 +7132,7 @@
 {"parent": "GroupBuyEq.Signup.boundary_i", "child": "GroupBuyEq_Signup_Model", "via": ["solution", "statement"]}
 {"parent": "GroupBuyEq.Signup.eq_7", "child": "GroupBuyEq_Signup_Model", "via": ["statement"]}
 {"parent": "GroupBuyEq.Signup.integral_equation_iff", "child": "GroupBuyEq_Signup_Model", "via": ["statement"]}
-{"parent": "GroupBuyEq.Signup.lemma_1", "child": "GroupBuyEq_Signup_Model", "via": ["statement"]}
+{"parent": "GroupBuyEq.Signup.lemma_1", "child": "GroupBuyEq_Signup_Model", "via": ["solution", "statement"]}
 {"parent": "GroupBuyEq.Signup.proposition_1", "child": "GroupBuyEq_Signup_Model", "via": ["solution", "statement"]}
 {"parent": "GroupCohomology.RepCokernel.seq_shortExact", "child": "GroupCohomology_RepCokernel", "via": ["solution", "statement"]}
 {"parent": "GroupCohomology.RepCokernel.seq_shortExact", "child": "P2M_Util", "via": ["solution"]}
@@ -11926,7 +11926,7 @@
 {"parent": "HSOSetCover_FullCover_Oracle", "child": "HSOSetCover_FullCover_Instance", "via": ["statement"]}
 {"parent": "HSOSetCover_FullCover_Supplement_Adaptive", "child": "HSOSetCover_FullCover_Supplement_WSC", "via": ["statement"]}
 {"parent": "HSOSetCover_FullCover_Supplement_OneTurn", "child": "HSOSetCover_FullCover_Supplement_WSC", "via": ["statement"]}
-{"parent": "HScattered.Bound.lemma_2_2", "child": "HScattered_Bound_IsHScattered", "via": ["statement"]}
+{"parent": "HScattered.Bound.lemma_2_2", "child": "HScattered_Bound_IsHScattered", "via": ["solution", "statement"]}
 {"parent": "HScattered.Bound.proposition_2_1", "child": "HScattered_Bound_IsHScattered", "via": ["solution", "statement"]}
 {"parent": "HScattered.Bound.theorem_2_3", "child": "HScattered_Bound_IsHScattered", "via": ["solution", "statement"]}
 {"parent": "HScattered.Bound.theorem_2_3", "child": "HScattered_Construction_DefinesSubgeometry", "via": ["solution", "statement"]}
@@ -11939,7 +11939,7 @@
 {"parent": "HScattered.Construction.theorem_2_4_bound", "child": "HScattered_Construction_IsHScattered", "via": ["statement"]}
 {"parent": "HScattered.Construction.theorem_2_6", "child": "HScattered_Construction_IsHScattered", "via": ["solution", "statement"]}
 {"parent": "HScattered.Delsarte.orth_star_eq_star_orth", "child": "HScattered_Delsarte_DelsarteSetting", "via": ["statement"]}
-{"parent": "HScattered.Delsarte.proposition_3_1", "child": "HScattered_Delsarte_DelsarteSetting", "via": ["statement"]}
+{"parent": "HScattered.Delsarte.proposition_3_1", "child": "HScattered_Delsarte_DelsarteSetting", "via": ["solution", "statement"]}
 {"parent": "HScattered.Delsarte.theorem_2_3", "child": "HScattered.Bound.theorem_2_3", "via": ["solution"]}
 {"parent": "HScattered.Delsarte.theorem_2_3", "child": "HScattered_Construction_DefinesSubgeometry", "via": ["solution", "statement"]}
 {"parent": "HScattered.Delsarte.theorem_2_3", "child": "HScattered_Delsarte_IsHScattered", "via": ["solution", "statement"]}
@@ -12042,7 +12042,7 @@
 {"parent": "HWMaskLeak.Supplement.theorem_4", "child": "HWMaskLeak_insecurity", "via": ["statement"]}
 {"parent": "HWMaskLeak.Supplement.theorem_5", "child": "HWMaskLeak_insecurity", "via": ["statement"]}
 {"parent": "HWMaskLeak.Supplement.theorem_6", "child": "HWMaskLeak_insecurity", "via": ["statement"]}
-{"parent": "HWMaskLeak.claim_B_1", "child": "HWMaskLeak_fhat", "via": ["statement"]}
+{"parent": "HWMaskLeak.claim_B_1", "child": "HWMaskLeak_fhat", "via": ["solution", "statement"]}
 {"parent": "HWMaskLeak.claim_C_1", "child": "HWMaskLeak_PJ", "via": ["statement"]}
 {"parent": "HWMaskLeak.claim_C_2", "child": "HWMaskLeak_Lp", "via": ["statement"]}
 {"parent": "HWMaskLeak.claim_C_3", "child": "HWMaskLeak_Lp", "via": ["statement"]}
@@ -12053,8 +12053,8 @@
 {"parent": "HWMaskLeak.eq_40", "child": "HWMaskLeak_insecurity", "via": ["statement"]}
 {"parent": "HWMaskLeak.eq_40", "child": "HWMaskLeak_maskSumDist", "via": ["statement"]}
 {"parent": "HWMaskLeak.eq_40", "child": "HWMaskLeak_slice", "via": ["statement"]}
-{"parent": "HWMaskLeak.eq_42", "child": "HWMaskLeak_energyBin", "via": ["statement"]}
-{"parent": "HWMaskLeak.eq_42", "child": "HWMaskLeak_maskSumDistBin", "via": ["statement"]}
+{"parent": "HWMaskLeak.eq_42", "child": "HWMaskLeak_energyBin", "via": ["solution", "statement"]}
+{"parent": "HWMaskLeak.eq_42", "child": "HWMaskLeak_maskSumDistBin", "via": ["solution", "statement"]}
 {"parent": "HWMaskLeak.eq_5", "child": "HWMaskLeak_fullRange", "via": ["solution", "statement"]}
 {"parent": "HWMaskLeak.eq_9", "child": "HWMaskLeak_fhat", "via": ["statement"]}
 {"parent": "HWMaskLeak.eq_9", "child": "HWMaskLeak_insecurity", "via": ["statement"]}
@@ -22625,19 +22625,19 @@
 {"parent": "HardyCausaloid.causaloid_exists", "child": "HardyCausaloid_Fiducial", "via": ["statement"]}
 {"parent": "HardyCausaloid.causaloid_exists", "child": "HardyCausaloid_Model", "via": ["statement"]}
 {"parent": "HardyCausaloid.causaloid_exists", "child": "HardyCausaloid_Region", "via": ["statement"]}
-{"parent": "HardyCausaloid.eq21_fiducial_subset_product", "child": "HardyCausaloid_Fiducial", "via": ["statement"]}
-{"parent": "HardyCausaloid.eq21_fiducial_subset_product", "child": "HardyCausaloid_Model", "via": ["statement"]}
-{"parent": "HardyCausaloid.eq21_fiducial_subset_product", "child": "HardyCausaloid_Region", "via": ["statement"]}
-{"parent": "HardyCausaloid.eq22_product_expansion", "child": "HardyCausaloid_Fiducial", "via": ["statement"]}
-{"parent": "HardyCausaloid.eq22_product_expansion", "child": "HardyCausaloid_Model", "via": ["statement"]}
-{"parent": "HardyCausaloid.eq22_product_expansion", "child": "HardyCausaloid_Region", "via": ["statement"]}
-{"parent": "HardyCausaloid.eq24_composite_functional", "child": "HardyCausaloid_Fiducial", "via": ["statement"]}
-{"parent": "HardyCausaloid.eq24_composite_functional", "child": "HardyCausaloid_Model", "via": ["statement"]}
-{"parent": "HardyCausaloid.eq24_composite_functional", "child": "HardyCausaloid_Region", "via": ["statement"]}
-{"parent": "HardyCausaloid.eq27_causaloid_product", "child": "HardyCausaloid_Causaloid", "via": ["statement"]}
-{"parent": "HardyCausaloid.eq27_causaloid_product", "child": "HardyCausaloid_Fiducial", "via": ["statement"]}
-{"parent": "HardyCausaloid.eq27_causaloid_product", "child": "HardyCausaloid_Model", "via": ["statement"]}
-{"parent": "HardyCausaloid.eq27_causaloid_product", "child": "HardyCausaloid_Region", "via": ["statement"]}
+{"parent": "HardyCausaloid.eq21_fiducial_subset_product", "child": "HardyCausaloid_Fiducial", "via": ["solution", "statement"]}
+{"parent": "HardyCausaloid.eq21_fiducial_subset_product", "child": "HardyCausaloid_Model", "via": ["solution", "statement"]}
+{"parent": "HardyCausaloid.eq21_fiducial_subset_product", "child": "HardyCausaloid_Region", "via": ["solution", "statement"]}
+{"parent": "HardyCausaloid.eq22_product_expansion", "child": "HardyCausaloid_Fiducial", "via": ["solution", "statement"]}
+{"parent": "HardyCausaloid.eq22_product_expansion", "child": "HardyCausaloid_Model", "via": ["solution", "statement"]}
+{"parent": "HardyCausaloid.eq22_product_expansion", "child": "HardyCausaloid_Region", "via": ["solution", "statement"]}
+{"parent": "HardyCausaloid.eq24_composite_functional", "child": "HardyCausaloid_Fiducial", "via": ["solution", "statement"]}
+{"parent": "HardyCausaloid.eq24_composite_functional", "child": "HardyCausaloid_Model", "via": ["solution", "statement"]}
+{"parent": "HardyCausaloid.eq24_composite_functional", "child": "HardyCausaloid_Region", "via": ["solution", "statement"]}
+{"parent": "HardyCausaloid.eq27_causaloid_product", "child": "HardyCausaloid_Causaloid", "via": ["solution", "statement"]}
+{"parent": "HardyCausaloid.eq27_causaloid_product", "child": "HardyCausaloid_Fiducial", "via": ["solution", "statement"]}
+{"parent": "HardyCausaloid.eq27_causaloid_product", "child": "HardyCausaloid_Model", "via": ["solution", "statement"]}
+{"parent": "HardyCausaloid.eq27_causaloid_product", "child": "HardyCausaloid_Region", "via": ["solution", "statement"]}
 {"parent": "HardyCausaloid.eq35_conditional_ratio", "child": "HardyCausaloid.fiducial_spanning_states", "via": ["solution"]}
 {"parent": "HardyCausaloid.eq35_conditional_ratio", "child": "HardyCausaloid_Causaloid", "via": ["statement"]}
 {"parent": "HardyCausaloid.eq35_conditional_ratio", "child": "HardyCausaloid_Conditional", "via": ["solution", "statement"]}
@@ -22659,7 +22659,7 @@
 {"parent": "HardyCausaloid.eq37_value_ratio_of_lengths", "child": "HardyCausaloid_Model", "via": ["statement"]}
 {"parent": "HardyCausaloid.eq37_value_ratio_of_lengths", "child": "HardyCausaloid_Region", "via": ["statement"]}
 {"parent": "HardyCausaloid.fiducial_spanning_states", "child": "HardyCausaloid_Fiducial", "via": ["solution", "statement"]}
-{"parent": "HardyCausaloid.sufficient_exists", "child": "HardyCausaloid_Fiducial", "via": ["statement"]}
+{"parent": "HardyCausaloid.sufficient_exists", "child": "HardyCausaloid_Fiducial", "via": ["solution", "statement"]}
 {"parent": "HardyCausaloid_Causaloid", "child": "HardyCausaloid_Fiducial", "via": ["statement"]}
 {"parent": "HardyCausaloid_Causaloid", "child": "HardyCausaloid_Model", "via": ["statement"]}
 {"parent": "HardyCausaloid_Causaloid", "child": "HardyCausaloid_Region", "via": ["statement"]}
@@ -23397,7 +23397,7 @@
 {"parent": "HasSmoothJordanOuterApproximation.similarity", "child": "mem_numericalRange", "via": ["solution"]}
 {"parent": "HasseHSG.Generator.corollary_5_5", "child": "HasseHSG_Generator_QDifference", "via": ["statement"]}
 {"parent": "HasseHSG.Generator.corollary_5_5", "child": "HasseHSG_Generator_QLogCurve", "via": ["statement"]}
-{"parent": "HasseHSG.Generator.lemma_5_2", "child": "HasseHSG_Generator_QDifference", "via": ["statement"]}
+{"parent": "HasseHSG.Generator.lemma_5_2", "child": "HasseHSG_Generator_QDifference", "via": ["solution", "statement"]}
 {"parent": "HasseHSG.Generator.lemma_5_4", "child": "HasseHSG_Generator_QDifference", "via": ["statement"]}
 {"parent": "HasseHSG.Generator.lemma_5_4", "child": "HasseHSG_Generator_QLogCurve", "via": ["statement"]}
 {"parent": "HasseHSG.Generator.lemma_5_6", "child": "HasseHSG_Generator_QDifference", "via": ["solution", "statement"]}
@@ -23407,9 +23407,9 @@
 {"parent": "HasseHSG.Generator.lemma_6_3", "child": "HasseHSG_Generator_QDifference", "via": ["solution", "statement"]}
 {"parent": "HasseHSG.Generator.lemma_6_3", "child": "HasseHSG_Generator_Wronskian", "via": ["solution", "statement"]}
 {"parent": "HasseHSG.Generator.lemma_6_4", "child": "HasseHSG_Generator_Wronskian", "via": ["solution", "statement"]}
-{"parent": "HasseHSG.Generator.lemma_7_4", "child": "HasseHSG_Generator_QDifference", "via": ["statement"]}
-{"parent": "HasseHSG.Generator.lemma_7_4", "child": "HasseHSG_Generator_QPartial", "via": ["statement"]}
-{"parent": "HasseHSG.Generator.lemma_7_4", "child": "KakeyaPolynomialMethods", "via": ["statement"]}
+{"parent": "HasseHSG.Generator.lemma_7_4", "child": "HasseHSG_Generator_QDifference", "via": ["solution", "statement"]}
+{"parent": "HasseHSG.Generator.lemma_7_4", "child": "HasseHSG_Generator_QPartial", "via": ["solution", "statement"]}
+{"parent": "HasseHSG.Generator.lemma_7_4", "child": "KakeyaPolynomialMethods", "via": ["solution", "statement"]}
 {"parent": "HasseHSG.Generator.lemma_7_5", "child": "HasseHSG_Generator_QDifference", "via": ["statement"]}
 {"parent": "HasseHSG.Generator.lemma_7_5", "child": "HasseHSG_Generator_QPartial", "via": ["statement"]}
 {"parent": "HasseHSG.Generator.lemma_7_5", "child": "HasseHSG_Generator_Wronskian", "via": ["statement"]}
@@ -29290,7 +29290,7 @@
 {"parent": "HiddenHardCoreColoring.Mixing.lemma_13", "child": "HiddenHardCoreColoring_Mixing_Coloring", "via": ["statement"]}
 {"parent": "HiddenHardCoreColoring.Mixing.lemma_14", "child": "HiddenHardCoreColoring_Mixing_Coloring", "via": ["statement"]}
 {"parent": "HiddenHardCoreColoring.Mixing.lemma_15", "child": "HiddenHardCoreColoring_Mixing_Coloring", "via": ["statement"]}
-{"parent": "HiddenHardCoreColoring.Mixing.lemma_16", "child": "HiddenHardCoreColoring_Mixing_Hidden", "via": ["statement"]}
+{"parent": "HiddenHardCoreColoring.Mixing.lemma_16", "child": "HiddenHardCoreColoring_Mixing_Hidden", "via": ["solution", "statement"]}
 {"parent": "HiddenHardCoreColoring.Mixing.lemma_18", "child": "HiddenHardCoreColoring_Mixing_Hidden", "via": ["statement"]}
 {"parent": "HiddenHardCoreColoring.Mixing.lemma_19", "child": "HiddenHardCoreColoring_Mixing_Hidden", "via": ["statement"]}
 {"parent": "HiddenHardCoreColoring.Mixing.lemma_2", "child": "HiddenHardCoreColoring_Mixing_Chain", "via": ["statement"]}
@@ -29299,7 +29299,7 @@
 {"parent": "HiddenHardCoreColoring.Mixing.lemma_23", "child": "HiddenHardCoreColoring_Mixing_Hidden", "via": ["statement"]}
 {"parent": "HiddenHardCoreColoring.Mixing.lemma_24", "child": "HiddenHardCoreColoring_Mixing_Hidden", "via": ["statement"]}
 {"parent": "HiddenHardCoreColoring.Mixing.lemma_4", "child": "HiddenHardCoreColoring_Mixing_Coloring", "via": ["statement"]}
-{"parent": "HiddenHardCoreColoring.Mixing.lemma_6", "child": "HiddenHardCoreColoring_Mixing_Coloring", "via": ["statement"]}
+{"parent": "HiddenHardCoreColoring.Mixing.lemma_6", "child": "HiddenHardCoreColoring_Mixing_Coloring", "via": ["solution", "statement"]}
 {"parent": "HiddenHardCoreColoring.Mixing.lemma_7", "child": "HiddenHardCoreColoring_Mixing_Coloring", "via": ["statement"]}
 {"parent": "HiddenHardCoreColoring.Mixing.lemma_8", "child": "HiddenHardCoreColoring_Mixing_Coloring", "via": ["statement"]}
 {"parent": "HiddenHardCoreColoring.Mixing.lemma_9", "child": "HiddenHardCoreColoring_Mixing_Coloring", "via": ["statement"]}

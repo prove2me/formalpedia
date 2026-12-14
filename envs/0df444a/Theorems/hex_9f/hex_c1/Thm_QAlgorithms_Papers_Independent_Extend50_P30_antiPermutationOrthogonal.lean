@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c1.Thm_QAlgorithms_Papers_Independent_Extend50_P30_antiPermutationOrthogonal
 -- name    : QAlgorithms.Papers.Independent.Extend50.P30.antiPermutationOrthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T16:18:46.968017+00:00
 -- url     : https://prove2.me/theorems/9fc1ea82-9c34-4094-9502-4888040ec8f5

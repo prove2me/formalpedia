@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_8f.Thm_CoupledLayerCodes_quotient_independent_reps
 -- name    : CoupledLayerCodes.quotient_independent_reps
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:40:34.711219+00:00
 -- url     : https://prove2.me/theorems/b78fc14c-a58c-532a-9b73-7e5397fe2a07

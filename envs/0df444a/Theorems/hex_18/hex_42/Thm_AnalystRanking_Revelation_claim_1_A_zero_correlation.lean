@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_42.Thm_AnalystRanking_Revelation_claim_1_A_zero_correlation
 -- name    : AnalystRanking.Revelation.claim_1_A_zero_correlation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:45:03.24753+00:00
 -- url     : https://prove2.me/theorems/1842ac64-b8b2-423a-9363-a9b101c305dc

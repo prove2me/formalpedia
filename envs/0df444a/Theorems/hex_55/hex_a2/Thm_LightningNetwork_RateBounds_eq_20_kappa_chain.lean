@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a2.Thm_LightningNetwork_RateBounds_eq_20_kappa_chain
 -- name    : LightningNetwork.RateBounds.eq_20_kappa_chain
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:51:29.75644+00:00
 -- url     : https://prove2.me/theorems/55a222f8-2415-406c-9842-107056cf53f5

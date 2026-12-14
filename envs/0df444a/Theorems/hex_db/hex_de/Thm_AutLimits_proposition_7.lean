@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_de.Thm_AutLimits_proposition_7
 -- name    : AutLimits.proposition_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:18:28.020409+00:00
 -- url     : https://prove2.me/theorems/dbdebe39-adff-5b45-986d-2a394893e8c3

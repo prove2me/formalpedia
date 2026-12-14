@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7e.Thm_PathoSubgrad_Circle_lemma_7_eq6
 -- name    : PathoSubgrad.Circle.lemma_7_eq6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T07:22:37.014319+00:00
 -- url     : https://prove2.me/theorems/3a7e5aef-3191-4e22-8f85-eb5ea8bf4466

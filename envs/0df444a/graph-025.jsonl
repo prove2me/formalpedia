@@ -1341,10 +1341,10 @@
 {"parent": "NestedLogitAssort_PartialCapture_val10", "child": "NestedLogitAssort_PartialCapture_K", "via": ["statement"]}
 {"parent": "NestedLogitAssort_PartialCapture_zhat", "child": "NestedLogitAssort_PartialCapture_Instance", "via": ["statement"]}
 {"parent": "NestedLogitFPTAS.eq_1", "child": "NestedLogitFPTAS_Model", "via": ["solution", "statement"]}
-{"parent": "NestedLogitFPTAS.eq_4", "child": "NestedLogitFPTAS_Grids", "via": ["statement"]}
-{"parent": "NestedLogitFPTAS.eq_4", "child": "NestedLogitFPTAS_Model", "via": ["statement"]}
-{"parent": "NestedLogitFPTAS.eq_4", "child": "NestedLogitFPTAS_Program", "via": ["statement"]}
-{"parent": "NestedLogitFPTAS.eq_4", "child": "NestedLogitFPTAS_SingleNest", "via": ["statement"]}
+{"parent": "NestedLogitFPTAS.eq_4", "child": "NestedLogitFPTAS_Grids", "via": ["solution", "statement"]}
+{"parent": "NestedLogitFPTAS.eq_4", "child": "NestedLogitFPTAS_Model", "via": ["solution", "statement"]}
+{"parent": "NestedLogitFPTAS.eq_4", "child": "NestedLogitFPTAS_Program", "via": ["solution", "statement"]}
+{"parent": "NestedLogitFPTAS.eq_4", "child": "NestedLogitFPTAS_SingleNest", "via": ["solution", "statement"]}
 {"parent": "NestedLogitFPTAS.final_algorithm", "child": "NestedLogitFPTAS_Grids", "via": ["statement"]}
 {"parent": "NestedLogitFPTAS.final_algorithm", "child": "NestedLogitFPTAS_Model", "via": ["statement"]}
 {"parent": "NestedLogitFPTAS.final_algorithm", "child": "NestedLogitFPTAS_Program", "via": ["statement"]}
@@ -1402,11 +1402,11 @@
 {"parent": "NestedLogitNBR.endpoint_bound", "child": "NestedLogitNBR_revSum", "via": ["statement"]}
 {"parent": "NestedLogitNBR.feasible7_feasibleFull", "child": "NestedLogitNBR_Feasible7", "via": ["solution", "statement"]}
 {"parent": "NestedLogitNBR.feasible7_feasibleFull", "child": "NestedLogitNBR_FeasibleFull", "via": ["solution", "statement"]}
-{"parent": "NestedLogitNBR.ineq20", "child": "NestedLogitNBR_nbr", "via": ["statement"]}
-{"parent": "NestedLogitNBR.ineq20", "child": "NestedLogitNBR_nestAttraction", "via": ["statement"]}
-{"parent": "NestedLogitNBR.ineq20", "child": "NestedLogitNBR_nestRevenue", "via": ["statement"]}
-{"parent": "NestedLogitNBR.ineq20", "child": "NestedLogitNBR_prefWeight", "via": ["statement"]}
-{"parent": "NestedLogitNBR.ineq20", "child": "NestedLogitNBR_revSum", "via": ["statement"]}
+{"parent": "NestedLogitNBR.ineq20", "child": "NestedLogitNBR_nbr", "via": ["solution", "statement"]}
+{"parent": "NestedLogitNBR.ineq20", "child": "NestedLogitNBR_nestAttraction", "via": ["solution", "statement"]}
+{"parent": "NestedLogitNBR.ineq20", "child": "NestedLogitNBR_nestRevenue", "via": ["solution", "statement"]}
+{"parent": "NestedLogitNBR.ineq20", "child": "NestedLogitNBR_prefWeight", "via": ["solution", "statement"]}
+{"parent": "NestedLogitNBR.ineq20", "child": "NestedLogitNBR_revSum", "via": ["solution", "statement"]}
 {"parent": "NestedLogitNBR.ineq22", "child": "NestedLogitNBR_nbr", "via": ["statement"]}
 {"parent": "NestedLogitNBR.ineq22", "child": "NestedLogitNBR_nestAttraction", "via": ["statement"]}
 {"parent": "NestedLogitNBR.ineq22", "child": "NestedLogitNBR_nestRevenue", "via": ["statement"]}
@@ -1893,14 +1893,14 @@
 {"parent": "NesterovODE_StrongCvx_Setting", "child": "NesterovODE_WellPosed_Setting", "via": ["statement"]}
 {"parent": "NesterovPolyak2006.thm3_item3_local_quadratic_on_F_faithful", "child": "CubicNewton_LocalQuad_IsRelaxedRun", "via": ["solution", "statement"]}
 {"parent": "NesterovPolyak2006.thm3_item3_local_quadratic_on_F_faithful", "child": "CubicNewton_LocalQuad_deltaMeasure", "via": ["solution", "statement"]}
-{"parent": "NesterovRCD.Accelerated.ab_growth", "child": "NesterovRCD_Accelerated_ACDM", "via": ["statement"]}
-{"parent": "NesterovRCD.Accelerated.ab_growth", "child": "NesterovRCD_HighProb_Basic", "via": ["statement"]}
-{"parent": "NesterovRCD.Accelerated.acdm_params", "child": "NesterovRCD_Accelerated_ACDM", "via": ["statement"]}
-{"parent": "NesterovRCD.Accelerated.acdm_params", "child": "NesterovRCD_HighProb_Basic", "via": ["statement"]}
+{"parent": "NesterovRCD.Accelerated.ab_growth", "child": "NesterovRCD_Accelerated_ACDM", "via": ["solution", "statement"]}
+{"parent": "NesterovRCD.Accelerated.ab_growth", "child": "NesterovRCD_HighProb_Basic", "via": ["solution", "statement"]}
+{"parent": "NesterovRCD.Accelerated.acdm_params", "child": "NesterovRCD_Accelerated_ACDM", "via": ["solution", "statement"]}
+{"parent": "NesterovRCD.Accelerated.acdm_params", "child": "NesterovRCD_HighProb_Basic", "via": ["solution", "statement"]}
 {"parent": "NesterovRCD.Accelerated.eq_5_2", "child": "NesterovRCD_Accelerated_ACDM", "via": ["solution", "statement"]}
 {"parent": "NesterovRCD.Accelerated.eq_5_2", "child": "NesterovRCD_HighProb_Basic", "via": ["solution", "statement"]}
-{"parent": "NesterovRCD.Accelerated.eq_5_4", "child": "NesterovRCD_Accelerated_ACDM", "via": ["statement"]}
-{"parent": "NesterovRCD.Accelerated.eq_5_4", "child": "NesterovRCD_HighProb_Basic", "via": ["statement"]}
+{"parent": "NesterovRCD.Accelerated.eq_5_4", "child": "NesterovRCD_Accelerated_ACDM", "via": ["solution", "statement"]}
+{"parent": "NesterovRCD.Accelerated.eq_5_4", "child": "NesterovRCD_HighProb_Basic", "via": ["solution", "statement"]}
 {"parent": "NesterovRCD.Accelerated.eq_5_5", "child": "NesterovRCD_Accelerated_ACDM", "via": ["statement"]}
 {"parent": "NesterovRCD.Accelerated.eq_5_5", "child": "NesterovRCD_HighProb_Basic", "via": ["statement"]}
 {"parent": "NesterovRCD.Accelerated.potential_step", "child": "NesterovRCD_Accelerated_ACDM", "via": ["statement"]}
@@ -1931,12 +1931,12 @@
 {"parent": "NesterovRCD.HighProb.fReg_constants", "child": "NesterovRCD_HighProb_Basic", "via": ["statement"]}
 {"parent": "NesterovRCD.HighProb.lemma4", "child": "NesterovRCD_HighProb_Basic", "via": ["statement"]}
 {"parent": "NesterovRCD.HighProb.theorem2", "child": "NesterovRCD_HighProb_Basic", "via": ["solution", "statement"]}
-{"parent": "NesterovRCD.Sublinear.block_descent", "child": "NesterovRCD_Sublinear_Basic", "via": ["statement"]}
+{"parent": "NesterovRCD.Sublinear.block_descent", "child": "NesterovRCD_Sublinear_Basic", "via": ["solution", "statement"]}
 {"parent": "NesterovRCD.Sublinear.expected_decrease", "child": "NesterovRCD_Sublinear_Basic", "via": ["solution", "statement"]}
 {"parent": "NesterovRCD.Sublinear.lemma2_lipschitz", "child": "NesterovRCD_Sublinear_Basic", "via": ["statement"]}
 {"parent": "NesterovRCD.Sublinear.lemma2_upper", "child": "NesterovRCD_Sublinear_Basic", "via": ["statement"]}
 {"parent": "NesterovRCD.Sublinear.phi_recursion", "child": "NesterovRCD_Sublinear_Basic", "via": ["statement"]}
-{"parent": "NesterovRCD.Sublinear.sharp_norm", "child": "NesterovRCD_Sublinear_Basic", "via": ["statement"]}
+{"parent": "NesterovRCD.Sublinear.sharp_norm", "child": "NesterovRCD_Sublinear_Basic", "via": ["solution", "statement"]}
 {"parent": "NesterovRCD.Sublinear.step_decrease", "child": "NesterovRCD_Sublinear_Basic", "via": ["statement"]}
 {"parent": "NesterovRCD.Sublinear.theorem1", "child": "NesterovRCD_Sublinear_Basic", "via": ["solution", "statement"]}
 {"parent": "NesterovRCD_Accelerated_ACDM", "child": "NesterovRCD_HighProb_Basic", "via": ["statement"]}
@@ -1960,15 +1960,15 @@
 {"parent": "NetBilinear.Supplement.theorem_3", "child": "NetBilinear_Supplement_ForestConditions", "via": ["solution", "statement"]}
 {"parent": "NetBilinear.Supplement.theorem_3", "child": "NetBilinear_Supplement_IsECRAssignment", "via": ["solution", "statement"]}
 {"parent": "NetBilinear.Supplement.theorem_3", "child": "NetBilinear_Supplement_VerticallyConnected", "via": ["solution", "statement"]}
-{"parent": "NetBilinear.base_arc_cancelled", "child": "NetBilinear_IsECRAssignmentOne", "via": ["statement"]}
-{"parent": "NetBilinear.base_arc_cancelled", "child": "NetBilinear_Network", "via": ["statement"]}
-{"parent": "NetBilinear.base_arc_cancelled", "child": "NetBilinear_Network_IsECRAssignment", "via": ["statement"]}
-{"parent": "NetBilinear.condition_C1", "child": "NetBilinear_IsECRAssignmentOne", "via": ["statement"]}
-{"parent": "NetBilinear.condition_C1", "child": "NetBilinear_Network", "via": ["statement"]}
-{"parent": "NetBilinear.condition_C1", "child": "NetBilinear_Network_IsECRAssignment", "via": ["statement"]}
-{"parent": "NetBilinear.condition_C2", "child": "NetBilinear_IsECRAssignmentOne", "via": ["statement"]}
-{"parent": "NetBilinear.condition_C2", "child": "NetBilinear_Network", "via": ["statement"]}
-{"parent": "NetBilinear.condition_C2", "child": "NetBilinear_Network_IsECRAssignment", "via": ["statement"]}
+{"parent": "NetBilinear.base_arc_cancelled", "child": "NetBilinear_IsECRAssignmentOne", "via": ["solution", "statement"]}
+{"parent": "NetBilinear.base_arc_cancelled", "child": "NetBilinear_Network", "via": ["solution", "statement"]}
+{"parent": "NetBilinear.base_arc_cancelled", "child": "NetBilinear_Network_IsECRAssignment", "via": ["solution", "statement"]}
+{"parent": "NetBilinear.condition_C1", "child": "NetBilinear_IsECRAssignmentOne", "via": ["solution", "statement"]}
+{"parent": "NetBilinear.condition_C1", "child": "NetBilinear_Network", "via": ["solution", "statement"]}
+{"parent": "NetBilinear.condition_C1", "child": "NetBilinear_Network_IsECRAssignment", "via": ["solution", "statement"]}
+{"parent": "NetBilinear.condition_C2", "child": "NetBilinear_IsECRAssignmentOne", "via": ["solution", "statement"]}
+{"parent": "NetBilinear.condition_C2", "child": "NetBilinear_Network", "via": ["solution", "statement"]}
+{"parent": "NetBilinear.condition_C2", "child": "NetBilinear_Network_IsECRAssignment", "via": ["solution", "statement"]}
 {"parent": "NetBilinear.theorem_2", "child": "NetBilinear_IsECRAssignmentOne", "via": ["statement"]}
 {"parent": "NetBilinear.theorem_2", "child": "NetBilinear_Network", "via": ["statement"]}
 {"parent": "NetBilinear.theorem_2", "child": "NetBilinear_Network_IsECRAssignment", "via": ["solution", "statement"]}
@@ -1999,14 +1999,14 @@
 {"parent": "NetFeePlatform.Competition.gChar_characterization", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.Competition.gChar_tendsto_atBot", "child": "NetFeePlatform_Competition_GChar", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.Competition.gChar_tendsto_atBot", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
-{"parent": "NetFeePlatform.Competition.gChar_three_pos", "child": "NetFeePlatform_Competition_GChar", "via": ["statement"]}
-{"parent": "NetFeePlatform.Competition.gChar_three_pos", "child": "NetFeePlatform_Competition_Setting", "via": ["statement"]}
+{"parent": "NetFeePlatform.Competition.gChar_three_pos", "child": "NetFeePlatform_Competition_GChar", "via": ["solution", "statement"]}
+{"parent": "NetFeePlatform.Competition.gChar_three_pos", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.Competition.gChar_three_sub_two", "child": "NetFeePlatform_Competition_GChar", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.Competition.gChar_three_sub_two", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.Competition.logit_deriv", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.Competition.proposition_1_logit", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.Competition.proposition_4", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
-{"parent": "NetFeePlatform.InteropDominance.eq20", "child": "NetFeePlatform_Competition_Setting", "via": ["statement"]}
+{"parent": "NetFeePlatform.InteropDominance.eq20", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.InteropDominance.foc_best_response", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.InteropDominance.interop_equivalence", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.InteropDominance.logit_deriv", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
@@ -6585,7 +6585,7 @@
 {"parent": "NoMenuRevenue186.TrustedXOS.lemma_4_1", "child": "NoMenuRevenue186_TrustedXOS_Construction", "via": ["statement"]}
 {"parent": "NoMenuRevenue186.TrustedXOS.lemma_4_2", "child": "NoMenuRevenue186_TrustedXOS_Construction", "via": ["statement"]}
 {"parent": "NoMenuRevenue186.TrustedXOS.lemma_4_5", "child": "NoMenuRevenue186_TrustedXOS_Scores", "via": ["statement"]}
-{"parent": "NoMenuRevenue186.TrustedXOS.observation_4_4", "child": "NoMenuRevenue186_TrustedXOS_Scores", "via": ["statement"]}
+{"parent": "NoMenuRevenue186.TrustedXOS.observation_4_4", "child": "NoMenuRevenue186_TrustedXOS_Scores", "via": ["solution", "statement"]}
 {"parent": "NoMenuRevenue186.TrustedXOS.proposition_4_6", "child": "NoMenuRevenue186_TrustedXOS_Scores", "via": ["statement"]}
 {"parent": "NoMenuRevenue186.TrustedXOS.theorem_3_1", "child": "NoMenuRevenue186_TrustedXOS_Auction", "via": ["statement"]}
 {"parent": "NoMenuRevenue186_TrustedXOS_Auction", "child": "DSICHardRev_ValuationClasses", "via": ["statement"]}
@@ -9490,7 +9490,7 @@
 {"parent": "NonconvexDRS.DRS.theorem_4_1", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["statement"]}
 {"parent": "NonconvexDRS.DRS.theorem_4_3", "child": "NonconvexDRS_DRS_Setting", "via": ["solution", "statement"]}
 {"parent": "NonconvexDRS.DRS.theorem_4_3", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["solution", "statement"]}
-{"parent": "NonconvexDRS.ImageLsc.rhs_5_5", "child": "NonconvexDRS_ImageLsc_Setting", "via": ["statement"]}
+{"parent": "NonconvexDRS.ImageLsc.rhs_5_5", "child": "NonconvexDRS_ImageLsc_Setting", "via": ["solution", "statement"]}
 {"parent": "NonconvexDRS.ImageLsc.theorem_5_11", "child": "NonconvexDRS_ImageLsc_Setting", "via": ["solution", "statement"]}
 {"parent": "NonconvexDRS.ImageLsc.thm_5_11_if", "child": "NonconvexDRS_ImageLsc_Setting", "via": ["solution", "statement"]}
 {"parent": "NonconvexDRS.ImageLsc.thm_5_11_only_if", "child": "NonconvexDRS_ImageLsc_Setting", "via": ["solution", "statement"]}
@@ -10048,7 +10048,7 @@
 {"parent": "NonlinFPE_Main_SDE", "child": "EthierKurtz_SDEState", "via": ["statement"]}
 {"parent": "NonlinFPE_Main_Setting", "child": "EthierKurtz_SDEState", "via": ["statement"]}
 {"parent": "NonlinFPE_Main_Setting", "child": "HunterPDE_Shared_WeakDeriv", "via": ["statement"]}
-{"parent": "NonlinSSD.Discrete.V_eq_multiplierUtility", "child": "NonlinSSD_Discrete_Problem", "via": ["statement"]}
+{"parent": "NonlinSSD.Discrete.V_eq_multiplierUtility", "child": "NonlinSSD_Discrete_Problem", "via": ["solution", "statement"]}
 {"parent": "NonlinSSD.Discrete.eq_46_stdLagrangian_eq_lagrangian", "child": "NonlinSSD_Discrete_Problem", "via": ["solution", "statement"]}
 {"parent": "NonlinSSD.Discrete.kkt_under_slater", "child": "NonlinSSD_Discrete_Problem", "via": ["solution", "statement"]}
 {"parent": "NonlinSSD.Discrete.lemma_2_realizations_suffice", "child": "NonlinSSD_Discrete_Problem", "via": ["statement"]}

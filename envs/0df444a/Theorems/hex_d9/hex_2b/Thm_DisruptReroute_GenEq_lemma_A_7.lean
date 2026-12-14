@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2b.Thm_DisruptReroute_GenEq_lemma_A_7
 -- name    : DisruptReroute.GenEq.lemma_A_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T04:31:44.183256+00:00
 -- url     : https://prove2.me/theorems/d92b5fd8-edd2-4783-bcbf-39935bdeeed5

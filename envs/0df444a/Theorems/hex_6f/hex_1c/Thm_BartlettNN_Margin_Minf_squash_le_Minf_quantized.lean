@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_1c.Thm_BartlettNN_Margin_Minf_squash_le_Minf_quantized
 -- name    : BartlettNN.Margin.Minf_squash_le_Minf_quantized
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T07:06:03.250328+00:00
 -- url     : https://prove2.me/theorems/6f1c718c-8594-406b-a335-52eaaa5eee51

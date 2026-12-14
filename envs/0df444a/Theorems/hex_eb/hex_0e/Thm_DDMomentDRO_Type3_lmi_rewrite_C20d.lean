@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_0e.Thm_DDMomentDRO_Type3_lmi_rewrite_C20d
 -- name    : DDMomentDRO.Type3.lmi_rewrite_C20d
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T12:45:23.668617+00:00
 -- url     : https://prove2.me/theorems/eb0e1cd1-7fac-4515-a5cf-785b9418e4d8

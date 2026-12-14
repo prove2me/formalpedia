@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_43.Thm_CoupledLayerCodes_css_metacheck_analogue
 -- name    : CoupledLayerCodes.css_metacheck_analogue
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:40:09.328548+00:00
 -- url     : https://prove2.me/theorems/6e4340b9-c945-54d4-af90-ae7ec0aca910

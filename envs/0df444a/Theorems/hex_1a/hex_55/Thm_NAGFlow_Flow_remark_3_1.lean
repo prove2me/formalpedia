@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_55.Thm_NAGFlow_Flow_remark_3_1
 -- name    : NAGFlow.Flow.remark_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T15:36:35.464255+00:00
 -- url     : https://prove2.me/theorems/1a55c9c4-dd11-443f-b7b9-7bf2245e900e

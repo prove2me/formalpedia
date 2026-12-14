@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d6.Thm_QLearning_Convergence_lemmaA_qIter_eq_arpQStar
 -- name    : QLearning.Convergence.lemmaA_qIter_eq_arpQStar
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T15:54:28.005516+00:00
 -- url     : https://prove2.me/theorems/c2d6676a-d513-4c0e-b0dd-d9589fe69282

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_9b.Thm_DepthOneCSS_eq_10
 -- name    : DepthOneCSS.eq_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:10:04.603026+00:00
 -- url     : https://prove2.me/theorems/6c9b7341-4f0b-5086-80d9-09af497eeffa

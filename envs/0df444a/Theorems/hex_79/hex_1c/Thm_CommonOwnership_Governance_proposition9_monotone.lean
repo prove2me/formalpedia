@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1c.Thm_CommonOwnership_Governance_proposition9_monotone
 -- name    : CommonOwnership.Governance.proposition9_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:09:47.009183+00:00
 -- url     : https://prove2.me/theorems/791cf0d8-ebd0-43b6-9e91-f0d15c58f461

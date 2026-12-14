@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b0.Thm_NAGFlow_Flow_eq_61
 -- name    : NAGFlow.Flow.eq_61
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T15:36:17.533662+00:00
 -- url     : https://prove2.me/theorems/79b04830-3632-4191-89c3-5d9e657fed0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d0.Thm_SpectralAmpFQ_eq_47_lambda_eff_geometric_mean
 -- name    : SpectralAmpFQ.eq_47_lambda_eff_geometric_mean
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:31:24.787013+00:00
 -- url     : https://prove2.me/theorems/edd0715f-bb54-5cac-938c-61069c265cec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ed.Thm_OAI_PiExponent_FormalInterpolation_packet_matrix_surjectivity_gives_right_inverse
 -- name    : OAI.PiExponent.FormalInterpolation.packet_matrix_surjectivity_gives_right_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-13T04:52:58.282142+00:00
 -- url     : https://prove2.me/theorems/e7edc581-1479-4c85-b074-573e9e37b80a

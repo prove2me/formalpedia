@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_5d.Thm_SuperBAE_Restriction_product_4_6
 -- name    : SuperBAE.Restriction.product_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:25:26.947214+00:00
 -- url     : https://prove2.me/theorems/055da0cc-7f3d-4bc4-9871-b15657acffe9

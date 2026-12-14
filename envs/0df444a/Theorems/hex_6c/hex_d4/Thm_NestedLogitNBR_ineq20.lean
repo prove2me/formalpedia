@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d4.Thm_NestedLogitNBR_ineq20
 -- name    : NestedLogitNBR.ineq20
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:44:47.349547+00:00
 -- url     : https://prove2.me/theorems/6cd49cf1-f9a9-4ca8-a44e-bdb84de2b071

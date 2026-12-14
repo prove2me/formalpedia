@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_2a.Thm_CatalyticNC2_l1_program_near_nc2
 -- name    : CatalyticNC2.l1_program_near_nc2
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-14T07:59:42.134291+00:00
 -- url     : https://prove2.me/theorems/502a5ceb-c541-586a-956d-7ba5bc162629

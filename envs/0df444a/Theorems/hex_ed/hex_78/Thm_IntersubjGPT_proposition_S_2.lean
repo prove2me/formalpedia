@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_78.Thm_IntersubjGPT_proposition_S_2
 -- name    : IntersubjGPT.proposition_S_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:45:58.245263+00:00
 -- url     : https://prove2.me/theorems/ed788cfb-48e4-5480-81e0-388023b55bcb

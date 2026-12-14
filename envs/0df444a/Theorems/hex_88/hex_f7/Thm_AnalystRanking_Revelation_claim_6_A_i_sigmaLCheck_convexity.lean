@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f7.Thm_AnalystRanking_Revelation_claim_6_A_i_sigmaLCheck_convexity
 -- name    : AnalystRanking.Revelation.claim_6_A_i_sigmaLCheck_convexity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:54:34.570636+00:00
 -- url     : https://prove2.me/theorems/88f71bc4-d2d5-4da7-89bd-0c0e747d0662

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d7.Thm_IntegerMatrixMortality_FixedImage_auxiliary_maps_preserve_validity
 -- name    : IntegerMatrixMortality.FixedImage.auxiliary_maps_preserve_validity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T14:34:13.106484+00:00
 -- url     : https://prove2.me/theorems/e5d70694-22d5-4dea-8e9a-aae6a89d5dd1

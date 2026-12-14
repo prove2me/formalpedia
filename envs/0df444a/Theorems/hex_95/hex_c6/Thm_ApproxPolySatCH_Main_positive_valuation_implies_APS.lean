@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c6.Thm_ApproxPolySatCH_Main_positive_valuation_implies_APS
 -- name    : ApproxPolySatCH.Main.positive_valuation_implies_APS
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T02:34:52.164393+00:00
 -- url     : https://prove2.me/theorems/95c66cdf-e26d-4743-9e3e-bb23a1b70c3a

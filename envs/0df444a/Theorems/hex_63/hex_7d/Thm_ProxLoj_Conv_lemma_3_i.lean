@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_7d.Thm_ProxLoj_Conv_lemma_3_i
 -- name    : ProxLoj.Conv.lemma_3_i
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T09:37:25.651855+00:00
 -- url     : https://prove2.me/theorems/637dc80e-00e0-4b1d-aea9-adad902747a3

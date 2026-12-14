@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_95.Thm_StochConvexProg_FirstStage_eq_2_1
 -- name    : StochConvexProg.FirstStage.eq_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:41:11.454342+00:00
 -- url     : https://prove2.me/theorems/0b9521c9-97e5-440e-994d-1401842fbcab

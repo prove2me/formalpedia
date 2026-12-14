@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d2.Thm_MuonLastIterate110_Stochastic_Supplement_lemma_4_4
 -- name    : MuonLastIterate110.Stochastic.Supplement.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T04:38:47.152794+00:00
 -- url     : https://prove2.me/theorems/1bd27d20-b363-4b9f-b69c-e37d61e8e229

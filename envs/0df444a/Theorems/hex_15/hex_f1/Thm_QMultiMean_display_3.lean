@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f1.Thm_QMultiMean_display_3
 -- name    : QMultiMean.display_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-11T04:09:30.102754+00:00
 -- url     : https://prove2.me/theorems/15f136b5-48be-4055-9cb7-8ba1edeea0a5

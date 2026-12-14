@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_6c.Thm_UnitCapMCF_Excess_lemma5_band_is_cut
 -- name    : UnitCapMCF.Excess.lemma5_band_is_cut
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T18:31:43.828353+00:00
 -- url     : https://prove2.me/theorems/5b6cd390-b9f2-4fc3-9835-9967a6e181d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a2.Thm_MultiwaySoS_lemma_15
 -- name    : MultiwaySoS.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T03:18:40.154554+00:00
 -- url     : https://prove2.me/theorems/3ea2fad0-2023-4485-bb7f-f315474ba77d

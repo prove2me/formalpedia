@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_15.Thm_RecallTesting_Duopoly_rho_thresholds
 -- name    : RecallTesting.Duopoly.rho_thresholds
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:44:42.485685+00:00
 -- url     : https://prove2.me/theorems/b2157e8c-89b7-4f5c-95d8-f33ec3aaba40

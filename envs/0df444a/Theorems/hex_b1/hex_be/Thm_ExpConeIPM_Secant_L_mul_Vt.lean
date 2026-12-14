@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_be.Thm_ExpConeIPM_Secant_L_mul_Vt
 -- name    : ExpConeIPM.Secant.L_mul_Vt
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T17:06:41.612983+00:00
 -- url     : https://prove2.me/theorems/b1bebc33-9302-4736-bfcf-9792f16ed70d

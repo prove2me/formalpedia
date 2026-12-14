@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_9a.Thm_P2M_GlobalTheory_MellinEntire_inv_le_of_one_le__72e35b273ece
 -- name    : P2M_GlobalTheory_MellinEntire_inv_le_of_one_le__72e35b273ece
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:10:47.976069+00:00
 -- url     : https://prove2.me/theorems/a79a08a5-d40f-5472-88ce-2b0f55adee55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_1c.Thm_McFadden1974_MLE_L_sub_C_le_neg_mul_norm
 -- name    : McFadden1974.MLE.L_sub_C_le_neg_mul_norm
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T04:28:34.029065+00:00
 -- url     : https://prove2.me/theorems/b41c451e-5cbe-4f86-966a-bca134544155

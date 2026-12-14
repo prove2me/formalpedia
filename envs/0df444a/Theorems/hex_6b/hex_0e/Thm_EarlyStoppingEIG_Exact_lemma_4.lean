@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_0e.Thm_EarlyStoppingEIG_Exact_lemma_4
 -- name    : EarlyStoppingEIG.Exact.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:59:44.563642+00:00
 -- url     : https://prove2.me/theorems/6b0ef86e-98c4-4fdc-a549-10b665beb50c

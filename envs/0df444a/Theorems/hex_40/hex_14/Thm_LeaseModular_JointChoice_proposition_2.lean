@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_14.Thm_LeaseModular_JointChoice_proposition_2
 -- name    : LeaseModular.JointChoice.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T22:12:14.729989+00:00
 -- url     : https://prove2.me/theorems/401484e0-3b5c-4516-b832-ff49e02302a8

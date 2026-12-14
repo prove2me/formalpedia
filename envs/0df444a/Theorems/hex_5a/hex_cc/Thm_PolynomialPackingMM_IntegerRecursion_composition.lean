@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_cc.Thm_PolynomialPackingMM_IntegerRecursion_composition
 -- name    : PolynomialPackingMM.IntegerRecursion.composition
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:06:09.859528+00:00
 -- url     : https://prove2.me/theorems/5acc7931-13cf-4daa-bd15-0dc9855400dc

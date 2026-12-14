@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_cc.Thm_LightningNetwork_RateBounds_eq_18_min_positive
 -- name    : LightningNetwork.RateBounds.eq_18_min_positive
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:50:41.89074+00:00
 -- url     : https://prove2.me/theorems/ebcc54c9-968e-4099-b6c7-21d5f48e8fd9

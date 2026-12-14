@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a8.Thm_ExpConeIPM_Secant_cholesky
 -- name    : ExpConeIPM.Secant.cholesky
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T17:06:15.671025+00:00
 -- url     : https://prove2.me/theorems/6ca8d804-ed13-49b0-b455-0f7e6a0bab88

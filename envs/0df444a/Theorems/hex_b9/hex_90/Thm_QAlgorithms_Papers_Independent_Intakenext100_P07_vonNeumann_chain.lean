@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_90.Thm_QAlgorithms_Papers_Independent_Intakenext100_P07_vonNeumann_chain
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P07.vonNeumann_chain
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T05:00:56.52898+00:00
 -- url     : https://prove2.me/theorems/b9909799-bdaa-4ec0-88b5-577f4832224c

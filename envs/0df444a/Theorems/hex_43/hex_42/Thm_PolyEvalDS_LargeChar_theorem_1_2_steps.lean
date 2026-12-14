@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_42.Thm_PolyEvalDS_LargeChar_theorem_1_2_steps
 -- name    : PolyEvalDS.LargeChar.theorem_1_2_steps
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:49:37.176789+00:00
 -- url     : https://prove2.me/theorems/4342ce08-784c-4885-8065-7524987017f9

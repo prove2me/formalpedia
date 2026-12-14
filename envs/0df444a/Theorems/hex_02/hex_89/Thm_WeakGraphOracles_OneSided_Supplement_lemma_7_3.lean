@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_89.Thm_WeakGraphOracles_OneSided_Supplement_lemma_7_3
 -- name    : WeakGraphOracles.OneSided.Supplement.lemma_7_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:27:33.493099+00:00
 -- url     : https://prove2.me/theorems/0289566a-fc2d-43ec-b4c1-948283857fb6

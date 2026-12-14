@@ -13239,9 +13239,9 @@
 {"parent": "BinaryQueryLB.lemma_2_8_c", "child": "BinaryQueryLB_aConst", "via": ["statement"]}
 {"parent": "BinaryQueryLB.lemma_2_8_c", "child": "BinaryQueryLB_xPart", "via": ["statement"]}
 {"parent": "BinaryQueryLB.lemma_2_8_c", "child": "BinaryQueryLB_zPart", "via": ["statement"]}
-{"parent": "BinaryQueryLB.lemma_2_9_a", "child": "BinaryQueryLB_PhiW", "via": ["statement"]}
-{"parent": "BinaryQueryLB.lemma_2_9_a", "child": "BinaryQueryLB_Wset", "via": ["statement"]}
-{"parent": "BinaryQueryLB.lemma_2_9_a", "child": "BinaryQueryLB_radialProj", "via": ["statement"]}
+{"parent": "BinaryQueryLB.lemma_2_9_a", "child": "BinaryQueryLB_PhiW", "via": ["solution", "statement"]}
+{"parent": "BinaryQueryLB.lemma_2_9_a", "child": "BinaryQueryLB_Wset", "via": ["solution", "statement"]}
+{"parent": "BinaryQueryLB.lemma_2_9_a", "child": "BinaryQueryLB_radialProj", "via": ["solution", "statement"]}
 {"parent": "BinaryQueryLB.lemma_2_9_b", "child": "BinaryQueryLB_Box", "via": ["statement"]}
 {"parent": "BinaryQueryLB.lemma_2_9_b", "child": "BinaryQueryLB_FW", "via": ["statement"]}
 {"parent": "BinaryQueryLB.lemma_2_9_b", "child": "BinaryQueryLB_IsMinNormPoint", "via": ["statement"]}
@@ -13524,9 +13524,9 @@
 {"parent": "BipDijoin.claim_3_1", "child": "BipDijoin_BipGraph", "via": ["statement"]}
 {"parent": "BipDijoin.claim_3_1", "child": "BipDijoin_IsDicut", "via": ["statement"]}
 {"parent": "BipDijoin.claim_3_1", "child": "BipDijoin_IsStrongEnd", "via": ["statement"]}
-{"parent": "BipDijoin.claim_5_7", "child": "BipDijoin_BipGraph", "via": ["statement"]}
-{"parent": "BipDijoin.claim_5_7", "child": "BipDijoin_IsMatching", "via": ["statement"]}
-{"parent": "BipDijoin.claim_5_7", "child": "BipDijoin_IsStrongEnd", "via": ["statement"]}
+{"parent": "BipDijoin.claim_5_7", "child": "BipDijoin_BipGraph", "via": ["solution", "statement"]}
+{"parent": "BipDijoin.claim_5_7", "child": "BipDijoin_IsMatching", "via": ["solution", "statement"]}
+{"parent": "BipDijoin.claim_5_7", "child": "BipDijoin_IsStrongEnd", "via": ["solution", "statement"]}
 {"parent": "BipDijoin.lemma_4_3", "child": "BipDijoin_BipGraph", "via": ["statement"]}
 {"parent": "BipDijoin.lemma_4_3", "child": "BipDijoin_IsMatching", "via": ["statement"]}
 {"parent": "BipDijoin.lemma_4_3", "child": "BipDijoin_IsPartialDecomp", "via": ["statement"]}
@@ -19948,9 +19948,9 @@
 {"parent": "BlindNRMLS.bandit_bound", "child": "BlindNRMLS_hardProblem", "via": ["statement"]}
 {"parent": "BlindNRMLS.comparator_bound", "child": "BlindNRMLS_hardProblem", "via": ["statement"]}
 {"parent": "BlindNRMLS.dlp_upper_bound", "child": "BlindNRMLS_switchRegret", "via": ["statement"]}
-{"parent": "BlindNRMLS.lemma_EC_1", "child": "BlindNRMLS_nu", "via": ["statement"]}
+{"parent": "BlindNRMLS.lemma_EC_1", "child": "BlindNRMLS_nu", "via": ["solution", "statement"]}
 {"parent": "BlindNRMLS.lemma_EC_3", "child": "BlindNRMLS_hardProblem", "via": ["statement"]}
-{"parent": "BlindNRMLS.lemma_EC_4", "child": "BlindNRMLS_hardProblem", "via": ["statement"]}
+{"parent": "BlindNRMLS.lemma_EC_4", "child": "BlindNRMLS_hardProblem", "via": ["solution", "statement"]}
 {"parent": "BlindNRMLS.lemma_EC_5", "child": "BlindNRMLS_hardProblem", "via": ["statement"]}
 {"parent": "BlindNRMLS.lemma_EC_5", "child": "BlindNRMLS_nu", "via": ["statement"]}
 {"parent": "BlindNRMLS.lemma_EC_6", "child": "BlindNRMLS_hardProblem", "via": ["statement"]}
@@ -21433,7 +21433,7 @@
 {"parent": "BlockchainTFM.aux_payment_lower_bound", "child": "BlockchainTFM_Constants", "via": ["statement"]}
 {"parent": "BlockchainTFM.aux_payment_lower_bound", "child": "BlockchainTFM_Mechanism3", "via": ["statement"]}
 {"parent": "BlockchainTFM.aux_payment_lower_bound", "child": "BlockchainTFM_Model", "via": ["statement"]}
-{"parent": "BlockchainTFM.inclProb_mono_own_weight", "child": "BlockchainTFM_Sampling", "via": ["statement"]}
+{"parent": "BlockchainTFM.inclProb_mono_own_weight", "child": "BlockchainTFM_Sampling", "via": ["solution", "statement"]}
 {"parent": "BlockchainTFM.lemma_1", "child": "BlockchainTFM_Model", "via": ["statement"]}
 {"parent": "BlockchainTFM.lemma_1", "child": "BlockchainTFM_Properties", "via": ["statement"]}
 {"parent": "BlockchainTFM.lemma_2", "child": "BlockchainTFM_Decomposition", "via": ["solution", "statement"]}
@@ -21441,7 +21441,7 @@
 {"parent": "BlockchainTFM.lemma_2", "child": "BlockchainTFM_Model", "via": ["solution", "statement"]}
 {"parent": "BlockchainTFM.lemma_EC_3", "child": "BlockchainTFM_Model", "via": ["statement"]}
 {"parent": "BlockchainTFM.lemma_EC_3", "child": "BlockchainTFM_Properties", "via": ["statement"]}
-{"parent": "BlockchainTFM.lemma_EC_4", "child": "BlockchainTFM_Sampling", "via": ["statement"]}
+{"parent": "BlockchainTFM.lemma_EC_4", "child": "BlockchainTFM_Sampling", "via": ["solution", "statement"]}
 {"parent": "BlockchainTFM.observation_1", "child": "BlockchainTFM_Model", "via": ["solution", "statement"]}
 {"parent": "BlockchainTFM.observation_1", "child": "BlockchainTFM_Properties", "via": ["solution", "statement"]}
 {"parent": "BlockchainTFM.proposition_EC_1", "child": "BlockchainTFM_Mechanism3", "via": ["statement"]}
@@ -61619,12 +61619,12 @@
 {"parent": "BootRobust.Optimality.proposition_1", "child": "BootRobust.Optimality.separation", "via": ["solution"]}
 {"parent": "BootRobust.Optimality.proposition_1", "child": "BootRobust_Optimality_Setting", "via": ["solution", "statement"]}
 {"parent": "BootRobust.Optimality.separation", "child": "BootRobust_Optimality_Setting", "via": ["solution", "statement"]}
-{"parent": "BootRobust.Perf.Cj_convex", "child": "BootRobust_Perf_Setting", "via": ["statement"]}
+{"parent": "BootRobust.Perf.Cj_convex", "child": "BootRobust_Perf_Setting", "via": ["solution", "statement"]}
 {"parent": "BootRobust.Perf.Dj_partition", "child": "BootRobust_Perf_Setting", "via": ["solution", "statement"]}
 {"parent": "BootRobust.Perf.corollary_2", "child": "BootRobust_Perf_Setting", "via": ["statement"]}
 {"parent": "BootRobust.Perf.dom_subset_Dj", "child": "BootRobust_Perf_Setting", "via": ["solution", "statement"]}
 {"parent": "BootRobust.Perf.event_eq_union_Cj", "child": "BootRobust_Perf_Setting", "via": ["statement"]}
-{"parent": "BootRobust.Perf.inf_Cj_ge", "child": "BootRobust_Perf_Setting", "via": ["statement"]}
+{"parent": "BootRobust.Perf.inf_Cj_ge", "child": "BootRobust_Perf_Setting", "via": ["solution", "statement"]}
 {"parent": "BootRobust.Perf.nw_C_convex_inf", "child": "BootRobust_Perf_Setting", "via": ["statement"]}
 {"parent": "BootRobust.Perf.partialEst_eq_ratio", "child": "BootRobust_Perf_Setting", "via": ["solution", "statement"]}
 {"parent": "BootRobust.Perf.theorem_1", "child": "BootRobust_Perf_Setting", "via": ["statement"]}
@@ -61714,8 +61714,8 @@
 {"parent": "BorderD4.lemma_6_16", "child": "BorderD4_SigmaPiPsi", "via": ["statement"]}
 {"parent": "BorderD4.lemma_6_16", "child": "BorderD4_eulerD", "via": ["statement"]}
 {"parent": "BorderD4.lemma_6_16", "child": "BorderD4_zDeriv", "via": ["statement"]}
-{"parent": "BorderD4.lemma_6_20", "child": "BorderD4_evalAt", "via": ["statement"]}
-{"parent": "BorderD4.lemma_6_20", "child": "BorderD4_sumProduct", "via": ["statement"]}
+{"parent": "BorderD4.lemma_6_20", "child": "BorderD4_evalAt", "via": ["solution", "statement"]}
+{"parent": "BorderD4.lemma_6_20", "child": "BorderD4_sumProduct", "via": ["solution", "statement"]}
 {"parent": "BorderD4.lemma_6_9", "child": "BorderD4_HasDEG", "via": ["statement"]}
 {"parent": "BorderD4.lemma_6_9", "child": "BorderD4_toK", "via": ["statement"]}
 {"parent": "BorderD4.theorem_6_1", "child": "BorderD4_BorderComputes", "via": ["statement"]}
@@ -61773,16 +61773,16 @@
 {"parent": "BorderDiffEq.Supplement.theorem_6_2", "child": "BorderDiffEq_Supplement_InBorderExtLowDeg", "via": ["statement"]}
 {"parent": "BorderDiffEq.lemma_4_10", "child": "BorderDiffEq_ABP", "via": ["statement"]}
 {"parent": "BorderDiffEq.lemma_4_10", "child": "BorderDiffEq_InBorderSWS", "via": ["statement"]}
-{"parent": "BorderDiffEq.lemma_4_2", "child": "BorderDiffEq_wronskian", "via": ["statement"]}
+{"parent": "BorderDiffEq.lemma_4_2", "child": "BorderDiffEq_wronskian", "via": ["solution", "statement"]}
 {"parent": "BorderDiffEq.lemma_4_23", "child": "BorderDiffEq_signedMinor", "via": ["solution", "statement"]}
 {"parent": "BorderDiffEq.lemma_4_4", "child": "BorderDiffEq_derivMatrix", "via": ["statement"]}
 {"parent": "BorderDiffEq.lemma_4_4", "child": "BorderDiffEq_epsVal", "via": ["statement"]}
 {"parent": "BorderDiffEq.lemma_4_4", "child": "BorderDiffEq_signedMinor", "via": ["statement"]}
 {"parent": "BorderDiffEq.lemma_4_4", "child": "BorderDiffEq_wronskian", "via": ["statement"]}
-{"parent": "BorderDiffEq.lemma_4_5", "child": "BorderDiffEq_epsCoeff", "via": ["statement"]}
-{"parent": "BorderDiffEq.lemma_4_5", "child": "BorderDiffEq_epsVal", "via": ["statement"]}
-{"parent": "BorderDiffEq.lemma_4_5", "child": "BorderDiffEq_shift", "via": ["statement"]}
-{"parent": "BorderDiffEq.lemma_4_5", "child": "BorderDiffEq_wronskian", "via": ["statement"]}
+{"parent": "BorderDiffEq.lemma_4_5", "child": "BorderDiffEq_epsCoeff", "via": ["solution", "statement"]}
+{"parent": "BorderDiffEq.lemma_4_5", "child": "BorderDiffEq_epsVal", "via": ["solution", "statement"]}
+{"parent": "BorderDiffEq.lemma_4_5", "child": "BorderDiffEq_shift", "via": ["solution", "statement"]}
+{"parent": "BorderDiffEq.lemma_4_5", "child": "BorderDiffEq_wronskian", "via": ["solution", "statement"]}
 {"parent": "BorderDiffEq.lemma_4_9", "child": "BorderDiffEq_ABP", "via": ["statement"]}
 {"parent": "BorderDiffEq.lemma_5_1", "child": "BorderDiffEq_IsEpsApprox", "via": ["statement"]}
 {"parent": "BorderDiffEq.lemma_5_1", "child": "BorderDiffEq_derivMatrix", "via": ["statement"]}
@@ -61838,8 +61838,8 @@
 {"parent": "BorelRobustMDP.corollary_3_9", "child": "BorelRobustMDP_value", "via": ["statement"]}
 {"parent": "BorelRobustMDP.corollary_3_9", "child": "MDPFinance_Bellman_History", "via": ["statement"]}
 {"parent": "BorelRobustMDP.lemma_2_3", "child": "BorelRobustMDP_AmbiguityFamily", "via": ["statement"]}
-{"parent": "BorelRobustMDP.lemma_2_4", "child": "BorelRobustMDP_RobustModel", "via": ["statement"]}
-{"parent": "BorelRobustMDP.lemma_2_4", "child": "MDPFinance_Bellman_History", "via": ["statement"]}
+{"parent": "BorelRobustMDP.lemma_2_4", "child": "BorelRobustMDP_RobustModel", "via": ["solution", "statement"]}
+{"parent": "BorelRobustMDP.lemma_2_4", "child": "MDPFinance_Bellman_History", "via": ["solution", "statement"]}
 {"parent": "BorelRobustMDP.lemma_3_3", "child": "BorelRobustMDP_Assumption31", "via": ["statement"]}
 {"parent": "BorelRobustMDP.lemma_3_3", "child": "BorelRobustMDP_value", "via": ["statement"]}
 {"parent": "BorelRobustMDP.lemma_3_3", "child": "MDPFinance_Bellman_History", "via": ["statement"]}
@@ -63293,8 +63293,8 @@
 {"parent": "BourgainUnion_Euclidean_Supplement_SparsifierModel", "child": "BourgainUnion_Euclidean_GraphModel", "via": ["statement"]}
 {"parent": "BourgainUnion_Euclidean_Supplement_StrongModel", "child": "BourgainUnion_Euclidean_EmbeddingModel", "via": ["statement"]}
 {"parent": "BourgainUnion_Euclidean_VoronoiModel", "child": "BourgainUnion_Euclidean_EmbeddingModel", "via": ["statement"]}
-{"parent": "BousquetElisseeff.KLReg.avgLoss_lipschitz_l1", "child": "BousquetElisseeff_KLReg_IsDensity", "via": ["statement"]}
-{"parent": "BousquetElisseeff.KLReg.avgLoss_lipschitz_l1", "child": "BousquetElisseeff_KLReg_avgLoss", "via": ["statement"]}
+{"parent": "BousquetElisseeff.KLReg.avgLoss_lipschitz_l1", "child": "BousquetElisseeff_KLReg_IsDensity", "via": ["solution", "statement"]}
+{"parent": "BousquetElisseeff.KLReg.avgLoss_lipschitz_l1", "child": "BousquetElisseeff_KLReg_avgLoss", "via": ["solution", "statement"]}
 {"parent": "BousquetElisseeff.KLReg.l1_bound", "child": "BousquetElisseeff_KLReg_IsDensity", "via": ["statement"]}
 {"parent": "BousquetElisseeff.KLReg.l1_bound", "child": "BousquetElisseeff_KLReg_IsKLRegMinimizer", "via": ["statement"]}
 {"parent": "BousquetElisseeff.KLReg.l1_bound", "child": "BousquetElisseeff_KLReg_avgLoss", "via": ["statement"]}
@@ -71899,8 +71899,8 @@
 {"parent": "BurkholderDFI.ConvexPhi.eq_12_3", "child": "BurkholderDFI_SquareFnLp_Martingale", "via": ["statement"]}
 {"parent": "BurkholderDFI.ConvexPhi.eq_14_1", "child": "BurkholderDFI_ConvexPhi_Davis", "via": ["solution", "statement"]}
 {"parent": "BurkholderDFI.ConvexPhi.eq_14_3", "child": "BurkholderDFI_ConvexPhi_Davis", "via": ["solution", "statement"]}
-{"parent": "BurkholderDFI.ConvexPhi.eq_14_4", "child": "BurkholderDFI_ConvexPhi_Davis", "via": ["statement"]}
-{"parent": "BurkholderDFI.ConvexPhi.eq_14_5", "child": "BurkholderDFI_ConvexPhi_Davis", "via": ["statement"]}
+{"parent": "BurkholderDFI.ConvexPhi.eq_14_4", "child": "BurkholderDFI_ConvexPhi_Davis", "via": ["solution", "statement"]}
+{"parent": "BurkholderDFI.ConvexPhi.eq_14_5", "child": "BurkholderDFI_ConvexPhi_Davis", "via": ["solution", "statement"]}
 {"parent": "BurkholderDFI.ConvexPhi.eq_1_5", "child": "BurkholderDFI_SquareFnLp_Martingale", "via": ["solution", "statement"]}
 {"parent": "BurkholderDFI.ConvexPhi.eq_7_9", "child": "BurkholderDFI_SquareFnLp_Martingale", "via": ["solution", "statement"]}
 {"parent": "BurkholderDFI.ConvexPhi.lemma_16_1", "child": "BurkholderDFI_SquareFnLp_Martingale", "via": ["statement"]}

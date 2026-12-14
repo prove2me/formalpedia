@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_43.Thm_CatalyticQEC_lemma_2_5
 -- name    : CatalyticQEC.lemma_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:58:23.016483+00:00
 -- url     : https://prove2.me/theorems/ce436efc-0b67-5f3e-84df-bb3e609c539f

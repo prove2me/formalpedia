@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_02.Thm_LightningNetwork_RateBounds_uniCost_sub_onChainCost_eq_uniExcess
 -- name    : LightningNetwork.RateBounds.uniCost_sub_onChainCost_eq_uniExcess
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:48:25.999044+00:00
 -- url     : https://prove2.me/theorems/e102bb7a-1f5b-40f4-b465-d003454cf3d3

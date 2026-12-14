@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e0.Thm_DriftVarCtrl_FixedLB_lemma_4
 -- name    : DriftVarCtrl.FixedLB.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-19T04:23:28.615979+00:00
 -- url     : https://prove2.me/theorems/4ce09451-1995-4beb-b458-d5c39336878b

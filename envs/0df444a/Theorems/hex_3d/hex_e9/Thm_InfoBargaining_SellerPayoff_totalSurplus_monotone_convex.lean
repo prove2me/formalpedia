@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e9.Thm_InfoBargaining_SellerPayoff_totalSurplus_monotone_convex
 -- name    : InfoBargaining.SellerPayoff.totalSurplus_monotone_convex
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:19:54.25854+00:00
 -- url     : https://prove2.me/theorems/3de9b299-7b43-4f9f-a63d-1f6e97e65b0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_7f.Thm_RoundedPotentials_Main_minimum_energy_exists
 -- name    : RoundedPotentials.Main.minimum_energy_exists
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T08:35:02.145553+00:00
 -- url     : https://prove2.me/theorems/bf7ffb36-70c8-4a97-b12d-38c4f0fe4f42

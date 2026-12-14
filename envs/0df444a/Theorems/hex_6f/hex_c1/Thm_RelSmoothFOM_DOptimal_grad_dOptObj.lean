@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c1.Thm_RelSmoothFOM_DOptimal_grad_dOptObj
 -- name    : RelSmoothFOM.DOptimal.grad_dOptObj
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T04:34:30.834519+00:00
 -- url     : https://prove2.me/theorems/6fc1e78d-0a8a-4947-b7d4-425a826402f1

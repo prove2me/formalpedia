@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_59.Thm_TwoReLULayers_DepthCollapse_affine_and_binary_max_network
 -- name    : TwoReLULayers.DepthCollapse.affine_and_binary_max_network
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T10:35:36.607493+00:00
 -- url     : https://prove2.me/theorems/00595730-bcd5-4060-a137-fa549336f8c8

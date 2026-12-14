@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ce.Thm_BosonAntiConc_proposition_4
 -- name    : BosonAntiConc.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:33.766326+00:00
 -- url     : https://prove2.me/theorems/5fce1d7d-6ada-5758-94d5-191cd76415d0

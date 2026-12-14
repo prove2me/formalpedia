@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_58.Thm_FMMM_TSM_colouring_at_impression
 -- name    : FMMM.TSM.colouring_at_impression
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:23:21.788504+00:00
 -- url     : https://prove2.me/theorems/bf584a1e-ee24-4b84-bc9d-572c54854099

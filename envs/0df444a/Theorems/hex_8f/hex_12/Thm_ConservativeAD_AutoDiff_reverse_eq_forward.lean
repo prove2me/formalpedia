@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_12.Thm_ConservativeAD_AutoDiff_reverse_eq_forward
 -- name    : ConservativeAD.AutoDiff.reverse_eq_forward
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:39:38.354879+00:00
 -- url     : https://prove2.me/theorems/8f1279c0-8ec7-416a-9139-3f1298e9901d

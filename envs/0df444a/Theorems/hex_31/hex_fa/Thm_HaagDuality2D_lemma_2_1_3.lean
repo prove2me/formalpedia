@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_fa.Thm_HaagDuality2D_lemma_2_1_3
 -- name    : HaagDuality2D.lemma_2_1_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:56.79858+00:00
 -- url     : https://prove2.me/theorems/31faba49-4269-5a1a-8147-2dd63017924f

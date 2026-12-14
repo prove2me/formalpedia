@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d4.Thm_AnalystRanking_Revelation_claim_1_B1_qmin_threshold
 -- name    : AnalystRanking.Revelation.claim_1_B1_qmin_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:45:57.718317+00:00
 -- url     : https://prove2.me/theorems/cdd4772d-773a-4fc8-9008-affbb9f67336

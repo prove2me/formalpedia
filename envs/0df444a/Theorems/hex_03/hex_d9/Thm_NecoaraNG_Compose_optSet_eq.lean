@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d9.Thm_NecoaraNG_Compose_optSet_eq
 -- name    : NecoaraNG.Compose.optSet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T12:43:32.953254+00:00
 -- url     : https://prove2.me/theorems/03d9088b-15ce-4a70-85e3-0741c57c001c

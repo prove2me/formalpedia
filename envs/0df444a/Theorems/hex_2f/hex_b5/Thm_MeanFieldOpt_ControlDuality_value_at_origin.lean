@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b5.Thm_MeanFieldOpt_ControlDuality_value_at_origin
 -- name    : MeanFieldOpt.ControlDuality.value_at_origin
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T04:28:39.285081+00:00
 -- url     : https://prove2.me/theorems/2fb5e313-d5a0-4e68-acb9-f92852827067

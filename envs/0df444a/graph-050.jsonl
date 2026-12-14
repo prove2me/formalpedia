@@ -45259,7 +45259,7 @@
 {"parent": "TimeVaryingGames.lemma_2", "child": "TimeVaryingGames_ContinuousGame", "via": ["statement"]}
 {"parent": "TimeVaryingGames.lemma_2", "child": "TimeVaryingGames_MirrorDescent", "via": ["statement"]}
 {"parent": "TimeVaryingGames.lemma_2", "child": "TimeVaryingGames_Weights", "via": ["statement"]}
-{"parent": "TimeVaryingGames.lemma_A_1", "child": "TimeVaryingGames_DGF", "via": ["statement"]}
+{"parent": "TimeVaryingGames.lemma_A_1", "child": "TimeVaryingGames_DGF", "via": ["solution", "statement"]}
 {"parent": "TimeVaryingGames.lemma_A_2", "child": "TimeVaryingGames_DGF", "via": ["solution", "statement"]}
 {"parent": "TimeVaryingGames.lemma_A_3", "child": "TimeVaryingGames_DGF", "via": ["statement"]}
 {"parent": "TimeVaryingGames.lemma_A_4", "child": "TimeVaryingGames_DGF", "via": ["statement"]}
@@ -46704,8 +46704,8 @@
 {"parent": "TokenQueue_ProductForm_Supplement_CustomerChain", "child": "TokenQueue_ProductForm_Model", "via": ["statement"]}
 {"parent": "TokenSignal.Asymmetry.alphaStar_mono", "child": "TokenSignal_Asymmetry_Model", "via": ["solution", "statement"]}
 {"parent": "TokenSignal.Asymmetry.alphaStar_range", "child": "TokenSignal_Asymmetry_Model", "via": ["solution", "statement"]}
-{"parent": "TokenSignal.Asymmetry.cara_normal_closed_form", "child": "TokenSignal_Asymmetry_Model", "via": ["statement"]}
-{"parent": "TokenSignal.Asymmetry.low_ic_iff", "child": "TokenSignal_Asymmetry_Model", "via": ["statement"]}
+{"parent": "TokenSignal.Asymmetry.cara_normal_closed_form", "child": "TokenSignal_Asymmetry_Model", "via": ["solution", "statement"]}
+{"parent": "TokenSignal.Asymmetry.low_ic_iff", "child": "TokenSignal_Asymmetry_Model", "via": ["solution", "statement"]}
 {"parent": "TokenSignal.Asymmetry.low_type_indifference", "child": "TokenSignal_Asymmetry_Model", "via": ["solution", "statement"]}
 {"parent": "TokenSignal.Asymmetry.proposition_5", "child": "TokenSignal_Asymmetry_Model", "via": ["statement"]}
 {"parent": "TokenSignal.Asymmetry.threshold_order", "child": "TokenSignal_Asymmetry_Model", "via": ["solution", "statement"]}
@@ -47404,7 +47404,7 @@
 {"parent": "Tower_Toy_Meets", "child": "Tower_Toy_Defs", "via": ["statement"]}
 {"parent": "Tower_Toy_Meets", "child": "Tower_Toy_Spec", "via": ["statement"]}
 {"parent": "Tower_Toy_Spec", "child": "Tower_Toy_Defs", "via": ["statement"]}
-{"parent": "TrDegJac.Supplement.theorem_3_41", "child": "TrDegJac_Supplement_IsNonRigid", "via": ["statement"]}
+{"parent": "TrDegJac.Supplement.theorem_3_41", "child": "TrDegJac_Supplement_IsNonRigid", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.basis_vector_mem_jacobian_span", "child": "TrDegJac_RatFn", "via": ["statement"]}
 {"parent": "TrDegJac.basis_vector_mem_jacobian_span", "child": "TrDegJac_adjoinFamily", "via": ["statement"]}
 {"parent": "TrDegJac.basis_vector_mem_jacobian_span", "child": "TrDegJac_jacobian", "via": ["statement"]}
@@ -47416,13 +47416,13 @@
 {"parent": "TrDegJac.lemma_3_22", "child": "TrDegJac_RatFn", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.lemma_3_22", "child": "TrDegJac_adjoinFamily", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.lemma_3_22", "child": "TrDegJac_evalCombination", "via": ["solution", "statement"]}
-{"parent": "TrDegJac.lemma_4_11", "child": "TrDegJac_RatFn", "via": ["statement"]}
-{"parent": "TrDegJac.lemma_4_11", "child": "TrDegJac_adjoinFamily", "via": ["statement"]}
+{"parent": "TrDegJac.lemma_4_11", "child": "TrDegJac_RatFn", "via": ["solution", "statement"]}
+{"parent": "TrDegJac.lemma_4_11", "child": "TrDegJac_adjoinFamily", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.proposition_3_30", "child": "TrDegJac_RatFn", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.proposition_3_30", "child": "TrDegJac_adjoinFamily", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.proposition_4_7", "child": "TrDegJac_jacobian", "via": ["statement"]}
 {"parent": "TrDegJac.proposition_4_7", "child": "TrDegJac_trDeg", "via": ["statement"]}
-{"parent": "TrDegJac.subclaim_4_8", "child": "TrDegJac_trDeg", "via": ["statement"]}
+{"parent": "TrDegJac.subclaim_4_8", "child": "TrDegJac_trDeg", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.theorem_4_12", "child": "TrDegJac_IsMaxAlgIndep", "via": ["statement"]}
 {"parent": "TrDegJac.theorem_4_12", "child": "TrDegJac_jacobian", "via": ["statement"]}
 {"parent": "TrDegJac.theorem_4_12", "child": "TrDegJac_trDeg", "via": ["statement"]}
@@ -48236,8 +48236,8 @@
 {"parent": "TransvectionMixing.corollary_5_2_collecting_distinct_sources", "child": "TransvectionMixing_walkMat", "via": ["statement"]}
 {"parent": "TransvectionMixing.corollary_6_4_entry_marginal_mixing_times", "child": "TransvectionMixing_Tshears", "via": ["statement"]}
 {"parent": "TransvectionMixing.corollary_6_4_entry_marginal_mixing_times", "child": "TransvectionMixing_dS", "via": ["statement"]}
-{"parent": "TransvectionMixing.lemma_2_1_extension_of_uniform_bounds", "child": "mm_basic", "via": ["statement"]}
-{"parent": "TransvectionMixing.lemma_2_1_extension_of_uniform_bounds", "child": "mm_mixing", "via": ["statement"]}
+{"parent": "TransvectionMixing.lemma_2_1_extension_of_uniform_bounds", "child": "mm_basic", "via": ["solution", "statement"]}
+{"parent": "TransvectionMixing.lemma_2_1_extension_of_uniform_bounds", "child": "mm_mixing", "via": ["solution", "statement"]}
 {"parent": "TransvectionMixing.lemma_3_1_degree_of_coefficient_map", "child": "TransvectionMixing_Tshears", "via": ["statement"]}
 {"parent": "TransvectionMixing.lemma_3_1_degree_of_coefficient_map", "child": "TransvectionMixing_walkMat", "via": ["statement"]}
 {"parent": "TransvectionMixing.lemma_3_5_returning_to_stationary_marginal", "child": "TransvectionMixing_dS", "via": ["statement"]}
@@ -56542,7 +56542,7 @@
 {"parent": "TruncLowDeg_Recovery_Machine", "child": "SmaleNinth_RealRAM", "via": ["statement"]}
 {"parent": "TruncLowDeg_Recovery_Machine", "child": "TruncLowDeg_Recovery_Basic", "via": ["statement"]}
 {"parent": "TruncNewton.Global.descent_quotient_tendsto_zero", "child": "TruncNewton_Global_Setting", "via": ["statement"]}
-{"parent": "TruncNewton.Global.lemma_A_2", "child": "TruncNewton_Global_Setting", "via": ["statement"]}
+{"parent": "TruncNewton.Global.lemma_A_2", "child": "TruncNewton_Global_Setting", "via": ["solution", "statement"]}
 {"parent": "TruncNewton.Global.theorem_2_1", "child": "TruncNewton_Global_Setting", "via": ["statement"]}
 {"parent": "TruncNewton.Global.theorem_A_1", "child": "TruncNewton_Global_Setting", "via": ["statement"]}
 {"parent": "TruncNewton.Global.theorem_A_3", "child": "TruncNewton_Global_Setting", "via": ["statement"]}
@@ -71890,7 +71890,7 @@
 {"parent": "TwoReLULayers.DepthCollapse.Supplement.simplex_in_paramid_span", "child": "TwoReLULayers_DepthCollapse_Supplement_Realization", "via": ["statement"]}
 {"parent": "TwoReLULayers.DepthCollapse.Supplement.top_differential_injective", "child": "TwoReLULayers_DepthCollapse_Supplement_Realization", "via": ["statement"]}
 {"parent": "TwoReLULayers.DepthCollapse.Supplement.zero_augmentation_replacement", "child": "TwoReLULayers_DepthCollapse_Supplement_Realization", "via": ["statement"]}
-{"parent": "TwoReLULayers.DepthCollapse.affine_and_binary_max_network", "child": "TwoReLULayers_DepthCollapse_Construction", "via": ["statement"]}
+{"parent": "TwoReLULayers.DepthCollapse.affine_and_binary_max_network", "child": "TwoReLULayers_DepthCollapse_Construction", "via": ["solution", "statement"]}
 {"parent": "TwoReLULayers.DepthCollapse.construction_rational", "child": "TwoReLULayers_DepthCollapse_Construction", "via": ["statement"]}
 {"parent": "TwoReLULayers.DepthCollapse.cover_refinement", "child": "TwoReLULayers_DepthCollapse_Construction", "via": ["statement"]}
 {"parent": "TwoReLULayers.DepthCollapse.cpwl_eq_relu_two", "child": "TwoReLULayers.DepthCollapse.cpwl_signed_maxima", "via": ["solution"]}
@@ -88456,7 +88456,7 @@
 {"parent": "UCConvexHull.OneUC.flowPoly_integral", "child": "UCConvexHull_OneUC_Model", "via": ["statement"]}
 {"parent": "UCConvexHull.OneUC.lemma_1", "child": "UCConvexHull_OneUC_HullTools", "via": ["statement"]}
 {"parent": "UCConvexHull.OneUC.oneSum_convex_closed", "child": "UCConvexHull_OneUC_HullTools", "via": ["solution", "statement"]}
-{"parent": "UCConvexHull.OneUC.proposition_1", "child": "UCConvexHull_OneUC_HullTools", "via": ["statement"]}
+{"parent": "UCConvexHull.OneUC.proposition_1", "child": "UCConvexHull_OneUC_HullTools", "via": ["solution", "statement"]}
 {"parent": "UCConvexHull.OneUC.theorem_1", "child": "UCConvexHull_OneUC_Model", "via": ["solution", "statement"]}
 {"parent": "UCRL2Algorithm", "child": "UCRL2ConfidenceSets", "via": ["statement"]}
 {"parent": "UCRL2ConfidenceSets", "child": "FiniteMDPLearning", "via": ["statement"]}

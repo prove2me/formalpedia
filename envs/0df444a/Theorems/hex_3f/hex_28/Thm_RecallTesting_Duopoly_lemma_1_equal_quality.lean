@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_28.Thm_RecallTesting_Duopoly_lemma_1_equal_quality
 -- name    : RecallTesting.Duopoly.lemma_1_equal_quality
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:44:40.311927+00:00
 -- url     : https://prove2.me/theorems/3f2813d1-96e4-44a6-ba07-6ac4e105fc23

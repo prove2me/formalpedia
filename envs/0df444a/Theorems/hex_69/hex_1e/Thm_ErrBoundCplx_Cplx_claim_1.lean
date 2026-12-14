@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1e.Thm_ErrBoundCplx_Cplx_claim_1
 -- name    : ErrBoundCplx.Cplx.claim_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T20:07:00.842652+00:00
 -- url     : https://prove2.me/theorems/691e1c6e-2b9f-4b02-97f7-61f2ecfbf197

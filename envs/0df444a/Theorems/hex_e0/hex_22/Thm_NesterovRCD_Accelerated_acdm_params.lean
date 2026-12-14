@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_22.Thm_NesterovRCD_Accelerated_acdm_params
 -- name    : NesterovRCD.Accelerated.acdm_params
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T15:14:10.388214+00:00
 -- url     : https://prove2.me/theorems/e0222d83-67ae-41a8-af79-6be89af898a0

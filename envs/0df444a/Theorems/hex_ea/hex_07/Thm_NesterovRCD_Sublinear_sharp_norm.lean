@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_07.Thm_NesterovRCD_Sublinear_sharp_norm
 -- name    : NesterovRCD.Sublinear.sharp_norm
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T13:23:24.908505+00:00
 -- url     : https://prove2.me/theorems/ea079eeb-b90f-4132-908d-3516ea9c5591

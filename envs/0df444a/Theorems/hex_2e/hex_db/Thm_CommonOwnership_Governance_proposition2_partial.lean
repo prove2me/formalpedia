@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_db.Thm_CommonOwnership_Governance_proposition2_partial
 -- name    : CommonOwnership.Governance.proposition2_partial
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:08:52.21834+00:00
 -- url     : https://prove2.me/theorems/2edb761d-0168-48e5-8cf0-45945a7b1f2d

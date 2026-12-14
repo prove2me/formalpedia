@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_74.Thm_FuzzyGames_TUCore_core_piV_nonempty
 -- name    : FuzzyGames.TUCore.core_piV_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:07:38.994749+00:00
 -- url     : https://prove2.me/theorems/f174faf1-1a00-46b3-9469-fd52f14c4305

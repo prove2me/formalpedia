@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_a2.Thm_AnalystRanking_Revelation_claim_4_A2_semi_separating_more_informative
 -- name    : AnalystRanking.Revelation.claim_4_A2_semi_separating_more_informative
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:49:22.220562+00:00
 -- url     : https://prove2.me/theorems/7ea26204-ff61-4cdd-b060-8c8180d26445

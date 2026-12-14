@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d4.Thm_BrickworkShadows_lemma_8
 -- name    : BrickworkShadows.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:40:02.965083+00:00
 -- url     : https://prove2.me/theorems/abd427b1-3004-5637-8003-717609fe76fc

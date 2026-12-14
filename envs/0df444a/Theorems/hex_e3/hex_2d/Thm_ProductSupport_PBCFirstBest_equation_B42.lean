@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_2d.Thm_ProductSupport_PBCFirstBest_equation_B42
 -- name    : ProductSupport.PBCFirstBest.equation_B42
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:46:41.853821+00:00
 -- url     : https://prove2.me/theorems/e32d523b-952f-4362-bc56-f1a0820abd58

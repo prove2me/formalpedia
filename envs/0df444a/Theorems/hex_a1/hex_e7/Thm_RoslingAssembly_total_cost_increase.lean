@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e7.Thm_RoslingAssembly_total_cost_increase
 -- name    : RoslingAssembly.total_cost_increase
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:49:44.955988+00:00
 -- url     : https://prove2.me/theorems/a1e72c64-d147-4e2a-9901-a10d5eda4713

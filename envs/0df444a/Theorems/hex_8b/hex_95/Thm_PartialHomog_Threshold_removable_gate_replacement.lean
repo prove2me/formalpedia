@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_95.Thm_PartialHomog_Threshold_removable_gate_replacement
 -- name    : PartialHomog.Threshold.removable_gate_replacement
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:28:14.152998+00:00
 -- url     : https://prove2.me/theorems/8b95ef02-c3b9-4ca0-ae97-6c73bb210e79

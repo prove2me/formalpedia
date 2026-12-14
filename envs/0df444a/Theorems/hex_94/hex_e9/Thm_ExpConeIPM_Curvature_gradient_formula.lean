@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e9.Thm_ExpConeIPM_Curvature_gradient_formula
 -- name    : ExpConeIPM.Curvature.gradient_formula
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T17:06:40.936091+00:00
 -- url     : https://prove2.me/theorems/94e9c34f-a8fd-4df7-82d1-04b989597906

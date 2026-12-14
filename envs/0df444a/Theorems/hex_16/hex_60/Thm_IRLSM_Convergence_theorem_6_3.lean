@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_60.Thm_IRLSM_Convergence_theorem_6_3
 -- name    : IRLSM.Convergence.theorem_6_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T04:51:49.300953+00:00
 -- url     : https://prove2.me/theorems/16605266-357b-49b4-800a-a13c265b2bb2

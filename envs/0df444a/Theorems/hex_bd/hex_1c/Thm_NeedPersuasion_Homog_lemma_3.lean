@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_1c.Thm_NeedPersuasion_Homog_lemma_3
 -- name    : NeedPersuasion.Homog.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-16T01:05:15.089623+00:00
 -- url     : https://prove2.me/theorems/bd1ce54c-14d9-41e3-8773-1dabc33e51b9

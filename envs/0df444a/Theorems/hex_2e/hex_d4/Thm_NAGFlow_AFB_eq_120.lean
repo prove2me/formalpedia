@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d4.Thm_NAGFlow_AFB_eq_120
 -- name    : NAGFlow.AFB.eq_120
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T14:41:49.654414+00:00
 -- url     : https://prove2.me/theorems/2ed4b102-ebdb-459b-a04e-7150aa74eebc

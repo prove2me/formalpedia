@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c0.Thm_QuantumStateIdentity321_Schur_Supplement_theorem_5_1
 -- name    : QuantumStateIdentity321.Schur.Supplement.theorem_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:00:28.887516+00:00
 -- url     : https://prove2.me/theorems/a5c0fa11-ebe1-4314-b937-02be559743e1

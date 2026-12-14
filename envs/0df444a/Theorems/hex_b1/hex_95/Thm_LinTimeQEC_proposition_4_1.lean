@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_95.Thm_LinTimeQEC_proposition_4_1
 -- name    : LinTimeQEC.proposition_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:26:10.079821+00:00
 -- url     : https://prove2.me/theorems/b195f24a-050b-5c38-a555-18d58778c0a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b9.Thm_SellVsPPU_Duopoly_a21_ppu_best_response
 -- name    : SellVsPPU.Duopoly.a21_ppu_best_response
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:45:12.746086+00:00
 -- url     : https://prove2.me/theorems/33b91f65-bd3e-4f71-88b6-ec82a794f5d6

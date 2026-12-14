@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_a6.Thm_RetailPrivacy_SingleFirm_lemma_1
 -- name    : RetailPrivacy.SingleFirm.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T04:13:35.391378+00:00
 -- url     : https://prove2.me/theorems/fea6dbea-2058-4054-bf3e-90fc42372ae7

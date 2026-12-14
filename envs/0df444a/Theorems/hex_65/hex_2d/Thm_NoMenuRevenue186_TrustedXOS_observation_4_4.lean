@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_2d.Thm_NoMenuRevenue186_TrustedXOS_observation_4_4
 -- name    : NoMenuRevenue186.TrustedXOS.observation_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:57:34.532216+00:00
 -- url     : https://prove2.me/theorems/652dcc87-ace0-49b6-b8e7-1a418bfd76fa

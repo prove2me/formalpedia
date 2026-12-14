@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_92.Thm_MittenQLDPC_theorem_12
 -- name    : MittenQLDPC.theorem_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:49:21.277484+00:00
 -- url     : https://prove2.me/theorems/4f92e034-64df-5441-ae60-280fa64a5831

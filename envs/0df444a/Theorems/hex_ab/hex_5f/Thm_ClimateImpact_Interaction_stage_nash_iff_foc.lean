@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_5f.Thm_ClimateImpact_Interaction_stage_nash_iff_foc
 -- name    : ClimateImpact.Interaction.stage_nash_iff_foc
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T09:00:17.930225+00:00
 -- url     : https://prove2.me/theorems/ab5fac94-9daa-4297-ab2d-2114f273b495

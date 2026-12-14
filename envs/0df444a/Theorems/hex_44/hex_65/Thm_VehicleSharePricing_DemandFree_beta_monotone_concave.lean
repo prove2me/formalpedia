@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_65.Thm_VehicleSharePricing_DemandFree_beta_monotone_concave
 -- name    : VehicleSharePricing.DemandFree.beta_monotone_concave
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T04:30:27.637973+00:00
 -- url     : https://prove2.me/theorems/446553a1-a943-4766-b169-e37054a4948f

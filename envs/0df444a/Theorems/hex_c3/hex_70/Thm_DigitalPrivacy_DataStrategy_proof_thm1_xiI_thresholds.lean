@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_70.Thm_DigitalPrivacy_DataStrategy_proof_thm1_xiI_thresholds
 -- name    : DigitalPrivacy.DataStrategy.proof_thm1_xiI_thresholds
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:12:33.907302+00:00
 -- url     : https://prove2.me/theorems/c3700647-9cbc-4cc4-ab03-25df8a46a150

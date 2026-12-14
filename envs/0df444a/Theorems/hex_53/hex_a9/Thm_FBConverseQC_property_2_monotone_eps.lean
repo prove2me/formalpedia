@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a9.Thm_FBConverseQC_property_2_monotone_eps
 -- name    : FBConverseQC.property_2_monotone_eps
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:24:53.742614+00:00
 -- url     : https://prove2.me/theorems/53a97954-3e09-5fb1-8149-54d6067e9f94

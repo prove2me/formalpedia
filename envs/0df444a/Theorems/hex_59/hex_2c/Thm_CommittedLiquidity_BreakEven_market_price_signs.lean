@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_2c.Thm_CommittedLiquidity_BreakEven_market_price_signs
 -- name    : CommittedLiquidity.BreakEven.market_price_signs
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:46:40.048717+00:00
 -- url     : https://prove2.me/theorems/592ccf40-8693-4e9c-bcab-643fb3ec3da2

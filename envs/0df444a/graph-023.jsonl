@@ -8478,9 +8478,9 @@
 {"parent": "ManneLP.Equilibrium.footnote5_implicit_prices", "child": "ManneLP_Equilibrium_Example", "via": ["solution", "statement"]}
 {"parent": "ManneLP.Equilibrium.footnote5_implicit_prices", "child": "ManneLP_Equilibrium_LP", "via": ["solution", "statement"]}
 {"parent": "ManneLP.Equilibrium.footnote5_implicit_prices", "child": "ManneLP_Equilibrium_Model", "via": ["solution", "statement"]}
-{"parent": "ManneLP.Equilibrium.lp_feasible_decodes", "child": "ManneLP_Equilibrium_Chain", "via": ["statement"]}
-{"parent": "ManneLP.Equilibrium.lp_feasible_decodes", "child": "ManneLP_Equilibrium_LP", "via": ["statement"]}
-{"parent": "ManneLP.Equilibrium.lp_feasible_decodes", "child": "ManneLP_Equilibrium_Model", "via": ["statement"]}
+{"parent": "ManneLP.Equilibrium.lp_feasible_decodes", "child": "ManneLP_Equilibrium_Chain", "via": ["solution", "statement"]}
+{"parent": "ManneLP.Equilibrium.lp_feasible_decodes", "child": "ManneLP_Equilibrium_LP", "via": ["solution", "statement"]}
+{"parent": "ManneLP.Equilibrium.lp_feasible_decodes", "child": "ManneLP_Equilibrium_Model", "via": ["solution", "statement"]}
 {"parent": "ManneLP.Equilibrium.lp_optimum_gives_optimal_rule", "child": "ManneLP_Equilibrium_Chain", "via": ["solution", "statement"]}
 {"parent": "ManneLP.Equilibrium.lp_optimum_gives_optimal_rule", "child": "ManneLP_Equilibrium_LP", "via": ["solution", "statement"]}
 {"parent": "ManneLP.Equilibrium.lp_optimum_gives_optimal_rule", "child": "ManneLP_Equilibrium_Model", "via": ["solution", "statement"]}
@@ -9243,7 +9243,7 @@
 {"parent": "MarginMaxima.Critical.lemma_4_3", "child": "MarginMaxima_Critical_BlockSystem", "via": ["statement"]}
 {"parent": "MarginMaxima.Critical.lemma_4_4", "child": "MarginMaxima_Critical_BlockSystem", "via": ["statement"]}
 {"parent": "MarginMaxima.Critical.lemma_5_3", "child": "MarginMaxima_Critical_ReedSolomon", "via": ["statement"]}
-{"parent": "MarginMaxima.Critical.lemma_5_4", "child": "MarginMaxima_Critical_ReedSolomon", "via": ["statement"]}
+{"parent": "MarginMaxima.Critical.lemma_5_4", "child": "MarginMaxima_Critical_ReedSolomon", "via": ["solution", "statement"]}
 {"parent": "MarginMaxima.Critical.lemma_5_5", "child": "MarginMaxima_Critical_ReedSolomon", "via": ["statement"]}
 {"parent": "MarginMaxima.Critical.lemma_5_6", "child": "MarginMaxima_Critical_ReedSolomon", "via": ["statement"]}
 {"parent": "MarginMaxima.Critical.lemma_5_7", "child": "MarginMaxima_Critical_ReedSolomon", "via": ["statement"]}
@@ -19842,7 +19842,7 @@
 {"parent": "MatMulDS.Supplement.theorem_E_5", "child": "MatMulDS_Supplement_adjWords", "via": ["statement"]}
 {"parent": "MatMulDS.Supplement.theorem_E_5", "child": "MatMulDS_Supplement_coinFrac", "via": ["statement"]}
 {"parent": "MatMulDS.corollary_7_2", "child": "MatMulDS_UniformFamily", "via": ["statement"]}
-{"parent": "MatMulDS.eq_5_2", "child": "MatMulDS_fiveTensor", "via": ["statement"]}
+{"parent": "MatMulDS.eq_5_2", "child": "MatMulDS_fiveTensor", "via": ["solution", "statement"]}
 {"parent": "MatMulDS.lemma_4_2", "child": "MatMulDS_BilinearDS", "via": ["statement"]}
 {"parent": "MatMulDS.lemma_4_2", "child": "MatMulDS_MM", "via": ["statement"]}
 {"parent": "MatMulDS.lemma_4_3", "child": "MatMulDS_UniformFamily", "via": ["statement"]}
@@ -19890,8 +19890,8 @@
 {"parent": "MatMulDS_outPos", "child": "MatMulDS_IsEnlargement", "via": ["statement"]}
 {"parent": "MatMulDS_outPos", "child": "MatMulDS_fiveTensor", "via": ["statement"]}
 {"parent": "MatMulDS_wordRun", "child": "MatroidSensOracle_AlgRAM", "via": ["statement"]}
-{"parent": "MatMulPolyBarrier.Operational.definition_5_5_well_defined", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
-{"parent": "MatMulPolyBarrier.Operational.definition_5_5_well_defined", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["statement"]}
+{"parent": "MatMulPolyBarrier.Operational.definition_5_5_well_defined", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["solution", "statement"]}
+{"parent": "MatMulPolyBarrier.Operational.definition_5_5_well_defined", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["solution", "statement"]}
 {"parent": "MatMulPolyBarrier.Operational.eq_5_5_5_6", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["solution", "statement"]}
 {"parent": "MatMulPolyBarrier.Operational.eq_5_5_5_6", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["solution", "statement"]}
 {"parent": "MatMulPolyBarrier.Operational.lemma_5_6", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["solution", "statement"]}
@@ -19909,8 +19909,8 @@
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_9", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_9", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_9", "child": "MatMulPolyBarrier_Operational_OpPreorder", "via": ["statement"]}
-{"parent": "MatMulPolyBarrier.Operational.renumbering_legs", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
-{"parent": "MatMulPolyBarrier.Operational.renumbering_legs", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["statement"]}
+{"parent": "MatMulPolyBarrier.Operational.renumbering_legs", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["solution", "statement"]}
+{"parent": "MatMulPolyBarrier.Operational.renumbering_legs", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["solution", "statement"]}
 {"parent": "MatMulPolyBarrier.Operational.theorem_5_4", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.theorem_5_4", "child": "MatMulPolyBarrier_Operational_OpPreorder", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.values_5_5", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
@@ -19954,8 +19954,8 @@
 {"parent": "MatSemiBurnside.Supplement.theorem_3", "child": "MatSemiBurnside_Supplement_classesMeetingBar", "via": ["statement"]}
 {"parent": "MatSemiBurnside.Supplement.theorem_3", "child": "MatSemiBurnside_Supplement_closureSG", "via": ["statement"]}
 {"parent": "MatSemiBurnside.Supplement.theorem_4", "child": "MatSemiBurnside_Supplement_ABPSet", "via": ["statement"]}
-{"parent": "MatSemiBurnside.base_case", "child": "MatSemiBurnside_classesMeeting", "via": ["statement"]}
-{"parent": "MatSemiBurnside.base_case", "child": "MatSemiBurnside_minRank", "via": ["statement"]}
+{"parent": "MatSemiBurnside.base_case", "child": "MatSemiBurnside_classesMeeting", "via": ["solution", "statement"]}
+{"parent": "MatSemiBurnside.base_case", "child": "MatSemiBurnside_minRank", "via": ["solution", "statement"]}
 {"parent": "MatSemiBurnside.claim_3_1", "child": "MatSemiBurnside_IsStableSet", "via": ["statement"]}
 {"parent": "MatSemiBurnside.claim_3_2", "child": "MatSemiBurnside_classesMeeting", "via": ["statement"]}
 {"parent": "MatSemiBurnside.claim_A_2", "child": "MatSemiBurnside_rowKer", "via": ["solution", "statement"]}
@@ -19964,8 +19964,8 @@
 {"parent": "MatSemiBurnside.eq_10", "child": "MatSemiBurnside_minRank", "via": ["statement"]}
 {"parent": "MatSemiBurnside.eq_7", "child": "MatSemiBurnside_rowKer", "via": ["solution", "statement"]}
 {"parent": "MatSemiBurnside.eq_8", "child": "MatSemiBurnside_minRank", "via": ["solution", "statement"]}
-{"parent": "MatSemiBurnside.eq_9", "child": "MatSemiBurnside_IsProdRepr", "via": ["statement"]}
-{"parent": "MatSemiBurnside.eq_9", "child": "MatSemiBurnside_minRank", "via": ["statement"]}
+{"parent": "MatSemiBurnside.eq_9", "child": "MatSemiBurnside_IsProdRepr", "via": ["solution", "statement"]}
+{"parent": "MatSemiBurnside.eq_9", "child": "MatSemiBurnside_minRank", "via": ["solution", "statement"]}
 {"parent": "MatSemiBurnside.numerical_bound", "child": "MatSemiBurnside_F", "via": ["solution", "statement"]}
 {"parent": "MatSemiBurnside.proposition_7_cited", "child": "MatSemiBurnside_HasRSTree", "via": ["statement"]}
 {"parent": "MatSemiBurnside.rank_stable_iff", "child": "MatSemiBurnside_IsStableSet", "via": ["solution", "statement"]}
@@ -20027,8 +20027,8 @@
 {"parent": "MatchVec3.fiber_recurrence", "child": "MatchVec3_fiberMax", "via": ["statement"]}
 {"parent": "MatchVec3.hypergraph_count", "child": "MatchVec3_matchingNumber", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.hypergraph_count", "child": "MatchVec3_maxDegree", "via": ["solution", "statement"]}
-{"parent": "MatchVec3.lemma_2_1", "child": "MatchVec3_IsMVFamily", "via": ["statement"]}
-{"parent": "MatchVec3.lemma_2_1", "child": "MatchVec3_MV", "via": ["statement"]}
+{"parent": "MatchVec3.lemma_2_1", "child": "MatchVec3_IsMVFamily", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.lemma_2_1", "child": "MatchVec3_MV", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.lemma_2_2", "child": "MatchVec3_IsMVFamily", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.lemma_2_3", "child": "MatchVec3_IsMVFamily", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.lemma_2_3", "child": "MatchVec3_IsRestricted", "via": ["solution", "statement"]}
@@ -20071,7 +20071,7 @@
 {"parent": "MatchedUCLB.Supplement.theorem_D_11", "child": "MatchedUCLB_phaseI", "via": ["statement"]}
 {"parent": "MatchedUCLB.Supplement.theorem_D_11", "child": "MatchedUCLB_phaseO", "via": ["statement"]}
 {"parent": "MatchedUCLB.Supplement.theorem_D_11", "child": "MatchedUCLB_slope", "via": ["statement"]}
-{"parent": "MatchedUCLB.lemma_4_2", "child": "MatchedUCLB_smoothMax", "via": ["statement"]}
+{"parent": "MatchedUCLB.lemma_4_2", "child": "MatchedUCLB_smoothMax", "via": ["solution", "statement"]}
 {"parent": "MatchedUCLB.lemma_4_3", "child": "AdaGradDHS_Diag_bregman", "via": ["statement"]}
 {"parent": "MatchedUCLB.lemma_4_3", "child": "MatchedUCLB_HolderBound", "via": ["statement"]}
 {"parent": "MatchedUCLB.lemma_4_3", "child": "MatchedUCLB_baseNB", "via": ["statement"]}
@@ -27411,7 +27411,7 @@
 {"parent": "MatroidProphetKW.RankOne.half_mean_threshold", "child": "MatroidProphetKW_RankOne_Setting", "via": ["solution", "statement"]}
 {"parent": "MatroidProphetKW.RankOne.tail_bound", "child": "MatroidProphetKW_RankOne_Setting", "via": ["statement"]}
 {"parent": "MatroidProphetKW.RankOne.tail_bound_max", "child": "MatroidProphetKW_RankOne_Setting", "via": ["statement"]}
-{"parent": "MatroidProphetKW.RankOne.upper_tail", "child": "MatroidProphetKW_RankOne_Setting", "via": ["statement"]}
+{"parent": "MatroidProphetKW.RankOne.upper_tail", "child": "MatroidProphetKW_RankOne_Setting", "via": ["solution", "statement"]}
 {"parent": "MatroidProphetKW.Single.eq_11", "child": "MatroidProphetKW_Single_Online", "via": ["statement"]}
 {"parent": "MatroidProphetKW.Single.eq_11", "child": "MatroidProphetKW_Single_Setting", "via": ["statement"]}
 {"parent": "MatroidProphetKW.Single.eq_12", "child": "MatroidProphetKW_Single_Setting", "via": ["statement"]}
@@ -28839,9 +28839,9 @@
 {"parent": "MaxWeightInstab.proposition_1", "child": "MaxWeightInstab_IsGoodArrivals", "via": ["statement"]}
 {"parent": "MaxWeightInstab.proposition_1", "child": "MaxWeightInstab_IsInitial", "via": ["statement"]}
 {"parent": "MaxWeightInstab.proposition_1", "child": "MaxWeightInstab_hitV", "via": ["statement"]}
-{"parent": "MaxWeightInstab.rho_mem_subcritical", "child": "MaxWeightInstab_rRho", "via": ["statement"]}
-{"parent": "MaxWeightInstab.rho_mem_subcritical", "child": "MaxWeightInstab_rho", "via": ["statement"]}
-{"parent": "MaxWeightInstab.rho_mem_subcritical", "child": "MaxWeightInstab_subcriticalRegion", "via": ["statement"]}
+{"parent": "MaxWeightInstab.rho_mem_subcritical", "child": "MaxWeightInstab_rRho", "via": ["solution", "statement"]}
+{"parent": "MaxWeightInstab.rho_mem_subcritical", "child": "MaxWeightInstab_rho", "via": ["solution", "statement"]}
+{"parent": "MaxWeightInstab.rho_mem_subcritical", "child": "MaxWeightInstab_subcriticalRegion", "via": ["solution", "statement"]}
 {"parent": "MaxWeightInstab.theorem_1", "child": "MatrixAnalytic_Stability_Chain", "via": ["statement"]}
 {"parent": "MaxWeightInstab.theorem_1", "child": "MaxWeightInstab_IsTieRule", "via": ["statement"]}
 {"parent": "MaxWeightInstab.theorem_1", "child": "MaxWeightInstab_rRho", "via": ["statement"]}
@@ -44349,8 +44349,8 @@
 {"parent": "McFadden1974.IIA.odds_transitivity", "child": "McFadden1974_IIA_ChoiceModel", "via": ["solution", "statement"]}
 {"parent": "McFadden1974.IIA.prob_eq_inv_sum_odds", "child": "McFadden1974_IIA_ChoiceModel", "via": ["solution", "statement"]}
 {"parent": "McFadden1974.IIA.prob_eq_odds_mul", "child": "McFadden1974_IIA_ChoiceModel", "via": ["solution", "statement"]}
-{"parent": "McFadden1974.MLE.L_sub_C_le_neg_mul_norm", "child": "McFadden1974_MLE_Axioms", "via": ["statement"]}
-{"parent": "McFadden1974.MLE.L_sub_C_le_neg_mul_norm", "child": "McFadden1974_MLE_Model", "via": ["statement"]}
+{"parent": "McFadden1974.MLE.L_sub_C_le_neg_mul_norm", "child": "McFadden1974_MLE_Axioms", "via": ["solution", "statement"]}
+{"parent": "McFadden1974.MLE.L_sub_C_le_neg_mul_norm", "child": "McFadden1974_MLE_Model", "via": ["solution", "statement"]}
 {"parent": "McFadden1974.MLE.axiom6_of_exists_maximizer", "child": "McFadden1974_MLE_Axioms", "via": ["statement"]}
 {"parent": "McFadden1974.MLE.axiom6_of_exists_maximizer", "child": "McFadden1974_MLE_Model", "via": ["statement"]}
 {"parent": "McFadden1974.MLE.concaveOn_L_and_critical_point_max", "child": "McFadden1974_MLE_Model", "via": ["statement"]}
@@ -44360,8 +44360,8 @@
 {"parent": "McFadden1974.MLE.exists_pos_lowerBound_b", "child": "McFadden1974_MLE_Model", "via": ["solution", "statement"]}
 {"parent": "McFadden1974.MLE.hasFDerivAt_grad", "child": "McFadden1974_MLE_Model", "via": ["statement"]}
 {"parent": "McFadden1974.MLE.hasGradientAt_L", "child": "McFadden1974_MLE_Model", "via": ["statement"]}
-{"parent": "McFadden1974.MLE.rank_eq_iff_hess_negDef", "child": "McFadden1974_MLE_Axioms", "via": ["statement"]}
-{"parent": "McFadden1974.MLE.rank_eq_iff_hess_negDef", "child": "McFadden1974_MLE_Model", "via": ["statement"]}
+{"parent": "McFadden1974.MLE.rank_eq_iff_hess_negDef", "child": "McFadden1974_MLE_Axioms", "via": ["solution", "statement"]}
+{"parent": "McFadden1974.MLE.rank_eq_iff_hess_negDef", "child": "McFadden1974_MLE_Model", "via": ["solution", "statement"]}
 {"parent": "McFadden1974.MLE.strictConcaveOn_L_and_unique_max", "child": "McFadden1974_MLE_Model", "via": ["statement"]}
 {"parent": "McFadden1974.QPTest.axiom6_iff_qp_min_zero", "child": "McFadden1974.QPTest.interior_gives_positive_coefficients", "via": ["solution"]}
 {"parent": "McFadden1974.QPTest.axiom6_iff_qp_min_zero", "child": "McFadden1974.QPTest.noninterior_gives_separator", "via": ["solution"]}
@@ -44707,7 +44707,7 @@
 {"parent": "MeanFieldOpt.ControlDuality.lemma_7_3", "child": "MeanFieldOpt_ControlDuality_Parisi", "via": ["statement"]}
 {"parent": "MeanFieldOpt.ControlDuality.proposition_4_1", "child": "MeanFieldOpt_ControlDuality_Control", "via": ["statement"]}
 {"parent": "MeanFieldOpt.ControlDuality.proposition_7_1", "child": "MeanFieldOpt_ControlDuality_Control", "via": ["statement"]}
-{"parent": "MeanFieldOpt.ControlDuality.value_at_origin", "child": "MeanFieldOpt_ControlDuality_Parisi", "via": ["statement"]}
+{"parent": "MeanFieldOpt.ControlDuality.value_at_origin", "child": "MeanFieldOpt_ControlDuality_Parisi", "via": ["solution", "statement"]}
 {"parent": "MeanFieldOpt.FullSupport.corollary_6_10", "child": "MeanFieldOpt_FullSupport_InL", "via": ["statement"]}
 {"parent": "MeanFieldOpt.FullSupport.corollary_6_10", "child": "MeanFieldOpt_FullSupport_IsTerminal", "via": ["statement"]}
 {"parent": "MeanFieldOpt.FullSupport.corollary_6_10", "child": "MeanFieldOpt_FullSupport_ParisiP", "via": ["statement"]}
@@ -55243,10 +55243,10 @@
 {"parent": "MilnorConjecture.galoisSymbol_generate_of_two_le", "child": "MilnorConjecture_MilnorK", "via": ["statement"]}
 {"parent": "MilnorConjecture.galoisSymbol_steinberg", "child": "MilnorConjecture_GaloisSymbol", "via": ["solution", "statement"]}
 {"parent": "MilnorConjecture.galoisSymbol_steinberg", "child": "MilnorConjecture_MilnorK", "via": ["solution", "statement"]}
-{"parent": "MilnorConjecture.galoisSymbol_steinberg_n2", "child": "MilnorConjecture_GaloisSymbol", "via": ["statement"]}
-{"parent": "MilnorConjecture.galoisSymbol_steinberg_n2", "child": "MilnorConjecture_MilnorK", "via": ["statement"]}
-{"parent": "MilnorConjecture.galoisSymbol_steinberg_n2_v2", "child": "MilnorConjecture_GaloisSymbol", "via": ["statement"]}
-{"parent": "MilnorConjecture.galoisSymbol_steinberg_n2_v2", "child": "MilnorConjecture_MilnorK", "via": ["statement"]}
+{"parent": "MilnorConjecture.galoisSymbol_steinberg_n2", "child": "MilnorConjecture_GaloisSymbol", "via": ["solution", "statement"]}
+{"parent": "MilnorConjecture.galoisSymbol_steinberg_n2", "child": "MilnorConjecture_MilnorK", "via": ["solution", "statement"]}
+{"parent": "MilnorConjecture.galoisSymbol_steinberg_n2_v2", "child": "MilnorConjecture_GaloisSymbol", "via": ["solution", "statement"]}
+{"parent": "MilnorConjecture.galoisSymbol_steinberg_n2_v2", "child": "MilnorConjecture_MilnorK", "via": ["solution", "statement"]}
 {"parent": "MilnorConjecture.galoisSymbol_update_mul", "child": "MilnorConjecture_GaloisSymbol", "via": ["solution", "statement"]}
 {"parent": "MilnorConjecture.galoisSymbol_update_mul", "child": "MilnorConjecture_MilnorK", "via": ["solution", "statement"]}
 {"parent": "MilnorConjecture.milnor_conjecture", "child": "MilnorConjecture.galoisSymbol_generate", "via": ["solution"]}
@@ -56310,7 +56310,7 @@
 {"parent": "MinRankRecovery.RandomRIP.nearly_isometric_rip", "child": "MinRankRecovery_Recovery_ripConst", "via": ["statement"]}
 {"parent": "MinRankRecovery.Recovery.eq_2_1", "child": "HighDimStat_MatrixRank_Core", "via": ["solution", "statement"]}
 {"parent": "MinRankRecovery.Recovery.eq_3_4", "child": "HighDimStat_MatrixRank_Core", "via": ["statement"]}
-{"parent": "MinRankRecovery.Recovery.eq_3_6", "child": "HighDimStat_MatrixRank_Core", "via": ["statement"]}
+{"parent": "MinRankRecovery.Recovery.eq_3_6", "child": "HighDimStat_MatrixRank_Core", "via": ["solution", "statement"]}
 {"parent": "MinRankRecovery.Recovery.eq_3_7", "child": "HighDimStat_MatrixRank_Core", "via": ["statement"]}
 {"parent": "MinRankRecovery.Recovery.eq_3_7", "child": "MinRankRecovery_Recovery_ripConst", "via": ["statement"]}
 {"parent": "MinRankRecovery.Recovery.lemma_2_3", "child": "HighDimStat_MatrixRank_Core", "via": ["solution", "statement"]}
