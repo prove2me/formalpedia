@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_35.Thm_GlobalTheory_CompanionTheory_ZUnf_centre_nzx
 -- name    : GlobalTheory.CompanionTheory.ZUnf.centre_nzx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:51:16.246562+00:00
 -- url     : https://prove2.me/theorems/c235f833-c35e-5089-b65e-25a2aaacfac7

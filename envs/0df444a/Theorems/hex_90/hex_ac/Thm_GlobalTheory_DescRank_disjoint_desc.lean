@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ac.Thm_GlobalTheory_DescRank_disjoint_desc
 -- name    : GlobalTheory.DescRank.disjoint_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:12:12.959681+00:00
 -- url     : https://prove2.me/theorems/90ac3aa0-ff41-58c8-9887-5c93210028cf

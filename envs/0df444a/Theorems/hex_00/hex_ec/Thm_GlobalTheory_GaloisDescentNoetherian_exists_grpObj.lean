@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ec.Thm_GlobalTheory_GaloisDescentNoetherian_exists_grpObj
 -- name    : GlobalTheory.GaloisDescentNoetherian.exists_grpObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:42.485563+00:00
 -- url     : https://prove2.me/theorems/00ec4682-49de-5397-b95c-2f75d20f0dd8

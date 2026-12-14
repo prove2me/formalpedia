@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_7d.Thm_GlobalTheory_CompanionTheory_ThTot_core
 -- name    : GlobalTheory.CompanionTheory.ThTot.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:58:36.220902+00:00
 -- url     : https://prove2.me/theorems/da7de44e-a2d3-58e3-a90e-91d8248aac25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_d8.Thm_GlobalTheory_BesMove_hand_left
 -- name    : GlobalTheory.BesMove.hand_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:50:28.246255+00:00
 -- url     : https://prove2.me/theorems/16d810a5-51cf-5e55-8a4c-aa24e5ffdb11

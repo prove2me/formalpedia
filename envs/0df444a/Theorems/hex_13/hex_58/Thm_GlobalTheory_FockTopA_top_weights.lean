@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_58.Thm_GlobalTheory_FockTopA_top_weights
 -- name    : GlobalTheory.FockTopA.top_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:38.477573+00:00
 -- url     : https://prove2.me/theorems/1358122f-1815-5ae4-abd7-6343672904dd

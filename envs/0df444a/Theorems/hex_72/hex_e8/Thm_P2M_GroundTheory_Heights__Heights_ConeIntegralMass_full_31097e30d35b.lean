@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e8.Thm_P2M_GroundTheory_Heights__Heights_ConeIntegralMass_full_31097e30d35b
 -- name    : P2M_GroundTheory_Heights__Heights_ConeIntegralMass_full_31097e30d35b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:30:06.727305+00:00
 -- url     : https://prove2.me/theorems/72e888ee-4121-5cc6-b7b0-e72373f7f37f

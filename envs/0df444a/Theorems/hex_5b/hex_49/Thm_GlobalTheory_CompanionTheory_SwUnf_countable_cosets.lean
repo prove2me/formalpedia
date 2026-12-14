@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_49.Thm_GlobalTheory_CompanionTheory_SwUnf_countable_cosets
 -- name    : GlobalTheory.CompanionTheory.SwUnf.countable_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:32:06.60915+00:00
 -- url     : https://prove2.me/theorems/5b49e390-8947-589a-a1e6-d3bc54773aa6

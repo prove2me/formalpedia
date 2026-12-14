@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_32.Thm_GlobalTheory_CechPic_exists_isGen_of_lbPow_of_sqZero_abelianScheme
 -- name    : GlobalTheory.CechPic.exists_isGen_of_lbPow_of_sqZero_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:16:09.406584+00:00
 -- url     : https://prove2.me/theorems/0b328047-7243-5da0-a97c-a8dca131bc72

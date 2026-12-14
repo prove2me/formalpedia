@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c3.Thm_SymBreakQGT_theorem_H_6
 -- name    : SymBreakQGT.theorem_H_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:56:12.618493+00:00
 -- url     : https://prove2.me/theorems/66c3d456-4964-5c9d-9e93-c7d3878ab515

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a1.Thm_ChainMapHierarchy_theorem_C_2
 -- name    : ChainMapHierarchy.theorem_C_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:46:36.856499+00:00
 -- url     : https://prove2.me/theorems/c3a18079-7c3c-58b8-b16c-b4ad26311b93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_23.Thm_PurifMetrology_lemma_S4
 -- name    : PurifMetrology.lemma_S4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:29:16.123552+00:00
 -- url     : https://prove2.me/theorems/392389fd-b8d3-5072-a7b4-aa05a3b87d81

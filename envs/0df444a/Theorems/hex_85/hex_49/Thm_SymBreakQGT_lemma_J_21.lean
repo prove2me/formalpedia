@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_49.Thm_SymBreakQGT_lemma_J_21
 -- name    : SymBreakQGT.lemma_J_21
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:59:08.144346+00:00
 -- url     : https://prove2.me/theorems/8549ddfd-c773-5e60-999d-98e5084f611f

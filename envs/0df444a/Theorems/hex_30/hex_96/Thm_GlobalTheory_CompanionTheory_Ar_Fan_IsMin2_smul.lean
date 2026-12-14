@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_96.Thm_GlobalTheory_CompanionTheory_Ar_Fan_IsMin2_smul
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.IsMin2.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:04.455621+00:00
 -- url     : https://prove2.me/theorems/30962c72-f7f5-507d-bc7e-706bc2c3f4df

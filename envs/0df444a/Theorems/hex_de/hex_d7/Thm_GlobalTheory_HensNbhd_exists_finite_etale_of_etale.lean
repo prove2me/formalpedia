@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d7.Thm_GlobalTheory_HensNbhd_exists_finite_etale_of_etale
 -- name    : GlobalTheory.HensNbhd.exists_finite_etale_of_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:23:23.426162+00:00
 -- url     : https://prove2.me/theorems/ded7b290-1883-5bd2-83cc-f326f6237776

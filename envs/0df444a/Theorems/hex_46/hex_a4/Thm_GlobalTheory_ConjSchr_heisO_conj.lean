@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_a4.Thm_GlobalTheory_ConjSchr_heisO_conj
 -- name    : GlobalTheory.ConjSchr.heisO_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:45.127747+00:00
 -- url     : https://prove2.me/theorems/46a4126e-0975-5768-bb1d-e9cf01ed2fb7

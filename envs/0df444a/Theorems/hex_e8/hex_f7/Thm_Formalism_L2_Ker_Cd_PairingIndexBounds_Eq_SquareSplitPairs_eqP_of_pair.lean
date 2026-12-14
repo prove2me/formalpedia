@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f7.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_SquareSplitPairs_eqP_of_pair
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.SquareSplitPairs.eqP_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:10.187569+00:00
 -- url     : https://prove2.me/theorems/e8f74f4a-153c-54eb-9912-03e0d88ea2ea

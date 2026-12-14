@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d0.Thm_GlobalTheory_T_semiAbelian_dvr_closedFibre_stalk_uniformiser
 -- name    : GlobalTheory.T.semiAbelian_dvr_closedFibre_stalk_uniformiser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:13.036684+00:00
 -- url     : https://prove2.me/theorems/e7d0e094-25e0-5e6c-b915-7363f30dde82

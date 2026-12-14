@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_96.Thm_GlobalTheory_CosetRow_extFn_halfInd
 -- name    : GlobalTheory.CosetRow.extFn_halfInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:03:21.402732+00:00
 -- url     : https://prove2.me/theorems/86961c32-f419-5474-804c-5cfbba40e108

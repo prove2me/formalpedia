@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ef.Thm_GlobalTheory_SeeSaw_CoreGlue_mem_intAt_iff
 -- name    : GlobalTheory.SeeSaw.CoreGlue.mem_intAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:59:32.730666+00:00
 -- url     : https://prove2.me/theorems/d5eff654-8f6c-5f10-8e98-69b0d0a25cd7

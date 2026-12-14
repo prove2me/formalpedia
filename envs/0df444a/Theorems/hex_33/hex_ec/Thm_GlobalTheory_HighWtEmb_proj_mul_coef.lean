@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ec.Thm_GlobalTheory_HighWtEmb_proj_mul_coef
 -- name    : GlobalTheory.HighWtEmb.proj_mul_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:30:30.016354+00:00
 -- url     : https://prove2.me/theorems/33ecac70-e293-5201-b901-6cc8fa50a672

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9b.Thm_GlobalTheory_GlueCopies_exists_glue_copies
 -- name    : GlobalTheory.GlueCopies.exists_glue_copies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:36:04.22503+00:00
 -- url     : https://prove2.me/theorems/d79b0722-a58d-5335-9a31-aca969a31efd

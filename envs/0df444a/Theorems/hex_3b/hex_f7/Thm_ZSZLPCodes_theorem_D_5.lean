@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f7.Thm_ZSZLPCodes_theorem_D_5
 -- name    : ZSZLPCodes.theorem_D_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:34:24.539497+00:00
 -- url     : https://prove2.me/theorems/3bf79281-c854-58fd-9ee5-2a15b4841f4c

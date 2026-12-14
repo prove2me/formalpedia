@@ -2177,7 +2177,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbsThetaSumSiegelSetLeTorusPower", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_WeilSiegelFormulaUnitary", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbsThetaSumSiegelSetLeTorusPower", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsSchwartzBruhatAdelicMatrixOfMemAdelicSchwartzStatement", "via": ["statement"]}
 {"parent": "TCS500.Atlas.TCS7075", "child": "TCS500_A_Foundations", "via": ["statement"]}
-{"parent": "ChainMapGadgets.lemma_2_1", "child": "ChainMapGadgets_ChainMap", "via": ["statement"]}
+{"parent": "ChainMapGadgets.lemma_2_1", "child": "ChainMapGadgets_ChainMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.ThetaOf.theta_series_sch", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SchwartzBruhatAdelicMatrixContinuousLeMajorantStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.ThetaOf.theta_series_sch", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_SchwartzBruhatMixedFamilies", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.ThetaOf.theta_series_sch", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_HeckeFormNSOfHeckeForm", "via": ["solution", "statement"]}
@@ -15448,7 +15448,7 @@
 {"parent": "GlobalTheory.CurveDictionary.wModel_g", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IntSerOfIsWq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CurveDictionary.wModel_g", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KurComplete", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CurveDictionary.wModel_g", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_SecondLevelOfNorm", "via": ["solution", "statement"]}
-{"parent": "ChainMapGadgets.corollary_3_2", "child": "ChainMapGadgets_Vectorisation", "via": ["statement"]}
+{"parent": "ChainMapGadgets.corollary_3_2", "child": "ChainMapGadgets_Vectorisation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ResLine.mul_lintegral_rpow_le_of_shell_bound", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MulLintegralRpowLeOfShellBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ResLine.mul_lintegral_rpow_le_of_shell_bound", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LocallyCompactSpaceAxis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ResLine.mul_lintegral_rpow_le_of_shell_bound", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["solution", "statement"]}
@@ -17773,7 +17773,7 @@
 {"parent": "GlobalTheory.CompanionTheory.ColSlice.continuous_colPr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaLiftEisensteinLevelSubgroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ColSlice.continuous_colPr", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_SingularNullSets_WeakApproximationFinitePlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ColSlice.continuous_colPr", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegrableSchwartzRestrictionColumns", "via": ["solution", "statement"]}
-{"parent": "ChainMapGadgets.eq_42", "child": "ChainMapGadgets_LogicalAction", "via": ["statement"]}
+{"parent": "ChainMapGadgets.eq_42", "child": "ChainMapGadgets_LogicalAction", "via": ["solution", "statement"]}
 {"parent": "id_law_no_smearing", "child": "LeanLevy_Levy_InfiniteDivisible", "via": ["statement"]}
 {"parent": "GlobalTheory.HeckeLiftsCompare.exists_local", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_LocSplitProdRight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeLiftsCompare.exists_local", "child": "Development_AbelianVarietyTheory_BlockTheory_ThetaLiftGeometry_LocalizationParts", "via": ["solution", "statement"]}

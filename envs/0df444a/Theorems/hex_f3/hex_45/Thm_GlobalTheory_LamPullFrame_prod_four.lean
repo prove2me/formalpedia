@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_45.Thm_GlobalTheory_LamPullFrame_prod_four
 -- name    : GlobalTheory.LamPullFrame.prod_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:42.098786+00:00
 -- url     : https://prove2.me/theorems/f34579f6-069a-555d-a3fa-8f690ee3f5dd

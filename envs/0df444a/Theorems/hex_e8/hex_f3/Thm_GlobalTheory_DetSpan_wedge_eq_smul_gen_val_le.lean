@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f3.Thm_GlobalTheory_DetSpan_wedge_eq_smul_gen_val_le
 -- name    : GlobalTheory.DetSpan.wedge_eq_smul_gen_val_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:19:18.137092+00:00
 -- url     : https://prove2.me/theorems/e8f3382a-7e7d-55ed-adb9-2d742d42dd32

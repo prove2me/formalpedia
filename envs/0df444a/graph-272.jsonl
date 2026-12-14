@@ -9,16 +9,16 @@
 {"parent": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_SchrodingerMatching_MonoSch", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerAdditivity", "via": ["statement"]}
 {"parent": "Helfgott_PZL2_227", "child": "Helfgott_PZL1_1", "via": ["statement"]}
 {"parent": "YuHalf_Cert_YTable", "child": "YuHalf_Cert_ProfileEval", "via": ["statement"]}
-{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SubsetSpanBy", "via": ["statement"]}
-{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "GlobalTheory.FormalIsogeny.FiniteReduction.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "GlobalTheory.UnifPullRig.CompatAlong.stalk", "via": ["statement"]}
-{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "GlobalTheory.UnifPullRig.RigAlong.stalk", "via": ["statement"]}
-{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseChangeSendsClosedFibreGenericPointDvr", "via": ["statement"]}
-{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseChangeSendsClosedFibreGenericPointDvrStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "GlobalTheory.DiffVanish.map", "via": ["statement"]}
+{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SubsetSpanBy", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "GlobalTheory.FormalIsogeny.FiniteReduction.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "GlobalTheory.UnifPullRig.CompatAlong.stalk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "GlobalTheory.UnifPullRig.RigAlong.stalk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseChangeSendsClosedFibreGenericPointDvr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseChangeSendsClosedFibreGenericPointDvrStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr", "child": "GlobalTheory.DiffVanish.map", "via": ["solution", "statement"]}
 {"parent": "CrystallinePoints.Pd.exists_grpPullback", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_PoincareDeRhamDuality_DeRhamPerfectPairing_Pull2ChernClassEqZero", "via": ["solution", "statement"]}
 {"parent": "CrystallinePoints.Pd.exists_grpPullback", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
 {"parent": "CrystallinePoints.Pd.exists_grpPullback", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}

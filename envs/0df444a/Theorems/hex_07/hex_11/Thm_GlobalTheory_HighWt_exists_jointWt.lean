@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_11.Thm_GlobalTheory_HighWt_exists_jointWt
 -- name    : GlobalTheory.HighWt.exists_jointWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:15:20.783463+00:00
 -- url     : https://prove2.me/theorems/07115bf9-8dd3-53ef-868b-765e81a2cd40

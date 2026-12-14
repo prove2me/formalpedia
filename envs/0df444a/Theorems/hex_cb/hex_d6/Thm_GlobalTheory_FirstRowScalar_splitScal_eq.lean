@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d6.Thm_GlobalTheory_FirstRowScalar_splitScal_eq
 -- name    : GlobalTheory.FirstRowScalar.splitScal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:36:28.835091+00:00
 -- url     : https://prove2.me/theorems/cbd67036-600e-57e9-9259-9b85562645d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_21.Thm_GlobalTheory_FormalModel_Carries_invariant
 -- name    : GlobalTheory.FormalModel.Carries.invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:05.062659+00:00
 -- url     : https://prove2.me/theorems/97218ff8-2306-5984-8bae-871be6926e45

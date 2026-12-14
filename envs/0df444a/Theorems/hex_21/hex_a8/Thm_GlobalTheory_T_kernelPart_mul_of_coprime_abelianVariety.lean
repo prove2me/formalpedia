@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a8.Thm_GlobalTheory_T_kernelPart_mul_of_coprime_abelianVariety
 -- name    : GlobalTheory.T.kernelPart_mul_of_coprime_abelianVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:54:38.263731+00:00
 -- url     : https://prove2.me/theorems/21a8c71d-7d28-5586-8299-39d5cbce5273

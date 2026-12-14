@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_28.Thm_GlobalTheory_LagrUniqW_main
 -- name    : GlobalTheory.LagrUniqW.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:37.821652+00:00
 -- url     : https://prove2.me/theorems/8328c31b-121e-5b03-a7af-6a67c52c7e9a

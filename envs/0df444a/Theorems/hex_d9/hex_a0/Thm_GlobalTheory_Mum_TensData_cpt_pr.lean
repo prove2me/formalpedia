@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a0.Thm_GlobalTheory_Mum_TensData_cpt_pr
 -- name    : GlobalTheory.Mum.TensData.cpt_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:42:26.876827+00:00
 -- url     : https://prove2.me/theorems/d9a052cb-3645-598b-b7f7-5be822fc29c9

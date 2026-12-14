@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_08.Thm_GlobalTheory_HTSheaf_span_range_evPt
 -- name    : GlobalTheory.HTSheaf.span_range_evPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:25.334117+00:00
 -- url     : https://prove2.me/theorems/0a08e8cc-a304-5fd2-beca-df40dbd03922

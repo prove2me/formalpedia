@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_62.Thm_GlobalTheory_FrameAgree_frame_away
 -- name    : GlobalTheory.FrameAgree.frame_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:18:28.978357+00:00
 -- url     : https://prove2.me/theorems/4862b153-802d-5367-abb7-b44cccbc0525

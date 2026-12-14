@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e1.Thm_GlobalTheory_CoreRowLat_depthLattice_generalPosition_iff_extByZero
 -- name    : GlobalTheory.CoreRowLat.depthLattice_generalPosition_iff_extByZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:51:44.312224+00:00
 -- url     : https://prove2.me/theorems/69e1e178-c85c-5814-bd70-ad6c0ee3d11f

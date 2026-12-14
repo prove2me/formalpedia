@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_49.Thm_GlobalTheory_AscFin_DepthColumn_exists_stair
 -- name    : GlobalTheory.AscFin.DepthColumn.exists_stair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:58:46.891736+00:00
 -- url     : https://prove2.me/theorems/514922b6-919c-5801-849c-e2d6f33cd440

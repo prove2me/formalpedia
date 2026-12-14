@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_40.Thm_GlobalTheory_BdDim_CxField_exists_field_of_signature
 -- name    : GlobalTheory.BdDim.CxField.exists_field_of_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:56:41.063746+00:00
 -- url     : https://prove2.me/theorems/3b401729-e65c-536f-be7d-784140984224

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_3f.Thm_ChainMapGadgets_corollary_3_2
 -- name    : ChainMapGadgets.corollary_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T03:29:02.275243+00:00
 -- url     : https://prove2.me/theorems/ce3f79c0-be05-5b4b-9c69-53c8c766429f

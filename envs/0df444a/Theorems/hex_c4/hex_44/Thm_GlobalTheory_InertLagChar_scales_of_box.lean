@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_44.Thm_GlobalTheory_InertLagChar_scales_of_box
 -- name    : GlobalTheory.InertLagChar.scales_of_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:41.774844+00:00
 -- url     : https://prove2.me/theorems/c444f326-ce31-51c5-9788-bf11f9ca0473

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_fa.Thm_GlobalTheory_KSplitIdent_trivial_isIrreducible
 -- name    : GlobalTheory.KSplitIdent.trivial_isIrreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:18.480093+00:00
 -- url     : https://prove2.me/theorems/93fa2c45-e0cf-5974-bc34-66db0a14b754

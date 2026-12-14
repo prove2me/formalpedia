@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_21.Thm_GlobalTheory_AV_AbVar_inter_multilinear_and_symm
 -- name    : GlobalTheory.AV.AbVar.inter_multilinear_and_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:05:56.687663+00:00
 -- url     : https://prove2.me/theorems/75211a7a-db2b-5d55-9346-8f04724c4f9d

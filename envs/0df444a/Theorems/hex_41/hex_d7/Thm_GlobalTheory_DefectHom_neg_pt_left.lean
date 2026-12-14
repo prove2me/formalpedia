@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d7.Thm_GlobalTheory_DefectHom_neg_pt_left
 -- name    : GlobalTheory.DefectHom.neg_pt_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:57:11.714067+00:00
 -- url     : https://prove2.me/theorems/41d7d37a-c8fb-5556-bebf-31cb36445b9c

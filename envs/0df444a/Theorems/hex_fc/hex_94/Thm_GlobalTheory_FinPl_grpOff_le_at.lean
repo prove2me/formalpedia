@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_94.Thm_GlobalTheory_FinPl_grpOff_le_at
 -- name    : GlobalTheory.FinPl.grpOff_le_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:49:24.43956+00:00
 -- url     : https://prove2.me/theorems/fc944181-cd99-5ddf-a554-3656a78bfe2d

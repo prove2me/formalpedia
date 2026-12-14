@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_43.Thm_GlobalTheory_AdForm_TwMovedVal_moves_rep_tw
 -- name    : GlobalTheory.AdForm.TwMovedVal.moves_rep_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:30.234618+00:00
 -- url     : https://prove2.me/theorems/e343eb46-9a83-52a6-ac83-fe37bafcca3d

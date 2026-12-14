@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_52.Thm_GlobalTheory_AdForm_MovedLaw_ratAt_of_pt
 -- name    : GlobalTheory.AdForm.MovedLaw.ratAt_of_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:43:56.537023+00:00
 -- url     : https://prove2.me/theorems/d8523748-c655-5f30-a3f2-dfc6693394ce

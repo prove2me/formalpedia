@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e9.Thm_GlobalTheory_CMLiePeriod_exists_lie_frame
 -- name    : GlobalTheory.CMLiePeriod.exists_lie_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:01:02.461644+00:00
 -- url     : https://prove2.me/theorems/55e934c6-3df8-55ab-a3ac-2b46366ddf7a

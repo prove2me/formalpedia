@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_81.Thm_GlobalTheory_GraphLocal_formallyEtale_toQ
 -- name    : GlobalTheory.GraphLocal.formallyEtale_toQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:51:16.603801+00:00
 -- url     : https://prove2.me/theorems/f6816005-de5c-51c4-b15d-49dddd40cb0c

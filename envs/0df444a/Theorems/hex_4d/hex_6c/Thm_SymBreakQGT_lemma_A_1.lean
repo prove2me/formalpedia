@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_6c.Thm_SymBreakQGT_lemma_A_1
 -- name    : SymBreakQGT.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:00:23.917349+00:00
 -- url     : https://prove2.me/theorems/4d6c5252-248e-590b-8c5d-1cf096458d98

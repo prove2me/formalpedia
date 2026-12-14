@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ab.Thm_GlobalTheory_T_baseChange_sends_closedFibre_genericPoint_dvr
 -- name    : GlobalTheory.T.baseChange_sends_closedFibre_genericPoint_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:25:38.989954+00:00
 -- url     : https://prove2.me/theorems/cbabc199-1127-5880-ac45-a9a9bc75b95d

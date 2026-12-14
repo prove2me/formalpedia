@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_51.Thm_GlobalTheory_LevZero_mul_div_mem_integer_iff
 -- name    : GlobalTheory.LevZero.mul_div_mem_integer_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:41:35.662079+00:00
 -- url     : https://prove2.me/theorems/5c516765-09f0-5ce7-a404-da777fb8a979

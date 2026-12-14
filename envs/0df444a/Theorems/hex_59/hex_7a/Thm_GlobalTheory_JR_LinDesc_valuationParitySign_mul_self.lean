@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7a.Thm_GlobalTheory_JR_LinDesc_valuationParitySign_mul_self
 -- name    : GlobalTheory.JR.LinDesc.valuationParitySign_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:38.913225+00:00
 -- url     : https://prove2.me/theorems/597a4be1-5027-5384-88ec-5559e82f922e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_3d.Thm_GlobalTheory_CosPerm_heisO_star
 -- name    : GlobalTheory.CosPerm.heisO_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:21.419879+00:00
 -- url     : https://prove2.me/theorems/a13d68ae-ea4f-55b2-9664-703bffcda58a

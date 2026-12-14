@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_26.Thm_GlobalTheory_GlueRat_unit_eq_of_germ
 -- name    : GlobalTheory.GlueRat.unit_eq_of_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:10:04.899634+00:00
 -- url     : https://prove2.me/theorems/fe265f28-537f-5191-85c6-43ccef704fab

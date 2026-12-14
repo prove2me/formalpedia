@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_37.Thm_SwapSchur_theorem_3
 -- name    : SwapSchur.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:24:12.333327+00:00
 -- url     : https://prove2.me/theorems/8637a1e4-199f-5a9b-80db-89a0ec30ca57

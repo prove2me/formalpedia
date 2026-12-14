@@ -320,9 +320,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NondegeneratePairingOfGenericFibre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ClsLinCombSingle", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NondegeneratePairingOfGenericFibre", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_GlobalFnsHolds", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NondegeneratePairingOfGenericFibre", "child": "Development_AbelianVarietyTheory_PublishedTheorems_RelativeAmpleness_RelAmpleAndKTrivIff", "via": ["statement"]}
-{"parent": "GlobalTheory.T.dataAsCombinationsAtSplitPlaces_proof", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DataAsCombinationsAtSplitPlacesProofStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.dataAsCombinationsAtSplitPlaces_proof", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DataAsCombinationsAtSplitPlacesProof", "via": ["statement"]}
-{"parent": "GlobalTheory.T.dataAsCombinationsAtSplitPlaces_proof", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SmallPair", "via": ["statement"]}
+{"parent": "GlobalTheory.T.dataAsCombinationsAtSplitPlaces_proof", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DataAsCombinationsAtSplitPlacesProofStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.dataAsCombinationsAtSplitPlaces_proof", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DataAsCombinationsAtSplitPlacesProof", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.dataAsCombinationsAtSplitPlaces_proof", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SmallPair", "via": ["solution", "statement"]}
 {"parent": "LgtRecoverabilityWilsonV2.cylinder_euler_betti_topological_qubit", "child": "LgtRecoverabilityWilsonV2_8DTTKP", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NondegSpread.cls_translDiff", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NondegSpread.cls_translDiff", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}

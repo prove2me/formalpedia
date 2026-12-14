@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_3a.Thm_GlobalTheory_HodgeSubSurj_exists_corr
 -- name    : GlobalTheory.HodgeSubSurj.exists_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:06:09.96629+00:00
 -- url     : https://prove2.me/theorems/e63a951a-058b-5187-a1a9-aec6391da8f8

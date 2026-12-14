@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e5.Thm_GlobalTheory_CongStdLoc_exists_nat_smul
 -- name    : GlobalTheory.CongStdLoc.exists_nat_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:41.331159+00:00
 -- url     : https://prove2.me/theorems/d9e59d14-851d-5c05-8825-6279b2707701

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_79.Thm_BuenoPerez2026_bull_lower
 -- name    : BuenoPerez2026.bull_lower
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:28:19.57197+00:00
 -- url     : https://prove2.me/theorems/de79e919-2199-51e9-b329-672166bd0a08

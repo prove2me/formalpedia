@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_63.Thm_GlobalTheory_CompanionTheory_CapScal_capS_poly
 -- name    : GlobalTheory.CompanionTheory.CapScal.capS_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:25.981079+00:00
 -- url     : https://prove2.me/theorems/4763bd7e-1a27-5c95-a4a8-438d3cc5058a

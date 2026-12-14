@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_3c.Thm_GlobalTheory_GoodPos_gam_norm
 -- name    : GlobalTheory.GoodPos.gam_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:20:24.572116+00:00
 -- url     : https://prove2.me/theorems/2e3cf5d3-4462-57a3-bc62-b6ed08257ff0

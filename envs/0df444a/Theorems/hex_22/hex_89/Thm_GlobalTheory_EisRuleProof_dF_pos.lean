@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_89.Thm_GlobalTheory_EisRuleProof_dF_pos
 -- name    : GlobalTheory.EisRuleProof.dF_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:10.640939+00:00
 -- url     : https://prove2.me/theorems/2289e932-453e-511f-9f49-20d222c87465

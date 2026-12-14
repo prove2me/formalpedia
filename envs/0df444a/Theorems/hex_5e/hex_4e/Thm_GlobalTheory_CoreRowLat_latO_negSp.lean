@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4e.Thm_GlobalTheory_CoreRowLat_latO_negSp
 -- name    : GlobalTheory.CoreRowLat.latO_negSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:42:37.004288+00:00
 -- url     : https://prove2.me/theorems/5e4e2f91-7a35-5c33-abdb-056cb0634f07

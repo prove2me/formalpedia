@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a9.Thm_GlobalTheory_TanLiftPull_one_left_eq
 -- name    : GlobalTheory.TanLiftPull.one_left_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:48:16.567488+00:00
 -- url     : https://prove2.me/theorems/cba9cf8a-2e61-5907-b73a-13ec049fbcc3

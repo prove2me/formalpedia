@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_31.Thm_GlobalTheory_FrameCoeff_aff_coeff
 -- name    : GlobalTheory.FrameCoeff.aff_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:14:07.389868+00:00
 -- url     : https://prove2.me/theorems/bb311da5-a490-575e-bb0f-4ff70f66eb61

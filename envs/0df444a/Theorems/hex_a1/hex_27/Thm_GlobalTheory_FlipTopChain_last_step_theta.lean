@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_27.Thm_GlobalTheory_FlipTopChain_last_step_theta
 -- name    : GlobalTheory.FlipTopChain.last_step_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:36:10.738532+00:00
 -- url     : https://prove2.me/theorems/a12705c3-c263-5ccc-aa79-39381696ee28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0d.Thm_GlobalTheory_JetIntegral_l_pos
 -- name    : GlobalTheory.JetIntegral.l_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:23.010602+00:00
 -- url     : https://prove2.me/theorems/280d999b-4f82-5028-91bb-4920deeffd87

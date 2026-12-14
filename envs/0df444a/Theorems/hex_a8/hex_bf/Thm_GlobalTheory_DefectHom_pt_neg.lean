@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_bf.Thm_GlobalTheory_DefectHom_pt_neg
 -- name    : GlobalTheory.DefectHom.pt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:18:08.273257+00:00
 -- url     : https://prove2.me/theorems/a8bf68ba-0921-5e69-b1c9-952b163fc49f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_bb.Thm_PurifMetrology_lemma_S3
 -- name    : PurifMetrology.lemma_S3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:29:06.355623+00:00
 -- url     : https://prove2.me/theorems/c8bbf1bf-fb39-5e67-a414-5c82813f58fd

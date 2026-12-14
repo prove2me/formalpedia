@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f8.Thm_GlobalTheory_FinPlLoc_int_coords_ev
 -- name    : GlobalTheory.FinPlLoc.int_coords_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:34:36.508655+00:00
 -- url     : https://prove2.me/theorems/7bf85c9d-20bd-5301-b65f-c52a9dd8d562

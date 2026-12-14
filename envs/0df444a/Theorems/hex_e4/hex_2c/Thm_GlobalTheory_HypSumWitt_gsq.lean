@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_2c.Thm_GlobalTheory_HypSumWitt_gsq
 -- name    : GlobalTheory.HypSumWitt.gsq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:43:03.107806+00:00
 -- url     : https://prove2.me/theorems/e42cb42d-02b3-5a93-b5e6-6c1f714c683d

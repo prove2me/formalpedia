@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f0.Thm_GlobalTheory_FrameGal_isRunAt_dual
 -- name    : GlobalTheory.FrameGal.isRunAt_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:01:15.652975+00:00
 -- url     : https://prove2.me/theorems/45f03c8b-963b-514f-8e8d-d08518a2b6af

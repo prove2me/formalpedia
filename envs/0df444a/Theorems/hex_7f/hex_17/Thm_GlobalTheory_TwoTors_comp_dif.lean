@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_17.Thm_GlobalTheory_TwoTors_comp_dif
 -- name    : GlobalTheory.TwoTors.comp_dif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:30:12.982439+00:00
 -- url     : https://prove2.me/theorems/7f17872c-7e7c-5db2-8040-39999ca1d108

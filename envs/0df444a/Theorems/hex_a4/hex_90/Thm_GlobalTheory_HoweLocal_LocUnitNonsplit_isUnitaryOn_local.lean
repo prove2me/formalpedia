@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_90.Thm_GlobalTheory_HoweLocal_LocUnitNonsplit_isUnitaryOn_local
 -- name    : GlobalTheory.HoweLocal.LocUnitNonsplit.isUnitaryOn_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:04.944621+00:00
 -- url     : https://prove2.me/theorems/a490e2e3-41ef-58c8-84cd-3825c999c9e8

@@ -1,0 +1,31 @@
+-- Prove2me | solution 2 for GlobalTheory.CompanionTheory.PackEmb.exp_cont
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-14T06:46:22.075063+00:00
+-- url     : https://prove2.me/submissions/2f4ef92d-3c9c-4128-9c91-6260d8946e62
+
+import Mathlib
+import Definitions.hex_1f.hex_5a.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_HilbertSchmidtDecay_HaarExists
+import Definitions.hex_36.hex_9d.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_InfChar
+import Definitions.hex_3a.hex_c6.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_RightDerivativeToL2
+import Definitions.hex_87.hex_d8.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_NilpotentRightRule
+import Definitions.hex_1c.hex_0e.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ToL2CongrOnUnitaryBis
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 120000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Finset Matrix MeasureTheory
+open scoped ENNReal InnerProductSpace
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.PackEmb
+open CompanionTheory.RgExh CompanionTheory.RgExh.Dec CompanionTheory.RgExh.Dec.L ReciprocityTheory.ChartRestriction.DS GlobalTheory.CompanionTheory.RightRule
+variable {n : ℕ} {ε : Fin n → Bool}
+open Filter Topology
+open scoped Matrix.Norms.Operator
+theorem solution : Continuous (NormedSpace.exp : Matrix (Fin n) (Fin n) ℂ → Matrix (Fin n) (Fin n) ℂ) := by
+  try intros
+  first | fun_prop | continuity | measurability | simp | simp_all

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_09.Thm_GlobalTheory_T_heisenberg_centre_rational_form
 -- name    : GlobalTheory.T.heisenberg_centre_rational_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:25:16.730964+00:00
 -- url     : https://prove2.me/theorems/1a09cfe1-6622-54cc-af0b-6a8df6b8ce44

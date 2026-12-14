@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_21.Thm_Formalism_L2_G_local_flatness_results
 -- name    : Formalism.L2.G.local_flatness_results
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:16:02.673892+00:00
 -- url     : https://prove2.me/theorems/0b21a47e-8f1a-558d-b33d-6cb5a062f113

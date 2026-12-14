@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c8.Thm_GlobalTheory_JR_LinDesc_valuationParitySign_one
 -- name    : GlobalTheory.JR.LinDesc.valuationParitySign_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:02.384624+00:00
 -- url     : https://prove2.me/theorems/41c8071c-9a42-53d1-b6c0-f0d45fcf5bd8

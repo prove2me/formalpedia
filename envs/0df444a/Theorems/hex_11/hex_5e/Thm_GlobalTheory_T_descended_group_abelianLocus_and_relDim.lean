@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_5e.Thm_GlobalTheory_T_descended_group_abelianLocus_and_relDim
 -- name    : GlobalTheory.T.descended_group_abelianLocus_and_relDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:12.400091+00:00
 -- url     : https://prove2.me/theorems/115e1f2c-4c52-5122-8d36-262fe8f0e4f2

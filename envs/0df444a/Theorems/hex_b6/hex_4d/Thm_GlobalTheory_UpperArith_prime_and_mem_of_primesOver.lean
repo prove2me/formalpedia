@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_4d.Thm_GlobalTheory_UpperArith_prime_and_mem_of_primesOver
 -- name    : GlobalTheory.UpperArith.prime_and_mem_of_primesOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:41:16.6911+00:00
 -- url     : https://prove2.me/theorems/b64d8a05-73aa-5153-a119-9306d1dcbf0a

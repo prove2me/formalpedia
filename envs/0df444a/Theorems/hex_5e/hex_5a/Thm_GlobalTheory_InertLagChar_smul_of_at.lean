@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5a.Thm_GlobalTheory_InertLagChar_smul_of_at
 -- name    : GlobalTheory.InertLagChar.smul_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:48.277762+00:00
 -- url     : https://prove2.me/theorems/5e5a805c-67a0-5892-ba4f-5323155d530e

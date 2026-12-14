@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_43.Thm_SymBreakQGT_lemma_H_5
 -- name    : SymBreakQGT.lemma_H_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:56:39.754478+00:00
 -- url     : https://prove2.me/theorems/cd43e1bd-b5bb-5576-b677-7c298bdb7b97

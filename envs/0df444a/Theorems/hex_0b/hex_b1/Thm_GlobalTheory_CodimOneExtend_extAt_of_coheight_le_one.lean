@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b1.Thm_GlobalTheory_CodimOneExtend_extAt_of_coheight_le_one
 -- name    : GlobalTheory.CodimOneExtend.extAt_of_coheight_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:09:12.463232+00:00
 -- url     : https://prove2.me/theorems/0bb17e9c-28c0-5a19-8c33-d0b8b59c069a

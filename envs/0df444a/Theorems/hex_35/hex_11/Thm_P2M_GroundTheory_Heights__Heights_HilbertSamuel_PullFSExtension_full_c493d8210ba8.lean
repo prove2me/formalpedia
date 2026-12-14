@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_11.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_PullFSExtension_full_c493d8210ba8
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_PullFSExtension_full_c493d8210ba8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:29:58.816978+00:00
 -- url     : https://prove2.me/theorems/3511ace2-16ba-57a7-8641-f7944a964fa7

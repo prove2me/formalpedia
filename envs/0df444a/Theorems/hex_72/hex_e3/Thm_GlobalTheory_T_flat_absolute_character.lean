@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e3.Thm_GlobalTheory_T_flat_absolute_character
 -- name    : GlobalTheory.T.flat_absolute_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:46:51.463314+00:00
 -- url     : https://prove2.me/theorems/72e39172-a78f-5cf5-9407-eb61ff13ea38

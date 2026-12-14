@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_29.Thm_GlobalTheory_T_cm_representation_eigen_decomposition
 -- name    : GlobalTheory.T.cm_representation_eigen_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:05:02.20557+00:00
 -- url     : https://prove2.me/theorems/79298f26-886d-58b7-88e2-e0c15612c532

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c3.Thm_SymBreakQGT_proposition_I_1
 -- name    : SymBreakQGT.proposition_I_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:10:22.165281+00:00
 -- url     : https://prove2.me/theorems/1ec3413b-9714-596d-aae5-ff6fb677df28

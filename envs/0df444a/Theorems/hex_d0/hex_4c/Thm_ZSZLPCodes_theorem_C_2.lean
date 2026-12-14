@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_4c.Thm_ZSZLPCodes_theorem_C_2
 -- name    : ZSZLPCodes.theorem_C_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:33:45.950687+00:00
 -- url     : https://prove2.me/theorems/d04cd685-ed5f-5446-bca4-fd4f8abac1f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_15.Thm_ZSZLPCodes_theorem_D_3
 -- name    : ZSZLPCodes.theorem_D_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:34:13.206112+00:00
 -- url     : https://prove2.me/theorems/80159fd7-46d4-535f-92c6-7e7018aca35a

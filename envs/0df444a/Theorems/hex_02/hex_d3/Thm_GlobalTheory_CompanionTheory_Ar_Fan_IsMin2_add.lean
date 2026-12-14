@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_d3.Thm_GlobalTheory_CompanionTheory_Ar_Fan_IsMin2_add
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.IsMin2.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:29:49.022242+00:00
 -- url     : https://prove2.me/theorems/02d3eb55-1024-5c1b-b1dc-0e63f9d78b17

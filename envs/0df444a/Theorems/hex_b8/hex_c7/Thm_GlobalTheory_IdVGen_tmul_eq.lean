@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c7.Thm_GlobalTheory_IdVGen_tmul_eq
 -- name    : GlobalTheory.IdVGen.tmul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:08:04.581312+00:00
 -- url     : https://prove2.me/theorems/b8c71680-d893-5113-a12a-1e4d8e50bca0

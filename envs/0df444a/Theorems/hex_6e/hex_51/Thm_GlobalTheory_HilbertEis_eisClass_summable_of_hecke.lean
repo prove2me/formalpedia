@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_51.Thm_GlobalTheory_HilbertEis_eisClass_summable_of_hecke
 -- name    : GlobalTheory.HilbertEis.eisClass_summable_of_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:09.133473+00:00
 -- url     : https://prove2.me/theorems/6e5114d8-10ed-5e9d-990c-f77756fddc52

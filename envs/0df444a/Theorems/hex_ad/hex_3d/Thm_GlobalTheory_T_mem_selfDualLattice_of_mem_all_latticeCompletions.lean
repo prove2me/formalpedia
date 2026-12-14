@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3d.Thm_GlobalTheory_T_mem_selfDualLattice_of_mem_all_latticeCompletions
 -- name    : GlobalTheory.T.mem_selfDualLattice_of_mem_all_latticeCompletions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:47:22.980424+00:00
 -- url     : https://prove2.me/theorems/ad3df5f5-76f8-51be-881d-a8478a10895d

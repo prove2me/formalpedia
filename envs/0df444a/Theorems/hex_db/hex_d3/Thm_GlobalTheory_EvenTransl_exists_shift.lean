@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d3.Thm_GlobalTheory_EvenTransl_exists_shift
 -- name    : GlobalTheory.EvenTransl.exists_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:31:05.010732+00:00
 -- url     : https://prove2.me/theorems/dbd35b56-576c-53f5-a350-bc556d30ca9e

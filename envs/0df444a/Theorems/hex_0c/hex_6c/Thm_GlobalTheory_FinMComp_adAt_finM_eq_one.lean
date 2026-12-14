@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6c.Thm_GlobalTheory_FinMComp_adAt_finM_eq_one
 -- name    : GlobalTheory.FinMComp.adAt_finM_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:59:54.671117+00:00
 -- url     : https://prove2.me/theorems/0c6c2baf-0729-52a7-92c5-09419f9017ff

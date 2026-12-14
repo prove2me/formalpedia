@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c6.Thm_GlobalTheory_AbelianHodge_mem_F1_iff_supported
 -- name    : GlobalTheory.AbelianHodge.mem_F1_iff_supported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:17:28.550482+00:00
 -- url     : https://prove2.me/theorems/bdc6e7f2-23ad-5d7d-813e-8b523da96bde

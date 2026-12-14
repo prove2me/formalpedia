@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_85.Thm_GlobalTheory_PowFormProps_formLB_props
 -- name    : GlobalTheory.PowFormProps.formLB_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:18.747611+00:00
 -- url     : https://prove2.me/theorems/288589a6-8b59-5d09-8523-d16cc55e172d

@@ -41825,7 +41825,7 @@
 {"parent": "SphereSOS.Rate.hpoly_deriv_one", "child": "SphereSOS_Rate_Toeplitz", "via": ["solution", "statement"]}
 {"parent": "SphereSOS.Rate.lamMax_toep_ge", "child": "SphereSOS_Rate_Toeplitz", "via": ["statement"]}
 {"parent": "SphereSOS.Rate.lemma_16", "child": "SphereSOS_Rate_Setting", "via": ["statement"]}
-{"parent": "SphereSOS.Rate.proposition_17", "child": "SphereSOS_Rate_Setting", "via": ["statement"]}
+{"parent": "SphereSOS.Rate.proposition_17", "child": "SphereSOS_Rate_Setting", "via": ["solution", "statement"]}
 {"parent": "SphereSOS.Rate.proposition_18", "child": "SphereSOS_Rate_Gegenbauer", "via": ["statement"]}
 {"parent": "SphereSOS.Rate.proposition_5", "child": "SphereSOS_Rate_Setting", "via": ["statement"]}
 {"parent": "SphereSOS.Rate.proposition_9", "child": "SphereSOS_Rate_Rho", "via": ["statement"]}

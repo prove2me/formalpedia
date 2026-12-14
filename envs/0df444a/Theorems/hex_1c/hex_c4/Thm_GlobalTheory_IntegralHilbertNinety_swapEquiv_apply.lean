@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_c4.Thm_GlobalTheory_IntegralHilbertNinety_swapEquiv_apply
 -- name    : GlobalTheory.IntegralHilbertNinety.swapEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:01.915303+00:00
 -- url     : https://prove2.me/theorems/1cc4675c-ac20-5b63-8eed-4a57c053b5e4

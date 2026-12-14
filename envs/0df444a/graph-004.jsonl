@@ -37695,7 +37695,7 @@
 {"parent": "CorrBoundsPoly.ExactDegree.corollary_3_9", "child": "CorrBoundsPoly_ExactDegree_ElemSym", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.corollary_3_9", "child": "CorrBoundsPoly_ExactDegree_Rho", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.eq_3_10", "child": "CorrBoundsPoly_ExactDegree_ElemSym", "via": ["statement"]}
-{"parent": "CorrBoundsPoly.ExactDegree.lemma_2_1", "child": "CorrBoundsPoly_ExactDegree_Filtration", "via": ["statement"]}
+{"parent": "CorrBoundsPoly.ExactDegree.lemma_2_1", "child": "CorrBoundsPoly_ExactDegree_Filtration", "via": ["solution", "statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_2_2", "child": "CorrBoundsPoly_ExactDegree_Filtration", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_3_2", "child": "CorrBoundsPoly_ExactDegree_ElemSym", "via": ["solution", "statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_3_2", "child": "CorrBoundsPoly_ExactDegree_Rho", "via": ["solution", "statement"]}

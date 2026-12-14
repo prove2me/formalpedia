@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_00.Thm_GlobalTheory_FinRestComm_smul_rest_eq_zero
 -- name    : GlobalTheory.FinRestComm.smul_rest_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:33:13.750971+00:00
 -- url     : https://prove2.me/theorems/ac00f366-d29d-5ce6-b4be-153fcbec91c6

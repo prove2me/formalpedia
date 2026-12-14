@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_18.Thm_ChainMapGadgets_corollary_B_4
 -- name    : ChainMapGadgets.corollary_B_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T03:29:01.55878+00:00
 -- url     : https://prove2.me/theorems/001818d8-8012-51dc-8c64-647803fb72b2

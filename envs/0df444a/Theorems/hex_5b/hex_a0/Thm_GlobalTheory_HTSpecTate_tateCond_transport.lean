@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a0.Thm_GlobalTheory_HTSpecTate_tateCond_transport
 -- name    : GlobalTheory.HTSpecTate.tateCond_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:58.806557+00:00
 -- url     : https://prove2.me/theorems/5ba08d75-e28e-551c-a2cd-98101d1794b0

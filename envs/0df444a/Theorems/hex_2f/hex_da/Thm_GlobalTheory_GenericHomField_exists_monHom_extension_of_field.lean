@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_da.Thm_GlobalTheory_GenericHomField_exists_monHom_extension_of_field
 -- name    : GlobalTheory.GenericHomField.exists_monHom_extension_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:35:53.869478+00:00
 -- url     : https://prove2.me/theorems/2fdabc16-c0e7-57ca-ba9c-2dca21cea89c

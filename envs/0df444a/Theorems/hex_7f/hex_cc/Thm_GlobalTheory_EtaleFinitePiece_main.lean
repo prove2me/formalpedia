@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_cc.Thm_GlobalTheory_EtaleFinitePiece_main
 -- name    : GlobalTheory.EtaleFinitePiece.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:09:27.015495+00:00
 -- url     : https://prove2.me/theorems/7fcca7f5-7a91-55ba-9179-a450be949676

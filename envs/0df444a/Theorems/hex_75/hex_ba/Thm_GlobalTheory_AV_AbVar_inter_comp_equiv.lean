@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ba.Thm_GlobalTheory_AV_AbVar_inter_comp_equiv
 -- name    : GlobalTheory.AV.AbVar.inter_comp_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:35.837044+00:00
 -- url     : https://prove2.me/theorems/75ba4dd5-7c01-5315-83b8-7773ead56db7

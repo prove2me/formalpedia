@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e8.Thm_GlobalTheory_FinMComp_adAt_toEAf_eq_zero
 -- name    : GlobalTheory.FinMComp.adAt_toEAf_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:48.652692+00:00
 -- url     : https://prove2.me/theorems/8ce8a153-4ed6-5d9c-b491-4a49d3c80ee8

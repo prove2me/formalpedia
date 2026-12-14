@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f3.Thm_GlobalTheory_Div_ConjugateOrderConductor_main
 -- name    : GlobalTheory.Div.ConjugateOrderConductor.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:55:10.580154+00:00
 -- url     : https://prove2.me/theorems/5cf32b2f-7935-5438-a832-b5abc90f5798

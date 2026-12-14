@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e9.Thm_GlobalTheory_DepthFix_det_cong
 -- name    : GlobalTheory.DepthFix.det_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:12:50.628023+00:00
 -- url     : https://prove2.me/theorems/dde98911-22ce-5634-a7db-2462a9794b7f

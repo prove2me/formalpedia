@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_09.Thm_GlobalTheory_ThetaIntCont_polData_le_schA
 -- name    : GlobalTheory.ThetaIntCont.polData_le_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:23:05.43272+00:00
 -- url     : https://prove2.me/theorems/f009c251-91df-5829-a474-80c667aef6e3

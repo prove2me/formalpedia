@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_5c.Thm_PurifMetrology_eq_F1
 -- name    : PurifMetrology.eq_F1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:28:33.253159+00:00
 -- url     : https://prove2.me/theorems/235c574b-16bf-51be-84cf-360cee20303c

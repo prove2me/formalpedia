@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_fa.Thm_GlobalTheory_FamTraceChiColChar_weil_unif_eq_exp
 -- name    : GlobalTheory.FamTraceChiColChar.weil_unif_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:16:52.794+00:00
 -- url     : https://prove2.me/theorems/c5fa0cef-7c82-5e50-b233-5234371acea4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_37.Thm_Formalism_L2_Ker_Cd_aa_unit_at
 -- name    : Formalism.L2.Ker.Cd.aa_unit_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:34:24.119946+00:00
 -- url     : https://prove2.me/theorems/53375d53-3628-5feb-8cb6-3996d9f53c89

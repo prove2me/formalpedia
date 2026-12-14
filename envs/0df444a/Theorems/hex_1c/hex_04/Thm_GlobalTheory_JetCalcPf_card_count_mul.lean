@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_04.Thm_GlobalTheory_JetCalcPf_card_count_mul
 -- name    : GlobalTheory.JetCalcPf.card_count_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:13:40.866421+00:00
 -- url     : https://prove2.me/theorems/1c045830-988e-57cf-b243-b8db76a9f3df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_45.Thm_P2M_GlobalTheory_T_det_aeval_eq_prod_aroots_charpoly__6ddea5816e3e
 -- name    : P2M_GlobalTheory_T_det_aeval_eq_prod_aroots_charpoly__6ddea5816e3e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:40:58.594474+00:00
 -- url     : https://prove2.me/theorems/a0453409-7850-5d4f-906a-5a92eca50539

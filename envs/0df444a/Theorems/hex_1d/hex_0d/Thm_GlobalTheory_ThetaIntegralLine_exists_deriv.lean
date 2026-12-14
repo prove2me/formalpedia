@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_0d.Thm_GlobalTheory_ThetaIntegralLine_exists_deriv
 -- name    : GlobalTheory.ThetaIntegralLine.exists_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:22:31.566315+00:00
 -- url     : https://prove2.me/theorems/1d0de3f6-0e2f-5d77-8f14-a9425a30ab65

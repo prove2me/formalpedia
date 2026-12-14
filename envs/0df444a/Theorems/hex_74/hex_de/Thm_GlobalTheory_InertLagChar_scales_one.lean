@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_de.Thm_GlobalTheory_InertLagChar_scales_one
 -- name    : GlobalTheory.InertLagChar.scales_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:51.288598+00:00
 -- url     : https://prove2.me/theorems/74de590e-a73f-5125-a0d2-6e5545a1504a

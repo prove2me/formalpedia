@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_28.Thm_GlobalTheory_T_weight_bound_holds
 -- name    : GlobalTheory.T.weight_bound_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:23:53.25554+00:00
 -- url     : https://prove2.me/theorems/1128612f-eedb-5628-9d67-08f9701b105b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_5a.Thm_GlobalTheory_HTSympCover_sympCond_fibre_existsUnique
 -- name    : GlobalTheory.HTSympCover.sympCond_fibre_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:25.706693+00:00
 -- url     : https://prove2.me/theorems/825af98e-b450-5695-b868-89df2da485e1

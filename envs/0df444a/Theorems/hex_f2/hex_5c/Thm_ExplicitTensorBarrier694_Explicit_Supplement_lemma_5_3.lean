@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_5c.Thm_ExplicitTensorBarrier694_Explicit_Supplement_lemma_5_3
 -- name    : ExplicitTensorBarrier694.Explicit.Supplement.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T20:42:10.94575+00:00
 -- url     : https://prove2.me/theorems/f25ce349-a8cb-49ca-a780-75b2277e308b

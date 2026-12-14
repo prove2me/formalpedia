@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8b.Thm_GlobalTheory_TwV_Xc_exists_nsmul_mem_of_mem_span
 -- name    : GlobalTheory.TwV.Xc.exists_nsmul_mem_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:55:24.203839+00:00
 -- url     : https://prove2.me/theorems/318b2dbc-10de-5f5c-9659-020ebb3f7b10

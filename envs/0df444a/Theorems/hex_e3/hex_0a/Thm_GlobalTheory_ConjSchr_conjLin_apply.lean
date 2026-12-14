@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_0a.Thm_GlobalTheory_ConjSchr_conjLin_apply
 -- name    : GlobalTheory.ConjSchr.conjLin_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:32:26.487784+00:00
 -- url     : https://prove2.me/theorems/e30a1a8a-d13c-549c-a979-08653237d97f

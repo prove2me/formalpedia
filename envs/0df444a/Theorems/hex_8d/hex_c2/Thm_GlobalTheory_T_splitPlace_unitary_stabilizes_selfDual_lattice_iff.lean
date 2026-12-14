@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c2.Thm_GlobalTheory_T_splitPlace_unitary_stabilizes_selfDual_lattice_iff
 -- name    : GlobalTheory.T.splitPlace_unitary_stabilizes_selfDual_lattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:36:42.576559+00:00
 -- url     : https://prove2.me/theorems/8dc24251-09a1-51b7-9b20-73028d5f49d6

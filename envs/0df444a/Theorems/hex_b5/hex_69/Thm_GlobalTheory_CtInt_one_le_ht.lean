@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_69.Thm_GlobalTheory_CtInt_one_le_ht
 -- name    : GlobalTheory.CtInt.one_le_ht
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:07:10.489103+00:00
 -- url     : https://prove2.me/theorems/b5699c69-07ab-525e-914c-0f9ba94276a2

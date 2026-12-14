@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_09.Thm_GlobalTheory_FinPl_SuppShift_dual_col
 -- name    : GlobalTheory.FinPl.SuppShift.dual_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:39:25.673955+00:00
 -- url     : https://prove2.me/theorems/d8091d40-11fb-5339-9f8a-94810213aff0

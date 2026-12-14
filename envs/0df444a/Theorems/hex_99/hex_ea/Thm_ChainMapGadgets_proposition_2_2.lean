@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ea.Thm_ChainMapGadgets_proposition_2_2
 -- name    : ChainMapGadgets.proposition_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T03:27:39.345113+00:00
 -- url     : https://prove2.me/theorems/99ea2799-2b86-50d8-b65a-d54396658c0c

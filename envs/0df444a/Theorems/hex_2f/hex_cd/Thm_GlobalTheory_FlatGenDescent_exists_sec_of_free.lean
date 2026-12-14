@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_cd.Thm_GlobalTheory_FlatGenDescent_exists_sec_of_free
 -- name    : GlobalTheory.FlatGenDescent.exists_sec_of_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:16.591707+00:00
 -- url     : https://prove2.me/theorems/2fcd1183-b482-54b9-b12d-6af728d41976

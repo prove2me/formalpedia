@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_09.Thm_GlobalTheory_FlatEval_perAll_flat_eq_integral
 -- name    : GlobalTheory.FlatEval.perAll_flat_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:17:55.611487+00:00
 -- url     : https://prove2.me/theorems/9e096c73-781f-535f-8dd5-24e339fc33e6

@@ -53880,7 +53880,7 @@
 {"parent": "DotySW.Deranged.glTensor_decomposition", "child": "DotySW_Deranged_slotSplit", "via": ["statement"]}
 {"parent": "DotySW.Deranged.range_sigma_eq_centralizer", "child": "DotySW_Deranged_rho", "via": ["statement"]}
 {"parent": "DotySW.Deranged.range_sigma_eq_centralizer", "child": "DotySW_Deranged_sigma", "via": ["statement"]}
-{"parent": "DotySW.Deranged.sigma_injective", "child": "DotySW_Deranged_sigma", "via": ["statement"]}
+{"parent": "DotySW.Deranged.sigma_injective", "child": "DotySW_Deranged_sigma", "via": ["solution", "statement"]}
 {"parent": "DotySW.Deranged.sigma_mul", "child": "DotySW_Deranged_sigma", "via": ["statement"]}
 {"parent": "DotySW.Deranged.span_rho_eq_centralizer", "child": "DotySW_Deranged_rho", "via": ["statement"]}
 {"parent": "DotySW.Deranged.span_rho_eq_centralizer", "child": "DotySW_Deranged_sigma", "via": ["statement"]}

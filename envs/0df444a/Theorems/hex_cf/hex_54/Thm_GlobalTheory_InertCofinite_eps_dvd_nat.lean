@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_54.Thm_GlobalTheory_InertCofinite_eps_dvd_nat
 -- name    : GlobalTheory.InertCofinite.eps_dvd_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:34:58.958369+00:00
 -- url     : https://prove2.me/theorems/cf54f8a7-69e8-5b3b-8e57-622d8cbd7572

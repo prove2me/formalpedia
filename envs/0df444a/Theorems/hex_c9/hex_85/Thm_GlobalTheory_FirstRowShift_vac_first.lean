@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_85.Thm_GlobalTheory_FirstRowShift_vac_first
 -- name    : GlobalTheory.FirstRowShift.vac_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:37:16.225424+00:00
 -- url     : https://prove2.me/theorems/c98555fc-3f8a-564f-a052-9fbd7dc38614

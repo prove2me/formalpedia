@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_52.Thm_PurifMetrology_lemma_S2
 -- name    : PurifMetrology.lemma_S2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:29:06.719498+00:00
 -- url     : https://prove2.me/theorems/c7529218-e3bc-5647-b11b-e1cc0336ccbc

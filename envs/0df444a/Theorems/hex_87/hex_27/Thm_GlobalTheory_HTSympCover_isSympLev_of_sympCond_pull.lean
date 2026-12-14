@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_27.Thm_GlobalTheory_HTSympCover_isSympLev_of_sympCond_pull
 -- name    : GlobalTheory.HTSympCover.isSympLev_of_sympCond_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:16:33.074475+00:00
 -- url     : https://prove2.me/theorems/87275047-18e7-5534-a0d1-5b12549757fd

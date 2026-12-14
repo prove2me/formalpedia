@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ea.Thm_Formalism_L2_G_packet_statement_closed
 -- name    : Formalism.L2.G.packet_statement_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:15:41.748379+00:00
 -- url     : https://prove2.me/theorems/07ea4e22-3a03-57e5-aa16-a67c9a4c0bc0

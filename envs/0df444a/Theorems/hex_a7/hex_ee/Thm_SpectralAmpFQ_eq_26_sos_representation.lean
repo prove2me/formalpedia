@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ee.Thm_SpectralAmpFQ_eq_26_sos_representation
 -- name    : SpectralAmpFQ.eq_26_sos_representation
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:30:17.875651+00:00
 -- url     : https://prove2.me/theorems/a7ee3fb0-fff7-50f5-bdc7-0054780292a3

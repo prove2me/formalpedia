@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_da.Thm_GlobalTheory_Mum_Recog_lies_iff
 -- name    : GlobalTheory.Mum.Recog.lies_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:15:02.363845+00:00
 -- url     : https://prove2.me/theorems/6dda90af-90cc-5e0e-91b1-3eaf1c7bb5e4

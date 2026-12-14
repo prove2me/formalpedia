@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_95.Thm_GlobalTheory_T_definiteBottomTriple_thetaKernel_left_rational_invariant
 -- name    : GlobalTheory.T.definiteBottomTriple_thetaKernel_left_rational_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:16:06.782319+00:00
 -- url     : https://prove2.me/theorems/be95a261-407e-5741-8237-ea2170ba3540

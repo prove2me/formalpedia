@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_5b.Thm_LocalLindbladLearn_lemma_3_4
 -- name    : LocalLindbladLearn.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:14:19.275588+00:00
 -- url     : https://prove2.me/theorems/175b67a4-b9ee-5aab-8c15-0a44e5fb2d0a

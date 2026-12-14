@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_81.Thm_GlobalTheory_FockPlace_placeModel_eq_zero
 -- name    : GlobalTheory.FockPlace.placeModel_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:35:26.445512+00:00
 -- url     : https://prove2.me/theorems/45816a63-259b-5f9a-bf39-8b3db0e4b2bb

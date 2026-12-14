@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_8a.Thm_GlobalTheory_UnitaryCentreLoc_map_single_one
 -- name    : GlobalTheory.UnitaryCentreLoc.map_single_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:23:23.042115+00:00
 -- url     : https://prove2.me/theorems/b18a2115-baae-5b83-bccb-a1d11e74a378

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_30.Thm_GlobalTheory_AbDual_poincare_evc_mul_right
 -- name    : GlobalTheory.AbDual.poincare_evc_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:16.961193+00:00
 -- url     : https://prove2.me/theorems/33304876-04de-5bf5-92bc-36b4aa49ab2e

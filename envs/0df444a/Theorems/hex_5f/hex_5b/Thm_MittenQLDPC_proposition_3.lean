@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_5b.Thm_MittenQLDPC_proposition_3
 -- name    : MittenQLDPC.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:46:28.522928+00:00
 -- url     : https://prove2.me/theorems/5f5ba948-59a5-5894-967f-8266228f7f73

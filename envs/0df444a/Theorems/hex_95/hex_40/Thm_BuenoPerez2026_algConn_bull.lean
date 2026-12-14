@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_40.Thm_BuenoPerez2026_algConn_bull
 -- name    : BuenoPerez2026.algConn_bull
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:28:31.901291+00:00
 -- url     : https://prove2.me/theorems/95400086-e196-5023-8883-3a9766355d1c

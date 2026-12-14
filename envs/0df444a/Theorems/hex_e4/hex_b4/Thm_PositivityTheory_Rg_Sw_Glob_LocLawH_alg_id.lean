@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b4.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_alg_id
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.alg_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:10:50.859293+00:00
 -- url     : https://prove2.me/theorems/e4b410da-f040-5e9b-a649-3330f6c78476

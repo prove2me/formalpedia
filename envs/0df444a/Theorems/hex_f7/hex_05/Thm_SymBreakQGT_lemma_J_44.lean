@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_05.Thm_SymBreakQGT_lemma_J_44
 -- name    : SymBreakQGT.lemma_J_44
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:14:55.003951+00:00
 -- url     : https://prove2.me/theorems/f705bf4c-5474-5a08-af16-dd0b2cf0951b

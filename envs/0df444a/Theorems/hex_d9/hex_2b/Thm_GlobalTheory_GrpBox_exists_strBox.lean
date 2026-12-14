@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2b.Thm_GlobalTheory_GrpBox_exists_strBox
 -- name    : GlobalTheory.GrpBox.exists_strBox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:36:30.146577+00:00
 -- url     : https://prove2.me/theorems/d92bff5a-4718-5b33-b0ba-cc2ff36c9c41

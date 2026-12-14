@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ab.Thm_GlobalTheory_T_surjective_of_isFinite_of_dim_eq_abelianVarietyHom
 -- name    : GlobalTheory.T.surjective_of_isFinite_of_dim_eq_abelianVarietyHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:41:25.321392+00:00
 -- url     : https://prove2.me/theorems/a4ab4a91-ff0d-548d-aea2-4e9086eb5ea8

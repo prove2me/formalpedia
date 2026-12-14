@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_46.Thm_PurifMetrology_appendix_B_positivity
 -- name    : PurifMetrology.appendix_B_positivity
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:28:41.119133+00:00
 -- url     : https://prove2.me/theorems/3c46aad6-28c9-5aaa-b63b-6c32dae10f75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e0.Thm_GlobalTheory_Mum_Recog_tr_equiv
 -- name    : GlobalTheory.Mum.Recog.tr_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:15:03.772385+00:00
 -- url     : https://prove2.me/theorems/2fe07da0-4679-5062-92dd-f79443006c59

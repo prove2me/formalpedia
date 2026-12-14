@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_22.Thm_GlobalTheory_CovTop_SizeRows_size_of_alt
 -- name    : GlobalTheory.CovTop.SizeRows.size_of_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:38.051307+00:00
 -- url     : https://prove2.me/theorems/16229992-04c1-57b5-b113-1e915b28a1a0

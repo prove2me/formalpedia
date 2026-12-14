@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_bd.Thm_GlobalTheory_QLastCore_s_eq
 -- name    : GlobalTheory.QLastCore.s_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:05:13.245485+00:00
 -- url     : https://prove2.me/theorems/6cbd373f-81ca-598d-8b84-25289785f4f2

@@ -81263,7 +81263,7 @@
 {"parent": "GlobalTheory.SmoothConv.skew_cay", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_DiscreteSpectrumKFiniteDecomposition", "via": ["solution", "statement"]}
 {"parent": "V7.Stage4AboveTwoFinalTrial.primalState_zero", "child": "V7_Proofs_Stage4AboveTwoFinalTrial_Trajectory", "via": ["solution", "statement"]}
 {"parent": "V7.Stage4AboveTwoFinalTrial.primalState_zero", "child": "V7_Proofs_Stage4AboveTwoFinalTrial_Coefficients", "via": ["solution", "statement"]}
-{"parent": "V7.Stage4AboveTwoFinalTrial.primalState_zero", "child": "V7.Stage3BelowTwoS3F.primalState_zero", "via": ["statement"]}
+{"parent": "V7.Stage4AboveTwoFinalTrial.primalState_zero", "child": "V7.Stage3BelowTwoS3F.primalState_zero", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.szt_conj_mem", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_ExpInPPosDef", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.szt_conj_mem", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_CayleySignature", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.szt_conj_mem", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_DecALogLower", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_82.Thm_GlobalTheory_HilbFam_TwistSize_intVec_mem_std
 -- name    : GlobalTheory.HilbFam.TwistSize.intVec_mem_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:05.182832+00:00
 -- url     : https://prove2.me/theorems/a0825018-e3d6-51a8-9e43-43189e0a2225

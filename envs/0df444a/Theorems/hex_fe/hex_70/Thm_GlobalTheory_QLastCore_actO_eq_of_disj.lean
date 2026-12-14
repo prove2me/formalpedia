@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_70.Thm_GlobalTheory_QLastCore_actO_eq_of_disj
 -- name    : GlobalTheory.QLastCore.actO_eq_of_disj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:11:10.231498+00:00
 -- url     : https://prove2.me/theorems/fe7073fa-174a-5910-91c4-5cbfcd0fdec0

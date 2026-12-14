@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ad.Thm_GlobalTheory_CosPerm_mem_ann_negSp
 -- name    : GlobalTheory.CosPerm.mem_ann_negSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:02.812504+00:00
 -- url     : https://prove2.me/theorems/edad48b2-0e69-52d9-88ac-bf47eb8a514a

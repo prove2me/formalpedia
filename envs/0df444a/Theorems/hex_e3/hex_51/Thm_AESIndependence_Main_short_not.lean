@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_51.Thm_AESIndependence_Main_short_not
 -- name    : AESIndependence.Main.short_not
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T04:11:54.973161+00:00
 -- url     : https://prove2.me/theorems/e3512765-e304-47c4-b493-966c2b92896b

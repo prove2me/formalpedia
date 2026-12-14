@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_20.Thm_GlobalTheory_DualLine_hA_mem
 -- name    : GlobalTheory.DualLine.hA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:46:17.857061+00:00
 -- url     : https://prove2.me/theorems/f3205c59-a717-5e56-bfe8-623ee956a600

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_66.Thm_GlobalTheory_FrameGal_reverse_prod
 -- name    : GlobalTheory.FrameGal.reverse_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:51:06.754382+00:00
 -- url     : https://prove2.me/theorems/bf669875-6f88-56d1-b340-9d4ebd49110e

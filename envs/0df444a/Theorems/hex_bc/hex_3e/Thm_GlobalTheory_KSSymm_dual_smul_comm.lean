@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3e.Thm_GlobalTheory_KSSymm_dual_smul_comm
 -- name    : GlobalTheory.KSSymm.dual_smul_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:03.052509+00:00
 -- url     : https://prove2.me/theorems/bc3e5f9f-44fa-5a88-bbe3-6c071f080d40

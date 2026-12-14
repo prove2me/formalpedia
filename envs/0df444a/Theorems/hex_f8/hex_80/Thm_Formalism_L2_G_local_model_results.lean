@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_80.Thm_Formalism_L2_G_local_model_results
 -- name    : Formalism.L2.G.local_model_results
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:50.035009+00:00
 -- url     : https://prove2.me/theorems/f88020f7-72a3-54a7-a515-cb6bb01b4002

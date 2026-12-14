@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_2a.Thm_GlobalTheory_GtHodge_omegaMap_dUnit_coord
 -- name    : GlobalTheory.GtHodge.omegaMap_dUnit_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:46:16.555895+00:00
 -- url     : https://prove2.me/theorems/4a2ab7c2-a8f6-5014-bf1c-c9224073dd11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_67.Thm_GlobalTheory_GoodEtaleSection_hartRep
 -- name    : GlobalTheory.GoodEtaleSection.hartRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:36:59.106601+00:00
 -- url     : https://prove2.me/theorems/d7671a2c-b509-5b38-8900-71e9c4fa6abc

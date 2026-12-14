@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_80.Thm_GlobalTheory_HomMumAdd_prod_mumford
 -- name    : GlobalTheory.HomMumAdd.prod_mumford
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:07.247079+00:00
 -- url     : https://prove2.me/theorems/2980ea0a-ff16-559d-8105-e497b8f513b0

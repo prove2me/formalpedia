@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ba.Thm_GlobalTheory_Desc_GaussDvr_cst_comm
 -- name    : GlobalTheory.Desc.GaussDvr.cst_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:10:38.494763+00:00
 -- url     : https://prove2.me/theorems/c8bafb39-f9bf-5628-a232-3c352a54f65b

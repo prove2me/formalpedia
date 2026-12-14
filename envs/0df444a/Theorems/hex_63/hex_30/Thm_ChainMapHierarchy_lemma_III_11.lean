@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_30.Thm_ChainMapHierarchy_lemma_III_11
 -- name    : ChainMapHierarchy.lemma_III_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:28:40.266828+00:00
 -- url     : https://prove2.me/theorems/6330aa73-8bec-5346-98c7-61dd0a993fdd

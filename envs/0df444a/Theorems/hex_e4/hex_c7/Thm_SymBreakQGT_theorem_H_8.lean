@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c7.Thm_SymBreakQGT_theorem_H_8
 -- name    : SymBreakQGT.theorem_H_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:56:33.650168+00:00
 -- url     : https://prove2.me/theorems/e4c71f96-5712-5760-b12d-e8400a7086e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_7c.Thm_GlobalTheory_HilbFam_isIntegral_coord_of_isIntegral
 -- name    : GlobalTheory.HilbFam.isIntegral_coord_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:59:49.585598+00:00
 -- url     : https://prove2.me/theorems/687c4663-2f41-5e4a-8960-266e98739fe8

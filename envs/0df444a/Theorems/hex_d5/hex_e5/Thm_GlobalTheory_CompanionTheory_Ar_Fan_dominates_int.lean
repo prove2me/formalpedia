@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e5.Thm_GlobalTheory_CompanionTheory_Ar_Fan_dominates_int
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.dominates_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:21:11.898895+00:00
 -- url     : https://prove2.me/theorems/d5e5ae13-0392-5c71-b7d7-59a93fe967d4

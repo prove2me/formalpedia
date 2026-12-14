@@ -1,0 +1,44 @@
+-- Prove2me | Definitions.hex_24.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarisedGenericFibreDescendsGalois
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarisedGenericFibreDescendsGalois
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-14T06:04:54.531661+00:00
+-- url     : https://prove2.me/theorems/241eb600-407f-52dd-bbd0-0db7e44f3efe
+-- title:
+--   Polarised Generic Fibre Descends Galois
+-- statement:
+--   Definitions and structural lemmas for Polarised Generic Fibre Descends Galois, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/PolarisedGenericFibreDescendsGalois.lean
+
+import Mathlib
+import Definitions.hex_d2.hex_22.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FracMapAlgebraMap
+import Definitions.hex_bd.hex_77.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ProperRelAmpleKTrivOfFieldExtension
+import Definitions.hex_c2.hex_73.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools
+import Definitions.hex_b5.hex_35.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_SABBaseChangeSt
+import Definitions.hex_a8.hex_ac.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FixedMemRangeFractionFieldMapGaloisInvariantsStatement
+import Definitions.hex_f0.hex_6d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FractionFieldMapFiniteOfFiniteInjectiveStatement
+import Definitions.hex_38.hex_20.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsGrpPullbackGenericFibreFractionFieldMapStatement
+import Definitions.hex_0d.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLineBundleGaloisDescentAbelianVarietyFinitStatement
+import Definitions.hex_59.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGaloisConjugateGenericBundleIsoStatement
+import Definitions.hex_75.hex_19.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RigidifiedSymmetricOfSymmetricFieldExtensionPullStatement
+import Definitions.hex_a7.hex_84.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalPolarisationOfGroupSchemeIsoStatement
+import Definitions.hex_98.hex_8a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianOfFieldExtensionPullbackProperStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj IsLocalRing NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+namespace GlobalTheory.Mum.GenDesc
+open GlobalTheory.Mum
+end GlobalTheory.Mum.GenDesc
+
+

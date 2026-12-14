@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ff.Thm_GlobalTheory_HilbFam_CondNumber_mem_of_forall_pow
 -- name    : GlobalTheory.HilbFam.CondNumber.mem_of_forall_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:26.09111+00:00
 -- url     : https://prove2.me/theorems/56fffef3-4426-5d55-8a0a-6bd308d3d3c5

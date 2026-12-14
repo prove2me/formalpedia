@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_79.Thm_GlobalTheory_TanBaseChange_dualMap_comp_algebraMap
 -- name    : GlobalTheory.TanBaseChange.dualMap_comp_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:22:25.425132+00:00
 -- url     : https://prove2.me/theorems/bf791cea-2e73-52f8-92d4-742432f938d6

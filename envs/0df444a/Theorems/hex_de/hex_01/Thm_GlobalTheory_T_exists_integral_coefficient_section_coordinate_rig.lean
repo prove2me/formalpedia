@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_01.Thm_GlobalTheory_T_exists_integral_coefficient_section_coordinate_rig
 -- name    : GlobalTheory.T.exists_integral_coefficient_section_coordinate_rig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:54.283705+00:00
 -- url     : https://prove2.me/theorems/de01aa8a-7aed-551e-8044-255cebb61014

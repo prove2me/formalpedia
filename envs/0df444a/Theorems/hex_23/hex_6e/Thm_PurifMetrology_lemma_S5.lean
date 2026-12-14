@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_6e.Thm_PurifMetrology_lemma_S5
 -- name    : PurifMetrology.lemma_S5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:29:13.488541+00:00
 -- url     : https://prove2.me/theorems/236eca8c-75bb-5b4f-bbc3-cad470f1e92f

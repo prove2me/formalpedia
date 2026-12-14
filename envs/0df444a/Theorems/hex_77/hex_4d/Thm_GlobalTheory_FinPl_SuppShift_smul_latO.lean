@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_4d.Thm_GlobalTheory_FinPl_SuppShift_smul_latO
 -- name    : GlobalTheory.FinPl.SuppShift.smul_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:30:09.718484+00:00
 -- url     : https://prove2.me/theorems/774de74f-131b-5bb1-98dc-94a466a1d24b

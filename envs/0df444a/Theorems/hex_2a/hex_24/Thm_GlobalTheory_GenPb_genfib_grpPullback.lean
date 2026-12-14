@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_24.Thm_GlobalTheory_GenPb_genfib_grpPullback
 -- name    : GlobalTheory.GenPb.genfib_grpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:00.538011+00:00
 -- url     : https://prove2.me/theorems/2a2493ed-53d1-55d9-bff2-886e0dce2ee2

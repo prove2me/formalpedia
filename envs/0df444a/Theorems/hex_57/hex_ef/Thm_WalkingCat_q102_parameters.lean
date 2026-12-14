@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ef.Thm_WalkingCat_q102_parameters
 -- name    : WalkingCat.q102_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T10:08:36.266484+00:00
 -- url     : https://prove2.me/theorems/57ef45c3-611e-5a34-9c82-a904573077bd

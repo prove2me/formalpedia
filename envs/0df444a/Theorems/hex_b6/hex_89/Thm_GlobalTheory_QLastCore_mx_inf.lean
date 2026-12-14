@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_89.Thm_GlobalTheory_QLastCore_mx_inf
 -- name    : GlobalTheory.QLastCore.mx_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:12:54.590668+00:00
 -- url     : https://prove2.me/theorems/b6896263-abbf-5ca4-ad4c-b1722aa7d2d3

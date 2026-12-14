@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d4.Thm_GlobalTheory_CompanionTheory_Conc_iterU
 -- name    : GlobalTheory.CompanionTheory.Conc.iterU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:37:26.779185+00:00
 -- url     : https://prove2.me/theorems/7ad429ec-de71-5e3b-9884-94b1564d6b22

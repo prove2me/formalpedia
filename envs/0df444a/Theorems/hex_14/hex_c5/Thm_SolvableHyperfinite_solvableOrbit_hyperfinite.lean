@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c5.Thm_SolvableHyperfinite_solvableOrbit_hyperfinite
 -- name    : SolvableHyperfinite.solvableOrbit_hyperfinite
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-14T00:45:58.565034+00:00
 -- url     : https://prove2.me/theorems/14c52aea-c2bb-556c-b99e-fb92eb18b961

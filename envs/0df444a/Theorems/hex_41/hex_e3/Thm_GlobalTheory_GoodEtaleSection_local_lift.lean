@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e3.Thm_GlobalTheory_GoodEtaleSection_local_lift
 -- name    : GlobalTheory.GoodEtaleSection.local_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:44:01.151402+00:00
 -- url     : https://prove2.me/theorems/41e3700c-608b-57b4-96ab-d9507f4e357f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_3e.Thm_GlobalTheory_Desc_CommonChart_gp_factor
 -- name    : GlobalTheory.Desc.CommonChart.gp_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:14:20.766436+00:00
 -- url     : https://prove2.me/theorems/e83e1394-0a20-5077-9fcd-262cc4dd41ba

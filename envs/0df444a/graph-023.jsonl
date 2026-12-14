@@ -29019,7 +29019,7 @@
 {"parent": "MayersQKD.random_f_distance", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
 {"parent": "MayersQKD.ratio_bound", "child": "MayersQKD_Attack", "via": ["statement"]}
 {"parent": "MayersQKD.ratio_bound", "child": "MayersQKD_testEffect", "via": ["statement"]}
-{"parent": "MayersQKD.rhoPrefix_entry", "child": "MayersQKD_rhoX", "via": ["statement"]}
+{"parent": "MayersQKD.rhoPrefix_entry", "child": "MayersQKD_rhoX", "via": ["solution", "statement"]}
 {"parent": "MayersQKD.rhoX_entry", "child": "MayersQKD_rhoX", "via": ["statement"]}
 {"parent": "MayersQKD.rhoX_eq_shift", "child": "MayersQKD_rhoX", "via": ["statement"]}
 {"parent": "MayersQKD.sampling_bound", "child": "MayersQKD_Attack", "via": ["statement"]}

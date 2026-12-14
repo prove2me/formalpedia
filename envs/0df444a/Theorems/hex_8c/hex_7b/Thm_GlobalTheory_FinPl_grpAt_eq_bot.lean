@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7b.Thm_GlobalTheory_FinPl_grpAt_eq_bot
 -- name    : GlobalTheory.FinPl.grpAt_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:42:48.077656+00:00
 -- url     : https://prove2.me/theorems/8c7b7f76-9ea0-5f83-9f0b-1bc403ac3409

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_22.Thm_GlobalTheory_MChartDown_dualMapR_comp_algebraMap
 -- name    : GlobalTheory.MChartDown.dualMapR_comp_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:45:53.938679+00:00
 -- url     : https://prove2.me/theorems/cc22bab6-56d5-5ec4-a6ed-8cfec736b822

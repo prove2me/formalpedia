@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_cb.Thm_LocalLindbladLearn_corollary_4_3
 -- name    : LocalLindbladLearn.corollary_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:18.562474+00:00
 -- url     : https://prove2.me/theorems/c9cb531c-f91b-52f3-bb38-b3b82a559728

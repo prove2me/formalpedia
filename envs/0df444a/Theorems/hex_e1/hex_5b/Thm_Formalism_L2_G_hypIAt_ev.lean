@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5b.Thm_Formalism_L2_G_hypIAt_ev
 -- name    : Formalism.L2.G.hypIAt_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:20.818873+00:00
 -- url     : https://prove2.me/theorems/e15b0b46-ade8-5b90-8061-e63f01dc512b

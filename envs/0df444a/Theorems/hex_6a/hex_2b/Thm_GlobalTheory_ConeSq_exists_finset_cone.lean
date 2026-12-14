@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2b.Thm_GlobalTheory_ConeSq_exists_finset_cone
 -- name    : GlobalTheory.ConeSq.exists_finset_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:37.832317+00:00
 -- url     : https://prove2.me/theorems/6a2b6cb3-ffc8-5db3-bba8-2031287ec089

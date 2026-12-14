@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_83.Thm_GlobalTheory_FockBottom_isTwEig_iff
 -- name    : GlobalTheory.FockBottom.isTwEig_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:18:53.072331+00:00
 -- url     : https://prove2.me/theorems/2f83a819-70e8-50e0-b35d-a197260c8af0

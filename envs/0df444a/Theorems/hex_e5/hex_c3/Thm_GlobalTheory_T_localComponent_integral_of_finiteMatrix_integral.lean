@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c3.Thm_GlobalTheory_T_localComponent_integral_of_finiteMatrix_integral
 -- name    : GlobalTheory.T.localComponent_integral_of_finiteMatrix_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:38:44.257956+00:00
 -- url     : https://prove2.me/theorems/e5c3b34a-28f0-5e81-8bd6-3921d5baaddd

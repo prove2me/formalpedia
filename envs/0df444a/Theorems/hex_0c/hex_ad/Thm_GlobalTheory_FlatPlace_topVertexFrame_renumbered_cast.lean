@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ad.Thm_GlobalTheory_FlatPlace_topVertexFrame_renumbered_cast
 -- name    : GlobalTheory.FlatPlace.topVertexFrame_renumbered_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:48:44.273097+00:00
 -- url     : https://prove2.me/theorems/0cad429b-d935-5718-a2b5-066efb365e3c

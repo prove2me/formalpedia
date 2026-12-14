@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_63.Thm_GlobalTheory_FlatScal_charFactor_split
 -- name    : GlobalTheory.FlatScal.charFactor_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:48:42.586498+00:00
 -- url     : https://prove2.me/theorems/87637266-4122-5ea6-918d-2e1be531b7df

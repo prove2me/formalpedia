@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_48.Thm_GlobalTheory_DivPtsUnram_divPts_unram
 -- name    : GlobalTheory.DivPtsUnram.divPts_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:19.305295+00:00
 -- url     : https://prove2.me/theorems/0348642b-83a8-5a2a-bac7-9308f6e2d50f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_1c.Thm_SymBreakQGT_lemma_B_1
 -- name    : SymBreakQGT.lemma_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:01:01.006485+00:00
 -- url     : https://prove2.me/theorems/681cb60c-6bf5-5b03-a35f-f05906aed735

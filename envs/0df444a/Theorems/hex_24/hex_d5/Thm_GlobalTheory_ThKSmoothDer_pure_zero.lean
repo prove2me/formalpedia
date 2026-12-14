@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_d5.Thm_GlobalTheory_ThKSmoothDer_pure_zero
 -- name    : GlobalTheory.ThKSmoothDer.pure_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:41.61382+00:00
 -- url     : https://prove2.me/theorems/24d591d6-a466-5d0a-9cca-75a974bf4c08

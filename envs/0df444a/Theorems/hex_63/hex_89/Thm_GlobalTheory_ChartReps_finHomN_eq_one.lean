@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_89.Thm_GlobalTheory_ChartReps_finHomN_eq_one
 -- name    : GlobalTheory.ChartReps.finHomN_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:06:04.285152+00:00
 -- url     : https://prove2.me/theorems/63896366-fa0e-5f32-8934-c1b274ac66a2

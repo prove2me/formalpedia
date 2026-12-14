@@ -99244,7 +99244,7 @@
 {"parent": "IsingPottsLadderV4.sumFin_congr", "child": "IsingPottsLadderV4_80HRKH", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3428", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3580", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "MindUploadingTheory.mut22_continuous_measurement_lower_bound", "child": "MUT_ShortTermSynapse", "via": ["statement"]}
+{"parent": "MindUploadingTheory.mut22_continuous_measurement_lower_bound", "child": "MUT_ShortTermSynapse", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1412", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp12_k0053", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1372", "child": "GoldbachSieve", "via": ["solution", "statement"]}

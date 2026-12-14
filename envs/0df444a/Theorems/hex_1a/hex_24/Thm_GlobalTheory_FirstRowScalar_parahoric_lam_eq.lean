@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_24.Thm_GlobalTheory_FirstRowScalar_parahoric_lam_eq
 -- name    : GlobalTheory.FirstRowScalar.parahoric_lam_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:33:30.337846+00:00
 -- url     : https://prove2.me/theorems/1a24b80c-556e-5013-bec2-bed78f799866

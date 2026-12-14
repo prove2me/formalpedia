@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6c.Thm_GlobalTheory_SplitIntChar_triv_of_le_one
 -- name    : GlobalTheory.SplitIntChar.triv_of_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:45.444499+00:00
 -- url     : https://prove2.me/theorems/a86c69c4-07a1-5488-9e70-1724e41435a4

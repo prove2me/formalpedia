@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_8f.Thm_ChainMapGadgets_proposition_6_1
 -- name    : ChainMapGadgets.proposition_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T03:25:20.397309+00:00
 -- url     : https://prove2.me/theorems/188f8707-6d90-527a-8b42-928defa43476

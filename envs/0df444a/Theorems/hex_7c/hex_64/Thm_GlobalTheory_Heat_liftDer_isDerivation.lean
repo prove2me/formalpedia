@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_64.Thm_GlobalTheory_Heat_liftDer_isDerivation
 -- name    : GlobalTheory.Heat.liftDer_isDerivation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:02:39.386526+00:00
 -- url     : https://prove2.me/theorems/7c64e0a0-ec44-5bef-abc3-b6c81390e40b

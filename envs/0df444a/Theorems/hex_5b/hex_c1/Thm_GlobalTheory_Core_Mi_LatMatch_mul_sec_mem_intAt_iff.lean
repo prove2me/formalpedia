@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c1.Thm_GlobalTheory_Core_Mi_LatMatch_mul_sec_mem_intAt_iff
 -- name    : GlobalTheory.Core.Mi.LatMatch.mul_sec_mem_intAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:43:37.061756+00:00
 -- url     : https://prove2.me/theorems/5bc19d37-fa96-59fc-a294-539fdc6ababa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_18.Thm_GlobalTheory_AV_DimLe_dim_le
 -- name    : GlobalTheory.AV.DimLe.dim_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:09:24.697227+00:00
 -- url     : https://prove2.me/theorems/6f18a5c2-0cf8-53fe-a0d9-7b97eb87309d

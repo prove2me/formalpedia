@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_dd.Thm_GlobalTheory_GenFibreTripleExt_exists_sab_extension_genFibre
 -- name    : GlobalTheory.GenFibreTripleExt.exists_sab_extension_genFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:54:39.683939+00:00
 -- url     : https://prove2.me/theorems/70dd785a-2389-58b8-846c-50fa674f1a05

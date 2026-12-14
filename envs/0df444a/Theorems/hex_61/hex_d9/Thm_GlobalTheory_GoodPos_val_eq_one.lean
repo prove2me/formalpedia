@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d9.Thm_GlobalTheory_GoodPos_val_eq_one
 -- name    : GlobalTheory.GoodPos.val_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:31.628439+00:00
 -- url     : https://prove2.me/theorems/61d9c23a-03d7-5439-8cda-8fde0b2091f2

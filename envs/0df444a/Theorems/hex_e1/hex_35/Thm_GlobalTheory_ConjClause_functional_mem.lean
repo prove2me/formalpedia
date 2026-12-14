@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_35.Thm_GlobalTheory_ConjClause_functional_mem
 -- name    : GlobalTheory.ConjClause.functional_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:55:12.442122+00:00
 -- url     : https://prove2.me/theorems/e135ae77-0a7a-5cd1-9760-eb1ed15eebb5

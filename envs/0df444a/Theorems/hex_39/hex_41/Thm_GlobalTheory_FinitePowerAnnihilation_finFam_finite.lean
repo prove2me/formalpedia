@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_41.Thm_GlobalTheory_FinitePowerAnnihilation_finFam_finite
 -- name    : GlobalTheory.FinitePowerAnnihilation.finFam_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:11:17.87238+00:00
 -- url     : https://prove2.me/theorems/3941ef0a-439e-5d93-9bbf-4290d656ad6b

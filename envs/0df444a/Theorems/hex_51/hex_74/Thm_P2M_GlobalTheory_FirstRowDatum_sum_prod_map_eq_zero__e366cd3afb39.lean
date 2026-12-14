@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_74.Thm_P2M_GlobalTheory_FirstRowDatum_sum_prod_map_eq_zero__e366cd3afb39
 -- name    : P2M_GlobalTheory_FirstRowDatum_sum_prod_map_eq_zero__e366cd3afb39
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:05:22.968892+00:00
 -- url     : https://prove2.me/theorems/5174d0f9-cf1c-51d7-bda2-38c09ed1612f

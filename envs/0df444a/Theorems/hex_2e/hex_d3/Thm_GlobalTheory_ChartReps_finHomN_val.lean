@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d3.Thm_GlobalTheory_ChartReps_finHomN_val
 -- name    : GlobalTheory.ChartReps.finHomN_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:04:27.76829+00:00
 -- url     : https://prove2.me/theorems/2ed32e72-b628-5acf-b5c1-b66c52c3bbbf

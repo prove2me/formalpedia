@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d0.Thm_ChainMapGadgets_lemma_B_3
 -- name    : ChainMapGadgets.lemma_B_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T03:27:28.482568+00:00
 -- url     : https://prove2.me/theorems/2bd0260f-9751-54e4-82c0-1d58d4be0870

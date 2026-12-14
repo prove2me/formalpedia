@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f0.Thm_ChainMapGadgets_lemma_2_1
 -- name    : ChainMapGadgets.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T03:27:40.550099+00:00
 -- url     : https://prove2.me/theorems/aff0eb4e-c29b-5267-8e64-e6d6711eba2b

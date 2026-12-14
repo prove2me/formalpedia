@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a8.Thm_LocalLindbladLearn_lemma_3_2
 -- name    : LocalLindbladLearn.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:14:47.532817+00:00
 -- url     : https://prove2.me/theorems/e5a8cc30-e90a-59e8-b447-1365dc8ea33c

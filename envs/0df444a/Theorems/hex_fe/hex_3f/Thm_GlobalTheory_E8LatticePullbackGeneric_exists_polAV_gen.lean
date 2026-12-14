@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_3f.Thm_GlobalTheory_E8LatticePullbackGeneric_exists_polAV_gen
 -- name    : GlobalTheory.E8LatticePullbackGeneric.exists_polAV_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:16:48.248606+00:00
 -- url     : https://prove2.me/theorems/fe3f0125-45bd-589e-ac78-dd5cc46c8520

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_40.Thm_GlobalTheory_FlatPlace_iota_add_eq_locIdele
 -- name    : GlobalTheory.FlatPlace.iota_add_eq_locIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:40:21.867855+00:00
 -- url     : https://prove2.me/theorems/f040895b-fa58-5e3c-9968-c02d78690789

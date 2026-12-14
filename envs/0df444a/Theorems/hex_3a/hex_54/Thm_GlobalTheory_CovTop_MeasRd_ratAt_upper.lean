@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_54.Thm_GlobalTheory_CovTop_MeasRd_ratAt_upper
 -- name    : GlobalTheory.CovTop.MeasRd.ratAt_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:57.24131+00:00
 -- url     : https://prove2.me/theorems/3a547a6d-4f90-586b-a233-97d168063194

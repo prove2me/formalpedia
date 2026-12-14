@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_36.Thm_GlobalTheory_FinPl_SplitPhi_one_sub_e_mul
 -- name    : GlobalTheory.FinPl.SplitPhi.one_sub_e_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:32:14.502986+00:00
 -- url     : https://prove2.me/theorems/4636a192-e75e-51c0-b6a9-51e475e0ec71

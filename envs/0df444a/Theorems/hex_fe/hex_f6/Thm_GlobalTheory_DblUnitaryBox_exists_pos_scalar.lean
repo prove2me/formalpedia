@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f6.Thm_GlobalTheory_DblUnitaryBox_exists_pos_scalar
 -- name    : GlobalTheory.DblUnitaryBox.exists_pos_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:37.239907+00:00
 -- url     : https://prove2.me/theorems/fef67c89-2b7e-54a6-ac32-80f55b4d8874

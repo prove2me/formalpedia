@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_78.Thm_GlobalTheory_CovTop_anchor_holds
 -- name    : GlobalTheory.CovTop.anchor_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:35.154511+00:00
 -- url     : https://prove2.me/theorems/cd78e42e-96da-5bb6-aeeb-15ee1ab3a10e

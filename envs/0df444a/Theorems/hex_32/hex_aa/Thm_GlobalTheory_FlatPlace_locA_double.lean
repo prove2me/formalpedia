@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_aa.Thm_GlobalTheory_FlatPlace_locA_double
 -- name    : GlobalTheory.FlatPlace.locA_double
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:39:08.351866+00:00
 -- url     : https://prove2.me/theorems/32aabcdf-bc4b-59d1-9b29-f3b22fa48df3

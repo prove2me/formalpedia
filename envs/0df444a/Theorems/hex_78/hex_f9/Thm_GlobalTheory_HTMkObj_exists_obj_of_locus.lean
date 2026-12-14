@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f9.Thm_GlobalTheory_HTMkObj_exists_obj_of_locus
 -- name    : GlobalTheory.HTMkObj.exists_obj_of_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:37:56.524668+00:00
 -- url     : https://prove2.me/theorems/78f96988-e45d-5c58-b10f-ec4c6841694e

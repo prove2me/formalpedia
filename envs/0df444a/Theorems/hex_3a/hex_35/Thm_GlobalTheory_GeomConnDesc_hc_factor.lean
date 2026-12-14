@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_35.Thm_GlobalTheory_GeomConnDesc_hc_factor
 -- name    : GlobalTheory.GeomConnDesc.hc_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:40.611348+00:00
 -- url     : https://prove2.me/theorems/3a35e090-0425-5d4d-8a7b-9755273a26bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_4a.Thm_P2M_GlobalTheory_TanBaseChange_list_prod_comp__d44cb3e9f561
 -- name    : P2M_GlobalTheory_TanBaseChange_list_prod_comp__d44cb3e9f561
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:14:26.863588+00:00
 -- url     : https://prove2.me/theorems/234aaff9-8bdc-5c3d-8110-56d4923ef57c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ba.Thm_SymBreakQGT_lemma_I_13
 -- name    : SymBreakQGT.lemma_I_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:10:53.433293+00:00
 -- url     : https://prove2.me/theorems/d8ba7acc-adff-5343-b828-c3ebce5fa67e

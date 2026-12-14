@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_9b.Thm_GlobalTheory_InertCofinite_intG_of_entries
 -- name    : GlobalTheory.InertCofinite.intG_of_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:35:23.67014+00:00
 -- url     : https://prove2.me/theorems/cd9be6d8-7e77-537b-8bf3-f29549228cb0

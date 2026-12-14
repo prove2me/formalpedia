@@ -23735,7 +23735,7 @@
 {"parent": "GlobalTheory.CompanionTheory.KirTorus.one_sub_inv_mem_iff", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OneSubInvMemIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.KirTorus.one_sub_inv_mem_iff", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SecSet", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.KirTorus.one_sub_inv_mem_iff", "child": "GroundTheory_LocalFields_QuadraticAbelian_WeilRepQuadratic", "via": ["solution", "statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_10", "child": "LocalLindbladLearn_Recovery", "via": ["statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_10", "child": "LocalLindbladLearn_Recovery", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LvT.TrueStep0.uop_eCls0", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_EFirstGeOfULastNonpos", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LvT.TrueStep0.uop_eCls0", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TwistedChainInitialLatticeCompatibleTrueColumns", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LvT.TrueStep0.uop_eCls0", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_MoveStep", "via": ["solution", "statement"]}
@@ -57167,8 +57167,8 @@
 {"parent": "GlobalTheory.Core.RkOverModel.win_not_room", "child": "Formalism_SharpRestriction_FamCore", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.RkOverModel.win_not_room", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_HypOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.RkOverModel.win_not_room", "child": "Formalism_LocalRingCardinality_SpanPowerMembership", "via": ["solution", "statement"]}
-{"parent": "WalkingCat.q54_parameters", "child": "BBCode_Setting", "via": ["statement"]}
-{"parent": "WalkingCat.q54_parameters", "child": "WalkingCat_Codes", "via": ["statement"]}
+{"parent": "WalkingCat.q54_parameters", "child": "BBCode_Setting", "via": ["solution", "statement"]}
+{"parent": "WalkingCat.q54_parameters", "child": "WalkingCat_Codes", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GL2Factorization.integrable_mIwR_of_product_bound", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteThetaLifts_CasselmanShalikaStandardVector", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GL2Factorization.integrable_mIwR_of_product_bound", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegrableIwasawaRealOfDecay", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GL2Factorization.integrable_mIwR_of_product_bound", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegrablePowerWeightUnits", "via": ["solution", "statement"]}
@@ -67300,8 +67300,8 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeCharNormDescentStatement", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeCharNormDescent", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeCharNormDescentStatement", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeCharNormDescentStatement", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_RegPolOfRepOf", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.eq_22", "child": "LocalLindbladLearn_PTM", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.eq_22", "child": "LocalLindbladLearn_ChiMatrix", "via": ["statement"]}
+{"parent": "LocalLindbladLearn.eq_22", "child": "LocalLindbladLearn_PTM", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.eq_22", "child": "LocalLindbladLearn_ChiMatrix", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k1350", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FinrankMulMinpolyNatDegreeLeOfPowEqNeg", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsPotential", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FinrankMulMinpolyNatDegreeLeOfPowEqNeg", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__OneSubPhiOntoOfFilZero_780206c7eb754b4a", "via": ["statement"]}
@@ -75344,10 +75344,10 @@
 {"parent": "GlobalTheory.RealCharF.psi_symplOHF_iotaVF_k", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StdCharHalfSymplecticFormRealCoordinates", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealCharF.psi_symplOHF_iotaVF_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealCharF.psi_symplOHF_iotaVF_k", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_3", "child": "LocalLindbladLearn_PTM", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_3", "child": "LocalLindbladLearn_Shadow", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_3", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_3", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_3", "child": "LocalLindbladLearn_PTM", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_3", "child": "LocalLindbladLearn_Shadow", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_3", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_3", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["solution", "statement"]}
 {"parent": "LawsOfForm.iterant_quaternions", "child": "LawsOfForm_Iterants", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PDivLat.HodgeNat.muPair_mem", "child": "ReciprocityTheory_DualLattices_ExistsPrimitiveRoot", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PDivLat.HodgeNat.muPair_mem", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GhostFrobenius", "via": ["solution", "statement"]}
@@ -85419,11 +85419,11 @@
 {"parent": "GlobalTheory.CompanionTheory.TorusCoord.torus_coords", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSiegelDomainReduction", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k2789", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k0236", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "LocalLindbladLearn.theorem_3_11", "child": "ArbLindbladLearn_Supplement_LocalStrengthLE", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.theorem_3_11", "child": "LocalLindbladLearn_PTM", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.theorem_3_11", "child": "LocalLindbladLearn_FullLearner", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.theorem_3_11", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.theorem_3_11", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
+{"parent": "LocalLindbladLearn.theorem_3_11", "child": "ArbLindbladLearn_Supplement_LocalStrengthLE", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.theorem_3_11", "child": "LocalLindbladLearn_PTM", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.theorem_3_11", "child": "LocalLindbladLearn_FullLearner", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.theorem_3_11", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.theorem_3_11", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ValuationBoundOfPrimePowDvdMuPowAcrisStatement", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_ConductorExponents", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ValuationBoundOfPrimePowDvdMuPowAcrisStatement", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsPotential", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ValuationBoundOfPrimePowDvdMuPowAcrisStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__OneSubPhiOntoOfFilZero_780206c7eb754b4a", "via": ["statement"]}

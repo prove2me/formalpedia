@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_5d.Thm_GlobalTheory_FlatPlaceLoc_isLoc_of_inBasis
 -- name    : GlobalTheory.FlatPlaceLoc.isLoc_of_inBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:52:57.147487+00:00
 -- url     : https://prove2.me/theorems/6c5d49b2-869e-5b6e-8ebe-cd1cf2a045e5

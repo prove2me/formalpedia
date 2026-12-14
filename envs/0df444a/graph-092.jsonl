@@ -13294,7 +13294,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cusp.IsoCovol.cmSum_bijective", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_CuspDataOfFamily", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cusp.IsoCovol.cmSum_bijective", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IsotropicEigencomponentConjugateFormStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cusp.IsoCovol.cmSum_bijective", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BdryChart", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch06.Bridges.tailRemainingZeroLeNovemvigintetSubV2", "child": "Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2", "via": ["statement"]}
+{"parent": "Kyprianou.Ch06.Bridges.tailRemainingZeroLeNovemvigintetSubV2", "child": "Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.Bridges.tailPriorInterEmptyV2", "child": "Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cusp.Dict.TauMaj.majOf_P", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_GroupDict", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cusp.Dict.TauMaj.majOf_P", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IntEmbInjective", "via": ["solution", "statement"]}

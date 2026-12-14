@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_46.Thm_SymBreakQGT_lemma_J_45
 -- name    : SymBreakQGT.lemma_J_45
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:22:46.707628+00:00
 -- url     : https://prove2.me/theorems/8e468643-8678-5a01-8589-caf1c4dfe835

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_8d.Thm_GlobalTheory_CompanionTheory_Ar_Fan_add_mem_psdCone
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.add_mem_psdCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:20:24.702069+00:00
 -- url     : https://prove2.me/theorems/228df407-d075-5e16-802f-c7432644791e

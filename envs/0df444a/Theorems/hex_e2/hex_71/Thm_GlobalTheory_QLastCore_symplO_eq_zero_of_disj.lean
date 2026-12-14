@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_71.Thm_GlobalTheory_QLastCore_symplO_eq_zero_of_disj
 -- name    : GlobalTheory.QLastCore.symplO_eq_zero_of_disj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:11:05.560322+00:00
 -- url     : https://prove2.me/theorems/e2714f34-b787-5975-9f34-6c59200a2578

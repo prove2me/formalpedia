@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c1.Thm_GlobalTheory_DepthFix_inStabAt_of_St
 -- name    : GlobalTheory.DepthFix.inStabAt_of_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:06:47.673908+00:00
 -- url     : https://prove2.me/theorems/d0c1fb62-5522-5f66-a1a5-5d9a0946ebce

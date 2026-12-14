@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_07.Thm_GlobalTheory_HalfOut_two_q_notMem
 -- name    : GlobalTheory.HalfOut.two_q_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:19:08.41783+00:00
 -- url     : https://prove2.me/theorems/02072854-e94a-5982-868a-d9474e0b25a2

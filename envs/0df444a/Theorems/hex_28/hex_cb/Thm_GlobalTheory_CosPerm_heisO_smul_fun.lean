@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_cb.Thm_GlobalTheory_CosPerm_heisO_smul_fun
 -- name    : GlobalTheory.CosPerm.heisO_smul_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:40.651527+00:00
 -- url     : https://prove2.me/theorems/28cb19bc-3c70-50b1-8cd9-678763b66575

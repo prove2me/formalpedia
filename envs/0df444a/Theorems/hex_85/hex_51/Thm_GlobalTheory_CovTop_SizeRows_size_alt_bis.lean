@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_51.Thm_GlobalTheory_CovTop_SizeRows_size_alt_bis
 -- name    : GlobalTheory.CovTop.SizeRows.size_alt_bis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:52.767435+00:00
 -- url     : https://prove2.me/theorems/85510c98-8289-5bef-a251-fb77e9470f8d

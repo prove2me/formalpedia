@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b3.Thm_PositivityTheory_Rg_Sw_Glob_SchDH_hasDerivAt_entry
 -- name    : PositivityTheory.Rg.Sw.Glob.SchDH.hasDerivAt_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:14:45.474801+00:00
 -- url     : https://prove2.me/theorems/a2b37586-5a04-517e-a2dd-d371e4d27732

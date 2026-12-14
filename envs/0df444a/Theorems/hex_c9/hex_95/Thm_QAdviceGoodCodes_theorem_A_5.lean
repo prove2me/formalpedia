@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_95.Thm_QAdviceGoodCodes_theorem_A_5
 -- name    : QAdviceGoodCodes.theorem_A_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:58:43.881276+00:00
 -- url     : https://prove2.me/theorems/c995d67c-6a80-5d32-a92e-e94f291c1f09

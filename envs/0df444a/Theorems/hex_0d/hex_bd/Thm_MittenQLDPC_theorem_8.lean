@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_bd.Thm_MittenQLDPC_theorem_8
 -- name    : MittenQLDPC.theorem_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:46:48.537835+00:00
 -- url     : https://prove2.me/theorems/0dbd7a76-1f6a-5bbe-be46-f5f9f63e90bd

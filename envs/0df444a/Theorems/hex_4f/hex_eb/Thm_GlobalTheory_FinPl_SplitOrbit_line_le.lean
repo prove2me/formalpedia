@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_eb.Thm_GlobalTheory_FinPl_SplitOrbit_line_le
 -- name    : GlobalTheory.FinPl.SplitOrbit.line_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:37.633855+00:00
 -- url     : https://prove2.me/theorems/4feb6982-dc1c-5e03-9092-2c0572117480

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b9.Thm_WalkingCat_q54_parameters
 -- name    : WalkingCat.q54_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T10:08:33.614099+00:00
 -- url     : https://prove2.me/theorems/5eb9ae58-35e6-5113-9c03-a9ce868272cc

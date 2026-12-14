@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_96.Thm_GlobalTheory_FockFrameChange_exists_frame_change
 -- name    : GlobalTheory.FockFrameChange.exists_frame_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:38:10.491181+00:00
 -- url     : https://prove2.me/theorems/04965969-c2d1-5268-9fc5-3bf677cbd3fe

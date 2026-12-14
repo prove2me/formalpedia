@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_0b.Thm_Formalism_L2_G_vKge_zero
 -- name    : Formalism.L2.G.vKge_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:58.814705+00:00
 -- url     : https://prove2.me/theorems/4e0b469b-1659-5f23-acb9-e236a4bc9839

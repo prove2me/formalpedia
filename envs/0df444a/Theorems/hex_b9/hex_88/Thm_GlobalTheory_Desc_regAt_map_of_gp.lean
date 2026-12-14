@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_88.Thm_GlobalTheory_Desc_regAt_map_of_gp
 -- name    : GlobalTheory.Desc.regAt_map_of_gp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:52.15684+00:00
 -- url     : https://prove2.me/theorems/b9882e23-06fb-58d2-b4fb-9b8ae80be3a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_8c.Thm_GlobalTheory_DepthFix_smAt_act
 -- name    : GlobalTheory.DepthFix.smAt_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:07:24.299996+00:00
 -- url     : https://prove2.me/theorems/dc8c44d0-2481-5d6d-9261-46ade08a7b05

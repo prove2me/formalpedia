@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_dd.Thm_NoLowDegTest_fact_2_8
 -- name    : NoLowDegTest.fact_2_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:44:29.632312+00:00
 -- url     : https://prove2.me/theorems/20ddd6ab-3cc9-5031-9784-afea4b5d66cc

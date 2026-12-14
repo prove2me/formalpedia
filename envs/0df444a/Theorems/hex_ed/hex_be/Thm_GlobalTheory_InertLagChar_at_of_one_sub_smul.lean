@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_be.Thm_GlobalTheory_InertLagChar_at_of_one_sub_smul
 -- name    : GlobalTheory.InertLagChar.at_of_one_sub_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:52.645378+00:00
 -- url     : https://prove2.me/theorems/edbe0412-34e5-5e28-8f22-65079a53eefa

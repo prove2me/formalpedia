@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_bf.Thm_SpectralAmpFQ_eq_58_lambda_eff_scaling
 -- name    : SpectralAmpFQ.eq_58_lambda_eff_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:31:59.281375+00:00
 -- url     : https://prove2.me/theorems/08bfe732-1f2a-512c-ba88-bd32f9e4d3ee

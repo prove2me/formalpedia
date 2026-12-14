@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_79.Thm_LocalLindbladLearn_lemma_3_9
 -- name    : LocalLindbladLearn.lemma_3_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:14.793229+00:00
 -- url     : https://prove2.me/theorems/97792031-66e0-587b-9410-f5b7c169775f

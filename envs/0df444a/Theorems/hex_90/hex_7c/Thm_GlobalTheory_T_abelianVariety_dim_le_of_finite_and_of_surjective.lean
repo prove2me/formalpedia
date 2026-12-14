@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_7c.Thm_GlobalTheory_T_abelianVariety_dim_le_of_finite_and_of_surjective
 -- name    : GlobalTheory.T.abelianVariety_dim_le_of_finite_and_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:41:29.777641+00:00
 -- url     : https://prove2.me/theorems/907c1862-a337-5519-bdbb-23e98899a481

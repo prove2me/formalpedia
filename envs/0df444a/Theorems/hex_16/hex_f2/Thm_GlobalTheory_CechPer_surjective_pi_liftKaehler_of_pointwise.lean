@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f2.Thm_GlobalTheory_CechPer_surjective_pi_liftKaehler_of_pointwise
 -- name    : GlobalTheory.CechPer.surjective_pi_liftKaehler_of_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:29:10.543328+00:00
 -- url     : https://prove2.me/theorems/16f2b713-3cce-5aae-916c-28491eaa056e

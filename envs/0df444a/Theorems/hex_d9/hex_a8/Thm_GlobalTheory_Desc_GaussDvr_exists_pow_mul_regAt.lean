@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a8.Thm_GlobalTheory_Desc_GaussDvr_exists_pow_mul_regAt
 -- name    : GlobalTheory.Desc.GaussDvr.exists_pow_mul_regAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:11:33.506476+00:00
 -- url     : https://prove2.me/theorems/d9a88860-da3e-5318-aefc-e11447c4c8b8

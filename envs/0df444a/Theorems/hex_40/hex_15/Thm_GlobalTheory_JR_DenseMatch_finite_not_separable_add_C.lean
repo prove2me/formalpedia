@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_15.Thm_GlobalTheory_JR_DenseMatch_finite_not_separable_add_C
 -- name    : GlobalTheory.JR.DenseMatch.finite_not_separable_add_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:30.811531+00:00
 -- url     : https://prove2.me/theorems/4015c3d4-b910-5b47-af65-e8b8367194f6

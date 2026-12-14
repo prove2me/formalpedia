@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_1d.Thm_GlobalTheory_ShiftEvPol_wordsIn_succ
 -- name    : GlobalTheory.ShiftEvPol.wordsIn_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:31:06.861699+00:00
 -- url     : https://prove2.me/theorems/9e1dfd84-aead-51d1-9e2c-36a6a9263974

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0e.Thm_SymBreakQGT_lemma_I_3
 -- name    : SymBreakQGT.lemma_I_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:10:42.475621+00:00
 -- url     : https://prove2.me/theorems/280e37e7-3325-5af1-b3b8-888ac9dd2df3

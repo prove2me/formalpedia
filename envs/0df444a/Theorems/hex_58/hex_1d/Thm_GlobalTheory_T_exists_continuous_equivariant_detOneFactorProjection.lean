@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_1d.Thm_GlobalTheory_T_exists_continuous_equivariant_detOneFactorProjection
 -- name    : GlobalTheory.T.exists_continuous_equivariant_detOneFactorProjection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:39:03.361499+00:00
 -- url     : https://prove2.me/theorems/581d5c4a-6fdb-5bae-b419-064c5d42d46d

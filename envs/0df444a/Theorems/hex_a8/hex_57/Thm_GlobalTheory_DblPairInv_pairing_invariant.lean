@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_57.Thm_GlobalTheory_DblPairInv_pairing_invariant
 -- name    : GlobalTheory.DblPairInv.pairing_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:59:48.517352+00:00
 -- url     : https://prove2.me/theorems/a8576faf-7093-582c-92d5-caebab98fb27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_19.Thm_GlobalTheory_AbelianHodge_hodge_of_cmp
 -- name    : GlobalTheory.AbelianHodge.hodge_of_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:39.186239+00:00
 -- url     : https://prove2.me/theorems/6019d07e-3206-59aa-a3ad-9accaa4c49ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_bb.Thm_SymBreakQGT_lemma_J_47
 -- name    : SymBreakQGT.lemma_J_47
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:15:03.748949+00:00
 -- url     : https://prove2.me/theorems/b7bb695b-a329-5050-a3a8-7bf8d2926c1c

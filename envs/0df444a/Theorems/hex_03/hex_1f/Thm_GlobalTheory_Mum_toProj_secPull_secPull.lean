@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_1f.Thm_GlobalTheory_Mum_toProj_secPull_secPull
 -- name    : GlobalTheory.Mum.toProj_secPull_secPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:32:56.620242+00:00
 -- url     : https://prove2.me/theorems/031fdfb6-ed28-57d2-8bf7-d36f3835d9e9

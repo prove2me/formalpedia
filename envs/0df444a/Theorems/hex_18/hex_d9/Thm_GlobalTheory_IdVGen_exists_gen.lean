@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d9.Thm_GlobalTheory_IdVGen_exists_gen
 -- name    : GlobalTheory.IdVGen.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:44:22.172669+00:00
 -- url     : https://prove2.me/theorems/18d9b613-1b08-5b1b-9d9c-223d069fda5b

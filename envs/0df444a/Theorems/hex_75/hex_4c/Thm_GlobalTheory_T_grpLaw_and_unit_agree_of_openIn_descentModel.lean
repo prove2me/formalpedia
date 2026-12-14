@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_4c.Thm_GlobalTheory_T_grpLaw_and_unit_agree_of_openIn_descentModel
 -- name    : GlobalTheory.T.grpLaw_and_unit_agree_of_openIn_descentModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:37:15.849932+00:00
 -- url     : https://prove2.me/theorems/754c50a0-48c2-5b83-8c81-dbb28704ad11

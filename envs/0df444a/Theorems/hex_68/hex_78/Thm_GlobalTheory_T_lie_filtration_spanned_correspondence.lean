@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_78.Thm_GlobalTheory_T_lie_filtration_spanned_correspondence
 -- name    : GlobalTheory.T.lie_filtration_spanned_correspondence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:27:35.458625+00:00
 -- url     : https://prove2.me/theorems/68782f83-fe3e-505e-9edd-a925364fed45

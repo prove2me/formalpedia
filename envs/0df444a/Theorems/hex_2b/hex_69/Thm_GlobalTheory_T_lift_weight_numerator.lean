@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_69.Thm_GlobalTheory_T_lift_weight_numerator
 -- name    : GlobalTheory.T.lift_weight_numerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:24.767483+00:00
 -- url     : https://prove2.me/theorems/2b69c163-b9b9-5806-bfee-634a3ca54307

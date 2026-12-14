@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_26.Thm_GlobalTheory_DepthColumn_sec_mem_stairId
 -- name    : GlobalTheory.DepthColumn.sec_mem_stairId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:05:45.601776+00:00
 -- url     : https://prove2.me/theorems/b5265ced-1155-5257-af70-0c8f2511f391

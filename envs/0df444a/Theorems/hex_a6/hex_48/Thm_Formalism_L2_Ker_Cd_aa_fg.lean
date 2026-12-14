@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_48.Thm_Formalism_L2_Ker_Cd_aa_fg
 -- name    : Formalism.L2.Ker.Cd.aa_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:37:07.704132+00:00
 -- url     : https://prove2.me/theorems/a648454d-bb32-5b90-9f5a-97dad25fb13a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_10.Thm_GlobalTheory_Desc_GaussPt_gaussAt_of_dvd
 -- name    : GlobalTheory.Desc.GaussPt.gaussAt_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:38.391594+00:00
 -- url     : https://prove2.me/theorems/1710d6e2-2d67-5f06-a88d-c003d2ba26bf

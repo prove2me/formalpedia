@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_0d.Thm_GlobalTheory_ConjSchr_symplO_negS
 -- name    : GlobalTheory.ConjSchr.symplO_negS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:47.989353+00:00
 -- url     : https://prove2.me/theorems/220d9729-277e-5101-8055-21c42f7a2d0f

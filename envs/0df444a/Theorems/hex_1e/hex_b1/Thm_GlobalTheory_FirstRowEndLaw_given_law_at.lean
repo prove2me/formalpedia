@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b1.Thm_GlobalTheory_FirstRowEndLaw_given_law_at
 -- name    : GlobalTheory.FirstRowEndLaw.given_law_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:31:38.269232+00:00
 -- url     : https://prove2.me/theorems/1eb17267-a33d-503f-a37c-c1336a7db45e

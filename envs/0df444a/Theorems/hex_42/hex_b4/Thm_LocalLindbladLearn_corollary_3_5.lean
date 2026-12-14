@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b4.Thm_LocalLindbladLearn_corollary_3_5
 -- name    : LocalLindbladLearn.corollary_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:14:32.284657+00:00
 -- url     : https://prove2.me/theorems/42b4015e-5947-55b7-bf57-81d3f760cd93

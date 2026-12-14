@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_33.Thm_GlobalTheory_CompanionTheory_Ar_Flat_LinePointFrame_intFrame
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.LinePointFrame.intFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:23:38.284148+00:00
 -- url     : https://prove2.me/theorems/fe338c9d-f92f-56e3-840a-430e02ec7906

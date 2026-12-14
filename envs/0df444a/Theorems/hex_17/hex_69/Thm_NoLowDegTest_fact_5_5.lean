@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_69.Thm_NoLowDegTest_fact_5_5
 -- name    : NoLowDegTest.fact_5_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:46:35.399067+00:00
 -- url     : https://prove2.me/theorems/1769956e-1fb8-5aaa-b03f-f3198727ef07

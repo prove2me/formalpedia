@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_10.Thm_GlobalTheory_ConjSchr_isPlaceModel_conjLin
 -- name    : GlobalTheory.ConjSchr.isPlaceModel_conjLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:36:01.877476+00:00
 -- url     : https://prove2.me/theorems/67101d11-71d3-5477-92d3-71c59dd0f625

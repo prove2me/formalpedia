@@ -86389,9 +86389,9 @@
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.FamBaseChange.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.GBasis.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.TestValuation.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux11__5b656cfe231c", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux11__5b656cfe231c", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.DiscEval.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux2__390a7bbeff16", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux2__390a7bbeff16", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ClosedFibreTerm.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ZH.LabelKernel.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.Ex.IntVal.main", "via": ["statement"]}
@@ -86404,18 +86404,18 @@
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ZH.ValLat.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.CubNondeg.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.GenericExt.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_Qe3b_measurePreserving_swapPi__572dad87e320", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_Qe3b_measurePreserving_swapPi__572dad87e320", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.IntegralMultiples.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.Balanced.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.KS.ProdLift.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.KS.SquareField.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.CompleteBaseExpansion.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UU.FESection.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ExactTerm.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ThickDiv.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.TorusLift.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_ExactAndSurjectiveAppOfExactOfEpi", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_ExactAndSurjectiveAppOfExactOfEpi", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.BaseExpansionExists.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UT.PullExp.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.KeyOnPol.main", "via": ["statement"]}
@@ -86425,21 +86425,21 @@
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.PowerTangent.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.SectionsDescent.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ZH.WeightBound.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.NearFibreIso.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.RedTotal.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.Ex.PrimitiveExpansion.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.PullInt.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.IrreducibleGeneralizations.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.FiniteImage.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.OneBasis.AdaptedFamily.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.FiniteBirationalNear.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.IntegralCombination.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.LabelsAgree.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UU.IntGen.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "UpperTheory.Reformulated.B.SelectionLemmas.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.CubeTop.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.RationalIntegralCoordinates.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UT.OLinTors.main", "via": ["statement"]}
@@ -86455,8 +86455,8 @@
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.FullExtend.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.NilpotentLift.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.FiniteFieldCountEstimate.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.AddCoeff.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.SemiAbelianDescent.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UT.AdicValSum.main", "via": ["statement"]}
@@ -86474,15 +86474,15 @@
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.OneBasis.UnifLoc.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.KS.InvField.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UU.RedOnto.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ExtDiv.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HodgeCorrespondenceSurjective", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HodgeCorrespondenceSurjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UnitBallVal.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.TauValues.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.FiniteOnePoint.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.PadicComplexHost.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.BoxFamScalar.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux3__73b85d5b6fef", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux3__73b85d5b6fef", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UT.OLinEnd.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UT.ProdConv.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.GermDiv.main", "via": ["statement"]}
@@ -86491,8 +86491,8 @@
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.PELOfUnif.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ThetaLin.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UU.PointImage.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_laurent_T_neg_one_mul_T_one__cb89f582ff5e", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_laurent_T_neg_one_mul_T_one__cb89f582ff5e", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.LocTriv.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ValuedPrincipal.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.IsoLimitIdeal.main", "via": ["statement"]}
@@ -86504,7 +86504,7 @@
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.BiextTriv.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ConstLie.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ZH.TestVal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UT.PhiOrder.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.LiftTest.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.LocalNormNegOne.main", "via": ["statement"]}
@@ -86515,7 +86515,7 @@
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.IsoLimit.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.LevelOneIdeal.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UT.PullDescent.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.SectionsProduct.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ZH.WeightZeroUnit.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.PsiScalUnit.main", "via": ["statement"]}
@@ -86523,23 +86523,23 @@
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.OneBasis.Calc.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ThetaIrred.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.TorusQuotLift.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.SmoothNilLift.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.BoxExpansion.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UT.CoefVal.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.NormValuation.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.CompRat.Acts.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.BXOf.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.PullbackValuation.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UT.ThetaConstVal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.Ex.ActPt.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.FamDimension.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.NonzeroClosedFibre.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.TorusModel.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ChartCmp.FrameRatio.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ClosedPol.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.QuasiAffineTorus.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.CharacterSumInverse.main", "via": ["statement"]}
@@ -86560,28 +86560,28 @@
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.TwistBC.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.Ex.OneGen.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ZH.TorusVal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsIsoToBidualOfLocalFrames", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsIsoToBidualOfLocalFrames", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.TorusQuotientGlue.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.FormalExt.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.EpsAct.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ZH.SeriesProd.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux12__47cd1097fb73", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux12__47cd1097fb73", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.SecSpread.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.LevelVanishing.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UU.SchurConst.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.LengthDualFunctional.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.DenseFibreIso.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HodgeIntoDeRhamInjectiveImports", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HodgeIntoDeRhamInjectiveImports", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.IntegerShiftSingle.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.PsiCoordLocal.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.SplitChartsField.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.SatLin.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ZH.Shift.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ZH.SeriesAtPoint.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.IntegralCoord.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.LengthQuotientSpanValuation.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.IntegralExpansionLocal.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.PowerPullback.main", "via": ["statement"]}
@@ -86592,14 +86592,14 @@
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UU.Transl.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UU.TorPtEx.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.PsiQuadratic.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.ConstTanRed.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.AbelianPartLift.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.UU.ExpFUniq.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.KeyBasis.main", "via": ["statement"]}
 {"parent": "GlobalTheory.HodgeSubSurj.main", "child": "GlobalTheory.QBox.main", "via": ["statement"]}
-{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
+{"parent": "GlobalTheory.HodgeSubSurj.main", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_eval_charpolyRev__8bf1fb0f98ae", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_JNormOne", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_J_eval_charpolyRev__8bf1fb0f98ae", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_MemSmulLat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.recursion_of_gram_bound", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RecursionOfGramBoundStatement", "via": ["statement"]}

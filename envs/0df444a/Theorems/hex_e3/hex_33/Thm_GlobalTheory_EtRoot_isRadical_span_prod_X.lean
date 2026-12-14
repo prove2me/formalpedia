@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_33.Thm_GlobalTheory_EtRoot_isRadical_span_prod_X
 -- name    : GlobalTheory.EtRoot.isRadical_span_prod_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:29:18.648302+00:00
 -- url     : https://prove2.me/theorems/e3339054-fcd5-5955-b0b9-a1dd1b565d69

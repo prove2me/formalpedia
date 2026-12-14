@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_39.Thm_GlobalTheory_ThetaIntCont_isPair_of_isTriple
 -- name    : GlobalTheory.ThetaIntCont.isPair_of_isTriple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:26:55.199112+00:00
 -- url     : https://prove2.me/theorems/bb393223-3845-5c6d-9913-372d257e48ca

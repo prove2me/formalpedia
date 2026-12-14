@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_95.Thm_ChainMapGadgets_theorem_3_1
 -- name    : ChainMapGadgets.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T03:29:14.011363+00:00
 -- url     : https://prove2.me/theorems/87953bdb-7243-5198-9706-49160deb979e

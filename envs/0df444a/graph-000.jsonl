@@ -958,7 +958,7 @@
 {"parent": "AESIndependence.Main.reference_gap", "child": "AESIndependence_Main_ReferenceChain", "via": ["statement"]}
 {"parent": "AESIndependence.Main.selected_bit_addition", "child": "AESIndependence_Main_Gadgets", "via": ["statement"]}
 {"parent": "AESIndependence.Main.short_cnot", "child": "AESIndependence_Main_Gadgets", "via": ["statement"]}
-{"parent": "AESIndependence.Main.short_not", "child": "AESIndependence_Main_Gadgets", "via": ["statement"]}
+{"parent": "AESIndependence.Main.short_not", "child": "AESIndependence_Main_Gadgets", "via": ["solution", "statement"]}
 {"parent": "AESIndependence.Main.short_toffoli", "child": "AESIndependence_Main_Gadgets", "via": ["statement"]}
 {"parent": "AESIndependence.Main.square_addition", "child": "AESIndependence_Main_Gadgets", "via": ["statement"]}
 {"parent": "AESIndependence_Main_CipherModel", "child": "AESIndependence_Main_LabelChains", "via": ["statement"]}
@@ -71215,48 +71215,48 @@
 {"parent": "ArbLindbladLearn.corollary_4_7", "child": "ArbLindbladLearn_decode", "via": ["statement"]}
 {"parent": "ArbLindbladLearn.corollary_4_7", "child": "ArbLindbladLearn_initState", "via": ["statement"]}
 {"parent": "ArbLindbladLearn.corollary_4_7", "child": "ArbLindbladLearn_mass", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.fact_2_7", "child": "ArbLindbladLearn_lowerMedian", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.fact_4_3", "child": "ArbLindbladLearn_Stab", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.fact_4_3", "child": "ArbLindbladLearn_permOp3", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_2_4", "child": "ArbLindbladLearn_lagDeriv0", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_2_5", "child": "ArbLindbladLearn_lagDeriv0", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_3_2", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_3_2", "child": "ArbLindbladLearn_StrengthLE", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_3_2", "child": "ArbLindbladLearn_chiCoeff", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_3_3", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_3_3", "child": "ArbLindbladLearn_chiCoeff", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_3_3", "child": "ArbLindbladLearn_signal", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_3_4", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_3_4", "child": "ArbLindbladLearn_StrengthLE", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_3_4", "child": "ArbLindbladLearn_signal", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_3_5", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_3_5", "child": "ArbLindbladLearn_StrengthLE", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_3_5", "child": "ArbLindbladLearn_muMix", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_3_6", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_3_6", "child": "ArbLindbladLearn_StrengthLE", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_3_6", "child": "ArbLindbladLearn_muMix", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_3_6", "child": "ArbLindbladLearn_twirled", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_4_2", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_4_2", "child": "ArbLindbladLearn_pairWitness", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_4_2", "child": "ArbLindbladLearn_signal", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_4_4", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_4_4", "child": "ArbLindbladLearn_signal", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_4_4", "child": "ArbLindbladLearn_snapshot", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_4_5", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
+{"parent": "ArbLindbladLearn.fact_2_7", "child": "ArbLindbladLearn_lowerMedian", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.fact_4_3", "child": "ArbLindbladLearn_Stab", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.fact_4_3", "child": "ArbLindbladLearn_permOp3", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_2_4", "child": "ArbLindbladLearn_lagDeriv0", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_2_5", "child": "ArbLindbladLearn_lagDeriv0", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_3_2", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_3_2", "child": "ArbLindbladLearn_StrengthLE", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_3_2", "child": "ArbLindbladLearn_chiCoeff", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_3_3", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_3_3", "child": "ArbLindbladLearn_chiCoeff", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_3_3", "child": "ArbLindbladLearn_signal", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_3_4", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_3_4", "child": "ArbLindbladLearn_StrengthLE", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_3_4", "child": "ArbLindbladLearn_signal", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_3_5", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_3_5", "child": "ArbLindbladLearn_StrengthLE", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_3_5", "child": "ArbLindbladLearn_muMix", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_3_6", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_3_6", "child": "ArbLindbladLearn_StrengthLE", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_3_6", "child": "ArbLindbladLearn_muMix", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_3_6", "child": "ArbLindbladLearn_twirled", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_4_2", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_4_2", "child": "ArbLindbladLearn_pairWitness", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_4_2", "child": "ArbLindbladLearn_signal", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_4_4", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_4_4", "child": "ArbLindbladLearn_signal", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_4_4", "child": "ArbLindbladLearn_snapshot", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_4_5", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
 {"parent": "ArbLindbladLearn.lemma_4_5", "child": "ArbLindbladLearn_opNorm", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_4_5", "child": "ArbLindbladLearn_signal", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.lemma_4_5", "child": "ArbLindbladLearn_snapshot", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.proof_theorem_3_8_displacement_law", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.proof_theorem_3_8_displacement_law", "child": "ArbLindbladLearn_StrengthLE", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.proof_theorem_3_8_displacement_law", "child": "ArbLindbladLearn_muMix", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.proof_theorem_3_8_displacement_law", "child": "ArbLindbladLearn_xBasisVec", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.proof_theorem_3_8_displacement_law", "child": "ArbLindbladLearn_xPart", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.proof_theorem_4_6_error_propagation", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.proof_theorem_4_6_error_propagation", "child": "ArbLindbladLearn_StrengthLE", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.proof_theorem_4_6_error_propagation", "child": "ArbLindbladLearn_derivEst", "via": ["statement"]}
+{"parent": "ArbLindbladLearn.lemma_4_5", "child": "ArbLindbladLearn_signal", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.lemma_4_5", "child": "ArbLindbladLearn_snapshot", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.proof_theorem_3_8_displacement_law", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.proof_theorem_3_8_displacement_law", "child": "ArbLindbladLearn_StrengthLE", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.proof_theorem_3_8_displacement_law", "child": "ArbLindbladLearn_muMix", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.proof_theorem_3_8_displacement_law", "child": "ArbLindbladLearn_xBasisVec", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.proof_theorem_3_8_displacement_law", "child": "ArbLindbladLearn_xPart", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.proof_theorem_4_6_error_propagation", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.proof_theorem_4_6_error_propagation", "child": "ArbLindbladLearn_StrengthLE", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.proof_theorem_4_6_error_propagation", "child": "ArbLindbladLearn_derivEst", "via": ["solution", "statement"]}
 {"parent": "ArbLindbladLearn.proof_theorem_4_6_error_propagation", "child": "ArbLindbladLearn_opNorm", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.proof_theorem_4_6_error_propagation", "child": "ArbLindbladLearn_reconstruct", "via": ["statement"]}
-{"parent": "ArbLindbladLearn.proof_theorem_4_6_error_propagation", "child": "ArbLindbladLearn_signal", "via": ["statement"]}
+{"parent": "ArbLindbladLearn.proof_theorem_4_6_error_propagation", "child": "ArbLindbladLearn_reconstruct", "via": ["solution", "statement"]}
+{"parent": "ArbLindbladLearn.proof_theorem_4_6_error_propagation", "child": "ArbLindbladLearn_signal", "via": ["solution", "statement"]}
 {"parent": "ArbLindbladLearn.weighted_bell_coherence_bound", "child": "ArbLindbladLearn_bellVec", "via": ["solution", "statement"]}
 {"parent": "ArbLindbladLearn_Admissible", "child": "ArbLindbladLearn_Program", "via": ["statement"]}
 {"parent": "ArbLindbladLearn_Coeffs", "child": "LindbladTolerant_Testing_lindblad_model", "via": ["statement"]}

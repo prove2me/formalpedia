@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_7a.Thm_GlobalTheory_KerClopen_comp_zsmul
 -- name    : GlobalTheory.KerClopen.comp_zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:47.35405+00:00
 -- url     : https://prove2.me/theorems/e47afa39-97b7-5ee2-bee3-05e7c573ceaf

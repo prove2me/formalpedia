@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_94.Thm_GlobalTheory_FrameCoeff_gs_comb_pt
 -- name    : GlobalTheory.FrameCoeff.gs_comb_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:14:16.494487+00:00
 -- url     : https://prove2.me/theorems/c694effc-4b1b-55db-b0e8-9606d9f0393a

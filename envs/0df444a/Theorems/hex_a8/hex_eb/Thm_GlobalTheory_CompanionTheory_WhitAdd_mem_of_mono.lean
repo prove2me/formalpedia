@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_eb.Thm_GlobalTheory_CompanionTheory_WhitAdd_mem_of_mono
 -- name    : GlobalTheory.CompanionTheory.WhitAdd.mem_of_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:43:29.564387+00:00
 -- url     : https://prove2.me/theorems/a8ebb8c8-e06e-54ee-b281-0ee398efe6bd

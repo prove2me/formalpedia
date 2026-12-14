@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_81.Thm_GlobalTheory_CompanionTheory_Conc_approxU
 -- name    : GlobalTheory.CompanionTheory.Conc.approxU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:28:07.189998+00:00
 -- url     : https://prove2.me/theorems/ce81c2ee-f15f-544b-8bf2-8407fb389b22

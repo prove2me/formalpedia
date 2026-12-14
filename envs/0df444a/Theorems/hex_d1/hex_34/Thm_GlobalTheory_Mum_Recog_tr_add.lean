@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_34.Thm_GlobalTheory_Mum_Recog_tr_add
 -- name    : GlobalTheory.Mum.Recog.tr_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:11.225894+00:00
 -- url     : https://prove2.me/theorems/d134f9cf-ec90-5a31-bb8d-eb8ecef936c4

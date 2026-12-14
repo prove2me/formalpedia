@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_99.Thm_GlobalTheory_HilbertEis_const_eq
 -- name    : GlobalTheory.HilbertEis.const_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:13.32111+00:00
 -- url     : https://prove2.me/theorems/5d99c7a1-30d9-5297-8936-f12b792d6a81

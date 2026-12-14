@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_aa.Thm_GlobalTheory_FrameCoeff_inj_gen
 -- name    : GlobalTheory.FrameCoeff.inj_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:13:24.307258+00:00
 -- url     : https://prove2.me/theorems/c9aad070-b118-5d10-9d25-2b0415feb836

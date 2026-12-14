@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_3f.Thm_GlobalTheory_IdVGen_tmul_eq_of_ne
 -- name    : GlobalTheory.IdVGen.tmul_eq_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:41:52.368485+00:00
 -- url     : https://prove2.me/theorems/853fd181-2a41-5179-8428-96149228a551

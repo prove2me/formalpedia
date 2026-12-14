@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_99.Thm_SymBreakQGT_proposition_A_2
 -- name    : SymBreakQGT.proposition_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:00:28.436577+00:00
 -- url     : https://prove2.me/theorems/5e99f824-abf1-58d9-8436-891d2292dd70

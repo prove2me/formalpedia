@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_3d.Thm_SymBreakQGT_lemma_J_6
 -- name    : SymBreakQGT.lemma_J_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:57:52.392567+00:00
 -- url     : https://prove2.me/theorems/b63d1257-f40c-5af9-aaa6-1468658b7be4

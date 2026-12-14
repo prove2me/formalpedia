@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_6a.Thm_P2M_GlobalTheory_TwV_AdInt_norm_le_one_of_isIntegral__2abcaf27948f
 -- name    : P2M_GlobalTheory_TwV_AdInt_norm_le_one_of_isIntegral__2abcaf27948f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:16:24.973489+00:00
 -- url     : https://prove2.me/theorems/c96aa21e-7849-5e24-81c2-02a11bd68b4d

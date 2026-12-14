@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_9f.Thm_GlobalTheory_FlatPlace_MoveModel_actO_up_mvFr
 -- name    : GlobalTheory.FlatPlace.MoveModel.actO_up_mvFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:31:27.586022+00:00
 -- url     : https://prove2.me/theorems/da9f013b-3ed3-5987-88cf-f8820a0f03d1

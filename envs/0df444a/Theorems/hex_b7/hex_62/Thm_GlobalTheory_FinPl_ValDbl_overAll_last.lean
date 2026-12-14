@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_62.Thm_GlobalTheory_FinPl_ValDbl_overAll_last
 -- name    : GlobalTheory.FinPl.ValDbl.overAll_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:31:45.676292+00:00
 -- url     : https://prove2.me/theorems/b7627fec-d21a-5c1e-8949-8f2ef2779383

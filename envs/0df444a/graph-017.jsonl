@@ -23401,9 +23401,9 @@
 {"parent": "HasseHSG.Generator.lemma_5_4", "child": "HasseHSG_Generator_QDifference", "via": ["statement"]}
 {"parent": "HasseHSG.Generator.lemma_5_4", "child": "HasseHSG_Generator_QLogCurve", "via": ["statement"]}
 {"parent": "HasseHSG.Generator.lemma_5_6", "child": "HasseHSG_Generator_QDifference", "via": ["statement"]}
-{"parent": "HasseHSG.Generator.lemma_5_7", "child": "HasseHSG_Generator_QDifference", "via": ["statement"]}
-{"parent": "HasseHSG.Generator.lemma_5_7", "child": "KakeyaPolynomialMethods", "via": ["statement"]}
-{"parent": "HasseHSG.Generator.lemma_5_8", "child": "HasseHSG_Generator_QDifference", "via": ["statement"]}
+{"parent": "HasseHSG.Generator.lemma_5_7", "child": "HasseHSG_Generator_QDifference", "via": ["solution", "statement"]}
+{"parent": "HasseHSG.Generator.lemma_5_7", "child": "KakeyaPolynomialMethods", "via": ["solution", "statement"]}
+{"parent": "HasseHSG.Generator.lemma_5_8", "child": "HasseHSG_Generator_QDifference", "via": ["solution", "statement"]}
 {"parent": "HasseHSG.Generator.lemma_6_3", "child": "HasseHSG_Generator_QDifference", "via": ["statement"]}
 {"parent": "HasseHSG.Generator.lemma_6_3", "child": "HasseHSG_Generator_Wronskian", "via": ["statement"]}
 {"parent": "HasseHSG.Generator.lemma_6_4", "child": "HasseHSG_Generator_Wronskian", "via": ["solution", "statement"]}
@@ -23424,7 +23424,7 @@
 {"parent": "HasseHSG.Generator.theorem_1_2", "child": "EllipticRootFinding_Online_Machine", "via": ["statement"]}
 {"parent": "HasseHSG.Generator.theorem_1_2", "child": "HasseHSG_Generator_Explicit", "via": ["statement"]}
 {"parent": "HasseHSG.Generator.theorem_1_2", "child": "HasseHSG_Generator_HasseSpace", "via": ["statement"]}
-{"parent": "HasseHSG.Generator.theorem_5_9", "child": "HasseHSG_Generator_QDifference", "via": ["statement"]}
+{"parent": "HasseHSG.Generator.theorem_5_9", "child": "HasseHSG_Generator_QDifference", "via": ["solution", "statement"]}
 {"parent": "HasseHSG.Generator.theorem_6_2", "child": "HasseHSG_Generator_QDifference", "via": ["statement"]}
 {"parent": "HasseHSG.Generator.theorem_6_2", "child": "HasseHSG_Generator_Wronskian", "via": ["statement"]}
 {"parent": "HasseHSG.Generator.theorem_8_2", "child": "HasseHSG_Generator_HasseSpace", "via": ["statement"]}

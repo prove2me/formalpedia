@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_da.Thm_GlobalTheory_ConjSchr_isSBHalf_cjF
 -- name    : GlobalTheory.ConjSchr.isSBHalf_cjF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:29:19.336831+00:00
 -- url     : https://prove2.me/theorems/70daefe2-8191-5f58-a48a-82b25bcba6a2

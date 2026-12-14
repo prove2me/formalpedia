@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_07.Thm_MindUploadingTheory_mut22_continuous_measurement_lower_bound
 -- name    : MindUploadingTheory.mut22_continuous_measurement_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T18:26:58.372126+00:00
 -- url     : https://prove2.me/theorems/6c07e78a-154d-5a8c-9d38-a52aa3d05651

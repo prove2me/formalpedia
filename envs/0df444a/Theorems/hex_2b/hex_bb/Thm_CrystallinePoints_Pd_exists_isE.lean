@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_bb.Thm_CrystallinePoints_Pd_exists_isE
 -- name    : CrystallinePoints.Pd.exists_isE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:08:23.165801+00:00
 -- url     : https://prove2.me/theorems/2bbbba11-18b6-5302-b92f-fba3c56a1db9

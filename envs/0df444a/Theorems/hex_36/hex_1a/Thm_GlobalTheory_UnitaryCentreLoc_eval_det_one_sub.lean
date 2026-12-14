@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1a.Thm_GlobalTheory_UnitaryCentreLoc_eval_det_one_sub
 -- name    : GlobalTheory.UnitaryCentreLoc.eval_det_one_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:18:13.024525+00:00
 -- url     : https://prove2.me/theorems/361af0b7-46e8-523b-977d-c2f82edd2d72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_47.Thm_NoLowDegTest_corollary_5_13
 -- name    : NoLowDegTest.corollary_5_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:51:31.983996+00:00
 -- url     : https://prove2.me/theorems/1747d5ab-e436-51b2-85a9-52e0d7488eca

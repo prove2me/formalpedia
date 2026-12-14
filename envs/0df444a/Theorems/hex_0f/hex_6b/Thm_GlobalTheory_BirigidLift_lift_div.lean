@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6b.Thm_GlobalTheory_BirigidLift_lift_div
 -- name    : GlobalTheory.BirigidLift.lift_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:06:49.288427+00:00
 -- url     : https://prove2.me/theorems/0f6b78bf-d0e0-5a58-8083-c00a9a386e23

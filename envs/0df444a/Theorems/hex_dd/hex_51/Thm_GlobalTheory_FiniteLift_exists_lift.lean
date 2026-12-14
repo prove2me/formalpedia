@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_51.Thm_GlobalTheory_FiniteLift_exists_lift
 -- name    : GlobalTheory.FiniteLift.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:13:48.561781+00:00
 -- url     : https://prove2.me/theorems/dd51fa03-8a0b-5edd-bad4-c1fbb2f38c26

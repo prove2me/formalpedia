@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_90.Thm_GlobalTheory_CompanionTheory_ZUnf_Rat_rat_cell
 -- name    : GlobalTheory.CompanionTheory.ZUnf.Rat.rat_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:55:17.094129+00:00
 -- url     : https://prove2.me/theorems/2c90c14e-0b07-57d5-a4d3-bb6b2ef39db2

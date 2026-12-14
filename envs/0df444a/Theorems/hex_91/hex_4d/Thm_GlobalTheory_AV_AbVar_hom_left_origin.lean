@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_4d.Thm_GlobalTheory_AV_AbVar_hom_left_origin
 -- name    : GlobalTheory.AV.AbVar.hom_left_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:41.590921+00:00
 -- url     : https://prove2.me/theorems/914dceb7-b604-555a-a369-820b75d2ad27

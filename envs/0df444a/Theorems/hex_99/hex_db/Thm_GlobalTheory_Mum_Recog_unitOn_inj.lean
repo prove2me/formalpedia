@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_db.Thm_GlobalTheory_Mum_Recog_unitOn_inj
 -- name    : GlobalTheory.Mum.Recog.unitOn_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:14:33.766269+00:00
 -- url     : https://prove2.me/theorems/99db16b1-6801-584b-a77f-610cd6759abd

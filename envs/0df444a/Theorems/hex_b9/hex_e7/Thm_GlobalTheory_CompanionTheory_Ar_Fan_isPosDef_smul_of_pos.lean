@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e7.Thm_GlobalTheory_CompanionTheory_Ar_Fan_isPosDef_smul_of_pos
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.isPosDef_smul_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:52.993503+00:00
 -- url     : https://prove2.me/theorems/b9e71166-4cde-5e53-acbe-3b96110a6840

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_60.Thm_InvariantMoneySecurity_Decomposition_Supplement_stabilizer_cosets_path_products
 -- name    : InvariantMoneySecurity.Decomposition.Supplement.stabilizer_cosets_path_products
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T12:33:42.454374+00:00
 -- url     : https://prove2.me/theorems/e5606fd3-ddaa-4957-b255-916ac2eaa459

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_9e.Thm_GlobalTheory_HilbFam_EisCmp_unit_smul_apply
 -- name    : GlobalTheory.HilbFam.EisCmp.unit_smul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:04:18.088068+00:00
 -- url     : https://prove2.me/theorems/2f9e3f7c-8c6e-5a78-864d-5f699a8e1bea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5c.Thm_CrystallinePoints_Pd_mk_eq_zero_of_triv
 -- name    : CrystallinePoints.Pd.mk_eq_zero_of_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:06:11.274488+00:00
 -- url     : https://prove2.me/theorems/535c4cb8-876e-5b75-a2eb-9b9c5ff11148

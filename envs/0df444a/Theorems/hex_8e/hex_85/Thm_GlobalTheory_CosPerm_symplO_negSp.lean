@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_85.Thm_GlobalTheory_CosPerm_symplO_negSp
 -- name    : GlobalTheory.CosPerm.symplO_negSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:32.888309+00:00
 -- url     : https://prove2.me/theorems/8e850863-7977-5135-8546-f63da900b7df

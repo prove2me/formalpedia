@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f3.Thm_GlobalTheory_Desc_GaussBC_apply_eq_of_closedFibre_dim_one
 -- name    : GlobalTheory.Desc.GaussBC.apply_eq_of_closedFibre_dim_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:10:06.881136+00:00
 -- url     : https://prove2.me/theorems/3af31967-0823-5347-a82f-b90febf3500d

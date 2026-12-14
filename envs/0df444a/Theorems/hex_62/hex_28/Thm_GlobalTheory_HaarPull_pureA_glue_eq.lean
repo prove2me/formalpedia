@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_28.Thm_GlobalTheory_HaarPull_pureA_glue_eq
 -- name    : GlobalTheory.HaarPull.pureA_glue_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:24.19449+00:00
 -- url     : https://prove2.me/theorems/62287080-a510-5ace-b1d4-69e926cc06eb

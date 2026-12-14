@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_74.Thm_DepthOneCSS_eq_18
 -- name    : DepthOneCSS.eq_18
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:12:32.531374+00:00
 -- url     : https://prove2.me/theorems/2f74316e-4cb4-5977-acd5-f1859969a2b4

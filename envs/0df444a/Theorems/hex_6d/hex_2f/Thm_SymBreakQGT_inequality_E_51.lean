@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2f.Thm_SymBreakQGT_inequality_E_51
 -- name    : SymBreakQGT.inequality_E_51
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:04:03.649724+00:00
 -- url     : https://prove2.me/theorems/6d2fc510-fc49-5dca-8ef4-76f574a951ee

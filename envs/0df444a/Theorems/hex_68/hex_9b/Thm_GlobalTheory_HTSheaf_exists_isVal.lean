@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_9b.Thm_GlobalTheory_HTSheaf_exists_isVal
 -- name    : GlobalTheory.HTSheaf.exists_isVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:25.499025+00:00
 -- url     : https://prove2.me/theorems/689b068f-3fb3-5733-8a17-4f3cb27884ef

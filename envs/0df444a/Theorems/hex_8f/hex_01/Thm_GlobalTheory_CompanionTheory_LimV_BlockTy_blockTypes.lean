@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_01.Thm_GlobalTheory_CompanionTheory_LimV_BlockTy_blockTypes
 -- name    : GlobalTheory.CompanionTheory.LimV.BlockTy.blockTypes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:11.548697+00:00
 -- url     : https://prove2.me/theorems/8f0124de-0e2f-53dc-b553-59deaefdb377

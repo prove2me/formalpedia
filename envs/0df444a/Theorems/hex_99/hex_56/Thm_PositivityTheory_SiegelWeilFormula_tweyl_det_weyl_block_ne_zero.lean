@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_56.Thm_PositivityTheory_SiegelWeilFormula_tweyl_det_weyl_block_ne_zero
 -- name    : PositivityTheory.SiegelWeilFormula.tweyl.det_weyl_block_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:45.801769+00:00
 -- url     : https://prove2.me/theorems/9956a7d7-b95e-5a47-9a04-bf495f5566ee

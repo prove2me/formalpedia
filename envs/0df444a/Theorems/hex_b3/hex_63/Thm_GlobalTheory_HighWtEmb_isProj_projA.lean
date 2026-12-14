@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_63.Thm_GlobalTheory_HighWtEmb_isProj_projA
 -- name    : GlobalTheory.HighWtEmb.isProj_projA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:28.15388+00:00
 -- url     : https://prove2.me/theorems/b363eda5-75ec-5eae-802f-93234eae0c4f

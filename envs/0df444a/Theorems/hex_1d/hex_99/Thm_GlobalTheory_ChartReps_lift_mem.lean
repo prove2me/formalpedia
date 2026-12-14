@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_99.Thm_GlobalTheory_ChartReps_lift_mem
 -- name    : GlobalTheory.ChartReps.lift_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:31.902632+00:00
 -- url     : https://prove2.me/theorems/1d99f93b-3e51-591b-a41f-b73573df563b

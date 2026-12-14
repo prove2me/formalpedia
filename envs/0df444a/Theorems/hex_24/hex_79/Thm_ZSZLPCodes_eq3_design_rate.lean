@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_79.Thm_ZSZLPCodes_eq3_design_rate
 -- name    : ZSZLPCodes.eq3_design_rate
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:33:31.786762+00:00
 -- url     : https://prove2.me/theorems/24792930-a3ae-5072-ada2-8c4586f56734

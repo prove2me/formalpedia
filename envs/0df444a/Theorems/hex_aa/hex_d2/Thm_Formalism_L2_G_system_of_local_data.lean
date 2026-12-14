@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d2.Thm_Formalism_L2_G_system_of_local_data
 -- name    : Formalism.L2.G.system_of_local_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:25.05411+00:00
 -- url     : https://prove2.me/theorems/aad233ca-6917-50e1-903b-9ee53b8f7a28

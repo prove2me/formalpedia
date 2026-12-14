@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6c.Thm_HasseHSG_Generator_lemma_5_7
 -- name    : HasseHSG.Generator.lemma_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:35:51.384666+00:00
 -- url     : https://prove2.me/theorems/c66c3266-74f9-4a36-b7ad-f2a6640acccf

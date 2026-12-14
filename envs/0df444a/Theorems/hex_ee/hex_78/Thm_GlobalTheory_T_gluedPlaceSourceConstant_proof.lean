@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_78.Thm_GlobalTheory_T_gluedPlaceSourceConstant_proof
 -- name    : GlobalTheory.T.gluedPlaceSourceConstant_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:41:37.003288+00:00
 -- url     : https://prove2.me/theorems/ee784573-3243-56c6-9c06-a150b90f8312

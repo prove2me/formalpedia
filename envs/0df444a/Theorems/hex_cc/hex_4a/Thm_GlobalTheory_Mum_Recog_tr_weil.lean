@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_4a.Thm_GlobalTheory_Mum_Recog_tr_weil
 -- name    : GlobalTheory.Mum.Recog.tr_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:14:16.304354+00:00
 -- url     : https://prove2.me/theorems/cc4a49ac-9de0-574f-91ab-8b8ed80afd41

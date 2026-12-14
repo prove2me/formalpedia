@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_22.Thm_P2M_GlobalTheory_DatTransport_mem_localization_of_smul_mem__c268248f57f0
 -- name    : P2M_GlobalTheory_DatTransport_mem_localization_of_smul_mem__c268248f57f0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:12:05.399774+00:00
 -- url     : https://prove2.me/theorems/5d225003-5745-50b1-b39f-67056c10defb

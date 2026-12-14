@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_60.Thm_GlobalTheory_FrameGal_satEig_esymm
 -- name    : GlobalTheory.FrameGal.satEig_esymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:57:35.961281+00:00
 -- url     : https://prove2.me/theorems/6e60e0a7-db89-55cc-bc10-0752c236a933

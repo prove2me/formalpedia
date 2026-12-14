@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a2.Thm_GlobalTheory_HighWtEmb_blockSub_blockSub
 -- name    : GlobalTheory.HighWtEmb.blockSub_blockSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:12.457479+00:00
 -- url     : https://prove2.me/theorems/e9a22c5e-8cbc-5124-aefa-7534046107ff

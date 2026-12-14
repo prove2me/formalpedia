@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a1.Thm_Formalism_L2_G_family_satisfies_ties
 -- name    : Formalism.L2.G.family_satisfies_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:46.51435+00:00
 -- url     : https://prove2.me/theorems/49a1182e-ce6f-5a3e-b1aa-3e1da5944d57

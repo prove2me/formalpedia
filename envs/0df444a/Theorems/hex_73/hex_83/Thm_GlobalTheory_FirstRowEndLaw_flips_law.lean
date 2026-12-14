@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_83.Thm_GlobalTheory_FirstRowEndLaw_flips_law
 -- name    : GlobalTheory.FirstRowEndLaw.flips_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:32:04.211623+00:00
 -- url     : https://prove2.me/theorems/7383751d-257e-5b11-bd13-ae8f36b580aa

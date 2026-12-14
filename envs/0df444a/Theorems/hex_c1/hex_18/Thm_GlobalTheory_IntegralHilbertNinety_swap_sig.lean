@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_18.Thm_GlobalTheory_IntegralHilbertNinety_swap_sig
 -- name    : GlobalTheory.IntegralHilbertNinety.swap_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:59:41.68971+00:00
 -- url     : https://prove2.me/theorems/c1188655-1c4d-5f31-8aba-bc400af2c1d6

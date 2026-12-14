@@ -410,14 +410,14 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MultAddMultConj", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_LocalValuationColumns", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MultAddMultConj", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_PolyBetween", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MultAddMultConj", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf", "via": ["statement"]}
-{"parent": "GlobalTheory.HighWtEmb.extHom_genHom", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueDualWeylWeightProjector", "via": ["statement"]}
-{"parent": "GlobalTheory.HighWtEmb.extHom_genHom", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
-{"parent": "GlobalTheory.HighWtEmb.extHom_genHom", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefHomGenHomMonomial", "via": ["statement"]}
-{"parent": "GlobalTheory.HighWtEmb.extHom_genHom", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.IsPol.map", "via": ["statement"]}
-{"parent": "GlobalTheory.HighWtEmb.extHom_genHom", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BlockSub", "via": ["statement"]}
-{"parent": "GlobalTheory.HighWtEmb.extHom_genHom", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
-{"parent": "GlobalTheory.HighWtEmb.extHom_genHom", "child": "Formalism.MainNotions.PlaneGram.TwistData.Good.monomial", "via": ["statement"]}
-{"parent": "GlobalTheory.HighWtEmb.extHom_genHom", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
+{"parent": "GlobalTheory.HighWtEmb.extHom_genHom", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueDualWeylWeightProjector", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HighWtEmb.extHom_genHom", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HighWtEmb.extHom_genHom", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefHomGenHomMonomial", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HighWtEmb.extHom_genHom", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.IsPol.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HighWtEmb.extHom_genHom", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BlockSub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HighWtEmb.extHom_genHom", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HighWtEmb.extHom_genHom", "child": "Formalism.MainNotions.PlaneGram.TwistData.Good.monomial", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HighWtEmb.extHom_genHom", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WzHeis.blockMatrix_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FourierZeroHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WzHeis.blockMatrix_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CoefficientUnipotentLeviInvariance", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WzHeis.blockMatrix_zero", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_HeckeEta", "via": ["solution", "statement"]}
@@ -2323,9 +2323,9 @@
 {"parent": "GlobalTheory.SlopeRec.isUnifAt_core", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspMulOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SlopeRec.isUnifAt_core", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_SiegelSpaceAlgebraHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SlopeRec.isUnifAt_core", "child": "GlobalTheory.RepUniq.Same.symm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.gluedPlaceSourceConstant_proof", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_GluedPlaceSourceConstantProof", "via": ["statement"]}
-{"parent": "GlobalTheory.T.gluedPlaceSourceConstant_proof", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ValueDoubleUnif", "via": ["statement"]}
-{"parent": "GlobalTheory.T.gluedPlaceSourceConstant_proof", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_GluedPlaceSourceConstantProofStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.gluedPlaceSourceConstant_proof", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_GluedPlaceSourceConstantProof", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.gluedPlaceSourceConstant_proof", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ValueDoubleUnif", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.gluedPlaceSourceConstant_proof", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_GluedPlaceSourceConstantProofStatement", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FramePolynomialIntegerExponentDegreeEqStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__DenseInterior_23def473f6482931", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FramePolynomialIntegerExponentDegreeEqStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FramePolynomialIntegerExponentDegreeEqStatement", "child": "Development_AbelianVarietyTheory_Definitions_CMLattices_IntegralOf", "via": ["statement"]}

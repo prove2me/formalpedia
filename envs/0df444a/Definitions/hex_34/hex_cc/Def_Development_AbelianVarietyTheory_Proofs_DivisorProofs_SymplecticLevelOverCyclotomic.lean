@@ -1,0 +1,40 @@
+-- Prove2me | Definitions.hex_34.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SymplecticLevelOverCyclotomic
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_SymplecticLevelOverCyclotomic
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-14T06:09:59.168639+00:00
+-- url     : https://prove2.me/theorems/34cc159f-1ae6-5814-9142-d202d429aacd
+-- title:
+--   Symplectic Level Over Cyclotomic
+-- statement:
+--   Definitions and structural lemmas for Symplectic Level Over Cyclotomic, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SymplecticLevelOverCyclotomic.lean
+
+import Mathlib
+import Definitions.hex_d1.hex_2d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ZetaAwayPowSelf
+import Definitions.hex_bc.hex_1b.Def_Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsGaloisCover
+import Definitions.hex_19.hex_4d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHarrisTaylorObjectPullbackBis
+import Definitions.hex_72.hex_b8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCycAwayHomComplex
+import Definitions.hex_a0.hex_20.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsIsoIffBijectiveOverAlgClosed
+import Definitions.hex_1b.hex_f3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteEtaleSymplecticLevelSchemeStatement
+import Definitions.hex_4a.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsSymplecticLevelOfPulledBackObjectStatement
+import Definitions.hex_2d.hex_2d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SymplecticLevelTwistBySimilitudeStatement
+import Definitions.hex_a8.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueSimilitudeBetweenSymplecticLevelsStatement
+import Definitions.hex_94.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSymplecticLevelGeometricPointHarrisTaylorStatement
+import Definitions.hex_a3.hex_40.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClassifyingMapSymplecticLevelEquivariantStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.HTSympCover
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.UPel.HT GlobalTheory.SiegelTor
+end GlobalTheory.HTSympCover
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d3.Thm_GlobalTheory_GoodPos_bJ_last
 -- name    : GlobalTheory.GoodPos.bJ_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:15:27.113928+00:00
 -- url     : https://prove2.me/theorems/d9d3af15-02d3-5ed1-90ac-225d7d4432fb

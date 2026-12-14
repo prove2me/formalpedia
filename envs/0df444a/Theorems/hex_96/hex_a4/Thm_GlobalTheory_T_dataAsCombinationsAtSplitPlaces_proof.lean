@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a4.Thm_GlobalTheory_T_dataAsCombinationsAtSplitPlaces_proof
 -- name    : GlobalTheory.T.dataAsCombinationsAtSplitPlaces_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T04:57:28.641571+00:00
 -- url     : https://prove2.me/theorems/96a4028f-f68e-5b1f-bedc-a485b8f91276

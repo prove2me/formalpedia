@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_9a.Thm_Formalism_L2_Ker_Cd_laHyp_ambOf
 -- name    : Formalism.L2.Ker.Cd.laHyp_ambOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:36:49.574698+00:00
 -- url     : https://prove2.me/theorems/ae9a7fa8-c287-50ee-8b0d-56465ffe40f9

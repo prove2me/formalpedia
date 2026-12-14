@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1f.Thm_GlobalTheory_DepthIdeal_exists_idem
 -- name    : GlobalTheory.DepthIdeal.exists_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:17:15.041724+00:00
 -- url     : https://prove2.me/theorems/8f1f21ec-69a7-5430-b747-aa9c03a3e28b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c0.Thm_GlobalTheory_QLastCore_comb_single_zero
 -- name    : GlobalTheory.QLastCore.comb_single_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:44.491607+00:00
 -- url     : https://prove2.me/theorems/ecc0a035-8607-506c-8cf1-6201dc1def3f

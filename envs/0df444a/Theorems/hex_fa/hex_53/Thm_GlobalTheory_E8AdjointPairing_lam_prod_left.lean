@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_53.Thm_GlobalTheory_E8AdjointPairing_lam_prod_left
 -- name    : GlobalTheory.E8AdjointPairing.lam_prod_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:05.417486+00:00
 -- url     : https://prove2.me/theorems/fa53ea1e-726a-5ea3-bc96-0ae027fc2d68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_0d.Thm_LocalLindbladLearn_theorem_4_2
 -- name    : LocalLindbladLearn.theorem_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:22.046964+00:00
 -- url     : https://prove2.me/theorems/960d8786-5c6f-5616-85c1-94b6f76c9a43

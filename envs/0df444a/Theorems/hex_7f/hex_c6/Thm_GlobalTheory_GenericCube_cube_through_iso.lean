@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c6.Thm_GlobalTheory_GenericCube_cube_through_iso
 -- name    : GlobalTheory.GenericCube.cube_through_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:39:49.49131+00:00
 -- url     : https://prove2.me/theorems/7fc6f233-c129-5afa-8ccb-e1aa451ebafd

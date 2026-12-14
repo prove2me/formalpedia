@@ -86030,7 +86030,7 @@
 {"parent": "OAI.LensDeployment.tangent_bad_vector", "child": "OAIQ16Cd002", "via": ["solution"]}
 {"parent": "OAI.LinearAlgebra.SpectralBooks.dual_exponent", "child": "OAI_SpectralBooks_MatrixExponent", "via": ["statement"]}
 {"parent": "OAI.LinearAlgebra.SpectralBooks.rectangular_exponent", "child": "OAI_SpectralBooks_MatrixExponent", "via": ["statement"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.square_exponent", "child": "OAI_SpectralBooks_MatrixExponent", "via": ["statement"]}
+{"parent": "OAI.LinearAlgebra.SpectralBooks.square_exponent", "child": "OAI_SpectralBooks_MatrixExponent", "via": ["solution", "statement"]}
 {"parent": "OAI.LinearListHadwiger.Footprint.History.list_loss_or_obstruction", "child": "ListHadwiger", "via": ["solution", "statement"]}
 {"parent": "OAI.LinearListHadwiger.Footprint.History.list_loss_or_obstruction", "child": "OAI.LinearListHadwiger.SmallList.additive_deletion_or_obstruction", "via": ["solution"]}
 {"parent": "OAI.LinearListHadwiger.Footprint.History.list_loss_or_obstruction", "child": "OAIQWLLH000", "via": ["solution", "statement"]}

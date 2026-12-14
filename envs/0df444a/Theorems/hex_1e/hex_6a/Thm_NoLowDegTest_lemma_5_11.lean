@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_6a.Thm_NoLowDegTest_lemma_5_11
 -- name    : NoLowDegTest.lemma_5_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:50:00.345112+00:00
 -- url     : https://prove2.me/theorems/1e6ab2e7-5873-5411-b231-e7eb12b15a55

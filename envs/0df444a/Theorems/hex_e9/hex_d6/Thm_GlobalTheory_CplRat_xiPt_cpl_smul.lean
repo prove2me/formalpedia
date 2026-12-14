@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d6.Thm_GlobalTheory_CplRat_xiPt_cpl_smul
 -- name    : GlobalTheory.CplRat.xiPt_cpl_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:48.680977+00:00
 -- url     : https://prove2.me/theorems/e9d6b605-3104-5953-b68f-acec63ba89e0

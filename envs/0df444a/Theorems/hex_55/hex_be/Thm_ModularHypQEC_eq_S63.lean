@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_be.Thm_ModularHypQEC_eq_S63
 -- name    : ModularHypQEC.eq_S63
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:06:42.137475+00:00
 -- url     : https://prove2.me/theorems/55bea4b8-04e0-5a75-8557-2eaca88e591c

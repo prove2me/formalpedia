@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_75.Thm_GlobalTheory_HighWtEmb_elemHom_eq_or_lt
 -- name    : GlobalTheory.HighWtEmb.elemHom_eq_or_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:02.810235+00:00
 -- url     : https://prove2.me/theorems/387505b3-e79f-55c9-af1e-20a7f2471683

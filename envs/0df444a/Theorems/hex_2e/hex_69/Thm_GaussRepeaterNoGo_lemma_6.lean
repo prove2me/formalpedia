@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_69.Thm_GaussRepeaterNoGo_lemma_6
 -- name    : GaussRepeaterNoGo.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:47:57.099482+00:00
 -- url     : https://prove2.me/theorems/2e692381-380d-55c9-acf9-3b4ca7c7f6d0

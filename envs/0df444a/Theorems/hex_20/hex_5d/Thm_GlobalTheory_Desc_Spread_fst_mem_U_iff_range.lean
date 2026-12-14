@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_5d.Thm_GlobalTheory_Desc_Spread_fst_mem_U_iff_range
 -- name    : GlobalTheory.Desc.Spread.fst_mem_U_iff_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:13:35.945481+00:00
 -- url     : https://prove2.me/theorems/205d1336-7452-5c58-88ba-44dd52674cf8

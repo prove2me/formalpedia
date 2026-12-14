@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_71.Thm_GlobalTheory_T_isGrpPullback_paste_factorisation
 -- name    : GlobalTheory.T.isGrpPullback_paste_factorisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:18:15.773768+00:00
 -- url     : https://prove2.me/theorems/7471fde4-f28a-5a24-8929-891ca4ee19a2

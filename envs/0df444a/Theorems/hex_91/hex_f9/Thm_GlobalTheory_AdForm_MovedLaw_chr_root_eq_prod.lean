@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f9.Thm_GlobalTheory_AdForm_MovedLaw_chr_root_eq_prod
 -- name    : GlobalTheory.AdForm.MovedLaw.chr_root_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:46:21.63015+00:00
 -- url     : https://prove2.me/theorems/91f9a5aa-0802-5155-9f08-4def6069b3ba

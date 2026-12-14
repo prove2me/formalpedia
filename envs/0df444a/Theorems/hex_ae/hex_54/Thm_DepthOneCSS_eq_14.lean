@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_54.Thm_DepthOneCSS_eq_14
 -- name    : DepthOneCSS.eq_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:18:14.499984+00:00
 -- url     : https://prove2.me/theorems/ae546134-974b-5928-9fac-15974db3edf2

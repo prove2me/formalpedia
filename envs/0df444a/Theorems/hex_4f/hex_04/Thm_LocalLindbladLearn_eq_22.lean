@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_04.Thm_LocalLindbladLearn_eq_22
 -- name    : LocalLindbladLearn.eq_22
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:14:26.557933+00:00
 -- url     : https://prove2.me/theorems/4f04591b-71e7-5845-b938-2b14823dd7a4

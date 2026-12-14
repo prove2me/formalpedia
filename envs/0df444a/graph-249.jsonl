@@ -34628,28 +34628,28 @@
 {"parent": "GlobalTheory.Mem.Col2.EMt.eMtTied", "child": "Formalism.HermitianLattices.CumulantEstimateDefs.CumulantEstimates.inner", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.EMt.eMtTied", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IpMtTie", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.EMt.eMtTied", "child": "Formalism_LocalToGlobal_HilbertRowConditions_TiedEMt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_HomSymplecticHalfFormAlgebraicLawsContinuous", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsClosedNFlag", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MeasureFundamentalDomainLtTop", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MixedCoordinatesOfThetaFunctionAreThetaFunctions", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FlagUnipotentFourierJacobiGroupStructure", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_KerBF", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_JacobiActionTargetFlagUnipotentHomEquivariant", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FlagUnipotentBesselCharacterLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselToJacobiFlatSchwartzEquivariant", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatThetaIntegrandLocallyUniformMajorant", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilMixedCoordinatesContinuousBoundedSupNorm", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsInvInvariantOfRight", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatPeriodEqIntegralEvaluationPeriods", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilRepresentationRationalTranslateSubstitution", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselToJacobiFlatWeilRepresentationCores", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsMulRightInvariantOfFundamentalDomain", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnfoldingBasePointFourierJacobiGroup", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubleMixedModelBaseValueEquivariant", "via": ["statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_HomSymplecticHalfFormAlgebraicLawsContinuous", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsClosedNFlag", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MeasureFundamentalDomainLtTop", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MixedCoordinatesOfThetaFunctionAreThetaFunctions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FlagUnipotentFourierJacobiGroupStructure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_KerBF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_JacobiActionTargetFlagUnipotentHomEquivariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FlagUnipotentBesselCharacterLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselToJacobiFlatSchwartzEquivariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatThetaIntegrandLocallyUniformMajorant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilMixedCoordinatesContinuousBoundedSupNorm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsInvInvariantOfRight", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatPeriodEqIntegralEvaluationPeriods", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilRepresentationRationalTranslateSubstitution", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselToJacobiFlatWeilRepresentationCores", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsMulRightInvariantOfFundamentalDomain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnfoldingBasePointFourierJacobiGroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatEval.perAll_flat_eq_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubleMixedModelBaseValueEquivariant", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k3783", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.RowDataTransport.pt_of_real", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.RowDataTransport.pt_of_real", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}

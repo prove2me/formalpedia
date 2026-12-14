@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_84.Thm_GlobalTheory_HeckePullLevel_isMonHom_id_pow
 -- name    : GlobalTheory.HeckePullLevel.isMonHom_id_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:31:48.943998+00:00
 -- url     : https://prove2.me/theorems/e684359f-f491-5ffb-917b-8994c88c0ff3

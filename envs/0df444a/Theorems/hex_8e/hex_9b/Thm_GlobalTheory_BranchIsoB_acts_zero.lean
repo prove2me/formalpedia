@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_9b.Thm_GlobalTheory_BranchIsoB_acts_zero
 -- name    : GlobalTheory.BranchIsoB.acts_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:01.316814+00:00
 -- url     : https://prove2.me/theorems/8e9bbde9-8d9b-5386-94b7-947a4f8c3295

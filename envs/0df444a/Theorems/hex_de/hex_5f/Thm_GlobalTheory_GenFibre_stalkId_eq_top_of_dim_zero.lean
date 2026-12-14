@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_5f.Thm_GlobalTheory_GenFibre_stalkId_eq_top_of_dim_zero
 -- name    : GlobalTheory.GenFibre.stalkId_eq_top_of_dim_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:05:06.885545+00:00
 -- url     : https://prove2.me/theorems/de5fea3b-1aa2-51cc-af07-87b7d5c38216

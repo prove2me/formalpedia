@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_bc.Thm_GlobalTheory_DiffSize_exists_int_mul_pow
 -- name    : GlobalTheory.DiffSize.exists_int_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:15:44.013291+00:00
 -- url     : https://prove2.me/theorems/b4bcaa1b-cd26-59bc-946b-3e429c1adc6e

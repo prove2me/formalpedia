@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_52.Thm_GlobalTheory_DepthFix_depthLe_att
 -- name    : GlobalTheory.DepthFix.depthLe_att
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:12:28.469495+00:00
 -- url     : https://prove2.me/theorems/e452c79c-6e2f-5859-9f0e-21d28408ba3d

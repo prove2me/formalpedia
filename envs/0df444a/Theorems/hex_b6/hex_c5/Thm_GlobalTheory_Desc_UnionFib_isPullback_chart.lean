@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c5.Thm_GlobalTheory_Desc_UnionFib_isPullback_chart
 -- name    : GlobalTheory.Desc.UnionFib.isPullback_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:02.042141+00:00
 -- url     : https://prove2.me/theorems/b6c526db-2007-5aad-8b56-c430e516f833

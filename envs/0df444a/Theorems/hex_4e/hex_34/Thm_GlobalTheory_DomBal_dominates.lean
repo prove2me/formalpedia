@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_34.Thm_GlobalTheory_DomBal_dominates
 -- name    : GlobalTheory.DomBal.dominates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:26.003251+00:00
 -- url     : https://prove2.me/theorems/4e349a5d-6fa7-5f4e-aaea-d10ad17a5416

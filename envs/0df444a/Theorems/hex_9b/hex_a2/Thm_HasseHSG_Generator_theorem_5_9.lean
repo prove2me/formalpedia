@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a2.Thm_HasseHSG_Generator_theorem_5_9
 -- name    : HasseHSG.Generator.theorem_5_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:35:51.018025+00:00
 -- url     : https://prove2.me/theorems/9ba2a679-1808-4dfe-908c-32c88bf75fcc

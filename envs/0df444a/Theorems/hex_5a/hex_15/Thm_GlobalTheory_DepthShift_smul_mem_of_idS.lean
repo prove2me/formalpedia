@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_15.Thm_GlobalTheory_DepthShift_smul_mem_of_idS
 -- name    : GlobalTheory.DepthShift.smul_mem_of_idS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:07:10.167483+00:00
 -- url     : https://prove2.me/theorems/5a15f241-3e6c-5e14-891d-839bccdf8d13

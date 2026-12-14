@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d9.Thm_ChainMapGadgets_eq_42
 -- name    : ChainMapGadgets.eq_42
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T03:29:30.275538+00:00
 -- url     : https://prove2.me/theorems/efd9fff7-98d8-5dfb-858d-8a0a1431e25e

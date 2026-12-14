@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_63.Thm_SymBreakQGT_lemma_J_11
 -- name    : SymBreakQGT.lemma_J_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:56:32.884578+00:00
 -- url     : https://prove2.me/theorems/5c63ba48-27a3-5384-abb7-ba9210011ccc

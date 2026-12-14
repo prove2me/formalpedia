@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_fc.Thm_GlobalTheory_Core_Mi_LatMatch_sMoves_of_wShape
 -- name    : GlobalTheory.Core.Mi.LatMatch.sMoves_of_wShape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:57:45.368422+00:00
 -- url     : https://prove2.me/theorems/d5fc3be3-8781-5be7-bfa5-15df8acb9c12

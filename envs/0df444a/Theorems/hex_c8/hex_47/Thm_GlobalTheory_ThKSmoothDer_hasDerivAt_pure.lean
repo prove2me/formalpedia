@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_47.Thm_GlobalTheory_ThKSmoothDer_hasDerivAt_pure
 -- name    : GlobalTheory.ThKSmoothDer.hasDerivAt_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:12.574359+00:00
 -- url     : https://prove2.me/theorems/c847e567-9164-594b-9278-e5bf1c24bfb2

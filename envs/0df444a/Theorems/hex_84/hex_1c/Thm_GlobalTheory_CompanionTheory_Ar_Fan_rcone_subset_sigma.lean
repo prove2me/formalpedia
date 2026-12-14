@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_1c.Thm_GlobalTheory_CompanionTheory_Ar_Fan_rcone_subset_sigma
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.rcone_subset_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:56.356504+00:00
 -- url     : https://prove2.me/theorems/841c2e76-e34e-5df5-a600-372422d54e67

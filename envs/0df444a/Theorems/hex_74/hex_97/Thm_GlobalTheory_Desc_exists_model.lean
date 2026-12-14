@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_97.Thm_GlobalTheory_Desc_exists_model
 -- name    : GlobalTheory.Desc.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:05.364717+00:00
 -- url     : https://prove2.me/theorems/7497fac1-3acb-5889-8ca6-4d62a4c58401

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f1.Thm_SymBreakQGT_lemma_H_7
 -- name    : SymBreakQGT.lemma_H_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:56:39.763954+00:00
 -- url     : https://prove2.me/theorems/01f1c844-4ed0-5112-8582-439fd59edfcf

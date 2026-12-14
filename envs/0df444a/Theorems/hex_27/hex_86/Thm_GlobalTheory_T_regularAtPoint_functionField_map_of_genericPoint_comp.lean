@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_86.Thm_GlobalTheory_T_regularAtPoint_functionField_map_of_genericPoint_comp
 -- name    : GlobalTheory.T.regularAtPoint_functionField_map_of_genericPoint_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:10.265938+00:00
 -- url     : https://prove2.me/theorems/278602f8-05a3-5c63-9db0-ea6da801d832

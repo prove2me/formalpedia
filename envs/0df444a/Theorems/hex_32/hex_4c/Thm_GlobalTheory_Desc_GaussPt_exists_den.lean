@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_4c.Thm_GlobalTheory_Desc_GaussPt_exists_den
 -- name    : GlobalTheory.Desc.GaussPt.exists_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:47.418721+00:00
 -- url     : https://prove2.me/theorems/324cd471-f7be-557a-91fb-dfd4d21998a3

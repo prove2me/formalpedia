@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_86.Thm_HasseHSG_Generator_lemma_5_8
 -- name    : HasseHSG.Generator.lemma_5_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:35:44.280789+00:00
 -- url     : https://prove2.me/theorems/778614b3-cd64-418e-847c-17f88f87ca95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c8.Thm_GlobalTheory_IdealQuot_unit_of_gen
 -- name    : GlobalTheory.IdealQuot.unit_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:28:16.77972+00:00
 -- url     : https://prove2.me/theorems/02c8ce8e-dc6b-591a-a0cf-329d84da31b0

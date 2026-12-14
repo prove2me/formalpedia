@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_21.Thm_GlobalTheory_DecompFixed_exists_approx_integralClosure
 -- name    : GlobalTheory.DecompFixed.exists_approx_integralClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:01:58.737494+00:00
 -- url     : https://prove2.me/theorems/902126a8-1ebf-5027-97a6-342ec0dbc1c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2f.Thm_BuenoPerez2026_exists_beta_eq_tau
 -- name    : BuenoPerez2026.exists_beta_eq_tau
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:28:44.634688+00:00
 -- url     : https://prove2.me/theorems/5b2f44bc-592d-5074-b1ae-ee0655b61a0a

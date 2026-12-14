@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ba.Thm_GlobalTheory_DetIndexPadic_norm_det_eq_of_card_coker
 -- name    : GlobalTheory.DetIndexPadic.norm_det_eq_of_card_coker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:14:31.707487+00:00
 -- url     : https://prove2.me/theorems/19baaa73-b11b-56e9-944a-6acb300856f4

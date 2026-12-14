@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_1c.Thm_GlobalTheory_FinPl_RebaseProof_swap_fwd
 -- name    : GlobalTheory.FinPl.RebaseProof.swap_fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:27:45.243197+00:00
 -- url     : https://prove2.me/theorems/9f1cbcad-9a2c-52a2-b857-fe9ae8ffae76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_45.Thm_GlobalTheory_CompanionTheory_Ar_Flat_LinePointFrame_exists_framed
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.LinePointFrame.exists_framed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:25:20.269887+00:00
 -- url     : https://prove2.me/theorems/00455e0c-4aec-5d94-a2d3-d0ce882b5e73

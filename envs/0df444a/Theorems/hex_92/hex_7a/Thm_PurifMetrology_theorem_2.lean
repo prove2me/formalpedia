@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7a.Thm_PurifMetrology_theorem_2
 -- name    : PurifMetrology.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:28:48.646218+00:00
 -- url     : https://prove2.me/theorems/927aef38-4a85-5326-8554-66ce0a865b62

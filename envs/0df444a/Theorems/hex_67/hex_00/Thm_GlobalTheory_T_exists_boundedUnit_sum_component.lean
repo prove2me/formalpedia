@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_00.Thm_GlobalTheory_T_exists_boundedUnit_sum_component
 -- name    : GlobalTheory.T.exists_boundedUnit_sum_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:48:10.273937+00:00
 -- url     : https://prove2.me/theorems/67002e6a-9ecb-5502-9331-32a31cbc9702

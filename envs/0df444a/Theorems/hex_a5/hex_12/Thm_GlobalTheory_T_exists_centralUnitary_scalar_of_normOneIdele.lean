@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_12.Thm_GlobalTheory_T_exists_centralUnitary_scalar_of_normOneIdele
 -- name    : GlobalTheory.T.exists_centralUnitary_scalar_of_normOneIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:17:09.945471+00:00
 -- url     : https://prove2.me/theorems/a512c3b2-1252-56c9-ae79-4f754b83b775

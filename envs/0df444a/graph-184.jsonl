@@ -18976,11 +18976,11 @@
 {"parent": "GlobalTheory.RatDegZeros.fst_genericPoint", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalDegreeEqOrderSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RatDegZeros.fst_genericPoint", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RatDegZeros.fst_genericPoint", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_MemNonzeroLocusIffPowFn", "via": ["solution", "statement"]}
-{"parent": "LocalLindbladLearn.theorem_3_7", "child": "ArbLindbladLearn_Supplement_LocalStrengthLE", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.theorem_3_7", "child": "LocalLindbladLearn_PTM", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.theorem_3_7", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.theorem_3_7", "child": "LocalLindbladLearn_Algorithm1", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.theorem_3_7", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
+{"parent": "LocalLindbladLearn.theorem_3_7", "child": "ArbLindbladLearn_Supplement_LocalStrengthLE", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.theorem_3_7", "child": "LocalLindbladLearn_PTM", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.theorem_3_7", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.theorem_3_7", "child": "LocalLindbladLearn_Algorithm1", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.theorem_3_7", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKGal.JumpDR.CmpFil.amulG", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IdealPowerMembershipDivisible", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKGal.JumpDR.CmpFil.amulG", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HsumMulEisensteinCompletionPowIntegralStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKGal.JumpDR.CmpFil.amulG", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_EisensteinMulBijectiveShiftsFiltrationVStatement", "via": ["solution", "statement"]}
@@ -47771,7 +47771,7 @@
 {"parent": "GlobalTheory.T.exists_frobenius_matrix_mul_eq_E_pow_of_period", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsFrobeniusMatrixMulEqEPowOfPeriodStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_frobenius_matrix_mul_eq_E_pow_of_period", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeIntegral_d879f240b77b1e29", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_frobenius_matrix_mul_eq_E_pow_of_period", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsStratHom", "via": ["solution", "statement"]}
-{"parent": "BBAbelianDecomp.lemma_4_9", "child": "BBAbelianDecomp_Lattice", "via": ["statement"]}
+{"parent": "BBAbelianDecomp.lemma_4_9", "child": "BBAbelianDecomp_Lattice", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k3948", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GradedDegreeZeroIsLocal.o_bij", "child": "P2M_UpperTheory_Reformulated_B_MinpolyProductMap_map_minpoly_eq_prod__9725ff92c9ad", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GradedDegreeZeroIsLocal.o_bij", "child": "P2M_UpperTheory_Reformulated_B_RamificationLowerIndex_ramificationIndex_mul_lowerIndex_restrictNormalHom__56df8d42432e", "via": ["solution", "statement"]}
@@ -85300,8 +85300,8 @@
 {"parent": "OV87.pg32_regular_7", "child": "OV87", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k3728", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GL2Unfolding.cont_det", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IwasawaIntegralRightTranslateInvariantStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.GL2Unfolding.cont_det", "child": "GlobalTheory.CompanionTheory.GL2Unfolding.AqCont.cont_det", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.GL2Unfolding.cont_det", "child": "GlobalTheory.CompanionTheory.ZetaIntegralBound.cont_det", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.GL2Unfolding.cont_det", "child": "GlobalTheory.CompanionTheory.GL2Unfolding.AqCont.cont_det", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.GL2Unfolding.cont_det", "child": "GlobalTheory.CompanionTheory.ZetaIntegralBound.cont_det", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GL2Unfolding.cont_det", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalFunctionalEquationFirstHypothesis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GL2Unfolding.cont_det", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousOuterZetaIntegrandStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GL2Unfolding.cont_det", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegrableIwasawaPullback", "via": ["solution", "statement"]}

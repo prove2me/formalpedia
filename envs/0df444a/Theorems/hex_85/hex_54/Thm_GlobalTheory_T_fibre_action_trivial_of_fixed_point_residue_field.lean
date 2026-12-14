@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_54.Thm_GlobalTheory_T_fibre_action_trivial_of_fixed_point_residue_field
 -- name    : GlobalTheory.T.fibre_action_trivial_of_fixed_point_residue_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:47:16.687803+00:00
 -- url     : https://prove2.me/theorems/8554ddbe-015e-59e2-9f81-a231da2e42a5

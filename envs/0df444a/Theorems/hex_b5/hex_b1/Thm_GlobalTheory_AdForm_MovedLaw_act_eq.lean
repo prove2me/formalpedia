@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b1.Thm_GlobalTheory_AdForm_MovedLaw_act_eq
 -- name    : GlobalTheory.AdForm.MovedLaw.act_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:45:09.199685+00:00
 -- url     : https://prove2.me/theorems/b5b16393-3c3f-53f8-96de-199ffa77a9a7

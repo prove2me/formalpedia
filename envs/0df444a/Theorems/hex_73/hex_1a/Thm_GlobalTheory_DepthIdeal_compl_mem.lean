@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_1a.Thm_GlobalTheory_DepthIdeal_compl_mem
 -- name    : GlobalTheory.DepthIdeal.compl_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:14:31.248851+00:00
 -- url     : https://prove2.me/theorems/731adcf4-6315-5234-84d2-33ef931a4039

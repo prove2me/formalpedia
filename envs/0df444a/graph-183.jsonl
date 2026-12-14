@@ -12948,10 +12948,10 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.RD_k.nbar_conj_pf", "child": "PositivityTheory.SiegelWeilFormula.RD.nbar_conj_pf", "via": ["statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.RD_k.nbar_conj_pf", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKlocopRelA", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.RD_k.nbar_conj_pf", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKrdRDIota", "via": ["solution", "statement"]}
-{"parent": "LocalLindbladLearn.theorem_4_1", "child": "LocalLindbladLearn_Learners", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.theorem_4_1", "child": "ArbLindbladLearn_Supplement_LocalStrengthLE", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.theorem_4_1", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.theorem_4_1", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["statement"]}
+{"parent": "LocalLindbladLearn.theorem_4_1", "child": "LocalLindbladLearn_Learners", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.theorem_4_1", "child": "ArbLindbladLearn_Supplement_LocalStrengthLE", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.theorem_4_1", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.theorem_4_1", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.double_scaling_local_equivariance", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubleScalingLocalEquivarianceStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.double_scaling_local_equivariance", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.double_scaling_local_equivariance", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubleScalingLocalEquivariance", "via": ["solution", "statement"]}
@@ -53405,10 +53405,10 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemIdealIntegralFiniteAdelesOfMemCompletionStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IpEqZeroOfHeisEigen", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemIdealIntegralFiniteAdelesOfMemCompletionStatement", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemIdealIntegralFiniteAdelesOfMemCompletionStatement", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.theorem_4_2", "child": "LocalLindbladLearn_Learners", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.theorem_4_2", "child": "ArbLindbladLearn_Supplement_LocalStrengthLE", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.theorem_4_2", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.theorem_4_2", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["statement"]}
+{"parent": "LocalLindbladLearn.theorem_4_2", "child": "LocalLindbladLearn_Learners", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.theorem_4_2", "child": "ArbLindbladLearn_Supplement_LocalStrengthLE", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.theorem_4_2", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.theorem_4_2", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_TypeIIrrCyc", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_DatFacts", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_TypeIIrrCyc", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_CharacterLevelBounds_PlacesQ", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_TypeIIrrCyc", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_Clifford", "via": ["statement"]}
@@ -70109,10 +70109,10 @@
 {"parent": "GlobalTheory.CompanionTheory.LFDual.ZRho.isCompact_shell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SigmaFinitePlaneMeasure", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LFDual.ZRho.isCompact_shell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalZetaOfAnnulusFunction", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_ClassFieldRamification_AugKer", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_ClassFieldRamification_IsClassFieldHilbert", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_9", "child": "LocalLindbladLearn_PTM", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_9", "child": "LocalLindbladLearn_Recovery", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_9", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_9", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_9", "child": "LocalLindbladLearn_PTM", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_9", "child": "LocalLindbladLearn_Recovery", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_9", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_9", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k0344", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FexTheta.VKMap.valued_le_one_of_integral", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsReps", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FexTheta.VKMap.valued_le_one_of_integral", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitPlaceEmbeddingPropertiesStatement", "via": ["solution", "statement"]}
@@ -91056,10 +91056,10 @@
 {"parent": "GlobalTheory.T.full_rank_box_separation", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FullRankBoxSeparation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.full_rank_box_separation", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FullRk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.full_rank_box_separation", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_1", "child": "LocalLindbladLearn_PTM", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_1", "child": "ArbLindbladLearn_Supplement_LocalStrengthLE", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_1", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_1", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_1", "child": "LocalLindbladLearn_PTM", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_1", "child": "ArbLindbladLearn_Supplement_LocalStrengthLE", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_1", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_1", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RealTh.int3", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteThetaLifts_PureThetaTransfer_REALTH", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RealTh.int3", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RealWeilThetaRealization", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RealTh.int3", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_ImportsSideMore", "via": ["solution", "statement"]}

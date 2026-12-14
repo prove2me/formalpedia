@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_1c.Thm_GlobalTheory_ShiftEvPol_mem_wordsIn_succ
 -- name    : GlobalTheory.ShiftEvPol.mem_wordsIn_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:26:09.364841+00:00
 -- url     : https://prove2.me/theorems/f21c837c-6a17-5b3c-9a67-7e231ffdbb7f

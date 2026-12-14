@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_dc.Thm_GlobalTheory_Core_Mi_LatGlue_glue_finset
 -- name    : GlobalTheory.Core.Mi.LatGlue.glue_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:55:59.664875+00:00
 -- url     : https://prove2.me/theorems/03dc4d42-6a7e-5020-b5bc-aada226da93c

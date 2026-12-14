@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_e7.Thm_GlobalTheory_CosDep_isLatVac_of_cos
 -- name    : GlobalTheory.CosDep.isLatVac_of_cos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:04:36.009544+00:00
 -- url     : https://prove2.me/theorems/c6e7d57d-168b-5f56-abb1-c60655603c36

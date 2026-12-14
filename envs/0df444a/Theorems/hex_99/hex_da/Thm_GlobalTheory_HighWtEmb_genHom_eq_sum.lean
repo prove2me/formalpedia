@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_da.Thm_GlobalTheory_HighWtEmb_genHom_eq_sum
 -- name    : GlobalTheory.HighWtEmb.genHom_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:15:52.231087+00:00
 -- url     : https://prove2.me/theorems/99da80b0-25e1-52f7-bfdd-4d5bb9cc15e4

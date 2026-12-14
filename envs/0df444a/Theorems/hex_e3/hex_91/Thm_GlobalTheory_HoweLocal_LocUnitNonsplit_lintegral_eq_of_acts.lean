@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_91.Thm_GlobalTheory_HoweLocal_LocUnitNonsplit_lintegral_eq_of_acts
 -- name    : GlobalTheory.HoweLocal.LocUnitNonsplit.lintegral_eq_of_acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:25.465749+00:00
 -- url     : https://prove2.me/theorems/e391f9f3-edfc-5fe7-bbfe-2cf386d2f652

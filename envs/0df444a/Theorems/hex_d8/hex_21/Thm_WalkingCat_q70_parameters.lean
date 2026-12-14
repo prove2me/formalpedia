@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_21.Thm_WalkingCat_q70_parameters
 -- name    : WalkingCat.q70_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T10:08:31.457695+00:00
 -- url     : https://prove2.me/theorems/d8211648-7e24-524e-9b8e-474c3198dd91

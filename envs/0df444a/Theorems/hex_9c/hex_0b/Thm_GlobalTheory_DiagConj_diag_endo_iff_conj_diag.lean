@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0b.Thm_GlobalTheory_DiagConj_diag_endo_iff_conj_diag
 -- name    : GlobalTheory.DiagConj.diag_endo_iff_conj_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:14:30.658497+00:00
 -- url     : https://prove2.me/theorems/9c0b1f99-520c-51e5-a9be-3f26b8292cbb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_5a.Thm_GlobalTheory_CongStdLoc_integralAt_stdLattice_iff
 -- name    : GlobalTheory.CongStdLoc.integralAt_stdLattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:31:13.034992+00:00
 -- url     : https://prove2.me/theorems/8a5aea62-793e-5194-804d-27a14da0c754

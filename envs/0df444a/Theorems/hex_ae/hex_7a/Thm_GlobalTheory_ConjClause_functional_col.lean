@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_7a.Thm_GlobalTheory_ConjClause_functional_col
 -- name    : GlobalTheory.ConjClause.functional_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:54:39.898719+00:00
 -- url     : https://prove2.me/theorems/ae7af860-dcc2-5ce6-83c2-f063b22f0320

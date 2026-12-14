@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_bf.Thm_P2M_GlobalTheory_TwU_MuUnr_le_exp_neg_one__39ddc09ee020
 -- name    : P2M_GlobalTheory_TwU_MuUnr_le_exp_neg_one__39ddc09ee020
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:11:27.093603+00:00
 -- url     : https://prove2.me/theorems/50bf748b-35c1-576e-896a-70d56c2d95be

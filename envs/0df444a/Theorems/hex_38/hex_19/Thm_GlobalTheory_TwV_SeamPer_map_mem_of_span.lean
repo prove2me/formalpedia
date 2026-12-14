@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_19.Thm_GlobalTheory_TwV_SeamPer_map_mem_of_span
 -- name    : GlobalTheory.TwV.SeamPer.map_mem_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:09:50.329597+00:00
 -- url     : https://prove2.me/theorems/381933aa-c233-5a01-8531-38ad34920c81

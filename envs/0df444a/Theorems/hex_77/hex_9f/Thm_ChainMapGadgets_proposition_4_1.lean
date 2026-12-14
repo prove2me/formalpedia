@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9f.Thm_ChainMapGadgets_proposition_4_1
 -- name    : ChainMapGadgets.proposition_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T03:29:44.679164+00:00
 -- url     : https://prove2.me/theorems/779fa344-82ec-5737-b503-b70dc6b1f369

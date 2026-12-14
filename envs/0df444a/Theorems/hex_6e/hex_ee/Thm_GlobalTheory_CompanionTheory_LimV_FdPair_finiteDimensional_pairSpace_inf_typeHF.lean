@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ee.Thm_GlobalTheory_CompanionTheory_LimV_FdPair_finiteDimensional_pairSpace_inf_typeHF
 -- name    : GlobalTheory.CompanionTheory.LimV.FdPair.finiteDimensional_pairSpace_inf_typeHF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:26:49.532597+00:00
 -- url     : https://prove2.me/theorems/6eee00d7-3fa8-5870-87ae-01276f7a9ab8

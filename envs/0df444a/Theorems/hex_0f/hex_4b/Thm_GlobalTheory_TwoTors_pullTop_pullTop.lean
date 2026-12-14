@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_4b.Thm_GlobalTheory_TwoTors_pullTop_pullTop
 -- name    : GlobalTheory.TwoTors.pullTop_pullTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:33:29.029068+00:00
 -- url     : https://prove2.me/theorems/0f4b51ad-6b01-5723-a95c-81b892114f64

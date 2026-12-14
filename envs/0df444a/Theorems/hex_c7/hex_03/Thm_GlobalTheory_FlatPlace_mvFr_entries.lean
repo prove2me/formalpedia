@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_03.Thm_GlobalTheory_FlatPlace_mvFr_entries
 -- name    : GlobalTheory.FlatPlace.mvFr_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:40:11.499743+00:00
 -- url     : https://prove2.me/theorems/c7038033-b9cc-56f6-9277-64171b6da02d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_e2.Thm_GlobalTheory_GoodPos_cond_gam
 -- name    : GlobalTheory.GoodPos.cond_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:44.5404+00:00
 -- url     : https://prove2.me/theorems/fbe23775-f6b6-5e52-a4dc-ef2471b0ff86

@@ -18276,11 +18276,11 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisenbergDerivativeZeroOrEmptyEqZeroStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsHeisenbergDerivativeArchimedeanDirectionStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisenbergDerivativeZeroOrEmptyEqZeroStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisenbergDerivativeZeroOrEmptyEqZero", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisenbergDerivativeZeroOrEmptyEqZeroStatement", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.corollary_3_5", "child": "ArbLindbladLearn_Supplement_LocalStrengthLE", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.corollary_3_5", "child": "LocalLindbladLearn_PTM", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.corollary_3_5", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.corollary_3_5", "child": "LocalLindbladLearn_Algorithm1", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.corollary_3_5", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
+{"parent": "LocalLindbladLearn.corollary_3_5", "child": "ArbLindbladLearn_Supplement_LocalStrengthLE", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.corollary_3_5", "child": "LocalLindbladLearn_PTM", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.corollary_3_5", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.corollary_3_5", "child": "LocalLindbladLearn_Algorithm1", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.corollary_3_5", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.IsotIndep.isot_iSupIndep", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDiscreteSeriesExists_0140fb83f6ff0c4c", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.IsotIndep.isot_iSupIndep", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.IsotIndep.isot_iSupIndep", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasLab", "via": ["solution", "statement"]}
@@ -56517,10 +56517,10 @@
 {"parent": "GlobalTheory.CompanionTheory.GaugeSpanK.norm_le_one_of_mem", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteGlobalStability_GenStable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GaugeSpanK.norm_le_one_of_mem", "child": "GroundTheory.Automorphic.Reduction.norm_le_one_of_mem", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GaugeSpanK.norm_le_one_of_mem", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GaugeSmul", "via": ["solution", "statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_8", "child": "ArbLindbladLearn_gen", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_8", "child": "LocalLindbladLearn_ChiMatrix", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_8", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_8", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_8", "child": "ArbLindbladLearn_gen", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_8", "child": "LocalLindbladLearn_ChiMatrix", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_8", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_8", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TrueColsTest.exists_pref", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SpacesNormHasFrame", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TrueColsTest.exists_pref", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUnitaryDiagonalBasePointLevelPrime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TrueColsTest.exists_pref", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsAdelicPointDecoratedLatticeAllTwists", "via": ["solution", "statement"]}
@@ -72427,10 +72427,10 @@
 {"parent": "GlobalTheory.T.exists_thetaDoublingPairData_identity_cartan", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_thetaDoublingPairData_identity_cartan", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsThetaDoublingPairDataIdentityCartan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_thetaDoublingPairData_identity_cartan", "child": "PI.BiaddZpLinW.t0", "via": ["solution", "statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_4", "child": "LocalLindbladLearn_PTM", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_4", "child": "LocalLindbladLearn_Shadow", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_4", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["statement"]}
-{"parent": "LocalLindbladLearn.lemma_3_4", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_4", "child": "LocalLindbladLearn_PTM", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_4", "child": "LocalLindbladLearn_Shadow", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_4", "child": "ArbLindbladLearn_IsLindbladCoeffs", "via": ["solution", "statement"]}
+{"parent": "LocalLindbladLearn.lemma_3_4", "child": "ArbLindbladLearn_Supplement_IsKLocal", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k1193", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftCuspObj.multT_induction", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftCuspObj.multT_induction", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
@@ -75911,8 +75911,8 @@
 {"parent": "PositivityTheory.ThKW.Trc.mem_of_coefQF_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnfoldPoincareSeriesLatticeFourierStatement", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.Trc.mem_of_coefQF_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SumOpTransversal", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.Trc.mem_of_coefQF_ne_zero", "child": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_AutTraceA", "via": ["solution", "statement"]}
-{"parent": "WalkingCat.q102_parameters", "child": "BBCode_Setting", "via": ["statement"]}
-{"parent": "WalkingCat.q102_parameters", "child": "WalkingCat_Codes", "via": ["statement"]}
+{"parent": "WalkingCat.q102_parameters", "child": "BBCode_Setting", "via": ["solution", "statement"]}
+{"parent": "WalkingCat.q102_parameters", "child": "WalkingCat_Codes", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.Rd.B.perK", "child": "Formalism.FrobeniusOrbits.Final.real", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.Rd.B.perK", "child": "GlobalTheory.LGrp.LeviDatum.IsOpposite.prod", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.Rd.B.perK", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_PackK", "via": ["solution", "statement"]}

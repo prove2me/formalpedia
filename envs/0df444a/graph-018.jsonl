@@ -40125,7 +40125,7 @@
 {"parent": "InvariantMoneySecurity.Decomposition.Supplement.pathfinding_necessity_condition_H", "child": "InvariantMoneySecurity_Decomposition_Supplement_PathSuccess", "via": ["statement"]}
 {"parent": "InvariantMoneySecurity.Decomposition.Supplement.serial_fixing_barrier", "child": "InvariantMoneySecurity_Decomposition_SecurityAssumptions", "via": ["statement"]}
 {"parent": "InvariantMoneySecurity.Decomposition.Supplement.serial_fixing_barrier", "child": "InvariantMoneySecurity_Decomposition_Supplement_SerialFixingReduction", "via": ["statement"]}
-{"parent": "InvariantMoneySecurity.Decomposition.Supplement.stabilizer_cosets_path_products", "child": "InvariantMoneySecurity_Decomposition_Supplement_Words", "via": ["statement"]}
+{"parent": "InvariantMoneySecurity.Decomposition.Supplement.stabilizer_cosets_path_products", "child": "InvariantMoneySecurity_Decomposition_Supplement_Words", "via": ["solution", "statement"]}
 {"parent": "InvariantMoneySecurity.Decomposition.acceptance_vs_accepted_weight", "child": "InvariantMoneySecurity_Decomposition_MintVerifier", "via": ["solution", "statement"]}
 {"parent": "InvariantMoneySecurity.Decomposition.measure_first_equivalence", "child": "InvariantMoneySecurity_Decomposition_SecurityAssumptions", "via": ["statement"]}
 {"parent": "InvariantMoneySecurity.Decomposition.orbit_fixed_points", "child": "InvariantMoneySecurity_Decomposition_FiniteScheme", "via": ["solution", "statement"]}

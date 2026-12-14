@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_4a.Thm_GlobalTheory_Mum_Recog_jFK_fac
 -- name    : GlobalTheory.Mum.Recog.jFK_fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:10.234589+00:00
 -- url     : https://prove2.me/theorems/594ad63f-30fd-5c7a-94d3-597700cfd541

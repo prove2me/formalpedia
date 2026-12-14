@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_75.Thm_GlobalTheory_T_weight_dimension_log_bound
 -- name    : GlobalTheory.T.weight_dimension_log_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:30.24398+00:00
 -- url     : https://prove2.me/theorems/e875a22b-d9f6-5aa6-a79c-2ede00cee684

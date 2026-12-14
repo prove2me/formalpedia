@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_8b.Thm_P2M_GroundTheory_Heights__Heights_ConeBallFinite_full_66a535e5d616
 -- name    : P2M_GroundTheory_Heights__Heights_ConeBallFinite_full_66a535e5d616
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:30:07.239237+00:00
 -- url     : https://prove2.me/theorems/ba8b2838-ac11-510e-8125-0ef769eb7443

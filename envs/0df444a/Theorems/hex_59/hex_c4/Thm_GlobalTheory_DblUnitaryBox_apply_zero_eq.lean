@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c4.Thm_GlobalTheory_DblUnitaryBox_apply_zero_eq
 -- name    : GlobalTheory.DblUnitaryBox.apply_zero_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:24.818657+00:00
 -- url     : https://prove2.me/theorems/59c46587-3166-5c62-bdc9-48064db0eeff

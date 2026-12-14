@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_eb.Thm_GlobalTheory_AV_AbVar_bcMap_functorial
 -- name    : GlobalTheory.AV.AbVar.bcMap_functorial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:09:34.331374+00:00
 -- url     : https://prove2.me/theorems/a1eb93cb-d6e9-52b8-b229-4bb51ecccdb4

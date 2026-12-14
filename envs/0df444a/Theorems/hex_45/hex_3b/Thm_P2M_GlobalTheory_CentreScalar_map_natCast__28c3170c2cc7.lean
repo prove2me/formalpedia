@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_3b.Thm_P2M_GlobalTheory_CentreScalar_map_natCast__28c3170c2cc7
 -- name    : P2M_GlobalTheory_CentreScalar_map_natCast__28c3170c2cc7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:37:08.663596+00:00
 -- url     : https://prove2.me/theorems/453b368f-120d-5e69-85fb-cbe795eef2a8

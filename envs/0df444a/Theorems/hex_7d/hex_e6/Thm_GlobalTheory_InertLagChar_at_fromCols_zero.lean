@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e6.Thm_GlobalTheory_InertLagChar_at_fromCols_zero
 -- name    : GlobalTheory.InertLagChar.at_fromCols_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:28:59.01287+00:00
 -- url     : https://prove2.me/theorems/7de68bfe-ace6-515a-b52e-20dd03e0e6b9

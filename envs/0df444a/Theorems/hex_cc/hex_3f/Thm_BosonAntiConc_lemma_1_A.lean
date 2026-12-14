@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_3f.Thm_BosonAntiConc_lemma_1_A
 -- name    : BosonAntiConc.lemma_1_A
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:36:26.150486+00:00
 -- url     : https://prove2.me/theorems/cc3f70a8-3421-5c92-a2d3-5fcd0a5d9d29

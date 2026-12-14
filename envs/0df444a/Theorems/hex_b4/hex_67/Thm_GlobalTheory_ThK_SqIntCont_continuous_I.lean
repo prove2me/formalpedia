@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_67.Thm_GlobalTheory_ThK_SqIntCont_continuous_I
 -- name    : GlobalTheory.ThK.SqIntCont.continuous_I
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:41:28.959495+00:00
 -- url     : https://prove2.me/theorems/b4679231-7aae-526a-921e-225fde8a7d63

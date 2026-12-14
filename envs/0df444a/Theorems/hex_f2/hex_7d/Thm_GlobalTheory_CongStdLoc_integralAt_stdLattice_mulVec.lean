@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7d.Thm_GlobalTheory_CongStdLoc_integralAt_stdLattice_mulVec
 -- name    : GlobalTheory.CongStdLoc.integralAt_stdLattice_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:48:56.477406+00:00
 -- url     : https://prove2.me/theorems/f27dfbb2-0259-5ec6-8a11-db8d079fc80a

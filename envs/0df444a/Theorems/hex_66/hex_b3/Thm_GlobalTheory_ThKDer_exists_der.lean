@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b3.Thm_GlobalTheory_ThKDer_exists_der
 -- name    : GlobalTheory.ThKDer.exists_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:23:30.191236+00:00
 -- url     : https://prove2.me/theorems/66b35171-1a9d-5e49-9ef9-cd35c8434913

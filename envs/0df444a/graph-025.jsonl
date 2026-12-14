@@ -11204,8 +11204,8 @@
 {"parent": "NumInvQH.Oblique.A_14_A_15", "child": "NumInvQH_Oblique_Basic", "via": ["statement"]}
 {"parent": "NumInvQH.Oblique.A_16", "child": "LocalDistanceNetwork_GLS", "via": ["statement"]}
 {"parent": "NumInvQH.Oblique.A_16", "child": "NumInvQH_Oblique_Basic", "via": ["statement"]}
-{"parent": "NumInvQH.Oblique.A_4_1", "child": "LocalDistanceNetwork_GLS", "via": ["statement"]}
-{"parent": "NumInvQH.Oblique.A_4_1", "child": "NumInvQH_Oblique_Basic", "via": ["statement"]}
+{"parent": "NumInvQH.Oblique.A_4_1", "child": "LocalDistanceNetwork_GLS", "via": ["solution", "statement"]}
+{"parent": "NumInvQH.Oblique.A_4_1", "child": "NumInvQH_Oblique_Basic", "via": ["solution", "statement"]}
 {"parent": "NumInvQH.Oblique.A_4_2", "child": "LocalDistanceNetwork_GLS", "via": ["statement"]}
 {"parent": "NumInvQH.Oblique.A_4_2", "child": "NumInvQH_Oblique_Basic", "via": ["statement"]}
 {"parent": "NumInvQH.Oblique.A_4_3", "child": "LocalDistanceNetwork_GLS", "via": ["statement"]}

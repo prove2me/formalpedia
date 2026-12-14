@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_89.Thm_GlobalTheory_BdDim_CxField_exists_field_of_det
 -- name    : GlobalTheory.BdDim.CxField.exists_field_of_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:54:59.532774+00:00
 -- url     : https://prove2.me/theorems/ff89d371-a22a-5e87-8437-55a86554e7ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_5c.Thm_GlobalTheory_DetAevalRoots_det_aeval_eq_prod_roots
 -- name    : GlobalTheory.DetAevalRoots.det_aeval_eq_prod_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:13:47.651677+00:00
 -- url     : https://prove2.me/theorems/c15c38ad-a473-592d-a369-cff959bc4bb2

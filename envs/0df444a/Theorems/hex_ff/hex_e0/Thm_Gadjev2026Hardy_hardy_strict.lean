@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e0.Thm_Gadjev2026Hardy_hardy_strict
 -- name    : Gadjev2026Hardy.hardy_strict
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:22.106103+00:00
 -- url     : https://prove2.me/theorems/ffe0f8ed-00f8-586f-8895-4642a8bbeff7

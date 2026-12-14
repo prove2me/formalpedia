@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2a.Thm_GlobalTheory_TensRosati_key_sum
 -- name    : GlobalTheory.TensRosati.key_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:09.267757+00:00
 -- url     : https://prove2.me/theorems/002a0438-ddbf-50de-ad00-aead330335a1

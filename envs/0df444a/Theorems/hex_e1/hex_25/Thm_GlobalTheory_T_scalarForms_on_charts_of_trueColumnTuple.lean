@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_25.Thm_GlobalTheory_T_scalarForms_on_charts_of_trueColumnTuple
 -- name    : GlobalTheory.T.scalarForms_on_charts_of_trueColumnTuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:17:10.192436+00:00
 -- url     : https://prove2.me/theorems/e125f35f-fd12-5b5c-b0ca-bba3ed1eaac4

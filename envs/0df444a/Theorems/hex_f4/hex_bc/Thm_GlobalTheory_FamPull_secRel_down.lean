@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_bc.Thm_GlobalTheory_FamPull_secRel_down
 -- name    : GlobalTheory.FamPull.secRel_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:57:42.826812+00:00
 -- url     : https://prove2.me/theorems/f4bc2ec5-290c-5800-a35a-c568e0db3401

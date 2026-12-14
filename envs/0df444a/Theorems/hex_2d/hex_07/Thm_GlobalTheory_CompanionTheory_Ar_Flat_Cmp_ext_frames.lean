@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_07.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Cmp_ext_frames
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Cmp.ext_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:33:40.214771+00:00
 -- url     : https://prove2.me/theorems/2d07dec4-3bc8-5e9a-9ecb-9b61676395dd

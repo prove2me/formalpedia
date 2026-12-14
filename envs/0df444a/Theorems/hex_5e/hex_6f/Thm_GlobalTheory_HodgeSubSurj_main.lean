@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_6f.Thm_GlobalTheory_HodgeSubSurj_main
 -- name    : GlobalTheory.HodgeSubSurj.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:53:28.394973+00:00
 -- url     : https://prove2.me/theorems/5e6fae96-f471-5588-992e-de9f35788958

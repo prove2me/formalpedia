@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_56.Thm_GlobalTheory_ConjSchr_cjF_cjF
 -- name    : GlobalTheory.ConjSchr.cjF_cjF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:22.234775+00:00
 -- url     : https://prove2.me/theorems/91569a1f-3162-5ad0-a471-08aa1e344f59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_5a.Thm_GlobalTheory_InvFieldComm_fst_tv
 -- name    : GlobalTheory.InvFieldComm.fst_tv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:27:32.699832+00:00
 -- url     : https://prove2.me/theorems/715aa050-5c7f-586f-bbc0-648f7e860670

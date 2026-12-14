@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_36.Thm_GlobalTheory_AV_AmpleTopPos_inter_top_pos
 -- name    : GlobalTheory.AV.AmpleTopPos.inter_top_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:43:14.631693+00:00
 -- url     : https://prove2.me/theorems/1836a548-fa88-533a-8b8b-85a99058f93c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_74.Thm_PositivityTheory_Rg_Sw_Glob_GenGlueH_compAt_sigR
 -- name    : PositivityTheory.Rg.Sw.Glob.GenGlueH.compAt_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:38.255315+00:00
 -- url     : https://prove2.me/theorems/0874cd09-ba38-5ce3-b429-86abde1e0e18

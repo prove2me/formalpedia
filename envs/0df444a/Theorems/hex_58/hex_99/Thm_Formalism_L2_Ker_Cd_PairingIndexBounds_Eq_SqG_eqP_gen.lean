@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_99.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_SqG_eqP_gen
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.SqG.eqP_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:39:13.319526+00:00
 -- url     : https://prove2.me/theorems/5899ca36-14e6-5030-accb-11311a6e4235

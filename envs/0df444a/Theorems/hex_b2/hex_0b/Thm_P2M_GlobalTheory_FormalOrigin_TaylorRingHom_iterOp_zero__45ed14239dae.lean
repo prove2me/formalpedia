@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_0b.Thm_P2M_GlobalTheory_FormalOrigin_TaylorRingHom_iterOp_zero__45ed14239dae
 -- name    : P2M_GlobalTheory_FormalOrigin_TaylorRingHom_iterOp_zero__45ed14239dae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:21:20.748636+00:00
 -- url     : https://prove2.me/theorems/b20bda41-8470-5ec1-a78e-02c787a15f8e

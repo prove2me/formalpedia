@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_87.Thm_GlobalTheory_HomMum_prod_alt_const
 -- name    : GlobalTheory.HomMum.prod_alt_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:48.403833+00:00
 -- url     : https://prove2.me/theorems/43874a53-56fe-5920-b232-3dd2963d9729

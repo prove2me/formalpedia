@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f8.Thm_GlobalTheory_FinPlMovesLoc_moves_iff
 -- name    : GlobalTheory.FinPlMovesLoc.moves_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:44.84206+00:00
 -- url     : https://prove2.me/theorems/bdf8e003-438c-53b7-b921-61ed50767d58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_1c.Thm_GlobalTheory_JacLineSplit_map_sub_sub
 -- name    : GlobalTheory.JacLineSplit.map_sub_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:13:14.082778+00:00
 -- url     : https://prove2.me/theorems/101c052a-9a11-5c16-a578-5699cf092655

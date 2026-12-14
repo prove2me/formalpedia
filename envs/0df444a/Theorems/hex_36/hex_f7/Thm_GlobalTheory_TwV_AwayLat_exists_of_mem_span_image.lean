@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f7.Thm_GlobalTheory_TwV_AwayLat_exists_of_mem_span_image
 -- name    : GlobalTheory.TwV.AwayLat.exists_of_mem_span_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:15:58.743483+00:00
 -- url     : https://prove2.me/theorems/36f7182b-9a09-5aa5-983e-d533b10f5441

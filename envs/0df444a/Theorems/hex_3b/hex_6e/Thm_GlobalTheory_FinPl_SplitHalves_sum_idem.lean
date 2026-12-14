@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6e.Thm_GlobalTheory_FinPl_SplitHalves_sum_idem
 -- name    : GlobalTheory.FinPl.SplitHalves.sum_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:36:24.505177+00:00
 -- url     : https://prove2.me/theorems/3b6e8bd1-f580-5cf1-a9a2-3c6df9ed613d

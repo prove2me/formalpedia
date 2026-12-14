@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_87.Thm_GlobalTheory_GoodPos_tau_norm
 -- name    : GlobalTheory.GoodPos.tau_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:12:07.633897+00:00
 -- url     : https://prove2.me/theorems/498781c3-2e93-5e3b-881d-08727d6fa732

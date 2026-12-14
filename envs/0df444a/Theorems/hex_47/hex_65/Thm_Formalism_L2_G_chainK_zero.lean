@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_65.Thm_Formalism_L2_G_chainK_zero
 -- name    : Formalism.L2.G.chainK_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:30.245836+00:00
 -- url     : https://prove2.me/theorems/47658d21-ee07-52fe-816d-6e869b299529

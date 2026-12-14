@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d5.Thm_GlobalTheory_AV_KerPart_kerPow_mul_of_coprime
 -- name    : GlobalTheory.AV.KerPart.kerPow_mul_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:23:08.634129+00:00
 -- url     : https://prove2.me/theorems/a0d570d2-1ecf-5861-9feb-3c9f1d33efbd

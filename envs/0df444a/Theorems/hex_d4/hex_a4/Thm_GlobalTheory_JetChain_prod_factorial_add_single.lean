@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a4.Thm_GlobalTheory_JetChain_prod_factorial_add_single
 -- name    : GlobalTheory.JetChain.prod_factorial_add_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:35:59.329493+00:00
 -- url     : https://prove2.me/theorems/d4a49c6f-0a72-5d8b-954b-8d0ab4214f17

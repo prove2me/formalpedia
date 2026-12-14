@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_87.Thm_ChainMapHierarchy_theorem_III_20
 -- name    : ChainMapHierarchy.theorem_III_20
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:30:59.838498+00:00
 -- url     : https://prove2.me/theorems/ae87c6da-5e87-5110-98cc-0d0f0681906e

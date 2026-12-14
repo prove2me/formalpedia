@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_9f.Thm_GlobalTheory_AscFin_DepthColumn_exists_modul
 -- name    : GlobalTheory.AscFin.DepthColumn.exists_modul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:48:23.659919+00:00
 -- url     : https://prove2.me/theorems/249f9335-b60f-5030-87dc-6ac875bf6dca

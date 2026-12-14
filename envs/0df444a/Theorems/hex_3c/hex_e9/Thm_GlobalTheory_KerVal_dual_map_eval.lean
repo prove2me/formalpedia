@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e9.Thm_GlobalTheory_KerVal_dual_map_eval
 -- name    : GlobalTheory.KerVal.dual_map_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:38:56.918221+00:00
 -- url     : https://prove2.me/theorems/3ce93e59-75ae-5b01-9093-5d23280825ea

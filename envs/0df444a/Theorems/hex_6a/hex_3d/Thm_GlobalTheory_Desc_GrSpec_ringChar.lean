@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_3d.Thm_GlobalTheory_Desc_GrSpec_ringChar
 -- name    : GlobalTheory.Desc.GrSpec.ringChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:57.455556+00:00
 -- url     : https://prove2.me/theorems/6a3d0a34-b5aa-5142-b324-790e9155df3d

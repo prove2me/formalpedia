@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_c0.Thm_GlobalTheory_CMSep_exists_int_sep_all
 -- name    : GlobalTheory.CMSep.exists_int_sep_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:45:09.827269+00:00
 -- url     : https://prove2.me/theorems/adc09856-41ea-544f-a6a6-d114f663bc7e

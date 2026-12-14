@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_19.Thm_GlobalTheory_HTSheaf_mem_spanSub_iff
 -- name    : GlobalTheory.HTSheaf.mem_spanSub_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:24:09.923206+00:00
 -- url     : https://prove2.me/theorems/d61912a3-f4aa-52f8-ab98-0fb6681ac8b2

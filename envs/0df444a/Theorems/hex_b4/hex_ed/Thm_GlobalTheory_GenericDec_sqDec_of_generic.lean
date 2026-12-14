@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ed.Thm_GlobalTheory_GenericDec_sqDec_of_generic
 -- name    : GlobalTheory.GenericDec.sqDec_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:58.564466+00:00
 -- url     : https://prove2.me/theorems/b4edad43-e108-5b51-80cd-2c3d1e7e2dd4

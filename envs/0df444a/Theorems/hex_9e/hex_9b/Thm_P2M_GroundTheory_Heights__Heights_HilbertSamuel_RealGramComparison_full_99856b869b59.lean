@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_9b.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_RealGramComparison_full_99856b869b59
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_RealGramComparison_full_99856b869b59
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:31:11.727637+00:00
 -- url     : https://prove2.me/theorems/9e9b93f1-3896-50fe-bc9e-ff2576fbb9ee

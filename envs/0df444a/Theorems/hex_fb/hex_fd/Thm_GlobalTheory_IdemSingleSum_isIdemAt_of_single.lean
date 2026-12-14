@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fd.Thm_GlobalTheory_IdemSingleSum_isIdemAt_of_single
 -- name    : GlobalTheory.IdemSingleSum.isIdemAt_of_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:49.402769+00:00
 -- url     : https://prove2.me/theorems/fbfd4fb9-f3cc-5149-8a0b-3548c2563ee4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ac.Thm_GlobalTheory_CompanionTheory_ZUnf_LowerRows_lower_rows
 -- name    : GlobalTheory.CompanionTheory.ZUnf.LowerRows.lower_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:49:02.833465+00:00
 -- url     : https://prove2.me/theorems/b3ac8f50-2100-5ae4-b54f-9e949932f698

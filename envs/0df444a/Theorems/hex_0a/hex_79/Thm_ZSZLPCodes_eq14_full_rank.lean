@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_79.Thm_ZSZLPCodes_eq14_full_rank
 -- name    : ZSZLPCodes.eq14_full_rank
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:34:07.412701+00:00
 -- url     : https://prove2.me/theorems/0a79dfed-a88d-59da-8008-221ad748a54d

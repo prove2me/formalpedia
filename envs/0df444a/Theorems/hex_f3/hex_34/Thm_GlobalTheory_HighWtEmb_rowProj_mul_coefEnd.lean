@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_34.Thm_GlobalTheory_HighWtEmb_rowProj_mul_coefEnd
 -- name    : GlobalTheory.HighWtEmb.rowProj_mul_coefEnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:27.545487+00:00
 -- url     : https://prove2.me/theorems/f3345d91-7674-5954-8589-3106f4fd1451

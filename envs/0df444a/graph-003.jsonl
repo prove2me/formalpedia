@@ -53693,9 +53693,9 @@
 {"parent": "ChapterYangMillsNonAbelianEsa", "child": "ChapterTensorGraphCore", "via": ["statement"]}
 {"parent": "ChapterYangMillsNonAbelianEsa", "child": "ChapterYangMillsFriedrichs", "via": ["statement"]}
 {"parent": "ChapterYangMillsNonAbelianEsa", "child": "ChapterYangMillsHermite", "via": ["statement"]}
-{"parent": "CharPSComp.crt_commutes", "child": "CharPSComp_J", "via": ["statement"]}
-{"parent": "CharPSComp.crt_commutes", "child": "CharPSComp_crtIdem", "via": ["statement"]}
-{"parent": "CharPSComp.crt_components", "child": "CharPSComp_crtIdem", "via": ["statement"]}
+{"parent": "CharPSComp.crt_commutes", "child": "CharPSComp_J", "via": ["solution", "statement"]}
+{"parent": "CharPSComp.crt_commutes", "child": "CharPSComp_crtIdem", "via": ["solution", "statement"]}
+{"parent": "CharPSComp.crt_components", "child": "CharPSComp_crtIdem", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.eq_1", "child": "CharPSComp_J", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.eq_10", "child": "CharPSComp_schonhageSum", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.eq_2", "child": "CharPSComp_J", "via": ["statement"]}
@@ -53713,7 +53713,7 @@
 {"parent": "CharPSComp.lemma_3_construction", "child": "CharPSComp_Admissible", "via": ["statement"]}
 {"parent": "CharPSComp.lemma_3_construction", "child": "CharPSComp_run", "via": ["statement"]}
 {"parent": "CharPSComp.lemma_3_construction", "child": "CharPSComp_tableWords", "via": ["statement"]}
-{"parent": "CharPSComp.lemma_3_units", "child": "CharPSComp_tableWords", "via": ["statement"]}
+{"parent": "CharPSComp.lemma_3_units", "child": "CharPSComp_tableWords", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.lemma_4", "child": "CharPSComp_Admissible", "via": ["statement"]}
 {"parent": "CharPSComp.lemma_4", "child": "CharPSComp_run", "via": ["statement"]}
 {"parent": "CharPSComp.lemma_4", "child": "CharPSComp_tableWords", "via": ["statement"]}
@@ -53722,7 +53722,7 @@
 {"parent": "CharPSComp.lemma_6", "child": "CharPSComp_IsWideMatMul", "via": ["statement"]}
 {"parent": "CharPSComp.lemma_6", "child": "CharPSComp_run", "via": ["statement"]}
 {"parent": "CharPSComp.lemma_6", "child": "CharPSComp_tableWords", "via": ["statement"]}
-{"parent": "CharPSComp.lemma_7", "child": "CharPSComp_J", "via": ["statement"]}
+{"parent": "CharPSComp.lemma_7", "child": "CharPSComp_J", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.prime_power_bound", "child": "CharPSComp_Admissible", "via": ["statement"]}
 {"parent": "CharPSComp.prime_power_bound", "child": "CharPSComp_run", "via": ["statement"]}
 {"parent": "CharPSComp.theorem_1", "child": "CharPSComp_Admissible", "via": ["statement"]}

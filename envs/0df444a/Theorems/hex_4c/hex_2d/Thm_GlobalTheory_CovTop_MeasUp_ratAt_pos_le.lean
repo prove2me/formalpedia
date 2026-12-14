@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_2d.Thm_GlobalTheory_CovTop_MeasUp_ratAt_pos_le
 -- name    : GlobalTheory.CovTop.MeasUp.ratAt_pos_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:18:06.815629+00:00
 -- url     : https://prove2.me/theorems/4c2d1430-70dc-584b-8363-9c7653d8fad3

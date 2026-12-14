@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c2.Thm_GlobalTheory_HomMum_exists_gen_thick_two
 -- name    : GlobalTheory.HomMum.exists_gen_thick_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:44.503706+00:00
 -- url     : https://prove2.me/theorems/41c266bf-0e45-57ba-894b-ce0f1b15a508

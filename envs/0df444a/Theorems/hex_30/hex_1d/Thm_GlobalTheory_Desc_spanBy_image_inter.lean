@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_1d.Thm_GlobalTheory_Desc_spanBy_image_inter
 -- name    : GlobalTheory.Desc.spanBy_image_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:55.418976+00:00
 -- url     : https://prove2.me/theorems/301da794-9d4c-539a-9f2d-66b36db76695

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f9.Thm_Formalism_L2_G_extremal_projector_tools_of_loc
 -- name    : Formalism.L2.G.extremal_projector_tools_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:20:08.592792+00:00
 -- url     : https://prove2.me/theorems/b9f9e082-45c6-5e70-892a-18a59c23517f

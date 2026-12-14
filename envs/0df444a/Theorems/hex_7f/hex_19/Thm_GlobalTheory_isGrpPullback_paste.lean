@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_19.Thm_GlobalTheory_isGrpPullback_paste
 -- name    : GlobalTheory.isGrpPullback_paste
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:20.936488+00:00
 -- url     : https://prove2.me/theorems/7f196236-2aad-513d-a30f-7ed6185b00f8

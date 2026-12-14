@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b1.Thm_PositivityTheory_SiegelWeilFormula_Fin_whitGenLow
 -- name    : PositivityTheory.SiegelWeilFormula.Fin.whitGenLow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:36:08.367117+00:00
 -- url     : https://prove2.me/theorems/7eb1ba94-b205-5462-b469-0c4cf8200f44

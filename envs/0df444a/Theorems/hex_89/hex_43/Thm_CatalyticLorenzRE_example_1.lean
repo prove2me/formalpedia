@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_43.Thm_CatalyticLorenzRE_example_1
 -- name    : CatalyticLorenzRE.example_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:21:14.427062+00:00
 -- url     : https://prove2.me/theorems/8943073f-ccf7-52be-914a-5485a0ef69d3

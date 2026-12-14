@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_81.Thm_GlobalTheory_FiniteLift_exists_stalk_lift
 -- name    : GlobalTheory.FiniteLift.exists_stalk_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:18:59.836381+00:00
 -- url     : https://prove2.me/theorems/3b8193db-8fc4-507e-b316-edff15bf7f64

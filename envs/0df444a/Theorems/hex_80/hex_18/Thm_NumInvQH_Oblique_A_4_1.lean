@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_18.Thm_NumInvQH_Oblique_A_4_1
 -- name    : NumInvQH.Oblique.A_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T00:24:42.454806+00:00
 -- url     : https://prove2.me/theorems/8018c0a7-6d32-448a-bec8-6e249beaa3ab

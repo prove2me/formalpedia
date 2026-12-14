@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_82.Thm_GlobalTheory_HilbFam_TwistSize_main
 -- name    : GlobalTheory.HilbFam.TwistSize.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:48:54.816561+00:00
 -- url     : https://prove2.me/theorems/a582cadb-b829-505d-802f-4511f9a9c6d6

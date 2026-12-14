@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_34.Thm_P2M_GlobalTheory_T_posSemidef_det_le_prod_diag__67146fd2a554
 -- name    : P2M_GlobalTheory_T_posSemidef_det_le_prod_diag__67146fd2a554
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:46:28.428593+00:00
 -- url     : https://prove2.me/theorems/d9342199-c630-5546-958a-f12fe2b1ae3e

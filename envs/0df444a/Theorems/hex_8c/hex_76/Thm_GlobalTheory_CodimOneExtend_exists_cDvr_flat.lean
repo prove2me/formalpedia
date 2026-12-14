@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_76.Thm_GlobalTheory_CodimOneExtend_exists_cDvr_flat
 -- name    : GlobalTheory.CodimOneExtend.exists_cDvr_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:08:56.385672+00:00
 -- url     : https://prove2.me/theorems/8c76c56b-3a0a-5dc1-8609-3485c683d04a

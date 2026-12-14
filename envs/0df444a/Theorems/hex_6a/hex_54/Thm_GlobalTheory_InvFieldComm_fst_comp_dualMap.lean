@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_54.Thm_GlobalTheory_InvFieldComm_fst_comp_dualMap
 -- name    : GlobalTheory.InvFieldComm.fst_comp_dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:27:58.082305+00:00
 -- url     : https://prove2.me/theorems/6a544544-1342-571c-9759-d75b6b361f83

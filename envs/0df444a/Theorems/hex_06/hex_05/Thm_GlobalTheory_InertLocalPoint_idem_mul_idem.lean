@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_05.Thm_GlobalTheory_InertLocalPoint_idem_mul_idem
 -- name    : GlobalTheory.InertLocalPoint.idem_mul_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:28:42.891596+00:00
 -- url     : https://prove2.me/theorems/06054c51-5e46-574b-9814-7530e2df2a7d

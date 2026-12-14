@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9a.Thm_GlobalTheory_FlatPlace_CombAll_exists_heis
 -- name    : GlobalTheory.FlatPlace.CombAll.exists_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:31:30.608573+00:00
 -- url     : https://prove2.me/theorems/5a9abe4e-d853-5781-bf6e-0607b9a5a79c

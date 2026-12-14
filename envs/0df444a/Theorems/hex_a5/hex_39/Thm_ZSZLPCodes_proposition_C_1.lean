@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_39.Thm_ZSZLPCodes_proposition_C_1
 -- name    : ZSZLPCodes.proposition_C_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:33:45.273115+00:00
 -- url     : https://prove2.me/theorems/a5399be5-1cec-5289-a220-97a3c6f1cf1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_c9.Thm_MittenQLDPC_abelian_distance_cap
 -- name    : MittenQLDPC.abelian_distance_cap
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:44:57.116396+00:00
 -- url     : https://prove2.me/theorems/0dc9b9b6-bf36-5451-bda4-c17a93e5777d

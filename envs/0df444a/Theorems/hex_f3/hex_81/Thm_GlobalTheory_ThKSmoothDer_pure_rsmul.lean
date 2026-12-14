@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_81.Thm_GlobalTheory_ThKSmoothDer_pure_rsmul
 -- name    : GlobalTheory.ThKSmoothDer.pure_rsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:08.875174+00:00
 -- url     : https://prove2.me/theorems/f381242f-5f4f-5d00-b7f5-77632f63fcea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_76.Thm_GlobalTheory_Mum_Recog_tr_bij
 -- name    : GlobalTheory.Mum.Recog.tr_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:18:24.092694+00:00
 -- url     : https://prove2.me/theorems/eb769f1f-dcee-5812-95de-74b9d2e88e72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_3b.Thm_SphereSOS_Rate_proposition_17
 -- name    : SphereSOS.Rate.proposition_17
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T14:20:26.018169+00:00
 -- url     : https://prove2.me/theorems/793be1d6-606d-4454-9e70-fcddd745a7d3
