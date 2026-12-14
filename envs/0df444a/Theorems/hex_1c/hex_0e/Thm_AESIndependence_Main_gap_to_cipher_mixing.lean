@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_0e.Thm_AESIndependence_Main_gap_to_cipher_mixing
 -- name    : AESIndependence.Main.gap_to_cipher_mixing
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T04:10:56.983819+00:00
 -- url     : https://prove2.me/theorems/1c0ee3a0-3303-44c1-9b16-1cff4a5f1d22

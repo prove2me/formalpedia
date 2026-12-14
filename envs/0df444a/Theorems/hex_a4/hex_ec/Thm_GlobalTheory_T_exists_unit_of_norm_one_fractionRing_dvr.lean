@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ec.Thm_GlobalTheory_T_exists_unit_of_norm_one_fractionRing_dvr
 -- name    : GlobalTheory.T.exists_unit_of_norm_one_fractionRing_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:31.788661+00:00
 -- url     : https://prove2.me/theorems/a4ecde2f-c9b5-53b3-ab99-ec99117e42f9

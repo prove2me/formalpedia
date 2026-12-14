@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f5.Thm_GlobalTheory_LatSumCmp_lattice_unit_mul
 -- name    : GlobalTheory.LatSumCmp.lattice_unit_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:53.324488+00:00
 -- url     : https://prove2.me/theorems/a6f56fa4-6474-53ce-9194-b0dffb3fa9c0

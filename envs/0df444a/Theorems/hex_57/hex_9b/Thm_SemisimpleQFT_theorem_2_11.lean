@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_9b.Thm_SemisimpleQFT_theorem_2_11
 -- name    : SemisimpleQFT.theorem_2_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-19T15:08:57.694172+00:00
 -- url     : https://prove2.me/theorems/579b0ac1-7c74-4abb-aaba-1b4319a8631e

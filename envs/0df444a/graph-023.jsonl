@@ -9247,7 +9247,7 @@
 {"parent": "MarginMaxima.Critical.lemma_5_5", "child": "MarginMaxima_Critical_ReedSolomon", "via": ["statement"]}
 {"parent": "MarginMaxima.Critical.lemma_5_6", "child": "MarginMaxima_Critical_ReedSolomon", "via": ["statement"]}
 {"parent": "MarginMaxima.Critical.lemma_5_7", "child": "MarginMaxima_Critical_ReedSolomon", "via": ["statement"]}
-{"parent": "MarginMaxima.Critical.lemma_6_1", "child": "MarginMaxima_Critical_QaryGadget", "via": ["statement"]}
+{"parent": "MarginMaxima.Critical.lemma_6_1", "child": "MarginMaxima_Critical_QaryGadget", "via": ["solution", "statement"]}
 {"parent": "MarginMaxima.Critical.lemma_6_2", "child": "BartlettNN_Margin_FatShattering", "via": ["statement"]}
 {"parent": "MarginMaxima.Critical.lemma_6_2", "child": "MarginMaxima_Critical_MaxClass", "via": ["statement"]}
 {"parent": "MarginMaxima.Critical.theorem_1_1", "child": "BartlettNN_Margin_FatShattering", "via": ["statement"]}
@@ -19892,10 +19892,10 @@
 {"parent": "MatMulDS_wordRun", "child": "MatroidSensOracle_AlgRAM", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.definition_5_5_well_defined", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.definition_5_5_well_defined", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["statement"]}
-{"parent": "MatMulPolyBarrier.Operational.eq_5_5_5_6", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
-{"parent": "MatMulPolyBarrier.Operational.eq_5_5_5_6", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["statement"]}
-{"parent": "MatMulPolyBarrier.Operational.lemma_5_6", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
-{"parent": "MatMulPolyBarrier.Operational.lemma_5_6", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["statement"]}
+{"parent": "MatMulPolyBarrier.Operational.eq_5_5_5_6", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["solution", "statement"]}
+{"parent": "MatMulPolyBarrier.Operational.eq_5_5_5_6", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["solution", "statement"]}
+{"parent": "MatMulPolyBarrier.Operational.lemma_5_6", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["solution", "statement"]}
+{"parent": "MatMulPolyBarrier.Operational.lemma_5_6", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["solution", "statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_7", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_7", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_8_i", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
@@ -29020,7 +29020,7 @@
 {"parent": "MayersQKD.ratio_bound", "child": "MayersQKD_Attack", "via": ["statement"]}
 {"parent": "MayersQKD.ratio_bound", "child": "MayersQKD_testEffect", "via": ["statement"]}
 {"parent": "MayersQKD.rhoPrefix_entry", "child": "MayersQKD_rhoX", "via": ["solution", "statement"]}
-{"parent": "MayersQKD.rhoX_entry", "child": "MayersQKD_rhoX", "via": ["statement"]}
+{"parent": "MayersQKD.rhoX_entry", "child": "MayersQKD_rhoX", "via": ["solution", "statement"]}
 {"parent": "MayersQKD.rhoX_eq_shift", "child": "MayersQKD_rhoX", "via": ["statement"]}
 {"parent": "MayersQKD.sampling_bound", "child": "MayersQKD_Attack", "via": ["statement"]}
 {"parent": "MayersQKD.sampling_bound", "child": "MayersQKD_Lsub", "via": ["statement"]}
@@ -55395,7 +55395,7 @@
 {"parent": "MinBisectFPT.lemma_3_1", "child": "FixedMachinePrec_RAM", "via": ["statement"]}
 {"parent": "MinBisectFPT.lemma_3_1", "child": "MinBisectFPT_IsImportant", "via": ["statement"]}
 {"parent": "MinBisectFPT.lemma_3_1", "child": "MinBisectFPT_encodeCuts", "via": ["statement"]}
-{"parent": "MinBisectFPT.lemma_3_2", "child": "MinBisectFPT_expN", "via": ["statement"]}
+{"parent": "MinBisectFPT.lemma_3_2", "child": "MinBisectFPT_expN", "via": ["solution", "statement"]}
 {"parent": "MinBisectFPT.lemma_4_1", "child": "MinBisectFPT_NodeCtx", "via": ["statement"]}
 {"parent": "MinBisectFPT.lemma_4_2", "child": "MinBisectFPT_NodeCtx", "via": ["statement"]}
 {"parent": "MinBisectFPT.lemma_4_3", "child": "MinBisectFPT_NodeCtx", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d8.Thm_GlobalTheory_FormalOrigin_taylor_isRingHom
 -- name    : GlobalTheory.FormalOrigin.taylor_isRingHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:11:16.591767+00:00
 -- url     : https://prove2.me/theorems/76d8fca0-7b26-506a-bfc9-18e827d462ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ca.Thm_CatalyticMatching_General_Supplement_replacement_rank_bound
 -- name    : CatalyticMatching.General.Supplement.replacement_rank_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:07:57.030694+00:00
 -- url     : https://prove2.me/theorems/d5ca86ff-950b-4c26-a39b-f1ffd3273c83

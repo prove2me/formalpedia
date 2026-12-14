@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d2.Thm_GlobalTheory_LeadTerm_exists_mul_eq_of_addVal_le
 -- name    : GlobalTheory.LeadTerm.exists_mul_eq_of_addVal_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:34:59.783568+00:00
 -- url     : https://prove2.me/theorems/58d25615-1324-570c-beb6-5a7bd500bc86

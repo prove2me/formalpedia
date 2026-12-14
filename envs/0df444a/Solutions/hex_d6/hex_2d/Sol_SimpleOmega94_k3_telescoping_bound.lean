@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SimpleOmega94.k3_telescoping_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-14T07:21:49.051608+00:00
 -- url     : https://prove2.me/submissions/4d9d245f-46c2-47a8-9df3-cbbc8e71c7b5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_33.hex_e0.Def_SimpleOmega94_PolyMul
 import Theorems.hex_ab.hex_b6.Thm_SimpleOmega94_poly_profile_concavity_and_tripling

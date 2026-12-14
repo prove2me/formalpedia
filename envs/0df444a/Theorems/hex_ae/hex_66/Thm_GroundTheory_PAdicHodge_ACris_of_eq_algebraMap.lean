@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_66.Thm_GroundTheory_PAdicHodge_ACris_of_eq_algebraMap
 -- name    : GroundTheory.PAdicHodge.ACris.of_eq_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:55:22.298502+00:00
 -- url     : https://prove2.me/theorems/ae66a50a-5e14-59a0-b1d5-6d04141e044f

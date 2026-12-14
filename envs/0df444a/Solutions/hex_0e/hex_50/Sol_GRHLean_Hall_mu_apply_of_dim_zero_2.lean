@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for GRHLean.Hall.mu_apply_of_dim_zero
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:34:10.016799+00:00
 -- url     : https://prove2.me/submissions/65fc0e8a-c1ae-4a41-bcca-317ac70f3b78
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

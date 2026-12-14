@@ -86356,7 +86356,7 @@
 {"parent": "NCGchkpub.import_test", "child": "NCGchkpub_dilog", "via": ["solution", "statement"]}
 {"parent": "NCLpModules.Principal.bestApproximant_orthogonal", "child": "NCLpModules_Principal_Model", "via": ["statement"]}
 {"parent": "NCLpModules.Principal.columnSum_isLpModule", "child": "NCLpModules_Principal_Model", "via": ["statement"]}
-{"parent": "NCLpModules.Principal.cyclic_isometric_iso", "child": "NCLpModules_Principal_Model", "via": ["statement"]}
+{"parent": "NCLpModules.Principal.cyclic_isometric_iso", "child": "NCLpModules_Principal_Model", "via": ["solution", "statement"]}
 {"parent": "NCLpModules.Principal.lemma_1_2", "child": "NCLpModules_Principal_Model", "via": ["solution", "statement"]}
 {"parent": "NCLpModules.Principal.lemma_1_4", "child": "NCLpModules_Principal_Model", "via": ["statement"]}
 {"parent": "NCLpModules.Principal.orthogonal_span_iso", "child": "NCLpModules_Principal_Model", "via": ["statement"]}

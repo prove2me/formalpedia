@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GRHLean.Hall.greenCuspidal_eq_zero_of_dim_lt_one
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:44:35.961689+00:00
 -- url     : https://prove2.me/submissions/d673f03f-0295-4c11-9bdc-7747c03d47db
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

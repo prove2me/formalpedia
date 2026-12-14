@@ -34556,9 +34556,9 @@
 {"parent": "GlobalTheory.RoundEqn.isEqn_sum", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CechFam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RoundEqn.isEqn_sum", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLifted", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RoundEqn.isEqn_sum", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.of_eq_algebraMap", "child": "GroundTheory_PAdicHodge_UnramifiedClosure", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.of_eq_algebraMap", "child": "GroundTheory_PAdicHodge_ACrisBdRGalois", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.of_eq_algebraMap", "child": "GroundTheory_PAdicHodge_ACrisFrobFixed", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.of_eq_algebraMap", "child": "GroundTheory_PAdicHodge_UnramifiedClosure", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.of_eq_algebraMap", "child": "GroundTheory_PAdicHodge_ACrisBdRGalois", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.of_eq_algebraMap", "child": "GroundTheory_PAdicHodge_ACrisFrobFixed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.arcFramedPoint_value_isHomogeneous_letters", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.arcFramedPoint_value_isHomogeneous_letters", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_IsFramedPointChangedByLetters", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.arcFramedPoint_value_isHomogeneous_letters", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ArcFramedPointValueIsHomogeneousLetters", "via": ["solution", "statement"]}

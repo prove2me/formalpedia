@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_70.Thm_GlobalTheory_LabelTorsion_pt_pow_eq_one
 -- name    : GlobalTheory.LabelTorsion.pt_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:54.427151+00:00
 -- url     : https://prove2.me/theorems/bb701dbc-7760-59af-8d22-e07302a90616

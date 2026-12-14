@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_97.Thm_GlobalTheory_LogKSDiv_isUnit_det_of_span_eq_top
 -- name    : GlobalTheory.LogKSDiv.isUnit_det_of_span_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:46:15.46161+00:00
 -- url     : https://prove2.me/theorems/8f974a6e-d6fb-50fc-ade9-62cdcbc20f14

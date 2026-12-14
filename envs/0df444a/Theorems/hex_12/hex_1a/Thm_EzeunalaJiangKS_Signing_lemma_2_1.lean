@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_1a.Thm_EzeunalaJiangKS_Signing_lemma_2_1
 -- name    : EzeunalaJiangKS.Signing.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T01:01:07.288257+00:00
 -- url     : https://prove2.me/theorems/121a82d4-5e81-4e50-9eb5-da5df0aa43b1

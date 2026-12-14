@@ -69787,7 +69787,7 @@
 {"parent": "DerivationHitting.Commutative.Supplement.psi_order_bound", "child": "DerivationHitting_Commutative_Supplement_MatrixData", "via": ["statement"]}
 {"parent": "DerivationHitting.Commutative.Supplement.psi_order_bound", "child": "DerivationHitting_Commutative_Supplement_SeriesData", "via": ["statement"]}
 {"parent": "DerivationHitting.Commutative.Supplement.truncated_matrix_hitting", "child": "DerivationHitting_Commutative_Supplement_MatrixData", "via": ["statement"]}
-{"parent": "DerivationHitting.Commutative.Supplement.wronskian_factorization", "child": "DerivationHitting_Commutative_Supplement_WronskianData", "via": ["statement"]}
+{"parent": "DerivationHitting.Commutative.Supplement.wronskian_factorization", "child": "DerivationHitting_Commutative_Supplement_WronskianData", "via": ["solution", "statement"]}
 {"parent": "DerivationHitting.Commutative.bounded_partials_generator", "child": "DerivationHitting.Commutative.logarithm_order_bound", "via": ["solution"]}
 {"parent": "DerivationHitting.Commutative.bounded_partials_generator", "child": "DerivationHitting_Commutative_PolynomialData", "via": ["statement"]}
 {"parent": "DerivationHitting.Commutative.evaluation_injective", "child": "DerivationHitting_Commutative_DifferentialData", "via": ["solution", "statement"]}
@@ -75073,18 +75073,18 @@
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.claim_4_9", "child": "DetSupportRank_DeterminantSupport_Supplement_SpecialMatrices", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.proposition_4_11", "child": "DetSupportRank_DeterminantSupport_PartitionRank", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.proposition_4_11", "child": "DetSupportRank_DeterminantSupport_Supplement_ElementaryMultisymmetric", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.Supplement.proposition_4_12", "child": "DetSupportRank_DeterminantSupport_Supplement_AnalyticRank", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.Supplement.proposition_4_12", "child": "DetSupportRank_DeterminantSupport_Supplement_ElementaryMultisymmetric", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.Supplement.proposition_4_12", "child": "DetSupportRank_DeterminantSupport_Supplement_GowersPower", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.Supplement.proposition_4_2", "child": "DetSupportRank_DeterminantSupport_PartitionRank", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.Supplement.proposition_4_2", "child": "DetSupportRank_DeterminantSupport_Supplement_PolynomialMatrices", "via": ["statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.Supplement.proposition_4_12", "child": "DetSupportRank_DeterminantSupport_Supplement_AnalyticRank", "via": ["solution", "statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.Supplement.proposition_4_12", "child": "DetSupportRank_DeterminantSupport_Supplement_ElementaryMultisymmetric", "via": ["solution", "statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.Supplement.proposition_4_12", "child": "DetSupportRank_DeterminantSupport_Supplement_GowersPower", "via": ["solution", "statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.Supplement.proposition_4_2", "child": "DetSupportRank_DeterminantSupport_PartitionRank", "via": ["solution", "statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.Supplement.proposition_4_2", "child": "DetSupportRank_DeterminantSupport_Supplement_PolynomialMatrices", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_1_2", "child": "DetSupportRank_DeterminantSupport_PartitionRank", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_1_2", "child": "DetSupportRank_DeterminantSupport_Supplement_AnalyticRank", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_1_2", "child": "DetSupportRank_DeterminantSupport_Supplement_ElementaryMultisymmetric", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_1_2", "child": "DetSupportRank_DeterminantSupport_Supplement_GowersPower", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_1_2", "child": "DetSupportRank_DeterminantSupport_Supplement_PolynomialMatrices", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_3", "child": "DetSupportRank_DeterminantSupport_Supplement_PolynomialMatrices", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_3", "child": "DetSupportRank_DeterminantSupport_Supplement_SpecialMatrices", "via": ["statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_3", "child": "DetSupportRank_DeterminantSupport_Supplement_PolynomialMatrices", "via": ["solution", "statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_3", "child": "DetSupportRank_DeterminantSupport_Supplement_SpecialMatrices", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_8", "child": "DetSupportRank_DeterminantSupport_PartitionRank", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_8", "child": "DetSupportRank_DeterminantSupport_Supplement_AlternatingMatrices", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_8", "child": "DetSupportRank_DeterminantSupport_Supplement_Pfaffian", "via": ["statement"]}
@@ -75092,7 +75092,7 @@
 {"parent": "DetSupportRank.DeterminantSupport.claim_3_5", "child": "DetSupportRank_DeterminantSupport_DegreeVarieties", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.corollary_6_5", "child": "DetSupportRank_DeterminantSupport_Permutations", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.fact_5_7", "child": "DetSupportRank_DeterminantSupport_Regrading", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.fact_5_8", "child": "DetSupportRank_DeterminantSupport_KPolynomials", "via": ["statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.fact_5_8", "child": "DetSupportRank_DeterminantSupport_KPolynomials", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.k_hilbert_agreement", "child": "DetSupportRank_DeterminantSupport_Cokernels", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.k_hilbert_agreement", "child": "DetSupportRank_DeterminantSupport_HilbertSeries", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.k_resolution_independent", "child": "DetSupportRank_DeterminantSupport_KPolynomials", "via": ["statement"]}
@@ -75106,8 +75106,8 @@
 {"parent": "DetSupportRank.DeterminantSupport.lemma_5_24", "child": "DetSupportRank_DeterminantSupport_Specialization", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.lemma_5_25", "child": "DetSupportRank_DeterminantSupport_InitialModules", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.lemma_5_25", "child": "DetSupportRank_DeterminantSupport_Regrading", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.lemma_5_26", "child": "DetSupportRank_DeterminantSupport_Regrading", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.lemma_5_3", "child": "DetSupportRank_DeterminantSupport_TestIdeal", "via": ["statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.lemma_5_26", "child": "DetSupportRank_DeterminantSupport_Regrading", "via": ["solution", "statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.lemma_5_3", "child": "DetSupportRank_DeterminantSupport_TestIdeal", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.lemma_6_4", "child": "DetSupportRank_DeterminantSupport_Permutations", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.partition_rank_attained", "child": "DetSupportRank_DeterminantSupport_PartitionRank", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.proposition_3_10", "child": "DetSupportRank_DeterminantSupport_DegreeRelations", "via": ["statement"]}
@@ -75117,7 +75117,7 @@
 {"parent": "DetSupportRank.DeterminantSupport.proposition_6_1", "child": "DetSupportRank_DeterminantSupport_Permutations", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.proposition_6_2", "child": "DetSupportRank_DeterminantSupport_Permutations", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.theorem_1_1", "child": "DetSupportRank_DeterminantSupport_DeterminantFamily", "via": ["solution", "statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.theorem_3_9", "child": "DetSupportRank_DeterminantSupport_DegreeVarieties", "via": ["statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.theorem_3_9", "child": "DetSupportRank_DeterminantSupport_DegreeVarieties", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.theorem_5_1", "child": "DetSupportRank_DeterminantSupport_DeterminantFamily", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.theorem_5_1", "child": "DetSupportRank_DeterminantSupport_TestIdeal", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.theorem_5_9", "child": "DetSupportRank_DeterminantSupport_FreeResolutions", "via": ["statement"]}

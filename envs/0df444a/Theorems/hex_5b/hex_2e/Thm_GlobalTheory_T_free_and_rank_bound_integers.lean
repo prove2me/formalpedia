@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2e.Thm_GlobalTheory_T_free_and_rank_bound_integers
 -- name    : GlobalTheory.T.free_and_rank_bound_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:37:28.957144+00:00
 -- url     : https://prove2.me/theorems/5b2ea5d4-c077-5cec-8b23-4292a96b9402

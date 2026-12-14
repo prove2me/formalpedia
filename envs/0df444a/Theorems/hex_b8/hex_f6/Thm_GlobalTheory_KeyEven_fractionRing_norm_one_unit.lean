@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f6.Thm_GlobalTheory_KeyEven_fractionRing_norm_one_unit
 -- name    : GlobalTheory.KeyEven.fractionRing_norm_one_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:18.660574+00:00
 -- url     : https://prove2.me/theorems/b8f63666-dab7-5534-be06-4cf4aec864a9

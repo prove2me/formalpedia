@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_af.Thm_AffBraidLang_affhecke_rotation
 -- name    : AffBraidLang.affhecke_rotation
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-07T10:40:17.676773+00:00
 -- url     : https://prove2.me/theorems/4daf8454-c37e-5f20-bb9b-051b3eea0083

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_be.Thm_GlobalTheory_FieldBaseChange_exists_bijective_extension
 -- name    : GlobalTheory.FieldBaseChange.exists_bijective_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:32:23.839515+00:00
 -- url     : https://prove2.me/theorems/07be32cd-05b4-596b-8c60-0c7eaece5389

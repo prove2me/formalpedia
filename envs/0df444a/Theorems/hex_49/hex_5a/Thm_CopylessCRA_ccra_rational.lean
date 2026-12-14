@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5a.Thm_CopylessCRA_ccra_rational
 -- name    : CopylessCRA.ccra_rational
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T22:47:22.977509+00:00
 -- url     : https://prove2.me/theorems/495a2514-4e3a-49aa-a80b-6415af636606

@@ -43751,26 +43751,26 @@
 {"parent": "Polynomial.valuation_div_sub_one_lt_one_of_kroneckerShape", "child": "Polynomial.valuation_root_dichotomy_of_kroneckerShape", "via": ["solution"]}
 {"parent": "Polynomial.valuation_root_dichotomy_of_kroneckerShape", "child": "P2M_Util", "via": ["solution"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.bini_conversion", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
-{"parent": "PolynomialPackingMM.IntegerRecursion.clearing_denominators", "child": "PolynomialPackingMM_IntegerRecursion_IdentityInterface", "via": ["statement"]}
+{"parent": "PolynomialPackingMM.IntegerRecursion.clearing_denominators", "child": "PolynomialPackingMM_IntegerRecursion_IdentityInterface", "via": ["solution", "statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.composition", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.counting_words", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["solution", "statement"]}
-{"parent": "PolynomialPackingMM.IntegerRecursion.elementary_operations", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
+{"parent": "PolynomialPackingMM.IntegerRecursion.elementary_operations", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["solution", "statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.evaluation_bound", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.finite_identity", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.fixed_identity", "child": "PolynomialPackingMM_IntegerRecursion_IdentityInterface", "via": ["statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.integer_matrix_multiplication", "child": "OAI_MatrixMultiplication_Arithmetic_omega", "via": ["statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.integer_matrix_multiplication", "child": "PolynomialPackingMM_IntegerRecursion_RecursiveCompiler", "via": ["statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.linearity_inputs", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["solution", "statement"]}
-{"parent": "PolynomialPackingMM.IntegerRecursion.packing_scalar_extension", "child": "PolynomialPackingMM_IntegerRecursion_Packing", "via": ["statement"]}
+{"parent": "PolynomialPackingMM.IntegerRecursion.packing_scalar_extension", "child": "PolynomialPackingMM_IntegerRecursion_Packing", "via": ["solution", "statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.primal_packing", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.recursive_compiler_correct", "child": "PolynomialPackingMM_IntegerRecursion_RecursiveCompiler", "via": ["statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.remove_same_left", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.role_exchanges", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.round", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
-{"parent": "PolynomialPackingMM.IntegerRecursion.round_product", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
+{"parent": "PolynomialPackingMM.IntegerRecursion.round_product", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["solution", "statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.same_left_amplification", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.shape_isomorphism", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
-{"parent": "PolynomialPackingMM.IntegerRecursion.tensoring_packings", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
+{"parent": "PolynomialPackingMM.IntegerRecursion.tensoring_packings", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["solution", "statement"]}
 {"parent": "PolynomialPackingMM_IntegerRecursion_IdentityInterface", "child": "PolynomialPackingMM_IntegerRecursion_Packing", "via": ["statement"]}
 {"parent": "PolynomialPackingMM_IntegerRecursion_IdentityInterface", "child": "PolynomialPackingMM_IntegerRecursion_RecursiveCompiler", "via": ["statement"]}
 {"parent": "PolynomialPackingMM_IntegerRecursion_Packing", "child": "PolynomialPackingMM_IntegerRecursion_SelectedProduct", "via": ["statement"]}

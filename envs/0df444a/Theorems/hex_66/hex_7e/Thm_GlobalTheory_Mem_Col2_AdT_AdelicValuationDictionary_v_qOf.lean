@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_7e.Thm_GlobalTheory_Mem_Col2_AdT_AdelicValuationDictionary_v_qOf
 -- name    : GlobalTheory.Mem.Col2.AdT.AdelicValuationDictionary.v_qOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:43:24.126405+00:00
 -- url     : https://prove2.me/theorems/667ee65f-f94b-5c60-91c3-1b858f4d0ee1

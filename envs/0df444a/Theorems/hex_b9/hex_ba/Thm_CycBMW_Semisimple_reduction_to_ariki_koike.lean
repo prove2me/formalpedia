@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ba.Thm_CycBMW_Semisimple_reduction_to_ariki_koike
 -- name    : CycBMW.Semisimple.reduction_to_ariki_koike
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:49:42.951957+00:00
 -- url     : https://prove2.me/theorems/b9ba10bf-81b3-4b6c-a4fd-810020b9328a

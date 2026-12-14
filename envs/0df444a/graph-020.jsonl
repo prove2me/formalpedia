@@ -15445,7 +15445,7 @@
 {"parent": "LineVsPoint.Supplement.theorem_1_2", "child": "LineVsPoint_agr", "via": ["statement"]}
 {"parent": "LineVsPoint.lemma_2_1", "child": "LineVsPoint_flatIncProb", "via": ["statement"]}
 {"parent": "LineVsPoint.lemma_2_2", "child": "LineVsPoint_VD", "via": ["solution", "statement"]}
-{"parent": "LineVsPoint.lemma_2_3", "child": "LineVsPoint_dirDeriv", "via": ["statement"]}
+{"parent": "LineVsPoint.lemma_2_3", "child": "LineVsPoint_dirDeriv", "via": ["solution", "statement"]}
 {"parent": "LineVsPoint.lemma_2_4", "child": "LineVsPoint_LineTable", "via": ["solution", "statement"]}
 {"parent": "LineVsPoint.lemma_2_4", "child": "LineVsPoint_lineRestrict", "via": ["solution", "statement"]}
 {"parent": "LineVsPoint.lemma_2_5", "child": "LineVsPoint_LineTable", "via": ["statement"]}
@@ -17561,7 +17561,7 @@
 {"parent": "LiuHelsenDesigns.OneD.Supplement.theorem_4", "child": "LiuHelsenDesigns_OneD_localLaws", "via": ["statement"]}
 {"parent": "LiuHelsenDesigns.OneD.lemma_1", "child": "LiuHelsenDesigns_OneD_blocks", "via": ["statement"]}
 {"parent": "LiuHelsenDesigns.OneD.lemma_1", "child": "LiuHelsenDesigns_OneD_routing", "via": ["statement"]}
-{"parent": "LiuHelsenDesigns.OneD.lemma_10", "child": "LiuHelsenDesigns_OneD_permutations", "via": ["statement"]}
+{"parent": "LiuHelsenDesigns.OneD.lemma_10", "child": "LiuHelsenDesigns_OneD_permutations", "via": ["solution", "statement"]}
 {"parent": "LiuHelsenDesigns.OneD.lemma_11", "child": "LiuHelsenDesigns_OneD_localLaws", "via": ["statement"]}
 {"parent": "LiuHelsenDesigns.OneD.lemma_12", "child": "LiuHelsenDesigns_OneD_localLaws", "via": ["statement"]}
 {"parent": "LiuHelsenDesigns.OneD.lemma_13", "child": "LiuHelsenDesigns_OneD_elementary", "via": ["solution", "statement"]}

@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for GRHLean.IsIrrChar.extend_semidirect
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:40:54.896056+00:00
 -- url     : https://prove2.me/submissions/e0e312c5-1017-40ca-a27e-674a7a6a3722
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

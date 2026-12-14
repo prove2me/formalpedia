@@ -28675,8 +28675,8 @@
 {"parent": "GlobalTheory.DStepSuppSecond.vac_mono", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DStepSuppSecond.vac_mono", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HandBFSmul", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx_Main_NativeCopyCatalogReferences", "child": "DynApproxIdx_Main_NativeTagProjection", "via": ["statement"]}
-{"parent": "GlobalTheory.LatticeBackSeam.latBack_seam_lat", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_MemLatBack", "via": ["statement"]}
-{"parent": "GlobalTheory.LatticeBackSeam.latBack_seam_lat", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LatBackSeamLat", "via": ["statement"]}
+{"parent": "GlobalTheory.LatticeBackSeam.latBack_seam_lat", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_MemLatBack", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatticeBackSeam.latBack_seam_lat", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LatBackSeamLat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorRef.blowup_finite_noeth_sep", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorRef.blowup_finite_noeth_sep", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorRef.blowup_finite_noeth_sep", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}

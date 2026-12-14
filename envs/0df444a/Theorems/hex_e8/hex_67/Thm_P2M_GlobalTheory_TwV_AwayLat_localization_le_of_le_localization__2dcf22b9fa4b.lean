@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_67.Thm_P2M_GlobalTheory_TwV_AwayLat_localization_le_of_le_localization__2dcf22b9fa4b
 -- name    : P2M_GlobalTheory_TwV_AwayLat_localization_le_of_le_localization__2dcf22b9fa4b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:08:36.622386+00:00
 -- url     : https://prove2.me/theorems/e867f227-7c0e-5cce-ad90-49a31933fbc3

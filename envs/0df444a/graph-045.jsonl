@@ -8384,7 +8384,7 @@
 {"parent": "RS5.tpow_le_margin", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
 {"parent": "RS5.tpow_le_margin", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RSBDDHard.identity_3", "child": "RSBDDHard_recipProd", "via": ["solution", "statement"]}
-{"parent": "RSBDDHard.lemma_3_2", "child": "RSBDDHard_recipProd", "via": ["statement"]}
+{"parent": "RSBDDHard.lemma_3_2", "child": "RSBDDHard_recipProd", "via": ["solution", "statement"]}
 {"parent": "RSBDDHard.lemma_3_3", "child": "RSBDDHard_recipProd", "via": ["solution", "statement"]}
 {"parent": "RSBDDHardness.PolyGap.Supplement.theorem_a_2", "child": "RSBDDHardness_PolyGap_Algebra", "via": ["statement"]}
 {"parent": "RSBDDHardness.PolyGap.lemma_6_1", "child": "RSBDDHardness_PolyGap_Algebra", "via": ["solution", "statement"]}
@@ -20559,9 +20559,9 @@
 {"parent": "RandProdExp.TwoSided.corollary_3_14", "child": "RandProdExp_TwoSided_Grid", "via": ["statement"]}
 {"parent": "RandProdExp.TwoSided.corollary_8_28", "child": "RandProdExp_TwoSided_Words", "via": ["statement"]}
 {"parent": "RandProdExp.TwoSided.lemma_3_13", "child": "RandProdExp_TwoSided_Grid", "via": ["statement"]}
-{"parent": "RandProdExp.TwoSided.lemma_4_5", "child": "GoodQLTC_dualCode", "via": ["statement"]}
-{"parent": "RandProdExp.TwoSided.lemma_4_5", "child": "RandProdExp_TwoSided_Codes", "via": ["statement"]}
-{"parent": "RandProdExp.TwoSided.lemma_4_5", "child": "RandProdExp_TwoSided_Grid", "via": ["statement"]}
+{"parent": "RandProdExp.TwoSided.lemma_4_5", "child": "GoodQLTC_dualCode", "via": ["solution", "statement"]}
+{"parent": "RandProdExp.TwoSided.lemma_4_5", "child": "RandProdExp_TwoSided_Codes", "via": ["solution", "statement"]}
+{"parent": "RandProdExp.TwoSided.lemma_4_5", "child": "RandProdExp_TwoSided_Grid", "via": ["solution", "statement"]}
 {"parent": "RandProdExp.TwoSided.lemma_5_2", "child": "RandProdExp_TwoSided_Codes", "via": ["statement"]}
 {"parent": "RandProdExp.TwoSided.lemma_5_2", "child": "RandProdExp_TwoSided_Grid", "via": ["statement"]}
 {"parent": "RandProdExp.TwoSided.lemma_5_2", "child": "RandProdExp_TwoSided_Params", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5e.Thm_GlobalTheory_T_twoLevelCuspForms_restrict_holInvariant
 -- name    : GlobalTheory.T.twoLevelCuspForms_restrict_holInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:05:42.555494+00:00
 -- url     : https://prove2.me/theorems/745eb6b4-ebee-5def-b69f-bc2603ff5d8d

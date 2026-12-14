@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_70.Thm_GlobalTheory_ThetaIsoGood_map_eq_top_of_irr
 -- name    : GlobalTheory.ThetaIsoGood.map_eq_top_of_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:07:07.484009+00:00
 -- url     : https://prove2.me/theorems/e7708872-c82d-5abc-b954-9269efe5add3

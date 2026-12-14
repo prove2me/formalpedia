@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_16.Thm_GRHLean_frobenius_conj_pow_injOn
 -- name    : GRHLean.frobenius_conj_pow_injOn
--- status  : Open
+-- status  : Disproved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:36.382064+00:00
 -- url     : https://prove2.me/theorems/d516eb6e-6d53-547c-a96e-f96dbeb36a01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_96.Thm_GRHLean_Hall_rankInner_mul_of_isCuspidal
 -- name    : GRHLean.Hall.rankInner_mul_of_isCuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:37.103051+00:00
 -- url     : https://prove2.me/theorems/69964a9d-40c3-526d-a0cc-197cd4827149

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a3.Thm_GlobalTheory_Mum_CubeCarried_groupPullback_tripleProductMap_lift
 -- name    : GlobalTheory.Mum.CubeCarried.groupPullback_tripleProductMap_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:36:22.677432+00:00
 -- url     : https://prove2.me/theorems/efa3972d-4cf7-5cf1-a817-9a0d496c52fe

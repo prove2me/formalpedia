@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_32.Thm_GlobalTheory_SiegelTor_cycAway_galois
 -- name    : GlobalTheory.SiegelTor.cycAway_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:33:10.3655+00:00
 -- url     : https://prove2.me/theorems/b43228d6-0814-544e-a57a-bf3a02abbdd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_be.Thm_SimpleOmega94_shared_leg_sum_bound
 -- name    : SimpleOmega94.shared_leg_sum_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-14T07:04:32.221238+00:00
 -- url     : https://prove2.me/theorems/e0be2840-08d4-595c-8946-d782873408b8

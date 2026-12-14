@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_df.Thm_MindUpload_OmitMonotone_exactOneOmissionMonotoneCertificate
 -- name    : MindUpload.OmitMonotone.exactOneOmissionMonotoneCertificate
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-14T04:32:11.417332+00:00
 -- url     : https://prove2.me/theorems/f4df1d59-3009-54a7-a0dd-5e47718363ba

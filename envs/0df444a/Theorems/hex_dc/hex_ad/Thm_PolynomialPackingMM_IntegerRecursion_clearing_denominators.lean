@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ad.Thm_PolynomialPackingMM_IntegerRecursion_clearing_denominators
 -- name    : PolynomialPackingMM.IntegerRecursion.clearing_denominators
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:06:24.55443+00:00
 -- url     : https://prove2.me/theorems/dcad06f2-7315-4bf8-955f-47f1577a044a

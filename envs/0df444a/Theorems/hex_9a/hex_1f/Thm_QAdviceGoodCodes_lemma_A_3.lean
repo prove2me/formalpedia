@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_1f.Thm_QAdviceGoodCodes_lemma_A_3
 -- name    : QAdviceGoodCodes.lemma_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:58:35.29748+00:00
 -- url     : https://prove2.me/theorems/9a1f61fd-de17-56aa-9fda-10a5a49399a6

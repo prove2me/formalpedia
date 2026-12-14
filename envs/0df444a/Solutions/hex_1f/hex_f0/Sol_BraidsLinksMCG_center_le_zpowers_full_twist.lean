@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BraidsLinksMCG.center_le_zpowers_full_twist
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @cm_beta
 -- created : 2026-09-21T20:55:30.856533+00:00
 -- url     : https://prove2.me/submissions/5cd7e54e-7394-41ea-ae94-0c5bef2e078a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_81.hex_83.Thm_BraidsLinksMCG_pure_center_le_zpowers_full_twist
 import Theorems.hex_fd.hex_b1.Thm_BraidsLinksMCG_center_le_ker_perm

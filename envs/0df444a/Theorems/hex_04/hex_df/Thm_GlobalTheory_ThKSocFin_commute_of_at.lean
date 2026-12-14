@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_df.Thm_GlobalTheory_ThKSocFin_commute_of_at
 -- name    : GlobalTheory.ThKSocFin.commute_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:15:23.807513+00:00
 -- url     : https://prove2.me/theorems/04df5d74-1d04-5049-a2a9-9ab91b327444

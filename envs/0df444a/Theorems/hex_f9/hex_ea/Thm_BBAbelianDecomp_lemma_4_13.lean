@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ea.Thm_BBAbelianDecomp_lemma_4_13
 -- name    : BBAbelianDecomp.lemma_4_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:33:14.736702+00:00
 -- url     : https://prove2.me/theorems/f9ea48b6-8893-579f-95e1-cad23a27f7b6

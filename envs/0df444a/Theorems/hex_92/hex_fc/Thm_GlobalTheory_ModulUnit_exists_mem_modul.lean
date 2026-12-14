@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_fc.Thm_GlobalTheory_ModulUnit_exists_mem_modul
 -- name    : GlobalTheory.ModulUnit.exists_mem_modul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:58:16.274916+00:00
 -- url     : https://prove2.me/theorems/92fcd123-4f7d-59cb-8d49-bb297da9567d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3a.Thm_P2M_GlobalTheory_T_one_add_strictLower_mem_closure_transvection__9268489a7327
 -- name    : P2M_GlobalTheory_T_one_add_strictLower_mem_closure_transvection__9268489a7327
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:55:14.657207+00:00
 -- url     : https://prove2.me/theorems/fa3ab1d8-b99b-56a4-94fa-08971e90cf40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_6d.Thm_DetSupportRank_DeterminantSupport_Supplement_proposition_4_12
 -- name    : DetSupportRank.DeterminantSupport.Supplement.proposition_4_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T20:09:36.142858+00:00
 -- url     : https://prove2.me/theorems/6b6d0d66-e06b-42db-be75-9b195b33d6d2

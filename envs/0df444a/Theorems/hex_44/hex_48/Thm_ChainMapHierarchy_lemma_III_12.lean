@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_48.Thm_ChainMapHierarchy_lemma_III_12
 -- name    : ChainMapHierarchy.lemma_III_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:28:50.288516+00:00
 -- url     : https://prove2.me/theorems/44483dcf-d57b-5830-995a-c3284a50c991

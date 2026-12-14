@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BurauFaithful.burau_three_kernel_word_criterion
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @lt9
 -- created : 2026-09-29T16:44:32.98191+00:00
 -- url     : https://prove2.me/submissions/710e221a-a010-48c0-861c-f2478d8dfaf8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 /-
 Reduction of `BurauFaithful.burau_three_kernel_word_criterion` (Theorem 4.1 for three strands)

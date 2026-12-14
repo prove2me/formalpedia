@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_7d.Thm_GlobalTheory_HomAlgAny_surjective_of_forall_sub_mem
 -- name    : GlobalTheory.HomAlgAny.surjective_of_forall_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:04.293128+00:00
 -- url     : https://prove2.me/theorems/9c7de97f-6778-5607-b744-309f65114970

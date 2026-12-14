@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_1e.Thm_SurjunctivityAnswer_exists_nonSurjunctive_fg_group
 -- name    : SurjunctivityAnswer.exists_nonSurjunctive_fg_group
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-24T02:53:55.389212+00:00
 -- url     : https://prove2.me/theorems/921e729e-9b55-4e74-b164-0b11d5fc5590

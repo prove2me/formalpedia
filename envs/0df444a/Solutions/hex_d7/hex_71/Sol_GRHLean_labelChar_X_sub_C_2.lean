@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for GRHLean.labelChar_X_sub_C
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:46:46.769373+00:00
 -- url     : https://prove2.me/submissions/a8a62a6f-fac3-4b38-b4a8-2d49c1c056cc
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

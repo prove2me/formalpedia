@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_68.Thm_GlobalTheory_CompanionTheory_StabForm_whitRankIrr
 -- name    : GlobalTheory.CompanionTheory.StabForm.whitRankIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:40:15.241879+00:00
 -- url     : https://prove2.me/theorems/806888df-f652-59b8-b402-09dfec3aef7d

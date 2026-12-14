@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_b2.Thm_GRHLean_Hall_greenCuspidal_eq_zero_of_dim_lt_one
 -- name    : GRHLean.Hall.greenCuspidal_eq_zero_of_dim_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:30:00.869857+00:00
 -- url     : https://prove2.me/theorems/32b236b3-eb02-5cf5-8e3d-78f7d02bae62

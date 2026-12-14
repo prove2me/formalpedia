@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f1.Thm_GlobalTheory_MixUniq_apply_eq_evaluation_zero
 -- name    : GlobalTheory.MixUniq.apply_eq_evaluation_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:35.867903+00:00
 -- url     : https://prove2.me/theorems/2cf18dcf-6434-52b3-910e-f8194470d924

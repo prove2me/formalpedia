@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_cc.Thm_GlobalTheory_JetBCGen_repr_algebraMap
 -- name    : GlobalTheory.JetBCGen.repr_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:12:40.796466+00:00
 -- url     : https://prove2.me/theorems/edcc3cc4-0f38-5323-945c-bc99d2730ab5

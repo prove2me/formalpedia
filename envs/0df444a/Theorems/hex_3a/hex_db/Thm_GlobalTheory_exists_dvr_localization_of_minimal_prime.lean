@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_db.Thm_GlobalTheory_exists_dvr_localization_of_minimal_prime
 -- name    : GlobalTheory.exists_dvr_localization_of_minimal_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:14:55.141952+00:00
 -- url     : https://prove2.me/theorems/3adb61f9-1522-56e8-a260-450a2d64bee1

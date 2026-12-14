@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b6.Thm_SimpleOmega94_poly_profile_concavity_and_tripling
 -- name    : SimpleOmega94.poly_profile_concavity_and_tripling
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-14T07:04:34.533791+00:00
 -- url     : https://prove2.me/theorems/abb6c736-87e9-5fca-8fe1-a19e669ad5a5

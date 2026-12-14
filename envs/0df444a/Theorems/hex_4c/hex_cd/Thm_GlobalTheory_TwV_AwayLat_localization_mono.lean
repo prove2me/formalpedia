@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_cd.Thm_GlobalTheory_TwV_AwayLat_localization_mono
 -- name    : GlobalTheory.TwV.AwayLat.localization_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:07:35.882387+00:00
 -- url     : https://prove2.me/theorems/4ccdfab0-1b04-554c-bd5b-ab4bffea066b

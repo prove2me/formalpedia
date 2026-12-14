@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_26.Thm_GlobalTheory_LabelTorsion_pt_nsmul
 -- name    : GlobalTheory.LabelTorsion.pt_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:30:15.839489+00:00
 -- url     : https://prove2.me/theorems/34262a8b-81a2-58b6-9ad5-25dfd97d1bac

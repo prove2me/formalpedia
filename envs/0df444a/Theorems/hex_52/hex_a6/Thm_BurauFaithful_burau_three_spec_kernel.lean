@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a6.Thm_BurauFaithful_burau_three_spec_kernel
 -- name    : BurauFaithful.burau_three_spec_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @lt9
 -- created : 2026-09-29T04:32:13.908615+00:00
 -- url     : https://prove2.me/theorems/52a67d60-ba58-4db2-b172-52a97d179901

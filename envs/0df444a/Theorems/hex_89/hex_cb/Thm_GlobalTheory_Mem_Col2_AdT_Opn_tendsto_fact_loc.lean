@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_cb.Thm_GlobalTheory_Mem_Col2_AdT_Opn_tendsto_fact_loc
 -- name    : GlobalTheory.Mem.Col2.AdT.Opn.tendsto_fact_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:45:33.177968+00:00
 -- url     : https://prove2.me/theorems/89cbc15f-2d1c-5e71-afe2-ea6727621cc7

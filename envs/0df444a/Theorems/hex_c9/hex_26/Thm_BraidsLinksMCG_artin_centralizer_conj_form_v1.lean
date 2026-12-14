@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_26.Thm_BraidsLinksMCG_artin_centralizer_conj_form_v1
 -- name    : BraidsLinksMCG.artin_centralizer_conj_form_v1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-09-24T15:53:00.242189+00:00
 -- url     : https://prove2.me/theorems/c92631b0-212c-4dc3-ac18-ca3242e9e976

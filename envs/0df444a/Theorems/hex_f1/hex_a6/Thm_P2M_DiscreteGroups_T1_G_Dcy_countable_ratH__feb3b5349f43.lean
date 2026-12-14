@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a6.Thm_P2M_DiscreteGroups_T1_G_Dcy_countable_ratH__feb3b5349f43
 -- name    : P2M_DiscreteGroups_T1_G_Dcy_countable_ratH__feb3b5349f43
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:02:31.021006+00:00
 -- url     : https://prove2.me/theorems/f1a651b0-77eb-53de-b9d4-3681474f8f78

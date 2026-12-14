@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_fc.Thm_WalledBrauer_LevelTwo_proposition_4_2
 -- name    : WalledBrauer.LevelTwo.proposition_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:49:57.824089+00:00
 -- url     : https://prove2.me/theorems/84fc51d4-7f4f-49c7-9d2d-57c1661d1a3a

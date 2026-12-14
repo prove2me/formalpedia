@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9b.Thm_DetSupportRank_DeterminantSupport_theorem_3_9
 -- name    : DetSupportRank.DeterminantSupport.theorem_3_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T11:17:45.133178+00:00
 -- url     : https://prove2.me/theorems/519b4d05-4a5c-4b4b-a94f-d288dd4a4e30

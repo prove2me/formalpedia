@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e7.Thm_GlobalTheory_KSLift_isNilpotent_epsIdeal
 -- name    : GlobalTheory.KSLift.isNilpotent_epsIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:47.658213+00:00
 -- url     : https://prove2.me/theorems/49e7e191-50e0-596c-827e-fabe07b3f435

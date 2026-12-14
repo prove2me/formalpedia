@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_9a.Thm_GlobalTheory_PlaceSplitPt_mem_integer_iff_of_equiv
 -- name    : GlobalTheory.PlaceSplitPt.mem_integer_iff_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:43:25.076199+00:00
 -- url     : https://prove2.me/theorems/499a9bc9-8955-5e5e-bf7a-ed99e0809128

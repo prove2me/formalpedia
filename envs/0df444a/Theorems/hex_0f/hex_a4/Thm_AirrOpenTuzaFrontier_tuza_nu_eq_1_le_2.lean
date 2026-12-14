@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a4.Thm_AirrOpenTuzaFrontier_tuza_nu_eq_1_le_2
 -- name    : AirrOpenTuzaFrontier.tuza_nu_eq_1_le_2
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-14T06:19:26.778921+00:00
 -- url     : https://prove2.me/theorems/0fa4d544-71ac-57c7-8e68-86e5d3b8f8ec

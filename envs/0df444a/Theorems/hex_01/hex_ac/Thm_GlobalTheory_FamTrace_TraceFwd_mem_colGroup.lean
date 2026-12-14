@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ac.Thm_GlobalTheory_FamTrace_TraceFwd_mem_colGroup
 -- name    : GlobalTheory.FamTrace.TraceFwd.mem_colGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:36.258502+00:00
 -- url     : https://prove2.me/theorems/01ac05b3-61f3-5008-84e8-16a54786ad9d

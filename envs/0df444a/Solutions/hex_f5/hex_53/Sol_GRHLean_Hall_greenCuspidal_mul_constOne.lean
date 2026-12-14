@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GRHLean.Hall.greenCuspidal_mul_constOne
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:44:37.113053+00:00
 -- url     : https://prove2.me/submissions/bb5d6ff9-4636-46a8-ba1b-206c4210a75a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

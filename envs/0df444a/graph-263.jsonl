@@ -34112,8 +34112,8 @@
 {"parent": "MFHeisGibbs.oft_filter_comparison", "child": "MFHeisGibbs_KMS", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k0086", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k2171", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "SymQStab.Nine.exteriorHigh", "child": "SymQStabStructure", "via": ["statement"]}
-{"parent": "SymQStab.Nine.exteriorHigh", "child": "SymQStabSpec", "via": ["statement"]}
+{"parent": "SymQStab.Nine.exteriorHigh", "child": "SymQStabStructure", "via": ["solution", "statement"]}
+{"parent": "SymQStab.Nine.exteriorHigh", "child": "SymQStabSpec", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp06_k0306", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k1522", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "NevoPeevaHallEngine.internalization_lemma3", "child": "NevoPeevaHallEngine_8Y9A8P", "via": ["solution", "statement"]}
@@ -79541,9 +79541,9 @@
 {"parent": "GlobalTheory.CovTop.covering_rational_of_local_traces_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["statement"]}
 {"parent": "GlobalTheory.CovTop.covering_rational_of_local_traces_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_Realised", "via": ["statement"]}
 {"parent": "GlobalTheory.CovTop.covering_rational_of_local_traces_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CoveringRationalOfLocalTraces", "via": ["statement"]}
-{"parent": "GlobalTheory.T.free_and_rank_bound_integers", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.free_and_rank_bound_integers", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FreeAndRankBoundIntegersStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.free_and_rank_bound_integers", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FreeAndRankBoundIntegers", "via": ["statement"]}
+{"parent": "GlobalTheory.T.free_and_rank_bound_integers", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.free_and_rank_bound_integers", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FreeAndRankBoundIntegersStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.free_and_rank_bound_integers", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FreeAndRankBoundIntegers", "via": ["solution", "statement"]}
 {"parent": "GRHPack.exists_baseLevel", "child": "GRHPackT366", "via": ["solution", "statement"]}
 {"parent": "GRHPack.exists_baseLevel", "child": "GRHPackT364", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CarriesTwistAbsoluteCharacter", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FinStable", "via": ["statement"]}
@@ -80623,21 +80623,21 @@
 {"parent": "GlobalTheory.Mem.Col2.AdT.ReadBad.rhoP_ratA", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftsInvOne", "via": ["statement"]}
 {"parent": "GlobalTheory.Mem.Col2.AdT.ReadBad.rhoP_ratA", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LevelFrameCharacterMulMovedPoint", "via": ["statement"]}
 {"parent": "GlobalTheory.Mem.Col2.AdT.ReadBad.rhoP_ratA", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ResidueEqZeroIff", "via": ["statement"]}
-{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasSatakeOfIsLocComp", "via": ["statement"]}
-{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ChebotarevDegreeOne", "via": ["statement"]}
-{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ContinuousCharpolyCoeffOfMatrix", "via": ["statement"]}
-{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIrreducibleFixed", "via": ["statement"]}
-{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__ChebotarevDegreeOneIffCheb_897d6ff5a2cb8115", "via": ["statement"]}
-{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SemisimpleOfRestrictNormalFiniteIndex", "via": ["statement"]}
-{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_FiniteGLInvariants_AffineLieInvariants_Imports", "via": ["statement"]}
-{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsLocCompAndIsLocLoc", "via": ["statement"]}
-{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsInertiaCharpolyFactorOfTameType", "via": ["statement"]}
-{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_WeilGroupRestriction_IwahoriCompatibilityOfChains", "via": ["statement"]}
-{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SemisimpleRestrictNormalFiniteIndex", "via": ["statement"]}
-{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EventuallyNatCastNotMem", "via": ["statement"]}
-{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeilDeligneParamMonodromyEqZeroIff", "via": ["statement"]}
-{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_WeilGroupRestriction_LocalParameterTwist", "via": ["statement"]}
+{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasSatakeOfIsLocComp", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ChebotarevDegreeOne", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ContinuousCharpolyCoeffOfMatrix", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIrreducibleFixed", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__ChebotarevDegreeOneIffCheb_897d6ff5a2cb8115", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SemisimpleOfRestrictNormalFiniteIndex", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_FiniteGLInvariants_AffineLieInvariants_Imports", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsLocCompAndIsLocLoc", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsInertiaCharpolyFactorOfTameType", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_WeilGroupRestriction_IwahoriCompatibilityOfChains", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SemisimpleRestrictNormalFiniteIndex", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EventuallyNatCastNotMem", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeilDeligneParamMonodromyEqZeroIff", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_WeilGroupRestriction_LocalParameterTwist", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k1744", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.kl_mul", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_PBlocksDefs", "via": ["statement"]}
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.kl_mul", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GenericFiniteByInduction", "via": ["statement"]}
@@ -93307,8 +93307,8 @@
 {"parent": "GlobalTheory.CountId.unit_iff", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CountId.unit_iff", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormLeIffValuationLe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CountId.unit_iff", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ToMatrixTwRight", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mem.Col2.AdT.AdelicValuationDictionary.v_qOf", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdelicMatrixCongruenceBadPrimeIffCompletion", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.AdT.AdelicValuationDictionary.v_qOf", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftsInvOne", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.Col2.AdT.AdelicValuationDictionary.v_qOf", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdelicMatrixCongruenceBadPrimeIffCompletion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.AdT.AdelicValuationDictionary.v_qOf", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftsInvOne", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ChartCharacterTrivialOnStandardPairStabilizer", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ChartCharacterTrivialOnStandardPairStabilizer", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PlaceIdempotentUnderEqOfLiesOver", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ChartCharacterTrivialOnStandardPairStabilizer", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPointsLieOverDistinctPlacesStatement", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2b.Thm_GlobalTheory_LogKSDiv_det_mem_maximalIdeal
 -- name    : GlobalTheory.LogKSDiv.det_mem_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:45:08.454875+00:00
 -- url     : https://prove2.me/theorems/0e2bff42-e5ef-5674-92e8-872c9bb7a88d

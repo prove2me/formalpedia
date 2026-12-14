@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_fb.Thm_GlobalTheory_T_unipotent_mod_ideal_of_trivial_mod_half
 -- name    : GlobalTheory.T.unipotent_mod_ideal_of_trivial_mod_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:45:25.615483+00:00
 -- url     : https://prove2.me/theorems/43fb1df6-93ef-5b61-9ca8-7b09922edd3a

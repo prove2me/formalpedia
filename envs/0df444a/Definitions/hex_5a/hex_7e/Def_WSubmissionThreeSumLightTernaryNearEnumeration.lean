@@ -1,0 +1,341 @@
+-- Prove2me | Definitions.hex_5a.hex_7e.Def_WSubmissionThreeSumLightTernaryNearEnumeration
+-- name    : WSubmissionThreeSumLightTernaryNearEnumeration
+-- status  : Definition
+-- author  : @Max Petersen
+-- created : 2026-12-14T10:08:24.85088+00:00
+-- url     : https://prove2.me/theorems/5a7edf51-4847-5a37-aa1d-091d696b74d3
+-- title:
+--   W module Submission.ThreeSum.LightTernaryNearEnumeration
+-- statement:
+--   Deterministic integer 3SUM in O(n^1.9202794081847461) word-RAM time: a single word-RAM program decides 3SUM on every instance, and for every kappa its running time is O(n^r) with r = 19202794081847461/10^16 on inputs of polynomial magnitude, for all sufficiently large word sizes. The internal threshold is 1920279408184742288378697551909589122/10^36, strictly below the stated rational. mvp593/math 3sum.
+-- source:
+--   mvp593/math 3sum/publish (Apache-2.0; Wang Jiong-han weighted cache, c0ldzy17/floration ternary construction, Wharton/Bojnal; benchmark Alman-Vassilevska Williams via Anthropic). Lean v4.33.1 native. Internal exponent 1920279408184742288378697551909589122/10^36; mission specialization at 19202794081847461/10^16 by norm_num.
+
+import Definitions.hex_d9.hex_30.Def_WSubmissionThreeSumLightTernaryEnumeration
+import Definitions.hex_42.hex_8c.Def_WSubmissionThreeSumTernaryNearEnumeration
+import Definitions.hex_6f.hex_6c.Def_WSubmissionThreeSumApspLangCalls
+import Definitions.hex_e5.hex_c1.Def_WSubmissionThreeSumApspLangLibCopy
+import Definitions.hex_53.hex_1b.Def_WSubmissionThreeSumLightSubsetAddress
+import Definitions.hex_c5.hex_c8.Def_WSubmissionThreeSumTernaryAddresses
+/- Copyright (c) 2026 Max Petersen (@mvp593). Apache-2.0; see LICENSE and NOTICE. -/
+
+/-! # Actual guarded branches for a pruned ternary query neighborhood -/
+
+namespace ThreeSum.LightTernaryNearEnumeration
+
+open Light ThreeSum.LightSubsetAddress ThreeSum.TernaryAddresses
+open ThreeSum.TernaryNearEnumeration
+
+set_option maxHeartbeats 3000000
+
+def output (qs : List ℕ) (D pref : ℕ) : List ℤ :=
+  (words qs D).map (fun rs => ((pref+code rs : ℕ) : ℤ))
+
+def Allowed (q r D : ℕ) : Prop := r ≤ q ∧ q-r ≤ D
+
+instance (q r D : ℕ) : Decidable (Allowed q r D) := inferInstanceAs (Decidable (_ ∧ _))
+
+def branchOutput (qs : List ℕ) (D pref q r : ℕ) : List ℤ :=
+  if Allowed q r D then output qs (D-(q-r)) (pref+digitCode r*4^qs.length) else []
+
+def branchCount (qs : List ℕ) (D q r : ℕ) : ℕ :=
+  if Allowed q r D then (words qs (D-(q-r))).length else 0
+
+def branchVisits (qs : List ℕ) (D q r : ℕ) : ℕ :=
+  if Allowed q r D then visits qs (D-(q-r)) else 0
+
+@[simp] theorem output_length (qs : List ℕ) (D pref : ℕ) :
+    (output qs D pref).length = (words qs D).length := by simp [output]
+
+@[simp] theorem branchOutput_length (qs : List ℕ) (D pref q r : ℕ) :
+    (branchOutput qs D pref q r).length = branchCount qs D q r := by
+  unfold branchOutput branchCount
+  split_ifs <;> simp
+
+theorem map_cons_output (qs : List ℕ) (D pref r : ℕ) :
+    (words qs D).map (fun rs => ((pref+code (r::rs) : ℕ) : ℤ)) =
+      output qs D (pref+digitCode r*4^qs.length) := by
+  unfold output
+  apply List.map_congr_left
+  intro rs hrs
+  have hlen := admitted_length ((mem_words qs rs D).mp hrs)
+  simp [code,hlen,Nat.add_assoc]
+
+theorem output_cons (q : Fin 3) (qs : List ℕ) (D pref : ℕ) :
+    output (q.val :: qs) D pref = branchOutput qs D pref q.val 0 ++
+      branchOutput qs D pref q.val 1 ++ branchOutput qs D pref q.val 2 := by
+  have hgeneral : output (q.val::qs) D pref = (digits q.val D).flatMap
+      (fun r => output qs (D-(q.val-r)) (pref+digitCode r*4^qs.length)) := by
+    unfold output
+    rw [words,List.map_flatMap]
+    apply List.flatMap_congr
+    intro r hr
+    rw [List.map_map]
+    exact map_cons_output qs (D-(q.val-r)) pref r
+  rw [hgeneral]
+  fin_cases q
+  · simp [digits,List.range_succ,branchOutput,Allowed,digitCode]
+  · cases D with
+    | zero => simp [digits,List.range_succ,branchOutput,Allowed,digitCode]
+    | succ D => simp [digits,List.range_succ,branchOutput,Allowed,digitCode,
+        show 1 ≤ D+1 by omega]
+  · cases D with
+    | zero => simp [digits,List.range_succ,branchOutput,Allowed,digitCode]
+    | succ D =>
+      cases D with
+      | zero => simp [digits,List.range_succ,branchOutput,Allowed,digitCode]
+      | succ D => simp [digits,List.range_succ,branchOutput,Allowed,digitCode,
+          show 1 ≤ D+2 by omega,show 2 ≤ D+2 by omega,List.append_assoc]
+
+theorem visits_cons (q : Fin 3) (qs : List ℕ) (D : ℕ) :
+    visits (q.val :: qs) D = 1 + branchVisits qs D q.val 0 +
+      branchVisits qs D q.val 1 + branchVisits qs D q.val 2 := by
+  fin_cases q
+  · simp [visits,digits,List.range_succ,branchVisits,Allowed]
+  · cases D with
+    | zero => simp [visits,digits,List.range_succ,branchVisits,Allowed]
+    | succ D => simp [visits,digits,List.range_succ,branchVisits,Allowed,
+        show 1 ≤ D+1 by omega,Nat.add_assoc]
+  · cases D with
+    | zero => simp [visits,digits,List.range_succ,branchVisits,Allowed]
+    | succ D =>
+      cases D with
+      | zero => simp [visits,digits,List.range_succ,branchVisits,Allowed,Nat.add_assoc]
+      | succ D => simp [visits,digits,List.range_succ,branchVisits,Allowed,
+          show 1 ≤ D+2 by omega,show 2 ≤ D+2 by omega,Nat.add_assoc]
+
+/-- Branch arguments: tail width, deficit budget, prefix, output base,
+powers base, tail cap base, head cap, requested lower digit. -/
+def branchBody (pSelf : ℕ) : Stmt :=
+  .ite (v 7 ≤' v 6)
+    (.ite (v 6 -' v 7 ≤' v 1)
+      (.ite (v 7 =' k 2) (.set 8 (k 3)) (.set 8 (v 7)) ;;
+        .call pSelf [v 0,v 1 -' (v 6 -' v 7),
+          v 2 +' v 8 *' M (v 4 +' k 2 *' v 0),v 3,v 4,v 5] 0)
+      (.set 0 (k 0)))
+    (.set 0 (k 0))
+
+/-- Main arguments: width, deficit budget, prefix, output base, powers base,
+cap-word base. Each cap is read from actual memory once. -/
+def body (pBranch : ℕ) : Stmt :=
+  .ite (v 0 <' k 1)
+    (.store (v 3) (v 2) ;; .set 0 (k 1))
+    (.set 6 (v 0 -' k 1) ;;
+      .set 7 (M (v 5)) ;;
+      .call pBranch [v 6,v 1,v 2,v 3,v 4,v 5 +' k 1,v 7,k 0] 8 ;;
+      .call pBranch [v 6,v 1,v 2,v 3 +' v 8,v 4,v 5 +' k 1,v 7,k 1] 9 ;;
+      .call pBranch [v 6,v 1,v 2,v 3 +' v 8 +' v 9,v 4,v 5 +' k 1,v 7,k 2] 10 ;;
+      .set 0 (v 8 +' v 9 +' v 10))
+
+def time (qs : List ℕ) (D : ℕ) : ℕ := 900 * visits qs D
+
+def branchTime (qs : List ℕ) (D q r : ℕ) : ℕ := 900 * branchVisits qs D q r + 200
+
+variable {lim : Limits} {P : Program}
+
+theorem branch_meets {pBranch pSelf W N D pref dst powers caps d : ℕ}
+    (hprog : P[pBranch]? = some (branchBody pSelf)) (qs : List ℕ) (q r : Fin 3)
+    (μ : ℕ → ℤ) (hw : (lim.space : ℤ) ≤ lim.word)
+    (hspace : powers+(2*W+1) ≤ lim.space)
+    (hword : ((4^(W+1) : ℕ) : ℤ) ≤ lim.word)
+    (hpowers : Powers μ powers (2*W)) (hN : N ≤ W) (hlen : qs.length = N)
+    (hDmax : D ≤ 2*W) (hdst : dst ≤ lim.space) (hcaps : caps ≤ lim.space)
+    (hpref : pref+digitCode r.val*4^N+4^N ≤ 4^W)
+    (hChild : Allowed q.val r.val D →
+      Meets lim P pSelf (d+1)
+        [N,D-(q.val-r.val),pref+digitCode r.val*4^N,dst,powers,caps] μ
+        (time qs (D-(q.val-r.val)))
+        (fun count μ' => count = ((words qs (D-(q.val-r.val))).length : ℤ) ∧
+          Seg μ' dst (output qs (D-(q.val-r.val)) (pref+digitCode r.val*4^N)) ∧
+          SameOutside μ μ' dst (words qs (D-(q.val-r.val))).length))
+    (hd : d+1 ≤ lim.depth) :
+    Meets lim P pBranch d [N,D,pref,dst,powers,caps,q.val,r.val] μ
+      (branchTime qs D q.val r.val)
+      (fun count μ' => count = (branchCount qs D q.val r.val : ℤ) ∧
+        Seg μ' dst (branchOutput qs D pref q.val r.val) ∧
+        SameOutside μ μ' dst (branchCount qs D q.val r.val)) := by
+  have hpow := hpowers (2*N) (by omega)
+  rw [ThreeSum.LightTernaryEnumeration.pow_two_even] at hpow
+  have haddr : ((powers : ℤ)+2*(N : ℤ)).toNat = powers+2*N := by
+    rw [show (2 : ℤ)*(N : ℤ) = ((2*N : ℕ) : ℤ) by push_cast; rfl,
+      ← Nat.cast_add,Int.toNat_natCast]
+  have hpowerNonneg : (0 : ℤ) ≤ μ (powers+2*N) := by rw [hpow]; positivity
+  have hpowWord : ((4^W : ℕ) : ℤ) ≤ lim.word :=
+    (show ((4^W : ℕ) : ℤ) ≤ ((4^(W+1) : ℕ) : ℤ) by
+      exact_mod_cast Nat.pow_le_pow_right (by decide : 1 ≤ 4) (Nat.le_succ W)).trans hword
+  have htritWord : 3 ≤ lim.word := by
+    have h4 : 4^1 ≤ 4^(W+1) := Nat.pow_le_pow_right (by decide) (by omega)
+    have hh : (4 : ℤ) ≤ ((4^(W+1) : ℕ) : ℤ) := by exact_mod_cast h4
+    omega
+  have hpowerWord : μ (powers+2*N) ≤ lim.word := by
+    rw [hpow]
+    exact (show ((4^N : ℕ) : ℤ) ≤ ((4^W : ℕ) : ℤ) by
+      exact_mod_cast Nat.pow_le_pow_right (by decide : 1 ≤ 4) hN).trans hpowWord
+  have harg : (pref : ℤ)+(digitCode r.val : ℤ)*μ (powers+2*N) =
+      ((pref+digitCode r.val*4^N : ℕ) : ℤ) := by rw [hpow]; push_cast; rfl
+  have hargWord : ((pref+digitCode r.val*4^N : ℕ) : ℤ) ≤ lim.word :=
+    (show ((pref+digitCode r.val*4^N : ℕ) : ℤ) ≤ ((4^W : ℕ) : ℤ) by
+      exact_mod_cast (show pref+digitCode r.val*4^N ≤ 4^W by omega)).trans hpowWord
+  have hprodWord : (digitCode r.val : ℤ)*μ (powers+2*N) ≤ lim.word := by
+    rw [hpow]
+    exact (show (digitCode r.val : ℤ)*((4^N : ℕ) : ℤ) ≤ ((4^W : ℕ) : ℤ) by
+      exact_mod_cast (show digitCode r.val*4^N ≤ 4^W by omega)).trans hpowWord
+  have hprodNonneg : 0 ≤ (digitCode r.val : ℤ)*μ (powers+2*N) := by positivity
+  apply Meets.of_body hprog
+  unfold branchBody branchTime
+  (focus
+    (first | (refine Ends.seqSelf ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)) | (refine Ends.skipLast ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)))
+    refine Ends.iteIffThen ((r.val : ℤ) ≤ (q.val : ℤ)) (fun hle => ?_) (fun hnle => ?_) ?_ ?_
+    on_goal -1 => (first | (simp only [Stmt.blockCost, Cond.cost, Expr.cost, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, branchVisits,time] <;> first | omega | (ring_nf; omega)) | omega | (simp [branchVisits,time] <;> first | omega | (ring_nf; omega)))
+    on_goal -1 => (focus
+                    try have := Std.space_le (by assumption)
+                    try have := Std.const_le (by assumption)
+                    simp [Limits.Addr, abs_le, -abs_mul, branchVisits,time] <;> omega)
+    all_goals (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_))
+  · have hrq : r.val ≤ q.val := by exact_mod_cast hle
+    (focus
+      (first | (refine Ends.seqSelf ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)) | (refine Ends.skipLast ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)))
+      refine Ends.iteIffThen ((q.val : ℤ)-(r.val : ℤ) ≤ (D : ℤ)) (fun hD => ?_) (fun hnD => ?_) ?_ ?_
+      on_goal -1 => (first | (simp only [Stmt.blockCost, Cond.cost, Expr.cost, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, branchVisits,time] <;> first | omega | (ring_nf; omega)) | omega | (simp [branchVisits,time] <;> first | omega | (ring_nf; omega)))
+      on_goal -1 => (focus
+                      try have := Std.space_le (by assumption)
+                      try have := Std.const_le (by assumption)
+                      simp [Limits.Addr, abs_le, -abs_mul, branchVisits,time] <;> omega)
+      all_goals (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_))
+    · have hallow : Allowed q.val r.val D := by unfold Allowed; omega
+      have hbudget : (D : ℤ)-((q.val : ℤ)-(r.val : ℤ)) =
+          ((D-(q.val-r.val) : ℕ) : ℤ) := by omega
+      have hc := hChild hallow
+      have hbranch : branchVisits qs D q.val r.val = visits qs (D-(q.val-r.val)) := by
+        simp [branchVisits,hallow]
+      fin_cases r
+      all_goals norm_num [digitCode] at harg hargWord hprodWord hprodNonneg hc hpref hbranch hbudget hallow
+      · (focus
+          (first | (refine Ends.seqSelf ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)) | (refine Ends.skipLast ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)))
+          refine Ends.iteIffThen ((0 : ℤ) = 2) (fun he => ?_) (fun hne => ?_) ?_ ?_
+          on_goal -1 => (first | (simp only [Stmt.blockCost, Cond.cost, Expr.cost, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, hbranch,time] <;> first | omega | (ring_nf; omega)) | omega | (simp [hbranch,time] <;> first | omega | (ring_nf; omega)))
+          on_goal -1 => (focus
+                          try have := Std.space_le (by assumption)
+                          try have := Std.const_le (by assumption)
+                          simp [Limits.Addr, abs_le, -abs_mul, hbranch,time] <;> omega)
+          all_goals (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_))
+        · exfalso; norm_num at he
+        · (focus
+          (first | (refine Ends.seqSelf ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)) | (refine Ends.skipLast ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)))
+          refine Ends.setToThen (0 : ℕ) ?_ ?_ ?_
+          on_goal -1 => (first | (simp only [Stmt.blockCost, Cond.cost, Expr.cost, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, hbranch,time] <;> first | omega | (ring_nf; omega)) | omega | (simp [hbranch,time] <;> first | omega | (ring_nf; omega)))
+          on_goal -1 => (focus
+                          try have := Std.space_le (by assumption)
+                          try have := Std.const_le (by assumption)
+                          simp [Limits.Addr, abs_le, -abs_mul, hbranch,time] <;> omega)
+          try with_unfolding_none refine Ends.skip ?_)
+          (focus
+            (first | (refine Ends.seqSelf ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)) | (refine Ends.skipLast ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)))
+            first | refine Ends.callToThen (hc _ (by omega)) ?_ ?_ ?_ ?_ | refine Ends.callToThen (hc) ?_ ?_ ?_ ?_
+            on_goal -1 => (first | (simp only [Stmt.blockCost, Cond.cost, Expr.cost, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, hbranch,time,hbudget,haddr,hpow,harg] <;> first | omega | (ring_nf; omega)) | omega | (simp [hbranch,time,hbudget,haddr,hpow,harg] <;> first | omega | (ring_nf; omega)))
+            on_goal -1 => omega
+            on_goal -1 => (focus
+                            try have := Std.space_le (by assumption)
+                            try have := Std.const_le (by assumption)
+                            simp [Limits.Addr, abs_le, -abs_mul, hbranch,time,hbudget,haddr,hpow,harg] <;> omega)
+            on_goal -1 => (rintro count μ' ⟨hr,hseg,hkeep⟩ <;> try with_unfolding_none refine Ends.skip ?_))
+          exact ⟨by simpa [branchCount,hallow] using hr,
+            by simpa [branchOutput,hallow,hlen,digitCode] using hseg,
+            by simpa [branchCount,hallow] using hkeep⟩
+      · (focus
+          (first | (refine Ends.seqSelf ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)) | (refine Ends.skipLast ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)))
+          refine Ends.iteIffThen ((1 : ℤ) = 2) (fun he => ?_) (fun hne => ?_) ?_ ?_
+          on_goal -1 => (first | (simp only [Stmt.blockCost, Cond.cost, Expr.cost, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, hbranch,time] <;> first | omega | (ring_nf; omega)) | omega | (simp [hbranch,time] <;> first | omega | (ring_nf; omega)))
+          on_goal -1 => (focus
+                          try have := Std.space_le (by assumption)
+                          try have := Std.const_le (by assumption)
+                          simp [Limits.Addr, abs_le, -abs_mul, hbranch,time] <;> omega)
+          all_goals (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_))
+        · exfalso; norm_num at he
+        · (focus
+          (first | (refine Ends.seqSelf ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)) | (refine Ends.skipLast ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)))
+          refine Ends.setToThen (1 : ℕ) ?_ ?_ ?_
+          on_goal -1 => (first | (simp only [Stmt.blockCost, Cond.cost, Expr.cost, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, hbranch,time] <;> first | omega | (ring_nf; omega)) | omega | (simp [hbranch,time] <;> first | omega | (ring_nf; omega)))
+          on_goal -1 => (focus
+                          try have := Std.space_le (by assumption)
+                          try have := Std.const_le (by assumption)
+                          simp [Limits.Addr, abs_le, -abs_mul, hbranch,time] <;> omega)
+          try with_unfolding_none refine Ends.skip ?_)
+          (focus
+            (first | (refine Ends.seqSelf ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)) | (refine Ends.skipLast ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)))
+            first | refine Ends.callToThen (hc _ (by omega)) ?_ ?_ ?_ ?_ | refine Ends.callToThen (hc) ?_ ?_ ?_ ?_
+            on_goal -1 => (first | (simp only [Stmt.blockCost, Cond.cost, Expr.cost, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, hbranch,time,hbudget,haddr,hpow,harg] <;> first | omega | (ring_nf; omega)) | omega | (simp [hbranch,time,hbudget,haddr,hpow,harg] <;> first | omega | (ring_nf; omega)))
+            on_goal -1 => omega
+            on_goal -1 => (focus
+                            try have := Std.space_le (by assumption)
+                            try have := Std.const_le (by assumption)
+                            simp [Limits.Addr, abs_le, -abs_mul, hbranch,time,hbudget,haddr,hpow,harg] <;> omega)
+            on_goal -1 => (rintro count μ' ⟨hr,hseg,hkeep⟩ <;> try with_unfolding_none refine Ends.skip ?_))
+          exact ⟨by simpa [branchCount,hallow] using hr,
+            by simpa [branchOutput,hallow,hlen,digitCode] using hseg,
+            by simpa [branchCount,hallow] using hkeep⟩
+      · (focus
+          (first | (refine Ends.seqSelf ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)) | (refine Ends.skipLast ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)))
+          refine Ends.iteIffThen ((2 : ℤ) = 2) (fun he => ?_) (fun hne => ?_) ?_ ?_
+          on_goal -1 => (first | (simp only [Stmt.blockCost, Cond.cost, Expr.cost, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, hbranch,time] <;> first | omega | (ring_nf; omega)) | omega | (simp [hbranch,time] <;> first | omega | (ring_nf; omega)))
+          on_goal -1 => (focus
+                          try have := Std.space_le (by assumption)
+                          try have := Std.const_le (by assumption)
+                          simp [Limits.Addr, abs_le, -abs_mul, hbranch,time] <;> omega)
+          all_goals (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_))
+        · (focus
+          (first | (refine Ends.seqSelf ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)) | (refine Ends.skipLast ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)))
+          refine Ends.setToThen (3 : ℕ) ?_ ?_ ?_
+          on_goal -1 => (first | (simp only [Stmt.blockCost, Cond.cost, Expr.cost, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, hbranch,time] <;> first | omega | (ring_nf; omega)) | omega | (simp [hbranch,time] <;> first | omega | (ring_nf; omega)))
+          on_goal -1 => (focus
+                          try have := Std.space_le (by assumption)
+                          try have := Std.const_le (by assumption)
+                          simp [Limits.Addr, abs_le, -abs_mul, hbranch,time] <;> omega)
+          try with_unfolding_none refine Ends.skip ?_)
+          (focus
+            (first | (refine Ends.seqSelf ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)) | (refine Ends.skipLast ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)))
+            first | refine Ends.callToThen (hc _ (by omega)) ?_ ?_ ?_ ?_ | refine Ends.callToThen (hc) ?_ ?_ ?_ ?_
+            on_goal -1 => (first | (simp only [Stmt.blockCost, Cond.cost, Expr.cost, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, hbranch,time,hbudget,haddr,hpow,harg] <;> first | omega | (ring_nf; omega)) | omega | (simp [hbranch,time,hbudget,haddr,hpow,harg] <;> first | omega | (ring_nf; omega)))
+            on_goal -1 => omega
+            on_goal -1 => (focus
+                            try have := Std.space_le (by assumption)
+                            try have := Std.const_le (by assumption)
+                            simp [Limits.Addr, abs_le, -abs_mul, hbranch,time,hbudget,haddr,hpow,harg] <;> omega)
+            on_goal -1 => (rintro count μ' ⟨hr,hseg,hkeep⟩ <;> try with_unfolding_none refine Ends.skip ?_))
+          exact ⟨by simpa [branchCount,hallow] using hr,
+            by simpa [branchOutput,hallow,hlen,digitCode] using hseg,
+            by simpa [branchCount,hallow] using hkeep⟩
+        · exfalso; exact hne rfl
+    · have hallow : ¬ Allowed q.val r.val D := by unfold Allowed; omega
+      (focus
+        (first | (refine Ends.seqSelf ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)) | (refine Ends.skipLast ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)))
+        refine Ends.setToThen (0) ?_ ?_ ?_
+        on_goal -1 => (first | (simp only [Stmt.blockCost, Cond.cost, Expr.cost, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, branchVisits,hallow,time] <;> first | omega | (ring_nf; omega)) | omega | (simp [branchVisits,hallow,time] <;> first | omega | (ring_nf; omega)))
+        on_goal -1 => (focus
+                        try have := Std.space_le (by assumption)
+                        try have := Std.const_le (by assumption)
+                        simp [Limits.Addr, abs_le, -abs_mul, branchVisits,hallow,time] <;> omega)
+        try with_unfolding_none refine Ends.skip ?_)
+      exact ⟨by simp [branchCount,hallow],by simp [branchOutput,hallow,Seg],SameOn.refl⟩
+  · have hallow : ¬ Allowed q.val r.val D := by unfold Allowed; omega
+    (focus
+      (first | (refine Ends.seqSelf ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)) | (refine Ends.skipLast ?_ <;> (repeat with_unfolding_none first | refine Ends.seqAssoc ?_ | refine Ends.skipThen ?_)))
+      refine Ends.setToThen (0) ?_ ?_ ?_
+      on_goal -1 => (first | (simp only [Stmt.blockCost, Cond.cost, Expr.cost, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, branchVisits,hallow,time] <;> first | omega | (ring_nf; omega)) | omega | (simp [branchVisits,hallow,time] <;> first | omega | (ring_nf; omega)))
+      on_goal -1 => (focus
+                      try have := Std.space_le (by assumption)
+                      try have := Std.const_le (by assumption)
+                      simp [Limits.Addr, abs_le, -abs_mul, branchVisits,hallow,time] <;> omega)
+      try with_unfolding_none refine Ends.skip ?_)
+    exact ⟨by simp [branchCount,hallow],by simp [branchOutput,hallow,Seg],SameOn.refl⟩
+
+def program : Program := [body 1,branchBody 0]
+
+theorem time_bound (qs : List ℕ) (D : ℕ) :
+    time qs D ≤ 900*((qs.length+1)*(words qs D).length) :=
+  Nat.mul_le_mul_left 900 (visits_le qs D)
+
+end ThreeSum.LightTernaryNearEnumeration
+/- Copyright (c) 2026 Max Petersen (@mvp593). Apache-2.0; see LICENSE and NOTICE. -/
+
+

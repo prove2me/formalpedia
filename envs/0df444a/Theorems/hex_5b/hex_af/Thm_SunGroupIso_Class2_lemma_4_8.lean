@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_af.Thm_SunGroupIso_Class2_lemma_4_8
 -- name    : SunGroupIso.Class2.lemma_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T23:06:15.094299+00:00
 -- url     : https://prove2.me/theorems/5baf0c66-0060-4ff1-aea1-6fc58f00d99f

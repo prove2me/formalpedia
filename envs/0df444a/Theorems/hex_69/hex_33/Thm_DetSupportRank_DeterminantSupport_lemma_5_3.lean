@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_33.Thm_DetSupportRank_DeterminantSupport_lemma_5_3
 -- name    : DetSupportRank.DeterminantSupport.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T11:19:20.169248+00:00
 -- url     : https://prove2.me/theorems/6933f7e6-368a-42cd-9a8f-249f001c0077

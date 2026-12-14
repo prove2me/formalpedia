@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ca.Thm_GlobalTheory_UPel_HT_Datum_algebraMap_surjective_of_m_eq_one
 -- name    : GlobalTheory.UPel.HT.Datum.algebraMap_surjective_of_m_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:03:27.568332+00:00
 -- url     : https://prove2.me/theorems/76cae49f-7bea-570a-a76c-3e3c736c7946

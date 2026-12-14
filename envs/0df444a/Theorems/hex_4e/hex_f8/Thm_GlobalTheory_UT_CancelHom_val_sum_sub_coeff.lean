@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f8.Thm_GlobalTheory_UT_CancelHom_val_sum_sub_coeff
 -- name    : GlobalTheory.UT.CancelHom.val_sum_sub_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:50:24.287477+00:00
 -- url     : https://prove2.me/theorems/4ef8a909-d578-5870-99cb-23ea5ecc8b44

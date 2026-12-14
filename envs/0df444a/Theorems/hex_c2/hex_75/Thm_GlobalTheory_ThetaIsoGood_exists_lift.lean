@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_75.Thm_GlobalTheory_ThetaIsoGood_exists_lift
 -- name    : GlobalTheory.ThetaIsoGood.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:04:34.605491+00:00
 -- url     : https://prove2.me/theorems/c275192c-2a94-5a22-b271-425faef89206

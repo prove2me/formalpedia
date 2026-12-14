@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ad.Thm_BraidsLinksMCG_cor_1_8_4_center_braid_group
 -- name    : BraidsLinksMCG.cor_1_8_4_center_braid_group
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-09-13T19:01:17.349139+00:00
 -- url     : https://prove2.me/theorems/96adf110-39ea-48e3-ad72-3c84fe016f94

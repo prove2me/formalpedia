@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_41.Thm_ATG_robust_cut_rank
 -- name    : ATG.robust_cut_rank
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-12T23:31:37.275636+00:00
 -- url     : https://prove2.me/theorems/314194c7-1920-5bd8-ad12-bcc729776b21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_fb.Thm_OAI_PiExponent_LogarithmicJetIdeals_raw_packet_zero_implies_weighted_formalJet_coeff_zero
 -- name    : OAI.PiExponent.LogarithmicJetIdeals.raw_packet_zero_implies_weighted_formalJet_coeff_zero
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-10-15T20:55:05.217751+00:00
 -- url     : https://prove2.me/theorems/f8fbadb2-d49f-4f7e-83fa-60de51efaa29

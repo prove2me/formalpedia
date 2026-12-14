@@ -43440,8 +43440,8 @@
 {"parent": "GaussToomCook.eq_88", "child": "GaussToomCook_Nr", "via": ["statement"]}
 {"parent": "GaussToomCook.eq_88", "child": "GaussToomCook_Step", "via": ["statement"]}
 {"parent": "GaussToomCook.eq_88", "child": "GaussToomCook_lattice", "via": ["statement"]}
-{"parent": "GaussToomCook.eq_91", "child": "GaussToomCook_IsSmithNF", "via": ["statement"]}
-{"parent": "GaussToomCook.lemma_9_6", "child": "GaussToomCook_IsSmithNF", "via": ["statement"]}
+{"parent": "GaussToomCook.eq_91", "child": "GaussToomCook_IsSmithNF", "via": ["solution", "statement"]}
+{"parent": "GaussToomCook.lemma_9_6", "child": "GaussToomCook_IsSmithNF", "via": ["solution", "statement"]}
 {"parent": "GaussToomCook.proposition_9_1_det", "child": "GaussToomCook_Nr", "via": ["solution", "statement"]}
 {"parent": "GaussToomCook.proposition_9_4", "child": "GaussToomCook_IsEvalPoints", "via": ["statement"]}
 {"parent": "GaussToomCook.proposition_9_4", "child": "GaussToomCook_IsInterpolation", "via": ["statement"]}

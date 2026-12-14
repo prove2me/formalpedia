@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for BraidsLinksMCG.cor_1_8_4_center_braid_group
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @cm_beta
 -- created : 2026-09-21T18:04:00.094895+00:00
 -- url     : https://prove2.me/submissions/58e8afbc-8523-47f5-93c5-2b6275eeffed
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_94.hex_95.Thm_BraidsLinksMCG_cor_1_8_4_center_eq
 import Theorems.hex_16.hex_8e.Thm_BraidsLinksMCG_braid_exponent_sum_hom

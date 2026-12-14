@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f0.Thm_SparseLowFactors_BoundedDeg_corollary_2_27
 -- name    : SparseLowFactors.BoundedDeg.corollary_2_27
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:23:39.815813+00:00
 -- url     : https://prove2.me/theorems/f7f05836-8e69-430a-9ae8-225f5b79986b

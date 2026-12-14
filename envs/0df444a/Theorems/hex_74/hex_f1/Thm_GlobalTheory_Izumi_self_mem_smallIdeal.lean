@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f1.Thm_GlobalTheory_Izumi_self_mem_smallIdeal
 -- name    : GlobalTheory.Izumi.self_mem_smallIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:12.971991+00:00
 -- url     : https://prove2.me/theorems/74f148bd-6784-5c7e-9be2-5f483e3e45e0

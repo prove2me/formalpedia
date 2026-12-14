@@ -40171,7 +40171,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k4517", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k4537", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k4574", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "RomanivSagan2026.noncomm_local", "child": "RomanivSagan2026_Defs", "via": ["statement"]}
+{"parent": "RomanivSagan2026.noncomm_local", "child": "RomanivSagan2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k4563", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "syracuse_rotated_baseline_nondivisibility_at_least_21_minima_dense_or_short", "child": "syracuseOffsetMod", "via": ["solution", "statement"]}
 {"parent": "RomanivSagan2026.t2_int", "child": "RomanivSagan2026_Defs", "via": ["solution", "statement"]}

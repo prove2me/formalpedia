@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_0a.Thm_GlobalTheory_T_isHecke_productOfLocalTestFunctions_section
 -- name    : GlobalTheory.T.isHecke_productOfLocalTestFunctions_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:23:25.60971+00:00
 -- url     : https://prove2.me/theorems/d10a5677-95cb-56e7-83be-2885585d18f1

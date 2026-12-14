@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_8b.Thm_AirrOpenTuzaFrontier_tuza_trivial_3nu
 -- name    : AirrOpenTuzaFrontier.tuza_trivial_3nu
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-14T06:19:20.965747+00:00
 -- url     : https://prove2.me/theorems/6e8b4ec1-ef75-5a04-b4ef-9f61c422098e

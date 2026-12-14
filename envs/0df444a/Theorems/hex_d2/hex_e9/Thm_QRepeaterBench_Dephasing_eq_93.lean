@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e9.Thm_QRepeaterBench_Dephasing_eq_93
 -- name    : QRepeaterBench.Dephasing.eq_93
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:33:34.890309+00:00
 -- url     : https://prove2.me/theorems/d2e9e0c7-47b3-440f-9419-af3a716b9d2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f0.Thm_BraidsLinksMCG_center_le_zpowers_full_twist
 -- name    : BraidsLinksMCG.center_le_zpowers_full_twist
--- status  : Open
+-- status  : Proved
 -- author  : @cm_beta
 -- created : 2026-09-21T20:09:08.269595+00:00
 -- url     : https://prove2.me/theorems/1ff0bbb6-0622-46c6-9f5b-b043005f1763

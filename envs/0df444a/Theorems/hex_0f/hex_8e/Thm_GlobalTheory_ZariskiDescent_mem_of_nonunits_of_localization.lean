@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_8e.Thm_GlobalTheory_ZariskiDescent_mem_of_nonunits_of_localization
 -- name    : GlobalTheory.ZariskiDescent.mem_of_nonunits_of_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:50:45.757014+00:00
 -- url     : https://prove2.me/theorems/0f8eee63-fe8b-5e58-934b-c874b3514877

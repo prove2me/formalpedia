@@ -1137,276 +1137,276 @@
 {"parent": "GlobalTheory.InertLagChar.at_of_one_sub_smul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubledUnitaryElementActsLocalOperatorAtPlaceStatement", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChartValueIsIntegralOfIntegralAtPointsStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChartValueIsIntegralOfIntegralAtPoints", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChartValueIsIntegralOfIntegralAtPointsStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChartValEq", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.riemannThetaJointForm_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.BdR.map_refl", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.affineMap_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.realExt_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.OCK.coe_ofInteger", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.GaloisDescent.mem_rationalPart", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Conv.coe_expandConvLaurent", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.germLinear_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.AugCot.baseChangeAug_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.map_logFlat", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FrameBiextId.sq_ac", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.mvEvalAdic_C", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_intCast", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Kempf.interSheaf_obj_obj_obj", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FiniteFlatKilled.postcomp_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.monodromy_logFlat", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.PeriodVol.reImCoord_symm_im", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.affineMap_affineX", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_JetAnalytic", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.FrobeniusOrbits.galEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.HostModel.hypDatum_p", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_natCast", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_r_6b0f69a7b59a", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.HC.Frame.iota_iotaInv", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.constDerivEval_X", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Cartier.formOf_resForm", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.AbLaw.CechOne.kerEquiv_val", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.sectionsBaseLinear_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.HC.Frame.iotaInv_iota", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.fracWittLift_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FlagTan.snd_dir", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.LocM.At.GIso.symm_symm", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_GlobalTheory_exteriorPowerMapOver__Multi_e236a206a98b", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.evalPair_X", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GrothendieckDeformation_ff6b09ea23de3379", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.coe_symplecticGroupMap", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.TopForm.formMap_dForm", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.mvEvalAdic_X", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.trivialCoaction_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FormalInv.substAlgEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetFamilyPullbackSecond", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.CMVal.coe_latticeSub", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FrameBiextId.sq_gen", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.primeIdealOf_pointOfPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.HermFrame.opNorm_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.originFnEquiv_originZ", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.GaloisDescent.contract_smul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FrameBiextId.formalPointSubstitutionSeries_valueAtTwoPoints", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Serre.mulChar_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.coe_unitsAddMonoidAlgebraEquiv", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.L2.Host.restr_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.powFn_powSecMk", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Serre.IsTensor.ofRetract_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FiniteGL.restrictMirab_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.cechAbHZeroEquiv_symm_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.quotientMapCSupSpanLinFormEquiv_mk", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.GaloisCohomology.scalRep_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.Qcqs.appLinearBase_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_GlobalTheory_hochschildD__trivialCoaction_d0af9f793cf0", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.GrSum.map_of", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Idele.adelicMulEquiv_mk", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FreeQuotient.coe_toInvariantsTensor", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_GlobalTheory_cohOn_map___8dd9b9fe2c60", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.altRestrictScalars_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FiniteGL.mirabInduced_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.KuennethOne.rs_self", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.DiscrJacobian.der_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.torusCoord_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.L2.Host.Frame.iso_coe", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.BdRPlus.mapEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.sectionsOn.equivOfSMul_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FrameBiextId.formalPointSubstitutionSeries_valueAtThreePoints", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.ProjSpace.ptEquiv_mk", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.ellPolAV_g", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_GlobalTheory_cohOn___map_6ba3242e7e5e", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Wick.dividedContraction_one", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.locCubeMap_id", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.map_id", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FormalCalc.formalExp_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Ainf.theta_xi", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.L2.Host.jOf_coe", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.HostModel.host_w0_eq_halfSqrtNegSeven", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.TorusExt.qkMk_g", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_order_e93fa31b6760", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_mul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.ProjSpace.gradedMap_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.evalPair_C", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.monodromy_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.originMap_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.powFn_secMul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_sub", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.affinePointEquiv_symm_zeroOver", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.originFnEquiv_originW", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.powFn_secCast", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.HC.HostRaw.jOf_coe", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.AugCot.baseChangeEquiv_tmul_d", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.MainNotions.S.Loc.Pt.cast_blocks", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Forms.coe_levelEquiv", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SheafLES.toAbSheaf_obj_obj", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.BdR.map_algebraMap_padic", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.stalkLinear_add", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Twist.zfun_zpowSec", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.AlgChart.restr_source", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.PeriodVol.reImCoord_inl", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.coh.sigmaEquiv_lof", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Kempf.toInter_app_hom_app", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SheafLES.map_zero_hom", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.BaseChangeComponents.incl_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.UnivPol.pol_A", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SheafLES.map_id", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LieImageCorrespondenceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.mvEvalAdic_coe", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.GaloisDescent.twist_id", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.mem_siegelUpperCoords", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.BdRPlus.thetaC_wittSection", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.AbLaw.ExtProd.secMulHom_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.ChartRing.evalAdic_C", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FormalInv.substAlgEquiv_symm_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Conv.expandConv_u", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Cube.SemiHom.homology_cechClass", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Kempf.interSheaf_obj_obj_map", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.stalkLinearEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.jacAlt_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.KuennethOne.rs_appLE", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Twist.zfun_zpull", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.H.dualEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.orthogonalQuotientForm_mk", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.topSelf_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FlagTan.fst_dualExt", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_GlobalTheory_SheafLES_map___ee3a67e9aebf", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.thetaLevelBasis_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.cechAbHMap_id", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.ofAffinePoint_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.BoundedPowerSeriesDisc.evalBounded_X", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_k_8a59f7856bba", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.LocalLattice.hermPairing_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.CMLattice.embAll_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_wittIndex_e86ea14fff7c", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SkewModel.hypForm_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.structureRingHom_id", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.ofAffinePoint_toAffineLift", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.frob_algebraMap_padic", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.coe_modNEquivTorsion_mk", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.PrincipalDatum.act_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.thetaLevelCharBasis_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_GlobalTheory_ChartRing_evFrac__apply_1d354619b41f", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Kempf.interSheaf_map_hom_app", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FormalInv.sumFamily_inr", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.EigenSplit.coe_eigenBaseChangeEquiv_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SheafLES.toAbSheaf_map_hom", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.lineDerivList_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FormalCalc.formalLog_one", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.ConstTan.snd_jet", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.IsLatticeEmb.extend_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.homAppLinear_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FormalInv.sumFamily_inl", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.GradedWeylDivisibility.rowDivL_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.KuennethOne.appLE_rs", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.ConstTan.snd_dualMapR", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.DiscrJacobian.pairing_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.powFn_secOfFn", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_vertexCount_b44560ac9584", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_t_ec1b9c4ed304", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.cechAbCubeMap_app_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.ofAffinePoint_some", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.interNumOn_id", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.affinePointEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.pointOfPrime_primeIdealOf", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.UnivPol.pol_g", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.realExtBilin_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.laurentEval_single", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.V_zero_app", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.HostModel.hypDatum_q", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.tupleCoface_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_cc", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.affineFnEquiv_affineX", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.LevelTwist.twist_ev", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.powFn_secPow", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SheafLES.res_id", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.frob_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.projectivePointEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_GlobalTheory_SheafLES___map_026ec4bafb10", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.GaloisDescent.rationalPart_baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetMorphismIsBaseChangeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.HostModel.host_rt0_eq_I_mul_sqrt_seven", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_n_ddfb24727e1c", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.ConstTan.fst_jet", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.ConstTan.fst_dualMapR", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.powerSeriesPrimeX_asIdeal", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.HostModel.host_rt", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.resBasicOpen_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.LocM.At.GIso.iso_mk", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_m_92f5719d2794", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_one", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.awayMap_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FlagTan.fst_dir", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.affineFnEquiv_affineY", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_inv", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Ainf.ofWitt_teichmuller", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.mem_coactionWeightSpace", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Inertia.negIndex_neg", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bcris.logTeich_one", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SqZero.ptsMap_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.originFnEquiv_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.tupleContraction_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.biprodSectionsEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.coh.disjointEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.LocM.At.GIso.iso_refl", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.map_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.originMap_originW", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.locCubeMap_app_toLocCube", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.affineMap_affineY", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.GaloisDescent.quotientEquivOfMapEq_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Conv.evLoc_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.map_algebraMap_padic", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.stalkLinear_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.HostModel.host_d", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.L2DbarEstimates.Y.fn_hom_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.BoundedPowerSeriesDisc.evalBounded_C", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.LocM.At.GIso.iso_trans", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.LocM.At.GIso.iso_symm", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_GlobalTheory_wedgeContract__Multi_3b1ba66efe15", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.originMap_originZ", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.UU.mem_kSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.cechAbAug_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.projectivePointEquiv_symm_zeroOver", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.UnivPol.pol_L", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.gaussAddValFrac_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.frob_logFlat", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_add", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.BdR.map_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.PeriodVol.reImCoord_symm_re", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.restrictPoints_val", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.tupleCoface_last", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_eq_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Descent.freeIso_hom", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SheafPull.pushEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_neg", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.presheafCechHZeroEquiv_symm_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.AbLaw.SecOnR.baseChangeEquiv_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.TorusExt.qkMk_y", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_e_cd4c86133218", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FlagTan.snd_dualExt", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.affineFnEquiv_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.resLinear_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Conv.coe_expandConv", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.LB.pullbackIso_hom", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Inertia.posIndex_neg", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FiniteGL.genericLine_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.ChartRing.evalAdic_X", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.pderivEval_X", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.IndefiniteRowSideFullHecke.ToricSymbols.coe_conjChar", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.PeriodVol.reImCoord_inr", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_f_95382bea84da", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.quotientSpanLinFormEquiv_mk", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.DiscrJacobian.mu_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SheafPull.closedEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.lineDerivList_nil", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.HopfQuot.ev_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.AbLaw.cechLBBaseChangeIso_hom", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.AugCot.mvPolynomialBasis_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.KuennethOne.rs_rs", "via": ["statement"]}
-{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LieFiltrationSpannedCorrespondenceStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.riemannThetaJointForm_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.BdR.map_refl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.affineMap_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.realExt_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.OCK.coe_ofInteger", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.GaloisDescent.mem_rationalPart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Conv.coe_expandConvLaurent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.germLinear_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.AugCot.baseChangeAug_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.map_logFlat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FrameBiextId.sq_ac", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.mvEvalAdic_C", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_intCast", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Kempf.interSheaf_obj_obj_obj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FiniteFlatKilled.postcomp_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.monodromy_logFlat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.PeriodVol.reImCoord_symm_im", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.affineMap_affineX", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_JetAnalytic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.FrobeniusOrbits.galEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.HostModel.hypDatum_p", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_natCast", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_r_6b0f69a7b59a", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.HC.Frame.iota_iotaInv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.constDerivEval_X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Cartier.formOf_resForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.AbLaw.CechOne.kerEquiv_val", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.sectionsBaseLinear_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.HC.Frame.iotaInv_iota", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.fracWittLift_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FlagTan.snd_dir", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.LocM.At.GIso.symm_symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_GlobalTheory_exteriorPowerMapOver__Multi_e236a206a98b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.evalPair_X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GrothendieckDeformation_ff6b09ea23de3379", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.coe_symplecticGroupMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.TopForm.formMap_dForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.mvEvalAdic_X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.trivialCoaction_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FormalInv.substAlgEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetFamilyPullbackSecond", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.CMVal.coe_latticeSub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FrameBiextId.sq_gen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.primeIdealOf_pointOfPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.HermFrame.opNorm_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.originFnEquiv_originZ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.GaloisDescent.contract_smul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FrameBiextId.formalPointSubstitutionSeries_valueAtTwoPoints", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Serre.mulChar_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.coe_unitsAddMonoidAlgebraEquiv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.L2.Host.restr_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.powFn_powSecMk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Serre.IsTensor.ofRetract_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FiniteGL.restrictMirab_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.cechAbHZeroEquiv_symm_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.quotientMapCSupSpanLinFormEquiv_mk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.GaloisCohomology.scalRep_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.Qcqs.appLinearBase_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_GlobalTheory_hochschildD__trivialCoaction_d0af9f793cf0", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.GrSum.map_of", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Idele.adelicMulEquiv_mk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FreeQuotient.coe_toInvariantsTensor", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_GlobalTheory_cohOn_map___8dd9b9fe2c60", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.altRestrictScalars_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FiniteGL.mirabInduced_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.KuennethOne.rs_self", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.DiscrJacobian.der_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.torusCoord_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.L2.Host.Frame.iso_coe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.BdRPlus.mapEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.sectionsOn.equivOfSMul_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FrameBiextId.formalPointSubstitutionSeries_valueAtThreePoints", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.ProjSpace.ptEquiv_mk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.ellPolAV_g", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_GlobalTheory_cohOn___map_6ba3242e7e5e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Wick.dividedContraction_one", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.locCubeMap_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.map_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FormalCalc.formalExp_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Ainf.theta_xi", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.L2.Host.jOf_coe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.HostModel.host_w0_eq_halfSqrtNegSeven", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.TorusExt.qkMk_g", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_order_e93fa31b6760", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_mul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.ProjSpace.gradedMap_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.evalPair_C", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.monodromy_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.originMap_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.powFn_secMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.affinePointEquiv_symm_zeroOver", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.originFnEquiv_originW", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.powFn_secCast", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.HC.HostRaw.jOf_coe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.AugCot.baseChangeEquiv_tmul_d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.MainNotions.S.Loc.Pt.cast_blocks", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Forms.coe_levelEquiv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SheafLES.toAbSheaf_obj_obj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.BdR.map_algebraMap_padic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.stalkLinear_add", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Twist.zfun_zpowSec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.AlgChart.restr_source", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.PeriodVol.reImCoord_inl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.coh.sigmaEquiv_lof", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Kempf.toInter_app_hom_app", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SheafLES.map_zero_hom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.BaseChangeComponents.incl_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.UnivPol.pol_A", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SheafLES.map_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LieImageCorrespondenceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.mvEvalAdic_coe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.GaloisDescent.twist_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.mem_siegelUpperCoords", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.BdRPlus.thetaC_wittSection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.AbLaw.ExtProd.secMulHom_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.ChartRing.evalAdic_C", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FormalInv.substAlgEquiv_symm_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Conv.expandConv_u", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Cube.SemiHom.homology_cechClass", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Kempf.interSheaf_obj_obj_map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.stalkLinearEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.jacAlt_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.KuennethOne.rs_appLE", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Twist.zfun_zpull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.H.dualEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.orthogonalQuotientForm_mk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.topSelf_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FlagTan.fst_dualExt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_GlobalTheory_SheafLES_map___ee3a67e9aebf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.thetaLevelBasis_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.cechAbHMap_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.ofAffinePoint_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.BoundedPowerSeriesDisc.evalBounded_X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_k_8a59f7856bba", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.LocalLattice.hermPairing_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.CMLattice.embAll_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_wittIndex_e86ea14fff7c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SkewModel.hypForm_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.structureRingHom_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.ofAffinePoint_toAffineLift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.frob_algebraMap_padic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.coe_modNEquivTorsion_mk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.PrincipalDatum.act_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.thetaLevelCharBasis_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_GlobalTheory_ChartRing_evFrac__apply_1d354619b41f", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Kempf.interSheaf_map_hom_app", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FormalInv.sumFamily_inr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.EigenSplit.coe_eigenBaseChangeEquiv_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SheafLES.toAbSheaf_map_hom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.lineDerivList_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FormalCalc.formalLog_one", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.ConstTan.snd_jet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.IsLatticeEmb.extend_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.homAppLinear_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FormalInv.sumFamily_inl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Formalism.GradedWeylDivisibility.rowDivL_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.KuennethOne.appLE_rs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.ConstTan.snd_dualMapR", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.DiscrJacobian.pairing_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.powFn_secOfFn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_vertexCount_b44560ac9584", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_t_ec1b9c4ed304", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.cechAbCubeMap_app_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.ofAffinePoint_some", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.interNumOn_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.affinePointEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.pointOfPrime_primeIdealOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.UnivPol.pol_g", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.realExtBilin_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.laurentEval_single", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.V_zero_app", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.HostModel.hypDatum_q", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.tupleCoface_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_cc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.affineFnEquiv_affineX", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.LevelTwist.twist_ev", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.powFn_secPow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SheafLES.res_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.frob_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.projectivePointEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_GlobalTheory_SheafLES___map_026ec4bafb10", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.GaloisDescent.rationalPart_baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetMorphismIsBaseChangeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.HostModel.host_rt0_eq_I_mul_sqrt_seven", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_n_ddfb24727e1c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.ConstTan.fst_jet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.ConstTan.fst_dualMapR", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.powerSeriesPrimeX_asIdeal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.HostModel.host_rt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.resBasicOpen_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.LocM.At.GIso.iso_mk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_m_92f5719d2794", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_one", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.awayMap_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FlagTan.fst_dir", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.affineFnEquiv_affineY", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_inv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Ainf.ofWitt_teichmuller", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.mem_coactionWeightSpace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Inertia.negIndex_neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bcris.logTeich_one", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SqZero.ptsMap_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.originFnEquiv_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.tupleContraction_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.biprodSectionsEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.coh.disjointEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.LocM.At.GIso.iso_refl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.map_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.originMap_originW", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.locCubeMap_app_toLocCube", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.affineMap_affineY", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.GaloisDescent.quotientEquivOfMapEq_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Conv.evLoc_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.map_algebraMap_padic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.stalkLinear_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.HostModel.host_d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.L2DbarEstimates.Y.fn_hom_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.BoundedPowerSeriesDisc.evalBounded_C", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.LocM.At.GIso.iso_trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.LocM.At.GIso.iso_symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_GlobalTheory_wedgeContract__Multi_3b1ba66efe15", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.originMap_originZ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.UU.mem_kSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.cechAbAug_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.projectivePointEquiv_symm_zeroOver", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.UnivPol.pol_L", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.gaussAddValFrac_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.Bst.frob_logFlat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_add", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Reformulated.AutPerF.BdR.map_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.PeriodVol.reImCoord_symm_re", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.restrictPoints_val", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.tupleCoface_last", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_eq_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Descent.freeIso_hom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SheafPull.pushEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.presheafCechHZeroEquiv_symm_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.AbLaw.SecOnR.baseChangeEquiv_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.TorusExt.qkMk_y", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_e_cd4c86133218", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FlagTan.snd_dualExt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.WeierstrassCurve.affineFnEquiv_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.QCoh.resLinear_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Conv.coe_expandConv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.LB.pullbackIso_hom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.Inertia.posIndex_neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.FiniteGL.genericLine_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.ChartRing.evalAdic_X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.pderivEval_X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.IndefiniteRowSideFullHecke.ToricSymbols.coe_conjChar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.PeriodVol.reImCoord_inr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_f_95382bea84da", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.quotientSpanLinFormEquiv_mk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.DiscrJacobian.mu_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.SheafPull.closedEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.lineDerivList_nil", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.HopfQuot.ev_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.AbLaw.cechLBBaseChangeIso_hom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.AugCot.mvPolynomialBasis_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "GlobalTheory.KuennethOne.rs_rs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.JetBCGen.repr_algebraMap", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LieFiltrationSpannedCorrespondenceStatement", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaussPropertyCodimOneChartHeightOnePrimeStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaussPropertyCodimOneChartHeightOnePrime", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaussPropertyCodimOneChartHeightOnePrimeStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SubsetSpanBy", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCompleteDVRComparisonPreUniformisedStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__MumfordConstruction_21e99bcdbc2b8b99", "via": ["statement"]}

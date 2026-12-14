@@ -40244,14 +40244,14 @@
 {"parent": "WalledBrauer.Center.corollary_2_9", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
 {"parent": "WalledBrauer.Center.corollary_3_3", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
 {"parent": "WalledBrauer.Center.finrank_center_eq_card_label", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
-{"parent": "WalledBrauer.Center.lemma_2_11", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
+{"parent": "WalledBrauer.Center.lemma_2_11", "child": "WalledBrauer_Center_Setting", "via": ["solution", "statement"]}
 {"parent": "WalledBrauer.Center.lemma_2_12", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
-{"parent": "WalledBrauer.Center.lemma_2_3", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
-{"parent": "WalledBrauer.Center.lemma_3_2", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
+{"parent": "WalledBrauer.Center.lemma_2_3", "child": "WalledBrauer_Center_Setting", "via": ["solution", "statement"]}
+{"parent": "WalledBrauer.Center.lemma_3_2", "child": "WalledBrauer_Center_Setting", "via": ["solution", "statement"]}
 {"parent": "WalledBrauer.Center.lemma_3_4", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
 {"parent": "WalledBrauer.Center.proposition_1_1", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
-{"parent": "WalledBrauer.Center.proposition_2_4", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
-{"parent": "WalledBrauer.Center.proposition_2_6", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
+{"parent": "WalledBrauer.Center.proposition_2_4", "child": "WalledBrauer_Center_Setting", "via": ["solution", "statement"]}
+{"parent": "WalledBrauer.Center.proposition_2_6", "child": "WalledBrauer_Center_Setting", "via": ["solution", "statement"]}
 {"parent": "WalledBrauer.Center.proposition_2_7", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
 {"parent": "WalledBrauer.Center.proposition_3_1", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
 {"parent": "WalledBrauer.Center.stembridge_power_sums_generate", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
@@ -40262,7 +40262,7 @@
 {"parent": "WalledBrauer.LevelTwo.lemma_8_4", "child": "WalledBrauer_LevelTwo_Setting", "via": ["statement"]}
 {"parent": "WalledBrauer.LevelTwo.lemma_8_5", "child": "WalledBrauer_LevelTwo_Setting", "via": ["statement"]}
 {"parent": "WalledBrauer.LevelTwo.lemma_8_7", "child": "WalledBrauer_LevelTwo_Setting", "via": ["statement"]}
-{"parent": "WalledBrauer.LevelTwo.proposition_4_2", "child": "WalledBrauer_LevelTwo_Setting", "via": ["statement"]}
+{"parent": "WalledBrauer.LevelTwo.proposition_4_2", "child": "WalledBrauer_LevelTwo_Setting", "via": ["solution", "statement"]}
 {"parent": "WalledBrauer.SuperSchurWeyl.equation_2_1_2_2", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["solution", "statement"]}
 {"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_1", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["solution", "statement"]}
 {"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_3", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["statement"]}

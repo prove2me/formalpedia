@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d9.Thm_GlobalTheory_LieDual_exists_lift_of_basis
 -- name    : GlobalTheory.LieDual.exists_lift_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:43:09.411704+00:00
 -- url     : https://prove2.me/theorems/d0d98ef2-fce7-5492-a954-1008bfeadbe8

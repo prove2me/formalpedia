@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for BurauFaithful.burau_three_spec_kernel
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @lt9
 -- created : 2026-09-30T12:51:17.055996+00:00
 -- url     : https://prove2.me/submissions/0917f8a8-7bc5-4d9e-be94-37cf0584f1df
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 /-
 Decomposition of the mission node `BurauFaithful.burau_three_spec_kernel`:

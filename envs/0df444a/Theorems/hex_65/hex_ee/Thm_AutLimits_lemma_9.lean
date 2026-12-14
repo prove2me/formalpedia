@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ee.Thm_AutLimits_lemma_9
 -- name    : AutLimits.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:28:56.609111+00:00
 -- url     : https://prove2.me/theorems/65ee93f8-f925-5934-a0c3-5a9946c3c1b3

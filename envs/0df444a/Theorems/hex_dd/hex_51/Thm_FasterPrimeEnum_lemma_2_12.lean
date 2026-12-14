@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_51.Thm_FasterPrimeEnum_lemma_2_12
 -- name    : FasterPrimeEnum.lemma_2_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T10:37:55.030881+00:00
 -- url     : https://prove2.me/theorems/dd515a6a-c4dc-4371-bf86-b6e85c55a6cc

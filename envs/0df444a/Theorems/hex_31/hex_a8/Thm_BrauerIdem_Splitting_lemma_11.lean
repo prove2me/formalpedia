@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_a8.Thm_BrauerIdem_Splitting_lemma_11
 -- name    : BrauerIdem.Splitting.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:46:05.693738+00:00
 -- url     : https://prove2.me/theorems/31a8dcae-378b-4417-834a-2f215845d846

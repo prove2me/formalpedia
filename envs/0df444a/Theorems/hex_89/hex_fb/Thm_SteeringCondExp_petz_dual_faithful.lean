@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_fb.Thm_SteeringCondExp_petz_dual_faithful
 -- name    : SteeringCondExp.petz_dual_faithful
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:33:23.864102+00:00
 -- url     : https://prove2.me/theorems/89fb1c23-7411-5a3f-9acf-5cbc95c269f8

@@ -23051,7 +23051,7 @@
 {"parent": "IllCondRegMem.lemma_5", "child": "FoundationsRL_DECLower_tvDist", "via": ["statement"]}
 {"parent": "IllCondRegMem.lemma_5", "child": "IllCondRegMem_IsPrunedOn", "via": ["statement"]}
 {"parent": "IllCondRegMem.lemma_5", "child": "IllCondRegMem_gaussMixture", "via": ["statement"]}
-{"parent": "IllCondRegMem.lemma_6", "child": "IllCondRegMem_projMat", "via": ["statement"]}
+{"parent": "IllCondRegMem.lemma_6", "child": "IllCondRegMem_projMat", "via": ["solution", "statement"]}
 {"parent": "IllCondRegMem.lemma_7", "child": "IllCondRegMem_ColumnStrategy", "via": ["statement"]}
 {"parent": "IllCondRegMem.theorem_1", "child": "IllCondRegMem_succProb", "via": ["statement"]}
 {"parent": "IllCondRegMem_Adversary", "child": "IllCondRegMem_IsCondBounded", "via": ["statement"]}
@@ -38811,7 +38811,7 @@
 {"parent": "IntegerMatrixMortality.FixedImage.increment_module", "child": "IntegerMatrixMortality_FixedImage_ScanInterfaces", "via": ["solution", "statement"]}
 {"parent": "IntegerMatrixMortality.FixedImage.length_comparison", "child": "IntegerMatrixMortality_FixedImage_ScanInterfaces", "via": ["statement"]}
 {"parent": "IntegerMatrixMortality.FixedImage.program_matrix_reachability", "child": "IntegerMatrixMortality_FixedImage_ScanInterfaces", "via": ["statement"]}
-{"parent": "IntegerMatrixMortality.FixedImage.rank_one_conversion", "child": "IntegerMatrixMortality_FixedImage_ScanInterfaces", "via": ["statement"]}
+{"parent": "IntegerMatrixMortality.FixedImage.rank_one_conversion", "child": "IntegerMatrixMortality_FixedImage_ScanInterfaces", "via": ["solution", "statement"]}
 {"parent": "IntegerMatrixMortality.FixedImage.recovery_scans", "child": "IntegerMatrixMortality_FixedImage_ScanInterfaces", "via": ["statement"]}
 {"parent": "IntegerMatrixMortality.FixedImage.state_and_digit_checks", "child": "IntegerMatrixMortality_FixedImage_ScanInterfaces", "via": ["statement"]}
 {"parent": "IntegerMatrixMortality.FixedImage.state_merging_preserves_halting", "child": "IntegerMatrixMortality_FixedImage_ScanInterfaces", "via": ["statement"]}
@@ -53588,8 +53588,8 @@
 {"parent": "KTaxi_Competitive_Supplement_Adaptive", "child": "KTaxi_Competitive_Model", "via": ["statement"]}
 {"parent": "KTaxi_Competitive_Supplement_Adaptive", "child": "KTaxi_Competitive_Supplement_PrivatePolicy", "via": ["statement"]}
 {"parent": "KTaxi_Competitive_Supplement_Memoryless", "child": "KTaxi_Competitive_Model", "via": ["statement"]}
-{"parent": "KUModComp.composite_degree_lt", "child": "KUModComp_modCompSpec", "via": ["statement"]}
-{"parent": "KUModComp.composite_degree_lt", "child": "KUModComp_psi", "via": ["statement"]}
+{"parent": "KUModComp.composite_degree_lt", "child": "KUModComp_modCompSpec", "via": ["solution", "statement"]}
+{"parent": "KUModComp.composite_degree_lt", "child": "KUModComp_psi", "via": ["solution", "statement"]}
 {"parent": "KUModComp.correctness_congr", "child": "KUModComp_modCompSpec", "via": ["statement"]}
 {"parent": "KUModComp.correctness_congr", "child": "KUModComp_psi", "via": ["statement"]}
 {"parent": "KUModComp.interpolation", "child": "KUModComp_lagrangeBasis", "via": ["solution", "statement"]}

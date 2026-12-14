@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_f3.Thm_GlobalTheory_T_totalDegree_le_of_mem_dualWeylLattice
 -- name    : GlobalTheory.T.totalDegree_le_of_mem_dualWeylLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:50:21.117222+00:00
 -- url     : https://prove2.me/theorems/1bf3cac9-2382-528a-9d79-f294308a21be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_2d.Thm_SimpleOmega94_k3_telescoping_bound
 -- name    : SimpleOmega94.k3_telescoping_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-14T07:05:05.038566+00:00
 -- url     : https://prove2.me/theorems/d62de287-4d43-5958-8364-5d4fc3492f76

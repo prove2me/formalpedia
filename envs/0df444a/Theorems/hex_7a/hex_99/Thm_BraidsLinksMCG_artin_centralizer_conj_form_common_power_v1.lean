@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_99.Thm_BraidsLinksMCG_artin_centralizer_conj_form_common_power_v1
 -- name    : BraidsLinksMCG.artin_centralizer_conj_form_common_power_v1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-09-24T16:48:55.607985+00:00
 -- url     : https://prove2.me/theorems/7a99ac29-9852-4921-869f-9546d3b4652b

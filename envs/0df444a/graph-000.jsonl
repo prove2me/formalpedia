@@ -944,7 +944,7 @@
 {"parent": "ADMFormalism.lapse_proper_time_rate", "child": "ADMFormalism", "via": ["solution", "statement"]}
 {"parent": "ADMFormalism.normal_observer", "child": "ADMFormalism", "via": ["solution", "statement"]}
 {"parent": "ADMFormalism.slices_are_spacelike", "child": "ADMFormalism", "via": ["solution", "statement"]}
-{"parent": "AESIndependence.Main.Supplement.spectral_gap_mixing", "child": "AESIndependence_Main_Supplement_MatrixMixing", "via": ["statement"]}
+{"parent": "AESIndependence.Main.Supplement.spectral_gap_mixing", "child": "AESIndependence_Main_Supplement_MatrixMixing", "via": ["solution", "statement"]}
 {"parent": "AESIndependence.Main.affine_bytes", "child": "AESIndependence_Main_Gadgets", "via": ["statement"]}
 {"parent": "AESIndependence.Main.balanced_comparison", "child": "AESIndependence_Main_LabelChains", "via": ["statement"]}
 {"parent": "AESIndependence.Main.balanced_gadgets", "child": "AESIndependence_Main_Gadgets", "via": ["statement"]}
@@ -953,7 +953,7 @@
 {"parent": "AESIndependence.Main.byte_product", "child": "AESIndependence_Main_Gadgets", "via": ["statement"]}
 {"parent": "AESIndependence.Main.circuit_expanders", "child": "AESIndependence_Main_ReferenceChain", "via": ["statement"]}
 {"parent": "AESIndependence.Main.conjugated_gate_words", "child": "AESIndependence_Main_Gadgets", "via": ["statement"]}
-{"parent": "AESIndependence.Main.gap_to_cipher_mixing", "child": "AESIndependence_Main_CipherModel", "via": ["statement"]}
+{"parent": "AESIndependence.Main.gap_to_cipher_mixing", "child": "AESIndependence_Main_CipherModel", "via": ["solution", "statement"]}
 {"parent": "AESIndependence.Main.main_theorem", "child": "AESIndependence_Main_CipherModel", "via": ["statement"]}
 {"parent": "AESIndependence.Main.reference_gap", "child": "AESIndependence_Main_ReferenceChain", "via": ["statement"]}
 {"parent": "AESIndependence.Main.selected_bit_addition", "child": "AESIndependence_Main_Gadgets", "via": ["statement"]}

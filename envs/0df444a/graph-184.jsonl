@@ -12891,7 +12891,7 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_FiniteAdeleBoxMeasureProductStatement", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_SelfDualMap", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_FiniteAdeleBoxMeasureProductStatement", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_FiniteAdeleBoxMeasureProduct", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_FiniteAdeleBoxMeasureProductStatement", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_CoefS", "via": ["statement"]}
-{"parent": "GeneralQPA.lemma_S5_30", "child": "GeneralQPA_Diagrams", "via": ["statement"]}
+{"parent": "GeneralQPA.lemma_S5_30", "child": "GeneralQPA_Diagrams", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeisenbergFinitePointReadsClassicalTranslationStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeisenbergFinitePointReadsClassicalTranslation", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeisenbergFinitePointReadsClassicalTranslationStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormPeriodSq", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_DoubledLagrangianContinuous", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab", "via": ["statement"]}
@@ -17698,7 +17698,7 @@
 {"parent": "GlobalTheory.CompanionTheory.FinPol.continuous_nrmL", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalTwistContinuousInvolutionIntegralProperties", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FinPol.continuous_nrmL", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FinPol.continuous_nrmL", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteEllipticCharpolyCompactSectionStatement", "via": ["solution", "statement"]}
-{"parent": "TransvCZAlmostGood.proposition_3_2", "child": "TransvCZAlmostGood_Simplicial", "via": ["statement"]}
+{"parent": "TransvCZAlmostGood.proposition_3_2", "child": "TransvCZAlmostGood_Simplicial", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BridgeAdmDict.main_alt_alt", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdmissibleDictionaryOfParams", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BridgeAdmDict.main_alt_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BridgeAdmDict.main_alt_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_MainAltAltAlt", "via": ["solution", "statement"]}
@@ -24959,7 +24959,7 @@
 {"parent": "GlobalTheory.TopFlip.LinSmall.linB_add", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TopFlip.LinSmall.linB_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GridLocalTensorPlacesSplitIdempotentSum", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k2064", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "RealQT.proposition_B_3", "child": "RealQT_Ibar", "via": ["statement"]}
+{"parent": "RealQT.proposition_B_3", "child": "RealQT_Ibar", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k0419", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.NormGauss.selfDual_std", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegrableMulIntInd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.NormGauss.selfDual_std", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnramifiedQuadraticUniformizerOrder", "via": ["solution", "statement"]}
@@ -80345,7 +80345,7 @@
 {"parent": "PositivityTheory.ThKG.Loc.Bump.k_ops", "child": "Development_WeilBound_ThetaLifts_FrameEstimates_GrpTop", "via": ["solution", "statement"]}
 {"parent": "StabExtentRank.theorem_1_2", "child": "StabilizerRank", "via": ["statement"]}
 {"parent": "StabExtentRank.theorem_1_2", "child": "StabExtentRank_Basic", "via": ["statement"]}
-{"parent": "StabExtentRank.theorem_1_2", "child": "StabExtentRank_Norms", "via": ["statement"]}
+{"parent": "StabExtentRank.theorem_1_2", "child": "StabExtentRank_Norms", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.LatB.sg_ne", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsGoodIndexNormalizationNegativeInert", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.LatB.sg_ne", "child": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_LatRepB_A", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKW.LatB.sg_ne", "child": "Development_WeilBound_ThetaLifts_TowerModels_PlaneCodiff", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_08.Thm_GlobalTheory_LatticeMembershipValuation_dot_mem_idV
 -- name    : GlobalTheory.LatticeMembershipValuation.dot_mem_idV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:34:11.837382+00:00
 -- url     : https://prove2.me/theorems/0808faed-1a6d-5d4b-b957-06e39857cb8d

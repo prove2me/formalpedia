@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_aa.Thm_AutLimits_lemma_5
 -- name    : AutLimits.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:28:24.535619+00:00
 -- url     : https://prove2.me/theorems/21aab8a6-ee2e-534c-a343-88e6e31dae4b

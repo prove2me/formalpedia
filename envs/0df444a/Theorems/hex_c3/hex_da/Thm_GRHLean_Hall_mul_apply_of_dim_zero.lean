@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_da.Thm_GRHLean_Hall_mul_apply_of_dim_zero
 -- name    : GRHLean.Hall.mul_apply_of_dim_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:36.660188+00:00
 -- url     : https://prove2.me/theorems/c3dac43f-9750-5c07-90d9-1eed48a85051

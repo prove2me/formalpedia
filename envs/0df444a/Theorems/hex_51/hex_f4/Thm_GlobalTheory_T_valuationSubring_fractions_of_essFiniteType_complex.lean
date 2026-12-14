@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_f4.Thm_GlobalTheory_T_valuationSubring_fractions_of_essFiniteType_complex
 -- name    : GlobalTheory.T.valuationSubring_fractions_of_essFiniteType_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:07:45.204874+00:00
 -- url     : https://prove2.me/theorems/51f49a96-5b8a-5991-a35f-e8a0e4e2c68a

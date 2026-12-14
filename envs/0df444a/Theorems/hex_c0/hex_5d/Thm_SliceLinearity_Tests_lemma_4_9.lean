@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_5d.Thm_SliceLinearity_Tests_lemma_4_9
 -- name    : SliceLinearity.Tests.lemma_4_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T02:37:59.298877+00:00
 -- url     : https://prove2.me/theorems/c05d527a-31a3-4188-b89e-4c3d8daf1d0a

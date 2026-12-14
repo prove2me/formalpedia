@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_6e.Thm_GlobalTheory_XcSplit_approx
 -- name    : GlobalTheory.XcSplit.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:48:33.711269+00:00
 -- url     : https://prove2.me/theorems/fa6e2c84-780a-55e7-92a5-2c2d99cb2f08

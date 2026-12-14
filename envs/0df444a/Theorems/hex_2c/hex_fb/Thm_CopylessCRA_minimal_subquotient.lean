@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_fb.Thm_CopylessCRA_minimal_subquotient
 -- name    : CopylessCRA.minimal_subquotient
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T22:46:38.272083+00:00
 -- url     : https://prove2.me/theorems/2cfb6e6c-651e-44a4-bfae-8daa234a3107

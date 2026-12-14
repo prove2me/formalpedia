@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_40.Thm_BraidsLinksMCG_artin_centralizer_conj_perm_index_v1
 -- name    : BraidsLinksMCG.artin_centralizer_conj_perm_index_v1
--- status  : Open
+-- status  : Proved
 -- author  : @junyihjy
 -- created : 2026-09-29T11:44:44.394808+00:00
 -- url     : https://prove2.me/theorems/c040017d-d5a1-4a4d-b3d7-653c3cf9358e

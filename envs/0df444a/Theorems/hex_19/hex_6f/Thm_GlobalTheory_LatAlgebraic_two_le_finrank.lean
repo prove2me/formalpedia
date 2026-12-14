@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_6f.Thm_GlobalTheory_LatAlgebraic_two_le_finrank
 -- name    : GlobalTheory.LatAlgebraic.two_le_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:49.530043+00:00
 -- url     : https://prove2.me/theorems/196fbef5-b0e6-528b-a995-41253a422f0f

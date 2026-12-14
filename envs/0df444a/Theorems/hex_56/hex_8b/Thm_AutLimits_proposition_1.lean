@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_8b.Thm_AutLimits_proposition_1
 -- name    : AutLimits.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:21:33.009483+00:00
 -- url     : https://prove2.me/theorems/568bf2e2-905f-5752-a527-d757465f18ed

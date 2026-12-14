@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_2d.Thm_GlobalTheory_UnipConjIdeal_herm_adjoint_pow
 -- name    : GlobalTheory.UnipConjIdeal.herm_adjoint_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:48:08.853314+00:00
 -- url     : https://prove2.me/theorems/a72d84c8-c502-5935-8e7c-fcf2dea7b871

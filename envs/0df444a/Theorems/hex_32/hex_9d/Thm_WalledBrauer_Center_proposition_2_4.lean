@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_9d.Thm_WalledBrauer_Center_proposition_2_4
 -- name    : WalledBrauer.Center.proposition_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:29:02.391754+00:00
 -- url     : https://prove2.me/theorems/329d3666-d011-46ad-b5ee-1b34a8b09ef8

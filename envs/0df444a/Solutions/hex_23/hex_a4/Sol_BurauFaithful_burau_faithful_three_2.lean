@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for BurauFaithful.burau_faithful_three
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @lt9
 -- created : 2026-09-29T05:35:22.935802+00:00
 -- url     : https://prove2.me/submissions/6d32b8d1-c03b-4232-92a7-bd2e5cd316c5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 /-
 Shorter reduction of `BurauFaithful.burau_faithful_three` (Birman, *Braids, Links, and Mapping

@@ -74884,9 +74884,9 @@
 {"parent": "OddPermSum.Evaluation.Supplement.lemma_5_3", "child": "OddPermSum_Evaluation_Supplement_bilinearMultiplier", "via": ["statement"]}
 {"parent": "OddPermSum.Evaluation.Supplement.lemma_5_3", "child": "OddPermSum_Evaluation_Supplement_ringAlgorithmInterfaces", "via": ["statement"]}
 {"parent": "OddPermSum.Evaluation.Supplement.lemma_6_1", "child": "OddPermSum_Evaluation_Supplement_extraction", "via": ["statement"]}
-{"parent": "OddPermSum.Evaluation.Supplement.lemma_6_2", "child": "OddPermSum_Evaluation_Supplement_rowUpdate", "via": ["statement"]}
-{"parent": "OddPermSum.Evaluation.Supplement.lemma_6_2", "child": "OddPermSum_Evaluation_Supplement_truncatedRing", "via": ["statement"]}
-{"parent": "OddPermSum.Evaluation.Supplement.lemma_6_2", "child": "OddPermSum_Evaluation_gradient", "via": ["statement"]}
+{"parent": "OddPermSum.Evaluation.Supplement.lemma_6_2", "child": "OddPermSum_Evaluation_Supplement_rowUpdate", "via": ["solution", "statement"]}
+{"parent": "OddPermSum.Evaluation.Supplement.lemma_6_2", "child": "OddPermSum_Evaluation_Supplement_truncatedRing", "via": ["solution", "statement"]}
+{"parent": "OddPermSum.Evaluation.Supplement.lemma_6_2", "child": "OddPermSum_Evaluation_gradient", "via": ["solution", "statement"]}
 {"parent": "OddPermSum.Evaluation.Supplement.lemma_6_3", "child": "OddPermSum_Evaluation_Supplement_ringAlgorithmInterfaces", "via": ["statement"]}
 {"parent": "OddPermSum.Evaluation.Supplement.theorem_1_2", "child": "OddPermSum_Evaluation_Supplement_bilinearMultiplier", "via": ["statement"]}
 {"parent": "OddPermSum.Evaluation.Supplement.theorem_1_2", "child": "OddPermSum_Evaluation_Supplement_graphOutputs", "via": ["statement"]}

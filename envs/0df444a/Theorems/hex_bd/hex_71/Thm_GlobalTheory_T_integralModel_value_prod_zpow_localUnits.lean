@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_71.Thm_GlobalTheory_T_integralModel_value_prod_zpow_localUnits
 -- name    : GlobalTheory.T.integralModel_value_prod_zpow_localUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:32:38.800807+00:00
 -- url     : https://prove2.me/theorems/bd71e168-ce77-5b48-a674-ca9686711ff1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_d8.Thm_GlobalTheory_LKTorus_cover_of_label
 -- name    : GlobalTheory.LKTorus.cover_of_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:41:07.891341+00:00
 -- url     : https://prove2.me/theorems/0fd8dec7-e975-5891-91b1-e47e4267110f

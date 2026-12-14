@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_82.Thm_PositivityTheory_Rg_HF_GL_invariant_of_lie_oneL_eq_zero
 -- name    : PositivityTheory.Rg.HF.GL.invariant_of_lie_oneL_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:06:45.67303+00:00
 -- url     : https://prove2.me/theorems/288201a1-f88f-5b28-b526-07e3dcb219ee

@@ -77801,8 +77801,8 @@
 {"parent": "OAI.PiExponent.LogarithmicJetIdeals.rawPacketMap_zero_of_ideal_power_generator_order", "child": "OAI_PiExponent_LogarithmicJetIdeals", "via": ["solution", "statement"]}
 {"parent": "OAI.PiExponent.LogarithmicJetIdeals.raw_packet_coefficients_vanish", "child": "OAI_PiExponent_AdmissibleFormalInterpolation", "via": ["solution", "statement"]}
 {"parent": "OAI.PiExponent.LogarithmicJetIdeals.raw_packet_coefficients_vanish", "child": "OAI_PiExponent_LogarithmicJetIdeals", "via": ["solution", "statement"]}
-{"parent": "OAI.PiExponent.LogarithmicJetIdeals.raw_packet_zero_implies_weighted_formalJet_coeff_zero", "child": "OAI_PiExponent_AdmissibleFormalInterpolation", "via": ["statement"]}
-{"parent": "OAI.PiExponent.LogarithmicJetIdeals.raw_packet_zero_implies_weighted_formalJet_coeff_zero", "child": "OAI_PiExponent_LogarithmicJetIdeals", "via": ["statement"]}
+{"parent": "OAI.PiExponent.LogarithmicJetIdeals.raw_packet_zero_implies_weighted_formalJet_coeff_zero", "child": "OAI_PiExponent_AdmissibleFormalInterpolation", "via": ["solution", "statement"]}
+{"parent": "OAI.PiExponent.LogarithmicJetIdeals.raw_packet_zero_implies_weighted_formalJet_coeff_zero", "child": "OAI_PiExponent_LogarithmicJetIdeals", "via": ["solution", "statement"]}
 {"parent": "OAI.PiExponent.LogarithmicJetIdeals.raw_packet_zero_of_mem_simultaneousJetIdeal_pow", "child": "OAI.PiExponent.LogarithmicJetIdeals.formalJet_jetCoordinate_pow_coeff_zero_of_weight_lt", "via": ["solution"]}
 {"parent": "OAI.PiExponent.LogarithmicJetIdeals.raw_packet_zero_of_mem_simultaneousJetIdeal_pow", "child": "OAI.PiExponent.LogarithmicJetIdeals.rawPacketMap_zero_of_ideal_power_generator_order", "via": ["solution"]}
 {"parent": "OAI.PiExponent.LogarithmicJetIdeals.raw_packet_zero_of_mem_simultaneousJetIdeal_pow", "child": "OAI_NumberTheory_PiExponent_Approximation_DeterminantContradiction_CoreData", "via": ["solution", "statement"]}

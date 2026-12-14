@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_66.Thm_GlobalTheory_HomMum_add_right_two
 -- name    : GlobalTheory.HomMum.add_right_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:28.412695+00:00
 -- url     : https://prove2.me/theorems/3b66902b-292b-5e88-baa3-d4cfc5fcc999

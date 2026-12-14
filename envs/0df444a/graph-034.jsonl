@@ -92571,7 +92571,7 @@
 {"parent": "PSPACEOracleSynth_Main_Supplement_Quantum", "child": "QAlgorithms_Defs_Complexity", "via": ["statement"]}
 {"parent": "PSPACEOracleSynth_Main_Supplement_Quantum", "child": "QAlgorithms_Defs_MatrixDistances", "via": ["statement"]}
 {"parent": "PTAlgebra.Structure.corollary_45", "child": "PTAlgebra_Structure_Defs", "via": ["statement"]}
-{"parent": "PTAlgebra.Structure.proposition_27", "child": "PTAlgebra_Structure_Defs", "via": ["statement"]}
+{"parent": "PTAlgebra.Structure.proposition_27", "child": "PTAlgebra_Structure_Defs", "via": ["solution", "statement"]}
 {"parent": "PTAlgebra.Structure.proposition_42", "child": "PTAlgebra_Structure_Defs", "via": ["statement"]}
 {"parent": "PTAlgebra.Structure.proposition_44_eq6", "child": "PTAlgebra_Structure_Defs", "via": ["statement"]}
 {"parent": "PTAlgebra.Structure.theorem_19_rule4", "child": "PTAlgebra_Structure_Defs", "via": ["solution", "statement"]}

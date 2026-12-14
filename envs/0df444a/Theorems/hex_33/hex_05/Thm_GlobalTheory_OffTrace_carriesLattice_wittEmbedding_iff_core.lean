@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_05.Thm_GlobalTheory_OffTrace_carriesLattice_wittEmbedding_iff_core
 -- name    : GlobalTheory.OffTrace.carriesLattice_wittEmbedding_iff_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:09:06.607254+00:00
 -- url     : https://prove2.me/theorems/33052905-a256-5de2-913c-cb006d0a4bf4

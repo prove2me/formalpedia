@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_fd.Thm_GlobalTheory_T_two_binomial_ratio_bounds
 -- name    : GlobalTheory.T.two_binomial_ratio_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:05:29.215971+00:00
 -- url     : https://prove2.me/theorems/a8fdba24-f223-5622-a0dd-368445104cff

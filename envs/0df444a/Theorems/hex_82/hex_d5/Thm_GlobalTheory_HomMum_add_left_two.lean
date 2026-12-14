@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_d5.Thm_GlobalTheory_HomMum_add_left_two
 -- name    : GlobalTheory.HomMum.add_left_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:02.237176+00:00
 -- url     : https://prove2.me/theorems/82d58c64-727d-5b4c-81f4-0608cbef467d

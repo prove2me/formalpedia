@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_15.Thm_GlobalTheory_KeyVals_ring_of_isAffineOpen
 -- name    : GlobalTheory.KeyVals.ring_of_isAffineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:12.688833+00:00
 -- url     : https://prove2.me/theorems/eb155d60-f46e-5d49-bfab-7e50be46854f

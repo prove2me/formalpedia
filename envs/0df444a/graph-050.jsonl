@@ -47410,16 +47410,16 @@
 {"parent": "TrDegJac.basis_vector_mem_jacobian_span", "child": "TrDegJac_jacobian", "via": ["statement"]}
 {"parent": "TrDegJac.claim_3_21", "child": "TrDegJac_RatFn", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.claim_3_21", "child": "TrDegJac_adjoinFamily", "via": ["solution", "statement"]}
-{"parent": "TrDegJac.lemma_2_7", "child": "TrDegJac_IsMaxAlgIndep", "via": ["statement"]}
-{"parent": "TrDegJac.lemma_2_7", "child": "TrDegJac_trDeg", "via": ["statement"]}
-{"parent": "TrDegJac.lemma_3_17", "child": "TrDegJac_trDeg", "via": ["statement"]}
-{"parent": "TrDegJac.lemma_3_22", "child": "TrDegJac_RatFn", "via": ["statement"]}
-{"parent": "TrDegJac.lemma_3_22", "child": "TrDegJac_adjoinFamily", "via": ["statement"]}
-{"parent": "TrDegJac.lemma_3_22", "child": "TrDegJac_evalCombination", "via": ["statement"]}
+{"parent": "TrDegJac.lemma_2_7", "child": "TrDegJac_IsMaxAlgIndep", "via": ["solution", "statement"]}
+{"parent": "TrDegJac.lemma_2_7", "child": "TrDegJac_trDeg", "via": ["solution", "statement"]}
+{"parent": "TrDegJac.lemma_3_17", "child": "TrDegJac_trDeg", "via": ["solution", "statement"]}
+{"parent": "TrDegJac.lemma_3_22", "child": "TrDegJac_RatFn", "via": ["solution", "statement"]}
+{"parent": "TrDegJac.lemma_3_22", "child": "TrDegJac_adjoinFamily", "via": ["solution", "statement"]}
+{"parent": "TrDegJac.lemma_3_22", "child": "TrDegJac_evalCombination", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.lemma_4_11", "child": "TrDegJac_RatFn", "via": ["statement"]}
 {"parent": "TrDegJac.lemma_4_11", "child": "TrDegJac_adjoinFamily", "via": ["statement"]}
-{"parent": "TrDegJac.proposition_3_30", "child": "TrDegJac_RatFn", "via": ["statement"]}
-{"parent": "TrDegJac.proposition_3_30", "child": "TrDegJac_adjoinFamily", "via": ["statement"]}
+{"parent": "TrDegJac.proposition_3_30", "child": "TrDegJac_RatFn", "via": ["solution", "statement"]}
+{"parent": "TrDegJac.proposition_3_30", "child": "TrDegJac_adjoinFamily", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.proposition_4_7", "child": "TrDegJac_jacobian", "via": ["statement"]}
 {"parent": "TrDegJac.proposition_4_7", "child": "TrDegJac_trDeg", "via": ["statement"]}
 {"parent": "TrDegJac.subclaim_4_8", "child": "TrDegJac_trDeg", "via": ["statement"]}
@@ -56529,7 +56529,7 @@
 {"parent": "TruncLowDeg.Recovery.lemma_6_2", "child": "TruncLowDeg_Recovery_Algorithm", "via": ["statement"]}
 {"parent": "TruncLowDeg.Recovery.lemma_6_3", "child": "TruncLowDeg_Recovery_Algorithm", "via": ["statement"]}
 {"parent": "TruncLowDeg.Recovery.lemma_6_5", "child": "TruncLowDeg_Recovery_Algorithm", "via": ["statement"]}
-{"parent": "TruncLowDeg.Recovery.lemma_6_6", "child": "TruncLowDeg_Recovery_Basic", "via": ["statement"]}
+{"parent": "TruncLowDeg.Recovery.lemma_6_6", "child": "TruncLowDeg_Recovery_Basic", "via": ["solution", "statement"]}
 {"parent": "TruncLowDeg.Recovery.lemma_6_8", "child": "TruncLowDeg_Recovery_Algorithm", "via": ["statement"]}
 {"parent": "TruncLowDeg.Recovery.lemma_6_8", "child": "TruncLowDeg_Recovery_Machine", "via": ["statement"]}
 {"parent": "TruncLowDeg.Recovery.proposition_6_4", "child": "TruncLowDeg_Recovery_Algorithm", "via": ["statement"]}

@@ -10919,212 +10919,212 @@
 {"parent": "FunctorialResolution.EmbeddedResolution.exists_controlledTransform_monomialCenter", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_SupportsAlongSequence", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.exists_controlledTransform_monomialCenter", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_LexOrderEncoding", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.exists_controlledTransform_monomialCenter", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_PrincipalizationCertificate", "via": ["solution", "statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PPolyLocalGenerators", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PMinimalPrimeComap", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PBlockImageDatum", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_CountingLowerBound_Assembly", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaCharIntegral", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PVarIntGraph", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeProjHyperplaneDim", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_Proportionality_ProdSqZeroGenNeZero", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PRatSheetNoChartNull", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussTermBound", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaCubeParseval", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ExistsPowOfMemCellSec", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_VandermondeEqVandermondeOf", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveRingFinite", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PPointChowForm", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_FunFieldLeLocRing", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussPacking", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCriticalFibreInfinite", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PProjPtsOnPlane", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutIKillsIdeal", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PClosedPointChart", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_GraphEquiv", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_OfHookCharacterSumIdentity", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalDensities_PIntegralPointThroughPrime", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PLocalGenFamily", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PBlockImageMetrics", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PSpecFirstSwapMahler", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_RestAt", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PFundCycleBaseChange", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightsOfSets_SegreEqSmulOfEqvGen", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussLatticeIsLattice", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_DoubleSumEqZero", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PAreaFormulaInjSet", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PChartSheetNoRatNull", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PInvertibleProductRep", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PTangentJacCompress", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutRestHom", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdModelTransc", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PAdmissibleAENrm", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PConeVanishingHomog", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveVertPointSurj", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_QuadraticFields_PSqfDiscr", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PClosedPointConeCoord", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PChowFormCycleAdd", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLocallyPrincipalCoprime", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightsOfSets_PCurveDivVertical", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PPointLine", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightsOfSets_ImportsAlt", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeLocalMass", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_IsHomogeneousOfIsMultiHomog", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PLocallyPrincipalCoprimeField", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_AssemblyLines", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_CellDMulLeft", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_PCoinvAtTopGeneral", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PThroughTwoPointsTrdeg", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PInvertibleIdealIndex", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsMultiHomogRename", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PVeroneseMonoBasis", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveClosedPointChart", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeMeetNull", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PChowDegreeClosedPoint", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartDiffEnergy", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PChartDehomIdeal", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutFlagKillsIdeal", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PInvertibleIndexCharP", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PEvalSpecFirst", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsMultiProjPrimeBaseComap", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdFibreRatios", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_UniformIntegrabilityProportionalityHolds", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_QuadraticFields_PSqfZetaFactor", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PMahlerAverageSplit", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaNormMajorant", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergyInvariant", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PSegreChartZeroSet", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PBallVolume", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PBlockImageInverse", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ExistsFormOfMemChartRingOver", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PSectionChowHeight", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutIdealSum", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PConeSliceIdeal", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussLatticeCovolume", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_MonomialBases_ProjectiveLineSections", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PAreaFormulaLocal", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalDensities_PFubiniStudyChartDensity", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartDensityIntegrable", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PChowCycleSwap", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeSmoothLocalGraph", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PProjStdMassAt", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalDensities_PIntegralPointOfAlgebraicDomain", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PRowLocCoverX", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PInvertibleIndexMul", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_Assembly", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PProjRegularFibre", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_SameFactorDegreeClauseOfValue", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PSegreChartProjFinite", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_UpdateEraseSubset", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeKrullDimLe", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PMahlerIntegrand", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PBlockImageArith", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_Proportionality_PAmplePerturbation", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdGraphModel", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PClosedPointChartField", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PLelongWeightDiff", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PProperSymm", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PIntegralIndep", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PProjPotDens", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PConeRingLaurent", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalDensities_PChartPartitionExists", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveFieldNumber", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartCutoffEnergy", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PPrimePairMeetImage", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PPtsSheetOnlyNull", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualLatticeIndex", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_KerAevalRatiosLe", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalDensities_PFubiniStudyCoverMass", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_AssemblySympl", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PDominantPrimitiveFibres", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PProjPotMassPos", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PNormOfDividedFormSep", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_Proportionality_PUniformIntegrabilityCore", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PHolomorphicImplicitGraph", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalDensities_Assembly", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PProjRegular", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PRatSheetSumMeasurable", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PSphereMeanLinearBall", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGenFibreModelTransport", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PGoodChartDim", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PAdmissibleAE", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_POrderIdealIndexExtension", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_CountingLowerBound_PMeanCountBound", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeFubini", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeIntegralLine", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdModelRank", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ImportsBisBis", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PProjArithVar", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PSupportCycleSection", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PChowFormAssoc", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeFiniteFibreDim", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PRatPosPartLocal", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeProjHyperplaneNull", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PFiniteFibresDimLe", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PBlockImageChi", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutPsiFlag", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PFsLogSmul", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_PCoinvAboveTopGeneral", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartHessCompare", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveFormNonvanishing", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PPiQuotCokerFiniteLength", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PChartFreeParAlgIndep", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveVertPointChart", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_CellMeetsPt", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PChartDehomogPrime", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PIncidenceZeroLocus", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PLocalSectionLengthSum", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PDefectPoint", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_AssemblyAnalytic", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PHermFormCompare", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutHomDecomp", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutRealSyzygy", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_CoordSiegel", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_CountingLowerBound_CutoffModelMinMeasurable", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergySwap", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PVeroneseGramMono", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNullSmaller", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PChartZeroTrdeg", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightsOfSets_PCurveComplexPoint", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PChartDivisorComponents", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutTransportPsum", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_SetCApplyNotMem", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HomogeneousLocalization_Assembly", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_OfLeaves", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PZeroLocusDimH", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_ArchOfPlacesEmbedding", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalDensities_PCoverChartLIntegral", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PProperSymmCycle", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PSpecFirstRename", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PTrdegAdjoinLe", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PVeroneseChi", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PRatChartChangeVar", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_EquivFull", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PChartParAlgebraic", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeJacMeasurable", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussShell", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_MIdealOverOneBlockEq", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_StrongApproximation_Assembly", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PChartConeLength", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PChartSectionNotMem", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PPtsSegreChartFibreSum", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutCaseDecomp", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_RestAssembly", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveVertPointResidue", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PClosedPointUnitSection", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_Imports", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_Assembly", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalDensities_PClosedPointOfGenericFibre", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaSummandNorm", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PGraphAreaIntegral", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveRatSectionSum", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PKernelProjMeasurable", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PProjPtsOfPlane", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_Assembly", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_StrongApproximation_PSAHolds", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PSphereMeanFubini", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualGeomDegCharts", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PPolyLocalGenerators", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PMinimalPrimeComap", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PBlockImageDatum", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_CountingLowerBound_Assembly", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaCharIntegral", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PVarIntGraph", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeProjHyperplaneDim", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_Proportionality_ProdSqZeroGenNeZero", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PRatSheetNoChartNull", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussTermBound", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaCubeParseval", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ExistsPowOfMemCellSec", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_VandermondeEqVandermondeOf", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveRingFinite", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PPointChowForm", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_FunFieldLeLocRing", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussPacking", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCriticalFibreInfinite", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PProjPtsOnPlane", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedDegree", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutIKillsIdeal", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PClosedPointChart", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_GraphEquiv", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_OfHookCharacterSumIdentity", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalDensities_PIntegralPointThroughPrime", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PLocalGenFamily", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PBlockImageMetrics", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PSpecFirstSwapMahler", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_RestAt", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PFundCycleBaseChange", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightsOfSets_SegreEqSmulOfEqvGen", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussLatticeIsLattice", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_DoubleSumEqZero", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PAreaFormulaInjSet", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PChartSheetNoRatNull", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PInvertibleProductRep", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PTangentJacCompress", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutRestHom", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdModelTransc", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PAdmissibleAENrm", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PConeVanishingHomog", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveVertPointSurj", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_QuadraticFields_PSqfDiscr", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PClosedPointConeCoord", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PChowFormCycleAdd", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLocallyPrincipalCoprime", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightsOfSets_PCurveDivVertical", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PPointLine", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightsOfSets_ImportsAlt", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeLocalMass", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_IsHomogeneousOfIsMultiHomog", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PLocallyPrincipalCoprimeField", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_AssemblyLines", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_CellDMulLeft", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_PCoinvAtTopGeneral", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PThroughTwoPointsTrdeg", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PInvertibleIdealIndex", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsMultiHomogRename", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PVeroneseMonoBasis", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveClosedPointChart", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeMeetNull", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PChowDegreeClosedPoint", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartDiffEnergy", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PChartDehomIdeal", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutFlagKillsIdeal", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PInvertibleIndexCharP", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PEvalSpecFirst", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsMultiProjPrimeBaseComap", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdFibreRatios", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_UniformIntegrabilityProportionalityHolds", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_QuadraticFields_PSqfZetaFactor", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PMahlerAverageSplit", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaNormMajorant", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergyInvariant", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PSegreChartZeroSet", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PBallVolume", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PBlockImageInverse", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ExistsFormOfMemChartRingOver", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PSectionChowHeight", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutIdealSum", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PConeSliceIdeal", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussLatticeCovolume", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_MonomialBases_ProjectiveLineSections", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PAreaFormulaLocal", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalDensities_PFubiniStudyChartDensity", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartDensityIntegrable", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PChowCycleSwap", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeSmoothLocalGraph", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PProjStdMassAt", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalDensities_PIntegralPointOfAlgebraicDomain", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PRowLocCoverX", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PInvertibleIndexMul", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_Assembly", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PProjRegularFibre", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_SameFactorDegreeClauseOfValue", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PSegreChartProjFinite", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_UpdateEraseSubset", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeKrullDimLe", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PMahlerIntegrand", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PBlockImageArith", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_Proportionality_PAmplePerturbation", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdGraphModel", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PClosedPointChartField", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PLelongWeightDiff", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PProperSymm", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PIntegralIndep", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PProjPotDens", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PConeRingLaurent", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalDensities_PChartPartitionExists", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveFieldNumber", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartCutoffEnergy", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PPrimePairMeetImage", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PPtsSheetOnlyNull", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualLatticeIndex", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_KerAevalRatiosLe", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalDensities_PFubiniStudyCoverMass", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_AssemblySympl", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PDominantPrimitiveFibres", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PProjPotMassPos", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PNormOfDividedFormSep", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_Proportionality_PUniformIntegrabilityCore", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PHolomorphicImplicitGraph", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalDensities_Assembly", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PProjRegular", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PRatSheetSumMeasurable", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PSphereMeanLinearBall", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGenFibreModelTransport", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PGoodChartDim", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PAdmissibleAE", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_POrderIdealIndexExtension", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_CountingLowerBound_PMeanCountBound", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeFubini", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeIntegralLine", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdModelRank", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ImportsBisBis", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PProjArithVar", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PSupportCycleSection", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PChowFormAssoc", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeFiniteFibreDim", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PRatPosPartLocal", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeProjHyperplaneNull", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PFiniteFibresDimLe", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PBlockImageChi", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutPsiFlag", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PFsLogSmul", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_PCoinvAboveTopGeneral", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartHessCompare", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveFormNonvanishing", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PPiQuotCokerFiniteLength", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PChartFreeParAlgIndep", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveVertPointChart", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_CellMeetsPt", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PChartDehomogPrime", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PIncidenceZeroLocus", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PLocalSectionLengthSum", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PDefectPoint", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_AssemblyAnalytic", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PHermFormCompare", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutHomDecomp", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutRealSyzygy", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_CoordSiegel", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_CountingLowerBound_CutoffModelMinMeasurable", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergySwap", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PVeroneseGramMono", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNullSmaller", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PChartZeroTrdeg", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightsOfSets_PCurveComplexPoint", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PChartDivisorComponents", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutTransportPsum", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_SetCApplyNotMem", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HomogeneousLocalization_Assembly", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_OfLeaves", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PZeroLocusDimH", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_ArchOfPlacesEmbedding", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalDensities_PCoverChartLIntegral", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PProperSymmCycle", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PSpecFirstRename", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PTrdegAdjoinLe", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PVeroneseChi", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PRatChartChangeVar", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_EquivFull", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PChartParAlgebraic", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeJacMeasurable", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussShell", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_MIdealOverOneBlockEq", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_StrongApproximation_Assembly", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PChartConeLength", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PChartSectionNotMem", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PPtsSegreChartFibreSum", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutCaseDecomp", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_RestAssembly", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveVertPointResidue", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PClosedPointUnitSection", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_Imports", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_Assembly", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_LocalDensities_PClosedPointOfGenericFibre", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaSummandNorm", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PGraphAreaIntegral", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveRatSectionSum", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PKernelProjMeasurable", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PProjPtsOfPlane", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_Assembly", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_StrongApproximation_PSAHolds", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PSphereMeanFubini", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualGeomDegCharts", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_TypeConditions_NonCriticalLocalParamOfFullDim", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_TypeConditions_GoodRCongr", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_TypeConditions_NonCriticalLocalParamOfFullDim", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_TypeConditions_SplitBCOfGalIso", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_TypeConditions_NonCriticalLocalParamOfFullDim", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TameDescentConditionsEveryLocalisationStatement", "via": ["statement"]}
@@ -33649,7 +33649,7 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_M2CurveEstablishedStatement", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_Proportional", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_M2CurveEstablishedStatement", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_CurveSemiAbelianConjecture", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k1565", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "TransvCZAlmostGood.proposition_3_4", "child": "TransvCZAlmostGood_Simplicial", "via": ["statement"]}
+{"parent": "TransvCZAlmostGood.proposition_3_4", "child": "TransvCZAlmostGood_Simplicial", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k0649", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k1680", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k1836", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -52617,7 +52617,7 @@
 {"parent": "GlobalTheory.FockKill.gen_kill", "child": "GlobalTheory.FockCompare.Rel.cart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockKill.gen_kill", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockKill.gen_kill", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MaximalCompactActsOnRealVacuaByDetPowersStatement", "via": ["solution", "statement"]}
-{"parent": "BBAbelianDecomp.lemma_5_5", "child": "BBAbelianDecomp_Extension", "via": ["statement"]}
+{"parent": "BBAbelianDecomp.lemma_5_5", "child": "BBAbelianDecomp_Extension", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviBlockRealization.exists_norm_eq_rpow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModulusCharacterAtSlotElementStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviBlockRealization.exists_norm_eq_rpow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsBlockCentre", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviBlockRealization.exists_norm_eq_rpow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LanglandsLemmaUnitaryLocalStatement", "via": ["solution", "statement"]}

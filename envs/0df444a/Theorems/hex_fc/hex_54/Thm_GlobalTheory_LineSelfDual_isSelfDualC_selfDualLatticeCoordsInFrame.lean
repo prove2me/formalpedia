@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_54.Thm_GlobalTheory_LineSelfDual_isSelfDualC_selfDualLatticeCoordsInFrame
 -- name    : GlobalTheory.LineSelfDual.isSelfDualC_selfDualLatticeCoordsInFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:50:56.567397+00:00
 -- url     : https://prove2.me/theorems/fc54f8c5-0b47-517f-9485-0be27ecc4a15

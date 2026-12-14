@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_6a.Thm_MatMulPolyBarrier_Operational_eq_5_5_5_6
 -- name    : MatMulPolyBarrier.Operational.eq_5_5_5_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T04:08:16.139304+00:00
 -- url     : https://prove2.me/theorems/056a608a-2aec-491b-92cd-424de67d3626

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e5.Thm_GlobalTheory_HilbFam_AdeleDen_exists_local
 -- name    : GlobalTheory.HilbFam.AdeleDen.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:22.19106+00:00
 -- url     : https://prove2.me/theorems/2ee57700-fb8a-554b-b5e1-9be94e5a1318

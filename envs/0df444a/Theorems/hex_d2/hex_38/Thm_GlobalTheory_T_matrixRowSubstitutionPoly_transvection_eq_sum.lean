@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_38.Thm_GlobalTheory_T_matrixRowSubstitutionPoly_transvection_eq_sum
 -- name    : GlobalTheory.T.matrixRowSubstitutionPoly_transvection_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:57:03.027201+00:00
 -- url     : https://prove2.me/theorems/d238cfc0-f359-559e-88c6-30f32db34e23

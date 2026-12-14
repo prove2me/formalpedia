@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a9.Thm_SparseLowFactors_BoundedDeg_lemma_2_23
 -- name    : SparseLowFactors.BoundedDeg.lemma_2_23
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:23:38.8671+00:00
 -- url     : https://prove2.me/theorems/64a9d474-c51a-4470-9ac8-23d8f89a1252

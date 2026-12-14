@@ -3949,7 +3949,7 @@
 {"parent": "Formalism.MainNotions.TestSideWords.eeN_pol", "child": "Formalism_SharpRestriction_GrowthBounds_TwistedSubstitution_CommPresIsoSub", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipKill.cc_intCast", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneAddSmulVecMulVecMulVec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipKill.cc_intCast", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegersAlt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UnipKill.cc_intCast", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_intCast", "via": ["statement"]}
+{"parent": "GlobalTheory.UnipKill.cc_intCast", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_intCast", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MajHarnack.cross_det", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MajorantHarnackHolomorphicHalfPlane", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MajHarnack.cross_det", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegersAlt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MajHarnack.cross_det", "child": "ReciprocityTheory.L2DbarEstimates.Y.hy", "via": ["solution", "statement"]}

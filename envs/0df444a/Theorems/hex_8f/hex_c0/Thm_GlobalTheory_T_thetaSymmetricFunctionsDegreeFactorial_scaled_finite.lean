@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c0.Thm_GlobalTheory_T_thetaSymmetricFunctionsDegreeFactorial_scaled_finite
 -- name    : GlobalTheory.T.thetaSymmetricFunctionsDegreeFactorial_scaled_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:16:48.82605+00:00
 -- url     : https://prove2.me/theorems/8fc003aa-b8d1-50bb-851b-bfb0e507b0b9

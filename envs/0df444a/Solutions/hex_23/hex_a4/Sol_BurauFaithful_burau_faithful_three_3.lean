@@ -1,10 +1,8 @@
 -- Prove2me | solution 3 for BurauFaithful.burau_faithful_three
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @lt9
 -- created : 2026-10-01T14:51:04.250986+00:00
 -- url     : https://prove2.me/submissions/5bd6ac48-3e8c-45ec-bf3e-02ff4fed4a0f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_f4.hex_8b.Def_BurauFaithful_UnreducedBurau
 import Theorems.hex_27.hex_00.Thm_BurauFaithful_burau_three_spec_kernel_hard

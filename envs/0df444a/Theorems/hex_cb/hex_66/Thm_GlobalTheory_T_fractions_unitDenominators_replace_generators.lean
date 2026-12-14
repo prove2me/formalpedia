@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_66.Thm_GlobalTheory_T_fractions_unitDenominators_replace_generators
 -- name    : GlobalTheory.T.fractions_unitDenominators_replace_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:06:12.396588+00:00
 -- url     : https://prove2.me/theorems/cb66bfcd-5e4b-5ba4-b6d8-093b20410bb6

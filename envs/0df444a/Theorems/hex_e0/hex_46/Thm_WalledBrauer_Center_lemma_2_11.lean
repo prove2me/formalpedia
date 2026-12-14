@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_46.Thm_WalledBrauer_Center_lemma_2_11
 -- name    : WalledBrauer.Center.lemma_2_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:29:08.681565+00:00
 -- url     : https://prove2.me/theorems/e0460b2f-6ecf-4be5-8007-1846101acd8f

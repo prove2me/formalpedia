@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5e.Thm_GlobalTheory_LatticeMembershipValuation_pr_mem_of_valuation_le
 -- name    : GlobalTheory.LatticeMembershipValuation.pr_mem_of_valuation_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:34:02.523554+00:00
 -- url     : https://prove2.me/theorems/7d5eaa9b-2170-5055-9673-6f1689f0dc83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_9d.Thm_GlobalTheory_LatAlgebraic_cmPeriodConstant_eq_of_card_cmType
 -- name    : GlobalTheory.LatAlgebraic.cmPeriodConstant_eq_of_card_cmType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:34:01.545501+00:00
 -- url     : https://prove2.me/theorems/3b9d26c4-4ee2-504c-94a2-1bb61fe06f22

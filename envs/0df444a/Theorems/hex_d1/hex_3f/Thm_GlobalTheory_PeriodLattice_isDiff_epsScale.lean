@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_3f.Thm_GlobalTheory_PeriodLattice_isDiff_epsScale
 -- name    : GlobalTheory.PeriodLattice.isDiff_epsScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:29:35.334874+00:00
 -- url     : https://prove2.me/theorems/d13f086e-c3f8-5666-9e78-91e142596c49

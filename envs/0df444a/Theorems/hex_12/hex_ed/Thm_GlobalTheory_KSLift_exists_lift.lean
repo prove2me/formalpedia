@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ed.Thm_GlobalTheory_KSLift_exists_lift
 -- name    : GlobalTheory.KSLift.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:46.665199+00:00
 -- url     : https://prove2.me/theorems/12edb40b-6cf0-5b8d-ad46-08a9aee40141

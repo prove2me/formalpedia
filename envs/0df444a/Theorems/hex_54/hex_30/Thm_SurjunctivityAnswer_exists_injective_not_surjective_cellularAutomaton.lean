@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_30.Thm_SurjunctivityAnswer_exists_injective_not_surjective_cellularAutomaton
 -- name    : SurjunctivityAnswer.exists_injective_not_surjective_cellularAutomaton
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-24T02:53:21.847357+00:00
 -- url     : https://prove2.me/theorems/54301a67-4a48-4914-99e2-93f8f164b55a

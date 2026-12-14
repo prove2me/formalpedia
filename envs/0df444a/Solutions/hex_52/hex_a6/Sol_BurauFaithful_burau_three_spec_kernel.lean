@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BurauFaithful.burau_three_spec_kernel
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @lt9
 -- created : 2026-09-29T16:53:49.603026+00:00
 -- url     : https://prove2.me/submissions/636e8252-93f3-4dad-836d-23e786daeab5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 /-
 Reduction of `BurauFaithful.burau_three_spec_kernel` to its hard direction, the easy direction

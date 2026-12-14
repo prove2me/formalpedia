@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_5d.Thm_SemisimpleQFT_corollary_2_12
 -- name    : SemisimpleQFT.corollary_2_12
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-19T15:09:32.111254+00:00
 -- url     : https://prove2.me/theorems/335dc84b-ef27-45ec-81bd-12749d5cc829

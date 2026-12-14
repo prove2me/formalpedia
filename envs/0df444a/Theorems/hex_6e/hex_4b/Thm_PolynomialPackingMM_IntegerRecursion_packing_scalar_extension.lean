@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_4b.Thm_PolynomialPackingMM_IntegerRecursion_packing_scalar_extension
 -- name    : PolynomialPackingMM.IntegerRecursion.packing_scalar_extension
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:04:59.446924+00:00
 -- url     : https://prove2.me/theorems/6e4baee1-5901-4c56-81ca-a9bd1999df24

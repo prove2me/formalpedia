@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_20.Thm_ZSZLPCodes_eq40_zx_duality
 -- name    : ZSZLPCodes.eq40_zx_duality
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:34:13.736874+00:00
 -- url     : https://prove2.me/theorems/9f20bdd9-0b89-5cd9-a1f9-b8c25568721f

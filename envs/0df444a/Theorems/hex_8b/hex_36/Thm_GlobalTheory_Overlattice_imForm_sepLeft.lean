@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_36.Thm_GlobalTheory_Overlattice_imForm_sepLeft
 -- name    : GlobalTheory.Overlattice.imForm_sepLeft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:24:02.102655+00:00
 -- url     : https://prove2.me/theorems/8b36fa13-7936-5f2e-a84a-b05997d4de2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_24.Thm_GlobalTheory_FrameGal_reverse_scale_eq_hecke
 -- name    : GlobalTheory.FrameGal.reverse_scale_eq_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:57:23.483056+00:00
 -- url     : https://prove2.me/theorems/32244f10-3f81-5565-9bc4-9d4e335b74ba

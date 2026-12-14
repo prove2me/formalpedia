@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ba.Thm_QObliqueEig_lemma_1
 -- name    : QObliqueEig.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:25.517435+00:00
 -- url     : https://prove2.me/theorems/3dba95e1-b983-56d1-93a6-6fdf5019d510

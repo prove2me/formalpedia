@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_19.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalMass_4b8c12b0fa64
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:30:26.776744+00:00
 -- url     : https://prove2.me/theorems/b219656a-f972-5879-b432-c24651182c03

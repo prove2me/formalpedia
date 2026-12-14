@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_16.Thm_FixedRankGeom_PSD_theorem_2
 -- name    : FixedRankGeom.PSD.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T12:37:34.829306+00:00
 -- url     : https://prove2.me/theorems/7e16269d-de3c-4c81-8dde-47a67fe5d269

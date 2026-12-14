@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_13.Thm_RandProdExp_TwoSided_lemma_4_5
 -- name    : RandProdExp.TwoSided.lemma_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:19:30.706731+00:00
 -- url     : https://prove2.me/theorems/e5135cbd-f01e-4c0b-ae54-cc944e86011b

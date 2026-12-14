@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b4.Thm_QRandSelfRed_observation_4_4
 -- name    : QRandSelfRed.observation_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:26:23.429996+00:00
 -- url     : https://prove2.me/theorems/31b4cb77-4846-57f8-8f4a-37983a9dbb31

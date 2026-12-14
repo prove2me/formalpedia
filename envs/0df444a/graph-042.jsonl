@@ -20038,7 +20038,7 @@
 {"parent": "QRepeaterBench.Dephasing.eq_68", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
 {"parent": "QRepeaterBench.Dephasing.eq_91", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
 {"parent": "QRepeaterBench.Dephasing.eq_92", "child": "QRepeaterBench_Dephasing_Model", "via": ["solution", "statement"]}
-{"parent": "QRepeaterBench.Dephasing.eq_93", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
+{"parent": "QRepeaterBench.Dephasing.eq_93", "child": "QRepeaterBench_Dephasing_Model", "via": ["solution", "statement"]}
 {"parent": "QRepeaterBench.Dephasing.eq_94", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
 {"parent": "QRepeaterBench.Dephasing.eq_95_flux_meets_coherent_information", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
 {"parent": "QRepeaterBench_Dephasing_Model", "child": "QAlgorithms_Papers_Independent_Information100_P54", "via": ["statement"]}
@@ -23823,7 +23823,7 @@
 {"parent": "QuadExt.Main.lemma_7_3", "child": "SSNonExt_TV", "via": ["statement"]}
 {"parent": "QuadExt.Main.lemma_8_3", "child": "QuadExt_Main_RankCombiner", "via": ["solution", "statement"]}
 {"parent": "QuadExt.Main.lemma_8_3", "child": "QuadExt_Main_SeededExt", "via": ["solution", "statement"]}
-{"parent": "QuadExt.Main.lemma_8_6", "child": "QuadExt_Main_RankCombiner", "via": ["statement"]}
+{"parent": "QuadExt.Main.lemma_8_6", "child": "QuadExt_Main_RankCombiner", "via": ["solution", "statement"]}
 {"parent": "QuadExt.Main.lemma_9_2", "child": "QuadExt_Main_Closeness", "via": ["statement"]}
 {"parent": "QuadExt.Main.lemma_9_2", "child": "QuadExt_Main_Pure", "via": ["statement"]}
 {"parent": "QuadExt.Main.lemma_9_2", "child": "QuadExt_Main_Sources", "via": ["statement"]}
@@ -23847,8 +23847,8 @@
 {"parent": "QuadExt.Main.theorem_8_11", "child": "QuadExt_Main_Bits", "via": ["statement"]}
 {"parent": "QuadExt.Main.theorem_8_11", "child": "QuadExt_Main_RankCombiner", "via": ["statement"]}
 {"parent": "QuadExt.Main.theorem_8_5", "child": "QuadExt_Main_RankCombiner", "via": ["statement"]}
-{"parent": "QuadExt.Main.theorem_8_9", "child": "QuadExt_Main_RankCombiner", "via": ["statement"]}
-{"parent": "QuadExt.Main.theorem_8_9", "child": "QuadExt_Main_SeededExt", "via": ["statement"]}
+{"parent": "QuadExt.Main.theorem_8_9", "child": "QuadExt_Main_RankCombiner", "via": ["solution", "statement"]}
+{"parent": "QuadExt.Main.theorem_8_9", "child": "QuadExt_Main_SeededExt", "via": ["solution", "statement"]}
 {"parent": "QuadExt_Main_Bits", "child": "LowErrExt_IsPolyTime", "via": ["statement"]}
 {"parent": "QuadExt_Main_Closeness", "child": "SSNonExt_TV", "via": ["statement"]}
 {"parent": "QuadExt_Main_CorrBreakers", "child": "QuadExt_Main_Closeness", "via": ["statement"]}

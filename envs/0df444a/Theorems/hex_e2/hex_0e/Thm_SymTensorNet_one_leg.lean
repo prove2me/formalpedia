@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_0e.Thm_SymTensorNet_one_leg
 -- name    : SymTensorNet.one_leg
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T17:19:24.807041+00:00
 -- url     : https://prove2.me/theorems/e20e7bcb-1afa-41dd-b3e1-62f5fa661e47

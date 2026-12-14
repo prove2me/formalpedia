@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_45.Thm_AffBraidLang_affhecke_v1_specialization
 -- name    : AffBraidLang.affhecke_v1_specialization
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-07T10:38:37.678658+00:00
 -- url     : https://prove2.me/theorems/56454539-92c8-507a-b790-8a202e01973b

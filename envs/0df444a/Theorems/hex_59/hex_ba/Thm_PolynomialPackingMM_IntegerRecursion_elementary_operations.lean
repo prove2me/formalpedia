@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ba.Thm_PolynomialPackingMM_IntegerRecursion_elementary_operations
 -- name    : PolynomialPackingMM.IntegerRecursion.elementary_operations
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:06:09.092734+00:00
 -- url     : https://prove2.me/theorems/59bac611-fbf6-4c01-abee-ad1e66dfb25a

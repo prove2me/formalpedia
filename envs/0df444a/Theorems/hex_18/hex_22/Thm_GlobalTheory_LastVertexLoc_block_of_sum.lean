@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_22.Thm_GlobalTheory_LastVertexLoc_block_of_sum
 -- name    : GlobalTheory.LastVertexLoc.block_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:58.107761+00:00
 -- url     : https://prove2.me/theorems/1822f238-9db5-5e05-a42a-e0bda838ecd3

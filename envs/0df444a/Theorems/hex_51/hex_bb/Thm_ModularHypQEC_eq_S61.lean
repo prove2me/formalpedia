@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_bb.Thm_ModularHypQEC_eq_S61
 -- name    : ModularHypQEC.eq_S61
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:06:40.830494+00:00
 -- url     : https://prove2.me/theorems/51bbea7b-7664-588c-96e3-b623cec8549b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_6f.Thm_GlobalTheory_T_isSBHalf_halfExtensionLatticeIndicatorFn
 -- name    : GlobalTheory.T.isSBHalf_halfExtensionLatticeIndicatorFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:19:04.976958+00:00
 -- url     : https://prove2.me/theorems/786ff390-a1bb-5bef-ad28-8c0d0ec9010d

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BraidsLinksMCG.artin_centralizer_conj_form_v1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @junyihjy
 -- created : 2026-09-29T11:55:28.432242+00:00
 -- url     : https://prove2.me/submissions/45459071-70d4-44b0-80d0-fa90f402308a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_e7.hex_67.Def_BraidsLinksMCG_ArtinBraidGroup

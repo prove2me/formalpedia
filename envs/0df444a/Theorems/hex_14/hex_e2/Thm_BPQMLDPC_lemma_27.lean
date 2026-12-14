@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e2.Thm_BPQMLDPC_lemma_27
 -- name    : BPQMLDPC.lemma_27
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:23:22.212657+00:00
 -- url     : https://prove2.me/theorems/14e2eaa0-7347-5a58-a787-aebd5d94b17d

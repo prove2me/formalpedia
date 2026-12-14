@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BraidsLinksMCG.artin_centralizer_common_power_v1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-09-24T16:50:39.190407+00:00
 -- url     : https://prove2.me/submissions/36a11d43-8b46-4c31-b1b7-9a95645d1d63
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_e7.hex_67.Def_BraidsLinksMCG_ArtinBraidGroup

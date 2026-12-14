@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_70.Thm_GlobalTheory_T_isPerfPair_dual_of_half_dim_kernel_conditions
 -- name    : GlobalTheory.T.isPerfPair_dual_of_half_dim_kernel_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:00:55.986312+00:00
 -- url     : https://prove2.me/theorems/e37059cf-fa6e-5c38-af9d-d07ace699248

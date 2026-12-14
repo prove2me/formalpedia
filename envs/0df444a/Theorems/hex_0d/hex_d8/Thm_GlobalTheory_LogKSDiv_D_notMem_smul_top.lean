@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d8.Thm_GlobalTheory_LogKSDiv_D_notMem_smul_top
 -- name    : GlobalTheory.LogKSDiv.D_notMem_smul_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:46:24.467927+00:00
 -- url     : https://prove2.me/theorems/0dd8e6ae-c585-52ca-8b1c-146bf761bc02

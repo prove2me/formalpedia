@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d7.Thm_GlobalTheory_Poinc_SumSqFunctional_posDef_of_pos_int
 -- name    : GlobalTheory.Poinc.SumSqFunctional.posDef_of_pos_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:22:05.649267+00:00
 -- url     : https://prove2.me/theorems/2ad7e1b8-1208-5d55-b406-0e4f7f49314b

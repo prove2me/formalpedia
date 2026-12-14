@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_83.Thm_Romaniv2026ClearRings_matrix_isClearRing
 -- name    : Romaniv2026ClearRings.matrix_isClearRing
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:33:23.095261+00:00
 -- url     : https://prove2.me/theorems/28830e09-96b7-5e28-80b7-1aef42b17eb3

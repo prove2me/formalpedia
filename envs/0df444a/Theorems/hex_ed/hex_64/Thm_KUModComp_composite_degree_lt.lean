@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_64.Thm_KUModComp_composite_degree_lt
 -- name    : KUModComp.composite_degree_lt
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:00:49.860302+00:00
 -- url     : https://prove2.me/theorems/ed640bf3-24d9-428a-922c-5c434ecc040b

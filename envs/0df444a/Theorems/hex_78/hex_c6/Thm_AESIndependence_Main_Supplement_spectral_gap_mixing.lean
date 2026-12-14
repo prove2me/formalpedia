@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c6.Thm_AESIndependence_Main_Supplement_spectral_gap_mixing
 -- name    : AESIndependence.Main.Supplement.spectral_gap_mixing
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T07:03:05.53926+00:00
 -- url     : https://prove2.me/theorems/78c689e5-1ae1-4897-97ec-4efa530dd63f

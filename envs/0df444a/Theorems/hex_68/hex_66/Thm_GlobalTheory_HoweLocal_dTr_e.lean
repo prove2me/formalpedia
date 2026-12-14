@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_66.Thm_GlobalTheory_HoweLocal_dTr_e
 -- name    : GlobalTheory.HoweLocal.dTr_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:17.634762+00:00
 -- url     : https://prove2.me/theorems/68660e4c-e414-53a3-aa52-f91a987e07aa

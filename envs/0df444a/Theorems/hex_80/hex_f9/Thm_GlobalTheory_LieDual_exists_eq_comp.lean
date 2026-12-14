@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_f9.Thm_GlobalTheory_LieDual_exists_eq_comp
 -- name    : GlobalTheory.LieDual.exists_eq_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:52:17.874582+00:00
 -- url     : https://prove2.me/theorems/80f98d40-027a-50e2-aacd-1aac67b9133a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_cf.Thm_GaspariniIacopetta2026_proposition_2_lower
 -- name    : GaspariniIacopetta2026.proposition_2_lower
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T00:01:53.510783+00:00
 -- url     : https://prove2.me/theorems/a2cfc7ff-7de8-565f-b2d8-988e3e3437e7

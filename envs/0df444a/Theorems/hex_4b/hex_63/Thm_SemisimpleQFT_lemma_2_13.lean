@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_63.Thm_SemisimpleQFT_lemma_2_13
 -- name    : SemisimpleQFT.lemma_2_13
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-19T15:10:15.701168+00:00
 -- url     : https://prove2.me/theorems/4b630ea7-6c55-4ef3-b69e-0b576958ee58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f8.Thm_WalledBrauer_Center_lemma_3_2
 -- name    : WalledBrauer.Center.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:29:01.374437+00:00
 -- url     : https://prove2.me/theorems/aaf8aee9-1db0-442c-81c1-07f96d5ed54d

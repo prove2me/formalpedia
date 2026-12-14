@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_bc.Thm_GlobalTheory_InvGlue_bijective_localized
 -- name    : GlobalTheory.InvGlue.bijective_localized
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:11:35.973348+00:00
 -- url     : https://prove2.me/theorems/bcbcc6a9-fd85-5d64-a70b-16c1eca598f3

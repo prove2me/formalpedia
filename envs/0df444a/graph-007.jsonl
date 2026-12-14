@@ -51047,7 +51047,7 @@
 {"parent": "ExtremalForrelation_Nonadaptive_Pinning", "child": "ExtremalForrelation_Nonadaptive_Instance", "via": ["statement"]}
 {"parent": "EzeunalaJiangKS.Signing.claim_4_1", "child": "EzeunalaJiangKS_Signing_FaceCalculus", "via": ["statement"]}
 {"parent": "EzeunalaJiangKS.Signing.claim_4_1", "child": "EzeunalaJiangKS_Signing_Linearization", "via": ["statement"]}
-{"parent": "EzeunalaJiangKS.Signing.lemma_2_1", "child": "EzeunalaJiangKS_Signing_MatrixData", "via": ["statement"]}
+{"parent": "EzeunalaJiangKS.Signing.lemma_2_1", "child": "EzeunalaJiangKS_Signing_MatrixData", "via": ["solution", "statement"]}
 {"parent": "EzeunalaJiangKS.Signing.lemma_3_1", "child": "EzeunalaJiangKS_Signing_FaceCalculus", "via": ["statement"]}
 {"parent": "EzeunalaJiangKS.Signing.lemma_3_2", "child": "EzeunalaJiangKS_Signing_FaceCalculus", "via": ["statement"]}
 {"parent": "EzeunalaJiangKS.Signing.lemma_4_3", "child": "EzeunalaJiangKS_Signing_Energy", "via": ["statement"]}
@@ -67451,7 +67451,7 @@
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_4_1", "child": "FiniteGroupTesting_LinearQuery_Supplement_UpperTester", "via": ["statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_4_4", "child": "FiniteGroupTesting_LinearQuery_Supplement_Dictionary", "via": ["solution", "statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_4_5", "child": "FiniteGroupTesting_LinearQuery_Supplement_PartialMaps", "via": ["solution", "statement"]}
-{"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_4_6", "child": "FiniteGroupTesting_LinearQuery_Supplement_PartialMaps", "via": ["statement"]}
+{"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_4_6", "child": "FiniteGroupTesting_LinearQuery_Supplement_PartialMaps", "via": ["solution", "statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_5_2", "child": "FiniteGroupTesting_LinearQuery_Supplement_UpperTester", "via": ["statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_5_3", "child": "FiniteGroupTesting_LinearQuery_Supplement_PartialMaps", "via": ["solution", "statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_5_4", "child": "FiniteGroupTesting_LinearQuery_Supplement_UpperTester", "via": ["statement"]}
@@ -81204,7 +81204,7 @@
 {"parent": "FixedRankGeom.PSD.prop_1_quot", "child": "FixedRankGeom_PSD_Model", "via": ["statement"]}
 {"parent": "FixedRankGeom.PSD.prop_2_bij", "child": "FixedRankGeom_PSD_Model", "via": ["statement"]}
 {"parent": "FixedRankGeom.PSD.prop_2_spectrum", "child": "FixedRankGeom_PSD_Model", "via": ["statement"]}
-{"parent": "FixedRankGeom.PSD.theorem_2", "child": "FixedRankGeom_PSD_Model", "via": ["statement"]}
+{"parent": "FixedRankGeom.PSD.theorem_2", "child": "FixedRankGeom_PSD_Model", "via": ["solution", "statement"]}
 {"parent": "FixedRankGeom.PSD.theorem_3", "child": "FixedRankGeom_PSD_Model", "via": ["statement"]}
 {"parent": "FixedRankGeom_PSD_Model", "child": "ZORiem_RGD_rgrad", "via": ["statement"]}
 {"parent": "FixedWidth.countsFromPieces", "child": "ClausesOccur.countsFromPieces", "via": ["statement"]}

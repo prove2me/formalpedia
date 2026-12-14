@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f6.Thm_SimpleOmega94_matMulExp_le_nine_quarters
 -- name    : SimpleOmega94.matMulExp_le_nine_quarters
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-14T06:25:26.00502+00:00
 -- url     : https://prove2.me/theorems/8ff6c433-b64a-5a28-843f-a234e793b0fc

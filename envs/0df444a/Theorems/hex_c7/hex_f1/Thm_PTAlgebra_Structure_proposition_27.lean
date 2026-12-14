@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f1.Thm_PTAlgebra_Structure_proposition_27
 -- name    : PTAlgebra.Structure.proposition_27
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:32:21.209706+00:00
 -- url     : https://prove2.me/theorems/c7f17475-363f-4301-9a1a-070dff3ca3d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_82.Thm_SurjunctivityAnswer_not_every_group_surjunctive
 -- name    : SurjunctivityAnswer.not_every_group_surjunctive
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-24T02:54:25.400669+00:00
 -- url     : https://prove2.me/theorems/198245a3-14fe-4497-b73a-6d091c6b52f8

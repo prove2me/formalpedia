@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_e1.Thm_MatDiffQ_lemma_4
 -- name    : MatDiffQ.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:18:29.954274+00:00
 -- url     : https://prove2.me/theorems/8ae17bea-2199-5c96-8244-4fe42fceb282

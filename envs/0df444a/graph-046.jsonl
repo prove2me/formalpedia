@@ -55482,8 +55482,8 @@
 {"parent": "ScatCaps.LinearSets.theorem_3_1", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.images_L_M", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
 {"parent": "ScatPoly.Construction.images_L_M", "child": "ScatPoly_Construction_Model", "via": ["statement"]}
-{"parent": "ScatPoly.Construction.kernels_L_M", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatPoly.Construction.kernels_L_M", "child": "ScatPoly_Construction_Model", "via": ["statement"]}
+{"parent": "ScatPoly.Construction.kernels_L_M", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
+{"parent": "ScatPoly.Construction.kernels_L_M", "child": "ScatPoly_Construction_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.kernels_R_T", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
 {"parent": "ScatPoly.Construction.kernels_R_T", "child": "ScatPoly_Construction_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.lemma_3_4", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
@@ -64619,18 +64619,18 @@
 {"parent": "SemilinearHJ.Verification.viscSub_imp_aeSubsol", "child": "SemilinearHJ_Verification_Setting", "via": ["statement"]}
 {"parent": "SemilocalAdicCompletion", "child": "AdicCompletionRingFunctoriality", "via": ["statement"]}
 {"parent": "Seminorm.exists_inner_le_of_apply", "child": "BasicResults_JohnIngredients", "via": ["solution", "statement"]}
-{"parent": "SemisimpleQFT.corollary_2_12", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}
+{"parent": "SemisimpleQFT.corollary_2_12", "child": "SemisimpleQFT_Fourier", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.corollary_4_21", "child": "SemisimpleQFT_Diagram", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.corollary_4_24", "child": "SemisimpleQFT_Diagram", "via": ["statement"]}
 {"parent": "SemisimpleQFT.corollary_4_25", "child": "SemisimpleQFT_Diagram", "via": ["statement"]}
-{"parent": "SemisimpleQFT.lemma_2_13", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}
+{"parent": "SemisimpleQFT.lemma_2_13", "child": "SemisimpleQFT_Fourier", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.lemma_3_5", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}
 {"parent": "SemisimpleQFT.lemma_4_22", "child": "SemisimpleQFT_Diagram", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.lemma_4_4", "child": "SemisimpleQFT_Diagram", "via": ["statement"]}
-{"parent": "SemisimpleQFT.lemma_5_3", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}
-{"parent": "SemisimpleQFT.lemma_5_4", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}
+{"parent": "SemisimpleQFT.lemma_5_3", "child": "SemisimpleQFT_Fourier", "via": ["solution", "statement"]}
+{"parent": "SemisimpleQFT.lemma_5_4", "child": "SemisimpleQFT_Fourier", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.standard_gt_exists", "child": "SemisimpleQFT_Chains", "via": ["statement"]}
-{"parent": "SemisimpleQFT.theorem_2_11", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}
+{"parent": "SemisimpleQFT.theorem_2_11", "child": "SemisimpleQFT_Fourier", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.theorem_3_4", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}
 {"parent": "SemisimpleQFT.theorem_4_16", "child": "SemisimpleQFT_Chains", "via": ["statement"]}
 {"parent": "SemisimpleQFT.theorem_4_26", "child": "SemisimpleQFT_Diagram", "via": ["statement"]}

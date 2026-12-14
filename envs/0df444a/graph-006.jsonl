@@ -85423,10 +85423,10 @@
 {"parent": "EllipsoidFitting.lemma_2_18", "child": "EllipsoidFitting_scalarR", "via": ["solution", "statement"]}
 {"parent": "EllipsoidFitting.lemma_4_14", "child": "EllipsoidFitting_pointLaw", "via": ["statement"]}
 {"parent": "EllipsoidFitting.lemma_4_14", "child": "EllipsoidFitting_scalarR", "via": ["statement"]}
-{"parent": "EllipsoidFitting.proposition_2_3", "child": "EllipsoidFitting_primalIter", "via": ["statement"]}
+{"parent": "EllipsoidFitting.proposition_2_3", "child": "EllipsoidFitting_primalIter", "via": ["solution", "statement"]}
 {"parent": "EllipsoidFitting.proposition_3_2", "child": "EllipsoidFitting_Fits", "via": ["solution", "statement"]}
 {"parent": "EllipsoidFitting.proposition_3_2", "child": "EllipsoidFitting_perturbR", "via": ["solution", "statement"]}
-{"parent": "EllipsoidFitting.proposition_3_5", "child": "EllipsoidFitting_dualIter", "via": ["statement"]}
+{"parent": "EllipsoidFitting.proposition_3_5", "child": "EllipsoidFitting_dualIter", "via": ["solution", "statement"]}
 {"parent": "EllipsoidFitting.theorem_1_1", "child": "EllipsoidFitting_Fits", "via": ["statement"]}
 {"parent": "EllipsoidFitting.theorem_1_1", "child": "EllipsoidFitting_pointLaw", "via": ["statement"]}
 {"parent": "EllipsoidFitting.theorem_1_1_1_2", "child": "EllipsoidFitting_Fits", "via": ["statement"]}

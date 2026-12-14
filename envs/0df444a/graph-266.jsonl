@@ -97680,25 +97680,25 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRescaledIsoPreservingRigidification", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRescaledIsoPreservingRigidification", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRescaledIsoPreservingRigidification", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicCoordinatesEvalZeroFormMemAdmissible", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "GlobalTheory.CoverDS.UnitEquiv.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "GlobalTheory.HeckeParts.CentralRel.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SkewAdaptedPairRestrictionThetaStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "GlobalTheory.SmGL.Segment.Linked.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Formalism.L2.Col.HiRel.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilRepresentationPreservesSchwartz", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenIntertwinerCompositionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "GlobalTheory.QuadSymbol.NormIndex.Nm.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicStoneVonNeumannLagrangianUniquenessStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "GlobalTheory.DoubleCosetAdjoint.Rel.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenIntertwinerTransitiveStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "GlobalTheory.LocalQuad.HermClass.Congr.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicCoordinatesEvalZeroFormMemAdmissible", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "GlobalTheory.CoverDS.UnitEquiv.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "GlobalTheory.HeckeParts.CentralRel.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SkewAdaptedPairRestrictionThetaStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "GlobalTheory.SmGL.Segment.Linked.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Formalism.L2.Col.HiRel.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilRepresentationPreservesSchwartz", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenIntertwinerCompositionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "GlobalTheory.QuadSymbol.NormIndex.Nm.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicStoneVonNeumannLagrangianUniquenessStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "GlobalTheory.DoubleCosetAdjoint.Rel.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenIntertwinerTransitiveStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "GlobalTheory.LocalQuad.HermClass.Congr.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixUniq.apply_eq_evaluation_zero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDiagEndIsMonHom", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDiagEndIsMonHom", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDiagEndIsMonHom", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}

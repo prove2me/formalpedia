@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_85.Thm_GlobalTheory_TwV_Xc_Emat_toMatrix_stdG
 -- name    : GlobalTheory.TwV.Xc.Emat.toMatrix_stdG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:45:21.270891+00:00
 -- url     : https://prove2.me/theorems/7f858f56-066c-5d46-8936-980c57403323

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_7b.Thm_GlobalTheory_T_matrixRowSubstitutionPoly_diagonal_eq_sum_components
 -- name    : GlobalTheory.T.matrixRowSubstitutionPoly_diagonal_eq_sum_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:47:26.464797+00:00
 -- url     : https://prove2.me/theorems/887b80f1-85a6-5738-a0e3-2fd89e09aa8e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8c.Thm_QuadExt_Main_theorem_8_9
 -- name    : QuadExt.Main.theorem_8_9
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T07:04:39.451923+00:00
 -- url     : https://prove2.me/theorems/d28c6100-5b6b-4c9a-8cd7-f17383abc305

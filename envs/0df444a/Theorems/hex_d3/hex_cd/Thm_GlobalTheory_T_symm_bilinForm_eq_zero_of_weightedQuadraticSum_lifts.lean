@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_cd.Thm_GlobalTheory_T_symm_bilinForm_eq_zero_of_weightedQuadraticSum_lifts
 -- name    : GlobalTheory.T.symm_bilinForm_eq_zero_of_weightedQuadraticSum_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:12:58.611973+00:00
 -- url     : https://prove2.me/theorems/d3cdb76c-ee0b-514c-baf7-57538b1cb920

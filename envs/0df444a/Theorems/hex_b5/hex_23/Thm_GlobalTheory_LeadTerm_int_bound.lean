@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_23.Thm_GlobalTheory_LeadTerm_int_bound
 -- name    : GlobalTheory.LeadTerm.int_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:41.090309+00:00
 -- url     : https://prove2.me/theorems/b5230332-3533-5da4-ade0-23e591cb4835

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_70.Thm_GlobalTheory_UpperArith_upper_subgroup
 -- name    : GlobalTheory.UpperArith.upper_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:50:32.407477+00:00
 -- url     : https://prove2.me/theorems/1a704733-29bf-54c2-981b-311d979cb077

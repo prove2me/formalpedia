@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_87.Thm_StreamDQI_proposition_C_1
 -- name    : StreamDQI.proposition_C_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:38:08.935145+00:00
 -- url     : https://prove2.me/theorems/1387d3b5-12f1-5ad4-9b25-34110e938b3f

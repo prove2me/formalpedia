@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_36.Thm_GlobalTheory_T_jet_local_trunc_ker_sq_augment
 -- name    : GlobalTheory.T.jet_local_trunc_ker_sq_augment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:42:30.208919+00:00
 -- url     : https://prove2.me/theorems/6336ecec-a41a-538f-a9cb-a0db68b6a8df

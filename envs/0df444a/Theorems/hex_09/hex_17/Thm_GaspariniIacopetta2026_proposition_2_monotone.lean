@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_17.Thm_GaspariniIacopetta2026_proposition_2_monotone
 -- name    : GaspariniIacopetta2026.proposition_2_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T00:05:38.815286+00:00
 -- url     : https://prove2.me/theorems/09170eba-f897-58f4-a7ce-aaaaf27e9662

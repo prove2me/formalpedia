@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GRHLean.Hall.rankInner_mul_of_isCuspidal
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T08:57:22.950652+00:00
 -- url     : https://prove2.me/submissions/7dfc77a1-3853-419c-9939-d8b523e3a655
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

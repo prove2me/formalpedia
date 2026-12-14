@@ -12524,7 +12524,7 @@
 {"parent": "GlobalTheory.BoundedFundDomain.eventually_finite", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsMoebZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BoundedFundDomain.eventually_finite", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsOpenAndFderivMoebI", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BoundedFundDomain.eventually_finite", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_ExistsIntMulIntegral", "via": ["solution", "statement"]}
-{"parent": "ManyBodyChirality.lemma_2", "child": "ManyBodyChirality_AnyonTheory", "via": ["statement"]}
+{"parent": "ManyBodyChirality.lemma_2", "child": "ManyBodyChirality_AnyonTheory", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.Rebase.eq_add_halves", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsSelfDualCLatFrame", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.Rebase.eq_add_halves", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ThetaAtEqSumHeisOfFourierSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.Rebase.eq_add_halves", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PadOneMemSecondBlockTriangular", "via": ["solution", "statement"]}

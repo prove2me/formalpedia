@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_41.Thm_PolynomialPackingMM_IntegerRecursion_tensoring_packings
 -- name    : PolynomialPackingMM.IntegerRecursion.tensoring_packings
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:06:01.553097+00:00
 -- url     : https://prove2.me/theorems/e1415074-2479-4285-b2f5-e9c50bd4eb2e

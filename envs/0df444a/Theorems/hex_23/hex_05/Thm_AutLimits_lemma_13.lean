@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_05.Thm_AutLimits_lemma_13
 -- name    : AutLimits.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:41:34.54875+00:00
 -- url     : https://prove2.me/theorems/23056437-de8d-53e3-b364-ffde6b31ea84

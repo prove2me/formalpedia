@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_06.Thm_GlobalTheory_Mem_Col2_ChEx_row_small_of_mul_eq_one
 -- name    : GlobalTheory.Mem.Col2.ChEx.row_small_of_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:48:17.764593+00:00
 -- url     : https://prove2.me/theorems/cc068b3d-9f58-5d84-8b8d-1766a236d7e5

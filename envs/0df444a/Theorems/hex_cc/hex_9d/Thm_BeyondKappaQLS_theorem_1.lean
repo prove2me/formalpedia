@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_9d.Thm_BeyondKappaQLS_theorem_1
 -- name    : BeyondKappaQLS.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:08.480004+00:00
 -- url     : https://prove2.me/theorems/cc9d5c92-d4ce-5ca0-9884-b63b0300cc5b

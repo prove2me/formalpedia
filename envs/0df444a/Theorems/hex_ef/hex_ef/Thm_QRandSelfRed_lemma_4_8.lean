@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ef.Thm_QRandSelfRed_lemma_4_8
 -- name    : QRandSelfRed.lemma_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:27:04.650641+00:00
 -- url     : https://prove2.me/theorems/efef41eb-e9a7-5d99-9a25-0f9e974fd87e

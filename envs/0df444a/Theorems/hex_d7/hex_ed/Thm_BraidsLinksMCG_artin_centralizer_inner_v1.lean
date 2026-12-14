@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ed.Thm_BraidsLinksMCG_artin_centralizer_inner_v1
 -- name    : BraidsLinksMCG.artin_centralizer_inner_v1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-09-23T22:31:51.32088+00:00
 -- url     : https://prove2.me/theorems/d7ed1cc7-832f-46b7-ba4c-6bf97c797445

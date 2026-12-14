@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_65.Thm_IntegerMatrixMortality_FixedImage_rank_one_conversion
 -- name    : IntegerMatrixMortality.FixedImage.rank_one_conversion
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T14:34:18.337035+00:00
 -- url     : https://prove2.me/theorems/77655650-aaf3-442e-b256-f2c3ac7e7aad

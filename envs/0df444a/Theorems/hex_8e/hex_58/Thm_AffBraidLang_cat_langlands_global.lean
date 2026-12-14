@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_58.Thm_AffBraidLang_cat_langlands_global
 -- name    : AffBraidLang.cat_langlands_global
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-07T10:42:07.149951+00:00
 -- url     : https://prove2.me/theorems/8e5830b1-f87b-5f4f-af95-c7573ff17ffe

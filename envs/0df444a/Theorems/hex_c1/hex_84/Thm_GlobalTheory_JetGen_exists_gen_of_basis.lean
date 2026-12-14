@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_84.Thm_GlobalTheory_JetGen_exists_gen_of_basis
 -- name    : GlobalTheory.JetGen.exists_gen_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:17:52.938615+00:00
 -- url     : https://prove2.me/theorems/c18400a8-acdb-5228-9cba-5069b5139822

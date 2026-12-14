@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_fd.Thm_GlobalTheory_KeyUnitGood_exists_unit_of_map
 -- name    : GlobalTheory.KeyUnitGood.exists_unit_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:48:38.494485+00:00
 -- url     : https://prove2.me/theorems/70fdf598-cf3f-5a3d-b0c9-ce69694d6265

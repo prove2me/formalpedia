@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c3.Thm_GRHLean_finMean_conj
 -- name    : GRHLean.finMean_conj
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:24:28.371168+00:00
 -- url     : https://prove2.me/theorems/1fc3a599-7e37-5687-852c-98acc7f6eadc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f9.Thm_GlobalTheory_ExtDatTheta_extDat_modul
 -- name    : GlobalTheory.ExtDatTheta.extDat_modul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:26:16.139563+00:00
 -- url     : https://prove2.me/theorems/8df97793-7c7d-5e44-a242-787276364365

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c7.Thm_ModularHypQEC_s10b_cycle
 -- name    : ModularHypQEC.s10b_cycle
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:06:42.469552+00:00
 -- url     : https://prove2.me/theorems/84c7a565-f61b-537e-b9cf-0751a030af6d

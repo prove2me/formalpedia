@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_18.Thm_Romaniv2026ClearRings_groupRing_clear_torsion
 -- name    : Romaniv2026ClearRings.groupRing_clear_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:34:07.789329+00:00
 -- url     : https://prove2.me/theorems/35186bd5-c85c-5df8-8a49-7712e96f8447

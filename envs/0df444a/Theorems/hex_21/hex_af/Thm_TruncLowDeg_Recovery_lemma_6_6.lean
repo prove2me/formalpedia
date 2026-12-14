@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_af.Thm_TruncLowDeg_Recovery_lemma_6_6
 -- name    : TruncLowDeg.Recovery.lemma_6_6
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:24:38.883206+00:00
 -- url     : https://prove2.me/theorems/21af8af4-b6fc-469e-919d-1c5335a6da2a

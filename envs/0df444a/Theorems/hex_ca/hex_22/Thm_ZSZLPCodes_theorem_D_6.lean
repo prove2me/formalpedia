@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_22.Thm_ZSZLPCodes_theorem_D_6
 -- name    : ZSZLPCodes.theorem_D_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:34:23.549525+00:00
 -- url     : https://prove2.me/theorems/ca2231be-936d-55fc-99da-ea07919b1df1

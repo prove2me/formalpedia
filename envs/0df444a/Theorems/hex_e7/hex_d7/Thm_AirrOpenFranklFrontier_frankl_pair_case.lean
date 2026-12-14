@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d7.Thm_AirrOpenFranklFrontier_frankl_pair_case
 -- name    : AirrOpenFranklFrontier.frankl_pair_case
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-14T06:21:37.275013+00:00
 -- url     : https://prove2.me/theorems/e7d72edb-4d95-5b65-9486-8ff822766750

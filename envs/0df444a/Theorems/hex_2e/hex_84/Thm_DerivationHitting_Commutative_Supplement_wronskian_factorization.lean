@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_84.Thm_DerivationHitting_Commutative_Supplement_wronskian_factorization
 -- name    : DerivationHitting.Commutative.Supplement.wronskian_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:57:02.379649+00:00
 -- url     : https://prove2.me/theorems/2e84643b-7d66-4f3c-a51f-c25dd74215dd

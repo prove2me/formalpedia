@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_64.Thm_GlobalTheory_PhiTLat_mem_localization_lattice_iff
 -- name    : GlobalTheory.PhiTLat.mem_localization_lattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:28:12.313577+00:00
 -- url     : https://prove2.me/theorems/8b64c885-bfee-5223-b831-27f63980ac37

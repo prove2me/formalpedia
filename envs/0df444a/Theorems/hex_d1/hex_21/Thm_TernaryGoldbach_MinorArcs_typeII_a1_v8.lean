@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_21.Thm_TernaryGoldbach_MinorArcs_typeII_a1_v8
 -- name    : TernaryGoldbach.MinorArcs.typeII_a1_v8
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-14T07:26:54.273304+00:00
 -- url     : https://prove2.me/theorems/d121d399-39e2-5085-aa9c-788cffe14b47

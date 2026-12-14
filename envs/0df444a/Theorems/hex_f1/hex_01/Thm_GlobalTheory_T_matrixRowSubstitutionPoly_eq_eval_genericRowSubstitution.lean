@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_01.Thm_GlobalTheory_T_matrixRowSubstitutionPoly_eq_eval_genericRowSubstitution
 -- name    : GlobalTheory.T.matrixRowSubstitutionPoly_eq_eval_genericRowSubstitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:48:10.521476+00:00
 -- url     : https://prove2.me/theorems/f101476f-7110-5ad7-8e95-14addfaf4a29

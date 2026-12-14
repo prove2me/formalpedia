@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_9d.Thm_PolynomialPackingMM_IntegerRecursion_round_product
 -- name    : PolynomialPackingMM.IntegerRecursion.round_product
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:05:59.870947+00:00
 -- url     : https://prove2.me/theorems/fd9d796e-785e-4691-aa4c-1953e7c7d7fd

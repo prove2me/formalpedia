@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_cd.Thm_RealQT_proposition_B_3
 -- name    : RealQT.proposition_B_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:25:13.426394+00:00
 -- url     : https://prove2.me/theorems/7bcd3bbe-b5a9-51b8-933c-3211b42e439a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_9c.Thm_PositivityTheory_Pf1_CLGD_K_LocalParameterTwist_isSSRep_of_image
 -- name    : PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_of_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:48:01.107245+00:00
 -- url     : https://prove2.me/theorems/5c9c4eec-5d57-5e58-94d4-c554466e08d7

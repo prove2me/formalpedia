@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_95.Thm_BraidsLinksMCG_cor_1_8_4_center_eq
 -- name    : BraidsLinksMCG.cor_1_8_4_center_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Gabewhigham
 -- created : 2026-09-14T12:08:45.992373+00:00
 -- url     : https://prove2.me/theorems/9495bc79-7fa1-4340-88eb-1cb5b7c5c98f

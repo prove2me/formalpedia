@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_75.Thm_GlobalTheory_LatticeBackSeam_latBack_seam_lat
 -- name    : GlobalTheory.LatticeBackSeam.latBack_seam_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:06:19.810851+00:00
 -- url     : https://prove2.me/theorems/fa75ebcb-acb8-5def-81bf-30185361d6a5

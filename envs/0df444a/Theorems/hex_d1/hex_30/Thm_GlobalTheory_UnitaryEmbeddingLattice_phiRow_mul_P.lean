@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_30.Thm_GlobalTheory_UnitaryEmbeddingLattice_phiRow_mul_P
 -- name    : GlobalTheory.UnitaryEmbeddingLattice.phiRow_mul_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:08.31287+00:00
 -- url     : https://prove2.me/theorems/d130d50b-7973-532d-8bd8-10c84174dd9e

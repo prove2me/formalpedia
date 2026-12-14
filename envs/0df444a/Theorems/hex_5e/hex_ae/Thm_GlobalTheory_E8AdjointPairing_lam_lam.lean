@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ae.Thm_GlobalTheory_E8AdjointPairing_lam_lam
 -- name    : GlobalTheory.E8AdjointPairing.lam_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:23:50.213075+00:00
 -- url     : https://prove2.me/theorems/5eaeeb4d-2083-5f98-a252-f7e8210a68b5

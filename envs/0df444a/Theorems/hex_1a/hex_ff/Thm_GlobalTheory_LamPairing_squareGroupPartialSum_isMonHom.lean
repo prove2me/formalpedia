@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ff.Thm_GlobalTheory_LamPairing_squareGroupPartialSum_isMonHom
 -- name    : GlobalTheory.LamPairing.squareGroupPartialSum_isMonHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:33:42.767674+00:00
 -- url     : https://prove2.me/theorems/1affb89a-a08d-5a87-bcde-75f5c3e189c1

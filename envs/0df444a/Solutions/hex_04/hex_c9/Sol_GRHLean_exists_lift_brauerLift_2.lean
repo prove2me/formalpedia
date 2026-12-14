@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for GRHLean.exists_lift_brauerLift
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:46:30.296678+00:00
 -- url     : https://prove2.me/submissions/a5fd5ebb-f570-4317-8b54-8a0c5e1e736f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

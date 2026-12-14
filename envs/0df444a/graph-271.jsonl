@@ -79548,13 +79548,13 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemiabelianIsoOfExtensionIsoStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OfRingHom", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemiabelianIsoOfExtensionIsoStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemiabelianIsoOfExtensionIso", "via": ["statement"]}
 {"parent": "Airr_9SJV2G.CliffordOddLocaliser.pascal_even_sum", "child": "CliffordOddLocaliser_9SJV2G", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.isSBHalf_halfExtensionLatticeIndicatorFn", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSBHalf_halfExtensionLatticeIndicatorFn", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSBHalf_halfExtensionLatticeIndicatorFn", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSBHalf_halfExtensionLatticeIndicatorFn", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSBHalf_halfExtensionLatticeIndicatorFn", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SmulMemLatOIdem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSBHalf_halfExtensionLatticeIndicatorFn", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSBHalfHalfExtensionLatticeIndicatorFnStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSBHalf_halfExtensionLatticeIndicatorFn", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSBHalfHalfExtensionLatticeIndicatorFn", "via": ["statement"]}
+{"parent": "GlobalTheory.T.isSBHalf_halfExtensionLatticeIndicatorFn", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSBHalf_halfExtensionLatticeIndicatorFn", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSBHalf_halfExtensionLatticeIndicatorFn", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSBHalf_halfExtensionLatticeIndicatorFn", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSBHalf_halfExtensionLatticeIndicatorFn", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SmulMemLatOIdem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSBHalf_halfExtensionLatticeIndicatorFn", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSBHalfHalfExtensionLatticeIndicatorFnStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSBHalf_halfExtensionLatticeIndicatorFn", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSBHalfHalfExtensionLatticeIndicatorFn", "via": ["solution", "statement"]}
 {"parent": "Airr_9WBRNC.Width3GlobalEightTwentyFifths.thm15_s1_book_exact_third", "child": "Width3GlobalEightTwentyFifths_9WBRNC", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameGal.continuous_twist", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__ChebotarevDegreeOneIffCheb_897d6ff5a2cb8115", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameGal.continuous_twist", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeCrystallineLattices_f7c19956c6994ea9", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_1c.Thm_GlobalTheory_Izumi_smallIdeal_antitone
 -- name    : GlobalTheory.Izumi.smallIdeal_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:40.404349+00:00
 -- url     : https://prove2.me/theorems/821c0232-c31c-59d5-ba8a-e456ae8a8cca

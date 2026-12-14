@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_dd.Thm_GlobalTheory_T_rowTypeCharacter_blockSumOne_eq
 -- name    : GlobalTheory.T.rowTypeCharacter_blockSumOne_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:46:48.539901+00:00
 -- url     : https://prove2.me/theorems/14dda808-79ea-517f-8b81-012e9de3c370

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c9.Thm_CoherentQLDPC_lemma_5
 -- name    : CoherentQLDPC.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:21:58.333379+00:00
 -- url     : https://prove2.me/theorems/34c98f9b-56ed-5b49-9630-40662842376a

@@ -24334,7 +24334,7 @@
 {"parent": "CatalyticMatching.General.Supplement.mixed_rank_deficiency_test_in_cl", "child": "CatalyticMatching_General_Supplement_Relations", "via": ["statement"]}
 {"parent": "CatalyticMatching.General.Supplement.persistent_deficiency", "child": "CatalyticMatching_General_Supplement_MixedMatrix", "via": ["statement"]}
 {"parent": "CatalyticMatching.General.Supplement.rank_preserving_tuples_card", "child": "CatalyticMatching_General_Supplement_MatrixSpace", "via": ["statement"]}
-{"parent": "CatalyticMatching.General.Supplement.replacement_rank_bound", "child": "CatalyticMatching_General_Supplement_MixedMatrix", "via": ["statement"]}
+{"parent": "CatalyticMatching.General.Supplement.replacement_rank_bound", "child": "CatalyticMatching_General_Supplement_MixedMatrix", "via": ["solution", "statement"]}
 {"parent": "CatalyticMatching.General.Supplement.unique_rank_increase", "child": "CatalyticMatching_General_Supplement_MixedMatrix", "via": ["statement"]}
 {"parent": "CatalyticMatching.General.deficiency_case_rank_bound", "child": "CatalyticMatching_General_Tutte", "via": ["solution", "statement"]}
 {"parent": "CatalyticMatching.General.matching_size_in_clp", "child": "CatalyticMatching_General_SearchRelations", "via": ["statement"]}

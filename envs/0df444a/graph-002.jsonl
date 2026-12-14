@@ -63475,15 +63475,15 @@
 {"parent": "BraidsLinksMCG.artin_centralizer_common_power_v1", "child": "BraidsLinksMCG.artin_centralizer_conj_form_v1", "via": ["solution"]}
 {"parent": "BraidsLinksMCG.artin_centralizer_common_power_v1", "child": "BraidsLinksMCG_ArtinBraidGroup", "via": ["solution", "statement"]}
 {"parent": "BraidsLinksMCG.artin_centralizer_common_power_v1", "child": "BraidsLinksMCG_ArtinEndo", "via": ["solution", "statement"]}
-{"parent": "BraidsLinksMCG.artin_centralizer_conj_form_common_power_v1", "child": "BraidsLinksMCG_ArtinBraidGroup", "via": ["statement"]}
-{"parent": "BraidsLinksMCG.artin_centralizer_conj_form_common_power_v1", "child": "BraidsLinksMCG_ArtinEndo", "via": ["statement"]}
+{"parent": "BraidsLinksMCG.artin_centralizer_conj_form_common_power_v1", "child": "BraidsLinksMCG_ArtinBraidGroup", "via": ["solution", "statement"]}
+{"parent": "BraidsLinksMCG.artin_centralizer_conj_form_common_power_v1", "child": "BraidsLinksMCG_ArtinEndo", "via": ["solution", "statement"]}
 {"parent": "BraidsLinksMCG.artin_centralizer_conj_form_v1", "child": "BraidsLinksMCG.artin_centralizer_conj_perm_index_v1", "via": ["solution"]}
 {"parent": "BraidsLinksMCG.artin_centralizer_conj_form_v1", "child": "BraidsLinksMCG_ArtinBraidGroup", "via": ["solution", "statement"]}
 {"parent": "BraidsLinksMCG.artin_centralizer_conj_form_v1", "child": "BraidsLinksMCG_ArtinEndo", "via": ["solution", "statement"]}
 {"parent": "BraidsLinksMCG.artin_centralizer_conj_of_abelianization_pm_v1", "child": "BraidsLinksMCG_ArtinBraidGroup", "via": ["statement"]}
 {"parent": "BraidsLinksMCG.artin_centralizer_conj_of_abelianization_pm_v1", "child": "BraidsLinksMCG_ArtinEndo", "via": ["statement"]}
-{"parent": "BraidsLinksMCG.artin_centralizer_conj_perm_index_v1", "child": "BraidsLinksMCG_ArtinBraidGroup", "via": ["statement"]}
-{"parent": "BraidsLinksMCG.artin_centralizer_conj_perm_index_v1", "child": "BraidsLinksMCG_ArtinEndo", "via": ["statement"]}
+{"parent": "BraidsLinksMCG.artin_centralizer_conj_perm_index_v1", "child": "BraidsLinksMCG_ArtinBraidGroup", "via": ["solution", "statement"]}
+{"parent": "BraidsLinksMCG.artin_centralizer_conj_perm_index_v1", "child": "BraidsLinksMCG_ArtinEndo", "via": ["solution", "statement"]}
 {"parent": "BraidsLinksMCG.artin_centralizer_inner_v1", "child": "BraidsLinksMCG.artin_centralizer_common_power_v1", "via": ["solution"]}
 {"parent": "BraidsLinksMCG.artin_centralizer_inner_v1", "child": "BraidsLinksMCG_ArtinBraidGroup", "via": ["solution", "statement"]}
 {"parent": "BraidsLinksMCG.artin_centralizer_inner_v1", "child": "BraidsLinksMCG_ArtinEndo", "via": ["solution", "statement"]}
@@ -63884,7 +63884,7 @@
 {"parent": "BraneBrauer_Orthogonal_Setting", "child": "BraneBrauer_Orthogonal_ComplexGaussian", "via": ["statement"]}
 {"parent": "BraneBrauer_Orthogonal_Setting", "child": "QAlgorithms_Defs_TensorPermutationRepresentations", "via": ["statement"]}
 {"parent": "BrauerIdem.Splitting.existence", "child": "BrauerIdem_Splitting_Brauer", "via": ["statement"]}
-{"parent": "BrauerIdem.Splitting.lemma_11", "child": "BrauerIdem_Splitting_Brauer", "via": ["statement"]}
+{"parent": "BrauerIdem.Splitting.lemma_11", "child": "BrauerIdem_Splitting_Brauer", "via": ["solution", "statement"]}
 {"parent": "BrauerIdem.Splitting.proposition_12", "child": "BrauerIdem_Splitting_Brauer", "via": ["statement"]}
 {"parent": "BrauerIdem.Splitting.proposition_13", "child": "BrauerIdem_Splitting_Brauer", "via": ["statement"]}
 {"parent": "BrauerIdem.Splitting.theorem_14", "child": "BrauerIdem_Splitting_Brauer", "via": ["statement"]}

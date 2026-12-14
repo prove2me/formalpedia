@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_10.Thm_NCLpModules_Principal_cyclic_isometric_iso
 -- name    : NCLpModules.Principal.cyclic_isometric_iso
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:46:03.753896+00:00
 -- url     : https://prove2.me/theorems/3d103a1a-16e4-4718-8692-261b4f3bacd8

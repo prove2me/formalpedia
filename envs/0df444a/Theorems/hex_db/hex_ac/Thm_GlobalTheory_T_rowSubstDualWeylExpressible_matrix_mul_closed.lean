@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ac.Thm_GlobalTheory_T_rowSubstDualWeylExpressible_matrix_mul_closed
 -- name    : GlobalTheory.T.rowSubstDualWeylExpressible_matrix_mul_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:57:22.447894+00:00
 -- url     : https://prove2.me/theorems/dbac5602-b98b-57d7-8aa3-4e2d2fb79ea3

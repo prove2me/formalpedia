@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_08.Thm_GlobalTheory_T_homotopy_data_cohomology_base_change
 -- name    : GlobalTheory.T.homotopy_data_cohomology_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:09:43.774368+00:00
 -- url     : https://prove2.me/theorems/a6081db9-b89f-5b29-aa94-46e407422cd5

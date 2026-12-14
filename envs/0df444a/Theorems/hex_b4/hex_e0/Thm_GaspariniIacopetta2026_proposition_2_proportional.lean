@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e0.Thm_GaspariniIacopetta2026_proposition_2_proportional
 -- name    : GaspariniIacopetta2026.proposition_2_proportional
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T00:05:25.603853+00:00
 -- url     : https://prove2.me/theorems/b4e07917-f485-5759-a9fe-1986185a1849

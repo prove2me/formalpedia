@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f7.Thm_GlobalTheory_GlueRat_exists_unit_of_local
 -- name    : GlobalTheory.GlueRat.exists_unit_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:21:01.062313+00:00
 -- url     : https://prove2.me/theorems/7df729cb-904a-53c2-9514-f7e683f01992

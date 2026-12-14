@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_53.Thm_GRHLean_Hall_greenCuspidal_mul_constOne
 -- name    : GRHLean.Hall.greenCuspidal_mul_constOne
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:29:59.858585+00:00
 -- url     : https://prove2.me/theorems/f55345ca-7341-50e4-bae8-30a1630bdfdd

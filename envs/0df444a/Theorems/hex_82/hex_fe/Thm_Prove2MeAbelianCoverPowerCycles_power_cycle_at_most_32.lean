@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_fe.Thm_Prove2MeAbelianCoverPowerCycles_power_cycle_at_most_32
 -- name    : Prove2MeAbelianCoverPowerCycles.power_cycle_at_most_32
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:31:52.914341+00:00
 -- url     : https://prove2.me/theorems/82febcd2-9567-523d-a1b1-ee4daf73445d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_70.Thm_GlobalTheory_Mem_Col2_AdT_AdelicValuationDictionary_exists_clear
 -- name    : GlobalTheory.Mem.Col2.AdT.AdelicValuationDictionary.exists_clear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:48:33.734828+00:00
 -- url     : https://prove2.me/theorems/4e709cc3-413f-508c-922e-26c2afd83c15

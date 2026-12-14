@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_61.Thm_GlobalTheory_T_exists_upperLevel_subgroup_component
 -- name    : GlobalTheory.T.exists_upperLevel_subgroup_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:14:10.200502+00:00
 -- url     : https://prove2.me/theorems/e7616d58-99f3-5b59-9c20-0ee90a81b29e

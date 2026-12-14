@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SimpleOmega94.matMulExp_le_nine_quarters
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-14T07:05:14.991502+00:00
 -- url     : https://prove2.me/submissions/c6a21e37-23b2-48d7-b131-1eae46000b99
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_f6.hex_7f.Def_mme_omega
 import Definitions.hex_9c.hex_8d.Def_mme_tensor_bridge

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_04.Thm_GRHLean_finMean_comp_surjective
 -- name    : GRHLean.finMean_comp_surjective
--- status  : Open
+-- status  : Disproved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:29.22378+00:00
 -- url     : https://prove2.me/theorems/6e044647-11b4-56d2-9ffb-fa30a7e1e5ef

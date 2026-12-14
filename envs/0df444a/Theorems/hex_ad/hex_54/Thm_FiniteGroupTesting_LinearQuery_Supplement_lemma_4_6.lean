@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_54.Thm_FiniteGroupTesting_LinearQuery_Supplement_lemma_4_6
 -- name    : FiniteGroupTesting.LinearQuery.Supplement.lemma_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T20:21:29.956135+00:00
 -- url     : https://prove2.me/theorems/ad54247e-a202-4ed9-bdd8-24955779a23d

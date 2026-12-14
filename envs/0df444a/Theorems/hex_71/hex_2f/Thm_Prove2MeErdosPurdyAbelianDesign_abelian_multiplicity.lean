@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_2f.Thm_Prove2MeErdosPurdyAbelianDesign_abelian_multiplicity
 -- name    : Prove2MeErdosPurdyAbelianDesign.abelian_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:29:16.640516+00:00
 -- url     : https://prove2.me/theorems/712fcb38-de06-598c-93d6-e785092d064c

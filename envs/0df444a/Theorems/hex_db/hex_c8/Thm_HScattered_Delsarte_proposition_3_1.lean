@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c8.Thm_HScattered_Delsarte_proposition_3_1
 -- name    : HScattered.Delsarte.proposition_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T02:31:34.021975+00:00
 -- url     : https://prove2.me/theorems/dbc8edd5-0080-47c9-8f47-c3378b72e0e7

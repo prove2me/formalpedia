@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_0f.Thm_MarginMaxima_Critical_lemma_6_1
 -- name    : MarginMaxima.Critical.lemma_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T23:02:42.981422+00:00
 -- url     : https://prove2.me/theorems/e60f2a36-0d5e-4b25-8679-a5dc9557f167

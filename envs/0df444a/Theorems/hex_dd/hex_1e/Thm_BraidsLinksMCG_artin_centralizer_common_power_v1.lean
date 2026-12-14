@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_1e.Thm_BraidsLinksMCG_artin_centralizer_common_power_v1
 -- name    : BraidsLinksMCG.artin_centralizer_common_power_v1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-09-24T15:57:06.132281+00:00
 -- url     : https://prove2.me/theorems/dd1e740c-ebbc-4f93-8cc0-929b1d3792d3

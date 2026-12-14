@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_50.Thm_GRHLean_Lift_exists_lift_of_descendsTo
 -- name    : GRHLean.Lift.exists_lift_of_descendsTo
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:24:28.315455+00:00
 -- url     : https://prove2.me/theorems/f350d201-1f7c-5f5d-9b5b-2e691f5fba42

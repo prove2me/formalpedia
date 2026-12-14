@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d2.Thm_GlobalTheory_TwV_AwayLat_le_localized_self
 -- name    : GlobalTheory.TwV.AwayLat.le_localized_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:15:13.783058+00:00
 -- url     : https://prove2.me/theorems/98d20f4a-ffc9-5068-9ef3-845b8c95661d

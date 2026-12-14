@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_40.Thm_GlobalTheory_InvFormProj_finite_projective_of_locally_projective
 -- name    : GlobalTheory.InvFormProj.finite_projective_of_locally_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:04:55.365156+00:00
 -- url     : https://prove2.me/theorems/dd400725-3f82-5cab-93d4-27fcd23e7e0f

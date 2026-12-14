@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ff.Thm_RomanivSagan2026_noncomm_local
 -- name    : RomanivSagan2026.noncomm_local
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-05T01:51:59.371653+00:00
 -- url     : https://prove2.me/theorems/bdfffa2b-3cf4-50ff-b868-98fe9226f0a5

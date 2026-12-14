@@ -37241,9 +37241,9 @@
 {"parent": "CopylessCRA.c3_imp_c2", "child": "CopylessCRA_CCRA", "via": ["statement"]}
 {"parent": "CopylessCRA.c3_imp_c2", "child": "CopylessCRA_IsRep", "via": ["statement"]}
 {"parent": "CopylessCRA.c3_imp_c2", "child": "CopylessCRA_zariskiClosure", "via": ["statement"]}
-{"parent": "CopylessCRA.ccra_rational", "child": "CopylessCRA_CCRA", "via": ["statement"]}
-{"parent": "CopylessCRA.ccra_rational", "child": "CopylessCRA_IsCopylessMap", "via": ["statement"]}
-{"parent": "CopylessCRA.ccra_rational", "child": "CopylessCRA_IsRep", "via": ["statement"]}
+{"parent": "CopylessCRA.ccra_rational", "child": "CopylessCRA_CCRA", "via": ["solution", "statement"]}
+{"parent": "CopylessCRA.ccra_rational", "child": "CopylessCRA_IsCopylessMap", "via": ["solution", "statement"]}
+{"parent": "CopylessCRA.ccra_rational", "child": "CopylessCRA_IsRep", "via": ["solution", "statement"]}
 {"parent": "CopylessCRA.corollary_12", "child": "CopylessCRA_CCRA", "via": ["statement"]}
 {"parent": "CopylessCRA.corollary_12", "child": "CopylessCRA_IsCopylessMap", "via": ["statement"]}
 {"parent": "CopylessCRA.corollary_12", "child": "CopylessCRA_IsRep", "via": ["statement"]}
@@ -37266,12 +37266,12 @@
 {"parent": "CopylessCRA.lemma_5", "child": "CopylessCRA_zariskiClosure", "via": ["statement"]}
 {"parent": "CopylessCRA.lemma_6", "child": "CopylessCRA_zariskiClosure", "via": ["statement"]}
 {"parent": "CopylessCRA.lemma_7", "child": "CopylessCRA_zariskiClosure", "via": ["statement"]}
-{"parent": "CopylessCRA.lemma_8", "child": "CopylessCRA_CCRA", "via": ["statement"]}
-{"parent": "CopylessCRA.lemma_8", "child": "CopylessCRA_IsCopylessMap", "via": ["statement"]}
+{"parent": "CopylessCRA.lemma_8", "child": "CopylessCRA_CCRA", "via": ["solution", "statement"]}
+{"parent": "CopylessCRA.lemma_8", "child": "CopylessCRA_IsCopylessMap", "via": ["solution", "statement"]}
 {"parent": "CopylessCRA.lemma_9", "child": "CopylessCRA_CCRA", "via": ["statement"]}
 {"parent": "CopylessCRA.lemma_9", "child": "CopylessCRA_IsCopylessMap", "via": ["statement"]}
 {"parent": "CopylessCRA.lemma_A_1", "child": "CopylessCRA_zariskiClosure", "via": ["statement"]}
-{"parent": "CopylessCRA.minimal_subquotient", "child": "CopylessCRA_IsRep", "via": ["statement"]}
+{"parent": "CopylessCRA.minimal_subquotient", "child": "CopylessCRA_IsRep", "via": ["solution", "statement"]}
 {"parent": "CopylessCRA.proposition_10", "child": "CopylessCRA_CCRA", "via": ["statement"]}
 {"parent": "CopylessCRA.proposition_10", "child": "CopylessCRA_IsCopylessMap", "via": ["statement"]}
 {"parent": "CopylessCRA.proposition_10", "child": "CopylessCRA_IsRep", "via": ["statement"]}
@@ -80583,11 +80583,11 @@
 {"parent": "CryptoMembership.PerfectInfo.proposition_2", "child": "CryptoMembership.PerfectInfo.lhs15_log_concave_bell", "via": ["solution"]}
 {"parent": "CryptoMembership.PerfectInfo.proposition_2", "child": "CryptoMembership.PerfectInfo.proposition_1_exp_utility", "via": ["solution"]}
 {"parent": "CryptoMembership.PerfectInfo.proposition_2", "child": "CryptoMembership_PerfectInfo_Model", "via": ["solution", "statement"]}
-{"parent": "CryptoMiningMFG.eq_2_10_all_active", "child": "CryptoMiningMFG_IsEquilibrium", "via": ["statement"]}
+{"parent": "CryptoMiningMFG.eq_2_10_all_active", "child": "CryptoMiningMFG_IsEquilibrium", "via": ["solution", "statement"]}
 {"parent": "CryptoMiningMFG.eq_3_4_value_function", "child": "CryptoMiningMFG_Value", "via": ["statement"]}
-{"parent": "CryptoMiningMFG.proposition_3_1", "child": "CryptoMiningMFG_IsEquilibrium", "via": ["statement"]}
-{"parent": "CryptoMiningMFG.value_product_form", "child": "CryptoMiningMFG_Admissible", "via": ["statement"]}
-{"parent": "CryptoMiningMFG.value_product_form", "child": "CryptoMiningMFG_Value", "via": ["statement"]}
+{"parent": "CryptoMiningMFG.proposition_3_1", "child": "CryptoMiningMFG_IsEquilibrium", "via": ["solution", "statement"]}
+{"parent": "CryptoMiningMFG.value_product_form", "child": "CryptoMiningMFG_Admissible", "via": ["solution", "statement"]}
+{"parent": "CryptoMiningMFG.value_product_form", "child": "CryptoMiningMFG_Value", "via": ["solution", "statement"]}
 {"parent": "CryptoMiningMFG_Admissible", "child": "CryptoMiningMFG_Model", "via": ["statement"]}
 {"parent": "CryptoMiningMFG_IsEquilibrium", "child": "CryptoMiningMFG_Admissible", "via": ["statement"]}
 {"parent": "CryptoMiningMFG_IsEquilibrium", "child": "CryptoMiningMFG_optRate", "via": ["statement"]}
@@ -93093,7 +93093,7 @@
 {"parent": "CycBMW.Semisimple.lemma_3_1", "child": "CycBMW_Semisimple_Setting", "via": ["statement"]}
 {"parent": "CycBMW.Semisimple.proposition_6_1", "child": "CycBMW_Semisimple_Setting", "via": ["statement"]}
 {"parent": "CycBMW.Semisimple.proposition_6_5_b", "child": "CycBMW_Semisimple_Setting", "via": ["statement"]}
-{"parent": "CycBMW.Semisimple.reduction_to_ariki_koike", "child": "CycBMW_Semisimple_Setting", "via": ["statement"]}
+{"parent": "CycBMW.Semisimple.reduction_to_ariki_koike", "child": "CycBMW_Semisimple_Setting", "via": ["solution", "statement"]}
 {"parent": "CycBMW.Semisimple.semisimplicity_criterion", "child": "CycBMW_Semisimple_Setting", "via": ["statement"]}
 {"parent": "CycBMW.Semisimple.theorem_2_14_rank", "child": "CycBMW_Semisimple_Setting", "via": ["statement"]}
 {"parent": "CycBMWFree.Freeness.base_change", "child": "CycBMWFree_Freeness_Setting", "via": ["statement"]}
