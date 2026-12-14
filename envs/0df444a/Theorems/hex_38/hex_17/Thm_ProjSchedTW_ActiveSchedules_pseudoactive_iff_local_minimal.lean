@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_17.Thm_ProjSchedTW_ActiveSchedules_pseudoactive_iff_local_minimal
 -- name    : ProjSchedTW.ActiveSchedules.pseudoactive_iff_local_minimal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T16:05:48.44758+00:00
 -- url     : https://prove2.me/theorems/3817a2aa-7e3e-4e28-a0d0-f201322fac59

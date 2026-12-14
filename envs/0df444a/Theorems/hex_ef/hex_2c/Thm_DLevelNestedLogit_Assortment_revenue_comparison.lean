@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_2c.Thm_DLevelNestedLogit_Assortment_revenue_comparison
 -- name    : DLevelNestedLogit.Assortment.revenue_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T05:02:47.183212+00:00
 -- url     : https://prove2.me/theorems/ef2c1598-32a0-49af-a3d1-162e3788bc94

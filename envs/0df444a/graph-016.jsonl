@@ -20569,12 +20569,12 @@
 {"parent": "GoldenRatioVI_IsEGRAALRun", "child": "GoldenRatioVI_IsProx", "via": ["statement"]}
 {"parent": "GoldenRatioVI_IsEGRAALRun", "child": "GoldenRatioVI_egraalStep", "via": ["statement"]}
 {"parent": "GoldenRatioVI_IsProperConvexLsc", "child": "GoldenRatioVI_extVal", "via": ["statement"]}
-{"parent": "GoldfarbIdnani.DualQP.lemma_1", "child": "GoldfarbIdnani_DualQP_QP", "via": ["statement"]}
-{"parent": "GoldfarbIdnani.DualQP.optimality_conditions_2_3_2_4", "child": "GoldfarbIdnani_DualQP_QP", "via": ["statement"]}
-{"parent": "GoldfarbIdnani.DualQP.properties_2_6_to_2_9", "child": "GoldfarbIdnani_DualQP_QP", "via": ["statement"]}
+{"parent": "GoldfarbIdnani.DualQP.lemma_1", "child": "GoldfarbIdnani_DualQP_QP", "via": ["solution", "statement"]}
+{"parent": "GoldfarbIdnani.DualQP.optimality_conditions_2_3_2_4", "child": "GoldfarbIdnani_DualQP_QP", "via": ["solution", "statement"]}
+{"parent": "GoldfarbIdnani.DualQP.properties_2_6_to_2_9", "child": "GoldfarbIdnani_DualQP_QP", "via": ["solution", "statement"]}
 {"parent": "GoldfarbIdnani.DualQP.step2_round", "child": "GoldfarbIdnani_DualQP_Algorithm", "via": ["statement"]}
 {"parent": "GoldfarbIdnani.DualQP.theorem_1", "child": "GoldfarbIdnani_DualQP_QP", "via": ["statement"]}
-{"parent": "GoldfarbIdnani.DualQP.theorem_2", "child": "GoldfarbIdnani_DualQP_QP", "via": ["statement"]}
+{"parent": "GoldfarbIdnani.DualQP.theorem_2", "child": "GoldfarbIdnani_DualQP_QP", "via": ["solution", "statement"]}
 {"parent": "GoldfarbIdnani.DualQP.theorem_3_dual_algorithm_terminates", "child": "GoldfarbIdnani_DualQP_Algorithm", "via": ["solution", "statement"]}
 {"parent": "GoldfarbIdnani_DualQP_Algorithm", "child": "GoldfarbIdnani_DualQP_QP", "via": ["statement"]}
 {"parent": "GoldreichAffine.Exponential.Supplement.algebraic_immunity_mod3_lower_bound", "child": "GoldreichAffine_Exponential_Supplement_Algebraic", "via": ["statement"]}

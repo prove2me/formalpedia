@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_87.Thm_ProjSchedTW_NetPresentValue_exists_optimal_vertex
 -- name    : ProjSchedTW.NetPresentValue.exists_optimal_vertex
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T11:25:02.286288+00:00
 -- url     : https://prove2.me/theorems/0987cd8a-34e5-4906-a3ec-e6097f57572f

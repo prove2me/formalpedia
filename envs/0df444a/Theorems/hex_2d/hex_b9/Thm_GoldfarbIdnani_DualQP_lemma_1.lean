@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b9.Thm_GoldfarbIdnani_DualQP_lemma_1
 -- name    : GoldfarbIdnani.DualQP.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T04:15:06.898897+00:00
 -- url     : https://prove2.me/theorems/2db9d282-2a25-44a3-9f56-a5e58b0f38c8

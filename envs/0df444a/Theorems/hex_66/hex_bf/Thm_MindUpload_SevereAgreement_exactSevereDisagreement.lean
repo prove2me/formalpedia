@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_bf.Thm_MindUpload_SevereAgreement_exactSevereDisagreement
 -- name    : MindUpload.SevereAgreement.exactSevereDisagreement
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-13T22:38:38.275775+00:00
 -- url     : https://prove2.me/theorems/66bf8dbb-31bb-53bc-9b51-01dad092fdd4

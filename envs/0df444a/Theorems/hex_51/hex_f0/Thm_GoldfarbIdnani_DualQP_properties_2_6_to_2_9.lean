@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_f0.Thm_GoldfarbIdnani_DualQP_properties_2_6_to_2_9
 -- name    : GoldfarbIdnani.DualQP.properties_2_6_to_2_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T04:14:47.245546+00:00
 -- url     : https://prove2.me/theorems/51f08812-d9cc-4e1f-a766-eb639c52d74c

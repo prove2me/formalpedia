@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_90.Thm_KeylQIT_Separability_proposition_2_4_2
 -- name    : KeylQIT.Separability.proposition_2_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:17:34.341773+00:00
 -- url     : https://prove2.me/theorems/d090f380-2cec-5f85-99b2-a93a0ed2f0c2

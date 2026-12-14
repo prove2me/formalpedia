@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_08.Thm_ChoiceCDLP_Asymptotic_dp_le_cdlp
 -- name    : ChoiceCDLP.Asymptotic.dp_le_cdlp
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T06:46:09.88147+00:00
 -- url     : https://prove2.me/theorems/97083e6d-6b03-4087-bc02-43fa0b4595b3

@@ -63040,8 +63040,8 @@
 {"parent": "BoundEntPPT.localOutput_ppt", "child": "QAlgorithms_Papers_Independent_Information100_P04", "via": ["statement"]}
 {"parent": "BoundEntPPT.partialTransposeRect_kronecker_sandwich", "child": "BoundEntPPT_partialTransposeRect", "via": ["solution", "statement"]}
 {"parent": "BoundEntPPT.partialTransposeRect_kronecker_sandwich", "child": "QAlgorithms_Papers_Independent_Information100_P04", "via": ["solution", "statement"]}
-{"parent": "BoundEntPPT.partialTranspose_posSemidef_iff_copies", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "BoundEntPPT.partialTranspose_posSemidef_iff_copies", "child": "QAlgorithms_Papers_Independent_Information100_P04", "via": ["statement"]}
+{"parent": "BoundEntPPT.partialTranspose_posSemidef_iff_copies", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "BoundEntPPT.partialTranspose_posSemidef_iff_copies", "child": "QAlgorithms_Papers_Independent_Information100_P04", "via": ["solution", "statement"]}
 {"parent": "BoundEntPPT.two_qubit_separable_of_ppt", "child": "QAlgorithms_Defs_BipartiteSeparability", "via": ["statement"]}
 {"parent": "BoundEntPPT.two_qubit_separable_of_ppt", "child": "QAlgorithms_Papers_Independent_Information100_P04", "via": ["statement"]}
 {"parent": "BoundEntPPT_IsDistillable", "child": "BoundEntPPT_localOutput", "via": ["statement"]}

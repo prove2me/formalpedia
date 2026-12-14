@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_5c.Thm_ProjSchedTW_ActiveSchedules_quasiactive_integral
 -- name    : ProjSchedTW.ActiveSchedules.quasiactive_integral
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T16:05:56.795985+00:00
 -- url     : https://prove2.me/theorems/f75c0c70-b686-48e3-8a02-32784aff496d

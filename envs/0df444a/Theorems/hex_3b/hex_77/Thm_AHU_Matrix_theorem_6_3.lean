@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_77.Thm_AHU_Matrix_theorem_6_3
 -- name    : AHU.Matrix.theorem_6_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:53:28.54793+00:00
 -- url     : https://prove2.me/theorems/3b778591-4f25-5050-98a7-f301ffa8cfd6

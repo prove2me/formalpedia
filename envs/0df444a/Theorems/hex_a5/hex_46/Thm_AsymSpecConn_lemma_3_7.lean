@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_46.Thm_AsymSpecConn_lemma_3_7
 -- name    : AsymSpecConn.lemma_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T06:39:18.098199+00:00
 -- url     : https://prove2.me/theorems/a546304d-8bb2-4ad9-9184-f6553db15a2e

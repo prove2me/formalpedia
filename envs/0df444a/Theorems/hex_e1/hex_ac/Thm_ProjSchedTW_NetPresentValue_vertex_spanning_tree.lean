@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ac.Thm_ProjSchedTW_NetPresentValue_vertex_spanning_tree
 -- name    : ProjSchedTW.NetPresentValue.vertex_spanning_tree
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T11:44:47.743546+00:00
 -- url     : https://prove2.me/theorems/e1acd620-ee04-4da5-890e-6fd55068ce14

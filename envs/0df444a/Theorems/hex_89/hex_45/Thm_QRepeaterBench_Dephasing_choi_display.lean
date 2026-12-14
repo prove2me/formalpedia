@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_45.Thm_QRepeaterBench_Dephasing_choi_display
 -- name    : QRepeaterBench.Dephasing.choi_display
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:33:33.278993+00:00
 -- url     : https://prove2.me/theorems/8945f07f-c959-420e-9fb7-9af6ee43c603

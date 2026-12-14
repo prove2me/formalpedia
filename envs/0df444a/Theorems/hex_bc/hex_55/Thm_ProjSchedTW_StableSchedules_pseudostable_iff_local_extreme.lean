@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_55.Thm_ProjSchedTW_StableSchedules_pseudostable_iff_local_extreme
 -- name    : ProjSchedTW.StableSchedules.pseudostable_iff_local_extreme
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T01:14:31.813027+00:00
 -- url     : https://prove2.me/theorems/bc5560f1-4b23-4380-b833-e03bbbca865c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_38.Thm_DLevelNestedLogit_Assortment_synthesis_child_nodes
 -- name    : DLevelNestedLogit.Assortment.synthesis_child_nodes
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T05:02:36.87221+00:00
 -- url     : https://prove2.me/theorems/43382b26-d981-4b7c-9d71-9d3fb45e02ca

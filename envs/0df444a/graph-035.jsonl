@@ -89034,21 +89034,21 @@
 {"parent": "ProjSchedMinCut.Transform.theorem_1", "child": "ProjSchedMinCut.Transform.xOfCut_injOn", "via": ["solution"]}
 {"parent": "ProjSchedMinCut.Transform.theorem_1", "child": "ProjSchedMinCut_Transform_Setting", "via": ["solution", "statement"]}
 {"parent": "ProjSchedMinCut.Transform.xOfCut_injOn", "child": "ProjSchedMinCut_Transform_Setting", "via": ["solution", "statement"]}
-{"parent": "ProjSchedTW.ActiveSchedules.exists_active_optimal", "child": "ProjSchedTW_ActiveSchedules_Project", "via": ["statement"]}
-{"parent": "ProjSchedTW.ActiveSchedules.exists_active_optimal", "child": "ProjSchedTW_ActiveSchedules_Shifts", "via": ["statement"]}
+{"parent": "ProjSchedTW.ActiveSchedules.exists_active_optimal", "child": "ProjSchedTW_ActiveSchedules_Project", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.ActiveSchedules.exists_active_optimal", "child": "ProjSchedTW_ActiveSchedules_Shifts", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.ActiveSchedules.lb_unique_minimal_point", "child": "ProjSchedTW_ActiveSchedules_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.ActiveSchedules.minimal_point_characterization", "child": "ProjSchedTW_ActiveSchedules_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.ActiveSchedules.minimal_point_characterization", "child": "ProjSchedTW_ActiveSchedules_Shifts", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.ActiveSchedules.orderMonotone_shift_isLocal", "child": "ProjSchedTW_ActiveSchedules_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.ActiveSchedules.orderMonotone_shift_isLocal", "child": "ProjSchedTW_ActiveSchedules_Shifts", "via": ["solution", "statement"]}
-{"parent": "ProjSchedTW.ActiveSchedules.pseudoactive_iff_local_minimal", "child": "ProjSchedTW_ActiveSchedules_Project", "via": ["statement"]}
-{"parent": "ProjSchedTW.ActiveSchedules.pseudoactive_iff_local_minimal", "child": "ProjSchedTW_ActiveSchedules_Shifts", "via": ["statement"]}
-{"parent": "ProjSchedTW.ActiveSchedules.quasiactive_duration_le_dbar", "child": "ProjSchedTW_ActiveSchedules_Project", "via": ["statement"]}
-{"parent": "ProjSchedTW.ActiveSchedules.quasiactive_duration_le_dbar", "child": "ProjSchedTW_ActiveSchedules_Shifts", "via": ["statement"]}
-{"parent": "ProjSchedTW.ActiveSchedules.quasiactive_integral", "child": "ProjSchedTW_ActiveSchedules_Project", "via": ["statement"]}
-{"parent": "ProjSchedTW.ActiveSchedules.quasiactive_integral", "child": "ProjSchedTW_ActiveSchedules_Shifts", "via": ["statement"]}
-{"parent": "ProjSchedTW.ActiveSchedules.schedule_classes_nested", "child": "ProjSchedTW_ActiveSchedules_Project", "via": ["statement"]}
-{"parent": "ProjSchedTW.ActiveSchedules.schedule_classes_nested", "child": "ProjSchedTW_ActiveSchedules_Shifts", "via": ["statement"]}
+{"parent": "ProjSchedTW.ActiveSchedules.pseudoactive_iff_local_minimal", "child": "ProjSchedTW_ActiveSchedules_Project", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.ActiveSchedules.pseudoactive_iff_local_minimal", "child": "ProjSchedTW_ActiveSchedules_Shifts", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.ActiveSchedules.quasiactive_duration_le_dbar", "child": "ProjSchedTW_ActiveSchedules_Project", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.ActiveSchedules.quasiactive_duration_le_dbar", "child": "ProjSchedTW_ActiveSchedules_Shifts", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.ActiveSchedules.quasiactive_integral", "child": "ProjSchedTW_ActiveSchedules_Project", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.ActiveSchedules.quasiactive_integral", "child": "ProjSchedTW_ActiveSchedules_Shifts", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.ActiveSchedules.schedule_classes_nested", "child": "ProjSchedTW_ActiveSchedules_Project", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.ActiveSchedules.schedule_classes_nested", "child": "ProjSchedTW_ActiveSchedules_Shifts", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.Complexity.cumCheck_acyc_filter_polytime", "child": "CookPvsNP_StackMacros", "via": ["solution"]}
 {"parent": "ProjSchedTW.Complexity.cumCheck_acyc_filter_polytime", "child": "CookPvsNP_StackProgram", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.Complexity.cumCheck_acyc_filter_polytime", "child": "ProjSchedTW_Complexity_Encoding", "via": ["solution", "statement"]}
@@ -89116,11 +89116,11 @@
 {"parent": "ProjSchedTW.Complexity.subsetSum_polyReducible_minDelayAlt", "child": "ProjSchedTW_Complexity_DelayingAlternatives", "via": ["statement"]}
 {"parent": "ProjSchedTW.Complexity.subsetSum_polyReducible_minDelayAlt", "child": "ProjSchedTW_Complexity_Encoding", "via": ["statement"]}
 {"parent": "ProjSchedTW.Cumulative.exists_minimal_shortage_set", "child": "ProjSchedTW_Cumulative_Model", "via": ["solution", "statement"]}
-{"parent": "ProjSchedTW.Cumulative.exists_minimal_surplus_set", "child": "ProjSchedTW_Cumulative_Model", "via": ["statement"]}
+{"parent": "ProjSchedTW.Cumulative.exists_minimal_surplus_set", "child": "ProjSchedTW_Cumulative_Model", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.Cumulative.inventoryFeasible_iff_resolves_minimal_sets", "child": "ProjSchedTW_Cumulative_Model", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.Cumulative.inventoryFeasible_shiftStock_iff", "child": "ProjSchedTW_Cumulative_Model", "via": ["solution", "statement"]}
-{"parent": "ProjSchedTW.Cumulative.lower_inventory_iff_resolves_shortage", "child": "ProjSchedTW_Cumulative_Model", "via": ["statement"]}
-{"parent": "ProjSchedTW.Cumulative.upper_inventory_iff_resolves_surplus", "child": "ProjSchedTW_Cumulative_Model", "via": ["statement"]}
+{"parent": "ProjSchedTW.Cumulative.lower_inventory_iff_resolves_shortage", "child": "ProjSchedTW_Cumulative_Model", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.Cumulative.upper_inventory_iff_resolves_surplus", "child": "ProjSchedTW_Cumulative_Model", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.DelayingModes.exists_minimal_delaying_mode", "child": "ProjSchedTW_DelayingModes_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.DelayingModes.minimal_delaying_alternative_iff", "child": "ProjSchedTW_DelayingModes_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.DelayingModes.minimal_delaying_alternative_is_minimal_hitting_set", "child": "ProjSchedTW_DelayingModes_Project", "via": ["solution", "statement"]}
@@ -89129,30 +89129,30 @@
 {"parent": "ProjSchedTW.DelayingModes.two_element_forbidden_set_precedence", "child": "ProjSchedTW_DelayingModes_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.DelayingModes.two_element_forbidden_set_valid_inequality", "child": "ProjSchedTW_DelayingModes_Distance", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.DelayingModes.two_element_forbidden_set_valid_inequality", "child": "ProjSchedTW_DelayingModes_Project", "via": ["solution", "statement"]}
-{"parent": "ProjSchedTW.NetPresentValue.exists_optimal_vertex", "child": "ProjSchedTW_NetPresentValue_Project", "via": ["statement"]}
+{"parent": "ProjSchedTW.NetPresentValue.exists_optimal_vertex", "child": "ProjSchedTW_NetPresentValue_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.NetPresentValue.npv_binary_monotone_sum_separable", "child": "ProjSchedTW_NetPresentValue_Objective", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.NetPresentValue.npv_binary_monotone_sum_separable", "child": "ProjSchedTW_NetPresentValue_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.NetPresentValue.npv_vertex_optimal_iff_tree_signs", "child": "ProjSchedTW_NetPresentValue_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.NetPresentValue.npv_vertex_optimal_iff_tree_signs", "child": "ProjSchedTW_NetPresentValue_Trees", "via": ["solution", "statement"]}
-{"parent": "ProjSchedTW.NetPresentValue.vertex_spanning_tree", "child": "ProjSchedTW_NetPresentValue_Project", "via": ["statement"]}
-{"parent": "ProjSchedTW.NetPresentValue.vertex_spanning_tree", "child": "ProjSchedTW_NetPresentValue_Trees", "via": ["statement"]}
+{"parent": "ProjSchedTW.NetPresentValue.vertex_spanning_tree", "child": "ProjSchedTW_NetPresentValue_Project", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.NetPresentValue.vertex_spanning_tree", "child": "ProjSchedTW_NetPresentValue_Trees", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.ObjectiveClasses.equal_order_partition", "child": "ProjSchedTW_ObjectiveClasses_Classes", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.ObjectiveClasses.equal_order_partition", "child": "ProjSchedTW_ObjectiveClasses_Project", "via": ["solution", "statement"]}
-{"parent": "ProjSchedTW.ObjectiveClasses.exists_active_optimal_of_regular", "child": "ProjSchedTW_ObjectiveClasses_Classes", "via": ["statement"]}
-{"parent": "ProjSchedTW.ObjectiveClasses.exists_active_optimal_of_regular", "child": "ProjSchedTW_ObjectiveClasses_Project", "via": ["statement"]}
-{"parent": "ProjSchedTW.ObjectiveClasses.exists_quasiactive_optimal_of_locallyRegular", "child": "ProjSchedTW_ObjectiveClasses_Classes", "via": ["statement"]}
-{"parent": "ProjSchedTW.ObjectiveClasses.exists_quasiactive_optimal_of_locallyRegular", "child": "ProjSchedTW_ObjectiveClasses_Project", "via": ["statement"]}
+{"parent": "ProjSchedTW.ObjectiveClasses.exists_active_optimal_of_regular", "child": "ProjSchedTW_ObjectiveClasses_Classes", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.ObjectiveClasses.exists_active_optimal_of_regular", "child": "ProjSchedTW_ObjectiveClasses_Project", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.ObjectiveClasses.exists_quasiactive_optimal_of_locallyRegular", "child": "ProjSchedTW_ObjectiveClasses_Classes", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.ObjectiveClasses.exists_quasiactive_optimal_of_locallyRegular", "child": "ProjSchedTW_ObjectiveClasses_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.ObjectiveClasses.exists_quasistable_optimal_of_locallyQuasiconcave", "child": "ProjSchedTW_ObjectiveClasses_Classes", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.ObjectiveClasses.exists_quasistable_optimal_of_locallyQuasiconcave", "child": "ProjSchedTW_ObjectiveClasses_Project", "via": ["solution", "statement"]}
-{"parent": "ProjSchedTW.ObjectiveClasses.exists_stable_optimal_of_quasiconcave", "child": "ProjSchedTW_ObjectiveClasses_Classes", "via": ["statement"]}
-{"parent": "ProjSchedTW.ObjectiveClasses.exists_stable_optimal_of_quasiconcave", "child": "ProjSchedTW_ObjectiveClasses_Project", "via": ["statement"]}
+{"parent": "ProjSchedTW.ObjectiveClasses.exists_stable_optimal_of_quasiconcave", "child": "ProjSchedTW_ObjectiveClasses_Classes", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.ObjectiveClasses.exists_stable_optimal_of_quasiconcave", "child": "ProjSchedTW_ObjectiveClasses_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.ObjectiveClasses.resourceInvestment_const_on_equalOrderSet", "child": "ProjSchedTW_ObjectiveClasses_Classes", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.ObjectiveClasses.resourceInvestment_const_on_equalOrderSet", "child": "ProjSchedTW_ObjectiveClasses_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.ObjectiveClasses.resourceInvestment_lowerSemicontinuous", "child": "ProjSchedTW_ObjectiveClasses_Classes", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.ObjectiveClasses.resourceInvestment_lowerSemicontinuous", "child": "ProjSchedTW_ObjectiveClasses_Project", "via": ["solution", "statement"]}
-{"parent": "ProjSchedTW.OrderPolyhedra.break_up_characterizations", "child": "ProjSchedTW_OrderPolyhedra_Orders", "via": ["statement"]}
-{"parent": "ProjSchedTW.OrderPolyhedra.break_up_characterizations", "child": "ProjSchedTW_OrderPolyhedra_Project", "via": ["statement"]}
-{"parent": "ProjSchedTW.OrderPolyhedra.break_up_characterizations", "child": "ProjSchedTW_OrderPolyhedra_Resources", "via": ["statement"]}
+{"parent": "ProjSchedTW.OrderPolyhedra.break_up_characterizations", "child": "ProjSchedTW_OrderPolyhedra_Orders", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.OrderPolyhedra.break_up_characterizations", "child": "ProjSchedTW_OrderPolyhedra_Project", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.OrderPolyhedra.break_up_characterizations", "child": "ProjSchedTW_OrderPolyhedra_Resources", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.OrderPolyhedra.feasible_iff_breaks_up_minimal_forbidden_sets", "child": "ProjSchedTW_OrderPolyhedra_Orders", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.OrderPolyhedra.feasible_iff_breaks_up_minimal_forbidden_sets", "child": "ProjSchedTW_OrderPolyhedra_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.OrderPolyhedra.feasible_iff_breaks_up_minimal_forbidden_sets", "child": "ProjSchedTW_OrderPolyhedra_Resources", "via": ["solution", "statement"]}
@@ -89166,30 +89166,30 @@
 {"parent": "ProjSchedTW.OrderPolyhedra.schedule_order_feasible_iff", "child": "ProjSchedTW_OrderPolyhedra_Orders", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.OrderPolyhedra.schedule_order_feasible_iff", "child": "ProjSchedTW_OrderPolyhedra_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.OrderPolyhedra.schedule_order_feasible_iff", "child": "ProjSchedTW_OrderPolyhedra_Resources", "via": ["solution", "statement"]}
-{"parent": "ProjSchedTW.OrderPolyhedra.time_feasible_iff_no_positive_cycle", "child": "ProjSchedTW_OrderPolyhedra_Orders", "via": ["statement"]}
-{"parent": "ProjSchedTW.OrderPolyhedra.time_feasible_iff_no_positive_cycle", "child": "ProjSchedTW_OrderPolyhedra_Project", "via": ["statement"]}
-{"parent": "ProjSchedTW.OrderPolyhedra.time_feasible_iff_no_positive_cycle", "child": "ProjSchedTW_OrderPolyhedra_Resources", "via": ["statement"]}
+{"parent": "ProjSchedTW.OrderPolyhedra.time_feasible_iff_no_positive_cycle", "child": "ProjSchedTW_OrderPolyhedra_Orders", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.OrderPolyhedra.time_feasible_iff_no_positive_cycle", "child": "ProjSchedTW_OrderPolyhedra_Project", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.OrderPolyhedra.time_feasible_iff_no_positive_cycle", "child": "ProjSchedTW_OrderPolyhedra_Resources", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.StableSchedules.opposite_monotone_iff_order_segment", "child": "ProjSchedTW_StableSchedules_Project", "via": ["statement"]}
 {"parent": "ProjSchedTW.StableSchedules.opposite_monotone_iff_order_segment", "child": "ProjSchedTW_StableSchedules_Shifts", "via": ["statement"]}
-{"parent": "ProjSchedTW.StableSchedules.pseudostable_iff_local_extreme", "child": "ProjSchedTW_StableSchedules_Project", "via": ["statement"]}
-{"parent": "ProjSchedTW.StableSchedules.pseudostable_iff_local_extreme", "child": "ProjSchedTW_StableSchedules_Shifts", "via": ["statement"]}
-{"parent": "ProjSchedTW.StableSchedules.quasistable_iff_spanning_tree", "child": "ProjSchedTW_StableSchedules_Project", "via": ["statement"]}
-{"parent": "ProjSchedTW.StableSchedules.quasistable_iff_spanning_tree", "child": "ProjSchedTW_StableSchedules_Shifts", "via": ["statement"]}
-{"parent": "ProjSchedTW.StableSchedules.quasistable_iff_spanning_tree", "child": "ProjSchedTW_StableSchedules_Trees", "via": ["statement"]}
-{"parent": "ProjSchedTW.StableSchedules.quasistable_sets_finite", "child": "ProjSchedTW_StableSchedules_Project", "via": ["statement"]}
-{"parent": "ProjSchedTW.StableSchedules.quasistable_sets_finite", "child": "ProjSchedTW_StableSchedules_Shifts", "via": ["statement"]}
-{"parent": "ProjSchedTW.StableSchedules.quasistable_tight_neighbor", "child": "ProjSchedTW_StableSchedules_Project", "via": ["statement"]}
-{"parent": "ProjSchedTW.StableSchedules.quasistable_tight_neighbor", "child": "ProjSchedTW_StableSchedules_Shifts", "via": ["statement"]}
+{"parent": "ProjSchedTW.StableSchedules.pseudostable_iff_local_extreme", "child": "ProjSchedTW_StableSchedules_Project", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.StableSchedules.pseudostable_iff_local_extreme", "child": "ProjSchedTW_StableSchedules_Shifts", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.StableSchedules.quasistable_iff_spanning_tree", "child": "ProjSchedTW_StableSchedules_Project", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.StableSchedules.quasistable_iff_spanning_tree", "child": "ProjSchedTW_StableSchedules_Shifts", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.StableSchedules.quasistable_iff_spanning_tree", "child": "ProjSchedTW_StableSchedules_Trees", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.StableSchedules.quasistable_sets_finite", "child": "ProjSchedTW_StableSchedules_Project", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.StableSchedules.quasistable_sets_finite", "child": "ProjSchedTW_StableSchedules_Shifts", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.StableSchedules.quasistable_tight_neighbor", "child": "ProjSchedTW_StableSchedules_Project", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.StableSchedules.quasistable_tight_neighbor", "child": "ProjSchedTW_StableSchedules_Shifts", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.StableSchedules.stable_classes_extreme_points", "child": "ProjSchedTW_StableSchedules_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.StableSchedules.stable_classes_extreme_points", "child": "ProjSchedTW_StableSchedules_Shifts", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.StableSchedules.uniform_shifts_suffice", "child": "ProjSchedTW_StableSchedules_Project", "via": ["statement"]}
 {"parent": "ProjSchedTW.StableSchedules.uniform_shifts_suffice", "child": "ProjSchedTW_StableSchedules_Shifts", "via": ["statement"]}
-{"parent": "ProjSchedTW.StableSchedules.vertex_spanning_tree", "child": "ProjSchedTW_StableSchedules_Project", "via": ["statement"]}
-{"parent": "ProjSchedTW.StableSchedules.vertex_spanning_tree", "child": "ProjSchedTW_StableSchedules_Trees", "via": ["statement"]}
+{"parent": "ProjSchedTW.StableSchedules.vertex_spanning_tree", "child": "ProjSchedTW_StableSchedules_Project", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.StableSchedules.vertex_spanning_tree", "child": "ProjSchedTW_StableSchedules_Trees", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.Temporal.baseInterval_nonempty_iff", "child": "ProjSchedTW_Temporal_TimeQuantities", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.Temporal.dist_least_solution", "child": "ProjSchedTW_Temporal_Project", "via": ["solution", "statement"]}
-{"parent": "ProjSchedTW.Temporal.earliest_latest_schedule", "child": "ProjSchedTW_Temporal_TimeQuantities", "via": ["statement"]}
-{"parent": "ProjSchedTW.Temporal.exists_integral_time_optimal", "child": "ProjSchedTW_Temporal_Project", "via": ["statement"]}
+{"parent": "ProjSchedTW.Temporal.earliest_latest_schedule", "child": "ProjSchedTW_Temporal_TimeQuantities", "via": ["solution", "statement"]}
+{"parent": "ProjSchedTW.Temporal.exists_integral_time_optimal", "child": "ProjSchedTW_Temporal_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW.Temporal.time_feasible_iff_no_positive_cycle", "child": "ProjSchedTW_Temporal_Project", "via": ["solution", "statement"]}
 {"parent": "ProjSchedTW_ActiveSchedules_Shifts", "child": "ProjSchedTW_ActiveSchedules_Project", "via": ["statement"]}
 {"parent": "ProjSchedTW_Complexity_Cumulative", "child": "CookPvsNP_defs", "via": ["statement"]}

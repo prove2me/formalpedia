@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_67.Thm_ProjSchedTW_ObjectiveClasses_exists_quasiactive_optimal_of_locallyRegular
 -- name    : ProjSchedTW.ObjectiveClasses.exists_quasiactive_optimal_of_locallyRegular
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T10:44:48.377602+00:00
 -- url     : https://prove2.me/theorems/b167a7e0-80e2-4ddd-bc07-bf8f83c52d78

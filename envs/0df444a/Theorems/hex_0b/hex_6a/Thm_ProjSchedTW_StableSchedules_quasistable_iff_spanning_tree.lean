@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_6a.Thm_ProjSchedTW_StableSchedules_quasistable_iff_spanning_tree
 -- name    : ProjSchedTW.StableSchedules.quasistable_iff_spanning_tree
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T01:16:23.419861+00:00
 -- url     : https://prove2.me/theorems/0b6aef6c-6c00-47a5-a76d-a1862febe792

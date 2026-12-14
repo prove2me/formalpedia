@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b3.Thm_MultiSecretary_NonAdaptive_dr_optimal_solution
 -- name    : MultiSecretary.NonAdaptive.dr_optimal_solution
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T08:03:42.225761+00:00
 -- url     : https://prove2.me/theorems/91b3f3ec-2bf6-41c8-9970-0a3a1eee16eb

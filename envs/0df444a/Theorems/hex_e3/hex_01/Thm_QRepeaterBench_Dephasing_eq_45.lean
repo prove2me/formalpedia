@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_01.Thm_QRepeaterBench_Dephasing_eq_45
 -- name    : QRepeaterBench.Dephasing.eq_45
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:33:46.757287+00:00
 -- url     : https://prove2.me/theorems/e3014957-684a-4298-942e-c62d12033753

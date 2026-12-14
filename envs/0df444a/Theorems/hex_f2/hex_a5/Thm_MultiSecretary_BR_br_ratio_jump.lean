@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a5.Thm_MultiSecretary_BR_br_ratio_jump
 -- name    : MultiSecretary.BR.br_ratio_jump
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T08:18:41.039332+00:00
 -- url     : https://prove2.me/theorems/f2a5671e-9c03-4216-a0dd-dac6069ae352

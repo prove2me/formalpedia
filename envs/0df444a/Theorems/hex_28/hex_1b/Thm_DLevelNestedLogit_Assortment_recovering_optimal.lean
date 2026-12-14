@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1b.Thm_DLevelNestedLogit_Assortment_recovering_optimal
 -- name    : DLevelNestedLogit.Assortment.recovering_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T05:02:11.750016+00:00
 -- url     : https://prove2.me/theorems/281bdad7-f07c-4bc3-8eab-fc6082c4087f

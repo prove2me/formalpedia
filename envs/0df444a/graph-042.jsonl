@@ -20033,11 +20033,11 @@
 {"parent": "QRH_lfun", "child": "QRH_arith", "via": ["statement"]}
 {"parent": "QRH_lfun", "child": "QRH_sums", "via": ["statement"]}
 {"parent": "QRH_sums", "child": "QRH_arith", "via": ["statement"]}
-{"parent": "QRepeaterBench.Dephasing.choi_display", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
-{"parent": "QRepeaterBench.Dephasing.eq_45", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
+{"parent": "QRepeaterBench.Dephasing.choi_display", "child": "QRepeaterBench_Dephasing_Model", "via": ["solution", "statement"]}
+{"parent": "QRepeaterBench.Dephasing.eq_45", "child": "QRepeaterBench_Dephasing_Model", "via": ["solution", "statement"]}
 {"parent": "QRepeaterBench.Dephasing.eq_68", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
 {"parent": "QRepeaterBench.Dephasing.eq_91", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
-{"parent": "QRepeaterBench.Dephasing.eq_92", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
+{"parent": "QRepeaterBench.Dephasing.eq_92", "child": "QRepeaterBench_Dephasing_Model", "via": ["solution", "statement"]}
 {"parent": "QRepeaterBench.Dephasing.eq_93", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
 {"parent": "QRepeaterBench.Dephasing.eq_94", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
 {"parent": "QRepeaterBench.Dephasing.eq_95_flux_meets_coherent_information", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
@@ -24517,7 +24517,7 @@
 {"parent": "QuadraticProbe717.Insertion.modular_hyperbola", "child": "QuadraticProbe717_Insertion_arithmetic", "via": ["statement"]}
 {"parent": "QuadraticProbe717.Insertion.monotone_independent_association", "child": "QuadraticProbe717_Insertion_association", "via": ["statement"]}
 {"parent": "QuadraticProbe717.Insertion.occupied_set_monotonicity", "child": "QuadraticProbe717_Insertion_probing", "via": ["solution", "statement"]}
-{"parent": "QuadraticProbe717.Insertion.poissonization_reduction", "child": "QuadraticProbe717_Insertion_laws", "via": ["statement"]}
+{"parent": "QuadraticProbe717.Insertion.poissonization_reduction", "child": "QuadraticProbe717_Insertion_laws", "via": ["solution", "statement"]}
 {"parent": "QuadraticProbe717.Insertion.poissonized_probe_tail", "child": "QuadraticProbe717_Insertion_arithmetic", "via": ["statement"]}
 {"parent": "QuadraticProbe717.Insertion.poissonized_probe_tail", "child": "QuadraticProbe717_Insertion_laws", "via": ["statement"]}
 {"parent": "QuadraticProbe717.Insertion.probe_covariance", "child": "QuadraticProbe717_Insertion_arithmetic", "via": ["statement"]}
@@ -24526,7 +24526,7 @@
 {"parent": "QuadraticProbe717.Insertion.small_prefix_multiplicity", "child": "QuadraticProbe717_Insertion_arithmetic", "via": ["solution", "statement"]}
 {"parent": "QuadraticProbe717.Insertion.square_difference_multiplicity", "child": "QuadraticProbe717_Insertion_arithmetic", "via": ["statement"]}
 {"parent": "QuadraticProbe717.Insertion.tail_sum_identity", "child": "QuadraticProbe717_Insertion_laws", "via": ["solution", "statement"]}
-{"parent": "QuadraticProbe717.Insertion.total_vacancy_covariance", "child": "QuadraticProbe717_Insertion_laws", "via": ["statement"]}
+{"parent": "QuadraticProbe717.Insertion.total_vacancy_covariance", "child": "QuadraticProbe717_Insertion_laws", "via": ["solution", "statement"]}
 {"parent": "QuadraticProbe717.Insertion.translation_invariance", "child": "QuadraticProbe717_Insertion_laws", "via": ["solution", "statement"]}
 {"parent": "QuadraticProbe717.Insertion.vacancy_association", "child": "QuadraticProbe717_Insertion_laws", "via": ["statement"]}
 {"parent": "QuadraticProbe717.Insertion.vacancy_count", "child": "QuadraticProbe717_Insertion_laws", "via": ["solution", "statement"]}

@@ -3707,17 +3707,17 @@
 {"parent": "UniformPrecSched.Makespan.Supplement.theorem_4_1", "child": "UniformPrecSched_Makespan_Supplement_BitImplementation", "via": ["statement"]}
 {"parent": "UniformPrecSched.Makespan.corollary_3_6", "child": "UniformPrecSched_Makespan_LP", "via": ["solution", "statement"]}
 {"parent": "UniformPrecSched.Makespan.corollary_3_6", "child": "UniformPrecSched_Makespan_Model", "via": ["solution", "statement"]}
-{"parent": "UniformPrecSched.Makespan.exists_speed_list_schedule", "child": "UniformPrecSched_Makespan_Model", "via": ["statement"]}
+{"parent": "UniformPrecSched.Makespan.exists_speed_list_schedule", "child": "UniformPrecSched_Makespan_Model", "via": ["solution", "statement"]}
 {"parent": "UniformPrecSched.Makespan.in_fact_lp_guarantee", "child": "UniformPrecSched_Makespan_LP", "via": ["statement"]}
 {"parent": "UniformPrecSched.Makespan.in_fact_lp_guarantee", "child": "UniformPrecSched_Makespan_Model", "via": ["statement"]}
 {"parent": "UniformPrecSched.Makespan.lemma_3_1", "child": "UniformPrecSched_Makespan_LP", "via": ["solution", "statement"]}
 {"parent": "UniformPrecSched.Makespan.lemma_3_1", "child": "UniformPrecSched_Makespan_Model", "via": ["solution", "statement"]}
 {"parent": "UniformPrecSched.Makespan.lemma_3_2", "child": "UniformPrecSched_Makespan_LP", "via": ["solution", "statement"]}
 {"parent": "UniformPrecSched.Makespan.lemma_3_2", "child": "UniformPrecSched_Makespan_Model", "via": ["solution", "statement"]}
-{"parent": "UniformPrecSched.Makespan.lemma_3_3", "child": "UniformPrecSched_Makespan_LP", "via": ["statement"]}
-{"parent": "UniformPrecSched.Makespan.lemma_3_3", "child": "UniformPrecSched_Makespan_Model", "via": ["statement"]}
-{"parent": "UniformPrecSched.Makespan.lemma_3_4", "child": "UniformPrecSched_Makespan_LP", "via": ["statement"]}
-{"parent": "UniformPrecSched.Makespan.lemma_3_4", "child": "UniformPrecSched_Makespan_Model", "via": ["statement"]}
+{"parent": "UniformPrecSched.Makespan.lemma_3_3", "child": "UniformPrecSched_Makespan_LP", "via": ["solution", "statement"]}
+{"parent": "UniformPrecSched.Makespan.lemma_3_3", "child": "UniformPrecSched_Makespan_Model", "via": ["solution", "statement"]}
+{"parent": "UniformPrecSched.Makespan.lemma_3_4", "child": "UniformPrecSched_Makespan_LP", "via": ["solution", "statement"]}
+{"parent": "UniformPrecSched.Makespan.lemma_3_4", "child": "UniformPrecSched_Makespan_Model", "via": ["solution", "statement"]}
 {"parent": "UniformPrecSched.Makespan.lp_lower_bound", "child": "UniformPrecSched_Makespan_LP", "via": ["solution", "statement"]}
 {"parent": "UniformPrecSched.Makespan.lp_lower_bound", "child": "UniformPrecSched_Makespan_Model", "via": ["solution", "statement"]}
 {"parent": "UniformPrecSched.Makespan.rounded_schedule_lift", "child": "UniformPrecSched_Makespan_Model", "via": ["solution", "statement"]}
@@ -3725,7 +3725,7 @@
 {"parent": "UniformPrecSched.Makespan.speed_rounding", "child": "UniformPrecSched_Makespan_LP", "via": ["solution", "statement"]}
 {"parent": "UniformPrecSched.Makespan.speed_rounding", "child": "UniformPrecSched_Makespan_Model", "via": ["solution", "statement"]}
 {"parent": "UniformPrecSched.Makespan.speed_rounding", "child": "UniformPrecSched_Makespan_Rounding", "via": ["solution", "statement"]}
-{"parent": "UniformPrecSched.Makespan.theorem_2_1", "child": "UniformPrecSched_Makespan_Model", "via": ["statement"]}
+{"parent": "UniformPrecSched.Makespan.theorem_2_1", "child": "UniformPrecSched_Makespan_Model", "via": ["solution", "statement"]}
 {"parent": "UniformPrecSched.Makespan.theorem_3_5", "child": "UniformPrecSched_Makespan_LP", "via": ["solution", "statement"]}
 {"parent": "UniformPrecSched.Makespan.theorem_3_5", "child": "UniformPrecSched_Makespan_Model", "via": ["solution", "statement"]}
 {"parent": "UniformPrecSched.Makespan.theorem_3_7", "child": "UniformPrecSched.Makespan.corollary_3_6", "via": ["solution"]}

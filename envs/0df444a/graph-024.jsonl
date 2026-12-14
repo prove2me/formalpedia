@@ -71966,8 +71966,8 @@
 {"parent": "MultiRegCournot.Equilibrium.theorem_4_5", "child": "MultiRegCournot_Equilibrium_Model", "via": ["solution", "statement"]}
 {"parent": "MultiRegCournot_Equilibrium_Model", "child": "CarbonDoubleCount_Planner_PureGame", "via": ["statement"]}
 {"parent": "MultiSecretary.BR.actionIndex_eq_of_threshold", "child": "MultiSecretary_BR_Model", "via": ["solution", "statement"]}
-{"parent": "MultiSecretary.BR.br_ratio_jump", "child": "MultiSecretary_BR_Model", "via": ["statement"]}
-{"parent": "MultiSecretary.BR.br_ratio_jump", "child": "MultiSecretary_BR_Policy", "via": ["statement"]}
+{"parent": "MultiSecretary.BR.br_ratio_jump", "child": "MultiSecretary_BR_Model", "via": ["solution", "statement"]}
+{"parent": "MultiSecretary.BR.br_ratio_jump", "child": "MultiSecretary_BR_Policy", "via": ["solution", "statement"]}
 {"parent": "MultiSecretary.BR.br_satisfies_sufficient_condition", "child": "MultiSecretary_BR_Model", "via": ["solution", "statement"]}
 {"parent": "MultiSecretary.BR.br_satisfies_sufficient_condition", "child": "MultiSecretary_BR_Policy", "via": ["solution", "statement"]}
 {"parent": "MultiSecretary.BR.br_selection_probability", "child": "MultiSecretary_BR_Model", "via": ["statement"]}
@@ -71975,7 +71975,7 @@
 {"parent": "MultiSecretary.BR.br_stopping_time", "child": "MultiSecretary_BR_Model", "via": ["statement"]}
 {"parent": "MultiSecretary.BR.br_stopping_time", "child": "MultiSecretary_BR_Policy", "via": ["statement"]}
 {"parent": "MultiSecretary.BR.offline_sort_decomposition", "child": "MultiSecretary_BR_Model", "via": ["statement"]}
-{"parent": "MultiSecretary.BR.offline_sort_value", "child": "MultiSecretary_BR_Model", "via": ["statement"]}
+{"parent": "MultiSecretary.BR.offline_sort_value", "child": "MultiSecretary_BR_Model", "via": ["solution", "statement"]}
 {"parent": "MultiSecretary.BR.online_le_offline", "child": "MultiSecretary_BR_Model", "via": ["solution", "statement"]}
 {"parent": "MultiSecretary.BR.state_space_reduction", "child": "MultiSecretary_BR_Model", "via": ["solution", "statement"]}
 {"parent": "MultiSecretary.BR.sufficient_condition", "child": "MultiSecretary_BR_Model", "via": ["solution", "statement"]}
@@ -71986,7 +71986,7 @@
 {"parent": "MultiSecretary.NonAdaptive.bernoulli_walk_overshoot", "child": "MultiSecretary_NonAdaptive_Model", "via": ["statement"]}
 {"parent": "MultiSecretary.NonAdaptive.bernoulli_walk_overshoot", "child": "MultiSecretary_NonAdaptive_Policy", "via": ["statement"]}
 {"parent": "MultiSecretary.NonAdaptive.dr_gap", "child": "MultiSecretary_NonAdaptive_Model", "via": ["statement"]}
-{"parent": "MultiSecretary.NonAdaptive.dr_optimal_solution", "child": "MultiSecretary_NonAdaptive_Model", "via": ["statement"]}
+{"parent": "MultiSecretary.NonAdaptive.dr_optimal_solution", "child": "MultiSecretary_NonAdaptive_Model", "via": ["solution", "statement"]}
 {"parent": "MultiSecretary.NonAdaptive.index_policy_regret", "child": "MultiSecretary_NonAdaptive_Model", "via": ["statement"]}
 {"parent": "MultiSecretary.NonAdaptive.index_policy_regret", "child": "MultiSecretary_NonAdaptive_Policy", "via": ["statement"]}
 {"parent": "MultiSecretary.NonAdaptive.offline_count_approx", "child": "MultiSecretary_NonAdaptive_Model", "via": ["statement"]}

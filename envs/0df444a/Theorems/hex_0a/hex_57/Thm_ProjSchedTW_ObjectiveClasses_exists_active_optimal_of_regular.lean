@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_57.Thm_ProjSchedTW_ObjectiveClasses_exists_active_optimal_of_regular
 -- name    : ProjSchedTW.ObjectiveClasses.exists_active_optimal_of_regular
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T10:44:22.280986+00:00
 -- url     : https://prove2.me/theorems/0a57cc46-de25-4016-961b-de5c7211d9ce

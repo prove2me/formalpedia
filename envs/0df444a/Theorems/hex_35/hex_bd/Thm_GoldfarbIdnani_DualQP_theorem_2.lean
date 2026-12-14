@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_bd.Thm_GoldfarbIdnani_DualQP_theorem_2
 -- name    : GoldfarbIdnani.DualQP.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T04:15:18.53745+00:00
 -- url     : https://prove2.me/theorems/35bdb8ba-5ea9-4956-80d1-839cd58a357c

@@ -54500,16 +54500,16 @@
 {"parent": "ChoiceCDLP.Asymptotic.cdlp_le_dp_scaled_eventually", "child": "ChoiceCDLP_Asymptotic_ChoiceNetwork", "via": ["statement"]}
 {"parent": "ChoiceCDLP.Asymptotic.cdlp_le_dp_scaled_eventually", "child": "ChoiceCDLP_Asymptotic_cdlpValue", "via": ["statement"]}
 {"parent": "ChoiceCDLP.Asymptotic.cdlp_le_dp_scaled_eventually", "child": "ChoiceCDLP_Asymptotic_dpValue", "via": ["statement"]}
-{"parent": "ChoiceCDLP.Asymptotic.dp_le_cdlp", "child": "ChoiceCDLP_Asymptotic_ChoiceNetwork", "via": ["statement"]}
-{"parent": "ChoiceCDLP.Asymptotic.dp_le_cdlp", "child": "ChoiceCDLP_Asymptotic_cdlpValue", "via": ["statement"]}
-{"parent": "ChoiceCDLP.Asymptotic.dp_le_cdlp", "child": "ChoiceCDLP_Asymptotic_dpValue", "via": ["statement"]}
+{"parent": "ChoiceCDLP.Asymptotic.dp_le_cdlp", "child": "ChoiceCDLP_Asymptotic_ChoiceNetwork", "via": ["solution", "statement"]}
+{"parent": "ChoiceCDLP.Asymptotic.dp_le_cdlp", "child": "ChoiceCDLP_Asymptotic_cdlpValue", "via": ["solution", "statement"]}
+{"parent": "ChoiceCDLP.Asymptotic.dp_le_cdlp", "child": "ChoiceCDLP_Asymptotic_dpValue", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.Efficient.cdlp_dual_zero_reduced_cost", "child": "ChoiceCDLP_Efficient_ChoiceNetwork", "via": ["statement"]}
 {"parent": "ChoiceCDLP.Efficient.cdlp_dual_zero_reduced_cost", "child": "ChoiceCDLP_Efficient_cdlpOptimal", "via": ["statement"]}
 {"parent": "ChoiceCDLP.Efficient.cdlp_positive_time_efficient", "child": "ChoiceCDLP_Efficient_ChoiceNetwork", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.Efficient.cdlp_positive_time_efficient", "child": "ChoiceCDLP_Efficient_IsEfficient", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.Efficient.cdlp_positive_time_efficient", "child": "ChoiceCDLP_Efficient_cdlpOptimal", "via": ["solution", "statement"]}
-{"parent": "ChoiceCDLP.Efficient.efficient_iff_exists_isMax", "child": "ChoiceCDLP_Efficient_ChoiceNetwork", "via": ["statement"]}
-{"parent": "ChoiceCDLP.Efficient.efficient_iff_exists_isMax", "child": "ChoiceCDLP_Efficient_IsEfficient", "via": ["statement"]}
+{"parent": "ChoiceCDLP.Efficient.efficient_iff_exists_isMax", "child": "ChoiceCDLP_Efficient_ChoiceNetwork", "via": ["solution", "statement"]}
+{"parent": "ChoiceCDLP.Efficient.efficient_iff_exists_isMax", "child": "ChoiceCDLP_Efficient_IsEfficient", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.Efficient.frontier_monotoneOn_concaveOn", "child": "ChoiceCDLP_Efficient_ChoiceNetwork", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.Efficient.frontier_monotoneOn_concaveOn", "child": "ChoiceCDLP_Efficient_frontier", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.Efficient.revenue_mono_of_efficient", "child": "ChoiceCDLP_Efficient_ChoiceNetwork", "via": ["solution", "statement"]}

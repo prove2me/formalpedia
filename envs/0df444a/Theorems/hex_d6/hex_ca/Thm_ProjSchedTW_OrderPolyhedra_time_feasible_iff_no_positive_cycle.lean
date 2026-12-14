@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ca.Thm_ProjSchedTW_OrderPolyhedra_time_feasible_iff_no_positive_cycle
 -- name    : ProjSchedTW.OrderPolyhedra.time_feasible_iff_no_positive_cycle
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T15:30:16.980637+00:00
 -- url     : https://prove2.me/theorems/d6ca0ef4-049f-4fed-a01d-89078595cade

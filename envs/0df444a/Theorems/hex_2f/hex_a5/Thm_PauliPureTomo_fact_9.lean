@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a5.Thm_PauliPureTomo_fact_9
 -- name    : PauliPureTomo.fact_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:07:53.063356+00:00
 -- url     : https://prove2.me/theorems/2fa54f81-a24b-5c1a-be18-42a0766c7f3a

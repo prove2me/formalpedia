@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_61.Thm_QuadraticProbe717_Insertion_poissonization_reduction
 -- name    : QuadraticProbe717.Insertion.poissonization_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T12:21:45.010351+00:00
 -- url     : https://prove2.me/theorems/8561c3dc-62c8-41dd-b43e-8098455f2db0

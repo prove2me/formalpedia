@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c5.Thm_PauliPureTomo_theorem_15
 -- name    : PauliPureTomo.theorem_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:08:56.98995+00:00
 -- url     : https://prove2.me/theorems/03c5e7a8-9eb8-5777-a9b0-64c5a190a35d

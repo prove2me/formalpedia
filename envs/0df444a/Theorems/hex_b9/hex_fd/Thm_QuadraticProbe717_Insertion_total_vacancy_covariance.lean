@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_fd.Thm_QuadraticProbe717_Insertion_total_vacancy_covariance
 -- name    : QuadraticProbe717.Insertion.total_vacancy_covariance
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T12:22:10.030112+00:00
 -- url     : https://prove2.me/theorems/b9fd97cf-b08d-4ea9-82c6-639f6f86ffa4

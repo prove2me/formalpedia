@@ -19983,7 +19983,7 @@
 {"parent": "CompNonlocal.lemma_19_log_loss", "child": "CompNonlocal_TwoMsg_IsLocalPostprocessing", "via": ["statement"]}
 {"parent": "CompNonlocal.lemma_19_log_loss", "child": "CompNonlocal_TwoMsg_PrivatePredictionAdvantage", "via": ["statement"]}
 {"parent": "CompNonlocal.lemma_19_log_loss", "child": "CompNonlocal_Uniform", "via": ["statement"]}
-{"parent": "CompNonlocal.lemma_1_rank_one_effects", "child": "QAlgorithms_Defs_Complexity", "via": ["statement"]}
+{"parent": "CompNonlocal.lemma_1_rank_one_effects", "child": "QAlgorithms_Defs_Complexity", "via": ["solution", "statement"]}
 {"parent": "CompNonlocal.lemma_5_hemisphere_lhs", "child": "CompNonlocal_HasLHSModel", "via": ["statement"]}
 {"parent": "CompNonlocal.lemma_5_hemisphere_lhs", "child": "CompNonlocal_bloch", "via": ["statement"]}
 {"parent": "CompNonlocal.lemma_5_hemisphere_lhs", "child": "CompNonlocal_sphereMeasure", "via": ["statement"]}
@@ -93118,14 +93118,14 @@
 {"parent": "CycleCanceling.MinMean.Supplement.cancelTighten_bounds", "child": "CycleCanceling_MinMean_Supplement_CancelTighten", "via": ["solution", "statement"]}
 {"parent": "CycleCanceling.MinMean.Supplement.integer_epsOptimal_minCost", "child": "CycleCanceling_MinMean_EpsOptimal", "via": ["solution", "statement"]}
 {"parent": "CycleCanceling.MinMean.Supplement.integer_minMean_run_length_le", "child": "CycleCanceling_MinMean_Algorithm", "via": ["solution", "statement"]}
-{"parent": "CycleCanceling.MinMean.epsOpt_after_m_le", "child": "CycleCanceling_MinMean_Algorithm", "via": ["statement"]}
-{"parent": "CycleCanceling.MinMean.epsOpt_after_m_le", "child": "CycleCanceling_MinMean_EpsOptimal", "via": ["statement"]}
-{"parent": "CycleCanceling.MinMean.epsOpt_after_m_le", "child": "CycleCanceling_MinMean_Network", "via": ["statement"]}
-{"parent": "CycleCanceling.MinMean.epsOpt_cancel_le", "child": "CycleCanceling_MinMean_Algorithm", "via": ["statement"]}
-{"parent": "CycleCanceling.MinMean.epsOpt_cancel_le", "child": "CycleCanceling_MinMean_EpsOptimal", "via": ["statement"]}
-{"parent": "CycleCanceling.MinMean.epsOpt_cancel_le", "child": "CycleCanceling_MinMean_Network", "via": ["statement"]}
-{"parent": "CycleCanceling.MinMean.epsOpt_eq_neg_minMean", "child": "CycleCanceling_MinMean_EpsOptimal", "via": ["statement"]}
-{"parent": "CycleCanceling.MinMean.epsOpt_eq_neg_minMean", "child": "CycleCanceling_MinMean_Network", "via": ["statement"]}
+{"parent": "CycleCanceling.MinMean.epsOpt_after_m_le", "child": "CycleCanceling_MinMean_Algorithm", "via": ["solution", "statement"]}
+{"parent": "CycleCanceling.MinMean.epsOpt_after_m_le", "child": "CycleCanceling_MinMean_EpsOptimal", "via": ["solution", "statement"]}
+{"parent": "CycleCanceling.MinMean.epsOpt_after_m_le", "child": "CycleCanceling_MinMean_Network", "via": ["solution", "statement"]}
+{"parent": "CycleCanceling.MinMean.epsOpt_cancel_le", "child": "CycleCanceling_MinMean_Algorithm", "via": ["solution", "statement"]}
+{"parent": "CycleCanceling.MinMean.epsOpt_cancel_le", "child": "CycleCanceling_MinMean_EpsOptimal", "via": ["solution", "statement"]}
+{"parent": "CycleCanceling.MinMean.epsOpt_cancel_le", "child": "CycleCanceling_MinMean_Network", "via": ["solution", "statement"]}
+{"parent": "CycleCanceling.MinMean.epsOpt_eq_neg_minMean", "child": "CycleCanceling_MinMean_EpsOptimal", "via": ["solution", "statement"]}
+{"parent": "CycleCanceling.MinMean.epsOpt_eq_neg_minMean", "child": "CycleCanceling_MinMean_Network", "via": ["solution", "statement"]}
 {"parent": "CycleCanceling.MinMean.isEpsFixed_of_reducedCost", "child": "CycleCanceling_MinMean_EpsOptimal", "via": ["solution", "statement"]}
 {"parent": "CycleCanceling.MinMean.isEpsFixed_of_reducedCost", "child": "CycleCanceling_MinMean_Network", "via": ["statement"]}
 {"parent": "CycleCanceling.MinMean.minCost_iff_exists_price", "child": "CycleCanceling_MinMean_EpsOptimal", "via": ["solution", "statement"]}

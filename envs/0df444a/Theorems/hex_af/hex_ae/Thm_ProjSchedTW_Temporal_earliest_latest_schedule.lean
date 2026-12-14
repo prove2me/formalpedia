@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ae.Thm_ProjSchedTW_Temporal_earliest_latest_schedule
 -- name    : ProjSchedTW.Temporal.earliest_latest_schedule
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T14:42:48.145035+00:00
 -- url     : https://prove2.me/theorems/afaec64c-7c28-4bc5-8817-32b784bff2d3

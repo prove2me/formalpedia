@@ -31126,14 +31126,14 @@
 {"parent": "DLSConsensus.LowerBound.scenario_C", "child": "DLSConsensus_LowerBound_Model", "via": ["solution", "statement"]}
 {"parent": "DLSConsensus.LowerBound.theorem_4_3", "child": "DLSConsensus_LowerBound_Model", "via": ["solution", "statement"]}
 {"parent": "DLT_MLPInit", "child": "DLT_DeepLinearNetwork", "via": ["statement"]}
-{"parent": "DLevelNestedLogit.Assortment.recovering_optimal", "child": "DLevelNestedLogit_Assortment_Choice", "via": ["statement"]}
-{"parent": "DLevelNestedLogit.Assortment.recovering_optimal", "child": "DLevelNestedLogit_Assortment_Tree", "via": ["statement"]}
-{"parent": "DLevelNestedLogit.Assortment.revenue_comparison", "child": "DLevelNestedLogit_Assortment_Choice", "via": ["statement"]}
-{"parent": "DLevelNestedLogit.Assortment.revenue_comparison", "child": "DLevelNestedLogit_Assortment_Tree", "via": ["statement"]}
+{"parent": "DLevelNestedLogit.Assortment.recovering_optimal", "child": "DLevelNestedLogit_Assortment_Choice", "via": ["solution", "statement"]}
+{"parent": "DLevelNestedLogit.Assortment.recovering_optimal", "child": "DLevelNestedLogit_Assortment_Tree", "via": ["solution", "statement"]}
+{"parent": "DLevelNestedLogit.Assortment.revenue_comparison", "child": "DLevelNestedLogit_Assortment_Choice", "via": ["solution", "statement"]}
+{"parent": "DLevelNestedLogit.Assortment.revenue_comparison", "child": "DLevelNestedLogit_Assortment_Tree", "via": ["solution", "statement"]}
 {"parent": "DLevelNestedLogit.Assortment.root_local_iff_optimal", "child": "DLevelNestedLogit_Assortment_Choice", "via": ["solution", "statement"]}
 {"parent": "DLevelNestedLogit.Assortment.root_local_iff_optimal", "child": "DLevelNestedLogit_Assortment_Tree", "via": ["solution", "statement"]}
-{"parent": "DLevelNestedLogit.Assortment.synthesis_child_nodes", "child": "DLevelNestedLogit_Assortment_Choice", "via": ["statement"]}
-{"parent": "DLevelNestedLogit.Assortment.synthesis_child_nodes", "child": "DLevelNestedLogit_Assortment_Tree", "via": ["statement"]}
+{"parent": "DLevelNestedLogit.Assortment.synthesis_child_nodes", "child": "DLevelNestedLogit_Assortment_Choice", "via": ["solution", "statement"]}
+{"parent": "DLevelNestedLogit.Assortment.synthesis_child_nodes", "child": "DLevelNestedLogit_Assortment_Tree", "via": ["solution", "statement"]}
 {"parent": "DLevelNestedLogit.Pricing.gradient_expected_revenue", "child": "DLevelNestedLogit_Pricing_Revenue", "via": ["statement"]}
 {"parent": "DLevelNestedLogit.Pricing.pupd_converges_stationary", "child": "DLevelNestedLogit_Pricing_PUPD", "via": ["statement"]}
 {"parent": "DLevelNestedLogit.Pricing.stationary_point_iff", "child": "DLevelNestedLogit_Pricing_Revenue", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_47.Thm_UniformPrecSched_Makespan_lemma_3_4
 -- name    : UniformPrecSched.Makespan.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T20:31:59.090834+00:00
 -- url     : https://prove2.me/theorems/c04767a8-6afd-4fe1-8f8e-1adc805e530d

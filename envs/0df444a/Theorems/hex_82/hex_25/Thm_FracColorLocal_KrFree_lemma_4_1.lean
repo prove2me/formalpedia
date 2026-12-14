@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_25.Thm_FracColorLocal_KrFree_lemma_4_1
 -- name    : FracColorLocal.KrFree.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T07:13:42.137684+00:00
 -- url     : https://prove2.me/theorems/8225a333-249c-4872-b51c-53808c6d70cf

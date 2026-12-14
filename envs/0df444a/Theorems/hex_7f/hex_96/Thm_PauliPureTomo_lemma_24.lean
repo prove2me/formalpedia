@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_96.Thm_PauliPureTomo_lemma_24
 -- name    : PauliPureTomo.lemma_24
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:08:05.229602+00:00
 -- url     : https://prove2.me/theorems/7f9615d4-a103-5b29-99e6-81857d469f76

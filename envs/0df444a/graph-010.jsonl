@@ -96586,8 +96586,8 @@
 {"parent": "FracColorLocal.KrFree.eq_5_3", "child": "FracColorLocal_KrFree_Potential", "via": ["statement"]}
 {"parent": "FracColorLocal.KrFree.eta0_pos", "child": "FracColorLocal_KrFree_Shearer", "via": ["solution", "statement"]}
 {"parent": "FracColorLocal.KrFree.lemma_3_1", "child": "FracColorLocal_KrFree_PhiColoring", "via": ["statement"]}
-{"parent": "FracColorLocal.KrFree.lemma_4_1", "child": "FracColorLocal_KrFree_Potential", "via": ["statement"]}
-{"parent": "FracColorLocal.KrFree.lemma_4_1", "child": "FracColorLocal_KrFree_Shearer", "via": ["statement"]}
+{"parent": "FracColorLocal.KrFree.lemma_4_1", "child": "FracColorLocal_KrFree_Potential", "via": ["solution", "statement"]}
+{"parent": "FracColorLocal.KrFree.lemma_4_1", "child": "FracColorLocal_KrFree_Shearer", "via": ["solution", "statement"]}
 {"parent": "FracColorLocal.KrFree.lemma_4_3", "child": "FracColorLocal_KrFree_Potential", "via": ["statement"]}
 {"parent": "FracColorLocal.KrFree.lemma_4_3", "child": "OAI_Combinatorics_CliqueFree_WeightedGraph", "via": ["statement"]}
 {"parent": "FracColorLocal.KrFree.lemma_5_1", "child": "FracColorLocal_KrFree_Constants", "via": ["statement"]}

@@ -69895,11 +69895,11 @@
 {"parent": "EdgeTransBiCayley.TwoArc.proposition_3_3", "child": "EdgeTransBiCayley_TwoArc_Setting", "via": ["solution", "statement"]}
 {"parent": "EdgeTransBiCayley.TwoArc.theorem_1_1", "child": "EdgeTransBiCayley_TwoArc_Setting", "via": ["statement"]}
 {"parent": "EdgeTransBiCayley_BiDihedrant_Gamma", "child": "EdgeTransBiCayley_BiDihedrant_Setting", "via": ["statement"]}
-{"parent": "EdgeworthCore.lemma_2_1", "child": "EdgeworthCore_Model", "via": ["statement"]}
-{"parent": "EdgeworthCore.lemma_3_3", "child": "EdgeworthCore_Model", "via": ["statement"]}
-{"parent": "EdgeworthCore.lemma_3_5", "child": "EdgeworthCore_Model", "via": ["statement"]}
+{"parent": "EdgeworthCore.lemma_2_1", "child": "EdgeworthCore_Model", "via": ["solution", "statement"]}
+{"parent": "EdgeworthCore.lemma_3_3", "child": "EdgeworthCore_Model", "via": ["solution", "statement"]}
+{"parent": "EdgeworthCore.lemma_3_5", "child": "EdgeworthCore_Model", "via": ["solution", "statement"]}
 {"parent": "EdgeworthCore.proposition_3_4", "child": "EdgeworthCore_Model", "via": ["solution", "statement"]}
-{"parent": "EdgeworthCore.theorem_3_2", "child": "EdgeworthCore_Model", "via": ["statement"]}
+{"parent": "EdgeworthCore.theorem_3_2", "child": "EdgeworthCore_Model", "via": ["solution", "statement"]}
 {"parent": "EditApproxScheme_02", "child": "EditApproxScheme_01", "via": ["statement"]}
 {"parent": "EditApproxScheme_03", "child": "EditApproxScheme_02", "via": ["statement"]}
 {"parent": "EditApproxScheme_04", "child": "EditApproxScheme_03", "via": ["statement"]}

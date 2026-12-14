@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_93.Thm_ProjSchedTW_OrderPolyhedra_break_up_characterizations
 -- name    : ProjSchedTW.OrderPolyhedra.break_up_characterizations
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T15:30:34.664009+00:00
 -- url     : https://prove2.me/theorems/41933ac9-b07c-4722-ac5c-c83d8de7d9be

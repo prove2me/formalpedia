@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_43.Thm_AHU_Matrix_theorem_6_1
 -- name    : AHU.Matrix.theorem_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:53:28.138906+00:00
 -- url     : https://prove2.me/theorems/b243deae-3f24-5f7f-af80-9f65f375bc91

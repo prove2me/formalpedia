@@ -41586,7 +41586,7 @@
 {"parent": "GlobalTheory.RankOneLine.star_eq_hostConj", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RankOneLine.star_eq_hostConj", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RankOneLine.star_eq_hostConj", "child": "GlobalTheory.ThetaConj.IsLat.conj", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorsionGerm.superconn_congr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsTateZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorsionGerm.superconn_congr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTorsionFormCongrOfEventuallyEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unf.HaarCoord.continuous_cComm", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["solution", "statement"]}

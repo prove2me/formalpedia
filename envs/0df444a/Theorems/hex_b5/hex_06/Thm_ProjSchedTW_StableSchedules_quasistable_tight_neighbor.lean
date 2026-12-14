@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_06.Thm_ProjSchedTW_StableSchedules_quasistable_tight_neighbor
 -- name    : ProjSchedTW.StableSchedules.quasistable_tight_neighbor
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T01:15:48.891584+00:00
 -- url     : https://prove2.me/theorems/b5068197-ae37-4128-ba0b-136d9f3b3abb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e0.Thm_CycleCanceling_MinMean_epsOpt_cancel_le
 -- name    : CycleCanceling.MinMean.epsOpt_cancel_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-26T21:13:50.516993+00:00
 -- url     : https://prove2.me/theorems/b9e00c4e-38e2-4eac-b759-6ab619b7d22b

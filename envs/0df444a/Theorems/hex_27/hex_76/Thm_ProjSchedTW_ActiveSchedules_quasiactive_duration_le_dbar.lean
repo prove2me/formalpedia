@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_76.Thm_ProjSchedTW_ActiveSchedules_quasiactive_duration_le_dbar
 -- name    : ProjSchedTW.ActiveSchedules.quasiactive_duration_le_dbar
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T16:06:19.440183+00:00
 -- url     : https://prove2.me/theorems/277613e8-0133-4f65-92c6-afc0b40fc42d

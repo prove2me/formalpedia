@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a0.Thm_BrandaoWitnessEnt_eq_79
 -- name    : BrandaoWitnessEnt.eq_79
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:48:03.913328+00:00
 -- url     : https://prove2.me/theorems/41a0e614-7d0f-5638-96d2-2408fa568e81

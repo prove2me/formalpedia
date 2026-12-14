@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_44.Thm_AHU_ArithLB_theorem_12_4
 -- name    : AHU.ArithLB.theorem_12_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:00:28.000134+00:00
 -- url     : https://prove2.me/theorems/0d44ecde-afa1-5182-8856-1e84cc3f2df8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_1c.Thm_MultiSecretary_BR_offline_sort_value
 -- name    : MultiSecretary.BR.offline_sort_value
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T07:57:22.447084+00:00
 -- url     : https://prove2.me/theorems/b41cecc5-9725-49ea-8778-7af6f12ad5dd

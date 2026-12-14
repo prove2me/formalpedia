@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c2.Thm_PauliPureTomo_theorem_14
 -- name    : PauliPureTomo.theorem_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:09:13.126116+00:00
 -- url     : https://prove2.me/theorems/eec231e3-be00-5b0f-b439-dd92ba735e5c

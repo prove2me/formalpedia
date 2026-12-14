@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_81.Thm_ProjSchedTW_ObjectiveClasses_exists_stable_optimal_of_quasiconcave
 -- name    : ProjSchedTW.ObjectiveClasses.exists_stable_optimal_of_quasiconcave
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T10:44:26.42128+00:00
 -- url     : https://prove2.me/theorems/42813253-3890-4d45-bac1-06e2b26a6da1

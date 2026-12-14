@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_fd.Thm_ProjSchedTW_ActiveSchedules_schedule_classes_nested
 -- name    : ProjSchedTW.ActiveSchedules.schedule_classes_nested
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T16:05:26.260917+00:00
 -- url     : https://prove2.me/theorems/6bfde4e3-3df1-4293-ac92-ac6195e82155

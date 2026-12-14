@@ -64965,7 +64965,7 @@
 {"parent": "Kyprianou.Ch02.cadlagCompMonotoneClockV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.cadlagJumpOfAddContinuousV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.cadlagLinearResidualFromDenseGridV1", "child": "Kyprianou.Ch02.locallyAbsSummableCumulativeJumpSeriesRightContinuousV1", "via": ["solution"]}
-{"parent": "Kyprianou.Ch02.cadlagMonotoneEqContPlusPosJumpTsumV1", "child": "LeanLevy_Processes_Cadlag", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.cadlagMonotoneEqContPlusPosJumpTsumV1", "child": "LeanLevy_Processes_Cadlag", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.cadlagMonotoneOfDenseSequenceV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.cadlagMonotoneOfDenseSequenceV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.cadlagNNRealDiscontinuitiesCountableV1", "child": "Kyprianou.ProofPreparation.finite_large_jumps_of_nnreal_cadlag", "via": ["solution"]}
@@ -68086,7 +68086,7 @@
 {"parent": "Kyprianou.Ch03.supInfDuality_of_dyadicPairLaws", "child": "Kyprianou.Ch03.supInfDyadicPairsAEMeasurableV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch03.supInfDuality_of_dyadicPairLaws", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch03.supInfDuality_of_dyadicPairLaws", "child": "LevyExtrema_SBA_runSup", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch03.supInfDuality_orderedVectorLaw", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch03.supInfDuality_orderedVectorLaw", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch03.supInfDuality_pairLawOfVectorLaw", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch03.supInfDuality_uniformGridGeometry", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch03.supInfDyadicExtremaAELimitsV1", "child": "Kyprianou.Ch03.supInfCadlagDyadicExtremaLimitsV1", "via": ["solution"]}

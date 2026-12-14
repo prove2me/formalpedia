@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_52.Thm_PauliPureTomo_lemma_12
 -- name    : PauliPureTomo.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:09:13.344988+00:00
 -- url     : https://prove2.me/theorems/6352c9c8-6d5d-5954-83be-01b2cfc1568f

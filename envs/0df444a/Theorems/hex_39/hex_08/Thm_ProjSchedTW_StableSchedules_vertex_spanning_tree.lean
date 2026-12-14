@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_08.Thm_ProjSchedTW_StableSchedules_vertex_spanning_tree
 -- name    : ProjSchedTW.StableSchedules.vertex_spanning_tree
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T01:16:12.120007+00:00
 -- url     : https://prove2.me/theorems/390881e8-1823-4ed2-a2b7-d51ea318a271

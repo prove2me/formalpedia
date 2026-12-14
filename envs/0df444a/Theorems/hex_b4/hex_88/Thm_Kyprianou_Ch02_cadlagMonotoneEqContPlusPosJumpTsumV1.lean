@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_88.Thm_Kyprianou_Ch02_cadlagMonotoneEqContPlusPosJumpTsumV1
 -- name    : Kyprianou.Ch02.cadlagMonotoneEqContPlusPosJumpTsumV1
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-24T22:27:54.766197+00:00
 -- url     : https://prove2.me/theorems/b488a343-8065-4a0c-81c4-974c950d3847

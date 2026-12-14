@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_95.Thm_AHU_Arith_theorem_8_17
 -- name    : AHU.Arith.theorem_8_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:57:07.206693+00:00
 -- url     : https://prove2.me/theorems/82959350-4b13-5a05-bcff-d6c8621c3768

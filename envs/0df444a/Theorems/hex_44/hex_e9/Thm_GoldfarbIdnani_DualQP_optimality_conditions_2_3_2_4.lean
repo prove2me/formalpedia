@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e9.Thm_GoldfarbIdnani_DualQP_optimality_conditions_2_3_2_4
 -- name    : GoldfarbIdnani.DualQP.optimality_conditions_2_3_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T04:14:51.355513+00:00
 -- url     : https://prove2.me/theorems/44e93db2-9b95-41dc-8c52-d71e37d51ef1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b5.Thm_Kyprianou_Ch03_supInfDuality_orderedVectorLaw
 -- name    : Kyprianou.Ch03.supInfDuality_orderedVectorLaw
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T11:02:17.228949+00:00
 -- url     : https://prove2.me/theorems/45b55b4b-0f5e-41d1-a89a-2b1f3622bd63

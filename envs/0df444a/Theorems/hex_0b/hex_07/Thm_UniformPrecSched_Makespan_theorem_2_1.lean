@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_07.Thm_UniformPrecSched_Makespan_theorem_2_1
 -- name    : UniformPrecSched.Makespan.theorem_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T20:12:41.435982+00:00
 -- url     : https://prove2.me/theorems/0b07674b-be74-4b52-ac5d-dfbb64979ad6

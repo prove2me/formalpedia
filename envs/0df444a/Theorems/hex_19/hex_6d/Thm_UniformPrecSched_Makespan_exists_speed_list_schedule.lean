@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_6d.Thm_UniformPrecSched_Makespan_exists_speed_list_schedule
 -- name    : UniformPrecSched.Makespan.exists_speed_list_schedule
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T20:12:30.677985+00:00
 -- url     : https://prove2.me/theorems/196db26a-16ed-4f55-a4bb-30a3074f31c3

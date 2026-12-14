@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_8f.Thm_PauliPureTomo_claim_7
 -- name    : PauliPureTomo.claim_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:06:14.313489+00:00
 -- url     : https://prove2.me/theorems/828fdf3c-fb80-5322-b33e-feacc04d565a

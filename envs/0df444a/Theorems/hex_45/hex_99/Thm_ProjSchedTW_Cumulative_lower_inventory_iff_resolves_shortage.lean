@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_99.Thm_ProjSchedTW_Cumulative_lower_inventory_iff_resolves_shortage
 -- name    : ProjSchedTW.Cumulative.lower_inventory_iff_resolves_shortage
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T00:02:12.078435+00:00
 -- url     : https://prove2.me/theorems/4599f69c-8566-40ca-af7d-884d4870a8d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_76.Thm_CycleCanceling_MinMean_epsOpt_eq_neg_minMean
 -- name    : CycleCanceling.MinMean.epsOpt_eq_neg_minMean
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-26T21:13:02.276661+00:00
 -- url     : https://prove2.me/theorems/aa76a2e7-0188-4b03-a832-a923cff9da44

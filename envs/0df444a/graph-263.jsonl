@@ -90015,7 +90015,7 @@
 {"parent": "GlobalTheory.EigSplit.sum_single_one", "child": "PI.UnitaryGroupMassFormula.PolyCoef.IsPD.sum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EigSplit.sum_single_one", "child": "Formalism.MainNotions.LemmaBAlt.B2.Ord.sum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EigSplit.sum_single_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TendstoOneOfSummable", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EigSplit.sum_single_one", "child": "GlobalTheory.InertTransport.sum_single_one", "via": ["statement"]}
+{"parent": "GlobalTheory.EigSplit.sum_single_one", "child": "GlobalTheory.InertTransport.sum_single_one", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EigSplit.sum_single_one", "child": "Formalism.FourierDecayAlt.P.StationaryPhaseModel.Sym.sum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EigSplit.sum_single_one", "child": "Formalism.MainNotions.PlaneGram.TwistData.Good.sum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EigSplit.sum_single_one", "child": "Formalism.FourierDecayAlt.P.Mx5.Lead.sum", "via": ["solution", "statement"]}

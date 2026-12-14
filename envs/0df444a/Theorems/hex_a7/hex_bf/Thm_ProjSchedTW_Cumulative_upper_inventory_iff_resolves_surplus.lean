@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_bf.Thm_ProjSchedTW_Cumulative_upper_inventory_iff_resolves_surplus
 -- name    : ProjSchedTW.Cumulative.upper_inventory_iff_resolves_surplus
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T00:01:48.185981+00:00
 -- url     : https://prove2.me/theorems/a7bf1af5-98a4-464b-9f4d-6ea6a4415ca1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a8.Thm_Kyprianou_Ch10_LampertiRepair_deterministic_unkilled_levy_concatenation
 -- name    : Kyprianou.Ch10.LampertiRepair.deterministic_unkilled_levy_concatenation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T11:32:06.141174+00:00
 -- url     : https://prove2.me/theorems/41a8bc2b-52f1-5388-93de-f1f81990b3ed

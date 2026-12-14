@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_cb.Thm_ProjSchedTW_ActiveSchedules_exists_active_optimal
 -- name    : ProjSchedTW.ActiveSchedules.exists_active_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T16:05:57.414587+00:00
 -- url     : https://prove2.me/theorems/d8cb7b67-dad5-4f06-8681-73964d4abde9

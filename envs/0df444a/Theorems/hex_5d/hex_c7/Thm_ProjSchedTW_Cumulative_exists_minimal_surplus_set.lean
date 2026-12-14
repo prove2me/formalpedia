@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c7.Thm_ProjSchedTW_Cumulative_exists_minimal_surplus_set
 -- name    : ProjSchedTW.Cumulative.exists_minimal_surplus_set
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T00:00:46.704804+00:00
 -- url     : https://prove2.me/theorems/5dc79f35-7804-41a3-b3a6-62ee75760e24

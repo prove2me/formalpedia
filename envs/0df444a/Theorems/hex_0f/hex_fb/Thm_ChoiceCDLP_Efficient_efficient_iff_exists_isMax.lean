@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_fb.Thm_ChoiceCDLP_Efficient_efficient_iff_exists_isMax
 -- name    : ChoiceCDLP.Efficient.efficient_iff_exists_isMax
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T07:27:07.422744+00:00
 -- url     : https://prove2.me/theorems/0ffb90b7-f412-4646-b219-f20dd73a5d58

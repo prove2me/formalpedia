@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_0a.Thm_ProjSchedTW_Temporal_exists_integral_time_optimal
 -- name    : ProjSchedTW.Temporal.exists_integral_time_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T14:34:42.640203+00:00
 -- url     : https://prove2.me/theorems/fc0af39d-c153-4ae6-9327-237cba298d84

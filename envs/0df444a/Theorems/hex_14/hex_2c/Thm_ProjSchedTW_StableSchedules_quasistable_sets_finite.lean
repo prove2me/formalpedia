@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_2c.Thm_ProjSchedTW_StableSchedules_quasistable_sets_finite
 -- name    : ProjSchedTW.StableSchedules.quasistable_sets_finite
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T01:15:33.088652+00:00
 -- url     : https://prove2.me/theorems/142c75df-c03d-443c-8098-c06773656349
