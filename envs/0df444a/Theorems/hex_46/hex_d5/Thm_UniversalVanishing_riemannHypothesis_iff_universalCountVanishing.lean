@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d5.Thm_UniversalVanishing_riemannHypothesis_iff_universalCountVanishing
 -- name    : UniversalVanishing.riemannHypothesis_iff_universalCountVanishing
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:42:02.302504+00:00
 -- url     : https://prove2.me/theorems/46d51354-2b9f-50ed-9394-43d045622257

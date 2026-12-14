@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ab.Thm_PrimeEndings_Digits_R6_nine_pow
 -- name    : PrimeEndings.Digits.R6_nine_pow
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:45:41.186968+00:00
 -- url     : https://prove2.me/theorems/b2ab9d37-ba20-56c5-82ae-639c0149026d

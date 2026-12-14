@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_57.Thm_Schwichtenberg1976_subterm_polynomial_lemma
 -- name    : Schwichtenberg1976.subterm_polynomial_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-10-30T01:54:39.487587+00:00
 -- url     : https://prove2.me/theorems/8057498b-8e0a-4096-bdd4-ec2e8be75632

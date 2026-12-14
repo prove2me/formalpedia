@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_2d.Thm_HDXNbhdPCP_Main_corollary_6_6
 -- name    : HDXNbhdPCP.Main.corollary_6_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:59:41.838218+00:00
 -- url     : https://prove2.me/theorems/572d45a6-897e-4725-8546-296e82c1ab04

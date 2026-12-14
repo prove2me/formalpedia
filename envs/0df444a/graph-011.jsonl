@@ -35261,7 +35261,7 @@
 {"parent": "FuzzyGames.TUCore.balances_support", "child": "FuzzyGames_TUCore_Basic", "via": ["solution", "statement"]}
 {"parent": "FuzzyGames.TUCore.core_eq_superdiff", "child": "FuzzyGames_TUCore_Basic", "via": ["solution", "statement"]}
 {"parent": "FuzzyGames.TUCore.core_piV_nonempty", "child": "FuzzyGames_TUCore_Basic", "via": ["solution", "statement"]}
-{"parent": "FuzzyGames.TUCore.piV_smallest", "child": "FuzzyGames_TUCore_Basic", "via": ["statement"]}
+{"parent": "FuzzyGames.TUCore.piV_smallest", "child": "FuzzyGames_TUCore_Basic", "via": ["solution", "statement"]}
 {"parent": "FuzzyGames.TUCore.proposition_2_1", "child": "FuzzyGames_TUCore_Basic", "via": ["solution", "statement"]}
 {"parent": "FuzzyGames.TUCore.proposition_6_1", "child": "FuzzyGames_TUCore_Basic", "via": ["solution", "statement"]}
 {"parent": "FuzzyGames.TUCore.remark_2_1", "child": "FuzzyGames_TUCore_Basic", "via": ["solution", "statement"]}
@@ -43434,9 +43434,9 @@
 {"parent": "GaussToomCook.Supplement.theorem_3_1", "child": "GaussToomCook_IsEvalPoints", "via": ["solution", "statement"]}
 {"parent": "GaussToomCook.Supplement.theorem_3_1", "child": "GaussToomCook_Supplement_tcPoly", "via": ["solution", "statement"]}
 {"parent": "GaussToomCook.Supplement.theorem_3_1", "child": "GaussToomCook_vandMatrix", "via": ["solution", "statement"]}
-{"parent": "GaussToomCook.Supplement.theorem_6_1", "child": "GaussToomCook_IsEvalPoints", "via": ["statement"]}
-{"parent": "GaussToomCook.Supplement.theorem_6_1", "child": "GaussToomCook_Supplement_tcPoly", "via": ["statement"]}
-{"parent": "GaussToomCook.Supplement.theorem_6_1", "child": "GaussToomCook_vandMatrix", "via": ["statement"]}
+{"parent": "GaussToomCook.Supplement.theorem_6_1", "child": "GaussToomCook_IsEvalPoints", "via": ["solution", "statement"]}
+{"parent": "GaussToomCook.Supplement.theorem_6_1", "child": "GaussToomCook_Supplement_tcPoly", "via": ["solution", "statement"]}
+{"parent": "GaussToomCook.Supplement.theorem_6_1", "child": "GaussToomCook_vandMatrix", "via": ["solution", "statement"]}
 {"parent": "GaussToomCook.eq_88", "child": "GaussToomCook_Nr", "via": ["solution", "statement"]}
 {"parent": "GaussToomCook.eq_88", "child": "GaussToomCook_Step", "via": ["solution", "statement"]}
 {"parent": "GaussToomCook.eq_88", "child": "GaussToomCook_lattice", "via": ["solution", "statement"]}

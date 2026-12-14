@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_8b.Thm_PrimeEndings_Digits_R5_factor_table
 -- name    : PrimeEndings.Digits.R5_factor_table
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:45:16.862219+00:00
 -- url     : https://prove2.me/theorems/118b83e1-735d-52c8-9a82-6482e4c91436

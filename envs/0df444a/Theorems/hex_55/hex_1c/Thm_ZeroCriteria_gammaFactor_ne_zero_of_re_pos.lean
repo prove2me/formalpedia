@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_1c.Thm_ZeroCriteria_gammaFactor_ne_zero_of_re_pos
 -- name    : ZeroCriteria.gammaFactor_ne_zero_of_re_pos
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:51:24.093094+00:00
 -- url     : https://prove2.me/theorems/551c87eb-7347-528f-8929-da0c1b6e9aa6

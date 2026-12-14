@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for TCS7167HiddenWeights.recovery_bound
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:22:56.014501+00:00
 -- url     : https://prove2.me/submissions/39837b3f-2eac-48f4-bce3-c5897780108e
 

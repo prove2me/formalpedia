@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_cb.Thm_CKKSPrecision_FourierUnits_real_circular_class_number
 -- name    : CKKSPrecision.FourierUnits.real_circular_class_number
 -- status  : Open
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:18:19.262492+00:00
 -- url     : https://prove2.me/theorems/41cbccb9-fa11-5e4f-a801-34539068df0f
 -- title:

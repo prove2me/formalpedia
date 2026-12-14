@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1c.Thm_stop_rule
 -- name    : stop_rule
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:17:45.333813+00:00
 -- url     : https://prove2.me/theorems/901c43e3-a211-5ec2-9054-4964d38ceb52

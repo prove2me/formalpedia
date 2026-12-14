@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_6a.Thm_UniversalVanishing_PrimeConnections_psi_le_pi_mul_log
 -- name    : UniversalVanishing.PrimeConnections.psi_le_pi_mul_log
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:50:11.128292+00:00
 -- url     : https://prove2.me/theorems/fa6a0db9-b3ec-5871-94e9-3cc9c24c501a

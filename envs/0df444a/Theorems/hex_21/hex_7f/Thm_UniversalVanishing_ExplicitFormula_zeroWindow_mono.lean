@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_7f.Thm_UniversalVanishing_ExplicitFormula_zeroWindow_mono
 -- name    : UniversalVanishing.ExplicitFormula.zeroWindow_mono
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:35:34.142285+00:00
 -- url     : https://prove2.me/theorems/217f2a16-0bf1-5c42-b44a-7b759b933add

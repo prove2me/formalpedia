@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_fc.Def_TCS7167_RowFormat
 -- name    : TCS7167_RowFormat
 -- status  : Definition
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:18:36.134041+00:00
 -- url     : https://prove2.me/theorems/49fc6584-e5dc-55bd-a9f4-266aa7b6c1c6
 -- title:

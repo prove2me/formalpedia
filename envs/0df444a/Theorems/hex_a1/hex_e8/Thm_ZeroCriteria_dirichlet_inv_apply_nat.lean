@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e8.Thm_ZeroCriteria_dirichlet_inv_apply_nat
 -- name    : ZeroCriteria.dirichlet_inv_apply_nat
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:51:11.319878+00:00
 -- url     : https://prove2.me/theorems/a1e8e075-8b4e-540c-9bc8-0b2d61206747

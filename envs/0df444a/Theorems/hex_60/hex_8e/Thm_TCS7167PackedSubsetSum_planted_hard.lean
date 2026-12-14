@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_8e.Thm_TCS7167PackedSubsetSum_planted_hard
 -- name    : TCS7167PackedSubsetSum.planted_hard
 -- status  : Open
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T06:42:19.668484+00:00
 -- url     : https://prove2.me/theorems/608e80d0-7743-5aa9-9a7f-7b92361aad41
 -- title:

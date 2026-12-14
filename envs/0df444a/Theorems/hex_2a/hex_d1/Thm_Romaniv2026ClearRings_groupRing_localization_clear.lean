@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d1.Thm_Romaniv2026ClearRings_groupRing_localization_clear
 -- name    : Romaniv2026ClearRings.groupRing_localization_clear
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:34:18.758064+00:00
 -- url     : https://prove2.me/theorems/2ad1981f-ae59-5f7c-a682-8cfab05ada84

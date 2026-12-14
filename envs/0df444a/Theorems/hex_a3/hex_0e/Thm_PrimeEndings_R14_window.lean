@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_0e.Thm_PrimeEndings_R14_window
 -- name    : PrimeEndings.R14_window
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:09:54.2358+00:00
 -- url     : https://prove2.me/theorems/a30eeda0-527e-59e2-b76d-d03a3674c49e

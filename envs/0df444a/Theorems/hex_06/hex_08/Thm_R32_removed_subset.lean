@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_08.Thm_R32_removed_subset
 -- name    : R32_removed_subset
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:11:33.371362+00:00
 -- url     : https://prove2.me/theorems/06088c2e-a2d5-587d-aab9-f2fe2fa31e60

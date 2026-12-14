@@ -19,7 +19,7 @@
 --
 --   **Formalization Note** The environment is the structure `DemandEnv μ` with sample space in `Type`. One natural witness is the countable product of copies of $(\mathbb R,\mu)$ with the natural filtration of the coordinates.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 3 (model), p. 6: demands are independent across periods with a common distribution, and a policy may use past demands and independent randomization.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 3 (model), pp. 6-7: demands are independent across periods with a common distribution, and a policy may use past demands and independent randomization.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

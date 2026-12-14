@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_75.Thm_PrimeEndings_Digits_R4_example
 -- name    : PrimeEndings.Digits.R4_example
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:57:28.572873+00:00
 -- url     : https://prove2.me/theorems/b075f67d-852a-5e23-9b79-1d553b75fc39

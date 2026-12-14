@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_3e.Thm_UniversalVanishing_ExplicitFormula_hasSum_negativeEvenZeroTerm
 -- name    : UniversalVanishing.ExplicitFormula.hasSum_negativeEvenZeroTerm
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:02:02.70129+00:00
 -- url     : https://prove2.me/theorems/df3e2527-de56-5904-b6ee-5a86e26f51de

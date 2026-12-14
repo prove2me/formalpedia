@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b0.Thm_PBPP_P_subset_BPP
 -- name    : PBPP.P_subset_BPP
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-13T01:02:38.619152+00:00
 -- url     : https://prove2.me/theorems/75b0ec1d-4339-5799-8196-00f14d094de5

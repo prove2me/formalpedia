@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_1b.Thm_R34_digits
 -- name    : R34_digits
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:00:48.701841+00:00
 -- url     : https://prove2.me/theorems/951b3de6-cfe6-5b94-bdc9-beb1958afb46

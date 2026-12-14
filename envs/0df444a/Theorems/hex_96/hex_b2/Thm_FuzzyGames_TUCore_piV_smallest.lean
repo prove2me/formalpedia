@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b2.Thm_FuzzyGames_TUCore_piV_smallest
 -- name    : FuzzyGames.TUCore.piV_smallest
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:07:32.985288+00:00
 -- url     : https://prove2.me/theorems/96b297c8-da72-425f-9309-f0955b0ebd1c

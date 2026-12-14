@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_e1.Thm_PolynomialPSM_cds_stage_certificate_sound
 -- name    : PolynomialPSM.cds_stage_certificate_sound
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:29:55.008102+00:00
 -- url     : https://prove2.me/theorems/5ee147d2-1f5f-52e2-9d44-5f4dff934659
 -- title:

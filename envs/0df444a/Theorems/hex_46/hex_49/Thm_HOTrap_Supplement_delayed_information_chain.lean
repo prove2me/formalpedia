@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_49.Thm_HOTrap_Supplement_delayed_information_chain
 -- name    : HOTrap.Supplement.delayed_information_chain
--- status  : Open
+-- status  : Proved
 -- author  : @Huanjian Zhou
 -- created : 2026-12-08T14:56:57.156808+00:00
 -- url     : https://prove2.me/theorems/4649a938-e329-577d-9ce6-06517e80dac9

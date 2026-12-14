@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_80.Def_TCS7167_PRG_Readout
 -- name    : TCS7167_PRG_Readout
 -- status  : Definition
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T06:18:11.452528+00:00
 -- url     : https://prove2.me/theorems/16808fa0-b059-51ba-bb49-f7311edbe82f
 -- title:

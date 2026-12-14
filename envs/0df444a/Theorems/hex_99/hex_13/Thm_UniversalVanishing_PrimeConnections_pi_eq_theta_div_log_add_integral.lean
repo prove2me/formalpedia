@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_13.Thm_UniversalVanishing_PrimeConnections_pi_eq_theta_div_log_add_integral
 -- name    : UniversalVanishing.PrimeConnections.pi_eq_theta_div_log_add_integral
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:49:47.357012+00:00
 -- url     : https://prove2.me/theorems/99131bb8-4a10-53cf-8826-512ad12ae4fb

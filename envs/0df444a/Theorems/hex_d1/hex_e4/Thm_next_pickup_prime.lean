@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e4.Thm_next_pickup_prime
 -- name    : next_pickup_prime
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:17:34.232498+00:00
 -- url     : https://prove2.me/theorems/d1e46978-2532-5896-97dd-6c3fe88f43b9

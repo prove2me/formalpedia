@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_67.Thm_Romaniv2026ClearRings_bezout_edd_iff_nontrivially_clear
 -- name    : Romaniv2026ClearRings.bezout_edd_iff_nontrivially_clear
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:32:03.530641+00:00
 -- url     : https://prove2.me/theorems/5067d572-68da-53cb-8e72-03be42a679b5

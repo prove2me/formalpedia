@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_9e.Thm_CKKSPrecision_FourierUnits_log_index_real_units
 -- name    : CKKSPrecision.FourierUnits.log_index_real_units
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:17:14.247855+00:00
 -- url     : https://prove2.me/theorems/979efe08-1fb0-5ea7-8fb1-7cfed35a5203
 -- title:

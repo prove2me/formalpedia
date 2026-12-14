@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for HirschDim4.cube_dim4_lower_bound
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:52:52.3539+00:00
 -- url     : https://prove2.me/submissions/9464cff4-1b5b-44b7-a44a-f205e8793cfb
 

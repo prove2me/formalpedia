@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ff.Thm_DetComplexityPowerSum_Quadratic_claim_3_8
 -- name    : DetComplexityPowerSum.Quadratic.claim_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T08:36:44.018927+00:00
 -- url     : https://prove2.me/theorems/a8ffa709-47c8-48e8-903d-a99aec39a466

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a1.Thm_BipartiteQS_Semigroup_theorem_2_6
 -- name    : BipartiteQS.Semigroup.theorem_2_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:00:14.988768+00:00
 -- url     : https://prove2.me/theorems/5fa18917-9eb6-5b90-8d09-0565bc46ff8f

@@ -19,7 +19,7 @@
 --
 --   **Formalization Note** $\Gamma_K(m)$ is `menuFactor m K`, $C_K$ is `menuCost μ m h p w K`, $B$ is `nvCost μ h p` and $C^*$ is `optCost μ m h p w`. Differences in $[0,\infty]$ are truncated at $0$; since $B\le C^*\le C_K$ in the model, they are the ordinary ones. The condition in item 1 forces $K\ge2$, because its right side exceeds $1$ when $m\ge2$. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper. They are used only in the last claim.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 5, discussion after Theorem 4, pp. 22-23.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 5, discussion after Theorem 4, p. 23.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

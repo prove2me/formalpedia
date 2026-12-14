@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_08.Thm_LastDigitPaper_Moments_zeta_moment_restrict
 -- name    : LastDigitPaper.Moments.zeta_moment_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:25:44.709775+00:00
 -- url     : https://prove2.me/theorems/36081d22-3d55-5ff4-bfc6-bb4e48d3ef80

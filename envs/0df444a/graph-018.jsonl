@@ -18501,9 +18501,9 @@
 {"parent": "HousingImprove.lemma_3", "child": "HousingImprove_Step", "via": ["solution", "statement"]}
 {"parent": "HousingImprove.lemma_3_claim", "child": "HousingImprove_IsPImprovement", "via": ["solution", "statement"]}
 {"parent": "HousingImprove.lemma_3_claim", "child": "HousingImprove_Step", "via": ["solution", "statement"]}
-{"parent": "HousingImprove.lemma_4", "child": "HousingImprove_IsPImprovement", "via": ["statement"]}
-{"parent": "HousingImprove.lemma_4", "child": "HousingImprove_Step", "via": ["statement"]}
-{"parent": "HousingImprove.lemma_4", "child": "HousingImprove_hmImproveProg", "via": ["statement"]}
+{"parent": "HousingImprove.lemma_4", "child": "HousingImprove_IsPImprovement", "via": ["solution", "statement"]}
+{"parent": "HousingImprove.lemma_4", "child": "HousingImprove_Step", "via": ["solution", "statement"]}
+{"parent": "HousingImprove.lemma_4", "child": "HousingImprove_hmImproveProg", "via": ["solution", "statement"]}
 {"parent": "HousingImprove.new_augmenting_arcs", "child": "HousingImprove_IsPImprovement", "via": ["solution", "statement"]}
 {"parent": "HousingImprove.new_augmenting_arcs", "child": "HousingImprove_tildeMarket", "via": ["solution", "statement"]}
 {"parent": "HousingImprove.p_not_irrelevant", "child": "HousingImprove_IsPImprovement", "via": ["solution", "statement"]}
@@ -18512,10 +18512,10 @@
 {"parent": "HousingImprove.proposition_2", "child": "HousingImprove_Step", "via": ["solution", "statement"]}
 {"parent": "HousingImprove.step_invariants", "child": "HousingImprove_IsPImprovement", "via": ["solution", "statement"]}
 {"parent": "HousingImprove.step_invariants", "child": "HousingImprove_Step", "via": ["solution", "statement"]}
-{"parent": "HousingImprove.theorem_2", "child": "HousingImprove_IsPImprovement", "via": ["statement"]}
-{"parent": "HousingImprove.theorem_2", "child": "HousingImprove_hmImproveProg", "via": ["statement"]}
-{"parent": "HousingImprove.ttc_core", "child": "HousingImprove_ttcProg", "via": ["statement"]}
-{"parent": "HousingImprove.ttc_linear_time", "child": "HousingImprove_ttcProg", "via": ["statement"]}
+{"parent": "HousingImprove.theorem_2", "child": "HousingImprove_IsPImprovement", "via": ["solution", "statement"]}
+{"parent": "HousingImprove.theorem_2", "child": "HousingImprove_hmImproveProg", "via": ["solution", "statement"]}
+{"parent": "HousingImprove.ttc_core", "child": "HousingImprove_ttcProg", "via": ["solution", "statement"]}
+{"parent": "HousingImprove.ttc_linear_time", "child": "HousingImprove_ttcProg", "via": ["solution", "statement"]}
 {"parent": "HousingImprove_HassePres", "child": "HousingImprove_Market", "via": ["statement"]}
 {"parent": "HousingImprove_IsPImprovement", "child": "HousingImprove_Market", "via": ["statement"]}
 {"parent": "HousingImprove_IsSubAllocation", "child": "HousingImprove_Market", "via": ["statement"]}
@@ -55342,10 +55342,10 @@
 {"parent": "KawasakiSOS.Threshold.canonical_path_length", "child": "KawasakiSOS_Threshold_IsCanonicalPath", "via": ["statement"]}
 {"parent": "KawasakiSOS.Threshold.canonical_path_length", "child": "KawasakiSOS_Threshold_Segment", "via": ["statement"]}
 {"parent": "KawasakiSOS.Threshold.canonical_path_length", "child": "KawasakiSOS_Threshold_joinStates", "via": ["statement"]}
-{"parent": "KawasakiSOS.Threshold.consecutive_stages_slide", "child": "KawasakiSOS_Threshold_IsAdjacentPair", "via": ["statement"]}
-{"parent": "KawasakiSOS.Threshold.consecutive_stages_slide", "child": "KawasakiSOS_Threshold_IsSlide", "via": ["statement"]}
-{"parent": "KawasakiSOS.Threshold.consecutive_stages_slide", "child": "KawasakiSOS_Threshold_Stage", "via": ["statement"]}
-{"parent": "KawasakiSOS.Threshold.consecutive_stages_slide", "child": "KawasakiSOS_Threshold_stageOf", "via": ["statement"]}
+{"parent": "KawasakiSOS.Threshold.consecutive_stages_slide", "child": "KawasakiSOS_Threshold_IsAdjacentPair", "via": ["solution", "statement"]}
+{"parent": "KawasakiSOS.Threshold.consecutive_stages_slide", "child": "KawasakiSOS_Threshold_IsSlide", "via": ["solution", "statement"]}
+{"parent": "KawasakiSOS.Threshold.consecutive_stages_slide", "child": "KawasakiSOS_Threshold_Stage", "via": ["solution", "statement"]}
+{"parent": "KawasakiSOS.Threshold.consecutive_stages_slide", "child": "KawasakiSOS_Threshold_stageOf", "via": ["solution", "statement"]}
 {"parent": "KawasakiSOS.Threshold.encoding_lemma", "child": "DiaconisStroock_CanonPaths_Eta", "via": ["statement"]}
 {"parent": "KawasakiSOS.Threshold.encoding_lemma", "child": "DiaconisStroock_Poincare_Paths", "via": ["statement"]}
 {"parent": "KawasakiSOS.Threshold.encoding_lemma", "child": "KawasakiSOS_Threshold_Config", "via": ["statement"]}

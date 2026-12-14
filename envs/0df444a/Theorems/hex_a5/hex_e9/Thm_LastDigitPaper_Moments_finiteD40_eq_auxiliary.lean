@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e9.Thm_LastDigitPaper_Moments_finiteD40_eq_auxiliary
 -- name    : LastDigitPaper.Moments.finiteD40_eq_auxiliary
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:25:14.224166+00:00
 -- url     : https://prove2.me/theorems/a5e96cff-677f-5c8d-a097-5733f2882a44

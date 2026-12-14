@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_1f.Thm_PolynomialPSM_cds_communication_34975
 -- name    : PolynomialPSM.cds_communication_34975
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:32:10.66568+00:00
 -- url     : https://prove2.me/theorems/411f7dca-5e9d-5f37-a87e-223749909be5
 -- title:

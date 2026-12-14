@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_48.Thm_PrimeEndings_R19_reach
 -- name    : PrimeEndings.R19_reach
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:47:18.032854+00:00
 -- url     : https://prove2.me/theorems/40481a92-1dda-53c5-a7c8-ace6e1810d58

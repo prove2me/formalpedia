@@ -15,7 +15,7 @@
 --
 --   **Formalization Note** Both sides are elements of $[0,\infty]$; $C_1$ is `menuCost μ m h p w 1`, $C^*$ is `optCost μ m h p w`, and $1.543$ is the rational number $1543/1000$. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4, discussion after Theorem 1, p. 10 ("In particular, C_1 <= gamma_star C* because B >= 0"); abstract and title.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4, discussion after Theorem 1, p. 10 ("In particular, C_1 <= gamma_star C*"); abstract and title.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

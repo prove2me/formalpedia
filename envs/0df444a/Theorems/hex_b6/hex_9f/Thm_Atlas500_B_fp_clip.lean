@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_9f.Thm_Atlas500_B_fp_clip
 -- name    : Atlas500.B.fp_clip
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:35:41.286787+00:00
 -- url     : https://prove2.me/theorems/b69f16d3-dc4a-5757-a6d3-3714ef7a2bdb
 -- title:

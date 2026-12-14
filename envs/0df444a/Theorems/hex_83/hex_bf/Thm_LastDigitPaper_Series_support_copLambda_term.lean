@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_bf.Thm_LastDigitPaper_Series_support_copLambda_term
 -- name    : LastDigitPaper.Series.support_copLambda_term
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:56:41.407063+00:00
 -- url     : https://prove2.me/theorems/83bf499f-d531-5a8a-a41c-f32907394228

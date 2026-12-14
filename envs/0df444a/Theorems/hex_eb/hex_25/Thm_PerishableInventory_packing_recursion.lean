@@ -16,7 +16,7 @@
 --
 --   **Formalization Note** Periods are indexed from $0$, so period $t$ here is period $t+1$ of the paper; the paper's $P_{i-1}(y)+y_i-Z_i$ with $i=n-m+1$ becomes $P_{n-m}(y)+y_{n-m}-Z_{n-m}$. The statement holds for all real demands and requests. Convexity and monotonicity refer to $P_n$ as a function on the space of request sequences $\mathbb N\to\mathbb R$ with the pointwise order. `packing` and `windowSurplus` are defined in `perishable_inventory_dynamics`.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 3.1, eq. (2) and the paragraph that follows it, p. 8; Online Appendix A.2, p. ec1.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 3.1, eq. (2) and the paragraph that follows it, p. 8; Online Appendix A.2, p. ec3.
 
 import Mathlib
 import Definitions.hex_90.hex_e1.Def_perishable_inventory_dynamics

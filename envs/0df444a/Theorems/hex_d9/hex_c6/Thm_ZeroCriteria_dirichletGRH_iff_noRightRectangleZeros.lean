@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c6.Thm_ZeroCriteria_dirichletGRH_iff_noRightRectangleZeros
 -- name    : ZeroCriteria.dirichletGRH_iff_noRightRectangleZeros
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:42:14.266328+00:00
 -- url     : https://prove2.me/theorems/d9c63436-85c1-53a8-80c5-8fa935cf2e73

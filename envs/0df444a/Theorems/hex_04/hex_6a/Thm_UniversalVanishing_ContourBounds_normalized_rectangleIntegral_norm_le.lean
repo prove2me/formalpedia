@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_6a.Thm_UniversalVanishing_ContourBounds_normalized_rectangleIntegral_norm_le
 -- name    : UniversalVanishing.ContourBounds.normalized_rectangleIntegral_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:28:25.70186+00:00
 -- url     : https://prove2.me/theorems/046ad98d-340f-5caa-9f2e-9766a1a8d55e

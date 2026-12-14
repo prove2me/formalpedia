@@ -14024,8 +14024,8 @@
 {"parent": "VRPTWColGen92.Bound.exact_cover_is_vrptw_solution", "child": "VRPTWColGen92_Bound_Network", "via": ["solution", "statement"]}
 {"parent": "VRPTWColGen92.Bound.fig1_solution_spaces", "child": "VRPTWColGen92_Bound_Fig1", "via": ["solution", "statement"]}
 {"parent": "VRPTWColGen92.Bound.fig1_solution_spaces", "child": "VRPTWColGen92_Bound_Network", "via": ["solution", "statement"]}
-{"parent": "VRPTWColGen92.Bound.no_overcovering_of_strict_triangle", "child": "VRPTWColGen92_Bound_CoveringLP", "via": ["statement"]}
-{"parent": "VRPTWColGen92.Bound.no_overcovering_of_strict_triangle", "child": "VRPTWColGen92_Bound_Network", "via": ["statement"]}
+{"parent": "VRPTWColGen92.Bound.no_overcovering_of_strict_triangle", "child": "VRPTWColGen92_Bound_CoveringLP", "via": ["solution", "statement"]}
+{"parent": "VRPTWColGen92.Bound.no_overcovering_of_strict_triangle", "child": "VRPTWColGen92_Bound_Network", "via": ["solution", "statement"]}
 {"parent": "VRPTWColGen92.Bound.restricted_optimal_is_optimal", "child": "VRPTWColGen92_Bound_CoveringLP", "via": ["solution", "statement"]}
 {"parent": "VRPTWColGen92.Bound.restricted_optimal_is_optimal", "child": "VRPTWColGen92_Bound_Network", "via": ["solution", "statement"]}
 {"parent": "VRPTWColGen92.Bound.route_isPath3", "child": "VRPTWColGen92_Bound_Network", "via": ["solution", "statement"]}

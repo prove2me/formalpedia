@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for TCS7167BinaryISIS.candidate_fp
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:23:48.882278+00:00
 -- url     : https://prove2.me/submissions/e7f9fdd5-6e37-4d15-b2b7-30143322c383
 

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_fc.Def_AtlasBitEncapsulation
 -- name    : AtlasBitEncapsulation
 -- status  : Definition
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T05:44:10.838451+00:00
 -- url     : https://prove2.me/theorems/82fce514-0b4e-5794-a552-1dd5fb28d3a2
 -- title:

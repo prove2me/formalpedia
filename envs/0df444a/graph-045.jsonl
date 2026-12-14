@@ -8560,7 +8560,7 @@
 {"parent": "RSF.twist_computation", "child": "RSF_cat", "via": ["solution", "statement"]}
 {"parent": "RSF.twist_computation", "child": "RSF_geo", "via": ["solution", "statement"]}
 {"parent": "RSF_geo", "child": "RSF_cat", "via": ["statement"]}
-{"parent": "RSGRecognition.subgroup_criterion", "child": "rsg_recognition_core", "via": ["statement"]}
+{"parent": "RSGRecognition.subgroup_criterion", "child": "rsg_recognition_core", "via": ["solution", "statement"]}
 {"parent": "RSInt.E1_sharp_const_main", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
 {"parent": "RSInt.E1_sharp_const_main", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
 {"parent": "RSInt.E1_sharp_const_main", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
@@ -9730,9 +9730,9 @@
 {"parent": "RamanujanLostNotebook.PartI.entry_15_7_1_a", "child": "RamanujanLostNotebook_PartI_shared_eulerF", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_15_7_1_a", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_16_1_5", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_17_2_5", "child": "RamanujanLostNotebook_PartI_ch17_ch17EtaQuotient", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_17_2_5", "child": "RamanujanLostNotebook_PartI_shared_eulerF", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_17_2_5", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_17_2_5", "child": "RamanujanLostNotebook_PartI_ch17_ch17EtaQuotient", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_17_2_5", "child": "RamanujanLostNotebook_PartI_shared_eulerF", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_17_2_5", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_18_2_6", "child": "RamanujanLostNotebook_PartI_shared_thetaPsi", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_1_2_2_p03", "child": "RamanujanLostNotebook_PartI_ch01_ch1P", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_1_2_2_p03", "child": "RamanujanLostNotebook_PartI_ch01_ch1Q", "via": ["solution", "statement"]}

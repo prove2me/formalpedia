@@ -64853,8 +64853,8 @@
 {"parent": "AlonMilman.PropertyT.Supplement.theorem_4_3", "child": "AlonMilman_PropertyT_IsEnlarger", "via": ["solution", "statement"]}
 {"parent": "AlonMilman.PropertyT.Supplement.theorem_4_3", "child": "AlonMilman_PropertyT_Supplement_IsExpander", "via": ["solution", "statement"]}
 {"parent": "AlonMilman.PropertyT.Supplement.theorem_4_3", "child": "AlonMilman_PropertyT_Supplement_extendedDoubleCover", "via": ["solution", "statement"]}
-{"parent": "AlonMilman.PropertyT.lemma_4_7", "child": "AlonMilman_PropertyT_EssentiallyNontrivial", "via": ["statement"]}
-{"parent": "AlonMilman.PropertyT.lemma_4_7", "child": "AlonMilman_PropertyT_HasPropertyT", "via": ["statement"]}
+{"parent": "AlonMilman.PropertyT.lemma_4_7", "child": "AlonMilman_PropertyT_EssentiallyNontrivial", "via": ["solution", "statement"]}
+{"parent": "AlonMilman.PropertyT.lemma_4_7", "child": "AlonMilman_PropertyT_HasPropertyT", "via": ["solution", "statement"]}
 {"parent": "AlonMilman.PropertyT.lemma_4_8", "child": "AlonMilman_PropertyT_EssentiallyNontrivial", "via": ["statement"]}
 {"parent": "AlonMilman.PropertyT.lemma_4_8", "child": "AlonMilman_PropertyT_HasPropertyT", "via": ["statement"]}
 {"parent": "AlonMilman.PropertyT.lemma_4_8", "child": "AlonMilman_PropertyT_IsEnlarger", "via": ["statement"]}

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GaussRepeaterNoGo.repeater_block_record_simulation
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-14T10:08:50.353947+00:00
 -- url     : https://prove2.me/submissions/ee21e420-ad4b-4537-a42a-effa4bd933d3
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_5a.hex_e1.Thm_GaussRepeaterNoGo_block_record_filter_reduction

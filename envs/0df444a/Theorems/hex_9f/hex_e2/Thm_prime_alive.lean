@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e2.Thm_prime_alive
 -- name    : prime_alive
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:06:17.157394+00:00
 -- url     : https://prove2.me/theorems/9fe2ea92-1818-5e6b-9756-f2645c4d636f

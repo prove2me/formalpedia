@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for TCS7167PackedSubsetSum.candidate_linear_time
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:42:48.921351+00:00
 -- url     : https://prove2.me/submissions/d753a1ec-2686-41cb-91e9-2ba8706a6301
 

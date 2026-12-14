@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_df.Thm_UniversalVanishing_PrimeConnections_D10_eq_D40_add_three
 -- name    : UniversalVanishing.PrimeConnections.D10_eq_D40_add_three
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:28:37.598842+00:00
 -- url     : https://prove2.me/theorems/6edf22f9-6bd1-5a58-9020-2e7a72f1df21

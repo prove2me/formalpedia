@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Atlas500.B.fp_clip
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:37:25.403418+00:00
 -- url     : https://prove2.me/submissions/6c0a243b-f9d8-40a7-9aba-7592b27c111f
 

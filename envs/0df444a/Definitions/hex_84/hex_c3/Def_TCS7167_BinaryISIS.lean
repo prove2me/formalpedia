@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_c3.Def_TCS7167_BinaryISIS
 -- name    : TCS7167_BinaryISIS
 -- status  : Definition
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:02:54.705703+00:00
 -- url     : https://prove2.me/theorems/84c34dfd-2f36-56fa-a932-92c75eabc6f0
 -- title:

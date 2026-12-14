@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_91.Thm_AdvFTQC_Codes_lemma_4_6
 -- name    : AdvFTQC.Codes.lemma_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T07:26:31.494399+00:00
 -- url     : https://prove2.me/theorems/95912349-d823-533a-83f6-4704a924bc0a

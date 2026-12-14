@@ -72117,7 +72117,7 @@
 {"parent": "Formalism.TruncatedSeriesCounting.X.pX_conditions", "child": "Formalism_FrobeniusContraction_FrobeniusContractionProofs_FiniteCocyclesLeCocycles", "via": ["solution", "statement"]}
 {"parent": "Formalism.TruncatedSeriesCounting.X.pX_conditions", "child": "Formalism_TruncatedSeriesCounting_TruncatedSeriesProofs_UnitCoefficientPowerMod", "via": ["solution", "statement"]}
 {"parent": "Formalism.TruncatedSeriesCounting.X.pX_conditions", "child": "Formalism_TruncatedSeriesCounting_TruncatedSeriesProofs_TruncZero", "via": ["solution", "statement"]}
-{"parent": "OpenProblems.QEDE076.claim", "child": "QED_E076", "via": ["statement"]}
+{"parent": "OpenProblems.QEDE076.claim", "child": "QED_E076", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConvSer.ev_pow_of_intg", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_FormalGroupTorsionTowerExactOrderStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConvSer.ev_pow_of_intg", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_MvPowerSeriesEvalTsumOpenPolydiscPropertiesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConvSer.ev_pow_of_intg", "child": "Development_AbelianVarietyTheory_Definitions_Jets_PowerSeriesHasSumAt", "via": ["solution", "statement"]}

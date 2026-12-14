@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_62.Thm_UniversalVanishing_ExplicitFormula_tail_constant_pos
 -- name    : UniversalVanishing.ExplicitFormula.tail_constant_pos
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:49:34.636638+00:00
 -- url     : https://prove2.me/theorems/f66258ca-9e2e-5ce6-96fd-c61fbb8b39e2

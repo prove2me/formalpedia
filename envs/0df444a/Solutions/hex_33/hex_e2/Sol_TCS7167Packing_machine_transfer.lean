@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for TCS7167Packing.machine_transfer
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:18:52.161565+00:00
 -- url     : https://prove2.me/submissions/f979ae2b-3741-4874-8e8d-d7be14429953
 

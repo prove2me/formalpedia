@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e0.Thm_PrimeEndings_R9_count
 -- name    : PrimeEndings.R9_count
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:26:49.331253+00:00
 -- url     : https://prove2.me/theorems/e8e0af3b-bb06-519c-b19b-4be819ba98d8

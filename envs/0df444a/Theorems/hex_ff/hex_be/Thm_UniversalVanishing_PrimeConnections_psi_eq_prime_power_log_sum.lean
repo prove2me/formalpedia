@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_be.Thm_UniversalVanishing_PrimeConnections_psi_eq_prime_power_log_sum
 -- name    : UniversalVanishing.PrimeConnections.psi_eq_prime_power_log_sum
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:49:58.54703+00:00
 -- url     : https://prove2.me/theorems/ffbebf87-f53f-52ee-80bf-2f004e7bbcfa

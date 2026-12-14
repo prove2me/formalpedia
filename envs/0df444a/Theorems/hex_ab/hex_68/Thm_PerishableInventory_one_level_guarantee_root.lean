@@ -21,7 +21,7 @@
 --
 --   **Formalization Note** The root is passed as a real $x$ with $0<x<1$ and $e(1-x)x^{x/(1-x)}=1$, where the power is `Real.rpow`; the item `fixed_root_facts` shows that exactly one such $x$ exists and gives its digits. Costs take values in $[0,\infty]$, where subtraction is truncated at $0$; since $B\le C^*\le C_1$ holds in the model, the differences are the ordinary ones. $C^*$ is `optCost`, an infimum over all demand environments and all policies adapted to their information; $C_1$ is `menuCost … 1`, the same infimum restricted to policies whose targets take a single value; $B$ is `nvCost μ h p`. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4, Theorem 1 (One Base-Stock Level), eqs. (3) and (4), pp. 9-10; proof in Online Appendix B.1, pp. ec5-ec6.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4, Theorem 1 (One Base-Stock Level), eqs. (3) and (4), p. 9; proof in Online Appendix B.1, pp. ec9-ec13, which uses Lemma B.1, pp. ec6-ec9.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2b.Thm_PrimeEndings_R1_minFac_dvd
 -- name    : PrimeEndings.R1_minFac_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:47:30.010285+00:00
 -- url     : https://prove2.me/theorems/6c2b0de9-cf17-5f08-b95a-5c51d0728272

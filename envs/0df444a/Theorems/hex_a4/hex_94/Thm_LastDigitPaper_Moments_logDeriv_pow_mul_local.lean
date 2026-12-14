@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_94.Thm_LastDigitPaper_Moments_logDeriv_pow_mul_local
 -- name    : LastDigitPaper.Moments.logDeriv_pow_mul_local
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:42:39.409475+00:00
 -- url     : https://prove2.me/theorems/a4943ce6-918c-5ee3-8cfb-64635e291b63

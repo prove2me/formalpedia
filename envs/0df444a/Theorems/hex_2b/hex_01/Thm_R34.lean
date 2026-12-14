@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_01.Thm_R34
 -- name    : R34
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:11:45.879156+00:00
 -- url     : https://prove2.me/theorems/2b0118d1-e399-5b02-8248-f1c612f055ec

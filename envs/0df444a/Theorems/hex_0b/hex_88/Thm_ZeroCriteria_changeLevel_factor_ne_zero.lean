@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_88.Thm_ZeroCriteria_changeLevel_factor_ne_zero
 -- name    : ZeroCriteria.changeLevel_factor_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:51:00.538264+00:00
 -- url     : https://prove2.me/theorems/0b883794-cb65-54cd-91e3-827b5c16ccd2

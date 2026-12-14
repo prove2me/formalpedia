@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_11.Def_TCS7167_PlantedSubsetSum
 -- name    : TCS7167_PlantedSubsetSum
 -- status  : Definition
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T06:41:23.063479+00:00
 -- url     : https://prove2.me/theorems/69119bdb-5adf-553a-8adf-d977816ce807
 -- title:

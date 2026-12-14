@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_8d.Def_TCS7167_ModularQueries
 -- name    : TCS7167_ModularQueries
 -- status  : Definition
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:07:21.615152+00:00
 -- url     : https://prove2.me/theorems/cf8ddfc8-6d6a-5af2-9a1b-f3875141823b
 -- title:

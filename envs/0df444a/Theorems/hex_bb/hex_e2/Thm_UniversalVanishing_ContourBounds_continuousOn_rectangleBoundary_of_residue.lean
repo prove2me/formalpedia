@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e2.Thm_UniversalVanishing_ContourBounds_continuousOn_rectangleBoundary_of_residue
 -- name    : UniversalVanishing.ContourBounds.continuousOn_rectangleBoundary_of_residue
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:01:26.578955+00:00
 -- url     : https://prove2.me/theorems/bbe2cc4e-006b-5a7a-b281-7ab1ce262351

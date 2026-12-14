@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_88.Thm_Chemla2026_cont_attainment
 -- name    : Chemla2026.cont_attainment
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:56:49.708623+00:00
 -- url     : https://prove2.me/theorems/7888ae66-ea76-5f94-bf80-d9cc76a2cdef

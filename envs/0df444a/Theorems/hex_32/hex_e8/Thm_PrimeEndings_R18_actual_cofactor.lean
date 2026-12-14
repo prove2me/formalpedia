@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_e8.Thm_PrimeEndings_R18_actual_cofactor
 -- name    : PrimeEndings.R18_actual_cofactor
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:58:27.74532+00:00
 -- url     : https://prove2.me/theorems/32e8bc68-a800-5d66-8332-a86713dc6695

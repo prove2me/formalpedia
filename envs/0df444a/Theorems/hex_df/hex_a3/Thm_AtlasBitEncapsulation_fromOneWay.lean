@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_a3.Thm_AtlasBitEncapsulation_fromOneWay
 -- name    : AtlasBitEncapsulation.fromOneWay
 -- status  : Open
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T05:44:47.385539+00:00
 -- url     : https://prove2.me/theorems/dfa33380-6b4f-52a4-a7e7-81ec35a02e2f
 -- title:

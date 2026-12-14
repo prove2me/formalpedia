@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0a.Thm_PrimeEndings_R17_prime_forced
 -- name    : PrimeEndings.R17_prime_forced
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:10:17.784149+00:00
 -- url     : https://prove2.me/theorems/e90a44b2-d26b-59d7-9cd6-3ef76187eac0

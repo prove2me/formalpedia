@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_3e.Thm_ZeroCriteria_noRightRectangleZeros_of_onCriticalLine
 -- name    : ZeroCriteria.noRightRectangleZeros_of_onCriticalLine
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:04:08.680776+00:00
 -- url     : https://prove2.me/theorems/983e87de-deb9-568a-82e1-e50719cf9d34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_70.Thm_VRPTWColGen92_Bound_no_overcovering_of_strict_triangle
 -- name    : VRPTWColGen92.Bound.no_overcovering_of_strict_triangle
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T06:38:10.293283+00:00
 -- url     : https://prove2.me/theorems/98701ac4-47f3-43f1-b654-72f9f70400d8

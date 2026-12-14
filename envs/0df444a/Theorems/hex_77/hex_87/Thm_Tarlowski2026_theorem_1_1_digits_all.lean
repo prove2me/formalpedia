@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_87.Thm_Tarlowski2026_theorem_1_1_digits_all
 -- name    : Tarlowski2026.theorem_1_1_digits_all
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:12:32.99981+00:00
 -- url     : https://prove2.me/theorems/7787b8ef-38c6-532e-b02c-3b8d596d29fa

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for BoundedPrimeGap.bounded_prime_gap_246_v2
 -- status  : SKETCH_ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T16:25:54.175208+00:00
 -- url     : https://prove2.me/submissions/68982254-0169-4953-ac9d-4986098adf85
 -- note    : a sketch -- it imports a theorem that is still Open,

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_e0.Thm_PolynomialPSM_cds_stage_certificate_1333_5000
 -- name    : PolynomialPSM.cds_stage_certificate_1333_5000
 -- status  : Open
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:31:51.075666+00:00
 -- url     : https://prove2.me/theorems/b0e007a2-900e-51d0-b235-eb86f5aa1b21
 -- title:

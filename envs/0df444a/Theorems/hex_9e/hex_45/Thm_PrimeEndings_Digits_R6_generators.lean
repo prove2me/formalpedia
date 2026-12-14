@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_45.Thm_PrimeEndings_Digits_R6_generators
 -- name    : PrimeEndings.Digits.R6_generators
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:45:29.026799+00:00
 -- url     : https://prove2.me/theorems/9e453c94-188b-584b-96af-9df03b9b7ebd

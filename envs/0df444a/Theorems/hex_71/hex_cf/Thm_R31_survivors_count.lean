@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_cf.Thm_R31_survivors_count
 -- name    : R31_survivors_count
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:00:23.796996+00:00
 -- url     : https://prove2.me/theorems/71cfaa75-d4d7-5270-ae05-82913ad38d3d

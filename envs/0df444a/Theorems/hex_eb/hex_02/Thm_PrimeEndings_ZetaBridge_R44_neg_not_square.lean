@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_02.Thm_PrimeEndings_ZetaBridge_R44_neg_not_square
 -- name    : PrimeEndings.ZetaBridge.R44_neg_not_square
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:48:18.737557+00:00
 -- url     : https://prove2.me/theorems/eb02d8e2-5957-54a4-b78c-2811d35b33ca

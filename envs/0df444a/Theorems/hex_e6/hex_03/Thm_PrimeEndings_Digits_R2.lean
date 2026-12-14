@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_03.Thm_PrimeEndings_Digits_R2
 -- name    : PrimeEndings.Digits.R2
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:44:16.198663+00:00
 -- url     : https://prove2.me/theorems/e603d725-657e-593e-bfb7-e3d2fe5aa6c5

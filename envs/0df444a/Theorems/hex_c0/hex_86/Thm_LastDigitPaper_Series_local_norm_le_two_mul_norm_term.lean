@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_86.Thm_LastDigitPaper_Series_local_norm_le_two_mul_norm_term
 -- name    : LastDigitPaper.Series.local_norm_le_two_mul_norm_term
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:56:26.989276+00:00
 -- url     : https://prove2.me/theorems/c086477f-f33d-500f-8f9b-c5538a68bc37

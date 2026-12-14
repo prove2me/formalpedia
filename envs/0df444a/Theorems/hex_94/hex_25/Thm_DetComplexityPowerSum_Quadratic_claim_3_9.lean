@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_25.Thm_DetComplexityPowerSum_Quadratic_claim_3_9
 -- name    : DetComplexityPowerSum.Quadratic.claim_3_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T08:38:07.988784+00:00
 -- url     : https://prove2.me/theorems/9425b25e-3f2d-47ed-b9d4-ebeb590bf990

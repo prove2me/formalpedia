@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_32.Thm_LastDigitPaper_Series_DAll_eq_logDeriv_zeta
 -- name    : LastDigitPaper.Series.DAll_eq_logDeriv_zeta
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:55:25.712922+00:00
 -- url     : https://prove2.me/theorems/cf32f11f-8268-5942-b678-12d1f80b913e

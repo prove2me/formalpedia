@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for TCS7167PackedSubsetSum.adaptive_linear_recovery_bound
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:07:55.049115+00:00
 -- url     : https://prove2.me/submissions/0aa03844-a039-4a6c-8c05-0c0e99fb889b
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_cb.Thm_R33_primes_le
 -- name    : R33_primes_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:27:52.930695+00:00
 -- url     : https://prove2.me/theorems/68cbb16e-de2c-57bd-935e-a7a433db18da

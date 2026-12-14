@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e4.Thm_ZeroCriteria_completedLFunction_eq_zero_iff
 -- name    : ZeroCriteria.completedLFunction_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:03:32.004596+00:00
 -- url     : https://prove2.me/theorems/37e4060c-fb1b-5767-b07d-9d52a5bea1b7

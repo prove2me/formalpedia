@@ -18,7 +18,7 @@
 --
 --   **Formalization Note** The demand law is the measure $\frac14\delta_0+\frac12\delta_1+\frac14\delta_2$. Base-stock costs are asserted in every demand environment `S`, since they do not depend on it. The last claim asserts that some demand environment carries an admissible policy whose targets are always $1$ or $2$ and whose average cost (from an empty store, as in `avgCost`) is $15$; together with $C^*=15$ it says that this two-target policy is optimal. $B$ is `nvCost μ 1 50`, $C_K$ is `menuCost μ 2 1 50 65 K` and $C^*$ is `optCost μ 2 1 50 65`.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.5, "Two targets for an item with a two-day shelf life" and Figure 7, pp. 18-19, verified in Online Appendix B.6, p. ec12.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4.5, "Two targets for an item with a two-day shelf life" and Figure 7, pp. 18-19, verified in Online Appendix B.6, pp. ec22-ec23.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

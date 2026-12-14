@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_80.Thm_Chemla2026_frontier_gap
 -- name    : Chemla2026.frontier_gap
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:57:10.176266+00:00
 -- url     : https://prove2.me/theorems/bc80d4fc-99fb-5b6b-882a-e1b0b327e006

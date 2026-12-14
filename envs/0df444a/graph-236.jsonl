@@ -75009,7 +75009,7 @@
 {"parent": "DistMonogamy.theorem_11", "child": "DistMonogamy_Erasure", "via": ["statement"]}
 {"parent": "DistMonogamy.theorem_11", "child": "DistMonogamy_Simulates", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3391", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BeyondKappaQLS.theorem_3", "child": "BeyondKappaQLS_Query", "via": ["statement"]}
+{"parent": "BeyondKappaQLS.theorem_3", "child": "BeyondKappaQLS_Query", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.TestSideWords.LD_monomial", "child": "Formalism_SharpRestriction_GrowthBounds_TwistedSubstitution_TransportMon", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.TestSideWords.LD_monomial", "child": "Formalism_SharpRestriction_GrowthBounds_TwistedSubstitution_PlaneCoeff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isotropic_subspace_invariant_schwartz", "child": "Formalism.MainNotions.BridgeLemma.LocGen.span", "via": ["solution", "statement"]}
@@ -76278,7 +76278,7 @@
 {"parent": "GRHLean.Lift.exists_descendsTo", "child": "GRHLeanT370", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Lift.exists_descendsTo", "child": "GRHLeanT377", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Lift.exists_descendsTo", "child": "GRHLeanT366", "via": ["solution", "statement"]}
-{"parent": "RenyiGapFreeGirth.lemma_4_5", "child": "RenyiGapFreeGirth_Quantum", "via": ["statement"]}
+{"parent": "RenyiGapFreeGirth.lemma_4_5", "child": "RenyiGapFreeGirth_Quantum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SwFinM.mem_ringOf", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_SchrodingerMatching_PsiPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SwFinM.mem_ringOf", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnramifiedFiniteIntegralStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SwFinM.mem_ringOf", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MultiplicityLevelFormula", "via": ["solution", "statement"]}
@@ -82032,10 +82032,10 @@
 {"parent": "GlobalTheory.SeeSaw.LiftSum.theta_mul", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_OnFramesRdApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.LiftSum.theta_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsCompactGinfCOfOntoUni", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.LiftSum.theta_mul", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
-{"parent": "DepthOneCSS.carbon_coupled", "child": "DepthOneCSS_Carbon", "via": ["statement"]}
-{"parent": "DepthOneCSS.carbon_coupled", "child": "DepthOneCSS_Coupling", "via": ["statement"]}
-{"parent": "DepthOneCSS.carbon_coupled", "child": "DepthOneCSS_CSSCode", "via": ["statement"]}
-{"parent": "DepthOneCSS.carbon_coupled", "child": "DepthOneCSS_Operators", "via": ["statement"]}
+{"parent": "DepthOneCSS.carbon_coupled", "child": "DepthOneCSS_Carbon", "via": ["solution", "statement"]}
+{"parent": "DepthOneCSS.carbon_coupled", "child": "DepthOneCSS_Coupling", "via": ["solution", "statement"]}
+{"parent": "DepthOneCSS.carbon_coupled", "child": "DepthOneCSS_CSSCode", "via": ["solution", "statement"]}
+{"parent": "DepthOneCSS.carbon_coupled", "child": "DepthOneCSS_Operators", "via": ["solution", "statement"]}
 {"parent": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WeylIntegralCovariance_RpSmulLeft", "child": "Reformulated.AutPerF.awayMap_algebraMap", "via": ["statement"]}
 {"parent": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WeylIntegralCovariance_RpSmulLeft", "child": "GlobalTheory.MixModel.adj_smul", "via": ["statement"]}
 {"parent": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WeylIntegralCovariance_RpSmulLeft", "child": "GlobalTheory.CuspRep.CGu.equivChar_symm_val", "via": ["statement"]}
@@ -84951,9 +84951,9 @@
 {"parent": "GRHLean.hadamard_det_inequality", "child": "GRHLeanT370", "via": ["solution", "statement"]}
 {"parent": "GRHLean.hadamard_det_inequality", "child": "GRHLeanT377", "via": ["solution", "statement"]}
 {"parent": "GRHLean.hadamard_det_inequality", "child": "GRHLeanT366", "via": ["solution", "statement"]}
-{"parent": "DepthOneCSS.lemma_1", "child": "DepthOneCSS_Coupling", "via": ["statement"]}
-{"parent": "DepthOneCSS.lemma_1", "child": "DepthOneCSS_CSSCode", "via": ["statement"]}
-{"parent": "DepthOneCSS.lemma_1", "child": "DepthOneCSS_Operators", "via": ["statement"]}
+{"parent": "DepthOneCSS.lemma_1", "child": "DepthOneCSS_Coupling", "via": ["solution", "statement"]}
+{"parent": "DepthOneCSS.lemma_1", "child": "DepthOneCSS_CSSCode", "via": ["solution", "statement"]}
+{"parent": "DepthOneCSS.lemma_1", "child": "DepthOneCSS_Operators", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unf.FlatForm.flatAt_isSobForm", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IntegrableSchwartzMajorantPullbackUnitriangularStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unf.FlatForm.flatAt_isSobForm", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Unf.FlatForm.flatAt_isSobForm", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_RealSizeNonneg", "via": ["solution", "statement"]}

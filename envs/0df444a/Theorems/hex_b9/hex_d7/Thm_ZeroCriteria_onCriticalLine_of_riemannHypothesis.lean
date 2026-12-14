@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d7.Thm_ZeroCriteria_onCriticalLine_of_riemannHypothesis
 -- name    : ZeroCriteria.onCriticalLine_of_riemannHypothesis
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:04:34.520996+00:00
 -- url     : https://prove2.me/theorems/b9d77d5d-6022-5a1d-925e-f9abb53d77c2

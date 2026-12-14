@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_21.Thm_window_sieve
 -- name    : window_sieve
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:07:04.635681+00:00
 -- url     : https://prove2.me/theorems/4a217651-7ed8-5bce-a828-bdb39b188cb0

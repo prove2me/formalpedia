@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_84.Thm_TCS7167PackedSubsetSum_public_recovery_advantage
 -- name    : TCS7167PackedSubsetSum.public_recovery_advantage
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:47:08.572588+00:00
 -- url     : https://prove2.me/theorems/6484862e-828f-5a58-ab2a-ecaf0170f8fc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_8c.Thm_UniversalVanishing_dirichlet_positiveNontrivialZeroOrders
 -- name    : UniversalVanishing.dirichlet_positiveNontrivialZeroOrders
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:29:48.872622+00:00
 -- url     : https://prove2.me/theorems/8f8ce576-2630-5244-997f-3b0c48cd77de

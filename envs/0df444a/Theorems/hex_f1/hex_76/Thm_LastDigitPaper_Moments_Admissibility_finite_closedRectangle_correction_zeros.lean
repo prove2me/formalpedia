@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_76.Thm_LastDigitPaper_Moments_Admissibility_finite_closedRectangle_correction_zeros
 -- name    : LastDigitPaper.Moments.Admissibility.finite_closedRectangle_correction_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:31:00.127328+00:00
 -- url     : https://prove2.me/theorems/f176a0af-40ed-5811-8a1a-0494b7dfa482

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_97.Thm_GaussRepeaterNoGo_theorem_1
 -- name    : GaussRepeaterNoGo.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:45:33.30267+00:00
 -- url     : https://prove2.me/theorems/8d975803-e8df-55f6-9f98-c2eb7fad50ee

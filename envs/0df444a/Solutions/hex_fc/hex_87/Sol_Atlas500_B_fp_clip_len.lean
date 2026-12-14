@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Atlas500.B.fp_clip_len
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:49:22.005204+00:00
 -- url     : https://prove2.me/submissions/e4f5faa0-246d-4e76-8ab2-ac1a9dbbf520
 

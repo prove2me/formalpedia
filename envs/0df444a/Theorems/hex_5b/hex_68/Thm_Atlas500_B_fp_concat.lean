@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_68.Thm_Atlas500_B_fp_concat
 -- name    : Atlas500.B.fp_concat
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:17:33.547688+00:00
 -- url     : https://prove2.me/theorems/5b68918b-c356-5aa3-bf0c-6fd2b0d3b3d4
 -- title:

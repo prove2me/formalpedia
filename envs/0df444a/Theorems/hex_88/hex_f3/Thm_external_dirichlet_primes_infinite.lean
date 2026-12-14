@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f3.Thm_external_dirichlet_primes_infinite
 -- name    : external_dirichlet_primes_infinite
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:52:36.720276+00:00
 -- url     : https://prove2.me/theorems/88f3bbed-d9a9-561a-b1ea-64d123e42104

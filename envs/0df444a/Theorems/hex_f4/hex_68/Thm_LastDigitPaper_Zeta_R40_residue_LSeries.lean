@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_68.Thm_LastDigitPaper_Zeta_R40_residue_LSeries
 -- name    : LastDigitPaper.Zeta.R40_residue_LSeries
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:44:04.376804+00:00
 -- url     : https://prove2.me/theorems/f46836bf-ef60-502b-be91-08cba724cd11

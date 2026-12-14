@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_86.Thm_UniversalVanishing_dirichlet_hasFiniteRectangleZeroData
 -- name    : UniversalVanishing.dirichlet_hasFiniteRectangleZeroData
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:29:31.874803+00:00
 -- url     : https://prove2.me/theorems/69868349-31d8-57e1-a24d-59951d0cca32

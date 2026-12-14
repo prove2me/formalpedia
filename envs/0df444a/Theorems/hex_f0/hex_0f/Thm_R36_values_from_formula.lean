@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_0f.Thm_R36_values_from_formula
 -- name    : R36_values_from_formula
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:11:57.681073+00:00
 -- url     : https://prove2.me/theorems/f00fed89-66e5-5740-b16d-28016685f7aa

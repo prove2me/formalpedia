@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for TCS7167BinaryISIS.inversion_transfer
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:03:38.695154+00:00
 -- url     : https://prove2.me/submissions/729a9ffe-3b71-4e95-b9ed-19f349f8da92
 

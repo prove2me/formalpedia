@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_01.Thm_LastDigitPaper_Series_R47_baseD_partition
 -- name    : LastDigitPaper.Series.R47_baseD_partition
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:09:42.192151+00:00
 -- url     : https://prove2.me/theorems/9e01ab25-4f79-569b-bfdf-85969fa2dd30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_dc.Thm_survivor_count
 -- name    : survivor_count
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:17:58.899118+00:00
 -- url     : https://prove2.me/theorems/ccdc79a8-152c-5345-a0f4-b238abdfa0b1

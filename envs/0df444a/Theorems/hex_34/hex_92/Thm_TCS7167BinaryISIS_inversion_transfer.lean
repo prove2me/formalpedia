@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_92.Thm_TCS7167BinaryISIS_inversion_transfer
 -- name    : TCS7167BinaryISIS.inversion_transfer
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:03:27.603731+00:00
 -- url     : https://prove2.me/theorems/3492eaad-ba7d-5a4d-9d56-065b677cdf66
 -- title:

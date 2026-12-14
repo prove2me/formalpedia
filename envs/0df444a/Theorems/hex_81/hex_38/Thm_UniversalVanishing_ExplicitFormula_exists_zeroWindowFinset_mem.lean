@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_38.Thm_UniversalVanishing_ExplicitFormula_exists_zeroWindowFinset_mem
 -- name    : UniversalVanishing.ExplicitFormula.exists_zeroWindowFinset_mem
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:40:46.627868+00:00
 -- url     : https://prove2.me/theorems/8138c65b-f8f5-5d6b-84be-b02a0460e076

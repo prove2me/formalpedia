@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3c.Thm_LastDigitPaper_Zeta_R38_logDeriv_zeta
 -- name    : LastDigitPaper.Zeta.R38_logDeriv_zeta
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:43:40.293911+00:00
 -- url     : https://prove2.me/theorems/ab3cfeaf-b903-51c9-b3a3-fe59a5af7596

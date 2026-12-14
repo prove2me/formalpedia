@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_72.Thm_UniversalVanishing_ContourBounds_boundary_compact
 -- name    : UniversalVanishing.ContourBounds.boundary_compact
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:01:15.265101+00:00
 -- url     : https://prove2.me/theorems/c272d756-f49e-5cd5-af55-590f4e75f3e5

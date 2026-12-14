@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c0.Thm_PrimeEndings_R9_count_1000
 -- name    : PrimeEndings.R9_count_1000
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:27:37.087754+00:00
 -- url     : https://prove2.me/theorems/15c04026-60ff-5465-9aed-fb541321ccc8

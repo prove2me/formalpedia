@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for OppermannConjecture.upper
 -- status  : SKETCH_ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T03:51:22.758817+00:00
 -- url     : https://prove2.me/submissions/62ce9b10-9f87-455d-a106-b7f5c23bb52f
 -- note    : a sketch -- it imports a theorem that is still Open,

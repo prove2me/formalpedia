@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c2.Thm_AdvFTQC_HomProduct_proposition_A_3
 -- name    : AdvFTQC.HomProduct.proposition_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T07:26:46.575714+00:00
 -- url     : https://prove2.me/theorems/12c29ffc-7027-5347-98de-2589019fa7b9

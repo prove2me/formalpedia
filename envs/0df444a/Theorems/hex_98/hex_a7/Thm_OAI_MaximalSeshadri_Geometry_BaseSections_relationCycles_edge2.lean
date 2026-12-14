@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a7.Thm_OAI_MaximalSeshadri_Geometry_BaseSections_relationCycles_edge2
 -- name    : OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge2
--- status  : Open
+-- status  : Proved
 -- author  : @wurtle
 -- created : 2026-11-04T15:08:58.554211+00:00
 -- url     : https://prove2.me/theorems/98a773d7-ca01-4816-94c5-76d8aee03a8a

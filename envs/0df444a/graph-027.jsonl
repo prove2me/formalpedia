@@ -58526,8 +58526,8 @@
 {"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge1", "child": "SeshadriPrelim6", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge1_s01", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge1_s01", "child": "Q223SES007", "via": ["solution", "statement"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge2", "child": "MaximalSeshadriConstants", "via": ["statement"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge2", "child": "SeshadriPrelim6", "via": ["statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge2", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge2", "child": "SeshadriPrelim6", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.three_chart_quotient_finite_s01", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.three_chart_quotient_finite_s01", "child": "Q223SES002", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.two_chart_cokernel_finite", "child": "MaximalSeshadriConstants", "via": ["statement"]}

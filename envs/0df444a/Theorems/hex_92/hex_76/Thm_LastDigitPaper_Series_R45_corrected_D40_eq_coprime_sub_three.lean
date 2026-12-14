@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_76.Thm_LastDigitPaper_Series_R45_corrected_D40_eq_coprime_sub_three
 -- name    : LastDigitPaper.Series.R45_corrected_D40_eq_coprime_sub_three
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:26:00.228868+00:00
 -- url     : https://prove2.me/theorems/92760788-81a2-5f36-9d3d-c25aa854da47

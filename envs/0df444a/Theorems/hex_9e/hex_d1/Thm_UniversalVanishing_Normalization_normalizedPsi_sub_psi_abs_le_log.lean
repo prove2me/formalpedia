@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d1.Thm_UniversalVanishing_Normalization_normalizedPsi_sub_psi_abs_le_log
 -- name    : UniversalVanishing.Normalization.normalizedPsi_sub_psi_abs_le_log
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:36:33.787777+00:00
 -- url     : https://prove2.me/theorems/9ed1481d-137f-50fa-8e4d-72fc9504b1b2

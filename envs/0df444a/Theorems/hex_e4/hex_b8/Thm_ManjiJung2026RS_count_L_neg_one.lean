@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b8.Thm_ManjiJung2026RS_count_L_neg_one
 -- name    : ManjiJung2026RS.count_L_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:06:37.89332+00:00
 -- url     : https://prove2.me/theorems/e4b8c2e8-ba85-5093-8479-44a0d19919ad

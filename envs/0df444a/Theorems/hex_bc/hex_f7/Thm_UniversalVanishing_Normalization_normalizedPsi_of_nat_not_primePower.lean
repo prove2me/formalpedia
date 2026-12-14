@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f7.Thm_UniversalVanishing_Normalization_normalizedPsi_of_nat_not_primePower
 -- name    : UniversalVanishing.Normalization.normalizedPsi_of_nat_not_primePower
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:35:48.674741+00:00
 -- url     : https://prove2.me/theorems/bcf7cc2c-3700-5928-841c-6934fabf8824

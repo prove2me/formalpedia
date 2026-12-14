@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for TCS7167PackedSubsetSum.public_recovery_advantage
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:47:10.557631+00:00
 -- url     : https://prove2.me/submissions/72bb7e8a-9997-4678-9e10-a3afa4701064
 

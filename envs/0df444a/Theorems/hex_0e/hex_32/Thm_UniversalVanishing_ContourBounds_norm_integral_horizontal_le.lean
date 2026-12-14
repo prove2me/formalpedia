@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_32.Thm_UniversalVanishing_ContourBounds_norm_integral_horizontal_le
 -- name    : UniversalVanishing.ContourBounds.norm_integral_horizontal_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:48:42.830297+00:00
 -- url     : https://prove2.me/theorems/0e328c36-af9d-50b8-bfa6-c17bdff103ce

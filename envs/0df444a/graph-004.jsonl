@@ -83021,11 +83021,11 @@
 {"parent": "CubicProductLB.eq_360", "child": "CubicProductLB_padOnes", "via": ["solution", "statement"]}
 {"parent": "CubicProductLB.eq_360", "child": "CubicProductLB_signCube", "via": ["solution", "statement"]}
 {"parent": "CubicProductLB.eq_360", "child": "CubicProductLB_signedMod", "via": ["solution", "statement"]}
-{"parent": "CubicProductLB.lemma_11", "child": "CubicProductLB_AffineForm", "via": ["statement"]}
-{"parent": "CubicProductLB.lemma_11", "child": "CubicProductLB_HasMultilinearDegLE", "via": ["statement"]}
-{"parent": "CubicProductLB.lemma_11", "child": "CubicProductLB_IsJunta", "via": ["statement"]}
-{"parent": "CubicProductLB.lemma_11", "child": "CubicProductLB_ListedFactor", "via": ["statement"]}
-{"parent": "CubicProductLB.lemma_11", "child": "CubicProductLB_signCube", "via": ["statement"]}
+{"parent": "CubicProductLB.lemma_11", "child": "CubicProductLB_AffineForm", "via": ["solution", "statement"]}
+{"parent": "CubicProductLB.lemma_11", "child": "CubicProductLB_HasMultilinearDegLE", "via": ["solution", "statement"]}
+{"parent": "CubicProductLB.lemma_11", "child": "CubicProductLB_IsJunta", "via": ["solution", "statement"]}
+{"parent": "CubicProductLB.lemma_11", "child": "CubicProductLB_ListedFactor", "via": ["solution", "statement"]}
+{"parent": "CubicProductLB.lemma_11", "child": "CubicProductLB_signCube", "via": ["solution", "statement"]}
 {"parent": "CubicProductLB.lemma_12", "child": "CubicProductLB_DependsOnAtMost", "via": ["statement"]}
 {"parent": "CubicProductLB.lemma_12", "child": "CubicProductLB_HasMultilinearDegLE", "via": ["statement"]}
 {"parent": "CubicProductLB.lemma_12", "child": "CubicProductLB_signCube", "via": ["statement"]}

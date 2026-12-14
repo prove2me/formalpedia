@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_3d.Thm_UniversalVanishing_PrimeConnections_psi_eq_coprime_add_nonCoprime
 -- name    : UniversalVanishing.PrimeConnections.psi_eq_coprime_add_nonCoprime
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:36:57.744258+00:00
 -- url     : https://prove2.me/theorems/c13d8155-a630-597c-bb3a-06925154275d

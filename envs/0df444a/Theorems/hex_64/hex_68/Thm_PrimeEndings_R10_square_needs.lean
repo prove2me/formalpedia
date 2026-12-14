@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_68.Thm_PrimeEndings_R10_square_needs
 -- name    : PrimeEndings.R10_square_needs
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:46:05.119161+00:00
 -- url     : https://prove2.me/theorems/646867a4-a455-5b22-a3b5-5f95f67c940a

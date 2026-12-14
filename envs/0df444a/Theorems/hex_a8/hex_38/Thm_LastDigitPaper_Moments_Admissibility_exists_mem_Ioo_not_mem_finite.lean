@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_38.Thm_LastDigitPaper_Moments_Admissibility_exists_mem_Ioo_not_mem_finite
 -- name    : LastDigitPaper.Moments.Admissibility.exists_mem_Ioo_not_mem_finite
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:42:15.12693+00:00
 -- url     : https://prove2.me/theorems/a838d318-33bf-54bf-bfe0-65c403e4c0ed

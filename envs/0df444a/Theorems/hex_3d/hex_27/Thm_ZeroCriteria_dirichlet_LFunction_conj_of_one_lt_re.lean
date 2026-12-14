@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_27.Thm_ZeroCriteria_dirichlet_LFunction_conj_of_one_lt_re
 -- name    : ZeroCriteria.dirichlet_LFunction_conj_of_one_lt_re
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:03:42.281669+00:00
 -- url     : https://prove2.me/theorems/3d274cd9-afc9-59ae-8241-2e9f8d83fcfb

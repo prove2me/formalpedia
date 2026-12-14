@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for CryptoMiningMFG.const_rate_equilibrium
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:54:47.513588+00:00
 -- url     : https://prove2.me/submissions/b1085755-5a3a-4568-bbaa-6f79504bdf04
 

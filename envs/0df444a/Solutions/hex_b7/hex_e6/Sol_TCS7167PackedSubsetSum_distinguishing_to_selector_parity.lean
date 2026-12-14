@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for TCS7167PackedSubsetSum.distinguishing_to_selector_parity
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:15:33.933783+00:00
 -- url     : https://prove2.me/submissions/41c5c664-68bd-4321-a581-f6b4446930cc
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c5.Thm_UniversalVanishing_PrimeConnections_truncatedResidueD_zero
 -- name    : UniversalVanishing.PrimeConnections.truncatedResidueD_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:14:54.720278+00:00
 -- url     : https://prove2.me/theorems/4dc53bcc-8a45-5d5e-8949-52d15c2f1033

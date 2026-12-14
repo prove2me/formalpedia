@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for CryptoMiningMFG.proposition_3_1
 -- status  : SKETCH_ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:56:16.302817+00:00
 -- url     : https://prove2.me/submissions/0084719a-c4a1-4ff2-94cf-ab99fc114a1b
 -- note    : a sketch -- it imports a theorem that is still Open,

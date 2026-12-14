@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_cd.Thm_NoisyStorageOT_protocol1_security
 -- name    : NoisyStorageOT.protocol1_security
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:38:00.57736+00:00
 -- url     : https://prove2.me/theorems/74cd2075-714c-5281-9c38-09c0f0c56001

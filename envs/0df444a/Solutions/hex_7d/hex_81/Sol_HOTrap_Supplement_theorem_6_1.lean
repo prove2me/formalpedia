@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HOTrap.Supplement.theorem_6_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Huanjian Zhou
 -- created : 2026-12-08T14:57:58.479107+00:00
 -- url     : https://prove2.me/submissions/e621ef2d-80a7-441b-9be1-441dba8064f9
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_4f.hex_d4.Def_HOTrap_HolderClass

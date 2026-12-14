@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e7.Thm_UniversalVanishing_universalCountVanishing_iff_noRightRectangleZeros
 -- name    : UniversalVanishing.universalCountVanishing_iff_noRightRectangleZeros
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:37:22.06832+00:00
 -- url     : https://prove2.me/theorems/49e72508-87d2-5575-a0c5-019ac4578dca

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_b4.Thm_SimpleOmega94_poly_tripling_inequality
 -- name    : SimpleOmega94.poly_tripling_inequality
 -- status  : Open
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:44:49.838621+00:00
 -- url     : https://prove2.me/theorems/acb490b3-a01c-51a4-b096-266ab6588722
 -- title:

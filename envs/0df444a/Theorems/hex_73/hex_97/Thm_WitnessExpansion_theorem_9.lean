@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_97.Thm_WitnessExpansion_theorem_9
 -- name    : WitnessExpansion.theorem_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:50:23.271982+00:00
 -- url     : https://prove2.me/theorems/73979c24-9de9-597b-92c0-8278a138138c

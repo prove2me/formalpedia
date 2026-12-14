@@ -86471,7 +86471,7 @@
 {"parent": "NConjecture.abc_false_implies_n_false", "child": "NConjecture_Defs", "via": ["solution", "statement"]}
 {"parent": "NConjecture.bb94_theorem_1", "child": "NConjecture_Defs", "via": ["solution", "statement"]}
 {"parent": "NConjecture.n_conjecture", "child": "NConjecture_Defs", "via": ["statement"]}
-{"parent": "NConjecture.n_conjecture_four", "child": "NConjecture_Defs", "via": ["statement"]}
+{"parent": "NConjecture.n_conjecture_four", "child": "NConjecture_Defs", "via": ["solution", "statement"]}
 {"parent": "NConjecture.n_conjecture_implies_abc", "child": "NConjecture_Defs", "via": ["solution", "statement"]}
 {"parent": "NConjecture_Defs", "child": "Brocard_Defs", "via": ["statement"]}
 {"parent": "NFOne.E_zero", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_NormFormOneUnitary_PRowWSColW", "via": ["solution", "statement"]}

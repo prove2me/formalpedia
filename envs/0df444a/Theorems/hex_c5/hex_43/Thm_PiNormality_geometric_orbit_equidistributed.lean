@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_43.Thm_PiNormality_geometric_orbit_equidistributed
 -- name    : PiNormality.geometric_orbit_equidistributed
 -- status  : Open
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T05:19:29.893666+00:00
 -- url     : https://prove2.me/theorems/c5436bca-331d-5565-8616-564705047f85
 -- title:

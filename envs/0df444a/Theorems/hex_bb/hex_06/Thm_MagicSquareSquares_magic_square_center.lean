@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_06.Thm_MagicSquareSquares_magic_square_center
 -- name    : MagicSquareSquares.magic_square_center
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-14T16:15:11.476391+00:00
 -- url     : https://prove2.me/theorems/bb06d3cc-f37e-5d4a-8523-a792786932e9

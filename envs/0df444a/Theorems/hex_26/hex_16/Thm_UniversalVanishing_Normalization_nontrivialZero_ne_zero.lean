@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_16.Thm_UniversalVanishing_Normalization_nontrivialZero_ne_zero
 -- name    : UniversalVanishing.Normalization.nontrivialZero_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:02:25.399682+00:00
 -- url     : https://prove2.me/theorems/261611d5-0b6d-54ad-865b-2f652a2ea2da

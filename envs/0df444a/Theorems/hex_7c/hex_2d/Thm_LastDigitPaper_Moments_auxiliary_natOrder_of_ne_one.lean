@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_2d.Thm_LastDigitPaper_Moments_auxiliary_natOrder_of_ne_one
 -- name    : LastDigitPaper.Moments.auxiliary_natOrder_of_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:32:05.141881+00:00
 -- url     : https://prove2.me/theorems/7c2d1b47-70f1-532e-9cab-397931b39c6e

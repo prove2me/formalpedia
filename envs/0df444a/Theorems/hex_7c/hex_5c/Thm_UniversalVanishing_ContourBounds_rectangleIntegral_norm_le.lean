@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_5c.Thm_UniversalVanishing_ContourBounds_rectangleIntegral_norm_le
 -- name    : UniversalVanishing.ContourBounds.rectangleIntegral_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:12:08.763638+00:00
 -- url     : https://prove2.me/theorems/7c5caae7-2c9d-50ca-85ae-8fa2f6a61b6d

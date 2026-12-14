@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for SimpleOmega94.poly_profile_concavity_and_tripling
 -- status  : SKETCH_ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:44:51.813203+00:00
 -- url     : https://prove2.me/submissions/4fbb5540-3105-4e81-b8d7-8dfd3a8fb663
 -- note    : a sketch -- it imports a theorem that is still Open,

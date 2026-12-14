@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_94.Thm_PrimeEndings_Digits_R3_period
 -- name    : PrimeEndings.Digits.R3_period
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:57:16.807636+00:00
 -- url     : https://prove2.me/theorems/c1943994-e5bc-55c2-8bbd-a834d0246005

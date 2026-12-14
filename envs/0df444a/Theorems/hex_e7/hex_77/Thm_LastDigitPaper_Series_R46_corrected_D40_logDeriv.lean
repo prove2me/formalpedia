@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_77.Thm_LastDigitPaper_Series_R46_corrected_D40_logDeriv
 -- name    : LastDigitPaper.Series.R46_corrected_D40_logDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:26:11.629924+00:00
 -- url     : https://prove2.me/theorems/e7776ed0-ea7a-57aa-a868-53efb128966d

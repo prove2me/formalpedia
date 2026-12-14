@@ -36925,8 +36925,8 @@
 {"parent": "RPLib_FX_EtH2W_004", "child": "RPLib_FX_EtH2W_002", "via": ["statement"]}
 {"parent": "RPLib_FX_EtH2W_004", "child": "RPLib_FX_EtH2W_001", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0189", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "AdvFTQC.HomProduct.proposition_A_3", "child": "AdvFTQC_HomProduct_HomologicalProduct", "via": ["statement"]}
-{"parent": "AdvFTQC.HomProduct.proposition_A_3", "child": "AdvFTQC_HomProduct_CSSCodes", "via": ["statement"]}
+{"parent": "AdvFTQC.HomProduct.proposition_A_3", "child": "AdvFTQC_HomProduct_HomologicalProduct", "via": ["solution", "statement"]}
+{"parent": "AdvFTQC.HomProduct.proposition_A_3", "child": "AdvFTQC_HomProduct_CSSCodes", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0562", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0148", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_s34", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -37677,8 +37677,8 @@
 {"parent": "Strehler2026.values_table", "child": "Strehler2026_Defs", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0146", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Cycbp.k3_path_adj_le", "child": "Cycbp_Basic", "via": ["statement"]}
-{"parent": "AdvFTQC.Codes.lemma_4_6", "child": "AdvFTQC_Codes_PolyEvalProductCode", "via": ["statement"]}
-{"parent": "AdvFTQC.Codes.lemma_4_6", "child": "AdvFTQC_Codes_CSSSubsystemCode", "via": ["statement"]}
+{"parent": "AdvFTQC.Codes.lemma_4_6", "child": "AdvFTQC_Codes_PolyEvalProductCode", "via": ["solution", "statement"]}
+{"parent": "AdvFTQC.Codes.lemma_4_6", "child": "AdvFTQC_Codes_CSSSubsystemCode", "via": ["solution", "statement"]}
 {"parent": "RPLib_FX_EtH2W_013", "child": "RPLib_FX_EtH2W_011", "via": ["statement"]}
 {"parent": "RPLib_FX_EtH2W_013", "child": "RPLib_FX_EtH2W_010", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0740", "child": "GoldbachSieve", "via": ["solution", "statement"]}

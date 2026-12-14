@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ad.Thm_NPcoNP_P_subset_coNP
 -- name    : NPcoNP.P_subset_coNP
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-13T00:56:00.883368+00:00
 -- url     : https://prove2.me/theorems/f9ad1124-c2c2-5a4a-a19e-06dbd217ec72

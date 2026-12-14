@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a0.Thm_UniversalVanishing_ExplicitFormula_mem_zeroWindowFinset_sdiff
 -- name    : UniversalVanishing.ExplicitFormula.mem_zeroWindowFinset_sdiff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:40:58.668824+00:00
 -- url     : https://prove2.me/theorems/f3a0646b-bcb6-59ca-8323-fe1178ca0a74

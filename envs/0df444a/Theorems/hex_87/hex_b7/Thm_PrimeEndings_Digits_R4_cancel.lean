@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b7.Thm_PrimeEndings_Digits_R4_cancel
 -- name    : PrimeEndings.Digits.R4_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:44:52.634196+00:00
 -- url     : https://prove2.me/theorems/87b7ad54-3bbf-5698-9cfc-66931ce6b6f1

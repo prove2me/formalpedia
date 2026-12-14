@@ -29808,9 +29808,9 @@
 {"parent": "PGLandscape.FiniteHorizon.argmin_separable", "child": "PGLandscape_FiniteHorizon_Stages", "via": ["statement"]}
 {"parent": "PGLandscape.FiniteHorizon.lemma1_minimizer_iff_ae", "child": "PGLandscape_Closure_MDP", "via": ["statement"]}
 {"parent": "PGLandscape.FiniteHorizon.occupancy_balance", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
-{"parent": "PGLandscape.FiniteHorizon.occupancy_balance_stage", "child": "PGLandscape_Closure_Conditions", "via": ["statement"]}
-{"parent": "PGLandscape.FiniteHorizon.occupancy_balance_stage", "child": "PGLandscape_Closure_MDP", "via": ["statement"]}
-{"parent": "PGLandscape.FiniteHorizon.occupancy_balance_stage", "child": "PGLandscape_FiniteHorizon_Stages", "via": ["statement"]}
+{"parent": "PGLandscape.FiniteHorizon.occupancy_balance_stage", "child": "PGLandscape_Closure_Conditions", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.FiniteHorizon.occupancy_balance_stage", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.FiniteHorizon.occupancy_balance_stage", "child": "PGLandscape_FiniteHorizon_Stages", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.FiniteHorizon.policy_gradient_theorem", "child": "PGLandscape_Closure_Conditions", "via": ["statement"]}
 {"parent": "PGLandscape.FiniteHorizon.policy_gradient_theorem", "child": "PGLandscape_Closure_MDP", "via": ["statement"]}
 {"parent": "PGLandscape.FiniteHorizon.stationary_iff_stagewise", "child": "PGLandscape_Closure_Conditions", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_64.Thm_LastDigitPaper_Moments_tendsto_weighted_negative_logDeriv
 -- name    : LastDigitPaper.Moments.tendsto_weighted_negative_logDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:32:16.478455+00:00
 -- url     : https://prove2.me/theorems/ed643573-f1c3-59d4-8f82-da324b905e88

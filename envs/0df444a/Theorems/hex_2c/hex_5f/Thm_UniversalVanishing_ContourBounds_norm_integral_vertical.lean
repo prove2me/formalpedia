@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5f.Thm_UniversalVanishing_ContourBounds_norm_integral_vertical
 -- name    : UniversalVanishing.ContourBounds.norm_integral_vertical
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:48:55.26805+00:00
 -- url     : https://prove2.me/theorems/2c5fa7bf-5cb8-5964-894b-9e3bde3ceca8

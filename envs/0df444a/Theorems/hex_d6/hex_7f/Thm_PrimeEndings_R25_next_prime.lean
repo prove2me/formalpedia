@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_7f.Thm_PrimeEndings_R25_next_prime
 -- name    : PrimeEndings.R25_next_prime
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:26:23.28412+00:00
 -- url     : https://prove2.me/theorems/d67f6609-9816-5be9-a874-8315abae7654

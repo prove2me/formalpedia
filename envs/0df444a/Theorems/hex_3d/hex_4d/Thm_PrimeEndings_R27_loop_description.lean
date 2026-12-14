@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_4d.Thm_PrimeEndings_R27_loop_description
 -- name    : PrimeEndings.R27_loop_description
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:32:52.501099+00:00
 -- url     : https://prove2.me/theorems/3d4d0b50-807c-5f5d-b70c-bc6dbe3ce3ea

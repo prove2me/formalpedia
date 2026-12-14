@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_fc.Thm_NoisyStorageOT_eq_6
 -- name    : NoisyStorageOT.eq_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:39:07.802813+00:00
 -- url     : https://prove2.me/theorems/27fccdef-531d-572c-b8a5-e86f07aa1601

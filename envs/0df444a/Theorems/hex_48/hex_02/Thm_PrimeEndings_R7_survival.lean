@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_02.Thm_PrimeEndings_R7_survival
 -- name    : PrimeEndings.R7_survival
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:10:52.949322+00:00
 -- url     : https://prove2.me/theorems/4802eaaa-72d2-5f19-985f-db6598e03304

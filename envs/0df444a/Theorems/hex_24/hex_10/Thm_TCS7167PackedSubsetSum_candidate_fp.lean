@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_10.Thm_TCS7167PackedSubsetSum_candidate_fp
 -- name    : TCS7167PackedSubsetSum.candidate_fp
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T06:42:19.620377+00:00
 -- url     : https://prove2.me/theorems/2410ff37-e05f-595e-aea1-a326269861ee
 -- title:

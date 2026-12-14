@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_3a.Thm_LastDigitPaper_Zeta_R41_nonvanishing
 -- name    : LastDigitPaper.Zeta.R41_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:56:52.706329+00:00
 -- url     : https://prove2.me/theorems/b03ad5a7-e532-5828-8374-931ca7eb37ef

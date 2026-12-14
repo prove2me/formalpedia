@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_99.Thm_R35_candidate_formula
 -- name    : R35_candidate_formula
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:01:02.374094+00:00
 -- url     : https://prove2.me/theorems/2a990a6a-ff4c-5452-952f-02709d93ec03

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for CryptoMiningMFG.eq_2_10_all_active
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:51:29.399985+00:00
 -- url     : https://prove2.me/submissions/bfd78489-66fc-4c33-afcb-cf955cc6117f
 

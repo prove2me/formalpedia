@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b2.Thm_UniversalVanishing_PrimeConnections_coprimePsi_eq_four_residuePsi
 -- name    : UniversalVanishing.PrimeConnections.coprimePsi_eq_four_residuePsi
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:13:50.547411+00:00
 -- url     : https://prove2.me/theorems/07b26dcb-65e3-56b0-9abf-07292635cfd0

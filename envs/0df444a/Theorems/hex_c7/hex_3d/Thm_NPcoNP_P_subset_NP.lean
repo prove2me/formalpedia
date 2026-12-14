@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_3d.Thm_NPcoNP_P_subset_NP
 -- name    : NPcoNP.P_subset_NP
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-13T00:55:49.978096+00:00
 -- url     : https://prove2.me/theorems/c73dbcc6-5dc9-524e-bc5a-8b4640c8ef44

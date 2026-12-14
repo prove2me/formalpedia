@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ae.Thm_ZeroCriteria_rootNumber_ne_zero_of_primitive
 -- name    : ZeroCriteria.rootNumber_ne_zero_of_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:51:47.90592+00:00
 -- url     : https://prove2.me/theorems/bbae66ce-98c5-5826-a2ea-c762392f1b01

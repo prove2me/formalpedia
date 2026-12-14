@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_40.Thm_UniversalVanishing_zeta_positiveNontrivialZeroOrders
 -- name    : UniversalVanishing.zeta_positiveNontrivialZeroOrders
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:30:23.864279+00:00
 -- url     : https://prove2.me/theorems/1d40b86d-8fb2-54c2-8c54-c6ef1b10739b

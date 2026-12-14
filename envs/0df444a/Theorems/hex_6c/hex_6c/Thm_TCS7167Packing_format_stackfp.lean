@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_6c.Thm_TCS7167Packing_format_stackfp
 -- name    : TCS7167Packing.format_stackfp
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:20:08.37727+00:00
 -- url     : https://prove2.me/theorems/6c6cbeb7-3f6a-5833-9c44-eaf801fbb6ce
 -- title:

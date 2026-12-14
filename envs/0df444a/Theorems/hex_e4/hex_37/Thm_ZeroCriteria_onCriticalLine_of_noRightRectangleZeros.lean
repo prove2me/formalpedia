@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_37.Thm_ZeroCriteria_onCriticalLine_of_noRightRectangleZeros
 -- name    : ZeroCriteria.onCriticalLine_of_noRightRectangleZeros
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:17:08.889192+00:00
 -- url     : https://prove2.me/theorems/e4371c6e-5f05-5c45-b211-04d7ff913dc6

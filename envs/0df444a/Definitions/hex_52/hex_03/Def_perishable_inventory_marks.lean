@@ -17,7 +17,7 @@
 --
 --   **Formalization Note** The procedure takes the root $x$ of Theorem 1 as a parameter, because $\widehat n$ depends on $\gamma_\star=1/(1-x_\star)$. The lower quantile $z_w^*=F^{-1}(p/(p+h+w))$ is `calibLow` from `perishable_inventory_calibration`.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.1, Proposition 2 (Computing a Base Stock) and the procedure after it, p. 11; Online Appendix B.1, eq. (B.1) and the marks, p. ec4, and B.2, pp. ec6-ec7.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4.1, the marks (p. 11) and Proposition 2 (Computing a Base Stock) with the procedure after it (p. 12); Online Appendix B.1, the reversed store's expiry recursion (B.3) and its marks, pp. ec6-ec7, and B.2, pp. ec13-ec14.
 
 import Mathlib
 import Definitions.hex_72.hex_da.Def_perishable_inventory_calibration

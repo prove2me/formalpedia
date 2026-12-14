@@ -11,15 +11,15 @@
 --
 --   $$C_L^{\rm blk}(s)=g(s)+\frac wk\,\mathbb E P_L(s),\qquad 0\le s\le z^*,$$
 --
---   of eq. (7), where $g(s)=h\,\mathbb E(s-D)^++p\,\mathbb E(D-s)^+$, $P_L(s)$ is the largest total surplus of disjoint complete lifetime windows in $L$ periods under the constant target $s$, and $z^*$ is the newsvendor target. Let $x_L$ be the solution in $(0,1)$ of $\psi(x_L)=k/L$, with $\psi(x)=e(1-x)x^{x/(1-x)}$ from eq. (4). If $s_L^{\rm blk}$ minimizes $C_L^{\rm blk}$ over $[0,z^*]$, then
+--   of eq. (8), where $g(s)=h\,\mathbb E(s-D)^++p\,\mathbb E(D-s)^+$, $P_L(s)$ is the largest total surplus of disjoint complete lifetime windows in $L$ periods under the constant target $s$, and $z^*$ is the newsvendor target. Let $x_L$ be the solution in $(0,1)$ of $\psi(x_L)=k/L$, with $\psi(x)=e(1-x)x^{x/(1-x)}$ from eq. (4). If $s_L^{\rm blk}$ minimizes $C_L^{\rm blk}$ over $[0,z^*]$, then
 --
 --   $$C(s_L^{\rm blk})-B\le C_L^{\rm blk}(s_L^{\rm blk})-B\le\frac{C^*-B}{1-x_L},$$
 --
---   where $C(s)$ is the long-run average cost of the base stock $s$, $B$ the newsvendor cost and $C^*$ the unrestricted optimum. This is eq. (8). For a three-day item and a twelve-day block, $k/L=10/12$ and the factor $1/(1-x_L)$ is less than $1.736$; as $L$ grows, $k/L$ tends to one and the factor decreases to $\gamma_\star$. The block bound of an earlier version of the paper, with $1-\exp(-k/L)$ in place of $1-x_L$, is the item `fixed_block_guarantee`.
+--   where $C(s)$ is the long-run average cost of the base stock $s$, $B$ the newsvendor cost and $C^*$ the unrestricted optimum. This is eq. (9). For a three-day item and a twelve-day block, $k/L=10/12$ and the factor $1/(1-x_L)$ is less than $1.736$; as $L$ grows, $k/L$ tends to one and the factor decreases to $\gamma_\star$. The block bound of an earlier version of the paper, with $1-\exp(-k/L)$ in place of $1-x_L$, is the item `fixed_block_guarantee`.
 --
 --   **Formalization Note** $C_L^{\rm blk}$ is `blockObjective S m L h p w` in `perishable_inventory_calibration`, with $\mathbb E P_L(s)$ computed from the demands of a demand environment `S`; its value does not depend on the environment. The second bound is stated in the multiplied form $(1-x_L)(C_L^{\rm blk}(s_L^{\rm blk})-B)\le C^*-B$, and differences in $[0,\infty]$ are truncated at $0$. The root $x_L$ is passed as a real $x$ with $0<x<1$ and $e(1-x)x^{x/(1-x)}=k/L$; by `fixed_root_facts` exactly one such $x$ exists. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.1, "A calculation using blocks of a fixed length", eqs. (7) and (8), p. 12; proof in Online Appendix B.1, pp. ec5-ec6.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4.1, "A calculation using blocks of a fixed length", eqs. (8) and (9), p. 12; proof in Online Appendix B.1, pp. ec9-ec13.
 
 import Mathlib
 import Definitions.hex_72.hex_da.Def_perishable_inventory_calibration

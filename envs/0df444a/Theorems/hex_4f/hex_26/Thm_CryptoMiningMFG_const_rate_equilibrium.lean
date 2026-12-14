@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_26.Thm_CryptoMiningMFG_const_rate_equilibrium
 -- name    : CryptoMiningMFG.const_rate_equilibrium
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:54:42.295504+00:00
 -- url     : https://prove2.me/theorems/4f26296d-a3e7-5498-bf7d-564bfcabe377
 -- title:

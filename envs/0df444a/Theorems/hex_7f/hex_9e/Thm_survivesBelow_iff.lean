@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9e.Thm_survivesBelow_iff
 -- name    : survivesBelow_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:06:37.585362+00:00
 -- url     : https://prove2.me/theorems/7f9ea74b-45af-57c7-8a76-cd113c6e1c04

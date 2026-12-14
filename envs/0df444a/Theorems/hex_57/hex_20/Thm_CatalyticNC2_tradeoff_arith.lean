@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_20.Thm_CatalyticNC2_tradeoff_arith
 -- name    : CatalyticNC2.tradeoff_arith
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:11:57.191761+00:00
 -- url     : https://prove2.me/theorems/5720ae3f-2951-57ee-9304-7a04e626e350
 -- title:

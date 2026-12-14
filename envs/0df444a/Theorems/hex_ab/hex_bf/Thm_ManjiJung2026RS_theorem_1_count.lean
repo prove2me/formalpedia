@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_bf.Thm_ManjiJung2026RS_theorem_1_count
 -- name    : ManjiJung2026RS.theorem_1_count
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:02.391366+00:00
 -- url     : https://prove2.me/theorems/abbf3595-616b-54a0-942f-134c658f3d18

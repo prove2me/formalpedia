@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_24.Thm_LastDigitPaper_Series_D10_eq_coprime
 -- name    : LastDigitPaper.Series.D10_eq_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:09:02.133225+00:00
 -- url     : https://prove2.me/theorems/262427f5-9aa0-509f-8353-04b7ff6d5124

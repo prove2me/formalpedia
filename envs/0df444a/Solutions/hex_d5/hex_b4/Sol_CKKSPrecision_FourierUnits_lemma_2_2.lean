@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for CKKSPrecision.FourierUnits.lemma_2_2
 -- status  : SKETCH_ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:18:20.834638+00:00
 -- url     : https://prove2.me/submissions/fd436e2d-0107-49d7-8f34-983de63f245f
 -- note    : a sketch -- it imports a theorem that is still Open,

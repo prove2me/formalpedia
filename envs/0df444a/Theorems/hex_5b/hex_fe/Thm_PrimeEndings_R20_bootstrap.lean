@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_fe.Thm_PrimeEndings_R20_bootstrap
 -- name    : PrimeEndings.R20_bootstrap
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:58:38.925428+00:00
 -- url     : https://prove2.me/theorems/5bfef1ed-fce4-58c9-8af3-63fe1d834910

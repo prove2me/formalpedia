@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_89.Thm_TCS7167BinaryISIS_isis_hard
 -- name    : TCS7167BinaryISIS.isis_hard
 -- status  : Open
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:03:26.321548+00:00
 -- url     : https://prove2.me/theorems/ac8950a6-4a55-535b-8b65-4d33f4f4265a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_f4.Def_PolynomialPSM_StageCertificate
 -- name    : PolynomialPSM_StageCertificate
 -- status  : Definition
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:29:21.662479+00:00
 -- url     : https://prove2.me/theorems/97f49277-a4a1-5f8b-bb82-7628957d433e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_74.Thm_UniversalVanishing_ExplicitFormula_zeroTerm_norm
 -- name    : UniversalVanishing.ExplicitFormula.zeroTerm_norm
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:35:08.391711+00:00
 -- url     : https://prove2.me/theorems/5b742163-f46e-569b-a403-f0e7f8d900f6

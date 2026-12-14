@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_51.Thm_PrimeEndings_R29_infinitude
 -- name    : PrimeEndings.R29_infinitude
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:59:15.090569+00:00
 -- url     : https://prove2.me/theorems/4d51d884-ccdd-5a0a-8f81-166fcd9bd35e

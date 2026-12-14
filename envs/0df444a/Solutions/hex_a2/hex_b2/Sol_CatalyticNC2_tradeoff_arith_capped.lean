@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for CatalyticNC2.tradeoff_arith_capped
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:25:35.008222+00:00
 -- url     : https://prove2.me/submissions/924ea081-d976-45dc-91ff-385c627ebab6
 

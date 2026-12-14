@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_29.Thm_LastDigitPaper_Series_R48_corrected_residueD
 -- name    : LastDigitPaper.Series.R48_corrected_residueD
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:55:38.81439+00:00
 -- url     : https://prove2.me/theorems/5429c52d-231f-54c4-972a-b05a2c621ffa

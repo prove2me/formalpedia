@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_32.Thm_LastDigitPaper_Series_DAll_eq_D10_add_local_two_five
 -- name    : LastDigitPaper.Series.DAll_eq_D10_add_local_two_five
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:09:27.042304+00:00
 -- url     : https://prove2.me/theorems/1b32bbaa-bcb7-5f4f-acdb-1b9ced80e130

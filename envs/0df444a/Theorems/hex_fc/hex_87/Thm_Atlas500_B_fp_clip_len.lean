@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_87.Thm_Atlas500_B_fp_clip_len
 -- name    : Atlas500.B.fp_clip_len
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:48:45.515895+00:00
 -- url     : https://prove2.me/theorems/fc8748ef-add0-5d64-bba5-6b94a9b9a402
 -- title:

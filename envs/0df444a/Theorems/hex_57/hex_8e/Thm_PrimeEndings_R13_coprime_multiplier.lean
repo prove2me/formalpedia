@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_8e.Thm_PrimeEndings_R13_coprime_multiplier
 -- name    : PrimeEndings.R13_coprime_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:47:05.531301+00:00
 -- url     : https://prove2.me/theorems/578eac1d-4609-5c41-8d10-ff0949fdb1a5

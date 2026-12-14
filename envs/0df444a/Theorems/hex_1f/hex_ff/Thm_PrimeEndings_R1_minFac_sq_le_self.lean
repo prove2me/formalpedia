@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ff.Thm_PrimeEndings_R1_minFac_sq_le_self
 -- name    : PrimeEndings.R1_minFac_sq_le_self
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:47:54.092335+00:00
 -- url     : https://prove2.me/theorems/1fff392b-de33-57dc-bb55-2c8ca0c4ef3d

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_c0.Thm_TCS500_Atlas_TCS7526_n1_obstruction
 -- name    : TCS500.Atlas.TCS7526.n1_obstruction
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T06:44:10.558485+00:00
 -- url     : https://prove2.me/theorems/06c0cad1-2560-5f86-992d-02cc01fbf5b7
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f9.Thm_NoisyStorageOT_theorem_2
 -- name    : NoisyStorageOT.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:37:37.867015+00:00
 -- url     : https://prove2.me/theorems/11f90402-6e46-5e02-84b6-4a3f25dc368c

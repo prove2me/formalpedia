@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f1.Thm_ZeroCriteria_reflects_dirichlet_zeros_conj
 -- name    : ZeroCriteria.reflects_dirichlet_zeros_conj
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:37:34.237898+00:00
 -- url     : https://prove2.me/theorems/4bf19b86-ef72-5bda-a338-d56588ad8cc8

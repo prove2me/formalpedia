@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_0f.Thm_UniversalVanishing_PrimeConnections_summable_residue_coefficients
 -- name    : UniversalVanishing.PrimeConnections.summable_residue_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:50:35.249265+00:00
 -- url     : https://prove2.me/theorems/3f0f3636-4f15-5690-b8de-c483a09ad996

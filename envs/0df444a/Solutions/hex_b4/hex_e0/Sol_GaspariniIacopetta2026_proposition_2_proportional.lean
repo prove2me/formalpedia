@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GaspariniIacopetta2026.proposition_2_proportional
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:36:52.371313+00:00
 -- url     : https://prove2.me/submissions/31afe5af-6049-4b5b-b62f-92108a35899f
 

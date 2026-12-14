@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for BoundedPrimeGap.pi_70m_sub_pi_3_5m_gt
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T16:32:55.741195+00:00
 -- url     : https://prove2.me/submissions/0ad989c0-3ca1-42ee-9ef5-75174addcff7
 

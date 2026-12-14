@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_cd.Thm_R33_strict_share
 -- name    : R33_strict_share
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:33:15.830117+00:00
 -- url     : https://prove2.me/theorems/e0cd3622-6b26-557e-a4ab-977bfee50b40

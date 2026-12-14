@@ -56566,10 +56566,10 @@
 {"parent": "CircTrichotomy.lemma_B_13", "child": "CircTrichotomy_IsStabilityIndex", "via": ["solution", "statement"]}
 {"parent": "CircTrichotomy.lemma_B_13", "child": "CircTrichotomy_IsStamp", "via": ["solution", "statement"]}
 {"parent": "CircTrichotomy.lemma_B_13", "child": "CircTrichotomy_wordToList", "via": ["solution", "statement"]}
-{"parent": "CircTrichotomy.lemma_C_1", "child": "CircTrichotomy_InX", "via": ["statement"]}
-{"parent": "CircTrichotomy.lemma_C_1", "child": "CircTrichotomy_IsStabilityIndex", "via": ["statement"]}
-{"parent": "CircTrichotomy.lemma_C_1", "child": "CircTrichotomy_IsStamp", "via": ["statement"]}
-{"parent": "CircTrichotomy.lemma_C_1", "child": "CircTrichotomy_wordToList", "via": ["statement"]}
+{"parent": "CircTrichotomy.lemma_C_1", "child": "CircTrichotomy_InX", "via": ["solution", "statement"]}
+{"parent": "CircTrichotomy.lemma_C_1", "child": "CircTrichotomy_IsStabilityIndex", "via": ["solution", "statement"]}
+{"parent": "CircTrichotomy.lemma_C_1", "child": "CircTrichotomy_IsStamp", "via": ["solution", "statement"]}
+{"parent": "CircTrichotomy.lemma_C_1", "child": "CircTrichotomy_wordToList", "via": ["solution", "statement"]}
 {"parent": "CircTrichotomy.proposition_B_21", "child": "CircTrichotomy_BoundedDefinable", "via": ["statement"]}
 {"parent": "CircTrichotomy.proposition_B_21", "child": "CircTrichotomy_IsModDisjointMonomial", "via": ["statement"]}
 {"parent": "CircTrichotomy.proposition_B_21", "child": "CircTrichotomy_L1Form", "via": ["statement"]}

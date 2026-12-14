@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d8.Thm_UniversalVanishing_ExplicitFormula_summable_negativeEvenZeroTerm
 -- name    : UniversalVanishing.ExplicitFormula.summable_negativeEvenZeroTerm
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:12:54.888904+00:00
 -- url     : https://prove2.me/theorems/bdd84134-621a-5314-bcf4-0a42a0145ca9

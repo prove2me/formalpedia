@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for CryptoMiningMFG.value_product_form
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:46:23.675167+00:00
 -- url     : https://prove2.me/submissions/2f86dd53-00df-4f2f-ba0c-6fe4c2322690
 

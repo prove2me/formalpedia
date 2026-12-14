@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_26.Thm_PrimeEndings_R1_minFac_prime
 -- name    : PrimeEndings.R1_minFac_prime
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:47:42.393366+00:00
 -- url     : https://prove2.me/theorems/ce26d422-3225-59e4-8266-db7c098d0eb1

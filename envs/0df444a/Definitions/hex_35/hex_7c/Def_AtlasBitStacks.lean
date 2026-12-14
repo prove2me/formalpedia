@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_7c.Def_AtlasBitStacks
 -- name    : AtlasBitStacks
 -- status  : Definition
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:18:24.603028+00:00
 -- url     : https://prove2.me/theorems/357c3159-962b-5ff9-9948-3f8aa3cebb85
 -- title:

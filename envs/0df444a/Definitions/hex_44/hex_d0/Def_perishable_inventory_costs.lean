@@ -21,7 +21,7 @@
 --
 --   **Formalization Note** The environment is the structure `DemandEnv μ` (sample space in `Type`), a policy is `Policy S`, and the quantities above are `avgCost`, `optCost`, `menuCost`, `mismatch`, `nvTarget`, `nvCost`, `expiryFrequency`, `additiveTarget` and `menuFactor`. Costs are embedded in $[0,\infty]$ with `ENNReal.ofReal`, which is exact because the period cost is nonnegative. A policy is described by targets rather than orders, which loses nothing because an order $q_t\ge0$ is the target $I_t+q_t$. The quantities $b(s)$ and $s_0$ are computed in a given environment, and their values depend only on $\mu$ and $m$.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 3 (model and costs, pp. 6-7), Section 4.4 (b(z*), p. 15; Proposition 4, p. 17) and Section 5 (Theorem 4, p. 21).
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 3 (model and costs, pp. 6-7), Section 4.4 (b(z*), p. 15; Proposition 4, p. 17) and Section 5 (Theorem 4, p. 21).
 
 import Mathlib
 import Definitions.hex_90.hex_e1.Def_perishable_inventory_dynamics

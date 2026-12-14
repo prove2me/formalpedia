@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_cf.Thm_PrimeEndings_R23_prime_alive
 -- name    : PrimeEndings.R23_prime_alive
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:10:29.29177+00:00
 -- url     : https://prove2.me/theorems/50cf13cc-5919-52d0-95fb-62aa09aeac80

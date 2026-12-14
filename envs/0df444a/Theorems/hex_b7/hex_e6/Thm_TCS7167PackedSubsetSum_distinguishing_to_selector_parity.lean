@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_e6.Thm_TCS7167PackedSubsetSum_distinguishing_to_selector_parity
 -- name    : TCS7167PackedSubsetSum.distinguishing_to_selector_parity
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:15:29.446901+00:00
 -- url     : https://prove2.me/theorems/b7e6dc67-0028-5b7b-96e8-b802acf4f31e
 -- title:

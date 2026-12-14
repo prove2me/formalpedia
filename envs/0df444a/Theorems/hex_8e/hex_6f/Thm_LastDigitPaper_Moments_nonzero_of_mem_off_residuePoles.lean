@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_6f.Thm_LastDigitPaper_Moments_nonzero_of_mem_off_residuePoles
 -- name    : LastDigitPaper.Moments.nonzero_of_mem_off_residuePoles
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:25:29.823087+00:00
 -- url     : https://prove2.me/theorems/8e6f7f49-a358-563c-9c6c-b7a2a43f775c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_df.Thm_NPcoNP_NP_ne_coNP_imp_P_ne_NP
 -- name    : NPcoNP.NP_ne_coNP_imp_P_ne_NP
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-13T00:56:37.211138+00:00
 -- url     : https://prove2.me/theorems/77dfa0ee-d1e9-5ad0-87fd-80ce42895439

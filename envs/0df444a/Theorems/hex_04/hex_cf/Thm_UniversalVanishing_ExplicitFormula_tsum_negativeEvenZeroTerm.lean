@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_cf.Thm_UniversalVanishing_ExplicitFormula_tsum_negativeEvenZeroTerm
 -- name    : UniversalVanishing.ExplicitFormula.tsum_negativeEvenZeroTerm
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:13:19.350343+00:00
 -- url     : https://prove2.me/theorems/04cf6bcd-e041-5aea-8aba-3cafd4aba9f1

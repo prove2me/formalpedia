@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_2a.Thm_TCS7167PRG_exists_doubling_prg
 -- name    : TCS7167PRG.exists_doubling_prg
 -- status  : Open
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T06:18:21.123666+00:00
 -- url     : https://prove2.me/theorems/192ae328-58c7-5987-950e-eb865c613619
 -- title:

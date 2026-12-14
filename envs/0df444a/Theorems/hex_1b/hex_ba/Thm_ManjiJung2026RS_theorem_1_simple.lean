@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ba.Thm_ManjiJung2026RS_theorem_1_simple
 -- name    : ManjiJung2026RS.theorem_1_simple
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:02:24.757905+00:00
 -- url     : https://prove2.me/theorems/1bba49b9-d67f-521f-9f4e-8d421ccaeb5d

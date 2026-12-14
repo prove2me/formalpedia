@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for TCS7167BinaryISIS.planted_gap
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:42:58.66245+00:00
 -- url     : https://prove2.me/submissions/9de98856-81a6-499e-8f41-9a7d270e75c1
 

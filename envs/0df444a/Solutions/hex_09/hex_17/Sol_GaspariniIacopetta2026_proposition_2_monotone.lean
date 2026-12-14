@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GaspariniIacopetta2026.proposition_2_monotone
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:39:06.44004+00:00
 -- url     : https://prove2.me/submissions/391545cf-219b-49e7-a1c7-c3480129a8ca
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2f.Thm_candidate_prime_above
 -- name    : candidate_prime_above
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:52:12.786942+00:00
 -- url     : https://prove2.me/theorems/082facc4-e017-52e5-9dfc-a370ca066e17

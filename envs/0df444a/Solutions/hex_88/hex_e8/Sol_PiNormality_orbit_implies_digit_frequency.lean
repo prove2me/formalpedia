@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PiNormality.orbit_implies_digit_frequency
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:11:21.182408+00:00
 -- url     : https://prove2.me/submissions/ba8465ea-2fb9-4f6c-8e77-ba211a79b767
 

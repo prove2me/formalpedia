@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_fd.Thm_LastDigitPaper_Series_D10_eq_D40_add_local_three
 -- name    : LastDigitPaper.Series.D10_eq_D40_add_local_three
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:08:50.972287+00:00
 -- url     : https://prove2.me/theorems/5efd2a68-39fc-521b-9a47-fd621f869fe5

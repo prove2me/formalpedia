@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ec.Thm_UniversalVanishing_universalCountVanishing_of_noRightRectangleZeros
 -- name    : UniversalVanishing.universalCountVanishing_of_noRightRectangleZeros
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:16:40.84546+00:00
 -- url     : https://prove2.me/theorems/81ec3c18-7644-525b-b1a0-c964c80b3d60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_00.Thm_LastDigitPaper_Moments_tendsto_weighted_principal_pole
 -- name    : LastDigitPaper.Moments.tendsto_weighted_principal_pole
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:43:03.881842+00:00
 -- url     : https://prove2.me/theorems/2900860d-7e1f-5a17-9c46-ce167971a517

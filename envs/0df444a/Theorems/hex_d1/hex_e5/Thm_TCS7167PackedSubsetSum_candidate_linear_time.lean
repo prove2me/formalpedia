@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_e5.Thm_TCS7167PackedSubsetSum_candidate_linear_time
 -- name    : TCS7167PackedSubsetSum.candidate_linear_time
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:42:46.49801+00:00
 -- url     : https://prove2.me/theorems/d1e54587-9f0d-588f-9b59-4119c63d1a7a
 -- title:

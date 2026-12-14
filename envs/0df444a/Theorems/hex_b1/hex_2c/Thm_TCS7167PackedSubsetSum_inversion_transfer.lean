@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_2c.Thm_TCS7167PackedSubsetSum_inversion_transfer
 -- name    : TCS7167PackedSubsetSum.inversion_transfer
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T06:41:34.22548+00:00
 -- url     : https://prove2.me/theorems/b12c583e-82e7-534b-8185-2f5854a438a7
 -- title:

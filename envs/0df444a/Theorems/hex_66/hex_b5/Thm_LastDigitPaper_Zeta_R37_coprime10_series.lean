@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b5.Thm_LastDigitPaper_Zeta_R37_coprime10_series
 -- name    : LastDigitPaper.Zeta.R37_coprime10_series
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:43:28.439525+00:00
 -- url     : https://prove2.me/theorems/66b56b14-4f84-518b-bf91-89927e42ca10

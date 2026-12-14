@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ea.Thm_PrimeEndings_Digits_R4_cofactor
 -- name    : PrimeEndings.Digits.R4_cofactor
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:45:04.864975+00:00
 -- url     : https://prove2.me/theorems/49eae50b-0daf-5f03-ad2b-8661313af38c

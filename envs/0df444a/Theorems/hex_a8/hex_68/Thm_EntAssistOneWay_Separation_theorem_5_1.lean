@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_68.Thm_EntAssistOneWay_Separation_theorem_5_1
 -- name    : EntAssistOneWay.Separation.theorem_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:45:15.663193+00:00
 -- url     : https://prove2.me/theorems/a868251c-0dc9-4ec7-a935-529746dc7fc5

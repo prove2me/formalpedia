@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for TCS500.Atlas.TCS7526.n1_obstruction
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T06:44:28.866783+00:00
 -- url     : https://prove2.me/submissions/ced9d310-307f-49bc-9568-6d99e565984f
 

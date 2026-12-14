@@ -65303,13 +65303,13 @@
 {"parent": "GlobalTheory.Adelic.HeightExists.map_imageIdeal", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsHeightIffOfDegreeEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WeilPsi.weil_whittaker_unipotent_equivariance", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_LocalWhittakerDuality_WSteps", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WeilPsi.weil_whittaker_unipotent_equivariance", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WeilAdditiveCharacterHypothesis", "via": ["solution", "statement"]}
-{"parent": "TrapClifford.lemma_2_20", "child": "TrapClifford_Matrix_Constructions", "via": ["statement"]}
-{"parent": "TrapClifford.lemma_2_20", "child": "PPADSIS_SubexpSIS_Negligible", "via": ["statement"]}
-{"parent": "TrapClifford.lemma_2_20", "child": "TrapClifford_Model_LinCircuit", "via": ["statement"]}
-{"parent": "TrapClifford.lemma_2_20", "child": "TrapClifford_Model_Quantum", "via": ["statement"]}
-{"parent": "TrapClifford.lemma_2_20", "child": "TrapClifford_Matrix_Trapdoored", "via": ["statement"]}
-{"parent": "TrapClifford.lemma_2_20", "child": "TrapClifford_Model_RAM", "via": ["statement"]}
-{"parent": "TrapClifford.lemma_2_20", "child": "TrapClifford_Model_LPN", "via": ["statement"]}
+{"parent": "TrapClifford.lemma_2_20", "child": "TrapClifford_Matrix_Constructions", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.lemma_2_20", "child": "PPADSIS_SubexpSIS_Negligible", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.lemma_2_20", "child": "TrapClifford_Model_LinCircuit", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.lemma_2_20", "child": "TrapClifford_Model_Quantum", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.lemma_2_20", "child": "TrapClifford_Matrix_Trapdoored", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.lemma_2_20", "child": "TrapClifford_Model_RAM", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.lemma_2_20", "child": "TrapClifford_Model_LPN", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k2479", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_ResidueCharacters_FamilyBoundAtTwoThreeOfLocalBounds", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdmissibleParametersFamilyConstStatement", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ResidueCharacters_FamilyBoundAtTwoThreeOfLocalBounds", "child": "Development_AutomorphicArithmetic_ResidueCharacters_NumCost", "via": ["statement"]}

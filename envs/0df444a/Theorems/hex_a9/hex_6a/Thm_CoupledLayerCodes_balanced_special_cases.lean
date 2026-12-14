@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6a.Thm_CoupledLayerCodes_balanced_special_cases
 -- name    : CoupledLayerCodes.balanced_special_cases
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:42:56.806484+00:00
 -- url     : https://prove2.me/theorems/a96a3668-8cea-5ede-be2d-e0b7ab2c2cd5

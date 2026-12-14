@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_dd.Thm_LastDigitPaper_Series_copLambda_primePow
 -- name    : LastDigitPaper.Series.copLambda_primePow
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:56:02.461147+00:00
 -- url     : https://prove2.me/theorems/70ddc955-e89d-5f86-85eb-51aceef1b0ff

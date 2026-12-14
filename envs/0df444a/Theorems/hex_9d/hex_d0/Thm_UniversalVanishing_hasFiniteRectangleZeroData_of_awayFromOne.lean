@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d0.Thm_UniversalVanishing_hasFiniteRectangleZeroData_of_awayFromOne
 -- name    : UniversalVanishing.hasFiniteRectangleZeroData_of_awayFromOne
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:15:20.314998+00:00
 -- url     : https://prove2.me/theorems/9dd086ce-c8f3-556b-9ba2-56210c1b60b3

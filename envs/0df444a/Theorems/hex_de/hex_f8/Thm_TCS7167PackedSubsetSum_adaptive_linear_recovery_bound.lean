@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_f8.Thm_TCS7167PackedSubsetSum_adaptive_linear_recovery_bound
 -- name    : TCS7167PackedSubsetSum.adaptive_linear_recovery_bound
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:07:47.584713+00:00
 -- url     : https://prove2.me/theorems/def85f85-aa91-55c7-9145-32d320ea2206
 -- title:

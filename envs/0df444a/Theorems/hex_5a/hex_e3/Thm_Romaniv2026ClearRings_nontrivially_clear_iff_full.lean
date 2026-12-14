@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e3.Thm_Romaniv2026ClearRings_nontrivially_clear_iff_full
 -- name    : Romaniv2026ClearRings.nontrivially_clear_iff_full
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:32:58.85896+00:00
 -- url     : https://prove2.me/theorems/5ae3506d-404b-52ad-b3ca-a8c00b95e502

@@ -26,7 +26,7 @@
 --
 --   **Formalization Note** Stock vectors are functions $\mathbb N\to\mathbb R$; buckets $k\ge m$ are never used. The Lean names are `leftover` (stock left in a bucket after demand), `postOrder`, `ageStock`, `preInv` and `postInv` (pre- and post-order stock in period $t$ under targets $y$), `stockAfterOrder` ($Y_t$), `expiry` ($E_t$), `periodCost` ($c_t$), `windowSurplus`, `windowCollections` ($\mathcal J_n$), `packing` ($P_n$, a supremum over a finite nonempty set), `trialCut`, `switchState` (stock and balance of the switching rule) and `switchTarget` (its target in period $t$). That version's seven-day leftover signal is replaced by an arbitrary Boolean sequence, which contains it as a special case.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 3 (model), pp. 6-8, and eq. (1), p. 8; the switching rule is from an earlier version of the paper.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 3 (model), pp. 6-8, and eq. (1), p. 8; the switching rule is from an earlier version of the paper.
 
 import Mathlib
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7a.Thm_AutLimits_theorem_12
 -- name    : AutLimits.theorem_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:48:18.243872+00:00
 -- url     : https://prove2.me/theorems/397adf9e-f034-53af-a7fe-a05c429439a8

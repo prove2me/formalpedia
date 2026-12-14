@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_48.Thm_PrimeEndings_R24_composite_removed
 -- name    : PrimeEndings.R24_composite_removed
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:10:41.472496+00:00
 -- url     : https://prove2.me/theorems/304831b3-ad80-545e-97d8-e8f31ab5342e

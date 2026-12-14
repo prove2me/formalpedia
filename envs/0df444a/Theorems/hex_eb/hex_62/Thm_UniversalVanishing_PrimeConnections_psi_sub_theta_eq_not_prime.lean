@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_62.Thm_UniversalVanishing_PrimeConnections_psi_sub_theta_eq_not_prime
 -- name    : UniversalVanishing.PrimeConnections.psi_sub_theta_eq_not_prime
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:50:23.204319+00:00
 -- url     : https://prove2.me/theorems/eb626407-bf04-5382-86ac-4351bcaccbc5

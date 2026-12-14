@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_8b.Thm_UniversalVanishing_PrimeConnections_survivor_count_real
 -- name    : UniversalVanishing.PrimeConnections.survivor_count_real
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:37:09.98645+00:00
 -- url     : https://prove2.me/theorems/218b8f9a-20df-5a8f-99e6-c58c6750e41a

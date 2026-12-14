@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3d.Thm_LastDigitPaper_Moments_factorProd_natOrder
 -- name    : LastDigitPaper.Moments.factorProd_natOrder
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:24:37.111485+00:00
 -- url     : https://prove2.me/theorems/633dade7-168d-5050-a9c0-511b6a22f463

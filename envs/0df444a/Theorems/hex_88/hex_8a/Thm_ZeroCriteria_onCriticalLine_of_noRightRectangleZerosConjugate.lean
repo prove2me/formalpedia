@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_8a.Thm_ZeroCriteria_onCriticalLine_of_noRightRectangleZerosConjugate
 -- name    : ZeroCriteria.onCriticalLine_of_noRightRectangleZerosConjugate
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:17:21.848789+00:00
 -- url     : https://prove2.me/theorems/888a7fa4-b7f8-5bd8-9ab2-79cba759bc2e

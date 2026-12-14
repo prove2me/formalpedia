@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_7f.Thm_PrimeEndings_R21_no_fixed_list
 -- name    : PrimeEndings.R21_no_fixed_list
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:48:06.104901+00:00
 -- url     : https://prove2.me/theorems/977fb5a8-ee2a-5e21-b375-735f42de92d8

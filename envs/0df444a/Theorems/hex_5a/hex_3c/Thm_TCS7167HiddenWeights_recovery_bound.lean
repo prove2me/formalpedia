@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_3c.Thm_TCS7167HiddenWeights_recovery_bound
 -- name    : TCS7167HiddenWeights.recovery_bound
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:22:51.572482+00:00
 -- url     : https://prove2.me/theorems/5a3c1ecd-518d-58e1-966f-3aed17bd5ced
 -- title:

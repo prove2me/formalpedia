@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_83.Thm_PrimeEndings_R8_bounded
 -- name    : PrimeEndings.R8_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:11:20.913577+00:00
 -- url     : https://prove2.me/theorems/1683f090-b8c0-596a-b8b8-cca96794704f

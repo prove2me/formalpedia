@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_18.Thm_ZeroCriteria_zeta_zero_in_open_strip
 -- name    : ZeroCriteria.zeta_zero_in_open_strip
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:05:25.18035+00:00
 -- url     : https://prove2.me/theorems/891846a9-97a4-5004-9866-685c9ce90a50

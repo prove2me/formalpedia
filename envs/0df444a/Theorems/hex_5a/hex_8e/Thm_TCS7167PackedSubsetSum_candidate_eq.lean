@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_8e.Thm_TCS7167PackedSubsetSum_candidate_eq
 -- name    : TCS7167PackedSubsetSum.candidate_eq
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:22:09.841944+00:00
 -- url     : https://prove2.me/theorems/5a8e6bcd-5c0a-5822-babb-17ce1de24467
 -- title:

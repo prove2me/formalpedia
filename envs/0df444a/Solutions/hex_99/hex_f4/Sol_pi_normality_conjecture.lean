@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for pi_normality_conjecture
 -- status  : SKETCH_ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T05:19:35.528254+00:00
 -- url     : https://prove2.me/submissions/2ad42775-9a8c-4e00-80ee-e16621fdc17c
 -- note    : a sketch -- it imports a theorem that is still Open,

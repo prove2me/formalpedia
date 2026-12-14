@@ -40819,8 +40819,8 @@
 {"parent": "SpectralFeedback.lemma_F_3_reverse_pairing", "child": "SpectralFeedback_pairAtom", "via": ["statement"]}
 {"parent": "SpectralFeedback.lemma_H_1_active_reduction", "child": "SpectralFeedback_pairAtom", "via": ["statement"]}
 {"parent": "SpectralFeedback.lemma_H_1_active_reduction", "child": "SpectralFeedback_rewardSet", "via": ["statement"]}
-{"parent": "SpectralFeedback.lidskii_reverse_order", "child": "RetailVariety_Fashion_Majorization", "via": ["statement"]}
-{"parent": "SpectralFeedback.lidskii_reverse_order", "child": "SpectralFeedback_eigDesc", "via": ["statement"]}
+{"parent": "SpectralFeedback.lidskii_reverse_order", "child": "RetailVariety_Fashion_Majorization", "via": ["solution", "statement"]}
+{"parent": "SpectralFeedback.lidskii_reverse_order", "child": "SpectralFeedback_eigDesc", "via": ["solution", "statement"]}
 {"parent": "SpectralFeedback.reverse_paired_atoms_spectrum", "child": "SpectralFeedback_pairAtom", "via": ["statement"]}
 {"parent": "SpectralFeedback.schur_concave_of_symmetric_concave", "child": "RetailVariety_Fashion_Majorization", "via": ["solution", "statement"]}
 {"parent": "SpectralFeedback.schur_concave_of_symmetric_concave", "child": "SpectralFeedback_rewardSet", "via": ["solution", "statement"]}
@@ -68006,14 +68006,14 @@
 {"parent": "SunGroupIso.Class2.corollary_4_6", "child": "HMBinPacking_OutputsWithin", "via": ["statement"]}
 {"parent": "SunGroupIso.Class2.corollary_4_6", "child": "SunGroupIso_Class2_Basic", "via": ["statement"]}
 {"parent": "SunGroupIso.Class2.lemma_3_1", "child": "SunGroupIso_Class2_Basic", "via": ["solution", "statement"]}
-{"parent": "SunGroupIso.Class2.lemma_4_14", "child": "GroupIsoPoly_encPair", "via": ["statement"]}
-{"parent": "SunGroupIso.Class2.lemma_4_14", "child": "HMBinPacking_OutputsWithin", "via": ["statement"]}
-{"parent": "SunGroupIso.Class2.lemma_4_14", "child": "SunGroupIso_Class2_Restriction", "via": ["statement"]}
+{"parent": "SunGroupIso.Class2.lemma_4_14", "child": "GroupIsoPoly_encPair", "via": ["solution", "statement"]}
+{"parent": "SunGroupIso.Class2.lemma_4_14", "child": "HMBinPacking_OutputsWithin", "via": ["solution", "statement"]}
+{"parent": "SunGroupIso.Class2.lemma_4_14", "child": "SunGroupIso_Class2_Restriction", "via": ["solution", "statement"]}
 {"parent": "SunGroupIso.Class2.lemma_4_15", "child": "HMBinPacking_OutputsWithin", "via": ["solution", "statement"]}
 {"parent": "SunGroupIso.Class2.lemma_4_15", "child": "SunGroupIso_Class2_Restriction", "via": ["solution", "statement"]}
-{"parent": "SunGroupIso.Class2.lemma_4_16", "child": "GroupIsoPoly_encPair", "via": ["statement"]}
-{"parent": "SunGroupIso.Class2.lemma_4_16", "child": "HMBinPacking_OutputsWithin", "via": ["statement"]}
-{"parent": "SunGroupIso.Class2.lemma_4_16", "child": "SunGroupIso_Class2_Restriction", "via": ["statement"]}
+{"parent": "SunGroupIso.Class2.lemma_4_16", "child": "GroupIsoPoly_encPair", "via": ["solution", "statement"]}
+{"parent": "SunGroupIso.Class2.lemma_4_16", "child": "HMBinPacking_OutputsWithin", "via": ["solution", "statement"]}
+{"parent": "SunGroupIso.Class2.lemma_4_16", "child": "SunGroupIso_Class2_Restriction", "via": ["solution", "statement"]}
 {"parent": "SunGroupIso.Class2.lemma_4_4", "child": "SunGroupIso_Class2_Restriction", "via": ["statement"]}
 {"parent": "SunGroupIso.Class2.lemma_4_7", "child": "SunGroupIso_Class2_Basic", "via": ["solution", "statement"]}
 {"parent": "SunGroupIso.Class2.lemma_4_8", "child": "SunGroupIso_Class2_Basic", "via": ["solution", "statement"]}

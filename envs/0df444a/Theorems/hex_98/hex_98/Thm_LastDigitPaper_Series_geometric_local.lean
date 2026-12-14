@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_98.Thm_LastDigitPaper_Series_geometric_local
 -- name    : LastDigitPaper.Series.geometric_local
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:43:15.856471+00:00
 -- url     : https://prove2.me/theorems/9898d309-fca4-5aec-827e-dada742774fa

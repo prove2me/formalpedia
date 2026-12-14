@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ac.Thm_UniversalVanishing_PrimeConnections_LSeries_vonMangoldt_eq_logDeriv
 -- name    : UniversalVanishing.PrimeConnections.LSeries_vonMangoldt_eq_logDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:02:36.25294+00:00
 -- url     : https://prove2.me/theorems/a9aca352-ce25-5ab8-a153-39cfbb6431d8

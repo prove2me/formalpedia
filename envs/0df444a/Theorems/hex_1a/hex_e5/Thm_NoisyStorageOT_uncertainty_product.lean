@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e5.Thm_NoisyStorageOT_uncertainty_product
 -- name    : NoisyStorageOT.uncertainty_product
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:37:52.095999+00:00
 -- url     : https://prove2.me/theorems/1ae52e13-d940-53f9-9d8b-9133aa574fef

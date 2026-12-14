@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_1a.Thm_R32_prime_survives
 -- name    : R32_prime_survives
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:00:37.033981+00:00
 -- url     : https://prove2.me/theorems/c01a81d2-a221-55f2-9e5e-f5c18013db7c

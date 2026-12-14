@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d5.Thm_RSGRecognition_subgroup_criterion
 -- name    : RSGRecognition.subgroup_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @sirawit
 -- created : 2026-11-27T18:24:15.266323+00:00
 -- url     : https://prove2.me/theorems/26d57402-5a07-5767-b6e4-40d1d623d8df

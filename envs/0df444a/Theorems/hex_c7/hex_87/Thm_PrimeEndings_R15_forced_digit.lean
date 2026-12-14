@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_87.Thm_PrimeEndings_R15_forced_digit
 -- name    : PrimeEndings.R15_forced_digit
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:57:53.944058+00:00
 -- url     : https://prove2.me/theorems/c787c48a-2004-5a15-b9cf-76def0576fd8

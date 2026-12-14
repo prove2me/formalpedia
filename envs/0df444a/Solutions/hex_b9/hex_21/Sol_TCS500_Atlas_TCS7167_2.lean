@@ -1,6 +1,6 @@
 -- Prove2me | solution 2 for TCS500.Atlas.TCS7167
 -- status  : SKETCH_ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T06:42:22.252482+00:00
 -- url     : https://prove2.me/submissions/9cd6725a-ceae-4eb8-9a87-90c6a38bdaca
 -- note    : a sketch -- it imports a theorem that is still Open,

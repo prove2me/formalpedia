@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_1c.Thm_LastDigitPaper_Moments_analyticAt_factorProd
 -- name    : LastDigitPaper.Moments.analyticAt_factorProd
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:08:00.751815+00:00
 -- url     : https://prove2.me/theorems/5a1c3330-37b1-5a9c-b528-fda9e4fbaee2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_23.Thm_UniversalVanishing_Normalization_normalizedPsi_of_not_integer
 -- name    : UniversalVanishing.Normalization.normalizedPsi_of_not_integer
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:36:20.87972+00:00
 -- url     : https://prove2.me/theorems/1e23ce6a-0412-50da-a2f2-b4663cbeede4

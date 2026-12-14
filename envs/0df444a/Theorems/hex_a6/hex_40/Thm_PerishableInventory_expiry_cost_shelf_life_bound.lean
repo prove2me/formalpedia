@@ -15,11 +15,11 @@
 --
 --   $$C_1\ \le\ \left(1+\frac{(\gamma_\star-1)\tau_m}{\gamma_\star-1+\tau_m}\right)C^*\qquad\text{and}\qquad C_1\ \le\ \frac{mh+w}{mh+(1-x_\star)w}\,C^*.$$
 --
---   This is Proposition 3 (Expiry Cost and Shelf Life), eq. (12). The paper combines $C_1-C^*\le\tau_mB$, which follows from eq. (10), from Theorem 1 and from $mhW(z^*)\le B$, with $C_1-C^*\le(\gamma_\star-1)(C^*-B)$, and equates the two bounds. The second bound requires only $w/(mh)$, the cost of writing off a unit relative to holding it throughout its life; its factor equals $2/(2-x_\star)<1.214$ when these costs are equal and increases to $\gamma_\star$ as $w/(mh)$ grows. The bound of an earlier version of the paper, with $e^{-1}$ in place of $x_\star$, is the item `expiry_price_bound`.
+--   This is Proposition 3 (Expiry Cost and Shelf Life), eq. (13). The paper combines $C_1-C^*\le\tau_mB$, which follows from eq. (11), from Theorem 1 and from $mhW(z^*)\le B$, with $C_1-C^*\le(\gamma_\star-1)(C^*-B)$, and equates the two bounds. The second bound requires only $w/(mh)$, the cost of writing off a unit relative to holding it throughout its life; its factor equals $2/(2-x_\star)<1.214$ when these costs are equal and increases to $\gamma_\star$ as $w/(mh)$ grows. The bound of an earlier version of the paper, with $e^{-1}$ in place of $x_\star$, is the item `expiry_price_bound`.
 --
 --   **Formalization Note** The root is passed as a real $x$ with $0<x<1$ and $e(1-x)x^{x/(1-x)}=1$, where the power is `Real.rpow`; the item `fixed_root_facts` shows that exactly one such $x$ exists and gives its digits. Thus $\gamma_\star-1=x/(1-x)$, and $\tau_m$ is passed with its defining equation. Both sides are elements of $[0,\infty]$. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.3, Proposition 3 (Expiry Cost and Shelf Life), eq. (12), and the discussion after it, p. 14; proof in Online Appendix B.4, p. ec10.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4.3, Proposition 3 (Expiry Cost and Shelf Life), eq. (13), and the discussion after it, p. 14; proof in Online Appendix B.4, pp. ec19-ec20.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

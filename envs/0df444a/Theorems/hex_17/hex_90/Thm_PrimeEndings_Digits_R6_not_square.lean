@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_90.Thm_PrimeEndings_Digits_R6_not_square
 -- name    : PrimeEndings.Digits.R6_not_square
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:45:53.247478+00:00
 -- url     : https://prove2.me/theorems/1790bed4-6a10-54de-b57f-d07ede9062b3

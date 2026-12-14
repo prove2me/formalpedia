@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_24.Thm_PrimeEndings_R28_prime_above
 -- name    : PrimeEndings.R28_prime_above
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:58:51.301499+00:00
 -- url     : https://prove2.me/theorems/f7244e09-ba49-510a-b387-81ef546b0916

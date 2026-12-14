@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e3.Thm_UniversalVanishing_exists_standard_rectangle
 -- name    : UniversalVanishing.exists_standard_rectangle
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:03:19.155026+00:00
 -- url     : https://prove2.me/theorems/03e33faf-9aa7-5d53-ac90-1d8b67580155

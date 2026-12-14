@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_56.Thm_PrimeEndings_Digits_R2_forbidden
 -- name    : PrimeEndings.Digits.R2_forbidden
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:44:28.306437+00:00
 -- url     : https://prove2.me/theorems/a8569fe4-45db-5b5c-97e8-ce4c3e6050a8

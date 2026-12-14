@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_02.Thm_UniversalVanishing_PrimeConnections_truncatedD10_zero
 -- name    : UniversalVanishing.PrimeConnections.truncatedD10_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:14:29.801251+00:00
 -- url     : https://prove2.me/theorems/5802c00b-4567-5db9-84dd-2a2694d46346

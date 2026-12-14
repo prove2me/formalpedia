@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PolynomialPSM.cds_stage_certificate_sound
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:32:23.062973+00:00
 -- url     : https://prove2.me/submissions/c47266f3-6fb4-4c4f-b5e5-ee81b8131ef6
 

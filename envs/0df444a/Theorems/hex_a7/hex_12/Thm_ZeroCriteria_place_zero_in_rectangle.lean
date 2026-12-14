@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_12.Thm_ZeroCriteria_place_zero_in_rectangle
 -- name    : ZeroCriteria.place_zero_in_rectangle
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:04:44.777931+00:00
 -- url     : https://prove2.me/theorems/a712fc0a-a379-5d26-99bf-31275935ef62

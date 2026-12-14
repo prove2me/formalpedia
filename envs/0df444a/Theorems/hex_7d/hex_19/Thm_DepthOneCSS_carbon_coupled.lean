@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_19.Thm_DepthOneCSS_carbon_coupled
 -- name    : DepthOneCSS.carbon_coupled
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:14:15.730321+00:00
 -- url     : https://prove2.me/theorems/7d19e5bb-747c-5337-a02f-104a485ea23b

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Atlas500.B.fp_concat
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:17:46.253856+00:00
 -- url     : https://prove2.me/submissions/5ff6e049-9138-43f8-818c-a7a27ce7b1d6
 

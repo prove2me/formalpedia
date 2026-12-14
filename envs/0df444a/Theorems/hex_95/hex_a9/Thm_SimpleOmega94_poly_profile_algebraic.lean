@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_a9.Thm_SimpleOmega94_poly_profile_algebraic
 -- name    : SimpleOmega94.poly_profile_algebraic
 -- status  : Open
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:44:43.315215+00:00
 -- url     : https://prove2.me/theorems/95a977f7-8460-5927-a1c9-5803ad396869
 -- title:

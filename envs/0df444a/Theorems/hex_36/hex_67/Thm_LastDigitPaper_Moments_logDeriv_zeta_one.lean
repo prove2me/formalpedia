@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_67.Thm_LastDigitPaper_Moments_logDeriv_zeta_one
 -- name    : LastDigitPaper.Moments.logDeriv_zeta_one
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:42:51.444142+00:00
 -- url     : https://prove2.me/theorems/3667e5bb-21e4-58f3-a898-e2d5c2d756fb

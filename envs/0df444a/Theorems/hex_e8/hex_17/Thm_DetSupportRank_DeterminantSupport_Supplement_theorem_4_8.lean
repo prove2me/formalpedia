@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_17.Thm_DetSupportRank_DeterminantSupport_Supplement_theorem_4_8
 -- name    : DetSupportRank.DeterminantSupport.Supplement.theorem_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T20:12:26.657884+00:00
 -- url     : https://prove2.me/theorems/e817731f-0449-4ec1-b897-10e821351ddf

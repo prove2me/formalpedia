@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.LeadTerm.int_bound
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:03:25.119951+00:00
 -- url     : https://prove2.me/submissions/da498cf9-40e1-4c72-b372-c8a1b2c8615a
 

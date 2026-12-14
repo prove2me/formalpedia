@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_7f.Thm_UniversalVanishing_PrimeConnections_D40_corrected_logDeriv
 -- name    : UniversalVanishing.PrimeConnections.D40_corrected_logDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:36:45.545819+00:00
 -- url     : https://prove2.me/theorems/067f22ce-1b52-530a-b259-4d9f9c84f830

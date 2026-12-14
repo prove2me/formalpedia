@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_2f.Thm_UniversalVanishing_PrimeConnections_coprime_indicator_eq_four_residue_indicators
 -- name    : UniversalVanishing.PrimeConnections.coprime_indicator_eq_four_residue_indicators
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:02:51.308031+00:00
 -- url     : https://prove2.me/theorems/6b2f1cd9-45fa-5347-926a-c92b0582b444

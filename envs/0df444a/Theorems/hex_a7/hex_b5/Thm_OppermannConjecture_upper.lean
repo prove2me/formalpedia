@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_b5.Thm_OppermannConjecture_upper
 -- name    : OppermannConjecture.upper
 -- status  : Open
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T03:33:14.436617+00:00
 -- url     : https://prove2.me/theorems/a7b50862-9006-5071-8f19-75540643b698
 -- title:

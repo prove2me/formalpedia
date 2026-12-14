@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_b2.Thm_CatalyticNC2_tradeoff_arith_capped
 -- name    : CatalyticNC2.tradeoff_arith_capped
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:25:33.637881+00:00
 -- url     : https://prove2.me/theorems/a2b21111-04bc-5508-93b3-91ea84c55fa3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_74.Thm_PrimeEndings_R9_count_100
 -- name    : PrimeEndings.R9_count_100
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:27:17.055214+00:00
 -- url     : https://prove2.me/theorems/1974c1ae-3e0c-55c0-98b4-64617af9358d

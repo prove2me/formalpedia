@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_9e.Thm_TCS7167BinaryISIS_planted_gap
 -- name    : TCS7167BinaryISIS.planted_gap
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:41:10.642746+00:00
 -- url     : https://prove2.me/theorems/1b9ef341-0b4f-51e8-a2bc-60da5667984b
 -- title:

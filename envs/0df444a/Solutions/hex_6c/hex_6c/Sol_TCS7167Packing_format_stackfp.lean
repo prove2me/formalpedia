@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for TCS7167Packing.format_stackfp
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:40:00.779581+00:00
 -- url     : https://prove2.me/submissions/a6371ebb-7b5d-43e0-b0d8-64a382ee4d0a
 

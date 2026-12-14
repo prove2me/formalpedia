@@ -19,7 +19,7 @@
 --
 --   In the current version of the paper, this result is Theorem 4; the item title keeps its earlier number.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 5, Theorem 4 (Cost Guarantee with K Base-Stock Levels), p. 21; proof in Online Appendix C.2, pp. ec16-ec19.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 5, Theorem 4 (Cost Guarantee with K Base-Stock Levels), p. 21; proof in Online Appendix C.2, pp. ec28-ec31.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

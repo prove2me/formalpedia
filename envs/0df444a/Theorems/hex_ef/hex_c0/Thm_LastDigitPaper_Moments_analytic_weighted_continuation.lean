@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c0.Thm_LastDigitPaper_Moments_analytic_weighted_continuation
 -- name    : LastDigitPaper.Moments.analytic_weighted_continuation
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:31:40.262381+00:00
 -- url     : https://prove2.me/theorems/efc04145-f625-58a1-95f7-20aaabe55162

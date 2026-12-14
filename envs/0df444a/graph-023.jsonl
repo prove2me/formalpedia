@@ -19900,8 +19900,8 @@
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_7", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["solution", "statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_8_i", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_8_i", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["statement"]}
-{"parent": "MatMulPolyBarrier.Operational.proposition_5_8_ii", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
-{"parent": "MatMulPolyBarrier.Operational.proposition_5_8_ii", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["statement"]}
+{"parent": "MatMulPolyBarrier.Operational.proposition_5_8_ii", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["solution", "statement"]}
+{"parent": "MatMulPolyBarrier.Operational.proposition_5_8_ii", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["solution", "statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_8_iii", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_8_iii", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_8_iv", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["solution", "statement"]}
@@ -19956,7 +19956,7 @@
 {"parent": "MatSemiBurnside.Supplement.theorem_4", "child": "MatSemiBurnside_Supplement_ABPSet", "via": ["statement"]}
 {"parent": "MatSemiBurnside.base_case", "child": "MatSemiBurnside_classesMeeting", "via": ["solution", "statement"]}
 {"parent": "MatSemiBurnside.base_case", "child": "MatSemiBurnside_minRank", "via": ["solution", "statement"]}
-{"parent": "MatSemiBurnside.claim_3_1", "child": "MatSemiBurnside_IsStableSet", "via": ["statement"]}
+{"parent": "MatSemiBurnside.claim_3_1", "child": "MatSemiBurnside_IsStableSet", "via": ["solution", "statement"]}
 {"parent": "MatSemiBurnside.claim_3_2", "child": "MatSemiBurnside_classesMeeting", "via": ["statement"]}
 {"parent": "MatSemiBurnside.claim_A_2", "child": "MatSemiBurnside_rowKer", "via": ["solution", "statement"]}
 {"parent": "MatSemiBurnside.diameter_le_card", "child": "MatSemiBurnside_IsProdRepr", "via": ["solution", "statement"]}

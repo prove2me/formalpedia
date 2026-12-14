@@ -31899,13 +31899,13 @@
 {"parent": "DRORSEquiv.subgradient_neg", "child": "DRORSEquiv_rsValue", "via": ["statement"]}
 {"parent": "DRORSEquiv.subgradient_neg", "child": "DRORSEquiv_subdiff", "via": ["statement"]}
 {"parent": "DRORSEquiv.subgradient_neg", "child": "DRORSEquiv_tauBar", "via": ["statement"]}
-{"parent": "DRORSEquiv.theorem_1", "child": "DRORSEquiv_IsDROOptimal", "via": ["statement"]}
-{"parent": "DRORSEquiv.theorem_1", "child": "DRORSEquiv_IsRSOptimal", "via": ["statement"]}
-{"parent": "DRORSEquiv.theorem_1", "child": "DRORSEquiv_empiricalOptimum", "via": ["statement"]}
-{"parent": "DRORSEquiv.theorem_1", "child": "DRORSEquiv_rsValue", "via": ["statement"]}
-{"parent": "DRORSEquiv.theorem_1", "child": "DRORSEquiv_subdiff", "via": ["statement"]}
-{"parent": "DRORSEquiv.theorem_1", "child": "DRORSEquiv_tauBar", "via": ["statement"]}
-{"parent": "DRORSEquiv.theorem_1", "child": "DRORSEquiv_thetaBar", "via": ["statement"]}
+{"parent": "DRORSEquiv.theorem_1", "child": "DRORSEquiv_IsDROOptimal", "via": ["solution", "statement"]}
+{"parent": "DRORSEquiv.theorem_1", "child": "DRORSEquiv_IsRSOptimal", "via": ["solution", "statement"]}
+{"parent": "DRORSEquiv.theorem_1", "child": "DRORSEquiv_empiricalOptimum", "via": ["solution", "statement"]}
+{"parent": "DRORSEquiv.theorem_1", "child": "DRORSEquiv_rsValue", "via": ["solution", "statement"]}
+{"parent": "DRORSEquiv.theorem_1", "child": "DRORSEquiv_subdiff", "via": ["solution", "statement"]}
+{"parent": "DRORSEquiv.theorem_1", "child": "DRORSEquiv_tauBar", "via": ["solution", "statement"]}
+{"parent": "DRORSEquiv.theorem_1", "child": "DRORSEquiv_thetaBar", "via": ["solution", "statement"]}
 {"parent": "DRORSEquiv_IsDROOptimal", "child": "DRORSEquiv_IsFeasible", "via": ["statement"]}
 {"parent": "DRORSEquiv_IsFeasible", "child": "DRORSEquiv_worstCaseLoss", "via": ["statement"]}
 {"parent": "DRORSEquiv_IsRSOptimal", "child": "DRORSEquiv_IsFeasible", "via": ["statement"]}
@@ -72855,17 +72855,17 @@
 {"parent": "DetCCHard_epsVT", "child": "DetCCHard_IsWeight", "via": ["statement"]}
 {"parent": "DetCCHard_interlaceOn", "child": "DetCCHard_TupleList", "via": ["statement"]}
 {"parent": "DetComplexityPowerSum.Quadratic.claim_3_1", "child": "DetComplexityPowerSum_Quadratic_PolarSlice", "via": ["solution", "statement"]}
-{"parent": "DetComplexityPowerSum.Quadratic.claim_3_13", "child": "DetComplexityPowerSum_Quadratic_AmendedProxySystem", "via": ["statement"]}
-{"parent": "DetComplexityPowerSum.Quadratic.claim_3_13", "child": "PermanentCubic", "via": ["statement"]}
+{"parent": "DetComplexityPowerSum.Quadratic.claim_3_13", "child": "DetComplexityPowerSum_Quadratic_AmendedProxySystem", "via": ["solution", "statement"]}
+{"parent": "DetComplexityPowerSum.Quadratic.claim_3_13", "child": "PermanentCubic", "via": ["solution", "statement"]}
 {"parent": "DetComplexityPowerSum.Quadratic.claim_3_2", "child": "DetComplexityPowerSum_Quadratic_KernelNormalizers", "via": ["solution", "statement"]}
 {"parent": "DetComplexityPowerSum.Quadratic.claim_3_5", "child": "DetComplexityPowerSum_Quadratic_KernelNormalizers", "via": ["solution", "statement"]}
 {"parent": "DetComplexityPowerSum.Quadratic.claim_3_5", "child": "PermanentCubic", "via": ["solution", "statement"]}
 {"parent": "DetComplexityPowerSum.Quadratic.claim_3_6", "child": "DetComplexityPowerSum_Quadratic_KernelNormalizers", "via": ["solution", "statement"]}
 {"parent": "DetComplexityPowerSum.Quadratic.claim_3_6", "child": "PermanentCubic", "via": ["solution", "statement"]}
-{"parent": "DetComplexityPowerSum.Quadratic.claim_3_8", "child": "DetComplexityPowerSum_Quadratic_ProxySystem", "via": ["statement"]}
-{"parent": "DetComplexityPowerSum.Quadratic.claim_3_8", "child": "PermanentCubic", "via": ["statement"]}
-{"parent": "DetComplexityPowerSum.Quadratic.claim_3_9", "child": "DetComplexityPowerSum_Quadratic_ProxySystem", "via": ["statement"]}
-{"parent": "DetComplexityPowerSum.Quadratic.claim_3_9", "child": "PermanentCubic", "via": ["statement"]}
+{"parent": "DetComplexityPowerSum.Quadratic.claim_3_8", "child": "DetComplexityPowerSum_Quadratic_ProxySystem", "via": ["solution", "statement"]}
+{"parent": "DetComplexityPowerSum.Quadratic.claim_3_8", "child": "PermanentCubic", "via": ["solution", "statement"]}
+{"parent": "DetComplexityPowerSum.Quadratic.claim_3_9", "child": "DetComplexityPowerSum_Quadratic_ProxySystem", "via": ["solution", "statement"]}
+{"parent": "DetComplexityPowerSum.Quadratic.claim_3_9", "child": "PermanentCubic", "via": ["solution", "statement"]}
 {"parent": "DetComplexityPowerSum.Quadratic.corollary_3_10", "child": "DetComplexityPowerSum_Quadratic_ProxySystem", "via": ["statement"]}
 {"parent": "DetComplexityPowerSum.Quadratic.corollary_3_10", "child": "PermanentCubic", "via": ["statement"]}
 {"parent": "DetComplexityPowerSum.Quadratic.corollary_3_4", "child": "DetComplexityPowerSum_Quadratic_KernelNormalizers", "via": ["solution", "statement"]}
@@ -75085,10 +75085,10 @@
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_1_2", "child": "DetSupportRank_DeterminantSupport_Supplement_PolynomialMatrices", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_3", "child": "DetSupportRank_DeterminantSupport_Supplement_PolynomialMatrices", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_3", "child": "DetSupportRank_DeterminantSupport_Supplement_SpecialMatrices", "via": ["solution", "statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_8", "child": "DetSupportRank_DeterminantSupport_PartitionRank", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_8", "child": "DetSupportRank_DeterminantSupport_Supplement_AlternatingMatrices", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_8", "child": "DetSupportRank_DeterminantSupport_Supplement_Pfaffian", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_8", "child": "DetSupportRank_DeterminantSupport_Supplement_PolynomialMatrices", "via": ["statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_8", "child": "DetSupportRank_DeterminantSupport_PartitionRank", "via": ["solution", "statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_8", "child": "DetSupportRank_DeterminantSupport_Supplement_AlternatingMatrices", "via": ["solution", "statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_8", "child": "DetSupportRank_DeterminantSupport_Supplement_Pfaffian", "via": ["solution", "statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_8", "child": "DetSupportRank_DeterminantSupport_Supplement_PolynomialMatrices", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.claim_3_5", "child": "DetSupportRank_DeterminantSupport_DegreeVarieties", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.corollary_6_5", "child": "DetSupportRank_DeterminantSupport_Permutations", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.fact_5_7", "child": "DetSupportRank_DeterminantSupport_Regrading", "via": ["statement"]}

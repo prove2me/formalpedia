@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f1.Thm_UniversalVanishing_rectangleZeroCount_eq_zero_iff
 -- name    : UniversalVanishing.rectangleZeroCount_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:16:17.2437+00:00
 -- url     : https://prove2.me/theorems/bbf116e3-7ae9-5092-a687-dc143fd760cf

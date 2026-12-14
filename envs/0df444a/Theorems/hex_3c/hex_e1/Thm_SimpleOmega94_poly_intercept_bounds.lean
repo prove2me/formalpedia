@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_e1.Thm_SimpleOmega94_poly_intercept_bounds
 -- name    : SimpleOmega94.poly_intercept_bounds
 -- status  : Open
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:44:49.288309+00:00
 -- url     : https://prove2.me/theorems/3ce1a6bf-99ee-5c38-a187-64228c94daf0
 -- title:

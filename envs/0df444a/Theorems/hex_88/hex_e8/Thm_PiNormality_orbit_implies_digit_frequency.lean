@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_e8.Thm_PiNormality_orbit_implies_digit_frequency
 -- name    : PiNormality.orbit_implies_digit_frequency
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:11:16.591944+00:00
 -- url     : https://prove2.me/theorems/88e8e5d9-6c9c-5ae7-b05b-42b576975ee8
 -- title:

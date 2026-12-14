@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_e2.Thm_TCS7167Packing_machine_transfer
 -- name    : TCS7167Packing.machine_transfer
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:18:48.082243+00:00
 -- url     : https://prove2.me/theorems/33e2c686-fee4-5336-9c8d-b165869d5d55
 -- title:

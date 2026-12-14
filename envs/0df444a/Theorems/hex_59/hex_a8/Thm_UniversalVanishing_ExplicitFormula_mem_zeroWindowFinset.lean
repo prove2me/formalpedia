@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a8.Thm_UniversalVanishing_ExplicitFormula_mem_zeroWindowFinset
 -- name    : UniversalVanishing.ExplicitFormula.mem_zeroWindowFinset
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:34:33.024899+00:00
 -- url     : https://prove2.me/theorems/59a877d6-bc10-5981-be17-f07c13f19651

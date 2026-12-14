@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_95.Thm_UniversalVanishing_PrimeConnections_theta_eq_pi_mul_log_sub_integral
 -- name    : UniversalVanishing.PrimeConnections.theta_eq_pi_mul_log_sub_integral
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:50:48.740184+00:00
 -- url     : https://prove2.me/theorems/2795e785-a770-59f6-ab26-2dc3186f7312

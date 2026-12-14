@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_66.Thm_TCS7167BinaryISIS_planted_hard_iff
 -- name    : TCS7167BinaryISIS.planted_hard_iff
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:41:10.79485+00:00
 -- url     : https://prove2.me/theorems/4466c8ea-20a7-568d-bea4-643521dcae57
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_0c.Thm_UniversalVanishing_zeta_hasFiniteRectangleZeroData
 -- name    : UniversalVanishing.zeta_hasFiniteRectangleZeroData
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:30:11.508543+00:00
 -- url     : https://prove2.me/theorems/2c0c1c21-e3eb-5cb6-8334-b7c403dec190

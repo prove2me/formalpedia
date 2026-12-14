@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_d0.Def_TCS7167_ParityProbe
 -- name    : TCS7167_ParityProbe
 -- status  : Definition
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:15:00.529081+00:00
 -- url     : https://prove2.me/theorems/4fd0e8c1-349f-5841-ac45-02fbdc8dbb46
 -- title:

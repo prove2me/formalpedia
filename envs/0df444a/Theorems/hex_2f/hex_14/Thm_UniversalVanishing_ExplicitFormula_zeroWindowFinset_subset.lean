@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_14.Thm_UniversalVanishing_ExplicitFormula_zeroWindowFinset_subset
 -- name    : UniversalVanishing.ExplicitFormula.zeroWindowFinset_subset
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:41:40.048869+00:00
 -- url     : https://prove2.me/theorems/2f14208b-31bb-5174-8ede-d3c2cb7091a5

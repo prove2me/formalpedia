@@ -18,7 +18,7 @@
 --
 --   In the current version of the paper, the $3/2$ guarantee holds whenever $w/(mh)\le1/(3x_\star-1)=18.2677\ldots$; see the item `three_halves_guarantee_root`. This item keeps the earlier condition $w/(mh)\le e/(3-e)$, which implies the current one.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.3, discussion after Proposition 3, p. 14, of which this is the earlier form with the condition w/(mh) <= e/(3-e).
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4.3, discussion after Proposition 3, p. 14, of which this is the earlier form with the condition w/(mh) <= e/(3-e).
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

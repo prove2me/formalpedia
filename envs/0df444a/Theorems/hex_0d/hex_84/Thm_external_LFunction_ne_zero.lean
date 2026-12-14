@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_84.Thm_external_LFunction_ne_zero
 -- name    : external_LFunction_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:52:24.684381+00:00
 -- url     : https://prove2.me/theorems/0d844d07-7fd2-5cd5-b6c5-d95ea6e4fdbe

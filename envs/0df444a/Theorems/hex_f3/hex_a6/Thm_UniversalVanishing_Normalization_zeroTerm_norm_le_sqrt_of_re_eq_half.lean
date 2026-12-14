@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a6.Thm_UniversalVanishing_Normalization_zeroTerm_norm_le_sqrt_of_re_eq_half
 -- name    : UniversalVanishing.Normalization.zeroTerm_norm_le_sqrt_of_re_eq_half
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:41:50.888779+00:00
 -- url     : https://prove2.me/theorems/f3a63579-7668-5b20-8f7b-401ebb22cbd9

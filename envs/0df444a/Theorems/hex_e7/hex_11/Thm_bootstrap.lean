@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_11.Thm_bootstrap
 -- name    : bootstrap
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:51:59.881515+00:00
 -- url     : https://prove2.me/theorems/e711008b-1ffb-5d20-aae8-c6fdf9b69a58

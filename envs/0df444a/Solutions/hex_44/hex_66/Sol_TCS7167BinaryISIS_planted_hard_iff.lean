@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for TCS7167BinaryISIS.planted_hard_iff
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:43:47.444162+00:00
 -- url     : https://prove2.me/submissions/d7025461-08b9-41e6-9599-c40810a5dc90
 

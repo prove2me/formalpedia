@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_86.Thm_LastDigitPaper_Moments_auxOrder_eq_correction_fiber_card
 -- name    : LastDigitPaper.Moments.auxOrder_eq_correction_fiber_card
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:31:52.716944+00:00
 -- url     : https://prove2.me/theorems/f8867a6b-296d-53b4-9194-b0295c988de2

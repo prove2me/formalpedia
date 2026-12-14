@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f0.Thm_LastDigitPaper_Moments_correction_moment_by_fibers
 -- name    : LastDigitPaper.Moments.correction_moment_by_fibers
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:40:21.655907+00:00
 -- url     : https://prove2.me/theorems/adf00e2e-8bc0-5dab-b5ed-5846ee57cde3

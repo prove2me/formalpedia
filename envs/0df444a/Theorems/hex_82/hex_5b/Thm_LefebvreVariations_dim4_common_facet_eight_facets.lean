@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_5b.Thm_LefebvreVariations_dim4_common_facet_eight_facets
 -- name    : LefebvreVariations.dim4_common_facet_eight_facets
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:12:26.0409+00:00
 -- url     : https://prove2.me/theorems/825bfe76-4872-5566-91d9-8056f37a9826

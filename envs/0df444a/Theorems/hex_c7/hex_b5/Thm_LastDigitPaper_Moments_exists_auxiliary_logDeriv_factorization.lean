@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b5.Thm_LastDigitPaper_Moments_exists_auxiliary_logDeriv_factorization
 -- name    : LastDigitPaper.Moments.exists_auxiliary_logDeriv_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:24:24.307959+00:00
 -- url     : https://prove2.me/theorems/c7b5d941-a1ed-5c90-8517-b4d92e0df8e0

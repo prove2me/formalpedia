@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_10.Thm_ZeroCriteria_reflects_primitive_zeros_conj
 -- name    : ZeroCriteria.reflects_primitive_zeros_conj
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:30:36.141315+00:00
 -- url     : https://prove2.me/theorems/951014fa-4506-57d6-87f8-1be1011246a4

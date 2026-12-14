@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ee.Thm_PrimeEndings_R11_three_seven
 -- name    : PrimeEndings.R11_three_seven
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:46:41.419106+00:00
 -- url     : https://prove2.me/theorems/c8ee7d8c-9dcd-57fe-986b-289b79d74398

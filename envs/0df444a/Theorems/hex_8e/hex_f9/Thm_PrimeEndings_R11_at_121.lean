@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f9.Thm_PrimeEndings_R11_at_121
 -- name    : PrimeEndings.R11_at_121
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:46:29.548061+00:00
 -- url     : https://prove2.me/theorems/8ef99c7f-463c-56eb-ae45-0d18d9011eee

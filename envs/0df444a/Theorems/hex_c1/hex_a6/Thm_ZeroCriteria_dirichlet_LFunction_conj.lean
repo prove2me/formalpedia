@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a6.Thm_ZeroCriteria_dirichlet_LFunction_conj
 -- name    : ZeroCriteria.dirichlet_LFunction_conj
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:16:52.414519+00:00
 -- url     : https://prove2.me/theorems/c1a6f1b1-d85d-5ac5-b978-791df8c543f3

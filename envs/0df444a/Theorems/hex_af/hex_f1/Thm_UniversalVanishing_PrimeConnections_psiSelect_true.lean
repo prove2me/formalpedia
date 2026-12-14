@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f1.Thm_UniversalVanishing_PrimeConnections_psiSelect_true
 -- name    : UniversalVanishing.PrimeConnections.psiSelect_true
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:14:16.629715+00:00
 -- url     : https://prove2.me/theorems/aff167c0-0e71-57f8-9714-5c60557c89cb

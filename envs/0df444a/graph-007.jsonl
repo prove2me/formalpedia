@@ -61750,8 +61750,8 @@
 {"parent": "FanGlicksberg.kakutani_fan_glicksberg", "child": "Kakutani1941.FixedPoint.kakutani_fixed_point", "via": ["solution"]}
 {"parent": "FanGlicksberg.kakutani_fan_glicksberg", "child": "Kakutani1941_FixedPoint_ClosedConvexSubset", "via": ["solution"]}
 {"parent": "FanGlicksberg.kakutani_fan_glicksberg", "child": "Kakutani1941_FixedPoint_UpperSemicontinuous", "via": ["solution"]}
-{"parent": "FanInSemigroup.lemma_2_2", "child": "FanInSemigroup_HasConstDepthPolySize", "via": ["statement"]}
-{"parent": "FanInSemigroup.lemma_2_2", "child": "FanInSemigroup_IsGroupfree", "via": ["statement"]}
+{"parent": "FanInSemigroup.lemma_2_2", "child": "FanInSemigroup_HasConstDepthPolySize", "via": ["solution", "statement"]}
+{"parent": "FanInSemigroup.lemma_2_2", "child": "FanInSemigroup_IsGroupfree", "via": ["solution", "statement"]}
 {"parent": "FanInSemigroup.lemma_2_4", "child": "FanInSemigroup_IsGroupfree", "via": ["solution", "statement"]}
 {"parent": "FanInSemigroup.lemma_2_4", "child": "FanInSemigroup_IsNoncounting", "via": ["solution", "statement"]}
 {"parent": "FanInSemigroup.lemma_2_4", "child": "FanInSemigroup_wordLanguage", "via": ["solution", "statement"]}
@@ -67448,7 +67448,7 @@
 {"parent": "FiniteFields_Schemes_GeneralFrobenius", "child": "FiniteFields_Dwork_Foundations", "via": ["statement"]}
 {"parent": "FiniteFlat_ClosureHopf", "child": "FiniteFlat_SchematicClosure", "via": ["statement"]}
 {"parent": "FiniteFlat_ClosureHopfAlgebra", "child": "FiniteFlat_ClosureHopf", "via": ["statement"]}
-{"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_4_1", "child": "FiniteGroupTesting_LinearQuery_Supplement_UpperTester", "via": ["statement"]}
+{"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_4_1", "child": "FiniteGroupTesting_LinearQuery_Supplement_UpperTester", "via": ["solution", "statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_4_4", "child": "FiniteGroupTesting_LinearQuery_Supplement_Dictionary", "via": ["solution", "statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_4_5", "child": "FiniteGroupTesting_LinearQuery_Supplement_PartialMaps", "via": ["solution", "statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_4_6", "child": "FiniteGroupTesting_LinearQuery_Supplement_PartialMaps", "via": ["solution", "statement"]}

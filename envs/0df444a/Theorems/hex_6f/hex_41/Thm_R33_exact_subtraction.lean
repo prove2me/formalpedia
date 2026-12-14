@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_41.Thm_R33_exact_subtraction
 -- name    : R33_exact_subtraction
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:33:03.979733+00:00
 -- url     : https://prove2.me/theorems/6f415026-f09d-5546-a729-42f76eb1e9e2

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PolynomialPSM.cds_communication_34975
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:35:19.961638+00:00
 -- url     : https://prove2.me/submissions/8372b86c-3afa-4971-b24c-5a04224b54fd
 

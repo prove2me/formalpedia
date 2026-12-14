@@ -11147,8 +11147,8 @@
 {"parent": "HDXHitting_cMax", "child": "HDXHitting_vertexMeasure", "via": ["statement"]}
 {"parent": "HDXHitting_mean", "child": "HDXHitting_vertexMeasure", "via": ["statement"]}
 {"parent": "HDXNbhdPCP.Main.claim_2_4", "child": "HDXNbhdPCP_Main_Complex", "via": ["solution", "statement"]}
-{"parent": "HDXNbhdPCP.Main.corollary_6_6", "child": "HDXNbhdPCP_Main_Building", "via": ["statement"]}
-{"parent": "HDXNbhdPCP.Main.corollary_6_6", "child": "HDXNbhdPCP_Main_Complex", "via": ["statement"]}
+{"parent": "HDXNbhdPCP.Main.corollary_6_6", "child": "HDXNbhdPCP_Main_Building", "via": ["solution", "statement"]}
+{"parent": "HDXNbhdPCP.Main.corollary_6_6", "child": "HDXNbhdPCP_Main_Complex", "via": ["solution", "statement"]}
 {"parent": "HDXNbhdPCP.Main.lemma_2_13", "child": "HDXNbhdPCP_Main_Complex", "via": ["solution", "statement"]}
 {"parent": "HDXNbhdPCP.Main.lemma_3_10", "child": "HDXNbhdPCP_Main_Agreement", "via": ["statement"]}
 {"parent": "HDXNbhdPCP.Main.lemma_3_10", "child": "HDXNbhdPCP_Main_Complex", "via": ["statement"]}

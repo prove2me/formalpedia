@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c2.Thm_SunGroupIso_Class2_lemma_4_14
 -- name    : SunGroupIso.Class2.lemma_4_14
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T23:07:04.365586+00:00
 -- url     : https://prove2.me/theorems/5ac21c50-d36f-4f4b-b779-0c60ed9bf4e3

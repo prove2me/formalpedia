@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a2.Thm_ZeroCriteria_real_one_sub
 -- name    : ZeroCriteria.real_one_sub
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:51:35.545772+00:00
 -- url     : https://prove2.me/theorems/e8a240d4-6d8f-5494-bfdc-93fa178b7cdd

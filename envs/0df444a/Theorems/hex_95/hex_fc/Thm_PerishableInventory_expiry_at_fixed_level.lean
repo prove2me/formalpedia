@@ -20,9 +20,9 @@
 --
 --   **Formalization Note** A stationary admissible policy is the structure `StationaryPolicy μ m` in `perishable_inventory_stationary`: a filtration indexed by $\mathbb Z$, demands $D_t$ that are $\mathcal F_{t+1}$-measurable with law $\mu$ and independent of $\mathcal F_t$, stock and target processes adapted to $(\mathcal F_t)$ that satisfy the FIFO dynamics of `perishable_inventory_dynamics`, and invariance of the joint law of $(x_t,y_t,D_t)_{t\in\mathbb Z}$ under every shift. $Y_t$ is `π.stock t`, $V$ is `π.meanExpiry` $=\mathbb E E_0$, and $\mathbb E P_n(s)$ uses the demands $D_0,\dots,D_{n-1}$ of the same environment. Part 1 is stated for every limit $W$ of $\mathbb E P_n(s)/n$; the limit exists by Proposition 1. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and $h>0$, $p>0$; these are the standing assumptions of Section 3 of the paper.
 --
---   In the current version of the paper, this result is the case $r=s$ of Lemma 2 (Expiry at and Above a Fixed Level), discussed after the lemma; see the item `expiry_at_and_above_fixed_level`. The item title keeps an earlier number.
+--   In the current version of the paper, this result is inequality (5) of Section 4, the case $r=s$ of Lemma B.1 (Expiry at and Above a Fixed Level) in Online Appendix B.1; see the item `expiry_at_and_above_fixed_level`. The item title keeps an earlier number.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4, discussion after Lemma 2 (Expiry at and Above a Fixed Level), p. 10, which takes r = s; Online Appendix B.1, p. ec5; stationary admissible policies as in Section 3.2, pp. 8-9.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4, inequality (5), p. 10, the case r = s of Lemma B.1 (Expiry at and Above a Fixed Level), stated in Online Appendix B.1, p. ec6, and proved on pp. ec6-ec9; stationary policies as in Section 3.2 and Lemma 1, pp. 8-9.
 
 import Mathlib
 import Definitions.hex_52.hex_87.Def_perishable_inventory_stationary

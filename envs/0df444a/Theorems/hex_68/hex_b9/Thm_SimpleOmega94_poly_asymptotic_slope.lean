@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_b9.Thm_SimpleOmega94_poly_asymptotic_slope
 -- name    : SimpleOmega94.poly_asymptotic_slope
 -- status  : Open
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:44:48.509756+00:00
 -- url     : https://prove2.me/theorems/68b983ac-20ab-5568-b1a2-22d6ecd10797
 -- title:

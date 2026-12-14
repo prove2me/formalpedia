@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_99.Thm_OppermannConjecture_lower_of_gt_300
 -- name    : OppermannConjecture.lower_of_gt_300
 -- status  : Open
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T04:12:49.856084+00:00
 -- url     : https://prove2.me/theorems/2799f61a-6832-5136-8108-a8fbb623f2b9
 -- title:

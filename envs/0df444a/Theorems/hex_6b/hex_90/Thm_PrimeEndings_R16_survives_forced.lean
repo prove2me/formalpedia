@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_90.Thm_PrimeEndings_R16_survives_forced
 -- name    : PrimeEndings.R16_survives_forced
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:58:13.775909+00:00
 -- url     : https://prove2.me/theorems/6b9040ff-b7dc-5c1a-ba91-0d41193c85b2

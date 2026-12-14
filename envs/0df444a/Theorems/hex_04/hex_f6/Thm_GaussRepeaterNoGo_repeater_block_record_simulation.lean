@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f6.Thm_GaussRepeaterNoGo_repeater_block_record_simulation
 -- name    : GaussRepeaterNoGo.repeater_block_record_simulation
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-14T07:33:58.282068+00:00
 -- url     : https://prove2.me/theorems/04f616ec-4f03-5c49-a32b-b428e5b1b9bc

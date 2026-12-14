@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_fe.Thm_LastDigitPaper_Zeta_R42_dirichlet
 -- name    : LastDigitPaper.Zeta.R42_dirichlet
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:57:04.576714+00:00
 -- url     : https://prove2.me/theorems/22fee300-bc00-53ae-8772-9c551052cf4e

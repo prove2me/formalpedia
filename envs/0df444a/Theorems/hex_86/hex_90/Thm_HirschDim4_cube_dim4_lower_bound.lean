@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_90.Thm_HirschDim4_cube_dim4_lower_bound
 -- name    : HirschDim4.cube_dim4_lower_bound
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:52:46.767481+00:00
 -- url     : https://prove2.me/theorems/86908eca-e5da-5ab5-aea7-8ed1d5a0d784
 -- title:

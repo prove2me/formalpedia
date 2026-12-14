@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for TCS7167PackedSubsetSum.inversion_transfer
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T06:41:35.215486+00:00
 -- url     : https://prove2.me/submissions/34504dd2-0d77-4600-a817-6e216cdbfe9d
 

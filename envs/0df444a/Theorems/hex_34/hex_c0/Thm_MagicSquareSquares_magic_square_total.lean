@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c0.Thm_MagicSquareSquares_magic_square_total
 -- name    : MagicSquareSquares.magic_square_total
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-14T16:14:59.736083+00:00
 -- url     : https://prove2.me/theorems/34c0b191-5bc8-5082-b768-7fee9122da11

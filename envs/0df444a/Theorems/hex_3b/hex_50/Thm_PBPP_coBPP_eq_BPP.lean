@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_50.Thm_PBPP_coBPP_eq_BPP
 -- name    : PBPP.coBPP_eq_BPP
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-13T01:03:02.537121+00:00
 -- url     : https://prove2.me/theorems/3b509d5e-7087-5988-8dc1-1e5a9263ad99

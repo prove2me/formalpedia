@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_81.Thm_survives_iff
 -- name    : survives_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:06:50.090353+00:00
 -- url     : https://prove2.me/theorems/b881e5cd-2617-5535-ace5-1676da88a235

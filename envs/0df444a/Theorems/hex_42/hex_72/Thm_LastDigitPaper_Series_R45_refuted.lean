@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_72.Thm_LastDigitPaper_Series_R45_refuted
 -- name    : LastDigitPaper.Series.R45_refuted
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:32:28.796381+00:00
 -- url     : https://prove2.me/theorems/4272df5d-f936-5ad9-b03b-05bfc8e60ce2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_1f.Thm_R30_wheel_iff
 -- name    : R30_wheel_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:00:01.613487+00:00
 -- url     : https://prove2.me/theorems/d91f36cb-ce0a-5639-9ac0-0d935c9d8473

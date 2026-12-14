@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PolynomialPSM.cds_communication_bound
 -- status  : SKETCH_ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:31:54.801198+00:00
 -- url     : https://prove2.me/submissions/21ae5572-4969-4e51-a58e-ec46641ca5d3
 -- note    : a sketch -- it imports a theorem that is still Open,

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_00.Thm_ZeroCriteria_reflects_zeta_zeros
 -- name    : ZeroCriteria.reflects_zeta_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:05:10.772833+00:00
 -- url     : https://prove2.me/theorems/80001d77-dfae-5aaf-abef-6236e020a029

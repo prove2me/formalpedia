@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_36.Thm_PrimeEndings_R12_multiplier
 -- name    : PrimeEndings.R12_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:46:53.542769+00:00
 -- url     : https://prove2.me/theorems/403680d4-3994-5c84-af46-208685a26195

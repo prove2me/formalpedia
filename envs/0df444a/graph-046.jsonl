@@ -56645,7 +56645,7 @@
 {"parent": "Schwichtenberg1976.combinators_and_sufficiency", "child": "Schwichtenberg1976_Lambda", "via": ["statement"]}
 {"parent": "Schwichtenberg1976.definable_iff_extended_polynomial", "child": "Schwichtenberg1976_Lambda", "via": ["statement"]}
 {"parent": "Schwichtenberg1976.normal_subterm_structure", "child": "Schwichtenberg1976_Lambda", "via": ["solution", "statement"]}
-{"parent": "Schwichtenberg1976.subterm_polynomial_lemma", "child": "Schwichtenberg1976_Lambda", "via": ["statement"]}
+{"parent": "Schwichtenberg1976.subterm_polynomial_lemma", "child": "Schwichtenberg1976_Lambda", "via": ["solution", "statement"]}
 {"parent": "Schwichtenberg1976V2.combinators_and_sufficiency", "child": "Schwichtenberg1976V2_Lambda", "via": ["solution", "statement"]}
 {"parent": "Schwichtenberg1976V2.definable_iff_extended_polynomial", "child": "Schwichtenberg1976V2_Lambda", "via": ["solution", "statement"]}
 {"parent": "Schwichtenberg1976V2.normal_subterm_structure", "child": "Schwichtenberg1976V2_Lambda", "via": ["solution", "statement"]}

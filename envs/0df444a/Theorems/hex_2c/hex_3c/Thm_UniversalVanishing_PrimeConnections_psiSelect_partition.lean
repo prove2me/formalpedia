@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_3c.Thm_UniversalVanishing_PrimeConnections_psiSelect_partition
 -- name    : UniversalVanishing.PrimeConnections.psiSelect_partition
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:29:15.373482+00:00
 -- url     : https://prove2.me/theorems/2c3cdd72-e4fd-5602-b0de-00c531546677

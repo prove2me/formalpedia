@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_fb.Thm_UniversalVanishing_positiveNontrivialZeroOrders_of_awayFromOne
 -- name    : UniversalVanishing.positiveNontrivialZeroOrders_of_awayFromOne
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:15:45.905161+00:00
 -- url     : https://prove2.me/theorems/b4fbe6c6-8188-5c52-adba-41c8e62bd495

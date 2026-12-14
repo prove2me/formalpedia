@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_c6.Thm_NoisyStorageOT_sec_chain
 -- name    : NoisyStorageOT.sec_chain
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:37:49.464575+00:00
 -- url     : https://prove2.me/theorems/1ac6838f-5993-51ac-9a2a-0668c0442640

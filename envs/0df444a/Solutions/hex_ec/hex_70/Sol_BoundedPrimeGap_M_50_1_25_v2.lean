@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for BoundedPrimeGap.M_50_1_25_v2
 -- status  : ACCEPTED   (disprove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T16:40:59.109208+00:00
 -- url     : https://prove2.me/submissions/fe5a8007-af79-4956-b228-5082e1481c10
 

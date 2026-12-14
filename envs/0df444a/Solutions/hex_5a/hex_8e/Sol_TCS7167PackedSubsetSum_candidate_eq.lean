@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for TCS7167PackedSubsetSum.candidate_eq
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T07:22:16.70447+00:00
 -- url     : https://prove2.me/submissions/edc2a07e-8a4e-4a51-bc9a-42e8aa2e971a
 

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_67.Thm_OppermannConjecture_lower
 -- name    : OppermannConjecture.lower
 -- status  : Open
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T03:32:12.428144+00:00
 -- url     : https://prove2.me/theorems/bf67ee06-6752-56f6-8624-465ccf2a9f4d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_eb.Thm_R33_removed_exact
 -- name    : R33_removed_exact
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:28:11.178831+00:00
 -- url     : https://prove2.me/theorems/dfeb2781-8756-5eb9-8450-cb9630bfcfe4

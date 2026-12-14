@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b9.Thm_LastDigitPaper_Zeta_R39_selector
 -- name    : LastDigitPaper.Zeta.R39_selector
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:43:52.191727+00:00
 -- url     : https://prove2.me/theorems/80b90ca8-0fd1-5250-a093-ac7d881e7b77

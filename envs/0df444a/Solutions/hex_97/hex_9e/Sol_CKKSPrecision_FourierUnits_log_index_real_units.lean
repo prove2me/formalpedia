@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for CKKSPrecision.FourierUnits.log_index_real_units
 -- status  : ACCEPTED   (prove)
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T09:17:15.254829+00:00
 -- url     : https://prove2.me/submissions/0cb6a019-48c1-4fb1-8922-0367277ac65b
 

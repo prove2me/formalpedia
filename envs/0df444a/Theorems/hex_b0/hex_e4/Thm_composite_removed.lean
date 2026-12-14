@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e4.Thm_composite_removed
 -- name    : composite_removed
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:05:50.651725+00:00
 -- url     : https://prove2.me/theorems/b0e4a91f-0955-5781-a7dd-afe9af0b45fa

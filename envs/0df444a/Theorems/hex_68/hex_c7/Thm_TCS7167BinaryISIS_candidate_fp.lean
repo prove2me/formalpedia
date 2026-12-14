@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_c7.Thm_TCS7167BinaryISIS_candidate_fp
 -- name    : TCS7167BinaryISIS.candidate_fp
 -- status  : Proved
--- author  : @geeknik
+-- author  : @Brian Carpenter
 -- created : 2026-12-14T08:03:28.013203+00:00
 -- url     : https://prove2.me/theorems/68c71972-c5bf-5fd0-a82f-da371bb2f7c9
 -- title:

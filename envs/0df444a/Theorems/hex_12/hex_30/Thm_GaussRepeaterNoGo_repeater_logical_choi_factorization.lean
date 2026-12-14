@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_30.Thm_GaussRepeaterNoGo_repeater_logical_choi_factorization
 -- name    : GaussRepeaterNoGo.repeater_logical_choi_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-14T10:07:45.162985+00:00
 -- url     : https://prove2.me/theorems/12303417-81bf-591d-b58d-5eb4711b5c54

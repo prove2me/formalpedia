@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_fa.Thm_PrimeEndings_R36_candidate_values
 -- name    : PrimeEndings.R36_candidate_values
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:59:35.391818+00:00
 -- url     : https://prove2.me/theorems/6ffae9d7-7780-560b-9150-f096fd6e96c0

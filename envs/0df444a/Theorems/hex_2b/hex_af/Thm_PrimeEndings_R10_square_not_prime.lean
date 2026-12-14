@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_af.Thm_PrimeEndings_R10_square_not_prime
 -- name    : PrimeEndings.R10_square_not_prime
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:46:17.205518+00:00
 -- url     : https://prove2.me/theorems/2baf7213-ae76-5471-a704-e3d0229be37c

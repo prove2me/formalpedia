@@ -21461,7 +21461,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2038", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2347", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2294", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_s70", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_s70", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "FourCubes.Recovery.exists_lift_minimum", "child": "FourCubesMinimum_FourCubes_CommonFactor", "via": ["solution", "statement"]}
 {"parent": "FourCubes.Recovery.exists_lift_minimum", "child": "FourCubesMinimum_FourCubes_EisensteinNorm", "via": ["solution", "statement"]}
 {"parent": "FourCubes.Recovery.exists_lift_minimum", "child": "FourCubes.Recovery.cubic_content_minimum", "via": ["solution", "statement"]}
@@ -22121,7 +22121,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2817", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2005", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2772", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_s76", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_s76", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2551", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "WSubmissionThreeSumApspLangLibCopy", "child": "WSubmissionThreeSumApspLangLibPass", "via": ["statement"]}
 {"parent": "WSubmissionThreeSumApspLangLibCopy", "child": "WSubmissionThreeSumApspLangCalls", "via": ["statement"]}
@@ -29893,7 +29893,7 @@
 {"parent": "P2M_GlobalTheory_SeeSaw_LastPrim_latV_entry_mem__62df123e82f8", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LineLatAt", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2684", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3122", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_s73", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_s73", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k3540", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "FourCubes.Minimum.associated_norm_of_relPrime_fraction", "child": "FourCubesMinimum_FourCubes_MinimumCotangent", "via": ["solution", "statement"]}
 {"parent": "FourCubes.Minimum.associated_norm_of_relPrime_fraction", "child": "FourCubesMinimum_FourCubes_MinimumPairSumContent", "via": ["solution", "statement"]}
@@ -31120,7 +31120,7 @@
 {"parent": "GlobalTheory.T.thetaSymmetricFunctionsDegreeFactorial_primitive_unit", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
 {"parent": "GlobalTheory.T.thetaSymmetricFunctionsDegreeFactorial_primitive_unit", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
 {"parent": "GlobalTheory.T.thetaSymmetricFunctionsDegreeFactorial_primitive_unit", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_s80", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_s80", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2489", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MSpanDecay.Good.decays", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DecaysOfMemSmoothSpan", "via": ["statement"]}
 {"parent": "GlobalTheory.MSpanDecay.Good.decays", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WordAppendSingle", "via": ["statement"]}

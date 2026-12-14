@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_5a.Thm_UniversalVanishing_PrimeConnections_residueD_character_projection
 -- name    : UniversalVanishing.PrimeConnections.residueD_character_projection
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:03:06.598972+00:00
 -- url     : https://prove2.me/theorems/3f5aaa56-e3e9-5234-a51e-7a4c403a7c38

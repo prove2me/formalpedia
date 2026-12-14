@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ab.Thm_LastDigitPaper_Moments_residue_weighted_finiteD40
 -- name    : LastDigitPaper.Moments.residue_weighted_finiteD40
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:40:34.232358+00:00
 -- url     : https://prove2.me/theorems/f8abeae2-6eb2-5053-b651-55bd52e61adc

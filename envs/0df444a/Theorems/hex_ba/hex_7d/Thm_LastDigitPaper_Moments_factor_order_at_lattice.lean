@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_7d.Thm_LastDigitPaper_Moments_factor_order_at_lattice
 -- name    : LastDigitPaper.Moments.factor_order_at_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:24:58.535899+00:00
 -- url     : https://prove2.me/theorems/ba7d610b-79d0-5d11-9099-21ff480e7c95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e5.Thm_PrimeEndings_Digits_R3_fourth_power
 -- name    : PrimeEndings.Digits.R3_fourth_power
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:44:40.171385+00:00
 -- url     : https://prove2.me/theorems/cfe5ffe5-0ffa-5772-9e2b-61172afe0289

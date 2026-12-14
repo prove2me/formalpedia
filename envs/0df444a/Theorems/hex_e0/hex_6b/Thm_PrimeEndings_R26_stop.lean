@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_6b.Thm_PrimeEndings_R26_stop
 -- name    : PrimeEndings.R26_stop
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:26:35.519505+00:00
 -- url     : https://prove2.me/theorems/e06b5485-41a9-529f-b15e-0066f99d7c06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b6.Thm_ZeroCriteria_riemannHypothesis_iff_noRightRectangleZeros
 -- name    : ZeroCriteria.riemannHypothesis_iff_noRightRectangleZeros
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:30:48.209621+00:00
 -- url     : https://prove2.me/theorems/afb67cc1-bff1-5291-8d36-f3bfd1835745
