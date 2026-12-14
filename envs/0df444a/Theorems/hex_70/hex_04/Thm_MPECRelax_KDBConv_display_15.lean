@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_04.Thm_MPECRelax_KDBConv_display_15
 -- name    : MPECRelax.KDBConv.display_15
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T07:52:16.679174+00:00
 -- url     : https://prove2.me/theorems/7004322d-e728-4370-a9ea-28029e8b3b43

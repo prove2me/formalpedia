@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a2.Thm_FoxmanQFT_example_3_2
 -- name    : FoxmanQFT.example_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:19:06.083093+00:00
 -- url     : https://prove2.me/theorems/a2a24b35-3ed9-5bc3-8298-9f5695ac1e02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_23.Thm_DepthOneCSS_tess_basis
 -- name    : DepthOneCSS.tess_basis
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:13:51.18999+00:00
 -- url     : https://prove2.me/theorems/a723c848-f314-5e97-92cc-773faad61193

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5e.Thm_MatMulPolyBarrier_Operational_proposition_5_7
 -- name    : MatMulPolyBarrier.Operational.proposition_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T04:08:32.751196+00:00
 -- url     : https://prove2.me/theorems/7f5e92bb-9e10-460a-a84c-d6c5c5e4d062

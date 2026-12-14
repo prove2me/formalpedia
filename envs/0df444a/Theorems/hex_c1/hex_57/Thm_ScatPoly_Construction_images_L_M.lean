@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_57.Thm_ScatPoly_Construction_images_L_M
 -- name    : ScatPoly.Construction.images_L_M
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T19:17:15.453295+00:00
 -- url     : https://prove2.me/theorems/c15709b7-e683-467a-bb21-5477769211a0

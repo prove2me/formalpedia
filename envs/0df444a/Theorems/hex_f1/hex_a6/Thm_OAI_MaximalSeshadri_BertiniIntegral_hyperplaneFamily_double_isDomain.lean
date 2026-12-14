@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a6.Thm_OAI_MaximalSeshadri_BertiniIntegral_hyperplaneFamily_double_isDomain
 -- name    : OAI.MaximalSeshadri.BertiniIntegral.hyperplaneFamily_double_isDomain
--- status  : Open
+-- status  : Proved
 -- author  : @wurtle
 -- created : 2026-11-04T15:07:27.579257+00:00
 -- url     : https://prove2.me/theorems/f1a675ac-fd14-4493-8abd-45e47fa54446

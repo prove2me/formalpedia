@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_03.Thm_SuperBAE_Restriction_bae_restriction
 -- name    : SuperBAE.Restriction.bae_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:25:29.329653+00:00
 -- url     : https://prove2.me/theorems/0c0389f7-d2b3-4183-a8ad-a196d8fc87ef

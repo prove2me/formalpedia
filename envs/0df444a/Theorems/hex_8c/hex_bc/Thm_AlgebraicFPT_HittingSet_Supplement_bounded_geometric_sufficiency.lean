@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_bc.Thm_AlgebraicFPT_HittingSet_Supplement_bounded_geometric_sufficiency
 -- name    : AlgebraicFPT.HittingSet.Supplement.bounded_geometric_sufficiency
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T03:42:59.237555+00:00
 -- url     : https://prove2.me/theorems/8cbc0a4a-437f-4cfe-93f9-079b523d4fda

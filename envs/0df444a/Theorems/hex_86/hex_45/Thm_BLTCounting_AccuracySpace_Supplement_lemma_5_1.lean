@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_45.Thm_BLTCounting_AccuracySpace_Supplement_lemma_5_1
 -- name    : BLTCounting.AccuracySpace.Supplement.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:03:54.455891+00:00
 -- url     : https://prove2.me/theorems/8645b3cf-c45c-49dc-a70b-c7d5f564f705

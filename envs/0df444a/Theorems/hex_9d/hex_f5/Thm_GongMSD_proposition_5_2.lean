@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f5.Thm_GongMSD_proposition_5_2
 -- name    : GongMSD.proposition_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:25:57.698931+00:00
 -- url     : https://prove2.me/theorems/9df5028d-bf96-50d9-a680-5d60f96eda9b

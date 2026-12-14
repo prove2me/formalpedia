@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_24.Thm_DetComplexityPowerSum_Quadratic_corollary_3_4
 -- name    : DetComplexityPowerSum.Quadratic.corollary_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T08:32:00.137291+00:00
 -- url     : https://prove2.me/theorems/93243478-b834-468a-b602-c666d307f413

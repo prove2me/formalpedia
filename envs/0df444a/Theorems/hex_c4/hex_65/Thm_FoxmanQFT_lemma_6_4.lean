@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_65.Thm_FoxmanQFT_lemma_6_4
 -- name    : FoxmanQFT.lemma_6_4
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:21:00.8504+00:00
 -- url     : https://prove2.me/theorems/c465dc5c-fb18-5b04-8354-d1254bdc1908

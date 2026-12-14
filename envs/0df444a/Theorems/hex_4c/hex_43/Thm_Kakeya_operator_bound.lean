@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_43.Thm_Kakeya_operator_bound
 -- name    : Kakeya.operator_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:44:38.605707+00:00
 -- url     : https://prove2.me/theorems/4c431986-fdb6-5ece-98de-e037d9130b46

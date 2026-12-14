@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_db.Thm_SparseRatInterp_theorem_1_5
 -- name    : SparseRatInterp.theorem_1_5
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-29T20:22:08.304489+00:00
 -- url     : https://prove2.me/theorems/39db8f0e-f8a8-5b4f-9e79-6d9b83db8342

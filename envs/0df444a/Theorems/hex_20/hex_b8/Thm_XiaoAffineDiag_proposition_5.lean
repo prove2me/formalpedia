@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b8.Thm_XiaoAffineDiag_proposition_5
 -- name    : XiaoAffineDiag.proposition_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:38:41.177419+00:00
 -- url     : https://prove2.me/theorems/20b8f249-558b-5dc7-ba47-79cd1f1e4b3a

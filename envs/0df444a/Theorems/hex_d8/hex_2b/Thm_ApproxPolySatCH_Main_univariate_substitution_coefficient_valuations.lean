@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_2b.Thm_ApproxPolySatCH_Main_univariate_substitution_coefficient_valuations
 -- name    : ApproxPolySatCH.Main.univariate_substitution_coefficient_valuations
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T02:32:58.181283+00:00
 -- url     : https://prove2.me/theorems/d82b12f0-826c-4113-b5e6-e2ea5a77e535

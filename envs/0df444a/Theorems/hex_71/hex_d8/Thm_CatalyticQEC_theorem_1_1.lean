@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d8.Thm_CatalyticQEC_theorem_1_1
 -- name    : CatalyticQEC.theorem_1_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:52:49.433694+00:00
 -- url     : https://prove2.me/theorems/71d82554-7c23-50bb-9c74-d58c55cdb287

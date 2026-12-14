@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_42.Thm_CycBMWFree_Freeness_sum_squares_updown
 -- name    : CycBMWFree.Freeness.sum_squares_updown
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:27:51.430051+00:00
 -- url     : https://prove2.me/theorems/aa42b366-0d9c-4368-b3fa-6833422fab1d

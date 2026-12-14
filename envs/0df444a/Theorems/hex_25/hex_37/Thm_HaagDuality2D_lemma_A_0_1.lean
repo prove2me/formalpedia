@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_37.Thm_HaagDuality2D_lemma_A_0_1
 -- name    : HaagDuality2D.lemma_A_0_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:39:18.492209+00:00
 -- url     : https://prove2.me/theorems/25373de2-03a7-5d5c-9c5f-3152604439de

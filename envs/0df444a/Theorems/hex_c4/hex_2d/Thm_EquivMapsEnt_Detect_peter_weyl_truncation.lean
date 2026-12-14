@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_2d.Thm_EquivMapsEnt_Detect_peter_weyl_truncation
 -- name    : EquivMapsEnt.Detect.peter_weyl_truncation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:25:36.885003+00:00
 -- url     : https://prove2.me/theorems/c42dae66-964c-4a69-ac91-8b8c7d80054e

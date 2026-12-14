@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_c2.Thm_SemisimpleQFT_lemma_4_4
 -- name    : SemisimpleQFT.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-19T15:11:38.780858+00:00
 -- url     : https://prove2.me/theorems/d6c22c44-6108-400c-9aae-d4b572f37774

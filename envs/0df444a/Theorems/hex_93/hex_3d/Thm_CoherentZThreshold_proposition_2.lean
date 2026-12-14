@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_3d.Thm_CoherentZThreshold_proposition_2
 -- name    : CoherentZThreshold.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:24:47.489103+00:00
 -- url     : https://prove2.me/theorems/933de5da-4642-5f48-9268-9ebd99fde02d

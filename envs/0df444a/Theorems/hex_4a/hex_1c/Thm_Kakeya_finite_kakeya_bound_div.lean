@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_1c.Thm_Kakeya_finite_kakeya_bound_div
 -- name    : Kakeya.finite_kakeya_bound_div
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:43:06.099995+00:00
 -- url     : https://prove2.me/theorems/4a1c7cfd-0a64-573b-b11e-69729393ce47

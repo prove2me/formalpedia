@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_bd.Thm_DepthOneCSS_eq_a5
 -- name    : DepthOneCSS.eq_a5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:09:23.743529+00:00
 -- url     : https://prove2.me/theorems/33bdb644-63c2-5421-af9c-532d5097c1c5

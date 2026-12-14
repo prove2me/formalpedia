@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_d1.Thm_GraphLQGame_Equilibrium_PG_properties
 -- name    : GraphLQGame.Equilibrium.PG_properties
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T12:26:50.932473+00:00
 -- url     : https://prove2.me/theorems/b5d1a94a-1c0c-4663-bb99-57d1779bbf95

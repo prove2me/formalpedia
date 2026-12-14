@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a4.Thm_CoupledLayerCodes_concatenated_subsystem
 -- name    : CoupledLayerCodes.concatenated_subsystem
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:40:14.417616+00:00
 -- url     : https://prove2.me/theorems/9ca4b908-6708-51f3-999f-c43d01452dd7

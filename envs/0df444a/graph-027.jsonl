@@ -58489,8 +58489,8 @@
 {"parent": "OAI.MaximalSeshadri.BertiniIntegral.etale_generic_hyperplane_section_s01", "child": "Q223SES004", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.BertiniIntegral.generic_hyperplane_section_over_model", "child": "MaximalSeshadriConstants", "via": ["statement"]}
 {"parent": "OAI.MaximalSeshadri.BertiniIntegral.generic_hyperplane_section_over_model", "child": "SeshadriPrelim6", "via": ["statement"]}
-{"parent": "OAI.MaximalSeshadri.BertiniIntegral.hyperplaneFamily_double_isDomain", "child": "MaximalSeshadriConstants", "via": ["statement"]}
-{"parent": "OAI.MaximalSeshadri.BertiniIntegral.hyperplaneFamily_double_isDomain", "child": "SeshadriPrelim6", "via": ["statement"]}
+{"parent": "OAI.MaximalSeshadri.BertiniIntegral.hyperplaneFamily_double_isDomain", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
+{"parent": "OAI.MaximalSeshadri.BertiniIntegral.hyperplaneFamily_double_isDomain", "child": "SeshadriPrelim6", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.BertiniIntegral.smooth_integral_hyperplane_of_etale_atlas_with_equations_s01", "child": "OAI.MaximalSeshadri.BertiniIntegral.etale_generic_hyperplane_section_s01", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.BertiniIntegral.smooth_integral_hyperplane_of_etale_atlas_with_equations_s01", "child": "Q223SES001", "via": ["statement"]}
 {"parent": "OAI.MaximalSeshadri.BertiniIntegral.smooth_integral_hyperplane_of_etale_atlas_with_equations_s01", "child": "Q223SES006", "via": ["solution"]}
@@ -58762,8 +58762,8 @@
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.effective_mixed_nonneg_s01", "child": "OAI.MaximalSeshadri.Geometry.generated_curveDegree_eq_mixedEuler_s01", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.effective_mixed_nonneg_s01", "child": "Q223SES007", "via": ["statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.effective_mixed_nonneg_s01", "child": "Q223SES009", "via": ["solution"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.Surface.etale_cancel_power", "child": "MaximalSeshadriConstants", "via": ["statement"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.Surface.etale_cancel_power", "child": "SeshadriPrelim6", "via": ["statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.Surface.etale_cancel_power", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.Surface.etale_cancel_power", "child": "SeshadriPrelim6", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.etale_line_frame_inside_s01", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.etale_line_frame_inside_s01", "child": "Q223SES001", "via": ["statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.etale_line_frame_inside_s01", "child": "Q223SES002", "via": ["statement"]}

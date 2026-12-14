@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d4.Thm_RandomDimReduction_Channel_Supplement_lemma_3_2
 -- name    : RandomDimReduction.Channel.Supplement.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T21:42:18.567443+00:00
 -- url     : https://prove2.me/theorems/c8d4a79b-83dc-463d-9692-043e227f9b38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_00.Thm_Kakeya_cover_setup
 -- name    : Kakeya.cover_setup
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:41:53.860014+00:00
 -- url     : https://prove2.me/theorems/3b00e35b-e0e5-5a2f-a684-0498a36227c5

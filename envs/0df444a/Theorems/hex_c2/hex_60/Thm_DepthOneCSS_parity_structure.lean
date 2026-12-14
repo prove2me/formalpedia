@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_60.Thm_DepthOneCSS_parity_structure
 -- name    : DepthOneCSS.parity_structure
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:10:08.396534+00:00
 -- url     : https://prove2.me/theorems/c2603747-b5d7-55fa-9fd4-4397dfff6484

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ad.Thm_Kakeya_finite_kakeya_bound
 -- name    : Kakeya.finite_kakeya_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:42:05.900227+00:00
 -- url     : https://prove2.me/theorems/2bade0ae-424c-5bef-b03d-42f7b57ea48a

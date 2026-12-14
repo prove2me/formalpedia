@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6f.Thm_ExactEmbezzlement_corollary_2_13
 -- name    : ExactEmbezzlement.corollary_2_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:25:35.076866+00:00
 -- url     : https://prove2.me/theorems/fd6fef59-39e6-50ec-8b9c-6388dce1927f

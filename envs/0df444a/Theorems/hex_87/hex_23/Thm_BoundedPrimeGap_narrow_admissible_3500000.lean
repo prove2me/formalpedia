@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_23.Thm_BoundedPrimeGap_narrow_admissible_3500000
 -- name    : BoundedPrimeGap.narrow_admissible_3500000
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-14T06:42:31.231518+00:00
 -- url     : https://prove2.me/theorems/8723663d-9dac-535c-a820-b2790034526b

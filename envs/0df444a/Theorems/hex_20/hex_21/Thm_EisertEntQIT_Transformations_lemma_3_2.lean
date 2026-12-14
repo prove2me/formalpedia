@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_21.Thm_EisertEntQIT_Transformations_lemma_3_2
 -- name    : EisertEntQIT.Transformations.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:10:42.135171+00:00
 -- url     : https://prove2.me/theorems/2021feba-0135-5cc5-90ab-7ead6f748795

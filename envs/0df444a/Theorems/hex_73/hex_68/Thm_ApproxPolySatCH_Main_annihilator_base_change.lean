@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_68.Thm_ApproxPolySatCH_Main_annihilator_base_change
 -- name    : ApproxPolySatCH.Main.annihilator_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:31:40.251895+00:00
 -- url     : https://prove2.me/theorems/73680719-bdc5-48ec-8217-42edbc696af2

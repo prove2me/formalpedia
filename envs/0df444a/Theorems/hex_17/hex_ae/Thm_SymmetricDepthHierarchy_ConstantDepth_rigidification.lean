@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ae.Thm_SymmetricDepthHierarchy_ConstantDepth_rigidification
 -- name    : SymmetricDepthHierarchy.ConstantDepth.rigidification
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:31:44.144732+00:00
 -- url     : https://prove2.me/theorems/17aecf6f-863b-4579-a6b7-b36ba96558ff

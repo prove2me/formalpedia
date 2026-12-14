@@ -53921,7 +53921,7 @@
 {"parent": "GlobalTheory.JSW.MirPatch.Cover.NA_mul_mem_cell", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SelfMemCell", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JSW.MirPatch.Cover.NA_mul_mem_cell", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KerInfMemLocSpan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JSW.MirPatch.Cover.NA_mul_mem_cell", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCompactOpenSubgroupSubsetNhdsOne", "via": ["solution", "statement"]}
-{"parent": "Prove2MeVishnyakovaWeightedRootDisk.sharp_radius", "child": "Prove2MeVishnyakovaWeightedRootDisk", "via": ["statement"]}
+{"parent": "Prove2MeVishnyakovaWeightedRootDisk.sharp_radius", "child": "Prove2MeVishnyakovaWeightedRootDisk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixedVec.elim_eq_glue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalDarbouxCoordinatesCompare", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixedVec.elim_eq_glue", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixedVec.elim_eq_glue", "child": "Formalism.L2.Col.HiRel.symm", "via": ["solution", "statement"]}

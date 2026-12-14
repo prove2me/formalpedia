@@ -27097,7 +27097,7 @@
 {"parent": "LIPAlgorithm.lemma_4_4", "child": "LIPAlgorithm_heatDelta", "via": ["statement"]}
 {"parent": "LIPAlgorithm.lemma_4_5", "child": "LIPAlgorithm_heatDelta", "via": ["statement"]}
 {"parent": "LIPAlgorithm.lemma_6_7", "child": "LIPAlgorithm_heatDelta", "via": ["statement"]}
-{"parent": "LIPAlgorithm.lemma_6_8", "child": "LIPAlgorithm_heatDelta", "via": ["statement"]}
+{"parent": "LIPAlgorithm.lemma_6_8", "child": "LIPAlgorithm_heatDelta", "via": ["solution", "statement"]}
 {"parent": "LIPAlgorithm.theorem_1_1", "child": "LIPAlgorithm_RunsWithin", "via": ["statement"]}
 {"parent": "LIPAlgorithm.theorem_1_1", "child": "LIPAlgorithm_encInst", "via": ["statement"]}
 {"parent": "LIPAlgorithm.theorem_4_6", "child": "LIPAlgorithm_heatDelta", "via": ["solution", "statement"]}
@@ -97541,7 +97541,7 @@
 {"parent": "LefebvreVariations.binomial_at_least_mean_le_six", "child": "NeymanPearsonClassification_Basic", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.bk_balanced_kneser_chromatic_r3_le_fourteen", "child": "BalancedKneser_KG", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.bk_balanced_kneser_g43_chromatic_number", "child": "BalancedKneser_KG", "via": ["solution", "statement"]}
-{"parent": "LefebvreVariations.burau_four_injective_on_braid_three", "child": "BurauFaithful_UnreducedBurau", "via": ["statement"]}
+{"parent": "LefebvreVariations.burau_four_injective_on_braid_three", "child": "BurauFaithful_UnreducedBurau", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.burau_four_kernel_le_commutator", "child": "BurauFaithful_UnreducedBurau", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.burau_injective_on_center_le_four", "child": "BurauFaithful_UnreducedBurau", "via": ["statement"]}
 {"parent": "LefebvreVariations.caccettaHaggkvist_semicomplete", "child": "TenChallenges_CaccettaHaggkvist", "via": ["solution", "statement"]}

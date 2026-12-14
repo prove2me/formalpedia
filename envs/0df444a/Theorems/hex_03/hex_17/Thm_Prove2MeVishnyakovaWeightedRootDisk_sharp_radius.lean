@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_17.Thm_Prove2MeVishnyakovaWeightedRootDisk_sharp_radius
 -- name    : Prove2MeVishnyakovaWeightedRootDisk.sharp_radius
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T03:42:39.20678+00:00
 -- url     : https://prove2.me/theorems/0317c297-b8f6-5552-8dbd-a9676e03cd68

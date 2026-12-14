@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_90.Thm_OneHalfDeFinetti_theorem_II_2
 -- name    : OneHalfDeFinetti.theorem_II_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:21.515947+00:00
 -- url     : https://prove2.me/theorems/39900f60-8dfa-54fb-b69d-d9c7b3da765c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_6c.Thm_SwapSchur_lemma_5
 -- name    : SwapSchur.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:24:47.717467+00:00
 -- url     : https://prove2.me/theorems/0a6c47a5-b62f-5b28-9470-16024c15e3be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_13.Thm_FermionModewise_williamson_form
 -- name    : FermionModewise.williamson_form
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:33:06.100352+00:00
 -- url     : https://prove2.me/theorems/1513e1d5-e246-4bb9-b544-ba41bd032f9b

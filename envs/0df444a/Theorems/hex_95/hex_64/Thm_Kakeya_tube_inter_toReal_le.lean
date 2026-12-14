@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_64.Thm_Kakeya_tube_inter_toReal_le
 -- name    : Kakeya.tube_inter_toReal_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:43:50.257968+00:00
 -- url     : https://prove2.me/theorems/9564862b-9e21-5368-bb01-8593114b5593

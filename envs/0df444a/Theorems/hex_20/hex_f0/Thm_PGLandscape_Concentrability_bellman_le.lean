@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f0.Thm_PGLandscape_Concentrability_bellman_le
 -- name    : PGLandscape.Concentrability.bellman_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:29:55.555986+00:00
 -- url     : https://prove2.me/theorems/20f081c8-4a81-4919-aa11-f686b4412aa9

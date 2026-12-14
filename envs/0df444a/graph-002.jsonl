@@ -13407,14 +13407,14 @@
 {"parent": "BinaryThreeLCC.JM.eulerian_cut_dense_piece", "child": "BinaryThreeLCC.JM.chvatal_szemeredi", "via": ["solution"]}
 {"parent": "BinaryThreeLCC.JM.padded_span_dimension", "child": "BinaryThreeLCC_Main_Matchings", "via": ["solution", "statement"]}
 {"parent": "BinaryThreeLCC.JM.recovery_matching_of_corrects", "child": "BinaryThreeLCC_Main_Matchings", "via": ["solution", "statement"]}
-{"parent": "BinaryThreeLCC.Main.cheeger_regular_multigraph", "child": "BinaryThreeLCC_Main_Spectral", "via": ["statement"]}
+{"parent": "BinaryThreeLCC.Main.cheeger_regular_multigraph", "child": "BinaryThreeLCC_Main_Spectral", "via": ["solution", "statement"]}
 {"parent": "BinaryThreeLCC.Main.combinatorial_recovery_matchings", "child": "BinaryThreeLCC_Main_Matchings", "via": ["statement"]}
 {"parent": "BinaryThreeLCC.Main.dimension_bound_under_expansion", "child": "BinaryThreeLCC_Main_Matchings", "via": ["statement"]}
 {"parent": "BinaryThreeLCC.Main.dimension_bound_under_expansion", "child": "BinaryThreeLCC_Main_TupleSystem", "via": ["statement"]}
 {"parent": "BinaryThreeLCC.Main.eulerian_expanding_subgraph", "child": "BinaryThreeLCC_Main_Graphs", "via": ["statement"]}
 {"parent": "BinaryThreeLCC.Main.eulerian_short_cycle", "child": "BinaryThreeLCC_Main_Graphs", "via": ["statement"]}
 {"parent": "BinaryThreeLCC.Main.kikuchi_edge_identity", "child": "BinaryThreeLCC_Main_Kikuchi", "via": ["solution", "statement"]}
-{"parent": "BinaryThreeLCC.Main.lazy_random_matrix_mixing", "child": "BinaryThreeLCC_Main_RandomMatrices", "via": ["statement"]}
+{"parent": "BinaryThreeLCC.Main.lazy_random_matrix_mixing", "child": "BinaryThreeLCC_Main_RandomMatrices", "via": ["solution", "statement"]}
 {"parent": "BinaryThreeLCC.Main.linear_three_query_length_lower_bound", "child": "BinaryThreeLCC.JM.dimension_bound", "via": ["solution"]}
 {"parent": "BinaryThreeLCC.Main.linear_three_query_length_lower_bound", "child": "BinaryThreeLCC.JM.eulerian_cut_dense_piece", "via": ["solution"]}
 {"parent": "BinaryThreeLCC.Main.linear_three_query_length_lower_bound", "child": "BinaryThreeLCC.JM.padded_span_dimension", "via": ["solution"]}
@@ -21345,20 +21345,20 @@
 {"parent": "BlockSSM.Supplement.theorem_16", "child": "BlockSSM_coverDim", "via": ["statement"]}
 {"parent": "BlockSSM.Supplement.theorem_30", "child": "BlockSSM_Supplement_FTracker", "via": ["statement"]}
 {"parent": "BlockSSM.Supplement.theorem_30", "child": "BlockSSM_Supplement_coverDimF", "via": ["statement"]}
-{"parent": "BlockSSM.coverDim_le_hiddenDim", "child": "BlockSSM_Tracker_IsFiniteState", "via": ["statement"]}
-{"parent": "BlockSSM.coverDim_le_hiddenDim", "child": "BlockSSM_Tracker_Tracks", "via": ["statement"]}
-{"parent": "BlockSSM.coverDim_le_hiddenDim", "child": "BlockSSM_coverDim", "via": ["statement"]}
-{"parent": "BlockSSM.lemma_5", "child": "BlockSSM_Tracker_Tracks", "via": ["statement"]}
-{"parent": "BlockSSM.lemma_5", "child": "BlockSSM_Tracker_transMonoid", "via": ["statement"]}
-{"parent": "BlockSSM.lemma_6", "child": "BlockSSM_Tracker_IsLeastRankIdempotent", "via": ["statement"]}
-{"parent": "BlockSSM.lemma_6", "child": "BlockSSM_Tracker_Tracks", "via": ["statement"]}
-{"parent": "BlockSSM.lemma_6", "child": "BlockSSM_Tracker_corner", "via": ["statement"]}
-{"parent": "BlockSSM.lemma_7", "child": "BlockSSM_IrrepDegreesLE", "via": ["statement"]}
-{"parent": "BlockSSM.lemma_7", "child": "BlockSSM_Tracker", "via": ["statement"]}
+{"parent": "BlockSSM.coverDim_le_hiddenDim", "child": "BlockSSM_Tracker_IsFiniteState", "via": ["solution", "statement"]}
+{"parent": "BlockSSM.coverDim_le_hiddenDim", "child": "BlockSSM_Tracker_Tracks", "via": ["solution", "statement"]}
+{"parent": "BlockSSM.coverDim_le_hiddenDim", "child": "BlockSSM_coverDim", "via": ["solution", "statement"]}
+{"parent": "BlockSSM.lemma_5", "child": "BlockSSM_Tracker_Tracks", "via": ["solution", "statement"]}
+{"parent": "BlockSSM.lemma_5", "child": "BlockSSM_Tracker_transMonoid", "via": ["solution", "statement"]}
+{"parent": "BlockSSM.lemma_6", "child": "BlockSSM_Tracker_IsLeastRankIdempotent", "via": ["solution", "statement"]}
+{"parent": "BlockSSM.lemma_6", "child": "BlockSSM_Tracker_Tracks", "via": ["solution", "statement"]}
+{"parent": "BlockSSM.lemma_6", "child": "BlockSSM_Tracker_corner", "via": ["solution", "statement"]}
+{"parent": "BlockSSM.lemma_7", "child": "BlockSSM_IrrepDegreesLE", "via": ["solution", "statement"]}
+{"parent": "BlockSSM.lemma_7", "child": "BlockSSM_Tracker", "via": ["solution", "statement"]}
 {"parent": "BlockSSM.theorem_4", "child": "BlockSSM_coverDim", "via": ["solution", "statement"]}
 {"parent": "BlockSSM.theorem_4", "child": "BlockSSM_trackerDim", "via": ["solution", "statement"]}
-{"parent": "BlockSSM.trackerDim_le_coverDim", "child": "BlockSSM_coverDim", "via": ["statement"]}
-{"parent": "BlockSSM.trackerDim_le_coverDim", "child": "BlockSSM_trackerDim", "via": ["statement"]}
+{"parent": "BlockSSM.trackerDim_le_coverDim", "child": "BlockSSM_coverDim", "via": ["solution", "statement"]}
+{"parent": "BlockSSM.trackerDim_le_coverDim", "child": "BlockSSM_trackerDim", "via": ["solution", "statement"]}
 {"parent": "BlockSSM_Supplement_Cascade", "child": "BlockSSM_Tracker", "via": ["statement"]}
 {"parent": "BlockSSM_Supplement_Cascade", "child": "BlockSSM_wordProd", "via": ["statement"]}
 {"parent": "BlockSSM_Supplement_FTracker", "child": "BlockSSM_wordProd", "via": ["statement"]}
@@ -61694,9 +61694,9 @@
 {"parent": "BorderD4.Supplement.theorem_7_4", "child": "BorderD4_Supplement_unitsModConstants", "via": ["statement"]}
 {"parent": "BorderD4.Supplement.theorem_7_5", "child": "BorderD4_SPSP", "via": ["statement"]}
 {"parent": "BorderD4.Supplement.theorem_7_5", "child": "BorderD4_sumProduct", "via": ["statement"]}
-{"parent": "BorderD4.closure_extension", "child": "BorderD4_BorderComputes", "via": ["statement"]}
-{"parent": "BorderD4.closure_extension", "child": "BorderD4_SPSP", "via": ["statement"]}
-{"parent": "BorderD4.closure_extension", "child": "BorderD4_laurentMap", "via": ["statement"]}
+{"parent": "BorderD4.closure_extension", "child": "BorderD4_BorderComputes", "via": ["solution", "statement"]}
+{"parent": "BorderD4.closure_extension", "child": "BorderD4_SPSP", "via": ["solution", "statement"]}
+{"parent": "BorderD4.closure_extension", "child": "BorderD4_laurentMap", "via": ["solution", "statement"]}
 {"parent": "BorderD4.corollary_6_18", "child": "BorderD4_BorderCompClass", "via": ["statement"]}
 {"parent": "BorderD4.corollary_6_18", "child": "BorderD4_CompClass", "via": ["statement"]}
 {"parent": "BorderD4.corollary_6_18", "child": "BorderD4_IsTrailingLimit", "via": ["statement"]}
@@ -63876,16 +63876,16 @@
 {"parent": "BrandSpillover_Commitment_Model", "child": "SupplierAudit_Competition_CournotDuopoly", "via": ["statement"]}
 {"parent": "BraneBrauer.Orthogonal.eq_3_20", "child": "BraneBrauer_Orthogonal_Setting", "via": ["solution", "statement"]}
 {"parent": "BraneBrauer.Orthogonal.eq_3_37", "child": "BraneBrauer_Orthogonal_Setting", "via": ["solution", "statement"]}
-{"parent": "BraneBrauer.Orthogonal.eq_7_13_symmetric", "child": "BraneBrauer_Orthogonal_Setting", "via": ["statement"]}
+{"parent": "BraneBrauer.Orthogonal.eq_7_13_symmetric", "child": "BraneBrauer_Orthogonal_Setting", "via": ["solution", "statement"]}
 {"parent": "BraneBrauer.Orthogonal.eq_7_13_wick", "child": "BraneBrauer_Orthogonal_Setting", "via": ["statement"]}
 {"parent": "BraneBrauer.Orthogonal.eq_7_8", "child": "BraneBrauer_Orthogonal_Setting", "via": ["statement"]}
-{"parent": "BraneBrauer.Orthogonal.orthogonality_7_12", "child": "BraneBrauer_Orthogonal_Setting", "via": ["statement"]}
+{"parent": "BraneBrauer.Orthogonal.orthogonality_7_12", "child": "BraneBrauer_Orthogonal_Setting", "via": ["solution", "statement"]}
 {"parent": "BraneBrauer.Orthogonal.wick_sum_perm", "child": "BraneBrauer_Orthogonal_Setting", "via": ["statement"]}
 {"parent": "BraneBrauer_Orthogonal_Setting", "child": "BraneBrauer_Orthogonal_ComplexGaussian", "via": ["statement"]}
 {"parent": "BraneBrauer_Orthogonal_Setting", "child": "QAlgorithms_Defs_TensorPermutationRepresentations", "via": ["statement"]}
 {"parent": "BrauerIdem.Splitting.existence", "child": "BrauerIdem_Splitting_Brauer", "via": ["statement"]}
 {"parent": "BrauerIdem.Splitting.lemma_11", "child": "BrauerIdem_Splitting_Brauer", "via": ["solution", "statement"]}
-{"parent": "BrauerIdem.Splitting.proposition_12", "child": "BrauerIdem_Splitting_Brauer", "via": ["statement"]}
+{"parent": "BrauerIdem.Splitting.proposition_12", "child": "BrauerIdem_Splitting_Brauer", "via": ["solution", "statement"]}
 {"parent": "BrauerIdem.Splitting.proposition_13", "child": "BrauerIdem_Splitting_Brauer", "via": ["statement"]}
 {"parent": "BrauerIdem.Splitting.theorem_14", "child": "BrauerIdem_Splitting_Brauer", "via": ["statement"]}
 {"parent": "BrauerIdem.Splitting.unique_solution", "child": "BrauerIdem_Splitting_Brauer", "via": ["statement"]}

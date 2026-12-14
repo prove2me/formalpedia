@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_90.Thm_BBAbelianDecomp_corollary_2_2
 -- name    : BBAbelianDecomp.corollary_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:31:07.485341+00:00
 -- url     : https://prove2.me/theorems/2790ad0a-225d-5628-b78f-5586b2479bb0

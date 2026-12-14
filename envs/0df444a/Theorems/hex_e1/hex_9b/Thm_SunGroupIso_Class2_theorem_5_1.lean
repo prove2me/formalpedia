@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_9b.Thm_SunGroupIso_Class2_theorem_5_1
 -- name    : SunGroupIso.Class2.theorem_5_1
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T23:07:16.122105+00:00
 -- url     : https://prove2.me/theorems/e19b5b87-3c41-4172-b6ad-25017f9b7db9

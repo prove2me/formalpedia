@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ff.Thm_DCPSim_lemma_4
 -- name    : DCPSim.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:01:39.011134+00:00
 -- url     : https://prove2.me/theorems/c8ff69af-1c71-58dd-8f17-49300afdb684

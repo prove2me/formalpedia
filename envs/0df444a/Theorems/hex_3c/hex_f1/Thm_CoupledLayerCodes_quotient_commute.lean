@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f1.Thm_CoupledLayerCodes_quotient_commute
 -- name    : CoupledLayerCodes.quotient_commute
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:40:17.249249+00:00
 -- url     : https://prove2.me/theorems/3cf154ab-6085-50db-b18a-bac8884f2c39

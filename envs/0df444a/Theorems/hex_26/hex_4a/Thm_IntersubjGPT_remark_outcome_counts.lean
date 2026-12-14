@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_4a.Thm_IntersubjGPT_remark_outcome_counts
 -- name    : IntersubjGPT.remark_outcome_counts
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:04.412965+00:00
 -- url     : https://prove2.me/theorems/264a3db1-a67d-5ebe-8ba1-858ec137a182

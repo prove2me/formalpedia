@@ -21484,7 +21484,7 @@
 {"parent": "CSPIdealMem.lemma_3_1", "child": "CSPIdealMem_Indicator", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.lemma_3_2", "child": "CSPIdealMem_Indicator", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.lemma_3_3", "child": "CSPIdealMem_Indicator", "via": ["solution", "statement"]}
-{"parent": "CSPIdealMem.lemma_3_4", "child": "CSPIdealMem_Indicator", "via": ["statement"]}
+{"parent": "CSPIdealMem.lemma_3_4", "child": "CSPIdealMem_Indicator", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.lemma_4_1", "child": "CSPIdealMem_RowsAP", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.lemma_5_1", "child": "CSPIdealMem_EvalSpace", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.lemma_5_3", "child": "CSPIdealMem_Polymorphism", "via": ["solution", "statement"]}
@@ -53699,7 +53699,7 @@
 {"parent": "CharPSComp.eq_1", "child": "CharPSComp_J", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.eq_10", "child": "CharPSComp_schonhageSum", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.eq_2", "child": "CharPSComp_J", "via": ["solution", "statement"]}
-{"parent": "CharPSComp.eq_5", "child": "CharPSComp_rep", "via": ["statement"]}
+{"parent": "CharPSComp.eq_5", "child": "CharPSComp_rep", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.eq_9", "child": "CharPSComp_J", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.leaf_values_prime", "child": "CharPSComp_J", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.leaf_values_prime_power", "child": "CharPSComp_J", "via": ["solution", "statement"]}
@@ -54836,8 +54836,8 @@
 {"parent": "ChowFormsCH.lemma_2_18", "child": "ChowFormsCH_liftOutputPoly", "via": ["statement"]}
 {"parent": "ChowFormsCH.lemma_2_3", "child": "ChowFormsCH_IsSqfPart", "via": ["statement"]}
 {"parent": "ChowFormsCH.lemma_2_3", "child": "ChowFormsCH_comps", "via": ["statement"]}
-{"parent": "ChowFormsCH.lemma_3_1", "child": "ChowFormsCH_IsChowForm", "via": ["statement"]}
-{"parent": "ChowFormsCH.lemma_3_1", "child": "ChowFormsCH_comps", "via": ["statement"]}
+{"parent": "ChowFormsCH.lemma_3_1", "child": "ChowFormsCH_IsChowForm", "via": ["solution", "statement"]}
+{"parent": "ChowFormsCH.lemma_3_1", "child": "ChowFormsCH_comps", "via": ["solution", "statement"]}
 {"parent": "ChowFormsCH.lemma_3_10", "child": "ChowFormsCH_IsGeneralProjection", "via": ["statement"]}
 {"parent": "ChowFormsCH.lemma_3_10", "child": "ChowFormsCH_IsPrimitiveY1", "via": ["statement"]}
 {"parent": "ChowFormsCH.lemma_3_11", "child": "ChowFormsCH_IsGeneralProjection", "via": ["statement"]}
@@ -54864,11 +54864,11 @@
 {"parent": "ChowFormsCH.lemma_4_7", "child": "ChowFormsCH_IsSqfPart", "via": ["statement"]}
 {"parent": "ChowFormsCH.lemma_4_7", "child": "ChowFormsCH_IsUnivResultant", "via": ["statement"]}
 {"parent": "ChowFormsCH.lemma_4_7", "child": "ChowFormsCH_comps", "via": ["statement"]}
-{"parent": "ChowFormsCH.lemma_4_8", "child": "ChowFormsCH_IsPrimitiveY1", "via": ["statement"]}
-{"parent": "ChowFormsCH.lemma_4_8", "child": "ChowFormsCH_IsSqfPart", "via": ["statement"]}
-{"parent": "ChowFormsCH.lemma_4_8", "child": "ChowFormsCH_affDegree", "via": ["statement"]}
-{"parent": "ChowFormsCH.lemma_4_8", "child": "ChowFormsCH_affTrace", "via": ["statement"]}
-{"parent": "ChowFormsCH.lemma_4_8", "child": "ChowFormsCH_comps", "via": ["statement"]}
+{"parent": "ChowFormsCH.lemma_4_8", "child": "ChowFormsCH_IsPrimitiveY1", "via": ["solution", "statement"]}
+{"parent": "ChowFormsCH.lemma_4_8", "child": "ChowFormsCH_IsSqfPart", "via": ["solution", "statement"]}
+{"parent": "ChowFormsCH.lemma_4_8", "child": "ChowFormsCH_affDegree", "via": ["solution", "statement"]}
+{"parent": "ChowFormsCH.lemma_4_8", "child": "ChowFormsCH_affTrace", "via": ["solution", "statement"]}
+{"parent": "ChowFormsCH.lemma_4_8", "child": "ChowFormsCH_comps", "via": ["solution", "statement"]}
 {"parent": "ChowFormsCH.theorem_4_9", "child": "ChowFormsCH_IsChowForm", "via": ["statement"]}
 {"parent": "ChowFormsCH.theorem_4_9", "child": "ChowFormsCH_IsSqfPart", "via": ["statement"]}
 {"parent": "ChowFormsCH.theorem_4_9", "child": "ChowFormsCH_PolylogtimeUniform", "via": ["statement"]}
@@ -56562,10 +56562,10 @@
 {"parent": "CircTrichotomy.fact_A_5", "child": "CircTrichotomy_InSizeDepth", "via": ["statement"]}
 {"parent": "CircTrichotomy.lemma_A_3", "child": "CircTrichotomy_Reduces", "via": ["solution", "statement"]}
 {"parent": "CircTrichotomy.lemma_A_3", "child": "CircTrichotomy_syntMorphism", "via": ["solution", "statement"]}
-{"parent": "CircTrichotomy.lemma_B_13", "child": "CircTrichotomy_InX", "via": ["statement"]}
-{"parent": "CircTrichotomy.lemma_B_13", "child": "CircTrichotomy_IsStabilityIndex", "via": ["statement"]}
-{"parent": "CircTrichotomy.lemma_B_13", "child": "CircTrichotomy_IsStamp", "via": ["statement"]}
-{"parent": "CircTrichotomy.lemma_B_13", "child": "CircTrichotomy_wordToList", "via": ["statement"]}
+{"parent": "CircTrichotomy.lemma_B_13", "child": "CircTrichotomy_InX", "via": ["solution", "statement"]}
+{"parent": "CircTrichotomy.lemma_B_13", "child": "CircTrichotomy_IsStabilityIndex", "via": ["solution", "statement"]}
+{"parent": "CircTrichotomy.lemma_B_13", "child": "CircTrichotomy_IsStamp", "via": ["solution", "statement"]}
+{"parent": "CircTrichotomy.lemma_B_13", "child": "CircTrichotomy_wordToList", "via": ["solution", "statement"]}
 {"parent": "CircTrichotomy.lemma_C_1", "child": "CircTrichotomy_InX", "via": ["statement"]}
 {"parent": "CircTrichotomy.lemma_C_1", "child": "CircTrichotomy_IsStabilityIndex", "via": ["statement"]}
 {"parent": "CircTrichotomy.lemma_C_1", "child": "CircTrichotomy_IsStamp", "via": ["statement"]}

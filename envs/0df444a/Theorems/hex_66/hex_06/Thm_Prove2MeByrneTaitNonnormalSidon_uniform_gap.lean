@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_06.Thm_Prove2MeByrneTaitNonnormalSidon_uniform_gap
 -- name    : Prove2MeByrneTaitNonnormalSidon.uniform_gap
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:35:52.389253+00:00
 -- url     : https://prove2.me/theorems/66067a49-42ca-5f1a-81b6-0bc35326b6e7

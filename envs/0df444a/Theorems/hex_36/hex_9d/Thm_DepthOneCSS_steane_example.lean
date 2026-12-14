@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_9d.Thm_DepthOneCSS_steane_example
 -- name    : DepthOneCSS.steane_example
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:14:28.758609+00:00
 -- url     : https://prove2.me/theorems/369d4748-c87c-51e3-953a-14ce9e32ad8f

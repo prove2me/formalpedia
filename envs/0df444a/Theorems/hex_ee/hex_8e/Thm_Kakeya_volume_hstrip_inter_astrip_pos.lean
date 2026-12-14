@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8e.Thm_Kakeya_volume_hstrip_inter_astrip_pos
 -- name    : Kakeya.volume_hstrip_inter_astrip_pos
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:41:31.166905+00:00
 -- url     : https://prove2.me/theorems/ee8eac4d-128e-5492-86c9-669c5d3f53e7

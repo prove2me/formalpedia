@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c0.Thm_EPRPhase_claim_8_lemma_9
 -- name    : EPRPhase.claim_8_lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:19:16.304756+00:00
 -- url     : https://prove2.me/theorems/b7c02c38-d116-5dc2-a06a-479d9e51dbcc

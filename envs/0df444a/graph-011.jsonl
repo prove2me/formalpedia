@@ -21015,7 +21015,7 @@
 {"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_3_4", "child": "FullRankSmallSetQLTC_IndependentChecks_Graph", "via": ["solution", "statement"]}
 {"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_3_5", "child": "FullRankSmallSetQLTC_IndependentChecks_Cubical", "via": ["solution", "statement"]}
 {"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_3_5", "child": "FullRankSmallSetQLTC_IndependentChecks_Graph", "via": ["solution", "statement"]}
-{"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_4_3", "child": "FullRankSmallSetQLTC_IndependentChecks_Quaternion", "via": ["statement"]}
+{"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_4_3", "child": "FullRankSmallSetQLTC_IndependentChecks_Quaternion", "via": ["solution", "statement"]}
 {"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_4_5", "child": "FullRankSmallSetQLTC_IndependentChecks_Quaternion", "via": ["statement"]}
 {"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_4_7", "child": "FullRankSmallSetQLTC_IndependentChecks_Cubical", "via": ["statement"]}
 {"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_4_7", "child": "FullRankSmallSetQLTC_IndependentChecks_Quaternion", "via": ["statement"]}
@@ -43431,15 +43431,15 @@
 {"parent": "GaussToomCook.Supplement.theorem_10_1", "child": "GaussToomCook_Nr", "via": ["statement"]}
 {"parent": "GaussToomCook.Supplement.theorem_10_1", "child": "GaussToomCook_Supplement_IsDivisionFactor", "via": ["statement"]}
 {"parent": "GaussToomCook.Supplement.theorem_10_1", "child": "GaussToomCook_vandMatrix", "via": ["statement"]}
-{"parent": "GaussToomCook.Supplement.theorem_3_1", "child": "GaussToomCook_IsEvalPoints", "via": ["statement"]}
-{"parent": "GaussToomCook.Supplement.theorem_3_1", "child": "GaussToomCook_Supplement_tcPoly", "via": ["statement"]}
-{"parent": "GaussToomCook.Supplement.theorem_3_1", "child": "GaussToomCook_vandMatrix", "via": ["statement"]}
+{"parent": "GaussToomCook.Supplement.theorem_3_1", "child": "GaussToomCook_IsEvalPoints", "via": ["solution", "statement"]}
+{"parent": "GaussToomCook.Supplement.theorem_3_1", "child": "GaussToomCook_Supplement_tcPoly", "via": ["solution", "statement"]}
+{"parent": "GaussToomCook.Supplement.theorem_3_1", "child": "GaussToomCook_vandMatrix", "via": ["solution", "statement"]}
 {"parent": "GaussToomCook.Supplement.theorem_6_1", "child": "GaussToomCook_IsEvalPoints", "via": ["statement"]}
 {"parent": "GaussToomCook.Supplement.theorem_6_1", "child": "GaussToomCook_Supplement_tcPoly", "via": ["statement"]}
 {"parent": "GaussToomCook.Supplement.theorem_6_1", "child": "GaussToomCook_vandMatrix", "via": ["statement"]}
-{"parent": "GaussToomCook.eq_88", "child": "GaussToomCook_Nr", "via": ["statement"]}
-{"parent": "GaussToomCook.eq_88", "child": "GaussToomCook_Step", "via": ["statement"]}
-{"parent": "GaussToomCook.eq_88", "child": "GaussToomCook_lattice", "via": ["statement"]}
+{"parent": "GaussToomCook.eq_88", "child": "GaussToomCook_Nr", "via": ["solution", "statement"]}
+{"parent": "GaussToomCook.eq_88", "child": "GaussToomCook_Step", "via": ["solution", "statement"]}
+{"parent": "GaussToomCook.eq_88", "child": "GaussToomCook_lattice", "via": ["solution", "statement"]}
 {"parent": "GaussToomCook.eq_91", "child": "GaussToomCook_IsSmithNF", "via": ["solution", "statement"]}
 {"parent": "GaussToomCook.lemma_9_6", "child": "GaussToomCook_IsSmithNF", "via": ["solution", "statement"]}
 {"parent": "GaussToomCook.proposition_9_1_det", "child": "GaussToomCook_Nr", "via": ["solution", "statement"]}
@@ -43447,10 +43447,10 @@
 {"parent": "GaussToomCook.proposition_9_4", "child": "GaussToomCook_IsInterpolation", "via": ["statement"]}
 {"parent": "GaussToomCook.proposition_9_4", "child": "GaussToomCook_IsSmithNF", "via": ["statement"]}
 {"parent": "GaussToomCook.proposition_9_4", "child": "GaussToomCook_vandMatrix", "via": ["statement"]}
-{"parent": "GaussToomCook.proposition_9_5", "child": "GaussToomCook_IsEvalPoints", "via": ["statement"]}
-{"parent": "GaussToomCook.proposition_9_5", "child": "GaussToomCook_IsSmithNF", "via": ["statement"]}
-{"parent": "GaussToomCook.proposition_9_5", "child": "GaussToomCook_Nr", "via": ["statement"]}
-{"parent": "GaussToomCook.proposition_9_5", "child": "GaussToomCook_vandMatrix", "via": ["statement"]}
+{"parent": "GaussToomCook.proposition_9_5", "child": "GaussToomCook_IsEvalPoints", "via": ["solution", "statement"]}
+{"parent": "GaussToomCook.proposition_9_5", "child": "GaussToomCook_IsSmithNF", "via": ["solution", "statement"]}
+{"parent": "GaussToomCook.proposition_9_5", "child": "GaussToomCook_Nr", "via": ["solution", "statement"]}
+{"parent": "GaussToomCook.proposition_9_5", "child": "GaussToomCook_vandMatrix", "via": ["solution", "statement"]}
 {"parent": "GaussToomCook.theorem_1_1", "child": "GaussToomCook_IsEvalPoints", "via": ["statement"]}
 {"parent": "GaussToomCook.theorem_1_1", "child": "GaussToomCook_IsInterpolation", "via": ["statement"]}
 {"parent": "GaussToomCook.theorem_9_3", "child": "GaussToomCook_IsEvalPoints", "via": ["statement"]}

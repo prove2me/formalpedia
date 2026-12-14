@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f5.Thm_BosonAntiConc_lemma_2_B
 -- name    : BosonAntiConc.lemma_2_B
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:12.433585+00:00
 -- url     : https://prove2.me/theorems/f0f54c12-61ff-5dac-b071-6b980485a781

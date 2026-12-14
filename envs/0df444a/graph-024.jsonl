@@ -67920,7 +67920,7 @@
 {"parent": "MonoABPWidth.Hierarchy.Supplement.theorem_5_6", "child": "MonoABPWidth_Hierarchy_Supplement_formulas", "via": ["statement"]}
 {"parent": "MonoABPWidth.Hierarchy.Supplement.theorem_5_6", "child": "SetMultCost_imm", "via": ["statement"]}
 {"parent": "MonoABPWidth.Hierarchy.Supplement.theorem_6_4", "child": "MonoABPWidth_Hierarchy_Supplement_families", "via": ["statement"]}
-{"parent": "MonoABPWidth.Hierarchy.Supplement.theorem_7_2", "child": "MonoABPWidth_Hierarchy_Supplement_weights", "via": ["statement"]}
+{"parent": "MonoABPWidth.Hierarchy.Supplement.theorem_7_2", "child": "MonoABPWidth_Hierarchy_Supplement_weights", "via": ["solution", "statement"]}
 {"parent": "MonoABPWidth.Hierarchy.Supplement.theorem_7_5", "child": "MonoABPWidth_Hierarchy_Supplement_permanent", "via": ["statement"]}
 {"parent": "MonoABPWidth.Hierarchy.Supplement.theorem_7_6", "child": "MonoABPWidth_Hierarchy_Supplement_permanent", "via": ["statement"]}
 {"parent": "MonoABPWidth.Hierarchy.Supplement.theorem_8_4", "child": "MonoABPWidth_Hierarchy_branchingProgram", "via": ["statement"]}
@@ -99780,29 +99780,29 @@
 {"parent": "NecoaraNG_FGM_Setting", "child": "NecoaraNG_Chain_Setting", "via": ["statement"]}
 {"parent": "NecoaraNG_GMIff_Setting", "child": "NecoaraNG_Chain_Setting", "via": ["statement"]}
 {"parent": "NecoaraNG_GMIff_Setting", "child": "NecoaraNG_ErrBound_Setting", "via": ["statement"]}
-{"parent": "NeebLieExt.lemma_II_4", "child": "NeebLieExt_ExtEquivModel", "via": ["statement"]}
-{"parent": "NeebLieExt.lemma_II_4", "child": "NeebLieExt_IsFactorSystem", "via": ["statement"]}
-{"parent": "NeebLieExt.lemma_II_4", "child": "NeebLieExt_IsTopLieAlgebra", "via": ["statement"]}
-{"parent": "NeebLieExt.lemma_II_4", "child": "NeebLieExt_IsTopSplitExt", "via": ["statement"]}
-{"parent": "NeebLieExt.lemma_II_4", "child": "NeebLieExt_twistedBracket", "via": ["statement"]}
+{"parent": "NeebLieExt.lemma_II_4", "child": "NeebLieExt_ExtEquivModel", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.lemma_II_4", "child": "NeebLieExt_IsFactorSystem", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.lemma_II_4", "child": "NeebLieExt_IsTopLieAlgebra", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.lemma_II_4", "child": "NeebLieExt_IsTopSplitExt", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.lemma_II_4", "child": "NeebLieExt_twistedBracket", "via": ["solution", "statement"]}
 {"parent": "NeebLieExt.lemma_II_5", "child": "NeebLieExt_IsCochain2", "via": ["solution", "statement"]}
 {"parent": "NeebLieExt.lemma_II_5", "child": "NeebLieExt_IsTopLieAlgebra", "via": ["solution", "statement"]}
 {"parent": "NeebLieExt.lemma_II_5", "child": "NeebLieExt_gaugeS", "via": ["solution", "statement"]}
 {"parent": "NeebLieExt.lemma_II_5", "child": "NeebLieExt_twistedBracket", "via": ["solution", "statement"]}
-{"parent": "NeebLieExt.lemma_I_9", "child": "NeebLieExt_InZ2Center", "via": ["statement"]}
-{"parent": "NeebLieExt.lemma_I_9", "child": "NeebLieExt_IsCochain2", "via": ["statement"]}
-{"parent": "NeebLieExt.lemma_I_9", "child": "NeebLieExt_IsContDerAction", "via": ["statement"]}
-{"parent": "NeebLieExt.lemma_I_9", "child": "NeebLieExt_IsTopLieAlgebra", "via": ["statement"]}
-{"parent": "NeebLieExt.lemma_I_9", "child": "NeebLieExt_curv", "via": ["statement"]}
-{"parent": "NeebLieExt.lemma_I_9", "child": "NeebLieExt_dS1", "via": ["statement"]}
-{"parent": "NeebLieExt.lemma_I_9", "child": "NeebLieExt_gaugeS", "via": ["statement"]}
-{"parent": "NeebLieExt.theorem_II_7", "child": "NeebLieExt_ExtEquivModel", "via": ["statement"]}
-{"parent": "NeebLieExt.theorem_II_7", "child": "NeebLieExt_HasKernel", "via": ["statement"]}
-{"parent": "NeebLieExt.theorem_II_7", "child": "NeebLieExt_InZ2Center", "via": ["statement"]}
-{"parent": "NeebLieExt.theorem_II_7", "child": "NeebLieExt_IsFactorSystem", "via": ["statement"]}
-{"parent": "NeebLieExt.theorem_II_7", "child": "NeebLieExt_IsTopLieAlgebra", "via": ["statement"]}
-{"parent": "NeebLieExt.theorem_II_7", "child": "NeebLieExt_IsTopSplitExt", "via": ["statement"]}
-{"parent": "NeebLieExt.theorem_II_7", "child": "NeebLieExt_gaugeS", "via": ["statement"]}
+{"parent": "NeebLieExt.lemma_I_9", "child": "NeebLieExt_InZ2Center", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.lemma_I_9", "child": "NeebLieExt_IsCochain2", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.lemma_I_9", "child": "NeebLieExt_IsContDerAction", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.lemma_I_9", "child": "NeebLieExt_IsTopLieAlgebra", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.lemma_I_9", "child": "NeebLieExt_curv", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.lemma_I_9", "child": "NeebLieExt_dS1", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.lemma_I_9", "child": "NeebLieExt_gaugeS", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.theorem_II_7", "child": "NeebLieExt_ExtEquivModel", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.theorem_II_7", "child": "NeebLieExt_HasKernel", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.theorem_II_7", "child": "NeebLieExt_InZ2Center", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.theorem_II_7", "child": "NeebLieExt_IsFactorSystem", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.theorem_II_7", "child": "NeebLieExt_IsTopLieAlgebra", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.theorem_II_7", "child": "NeebLieExt_IsTopSplitExt", "via": ["solution", "statement"]}
+{"parent": "NeebLieExt.theorem_II_7", "child": "NeebLieExt_gaugeS", "via": ["solution", "statement"]}
 {"parent": "NeebLieExt_ExtEquivModel", "child": "NeebLieExt_twistedBracket", "via": ["statement"]}
 {"parent": "NeebLieExt_InZ2Center", "child": "NeebLieExt_IsCentral", "via": ["statement"]}
 {"parent": "NeebLieExt_InZ2Center", "child": "NeebLieExt_IsCochain2", "via": ["statement"]}

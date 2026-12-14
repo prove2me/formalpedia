@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e7.Thm_SphereSOS_Rate_proposition_8
 -- name    : SphereSOS.Rate.proposition_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T14:17:32.010277+00:00
 -- url     : https://prove2.me/theorems/2fe79162-478a-4512-8b9e-06f82d68d7b5

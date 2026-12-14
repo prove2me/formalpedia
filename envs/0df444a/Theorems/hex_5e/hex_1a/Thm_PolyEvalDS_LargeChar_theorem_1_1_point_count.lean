@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_1a.Thm_PolyEvalDS_LargeChar_theorem_1_1_point_count
 -- name    : PolyEvalDS.LargeChar.theorem_1_1_point_count
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:49:31.751708+00:00
 -- url     : https://prove2.me/theorems/5e1ac228-561e-4ada-b38f-7574dabe092f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_eb.Thm_LefebvreVariations_mandelbrot_critical_values_le_two_k_le_five
 -- name    : LefebvreVariations.mandelbrot_critical_values_le_two_k_le_five
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:16:39.765798+00:00
 -- url     : https://prove2.me/theorems/0beb7b2d-ed14-4fd1-9180-1105641ed861

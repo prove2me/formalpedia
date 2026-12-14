@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_df.Thm_KorbinEgorov2026_sign_changing_uniform
 -- name    : KorbinEgorov2026.sign_changing_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T00:03:58.81342+00:00
 -- url     : https://prove2.me/theorems/67dfa9ca-0eb3-539d-81b1-70be3d060b19

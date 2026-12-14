@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_db.Thm_PIT_determinant_berkowitz_circuit_size
 -- name    : PIT.determinant_berkowitz_circuit_size
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-08T22:48:27.338775+00:00
 -- url     : https://prove2.me/theorems/81db3f6a-cd4d-584a-8fb7-aad107138ffb

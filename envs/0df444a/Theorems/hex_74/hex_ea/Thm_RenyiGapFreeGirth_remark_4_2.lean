@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ea.Thm_RenyiGapFreeGirth_remark_4_2
 -- name    : RenyiGapFreeGirth.remark_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:19:39.818975+00:00
 -- url     : https://prove2.me/theorems/74ea07d0-8f84-5521-93b9-70c27b9066bc

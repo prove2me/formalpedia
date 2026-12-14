@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_52.Thm_XiaoAffineDiag_proposition_4
 -- name    : XiaoAffineDiag.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:38:45.944253+00:00
 -- url     : https://prove2.me/theorems/835225b9-6b14-51a8-a987-81b45b78ccd3

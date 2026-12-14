@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a7.Thm_CoupledLayerCodes_coupled_layer_reduces_css
 -- name    : CoupledLayerCodes.coupled_layer_reduces_css
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:41:30.459966+00:00
 -- url     : https://prove2.me/theorems/bfa702b1-c24d-50d2-98f2-154bf7aaef17

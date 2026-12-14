@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ef.Thm_DepthOneCSS_eq_11_12
 -- name    : DepthOneCSS.eq_11_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:10:18.253214+00:00
 -- url     : https://prove2.me/theorems/45ef887e-8db0-597e-af25-ef3177275f13

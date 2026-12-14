@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_6a.Thm_PolynomialPackingMM_IntegerRecursion_shape_isomorphism
 -- name    : PolynomialPackingMM.IntegerRecursion.shape_isomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:05:52.449043+00:00
 -- url     : https://prove2.me/theorems/866a3514-b6ac-4163-b551-017dbc1c3790

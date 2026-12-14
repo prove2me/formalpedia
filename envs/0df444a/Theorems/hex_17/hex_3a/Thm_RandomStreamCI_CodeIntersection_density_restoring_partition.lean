@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_3a.Thm_RandomStreamCI_CodeIntersection_density_restoring_partition
 -- name    : RandomStreamCI.CodeIntersection.density_restoring_partition
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:27:34.021102+00:00
 -- url     : https://prove2.me/theorems/173afda7-6c7c-4473-b153-9f8d6bbff14a

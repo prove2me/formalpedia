@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_6f.Thm_FracTruthSched_symmetrizeGen_properties
 -- name    : FracTruthSched.symmetrizeGen_properties
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T02:52:01.015932+00:00
 -- url     : https://prove2.me/theorems/c06f7f27-ffde-47d2-bf73-dcc017ea4c30

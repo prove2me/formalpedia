@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_49.Thm_GaussToomCook_eq_88
 -- name    : GaussToomCook.eq_88
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T21:46:06.866576+00:00
 -- url     : https://prove2.me/theorems/61496e22-9436-45f8-949c-fedbc6d6fc79

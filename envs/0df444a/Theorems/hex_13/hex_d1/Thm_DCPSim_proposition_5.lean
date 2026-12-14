@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d1.Thm_DCPSim_proposition_5
 -- name    : DCPSim.proposition_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:01:32.525626+00:00
 -- url     : https://prove2.me/theorems/13d1e5a3-bb31-5e73-848f-d2a3871235d7

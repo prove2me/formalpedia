@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_2b.Thm_DepthOneCSS_lemma_2
 -- name    : DepthOneCSS.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:12:25.852485+00:00
 -- url     : https://prove2.me/theorems/c52b5eb5-18fc-5248-a222-e793ea660752

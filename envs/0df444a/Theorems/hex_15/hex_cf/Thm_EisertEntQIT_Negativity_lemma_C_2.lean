@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_cf.Thm_EisertEntQIT_Negativity_lemma_C_2
 -- name    : EisertEntQIT.Negativity.lemma_C_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:05:41.623487+00:00
 -- url     : https://prove2.me/theorems/15cf4bb9-4e1d-5d42-9d85-4252603fb82d

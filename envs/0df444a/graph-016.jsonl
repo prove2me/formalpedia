@@ -20485,7 +20485,7 @@
 {"parent": "GoldProxGap.lemma_5_12", "child": "GoldProxGap_quadPoly", "via": ["statement"]}
 {"parent": "GoldProxGap.lemma_5_13", "child": "GoldProxGap_quadPoly", "via": ["statement"]}
 {"parent": "GoldProxGap.lemma_5_13", "child": "HScattered_Hyperplanes_gaussBinom", "via": ["statement"]}
-{"parent": "GoldProxGap.lemma_5_5", "child": "GoldProxGap_label", "via": ["statement"]}
+{"parent": "GoldProxGap.lemma_5_5", "child": "GoldProxGap_label", "via": ["solution", "statement"]}
 {"parent": "GoldProxGap.lemma_5_6", "child": "GoldProxGap_quadPoly", "via": ["statement"]}
 {"parent": "GoldProxGap.lemma_5_8", "child": "GoldProxGap_quadPoly", "via": ["statement"]}
 {"parent": "GoldProxGap.lemma_5_9", "child": "GoldProxGap_quadPoly", "via": ["statement"]}
@@ -27610,8 +27610,8 @@
 {"parent": "GraphLQGame.Equilibrium.Fmat_solves_riccati", "child": "GraphLQGame_Equilibrium_Equilibrium", "via": ["statement"]}
 {"parent": "GraphLQGame.Equilibrium.Fmat_solves_riccati", "child": "GraphLQGame_Equilibrium_Graph", "via": ["statement"]}
 {"parent": "GraphLQGame.Equilibrium.Fmat_solves_riccati", "child": "GraphLQGame_Equilibrium_NashSystem", "via": ["statement"]}
-{"parent": "GraphLQGame.Equilibrium.PG_properties", "child": "GraphLQGame_Equilibrium_Equilibrium", "via": ["statement"]}
-{"parent": "GraphLQGame.Equilibrium.PG_properties", "child": "GraphLQGame_Equilibrium_Graph", "via": ["statement"]}
+{"parent": "GraphLQGame.Equilibrium.PG_properties", "child": "GraphLQGame_Equilibrium_Equilibrium", "via": ["solution", "statement"]}
+{"parent": "GraphLQGame.Equilibrium.PG_properties", "child": "GraphLQGame_Equilibrium_Graph", "via": ["solution", "statement"]}
 {"parent": "GraphLQGame.Equilibrium.QG_eq_Qmu", "child": "GraphLQGame_Equilibrium_Equilibrium", "via": ["solution", "statement"]}
 {"parent": "GraphLQGame.Equilibrium.QG_eq_Qmu", "child": "GraphLQGame_Equilibrium_Graph", "via": ["solution", "statement"]}
 {"parent": "GraphLQGame.Equilibrium.QG_eq_Qmu", "child": "GraphLQGame_Equilibrium_Spectral", "via": ["solution", "statement"]}
@@ -30961,10 +30961,10 @@
 {"parent": "GraphTensorCP.lemma_5_4", "child": "GraphTensorCP_specWeight", "via": ["statement"]}
 {"parent": "GraphTensorCP.lemma_5_4", "child": "GraphTensorCP_wt", "via": ["statement"]}
 {"parent": "GraphTensorCP.lemma_5_4", "child": "mme_tensor_rank", "via": ["statement"]}
-{"parent": "GraphTensorCP.lemma_A_3", "child": "GraphTensorCP_IsDimMatrix", "via": ["statement"]}
-{"parent": "GraphTensorCP.lemma_A_3", "child": "GraphTensorCP_maxCut", "via": ["statement"]}
-{"parent": "GraphTensorCP.lemma_A_3", "child": "GraphTensorCP_wt", "via": ["statement"]}
-{"parent": "GraphTensorCP.lemma_A_3", "child": "mme_flattening", "via": ["statement"]}
+{"parent": "GraphTensorCP.lemma_A_3", "child": "GraphTensorCP_IsDimMatrix", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.lemma_A_3", "child": "GraphTensorCP_maxCut", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.lemma_A_3", "child": "GraphTensorCP_wt", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.lemma_A_3", "child": "mme_flattening", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.proposition_A_4", "child": "GraphTensorCP_IsDimMatrix", "via": ["statement"]}
 {"parent": "GraphTensorCP.proposition_A_4", "child": "GraphTensorCP_maxCut", "via": ["statement"]}
 {"parent": "GraphTensorCP.proposition_A_4", "child": "GraphTensorCP_specWeight", "via": ["statement"]}

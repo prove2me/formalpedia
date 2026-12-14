@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a2.Thm_GeneralQPA_theorem_S4_9
 -- name    : GeneralQPA.theorem_S4_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:34:43.672144+00:00
 -- url     : https://prove2.me/theorems/82a27070-686d-5cc0-8bdf-2b5644130950

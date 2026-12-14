@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b0.Thm_FasterRandDD_theorem_S4
 -- name    : FasterRandDD.theorem_S4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:19:21.702405+00:00
 -- url     : https://prove2.me/theorems/acb0b77d-5e08-5656-97a0-076aadbf884c

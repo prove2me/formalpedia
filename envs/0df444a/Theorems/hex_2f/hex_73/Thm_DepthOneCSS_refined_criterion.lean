@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_73.Thm_DepthOneCSS_refined_criterion
 -- name    : DepthOneCSS.refined_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:12:25.785066+00:00
 -- url     : https://prove2.me/theorems/2f738100-3e6c-5dae-b944-e69e83a4b5ef

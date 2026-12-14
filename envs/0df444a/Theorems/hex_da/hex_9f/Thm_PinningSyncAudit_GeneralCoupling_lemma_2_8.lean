@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_9f.Thm_PinningSyncAudit_GeneralCoupling_lemma_2_8
 -- name    : PinningSyncAudit.GeneralCoupling.lemma_2_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T14:51:20.583074+00:00
 -- url     : https://prove2.me/theorems/da9fe47b-c9fe-4936-8d6e-e550c4a0443c

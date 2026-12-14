@@ -20568,9 +20568,9 @@
 {"parent": "RandProdExp.TwoSided.lemma_6_12", "child": "RandProdExp_TwoSided_Diagram", "via": ["statement"]}
 {"parent": "RandProdExp.TwoSided.lemma_6_12", "child": "RandProdExp_TwoSided_Grid", "via": ["statement"]}
 {"parent": "RandProdExp.TwoSided.lemma_6_12", "child": "RandProdExp_TwoSided_RealModel", "via": ["statement"]}
-{"parent": "RandProdExp.TwoSided.lemma_6_16", "child": "RandProdExp_TwoSided_Codes", "via": ["statement"]}
-{"parent": "RandProdExp.TwoSided.lemma_6_16", "child": "RandProdExp_TwoSided_Diagram", "via": ["statement"]}
-{"parent": "RandProdExp.TwoSided.lemma_6_16", "child": "RandProdExp_TwoSided_Grid", "via": ["statement"]}
+{"parent": "RandProdExp.TwoSided.lemma_6_16", "child": "RandProdExp_TwoSided_Codes", "via": ["solution", "statement"]}
+{"parent": "RandProdExp.TwoSided.lemma_6_16", "child": "RandProdExp_TwoSided_Diagram", "via": ["solution", "statement"]}
+{"parent": "RandProdExp.TwoSided.lemma_6_16", "child": "RandProdExp_TwoSided_Grid", "via": ["solution", "statement"]}
 {"parent": "RandProdExp.TwoSided.lemma_6_3", "child": "RandProdExp_TwoSided_Diagram", "via": ["statement"]}
 {"parent": "RandProdExp.TwoSided.lemma_6_3", "child": "RandProdExp_TwoSided_Grid", "via": ["statement"]}
 {"parent": "RandProdExp.TwoSided.lemma_6_3", "child": "RandProdExp_TwoSided_Params", "via": ["statement"]}
@@ -21063,7 +21063,7 @@
 {"parent": "RandomDimReduction.Channel.RTP_isQuantumChannel", "child": "QAlgorithms.Papers.Independent.Dependency50.P26.choi_completelyPositive", "via": ["solution"]}
 {"parent": "RandomDimReduction.Channel.RTP_isQuantumChannel", "child": "RandomDimReduction_Channel_Moment", "via": ["solution", "statement"]}
 {"parent": "RandomDimReduction.Channel.Supplement.lemma_2_1", "child": "RandomDimReduction_Channel_Supplement_Purification", "via": ["solution", "statement"]}
-{"parent": "RandomDimReduction.Channel.Supplement.lemma_3_2", "child": "RandomDimReduction_Channel_Supplement_SubalgebraCP", "via": ["statement"]}
+{"parent": "RandomDimReduction.Channel.Supplement.lemma_3_2", "child": "RandomDimReduction_Channel_Supplement_SubalgebraCP", "via": ["solution", "statement"]}
 {"parent": "RandomDimReduction.Channel.Supplement.theorem_3_1", "child": "RandomDimReduction_Channel_Supplement_Purification", "via": ["statement"]}
 {"parent": "RandomDimReduction.Channel.Supplement.theorem_3_3", "child": "RandomDimReduction_Channel_Supplement_Tomography", "via": ["statement"]}
 {"parent": "RandomDimReduction.Channel.Supplement.theorem_3_4", "child": "RandomDimReduction_Channel_Supplement_Joint", "via": ["statement"]}
@@ -21968,14 +21968,14 @@
 {"parent": "RandomStreamCI.CodeIntersection.Supplement.opi_quantum_upper_bound", "child": "RandomStreamCI_CodeIntersection_Supplement_Quantum", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.classical_lower_bound", "child": "RandomStreamCI_CodeIntersection_Separation", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.conditional_min_entropy", "child": "RandomStreamCI_CodeIntersection_Branching", "via": ["statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.density_restoring_partition", "child": "RandomStreamCI_CodeIntersection_Probability", "via": ["statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.density_restoring_partition", "child": "RandomStreamCI_CodeIntersection_Probability", "via": ["solution", "statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.explicit_folded_codes", "child": "RandomStreamCI_CodeIntersection_Codes", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.exponential_quantum_space_advantage", "child": "RandomStreamCI_CodeIntersection_Separation", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.forgetting_potential", "child": "RandomStreamCI_CodeIntersection_Potential", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.potential_bounds_success", "child": "RandomStreamCI_CodeIntersection_Potential", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.potential_evolution", "child": "RandomStreamCI_CodeIntersection_Potential", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.quantum_upper_bound", "child": "RandomStreamCI_CodeIntersection_Separation", "via": ["statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.small_fixed_core", "child": "RandomStreamCI_CodeIntersection_Probability", "via": ["statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.small_fixed_core", "child": "RandomStreamCI_CodeIntersection_Probability", "via": ["solution", "statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.strong_candidates", "child": "RandomStreamCI_CodeIntersection_Stream", "via": ["statement"]}
 {"parent": "RandomStreamCI_CodeIntersection_Branching", "child": "RandomStreamCI_CodeIntersection_Stream", "via": ["statement"]}
 {"parent": "RandomStreamCI_CodeIntersection_Codes", "child": "RandomStreamCI_CodeIntersection_Computation", "via": ["statement"]}

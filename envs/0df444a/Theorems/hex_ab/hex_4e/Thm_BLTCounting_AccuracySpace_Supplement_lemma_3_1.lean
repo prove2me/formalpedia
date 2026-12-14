@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_4e.Thm_BLTCounting_AccuracySpace_Supplement_lemma_3_1
 -- name    : BLTCounting.AccuracySpace.Supplement.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:58:53.363885+00:00
 -- url     : https://prove2.me/theorems/ab4eed0a-e54d-4860-8e9d-b846c87ff961

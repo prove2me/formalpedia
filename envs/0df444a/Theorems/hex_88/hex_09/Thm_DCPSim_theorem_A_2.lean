@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_09.Thm_DCPSim_theorem_A_2
 -- name    : DCPSim.theorem_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:59:01.251941+00:00
 -- url     : https://prove2.me/theorems/88098a85-b903-5230-9397-c553a69d204c

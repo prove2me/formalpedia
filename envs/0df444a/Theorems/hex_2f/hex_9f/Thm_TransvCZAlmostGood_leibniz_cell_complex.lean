@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_9f.Thm_TransvCZAlmostGood_leibniz_cell_complex
 -- name    : TransvCZAlmostGood.leibniz_cell_complex
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:33:27.992828+00:00
 -- url     : https://prove2.me/theorems/2f9fa024-94f7-5f65-919c-4ad8f7ef9a0b

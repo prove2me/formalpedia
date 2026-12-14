@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a5.Thm_MonoABPWidth_Hierarchy_Supplement_theorem_7_2
 -- name    : MonoABPWidth.Hierarchy.Supplement.theorem_7_2
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-11-15T21:38:00.930356+00:00
 -- url     : https://prove2.me/theorems/99a53031-6084-4f17-8698-ebf5e24f15cc

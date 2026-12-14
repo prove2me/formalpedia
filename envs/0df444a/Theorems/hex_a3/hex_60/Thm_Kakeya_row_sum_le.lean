@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_60.Thm_Kakeya_row_sum_le
 -- name    : Kakeya.row_sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:44:13.540285+00:00
 -- url     : https://prove2.me/theorems/a360cc79-dd38-5d01-b854-afa679bfc92b

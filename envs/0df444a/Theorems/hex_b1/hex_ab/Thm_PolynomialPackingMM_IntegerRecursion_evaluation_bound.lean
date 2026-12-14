@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ab.Thm_PolynomialPackingMM_IntegerRecursion_evaluation_bound
 -- name    : PolynomialPackingMM.IntegerRecursion.evaluation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:06:03.021374+00:00
 -- url     : https://prove2.me/theorems/b1ab81ab-f46b-477c-ad17-3d5e6244cce9

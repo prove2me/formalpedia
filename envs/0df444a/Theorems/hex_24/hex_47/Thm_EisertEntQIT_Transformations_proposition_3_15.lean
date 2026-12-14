@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_47.Thm_EisertEntQIT_Transformations_proposition_3_15
 -- name    : EisertEntQIT.Transformations.proposition_3_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:11:05.220261+00:00
 -- url     : https://prove2.me/theorems/2447479d-d586-5c31-a3b9-caff23af0646

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_69.Thm_FasterRandDD_corollary_1
 -- name    : FasterRandDD.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:19:20.878375+00:00
 -- url     : https://prove2.me/theorems/8d69c0cc-3f42-549d-854d-29b759e9ae85

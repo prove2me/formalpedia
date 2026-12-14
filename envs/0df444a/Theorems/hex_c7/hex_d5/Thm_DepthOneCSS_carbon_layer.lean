@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d5.Thm_DepthOneCSS_carbon_layer
 -- name    : DepthOneCSS.carbon_layer
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:14:30.408176+00:00
 -- url     : https://prove2.me/theorems/c7d50504-0264-5529-bcaa-1c09bac6d318

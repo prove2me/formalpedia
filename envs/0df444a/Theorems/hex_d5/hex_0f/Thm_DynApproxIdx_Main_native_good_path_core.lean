@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_0f.Thm_DynApproxIdx_Main_native_good_path_core
 -- name    : DynApproxIdx.Main.native_good_path_core
--- status  : Open
+-- status  : Disproved
 -- author  : @jonas
 -- created : 2026-12-11T09:34:54.514263+00:00
 -- url     : https://prove2.me/theorems/d50f2d9a-ecfa-5f2e-8904-f54c8954fbea

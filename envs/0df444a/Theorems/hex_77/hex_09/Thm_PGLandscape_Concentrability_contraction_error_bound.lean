@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_09.Thm_PGLandscape_Concentrability_contraction_error_bound
 -- name    : PGLandscape.Concentrability.contraction_error_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:29:34.15198+00:00
 -- url     : https://prove2.me/theorems/770987fb-cff9-489e-8a77-ad9e0f845b65

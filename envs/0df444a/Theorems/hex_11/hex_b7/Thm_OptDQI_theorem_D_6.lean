@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b7.Thm_OptDQI_theorem_D_6
 -- name    : OptDQI.theorem_D_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:28:51.717561+00:00
 -- url     : https://prove2.me/theorems/11b79455-4516-5dad-b0e6-a21c6bd79484

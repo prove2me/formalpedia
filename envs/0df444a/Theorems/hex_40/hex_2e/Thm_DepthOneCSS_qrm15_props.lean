@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_2e.Thm_DepthOneCSS_qrm15_props
 -- name    : DepthOneCSS.qrm15_props
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:14:44.75784+00:00
 -- url     : https://prove2.me/theorems/402edd72-2581-5cb7-b734-4957b602119f

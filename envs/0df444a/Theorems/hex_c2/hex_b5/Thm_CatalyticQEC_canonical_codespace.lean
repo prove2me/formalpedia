@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b5.Thm_CatalyticQEC_canonical_codespace
 -- name    : CatalyticQEC.canonical_codespace
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:00:11.93951+00:00
 -- url     : https://prove2.me/theorems/c2b576b4-057d-5aa0-b1c2-4318c53f765e

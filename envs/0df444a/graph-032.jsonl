@@ -74879,8 +74879,8 @@
 {"parent": "OddPerfectNumber.vieta_phi5_C_nine_ray_coverage", "child": "OddPerfectNumber.vieta_phi5_other_root", "via": ["solution"]}
 {"parent": "OddPerfectNumber.vieta_phi5_C_nine_ray_coverage", "child": "opnLeftRay", "via": ["solution", "statement"]}
 {"parent": "OddPerfectNumber.vieta_phi5_C_nine_ray_coverage", "child": "opnRightRay", "via": ["solution", "statement"]}
-{"parent": "OddPermSum.Evaluation.Supplement.lemma_5_1", "child": "OddPermSum_Evaluation_Supplement_generatingPolynomial", "via": ["statement"]}
-{"parent": "OddPermSum.Evaluation.Supplement.lemma_5_2", "child": "OddPermSum_Evaluation_Supplement_generatingPolynomial", "via": ["statement"]}
+{"parent": "OddPermSum.Evaluation.Supplement.lemma_5_1", "child": "OddPermSum_Evaluation_Supplement_generatingPolynomial", "via": ["solution", "statement"]}
+{"parent": "OddPermSum.Evaluation.Supplement.lemma_5_2", "child": "OddPermSum_Evaluation_Supplement_generatingPolynomial", "via": ["solution", "statement"]}
 {"parent": "OddPermSum.Evaluation.Supplement.lemma_5_3", "child": "OddPermSum_Evaluation_Supplement_bilinearMultiplier", "via": ["statement"]}
 {"parent": "OddPermSum.Evaluation.Supplement.lemma_5_3", "child": "OddPermSum_Evaluation_Supplement_ringAlgorithmInterfaces", "via": ["statement"]}
 {"parent": "OddPermSum.Evaluation.Supplement.lemma_6_1", "child": "OddPermSum_Evaluation_Supplement_extraction", "via": ["statement"]}

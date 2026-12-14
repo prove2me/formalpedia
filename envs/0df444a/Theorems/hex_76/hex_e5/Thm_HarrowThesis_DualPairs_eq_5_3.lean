@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e5.Thm_HarrowThesis_DualPairs_eq_5_3
 -- name    : HarrowThesis.DualPairs.eq_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:13:13.966289+00:00
 -- url     : https://prove2.me/theorems/76e5e273-e75e-5064-8e0c-990cd76b1e2e

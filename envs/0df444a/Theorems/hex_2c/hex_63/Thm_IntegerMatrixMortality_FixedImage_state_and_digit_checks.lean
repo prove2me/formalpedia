@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_63.Thm_IntegerMatrixMortality_FixedImage_state_and_digit_checks
 -- name    : IntegerMatrixMortality.FixedImage.state_and_digit_checks
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T14:34:22.074077+00:00
 -- url     : https://prove2.me/theorems/2c63b801-5c74-48af-b418-bc426cbbd072

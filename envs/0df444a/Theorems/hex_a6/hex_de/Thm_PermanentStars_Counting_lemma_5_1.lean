@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_de.Thm_PermanentStars_Counting_lemma_5_1
 -- name    : PermanentStars.Counting.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:51:42.273443+00:00
 -- url     : https://prove2.me/theorems/a6dee364-17ef-4047-b908-32bc2146cc52

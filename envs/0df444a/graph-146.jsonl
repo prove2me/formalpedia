@@ -31682,9 +31682,9 @@
 {"parent": "FunctorialResolution.EmbeddedResolution.EmbeddedBlowupSequence.noetherianSpace_strictTransform_of_isNoetherian", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_StrictNormalCrossings", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_EisCovar_Unip_halfTr_add__8cfe614d34c5", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockMatrixMul", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_EisCovar_Unip_halfTr_add__8cfe614d34c5", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TraceInnerMul", "via": ["solution", "statement"]}
-{"parent": "SampQueryLB.WarmSLC.lemma_4_4", "child": "SampQueryLB_WarmSLC_HardFamily", "via": ["statement"]}
-{"parent": "SampQueryLB.WarmSLC.lemma_4_4", "child": "SampQueryLB_WarmSLC_Model", "via": ["statement"]}
-{"parent": "SampQueryLB.WarmSLC.lemma_4_4", "child": "LogConcaveQuery", "via": ["statement"]}
+{"parent": "SampQueryLB.WarmSLC.lemma_4_4", "child": "SampQueryLB_WarmSLC_HardFamily", "via": ["solution", "statement"]}
+{"parent": "SampQueryLB.WarmSLC.lemma_4_4", "child": "SampQueryLB_WarmSLC_Model", "via": ["solution", "statement"]}
+{"parent": "SampQueryLB.WarmSLC.lemma_4_4", "child": "LogConcaveQuery", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FunObj.GridChoice.isCO_levRow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCompactEntriesBd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FunObj.GridChoice.isCO_levRow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueIsFunForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FunObj.GridChoice.isCO_levRow", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_InvVolConjLevelOne", "via": ["solution", "statement"]}

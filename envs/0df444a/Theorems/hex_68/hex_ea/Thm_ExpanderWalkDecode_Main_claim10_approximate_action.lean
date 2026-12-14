@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ea.Thm_ExpanderWalkDecode_Main_claim10_approximate_action
 -- name    : ExpanderWalkDecode.Main.claim10_approximate_action
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:23:42.752194+00:00
 -- url     : https://prove2.me/theorems/68ea8ee8-1d6d-4cac-9ad7-cba91bd51c8b

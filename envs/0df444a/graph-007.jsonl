@@ -28425,7 +28425,7 @@
 {"parent": "ExpanderTheorem.expander_mixing", "child": "ExpanderLib_Expanders", "via": ["solution", "statement"]}
 {"parent": "ExpanderTheorem.expander_mixing", "child": "ExpanderSpectral_Solution", "via": ["solution", "statement"]}
 {"parent": "ExpanderTheorem.expander_mixing", "child": "Expanders.expander_mixing_of_two_le_card", "via": ["solution"]}
-{"parent": "ExpanderWalkDecode.Main.claim10_approximate_action", "child": "ExpanderWalkDecode_Main_Decoder", "via": ["statement"]}
+{"parent": "ExpanderWalkDecode.Main.claim10_approximate_action", "child": "ExpanderWalkDecode_Main_Decoder", "via": ["solution", "statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim11_average_action", "child": "ExpanderWalkDecode_Main_Decoder", "via": ["statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim12_soft_base_decoder", "child": "ExpanderWalkDecode_Main_Encoding", "via": ["statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim13_vector_eml", "child": "ExpanderWalkDecode_Main_Graphs", "via": ["solution", "statement"]}
@@ -63154,7 +63154,7 @@
 {"parent": "FermionModewise.two_mode_squeezed", "child": "FermionModewise_pairBlock", "via": ["solution", "statement"]}
 {"parent": "FermionModewise.two_mode_squeezed", "child": "FermionModewise_squeezeFactor", "via": ["solution", "statement"]}
 {"parent": "FermionModewise.two_mode_squeezed", "child": "FermionModewise_squeezeT", "via": ["solution", "statement"]}
-{"parent": "FermionModewise.williamson_form", "child": "FermionModewise_williamson", "via": ["statement"]}
+{"parent": "FermionModewise.williamson_form", "child": "FermionModewise_williamson", "via": ["solution", "statement"]}
 {"parent": "FermionModewise_IsCanonicalFamily", "child": "FermionModewise_IsCAR", "via": ["statement"]}
 {"parent": "FermionModewise_IsPureGaussian", "child": "FermionModewise_IsCanonicalFamily", "via": ["statement"]}
 {"parent": "FermionModewise_normalForm", "child": "FermionModewise_J2", "via": ["statement"]}
@@ -67460,7 +67460,7 @@
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.lemma_6_3", "child": "FiniteGroupTesting_LinearQuery_Supplement_TranscriptModel", "via": ["statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.theorem_5_1", "child": "FiniteGroupTesting_LinearQuery_Supplement_UpperTester", "via": ["statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.theorem_6_1", "child": "FiniteGroupTesting_LinearQuery_Supplement_TranscriptModel", "via": ["statement"]}
-{"parent": "FiniteGroupTesting.LinearQuery.corollary_2_4", "child": "FiniteGroupTesting_LinearQuery_RandomCayley", "via": ["statement"]}
+{"parent": "FiniteGroupTesting.LinearQuery.corollary_2_4", "child": "FiniteGroupTesting_LinearQuery_RandomCayley", "via": ["solution", "statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.lemma_2_2", "child": "FiniteGroupTesting_LinearQuery_StoredActions", "via": ["solution", "statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.lemma_3_10", "child": "FiniteGroupTesting_LinearQuery_Tester", "via": ["statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.lemma_3_2", "child": "FiniteGroupTesting_LinearQuery_ActionAssertions", "via": ["statement"]}

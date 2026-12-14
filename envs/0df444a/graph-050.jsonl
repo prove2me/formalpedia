@@ -45185,7 +45185,7 @@
 {"parent": "TimeSpaceMA.lemma_3_10", "child": "TimeSpaceMA_RAM", "via": ["statement"]}
 {"parent": "TimeSpaceMA.lemma_3_10", "child": "TimeSpaceMA_SubsetSumCode", "via": ["statement"]}
 {"parent": "TimeSpaceMA.lemma_3_10", "child": "TimeSpaceMA_polylogBound", "via": ["statement"]}
-{"parent": "TimeSpaceMA.lemma_3_13", "child": "TimeSpaceMA_tensorEncode", "via": ["statement"]}
+{"parent": "TimeSpaceMA.lemma_3_13", "child": "TimeSpaceMA_tensorEncode", "via": ["solution", "statement"]}
 {"parent": "TimeSpaceMA.lemma_3_15", "child": "TimeSpaceMA_tensorEncode", "via": ["statement"]}
 {"parent": "TimeSpaceMA.lemma_3_17", "child": "TimeSpaceMA_honestTable", "via": ["statement"]}
 {"parent": "TimeSpaceMA.lemma_3_2", "child": "TimeSpaceMA_lambdaForm", "via": ["solution", "statement"]}
@@ -47420,8 +47420,8 @@
 {"parent": "TrDegJac.lemma_4_11", "child": "TrDegJac_adjoinFamily", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.proposition_3_30", "child": "TrDegJac_RatFn", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.proposition_3_30", "child": "TrDegJac_adjoinFamily", "via": ["solution", "statement"]}
-{"parent": "TrDegJac.proposition_4_7", "child": "TrDegJac_jacobian", "via": ["statement"]}
-{"parent": "TrDegJac.proposition_4_7", "child": "TrDegJac_trDeg", "via": ["statement"]}
+{"parent": "TrDegJac.proposition_4_7", "child": "TrDegJac_jacobian", "via": ["solution", "statement"]}
+{"parent": "TrDegJac.proposition_4_7", "child": "TrDegJac_trDeg", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.subclaim_4_8", "child": "TrDegJac_trDeg", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.theorem_4_12", "child": "TrDegJac_IsMaxAlgIndep", "via": ["statement"]}
 {"parent": "TrDegJac.theorem_4_12", "child": "TrDegJac_jacobian", "via": ["statement"]}
@@ -71298,8 +71298,8 @@
 {"parent": "TwoFoldOPI.Supplement.theorem_8_5", "child": "TwoFoldOPI_decodeWord", "via": ["statement"]}
 {"parent": "TwoFoldOPI.Supplement.theorem_8_5", "child": "TwoFoldOPI_elemBits", "via": ["statement"]}
 {"parent": "TwoFoldOPI.encode_length_le", "child": "TwoFoldOPI_Input", "via": ["solution", "statement"]}
-{"parent": "TwoFoldOPI.lemma_5_24", "child": "QAlgorithms_Defs_MatrixMapPositivity", "via": ["statement"]}
-{"parent": "TwoFoldOPI.lemma_5_24", "child": "QAlgorithms_Defs_QuantumOutputMetrics", "via": ["statement"]}
+{"parent": "TwoFoldOPI.lemma_5_24", "child": "QAlgorithms_Defs_MatrixMapPositivity", "via": ["solution", "statement"]}
+{"parent": "TwoFoldOPI.lemma_5_24", "child": "QAlgorithms_Defs_QuantumOutputMetrics", "via": ["solution", "statement"]}
 {"parent": "TwoFoldOPI.lemma_7_2", "child": "QAlgorithms_Defs_Circuit", "via": ["statement"]}
 {"parent": "TwoFoldOPI.lemma_7_2", "child": "QAlgorithms_Defs_GradientMethods", "via": ["statement"]}
 {"parent": "TwoFoldOPI.lemma_7_2", "child": "QAlgorithms_Defs_OPIOraclePrograms", "via": ["statement"]}

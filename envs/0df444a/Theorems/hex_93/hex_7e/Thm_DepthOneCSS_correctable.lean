@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_7e.Thm_DepthOneCSS_correctable
 -- name    : DepthOneCSS.correctable
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:09:09.300485+00:00
 -- url     : https://prove2.me/theorems/937e8bf4-5ac5-54c4-a934-ddca52e3879d

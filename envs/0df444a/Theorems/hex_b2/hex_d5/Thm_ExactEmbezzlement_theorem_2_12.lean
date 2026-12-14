@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_d5.Thm_ExactEmbezzlement_theorem_2_12
 -- name    : ExactEmbezzlement.theorem_2_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:25:31.313366+00:00
 -- url     : https://prove2.me/theorems/b2d55e21-d6d0-509c-a105-dfe1942eb274

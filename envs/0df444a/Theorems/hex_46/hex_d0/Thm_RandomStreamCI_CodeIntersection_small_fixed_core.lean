@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d0.Thm_RandomStreamCI_CodeIntersection_small_fixed_core
 -- name    : RandomStreamCI.CodeIntersection.small_fixed_core
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:27:37.071377+00:00
 -- url     : https://prove2.me/theorems/46d04933-8591-4b07-9473-b9be8c17e98f

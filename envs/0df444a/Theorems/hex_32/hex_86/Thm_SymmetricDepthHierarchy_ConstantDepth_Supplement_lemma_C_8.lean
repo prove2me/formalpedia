@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_86.Thm_SymmetricDepthHierarchy_ConstantDepth_Supplement_lemma_C_8
 -- name    : SymmetricDepthHierarchy.ConstantDepth.Supplement.lemma_C_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T11:13:32.178479+00:00
 -- url     : https://prove2.me/theorems/32860031-8dae-4e26-ac41-1c4bbe0e960d

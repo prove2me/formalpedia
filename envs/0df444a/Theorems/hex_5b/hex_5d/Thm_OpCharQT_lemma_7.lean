@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5d.Thm_OpCharQT_lemma_7
 -- name    : OpCharQT.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:18:45.015+00:00
 -- url     : https://prove2.me/theorems/5b5d900b-36e4-5c5f-9655-53d1a52ab9f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_3d.Thm_DynApproxIdx_Main_native_good_path_support
 -- name    : DynApproxIdx.Main.native_good_path_support
--- status  : Open
+-- status  : Disproved
 -- author  : @jonas
 -- created : 2026-12-11T09:33:37.30887+00:00
 -- url     : https://prove2.me/theorems/713d2d52-cb94-55c8-abd6-66e7151891cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_3a.Thm_DCPSim_section_VIII_zeta_le_chi
 -- name    : DCPSim.section_VIII_zeta_le_chi
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:02:39.933656+00:00
 -- url     : https://prove2.me/theorems/3a3a5e97-4d51-5c59-8fd0-751f21298918

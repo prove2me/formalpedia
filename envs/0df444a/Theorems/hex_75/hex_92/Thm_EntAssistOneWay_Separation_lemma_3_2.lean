@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_92.Thm_EntAssistOneWay_Separation_lemma_3_2
 -- name    : EntAssistOneWay.Separation.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:46:17.886901+00:00
 -- url     : https://prove2.me/theorems/7592d388-a41a-48c6-aa47-8508fab6047d

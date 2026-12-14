@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_65.Thm_BeyondKappaQLS_eq_122
 -- name    : BeyondKappaQLS.eq_122
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:57.126904+00:00
 -- url     : https://prove2.me/theorems/6665f435-7244-5a9f-aac8-08d241116b13

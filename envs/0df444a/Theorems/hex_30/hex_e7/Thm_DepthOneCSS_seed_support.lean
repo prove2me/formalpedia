@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e7.Thm_DepthOneCSS_seed_support
 -- name    : DepthOneCSS.seed_support
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:10:20.215751+00:00
 -- url     : https://prove2.me/theorems/30e7da15-1a9c-5733-a56e-e730a60072bd

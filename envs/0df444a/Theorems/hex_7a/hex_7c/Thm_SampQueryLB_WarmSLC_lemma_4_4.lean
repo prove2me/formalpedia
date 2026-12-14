@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_7c.Thm_SampQueryLB_WarmSLC_lemma_4_4
 -- name    : SampQueryLB.WarmSLC.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-04T15:01:27.508622+00:00
 -- url     : https://prove2.me/theorems/7a7c8b8b-527e-5ac3-a0e0-9ba754251f52

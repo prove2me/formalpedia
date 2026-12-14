@@ -28508,18 +28508,18 @@
 {"parent": "RelDecoding.Supplement.theorem_1_5", "child": "RelDecoding_markedSpace", "via": ["statement"]}
 {"parent": "RelDecoding.Supplement.theorem_1_5", "child": "RelDecoding_relDist", "via": ["statement"]}
 {"parent": "RelDecoding.Supplement.theorem_1_5", "child": "StabTestMem_weyl", "via": ["statement"]}
-{"parent": "RelDecoding.Supplement.theorem_4_3", "child": "LIDT_MIPStarRE_Quantum_FiniteMatrix_NormalizedTrace", "via": ["statement"]}
-{"parent": "RelDecoding.Supplement.theorem_4_3", "child": "RelDecoding_markedSpace", "via": ["statement"]}
-{"parent": "RelDecoding.Supplement.theorem_4_3", "child": "RelDecoding_relDist", "via": ["statement"]}
+{"parent": "RelDecoding.Supplement.theorem_4_3", "child": "LIDT_MIPStarRE_Quantum_FiniteMatrix_NormalizedTrace", "via": ["solution", "statement"]}
+{"parent": "RelDecoding.Supplement.theorem_4_3", "child": "RelDecoding_markedSpace", "via": ["solution", "statement"]}
+{"parent": "RelDecoding.Supplement.theorem_4_3", "child": "RelDecoding_relDist", "via": ["solution", "statement"]}
 {"parent": "RelDecoding.Supplement.theorem_4_7", "child": "CutRankSched_Pauli", "via": ["statement"]}
 {"parent": "RelDecoding.Supplement.theorem_4_7", "child": "RelDecoding_Supplement_labelKer", "via": ["statement"]}
 {"parent": "RelDecoding.Supplement.theorem_4_7", "child": "RelDecoding_Supplement_pauliGen", "via": ["statement"]}
 {"parent": "RelDecoding.Supplement.theorem_4_7", "child": "RelDecoding_markedSpace", "via": ["statement"]}
 {"parent": "RelDecoding.Supplement.theorem_4_7", "child": "StabTestMem_weyl", "via": ["statement"]}
-{"parent": "RelDecoding.Supplement.theorem_5_2", "child": "LIDT_MIPStarRE_Quantum_FiniteMatrix_NormalizedTrace", "via": ["statement"]}
-{"parent": "RelDecoding.Supplement.theorem_5_2", "child": "RelDecoding_Supplement_targetExpectation", "via": ["statement"]}
-{"parent": "RelDecoding.Supplement.theorem_5_2", "child": "RelDecoding_markedSpace", "via": ["statement"]}
-{"parent": "RelDecoding.Supplement.theorem_5_2", "child": "RelDecoding_relDist", "via": ["statement"]}
+{"parent": "RelDecoding.Supplement.theorem_5_2", "child": "LIDT_MIPStarRE_Quantum_FiniteMatrix_NormalizedTrace", "via": ["solution", "statement"]}
+{"parent": "RelDecoding.Supplement.theorem_5_2", "child": "RelDecoding_Supplement_targetExpectation", "via": ["solution", "statement"]}
+{"parent": "RelDecoding.Supplement.theorem_5_2", "child": "RelDecoding_markedSpace", "via": ["solution", "statement"]}
+{"parent": "RelDecoding.Supplement.theorem_5_2", "child": "RelDecoding_relDist", "via": ["solution", "statement"]}
 {"parent": "RelDecoding.Supplement.theorem_6_1", "child": "FermiCap_Gaussian_Majorana", "via": ["statement"]}
 {"parent": "RelDecoding.Supplement.theorem_6_1", "child": "RelDecoding_Supplement_labelKer", "via": ["statement"]}
 {"parent": "RelDecoding.Supplement.theorem_6_1", "child": "RelDecoding_Supplement_majoranaGen", "via": ["statement"]}
@@ -30521,20 +30521,20 @@
 {"parent": "Rep.tateMap_tateDelta_add_tateMap_tateDelta_eq_zero", "child": "Rep.tateMap_add", "via": ["solution"]}
 {"parent": "Rep.tateMap_tateDelta_add_tateMap_tateDelta_eq_zero", "child": "Rep.tateMap_comp", "via": ["solution"]}
 {"parent": "Rep.tateMap_tateDelta_add_tateMap_tateDelta_eq_zero", "child": "Rep.tateMap_id", "via": ["solution"]}
-{"parent": "RepGQML.commutant_block_diagonal", "child": "RepGQML_IsIrrepDecomposition", "via": ["statement"]}
-{"parent": "RepGQML.commutant_block_diagonal", "child": "RepGQML_commutant", "via": ["statement"]}
-{"parent": "RepGQML.commutant_block_diagonal", "child": "RepGQML_groupAlgebra", "via": ["statement"]}
+{"parent": "RepGQML.commutant_block_diagonal", "child": "RepGQML_IsIrrepDecomposition", "via": ["solution", "statement"]}
+{"parent": "RepGQML.commutant_block_diagonal", "child": "RepGQML_commutant", "via": ["solution", "statement"]}
+{"parent": "RepGQML.commutant_block_diagonal", "child": "RepGQML_groupAlgebra", "via": ["solution", "statement"]}
 {"parent": "RepGQML.commutant_structure", "child": "RepGQML_IsIrrepDecomposition", "via": ["statement"]}
 {"parent": "RepGQML.commutant_structure", "child": "RepGQML_commutant", "via": ["statement"]}
 {"parent": "RepGQML.commutant_structure", "child": "RepGQML_groupAlgebra", "via": ["statement"]}
 {"parent": "RepGQML.complete_reducibility", "child": "RepGQML_IsCompletelyReducible", "via": ["solution", "statement"]}
 {"parent": "RepGQML.complete_reducibility", "child": "RepGQML_IsUnitaryRep", "via": ["solution", "statement"]}
 {"parent": "RepGQML.exists_irrepDecomposition", "child": "RepGQML_IsIrrepDecomposition", "via": ["statement"]}
-{"parent": "RepGQML.exists_unitary_equivalence", "child": "RepGQML_AreEquivalent", "via": ["statement"]}
-{"parent": "RepGQML.exists_unitary_equivalence", "child": "RepGQML_IsUnitaryRep", "via": ["statement"]}
+{"parent": "RepGQML.exists_unitary_equivalence", "child": "RepGQML_AreEquivalent", "via": ["solution", "statement"]}
+{"parent": "RepGQML.exists_unitary_equivalence", "child": "RepGQML_IsUnitaryRep", "via": ["solution", "statement"]}
 {"parent": "RepGQML.mem_commutant_groupAlgebra_iff", "child": "RepGQML_commutant", "via": ["solution", "statement"]}
 {"parent": "RepGQML.mem_commutant_groupAlgebra_iff", "child": "RepGQML_groupAlgebra", "via": ["solution", "statement"]}
-{"parent": "RepGQML.no_mixing", "child": "RepGQML_AreEquivalent", "via": ["statement"]}
+{"parent": "RepGQML.no_mixing", "child": "RepGQML_AreEquivalent", "via": ["solution", "statement"]}
 {"parent": "RepGQML.schur_lemma", "child": "RepGQML_AreEquivalent", "via": ["solution", "statement"]}
 {"parent": "RepGQML.schur_lemma", "child": "RepGQML_AreLieEquivalent", "via": ["solution", "statement"]}
 {"parent": "RepGQML.schur_lemma", "child": "RepGQML_IsLieIrreducible", "via": ["solution", "statement"]}
@@ -50571,7 +50571,7 @@
 {"parent": "SYKEdge.Supplement.theorem_6_1", "child": "SYKEdge_Supplement_QSG", "via": ["statement"]}
 {"parent": "SYKEdge.eq_27_28", "child": "SYKEdge_Johnson", "via": ["statement"]}
 {"parent": "SYKEdge.eq_27_28", "child": "SYKEdge_SignMatrix", "via": ["statement"]}
-{"parent": "SYKEdge.fact_3_1", "child": "SYKEdge_Johnson", "via": ["statement"]}
+{"parent": "SYKEdge.fact_3_1", "child": "SYKEdge_Johnson", "via": ["solution", "statement"]}
 {"parent": "SYKEdge.fact_3_7_moments", "child": "SYKEdge_Hamiltonian", "via": ["statement"]}
 {"parent": "SYKEdge.lemma_4_10", "child": "SYKEdge_Hamiltonian", "via": ["statement"]}
 {"parent": "SYKEdge.lemma_4_10", "child": "SYKEdge_Krylov", "via": ["statement"]}
@@ -55480,8 +55480,8 @@
 {"parent": "ScatCaps.LinearSets.theorem_2_4", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
 {"parent": "ScatCaps.LinearSets.theorem_2_5", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
 {"parent": "ScatCaps.LinearSets.theorem_3_1", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
-{"parent": "ScatPoly.Construction.images_L_M", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatPoly.Construction.images_L_M", "child": "ScatPoly_Construction_Model", "via": ["statement"]}
+{"parent": "ScatPoly.Construction.images_L_M", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
+{"parent": "ScatPoly.Construction.images_L_M", "child": "ScatPoly_Construction_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.kernels_L_M", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.kernels_L_M", "child": "ScatPoly_Construction_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.kernels_R_T", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
@@ -61563,7 +61563,7 @@
 {"parent": "SeedRecyclingDL.Codes.lemma_4_1", "child": "SeedRecyclingDL_Codes_Execution", "via": ["solution", "statement"]}
 {"parent": "SeedRecyclingDL.Codes.lemma_B_3", "child": "SeedRecyclingDL_Codes_Interfaces", "via": ["statement"]}
 {"parent": "SeedRecyclingDL.Codes.lemma_C_2", "child": "SeedRecyclingDL_Codes_FieldExecution", "via": ["statement"]}
-{"parent": "SeedRecyclingDL.Codes.lemma_C_4", "child": "SeedRecyclingDL_Codes_FieldExecution", "via": ["statement"]}
+{"parent": "SeedRecyclingDL.Codes.lemma_C_4", "child": "SeedRecyclingDL_Codes_FieldExecution", "via": ["solution", "statement"]}
 {"parent": "SeedRecyclingDL.Codes.lemma_C_5", "child": "SeedRecyclingDL_Codes_FieldExecution", "via": ["statement"]}
 {"parent": "SeedRecyclingDL.Codes.lemma_C_6", "child": "SeedRecyclingDL_Codes_FieldExecution", "via": ["statement"]}
 {"parent": "SeedRecyclingDL.Codes.lemma_D_1", "child": "SeedRecyclingDL_Codes_Interfaces", "via": ["statement"]}
@@ -64621,12 +64621,12 @@
 {"parent": "Seminorm.exists_inner_le_of_apply", "child": "BasicResults_JohnIngredients", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.corollary_2_12", "child": "SemisimpleQFT_Fourier", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.corollary_4_21", "child": "SemisimpleQFT_Diagram", "via": ["solution", "statement"]}
-{"parent": "SemisimpleQFT.corollary_4_24", "child": "SemisimpleQFT_Diagram", "via": ["statement"]}
+{"parent": "SemisimpleQFT.corollary_4_24", "child": "SemisimpleQFT_Diagram", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.corollary_4_25", "child": "SemisimpleQFT_Diagram", "via": ["statement"]}
 {"parent": "SemisimpleQFT.lemma_2_13", "child": "SemisimpleQFT_Fourier", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.lemma_3_5", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}
 {"parent": "SemisimpleQFT.lemma_4_22", "child": "SemisimpleQFT_Diagram", "via": ["solution", "statement"]}
-{"parent": "SemisimpleQFT.lemma_4_4", "child": "SemisimpleQFT_Diagram", "via": ["statement"]}
+{"parent": "SemisimpleQFT.lemma_4_4", "child": "SemisimpleQFT_Diagram", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.lemma_5_3", "child": "SemisimpleQFT_Fourier", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.lemma_5_4", "child": "SemisimpleQFT_Fourier", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.standard_gt_exists", "child": "SemisimpleQFT_Chains", "via": ["statement"]}

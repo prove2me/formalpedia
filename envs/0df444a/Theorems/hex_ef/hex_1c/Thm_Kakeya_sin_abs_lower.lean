@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_1c.Thm_Kakeya_sin_abs_lower
 -- name    : Kakeya.sin_abs_lower
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:42:29.626584+00:00
 -- url     : https://prove2.me/theorems/ef1c1c1d-4ad2-5224-af86-b4ab453d179b

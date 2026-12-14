@@ -600,7 +600,7 @@
 {"parent": "MPBSelect_Supplement_Sequential", "child": "MPBSelect_Supplement_Favorable", "via": ["statement"]}
 {"parent": "MPECRelax.KDBConv.display_11_13_14", "child": "MPECRelax_KDBConv_Basic", "via": ["statement"]}
 {"parent": "MPECRelax.KDBConv.display_12", "child": "MPECRelax_KDBConv_Basic", "via": ["statement"]}
-{"parent": "MPECRelax.KDBConv.display_15", "child": "MPECRelax_KDBConv_Basic", "via": ["statement"]}
+{"parent": "MPECRelax.KDBConv.display_15", "child": "MPECRelax_KDBConv_Basic", "via": ["solution", "statement"]}
 {"parent": "MPECRelax.KDBConv.limit_weakly_stationary", "child": "MPECRelax_KDBConv_Basic", "via": ["statement"]}
 {"parent": "MPECRelax.KDBConv.mpec_cpld_iff", "child": "MPECRelax_KDBConv_Basic", "via": ["statement"]}
 {"parent": "MPECRelax.KDBConv.multipliers_bounded", "child": "MPECRelax_KDBConv_Basic", "via": ["statement"]}
@@ -19851,7 +19851,7 @@
 {"parent": "MatMulDS.lemma_A_2", "child": "MatMulDS_IdentityData", "via": ["solution", "statement"]}
 {"parent": "MatMulDS.lemma_A_3", "child": "MatMulDS_wordRun", "via": ["statement"]}
 {"parent": "MatMulDS.lemma_A_4", "child": "MatMulDS_BlockSeq", "via": ["statement"]}
-{"parent": "MatMulDS.lemma_A_5", "child": "MatMulDS_Kkey", "via": ["statement"]}
+{"parent": "MatMulDS.lemma_A_5", "child": "MatMulDS_Kkey", "via": ["solution", "statement"]}
 {"parent": "MatMulDS.lemma_A_6", "child": "MatMulDS_Kkey", "via": ["statement"]}
 {"parent": "MatMulDS.lemma_A_6", "child": "MatMulDS_wordRun", "via": ["statement"]}
 {"parent": "MatMulDS.proposition_7_1", "child": "MatMulDS_outPos", "via": ["statement"]}
@@ -19896,16 +19896,16 @@
 {"parent": "MatMulPolyBarrier.Operational.eq_5_5_5_6", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["solution", "statement"]}
 {"parent": "MatMulPolyBarrier.Operational.lemma_5_6", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["solution", "statement"]}
 {"parent": "MatMulPolyBarrier.Operational.lemma_5_6", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["solution", "statement"]}
-{"parent": "MatMulPolyBarrier.Operational.proposition_5_7", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
-{"parent": "MatMulPolyBarrier.Operational.proposition_5_7", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["statement"]}
+{"parent": "MatMulPolyBarrier.Operational.proposition_5_7", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["solution", "statement"]}
+{"parent": "MatMulPolyBarrier.Operational.proposition_5_7", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["solution", "statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_8_i", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_8_i", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_8_ii", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_8_ii", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_8_iii", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_8_iii", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["statement"]}
-{"parent": "MatMulPolyBarrier.Operational.proposition_5_8_iv", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
-{"parent": "MatMulPolyBarrier.Operational.proposition_5_8_iv", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["statement"]}
+{"parent": "MatMulPolyBarrier.Operational.proposition_5_8_iv", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["solution", "statement"]}
+{"parent": "MatMulPolyBarrier.Operational.proposition_5_8_iv", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["solution", "statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_9", "child": "MatMulPolyBarrier_Operational_FExpr", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_9", "child": "MatMulPolyBarrier_Operational_Fstar", "via": ["statement"]}
 {"parent": "MatMulPolyBarrier.Operational.proposition_5_9", "child": "MatMulPolyBarrier_Operational_OpPreorder", "via": ["statement"]}
@@ -27514,7 +27514,7 @@
 {"parent": "MatroidSensOracle.lemma_2_2", "child": "OAI_MatrixMultiplication_Arithmetic_omega", "via": ["statement"]}
 {"parent": "MatroidSensOracle.lemma_2_4", "child": "MatroidSensOracle_LinearMatroid", "via": ["solution", "statement"]}
 {"parent": "MatroidSensOracle.lemma_3_4", "child": "MatroidSensOracle_LinearMatroid", "via": ["statement"]}
-{"parent": "MatroidSensOracle.lemma_3_6", "child": "MatroidSensOracle_LinearMatroid", "via": ["statement"]}
+{"parent": "MatroidSensOracle.lemma_3_6", "child": "MatroidSensOracle_LinearMatroid", "via": ["solution", "statement"]}
 {"parent": "MatroidSensOracle.lemma_5_1", "child": "MatroidSensOracle_Gadget", "via": ["statement"]}
 {"parent": "MatroidSensOracle.lemma_5_3", "child": "MatroidSensOracle_InputGraph", "via": ["solution", "statement"]}
 {"parent": "MatroidSensOracle.lemma_5_4", "child": "MatroidSensOracle_InputGraph", "via": ["statement"]}
@@ -57881,7 +57881,7 @@
 {"parent": "ModFormPIR.lemma_9_6", "child": "ModFormPIR_Layouts", "via": ["statement"]}
 {"parent": "ModFormPIR.main_theorem_5_5", "child": "ModFormPIR_Exponent", "via": ["statement"]}
 {"parent": "ModFormPIR.main_theorem_5_5", "child": "ModFormPIR_Scheme", "via": ["statement"]}
-{"parent": "ModFormPIR.proposition_12_7", "child": "ModFormPIR_Witness", "via": ["statement"]}
+{"parent": "ModFormPIR.proposition_12_7", "child": "ModFormPIR_Witness", "via": ["solution", "statement"]}
 {"parent": "ModFormPIR.theorem_12_2", "child": "ModFormPIR_Expansion", "via": ["statement"]}
 {"parent": "ModFormPIR.theorem_7_1", "child": "ModFormPIR_Expansion", "via": ["statement"]}
 {"parent": "ModFormPIR.theorem_9_4", "child": "ModFormPIR_Layouts", "via": ["statement"]}
@@ -57964,7 +57964,7 @@
 {"parent": "ModLatSVP.Supplement.theorem_D_1", "child": "ModLatSVP_encModule", "via": ["statement"]}
 {"parent": "ModLatSVP.Supplement.theorem_D_1", "child": "SpikyCVP_RunsWithin", "via": ["statement"]}
 {"parent": "ModLatSVP.Supplement.theorem_D_1", "child": "SpikyCVP_encInst", "via": ["statement"]}
-{"parent": "ModLatSVP.chain_refinement", "child": "ModLatSVP_IsChain", "via": ["statement"]}
+{"parent": "ModLatSVP.chain_refinement", "child": "ModLatSVP_IsChain", "via": ["solution", "statement"]}
 {"parent": "ModLatSVP.eq_11", "child": "ModLatSVP_IsStar", "via": ["statement"]}
 {"parent": "ModLatSVP.eq_3", "child": "ModLatSVP_lam1", "via": ["statement"]}
 {"parent": "ModLatSVP.eq_4", "child": "ModLatSVP_IsCompatible", "via": ["statement"]}

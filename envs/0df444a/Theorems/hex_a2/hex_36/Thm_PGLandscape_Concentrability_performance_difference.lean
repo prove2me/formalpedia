@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_36.Thm_PGLandscape_Concentrability_performance_difference
 -- name    : PGLandscape.Concentrability.performance_difference
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:29:22.336472+00:00
 -- url     : https://prove2.me/theorems/a2366d33-b7ee-4191-ae3f-ce863076db17

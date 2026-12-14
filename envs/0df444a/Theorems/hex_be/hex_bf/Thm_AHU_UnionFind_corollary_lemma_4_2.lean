@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_bf.Thm_AHU_UnionFind_corollary_lemma_4_2
 -- name    : AHU.UnionFind.corollary_lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:56:17.653468+00:00
 -- url     : https://prove2.me/theorems/bebfe1c1-00aa-5982-a9b6-40fdabf458d0

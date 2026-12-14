@@ -38345,9 +38345,9 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0446", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0421", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Cycbp.E1", "child": "Cycbp_ChordE", "via": ["solution", "statement"]}
-{"parent": "AdvFTQC.Codes.lemma_4_4", "child": "AdvFTQC_Codes_PolyEvaluation", "via": ["statement"]}
-{"parent": "AdvFTQC.Codes.lemma_4_4", "child": "AdvFTQC_Codes_LinearCode", "via": ["statement"]}
-{"parent": "AdvFTQC.Codes.lemma_4_4", "child": "AdvFTQC_Codes_PolyEvalProductCode", "via": ["statement"]}
+{"parent": "AdvFTQC.Codes.lemma_4_4", "child": "AdvFTQC_Codes_PolyEvaluation", "via": ["solution", "statement"]}
+{"parent": "AdvFTQC.Codes.lemma_4_4", "child": "AdvFTQC_Codes_LinearCode", "via": ["solution", "statement"]}
+{"parent": "AdvFTQC.Codes.lemma_4_4", "child": "AdvFTQC_Codes_PolyEvalProductCode", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0452", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0833", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0372", "child": "GoldbachSieve", "via": ["solution", "statement"]}

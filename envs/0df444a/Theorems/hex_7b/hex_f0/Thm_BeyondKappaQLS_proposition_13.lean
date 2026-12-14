@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f0.Thm_BeyondKappaQLS_proposition_13
 -- name    : BeyondKappaQLS.proposition_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:29:33.233702+00:00
 -- url     : https://prove2.me/theorems/7bf0764c-3a69-51c0-87ad-6068216dc281

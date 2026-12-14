@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_91.Thm_AutLimits_corollary_12
 -- name    : AutLimits.corollary_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:38:00.838488+00:00
 -- url     : https://prove2.me/theorems/b89153f9-a36d-594f-ba14-852f90f02f8b

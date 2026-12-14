@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_2d.Thm_CoupledLayerCodes_css_coupled_layer_eq5
 -- name    : CoupledLayerCodes.css_coupled_layer_eq5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:40:10.784766+00:00
 -- url     : https://prove2.me/theorems/762d518e-f31f-5ed2-88f9-99f474463c6e

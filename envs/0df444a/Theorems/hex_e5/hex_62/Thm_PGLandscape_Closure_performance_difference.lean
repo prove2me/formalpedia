@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_62.Thm_PGLandscape_Closure_performance_difference
 -- name    : PGLandscape.Closure.performance_difference
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T05:27:32.120735+00:00
 -- url     : https://prove2.me/theorems/e5621679-cdfe-4120-b9cb-81adce388855

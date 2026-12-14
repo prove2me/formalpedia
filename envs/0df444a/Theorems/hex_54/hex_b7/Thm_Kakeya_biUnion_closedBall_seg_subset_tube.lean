@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b7.Thm_Kakeya_biUnion_closedBall_seg_subset_tube
 -- name    : Kakeya.biUnion_closedBall_seg_subset_tube
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:41:41.482124+00:00
 -- url     : https://prove2.me/theorems/54b79d80-6dd9-5a3f-91dd-85457eb12ab0

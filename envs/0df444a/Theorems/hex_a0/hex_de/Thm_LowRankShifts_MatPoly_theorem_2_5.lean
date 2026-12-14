@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_de.Thm_LowRankShifts_MatPoly_theorem_2_5
 -- name    : LowRankShifts.MatPoly.theorem_2_5
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:58:17.854869+00:00
 -- url     : https://prove2.me/theorems/a0de7502-f0cb-458c-9de3-67b015e5a077

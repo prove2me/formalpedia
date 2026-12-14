@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_79.Thm_GroupIsoDepth_LowerBounds_lemma_5_8
 -- name    : GroupIsoDepth.LowerBounds.lemma_5_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T16:42:25.489385+00:00
 -- url     : https://prove2.me/theorems/c47952e0-bba5-4f84-ab23-afd8a4c29cce

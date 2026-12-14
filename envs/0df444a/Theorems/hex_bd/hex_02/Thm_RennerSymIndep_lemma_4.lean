@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_02.Thm_RennerSymIndep_lemma_4
 -- name    : RennerSymIndep.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:18:44.570042+00:00
 -- url     : https://prove2.me/theorems/bd021341-0b50-5e94-b2a9-10ef0a24bdf5

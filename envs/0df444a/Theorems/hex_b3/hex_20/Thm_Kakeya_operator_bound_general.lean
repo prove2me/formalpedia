@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_20.Thm_Kakeya_operator_bound_general
 -- name    : Kakeya.operator_bound_general
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:42:17.484726+00:00
 -- url     : https://prove2.me/theorems/b320efc0-ea20-5e50-84b9-e0fa0e64b37a

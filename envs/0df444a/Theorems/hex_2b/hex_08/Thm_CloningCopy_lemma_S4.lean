@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_08.Thm_CloningCopy_lemma_S4
 -- name    : CloningCopy.lemma_S4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:23:38.983605+00:00
 -- url     : https://prove2.me/theorems/2b089904-1a6a-5917-b721-71897ef02b58

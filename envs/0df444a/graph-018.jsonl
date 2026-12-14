@@ -18493,25 +18493,25 @@
 {"parent": "HousingImprove.distinct_improvers", "child": "HousingImprove_IsPImprovement", "via": ["solution", "statement"]}
 {"parent": "HousingImprove.init_subAllocation", "child": "HousingImprove_IsPImprovement", "via": ["solution", "statement"]}
 {"parent": "HousingImprove.init_subAllocation", "child": "HousingImprove_Step", "via": ["solution", "statement"]}
-{"parent": "HousingImprove.lemma_1", "child": "HousingImprove_IsPImprovement", "via": ["statement"]}
-{"parent": "HousingImprove.lemma_1", "child": "HousingImprove_Step", "via": ["statement"]}
-{"parent": "HousingImprove.lemma_2", "child": "HousingImprove_IsPImprovement", "via": ["statement"]}
-{"parent": "HousingImprove.lemma_2", "child": "HousingImprove_Step", "via": ["statement"]}
-{"parent": "HousingImprove.lemma_3", "child": "HousingImprove_IsPImprovement", "via": ["statement"]}
-{"parent": "HousingImprove.lemma_3", "child": "HousingImprove_Step", "via": ["statement"]}
-{"parent": "HousingImprove.lemma_3_claim", "child": "HousingImprove_IsPImprovement", "via": ["statement"]}
-{"parent": "HousingImprove.lemma_3_claim", "child": "HousingImprove_Step", "via": ["statement"]}
+{"parent": "HousingImprove.lemma_1", "child": "HousingImprove_IsPImprovement", "via": ["solution", "statement"]}
+{"parent": "HousingImprove.lemma_1", "child": "HousingImprove_Step", "via": ["solution", "statement"]}
+{"parent": "HousingImprove.lemma_2", "child": "HousingImprove_IsPImprovement", "via": ["solution", "statement"]}
+{"parent": "HousingImprove.lemma_2", "child": "HousingImprove_Step", "via": ["solution", "statement"]}
+{"parent": "HousingImprove.lemma_3", "child": "HousingImprove_IsPImprovement", "via": ["solution", "statement"]}
+{"parent": "HousingImprove.lemma_3", "child": "HousingImprove_Step", "via": ["solution", "statement"]}
+{"parent": "HousingImprove.lemma_3_claim", "child": "HousingImprove_IsPImprovement", "via": ["solution", "statement"]}
+{"parent": "HousingImprove.lemma_3_claim", "child": "HousingImprove_Step", "via": ["solution", "statement"]}
 {"parent": "HousingImprove.lemma_4", "child": "HousingImprove_IsPImprovement", "via": ["statement"]}
 {"parent": "HousingImprove.lemma_4", "child": "HousingImprove_Step", "via": ["statement"]}
 {"parent": "HousingImprove.lemma_4", "child": "HousingImprove_hmImproveProg", "via": ["statement"]}
 {"parent": "HousingImprove.new_augmenting_arcs", "child": "HousingImprove_IsPImprovement", "via": ["solution", "statement"]}
 {"parent": "HousingImprove.new_augmenting_arcs", "child": "HousingImprove_tildeMarket", "via": ["solution", "statement"]}
-{"parent": "HousingImprove.p_not_irrelevant", "child": "HousingImprove_IsPImprovement", "via": ["statement"]}
-{"parent": "HousingImprove.p_not_irrelevant", "child": "HousingImprove_Step", "via": ["statement"]}
+{"parent": "HousingImprove.p_not_irrelevant", "child": "HousingImprove_IsPImprovement", "via": ["solution", "statement"]}
+{"parent": "HousingImprove.p_not_irrelevant", "child": "HousingImprove_Step", "via": ["solution", "statement"]}
 {"parent": "HousingImprove.proposition_2", "child": "HousingImprove_IsPImprovement", "via": ["solution", "statement"]}
 {"parent": "HousingImprove.proposition_2", "child": "HousingImprove_Step", "via": ["solution", "statement"]}
-{"parent": "HousingImprove.step_invariants", "child": "HousingImprove_IsPImprovement", "via": ["statement"]}
-{"parent": "HousingImprove.step_invariants", "child": "HousingImprove_Step", "via": ["statement"]}
+{"parent": "HousingImprove.step_invariants", "child": "HousingImprove_IsPImprovement", "via": ["solution", "statement"]}
+{"parent": "HousingImprove.step_invariants", "child": "HousingImprove_Step", "via": ["solution", "statement"]}
 {"parent": "HousingImprove.theorem_2", "child": "HousingImprove_IsPImprovement", "via": ["statement"]}
 {"parent": "HousingImprove.theorem_2", "child": "HousingImprove_hmImproveProg", "via": ["statement"]}
 {"parent": "HousingImprove.ttc_core", "child": "HousingImprove_ttcProg", "via": ["statement"]}
@@ -26349,11 +26349,11 @@
 {"parent": "IntADSat.Supplement.theorem_A_8", "child": "IntADSat_Supplement_moment", "via": ["statement"]}
 {"parent": "IntADSat.Supplement.theorem_A_8", "child": "IntADSat_wordModule", "via": ["statement"]}
 {"parent": "IntADSat.Supplement.theorem_A_8", "child": "UniformADProbes_Trace_algebra", "via": ["statement"]}
-{"parent": "IntADSat.Supplement.theorem_S4_2", "child": "IntADSat_Supplement_IsPointedIntertwiner", "via": ["statement"]}
-{"parent": "IntADSat.Supplement.theorem_S4_2", "child": "IntADSat_Supplement_MomentEquiv", "via": ["statement"]}
-{"parent": "IntADSat.Supplement.theorem_S4_2", "child": "IntADSat_Supplement_level", "via": ["statement"]}
-{"parent": "IntADSat.Supplement.theorem_S4_2", "child": "IntADSat_wordLattice", "via": ["statement"]}
-{"parent": "IntADSat.Supplement.theorem_S4_2", "child": "IntADSat_wordModule", "via": ["statement"]}
+{"parent": "IntADSat.Supplement.theorem_S4_2", "child": "IntADSat_Supplement_IsPointedIntertwiner", "via": ["solution", "statement"]}
+{"parent": "IntADSat.Supplement.theorem_S4_2", "child": "IntADSat_Supplement_MomentEquiv", "via": ["solution", "statement"]}
+{"parent": "IntADSat.Supplement.theorem_S4_2", "child": "IntADSat_Supplement_level", "via": ["solution", "statement"]}
+{"parent": "IntADSat.Supplement.theorem_S4_2", "child": "IntADSat_wordLattice", "via": ["solution", "statement"]}
+{"parent": "IntADSat.Supplement.theorem_S4_2", "child": "IntADSat_wordModule", "via": ["solution", "statement"]}
 {"parent": "IntADSat.Supplement.theorem_S5_4", "child": "IntADSat_Supplement_IsGraphAdmissible", "via": ["statement"]}
 {"parent": "IntADSat.Supplement.theorem_S5_4", "child": "IntADSat_Supplement_IsPointedIntertwiner", "via": ["statement"]}
 {"parent": "IntADSat.Supplement.theorem_S5_4", "child": "IntADSat_Supplement_IsStableIsotropicOfOrderI", "via": ["statement"]}
@@ -26372,14 +26372,14 @@
 {"parent": "IntADSat.Supplement.theorem_S6_5", "child": "IntADSat_deg", "via": ["statement"]}
 {"parent": "IntADSat.Supplement.theorem_S6_5", "child": "IntADSat_wordLattice", "via": ["statement"]}
 {"parent": "IntADSat.lemma_B_2", "child": "IntADSat_probMat", "via": ["statement"]}
-{"parent": "IntADSat.lemma_B_3", "child": "IntADSat_binomGE", "via": ["statement"]}
-{"parent": "IntADSat.lemma_B_3", "child": "IntADSat_binomLE", "via": ["statement"]}
-{"parent": "IntADSat.lemma_B_3", "child": "QuasiPolyTrace_bin", "via": ["statement"]}
-{"parent": "IntADSat.lemma_B_4", "child": "IntADSat_binomGE", "via": ["statement"]}
-{"parent": "IntADSat.lemma_B_4", "child": "IntADSat_binomLE", "via": ["statement"]}
-{"parent": "IntADSat.lemma_B_4", "child": "IntADSat_deg", "via": ["statement"]}
-{"parent": "IntADSat.lemma_B_4", "child": "IntADSat_expect", "via": ["statement"]}
-{"parent": "IntADSat.lemma_B_4", "child": "QuasiPolyTrace_bin", "via": ["statement"]}
+{"parent": "IntADSat.lemma_B_3", "child": "IntADSat_binomGE", "via": ["solution", "statement"]}
+{"parent": "IntADSat.lemma_B_3", "child": "IntADSat_binomLE", "via": ["solution", "statement"]}
+{"parent": "IntADSat.lemma_B_3", "child": "QuasiPolyTrace_bin", "via": ["solution", "statement"]}
+{"parent": "IntADSat.lemma_B_4", "child": "IntADSat_binomGE", "via": ["solution", "statement"]}
+{"parent": "IntADSat.lemma_B_4", "child": "IntADSat_binomLE", "via": ["solution", "statement"]}
+{"parent": "IntADSat.lemma_B_4", "child": "IntADSat_deg", "via": ["solution", "statement"]}
+{"parent": "IntADSat.lemma_B_4", "child": "IntADSat_expect", "via": ["solution", "statement"]}
+{"parent": "IntADSat.lemma_B_4", "child": "QuasiPolyTrace_bin", "via": ["solution", "statement"]}
 {"parent": "IntADSat.lemma_B_5", "child": "IntADSat_KP", "via": ["statement"]}
 {"parent": "IntADSat.lemma_B_5", "child": "IntADSat_deg", "via": ["statement"]}
 {"parent": "IntADSat.lemma_B_5", "child": "IntADSat_kP", "via": ["statement"]}
@@ -38813,7 +38813,7 @@
 {"parent": "IntegerMatrixMortality.FixedImage.program_matrix_reachability", "child": "IntegerMatrixMortality_FixedImage_ScanInterfaces", "via": ["statement"]}
 {"parent": "IntegerMatrixMortality.FixedImage.rank_one_conversion", "child": "IntegerMatrixMortality_FixedImage_ScanInterfaces", "via": ["solution", "statement"]}
 {"parent": "IntegerMatrixMortality.FixedImage.recovery_scans", "child": "IntegerMatrixMortality_FixedImage_ScanInterfaces", "via": ["statement"]}
-{"parent": "IntegerMatrixMortality.FixedImage.state_and_digit_checks", "child": "IntegerMatrixMortality_FixedImage_ScanInterfaces", "via": ["statement"]}
+{"parent": "IntegerMatrixMortality.FixedImage.state_and_digit_checks", "child": "IntegerMatrixMortality_FixedImage_ScanInterfaces", "via": ["solution", "statement"]}
 {"parent": "IntegerMatrixMortality.FixedImage.state_merging_preserves_halting", "child": "IntegerMatrixMortality_FixedImage_ScanInterfaces", "via": ["solution", "statement"]}
 {"parent": "IntegerMatrixMortality.FixedImage.unary_recovery_module", "child": "IntegerMatrixMortality_FixedImage_ScanInterfaces", "via": ["statement"]}
 {"parent": "IntegerMatrixMortality_FixedImage_ConcreteModules", "child": "IntegerMatrixMortality_FixedImage_FixedProgram", "via": ["statement"]}
@@ -48036,8 +48036,8 @@
 {"parent": "JinMaoSubsetSum.lemma_3_5_deep_points", "child": "JinMaoSubsetSum_IsProgression", "via": ["statement"]}
 {"parent": "JinMaoSubsetSum.lemma_3_5_deep_points", "child": "JinMaoSubsetSum_subsetSums", "via": ["statement"]}
 {"parent": "JinMaoSubsetSum.lemma_3_5_deep_points", "child": "JinMaoSubsetSum_zonotope", "via": ["statement"]}
-{"parent": "JinMaoSubsetSum.lemma_9_2_subhomogeneity", "child": "JinMaoSubsetSum_qvol", "via": ["statement"]}
-{"parent": "JinMaoSubsetSum.lemma_9_2_subhomogeneity", "child": "JinMaoSubsetSum_zonotope", "via": ["statement"]}
+{"parent": "JinMaoSubsetSum.lemma_9_2_subhomogeneity", "child": "JinMaoSubsetSum_qvol", "via": ["solution", "statement"]}
+{"parent": "JinMaoSubsetSum.lemma_9_2_subhomogeneity", "child": "JinMaoSubsetSum_zonotope", "via": ["solution", "statement"]}
 {"parent": "JinMaoSubsetSum.lemma_9_3_shell_volume", "child": "JinMaoSubsetSum_qvol", "via": ["statement"]}
 {"parent": "JinMaoSubsetSum.lemma_9_3_shell_volume", "child": "JinMaoSubsetSum_zonotope", "via": ["statement"]}
 {"parent": "JinMaoSubsetSum_CapOut", "child": "JinMaoSubsetSum_zonotope", "via": ["statement"]}

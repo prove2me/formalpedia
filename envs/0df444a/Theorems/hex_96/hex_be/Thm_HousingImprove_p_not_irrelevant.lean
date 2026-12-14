@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_be.Thm_HousingImprove_p_not_irrelevant
 -- name    : HousingImprove.p_not_irrelevant
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T15:28:41.285934+00:00
 -- url     : https://prove2.me/theorems/96be88b6-4e84-49a9-97de-7b7bb9717ff7

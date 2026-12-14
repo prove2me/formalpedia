@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_05.Thm_RenyiGapFreeGirth_display_66
 -- name    : RenyiGapFreeGirth.display_66
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:19:51.546753+00:00
 -- url     : https://prove2.me/theorems/6a05906f-bd92-536d-9b7d-617d886d4c5d

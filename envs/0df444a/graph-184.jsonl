@@ -9270,8 +9270,8 @@
 {"parent": "GlobalTheory.T.polarization_coordinate_derivative_bounds", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_Qf", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_17_3_8_b", "child": "RamanujanLostNotebook_PartI_ch17_ch17K", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_17_3_8_b", "child": "RamanujanLostNotebook_PartI_ch17_ch17Degree", "via": ["solution", "statement"]}
-{"parent": "ExactEmbezzlement.proposition_2_10", "child": "ExactEmbezzlement_Support", "via": ["statement"]}
-{"parent": "ExactEmbezzlement.proposition_2_10", "child": "ExactEmbezzlement_Protocol", "via": ["statement"]}
+{"parent": "ExactEmbezzlement.proposition_2_10", "child": "ExactEmbezzlement_Support", "via": ["solution", "statement"]}
+{"parent": "ExactEmbezzlement.proposition_2_10", "child": "ExactEmbezzlement_Protocol", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SWLink.trA_inner_comm", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__SiegelWeilAnisotropicWitt_981ed1485b636a38", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SWLink.trA_inner_comm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MatHomOfGAdSymm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SWLink.trA_inner_comm", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__SiegelWeilAnisotropicStd_5290b2009c8cdb6e", "via": ["solution", "statement"]}
@@ -12630,7 +12630,7 @@
 {"parent": "GlobalTheory.CompanionTheory.SphTheta.InertTorus.evalAt_monomial_single", "child": "GroundTheory_LocalFields_QuadraticAbelian_WeilRepQuadratic", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.glueB", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_AtlasGroupActions_FirstChernCompatGlue", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.glueB", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_AtlasGroupActions_AtlasOf", "via": ["solution", "statement"]}
-{"parent": "BBAbelianDecomp.lemma_4_14", "child": "BBAbelianDecomp_Character", "via": ["statement"]}
+{"parent": "BBAbelianDecomp.lemma_4_14", "child": "BBAbelianDecomp_Character", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.Groth.PhiLAux.sq_le", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsInjectiveOfSocleStatement", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.Groth.PhiLAux.sq_le", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ProductIrreducibleFiniteLengthStatement", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.Groth.PhiLAux.sq_le", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_GrothendieckRingPolynomial_ClassProductIrreducibleApply", "via": ["solution", "statement"]}
@@ -36371,8 +36371,8 @@
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_Comm_fix_of_perp_0bd920ffb326", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_FiniteDimensionalOfSlices", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_Comm_fix_of_perp_0bd920ffb326", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_Comm_fix_of_perp_0bd920ffb326", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
-{"parent": "ExactEmbezzlement.proposition_2_11", "child": "ExactEmbezzlement_Support", "via": ["statement"]}
-{"parent": "ExactEmbezzlement.proposition_2_11", "child": "ExactEmbezzlement_Protocol", "via": ["statement"]}
+{"parent": "ExactEmbezzlement.proposition_2_11", "child": "ExactEmbezzlement_Support", "via": ["solution", "statement"]}
+{"parent": "ExactEmbezzlement.proposition_2_11", "child": "ExactEmbezzlement_Protocol", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZCore.B_ind_ind", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsClopenCoset", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZCore.B_ind_ind", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZCore.B_ind_ind", "child": "Formalism.FrobeniusOrbits.Group.ind", "via": ["solution", "statement"]}
@@ -76241,7 +76241,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_GaloisRepOfPolarizedPairOfHyps", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__StandardFunctorsFiniteLength_93eb2991d501e04b", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_GaloisRepOfPolarizedPairOfHyps", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__LocalConverseGL_414189254d607d2a", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_GaloisRepOfPolarizedPairOfHyps", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "PIT.amitsur_levitzki", "child": "PIT_Identities", "via": ["statement"]}
+{"parent": "PIT.amitsur_levitzki", "child": "PIT_Identities", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.pDivisibleGroup_datum_of_connected_dual_connected", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PDivisibleGroupDatumOfConnectedDualConnectedStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.pDivisibleGroup_datum_of_connected_dual_connected", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PDivisibleGroupDatumOfConnectedDualConnected", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.pDivisibleGroup_datum_of_connected_dual_connected", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GhostFrobenius", "via": ["solution", "statement"]}
@@ -89607,11 +89607,11 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsStandardAdelicAddCharGlobalAdelicCharStatement", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UnipotentBlockColumnIndex", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsStandardAdelicAddCharGlobalAdelicCharStatement", "child": "GroundTheory_GlobalFields_TateThesis_AdelicChar", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsStandardAdelicAddCharGlobalAdelicCharStatement", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsStandardAdelicAddCharGlobalAdelicChar", "via": ["statement"]}
-{"parent": "BosonAntiConc.lemma_2_B", "child": "BosonAntiConc_Fock", "via": ["statement"]}
-{"parent": "BosonAntiConc.lemma_2_B", "child": "BosonAntiConc_Photonic", "via": ["statement"]}
-{"parent": "BosonAntiConc.lemma_2_B", "child": "BosonAntiConc_Irreps", "via": ["statement"]}
-{"parent": "BosonAntiConc.lemma_2_B", "child": "BosonAntiConc_RepBasics", "via": ["statement"]}
-{"parent": "BosonAntiConc.lemma_2_B", "child": "BosonAntiConc_Special", "via": ["statement"]}
+{"parent": "BosonAntiConc.lemma_2_B", "child": "BosonAntiConc_Fock", "via": ["solution", "statement"]}
+{"parent": "BosonAntiConc.lemma_2_B", "child": "BosonAntiConc_Photonic", "via": ["solution", "statement"]}
+{"parent": "BosonAntiConc.lemma_2_B", "child": "BosonAntiConc_Irreps", "via": ["solution", "statement"]}
+{"parent": "BosonAntiConc.lemma_2_B", "child": "BosonAntiConc_RepBasics", "via": ["solution", "statement"]}
+{"parent": "BosonAntiConc.lemma_2_B", "child": "BosonAntiConc_Special", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgUd.Prod.Pos.adm", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_BernsteinZelevinskyGL_TopAdm", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgUd.Prod.Pos.adm", "child": "Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_CentralProducts_TopProdD", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgUd.Prod.Pos.adm", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NonemptyEquivMultiProdOne", "via": ["solution", "statement"]}
@@ -92381,7 +92381,7 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.Densx.lamLim_real", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelDensities_SWMeasCAll", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Densx.lamLim_real", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelDensities_TprodMemNnRealSet", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Densx.lamLim_real", "child": "ReciprocityTheory.L2DbarEstimates.Ck.re", "via": ["solution", "statement"]}
-{"parent": "ApproxQCA1D.proposition_A_8", "child": "ApproxQCA1D_OpAlg", "via": ["statement"]}
+{"parent": "ApproxQCA1D.proposition_A_8", "child": "ApproxQCA1D_OpAlg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Lift.WeylAction.neg_mem_lieAt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ThetaKernelLieActionThroughWeylAlgebra", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Lift.WeylAction.neg_mem_lieAt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousOneP", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Lift.WeylAction.neg_mem_lieAt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasDerivAtWeilRepRealOneParamAdelicPointStatement", "via": ["solution", "statement"]}

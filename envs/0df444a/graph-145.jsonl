@@ -88694,9 +88694,9 @@
 {"parent": "GlobalTheory.Mem.Dil.val_lt_one", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Dil.val_lt_one", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PlaceProjectionZeroIntegralIffComponentsAbove", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Dil.val_lt_one", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ValuedLtOfMem", "via": ["solution", "statement"]}
-{"parent": "SampQueryLB.WarmSLC.lemma_4_3", "child": "SampQueryLB_WarmSLC_HardFamily", "via": ["statement"]}
-{"parent": "SampQueryLB.WarmSLC.lemma_4_3", "child": "SampQueryLB_WarmSLC_Model", "via": ["statement"]}
-{"parent": "SampQueryLB.WarmSLC.lemma_4_3", "child": "LogConcaveQuery", "via": ["statement"]}
+{"parent": "SampQueryLB.WarmSLC.lemma_4_3", "child": "SampQueryLB_WarmSLC_HardFamily", "via": ["solution", "statement"]}
+{"parent": "SampQueryLB.WarmSLC.lemma_4_3", "child": "SampQueryLB_WarmSLC_Model", "via": ["solution", "statement"]}
+{"parent": "SampQueryLB.WarmSLC.lemma_4_3", "child": "LogConcaveQuery", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SepReal.RealAsm.gap_mono", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CapelliComatrixPicksSplitCasimirEigencomponent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SepReal.RealAsm.gap_mono", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_SplitCasimirEigenvalueOnDualTensorSummand", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SepReal.RealAsm.gap_mono", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RealInputOfBranching", "via": ["solution", "statement"]}

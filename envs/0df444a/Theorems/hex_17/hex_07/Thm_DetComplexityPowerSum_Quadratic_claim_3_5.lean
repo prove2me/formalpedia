@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_07.Thm_DetComplexityPowerSum_Quadratic_claim_3_5
 -- name    : DetComplexityPowerSum.Quadratic.claim_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T08:32:13.152173+00:00
 -- url     : https://prove2.me/theorems/1707a385-ebbf-4732-bcfd-40ab0ab56190

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_aa.Thm_DepthOneCSS_twisted_tess
 -- name    : DepthOneCSS.twisted_tess
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:14:26.385717+00:00
 -- url     : https://prove2.me/theorems/6eaae71a-2398-53d9-bf67-323464039d46

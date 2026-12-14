@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_5d.Thm_GeneralQPA_lemma_S5_24
 -- name    : GeneralQPA.lemma_S5_24
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:34:52.311086+00:00
 -- url     : https://prove2.me/theorems/825d8577-1482-5000-b37f-e36e616e8f35

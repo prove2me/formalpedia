@@ -53874,7 +53874,7 @@
 {"parent": "DotySW.Deranged.eIdem_projection", "child": "DotySW_Deranged_sigma", "via": ["statement"]}
 {"parent": "DotySW.Deranged.eIdem_projection", "child": "DotySW_Deranged_slTensor", "via": ["statement"]}
 {"parent": "DotySW.Deranged.eIdem_projection", "child": "DotySW_Deranged_slotSplit", "via": ["statement"]}
-{"parent": "DotySW.Deranged.finrank_walledBrauerAlgebra", "child": "WalledBrauer_Blocks_Algebra", "via": ["statement"]}
+{"parent": "DotySW.Deranged.finrank_walledBrauerAlgebra", "child": "WalledBrauer_Blocks_Algebra", "via": ["solution", "statement"]}
 {"parent": "DotySW.Deranged.glTensor_decomposition", "child": "DotySW_Deranged_rho", "via": ["statement"]}
 {"parent": "DotySW.Deranged.glTensor_decomposition", "child": "DotySW_Deranged_slTensor", "via": ["statement"]}
 {"parent": "DotySW.Deranged.glTensor_decomposition", "child": "DotySW_Deranged_slotSplit", "via": ["statement"]}
@@ -85815,7 +85815,7 @@
 {"parent": "EntAssistOneWay.Separation.Supplement.theorem_A_1", "child": "EntAssistOneWay_Separation_Supplement_EntangledSMP", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.corollary_2_3", "child": "EntAssistOneWay_Separation_Analysis", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.fact_2_2", "child": "EntAssistOneWay_Separation_Analysis", "via": ["statement"]}
-{"parent": "EntAssistOneWay.Separation.lemma_3_2", "child": "EntAssistOneWay_Separation_OptimalSuccess", "via": ["statement"]}
+{"parent": "EntAssistOneWay.Separation.lemma_3_2", "child": "EntAssistOneWay_Separation_OptimalSuccess", "via": ["solution", "statement"]}
 {"parent": "EntAssistOneWay.Separation.lemma_5_5", "child": "EntAssistOneWay_Separation_GroupAnalysis", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.lemma_5_6", "child": "EntAssistOneWay_Separation_GroupAnalysis", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.lemma_5_7", "child": "EntAssistOneWay_Separation_GroupProblems", "via": ["solution", "statement"]}
@@ -86840,7 +86840,7 @@
 {"parent": "Equiv.Perm.exists_comp_succAbove_eq_succAbove_comp_and_sign_eq", "child": "P2M_Util", "via": ["solution"]}
 {"parent": "EquivMapsEnt.Detect.compression", "child": "EquivMapsEnt_Detect_Lift", "via": ["statement"]}
 {"parent": "EquivMapsEnt.Detect.lemma_5_3", "child": "EquivMapsEnt_Detect_Lift", "via": ["statement"]}
-{"parent": "EquivMapsEnt.Detect.peter_weyl_truncation", "child": "EquivMapsEnt_Detect_Lift", "via": ["statement"]}
+{"parent": "EquivMapsEnt.Detect.peter_weyl_truncation", "child": "EquivMapsEnt_Detect_Lift", "via": ["solution", "statement"]}
 {"parent": "EquivMapsEnt.Detect.theorem_5_1", "child": "EquivMapsEnt_Detect_Basic", "via": ["statement"]}
 {"parent": "EquivMapsEnt.Detect.theorem_5_2", "child": "EquivMapsEnt_Detect_Lift", "via": ["statement"]}
 {"parent": "EquivMapsEnt_Detect_Basic", "child": "QAlgorithms_Defs_MatrixMapPositivity", "via": ["statement"]}

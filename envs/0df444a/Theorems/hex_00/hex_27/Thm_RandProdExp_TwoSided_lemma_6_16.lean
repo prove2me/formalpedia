@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_27.Thm_RandProdExp_TwoSided_lemma_6_16
 -- name    : RandProdExp.TwoSided.lemma_6_16
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:20:14.474058+00:00
 -- url     : https://prove2.me/theorems/00276b50-530d-49f0-a6e0-0ea8b9dbf3ed

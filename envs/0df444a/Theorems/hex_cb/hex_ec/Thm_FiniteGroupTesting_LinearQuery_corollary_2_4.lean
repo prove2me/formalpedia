@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ec.Thm_FiniteGroupTesting_LinearQuery_corollary_2_4
 -- name    : FiniteGroupTesting.LinearQuery.corollary_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:03:17.790028+00:00
 -- url     : https://prove2.me/theorems/cbec6079-2fdb-4d5f-97d1-a83a69b9544e

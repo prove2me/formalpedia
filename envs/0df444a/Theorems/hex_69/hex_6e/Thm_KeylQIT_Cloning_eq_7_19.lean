@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_6e.Thm_KeylQIT_Cloning_eq_7_19
 -- name    : KeylQIT.Cloning.eq_7_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:26:04.289259+00:00
 -- url     : https://prove2.me/theorems/696e4d56-4799-5ce5-aa3f-dbe2e4c3f9eb

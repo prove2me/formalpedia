@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f1.Thm_FoxmanQFT_eq_4_18
 -- name    : FoxmanQFT.eq_4_18
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:19:17.5517+00:00
 -- url     : https://prove2.me/theorems/70f1e84a-2aaf-5805-bcb3-5338a823cb93

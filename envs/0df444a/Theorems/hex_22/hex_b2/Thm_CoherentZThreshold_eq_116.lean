@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b2.Thm_CoherentZThreshold_eq_116
 -- name    : CoherentZThreshold.eq_116
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:24:29.383308+00:00
 -- url     : https://prove2.me/theorems/22b26958-2ba2-5870-a4f5-50576425709a

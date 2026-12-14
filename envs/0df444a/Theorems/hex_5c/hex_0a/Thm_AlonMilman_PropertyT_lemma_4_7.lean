@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0a.Thm_AlonMilman_PropertyT_lemma_4_7
 -- name    : AlonMilman.PropertyT.lemma_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-27T17:32:51.16898+00:00
 -- url     : https://prove2.me/theorems/5c0af012-0898-4f08-8359-a4a1c0f9db6b

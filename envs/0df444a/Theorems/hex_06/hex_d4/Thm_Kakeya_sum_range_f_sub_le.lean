@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d4.Thm_Kakeya_sum_range_f_sub_le
 -- name    : Kakeya.sum_range_f_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:40:43.264189+00:00
 -- url     : https://prove2.me/theorems/06d48b9c-b0ea-5542-804f-9134d3d41c2e

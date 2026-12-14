@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_04.Thm_OAI_MaximalSeshadri_Geometry_Surface_etale_cancel_power
 -- name    : OAI.MaximalSeshadri.Geometry.Surface.etale_cancel_power
--- status  : Open
+-- status  : Proved
 -- author  : @wurtle
 -- created : 2026-11-04T15:05:33.337429+00:00
 -- url     : https://prove2.me/theorems/df04ed9e-9a9b-4c22-92f9-ff7bab48590c

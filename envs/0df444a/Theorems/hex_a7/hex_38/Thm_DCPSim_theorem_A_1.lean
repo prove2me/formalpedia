@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_38.Thm_DCPSim_theorem_A_1
 -- name    : DCPSim.theorem_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:58:44.389311+00:00
 -- url     : https://prove2.me/theorems/a7386f08-220e-52e4-b2b6-b8e285bab0b6

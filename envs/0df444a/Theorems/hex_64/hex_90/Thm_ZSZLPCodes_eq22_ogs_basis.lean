@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_90.Thm_ZSZLPCodes_eq22_ogs_basis
 -- name    : ZSZLPCodes.eq22_ogs_basis
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:34:09.857845+00:00
 -- url     : https://prove2.me/theorems/64908ce2-8f20-5d30-8b3d-ae52a7a4a8af

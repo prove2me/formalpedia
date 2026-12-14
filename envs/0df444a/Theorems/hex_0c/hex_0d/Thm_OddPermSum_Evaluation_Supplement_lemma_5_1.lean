@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_0d.Thm_OddPermSum_Evaluation_Supplement_lemma_5_1
 -- name    : OddPermSum.Evaluation.Supplement.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T20:40:03.150701+00:00
 -- url     : https://prove2.me/theorems/0c0dceae-897c-47ff-ab64-a9bca8f70c44

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f8.Thm_Prove2MeAbelianCoverPowerCycles_sharp_nineteen_sheets
 -- name    : Prove2MeAbelianCoverPowerCycles.sharp_nineteen_sheets
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:33:34.558005+00:00
 -- url     : https://prove2.me/theorems/f4f89355-d974-5cb3-a869-bf598aac45ba

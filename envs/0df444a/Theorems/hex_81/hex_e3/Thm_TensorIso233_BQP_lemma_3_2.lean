@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_e3.Thm_TensorIso233_BQP_lemma_3_2
 -- name    : TensorIso233.BQP.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T07:07:28.97884+00:00
 -- url     : https://prove2.me/theorems/81e32e99-2894-475d-a54a-084d1c0ad453

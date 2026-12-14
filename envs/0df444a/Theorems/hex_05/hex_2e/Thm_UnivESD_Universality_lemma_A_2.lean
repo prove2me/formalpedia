@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_2e.Thm_UnivESD_Universality_lemma_A_2
 -- name    : UnivESD.Universality.lemma_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T02:18:23.354764+00:00
 -- url     : https://prove2.me/theorems/052e04fd-f928-4668-9bd3-26e1dbb19202

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e8.Thm_Kakeya_sum_fin_dist_le
 -- name    : Kakeya.sum_fin_dist_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:42:41.759852+00:00
 -- url     : https://prove2.me/theorems/ebe852f5-8c3f-5043-bf54-8e9ddc1fe78c

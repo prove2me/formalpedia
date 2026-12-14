@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ba.Thm_BasisWeightLearning_Exact_lemma_3
 -- name    : BasisWeightLearning.Exact.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T01:22:09.409865+00:00
 -- url     : https://prove2.me/theorems/fabab9fa-d536-4a63-9c5a-133cbb5d7da6

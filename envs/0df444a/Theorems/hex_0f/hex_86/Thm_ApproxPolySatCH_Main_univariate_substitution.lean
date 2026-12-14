@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_86.Thm_ApproxPolySatCH_Main_univariate_substitution
 -- name    : ApproxPolySatCH.Main.univariate_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T16:13:16.520042+00:00
 -- url     : https://prove2.me/theorems/0f86178b-4124-4213-9f05-78ad45cecf1d

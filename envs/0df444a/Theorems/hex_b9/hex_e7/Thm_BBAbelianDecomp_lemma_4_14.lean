@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e7.Thm_BBAbelianDecomp_lemma_4_14
 -- name    : BBAbelianDecomp.lemma_4_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:33:04.396056+00:00
 -- url     : https://prove2.me/theorems/b9e708d9-0881-51ab-9957-0aae045064a7

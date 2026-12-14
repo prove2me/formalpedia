@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_04.Thm_SunGroupIso_Class2_theorem_2_3
 -- name    : SunGroupIso.Class2.theorem_2_3
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T23:07:12.242988+00:00
 -- url     : https://prove2.me/theorems/3304ac28-766b-48ab-9d61-579c9c667e36

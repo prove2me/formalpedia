@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_46.Thm_BinaryThreeLCC_Main_lazy_random_matrix_mixing
 -- name    : BinaryThreeLCC.Main.lazy_random_matrix_mixing
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T13:03:49.319968+00:00
 -- url     : https://prove2.me/theorems/18462fca-073b-454b-8339-f43c6789bae0

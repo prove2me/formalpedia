@@ -15937,7 +15937,7 @@
 {"parent": "AvgCaseTI.proposition_2_2", "child": "AvgCaseTI_cn", "via": ["solution", "statement"]}
 {"parent": "AvgCaseTI.proposition_3_3", "child": "AvgCaseTI_hullProb", "via": ["statement"]}
 {"parent": "AvgCaseTI.proposition_3_3", "child": "AvgCaseTI_pi1", "via": ["statement"]}
-{"parent": "AvgCaseTI.proposition_3_4", "child": "AvgCaseTI_hull", "via": ["statement"]}
+{"parent": "AvgCaseTI.proposition_3_4", "child": "AvgCaseTI_hull", "via": ["solution", "statement"]}
 {"parent": "AvgCaseTI.proposition_3_6", "child": "AvgCaseTI_epsGen", "via": ["statement"]}
 {"parent": "AvgCaseTI.proposition_3_6", "child": "AvgCaseTI_normGen", "via": ["statement"]}
 {"parent": "AvgCaseTI.proposition_6_1", "child": "AvgCaseTI_cn", "via": ["statement"]}
@@ -15953,7 +15953,7 @@
 {"parent": "AvgCaseTI.theorem_6_12", "child": "AvgCaseTI_betaProb", "via": ["statement"]}
 {"parent": "AvgCaseTI.theorem_6_12", "child": "AvgCaseTI_cn", "via": ["statement"]}
 {"parent": "AvgCaseTI.theorem_6_12", "child": "AvgCaseTI_vGL", "via": ["statement"]}
-{"parent": "AvgCaseTI.theorem_6_5", "child": "AvgCaseTI_selfDualProb", "via": ["statement"]}
+{"parent": "AvgCaseTI.theorem_6_5", "child": "AvgCaseTI_selfDualProb", "via": ["solution", "statement"]}
 {"parent": "AvgCaseTI_AlgIso", "child": "AvgCaseTI_Tensor3", "via": ["statement"]}
 {"parent": "AvgCaseTI_GoodFirst", "child": "AvgCaseTI_AlgIso", "via": ["statement"]}
 {"parent": "AvgCaseTI_GoodFirst", "child": "AvgCaseTI_Halts", "via": ["statement"]}
@@ -77565,11 +77565,11 @@
 {"parent": "BLTCounting.AccuracySpace.Supplement.claim_3_11", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["statement"]}
 {"parent": "BLTCounting.AccuracySpace.Supplement.claim_3_12", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["statement"]}
 {"parent": "BLTCounting.AccuracySpace.Supplement.claim_3_15", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["solution", "statement"]}
-{"parent": "BLTCounting.AccuracySpace.Supplement.lemma_3_1", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["statement"]}
+{"parent": "BLTCounting.AccuracySpace.Supplement.lemma_3_1", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["solution", "statement"]}
 {"parent": "BLTCounting.AccuracySpace.Supplement.lemma_3_3", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["statement"]}
 {"parent": "BLTCounting.AccuracySpace.Supplement.lemma_3_4", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["statement"]}
 {"parent": "BLTCounting.AccuracySpace.Supplement.lemma_3_5", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["statement"]}
-{"parent": "BLTCounting.AccuracySpace.Supplement.lemma_5_1", "child": "BLTCounting_AccuracySpace_Supplement_CircleApproximation", "via": ["statement"]}
+{"parent": "BLTCounting.AccuracySpace.Supplement.lemma_5_1", "child": "BLTCounting_AccuracySpace_Supplement_CircleApproximation", "via": ["solution", "statement"]}
 {"parent": "BLTCounting.AccuracySpace.Supplement.theorem_1_1", "child": "BLTCounting_AccuracySpace_Supplement_Lattice", "via": ["statement"]}
 {"parent": "BLTCounting.AccuracySpace.Supplement.theorem_5_3", "child": "BLTCounting_AccuracySpace_Supplement_CircleApproximation", "via": ["statement"]}
 {"parent": "BLTCounting.AccuracySpace.claim_3_14", "child": "BLTCounting.AccuracySpace.lemma_3_13", "via": ["solution"]}
@@ -87664,7 +87664,7 @@
 {"parent": "BadLocalMin.Smooth.constant_output_eq_20_21", "child": "BadLocalMin_Smooth_Model", "via": ["solution", "statement"]}
 {"parent": "BadLocalMin.Smooth.lemma_2", "child": "BadLocalMin_Smooth_Model", "via": ["statement"]}
 {"parent": "BadLocalMin.Smooth.local_min_eq_34_42", "child": "BadLocalMin_Smooth_Model", "via": ["statement"]}
-{"parent": "BadLocalMin.Smooth.output_data_eq_28", "child": "BadLocalMin_Smooth_Model", "via": ["statement"]}
+{"parent": "BadLocalMin.Smooth.output_data_eq_28", "child": "BadLocalMin_Smooth_Model", "via": ["solution", "statement"]}
 {"parent": "BadLocalMin.Smooth.suboptimal_eq_43_50", "child": "BadLocalMin_Smooth_Model", "via": ["solution", "statement"]}
 {"parent": "BadLocalMin.Smooth.theorem_1", "child": "BadLocalMin_Smooth_Model", "via": ["statement"]}
 {"parent": "Bagaria.berkeley_reflects_reinhardt", "child": "Bagaria_arena", "via": ["solution", "statement"]}
@@ -96806,8 +96806,8 @@
 {"parent": "BasisWeightLearning.Exact.corollary_1", "child": "BasisWeightLearning_Exact_ExpectedReward", "via": ["solution", "statement"]}
 {"parent": "BasisWeightLearning.Exact.corollary_1", "child": "BasisWeightLearning_Exact_PolynomialData", "via": ["solution", "statement"]}
 {"parent": "BasisWeightLearning.Exact.lemma_1", "child": "BasisWeightLearning_Exact_PolynomialWeights", "via": ["solution", "statement"]}
-{"parent": "BasisWeightLearning.Exact.lemma_3", "child": "BasisWeightLearning_Exact_Basis", "via": ["statement"]}
-{"parent": "BasisWeightLearning.Exact.lemma_3", "child": "BasisWeightLearning_Exact_VectorFrontier", "via": ["statement"]}
+{"parent": "BasisWeightLearning.Exact.lemma_3", "child": "BasisWeightLearning_Exact_Basis", "via": ["solution", "statement"]}
+{"parent": "BasisWeightLearning.Exact.lemma_3", "child": "BasisWeightLearning_Exact_VectorFrontier", "via": ["solution", "statement"]}
 {"parent": "BasisWeightLearning.Exact.theorem_1", "child": "BasisWeightLearning_Exact_FunctionRecursion", "via": ["statement"]}
 {"parent": "BasisWeightLearning.Exact.theorem_1", "child": "BasisWeightLearning_Exact_Policy", "via": ["statement"]}
 {"parent": "BasisWeightLearning.Exact.theorem_1", "child": "BasisWeightLearning_Exact_WeightRecursion", "via": ["statement"]}

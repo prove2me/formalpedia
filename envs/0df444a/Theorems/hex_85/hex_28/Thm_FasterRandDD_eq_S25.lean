@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_28.Thm_FasterRandDD_eq_S25
 -- name    : FasterRandDD.eq_S25
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:18:07.810095+00:00
 -- url     : https://prove2.me/theorems/85282c0e-64a3-58b9-9a89-3ac8ad033c06

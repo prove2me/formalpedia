@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7b.Thm_DCPSim_proposition_7
 -- name    : DCPSim.proposition_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:01:31.018159+00:00
 -- url     : https://prove2.me/theorems/007ba288-06d8-5261-a49d-e4f04c4cbe22

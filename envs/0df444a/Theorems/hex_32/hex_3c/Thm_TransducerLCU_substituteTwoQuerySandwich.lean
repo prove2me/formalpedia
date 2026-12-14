@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_3c.Thm_TransducerLCU_substituteTwoQuerySandwich
 -- name    : TransducerLCU.substituteTwoQuerySandwich
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxin
 -- created : 2026-12-13T14:25:27.336757+00:00
 -- url     : https://prove2.me/theorems/323cf904-baca-54e7-aeaa-c08414dea33a

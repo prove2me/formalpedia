@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_81.Thm_DepthOneCSS_tess_dpart
 -- name    : DepthOneCSS.tess_dpart
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:14:28.438952+00:00
 -- url     : https://prove2.me/theorems/c781f261-275b-59c9-8143-e1b5f43f67c8

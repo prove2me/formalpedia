@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_7e.Thm_BBAbelianDecomp_lemma_5_7
 -- name    : BBAbelianDecomp.lemma_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:34:07.318483+00:00
 -- url     : https://prove2.me/theorems/df7e4e4f-42cf-5a5b-a3bf-a4217571f58d

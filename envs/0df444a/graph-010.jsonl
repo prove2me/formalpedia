@@ -97030,10 +97030,10 @@
 {"parent": "FracTruthSched.star_bound", "child": "FracTruthSched_incident", "via": ["solution"]}
 {"parent": "FracTruthSched.star_bound", "child": "FracTruthSched_makespan", "via": ["solution", "statement"]}
 {"parent": "FracTruthSched.star_bound", "child": "FracTruthSched_rootStarInput", "via": ["solution"]}
-{"parent": "FracTruthSched.symmetrizeGen_properties", "child": "FracTruthSched_IsFeasibleOn", "via": ["statement"]}
-{"parent": "FracTruthSched.symmetrizeGen_properties", "child": "FracTruthSched_IsTruthfulOn", "via": ["statement"]}
-{"parent": "FracTruthSched.symmetrizeGen_properties", "child": "FracTruthSched_Nonneg", "via": ["statement"]}
-{"parent": "FracTruthSched.symmetrizeGen_properties", "child": "FracTruthSched_PaddedConstruction", "via": ["statement"]}
+{"parent": "FracTruthSched.symmetrizeGen_properties", "child": "FracTruthSched_IsFeasibleOn", "via": ["solution", "statement"]}
+{"parent": "FracTruthSched.symmetrizeGen_properties", "child": "FracTruthSched_IsTruthfulOn", "via": ["solution", "statement"]}
+{"parent": "FracTruthSched.symmetrizeGen_properties", "child": "FracTruthSched_Nonneg", "via": ["solution", "statement"]}
+{"parent": "FracTruthSched.symmetrizeGen_properties", "child": "FracTruthSched_PaddedConstruction", "via": ["solution", "statement"]}
 {"parent": "FracTruthSched.symmetrizeGen_properties_type0", "child": "FracTruthSched_IsFeasibleOn", "via": ["solution", "statement"]}
 {"parent": "FracTruthSched.symmetrizeGen_properties_type0", "child": "FracTruthSched_IsTruthfulOn", "via": ["solution", "statement"]}
 {"parent": "FracTruthSched.symmetrizeGen_properties_type0", "child": "FracTruthSched_Nonneg", "via": ["solution", "statement"]}

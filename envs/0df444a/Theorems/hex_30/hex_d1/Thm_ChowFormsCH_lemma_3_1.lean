@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d1.Thm_ChowFormsCH_lemma_3_1
 -- name    : ChowFormsCH.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T21:59:43.747533+00:00
 -- url     : https://prove2.me/theorems/30d179c6-d6ab-4959-a554-610e46fada22

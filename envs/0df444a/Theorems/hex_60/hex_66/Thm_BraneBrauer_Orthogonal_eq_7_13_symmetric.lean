@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_66.Thm_BraneBrauer_Orthogonal_eq_7_13_symmetric
 -- name    : BraneBrauer.Orthogonal.eq_7_13_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T09:28:34.861371+00:00
 -- url     : https://prove2.me/theorems/60666ffc-38e8-4100-9146-b921ceddb626

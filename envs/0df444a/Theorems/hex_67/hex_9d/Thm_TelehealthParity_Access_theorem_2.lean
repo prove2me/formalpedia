@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_9d.Thm_TelehealthParity_Access_theorem_2
 -- name    : TelehealthParity.Access.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T04:09:56.149643+00:00
 -- url     : https://prove2.me/theorems/679dda79-3b2f-4870-b696-00a4a944574e

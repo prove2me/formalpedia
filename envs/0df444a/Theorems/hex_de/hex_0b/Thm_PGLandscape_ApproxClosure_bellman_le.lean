@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_0b.Thm_PGLandscape_ApproxClosure_bellman_le
 -- name    : PGLandscape.ApproxClosure.bellman_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:29:33.935192+00:00
 -- url     : https://prove2.me/theorems/de0b772c-96d2-4d11-bb6e-ee9a29615f13

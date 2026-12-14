@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ae.Thm_TelehealthParity_Access_lemma_2
 -- name    : TelehealthParity.Access.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T04:09:13.340297+00:00
 -- url     : https://prove2.me/theorems/37ae402f-04ce-4c02-8068-8a1c6e9e1a35

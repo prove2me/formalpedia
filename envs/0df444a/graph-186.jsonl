@@ -5698,7 +5698,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SemistableDiscPeriodBasisIsUnitStatement", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SemistableDiscPeriodBasisIsUnit", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SemistableDiscPeriodBasisIsUnitStatement", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocCoh", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SemistableDiscPeriodBasisIsUnitStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DeRhamPotSemistable_a8a97212175ac1d0", "via": ["statement"]}
-{"parent": "BBAbelianDecomp.lemma_5_7", "child": "BBAbelianDecomp_Extension", "via": ["statement"]}
+{"parent": "BBAbelianDecomp.lemma_5_7", "child": "BBAbelianDecomp_Extension", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k4793", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockBottom.jm_conjTranspose", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TensorIrreducibleModules", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockBottom.jm_conjTranspose", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TprodMemTensSpan", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_cf.Thm_AggregatedCodeTesting_Testing_theorem_1
 -- name    : AggregatedCodeTesting.Testing.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:08:15.766538+00:00
 -- url     : https://prove2.me/theorems/d5cfb696-75ed-4d50-9b82-8293c29b3582

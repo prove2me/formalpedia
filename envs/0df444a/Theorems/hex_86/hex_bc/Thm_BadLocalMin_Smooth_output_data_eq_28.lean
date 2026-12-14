@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_bc.Thm_BadLocalMin_Smooth_output_data_eq_28
 -- name    : BadLocalMin.Smooth.output_data_eq_28
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:38:04.381216+00:00
 -- url     : https://prove2.me/theorems/86bc0e92-8b3e-4d28-bd82-e61c6aa23a53

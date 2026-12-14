@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9b.Thm_Kakeya_cover_sum_bound_core
 -- name    : Kakeya.cover_sum_bound_core
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:44:58.780223+00:00
 -- url     : https://prove2.me/theorems/b39b2622-0614-5390-8837-dc98f3706b31

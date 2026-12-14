@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_74.Thm_BinaryThreeLCC_Main_cheeger_regular_multigraph
 -- name    : BinaryThreeLCC.Main.cheeger_regular_multigraph
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T13:02:56.834131+00:00
 -- url     : https://prove2.me/theorems/2374dc64-0284-4ae4-9016-ec6429968b25

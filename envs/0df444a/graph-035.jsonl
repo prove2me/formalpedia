@@ -25024,7 +25024,7 @@
 {"parent": "PassiveIndexing.PriceEfficiency.eq_21", "child": "PassiveIndexing_PriceEfficiency_Model", "via": ["statement"]}
 {"parent": "PassiveIndexing.PriceEfficiency.eq_7", "child": "PassiveIndexing_PriceEfficiency_Model", "via": ["statement"]}
 {"parent": "PassiveIndexing.PriceEfficiency.eq_8", "child": "PassiveIndexing_PriceEfficiency_Model", "via": ["statement"]}
-{"parent": "PassiveIndexing.PriceEfficiency.lemma_2", "child": "PassiveIndexing_PriceEfficiency_Model", "via": ["statement"]}
+{"parent": "PassiveIndexing.PriceEfficiency.lemma_2", "child": "PassiveIndexing_PriceEfficiency_Model", "via": ["solution", "statement"]}
 {"parent": "PassiveIndexing.PriceEfficiency.second_derivative", "child": "PassiveIndexing_PriceEfficiency_Model", "via": ["statement"]}
 {"parent": "PassiveIndexing.PriceEfficiency.theorem_3", "child": "PassiveIndexing_PriceEfficiency_Model", "via": ["statement"]}
 {"parent": "PassivityRing.passive_iff_symm", "child": "PassivityRing_power", "via": ["solution", "statement"]}
@@ -25122,12 +25122,12 @@
 {"parent": "PathCount2k.Supplement.theorem_1_3", "child": "PathCount2k_Supplement_CircuitAlgorithm", "via": ["statement"]}
 {"parent": "PathCount2k.lemma_2_1", "child": "PathCount2k_Exterior", "via": ["solution", "statement"]}
 {"parent": "PathCount2k.lemma_2_1", "child": "PathCount2k_Graph", "via": ["solution", "statement"]}
-{"parent": "PathCount2k.lemma_2_11", "child": "PathCount2k_Exterior", "via": ["statement"]}
-{"parent": "PathCount2k.lemma_2_11", "child": "PathCount2k_Gaussian", "via": ["statement"]}
-{"parent": "PathCount2k.lemma_2_11", "child": "PathCount2k_Graph", "via": ["statement"]}
-{"parent": "PathCount2k.lemma_2_12", "child": "PathCount2k_Exterior", "via": ["statement"]}
-{"parent": "PathCount2k.lemma_2_12", "child": "PathCount2k_Gaussian", "via": ["statement"]}
-{"parent": "PathCount2k.lemma_2_12", "child": "PathCount2k_Graph", "via": ["statement"]}
+{"parent": "PathCount2k.lemma_2_11", "child": "PathCount2k_Exterior", "via": ["solution", "statement"]}
+{"parent": "PathCount2k.lemma_2_11", "child": "PathCount2k_Gaussian", "via": ["solution", "statement"]}
+{"parent": "PathCount2k.lemma_2_11", "child": "PathCount2k_Graph", "via": ["solution", "statement"]}
+{"parent": "PathCount2k.lemma_2_12", "child": "PathCount2k_Exterior", "via": ["solution", "statement"]}
+{"parent": "PathCount2k.lemma_2_12", "child": "PathCount2k_Gaussian", "via": ["solution", "statement"]}
+{"parent": "PathCount2k.lemma_2_12", "child": "PathCount2k_Graph", "via": ["solution", "statement"]}
 {"parent": "PathCount2k.lemma_2_13", "child": "PathCount2k_Exterior", "via": ["solution", "statement"]}
 {"parent": "PathCount2k.lemma_2_13", "child": "PathCount2k_Finite", "via": ["solution", "statement"]}
 {"parent": "PathCount2k.lemma_2_13", "child": "PathCount2k_Gaussian", "via": ["solution", "statement"]}
@@ -25148,17 +25148,17 @@
 {"parent": "PathCount2k.lemma_2_16", "child": "PathCount2k_Finite", "via": ["statement"]}
 {"parent": "PathCount2k.lemma_2_16", "child": "PathCount2k_Gaussian", "via": ["statement"]}
 {"parent": "PathCount2k.lemma_2_16", "child": "PathCount2k_Graph", "via": ["statement"]}
-{"parent": "PathCount2k.lemma_2_17", "child": "CapacitatedAssort_General_Work", "via": ["statement"]}
-{"parent": "PathCount2k.lemma_2_17", "child": "PathCount2k_DP", "via": ["statement"]}
-{"parent": "PathCount2k.lemma_2_2", "child": "PathCount2k_Exterior", "via": ["statement"]}
-{"parent": "PathCount2k.lemma_2_2", "child": "PathCount2k_Gaussian", "via": ["statement"]}
-{"parent": "PathCount2k.lemma_2_2", "child": "PathCount2k_Graph", "via": ["statement"]}
+{"parent": "PathCount2k.lemma_2_17", "child": "CapacitatedAssort_General_Work", "via": ["solution", "statement"]}
+{"parent": "PathCount2k.lemma_2_17", "child": "PathCount2k_DP", "via": ["solution", "statement"]}
+{"parent": "PathCount2k.lemma_2_2", "child": "PathCount2k_Exterior", "via": ["solution", "statement"]}
+{"parent": "PathCount2k.lemma_2_2", "child": "PathCount2k_Gaussian", "via": ["solution", "statement"]}
+{"parent": "PathCount2k.lemma_2_2", "child": "PathCount2k_Graph", "via": ["solution", "statement"]}
 {"parent": "PathCount2k.lemma_2_3", "child": "PathCount2k_Exterior", "via": ["statement"]}
 {"parent": "PathCount2k.lemma_2_3", "child": "PathCount2k_Gaussian", "via": ["statement"]}
 {"parent": "PathCount2k.lemma_2_3", "child": "PathCount2k_Graph", "via": ["statement"]}
-{"parent": "PathCount2k.lemma_2_4", "child": "PathCount2k_Exterior", "via": ["statement"]}
-{"parent": "PathCount2k.lemma_2_4", "child": "PathCount2k_Gaussian", "via": ["statement"]}
-{"parent": "PathCount2k.lemma_2_4", "child": "PathCount2k_Graph", "via": ["statement"]}
+{"parent": "PathCount2k.lemma_2_4", "child": "PathCount2k_Exterior", "via": ["solution", "statement"]}
+{"parent": "PathCount2k.lemma_2_4", "child": "PathCount2k_Gaussian", "via": ["solution", "statement"]}
+{"parent": "PathCount2k.lemma_2_4", "child": "PathCount2k_Graph", "via": ["solution", "statement"]}
 {"parent": "PathCount2k.lemma_2_5", "child": "PathCount2k_Exterior", "via": ["statement"]}
 {"parent": "PathCount2k.lemma_2_5", "child": "PathCount2k_Gaussian", "via": ["statement"]}
 {"parent": "PathCount2k.lemma_2_5", "child": "PathCount2k_Graph", "via": ["statement"]}
@@ -25250,7 +25250,7 @@
 {"parent": "PathRecording.Supplement.theorem_5_8", "child": "PathRecording_Supplement_pathOracleT", "via": ["statement"]}
 {"parent": "PathRecording.Supplement.theorem_5_8", "child": "PathRecording_fourier", "via": ["statement"]}
 {"parent": "PathRecording.Supplement.theorem_5_8", "child": "PathRecording_pathOracle", "via": ["statement"]}
-{"parent": "PathRecording.Supplement.theorem_5_9", "child": "PathRecording_Supplement_IsIrrepAlg", "via": ["statement"]}
+{"parent": "PathRecording.Supplement.theorem_5_9", "child": "PathRecording_Supplement_IsIrrepAlg", "via": ["solution", "statement"]}
 {"parent": "PathRecording.Supplement.theorem_7_7", "child": "PRUPermLayer_dnpSub", "via": ["statement"]}
 {"parent": "PathRecording.Supplement.theorem_7_7", "child": "PRUPermLayer_projMat", "via": ["statement"]}
 {"parent": "PathRecording.Supplement.theorem_7_7", "child": "RandomGateDesign_MasterBound_Moments", "via": ["statement"]}
@@ -25261,11 +25261,11 @@
 {"parent": "PathRecording.epr_isometry", "child": "PathRecording_Gamma", "via": ["statement"]}
 {"parent": "PathRecording.first_claim", "child": "PathRecording_fourier", "via": ["statement"]}
 {"parent": "PathRecording.first_claim", "child": "PathRecording_pathOracle", "via": ["statement"]}
-{"parent": "PathRecording.lemma_3_8", "child": "PathRecording_UnitaryRep", "via": ["statement"]}
-{"parent": "PathRecording.lemma_3_8", "child": "SymTensorNet_IrrepCatalogue", "via": ["statement"]}
+{"parent": "PathRecording.lemma_3_8", "child": "PathRecording_UnitaryRep", "via": ["solution", "statement"]}
+{"parent": "PathRecording.lemma_3_8", "child": "SymTensorNet_IrrepCatalogue", "via": ["solution", "statement"]}
 {"parent": "PathRecording.lemma_5_5", "child": "PathRecording_fourier", "via": ["statement"]}
 {"parent": "PathRecording.lemma_5_5", "child": "PathRecording_reweight", "via": ["statement"]}
-{"parent": "PathRecording.lemma_5_7", "child": "PathRecording_adversary", "via": ["statement"]}
+{"parent": "PathRecording.lemma_5_7", "child": "PathRecording_adversary", "via": ["solution", "statement"]}
 {"parent": "PathRecording.omega_reweightPlus", "child": "PathRecording_reweight", "via": ["statement"]}
 {"parent": "PathRecording.reweight_identities", "child": "PathRecording_reweight", "via": ["statement"]}
 {"parent": "PathRecording.theorem_3_11", "child": "PathRecording_SchurWeylData", "via": ["statement"]}
@@ -32570,7 +32570,7 @@
 {"parent": "PermanentStars.Counting.fact_4_2", "child": "PermanentStars_Counting_Partitions", "via": ["solution", "statement"]}
 {"parent": "PermanentStars.Counting.lemma_3_1", "child": "PermanentStars_Counting_Basic", "via": ["statement"]}
 {"parent": "PermanentStars.Counting.lemma_4_4", "child": "PermanentStars_Counting_Gadgets", "via": ["statement"]}
-{"parent": "PermanentStars.Counting.lemma_5_1", "child": "PermanentStars_Counting_Partitions", "via": ["statement"]}
+{"parent": "PermanentStars.Counting.lemma_5_1", "child": "PermanentStars_Counting_Partitions", "via": ["solution", "statement"]}
 {"parent": "PermanentStars.Counting.lemma_5_2", "child": "PermanentStars_Counting_Partitions", "via": ["solution", "statement"]}
 {"parent": "PermanentStars.Counting.proposition_5_3", "child": "PermanentStars_Counting_Combined", "via": ["statement"]}
 {"parent": "PermanentStars.Counting.proposition_A_1", "child": "PermanentStars_Counting_Execution", "via": ["statement"]}
@@ -39408,9 +39408,9 @@
 {"parent": "PinningSync.Tree.lemma_4_4", "child": "PinningSync_Tree_Setting", "via": ["statement"]}
 {"parent": "PinningSync.Tree.theorem_4_5", "child": "PinningSync_Tree_Setting", "via": ["statement"]}
 {"parent": "PinningSync.Tree.theta_bound", "child": "PinningSync_Tree_Setting", "via": ["solution", "statement"]}
-{"parent": "PinningSyncAudit.GeneralCoupling.lemma_2_8", "child": "PinningSync_Strong_Setting", "via": ["statement"]}
-{"parent": "PinningSyncAudit.GeneralCoupling.lemma_2_8", "child": "SaturatedNet.Uniqueness.proposition_2_i_ii", "via": ["statement"]}
-{"parent": "PinningSyncAudit.GeneralCoupling.lemma_2_8", "child": "SaturatedNet.Uniqueness.proposition_2_iii_v", "via": ["statement"]}
+{"parent": "PinningSyncAudit.GeneralCoupling.lemma_2_8", "child": "PinningSync_Strong_Setting", "via": ["solution", "statement"]}
+{"parent": "PinningSyncAudit.GeneralCoupling.lemma_2_8", "child": "SaturatedNet.Uniqueness.proposition_2_i_ii", "via": ["solution", "statement"]}
+{"parent": "PinningSyncAudit.GeneralCoupling.lemma_2_8", "child": "SaturatedNet.Uniqueness.proposition_2_iii_v", "via": ["solution", "statement"]}
 {"parent": "PinningSyncAudit.GeneralCoupling.theorem_3_1_corrected", "child": "PinningSyncAudit_GeneralCoupling_correctedMatrix", "via": ["statement"]}
 {"parent": "PinningSyncAudit.GeneralCoupling.theorem_3_1_corrected", "child": "PinningSync_Strong_Setting", "via": ["statement"]}
 {"parent": "PinningSyncAudit_GeneralCoupling_correctedMatrix", "child": "PinningSync_Strong_Setting", "via": ["statement"]}
@@ -41278,7 +41278,7 @@
 {"parent": "PolyEvalDS.LargeChar.theorem_1_1", "child": "PolyEvalDS_LargeChar_Formula", "via": ["statement"]}
 {"parent": "PolyEvalDS.LargeChar.theorem_1_1", "child": "PolyEvalDS_LargeChar_Params", "via": ["statement"]}
 {"parent": "PolyEvalDS.LargeChar.theorem_1_1", "child": "PolyEvalDS_LargeChar_Recursions", "via": ["statement"]}
-{"parent": "PolyEvalDS.LargeChar.theorem_1_1_point_count", "child": "PolyEvalDS_LargeChar_Recursions", "via": ["statement"]}
+{"parent": "PolyEvalDS.LargeChar.theorem_1_1_point_count", "child": "PolyEvalDS_LargeChar_Recursions", "via": ["solution", "statement"]}
 {"parent": "PolyEvalDS.LargeChar.theorem_1_1_steps_first", "child": "PolyEvalDS_LargeChar_Recursions", "via": ["statement"]}
 {"parent": "PolyEvalDS.LargeChar.theorem_1_1_steps_second", "child": "PolyEvalDS_LargeChar_Recursions", "via": ["statement"]}
 {"parent": "PolyEvalDS.LargeChar.theorem_1_2", "child": "PolyEvalDS_LargeChar_Datastructure", "via": ["solution", "statement"]}
@@ -43755,7 +43755,7 @@
 {"parent": "PolynomialPackingMM.IntegerRecursion.composition", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["solution", "statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.counting_words", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["solution", "statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.elementary_operations", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["solution", "statement"]}
-{"parent": "PolynomialPackingMM.IntegerRecursion.evaluation_bound", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
+{"parent": "PolynomialPackingMM.IntegerRecursion.evaluation_bound", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["solution", "statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.finite_identity", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.fixed_identity", "child": "PolynomialPackingMM_IntegerRecursion_IdentityInterface", "via": ["statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.integer_matrix_multiplication", "child": "OAI_MatrixMultiplication_Arithmetic_omega", "via": ["statement"]}
@@ -43769,7 +43769,7 @@
 {"parent": "PolynomialPackingMM.IntegerRecursion.round", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.round_product", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["solution", "statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.same_left_amplification", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
-{"parent": "PolynomialPackingMM.IntegerRecursion.shape_isomorphism", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["statement"]}
+{"parent": "PolynomialPackingMM.IntegerRecursion.shape_isomorphism", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["solution", "statement"]}
 {"parent": "PolynomialPackingMM.IntegerRecursion.tensoring_packings", "child": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "via": ["solution", "statement"]}
 {"parent": "PolynomialPackingMM_IntegerRecursion_IdentityInterface", "child": "PolynomialPackingMM_IntegerRecursion_Packing", "via": ["statement"]}
 {"parent": "PolynomialPackingMM_IntegerRecursion_IdentityInterface", "child": "PolynomialPackingMM_IntegerRecursion_RecursiveCompiler", "via": ["statement"]}

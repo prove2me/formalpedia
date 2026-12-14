@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_22.Thm_CubicProductLB_lemma_11
 -- name    : CubicProductLB.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T02:18:07.985857+00:00
 -- url     : https://prove2.me/theorems/93222123-8920-4304-8d44-b6be226fb223

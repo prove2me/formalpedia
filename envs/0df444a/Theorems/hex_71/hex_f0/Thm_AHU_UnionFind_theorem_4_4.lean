@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f0.Thm_AHU_UnionFind_theorem_4_4
 -- name    : AHU.UnionFind.theorem_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:55:05.219022+00:00
 -- url     : https://prove2.me/theorems/71f0f4b7-b522-53ef-9e8f-269d12695a12

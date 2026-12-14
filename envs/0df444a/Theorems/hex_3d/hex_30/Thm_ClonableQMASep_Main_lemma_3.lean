@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_30.Thm_ClonableQMASep_Main_lemma_3
 -- name    : ClonableQMASep.Main.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:25:07.439227+00:00
 -- url     : https://prove2.me/theorems/3d30c867-ff77-41c9-b83c-92f24a96094c

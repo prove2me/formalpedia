@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9c.Thm_CatalyticQEC_proposition_2_2
 -- name    : CatalyticQEC.proposition_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:00:11.606173+00:00
 -- url     : https://prove2.me/theorems/099ccee6-a215-517f-9208-90d7ac7d8bfa

@@ -1137,30 +1137,30 @@
 {"parent": "AGProxGap.lemma_3_4", "child": "AlgebraicCurve_AdelicIndex", "via": ["statement"]}
 {"parent": "AGProxGap.lemma_3_4", "child": "AlgebraicCurve_IsCurveOver", "via": ["statement"]}
 {"parent": "AGProxGap.lemma_3_4", "child": "AlgebraicCurve_PlaceEvaluation", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_5", "child": "AGProxGap_ConstExt", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_5", "child": "AGProxGap_HasVanishing", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_5", "child": "AGProxGap_OnePointData", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_5", "child": "AGProxGap_agCode", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_5", "child": "AGProxGap_closeSet", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_5", "child": "AGProxGap_divG", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_5", "child": "AGProxGap_evalPolyAt", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_5", "child": "AGProxGap_rpoly", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_5", "child": "AlgebraicCurve_AdelicIndex", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_5", "child": "AlgebraicCurve_IsCurveOver", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_5", "child": "AlgebraicCurve_PlaceEvaluation", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_5", "child": "BeatingGV42_goppaCode", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_6", "child": "AGProxGap_ConstExt", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_6", "child": "AGProxGap_HasVanishing", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_6", "child": "AGProxGap_OnePointData", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_6", "child": "AGProxGap_agCode", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_6", "child": "AGProxGap_closeSet", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_6", "child": "AGProxGap_divG", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_6", "child": "AGProxGap_evalPolyAt", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_6", "child": "AGProxGap_rpoly", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_6", "child": "AlgebraicCurve_AdelicIndex", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_6", "child": "AlgebraicCurve_IsCurveOver", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_6", "child": "AlgebraicCurve_PlaceEvaluation", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_6", "child": "BeatingGV42_goppaCode", "via": ["statement"]}
+{"parent": "AGProxGap.lemma_3_5", "child": "AGProxGap_ConstExt", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_5", "child": "AGProxGap_HasVanishing", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_5", "child": "AGProxGap_OnePointData", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_5", "child": "AGProxGap_agCode", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_5", "child": "AGProxGap_closeSet", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_5", "child": "AGProxGap_divG", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_5", "child": "AGProxGap_evalPolyAt", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_5", "child": "AGProxGap_rpoly", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_5", "child": "AlgebraicCurve_AdelicIndex", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_5", "child": "AlgebraicCurve_IsCurveOver", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_5", "child": "AlgebraicCurve_PlaceEvaluation", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_5", "child": "BeatingGV42_goppaCode", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_6", "child": "AGProxGap_ConstExt", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_6", "child": "AGProxGap_HasVanishing", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_6", "child": "AGProxGap_OnePointData", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_6", "child": "AGProxGap_agCode", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_6", "child": "AGProxGap_closeSet", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_6", "child": "AGProxGap_divG", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_6", "child": "AGProxGap_evalPolyAt", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_6", "child": "AGProxGap_rpoly", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_6", "child": "AlgebraicCurve_AdelicIndex", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_6", "child": "AlgebraicCurve_IsCurveOver", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_6", "child": "AlgebraicCurve_PlaceEvaluation", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_6", "child": "BeatingGV42_goppaCode", "via": ["solution", "statement"]}
 {"parent": "AGProxGap.lemma_3_7", "child": "AGProxGap_OnePointData", "via": ["statement"]}
 {"parent": "AGProxGap.lemma_3_7", "child": "AGProxGap_agCode", "via": ["statement"]}
 {"parent": "AGProxGap.lemma_3_7", "child": "AGProxGap_closeSet", "via": ["statement"]}
@@ -22398,7 +22398,7 @@
 {"parent": "AggregatedCodeTesting.Testing.corollary_8", "child": "ReplicableDecisions_hellinger", "via": ["statement"]}
 {"parent": "AggregatedCodeTesting.Testing.lemma_13", "child": "AggregatedCodeTesting_Testing_Model", "via": ["statement"]}
 {"parent": "AggregatedCodeTesting.Testing.lemma_2", "child": "AggregatedCodeTesting_Testing_Orders", "via": ["statement"]}
-{"parent": "AggregatedCodeTesting.Testing.theorem_1", "child": "AggregatedCodeTesting_Testing_Model", "via": ["statement"]}
+{"parent": "AggregatedCodeTesting.Testing.theorem_1", "child": "AggregatedCodeTesting_Testing_Model", "via": ["solution", "statement"]}
 {"parent": "AggregatedCodeTesting.Testing.theorem_3", "child": "AggregatedCodeTesting_Testing_Orders", "via": ["statement"]}
 {"parent": "AggregatedCodeTesting.Testing.theorem_6", "child": "AggregatedCodeTesting_Testing_HypothesisTesting", "via": ["statement"]}
 {"parent": "AggregatedCodeTesting.Testing.theorem_6", "child": "AggregatedCodeTesting_Testing_Orders", "via": ["statement"]}
@@ -34968,7 +34968,7 @@
 {"parent": "AlgebraicCurve_TwoChartIntegralModelCharts", "child": "AlgebraicCurve_TwoChartIntegralModel", "via": ["statement"]}
 {"parent": "AlgebraicCurve_WeilDatum", "child": "AlgebraicCurve_PlaceEvaluation", "via": ["statement"]}
 {"parent": "AlgebraicCurve_WeilOfKaehler", "child": "AlgebraicCurve_LocalResidue", "via": ["statement"]}
-{"parent": "AlgebraicFPT.HittingSet.Supplement.bounded_geometric_sufficiency", "child": "AlgebraicFPT_HittingSet_Supplement_Geometry", "via": ["statement"]}
+{"parent": "AlgebraicFPT.HittingSet.Supplement.bounded_geometric_sufficiency", "child": "AlgebraicFPT_HittingSet_Supplement_Geometry", "via": ["solution", "statement"]}
 {"parent": "AlgebraicFPT.HittingSet.Supplement.extension_retention", "child": "AlgebraicFPT_HittingSet_Supplement_Retention", "via": ["statement"]}
 {"parent": "AlgebraicFPT.HittingSet.component_count", "child": "AlgebraicFPT.HittingSet.coordinate_geometry", "via": ["solution"]}
 {"parent": "AlgebraicFPT.HittingSet.component_count", "child": "AlgebraicFPT.HittingSet.small_hitting_count", "via": ["solution"]}
@@ -67956,7 +67956,7 @@
 {"parent": "ApproxDegComp.eq_14", "child": "ApproxDegComp_HasTotalFreqLE", "via": ["statement"]}
 {"parent": "ApproxDegComp.eq_14", "child": "ApproxDegComp_sqfreeFun", "via": ["statement"]}
 {"parent": "ApproxDegComp.eq_14", "child": "ApproxDegComp_zOf", "via": ["statement"]}
-{"parent": "ApproxDegComp.fact_8", "child": "ApproxDegComp_approxDeg", "via": ["statement"]}
+{"parent": "ApproxDegComp.fact_8", "child": "ApproxDegComp_approxDeg", "via": ["solution", "statement"]}
 {"parent": "ApproxDegComp.lemma_20", "child": "ApproxDegComp_approxDeg", "via": ["statement"]}
 {"parent": "ApproxDegComp.lemma_20", "child": "ApproxDegComp_levelMat", "via": ["statement"]}
 {"parent": "ApproxDegComp.lemma_20", "child": "ApproxDegComp_mulOp", "via": ["statement"]}
@@ -68221,7 +68221,7 @@
 {"parent": "ApproxOptRL_Shared_Model", "child": "FoundationsML_ReinforcementLearning_PolicyValue", "via": ["statement"]}
 {"parent": "ApproxPolySatCH.Main.Supplement.aps_to_etr", "child": "ApproxPolySatCH_Main_Supplement_ExistentialReals", "via": ["statement"]}
 {"parent": "ApproxPolySatCH.Main.Supplement.hn_to_aps", "child": "ApproxPolySatCH_Main_Supplement_HilbertNullstellensatz", "via": ["statement"]}
-{"parent": "ApproxPolySatCH.Main.annihilator_base_change", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["statement"]}
+{"parent": "ApproxPolySatCH.Main.annihilator_base_change", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["solution", "statement"]}
 {"parent": "ApproxPolySatCH.Main.annihilator_generator_degree", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["statement"]}
 {"parent": "ApproxPolySatCH.Main.annihilator_presentation", "child": "ApproxPolySatCH.Main.annihilator_base_change", "via": ["solution"]}
 {"parent": "ApproxPolySatCH.Main.annihilator_presentation", "child": "ApproxPolySatCH.Main.annihilator_generator_degree", "via": ["solution"]}
@@ -68261,7 +68261,7 @@
 {"parent": "ApproxPolySatCH.Main.mrv_in_ch", "child": "ApproxPolySatCH.Main.mrv_of_coefficient_zero", "via": ["solution"]}
 {"parent": "ApproxPolySatCH.Main.mrv_in_ch", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["statement"]}
 {"parent": "ApproxPolySatCH.Main.mrv_of_coefficient_zero", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["statement"]}
-{"parent": "ApproxPolySatCH.Main.permuted_annihilator_data", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["statement"]}
+{"parent": "ApproxPolySatCH.Main.permuted_annihilator_data", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["solution", "statement"]}
 {"parent": "ApproxPolySatCH.Main.positive_valuation_implies_APS", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["solution", "statement"]}
 {"parent": "ApproxPolySatCH.Main.positive_valuation_root", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["statement"]}
 {"parent": "ApproxPolySatCH.Main.principal_irreducible_annihilator", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["statement"]}
@@ -68270,7 +68270,7 @@
 {"parent": "ApproxPolySatCH.Main.univariate_substitution", "child": "ApproxPolySatCH.Main.gauss_strict_of_valuation_shift", "via": ["solution"]}
 {"parent": "ApproxPolySatCH.Main.univariate_substitution", "child": "ApproxPolySatCH.Main.univariate_substitution_coefficient_valuations", "via": ["solution"]}
 {"parent": "ApproxPolySatCH.Main.univariate_substitution", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["solution", "statement"]}
-{"parent": "ApproxPolySatCH.Main.univariate_substitution_coefficient_valuations", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["statement"]}
+{"parent": "ApproxPolySatCH.Main.univariate_substitution_coefficient_valuations", "child": "ApproxPolySatCH_Main_ResultantLanguages", "via": ["solution", "statement"]}
 {"parent": "ApproxPolySatCH_Main_Algebra", "child": "ApproxPolySatCH_Main_Inputs", "via": ["statement"]}
 {"parent": "ApproxPolySatCH_Main_Complexity", "child": "NKtLB_Machine", "via": ["statement"]}
 {"parent": "ApproxPolySatCH_Main_Inputs", "child": "ApproxPolySatCH_Main_Complexity", "via": ["statement"]}

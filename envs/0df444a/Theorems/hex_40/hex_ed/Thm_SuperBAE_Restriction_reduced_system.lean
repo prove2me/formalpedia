@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ed.Thm_SuperBAE_Restriction_reduced_system
 -- name    : SuperBAE.Restriction.reduced_system
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:25:28.418001+00:00
 -- url     : https://prove2.me/theorems/40ed4cc6-f1f4-499e-aba0-83cbf4d70f5b

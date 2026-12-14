@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_04.Thm_WitnessExpansion_corollary_6
 -- name    : WitnessExpansion.corollary_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:47:50.197477+00:00
 -- url     : https://prove2.me/theorems/190469bb-a6f6-5cc1-bf92-fbd394846f80

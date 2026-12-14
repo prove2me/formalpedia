@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_18.Thm_OpCharQT_lemma_15
 -- name    : OpCharQT.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:16:22.289871+00:00
 -- url     : https://prove2.me/theorems/4b18f9e6-e8bd-5978-9e33-770d0396f2a9

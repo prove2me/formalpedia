@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_80.Thm_AHU_UnionFind_lemma_4_3
 -- name    : AHU.UnionFind.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:56:23.24666+00:00
 -- url     : https://prove2.me/theorems/9f808967-0221-51a3-91dd-f182cfe25cbb

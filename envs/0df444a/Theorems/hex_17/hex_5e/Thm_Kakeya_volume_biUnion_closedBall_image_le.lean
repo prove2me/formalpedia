@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_5e.Thm_Kakeya_volume_biUnion_closedBall_image_le
 -- name    : Kakeya.volume_biUnion_closedBall_image_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:41:04.99333+00:00
 -- url     : https://prove2.me/theorems/175e4d0f-6764-5092-9a2b-4c3c33bd1062

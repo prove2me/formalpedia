@@ -10211,8 +10211,8 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MixedModelTargetBumpMulCoreThetaExists", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HermitianAdjointSymplecticActionThetaHeisenberg", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4026", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4371", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "PIT.determinant_berkowitz_circuit_size", "child": "PIT_StraightLineCircuit", "via": ["statement"]}
-{"parent": "PIT.determinant_berkowitz_circuit_size", "child": "PIT_Permanent", "via": ["statement"]}
+{"parent": "PIT.determinant_berkowitz_circuit_size", "child": "PIT_StraightLineCircuit", "via": ["solution", "statement"]}
+{"parent": "PIT.determinant_berkowitz_circuit_size", "child": "PIT_Permanent", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4071", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k4703", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k3905", "child": "GoldbachSieve", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_30.Thm_ChainMapHierarchy_theorem_V_6
 -- name    : ChainMapHierarchy.theorem_V_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:46:19.771177+00:00
 -- url     : https://prove2.me/theorems/5730f654-69b3-5ec7-9e2b-a4f1b860d392

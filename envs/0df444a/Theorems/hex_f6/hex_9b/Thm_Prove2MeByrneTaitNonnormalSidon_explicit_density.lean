@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9b.Thm_Prove2MeByrneTaitNonnormalSidon_explicit_density
 -- name    : Prove2MeByrneTaitNonnormalSidon.explicit_density
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:13:17.221559+00:00
 -- url     : https://prove2.me/theorems/f69b963c-a65f-57d5-a5f8-09a1225cd8b1

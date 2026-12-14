@@ -3625,7 +3625,7 @@
 {"parent": "CliqueMinorsLib_Minors", "child": "CliqueMinorsLib_GraphOps", "via": ["statement"]}
 {"parent": "ClonableQMASep.Main.lemma_1", "child": "ClonableQMASep_Main_QueryModel", "via": ["statement"]}
 {"parent": "ClonableQMASep.Main.lemma_2", "child": "ClonableQMASep_Main_Channels", "via": ["statement"]}
-{"parent": "ClonableQMASep.Main.lemma_3", "child": "ClonableQMASep_Main_Hash", "via": ["statement"]}
+{"parent": "ClonableQMASep.Main.lemma_3", "child": "ClonableQMASep_Main_Hash", "via": ["solution", "statement"]}
 {"parent": "ClonableQMASep.Main.lemma_7", "child": "ClonableQMASep_Main_Hash", "via": ["statement"]}
 {"parent": "ClonableQMASep.Main.lemma_7", "child": "ClonableQMASep_Main_QueryModel", "via": ["statement"]}
 {"parent": "ClonableQMASep_Main_QueryModel", "child": "ClonableQMASep_Main_Channels", "via": ["statement"]}
@@ -4339,7 +4339,7 @@
 {"parent": "CodedSorting.lemma_7_2", "child": "CodedSorting_Machine", "via": ["statement"]}
 {"parent": "CodedSorting.lemma_7_2", "child": "CodedSorting_Records", "via": ["statement"]}
 {"parent": "CodedSorting.lemma_8_3", "child": "CodedSorting_Machine", "via": ["statement"]}
-{"parent": "CodedSorting.partial_swaps_16_17", "child": "CodedSorting_LinAlg", "via": ["statement"]}
+{"parent": "CodedSorting.partial_swaps_16_17", "child": "CodedSorting_LinAlg", "via": ["solution", "statement"]}
 {"parent": "CodedSorting.proposition_7_1_correctness", "child": "CodedSorting_Columnsort", "via": ["statement"]}
 {"parent": "CodedSorting.proposition_7_1_transpose", "child": "CodedSorting_Columnsort", "via": ["solution", "statement"]}
 {"parent": "CodedSorting.proposition_8_2", "child": "CodedSorting_Exponent", "via": ["statement"]}
@@ -33216,7 +33216,7 @@
 {"parent": "ConsModCount.intrinsic_balance_criterion", "child": "ConsModCount_Balance", "via": ["statement"]}
 {"parent": "ConsModCount.intrinsic_balance_criterion", "child": "ConsModCount_Polymorphism", "via": ["statement"]}
 {"parent": "ConsModCount.lemma_4", "child": "ConsModCount_NormalForm", "via": ["solution", "statement"]}
-{"parent": "ConsModCount.minimal_domain_matrix_lemma", "child": "ConsModCount_Balance", "via": ["statement"]}
+{"parent": "ConsModCount.minimal_domain_matrix_lemma", "child": "ConsModCount_Balance", "via": ["solution", "statement"]}
 {"parent": "ConsModCount.modular_nand_gadget", "child": "ConsModCount_Balance", "via": ["statement"]}
 {"parent": "ConsModCount.modular_nand_gadget", "child": "ConsModCount_Polymorphism", "via": ["statement"]}
 {"parent": "ConsModCount.strongly_balanced_has_maltsev", "child": "ConsModCount_Balance", "via": ["solution", "statement"]}
@@ -36202,9 +36202,9 @@
 {"parent": "ContractionLemma.lemma_A_12_splitting_near_easy_point", "child": "ContractionLemma_Splitting_modeSet", "via": ["statement"]}
 {"parent": "ContractionLemma.lemma_A_12_splitting_near_easy_point", "child": "ContractionLemma_kernel", "via": ["statement"]}
 {"parent": "ContractionLemma.lemma_A_12_splitting_near_easy_point", "child": "ContractionLemma_zoom", "via": ["statement"]}
-{"parent": "ContractionLemma.lemma_A_13_precision_of_hermite_recovery", "child": "ContractionLemma_Et", "via": ["statement"]}
-{"parent": "ContractionLemma.lemma_A_13_precision_of_hermite_recovery", "child": "ContractionLemma_kernel", "via": ["statement"]}
-{"parent": "ContractionLemma.lemma_A_13_precision_of_hermite_recovery", "child": "ContractionLemma_zoom", "via": ["statement"]}
+{"parent": "ContractionLemma.lemma_A_13_precision_of_hermite_recovery", "child": "ContractionLemma_Et", "via": ["solution", "statement"]}
+{"parent": "ContractionLemma.lemma_A_13_precision_of_hermite_recovery", "child": "ContractionLemma_kernel", "via": ["solution", "statement"]}
+{"parent": "ContractionLemma.lemma_A_13_precision_of_hermite_recovery", "child": "ContractionLemma_zoom", "via": ["solution", "statement"]}
 {"parent": "ContractionLemma.lemma_A_15_taper", "child": "ContractionLemma_BipNet", "via": ["statement"]}
 {"parent": "ContractionLemma.lemma_A_15_taper", "child": "ContractionLemma_BipNet_Phi", "via": ["statement"]}
 {"parent": "ContractionLemma.lemma_A_15_taper", "child": "ContractionLemma_BipNet_rewiring", "via": ["statement"]}
@@ -83037,9 +83037,9 @@
 {"parent": "CubicProductLB.lemma_19", "child": "CubicProductLB_IsTwoSimple", "via": ["statement"]}
 {"parent": "CubicProductLB.lemma_19", "child": "CubicProductLB_TriplePartition", "via": ["statement"]}
 {"parent": "CubicProductLB.lemma_8", "child": "CubicProductLB_cubeAvg", "via": ["solution", "statement"]}
-{"parent": "CubicProductLB.lemma_9", "child": "CubicProductLB_AffineForm", "via": ["statement"]}
-{"parent": "CubicProductLB.lemma_9", "child": "CubicProductLB_offDiag", "via": ["statement"]}
-{"parent": "CubicProductLB.lemma_9", "child": "CubicProductLB_signCube", "via": ["statement"]}
+{"parent": "CubicProductLB.lemma_9", "child": "CubicProductLB_AffineForm", "via": ["solution", "statement"]}
+{"parent": "CubicProductLB.lemma_9", "child": "CubicProductLB_offDiag", "via": ["solution", "statement"]}
+{"parent": "CubicProductLB.lemma_9", "child": "CubicProductLB_signCube", "via": ["solution", "statement"]}
 {"parent": "CubicProductLB.proposition_10", "child": "CubicProductLB_AffineForm", "via": ["statement"]}
 {"parent": "CubicProductLB.proposition_10", "child": "CubicProductLB_DependsOnAtMost", "via": ["statement"]}
 {"parent": "CubicProductLB.proposition_10", "child": "CubicProductLB_cubeAvg", "via": ["statement"]}
@@ -93096,10 +93096,10 @@
 {"parent": "CycBMW.Semisimple.reduction_to_ariki_koike", "child": "CycBMW_Semisimple_Setting", "via": ["solution", "statement"]}
 {"parent": "CycBMW.Semisimple.semisimplicity_criterion", "child": "CycBMW_Semisimple_Setting", "via": ["statement"]}
 {"parent": "CycBMW.Semisimple.theorem_2_14_rank", "child": "CycBMW_Semisimple_Setting", "via": ["statement"]}
-{"parent": "CycBMWFree.Freeness.base_change", "child": "CycBMWFree_Freeness_Setting", "via": ["statement"]}
+{"parent": "CycBMWFree.Freeness.base_change", "child": "CycBMWFree_Freeness_Setting", "via": ["solution", "statement"]}
 {"parent": "CycBMWFree.Freeness.generic_parameters", "child": "CycBMWFree_Freeness_Setting", "via": ["statement"]}
 {"parent": "CycBMWFree.Freeness.spanning_set", "child": "CycBMWFree_Freeness_Setting", "via": ["statement"]}
-{"parent": "CycBMWFree.Freeness.sum_squares_updown", "child": "CycBMWFree_Freeness_Setting", "via": ["statement"]}
+{"parent": "CycBMWFree.Freeness.sum_squares_updown", "child": "CycBMWFree_Freeness_Setting", "via": ["solution", "statement"]}
 {"parent": "CycBMWFree.Freeness.theorem_3_19", "child": "CycBMWFree_Freeness_Setting", "via": ["statement"]}
 {"parent": "CycBMWFree.Freeness.theorem_4_8", "child": "CycBMWFree_Freeness_Setting", "via": ["statement"]}
 {"parent": "CycBMWFree.Freeness.theorem_5_2", "child": "CycBMWFree_Freeness_Setting", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_db.Thm_TrapClifford_lemma_2_20
 -- name    : TrapClifford.lemma_2_20
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:27:27.205041+00:00
 -- url     : https://prove2.me/theorems/4edbd1c5-664f-5995-9a9d-2533a7af3f59

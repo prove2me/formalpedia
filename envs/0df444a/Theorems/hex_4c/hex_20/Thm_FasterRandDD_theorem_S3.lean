@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_20.Thm_FasterRandDD_theorem_S3
 -- name    : FasterRandDD.theorem_S3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:19:19.007963+00:00
 -- url     : https://prove2.me/theorems/4c203723-8439-5e29-8051-5b23fd851c84

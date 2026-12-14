@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_92.Thm_BraneBrauer_Orthogonal_orthogonality_7_12
 -- name    : BraneBrauer.Orthogonal.orthogonality_7_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T09:28:32.146961+00:00
 -- url     : https://prove2.me/theorems/4b923a35-1b78-4231-bcb0-d83a00edd667

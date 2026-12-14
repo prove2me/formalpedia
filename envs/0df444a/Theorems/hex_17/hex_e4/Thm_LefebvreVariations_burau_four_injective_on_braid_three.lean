@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e4.Thm_LefebvreVariations_burau_four_injective_on_braid_three
 -- name    : LefebvreVariations.burau_four_injective_on_braid_three
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:35:52.481809+00:00
 -- url     : https://prove2.me/theorems/17e4331a-741e-432b-8dfe-2444a76ab546

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_38.Thm_HaagEntropic_eq_31
 -- name    : HaagEntropic.eq_31
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:31:20.305852+00:00
 -- url     : https://prove2.me/theorems/ac38728e-5436-563c-b3d1-ff907d1604f2

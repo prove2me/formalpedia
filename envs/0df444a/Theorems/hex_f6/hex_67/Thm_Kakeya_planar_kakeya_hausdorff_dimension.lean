@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_67.Thm_Kakeya_planar_kakeya_hausdorff_dimension
 -- name    : Kakeya.planar_kakeya_hausdorff_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:45:47.56228+00:00
 -- url     : https://prove2.me/theorems/f667b0b8-2964-52b2-ae24-c3a3ea3a70ca

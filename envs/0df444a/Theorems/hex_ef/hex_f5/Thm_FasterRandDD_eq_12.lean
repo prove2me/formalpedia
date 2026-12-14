@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f5.Thm_FasterRandDD_eq_12
 -- name    : FasterRandDD.eq_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:19:59.676157+00:00
 -- url     : https://prove2.me/theorems/eff50fbf-6dd6-5f2d-a2ad-542962fbca5b

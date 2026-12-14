@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ApproxPolySatCH.Main.univariate_substitution
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mr Robbins
 -- created : 2026-11-23T02:40:45.9944+00:00
 -- url     : https://prove2.me/submissions/c649650a-e9e8-4a3c-a27c-f6b156b141f3
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_ae.hex_0a.Def_ApproxPolySatCH_Main_ResultantLanguages
 import Theorems.hex_d8.hex_2b.Thm_ApproxPolySatCH_Main_univariate_substitution_coefficient_valuations

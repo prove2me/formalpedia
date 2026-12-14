@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BoundedPrimeGap.narrow_admissible_3500000
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @loader3229
 -- created : 2026-12-14T07:47:40.95872+00:00
 -- url     : https://prove2.me/submissions/07bac8f7-b959-465c-9ddc-c4526fca70ca
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_06.hex_0b.Def_BoundedPrimeGap_definitions_v2

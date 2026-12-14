@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_15.Thm_Kakeya_sum_Ico_f_sub_le
 -- name    : Kakeya.sum_Ico_f_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:40:30.866677+00:00
 -- url     : https://prove2.me/theorems/cd15663f-0e7d-5b7a-ae1a-d21f9229ae00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_2d.Thm_PassiveIndexing_PriceEfficiency_lemma_2
 -- name    : PassiveIndexing.PriceEfficiency.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:49:13.236644+00:00
 -- url     : https://prove2.me/theorems/512d6016-1e2b-4ab9-a8cc-c2e269c7cc7e

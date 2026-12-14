@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_08.Thm_Kakeya_sum_inv_sub_abs_sub_le
 -- name    : Kakeya.sum_inv_sub_abs_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:43:29.917589+00:00
 -- url     : https://prove2.me/theorems/e308d278-613a-5c0f-910f-b40f83fa723e

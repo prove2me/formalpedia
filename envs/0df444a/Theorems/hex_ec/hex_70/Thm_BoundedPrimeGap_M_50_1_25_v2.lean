@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_70.Thm_BoundedPrimeGap_M_50_1_25_v2
 -- name    : BoundedPrimeGap.M_50_1_25_v2
--- status  : Open
+-- status  : Disproved
 -- author  : @loader3229
 -- created : 2026-12-08T06:19:35.042368+00:00
 -- url     : https://prove2.me/theorems/ec708584-9737-5d8e-96f8-1d7727121bbf

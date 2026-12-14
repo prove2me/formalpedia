@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_92.Thm_Kakeya_tube_inter_subset
 -- name    : Kakeya.tube_inter_subset
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T13:42:54.420403+00:00
 -- url     : https://prove2.me/theorems/96922f1d-0e03-5876-adbb-529716ac59f5

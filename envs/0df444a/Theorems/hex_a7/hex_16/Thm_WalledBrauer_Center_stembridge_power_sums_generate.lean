@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_16.Thm_WalledBrauer_Center_stembridge_power_sums_generate
 -- name    : WalledBrauer.Center.stembridge_power_sums_generate
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:29:21.551987+00:00
 -- url     : https://prove2.me/theorems/a71671ba-aeaf-4c1d-b599-6ce77463c7c7

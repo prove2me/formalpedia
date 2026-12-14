@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e6.Thm_HaagEntropic_eq_19
 -- name    : HaagEntropic.eq_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:34:25.118216+00:00
 -- url     : https://prove2.me/theorems/75e6df25-b7cd-5d46-b7d5-ae9cfb315082

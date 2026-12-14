@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d6.Thm_AHU_UnionFind_theorem_4_5
 -- name    : AHU.UnionFind.theorem_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:55:00.922853+00:00
 -- url     : https://prove2.me/theorems/83d6166f-9331-5ade-961f-3b32dc26a7ea

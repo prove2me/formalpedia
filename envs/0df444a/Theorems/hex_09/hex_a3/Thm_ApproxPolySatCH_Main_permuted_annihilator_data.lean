@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a3.Thm_ApproxPolySatCH_Main_permuted_annihilator_data
 -- name    : ApproxPolySatCH.Main.permuted_annihilator_data
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T02:33:12.050214+00:00
 -- url     : https://prove2.me/theorems/09a38f7d-3ff7-47de-8722-bddecf5f9917

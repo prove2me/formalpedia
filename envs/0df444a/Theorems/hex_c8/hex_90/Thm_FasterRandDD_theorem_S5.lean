@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_90.Thm_FasterRandDD_theorem_S5
 -- name    : FasterRandDD.theorem_S5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:18:32.563033+00:00
 -- url     : https://prove2.me/theorems/c8904815-babe-5b3e-9b8a-11e3a1aef942

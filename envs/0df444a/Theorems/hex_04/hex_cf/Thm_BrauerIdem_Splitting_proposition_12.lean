@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_cf.Thm_BrauerIdem_Splitting_proposition_12
 -- name    : BrauerIdem.Splitting.proposition_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:46:10.591312+00:00
 -- url     : https://prove2.me/theorems/04cfa69f-fff3-4dc0-9992-d28bd0aaf1b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_04.Thm_DetComplexityPowerSum_Quadratic_exists_amendment_data
 -- name    : DetComplexityPowerSum.Quadratic.exists_amendment_data
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T08:41:24.775984+00:00
 -- url     : https://prove2.me/theorems/95041049-4cff-4372-af11-e7bf26bf891f

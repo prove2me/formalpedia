@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d3.Thm_PGLandscape_FiniteHorizon_occupancy_balance
 -- name    : PGLandscape.FiniteHorizon.occupancy_balance
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:28:00.075139+00:00
 -- url     : https://prove2.me/theorems/ebd35533-f5e1-4b37-a1c2-66182d702790

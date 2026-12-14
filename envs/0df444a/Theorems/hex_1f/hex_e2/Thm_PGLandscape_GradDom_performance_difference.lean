@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e2.Thm_PGLandscape_GradDom_performance_difference
 -- name    : PGLandscape.GradDom.performance_difference
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:27:55.702176+00:00
 -- url     : https://prove2.me/theorems/1fe2aa8e-266e-4a86-9502-3281b5755db8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_fe.Thm_ChowFormsCH_lemma_4_8
 -- name    : ChowFormsCH.lemma_4_8
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-11-10T22:03:11.5342+00:00
 -- url     : https://prove2.me/theorems/40fedabc-ca93-47c8-a64f-6d54292f5ac3

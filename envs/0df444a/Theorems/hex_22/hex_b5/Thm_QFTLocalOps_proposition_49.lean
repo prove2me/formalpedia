@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b5.Thm_QFTLocalOps_proposition_49
 -- name    : QFTLocalOps.proposition_49
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:36:14.634487+00:00
 -- url     : https://prove2.me/theorems/22b5f42b-7851-538a-a581-06438226d0e3

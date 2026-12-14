@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a4.Thm_PGLandscape_Concentrability_sup_norm_error_bound
 -- name    : PGLandscape.Concentrability.sup_norm_error_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:29:24.642028+00:00
 -- url     : https://prove2.me/theorems/aea41770-6f8e-4933-b394-a8dd78c7d4e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e1.Thm_CycBMWFree_Freeness_base_change
 -- name    : CycBMWFree.Freeness.base_change
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:27:52.257702+00:00
 -- url     : https://prove2.me/theorems/b6e114c4-041f-4314-bcb4-e84175a4a6a4

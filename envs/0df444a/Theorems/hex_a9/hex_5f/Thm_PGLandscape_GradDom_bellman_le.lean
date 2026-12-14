@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_5f.Thm_PGLandscape_GradDom_bellman_le
 -- name    : PGLandscape.GradDom.bellman_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:28:09.632064+00:00
 -- url     : https://prove2.me/theorems/a95fefec-c437-470f-a745-aedce56ef89d

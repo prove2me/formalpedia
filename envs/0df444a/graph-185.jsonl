@@ -7089,7 +7089,7 @@
 {"parent": "GlobalTheory.ArchRec.LieAtPlace.exists_fr", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_BoundedCommutantVacua", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchRec.LieAtPlace.exists_fr", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LieActionFockOperatorsScalarsTraceStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k4919", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "FoxmanQFT.lemma_6_4", "child": "FoxmanQFT_Section6", "via": ["statement"]}
+{"parent": "FoxmanQFT.lemma_6_4", "child": "FoxmanQFT_Section6", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k1640", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SphericalVector.vec_dg", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_VerticalStrips_UnramifiedEulerProductIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SphericalVector.vec_dg", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerCentralCharacter", "via": ["solution", "statement"]}
@@ -94377,8 +94377,8 @@
 {"parent": "GlobalTheory.FunObj.StdDatum.PhaseCong.alg2", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StabilizerCongruentOfCommutatorPhaseEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FunObj.StdDatum.PhaseCong.alg2", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_VacuumUnderAdelicPairModulusOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FunObj.StdDatum.PhaseCong.alg2", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CosetVecEq", "via": ["solution", "statement"]}
-{"parent": "ExactEmbezzlement.corollary_2_13", "child": "ExactEmbezzlement_Types", "via": ["statement"]}
-{"parent": "ExactEmbezzlement.corollary_2_13", "child": "ExactEmbezzlement_Protocol", "via": ["statement"]}
+{"parent": "ExactEmbezzlement.corollary_2_13", "child": "ExactEmbezzlement_Types", "via": ["solution", "statement"]}
+{"parent": "ExactEmbezzlement.corollary_2_13", "child": "ExactEmbezzlement_Protocol", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_ChowlaSelberg_scaleLattice_mul_81eca4443b1c", "child": "GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_Statements", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_ChowlaSelberg_scaleLattice_mul_81eca4443b1c", "child": "GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PMeanOverEmbeddings", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_ChowlaSelberg_scaleLattice_mul_81eca4443b1c", "child": "GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_StatementsMean", "via": ["solution", "statement"]}

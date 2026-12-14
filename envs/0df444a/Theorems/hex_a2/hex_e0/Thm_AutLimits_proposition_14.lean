@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e0.Thm_AutLimits_proposition_14
 -- name    : AutLimits.proposition_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:36:36.327381+00:00
 -- url     : https://prove2.me/theorems/a2e046cd-dbbf-5d97-bca7-c98279a6c497

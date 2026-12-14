@@ -19664,10 +19664,10 @@
 {"parent": "RealQT.lemma_A_14", "child": "RealQT_nGamma", "via": ["statement"]}
 {"parent": "RealQT.lemma_A_14", "child": "RealQT_Ibar", "via": ["statement"]}
 {"parent": "RealQT.lemma_A_14", "child": "RealQT_rprod", "via": ["statement"]}
-{"parent": "OpCharQT.lemma_7", "child": "OpCharQT_GPT", "via": ["statement"]}
-{"parent": "OpCharQT.lemma_7", "child": "OpCharQT_Basic", "via": ["statement"]}
-{"parent": "OpCharQT.lemma_7", "child": "OpCharQT_Semigroup", "via": ["statement"]}
-{"parent": "OpCharQT.lemma_7", "child": "OpCharQT_Experiment", "via": ["statement"]}
+{"parent": "OpCharQT.lemma_7", "child": "OpCharQT_GPT", "via": ["solution", "statement"]}
+{"parent": "OpCharQT.lemma_7", "child": "OpCharQT_Basic", "via": ["solution", "statement"]}
+{"parent": "OpCharQT.lemma_7", "child": "OpCharQT_Semigroup", "via": ["solution", "statement"]}
+{"parent": "OpCharQT.lemma_7", "child": "OpCharQT_Experiment", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.compact_whittaker_eq_godement_local", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CompactWhittakerEqGodementLocal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.compact_whittaker_eq_godement_local", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteThetaLifts_RationalPrimesBelowPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.compact_whittaker_eq_godement_local", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_SquareIntegrable_SSmooth", "via": ["solution", "statement"]}
@@ -71379,7 +71379,7 @@
 {"parent": "GlobalTheory.LeftVertexPar.goodPar_P", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_CuspAlongSmoothRows", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeftVertexPar.goodPar_P", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeftVertexPar.goodPar_P", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RangeSndRel", "via": ["solution", "statement"]}
-{"parent": "FoxmanQFT.lemma_4_20", "child": "FoxmanQFT_Diagrams", "via": ["statement"]}
+{"parent": "FoxmanQFT.lemma_4_20", "child": "FoxmanQFT_Diagrams", "via": ["solution", "statement"]}
 {"parent": "UFThreshold.lemma_7", "child": "UFThreshold_EdgeClustering", "via": ["statement"]}
 {"parent": "GlobalTheory.VacNormMean.ip_eq_normSq", "child": "Formalism_LocalToGlobal_IndefiniteReal_LevelTypeEquivalence_FDMSubCompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacNormMean.ip_eq_normSq", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
@@ -74168,7 +74168,7 @@
 {"parent": "GlobalTheory.SplitIdele.absE_idl", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalMomentMatrixTransform", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitIdele.absE_idl", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHomSuppSplit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitIdele.absE_idl", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
-{"parent": "TransvCZAlmostGood.leibniz_cell_complex", "child": "TransvCZAlmostGood_Subdivision", "via": ["statement"]}
+{"parent": "TransvCZAlmostGood.leibniz_cell_complex", "child": "TransvCZAlmostGood_Subdivision", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CauchyUnit.padN_pair", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteThetaLifts_RationalPrimesBelowPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CauchyUnit.padN_pair", "child": "Development_WeilBound_RepresentationTheoryGL_JacquetShalikaBounds_CauchyIdentity_CauchyVariationInequality", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CauchyUnit.padN_pair", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CauchyIdentitySchurGL3GL2", "via": ["solution", "statement"]}
@@ -88012,7 +88012,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TensorBcrisValueFrobeniusOfInverseEisensteinTwisStatement", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsPotential", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TensorBcrisValueFrobeniusOfInverseEisensteinTwisStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__OneSubPhiOntoOfFilZero_780206c7eb754b4a", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TensorBcrisValueFrobeniusOfInverseEisensteinTwisStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeCrystallineLattices_f7c19956c6994ea9", "via": ["statement"]}
-{"parent": "FoxmanQFT.eq_4_18", "child": "FoxmanQFT_Diagrams", "via": ["statement"]}
+{"parent": "FoxmanQFT.eq_4_18", "child": "FoxmanQFT_Diagrams", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigAStabilizerHaarUnfoldingStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigAStabilizerHaarUnfolding", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigAStabilizerHaarUnfoldingStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigAStabilizerHaarUnfoldingStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["statement"]}

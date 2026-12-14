@@ -5124,12 +5124,12 @@
 {"parent": "UnivESD.Universality.lemma_4_2", "child": "UnivESD_Universality_Model", "via": ["statement"]}
 {"parent": "UnivESD.Universality.lemma_4_3", "child": "UnivESD_Universality_Basic", "via": ["statement"]}
 {"parent": "UnivESD.Universality.lemma_4_3", "child": "UnivESD_Universality_Model", "via": ["statement"]}
-{"parent": "UnivESD.Universality.lemma_A_1", "child": "UnivESD_Universality_Basic", "via": ["statement"]}
-{"parent": "UnivESD.Universality.lemma_A_1", "child": "UnivESD_Universality_Model", "via": ["statement"]}
-{"parent": "UnivESD.Universality.lemma_A_2", "child": "UnivESD_Universality_Basic", "via": ["statement"]}
-{"parent": "UnivESD.Universality.lemma_A_2", "child": "UnivESD_Universality_Model", "via": ["statement"]}
-{"parent": "UnivESD.Universality.lemma_A_4", "child": "UnivESD_Universality_Basic", "via": ["statement"]}
-{"parent": "UnivESD.Universality.lemma_A_4", "child": "UnivESD_Universality_Model", "via": ["statement"]}
+{"parent": "UnivESD.Universality.lemma_A_1", "child": "UnivESD_Universality_Basic", "via": ["solution", "statement"]}
+{"parent": "UnivESD.Universality.lemma_A_1", "child": "UnivESD_Universality_Model", "via": ["solution", "statement"]}
+{"parent": "UnivESD.Universality.lemma_A_2", "child": "UnivESD_Universality_Basic", "via": ["solution", "statement"]}
+{"parent": "UnivESD.Universality.lemma_A_2", "child": "UnivESD_Universality_Model", "via": ["solution", "statement"]}
+{"parent": "UnivESD.Universality.lemma_A_4", "child": "UnivESD_Universality_Basic", "via": ["solution", "statement"]}
+{"parent": "UnivESD.Universality.lemma_A_4", "child": "UnivESD_Universality_Model", "via": ["solution", "statement"]}
 {"parent": "UnivESD.Universality.proposition_2_2", "child": "UnivESD_Universality_Basic", "via": ["statement"]}
 {"parent": "UnivESD.Universality.proposition_2_2", "child": "UnivESD_Universality_Model", "via": ["statement"]}
 {"parent": "UnivESD.Universality.proposition_5_1", "child": "UnivESD_Universality_Basic", "via": ["statement"]}
@@ -40254,7 +40254,7 @@
 {"parent": "WalledBrauer.Center.proposition_2_6", "child": "WalledBrauer_Center_Setting", "via": ["solution", "statement"]}
 {"parent": "WalledBrauer.Center.proposition_2_7", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
 {"parent": "WalledBrauer.Center.proposition_3_1", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
-{"parent": "WalledBrauer.Center.stembridge_power_sums_generate", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
+{"parent": "WalledBrauer.Center.stembridge_power_sums_generate", "child": "WalledBrauer_Center_Setting", "via": ["solution", "statement"]}
 {"parent": "WalledBrauer.Center.theorem_3_5", "child": "WalledBrauer_Center_Setting", "via": ["statement"]}
 {"parent": "WalledBrauer.LevelTwo.corner_dimension", "child": "WalledBrauer_LevelTwo_Setting", "via": ["statement"]}
 {"parent": "WalledBrauer.LevelTwo.isomorphism_theorem", "child": "WalledBrauer_LevelTwo_Setting", "via": ["statement"]}
@@ -40265,10 +40265,10 @@
 {"parent": "WalledBrauer.LevelTwo.proposition_4_2", "child": "WalledBrauer_LevelTwo_Setting", "via": ["solution", "statement"]}
 {"parent": "WalledBrauer.SuperSchurWeyl.equation_2_1_2_2", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["solution", "statement"]}
 {"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_1", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["solution", "statement"]}
-{"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_3", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["statement"]}
+{"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_3", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["solution", "statement"]}
 {"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_4", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["statement"]}
-{"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_6", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["statement"]}
-{"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_7", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["statement"]}
+{"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_6", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["solution", "statement"]}
+{"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_7", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["solution", "statement"]}
 {"parent": "WalledBrauer.SuperSchurWeyl.theorem_7_5", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["statement"]}
 {"parent": "WalledBrauer.SuperSchurWeyl.theorem_7_8", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["statement"]}
 {"parent": "WalledBrauer_Blocks_Algebra", "child": "WalledBrauer_Blocks_Diagram", "via": ["statement"]}

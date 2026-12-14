@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a8.Thm_FasterRandDD_theorem_S6
 -- name    : FasterRandDD.theorem_S6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:18:32.378171+00:00
 -- url     : https://prove2.me/theorems/0ea85348-0540-587c-a224-d555410384dc

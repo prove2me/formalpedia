@@ -40822,8 +40822,8 @@
 {"parent": "SpectralFeedback.lidskii_reverse_order", "child": "RetailVariety_Fashion_Majorization", "via": ["statement"]}
 {"parent": "SpectralFeedback.lidskii_reverse_order", "child": "SpectralFeedback_eigDesc", "via": ["statement"]}
 {"parent": "SpectralFeedback.reverse_paired_atoms_spectrum", "child": "SpectralFeedback_pairAtom", "via": ["statement"]}
-{"parent": "SpectralFeedback.schur_concave_of_symmetric_concave", "child": "RetailVariety_Fashion_Majorization", "via": ["statement"]}
-{"parent": "SpectralFeedback.schur_concave_of_symmetric_concave", "child": "SpectralFeedback_rewardSet", "via": ["statement"]}
+{"parent": "SpectralFeedback.schur_concave_of_symmetric_concave", "child": "RetailVariety_Fashion_Majorization", "via": ["solution", "statement"]}
+{"parent": "SpectralFeedback.schur_concave_of_symmetric_concave", "child": "SpectralFeedback_rewardSet", "via": ["solution", "statement"]}
 {"parent": "SpectralFeedback.theorem_H_2_binary_optimizer", "child": "SpectralFeedback_pairAtom", "via": ["statement"]}
 {"parent": "SpectralFeedback.theorem_H_2_binary_optimizer", "child": "SpectralFeedback_rewardSet", "via": ["statement"]}
 {"parent": "SpectralFeedback_Supplement_chi", "child": "SpectralFeedback_eigDesc", "via": ["statement"]}
@@ -66247,7 +66247,7 @@
 {"parent": "SubspaceConv.theorem_1", "child": "SubspaceConv_SubLE", "via": ["statement"]}
 {"parent": "SubspaceConv.theorem_1", "child": "SubspaceConv_zeta", "via": ["statement"]}
 {"parent": "SubspaceConv.theorem_1", "child": "SubspaceConv_zetaT", "via": ["statement"]}
-{"parent": "SubspaceConv.transposition", "child": "SubspaceConv_LinSLP", "via": ["statement"]}
+{"parent": "SubspaceConv.transposition", "child": "SubspaceConv_LinSLP", "via": ["solution", "statement"]}
 {"parent": "SubspaceConv_Mq", "child": "SubspaceConv_SubLE", "via": ["statement"]}
 {"parent": "SubspaceConv_Supplement_incidence", "child": "SubspaceConv_Supplement_Gr", "via": ["statement"]}
 {"parent": "SubspaceConv_Supplement_kernelMul", "child": "SubspaceConv_Supplement_Gr", "via": ["statement"]}
@@ -68009,8 +68009,8 @@
 {"parent": "SunGroupIso.Class2.lemma_4_14", "child": "GroupIsoPoly_encPair", "via": ["statement"]}
 {"parent": "SunGroupIso.Class2.lemma_4_14", "child": "HMBinPacking_OutputsWithin", "via": ["statement"]}
 {"parent": "SunGroupIso.Class2.lemma_4_14", "child": "SunGroupIso_Class2_Restriction", "via": ["statement"]}
-{"parent": "SunGroupIso.Class2.lemma_4_15", "child": "HMBinPacking_OutputsWithin", "via": ["statement"]}
-{"parent": "SunGroupIso.Class2.lemma_4_15", "child": "SunGroupIso_Class2_Restriction", "via": ["statement"]}
+{"parent": "SunGroupIso.Class2.lemma_4_15", "child": "HMBinPacking_OutputsWithin", "via": ["solution", "statement"]}
+{"parent": "SunGroupIso.Class2.lemma_4_15", "child": "SunGroupIso_Class2_Restriction", "via": ["solution", "statement"]}
 {"parent": "SunGroupIso.Class2.lemma_4_16", "child": "GroupIsoPoly_encPair", "via": ["statement"]}
 {"parent": "SunGroupIso.Class2.lemma_4_16", "child": "HMBinPacking_OutputsWithin", "via": ["statement"]}
 {"parent": "SunGroupIso.Class2.lemma_4_16", "child": "SunGroupIso_Class2_Restriction", "via": ["statement"]}
@@ -68029,11 +68029,11 @@
 {"parent": "SunGroupIso.Class2.theorem_1_1", "child": "SunGroupIso_Class2_Basic", "via": ["statement"]}
 {"parent": "SunGroupIso.Class2.theorem_2_1", "child": "HMBinPacking_OutputsWithin", "via": ["statement"]}
 {"parent": "SunGroupIso.Class2.theorem_2_1", "child": "SunGroupIso_Class2_Tensor", "via": ["statement"]}
-{"parent": "SunGroupIso.Class2.theorem_2_3", "child": "HMBinPacking_OutputsWithin", "via": ["statement"]}
-{"parent": "SunGroupIso.Class2.theorem_2_3", "child": "SunGroupIso_Class2_Tensor", "via": ["statement"]}
-{"parent": "SunGroupIso.Class2.theorem_5_1", "child": "GroupIsoPoly_encPair", "via": ["statement"]}
-{"parent": "SunGroupIso.Class2.theorem_5_1", "child": "HMBinPacking_OutputsWithin", "via": ["statement"]}
-{"parent": "SunGroupIso.Class2.theorem_5_1", "child": "SunGroupIso_Class2_Restriction", "via": ["statement"]}
+{"parent": "SunGroupIso.Class2.theorem_2_3", "child": "HMBinPacking_OutputsWithin", "via": ["solution", "statement"]}
+{"parent": "SunGroupIso.Class2.theorem_2_3", "child": "SunGroupIso_Class2_Tensor", "via": ["solution", "statement"]}
+{"parent": "SunGroupIso.Class2.theorem_5_1", "child": "GroupIsoPoly_encPair", "via": ["solution", "statement"]}
+{"parent": "SunGroupIso.Class2.theorem_5_1", "child": "HMBinPacking_OutputsWithin", "via": ["solution", "statement"]}
+{"parent": "SunGroupIso.Class2.theorem_5_1", "child": "SunGroupIso_Class2_Restriction", "via": ["solution", "statement"]}
 {"parent": "SunGroupIso_Class2_Basic", "child": "GroupIsoPoly_encPair", "via": ["statement"]}
 {"parent": "SunGroupIso_Class2_ExtVector", "child": "SunGroupIso_Class2_Restriction", "via": ["statement"]}
 {"parent": "SunGroupIso_Class2_MatrixTuple", "child": "SunGroupIso_Class2_ExtVector", "via": ["statement"]}
@@ -68200,11 +68200,11 @@
 {"parent": "SupLatW.supLat_le_of_dvd", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeSupremumLine_EqSupLatOfCovBy", "via": ["solution", "statement"]}
 {"parent": "SupLatW.supLat_le_of_dvd", "child": "Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_FGTorsionFreeGen", "via": ["solution", "statement"]}
 {"parent": "SupLatW.supLat_le_of_dvd", "child": "SupLatW.inv_smul_mem_iff", "via": ["solution"]}
-{"parent": "SuperBAE.Restriction.bae_restriction", "child": "SuperBAE_Restriction_Model", "via": ["statement"]}
+{"parent": "SuperBAE.Restriction.bae_restriction", "child": "SuperBAE_Restriction_Model", "via": ["solution", "statement"]}
 {"parent": "SuperBAE.Restriction.eq_4_3_trivial", "child": "SuperBAE_Restriction_Model", "via": ["solution", "statement"]}
 {"parent": "SuperBAE.Restriction.lift_either", "child": "SuperBAE_Restriction_Model", "via": ["statement"]}
 {"parent": "SuperBAE.Restriction.product_4_6", "child": "SuperBAE_Restriction_Model", "via": ["solution", "statement"]}
-{"parent": "SuperBAE.Restriction.reduced_system", "child": "SuperBAE_Restriction_Model", "via": ["statement"]}
+{"parent": "SuperBAE.Restriction.reduced_system", "child": "SuperBAE_Restriction_Model", "via": ["solution", "statement"]}
 {"parent": "SuperBAE.Restriction.specialization", "child": "SuperBAE_Restriction_Model", "via": ["solution", "statement"]}
 {"parent": "SuperPareto.indep_isWNA", "child": "SuperPareto_IsWNA", "via": ["solution", "statement"]}
 {"parent": "SuperPareto.lemma_1", "child": "SuperPareto_IsWNA", "via": ["solution", "statement"]}
@@ -68220,7 +68220,7 @@
 {"parent": "SuperPolyak.lemma_4_1", "child": "SuperPolyak_solutionSet", "via": ["solution", "statement"]}
 {"parent": "SuperPolyak.lemma_4_2_aiming", "child": "SuperPolyak_Setting", "via": ["statement"]}
 {"parent": "SuperPolyak.lemma_A_2", "child": "SuperPolyak_bundleMatrix", "via": ["statement"]}
-{"parent": "SuperPolyak.proposition_4_1", "child": "SuperPolyak_bundleMatrix", "via": ["statement"]}
+{"parent": "SuperPolyak.proposition_4_1", "child": "SuperPolyak_bundleMatrix", "via": ["solution", "statement"]}
 {"parent": "SuperPolyak_Setting", "child": "SuperPolyak_solutionSet", "via": ["statement"]}
 {"parent": "SuperRamanujan227.Main.Supplement.claim_3_2", "child": "SuperRamanujan227_Main_Supplement_Transforms", "via": ["statement"]}
 {"parent": "SuperRamanujan227.Main.Supplement.claim_3_3", "child": "SuperRamanujan227_Main_Supplement_Transforms", "via": ["statement"]}
@@ -70485,11 +70485,11 @@
 {"parent": "SymPolyOpt.Quartic.theorem_5_5", "child": "SymPolyOpt_Quartic_Setting", "via": ["statement"]}
 {"parent": "SymPolyOpt_PowerSumUB_Setting", "child": "SymPolyOpt_PowerSumLB_Setting", "via": ["statement"]}
 {"parent": "SymPolyOpt_Quartic_Setting", "child": "SymPolyOpt_Putinar_Setting", "via": ["statement"]}
-{"parent": "SymTensorNet.eq_10", "child": "SymTensorNet_FewLegs", "via": ["statement"]}
+{"parent": "SymTensorNet.eq_10", "child": "SymTensorNet_FewLegs", "via": ["solution", "statement"]}
 {"parent": "SymTensorNet.eq_11", "child": "SymTensorNet_FewLegs", "via": ["statement"]}
 {"parent": "SymTensorNet.eq_12", "child": "SymTensorNet_FewLegs", "via": ["statement"]}
 {"parent": "SymTensorNet.eq_13", "child": "SymTensorNet_FewLegs", "via": ["statement"]}
-{"parent": "SymTensorNet.eq_14", "child": "SymTensorNet_FewLegs", "via": ["statement"]}
+{"parent": "SymTensorNet.eq_14", "child": "SymTensorNet_FewLegs", "via": ["solution", "statement"]}
 {"parent": "SymTensorNet.eq_15", "child": "SymTensorNet_StructuralTensor", "via": ["statement"]}
 {"parent": "SymTensorNet.eq_4_5", "child": "SymTensorNet_IrrepCatalogue", "via": ["statement"]}
 {"parent": "SymTensorNet.eq_9", "child": "SymTensorNet_FusionData", "via": ["statement"]}
@@ -70518,7 +70518,7 @@
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.Supplement.lemma_C_4", "child": "SymmetricDepthHierarchy_ConstantDepth_Supplement_Paths", "via": ["solution", "statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.Supplement.lemma_C_6", "child": "SymmetricDepthHierarchy_ConstantDepth_Supplement_Logic", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.Supplement.lemma_C_7", "child": "SymmetricDepthHierarchy_ConstantDepth_Supplement_Logic", "via": ["statement"]}
-{"parent": "SymmetricDepthHierarchy.ConstantDepth.Supplement.lemma_C_8", "child": "SymmetricDepthHierarchy_ConstantDepth_Supplement_Logic", "via": ["statement"]}
+{"parent": "SymmetricDepthHierarchy.ConstantDepth.Supplement.lemma_C_8", "child": "SymmetricDepthHierarchy_ConstantDepth_Supplement_Logic", "via": ["solution", "statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.Supplement.lemma_C_9", "child": "SymmetricDepthHierarchy_ConstantDepth_Supplement_Logic", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.Supplement.proposition_7_5", "child": "SymmetricDepthHierarchy_ConstantDepth_Supplement_Joint", "via": ["solution", "statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.Supplement.theorem_4_1", "child": "SymmetricDepthHierarchy.ConstantDepth.Supplement.theorem_4_3", "via": ["solution"]}
@@ -70580,7 +70580,7 @@
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.richness_forestwidth", "child": "SymmetricDepthHierarchy_ConstantDepth_Richness", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.richness_minor", "child": "HadwigerConj_Defs", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.richness_minor", "child": "SymmetricDepthHierarchy_ConstantDepth_Richness", "via": ["statement"]}
-{"parent": "SymmetricDepthHierarchy.ConstantDepth.rigidification", "child": "SymmetricDepthHierarchy_ConstantDepth_Circuit", "via": ["statement"]}
+{"parent": "SymmetricDepthHierarchy.ConstantDepth.rigidification", "child": "SymmetricDepthHierarchy_ConstantDepth_Circuit", "via": ["solution", "statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.support_theorem", "child": "SymmetricDepthHierarchy_ConstantDepth_Circuit", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.support_theorem", "child": "SymmetricDepthHierarchy_ConstantDepth_Support", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.weak_oddomorphism_richness", "child": "SymmetricDepthHierarchy_ConstantDepth_Oddomorphism", "via": ["statement"]}
@@ -87320,14 +87320,14 @@
 {"parent": "TeleDriving_AsymRich_NStar", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
 {"parent": "TelehealthParity.Access.corollary_1", "child": "TelehealthParity_Access_Setting", "via": ["statement"]}
 {"parent": "TelehealthParity.Access.corollary_2", "child": "TelehealthParity_Access_Setting", "via": ["statement"]}
-{"parent": "TelehealthParity.Access.lemma_2", "child": "TelehealthParity_Access_Setting", "via": ["statement"]}
+{"parent": "TelehealthParity.Access.lemma_2", "child": "TelehealthParity_Access_Setting", "via": ["solution", "statement"]}
 {"parent": "TelehealthParity.Access.lemma_3", "child": "TelehealthParity_Access_Setting", "via": ["solution", "statement"]}
 {"parent": "TelehealthParity.Access.proposition_3", "child": "TelehealthParity_Access_Setting", "via": ["statement"]}
 {"parent": "TelehealthParity.Access.proposition_4", "child": "TelehealthParity_Access_Setting", "via": ["solution", "statement"]}
-{"parent": "TelehealthParity.Access.theorem_1", "child": "TelehealthParity_Access_Equilibrium", "via": ["statement"]}
-{"parent": "TelehealthParity.Access.theorem_1", "child": "TelehealthParity_Access_Setting", "via": ["statement"]}
-{"parent": "TelehealthParity.Access.theorem_2", "child": "TelehealthParity_Access_Equilibrium", "via": ["statement"]}
-{"parent": "TelehealthParity.Access.theorem_2", "child": "TelehealthParity_Access_Setting", "via": ["statement"]}
+{"parent": "TelehealthParity.Access.theorem_1", "child": "TelehealthParity_Access_Equilibrium", "via": ["solution", "statement"]}
+{"parent": "TelehealthParity.Access.theorem_1", "child": "TelehealthParity_Access_Setting", "via": ["solution", "statement"]}
+{"parent": "TelehealthParity.Access.theorem_2", "child": "TelehealthParity_Access_Equilibrium", "via": ["solution", "statement"]}
+{"parent": "TelehealthParity.Access.theorem_2", "child": "TelehealthParity_Access_Setting", "via": ["solution", "statement"]}
 {"parent": "TelehealthParity.Access.theorem_3", "child": "TelehealthParity_Access_Equilibrium", "via": ["statement"]}
 {"parent": "TelehealthParity.Access.theorem_3", "child": "TelehealthParity_Access_Setting", "via": ["statement"]}
 {"parent": "TelehealthParity.Access.theorem_4", "child": "TelehealthParity_Access_Setting", "via": ["statement"]}
@@ -87704,7 +87704,7 @@
 {"parent": "TensorCubeEmitter", "child": "CookPvsNP_StackProgram", "via": ["statement"]}
 {"parent": "TensorCubeEmitter", "child": "TensorNP_Eigen_Defs", "via": ["statement"]}
 {"parent": "TensorCubeEmitter.selectProg_correct", "child": "TensorCubeEmitter", "via": ["solution", "statement"]}
-{"parent": "TensorIso233.BQP.lemma_3_2", "child": "TensorIso233_BQP_Bilinear", "via": ["statement"]}
+{"parent": "TensorIso233.BQP.lemma_3_2", "child": "TensorIso233_BQP_Bilinear", "via": ["solution", "statement"]}
 {"parent": "TensorIso233.BQP.lemma_4_3", "child": "TensorIso233_BQP_Tensor", "via": ["solution", "statement"]}
 {"parent": "TensorIso233.BQP.lemma_5_3", "child": "TensorIso233_BQP_PureCube", "via": ["statement"]}
 {"parent": "TensorIso233.BQP.lemma_7_1", "child": "TensorIso233_BQP_Pencil", "via": ["statement"]}

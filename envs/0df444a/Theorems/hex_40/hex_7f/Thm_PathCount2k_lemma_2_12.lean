@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_7f.Thm_PathCount2k_lemma_2_12
 -- name    : PathCount2k.lemma_2_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T06:45:53.651418+00:00
 -- url     : https://prove2.me/theorems/407f108f-694f-4177-92e9-a456e55317bb

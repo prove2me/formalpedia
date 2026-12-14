@@ -9067,8 +9067,8 @@
 {"parent": "LinSysAmp.lemma_4_1", "child": "LinSysAmp_MarkovNotions", "via": ["solution", "statement"]}
 {"parent": "LinSysAmp.lemma_4_1", "child": "LinSysAmp_additiveWalk", "via": ["solution", "statement"]}
 {"parent": "LinSysAmp.lemma_4_5_accept", "child": "LinSysAmp_rankUpdate", "via": ["solution", "statement"]}
-{"parent": "LinSysAmp.lemma_4_5_cost", "child": "LinSysAmp_omegaAlg", "via": ["statement"]}
-{"parent": "LinSysAmp.lemma_4_5_cost", "child": "OAI_MatrixMultiplication_Arithmetic_omega", "via": ["statement"]}
+{"parent": "LinSysAmp.lemma_4_5_cost", "child": "LinSysAmp_omegaAlg", "via": ["solution", "statement"]}
+{"parent": "LinSysAmp.lemma_4_5_cost", "child": "OAI_MatrixMultiplication_Arithmetic_omega", "via": ["solution", "statement"]}
 {"parent": "LinSysAmp.lemma_4_5_spectral", "child": "LinSysAmp_MarkovNotions", "via": ["solution", "statement"]}
 {"parent": "LinSysAmp.lemma_4_5_spectral", "child": "LinSysAmp_rankUpdate", "via": ["solution", "statement"]}
 {"parent": "LinSysAmp.lemma_4_5_valid", "child": "LinSysAmp_rankUpdate", "via": ["solution", "statement"]}
@@ -27971,9 +27971,9 @@
 {"parent": "LowRankShifts.MatPoly.section_2_5_eq_1", "child": "LowRankShifts_MatPoly_Fourier", "via": ["solution", "statement"]}
 {"parent": "LowRankShifts.MatPoly.section_2_5_eq_2", "child": "LowRankShifts_MatPoly_Fourier", "via": ["solution", "statement"]}
 {"parent": "LowRankShifts.MatPoly.section_2_5_eq_2", "child": "ZamirInversion581_Mult_Uniform", "via": ["solution", "statement"]}
-{"parent": "LowRankShifts.MatPoly.theorem_2_5", "child": "LowRankShifts_MatPoly_Inputs", "via": ["statement"]}
-{"parent": "LowRankShifts.MatPoly.theorem_2_5", "child": "LowRankShifts_MatPoly_Machine", "via": ["statement"]}
-{"parent": "LowRankShifts.MatPoly.theorem_2_5", "child": "LowRankShifts_MatPoly_MatPoly", "via": ["statement"]}
+{"parent": "LowRankShifts.MatPoly.theorem_2_5", "child": "LowRankShifts_MatPoly_Inputs", "via": ["solution", "statement"]}
+{"parent": "LowRankShifts.MatPoly.theorem_2_5", "child": "LowRankShifts_MatPoly_Machine", "via": ["solution", "statement"]}
+{"parent": "LowRankShifts.MatPoly.theorem_2_5", "child": "LowRankShifts_MatPoly_MatPoly", "via": ["solution", "statement"]}
 {"parent": "LowRankShifts.MatPoly.theorem_3_4", "child": "LowRankShifts_MatPoly_Inputs", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.theorem_3_4", "child": "LowRankShifts_MatPoly_Machine", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.theorem_3_4", "child": "LowRankShifts_MatPoly_MatPoly", "via": ["statement"]}

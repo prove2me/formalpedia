@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ee.Thm_EmbSelfTest_proposition_2_5
 -- name    : EmbSelfTest.proposition_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:38:29.745338+00:00
 -- url     : https://prove2.me/theorems/e5eeb0e3-6ed5-5d36-a5ef-293306867ecb

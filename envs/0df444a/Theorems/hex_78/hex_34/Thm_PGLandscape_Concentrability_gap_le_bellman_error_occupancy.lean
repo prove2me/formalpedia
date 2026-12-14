@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_34.Thm_PGLandscape_Concentrability_gap_le_bellman_error_occupancy
 -- name    : PGLandscape.Concentrability.gap_le_bellman_error_occupancy
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:29:24.53999+00:00
 -- url     : https://prove2.me/theorems/78349407-2573-4d76-bd32-53e25f70fb4a

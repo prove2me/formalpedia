@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_9d.Thm_PIT_amitsur_levitzki
 -- name    : PIT.amitsur_levitzki
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-06T10:24:24.261708+00:00
 -- url     : https://prove2.me/theorems/6f9d5186-d78c-574c-a524-ba2252301c29
