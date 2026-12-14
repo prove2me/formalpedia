@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b6.Thm_GlobalTheory_TwPlaces_rou_mul
 -- name    : GlobalTheory.TwPlaces.rou_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:07:28.896203+00:00
 -- url     : https://prove2.me/theorems/6cb6b0cb-aae9-5b54-8690-275a643beb34

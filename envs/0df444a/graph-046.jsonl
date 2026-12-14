@@ -40878,7 +40878,7 @@
 {"parent": "RobustGeneralization.BernUpper.theorem27_single_sample_generalization", "child": "RobustGeneralization_BernUpper_Model", "via": ["solution", "statement"]}
 {"parent": "RobustGeneralization.BernUpper.threshold_undoes_linf_adversary", "child": "RobustGeneralization_BernUpper_Model", "via": ["solution", "statement"]}
 {"parent": "RobustGeneralization.GaussLower.corollary23_robust_error_lower_bound", "child": "RobustGeneralization_GaussLower_Model", "via": ["solution", "statement"]}
-{"parent": "RobustGeneralization.GaussLower.eq2_posterior_swap", "child": "RobustGeneralization_GaussLower_Model", "via": ["statement"]}
+{"parent": "RobustGeneralization.GaussLower.eq2_posterior_swap", "child": "RobustGeneralization_GaussLower_Model", "via": ["solution", "statement"]}
 {"parent": "RobustGeneralization.GaussLower.eq3_posterior_predictive", "child": "RobustGeneralization_GaussLower_Model", "via": ["solution", "statement"]}
 {"parent": "RobustGeneralization.GaussLower.max_gaussian_bound", "child": "RobustGeneralization_GaussLower_Model", "via": ["solution", "statement"]}
 {"parent": "RobustGeneralization.GaussLower.psi_lower_bound", "child": "RobustGeneralization_GaussLower_Model", "via": ["solution", "statement"]}

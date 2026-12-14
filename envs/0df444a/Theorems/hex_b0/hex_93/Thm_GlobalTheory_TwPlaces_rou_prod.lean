@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_93.Thm_GlobalTheory_TwPlaces_rou_prod
 -- name    : GlobalTheory.TwPlaces.rou_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:07:40.120765+00:00
 -- url     : https://prove2.me/theorems/b093028c-2909-5664-8451-5a3f39b401c9

@@ -75495,7 +75495,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k0232", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k3521", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k3176", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "sudoku16_xor_84_normalized_weight_55_is_excluded", "child": "sudoku16_xor_84_normalized_case", "via": ["statement"]}
+{"parent": "sudoku16_xor_84_normalized_weight_55_is_excluded", "child": "sudoku16_xor_84_normalized_case", "via": ["solution", "statement"]}
 {"parent": "UnitaryProducts.PaperProof.all_sample_width_eventually", "child": "UnitaryProducts_Paper_Vocabulary", "via": ["solution", "statement"]}
 {"parent": "UnitaryProducts.PaperProof.all_sample_width_eventually", "child": "UnitaryProducts_Prose_Introduction", "via": ["solution", "statement"]}
 {"parent": "UnitaryProducts.PaperProof.all_sample_width_eventually", "child": "UnitaryProducts.Paper.walkCubic_sample", "via": ["solution", "statement"]}

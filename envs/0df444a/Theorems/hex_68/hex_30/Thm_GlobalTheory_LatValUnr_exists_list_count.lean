@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_30.Thm_GlobalTheory_LatValUnr_exists_list_count
 -- name    : GlobalTheory.LatValUnr.exists_list_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:11.450661+00:00
 -- url     : https://prove2.me/theorems/68303c8a-17ca-59f2-b8de-d0840de4a6cf

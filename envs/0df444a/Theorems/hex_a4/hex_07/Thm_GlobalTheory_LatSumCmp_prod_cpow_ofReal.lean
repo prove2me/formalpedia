@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_07.Thm_GlobalTheory_LatSumCmp_prod_cpow_ofReal
 -- name    : GlobalTheory.LatSumCmp.prod_cpow_ofReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:39:37.460046+00:00
 -- url     : https://prove2.me/theorems/a407c2a3-1534-5b21-9211-f64ab1479982

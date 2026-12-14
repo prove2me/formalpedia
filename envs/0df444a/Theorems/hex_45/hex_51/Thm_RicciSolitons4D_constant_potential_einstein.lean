@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_51.Thm_RicciSolitons4D_constant_potential_einstein
 -- name    : RicciSolitons4D.constant_potential_einstein
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-14T17:28:10.033504+00:00
 -- url     : https://prove2.me/theorems/4551bbbd-27fe-5b56-92c6-80399525552d

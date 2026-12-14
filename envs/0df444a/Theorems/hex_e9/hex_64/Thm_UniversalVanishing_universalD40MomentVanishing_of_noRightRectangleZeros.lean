@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_64.Thm_UniversalVanishing_universalD40MomentVanishing_of_noRightRectangleZeros
 -- name    : UniversalVanishing.universalD40MomentVanishing_of_noRightRectangleZeros
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T17:10:04.73498+00:00
 -- url     : https://prove2.me/theorems/e9643dc5-09d7-5933-b062-65597e23268f

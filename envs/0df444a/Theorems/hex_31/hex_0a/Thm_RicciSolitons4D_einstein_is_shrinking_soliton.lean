@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_0a.Thm_RicciSolitons4D_einstein_is_shrinking_soliton
 -- name    : RicciSolitons4D.einstein_is_shrinking_soliton
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-14T17:28:40.837877+00:00
 -- url     : https://prove2.me/theorems/310a896d-9398-5449-993e-1a28a936201b

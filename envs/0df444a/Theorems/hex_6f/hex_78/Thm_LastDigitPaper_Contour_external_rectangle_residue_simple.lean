@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_78.Thm_LastDigitPaper_Contour_external_rectangle_residue_simple
 -- name    : LastDigitPaper.Contour.external_rectangle_residue_simple
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T15:42:04.797672+00:00
 -- url     : https://prove2.me/theorems/6f7840df-9192-57d9-8cb6-8c280d2e3b33

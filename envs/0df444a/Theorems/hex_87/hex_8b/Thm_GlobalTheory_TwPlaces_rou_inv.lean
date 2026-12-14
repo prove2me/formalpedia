@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_8b.Thm_GlobalTheory_TwPlaces_rou_inv
 -- name    : GlobalTheory.TwPlaces.rou_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:07:07.288183+00:00
 -- url     : https://prove2.me/theorems/878b0f52-33e7-51c2-b4af-3326682eff2f

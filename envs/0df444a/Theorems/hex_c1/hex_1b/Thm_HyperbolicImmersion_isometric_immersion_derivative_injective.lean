@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_1b.Thm_HyperbolicImmersion_isometric_immersion_derivative_injective
 -- name    : HyperbolicImmersion.isometric_immersion_derivative_injective
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-14T16:32:57.593604+00:00
 -- url     : https://prove2.me/theorems/c11b4fb6-0641-54ba-ab3b-9d027a5c89a6

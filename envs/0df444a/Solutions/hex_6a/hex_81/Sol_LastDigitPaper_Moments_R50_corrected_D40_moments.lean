@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for LastDigitPaper.Moments.R50_corrected_D40_moments
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T19:44:30.518873+00:00
 -- url     : https://prove2.me/submissions/cb489c0e-91c6-4828-b448-ab672b99427e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_4d.hex_53.Def_Paper_ContourDefs_Defs

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e0.Thm_GlobalTheory_CechPer_LogDer_hasFDerivAt_factor
 -- name    : GlobalTheory.CechPer.LogDer.hasFDerivAt_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:59:57.210172+00:00
 -- url     : https://prove2.me/theorems/40e0babe-d986-5e93-a7ac-01f7776ec4ee

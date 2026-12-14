@@ -7,7 +7,7 @@
 -- title:
 --   Boundary integral of a nonvanishing logarithmic derivative vanishes on a rectangle (modular definitions)
 -- statement:
---   If $g$ is analytic and nonvanishing on a closed complex rectangle and on a neighborhood of it, then the positively oriented boundary integral of $\logDeriv g$ is zero. This is local Cauchy–Goursat only; it does not totalize or vanish a global zero count.
+--   If $g$ is analytic and nonvanishing on a closed complex rectangle and on a neighborhood of it, then the positively oriented boundary integral of $\operatorname{logDeriv} g$ is zero. This is local Cauchy–Goursat only; it does not totalize or vanish a global zero count.
 -- source:
 --   Local proof package `results/prime-endings-analytic`, source module: RectangleArgument.lean. The exact declarations and proof terms were preserved in an aggregated source file and compiled locally against Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474.
 

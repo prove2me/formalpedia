@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_92.Thm_GlobalTheory_CechPer_LogDer_logDer_mul
 -- name    : GlobalTheory.CechPer.LogDer.logDer_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:01:13.729174+00:00
 -- url     : https://prove2.me/theorems/4792c623-6808-57bf-8f06-07c0ae01ecb2

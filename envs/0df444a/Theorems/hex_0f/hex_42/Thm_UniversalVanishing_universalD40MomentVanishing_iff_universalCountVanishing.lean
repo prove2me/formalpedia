@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_42.Thm_UniversalVanishing_universalD40MomentVanishing_iff_universalCountVanishing
 -- name    : UniversalVanishing.universalD40MomentVanishing_iff_universalCountVanishing
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T17:10:16.012801+00:00
 -- url     : https://prove2.me/theorems/0f4206df-f6aa-5fb9-a5e3-fb7e08e0435f

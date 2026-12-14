@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c0.Thm_ChachaPolyCt_minv_free_nullOk_v3
 -- name    : ChachaPolyCt.minv_free_nullOk_v3
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T19:33:12.200091+00:00
 -- url     : https://prove2.me/theorems/1dc0b169-38c9-507c-8797-a1191746b4b5

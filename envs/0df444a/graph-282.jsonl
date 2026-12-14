@@ -88347,7 +88347,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3310", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k2147", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2996", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ChachaPolyCt.minv_libcFreeOk_v2", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k3349", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k3291", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k3682", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -88633,7 +88632,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k2092", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k3232", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k3742", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ChachaPolyCt.minv_reallocOk_v2", "child": "ChachaPolyCt_MInv_v2", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3302", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k3135", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2653", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -88688,7 +88686,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k0714", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k2386", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k3062", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ChachaPolyCt.minv_mallocOk_v2", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k2104", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k1794", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k3767", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -89615,7 +89612,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2142", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k2789", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k1509", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ChachaPolyCt.minv_freeOk_v2", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2814", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3166", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2261", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -89827,7 +89823,6 @@
 {"parent": "BoundedPrimeGap.zhangTheorem2_TypeI_II", "child": "ZhangTheorem2Interface", "via": ["solution", "statement"]}
 {"parent": "BoundedPrimeGap.zhangTheorem2_TypeI_II", "child": "BoundedPrimeGap_definitions_v2", "via": ["solution", "statement"]}
 {"parent": "BoundedPrimeGap.zhangTheorem2_TypeI_II", "child": "ZhangSieve", "via": ["solution", "statement"]}
-{"parent": "ChachaPolyCt.minv_mallocImplOk_v2", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3190", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k2709", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3215", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -91319,7 +91314,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2578", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k2322", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2022", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ChachaPolyCt.minv_callocOk_v2", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
 {"parent": "DSubmissionMultiscalePlanFits2", "child": "DSubmissionMultiscalePlanRects2", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k2186", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2528", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -91651,7 +91645,6 @@
 {"parent": "MindUpload.TravelBudget.exactTravelBudgetFromOppositeTotals_clean", "child": "MindUpload_TravelBudget_defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k1984", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k1506", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ChachaPolyCt.minv_mallocImplZOk_v2", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3404", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3389", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k3716", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -92820,7 +92813,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3205", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k0887", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k1584", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ChachaPolyCt.minv_realloc_nullOk_v2", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k3480", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2208", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3052", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -95942,46 +95934,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_s40", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k1951", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_s40", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k1979", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_s40", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k1955", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_mallocOk_v2", "child": "ChachaPolyCt.minv_mallocOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_mallocOk_v2", "child": "ChachaPolyCt.minv_init_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_mallocOk_v2", "child": "ChachaPolyCt.minv_free_nullOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_mallocOk_v2", "child": "ChachaPolyCt.minv_freeOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_mallocOk_v2", "child": "ChachaPolyCt.minv_realloc_nullOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_mallocOk_v2", "child": "ChachaPolyCt.minv_callocOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_mallocOk_v2", "child": "ChachaPolyCt.minv_reallocOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_mallocOk_v2", "child": "ChachaPolyCt.minv_frame_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_reallocOk_v2", "child": "ChachaPolyCt.minv_mallocOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_reallocOk_v2", "child": "ChachaPolyCt.minv_init_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_reallocOk_v2", "child": "ChachaPolyCt.minv_free_nullOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_reallocOk_v2", "child": "ChachaPolyCt.minv_freeOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_reallocOk_v2", "child": "ChachaPolyCt.minv_realloc_nullOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_reallocOk_v2", "child": "ChachaPolyCt.minv_callocOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_reallocOk_v2", "child": "ChachaPolyCt.minv_reallocOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_reallocOk_v2", "child": "ChachaPolyCt.minv_frame_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_freeOk_v2", "child": "ChachaPolyCt.minv_mallocOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_freeOk_v2", "child": "ChachaPolyCt.minv_init_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_freeOk_v2", "child": "ChachaPolyCt.minv_free_nullOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_freeOk_v2", "child": "ChachaPolyCt.minv_freeOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_freeOk_v2", "child": "ChachaPolyCt.minv_realloc_nullOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_freeOk_v2", "child": "ChachaPolyCt.minv_callocOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_freeOk_v2", "child": "ChachaPolyCt.minv_reallocOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_freeOk_v2", "child": "ChachaPolyCt.minv_frame_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_callocOk_v2", "child": "ChachaPolyCt.minv_mallocOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_callocOk_v2", "child": "ChachaPolyCt.minv_init_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_callocOk_v2", "child": "ChachaPolyCt.minv_free_nullOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_callocOk_v2", "child": "ChachaPolyCt.minv_freeOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_callocOk_v2", "child": "ChachaPolyCt.minv_realloc_nullOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_callocOk_v2", "child": "ChachaPolyCt.minv_callocOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_callocOk_v2", "child": "ChachaPolyCt.minv_reallocOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_callocOk_v2", "child": "ChachaPolyCt.minv_frame_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_realloc_nullOk_v2", "child": "ChachaPolyCt.minv_mallocOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_realloc_nullOk_v2", "child": "ChachaPolyCt.minv_init_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_realloc_nullOk_v2", "child": "ChachaPolyCt.minv_free_nullOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_realloc_nullOk_v2", "child": "ChachaPolyCt.minv_freeOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_realloc_nullOk_v2", "child": "ChachaPolyCt.minv_realloc_nullOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_realloc_nullOk_v2", "child": "ChachaPolyCt.minv_callocOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_realloc_nullOk_v2", "child": "ChachaPolyCt.minv_reallocOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.heapReach_realloc_nullOk_v2", "child": "ChachaPolyCt.minv_frame_v2", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_s30", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k1483", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_s30", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k1468", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_s30", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k1484", "via": ["solution"]}
@@ -97352,14 +97304,6 @@
 {"parent": "SymQStab.Nine.exteriorHighMidCoeffLowBandSmallTop", "child": "SymQStab.Nine.exteriorHighMidCoeffLowBandCore", "via": ["solution"]}
 {"parent": "SymQStab.Nine.exteriorHighMidCoeffLowBandSmallTop", "child": "SymQStab.Nine.levelOneCapSixthCoeff", "via": ["solution"]}
 {"parent": "SymQStab.Nine.exteriorHighMidCoeffLowBandSmallTop", "child": "SymQStab.Nine.lowBandSmallTopSectionPointwise", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_mallocOk_v2", "child": "Arm64Ct.ctCallOut_of_treach", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_mallocOk_v2", "child": "Arm64Ct.runTo_stop", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_mallocOk_v2", "child": "ChachaPolyCt.minv_mallocImplOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_mallocOk_v2", "child": "Arm64Ct.lowEq_refl", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_mallocOk_v2", "child": "Arm64Ct.runTo_of_reaches", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_mallocOk_v2", "child": "Arm64v080Ct_Lib", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_mallocOk_v2", "child": "ChachaPolyCt.minv_frame_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_mallocOk_v2", "child": "Arm64Ct.treach_step", "via": ["solution"]}
 {"parent": "SymQStab.Nine.exteriorHighMidCoeffLowBand", "child": "SymQStab.Nine.lowBandSectionPointwise", "via": ["solution"]}
 {"parent": "SymQStab.Nine.exteriorHighMidCoeffLowBand", "child": "SymQStab.Nine.exteriorHighMidCoeffLowBandSmallTop", "via": ["solution"]}
 {"parent": "TernaryGoldbach.MinorArcs.typeII_a1_clean2", "child": "Helfgott.div_totient_lt_book", "via": ["solution"]}
@@ -97372,14 +97316,6 @@
 {"parent": "CatalyticNC2.uniform_nc2_in_almost_catalytic_logspace", "child": "CatalyticNC2.l1_uniform_program", "via": ["solution"]}
 {"parent": "CatalyticNC2.uniform_nc2_in_almost_catalytic_logspace", "child": "CatalyticNC2.wide_compile", "via": ["solution"]}
 {"parent": "CatalyticNC2.uniform_near_nc2_inCLP", "child": "CatalyticNC2.uniform_near_nc2_in_catalytic_logspace", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_freeOk_v2", "child": "ChachaPolyCt.minv_libcFreeOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_freeOk_v2", "child": "Arm64Ct.ctCallOut_of_treach", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_freeOk_v2", "child": "Arm64Ct.runTo_stop", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_freeOk_v2", "child": "Arm64Ct.lowEq_refl", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_freeOk_v2", "child": "Arm64Ct.runTo_of_reaches", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_freeOk_v2", "child": "Arm64v080Ct_Lib", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_freeOk_v2", "child": "ChachaPolyCt.minv_frame_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_freeOk_v2", "child": "Arm64Ct.treach_step", "via": ["solution"]}
 {"parent": "Helfgott.etaTwo_second_case_typeII_book_cleanfinal", "child": "Helfgott.etaTwo_second_case_typeII_a1_book_finalw", "via": ["solution"]}
 {"parent": "Helfgott.etaTwo_second_case_typeII_book_cleanfinal", "child": "Helfgott.etaTwo_second_case_typeII_a2_book_v12", "via": ["solution"]}
 {"parent": "Helfgott.etaTwo_second_case_typeII_book_cleanfinal", "child": "Helfgott.etaTwo_second_case_typeII_b_book_finalw", "via": ["solution"]}
@@ -97427,14 +97363,6 @@
 {"parent": "DynApproxIdx.Main.Wave18Edit.uniformSupport17At_of_uniformFinalPerScaleHandlerRunResidual", "child": "DynApproxIdx.Main.SplitLedgerPersistence.uniformImage_persistent", "via": ["solution"]}
 {"parent": "DynApproxIdx.Main.Wave18Edit.uniformSupport17At_of_uniformFinalPerScaleHandlerRunResidual", "child": "DynApproxIdx.Main.Wave17Counting.arithmetic17_static", "via": ["solution"]}
 {"parent": "DynApproxIdx.Main.Wave18Edit.uniformSupport17At_of_uniformFinalPerScaleHandlerRunResidual", "child": "DynApproxIdx.Main.native_rejected_live_frame", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_realloc_nullOk_v2", "child": "Arm64Ct.ctCallOut_of_treach", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_realloc_nullOk_v2", "child": "Arm64Ct.runTo_stop", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_realloc_nullOk_v2", "child": "ChachaPolyCt.minv_mallocImplOk_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_realloc_nullOk_v2", "child": "Arm64Ct.lowEq_mono", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_realloc_nullOk_v2", "child": "Arm64Ct.runTo_of_reaches", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_realloc_nullOk_v2", "child": "Arm64Ct.lowEq_refl", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_realloc_nullOk_v2", "child": "ChachaPolyCt.minv_frame_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_realloc_nullOk_v2", "child": "Arm64Ct.treach_step", "via": ["solution"]}
 {"parent": "GaussRepeaterNoGo.repeater_conditioned_probe_fractionally_extendible", "child": "BosonicLearn.husimi_fourier", "via": ["solution"]}
 {"parent": "GaussRepeaterNoGo.repeater_conditioned_probe_fractionally_extendible", "child": "GaussRepeaterNoGo.faithful_two_mode_squeezed_probe", "via": ["solution"]}
 {"parent": "GaussRepeaterNoGo.repeater_conditioned_probe_fractionally_extendible", "child": "GaussRepeaterNoGo.instrument_on_density_countable_ancilla", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_54.Thm_UniversalVanishing_riemannHypothesis_iff_universalD40MomentVanishing
 -- name    : UniversalVanishing.riemannHypothesis_iff_universalD40MomentVanishing
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T17:10:28.255234+00:00
 -- url     : https://prove2.me/theorems/f6540565-ea73-5bb9-80bb-397921530148

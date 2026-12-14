@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_03.Thm_GlobalTheory_LatValUnr_not_isUnit_natCast
 -- name    : GlobalTheory.LatValUnr.not_isUnit_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:24.953383+00:00
 -- url     : https://prove2.me/theorems/2e034f47-af40-5ac9-a2ae-0ac9a2abd017

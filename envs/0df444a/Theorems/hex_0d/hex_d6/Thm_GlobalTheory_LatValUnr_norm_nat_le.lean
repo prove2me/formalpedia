@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d6.Thm_GlobalTheory_LatValUnr_norm_nat_le
 -- name    : GlobalTheory.LatValUnr.norm_nat_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:20.883628+00:00
 -- url     : https://prove2.me/theorems/0dd6970e-2fa0-57f4-97e6-ef39dbc3410f

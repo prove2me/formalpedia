@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c5.Thm_GlobalTheory_ThKAutV_Smooth_contDiff_list_prod_mat
 -- name    : GlobalTheory.ThKAutV.Smooth.contDiff_list_prod_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:10:37.47768+00:00
 -- url     : https://prove2.me/theorems/a5c514c5-110c-50f5-94eb-7e6f6dcac971

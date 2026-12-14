@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2e.Thm_RobustGeneralization_GaussLower_eq2_posterior_swap
 -- name    : RobustGeneralization.GaussLower.eq2_posterior_swap
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-27T16:14:55.775553+00:00
 -- url     : https://prove2.me/theorems/5f2ebc8d-3199-4f64-ae1d-994e32110d4e

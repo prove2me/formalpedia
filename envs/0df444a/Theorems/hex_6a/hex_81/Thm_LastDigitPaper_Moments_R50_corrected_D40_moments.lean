@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_81.Thm_LastDigitPaper_Moments_R50_corrected_D40_moments
 -- name    : LastDigitPaper.Moments.R50_corrected_D40_moments
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T17:06:46.108518+00:00
 -- url     : https://prove2.me/theorems/6a8100b8-4e79-50f4-a1eb-394e68895d87

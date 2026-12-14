@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_fb.Thm_GlobalTheory_LevProd_Fwd_list_prod_mulSingle
 -- name    : GlobalTheory.LevProd.Fwd.list_prod_mulSingle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:47:23.472802+00:00
 -- url     : https://prove2.me/theorems/c7fb8025-ecef-58c6-8cdf-4656e9086aea

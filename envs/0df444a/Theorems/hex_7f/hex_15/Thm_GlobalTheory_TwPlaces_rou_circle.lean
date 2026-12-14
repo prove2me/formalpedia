@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_15.Thm_GlobalTheory_TwPlaces_rou_circle
 -- name    : GlobalTheory.TwPlaces.rou_circle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:07:08.871627+00:00
 -- url     : https://prove2.me/theorems/7f15b5f0-ad8d-579b-9af4-44d64bff07b8

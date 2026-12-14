@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_6f.Thm_GlobalTheory_LatValUnr_prime_eq_of_mem
 -- name    : GlobalTheory.LatValUnr.prime_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:46:32.161528+00:00
 -- url     : https://prove2.me/theorems/f26f0862-c547-5844-866b-d1fd96dce068

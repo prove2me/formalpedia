@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a8.Thm_MindUpload_MajorityMargins_exactlyWhichMajorityCountsFitThreeMarginals
 -- name    : MindUpload.MajorityMargins.exactlyWhichMajorityCountsFitThreeMarginals
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-14T18:37:48.687906+00:00
 -- url     : https://prove2.me/theorems/f9a85a95-b64c-53b7-9476-99e0772de312

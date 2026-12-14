@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_4d.Thm_WitnessExpansion_lemma_14
 -- name    : WitnessExpansion.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:56:53.514969+00:00
 -- url     : https://prove2.me/theorems/a14db60a-0b50-5675-b29b-58fb4f6a53b3

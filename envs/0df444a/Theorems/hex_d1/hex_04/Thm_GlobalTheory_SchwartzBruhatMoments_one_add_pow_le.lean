@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_04.Thm_GlobalTheory_SchwartzBruhatMoments_one_add_pow_le
 -- name    : GlobalTheory.SchwartzBruhatMoments.one_add_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:04:41.537158+00:00
 -- url     : https://prove2.me/theorems/d104049c-22bb-52dc-81c7-15f64ad0b84a

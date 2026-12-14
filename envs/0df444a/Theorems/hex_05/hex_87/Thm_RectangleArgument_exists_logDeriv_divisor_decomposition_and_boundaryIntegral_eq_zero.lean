@@ -7,7 +7,7 @@
 -- title:
 --   Finite-divisor decomposition with a zero rectangle integral
 -- statement:
---   For meromorphic $f$ with finite meromorphic-order at every point of a compact set $K$ and a rectangle inside the interior of $K$, there is an analytic nonvanishing $g$. Codiscretely on the interior, $\logDeriv f$ decomposes into the finite divisor sum plus $\logDeriv g$, and the rectangle integral of $\logDeriv g$ is zero. This is not yet a full zero-count vanishing result.
+--   For meromorphic $f$ with finite meromorphic-order at every point of a compact set $K$ and a rectangle inside the interior of $K$, there is an analytic nonvanishing $g$. Codiscretely on the interior, $\operatorname{logDeriv} f$ decomposes into the finite divisor sum plus $\operatorname{logDeriv} g$, and the rectangle integral of $\operatorname{logDeriv} g$ is zero. This is not yet a full zero-count vanishing result.
 -- source:
 --   Local proof package `results/prime-endings-analytic`, source module: RectangleArgument.lean. The exact declarations and proof terms were preserved in an aggregated source file and compiled locally against Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474.
 

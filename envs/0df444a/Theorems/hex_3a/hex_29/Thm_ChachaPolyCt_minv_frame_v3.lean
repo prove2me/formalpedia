@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_29.Thm_ChachaPolyCt_minv_frame_v3
 -- name    : ChachaPolyCt.minv_frame_v3
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T19:33:10.418323+00:00
 -- url     : https://prove2.me/theorems/3a295504-ffa3-5edf-b1cf-1f65d87d2f3d

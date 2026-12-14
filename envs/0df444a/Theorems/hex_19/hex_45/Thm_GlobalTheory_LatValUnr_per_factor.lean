@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_45.Thm_GlobalTheory_LatValUnr_per_factor
 -- name    : GlobalTheory.LatValUnr.per_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:46:49.237333+00:00
 -- url     : https://prove2.me/theorems/194527a5-7004-50d3-945b-989111ce242c

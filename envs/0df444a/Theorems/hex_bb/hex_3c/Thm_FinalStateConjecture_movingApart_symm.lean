@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_3c.Thm_FinalStateConjecture_movingApart_symm
 -- name    : FinalStateConjecture.movingApart_symm
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-14T17:07:31.793341+00:00
 -- url     : https://prove2.me/theorems/bb3c13e3-41f3-517a-ac30-a1d2e00cd135

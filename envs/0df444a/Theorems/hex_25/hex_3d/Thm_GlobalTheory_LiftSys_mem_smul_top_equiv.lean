@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_3d.Thm_GlobalTheory_LiftSys_mem_smul_top_equiv
 -- name    : GlobalTheory.LiftSys.mem_smul_top_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:47:36.783122+00:00
 -- url     : https://prove2.me/theorems/253da6a5-b855-54e7-8d0d-49ea37f9dfde

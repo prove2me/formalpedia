@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_8a.Thm_LastDigitPaper_Moments_Admissibility_R50_corrected_D40_moments_exists_rectangle
 -- name    : LastDigitPaper.Moments.Admissibility.R50_corrected_D40_moments_exists_rectangle
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T17:09:06.411202+00:00
 -- url     : https://prove2.me/theorems/df8aae83-1db6-5515-ae48-5452554a495f

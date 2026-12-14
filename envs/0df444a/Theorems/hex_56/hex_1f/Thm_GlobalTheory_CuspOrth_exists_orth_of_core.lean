@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_1f.Thm_GlobalTheory_CuspOrth_exists_orth_of_core
 -- name    : GlobalTheory.CuspOrth.exists_orth_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:58.489036+00:00
 -- url     : https://prove2.me/theorems/561f56d0-1eb4-5578-b373-b6c65da05b7d

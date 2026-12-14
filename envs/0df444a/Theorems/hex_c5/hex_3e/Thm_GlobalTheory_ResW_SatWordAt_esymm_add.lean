@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_3e.Thm_GlobalTheory_ResW_SatWordAt_esymm_add
 -- name    : GlobalTheory.ResW.SatWordAt.esymm_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:05:33.253897+00:00
 -- url     : https://prove2.me/theorems/c53ed58e-6062-553d-9f22-238318ae97e0

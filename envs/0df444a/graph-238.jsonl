@@ -79722,7 +79722,7 @@
 {"parent": "EffectiveFaltings_AbelianSetting_AbelianVariety_Point_v2", "child": "Common_AbelianSetting_specMap", "via": ["statement"]}
 {"parent": "SharpMordellConjecture_Arithmetic_SmoothCurve_IsBaseChange", "child": "SharpMordellConjecture_Arithmetic_SmoothCurve_Pair", "via": ["statement"]}
 {"parent": "OracleDistill_Oracles", "child": "OracleDistill_Channels", "via": ["statement"]}
-{"parent": "WitnessExpansion.lemma_14", "child": "WitnessExpansion_Fermion", "via": ["statement"]}
+{"parent": "WitnessExpansion.lemma_14", "child": "WitnessExpansion_Fermion", "via": ["solution", "statement"]}
 {"parent": "EffectiveFaltingsCosets_Corollaries_LogCotangent_LogForms_Point_On", "child": "EffectiveFaltingsCosets_Corollaries_LogCotangent_LogForms_Point", "via": ["statement"]}
 {"parent": "SharpMordellConjecture_Arithmetic_SmoothCurve_Point", "child": "SharpMordellConjecture_Arithmetic_SmoothCurve", "via": ["statement"]}
 {"parent": "RenyiNonaddAllP.proposition_A_3", "child": "RenyiNonaddAllP_Antisym", "via": ["statement"]}

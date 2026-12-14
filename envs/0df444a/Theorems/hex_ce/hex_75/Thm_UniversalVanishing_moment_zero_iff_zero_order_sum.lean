@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_75.Thm_UniversalVanishing_moment_zero_iff_zero_order_sum
 -- name    : UniversalVanishing.moment_zero_iff_zero_order_sum
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T17:08:52.292159+00:00
 -- url     : https://prove2.me/theorems/ce757615-308a-5739-8c7c-fb50dc43ab88

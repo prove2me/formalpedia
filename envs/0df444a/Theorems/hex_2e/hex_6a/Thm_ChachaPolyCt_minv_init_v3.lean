@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_6a.Thm_ChachaPolyCt_minv_init_v3
 -- name    : ChachaPolyCt.minv_init_v3
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T19:33:11.05055+00:00
 -- url     : https://prove2.me/theorems/2e6ae659-1bac-56f1-9149-790a6bbfaed7
