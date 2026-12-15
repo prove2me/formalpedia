@@ -79908,27 +79908,27 @@
 {"parent": "OptimalSGD_Smooth_Model", "child": "OptimalSGD_Suffix_Model", "via": ["statement"]}
 {"parent": "OptimalSGD_Smooth_Model", "child": "UnderstandingML_SGD", "via": ["statement"]}
 {"parent": "OptimalSGD_Suffix_Model", "child": "UnderstandingML_SGD", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.chi_eq_sum_relEntropy", "child": "OptimalSignalEnsembles_IsEnsemble", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.chi_eq_sum_relEntropy", "child": "OptimalSignalEnsembles_holevoChi", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.chi_eq_sum_relEntropy", "child": "pme_quantum_basics", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.chi_le_sum_relEntropy", "child": "OptimalSignalEnsembles_IsEnsemble", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.chi_le_sum_relEntropy", "child": "OptimalSignalEnsembles_holevoChi", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.chi_le_sum_relEntropy", "child": "pme_quantum_basics", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.delta_chi_lower_bound", "child": "OptimalSignalEnsembles_IsEnsemble", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.delta_chi_lower_bound", "child": "OptimalSignalEnsembles_holevoChi", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.delta_chi_lower_bound", "child": "pme_quantum_basics", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.donald_identity", "child": "OptimalSignalEnsembles_IsEnsemble", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.donald_identity", "child": "OptimalSignalEnsembles_holevoChi", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.donald_identity", "child": "pme_quantum_basics", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.equal_distance", "child": "OptimalSignalEnsembles_IsChiOptimal", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.equal_distance", "child": "pme_quantum_basics", "via": ["statement"]}
+{"parent": "OptimalSignalEnsembles.chi_eq_sum_relEntropy", "child": "OptimalSignalEnsembles_IsEnsemble", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.chi_eq_sum_relEntropy", "child": "OptimalSignalEnsembles_holevoChi", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.chi_eq_sum_relEntropy", "child": "pme_quantum_basics", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.chi_le_sum_relEntropy", "child": "OptimalSignalEnsembles_IsEnsemble", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.chi_le_sum_relEntropy", "child": "OptimalSignalEnsembles_holevoChi", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.chi_le_sum_relEntropy", "child": "pme_quantum_basics", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.delta_chi_lower_bound", "child": "OptimalSignalEnsembles_IsEnsemble", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.delta_chi_lower_bound", "child": "OptimalSignalEnsembles_holevoChi", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.delta_chi_lower_bound", "child": "pme_quantum_basics", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.donald_identity", "child": "OptimalSignalEnsembles_IsEnsemble", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.donald_identity", "child": "OptimalSignalEnsembles_holevoChi", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.donald_identity", "child": "pme_quantum_basics", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.equal_distance", "child": "OptimalSignalEnsembles_IsChiOptimal", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.equal_distance", "child": "pme_quantum_basics", "via": ["solution", "statement"]}
 {"parent": "OptimalSignalEnsembles.exists_chiOptimal", "child": "OptimalSignalEnsembles_IsChiOptimal", "via": ["statement"]}
 {"parent": "OptimalSignalEnsembles.exists_chiOptimal", "child": "pme_quantum_basics", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.maximal_distance", "child": "OptimalSignalEnsembles_IsChiOptimal", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.maximal_distance", "child": "pme_quantum_basics", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.min_max_formula", "child": "OptimalSignalEnsembles_IsChiOptimal", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.min_max_formula", "child": "OptimalSignalEnsembles_ensembleAverages", "via": ["statement"]}
-{"parent": "OptimalSignalEnsembles.min_max_formula", "child": "pme_quantum_basics", "via": ["statement"]}
+{"parent": "OptimalSignalEnsembles.maximal_distance", "child": "OptimalSignalEnsembles_IsChiOptimal", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.maximal_distance", "child": "pme_quantum_basics", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.min_max_formula", "child": "OptimalSignalEnsembles_IsChiOptimal", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.min_max_formula", "child": "OptimalSignalEnsembles_ensembleAverages", "via": ["solution", "statement"]}
+{"parent": "OptimalSignalEnsembles.min_max_formula", "child": "pme_quantum_basics", "via": ["solution", "statement"]}
 {"parent": "OptimalSignalEnsembles.relEntropy_mixture_limit", "child": "pme_quantum_basics", "via": ["statement"]}
 {"parent": "OptimalSignalEnsembles_IsChiOptimal", "child": "OptimalSignalEnsembles_chiStar", "via": ["statement"]}
 {"parent": "OptimalSignalEnsembles_chiStar", "child": "OptimalSignalEnsembles_IsEnsemble", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_92.Thm_SustainedComplexity_lemma_S15
 -- name    : SustainedComplexity.lemma_S15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:36:16.895081+00:00
 -- url     : https://prove2.me/theorems/319202ff-9374-5c91-b5cf-18c4ea565665

@@ -97147,15 +97147,15 @@
 {"parent": "LeaseModular.JointChoice.proposition_3", "child": "LeaseModular_JointChoice_Setting", "via": ["solution", "statement"]}
 {"parent": "LeaseModular.JointChoice.threshold_monotonicity", "child": "LeaseModular_JointChoice_Setting", "via": ["statement"]}
 {"parent": "LeaseModular.JointChoice.threshold_order", "child": "LeaseModular_JointChoice_Setting", "via": ["statement"]}
-{"parent": "LeastMajorized.lemma_14_maximal_nested_sums", "child": "LeastMajorized_IsLeastWeakSuperABMajorized", "via": ["statement"]}
-{"parent": "LeastMajorized.lemma_15_submodular_sandwich", "child": "LeastMajorized_IsSubmodular", "via": ["statement"]}
-{"parent": "LeastMajorized.lemma_15_submodular_sandwich", "child": "LeastMajorized_basePolyhedron", "via": ["statement"]}
-{"parent": "LeastMajorized.lemma_15_submodular_sandwich", "child": "LeastMajorized_maxSetFn", "via": ["statement"]}
-{"parent": "LeastMajorized.lemma_15_submodular_sandwich", "child": "LeastMajorized_subPolyhedron", "via": ["statement"]}
-{"parent": "LeastMajorized.lemma_2_extreme_points_greedy", "child": "LeastMajorized_IsSubmodular", "via": ["statement"]}
-{"parent": "LeastMajorized.lemma_2_extreme_points_greedy", "child": "LeastMajorized_basePolyhedron", "via": ["statement"]}
-{"parent": "LeastMajorized.lemma_6_majorization_tfae", "child": "LeastMajorized_SchurConvex", "via": ["statement"]}
-{"parent": "LeastMajorized.lemma_6_majorization_tfae", "child": "RetailVariety_Fashion_Majorization", "via": ["statement"]}
+{"parent": "LeastMajorized.lemma_14_maximal_nested_sums", "child": "LeastMajorized_IsLeastWeakSuperABMajorized", "via": ["solution", "statement"]}
+{"parent": "LeastMajorized.lemma_15_submodular_sandwich", "child": "LeastMajorized_IsSubmodular", "via": ["solution", "statement"]}
+{"parent": "LeastMajorized.lemma_15_submodular_sandwich", "child": "LeastMajorized_basePolyhedron", "via": ["solution", "statement"]}
+{"parent": "LeastMajorized.lemma_15_submodular_sandwich", "child": "LeastMajorized_maxSetFn", "via": ["solution", "statement"]}
+{"parent": "LeastMajorized.lemma_15_submodular_sandwich", "child": "LeastMajorized_subPolyhedron", "via": ["solution", "statement"]}
+{"parent": "LeastMajorized.lemma_2_extreme_points_greedy", "child": "LeastMajorized_IsSubmodular", "via": ["solution", "statement"]}
+{"parent": "LeastMajorized.lemma_2_extreme_points_greedy", "child": "LeastMajorized_basePolyhedron", "via": ["solution", "statement"]}
+{"parent": "LeastMajorized.lemma_6_majorization_tfae", "child": "LeastMajorized_SchurConvex", "via": ["solution", "statement"]}
+{"parent": "LeastMajorized.lemma_6_majorization_tfae", "child": "RetailVariety_Fashion_Majorization", "via": ["solution", "statement"]}
 {"parent": "LeastMajorized.lemma_9_unique_least_majorized_base", "child": "LeastMajorized_IsLeastABMajorized", "via": ["statement"]}
 {"parent": "LeastMajorized.lemma_9_unique_least_majorized_base", "child": "LeastMajorized_IsSubmodular", "via": ["statement"]}
 {"parent": "LeastMajorized.lemma_9_unique_least_majorized_base", "child": "LeastMajorized_basePolyhedron", "via": ["statement"]}

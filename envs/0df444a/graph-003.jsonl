@@ -24165,15 +24165,15 @@
 {"parent": "CascadeCC.lemma_4_domination", "child": "CascadeCC_Analysis", "via": ["solution", "statement"]}
 {"parent": "CascadeCC.lemma_4_stationary_optimum", "child": "CascadeCC_Analysis", "via": ["solution", "statement"]}
 {"parent": "CascadeCC.lemma_5_rate_below_u", "child": "CascadeCC_Analysis", "via": ["solution", "statement"]}
-{"parent": "CascadeCC.lemma_EC1_joint_concavity", "child": "CascadeCC_Analysis", "via": ["statement"]}
-{"parent": "CascadeCC.lemma_EC2", "child": "CascadeCC_Analysis", "via": ["statement"]}
-{"parent": "CascadeCC.lemma_EC3", "child": "CascadeCC_Analysis", "via": ["statement"]}
+{"parent": "CascadeCC.lemma_EC1_joint_concavity", "child": "CascadeCC_Analysis", "via": ["solution", "statement"]}
+{"parent": "CascadeCC.lemma_EC2", "child": "CascadeCC_Analysis", "via": ["solution", "statement"]}
+{"parent": "CascadeCC.lemma_EC3", "child": "CascadeCC_Analysis", "via": ["solution", "statement"]}
 {"parent": "CascadeCC.observation_1", "child": "CascadeCC_Analysis", "via": ["statement"]}
 {"parent": "CascadeCC.observation_6", "child": "CascadeCC_Analysis", "via": ["statement"]}
 {"parent": "CascadeCC.phi2_bound", "child": "CascadeCC_Analysis", "via": ["statement"]}
 {"parent": "CascadeCC.phi_decomposition", "child": "CascadeCC_Analysis", "via": ["statement"]}
 {"parent": "CascadeCC.scaled_value", "child": "CascadeCC_Analysis", "via": ["solution", "statement"]}
-{"parent": "CascadeCC.second_moment_sum", "child": "CascadeCC_Analysis", "via": ["statement"]}
+{"parent": "CascadeCC.second_moment_sum", "child": "CascadeCC_Analysis", "via": ["solution", "statement"]}
 {"parent": "CascadeCC.theorem_3_cc_log_loss", "child": "CascadeCC_Analysis", "via": ["statement"]}
 {"parent": "CascadeCC_Analysis", "child": "CascadeCC_CCPolicy", "via": ["statement"]}
 {"parent": "CascadeCC_CCPolicy", "child": "CascadeCC_Model", "via": ["statement"]}

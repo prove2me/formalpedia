@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_99.Thm_SNPTreedepth_lemma_25
 -- name    : SNPTreedepth.lemma_25
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T12:27:57.631697+00:00
 -- url     : https://prove2.me/theorems/2099f63b-a7a7-4bd9-8b9f-a98628128ac8

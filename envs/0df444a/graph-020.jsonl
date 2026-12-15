@@ -15368,28 +15368,28 @@
 {"parent": "LindelofHypothesis.second_moment_asymptotic", "child": "RiemannVonMangoldt_ZeroCounts", "via": ["statement"]}
 {"parent": "LindelofHypothesis.zeroCountWindowAll_isBigO_log", "child": "LindelofHypothesis_GrowthAndZeroCounts", "via": ["solution", "statement"]}
 {"parent": "LindelofHypothesis.zeroCountWindowAll_isBigO_log", "child": "RiemannVonMangoldt_ZeroCounts", "via": ["solution", "statement"]}
-{"parent": "LindenReversibility.eq_10", "child": "LindenReversibility_relEntropy", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_10", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_13", "child": "LindenReversibility_IsKrausFamily", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_13", "child": "LindenReversibility_erBC", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_13", "child": "LindenReversibility_liftA", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_13", "child": "LindenReversibility_relEntropy", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_13", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_13", "child": "QAlgorithms_Defs_Measurement", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_13", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_15", "child": "LindenReversibility_IsKrausFamily", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_15", "child": "LindenReversibility_entA", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_15", "child": "LindenReversibility_erBC", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_15", "child": "LindenReversibility_liftA", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_15", "child": "LindenReversibility_liftB", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_15", "child": "LindenReversibility_liftC", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_15", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_17_18", "child": "LindenReversibility_IsKrausFamily", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_17_18", "child": "LindenReversibility_entA", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_17_18", "child": "LindenReversibility_liftB", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_17_18", "child": "LindenReversibility_liftC", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_17_18", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "LindenReversibility.eq_17_18", "child": "QAlgorithms_Defs_Measurement", "via": ["statement"]}
+{"parent": "LindenReversibility.eq_10", "child": "LindenReversibility_relEntropy", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_10", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_13", "child": "LindenReversibility_IsKrausFamily", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_13", "child": "LindenReversibility_erBC", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_13", "child": "LindenReversibility_liftA", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_13", "child": "LindenReversibility_relEntropy", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_13", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_13", "child": "QAlgorithms_Defs_Measurement", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_13", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_15", "child": "LindenReversibility_IsKrausFamily", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_15", "child": "LindenReversibility_entA", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_15", "child": "LindenReversibility_erBC", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_15", "child": "LindenReversibility_liftA", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_15", "child": "LindenReversibility_liftB", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_15", "child": "LindenReversibility_liftC", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_15", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_17_18", "child": "LindenReversibility_IsKrausFamily", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_17_18", "child": "LindenReversibility_entA", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_17_18", "child": "LindenReversibility_liftB", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_17_18", "child": "LindenReversibility_liftC", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_17_18", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.eq_17_18", "child": "QAlgorithms_Defs_Measurement", "via": ["solution", "statement"]}
 {"parent": "LindenReversibility.eq_21", "child": "LindenReversibility_IsKrausFamily", "via": ["statement"]}
 {"parent": "LindenReversibility.eq_21", "child": "LindenReversibility_relEntEnt", "via": ["statement"]}
 {"parent": "LindenReversibility.eq_21", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
@@ -15408,9 +15408,9 @@
 {"parent": "LindenReversibility.every_step", "child": "LindenReversibility_liftB", "via": ["statement"]}
 {"parent": "LindenReversibility.every_step", "child": "LindenReversibility_liftC", "via": ["statement"]}
 {"parent": "LindenReversibility.every_step", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "LindenReversibility.relEntEnt_local_unitary", "child": "LindenReversibility_relEntEnt", "via": ["statement"]}
-{"parent": "LindenReversibility.relEntEnt_local_unitary", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "LindenReversibility.relEntEnt_local_unitary", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["statement"]}
+{"parent": "LindenReversibility.relEntEnt_local_unitary", "child": "LindenReversibility_relEntEnt", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.relEntEnt_local_unitary", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "LindenReversibility.relEntEnt_local_unitary", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["solution", "statement"]}
 {"parent": "LindenReversibility_Protocol_IsLocal", "child": "LindenReversibility_IsKrausFamily", "via": ["statement"]}
 {"parent": "LindenReversibility_Protocol_IsLocal", "child": "LindenReversibility_Protocol", "via": ["statement"]}
 {"parent": "LindenReversibility_Protocol_avg", "child": "LindenReversibility_Protocol", "via": ["statement"]}
@@ -17650,15 +17650,15 @@
 {"parent": "LiuZhangBRW_Concentration_doobIncrement", "child": "LiuZhangBRW_Concentration_natF", "via": ["statement"]}
 {"parent": "LloydConvergence.lloyd_converges", "child": "LloydConvergence", "via": ["solution", "statement"]}
 {"parent": "LloydConvergence.lloyd_converges", "child": "UnderstandingML_Clustering", "via": ["solution", "statement"]}
-{"parent": "LoPopescuCC.Dilution.atypical_typeClass_mass_small", "child": "FuchsVdGraaf_entropy", "via": ["statement"]}
-{"parent": "LoPopescuCC.Dilution.atypical_typeClass_mass_small", "child": "LoPopescuCC_Dilution_typeClassCard", "via": ["statement"]}
-{"parent": "LoPopescuCC.Dilution.degenerate_eq_singlets_tensor", "child": "LoPopescuCC_Dilution_IsSchmidtDegenerate", "via": ["statement"]}
-{"parent": "LoPopescuCC.Dilution.degenerate_eq_singlets_tensor", "child": "LoPopescuCC_Dilution_bilocal", "via": ["statement"]}
-{"parent": "LoPopescuCC.Dilution.degenerate_eq_singlets_tensor", "child": "LoPopescuCC_Dilution_pairTensor", "via": ["statement"]}
-{"parent": "LoPopescuCC.Dilution.degenerate_eq_singlets_tensor", "child": "LoPopescuCC_Dilution_schmidtRank", "via": ["statement"]}
-{"parent": "LoPopescuCC.Dilution.degenerate_eq_singlets_tensor", "child": "LoPopescuCC_Dilution_singletPow", "via": ["statement"]}
-{"parent": "LoPopescuCC.Dilution.degenerate_eq_singlets_tensor", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
-{"parent": "LoPopescuCC.Dilution.schmidt_decomposition_eigen", "child": "QAlgorithms_Defs_Measurement", "via": ["statement"]}
+{"parent": "LoPopescuCC.Dilution.atypical_typeClass_mass_small", "child": "FuchsVdGraaf_entropy", "via": ["solution", "statement"]}
+{"parent": "LoPopescuCC.Dilution.atypical_typeClass_mass_small", "child": "LoPopescuCC_Dilution_typeClassCard", "via": ["solution", "statement"]}
+{"parent": "LoPopescuCC.Dilution.degenerate_eq_singlets_tensor", "child": "LoPopescuCC_Dilution_IsSchmidtDegenerate", "via": ["solution", "statement"]}
+{"parent": "LoPopescuCC.Dilution.degenerate_eq_singlets_tensor", "child": "LoPopescuCC_Dilution_bilocal", "via": ["solution", "statement"]}
+{"parent": "LoPopescuCC.Dilution.degenerate_eq_singlets_tensor", "child": "LoPopescuCC_Dilution_pairTensor", "via": ["solution", "statement"]}
+{"parent": "LoPopescuCC.Dilution.degenerate_eq_singlets_tensor", "child": "LoPopescuCC_Dilution_schmidtRank", "via": ["solution", "statement"]}
+{"parent": "LoPopescuCC.Dilution.degenerate_eq_singlets_tensor", "child": "LoPopescuCC_Dilution_singletPow", "via": ["solution", "statement"]}
+{"parent": "LoPopescuCC.Dilution.degenerate_eq_singlets_tensor", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
+{"parent": "LoPopescuCC.Dilution.schmidt_decomposition_eigen", "child": "QAlgorithms_Defs_Measurement", "via": ["solution", "statement"]}
 {"parent": "LoPopescuCC.Dilution.tensorPow_eq_singlets_residual_add_small", "child": "LoPopescuCC_Dilution_IsSchmidtDegenerate", "via": ["statement"]}
 {"parent": "LoPopescuCC.Dilution.tensorPow_eq_singlets_residual_add_small", "child": "LoPopescuCC_Dilution_bilocal", "via": ["statement"]}
 {"parent": "LoPopescuCC.Dilution.tensorPow_eq_singlets_residual_add_small", "child": "LoPopescuCC_Dilution_pairTensor", "via": ["statement"]}

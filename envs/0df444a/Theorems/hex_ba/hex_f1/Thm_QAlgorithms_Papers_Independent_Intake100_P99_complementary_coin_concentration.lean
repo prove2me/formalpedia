@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f1.Thm_QAlgorithms_Papers_Independent_Intake100_P99_complementary_coin_concentration
 -- name    : QAlgorithms.Papers.Independent.Intake100.P99.complementary_coin_concentration
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T16:12:00.846481+00:00
 -- url     : https://prove2.me/theorems/baf1e4ec-9294-42fc-8a7e-bf395427b908

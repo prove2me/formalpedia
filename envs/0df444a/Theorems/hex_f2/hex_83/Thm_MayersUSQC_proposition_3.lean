@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_83.Thm_MayersUSQC_proposition_3
 -- name    : MayersUSQC.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:21:04.907908+00:00
 -- url     : https://prove2.me/theorems/f2837cef-ef20-57c4-83f2-7657bffeba4f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_8d.Thm_GaoCascadePricing_UCB_theorem_1
 -- name    : GaoCascadePricing.UCB.theorem_1
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T08:15:49.652725+00:00
 -- url     : https://prove2.me/theorems/268d5181-8d5a-499f-8076-b7e7eb3376a7

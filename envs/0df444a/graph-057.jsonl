@@ -68759,7 +68759,7 @@
 {"parent": "WlocSk.HM.mulVec_bvec", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LocalWeightCharts_InstLocallyCompactSpace", "via": ["solution", "statement"]}
 {"parent": "WlocSk.HM.mulVec_bvec", "child": "Formalism.FourierDecayAlt.P.B2x3.mulVec_bvec", "via": ["statement"]}
 {"parent": "WlocSk.HM.mulVec_bvec", "child": "Formalism.QuantumDeterminants.BruhatBigCell.mulVec_bvec", "via": ["statement"]}
-{"parent": "OpenProblems.QEDE221.claim", "child": "QED_E221", "via": ["statement"]}
+{"parent": "OpenProblems.QEDE221.claim", "child": "QED_E221", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.LatticeSystems.jd_subst_one", "child": "Formalism_SubspaceCounting_ChoiceOfTopsRefined", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.LatticeSystems.jd_subst_one", "child": "Formalism_SharpRestriction_GrowthBounds_LatticeSystems", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.LatticeSystems.jd_subst_one", "child": "Formalism_SharpRestriction_GrowthBounds_SelectionLemmas", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_0d.Thm_Prove2MeCutArithmeticPeriodicity_both_games_exact
 -- name    : Prove2MeCutArithmeticPeriodicity.both_games_exact
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:16:44.446601+00:00
 -- url     : https://prove2.me/theorems/230d3319-4170-5722-8edf-4f32561d6a3f

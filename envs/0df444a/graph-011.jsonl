@@ -41968,7 +41968,7 @@
 {"parent": "GaoCascadePricing.UCB.lemma_2", "child": "GaoCascadePricing_UCB_Market", "via": ["solution", "statement"]}
 {"parent": "GaoCascadePricing.UCB.lemma_3", "child": "GaoCascadePricing_UCB_EstimationEvent", "via": ["statement"]}
 {"parent": "GaoCascadePricing.UCB.lemma_4", "child": "GaoCascadePricing_UCB_EstimationEvent", "via": ["solution", "statement"]}
-{"parent": "GaoCascadePricing.UCB.theorem_1", "child": "GaoCascadePricing_UCB_Algorithm", "via": ["statement"]}
+{"parent": "GaoCascadePricing.UCB.theorem_1", "child": "GaoCascadePricing_UCB_Algorithm", "via": ["solution", "statement"]}
 {"parent": "GaoCascadePricing_UCB_Algorithm", "child": "GaoCascadePricing_UCB_History", "via": ["statement"]}
 {"parent": "GaoCascadePricing_UCB_Algorithm", "child": "GaoCascadePricing_UCB_Market", "via": ["statement"]}
 {"parent": "GaoCascadePricing_UCB_EstimationEvent", "child": "GaoCascadePricing_UCB_Algorithm", "via": ["statement"]}

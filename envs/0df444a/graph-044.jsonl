@@ -107,32 +107,32 @@
 {"parent": "RH1E6S11.part_090_2", "child": "RH1E6S11_D090_2", "via": ["solution"]}
 {"parent": "RH1E6S11.part_090_2", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S11.part_090_2", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRS_Band", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRS_BandSharp", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S11.seg", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S11.seg", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S11.seg", "child": "RH1E6S11.group_000", "via": ["solution"]}
 {"parent": "RH1E6S11.seg", "child": "RH1E6S11.group_001", "via": ["solution"]}
 {"parent": "RH1E6S11.seg", "child": "RH1E6S11.group_002", "via": ["solution"]}
@@ -14145,32 +14145,32 @@
 {"parent": "RH1E6S12.part_091_1", "child": "RH1E6S12_D091_1", "via": ["solution"]}
 {"parent": "RH1E6S12.part_091_1", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S12.part_091_1", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRS_Band", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRS_BandSharp", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S12.seg", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S12.seg", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S12.seg", "child": "RH1E6S12.group_000", "via": ["solution"]}
 {"parent": "RH1E6S12.seg", "child": "RH1E6S12.group_001", "via": ["solution"]}
 {"parent": "RH1E6S12.seg", "child": "RH1E6S12.group_002", "via": ["solution"]}
@@ -28247,32 +28247,32 @@
 {"parent": "RH1E6S13.part_091_3", "child": "RH1E6S13_D091_3", "via": ["solution"]}
 {"parent": "RH1E6S13.part_091_3", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S13.part_091_3", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRS_Band", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRS_BandSharp", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S13.seg", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S13.seg", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S13.seg", "child": "RH1E6S13.group_000", "via": ["solution"]}
 {"parent": "RH1E6S13.seg", "child": "RH1E6S13.group_001", "via": ["solution"]}
 {"parent": "RH1E6S13.seg", "child": "RH1E6S13.group_002", "via": ["solution"]}
@@ -42439,32 +42439,32 @@
 {"parent": "RH1E6S14.part_092_1", "child": "RH1E6S14_D092_1", "via": ["solution"]}
 {"parent": "RH1E6S14.part_092_1", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S14.part_092_1", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRS_Band", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRS_BandSharp", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S14.seg", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S14.seg", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S14.seg", "child": "RH1E6S14.group_000", "via": ["solution"]}
 {"parent": "RH1E6S14.seg", "child": "RH1E6S14.group_001", "via": ["solution"]}
 {"parent": "RH1E6S14.seg", "child": "RH1E6S14.group_002", "via": ["solution"]}
@@ -56694,32 +56694,32 @@
 {"parent": "RH1E6S15.part_092_3", "child": "RH1E6S15_D092_3", "via": ["solution"]}
 {"parent": "RH1E6S15.part_092_3", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S15.part_092_3", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRS_Band", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRS_BandSharp", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S15.seg", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S15.seg", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S15.seg", "child": "RH1E6S15.group_000", "via": ["solution"]}
 {"parent": "RH1E6S15.seg", "child": "RH1E6S15.group_001", "via": ["solution"]}
 {"parent": "RH1E6S15.seg", "child": "RH1E6S15.group_002", "via": ["solution"]}
@@ -59171,160 +59171,160 @@
 {"parent": "RH1E6S16.group_061", "child": "RH1E6S16.part_061_3", "via": ["solution"]}
 {"parent": "RH1E6S16.group_061", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S16.group_061", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRS_Band", "via": ["statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
 {"parent": "RH1E6S16.group_062", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S16.group_062", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_062", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S16.group_062", "child": "RH1E6S16.part_062_0", "via": ["solution"]}
 {"parent": "RH1E6S16.group_062", "child": "RH1E6S16.part_062_1", "via": ["solution"]}
 {"parent": "RH1E6S16.group_062", "child": "RH1E6S16.part_062_2", "via": ["solution"]}
 {"parent": "RH1E6S16.group_062", "child": "RH1E6S16.part_062_3", "via": ["solution"]}
 {"parent": "RH1E6S16.group_062", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S16.group_062", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRS_Band", "via": ["statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
 {"parent": "RH1E6S16.group_063", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S16.group_063", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_063", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S16.group_063", "child": "RH1E6S16.part_063_0", "via": ["solution"]}
 {"parent": "RH1E6S16.group_063", "child": "RH1E6S16.part_063_1", "via": ["solution"]}
 {"parent": "RH1E6S16.group_063", "child": "RH1E6S16.part_063_2", "via": ["solution"]}
 {"parent": "RH1E6S16.group_063", "child": "RH1E6S16.part_063_3", "via": ["solution"]}
 {"parent": "RH1E6S16.group_063", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S16.group_063", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRS_Band", "via": ["statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
 {"parent": "RH1E6S16.group_064", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S16.group_064", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_064", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S16.group_064", "child": "RH1E6S16.part_064_0", "via": ["solution"]}
 {"parent": "RH1E6S16.group_064", "child": "RH1E6S16.part_064_1", "via": ["solution"]}
 {"parent": "RH1E6S16.group_064", "child": "RH1E6S16.part_064_2", "via": ["solution"]}
 {"parent": "RH1E6S16.group_064", "child": "RH1E6S16.part_064_3", "via": ["solution"]}
 {"parent": "RH1E6S16.group_064", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S16.group_064", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRS_Band", "via": ["statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
 {"parent": "RH1E6S16.group_065", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S16.group_065", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_065", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S16.group_065", "child": "RH1E6S16.part_065_0", "via": ["solution"]}
 {"parent": "RH1E6S16.group_065", "child": "RH1E6S16.part_065_1", "via": ["solution"]}
 {"parent": "RH1E6S16.group_065", "child": "RH1E6S16.part_065_2", "via": ["solution"]}
 {"parent": "RH1E6S16.group_065", "child": "RH1E6S16.part_065_3", "via": ["solution"]}
 {"parent": "RH1E6S16.group_065", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S16.group_065", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRS_Band", "via": ["statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
 {"parent": "RH1E6S16.group_066", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S16.group_066", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_066", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S16.group_066", "child": "RH1E6S16.part_066_0", "via": ["solution"]}
 {"parent": "RH1E6S16.group_066", "child": "RH1E6S16.part_066_1", "via": ["solution"]}
 {"parent": "RH1E6S16.group_066", "child": "RH1E6S16.part_066_2", "via": ["solution"]}
@@ -59363,32 +59363,32 @@
 {"parent": "RH1E6S16.group_067", "child": "RH1E6S16.part_067_3", "via": ["solution"]}
 {"parent": "RH1E6S16.group_067", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S16.group_067", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRS_Band", "via": ["statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
 {"parent": "RH1E6S16.group_068", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S16.group_068", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.group_068", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S16.group_068", "child": "RH1E6S16.part_068_0", "via": ["solution"]}
 {"parent": "RH1E6S16.group_068", "child": "RH1E6S16.part_068_1", "via": ["solution"]}
 {"parent": "RH1E6S16.group_068", "child": "RH1E6S16.part_068_2", "via": ["solution"]}
@@ -71009,32 +71009,32 @@
 {"parent": "RH1E6S16.part_093_0", "child": "RH1E6S16_D093_0", "via": ["solution"]}
 {"parent": "RH1E6S16.part_093_0", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S16.part_093_0", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRS_Band", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRS_BandSharp", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S16.seg", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S16.seg", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S16.seg", "child": "RH1E6S16.group_000", "via": ["solution"]}
 {"parent": "RH1E6S16.seg", "child": "RH1E6S16.group_001", "via": ["solution"]}
 {"parent": "RH1E6S16.seg", "child": "RH1E6S16.group_002", "via": ["solution"]}
@@ -73424,256 +73424,256 @@
 {"parent": "RH1E6S17.group_059", "child": "RH1E6S17.part_059_3", "via": ["solution"]}
 {"parent": "RH1E6S17.group_059", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S17.group_059", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRS_Band", "via": ["statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.group_060", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S17.group_060", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_060", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.group_060", "child": "RH1E6S17.part_060_0", "via": ["solution"]}
 {"parent": "RH1E6S17.group_060", "child": "RH1E6S17.part_060_1", "via": ["solution"]}
 {"parent": "RH1E6S17.group_060", "child": "RH1E6S17.part_060_2", "via": ["solution"]}
 {"parent": "RH1E6S17.group_060", "child": "RH1E6S17.part_060_3", "via": ["solution"]}
 {"parent": "RH1E6S17.group_060", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S17.group_060", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRS_Band", "via": ["statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.group_061", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S17.group_061", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_061", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.group_061", "child": "RH1E6S17.part_061_0", "via": ["solution"]}
 {"parent": "RH1E6S17.group_061", "child": "RH1E6S17.part_061_1", "via": ["solution"]}
 {"parent": "RH1E6S17.group_061", "child": "RH1E6S17.part_061_2", "via": ["solution"]}
 {"parent": "RH1E6S17.group_061", "child": "RH1E6S17.part_061_3", "via": ["solution"]}
 {"parent": "RH1E6S17.group_061", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S17.group_061", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRS_Band", "via": ["statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.group_062", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S17.group_062", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_062", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.group_062", "child": "RH1E6S17.part_062_0", "via": ["solution"]}
 {"parent": "RH1E6S17.group_062", "child": "RH1E6S17.part_062_1", "via": ["solution"]}
 {"parent": "RH1E6S17.group_062", "child": "RH1E6S17.part_062_2", "via": ["solution"]}
 {"parent": "RH1E6S17.group_062", "child": "RH1E6S17.part_062_3", "via": ["solution"]}
 {"parent": "RH1E6S17.group_062", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S17.group_062", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRS_Band", "via": ["statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.group_063", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S17.group_063", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_063", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.group_063", "child": "RH1E6S17.part_063_0", "via": ["solution"]}
 {"parent": "RH1E6S17.group_063", "child": "RH1E6S17.part_063_1", "via": ["solution"]}
 {"parent": "RH1E6S17.group_063", "child": "RH1E6S17.part_063_2", "via": ["solution"]}
 {"parent": "RH1E6S17.group_063", "child": "RH1E6S17.part_063_3", "via": ["solution"]}
 {"parent": "RH1E6S17.group_063", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S17.group_063", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRS_Band", "via": ["statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.group_064", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S17.group_064", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_064", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.group_064", "child": "RH1E6S17.part_064_0", "via": ["solution"]}
 {"parent": "RH1E6S17.group_064", "child": "RH1E6S17.part_064_1", "via": ["solution"]}
 {"parent": "RH1E6S17.group_064", "child": "RH1E6S17.part_064_2", "via": ["solution"]}
 {"parent": "RH1E6S17.group_064", "child": "RH1E6S17.part_064_3", "via": ["solution"]}
 {"parent": "RH1E6S17.group_064", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S17.group_064", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRS_Band", "via": ["statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.group_065", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S17.group_065", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_065", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.group_065", "child": "RH1E6S17.part_065_0", "via": ["solution"]}
 {"parent": "RH1E6S17.group_065", "child": "RH1E6S17.part_065_1", "via": ["solution"]}
 {"parent": "RH1E6S17.group_065", "child": "RH1E6S17.part_065_2", "via": ["solution"]}
 {"parent": "RH1E6S17.group_065", "child": "RH1E6S17.part_065_3", "via": ["solution"]}
 {"parent": "RH1E6S17.group_065", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S17.group_065", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRS_Band", "via": ["statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.group_066", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S17.group_066", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_066", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.group_066", "child": "RH1E6S17.part_066_0", "via": ["solution"]}
 {"parent": "RH1E6S17.group_066", "child": "RH1E6S17.part_066_1", "via": ["solution"]}
 {"parent": "RH1E6S17.group_066", "child": "RH1E6S17.part_066_2", "via": ["solution"]}
 {"parent": "RH1E6S17.group_066", "child": "RH1E6S17.part_066_3", "via": ["solution"]}
 {"parent": "RH1E6S17.group_066", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S17.group_066", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRS_Band", "via": ["statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.group_067", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S17.group_067", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.group_067", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.group_067", "child": "RH1E6S17.part_067_0", "via": ["solution"]}
 {"parent": "RH1E6S17.group_067", "child": "RH1E6S17.part_067_1", "via": ["solution"]}
 {"parent": "RH1E6S17.group_067", "child": "RH1E6S17.part_067_2", "via": ["solution"]}
@@ -85386,32 +85386,32 @@
 {"parent": "RH1E6S17.part_093_2", "child": "RH1E6S17_D093_2", "via": ["solution"]}
 {"parent": "RH1E6S17.part_093_2", "child": "RS5.BandZeros.glue", "via": ["solution"]}
 {"parent": "RH1E6S17.part_093_2", "child": "RS5.bandZeros_of_ok_prime", "via": ["solution"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_DlvpTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS4_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS5_Band", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS5_Sound", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS5_Z", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RSTheta", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_B2", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_B3", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_B3Sharp", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_C0", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_Entire", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_Fold", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_Kernel", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_Mellin", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_Strip", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_ThetaConverge", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_ThetaValue", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_XiLineZeros", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRS_Arithmetic", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRS_Band", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRS_BandSharp", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRS_Config64", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRS_Dyadic", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRS_DyadicOps", "via": ["statement"]}
-{"parent": "RH1E6S17.seg", "child": "ArdaRS_Evaluator", "via": ["statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_DlvpTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_Probes_ArbEconomics_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS4_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS5_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS5_Sound", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS5_Z", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RSTheta", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_B2", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_B3", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_B3Sharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_C0", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_Entire", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_Fold", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_Kernel", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_Mellin", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_RS_Strip", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_ThetaConverge", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_ThetaValue", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRH65K_XiLineZeros", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRS_Arithmetic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRS_Band", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRS_BandSharp", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRS_Config64", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRS_Dyadic", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRS_DyadicOps", "via": ["solution", "statement"]}
+{"parent": "RH1E6S17.seg", "child": "ArdaRS_Evaluator", "via": ["solution", "statement"]}
 {"parent": "RH1E6S17.seg", "child": "RH1E6S17.group_000", "via": ["solution"]}
 {"parent": "RH1E6S17.seg", "child": "RH1E6S17.group_001", "via": ["solution"]}
 {"parent": "RH1E6S17.seg", "child": "RH1E6S17.group_002", "via": ["solution"]}

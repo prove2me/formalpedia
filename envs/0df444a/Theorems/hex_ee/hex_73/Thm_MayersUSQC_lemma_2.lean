@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_73.Thm_MayersUSQC_lemma_2
 -- name    : MayersUSQC.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:19:44.088841+00:00
 -- url     : https://prove2.me/theorems/ee734f37-7419-5aef-b48d-dd64a4ff7b3b

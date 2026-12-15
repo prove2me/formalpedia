@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a7.Thm_Prove2MeTwoShellCounterfamily_arbitrarily_many_initial_designs
 -- name    : Prove2MeTwoShellCounterfamily.arbitrarily_many_initial_designs
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:16:33.070283+00:00
 -- url     : https://prove2.me/theorems/0da7d678-d221-5644-bb56-5de51e6b76d8

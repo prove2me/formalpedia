@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f5.Thm_QAlgorithms_Papers_Independent_Intakethird100_P66_twoSidedFactorizedAncilla
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P66.twoSidedFactorizedAncilla
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T08:47:45.884796+00:00
 -- url     : https://prove2.me/theorems/d5f5c1a8-957d-4d87-b61a-320cca8a9925

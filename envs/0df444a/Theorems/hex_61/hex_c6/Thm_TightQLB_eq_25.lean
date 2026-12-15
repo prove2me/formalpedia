@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c6.Thm_TightQLB_eq_25
 -- name    : TightQLB.eq_25
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T02:05:43.367548+00:00
 -- url     : https://prove2.me/theorems/61c6e509-a1c5-4595-aee4-523570710981

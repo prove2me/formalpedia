@@ -44644,14 +44644,14 @@
 {"parent": "TightQLB.Supplement.theorem_7_9", "child": "TightQLB_Supplement_Entropy", "via": ["statement"]}
 {"parent": "TightQLB.Supplement.theorem_7_9", "child": "TightQLB_Supplement_Haar", "via": ["statement"]}
 {"parent": "TightQLB.Supplement.theorem_8_1", "child": "TightQLB_Supplement_Hadamard", "via": ["statement"]}
-{"parent": "TightQLB.eq_25", "child": "TightQLB_RecordingState", "via": ["statement"]}
+{"parent": "TightQLB.eq_25", "child": "TightQLB_RecordingState", "via": ["solution", "statement"]}
 {"parent": "TightQLB.eq_26", "child": "TightQLB_RecordingState", "via": ["solution", "statement"]}
 {"parent": "TightQLB.lemma_3_2", "child": "TightQLB_Experiment", "via": ["statement"]}
 {"parent": "TightQLB.lemma_3_2", "child": "TightQLB_NormalForm", "via": ["statement"]}
 {"parent": "TightQLB.lemma_4_1", "child": "TightQLB_Recording", "via": ["solution", "statement"]}
 {"parent": "TightQLB.lemma_4_2", "child": "TightQLB_Recording", "via": ["solution", "statement"]}
-{"parent": "TightQLB.lemma_4_3", "child": "TightQLB_RecordingState", "via": ["statement"]}
-{"parent": "TightQLB.lemma_4_4", "child": "TightQLB_RecordingState", "via": ["statement"]}
+{"parent": "TightQLB.lemma_4_3", "child": "TightQLB_RecordingState", "via": ["solution", "statement"]}
+{"parent": "TightQLB.lemma_4_4", "child": "TightQLB_RecordingState", "via": ["solution", "statement"]}
 {"parent": "TightQLB.theorem_4_5", "child": "TightQLB_Experiment", "via": ["statement"]}
 {"parent": "TightQLB_Experiment", "child": "AKNMixed_FQP_IsQuantumOperation", "via": ["statement"]}
 {"parent": "TightQLB_Experiment", "child": "TightQLB_Fourier", "via": ["statement"]}
@@ -56670,14 +56670,14 @@
 {"parent": "TsybakovLearning_OptimalERM_Regions", "child": "UnderstandingML_Framework", "via": ["statement"]}
 {"parent": "TsybakovLearning_OptimalERM_Regions", "child": "UnderstandingML_VC", "via": ["statement"]}
 {"parent": "TsybakovLearning_OptimalERM_UniformBernstein", "child": "TsybakovLearning_OptimalERM_ProbabilityConvention", "via": ["statement"]}
-{"parent": "TucciCIT.appC_repeated_index_entropy", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
-{"parent": "TucciCIT.appC_repeated_index_entropy", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
+{"parent": "TucciCIT.appC_repeated_index_entropy", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution", "statement"]}
+{"parent": "TucciCIT.appC_repeated_index_entropy", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
 {"parent": "TucciCIT.eq_2_4", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution", "statement"]}
 {"parent": "TucciCIT.eq_2_4", "child": "TucciCIT_entanglementOfFormation", "via": ["solution", "statement"]}
-{"parent": "TucciCIT.eq_2_9", "child": "TucciCIT_entanglementOfFormation", "via": ["statement"]}
-{"parent": "TucciCIT.eq_4_12", "child": "TucciCIT_entanglementOfFormation", "via": ["statement"]}
-{"parent": "TucciCIT.eq_4_12", "child": "TucciCIT_metaDensity", "via": ["statement"]}
-{"parent": "TucciCIT.eq_4_12", "child": "TucciCIT_sTanglement", "via": ["statement"]}
+{"parent": "TucciCIT.eq_2_9", "child": "TucciCIT_entanglementOfFormation", "via": ["solution", "statement"]}
+{"parent": "TucciCIT.eq_4_12", "child": "TucciCIT_entanglementOfFormation", "via": ["solution", "statement"]}
+{"parent": "TucciCIT.eq_4_12", "child": "TucciCIT_metaDensity", "via": ["solution", "statement"]}
+{"parent": "TucciCIT.eq_4_12", "child": "TucciCIT_sTanglement", "via": ["solution", "statement"]}
 {"parent": "TucciCIT.eq_4_15", "child": "TucciCIT_entanglementOfFormation", "via": ["statement"]}
 {"parent": "TucciCIT.eq_4_15", "child": "TucciCIT_metaDensity", "via": ["statement"]}
 {"parent": "TucciCIT.eq_4_15", "child": "TucciCIT_sTanglement", "via": ["statement"]}
@@ -56687,17 +56687,17 @@
 {"parent": "TucciCIT.eq_4_4", "child": "QAlgorithms_Papers_Independent_Gap48_P20", "via": ["solution", "statement"]}
 {"parent": "TucciCIT.eq_4_4", "child": "TucciCIT_metaDensity", "via": ["solution", "statement"]}
 {"parent": "TucciCIT.eq_4_4", "child": "TucciCIT_sTanglement", "via": ["solution", "statement"]}
-{"parent": "TucciCIT.eq_4_5", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
-{"parent": "TucciCIT.eq_4_5", "child": "QAlgorithms_Papers_Independent_Gap48_P20", "via": ["statement"]}
-{"parent": "TucciCIT.eq_4_5", "child": "TucciCIT_metaDensity", "via": ["statement"]}
-{"parent": "TucciCIT.eq_4_6", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
-{"parent": "TucciCIT.eq_4_6", "child": "QAlgorithms_Papers_Independent_Gap48_P20", "via": ["statement"]}
-{"parent": "TucciCIT.eq_4_6", "child": "TucciCIT_metaDensity", "via": ["statement"]}
-{"parent": "TucciCIT.eq_4_6", "child": "TucciCIT_sTanglement", "via": ["statement"]}
-{"parent": "TucciCIT.eq_4_8", "child": "QAlgorithms_Defs_QuantumInformation", "via": ["statement"]}
-{"parent": "TucciCIT.eq_4_8", "child": "TucciCIT_jointProb", "via": ["statement"]}
-{"parent": "TucciCIT.eq_4_8", "child": "TucciCIT_metaDensity", "via": ["statement"]}
-{"parent": "TucciCIT.eq_4_8", "child": "TucciCIT_sTanglement", "via": ["statement"]}
+{"parent": "TucciCIT.eq_4_5", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution", "statement"]}
+{"parent": "TucciCIT.eq_4_5", "child": "QAlgorithms_Papers_Independent_Gap48_P20", "via": ["solution", "statement"]}
+{"parent": "TucciCIT.eq_4_5", "child": "TucciCIT_metaDensity", "via": ["solution", "statement"]}
+{"parent": "TucciCIT.eq_4_6", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution", "statement"]}
+{"parent": "TucciCIT.eq_4_6", "child": "QAlgorithms_Papers_Independent_Gap48_P20", "via": ["solution", "statement"]}
+{"parent": "TucciCIT.eq_4_6", "child": "TucciCIT_metaDensity", "via": ["solution", "statement"]}
+{"parent": "TucciCIT.eq_4_6", "child": "TucciCIT_sTanglement", "via": ["solution", "statement"]}
+{"parent": "TucciCIT.eq_4_8", "child": "QAlgorithms_Defs_QuantumInformation", "via": ["solution", "statement"]}
+{"parent": "TucciCIT.eq_4_8", "child": "TucciCIT_jointProb", "via": ["solution", "statement"]}
+{"parent": "TucciCIT.eq_4_8", "child": "TucciCIT_metaDensity", "via": ["solution", "statement"]}
+{"parent": "TucciCIT.eq_4_8", "child": "TucciCIT_sTanglement", "via": ["solution", "statement"]}
 {"parent": "TucciCIT.max_sTanglement_eq_entanglementOfFormation", "child": "TucciCIT_entanglementOfFormation", "via": ["statement"]}
 {"parent": "TucciCIT.max_sTanglement_eq_entanglementOfFormation", "child": "TucciCIT_metaDensity", "via": ["statement"]}
 {"parent": "TucciCIT.max_sTanglement_eq_entanglementOfFormation", "child": "TucciCIT_sTanglement", "via": ["statement"]}

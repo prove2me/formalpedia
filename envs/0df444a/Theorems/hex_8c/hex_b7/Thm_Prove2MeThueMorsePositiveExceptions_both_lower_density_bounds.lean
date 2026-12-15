@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b7.Thm_Prove2MeThueMorsePositiveExceptions_both_lower_density_bounds
 -- name    : Prove2MeThueMorsePositiveExceptions.both_lower_density_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:39:48.09112+00:00
 -- url     : https://prove2.me/theorems/8cb749e1-b3d1-5451-9495-5af70c58ef28

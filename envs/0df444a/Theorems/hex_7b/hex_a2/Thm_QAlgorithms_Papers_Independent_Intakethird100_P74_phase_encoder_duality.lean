@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_a2.Thm_QAlgorithms_Papers_Independent_Intakethird100_P74_phase_encoder_duality
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P74.phase_encoder_duality
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T10:05:52.222347+00:00
 -- url     : https://prove2.me/theorems/7ba2565d-682e-47fa-bb8d-4f6d356fd7d9

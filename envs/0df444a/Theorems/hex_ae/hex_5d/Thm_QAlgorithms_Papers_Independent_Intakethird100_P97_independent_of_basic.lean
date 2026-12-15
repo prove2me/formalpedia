@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_5d.Thm_QAlgorithms_Papers_Independent_Intakethird100_P97_independent_of_basic
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P97.independent_of_basic
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T09:43:45.798262+00:00
 -- url     : https://prove2.me/theorems/ae5dfc2c-d0ee-4702-b2ef-684864ec8aca

@@ -34850,10 +34850,10 @@
 {"parent": "PettisIntegral_ComplexMeasure", "child": "PettisIntegral_Basic", "via": ["statement"]}
 {"parent": "PetzFisher.fisher_quadratic_form_le", "child": "PetzFisher_fisherMatrix", "via": ["statement"]}
 {"parent": "PetzFisher.fisher_quadratic_form_le", "child": "QAlgorithms_Papers_Independent_Dependency50_P28", "via": ["statement"]}
-{"parent": "PetzFisher.inverse_JMap", "child": "PetzFisher_JMap", "via": ["statement"]}
-{"parent": "PetzFisher.lemma_1_1_diagonal_form_and_order", "child": "PetzFisher_JMap", "via": ["statement"]}
-{"parent": "PetzFisher.partialDeriv_comp_linear", "child": "PetzFisher_partialDeriv", "via": ["statement"]}
-{"parent": "PetzFisher.partialDeriv_comp_linear", "child": "PetzFisher_scoreOperator", "via": ["statement"]}
+{"parent": "PetzFisher.inverse_JMap", "child": "PetzFisher_JMap", "via": ["solution", "statement"]}
+{"parent": "PetzFisher.lemma_1_1_diagonal_form_and_order", "child": "PetzFisher_JMap", "via": ["solution", "statement"]}
+{"parent": "PetzFisher.partialDeriv_comp_linear", "child": "PetzFisher_partialDeriv", "via": ["solution", "statement"]}
+{"parent": "PetzFisher.partialDeriv_comp_linear", "child": "PetzFisher_scoreOperator", "via": ["solution", "statement"]}
 {"parent": "PetzFisher.theorem_1_2_monotonicity", "child": "PetzFisher_JMap", "via": ["statement"]}
 {"parent": "PetzFisher.theorem_1_2_monotonicity", "child": "QAlgorithms_Papers_Independent_Dependency50_P21", "via": ["statement"]}
 {"parent": "PetzFisher.theorem_1_2_monotonicity", "child": "QAlgorithms_Papers_Independent_Dependency50_P28", "via": ["statement"]}
@@ -69990,12 +69990,12 @@
 {"parent": "PricingSamples.OneSampleMHR.lemma_G_1", "child": "PricingSamples_OneSampleMHR_Setting", "via": ["solution", "statement"]}
 {"parent": "PricingSamples.OneSampleMHR.mhr_opt_quantile", "child": "PricingSamples_OneSampleMHR_Setting", "via": ["solution", "statement"]}
 {"parent": "PricingSamples.OneSampleMHR.one_sample_mhr_guarantee", "child": "PricingSamples_OneSampleMHR_Setting", "via": ["solution", "statement"]}
-{"parent": "PricingStars.corollary_1", "child": "PricingStars_Model", "via": ["statement"]}
+{"parent": "PricingStars.corollary_1", "child": "PricingStars_Model", "via": ["solution", "statement"]}
 {"parent": "PricingStars.explicit_inference", "child": "PricingStars_Model", "via": ["solution", "statement"]}
 {"parent": "PricingStars.lemma_1", "child": "PricingStars_Model", "via": ["solution", "statement"]}
 {"parent": "PricingStars.long_run_profit", "child": "PricingStars_Model", "via": ["solution", "statement"]}
 {"parent": "PricingStars.optimal_policy_linear", "child": "PricingStars_Model", "via": ["solution", "statement"]}
-{"parent": "PricingStars.proposition_1", "child": "PricingStars_Model", "via": ["statement"]}
+{"parent": "PricingStars.proposition_1", "child": "PricingStars_Model", "via": ["solution", "statement"]}
 {"parent": "PricingWithTips.adjustedValue_buyer_off_order", "child": "PricingWithTips_Model", "via": ["solution", "statement"]}
 {"parent": "PricingWithTips.adjustedValue_store_off_order", "child": "PricingWithTips_Model", "via": ["solution", "statement"]}
 {"parent": "PricingWithTips.assigned_order_courier_envelope", "child": "PricingWithTips_Model", "via": ["solution", "statement"]}
@@ -97455,7 +97455,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Frontier30.P06.feedback_capacity_dominates", "child": "QAlgorithms_Papers_Independent_Frontier30_P06", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Frontier30.P06.separable_feedback_capacity", "child": "QAlgorithms_Papers_Independent_Frontier30_P06", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Frontier30.P06.separable_feedback_information", "child": "QAlgorithms_Papers_Independent_Frontier30_P06", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Frontier30.P07.ancilla_pure_gaussian", "child": "QAlgorithms_Papers_Independent_Frontier30_P07", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Frontier30.P07.ancilla_pure_gaussian", "child": "QAlgorithms_Papers_Independent_Frontier30_P07", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Frontier30.P07.gaussian_six_canonical_forms", "child": "QAlgorithms_Papers_Independent_Frontier30_P07", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Frontier30.P08.coherentState_moments_overlap", "child": "QAlgorithms_Papers_Independent_Frontier30_P08", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Frontier30.P08.physicality_williamson", "child": "QAlgorithms_Papers_Independent_Frontier30_P08", "via": ["solution", "statement"]}

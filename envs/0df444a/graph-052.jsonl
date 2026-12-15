@@ -94484,20 +94484,20 @@
 {"parent": "WildeQIT.Hashing.property_14_3_2", "child": "WildeQIT_typicalSet", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Hashing.property_14_3_3", "child": "WildeQIT_typicalSet", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Hashing.theorem_24_6_1", "child": "QAlgorithms_Defs_QECC", "via": ["solution", "statement"]}
-{"parent": "WildeQIT.Packing.corollary_16_5_1", "child": "WildeQIT_FinDist", "via": ["statement"]}
-{"parent": "WildeQIT.Packing.corollary_16_5_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "WildeQIT.Packing.corollary_16_5_1", "child": "WildeQIT_Packing_IsPOVM", "via": ["statement"]}
-{"parent": "WildeQIT.Packing.corollary_16_5_1", "child": "WildeQIT_Packing_expectedState", "via": ["statement"]}
-{"parent": "WildeQIT.Packing.eq_16_109", "child": "WildeQIT_FinDist", "via": ["statement"]}
-{"parent": "WildeQIT.Packing.eq_16_109", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "WildeQIT.Packing.eq_16_109", "child": "WildeQIT_Packing_codeProb", "via": ["statement"]}
-{"parent": "WildeQIT.Packing.eq_16_109", "child": "WildeQIT_Packing_expectedState", "via": ["statement"]}
-{"parent": "WildeQIT.Packing.eq_16_109", "child": "WildeQIT_Packing_seqDecodeSuccess", "via": ["statement"]}
-{"parent": "WildeQIT.Packing.lemma_16_3_1", "child": "WildeQIT_FinDist", "via": ["statement"]}
-{"parent": "WildeQIT.Packing.lemma_16_3_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "WildeQIT.Packing.lemma_16_3_1", "child": "WildeQIT_Packing_IsPOVM", "via": ["statement"]}
-{"parent": "WildeQIT.Packing.lemma_16_3_1", "child": "WildeQIT_Packing_codeProb", "via": ["statement"]}
-{"parent": "WildeQIT.Packing.lemma_16_3_1", "child": "WildeQIT_Packing_expectedState", "via": ["statement"]}
+{"parent": "WildeQIT.Packing.corollary_16_5_1", "child": "WildeQIT_FinDist", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Packing.corollary_16_5_1", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Packing.corollary_16_5_1", "child": "WildeQIT_Packing_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Packing.corollary_16_5_1", "child": "WildeQIT_Packing_expectedState", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Packing.eq_16_109", "child": "WildeQIT_FinDist", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Packing.eq_16_109", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Packing.eq_16_109", "child": "WildeQIT_Packing_codeProb", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Packing.eq_16_109", "child": "WildeQIT_Packing_expectedState", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Packing.eq_16_109", "child": "WildeQIT_Packing_seqDecodeSuccess", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Packing.lemma_16_3_1", "child": "WildeQIT_FinDist", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Packing.lemma_16_3_1", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Packing.lemma_16_3_1", "child": "WildeQIT_Packing_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Packing.lemma_16_3_1", "child": "WildeQIT_Packing_codeProb", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Packing.lemma_16_3_1", "child": "WildeQIT_Packing_expectedState", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.PinskerRefined.corollary_10_7_1", "child": "WildeQIT.PinskerRefined.theorem_10_6_1", "via": ["solution"]}
 {"parent": "WildeQIT.PinskerRefined.corollary_10_7_1", "child": "WildeQIT.ZhangAudenaert.mutualInfo_nonneg", "via": ["solution"]}
 {"parent": "WildeQIT.PinskerRefined.corollary_10_7_1", "child": "WildeQIT_IsMarkovChain", "via": ["statement"]}

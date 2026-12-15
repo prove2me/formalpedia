@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_62.Thm_ClonableQMASep_Main_lemma_1
 -- name    : ClonableQMASep.Main.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:26:12.715065+00:00
 -- url     : https://prove2.me/theorems/f7622216-6315-45a1-97d1-e70fc4b9e26c

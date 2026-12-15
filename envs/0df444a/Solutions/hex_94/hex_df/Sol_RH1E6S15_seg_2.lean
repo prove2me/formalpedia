@@ -1,0 +1,132 @@
+-- Prove2me | solution 2 for RH1E6S15.seg
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-15T05:12:49.403533+00:00
+-- url     : https://prove2.me/submissions/2eb31e4f-8542-4c0e-b903-da4120252fc9
+
+import Definitions.hex_3e.hex_79.Def_ArdaRH65K_DlvpTheta
+import Definitions.hex_6e.hex_a7.Def_ArdaRH65K_Probes_ArbEconomics_Sound
+import Definitions.hex_6f.hex_34.Def_ArdaRH65K_RS4_Sound
+import Definitions.hex_85.hex_b3.Def_ArdaRH65K_RS5_Band
+import Definitions.hex_d6.hex_40.Def_ArdaRH65K_RS5_Sound
+import Definitions.hex_84.hex_73.Def_ArdaRH65K_RS5_Z
+import Definitions.hex_c4.hex_e4.Def_ArdaRH65K_RSTheta
+import Definitions.hex_7b.hex_b2.Def_ArdaRH65K_RS_B2
+import Definitions.hex_94.hex_66.Def_ArdaRH65K_RS_B3
+import Definitions.hex_36.hex_65.Def_ArdaRH65K_RS_B3Sharp
+import Definitions.hex_be.hex_37.Def_ArdaRH65K_RS_C0
+import Definitions.hex_6f.hex_a3.Def_ArdaRH65K_RS_Entire
+import Definitions.hex_a3.hex_b6.Def_ArdaRH65K_RS_Fold
+import Definitions.hex_ef.hex_bd.Def_ArdaRH65K_RS_Kernel
+import Definitions.hex_17.hex_42.Def_ArdaRH65K_RS_Mellin
+import Definitions.hex_e7.hex_0f.Def_ArdaRH65K_RS_Strip
+import Definitions.hex_27.hex_51.Def_ArdaRH65K_ThetaConverge
+import Definitions.hex_1e.hex_d9.Def_ArdaRH65K_ThetaValue
+import Definitions.hex_1d.hex_6f.Def_ArdaRH65K_XiLineZeros
+import Definitions.hex_fc.hex_6c.Def_ArdaRS_Arithmetic
+import Definitions.hex_f3.hex_3d.Def_ArdaRS_Band
+import Definitions.hex_5b.hex_e3.Def_ArdaRS_BandSharp
+import Definitions.hex_9c.hex_9a.Def_ArdaRS_Config64
+import Definitions.hex_a0.hex_9c.Def_ArdaRS_Dyadic
+import Definitions.hex_f5.hex_55.Def_ArdaRS_DyadicOps
+import Definitions.hex_de.hex_af.Def_ArdaRS_Evaluator
+import Theorems.hex_99.hex_e3.Thm_RS5_BandZeros_glue
+import Theorems.hex_c6.hex_2a.Thm_RH1E6S15_group_000
+import Theorems.hex_a0.hex_ec.Thm_RH1E6S15_group_001
+import Theorems.hex_5b.hex_12.Thm_RH1E6S15_group_002
+import Theorems.hex_50.hex_81.Thm_RH1E6S15_group_003
+import Theorems.hex_45.hex_8b.Thm_RH1E6S15_group_004
+import Theorems.hex_52.hex_38.Thm_RH1E6S15_group_005
+import Theorems.hex_4e.hex_9d.Thm_RH1E6S15_group_006
+import Theorems.hex_8d.hex_1b.Thm_RH1E6S15_group_007
+import Theorems.hex_6e.hex_ae.Thm_RH1E6S15_group_008
+import Theorems.hex_01.hex_77.Thm_RH1E6S15_group_009
+import Theorems.hex_60.hex_4a.Thm_RH1E6S15_group_010
+import Theorems.hex_ce.hex_1f.Thm_RH1E6S15_group_011
+import Theorems.hex_7e.hex_6d.Thm_RH1E6S15_group_012
+import Theorems.hex_35.hex_6b.Thm_RH1E6S15_group_013
+import Theorems.hex_5a.hex_b9.Thm_RH1E6S15_group_014
+import Theorems.hex_ad.hex_48.Thm_RH1E6S15_group_015
+import Theorems.hex_12.hex_71.Thm_RH1E6S15_group_016
+import Theorems.hex_77.hex_18.Thm_RH1E6S15_group_017
+import Theorems.hex_28.hex_65.Thm_RH1E6S15_group_018
+import Theorems.hex_c4.hex_8f.Thm_RH1E6S15_group_019
+import Theorems.hex_4b.hex_39.Thm_RH1E6S15_group_020
+import Theorems.hex_42.hex_7a.Thm_RH1E6S15_group_021
+import Theorems.hex_30.hex_53.Thm_RH1E6S15_group_022
+import Theorems.hex_44.hex_67.Thm_RH1E6S15_group_023
+import Theorems.hex_d4.hex_b0.Thm_RH1E6S15_group_024
+import Theorems.hex_b3.hex_cc.Thm_RH1E6S15_group_025
+import Theorems.hex_28.hex_14.Thm_RH1E6S15_group_026
+import Theorems.hex_0e.hex_fe.Thm_RH1E6S15_group_027
+import Theorems.hex_c6.hex_36.Thm_RH1E6S15_group_028
+import Theorems.hex_d7.hex_ee.Thm_RH1E6S15_group_029
+import Theorems.hex_a5.hex_8e.Thm_RH1E6S15_group_030
+import Theorems.hex_7a.hex_0a.Thm_RH1E6S15_group_031
+import Theorems.hex_76.hex_99.Thm_RH1E6S15_group_032
+import Theorems.hex_47.hex_2a.Thm_RH1E6S15_group_033
+import Theorems.hex_92.hex_1a.Thm_RH1E6S15_group_034
+import Theorems.hex_ad.hex_23.Thm_RH1E6S15_group_035
+import Theorems.hex_cd.hex_c5.Thm_RH1E6S15_group_036
+import Theorems.hex_90.hex_b0.Thm_RH1E6S15_group_037
+import Theorems.hex_05.hex_14.Thm_RH1E6S15_group_038
+import Theorems.hex_b9.hex_74.Thm_RH1E6S15_group_039
+import Theorems.hex_40.hex_66.Thm_RH1E6S15_group_040
+import Theorems.hex_e4.hex_31.Thm_RH1E6S15_group_041
+import Theorems.hex_d0.hex_2b.Thm_RH1E6S15_group_042
+import Theorems.hex_9c.hex_5c.Thm_RH1E6S15_group_043
+import Theorems.hex_ef.hex_49.Thm_RH1E6S15_group_044
+import Theorems.hex_9e.hex_2d.Thm_RH1E6S15_group_045
+import Theorems.hex_d3.hex_f2.Thm_RH1E6S15_group_046
+import Theorems.hex_5f.hex_4e.Thm_RH1E6S15_group_047
+import Theorems.hex_92.hex_08.Thm_RH1E6S15_group_048
+import Theorems.hex_0b.hex_c7.Thm_RH1E6S15_group_049
+import Theorems.hex_ce.hex_ab.Thm_RH1E6S15_group_050
+import Theorems.hex_ea.hex_84.Thm_RH1E6S15_group_051
+import Theorems.hex_c2.hex_d7.Thm_RH1E6S15_group_052
+import Theorems.hex_fd.hex_e5.Thm_RH1E6S15_group_053
+import Theorems.hex_9d.hex_bd.Thm_RH1E6S15_group_054
+import Theorems.hex_1f.hex_d7.Thm_RH1E6S15_group_055
+import Theorems.hex_08.hex_ae.Thm_RH1E6S15_group_056
+import Theorems.hex_8a.hex_54.Thm_RH1E6S15_group_057
+import Theorems.hex_fc.hex_8d.Thm_RH1E6S15_group_058
+import Theorems.hex_e9.hex_17.Thm_RH1E6S15_group_059
+import Theorems.hex_58.hex_1c.Thm_RH1E6S15_group_060
+import Theorems.hex_e4.hex_c4.Thm_RH1E6S15_group_061
+import Theorems.hex_66.hex_3f.Thm_RH1E6S15_group_062
+import Theorems.hex_40.hex_1e.Thm_RH1E6S15_group_063
+import Theorems.hex_0a.hex_9a.Thm_RH1E6S15_group_064
+import Theorems.hex_7c.hex_7d.Thm_RH1E6S15_group_065
+import Theorems.hex_ad.hex_7d.Thm_RH1E6S15_group_066
+import Theorems.hex_ad.hex_f0.Thm_RH1E6S15_group_067
+import Theorems.hex_58.hex_ae.Thm_RH1E6S15_group_068
+import Theorems.hex_1d.hex_b5.Thm_RH1E6S15_group_069
+import Theorems.hex_c0.hex_ec.Thm_RH1E6S15_group_070
+import Theorems.hex_a5.hex_ce.Thm_RH1E6S15_group_071
+import Theorems.hex_e1.hex_78.Thm_RH1E6S15_group_072
+import Theorems.hex_48.hex_d2.Thm_RH1E6S15_group_073
+import Theorems.hex_1d.hex_02.Thm_RH1E6S15_group_074
+import Theorems.hex_02.hex_8c.Thm_RH1E6S15_group_075
+import Theorems.hex_2f.hex_ac.Thm_RH1E6S15_group_076
+import Theorems.hex_ad.hex_72.Thm_RH1E6S15_group_077
+import Theorems.hex_a5.hex_bb.Thm_RH1E6S15_group_078
+import Theorems.hex_a1.hex_8a.Thm_RH1E6S15_group_079
+import Theorems.hex_74.hex_bf.Thm_RH1E6S15_group_080
+import Theorems.hex_83.hex_41.Thm_RH1E6S15_group_081
+import Theorems.hex_82.hex_88.Thm_RH1E6S15_group_082
+import Theorems.hex_b6.hex_e1.Thm_RH1E6S15_group_083
+import Theorems.hex_8b.hex_a2.Thm_RH1E6S15_group_084
+import Theorems.hex_87.hex_ec.Thm_RH1E6S15_group_085
+import Theorems.hex_cc.hex_c8.Thm_RH1E6S15_group_086
+import Theorems.hex_75.hex_1a.Thm_RH1E6S15_group_087
+import Theorems.hex_de.hex_7f.Thm_RH1E6S15_group_088
+import Theorems.hex_5f.hex_e6.Thm_RH1E6S15_group_089
+import Theorems.hex_a7.hex_9b.Thm_RH1E6S15_group_090
+import Theorems.hex_2e.hex_61.Thm_RH1E6S15_group_091
+import Theorems.hex_31.hex_2d.Thm_RH1E6S15_group_092
+
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+theorem solution : RS5.BandZeros ((55705600000 : ℝ) / 65536) ((58982400000 : ℝ) / 65536) 94252 := by
+  simpa using (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_000 RH1E6S15.group_001) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_002 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_003 RH1E6S15.group_004))) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_005 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_006 RH1E6S15.group_007)) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_008 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_009 RH1E6S15.group_010)))) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_011 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_012 RH1E6S15.group_013)) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_014 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_015 RH1E6S15.group_016))) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_017 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_018 RH1E6S15.group_019)) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_020 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_021 RH1E6S15.group_022))))) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_023 RH1E6S15.group_024) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_025 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_026 RH1E6S15.group_027))) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_028 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_029 RH1E6S15.group_030)) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_031 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_032 RH1E6S15.group_033)))) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_034 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_035 RH1E6S15.group_036)) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_037 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_038 RH1E6S15.group_039))) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_040 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_041 RH1E6S15.group_042)) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_043 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_044 RH1E6S15.group_045)))))) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_046 RH1E6S15.group_047) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_048 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_049 RH1E6S15.group_050))) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_051 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_052 RH1E6S15.group_053)) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_054 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_055 RH1E6S15.group_056)))) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_057 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_058 RH1E6S15.group_059)) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_060 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_061 RH1E6S15.group_062))) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_063 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_064 RH1E6S15.group_065)) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_066 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_067 RH1E6S15.group_068))))) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_069 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_070 RH1E6S15.group_071)) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_072 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_073 RH1E6S15.group_074))) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_075 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_076 RH1E6S15.group_077)) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_078 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_079 RH1E6S15.group_080)))) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_081 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_082 RH1E6S15.group_083)) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_084 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_085 RH1E6S15.group_086))) (RS5.BandZeros.glue (by norm_num) (by norm_num) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_087 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_088 RH1E6S15.group_089)) (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_090 (RS5.BandZeros.glue (by norm_num) (by norm_num) RH1E6S15.group_091 RH1E6S15.group_092)))))))

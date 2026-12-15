@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f7.Thm_LangTrotter_hasse_bound
 -- name    : LangTrotter.hasse_bound
--- status  : Open
+-- status  : Proved
 -- author  : @fangshuming
 -- created : 2026-11-30T09:16:17.042003+00:00
 -- url     : https://prove2.me/theorems/aef7bcaf-a37f-5524-bc85-bd4fa55cf2c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_58.Thm_MayersUSQC_lemma_4
 -- name    : MayersUSQC.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:19:44.372481+00:00
 -- url     : https://prove2.me/theorems/385880fa-008d-53f0-bc56-3bde2de0c8e4

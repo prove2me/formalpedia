@@ -1,0 +1,215 @@
+-- Prove2me | solution 2 for Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_s18
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-15T04:54:29.162722+00:00
+-- url     : https://prove2.me/submissions/dfc2ccc2-f181-41e9-9258-2274bf63e492
+
+import Definitions.hex_66.hex_ac.Def_GoldbachSieve
+import Mathlib.Algebra.Ring.Parity
+import Theorems.hex_49.hex_b1.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0851
+import Theorems.hex_8f.hex_a9.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0852
+import Theorems.hex_90.hex_76.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0853
+import Theorems.hex_75.hex_08.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0854
+import Theorems.hex_5d.hex_c6.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0855
+import Theorems.hex_96.hex_3b.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0856
+import Theorems.hex_71.hex_5f.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0857
+import Theorems.hex_bc.hex_0a.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0858
+import Theorems.hex_d2.hex_4f.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0859
+import Theorems.hex_a2.hex_54.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0860
+import Theorems.hex_b6.hex_15.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0861
+import Theorems.hex_ae.hex_20.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0862
+import Theorems.hex_2a.hex_ec.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0863
+import Theorems.hex_3d.hex_9c.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0864
+import Theorems.hex_31.hex_99.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0865
+import Theorems.hex_c7.hex_32.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0866
+import Theorems.hex_16.hex_02.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0867
+import Theorems.hex_a4.hex_a6.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0868
+import Theorems.hex_b3.hex_78.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0869
+import Theorems.hex_68.hex_79.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0870
+import Theorems.hex_4c.hex_72.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0871
+import Theorems.hex_68.hex_5b.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0872
+import Theorems.hex_08.hex_da.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0873
+import Theorems.hex_c4.hex_fe.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0874
+import Theorems.hex_68.hex_a5.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0875
+import Theorems.hex_4f.hex_3b.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0876
+import Theorems.hex_ca.hex_79.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0877
+import Theorems.hex_3c.hex_90.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0878
+import Theorems.hex_7c.hex_7e.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0879
+import Theorems.hex_1a.hex_91.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0880
+import Theorems.hex_6a.hex_46.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0881
+import Theorems.hex_5c.hex_a4.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0882
+import Theorems.hex_e1.hex_77.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0883
+import Theorems.hex_e5.hex_9f.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0884
+import Theorems.hex_86.hex_d1.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0885
+import Theorems.hex_0e.hex_5c.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0886
+import Theorems.hex_25.hex_db.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0887
+import Theorems.hex_b6.hex_ee.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0888
+import Theorems.hex_6c.hex_71.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0889
+import Theorems.hex_38.hex_84.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0890
+import Theorems.hex_b1.hex_53.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0891
+import Theorems.hex_d7.hex_0e.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0892
+import Theorems.hex_d3.hex_5f.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0893
+import Theorems.hex_cc.hex_45.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0894
+import Theorems.hex_e1.hex_3b.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0895
+import Theorems.hex_db.hex_a9.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0896
+import Theorems.hex_1b.hex_99.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0897
+import Theorems.hex_3d.hex_02.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0898
+import Theorems.hex_bb.hex_76.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0899
+import Theorems.hex_08.hex_2c.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0900
+
+theorem solution (b : Nat) (hb : b < 400000001)
+    (hlo : 51728500 <= b) (hhi : b < 51729000) :
+    forall (n : Nat), Membership.mem ((Finset.Icc (max 4 (b * 1000000))
+      (min (4 * 10 ^ 14) ((b + 1) * 1000000 - 1))).filter (fun n => Even n)) n ->
+      exists (p : Nat), Membership.mem ((Finset.Icc 2 5569).filter Nat.Prime) p /\
+        exists (q : Nat), Membership.mem (GoldbachSieve.survivors (b * 1000000 - 5569)
+          (min (4 * 10 ^ 14) ((b + 1) * 1000000 - 1)) 20000000) q /\
+          n = p + q := by
+  if h_51728750 : b < 51728750 then
+    if h_51728620 : b < 51728620 then
+      if h_51728560 : b < 51728560 then
+        if h_51728530 : b < 51728530 then
+          if h_51728510 : b < 51728510 then
+            exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0851 b hb (by omega) (by omega)
+          else
+            if h_51728520 : b < 51728520 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0852 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0853 b hb (by omega) (by omega)
+        else
+          if h_51728540 : b < 51728540 then
+            exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0854 b hb (by omega) (by omega)
+          else
+            if h_51728550 : b < 51728550 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0855 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0856 b hb (by omega) (by omega)
+      else
+        if h_51728590 : b < 51728590 then
+          if h_51728570 : b < 51728570 then
+            exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0857 b hb (by omega) (by omega)
+          else
+            if h_51728580 : b < 51728580 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0858 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0859 b hb (by omega) (by omega)
+        else
+          if h_51728600 : b < 51728600 then
+            exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0860 b hb (by omega) (by omega)
+          else
+            if h_51728610 : b < 51728610 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0861 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0862 b hb (by omega) (by omega)
+    else
+      if h_51728680 : b < 51728680 then
+        if h_51728650 : b < 51728650 then
+          if h_51728630 : b < 51728630 then
+            exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0863 b hb (by omega) (by omega)
+          else
+            if h_51728640 : b < 51728640 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0864 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0865 b hb (by omega) (by omega)
+        else
+          if h_51728660 : b < 51728660 then
+            exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0866 b hb (by omega) (by omega)
+          else
+            if h_51728670 : b < 51728670 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0867 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0868 b hb (by omega) (by omega)
+      else
+        if h_51728710 : b < 51728710 then
+          if h_51728690 : b < 51728690 then
+            exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0869 b hb (by omega) (by omega)
+          else
+            if h_51728700 : b < 51728700 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0870 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0871 b hb (by omega) (by omega)
+        else
+          if h_51728730 : b < 51728730 then
+            if h_51728720 : b < 51728720 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0872 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0873 b hb (by omega) (by omega)
+          else
+            if h_51728740 : b < 51728740 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0874 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0875 b hb (by omega) (by omega)
+  else
+    if h_51728870 : b < 51728870 then
+      if h_51728810 : b < 51728810 then
+        if h_51728780 : b < 51728780 then
+          if h_51728760 : b < 51728760 then
+            exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0876 b hb (by omega) (by omega)
+          else
+            if h_51728770 : b < 51728770 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0877 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0878 b hb (by omega) (by omega)
+        else
+          if h_51728790 : b < 51728790 then
+            exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0879 b hb (by omega) (by omega)
+          else
+            if h_51728800 : b < 51728800 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0880 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0881 b hb (by omega) (by omega)
+      else
+        if h_51728840 : b < 51728840 then
+          if h_51728820 : b < 51728820 then
+            exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0882 b hb (by omega) (by omega)
+          else
+            if h_51728830 : b < 51728830 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0883 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0884 b hb (by omega) (by omega)
+        else
+          if h_51728850 : b < 51728850 then
+            exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0885 b hb (by omega) (by omega)
+          else
+            if h_51728860 : b < 51728860 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0886 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0887 b hb (by omega) (by omega)
+    else
+      if h_51728930 : b < 51728930 then
+        if h_51728900 : b < 51728900 then
+          if h_51728880 : b < 51728880 then
+            exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0888 b hb (by omega) (by omega)
+          else
+            if h_51728890 : b < 51728890 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0889 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0890 b hb (by omega) (by omega)
+        else
+          if h_51728910 : b < 51728910 then
+            exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0891 b hb (by omega) (by omega)
+          else
+            if h_51728920 : b < 51728920 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0892 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0893 b hb (by omega) (by omega)
+      else
+        if h_51728960 : b < 51728960 then
+          if h_51728940 : b < 51728940 then
+            exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0894 b hb (by omega) (by omega)
+          else
+            if h_51728950 : b < 51728950 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0895 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0896 b hb (by omega) (by omega)
+        else
+          if h_51728980 : b < 51728980 then
+            if h_51728970 : b < 51728970 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0897 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0898 b hb (by omega) (by omega)
+          else
+            if h_51728990 : b < 51728990 then
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0899 b hb (by omega) (by omega)
+            else
+              exact Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0900 b hb (by omega) (by omega)

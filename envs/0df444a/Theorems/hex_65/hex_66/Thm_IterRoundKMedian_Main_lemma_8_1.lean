@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_66.Thm_IterRoundKMedian_Main_lemma_8_1
 -- name    : IterRoundKMedian.Main.lemma_8_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T21:27:10.107572+00:00
 -- url     : https://prove2.me/theorems/656668f4-6f11-447b-9dd6-12cbc63bb04f

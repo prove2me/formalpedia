@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f8.Thm_SustainedComplexity_lemma_S13
 -- name    : SustainedComplexity.lemma_S13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:36:17.181701+00:00
 -- url     : https://prove2.me/theorems/2ef839e5-4f43-596f-8e5f-58c83edde0f4

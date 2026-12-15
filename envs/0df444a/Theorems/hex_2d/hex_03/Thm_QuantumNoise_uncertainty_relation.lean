@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_03.Thm_QuantumNoise_uncertainty_relation
 -- name    : QuantumNoise.uncertainty_relation
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-03T04:25:12.222669+00:00
 -- url     : https://prove2.me/theorems/2d035d71-52e2-4608-a226-2b1c99c24fb2

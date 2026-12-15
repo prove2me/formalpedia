@@ -55576,17 +55576,17 @@
 {"parent": "DuanEP.Pure.asymptotic_unit_efficiency", "child": "DuanEP_Pure_jointCoeff", "via": ["statement"]}
 {"parent": "DuanEP.Pure.asymptotic_unit_efficiency", "child": "DuanEP_Pure_pairCoeff", "via": ["statement"]}
 {"parent": "DuanEP.Pure.asymptotic_unit_efficiency", "child": "DuanEP_Pure_postState", "via": ["statement"]}
-{"parent": "DuanEP.Pure.joint_state_decomposition", "child": "DuanEP_Pure_jointCoeff", "via": ["statement"]}
-{"parent": "DuanEP.Pure.joint_state_decomposition", "child": "DuanEP_Pure_outcomeState", "via": ["statement"]}
+{"parent": "DuanEP.Pure.joint_state_decomposition", "child": "DuanEP_Pure_jointCoeff", "via": ["solution", "statement"]}
+{"parent": "DuanEP.Pure.joint_state_decomposition", "child": "DuanEP_Pure_outcomeState", "via": ["solution", "statement"]}
 {"parent": "DuanEP.Pure.log_count_concentration", "child": "DuanEP_Pure_fCount", "via": ["statement"]}
 {"parent": "DuanEP.Pure.outcome_entanglement", "child": "DuanEP_Pure_IsMaximallyEntangled", "via": ["statement"]}
 {"parent": "DuanEP.Pure.outcome_entanglement", "child": "DuanEP_Pure_entanglement", "via": ["statement"]}
 {"parent": "DuanEP.Pure.outcome_entanglement", "child": "DuanEP_Pure_outcomeState", "via": ["statement"]}
 {"parent": "DuanEP.Pure.pair_entanglement", "child": "DuanEP_Pure_entanglement", "via": ["statement"]}
 {"parent": "DuanEP.Pure.pair_entanglement", "child": "DuanEP_Pure_pairCoeff", "via": ["statement"]}
-{"parent": "DuanEP.Pure.qnd_outcome_law", "child": "DuanEP_Pure_jointCoeff", "via": ["statement"]}
-{"parent": "DuanEP.Pure.qnd_outcome_law", "child": "DuanEP_Pure_outcomeState", "via": ["statement"]}
-{"parent": "DuanEP.Pure.qnd_outcome_law", "child": "DuanEP_Pure_postState", "via": ["statement"]}
+{"parent": "DuanEP.Pure.qnd_outcome_law", "child": "DuanEP_Pure_jointCoeff", "via": ["solution", "statement"]}
+{"parent": "DuanEP.Pure.qnd_outcome_law", "child": "DuanEP_Pure_outcomeState", "via": ["solution", "statement"]}
+{"parent": "DuanEP.Pure.qnd_outcome_law", "child": "DuanEP_Pure_postState", "via": ["solution", "statement"]}
 {"parent": "DuanEP_Pure_IsMaximallyEntangled", "child": "DuanEP_Pure_pureKernel", "via": ["statement"]}
 {"parent": "DuanEP_Pure_IsMaximallyEntangled", "child": "QAlgorithms_Papers_Independent_Frontier18_P01", "via": ["statement"]}
 {"parent": "DuanEP_Pure_bornProb", "child": "DuanEP_Pure_numberProj", "via": ["statement"]}

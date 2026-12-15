@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_f5.Thm_QAlgorithms_Papers_Independent_Intakethird100_P39_tensor_quotient_dimensions
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P39.tensor_quotient_dimensions
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T09:43:53.549864+00:00
 -- url     : https://prove2.me/theorems/1df5d4ae-3d71-4730-be73-fb8693e98ab0

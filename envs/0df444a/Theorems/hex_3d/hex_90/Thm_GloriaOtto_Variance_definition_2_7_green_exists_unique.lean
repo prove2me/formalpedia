@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_90.Thm_GloriaOtto_Variance_definition_2_7_green_exists_unique
 -- name    : GloriaOtto.Variance.definition_2_7_green_exists_unique
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:44:07.955461+00:00
 -- url     : https://prove2.me/theorems/3d903910-2419-47e2-ae76-3ebd0ba5274a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_a8.Thm_QAlgorithms_Papers_Independent_Intakethird100_P58_d4_profile_coefficient
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P58.d4_profile_coefficient
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T09:59:05.81656+00:00
 -- url     : https://prove2.me/theorems/a7a859a1-95da-4662-a3ff-105fb8b0e783

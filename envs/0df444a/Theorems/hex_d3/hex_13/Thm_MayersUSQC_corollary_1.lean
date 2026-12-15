@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_13.Thm_MayersUSQC_corollary_1
 -- name    : MayersUSQC.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:24:09.952431+00:00
 -- url     : https://prove2.me/theorems/d3137c88-9a2e-5be9-b749-8040527f5651

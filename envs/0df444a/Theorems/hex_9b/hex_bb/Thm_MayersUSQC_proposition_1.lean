@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_bb.Thm_MayersUSQC_proposition_1
 -- name    : MayersUSQC.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:19:48.434489+00:00
 -- url     : https://prove2.me/theorems/9bbb5069-7a52-50c9-b2c1-ecb54dae4c11

@@ -67783,11 +67783,11 @@
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_4_9", "child": "MoneyBurningTrade_IndependentSurplus_Supplement_CorrelatedGrid", "via": ["solution", "statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_10", "child": "MoneyBurningTrade_IndependentSurplus_Supplement_GeometricLaw", "via": ["solution", "statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_10", "child": "MoneyBurningTrade_IndependentSurplus_Supplement_JointObjectives", "via": ["solution", "statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_3", "child": "MoneyBurningTrade_IndependentSurplus_IsDSIC", "via": ["statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_3", "child": "MoneyBurningTrade_IndependentSurplus_IsIR", "via": ["statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_3", "child": "MoneyBurningTrade_IndependentSurplus_IsWBB", "via": ["statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_3", "child": "MoneyBurningTrade_IndependentSurplus_Supplement_ExponentialLaws", "via": ["statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_3", "child": "SecondBestBT_gft", "via": ["statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_3", "child": "MoneyBurningTrade_IndependentSurplus_IsDSIC", "via": ["solution", "statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_3", "child": "MoneyBurningTrade_IndependentSurplus_IsIR", "via": ["solution", "statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_3", "child": "MoneyBurningTrade_IndependentSurplus_IsWBB", "via": ["solution", "statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_3", "child": "MoneyBurningTrade_IndependentSurplus_Supplement_ExponentialLaws", "via": ["solution", "statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_3", "child": "SecondBestBT_gft", "via": ["solution", "statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_4", "child": "MoneyBurningTrade_IndependentSurplus_IsDSIC", "via": ["solution", "statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_4", "child": "MoneyBurningTrade_IndependentSurplus_IsIR", "via": ["solution", "statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_4", "child": "MoneyBurningTrade_IndependentSurplus_IsWBB", "via": ["solution", "statement"]}

@@ -20205,8 +20205,8 @@
 {"parent": "GlobalUpdatesFO_Upper_Robust", "child": "SNPTreedepth_treedepth", "via": ["statement"]}
 {"parent": "GlobalUpdatesFO_Upper_Structure", "child": "SNPTreedepth_treedepth", "via": ["statement"]}
 {"parent": "GloriaOtto.Variance.corollary_2_2", "child": "GloriaOtto_Variance_Setup", "via": ["statement"]}
-{"parent": "GloriaOtto.Variance.corollary_2_3", "child": "GloriaOtto_Variance_Setup", "via": ["statement"]}
-{"parent": "GloriaOtto.Variance.definition_2_7_green_exists_unique", "child": "GloriaOtto_Variance_Setup", "via": ["statement"]}
+{"parent": "GloriaOtto.Variance.corollary_2_3", "child": "GloriaOtto_Variance_Setup", "via": ["solution", "statement"]}
+{"parent": "GloriaOtto.Variance.definition_2_7_green_exists_unique", "child": "GloriaOtto_Variance_Setup", "via": ["solution", "statement"]}
 {"parent": "GloriaOtto.Variance.lemma_2_10", "child": "GloriaOtto_Variance_Setup", "via": ["statement"]}
 {"parent": "GloriaOtto.Variance.lemma_2_2_pathwise", "child": "GloriaOtto_Variance_Setup", "via": ["statement"]}
 {"parent": "GloriaOtto.Variance.lemma_2_3", "child": "GloriaOtto_Variance_Setup", "via": ["statement"]}

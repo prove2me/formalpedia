@@ -30529,10 +30529,10 @@
 {"parent": "DCAExtrap.theorem_3_2_H2", "child": "DCAExtrap_lyapunov", "via": ["statement"]}
 {"parent": "DCAExtrap.theorem_3_2_H2", "child": "DCAExtrap_zseq", "via": ["statement"]}
 {"parent": "DCAExtrap.theorem_3_2_H2", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["statement"]}
-{"parent": "DCAExtrap.theorem_3_2_H3", "child": "DCAExtrap_Assumption1", "via": ["statement"]}
-{"parent": "DCAExtrap.theorem_3_2_H3", "child": "DCAExtrap_IsDCAeRun", "via": ["statement"]}
-{"parent": "DCAExtrap.theorem_3_2_H3", "child": "DCAExtrap_lyapunov", "via": ["statement"]}
-{"parent": "DCAExtrap.theorem_3_2_H3", "child": "DCAExtrap_zseq", "via": ["statement"]}
+{"parent": "DCAExtrap.theorem_3_2_H3", "child": "DCAExtrap_Assumption1", "via": ["solution", "statement"]}
+{"parent": "DCAExtrap.theorem_3_2_H3", "child": "DCAExtrap_IsDCAeRun", "via": ["solution", "statement"]}
+{"parent": "DCAExtrap.theorem_3_2_H3", "child": "DCAExtrap_lyapunov", "via": ["solution", "statement"]}
+{"parent": "DCAExtrap.theorem_3_2_H3", "child": "DCAExtrap_zseq", "via": ["solution", "statement"]}
 {"parent": "DCAExtrap_Assumption1", "child": "DCAExtrap_objF", "via": ["statement"]}
 {"parent": "DCAExtrap_Assumption1", "child": "TensorAHPE_IsProperClosedConvex", "via": ["statement"]}
 {"parent": "DCAExtrap_Assumption2", "child": "DCAExtrap_lyapunov", "via": ["statement"]}
@@ -32898,8 +32898,8 @@
 {"parent": "DatkoDelayWave.BoundaryDelay.theorem_iii_destabilization", "child": "DatkoDelayWave_BoundaryDelay_DelayedWave", "via": ["solution", "statement"]}
 {"parent": "DatkoDelayWave.BoundaryDelay.threshold_explicit_zero", "child": "DatkoDelayWave_BoundaryDelay_DelayedWave", "via": ["solution", "statement"]}
 {"parent": "DatkoDelayWave.BoundaryDelay.undelayed_real_part", "child": "DatkoDelayWave_BoundaryDelay_DelayedWave", "via": ["solution", "statement"]}
-{"parent": "DattaDiscord.eq_4", "child": "DattaDiscord_condState", "via": ["statement"]}
-{"parent": "DattaDiscord.eq_4", "child": "DattaDiscord_dilated", "via": ["statement"]}
+{"parent": "DattaDiscord.eq_4", "child": "DattaDiscord_condState", "via": ["solution", "statement"]}
+{"parent": "DattaDiscord.eq_4", "child": "DattaDiscord_dilated", "via": ["solution", "statement"]}
 {"parent": "DattaDiscord.eq_4_entropies", "child": "DattaDiscord_condState", "via": ["statement"]}
 {"parent": "DattaDiscord.eq_4_entropies", "child": "DattaDiscord_dilated", "via": ["statement"]}
 {"parent": "DattaDiscord.eq_6", "child": "DattaDiscord_IsRankOnePOVM", "via": ["statement"]}

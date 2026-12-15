@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_4d.Thm_SymBreakQGT_proposition_J_10
 -- name    : SymBreakQGT.proposition_J_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:15:31.900137+00:00
 -- url     : https://prove2.me/theorems/274d37d1-a780-549a-a9d8-8e5ad8d19205

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_96.Thm_TucciCIT_eq_4_12
 -- name    : TucciCIT.eq_4_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T15:30:47.280187+00:00
 -- url     : https://prove2.me/theorems/8296d112-52e1-402f-89a5-d732accb7385

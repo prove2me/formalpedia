@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_46.Thm_CovariantLearning_lemma_19
 -- name    : CovariantLearning.lemma_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:58:11.518706+00:00
 -- url     : https://prove2.me/theorems/f546234e-aed4-55e9-ac8b-968343501dd4

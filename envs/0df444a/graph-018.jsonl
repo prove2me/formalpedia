@@ -21937,8 +21937,8 @@
 {"parent": "IPEComm1531.Main.Supplement.theorem_B_1", "child": "IPEComm1531_Main_Protocol", "via": ["statement"]}
 {"parent": "IPEComm1531.Main.fact_2_3", "child": "IPEComm1531_Main_Extractor", "via": ["statement"]}
 {"parent": "IPEComm1531.Main.lemma_3_3", "child": "IPEComm1531_Main_Spaces", "via": ["statement"]}
-{"parent": "IPEComm1531.Main.lemma_3_4", "child": "IPEComm1531_Main_Addresses", "via": ["statement"]}
-{"parent": "IPEComm1531.Main.lemma_3_6", "child": "IPEComm1531_Main_Construction", "via": ["statement"]}
+{"parent": "IPEComm1531.Main.lemma_3_4", "child": "IPEComm1531_Main_Addresses", "via": ["solution", "statement"]}
+{"parent": "IPEComm1531.Main.lemma_3_6", "child": "IPEComm1531_Main_Construction", "via": ["solution", "statement"]}
 {"parent": "IPEComm1531.Main.lemma_5_2", "child": "IPEComm1531_Main_Basic", "via": ["statement"]}
 {"parent": "IPEComm1531.Main.theorem_1_1", "child": "IPEComm1531_Main_Basic", "via": ["statement"]}
 {"parent": "IPEComm1531.Main.theorem_1_1", "child": "IPEComm1531_Main_Protocol", "via": ["statement"]}
@@ -42642,8 +42642,8 @@
 {"parent": "IterRoundKMedian.Main.lemma_7_11", "child": "IterRoundKMedian_Main_PipageLaw", "via": ["statement"]}
 {"parent": "IterRoundKMedian.Main.lemma_7_11", "child": "IterRoundKMedian_Main_Robust", "via": ["statement"]}
 {"parent": "IterRoundKMedian.Main.lemma_7_5", "child": "IterRoundKMedian_Main_ClientProfile", "via": ["solution", "statement"]}
-{"parent": "IterRoundKMedian.Main.lemma_8_1", "child": "IterRoundKMedian_Main_ClientProfile", "via": ["statement"]}
-{"parent": "IterRoundKMedian.Main.lemma_8_1", "child": "IterRoundKMedian_Main_Combination", "via": ["statement"]}
+{"parent": "IterRoundKMedian.Main.lemma_8_1", "child": "IterRoundKMedian_Main_ClientProfile", "via": ["solution", "statement"]}
+{"parent": "IterRoundKMedian.Main.lemma_8_1", "child": "IterRoundKMedian_Main_Combination", "via": ["solution", "statement"]}
 {"parent": "IterRoundKMedian.Main.theorem_1_1", "child": "IterRoundKMedian_Main_Instance", "via": ["statement"]}
 {"parent": "IterRoundKMedian.Main.theorem_1_1", "child": "IterRoundKMedian_Main_RandomizedApprox", "via": ["statement"]}
 {"parent": "IterRoundKMedian_Main_Instance", "child": "KMedianThreshold", "via": ["statement"]}
@@ -57799,12 +57799,12 @@
 {"parent": "KingDiagonal.eq_22", "child": "KingDiagonal_weightMatrix", "via": ["solution", "statement"]}
 {"parent": "KingDiagonal.eq_22", "child": "QAlgorithms_Papers_Independent_Claimed50_P48", "via": ["solution", "statement"]}
 {"parent": "KingDiagonal.eq_25_26", "child": "KingDiagonal_blockDiag", "via": ["solution", "statement"]}
-{"parent": "KingDiagonal.eq_27_28", "child": "KingDiagonal_IsDiagonalMap", "via": ["statement"]}
-{"parent": "KingDiagonal.eq_27_28", "child": "KingDiagonal_blockDiag", "via": ["statement"]}
-{"parent": "KingDiagonal.eq_27_28", "child": "KingDiagonal_sqrtBlockRow", "via": ["statement"]}
-{"parent": "KingDiagonal.eq_27_28", "child": "KingDiagonal_tau", "via": ["statement"]}
-{"parent": "KingDiagonal.eq_27_28", "child": "KingDiagonal_weightMatrix", "via": ["statement"]}
-{"parent": "KingDiagonal.eq_27_28", "child": "QAlgorithms_Papers_Independent_Claimed50_P48", "via": ["statement"]}
+{"parent": "KingDiagonal.eq_27_28", "child": "KingDiagonal_IsDiagonalMap", "via": ["solution", "statement"]}
+{"parent": "KingDiagonal.eq_27_28", "child": "KingDiagonal_blockDiag", "via": ["solution", "statement"]}
+{"parent": "KingDiagonal.eq_27_28", "child": "KingDiagonal_sqrtBlockRow", "via": ["solution", "statement"]}
+{"parent": "KingDiagonal.eq_27_28", "child": "KingDiagonal_tau", "via": ["solution", "statement"]}
+{"parent": "KingDiagonal.eq_27_28", "child": "KingDiagonal_weightMatrix", "via": ["solution", "statement"]}
+{"parent": "KingDiagonal.eq_27_28", "child": "QAlgorithms_Papers_Independent_Claimed50_P48", "via": ["solution", "statement"]}
 {"parent": "KingDiagonal.eq_29", "child": "KingDiagonal_IsDiagonalMap", "via": ["statement"]}
 {"parent": "KingDiagonal.eq_29", "child": "QAlgorithms_Papers_Independent_Claimed50_P48", "via": ["statement"]}
 {"parent": "KingDiagonal.eq_30", "child": "KingDiagonal_IsDiagonalMap", "via": ["statement"]}

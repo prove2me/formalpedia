@@ -3623,8 +3623,8 @@
 {"parent": "CliqueMinors.two_mul_card_edgeFinset_le", "child": "CliqueMinorsLib_Minors", "via": ["solution", "statement"]}
 {"parent": "CliqueMinorsLib_MaderFive", "child": "CliqueMinorsLib_Minors", "via": ["statement"]}
 {"parent": "CliqueMinorsLib_Minors", "child": "CliqueMinorsLib_GraphOps", "via": ["statement"]}
-{"parent": "ClonableQMASep.Main.lemma_1", "child": "ClonableQMASep_Main_QueryModel", "via": ["statement"]}
-{"parent": "ClonableQMASep.Main.lemma_2", "child": "ClonableQMASep_Main_Channels", "via": ["statement"]}
+{"parent": "ClonableQMASep.Main.lemma_1", "child": "ClonableQMASep_Main_QueryModel", "via": ["solution", "statement"]}
+{"parent": "ClonableQMASep.Main.lemma_2", "child": "ClonableQMASep_Main_Channels", "via": ["solution", "statement"]}
 {"parent": "ClonableQMASep.Main.lemma_3", "child": "ClonableQMASep_Main_Hash", "via": ["solution", "statement"]}
 {"parent": "ClonableQMASep.Main.lemma_7", "child": "ClonableQMASep_Main_Hash", "via": ["statement"]}
 {"parent": "ClonableQMASep.Main.lemma_7", "child": "ClonableQMASep_Main_QueryModel", "via": ["statement"]}
@@ -17345,14 +17345,14 @@
 {"parent": "CommitteeVoting_SingleVoter_Committee", "child": "CommitteeVoting_ExpConv_Committee", "via": ["statement"]}
 {"parent": "CommitteeVoting_SingleVoter_SuccessProb", "child": "CommitteeVoting_SingleVoter_Committee", "via": ["statement"]}
 {"parent": "CommitteeVoting_SingleVoter_SuccessProb", "child": "CommitteeVoting_SingleVoter_PoissonBinomial", "via": ["statement"]}
-{"parent": "CommodityCPC.eq_6", "child": "CommodityCPC_Model", "via": ["statement"]}
-{"parent": "CommodityCPC.eq_7_8", "child": "CommodityCPC_Model", "via": ["statement"]}
+{"parent": "CommodityCPC.eq_6", "child": "CommodityCPC_Model", "via": ["solution", "statement"]}
+{"parent": "CommodityCPC.eq_7_8", "child": "CommodityCPC_Model", "via": ["solution", "statement"]}
 {"parent": "CommodityCPC.kappa_pos", "child": "CommodityCPC_Model", "via": ["solution", "statement"]}
-{"parent": "CommodityCPC.lemma_1", "child": "CommodityCPC_Model", "via": ["statement"]}
-{"parent": "CommodityCPC.lemma_2_a", "child": "CommodityCPC_Model", "via": ["statement"]}
-{"parent": "CommodityCPC.lemma_2_b", "child": "CommodityCPC_Model", "via": ["statement"]}
-{"parent": "CommodityCPC.lemma_2_c", "child": "CommodityCPC_Model", "via": ["statement"]}
-{"parent": "CommodityCPC.proposition_1", "child": "CommodityCPC_Model", "via": ["statement"]}
+{"parent": "CommodityCPC.lemma_1", "child": "CommodityCPC_Model", "via": ["solution", "statement"]}
+{"parent": "CommodityCPC.lemma_2_a", "child": "CommodityCPC_Model", "via": ["solution", "statement"]}
+{"parent": "CommodityCPC.lemma_2_b", "child": "CommodityCPC_Model", "via": ["solution", "statement"]}
+{"parent": "CommodityCPC.lemma_2_c", "child": "CommodityCPC_Model", "via": ["solution", "statement"]}
+{"parent": "CommodityCPC.proposition_1", "child": "CommodityCPC_Model", "via": ["solution", "statement"]}
 {"parent": "CommodityCPC_Model", "child": "CommodityCPC_BayesianGame", "via": ["statement"]}
 {"parent": "CommonAgencyVCG.Algorithmic.claim_1", "child": "CommonAgencyVCG_Algorithmic_Alg1", "via": ["solution", "statement"]}
 {"parent": "CommonAgencyVCG.Algorithmic.claim_1", "child": "CommonAgencyVCG_Algorithmic_Setting", "via": ["solution", "statement"]}

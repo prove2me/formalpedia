@@ -45637,9 +45637,9 @@
 {"parent": "SNPTreedepth.lemma_19", "child": "SNPTreedepth_Structure", "via": ["solution", "statement"]}
 {"parent": "SNPTreedepth.lemma_19", "child": "SNPTreedepth_ptype", "via": ["solution", "statement"]}
 {"parent": "SNPTreedepth.lemma_19", "child": "SNPTreedepth_treedepth", "via": ["solution", "statement"]}
-{"parent": "SNPTreedepth.lemma_25", "child": "SNPTreedepth_Structure", "via": ["statement"]}
-{"parent": "SNPTreedepth.lemma_25", "child": "SNPTreedepth_ptype", "via": ["statement"]}
-{"parent": "SNPTreedepth.lemma_25", "child": "SNPTreedepth_treedepth", "via": ["statement"]}
+{"parent": "SNPTreedepth.lemma_25", "child": "SNPTreedepth_Structure", "via": ["solution", "statement"]}
+{"parent": "SNPTreedepth.lemma_25", "child": "SNPTreedepth_ptype", "via": ["solution", "statement"]}
+{"parent": "SNPTreedepth.lemma_25", "child": "SNPTreedepth_treedepth", "via": ["solution", "statement"]}
 {"parent": "SNPTreedepth.lemma_28", "child": "SNPTreedepth_Sentence", "via": ["statement"]}
 {"parent": "SNPTreedepth.lemma_28", "child": "SNPTreedepth_Structure", "via": ["statement"]}
 {"parent": "SNPTreedepth.lemma_28", "child": "SNPTreedepth_mult", "via": ["statement"]}

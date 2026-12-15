@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_fc.Thm_QAlgorithms_Papers_Independent_Intakethird100_P97_constraints_irredundant
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P97.constraints_irredundant
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T09:38:36.031035+00:00
 -- url     : https://prove2.me/theorems/fffc43b8-7c99-4943-a3c2-1edff8ad1672

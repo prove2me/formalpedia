@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ae.Thm_GloriaOtto_Variance_corollary_2_3
 -- name    : GloriaOtto.Variance.corollary_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:44:28.118212+00:00
 -- url     : https://prove2.me/theorems/d2ae95b2-e3cf-4ea3-b322-a38423b25f5e

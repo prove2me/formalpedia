@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_8f.Thm_MayersUSQC_proposition_4
 -- name    : MayersUSQC.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:22:00.824261+00:00
 -- url     : https://prove2.me/theorems/0d8f3c01-1fd0-582c-a310-5853ae256f3a

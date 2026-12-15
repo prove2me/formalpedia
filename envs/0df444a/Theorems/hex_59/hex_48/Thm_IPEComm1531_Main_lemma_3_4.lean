@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_48.Thm_IPEComm1531_Main_lemma_3_4
 -- name    : IPEComm1531.Main.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:02:18.237166+00:00
 -- url     : https://prove2.me/theorems/594842a1-2d20-416c-a601-19ca812e00a4

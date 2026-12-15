@@ -1227,11 +1227,11 @@
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P98.three_part_affine_stretching", "child": "QAlgorithms_Papers_Independent_Intake100_P98", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P98.three_part_exchange_symmetry", "child": "QAlgorithms_Papers_Independent_Intake100_P98", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P98.vector_partition_formula", "child": "QAlgorithms_Papers_Independent_Intake100_P98", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P99.balanced_attack_phase_bit_gap", "child": "QAlgorithms_Papers_Independent_Intake100_P99", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P99.complementary_coin_concentration", "child": "QAlgorithms_Papers_Independent_Intake100_P99", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P99.balanced_attack_phase_bit_gap", "child": "QAlgorithms_Papers_Independent_Intake100_P99", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P99.complementary_coin_concentration", "child": "QAlgorithms_Papers_Independent_Intake100_P99", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P99.entropy_gap_bounds", "child": "QAlgorithms_Papers_Independent_Intake100_P99", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P99.loss_amplifies_coin_disturbance", "child": "QAlgorithms_Papers_Independent_Intake100_P99", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P99.similar_channels_have_similar_dilations", "child": "QAlgorithms_Papers_Independent_Intake100_P99", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P99.similar_channels_have_similar_dilations", "child": "QAlgorithms_Papers_Independent_Intake100_P99", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P01.block_sum_eb_iff", "child": "QAlgorithms_Papers_Independent_Intakenext100_P01", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P01.canonical_vertex_decomposition", "child": "QAlgorithms_Papers_Independent_Intakenext100_P01", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P01.eb_fixed_space_and_cesaro", "child": "QAlgorithms_Papers_Independent_Intakenext100_P01", "via": ["statement"]}
@@ -2820,7 +2820,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P39.scalable_qft", "child": "QAlgorithms_Papers_Independent_Intakethird100_P39", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P39.scalable_qft_variantII", "child": "QAlgorithms_Papers_Independent_Intakethird100_P39", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P39.selfInverse_oneQubit", "child": "QAlgorithms_Papers_Independent_Intakethird100_P39", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P39.tensor_quotient_dimensions", "child": "QAlgorithms_Papers_Independent_Intakethird100_P39", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P39.tensor_quotient_dimensions", "child": "QAlgorithms_Papers_Independent_Intakethird100_P39", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P39.traceFidelity_frobenius", "child": "QAlgorithms_Papers_Independent_Intakethird100_P39", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P39.truncated_cpSwap_panels", "child": "QAlgorithms_Papers_Independent_Intakethird100_P39", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P41.entropy_firstOrder", "child": "QAlgorithms_Papers_Independent_Intakethird100_P41", "via": ["statement"]}
@@ -3006,7 +3006,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P58.d3_tip_expansion", "child": "QAlgorithms_Papers_Independent_Intakethird100_P58", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P58.d4_branch_oscillations", "child": "QAlgorithms_Papers_Independent_Intakethird100_P58", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P58.d4_large_radius_entropy", "child": "QAlgorithms_Papers_Independent_Intakethird100_P58", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P58.d4_profile_coefficient", "child": "QAlgorithms_Papers_Independent_Intakethird100_P58", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P58.d4_profile_coefficient", "child": "QAlgorithms_Papers_Independent_Intakethird100_P58", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P58.d4_tip_expansion", "child": "QAlgorithms_Papers_Independent_Intakethird100_P58", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P58.d4_uv_entropy", "child": "QAlgorithms_Papers_Independent_Intakethird100_P58", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P59.based_twisted_loops_identity_component", "child": "QAlgorithms_Papers_Independent_Intakethird100_P59", "via": ["statement"]}
@@ -3065,7 +3065,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P66.simultaneousNormalizedOverlaps", "child": "QAlgorithms_Papers_Independent_Intakethird100_P66", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P66.simultaneousReducedExplicit", "child": "QAlgorithms_Papers_Independent_Intakethird100_P66", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P66.simultaneousReducedInformal", "child": "QAlgorithms_Papers_Independent_Intakethird100_P66", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P66.twoSidedFactorizedAncilla", "child": "QAlgorithms_Papers_Independent_Intakethird100_P66", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P66.twoSidedFactorizedAncilla", "child": "QAlgorithms_Papers_Independent_Intakethird100_P66", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P66.unbiasedChoiSnapshots", "child": "QAlgorithms_Papers_Independent_Intakethird100_P66", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P67.binary_reencoding", "child": "QAlgorithms_Papers_Independent_Intakethird100_P67", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P67.controlled_phase_obstruction", "child": "QAlgorithms_Papers_Independent_Intakethird100_P67", "via": ["solution", "statement"]}
@@ -3114,7 +3114,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P74.degradable_key_rate", "child": "QAlgorithms_Papers_Independent_Intakethird100_P74", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P74.erasure_key_rate", "child": "QAlgorithms_Papers_Independent_Intakethird100_P74", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P74.net_rate", "child": "QAlgorithms_Papers_Independent_Intakethird100_P74", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P74.phase_encoder_duality", "child": "QAlgorithms_Papers_Independent_Intakethird100_P74", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P74.phase_encoder_duality", "child": "QAlgorithms_Papers_Independent_Intakethird100_P74", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P74.reliability", "child": "QAlgorithms_Papers_Independent_Intakethird100_P74", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P74.root_fidelity_key_rate", "child": "QAlgorithms_Papers_Independent_Intakethird100_P74", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P74.strong_security", "child": "QAlgorithms_Papers_Independent_Intakethird100_P74", "via": ["statement"]}
@@ -3322,7 +3322,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P95.theorem18", "child": "QAlgorithms_Papers_Independent_Intakethird100_P95", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P95.theorem21", "child": "QAlgorithms_Papers_Independent_Intakethird100_P95", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P96.commuting_block_multiplicities", "child": "QAlgorithms_Papers_Independent_Intakethird100_P96", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P96.diagonal_relative_unitaries", "child": "QAlgorithms_Papers_Independent_Intakethird100_P96", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P96.diagonal_relative_unitaries", "child": "QAlgorithms_Papers_Independent_Intakethird100_P96", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P96.finite_cstar_classification", "child": "QAlgorithms_Papers_Independent_Intakethird100_P96", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P96.representation_block_divisibility", "child": "QAlgorithms_Papers_Independent_Intakethird100_P96", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P96.ring_hadamard_and_phase_watrous", "child": "QAlgorithms_Papers_Independent_Intakethird100_P96", "via": ["solution", "statement"]}
@@ -3333,9 +3333,9 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P96.support_factorization", "child": "QAlgorithms_Papers_Independent_Intakethird100_P96", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P96.watrous_nonclosure", "child": "QAlgorithms_Papers_Independent_Intakethird100_P96", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P97.constrained_fourParty", "child": "QAlgorithms_Papers_Independent_Intakethird100_P97", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P97.constraints_irredundant", "child": "QAlgorithms_Papers_Independent_Intakethird100_P97", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P97.constraints_irredundant", "child": "QAlgorithms_Papers_Independent_Intakethird100_P97", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P97.expanded_entropy", "child": "QAlgorithms_Papers_Independent_Intakethird100_P97", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P97.independent_of_basic", "child": "QAlgorithms_Papers_Independent_Intakethird100_P97", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P97.independent_of_basic", "child": "QAlgorithms_Papers_Independent_Intakethird100_P97", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P97.purification_variants", "child": "QAlgorithms_Papers_Independent_Intakethird100_P97", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P97.rays_not_entropic", "child": "QAlgorithms_Papers_Independent_Intakethird100_P97", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P97.ssa_endpoint_separable", "child": "QAlgorithms_Papers_Independent_Intakethird100_P97", "via": ["statement"]}

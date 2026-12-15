@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2e.Thm_MayersUSQC_formula_12
 -- name    : MayersUSQC.formula_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:21:17.70438+00:00
 -- url     : https://prove2.me/theorems/8b2ee7c4-b03c-51c4-9386-e9791f0e755a
