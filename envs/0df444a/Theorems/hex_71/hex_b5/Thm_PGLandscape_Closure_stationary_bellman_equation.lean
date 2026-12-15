@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b5.Thm_PGLandscape_Closure_stationary_bellman_equation
 -- name    : PGLandscape.Closure.stationary_bellman_equation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T05:28:24.6811+00:00
 -- url     : https://prove2.me/theorems/71b597bf-8f34-42bd-89e2-507c6460d25d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_af.Thm_QAlgorithms_Papers_Independent_Bridge50_P30_bistochastic_entropy_monotonicity
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P30.bistochastic_entropy_monotonicity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T18:33:39.206332+00:00
 -- url     : https://prove2.me/theorems/c5af224e-67ac-48d3-bf92-e39f31ebfa56

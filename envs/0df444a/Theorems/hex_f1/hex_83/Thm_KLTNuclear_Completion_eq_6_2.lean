@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_83.Thm_KLTNuclear_Completion_eq_6_2
 -- name    : KLTNuclear.Completion.eq_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T08:42:02.482586+00:00
 -- url     : https://prove2.me/theorems/f1839b3a-deb7-4d2f-a6d8-79a434e4f7cf

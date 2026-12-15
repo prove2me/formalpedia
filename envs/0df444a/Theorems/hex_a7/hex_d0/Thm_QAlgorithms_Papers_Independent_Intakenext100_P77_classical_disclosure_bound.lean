@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d0.Thm_QAlgorithms_Papers_Independent_Intakenext100_P77_classical_disclosure_bound
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P77.classical_disclosure_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T08:05:52.126612+00:00
 -- url     : https://prove2.me/theorems/a7d04d8a-2f1e-4789-ba9f-53169b32a30c

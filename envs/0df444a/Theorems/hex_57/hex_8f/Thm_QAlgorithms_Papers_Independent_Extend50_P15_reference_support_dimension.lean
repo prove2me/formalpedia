@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_8f.Thm_QAlgorithms_Papers_Independent_Extend50_P15_reference_support_dimension
 -- name    : QAlgorithms.Papers.Independent.Extend50.P15.reference_support_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T16:57:49.789635+00:00
 -- url     : https://prove2.me/theorems/578f8c26-33ce-4e8e-a30d-7fa5a8076b5f

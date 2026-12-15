@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e3.Thm_WolfAreaLaw_freeEnergy_le_product_marginals
 -- name    : WolfAreaLaw.freeEnergy_le_product_marginals
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:51:19.291191+00:00
 -- url     : https://prove2.me/theorems/3be3bb1e-1d09-47a9-8237-62ad78cb0ee0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f1.Thm_ParallelLpSCO_EpochDA_proposition_13
 -- name    : ParallelLpSCO.EpochDA.proposition_13
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T07:05:22.735239+00:00
 -- url     : https://prove2.me/theorems/aef1917b-b4cd-425f-bedd-f16fe4dc528b

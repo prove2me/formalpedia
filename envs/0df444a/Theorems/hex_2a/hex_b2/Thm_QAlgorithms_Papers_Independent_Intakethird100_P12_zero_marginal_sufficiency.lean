@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b2.Thm_QAlgorithms_Papers_Independent_Intakethird100_P12_zero_marginal_sufficiency
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P12.zero_marginal_sufficiency
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:49:55.254354+00:00
 -- url     : https://prove2.me/theorems/2ab24682-59c6-453d-9f8e-885b8580a8ee

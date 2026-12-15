@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_03.Thm_QAlgorithms_Papers_Independent_Extend50_P12_ordered_reshuffling_evaluation
 -- name    : QAlgorithms.Papers.Independent.Extend50.P12.ordered_reshuffling_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T19:52:43.456751+00:00
 -- url     : https://prove2.me/theorems/df037603-03b4-4f7d-bbb4-d14028e4c0c1

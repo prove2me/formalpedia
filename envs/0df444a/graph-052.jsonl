@@ -94265,11 +94265,11 @@
 {"parent": "WildeQIT.Degradable.property_13_6_1", "child": "WildeQIT_Degradable_privateInfoChannel", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Degradable.theorem_13_3_2", "child": "WildeQIT_Degradable_PureEnsemble", "via": ["statement"]}
 {"parent": "WildeQIT.Degradable.theorem_13_3_2", "child": "WildeQIT_Degradable_holevoInfoChannel", "via": ["statement"]}
-{"parent": "WildeQIT.Degradable.theorem_13_3_3", "child": "DattaDiscord_mutualInfo", "via": ["statement"]}
-{"parent": "WildeQIT.Degradable.theorem_13_3_3", "child": "WildeQIT_Degradable_cqState", "via": ["statement"]}
-{"parent": "WildeQIT.Degradable.theorem_13_3_3", "child": "WildeQIT_FinDist", "via": ["statement"]}
-{"parent": "WildeQIT.Degradable.theorem_13_3_3", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "WildeQIT.Degradable.theorem_13_3_3", "child": "WildeQIT_QChannel", "via": ["statement"]}
+{"parent": "WildeQIT.Degradable.theorem_13_3_3", "child": "DattaDiscord_mutualInfo", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Degradable.theorem_13_3_3", "child": "WildeQIT_Degradable_cqState", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Degradable.theorem_13_3_3", "child": "WildeQIT_FinDist", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Degradable.theorem_13_3_3", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Degradable.theorem_13_3_3", "child": "WildeQIT_QChannel", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Degradable.theorem_13_3_4", "child": "DattaDiscord_mutualInfo", "via": ["statement"]}
 {"parent": "WildeQIT.Degradable.theorem_13_3_4", "child": "WildeQIT_Degradable_cqState", "via": ["statement"]}
 {"parent": "WildeQIT.Degradable.theorem_13_3_4", "child": "WildeQIT_FinDist", "via": ["statement"]}
@@ -94551,8 +94551,8 @@
 {"parent": "WildeQIT.QErasure.exercise_13_5_6", "child": "WildeQIT_QErasure_IsAntidegradable", "via": ["statement"]}
 {"parent": "WildeQIT.QErasure.proposition_24_7_1", "child": "WildeQIT_QErasure_erasureChannel", "via": ["statement"]}
 {"parent": "WildeQIT.QErasure.proposition_24_7_1", "child": "WildeQIT_QErasure_quantumCapacity", "via": ["statement"]}
-{"parent": "WildeQIT.QErasure.tensorPower_antidegradable", "child": "WildeQIT_Degradable_tensorPower", "via": ["statement"]}
-{"parent": "WildeQIT.QErasure.tensorPower_antidegradable", "child": "WildeQIT_QErasure_IsAntidegradable", "via": ["statement"]}
+{"parent": "WildeQIT.QErasure.tensorPower_antidegradable", "child": "WildeQIT_Degradable_tensorPower", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.QErasure.tensorPower_antidegradable", "child": "WildeQIT_QErasure_IsAntidegradable", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.QMemory.corollary_11_9_2", "child": "WildeQIT_FinDist", "via": ["statement"]}
 {"parent": "WildeQIT.QMemory.corollary_11_9_2", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "WildeQIT.QMemory.corollary_11_9_2", "child": "WildeQIT_QMemory_qRelEntropy", "via": ["statement"]}

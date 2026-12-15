@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_58.Thm_HardyFLocal_clumping_computes_probabilities
 -- name    : HardyFLocal.clumping_computes_probabilities
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:41:16.701423+00:00
 -- url     : https://prove2.me/theorems/335865e7-e210-4349-a295-6240b451add4

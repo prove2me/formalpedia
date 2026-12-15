@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_cc.Thm_QAlgorithms_Papers_Independent_Intake100_P99_loss_amplifies_coin_disturbance
 -- name    : QAlgorithms.Papers.Independent.Intake100.P99.loss_amplifies_coin_disturbance
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T16:14:28.354084+00:00
 -- url     : https://prove2.me/theorems/d8cc46c4-e1f2-4857-b3e4-f0052df84586

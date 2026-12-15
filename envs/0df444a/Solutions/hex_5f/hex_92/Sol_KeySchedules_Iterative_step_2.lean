@@ -1,0 +1,338 @@
+-- Prove2me | solution 1 for KeySchedules.Iterative.step_2
+-- status  : ACCEPTED   (prove)
+-- author  : @mrfancypants
+-- created : 2026-12-15T04:20:48.17231+00:00
+-- url     : https://prove2.me/submissions/ad549a67-c3aa-4369-9e11-6e80241a4faa
+
+import Mathlib
+import Definitions.hex_00.hex_bc.Def_KeySchedules_Iterative_Schedule
+
+open KeySchedules.Iterative
+
+/-- NF: distinct inputs and distinct outputs. -/
+def ksNF {S : Type} (L : List (S × S)) : Prop := (L.map Prod.fst).Nodup ∧ (L.map Prod.snd).Nodup
+
+def ksSat {S : Type} (L : List (S × S)) (ψ : Equiv.Perm S) : Prop := ∀ c ∈ L, ψ c.1 = c.2
+
+lemma ksNF_append {S : Type} {L : List (S × S)} {c : S × S} (h : ksNF (L ++ [c])) :
+    ksNF L ∧ c.1 ∉ L.map Prod.fst ∧ c.2 ∉ L.map Prod.snd := by
+  obtain ⟨h1, h2⟩ := h
+  simp only [List.map_append, List.map_cons, List.map_nil, List.nodup_append,
+    List.nodup_cons, List.not_mem_nil, not_false_eq_true, List.nodup_nil, and_self,
+    List.mem_singleton, true_and] at h1 h2
+  refine ⟨⟨h1.1, h2.1⟩, ?_, ?_⟩
+  · intro hm; exact h1.2 _ hm _ rfl rfl
+  · intro hm; exact h2.2 _ hm _ rfl rfl
+
+lemma ks_step_keep {S : Type} [DecidableEq S] (L : List (S × S)) (ψ : Equiv.Perm S) (p q : S)
+    (hpq : ψ p = q) (hp : p ∉ L.map Prod.fst) (hq : q ∉ L.map Prod.snd) :
+    L.foldl exchangeStep ψ p = q := by
+  induction L generalizing ψ with
+  | nil => simpa using hpq
+  | cons e L ih =>
+    simp only [List.map_cons, List.mem_cons, not_or] at hp hq
+    simp only [List.foldl_cons]
+    apply ih _ _ hp.2 hq.2
+    simp only [exchangeStep, Equiv.Perm.mul_apply]
+    rw [Equiv.swap_apply_of_ne_of_ne hp.1]
+    · exact hpq
+    · intro h; apply hq.1; rw [← hpq, h]; simp
+
+lemma ks_fold_sat {S : Type} [DecidableEq S] (L : List (S × S)) (hL : ksNF L)
+    (φ : Equiv.Perm S) : ksSat L (L.foldl exchangeStep φ) := by
+  induction L generalizing φ with
+  | nil => intro c hc; simp at hc
+  | cons d L ih =>
+    obtain ⟨h1, h2⟩ := hL
+    simp only [List.map_cons, List.nodup_cons] at h1 h2
+    intro c hc
+    simp only [List.foldl_cons]
+    rcases List.mem_cons.mp hc with rfl | hc
+    · apply ks_step_keep _ _ _ _ _ h1.1 h2.1
+      simp [exchangeStep]
+    · exact ih ⟨h1.2, h2.2⟩ _ c hc
+
+lemma ks_fold_prod {S : Type} [DecidableEq S] (L : List (S × S)) (φ : Equiv.Perm S) :
+    ∃ l : List (S × S), l.length ≤ L.length ∧
+      L.foldl exchangeStep φ = φ * (l.map (fun c => Equiv.swap c.1 c.2)).prod := by
+  induction L generalizing φ with
+  | nil => exact ⟨[], by simp, by simp⟩
+  | cons d L ih =>
+    obtain ⟨l, hl, he⟩ := ih (exchangeStep φ d)
+    refine ⟨(d.1, φ.symm d.2) :: l, by simp; omega, ?_⟩
+    rw [List.foldl_cons, he]
+    simp only [exchangeStep, List.map_cons, List.prod_cons, mul_assoc]
+
+open Classical in
+lemma ks_fold_count {S : Type} [Fintype S] [DecidableEq S] (L : List (S × S)) (hL : ksNF L)
+    (ψ : Equiv.Perm S) (hψ : ksSat L ψ) :
+    (Finset.univ.filter (fun φ : Equiv.Perm S => L.foldl exchangeStep φ = ψ)).card
+      = (Fintype.card S).descFactorial L.length := by
+  induction L using List.reverseRecOn generalizing ψ with
+  | nil =>
+    rw [List.length_nil, Nat.descFactorial_zero, Finset.card_eq_one]
+    exact ⟨ψ, by ext φ; exact Finset.mem_filter.trans (by simp)⟩
+  | append_singleton L c ih =>
+    obtain ⟨hL', hc1, hc2⟩ := ksNF_append hL
+    have hψL : ksSat L ψ := fun e he => hψ e (List.mem_append_left _ he)
+    have hψc : ψ c.1 = c.2 := hψ c (by simp)
+    let X : Finset S := Finset.univ.filter (fun x => x ∉ L.map Prod.fst)
+    let g : S → Equiv.Perm S := fun x => ψ * Equiv.swap c.1 x
+    have hg : Function.Injective g := by
+      intro x y hxy
+      have := congrArg (fun f => f (c.1)) (mul_left_cancel hxy)
+      simpa using this
+    -- T = image
+    have hT : ∀ ψ' : Equiv.Perm S, (ksSat L ψ' ∧ exchangeStep ψ' c = ψ) ↔ ∃ x ∈ X, g x = ψ' := by
+      intro ψ'
+      constructor
+      · rintro ⟨hs, he⟩
+        refine ⟨ψ'.symm c.2, ?_, ?_⟩
+        · simp only [X, Finset.mem_filter, Finset.mem_univ, true_and]
+          intro hm
+          obtain ⟨e, he', hex⟩ := List.mem_map.mp hm
+          apply hc2
+          have := hs e he'
+          rw [hex] at this
+          simp at this
+          exact List.mem_map.mpr ⟨e, he', this.symm⟩
+        · simp only [g, ← he, exchangeStep, mul_assoc, Equiv.swap_mul_self, mul_one]
+      · rintro ⟨x, hx, rfl⟩
+        simp only [X, Finset.mem_filter, Finset.mem_univ, true_and] at hx
+        have hgx : g x x = c.2 := by simp [g, hψc]
+        refine ⟨?_, ?_⟩
+        · intro e he
+          have h1 : e.1 ≠ c.1 := fun h => hc1 (h ▸ List.mem_map_of_mem he)
+          have h2 : e.1 ≠ x := fun h => hx (h ▸ List.mem_map_of_mem he)
+          simp only [g, Equiv.Perm.mul_apply]
+          rw [Equiv.swap_apply_of_ne_of_ne h1 h2]
+          exact hψL e he
+        · have : (g x).symm c.2 = x := by rw [← hgx]; simp
+          simp only [exchangeStep, this, g, mul_assoc, Equiv.swap_mul_self, mul_one]
+    have hXcard : X.card = Fintype.card S - L.length := by
+      have : X = (L.map Prod.fst).toFinsetᶜ := by ext; simp [X]
+      rw [this, Finset.card_compl, List.toFinset_card_of_nodup hL'.1, List.length_map]
+    -- decomposition
+    have hdecomp : Finset.univ.filter (fun φ : Equiv.Perm S => (L ++ [c]).foldl exchangeStep φ = ψ)
+        = X.biUnion (fun x => Finset.univ.filter (fun φ => L.foldl exchangeStep φ = g x)) := by
+      ext φ
+      simp only [Finset.mem_filter, Finset.mem_univ, true_and, Finset.mem_biUnion,
+        List.foldl_append, List.foldl_cons, List.foldl_nil]
+      constructor
+      · intro h
+        obtain ⟨x, hx, hgx⟩ := (hT _).mp ⟨ks_fold_sat L hL' φ, h⟩
+        exact ⟨x, hx, hgx.symm⟩
+      · rintro ⟨x, hx, h⟩
+        have := ((hT (g x)).mpr ⟨x, hx, rfl⟩).2
+        rw [h]; exact this
+    rw [hdecomp, Finset.card_biUnion]
+    · rw [Finset.sum_congr rfl (fun x hx => ih hL' (g x) ((hT (g x)).mpr ⟨x, hx, rfl⟩).1)]
+      rw [Finset.sum_const, hXcard, smul_eq_mul, List.length_append, List.length_singleton,
+        Nat.descFactorial_succ]
+    · intro x _ y _ hxy
+      simp only [Function.onFun]
+      rw [Finset.disjoint_left]
+      intro φ h1 h2
+      simp only [Finset.mem_filter] at h1 h2
+      exact hxy (hg (h1.2.symm.trans h2.2))
+
+lemma ks_lip {S G : Type} [Fintype S] [DecidableEq S] [Nonempty S]
+    (r : ℕ) (Out : S → G)
+    (h : (Fin r → G) → ℝ) (h0 : ∀ k, 0 ≤ h k) (h1 : ∀ k, h k ≤ 1)
+    (φ : Equiv.Perm S) (a x : S) :
+    |avgX Out h (φ * Equiv.swap a x) - avgX Out h φ| ≤ 2 * (r : ℝ) / (Fintype.card S : ℝ) := by
+  classical
+  set σ := Equiv.swap a x
+  let B : Finset S := (Finset.univ : Finset (Fin r × Bool)).image
+    (fun p => (φ ^ p.1.val).symm (if p.2 then a else x))
+  have hB : B.card ≤ 2 * r := by
+    refine Finset.card_image_le.trans ?_
+    simp [Finset.card_univ, mul_comm]
+  have hgood : ∀ s ∉ B, KS Out r (φ * σ) s = KS Out r φ s := by
+    intro s hs
+    have hk : ∀ k, k ≤ r → ((φ * σ) ^ k) s = (φ ^ k) s := by
+      intro k
+      induction k with
+      | zero => simp
+      | succ k ih =>
+        intro hk
+        rw [pow_succ', pow_succ', Equiv.Perm.mul_apply, Equiv.Perm.mul_apply, ih (by omega),
+          Equiv.Perm.mul_apply]
+        congr 1
+        apply Equiv.swap_apply_of_ne_of_ne
+        · intro h; apply hs
+          simp only [B, Finset.mem_image, Finset.mem_univ, true_and]
+          exact ⟨(⟨k, by omega⟩, true), by simp [← h]⟩
+        · intro h; apply hs
+          simp only [B, Finset.mem_image, Finset.mem_univ, true_and]
+          exact ⟨(⟨k, by omega⟩, false), by simp [← h]⟩
+    funext i
+    simp only [KS, statePath]
+    rw [hk _ (by omega)]
+  have hn : (0:ℝ) < Fintype.card S := by simp [Fintype.card_pos]
+  unfold avgX
+  rw [← mul_sub, ← Finset.sum_sub_distrib, abs_mul, abs_of_pos (inv_pos.mpr hn)]
+  rw [inv_mul_le_iff₀ hn]
+  have hterm : ∀ s, |h (KS Out r (φ * σ) s) - h (KS Out r φ s)| ≤ if s ∈ B then 1 else 0 := by
+    intro s
+    split_ifs with hs
+    · have := h0 (KS Out r (φ * σ) s); have := h1 (KS Out r (φ * σ) s)
+      have := h0 (KS Out r φ s); have := h1 (KS Out r φ s)
+      rw [abs_le]; constructor <;> linarith
+    · rw [hgood s hs]; simp
+  calc |∑ s, (h (KS Out r (φ * σ) s) - h (KS Out r φ s))|
+      ≤ ∑ s, |h (KS Out r (φ * σ) s) - h (KS Out r φ s)| := Finset.abs_sum_le_sum_abs _ _
+    _ ≤ ∑ s, (if s ∈ B then (1:ℝ) else 0) := Finset.sum_le_sum (fun s _ => hterm s)
+    _ = B.card := by rw [Finset.sum_ite_mem, Finset.univ_inter, Finset.sum_const]; simp
+    _ ≤ 2 * r := by exact_mod_cast hB
+    _ = Fintype.card S * (2 * r / Fintype.card S) := by field_simp
+
+lemma ks_lip_list {S G : Type} [Fintype S] [DecidableEq S] [Nonempty S]
+    (r : ℕ) (Out : S → G)
+    (h : (Fin r → G) → ℝ) (h0 : ∀ k, 0 ≤ h k) (h1 : ∀ k, h k ≤ 1)
+    (l : List (S × S)) (φ : Equiv.Perm S) :
+    |avgX Out h (φ * (l.map (fun c => Equiv.swap c.1 c.2)).prod) - avgX Out h φ|
+      ≤ l.length * (2 * (r : ℝ) / (Fintype.card S : ℝ)) := by
+  induction l generalizing φ with
+  | nil => simp
+  | cons c l ih =>
+    simp only [List.map_cons, List.prod_cons, List.length_cons, ← mul_assoc]
+    have h1' := ih (φ * Equiv.swap c.1 c.2)
+    have h2' := ks_lip r Out h h0 h1 φ c.1 c.2
+    have := abs_sub_le (avgX Out h (φ * Equiv.swap c.1 c.2 *
+      (l.map (fun c => Equiv.swap c.1 c.2)).prod)) (avgX Out h (φ * Equiv.swap c.1 c.2))
+      (avgX Out h φ)
+    push_cast
+    linarith
+
+lemma ks_path_of {S : Type} (r : ℕ) (s : S) (z : Fin r → S) (φ : Equiv.Perm S)
+    (hφ : ∀ i, φ (pathInputs s z i) = z i) : statePath φ r s = z := by
+  funext i
+  obtain ⟨k, hk⟩ := i
+  simp only [statePath]
+  induction k with
+  | zero =>
+    have := hφ ⟨0, hk⟩
+    simpa [pathInputs] using this
+  | succ k ih =>
+    have h1 := ih (by omega)
+    have := hφ ⟨k+1, hk⟩
+    simp only [pathInputs] at this
+    rw [pow_succ', Equiv.Perm.mul_apply, h1]
+    simpa using this
+
+lemma ks_inputs_of_path {S : Type} (r : ℕ) (s : S) (z : Fin r → S) (φ : Equiv.Perm S)
+    (hp : statePath φ r s = z) (i : Fin r) : φ (pathInputs s z i) = z i := by
+  subst hp
+  obtain ⟨k, hk⟩ := i
+  simp only [pathInputs, statePath]
+  split_ifs with h0
+  · subst h0; simp
+  · obtain ⟨j, rfl⟩ : ∃ j, k = j + 1 := ⟨k - 1, by omega⟩
+    simp only [Nat.add_sub_cancel]
+    rw [pow_succ' φ (j+1)]; rfl
+
+lemma ks_mem_constraints {S : Type} [DecidableEq S] (r : ℕ) (s : S) (z : Fin r → S)
+    (c : S × S) : c ∈ constraints s z ↔ ∃ i, (pathInputs s z i, z i) = c := by
+  simp [constraints, List.mem_dedup]
+
+theorem solution {S G : Type} [AddCommGroup G] [Fintype G] [Fintype S] [DecidableEq S]
+    [Nonempty S] (r : ℕ) (hr : 1 ≤ r) (Out : S → G) (hOut : IsBalanced Out)
+    (h : (Fin r → G) → ℝ) (h0 : ∀ k, 0 ≤ h k) (h1 : ∀ k, h k ≤ 1)
+    (s : S) (z : Fin r → S) (hpos : ∃ φ : Equiv.Perm S, statePath φ r s = z) :
+    (∀ φ : Equiv.Perm S, statePath φ r s = z ↔ ∀ c ∈ constraints s z, φ c.1 = c.2) ∧
+    (constraints s z).length ≤ r ∧
+    ((constraints s z).map Prod.fst).Nodup ∧
+    ((constraints s z).map Prod.snd).Nodup ∧
+    (∀ φ : Equiv.Perm S, statePath (exchange s z φ) r s = z) ∧
+    (∀ ψ : Equiv.Perm S, statePath ψ r s = z →
+      ({φ : Equiv.Perm S | exchange s z φ = ψ}.ncard : ℝ) / (Fintype.card (Equiv.Perm S) : ℝ)
+        = 1 / ({φ : Equiv.Perm S | statePath φ r s = z}.ncard : ℝ)) ∧
+    (∀ φ : Equiv.Perm S, ∃ l : List (S × S), l.length ≤ (constraints s z).length ∧
+      exchange s z φ = φ * (l.map (fun c => Equiv.swap c.1 c.2)).prod) ∧
+    (∀ (φ : Equiv.Perm S) (a x : S),
+      |avgX Out h (φ * Equiv.swap a x) - avgX Out h φ| ≤ 2 * (r : ℝ) / (Fintype.card S : ℝ)) ∧
+    (∀ φ : Equiv.Perm S,
+      |avgX Out h (exchange s z φ) - avgX Out h φ|
+        ≤ 2 * (r : ℝ) ^ 2 / (Fintype.card S : ℝ)) := by
+  classical
+  set L := constraints s z with hLdef
+  have hiff : ∀ φ : Equiv.Perm S, statePath φ r s = z ↔ ∀ c ∈ L, φ c.1 = c.2 := by
+    intro φ
+    constructor
+    · intro hp c hc
+      obtain ⟨i, rfl⟩ := (ks_mem_constraints r s z c).mp hc
+      exact ks_inputs_of_path r s z φ hp i
+    · intro hc
+      apply ks_path_of
+      intro i
+      exact hc _ ((ks_mem_constraints r s z _).mpr ⟨i, rfl⟩)
+  have hlen : L.length ≤ r := by
+    have := (List.dedup_sublist ((List.finRange r).map
+      (fun i => (pathInputs s z i, z i)))).length_le
+    simpa [L, constraints] using this
+  obtain ⟨φs, hφs⟩ := hpos
+  have hsat := (hiff φs).mp hφs
+  have hnd : L.Nodup := List.nodup_dedup _
+  have hfst : (L.map Prod.fst).Nodup := by
+    refine List.Nodup.map_on (fun c hc d hd he => ?_) hnd
+    have h1 := hsat c hc; have h2 := hsat d hd
+    exact Prod.ext he (by rw [← h1, ← h2, he])
+  have hsnd : (L.map Prod.snd).Nodup := by
+    refine List.Nodup.map_on (fun c hc d hd he => ?_) hnd
+    have h1 := hsat c hc; have h2 := hsat d hd
+    have : c.1 = d.1 := φs.injective (by rw [h1, h2, he])
+    exact Prod.ext this he
+  have hNF : ksNF L := ⟨hfst, hsnd⟩
+  have hex : ∀ φ, statePath (exchange s z φ) r s = z := by
+    intro φ
+    exact (hiff _).mpr (ks_fold_sat L hNF φ)
+  have hlip := ks_lip r Out h h0 h1
+  refine ⟨hiff, hlen, hfst, hsnd, hex, ?_, fun φ => ks_fold_prod L φ, hlip, ?_⟩
+  · intro ψ hψ
+    have hcount : ({φ : Equiv.Perm S | exchange s z φ = ψ}.ncard : ℝ)
+        = (Fintype.card S).descFactorial L.length := by
+      have e1 : {φ : Equiv.Perm S | exchange s z φ = ψ}
+          = ↑(Finset.univ.filter (fun φ : Equiv.Perm S => L.foldl exchangeStep φ = ψ)) := by
+        ext; simp [exchange, L]
+      rw [e1, Set.ncard_coe_finset]
+      exact_mod_cast ks_fold_count L hNF ψ ((hiff ψ).mp hψ)
+    set E := Finset.univ.filter (fun φ : Equiv.Perm S => statePath φ r s = z)
+    have hE : ({φ : Equiv.Perm S | statePath φ r s = z}.ncard : ℝ) = E.card := by
+      rw [← Set.ncard_coe_finset E]; congr 2; ext; simp [E]
+    have htot : Fintype.card (Equiv.Perm S) = E.card * (Fintype.card S).descFactorial L.length := by
+      have := Finset.card_eq_sum_card_fiberwise (s := (Finset.univ : Finset (Equiv.Perm S)))
+        (t := E) (f := fun φ => L.foldl exchangeStep φ) (by
+          intro φ _
+          have := hex φ
+          simp only [E, Finset.coe_filter, Finset.mem_univ, true_and, Set.mem_setOf_eq]
+          exact this)
+      rw [Finset.card_univ] at this
+      rw [this]
+      rw [Finset.sum_congr rfl (g := fun _ => (Fintype.card S).descFactorial L.length)]
+      · rw [Finset.sum_const, smul_eq_mul]
+      · intro ψ' hψ'
+        have hψ'' : statePath ψ' r s = z := by simpa [E] using hψ'
+        exact ks_fold_count L hNF ψ' ((hiff ψ').mp hψ'')
+    have hEpos : (0:ℝ) < E.card := by
+      have : φs ∈ E := by simp [E, hφs]
+      exact_mod_cast Finset.card_pos.mpr ⟨φs, this⟩
+    rw [hcount, hE, htot]
+    push_cast
+    have hd : (0:ℝ) < (Fintype.card S).descFactorial L.length := by
+      have : 0 < Fintype.card (Equiv.Perm S) := Fintype.card_pos
+      rw [htot] at this
+      exact_mod_cast Nat.pos_of_mul_pos_left this
+    field_simp
+  · intro φ
+    obtain ⟨l, hl, he⟩ := ks_fold_prod L φ
+    have := ks_lip_list r Out h h0 h1 l φ
+    have hfold : exchange s z φ = L.foldl exchangeStep φ := rfl
+    rw [hfold, he]
+    refine this.trans ?_
+    have hn : (0:ℝ) < Fintype.card S := by simp [Fintype.card_pos]
+    have hl' : (l.length : ℝ) ≤ r := by exact_mod_cast hl.trans hlen
+    have : (0:ℝ) ≤ 2 * r / Fintype.card S := by positivity
+    calc (l.length : ℝ) * (2 * r / Fintype.card S) ≤ r * (2 * r / Fintype.card S) :=
+          mul_le_mul_of_nonneg_right hl' this
+      _ = 2 * (r : ℝ) ^ 2 / Fintype.card S := by ring

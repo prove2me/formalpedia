@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_53.Thm_Prove2MeSteinerbergerFeldheimTail_both_uniform_violations
 -- name    : Prove2MeSteinerbergerFeldheimTail.both_uniform_violations
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T03:58:44.252981+00:00
 -- url     : https://prove2.me/theorems/0c533d77-beae-50f9-b383-db0ed6478f3f

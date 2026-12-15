@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8c.Thm_QAlgorithms_Papers_Independent_Bridge50_P20_lemma1
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P20.lemma1
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T15:06:15.142346+00:00
 -- url     : https://prove2.me/theorems/078cac7f-df96-4ea6-9b4d-b015d0252ebc

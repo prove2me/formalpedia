@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_73.Thm_QAlgorithms_Papers_Independent_Intakethird100_P93_proposition_3_8
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P93.proposition_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:38:32.575209+00:00
 -- url     : https://prove2.me/theorems/8c732dac-a937-4d90-a325-88b91f6e6b8e

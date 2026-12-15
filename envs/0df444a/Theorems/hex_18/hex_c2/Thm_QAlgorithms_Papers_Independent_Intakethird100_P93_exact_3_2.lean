@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_c2.Thm_QAlgorithms_Papers_Independent_Intakethird100_P93_exact_3_2
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P93.exact_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:38:12.606736+00:00
 -- url     : https://prove2.me/theorems/18c2c484-d3b4-476f-9d42-2e200ca894e5

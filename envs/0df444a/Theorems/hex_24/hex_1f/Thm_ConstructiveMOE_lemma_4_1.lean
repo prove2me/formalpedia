@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1f.Thm_ConstructiveMOE_lemma_4_1
 -- name    : ConstructiveMOE.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:35:09.917461+00:00
 -- url     : https://prove2.me/theorems/241fda7d-854d-599e-bf60-09c5a46d39ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_60.Thm_QAlgorithms_Papers_Independent_Extend50_P15_sine_overlap_estimate
 -- name    : QAlgorithms.Papers.Independent.Extend50.P15.sine_overlap_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T16:59:57.656994+00:00
 -- url     : https://prove2.me/theorems/93604735-1d59-4827-b983-07963193f2be

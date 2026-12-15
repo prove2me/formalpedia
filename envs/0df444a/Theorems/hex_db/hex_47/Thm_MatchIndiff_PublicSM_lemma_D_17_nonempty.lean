@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_47.Thm_MatchIndiff_PublicSM_lemma_D_17_nonempty
 -- name    : MatchIndiff.PublicSM.lemma_D_17_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-04T04:58:00.902478+00:00
 -- url     : https://prove2.me/theorems/db47ab20-55b4-5ff5-979d-29484bb5fa0a

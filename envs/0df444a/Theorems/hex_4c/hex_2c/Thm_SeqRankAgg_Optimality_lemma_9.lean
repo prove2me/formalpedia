@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_2c.Thm_SeqRankAgg_Optimality_lemma_9
 -- name    : SeqRankAgg.Optimality.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:36:46.176162+00:00
 -- url     : https://prove2.me/theorems/4c2ced01-38cb-406c-a370-5041912d7dbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d4.Thm_RobotMP_W1Hard_lemma_9_8
 -- name    : RobotMP.W1Hard.lemma_9_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:42:40.177629+00:00
 -- url     : https://prove2.me/theorems/33d4a4d9-cfb3-4c46-b02d-7070463aafd9

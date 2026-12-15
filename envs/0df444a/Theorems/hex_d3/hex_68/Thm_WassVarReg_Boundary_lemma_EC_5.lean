@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_68.Thm_WassVarReg_Boundary_lemma_EC_5
 -- name    : WassVarReg.Boundary.lemma_EC_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T16:04:48.291135+00:00
 -- url     : https://prove2.me/theorems/d36806f6-fda3-42a1-8d6a-d541ddb1c4ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2f.Thm_QAlgorithms_Papers_Independent_Intakethird100_P48_parity_correlations
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P48.parity_correlations
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:32:54.082564+00:00
 -- url     : https://prove2.me/theorems/b72f96a1-dbdd-4f56-b451-384ee13b2d82

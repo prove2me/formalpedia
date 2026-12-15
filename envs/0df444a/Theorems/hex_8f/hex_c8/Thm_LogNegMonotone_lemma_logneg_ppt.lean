@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c8.Thm_LogNegMonotone_lemma_logneg_ppt
 -- name    : LogNegMonotone.lemma_logneg_ppt
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:38:08.13508+00:00
 -- url     : https://prove2.me/theorems/8fc83490-507d-5dcf-8634-e54df4737dbf

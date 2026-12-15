@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_0a.Thm_AdamDyn_ConstStep_lemma_8_1
 -- name    : AdamDyn.ConstStep.lemma_8_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T23:14:40.755769+00:00
 -- url     : https://prove2.me/theorems/c60a2495-2ac5-4d47-aadf-7fe1b54d4505

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_31.Thm_ApproxCountRwPHP_Unprovability_theorem_2_1
 -- name    : ApproxCountRwPHP.Unprovability.theorem_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:55:52.889727+00:00
 -- url     : https://prove2.me/theorems/4931b052-3704-4740-9fdf-d1200ae0e33d

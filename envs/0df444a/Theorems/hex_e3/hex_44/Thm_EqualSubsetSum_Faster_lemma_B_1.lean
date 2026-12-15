@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_44.Thm_EqualSubsetSum_Faster_lemma_B_1
 -- name    : EqualSubsetSum.Faster.lemma_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T23:23:44.969359+00:00
 -- url     : https://prove2.me/theorems/e3442487-9f7b-4636-9a63-1571ad2bb7a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_cc.Thm_QAlgorithms_Papers_Independent_Intake100_P37_large_input_evolution
 -- name    : QAlgorithms.Papers.Independent.Intake100.P37.large_input_evolution
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T12:11:12.681336+00:00
 -- url     : https://prove2.me/theorems/4acc9d00-edcc-4f58-aa8d-6e1b34e2a629

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_bc.Thm_ShapeSOS_ConvexConsistency_sose_limit
 -- name    : ShapeSOS.ConvexConsistency.sose_limit
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T23:23:35.786985+00:00
 -- url     : https://prove2.me/theorems/86bcf901-2d8b-4d9a-8e6a-0cfa5d8ad630

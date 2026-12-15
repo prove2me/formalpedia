@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_19.Thm_DirectFidelity_RandomState_mean_pauli_eq_zero
 -- name    : DirectFidelity.RandomState.mean_pauli_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T04:33:44.197252+00:00
 -- url     : https://prove2.me/theorems/7319f410-a58a-4281-b9c3-083259437e69

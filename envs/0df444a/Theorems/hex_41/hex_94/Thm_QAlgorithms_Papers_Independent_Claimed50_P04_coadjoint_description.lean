@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_94.Thm_QAlgorithms_Papers_Independent_Claimed50_P04_coadjoint_description
 -- name    : QAlgorithms.Papers.Independent.Claimed50.P04.coadjoint_description
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T08:55:20.36913+00:00
 -- url     : https://prove2.me/theorems/4194e212-cefa-4a79-8777-99a978d3aa62

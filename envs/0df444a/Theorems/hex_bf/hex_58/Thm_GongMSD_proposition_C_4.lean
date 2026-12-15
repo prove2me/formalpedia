@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_58.Thm_GongMSD_proposition_C_4
 -- name    : GongMSD.proposition_C_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:26:11.835695+00:00
 -- url     : https://prove2.me/theorems/bf585d5f-3f70-5fc2-8e3f-644aa2ea0551

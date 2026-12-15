@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_a4.Thm_HZFixp_Main_lemma_3_7
 -- name    : HZFixp.Main.lemma_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T01:53:24.522328+00:00
 -- url     : https://prove2.me/theorems/8da49f97-fd29-4907-b35a-9a3393458f7f

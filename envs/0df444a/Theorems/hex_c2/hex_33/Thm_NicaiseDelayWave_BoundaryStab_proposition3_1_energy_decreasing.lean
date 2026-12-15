@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_33.Thm_NicaiseDelayWave_BoundaryStab_proposition3_1_energy_decreasing
 -- name    : NicaiseDelayWave.BoundaryStab.proposition3_1_energy_decreasing
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-09-28T17:40:33.544981+00:00
 -- url     : https://prove2.me/theorems/c233e3e1-9641-49f3-a67c-51a9425f6205

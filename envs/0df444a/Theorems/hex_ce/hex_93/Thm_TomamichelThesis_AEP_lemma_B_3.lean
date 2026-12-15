@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_93.Thm_TomamichelThesis_AEP_lemma_B_3
 -- name    : TomamichelThesis.AEP.lemma_B_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T14:34:53.632388+00:00
 -- url     : https://prove2.me/theorems/ce9372c5-47f1-5a85-bc0a-c4c36640e0c6

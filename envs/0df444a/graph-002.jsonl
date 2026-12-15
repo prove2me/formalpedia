@@ -756,7 +756,7 @@
 {"parent": "BeyondConvexity.APTAS.Supplement.theorem_2", "child": "BeyondConvexity_APTAS_Supplement_UniformRasterizable", "via": ["statement"]}
 {"parent": "BeyondConvexity.APTAS.Supplement.theorem_2", "child": "BeyondConvexity_APTAS_Supplement_UniformRepresentativeRoundable", "via": ["statement"]}
 {"parent": "BeyondConvexity.APTAS.lemma_1", "child": "BeyondConvexity_APTAS_PolynomialOn", "via": ["statement"]}
-{"parent": "BeyondConvexity.APTAS.lemma_11", "child": "BeyondConvexity_APTAS_nfdh", "via": ["statement"]}
+{"parent": "BeyondConvexity.APTAS.lemma_11", "child": "BeyondConvexity_APTAS_nfdh", "via": ["solution", "statement"]}
 {"parent": "BeyondConvexity.APTAS.proposition_1", "child": "BeyondConvexity_APTAS_RasterWitness", "via": ["solution", "statement"]}
 {"parent": "BeyondConvexity.APTAS.theorem_1", "child": "BeyondConvexity_APTAS_APTASScheme", "via": ["statement"]}
 {"parent": "BeyondConvexity.APTAS.theorem_1", "child": "BeyondConvexity_APTAS_RasterWitness", "via": ["statement"]}
@@ -837,7 +837,7 @@
 {"parent": "BeyondGomoryHu.Units.lemma_3_10", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
 {"parent": "BeyondGomoryHu.Units.lemma_3_11", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
 {"parent": "BeyondGomoryHu.Units.lemma_3_3", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
-{"parent": "BeyondGomoryHu.Units.lemma_3_4", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
+{"parent": "BeyondGomoryHu.Units.lemma_3_4", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["solution", "statement"]}
 {"parent": "BeyondGomoryHu.Units.lemma_3_8", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
 {"parent": "BeyondGomoryHu.Units.lemma_3_9", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
 {"parent": "BeyondGomoryHu.Units.lemma_4_1", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
@@ -852,18 +852,18 @@
 {"parent": "BeyondGomoryHu.Units.lemma_6_12", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
 {"parent": "BeyondGomoryHu.Units.lemma_6_13", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
 {"parent": "BeyondGomoryHu.Units.lemma_6_14", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
-{"parent": "BeyondGomoryHu.Units.lemma_6_3", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
+{"parent": "BeyondGomoryHu.Units.lemma_6_3", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["solution", "statement"]}
 {"parent": "BeyondGomoryHu.Units.lemma_6_4", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
 {"parent": "BeyondGomoryHu.Units.lemma_6_7", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
 {"parent": "BeyondGomoryHu.Units.lemma_6_8", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
 {"parent": "BeyondGomoryHu.Units.lemma_6_9", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
-{"parent": "BeyondGomoryHu.Units.observation_3_2", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
+{"parent": "BeyondGomoryHu.Units.observation_3_2", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["solution", "statement"]}
 {"parent": "BeyondGomoryHu.Units.observation_3_7", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
 {"parent": "BeyondGomoryHu.Units.observation_5_3", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["solution", "statement"]}
 {"parent": "BeyondGomoryHu.Units.observation_6_5", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
 {"parent": "BeyondGomoryHu.Units.theorem_2_2", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
 {"parent": "BeyondGomoryHu.Units.theorem_2_3", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
-{"parent": "BeyondGomoryHu.Units.theorem_2_4", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["statement"]}
+{"parent": "BeyondGomoryHu.Units.theorem_2_4", "child": "BeyondGomoryHu_Units_Hierarchy", "via": ["solution", "statement"]}
 {"parent": "BeyondGomoryHu_Units_Carcass", "child": "BeyondGomoryHu_Units_Cuts", "via": ["statement"]}
 {"parent": "BeyondGomoryHu_Units_Hierarchy", "child": "BeyondGomoryHu_Units_Carcass", "via": ["statement"]}
 {"parent": "BhangaleHypergraph.Main.avoiding_amplification", "child": "BhangaleHypergraph.Main.categorical_product", "via": ["solution"]}
@@ -21457,7 +21457,7 @@
 {"parent": "BlockchainTFM_Mechanism3", "child": "BlockchainTFM_Model", "via": ["statement"]}
 {"parent": "BlockchainTFM_Mechanism3", "child": "BlockchainTFM_Sampling", "via": ["statement"]}
 {"parent": "BlockchainTFM_Properties", "child": "BlockchainTFM_Model", "via": ["statement"]}
-{"parent": "BlottoFPTAS.Main.comparison_inequality", "child": "BlottoFPTAS_Main_Learning", "via": ["statement"]}
+{"parent": "BlottoFPTAS.Main.comparison_inequality", "child": "BlottoFPTAS_Main_Learning", "via": ["solution", "statement"]}
 {"parent": "BlottoFPTAS.Main.eq_14", "child": "BlottoFPTAS_Main_Learning", "via": ["solution", "statement"]}
 {"parent": "BlottoFPTAS.Main.eq_3", "child": "BlottoFPTAS_Main_Game", "via": ["solution", "statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_2_1", "child": "BlottoFPTAS_Main_Game", "via": ["solution", "statement"]}
@@ -21472,7 +21472,7 @@
 {"parent": "BlottoFPTAS.Main.lemma_5_8", "child": "BlottoFPTAS_Main_Reduction", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_5_9", "child": "BlottoFPTAS_Main_Game", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_5_9", "child": "BlottoFPTAS_Main_Reduction", "via": ["statement"]}
-{"parent": "BlottoFPTAS.Main.lemma_E_1", "child": "BlottoFPTAS_Main_Anchors", "via": ["statement"]}
+{"parent": "BlottoFPTAS.Main.lemma_E_1", "child": "BlottoFPTAS_Main_Anchors", "via": ["solution", "statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_E_2", "child": "BlottoFPTAS_Main_Anchors", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.lotto_equilibrium", "child": "BlottoFPTAS_Main_Game", "via": ["solution", "statement"]}
 {"parent": "BlottoFPTAS.Main.lotto_equilibrium", "child": "BlottoFPTAS_Main_Lotto", "via": ["solution", "statement"]}
@@ -70552,9 +70552,9 @@
 {"parent": "BrownSharedSignals.Fluid.lemma_ec4_1", "child": "BrownSharedSignals_Fluid_GreedyPolicy", "via": ["statement"]}
 {"parent": "BrownSharedSignals.Fluid.lemma_ec4_2", "child": "BrownSharedSignals_Fluid_GreedyPolicy", "via": ["statement"]}
 {"parent": "BrownSharedSignals.Fluid.lemma_ec4_3", "child": "BrownSharedSignals_Fluid_GreedyPolicy", "via": ["statement"]}
-{"parent": "BrownSharedSignals.Fluid.lemma_ec4_4", "child": "BrownSharedSignals_Fluid_GreedyPolicy", "via": ["statement"]}
-{"parent": "BrownSharedSignals.Fluid.lemma_ec4_5", "child": "BrownSharedSignals_Fluid_GreedyPolicy", "via": ["statement"]}
-{"parent": "BrownSharedSignals.Fluid.proposition_3_1", "child": "BrownSharedSignals_Fluid_GreedyPolicy", "via": ["statement"]}
+{"parent": "BrownSharedSignals.Fluid.lemma_ec4_4", "child": "BrownSharedSignals_Fluid_GreedyPolicy", "via": ["solution", "statement"]}
+{"parent": "BrownSharedSignals.Fluid.lemma_ec4_5", "child": "BrownSharedSignals_Fluid_GreedyPolicy", "via": ["solution", "statement"]}
+{"parent": "BrownSharedSignals.Fluid.proposition_3_1", "child": "BrownSharedSignals_Fluid_GreedyPolicy", "via": ["solution", "statement"]}
 {"parent": "BrownSharedSignals.Fluid.proposition_3_2", "child": "BrownSharedSignals_Fluid_GreedyPolicy", "via": ["solution", "statement"]}
 {"parent": "BrownSharedSignals.Fluid.proposition_4_1", "child": "BrownSharedSignals_Fluid_GreedyPolicy", "via": ["statement"]}
 {"parent": "BrownSharedSignals.Fluid.proposition_4_2", "child": "BrownSharedSignals_Fluid_GreedyPolicy", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5a.Thm_BlottoFPTAS_Main_lemma_E_1
 -- name    : BlottoFPTAS.Main.lemma_E_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:43:10.626722+00:00
 -- url     : https://prove2.me/theorems/065a609c-9b89-45db-99f8-73eda1dfef58

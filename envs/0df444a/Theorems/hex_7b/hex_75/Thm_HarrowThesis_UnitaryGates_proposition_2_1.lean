@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_75.Thm_HarrowThesis_UnitaryGates_proposition_2_1
 -- name    : HarrowThesis.UnitaryGates.proposition_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T14:39:55.105593+00:00
 -- url     : https://prove2.me/theorems/7b75b964-8637-5ff2-802b-221774532d85

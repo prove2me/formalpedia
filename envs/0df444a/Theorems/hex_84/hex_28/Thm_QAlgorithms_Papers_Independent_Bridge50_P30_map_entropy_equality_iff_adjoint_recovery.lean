@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_28.Thm_QAlgorithms_Papers_Independent_Bridge50_P30_map_entropy_equality_iff_adjoint_recovery
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P30.map_entropy_equality_iff_adjoint_recovery
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T18:33:06.951759+00:00
 -- url     : https://prove2.me/theorems/84285145-64dc-491b-b1a8-bd6a846f9c92

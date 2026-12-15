@@ -11221,7 +11221,7 @@
 {"parent": "Formalism.L2.Col.GFamS.Ev.evAt_apply", "child": "Formalism.L2.Col.GSD.Ev.evAt_apply", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.evAt_apply", "child": "Formalism.L2.Col.GFam.Ev.evAt_apply", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.evAt_apply", "child": "Formalism_LocalToGlobal_Columns_GFamSH", "via": ["solution", "statement"]}
-{"parent": "TCS500.Atlas.TCS0722", "child": "TCS500_B_Riemannian", "via": ["statement"]}
+{"parent": "TCS500.Atlas.TCS0722", "child": "TCS500_B_Riemannian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TrueCx.TorHolo.differentiable_stdMat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_ConjugateConjugate", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TrueCx.TorHolo.differentiable_stdMat", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_LinearIndependentVecC", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TrueCx.TorHolo.differentiable_stdMat", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsLinearEquivLift", "via": ["solution", "statement"]}

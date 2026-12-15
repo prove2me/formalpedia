@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_69.Thm_GrossmanInevitable_Intersection_lemma_1_4
 -- name    : GrossmanInevitable.Intersection.lemma_1_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T00:06:42.799269+00:00
 -- url     : https://prove2.me/theorems/596944a4-7c8c-4ed3-8226-97c301254a6c

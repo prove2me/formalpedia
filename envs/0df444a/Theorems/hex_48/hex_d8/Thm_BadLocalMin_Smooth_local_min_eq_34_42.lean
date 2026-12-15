@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d8.Thm_BadLocalMin_Smooth_local_min_eq_34_42
 -- name    : BadLocalMin.Smooth.local_min_eq_34_42
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:38:03.358975+00:00
 -- url     : https://prove2.me/theorems/48d88404-7f94-49b2-bee4-48767e5413be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_63.Thm_Prove2MeKomjathTwoOccurrenceObstruction_closed_counterexample
 -- name    : Prove2MeKomjathTwoOccurrenceObstruction.closed_counterexample
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:44:47.904926+00:00
 -- url     : https://prove2.me/theorems/8d6372a3-2e4c-54ef-adb8-100abd7a480f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_94.Thm_IteratedLP_Gaussian_lemma_7_4
 -- name    : IteratedLP.Gaussian.lemma_7_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:21:31.581105+00:00
 -- url     : https://prove2.me/theorems/1494078c-4f15-4101-92c4-ca638b687967

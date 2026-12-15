@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b0.Thm_BeyondGomoryHu_Units_lemma_3_4
 -- name    : BeyondGomoryHu.Units.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T06:49:50.489396+00:00
 -- url     : https://prove2.me/theorems/01b0c1cb-0edd-4d76-86b5-12b2a120c83c

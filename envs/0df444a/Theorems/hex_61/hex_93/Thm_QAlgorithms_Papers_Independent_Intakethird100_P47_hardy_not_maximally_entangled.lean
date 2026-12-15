@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_93.Thm_QAlgorithms_Papers_Independent_Intakethird100_P47_hardy_not_maximally_entangled
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P47.hardy_not_maximally_entangled
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:39:15.45101+00:00
 -- url     : https://prove2.me/theorems/6193f628-a5c4-4592-b658-4095372bb2ef

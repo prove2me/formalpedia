@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_0e.Thm_LindbladQueryOptimal_Simulation_lemma_13
 -- name    : LindbladQueryOptimal.Simulation.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:03:23.878505+00:00
 -- url     : https://prove2.me/theorems/f50ec202-3786-4020-82f9-403471eb5e01

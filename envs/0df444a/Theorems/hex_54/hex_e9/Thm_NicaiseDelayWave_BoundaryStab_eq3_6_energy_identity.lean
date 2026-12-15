@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_e9.Thm_NicaiseDelayWave_BoundaryStab_eq3_6_energy_identity
 -- name    : NicaiseDelayWave.BoundaryStab.eq3_6_energy_identity
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-09-28T17:35:19.319513+00:00
 -- url     : https://prove2.me/theorems/54e97317-8dc4-4bdd-a418-fa28e75ca293

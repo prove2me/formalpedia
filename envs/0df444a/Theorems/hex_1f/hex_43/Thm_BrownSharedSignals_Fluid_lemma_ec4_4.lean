@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_43.Thm_BrownSharedSignals_Fluid_lemma_ec4_4
 -- name    : BrownSharedSignals.Fluid.lemma_ec4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T01:53:23.625989+00:00
 -- url     : https://prove2.me/theorems/1f43f9ae-eeaf-437c-90d0-5f46a223bb66

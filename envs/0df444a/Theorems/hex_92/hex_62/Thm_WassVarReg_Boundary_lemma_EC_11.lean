@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_62.Thm_WassVarReg_Boundary_lemma_EC_11
 -- name    : WassVarReg.Boundary.lemma_EC_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T16:04:51.148461+00:00
 -- url     : https://prove2.me/theorems/92622e16-f2c8-4946-9947-e2dd8ae690cc

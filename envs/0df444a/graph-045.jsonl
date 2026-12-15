@@ -8472,7 +8472,7 @@
 {"parent": "RSCapacity.lemma_4_4", "child": "RSCapacity_InterpSpace", "via": ["statement"]}
 {"parent": "RSCapacity.lemma_5_1", "child": "RSCapacity_InterpSpace", "via": ["solution", "statement"]}
 {"parent": "RSCapacity.lemma_6_4", "child": "RSCapacity_AffineGeometry", "via": ["statement"]}
-{"parent": "RSCapacity.lemma_6_6", "child": "RSCapacity_JetCoefficients", "via": ["statement"]}
+{"parent": "RSCapacity.lemma_6_6", "child": "RSCapacity_JetCoefficients", "via": ["solution", "statement"]}
 {"parent": "RSCapacity.lemma_6_7", "child": "RSCapacity_JetCoefficients", "via": ["statement"]}
 {"parent": "RSCapacity.lemma_7_2", "child": "RSCapacity_AffineGeometry", "via": ["statement"]}
 {"parent": "RSCapacity.proposition_4_7", "child": "RSCapacity_DiffSubst", "via": ["statement"]}
@@ -9711,14 +9711,14 @@
 {"parent": "RamanujanLostNotebook.PartI.entry_11_2_1_a", "child": "RamanujanLostNotebook_PartI_shared_rrG", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_12_2_1", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_12_2_1", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13Falling", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13Omega", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13Partitions", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13Rec", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13ThetaScaled", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13Y", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13YVec", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13Falling", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13Omega", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13Partitions", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13Rec", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13ThetaScaled", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13Y", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13YVec", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_14_3_6_a", "child": "RamanujanLostNotebook_PartI_ch14_ch14A", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_14_3_6_a", "child": "RamanujanLostNotebook_PartI_ch14_ch14C", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_14_3_6_a", "child": "RamanujanLostNotebook_PartI_ch14_ch14Chi3", "via": ["solution", "statement"]}
@@ -22801,10 +22801,10 @@
 {"parent": "ReLUSynth.Boolean.lemma_4_11", "child": "ReLUSynth_Boolean_Calibrated", "via": ["statement"]}
 {"parent": "ReLUSynth.Boolean.lemma_4_5", "child": "ReLUSynth_Boolean_Blocker", "via": ["statement"]}
 {"parent": "ReLUSynth.Boolean.lemma_4_6", "child": "ReLUSynth_Boolean_Calibrated", "via": ["statement"]}
-{"parent": "ReLUSynth.Boolean.lemma_4_7", "child": "ReLUSynth_Boolean_Calibrated", "via": ["statement"]}
-{"parent": "ReLUSynth.Boolean.lemma_4_8", "child": "ReLUSynth_Boolean_Calibrated", "via": ["statement"]}
+{"parent": "ReLUSynth.Boolean.lemma_4_7", "child": "ReLUSynth_Boolean_Calibrated", "via": ["solution", "statement"]}
+{"parent": "ReLUSynth.Boolean.lemma_4_8", "child": "ReLUSynth_Boolean_Calibrated", "via": ["solution", "statement"]}
 {"parent": "ReLUSynth.Boolean.lemma_4_9", "child": "ReLUSynth_Boolean_Calibrated", "via": ["statement"]}
-{"parent": "ReLUSynth.Boolean.lemma_A_4", "child": "ReLUSynth_Boolean_Calibrated", "via": ["statement"]}
+{"parent": "ReLUSynth.Boolean.lemma_A_4", "child": "ReLUSynth_Boolean_Calibrated", "via": ["solution", "statement"]}
 {"parent": "ReLUSynth.Boolean.prop_2_2", "child": "ReLUSynth_Boolean_Network", "via": ["statement"]}
 {"parent": "ReLUSynth.Boolean.theorem_4_12", "child": "ReLUSynth_Boolean_Synthesis", "via": ["statement"]}
 {"parent": "ReLUSynth.Boolean.theorem_4_2", "child": "ReLUSynth_Boolean_Synthesis", "via": ["statement"]}

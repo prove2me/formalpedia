@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_71.Thm_QAlgorithms_Papers_Independent_Extend50_P12_example11_rankOne
 -- name    : QAlgorithms.Papers.Independent.Extend50.P12.example11_rankOne
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T19:52:13.024975+00:00
 -- url     : https://prove2.me/theorems/51714e5c-60e5-4ad1-b84d-ea1576306843

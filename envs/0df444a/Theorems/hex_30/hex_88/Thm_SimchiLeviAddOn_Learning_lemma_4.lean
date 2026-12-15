@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_88.Thm_SimchiLeviAddOn_Learning_lemma_4
 -- name    : SimchiLeviAddOn.Learning.lemma_4
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T02:00:02.84317+00:00
 -- url     : https://prove2.me/theorems/308807c7-2dcc-4696-8ef5-44667275feca

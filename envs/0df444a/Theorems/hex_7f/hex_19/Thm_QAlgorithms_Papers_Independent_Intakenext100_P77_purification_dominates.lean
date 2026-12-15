@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_19.Thm_QAlgorithms_Papers_Independent_Intakenext100_P77_purification_dominates
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P77.purification_dominates
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:56:01.148407+00:00
 -- url     : https://prove2.me/theorems/7f196daa-6849-440c-ab07-93ce4ec68844

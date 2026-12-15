@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a3.Thm_QAlgorithms_Papers_Independent_Intakenext100_P65_channelFidelity_identity
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P65.channelFidelity_identity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:24:29.427518+00:00
 -- url     : https://prove2.me/theorems/7fa38f0b-5d67-413b-936c-f621bc7e5ca8

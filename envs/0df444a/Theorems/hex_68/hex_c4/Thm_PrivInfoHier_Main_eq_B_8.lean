@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c4.Thm_PrivInfoHier_Main_eq_B_8
 -- name    : PrivInfoHier.Main.eq_B_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T02:14:38.332408+00:00
 -- url     : https://prove2.me/theorems/68c4819e-92d0-4c29-b3f9-86767be209e6

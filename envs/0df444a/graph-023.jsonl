@@ -19843,8 +19843,8 @@
 {"parent": "MatMulDS.Supplement.theorem_E_5", "child": "MatMulDS_Supplement_coinFrac", "via": ["statement"]}
 {"parent": "MatMulDS.corollary_7_2", "child": "MatMulDS_UniformFamily", "via": ["statement"]}
 {"parent": "MatMulDS.eq_5_2", "child": "MatMulDS_fiveTensor", "via": ["solution", "statement"]}
-{"parent": "MatMulDS.lemma_4_2", "child": "MatMulDS_BilinearDS", "via": ["statement"]}
-{"parent": "MatMulDS.lemma_4_2", "child": "MatMulDS_MM", "via": ["statement"]}
+{"parent": "MatMulDS.lemma_4_2", "child": "MatMulDS_BilinearDS", "via": ["solution", "statement"]}
+{"parent": "MatMulDS.lemma_4_2", "child": "MatMulDS_MM", "via": ["solution", "statement"]}
 {"parent": "MatMulDS.lemma_4_3", "child": "MatMulDS_UniformFamily", "via": ["statement"]}
 {"parent": "MatMulDS.lemma_4_3", "child": "MatMulDS_omegaExp", "via": ["statement"]}
 {"parent": "MatMulDS.lemma_6_1", "child": "MatMulDS_IsEnlargement", "via": ["statement"]}
@@ -57020,7 +57020,7 @@
 {"parent": "MinimizingResolutionStrict", "child": "Tablet_smallPieceCount", "via": ["solution", "statement"]}
 {"parent": "MinorFreeOracle.LinearSpace.Supplement.theorem_2", "child": "MinorFreeOracle_LinearSpace_Graph", "via": ["statement"]}
 {"parent": "MinorFreeOracle.LinearSpace.Supplement.theorem_2", "child": "MinorFreeOracle_LinearSpace_Supplement_ExactOracleParam", "via": ["statement"]}
-{"parent": "MinorFreeOracle.LinearSpace.lemma_40", "child": "MinorFreeOracle_LinearSpace_CopyExpansion", "via": ["statement"]}
+{"parent": "MinorFreeOracle.LinearSpace.lemma_40", "child": "MinorFreeOracle_LinearSpace_CopyExpansion", "via": ["solution", "statement"]}
 {"parent": "MinorFreeOracle.LinearSpace.theorem_1", "child": "MinorFreeOracle_LinearSpace_ExactOracle", "via": ["statement"]}
 {"parent": "MinorFreeOracle.LinearSpace.theorem_1", "child": "MinorFreeOracle_LinearSpace_Graph", "via": ["statement"]}
 {"parent": "MinorFreeOracle_LinearSpace_CopyExpansion", "child": "TZLevelsADO_Graph", "via": ["statement"]}
@@ -57701,7 +57701,7 @@
 {"parent": "MixedManna_primaryStart", "child": "MixedManna_LCPVar", "via": ["statement"]}
 {"parent": "MixedORAM.PublicRead.lemma_4_1", "child": "MixedORAM_PublicRead_CompPrivacy", "via": ["statement"]}
 {"parent": "MixedORAM.PublicRead.lemma_4_1", "child": "MixedORAM_PublicRead_Epochs", "via": ["statement"]}
-{"parent": "MixedORAM.PublicRead.lemma_A_2", "child": "MixedORAM_PublicRead_RandomAccessCode", "via": ["statement"]}
+{"parent": "MixedORAM.PublicRead.lemma_A_2", "child": "MixedORAM_PublicRead_RandomAccessCode", "via": ["solution", "statement"]}
 {"parent": "MixedORAM.PublicRead.lemma_A_3", "child": "LaconicBarrier_PolyTimeOn", "via": ["statement"]}
 {"parent": "MixedORAM.PublicRead.lemma_A_3", "child": "MixedORAM_PublicRead_CompPrivacy", "via": ["statement"]}
 {"parent": "MixedORAM.PublicRead.lemma_A_6", "child": "MixedORAM_PublicRead_Epochs", "via": ["statement"]}

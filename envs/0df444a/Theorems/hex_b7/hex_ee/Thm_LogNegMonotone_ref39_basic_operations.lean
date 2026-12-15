@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ee.Thm_LogNegMonotone_ref39_basic_operations
 -- name    : LogNegMonotone.ref39_basic_operations
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:38:07.016525+00:00
 -- url     : https://prove2.me/theorems/b7ee60a7-4174-5100-97e7-596fa91bbf84

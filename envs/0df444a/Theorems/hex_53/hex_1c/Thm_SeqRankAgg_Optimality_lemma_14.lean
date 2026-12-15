@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_1c.Thm_SeqRankAgg_Optimality_lemma_14
 -- name    : SeqRankAgg.Optimality.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:37:27.311785+00:00
 -- url     : https://prove2.me/theorems/531c5535-4193-4497-afaf-8fe4f7003871

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_c2.Thm_SubmodMDP_Policies_lemma_9
 -- name    : SubmodMDP.Policies.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T07:11:23.171192+00:00
 -- url     : https://prove2.me/theorems/58c21041-e326-40ae-b938-2212767fd465

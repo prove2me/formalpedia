@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ee.Thm_QAlgorithms_Papers_Independent_Intakenext100_P77_conditioning_independent_coordinates
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P77.conditioning_independent_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T08:03:52.591372+00:00
 -- url     : https://prove2.me/theorems/3beef833-8eb3-4a11-a6d7-a1792ee65e2b

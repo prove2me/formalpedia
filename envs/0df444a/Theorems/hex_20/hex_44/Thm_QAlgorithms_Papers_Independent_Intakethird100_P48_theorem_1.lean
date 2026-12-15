@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_44.Thm_QAlgorithms_Papers_Independent_Intakethird100_P48_theorem_1
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P48.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:31:11.619854+00:00
 -- url     : https://prove2.me/theorems/2044e090-8f6c-447f-babb-527595c48af1

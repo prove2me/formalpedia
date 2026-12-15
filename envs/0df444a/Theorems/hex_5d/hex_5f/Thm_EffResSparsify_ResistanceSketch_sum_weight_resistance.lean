@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5f.Thm_EffResSparsify_ResistanceSketch_sum_weight_resistance
 -- name    : EffResSparsify.ResistanceSketch.sum_weight_resistance
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T09:35:11.86505+00:00
 -- url     : https://prove2.me/theorems/5d5faa3b-c0a3-4b30-ba7b-6febc7a243a5

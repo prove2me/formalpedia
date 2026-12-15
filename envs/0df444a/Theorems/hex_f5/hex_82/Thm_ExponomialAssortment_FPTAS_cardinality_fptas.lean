@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_82.Thm_ExponomialAssortment_FPTAS_cardinality_fptas
 -- name    : ExponomialAssortment.FPTAS.cardinality_fptas
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T21:16:13.505475+00:00
 -- url     : https://prove2.me/theorems/f58212da-ce3c-4c28-8e3a-dc474ebb1886

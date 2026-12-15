@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_4a.Thm_AffinePSD_Necessity_lemma_3_3
 -- name    : AffinePSD.Necessity.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T06:46:23.673863+00:00
 -- url     : https://prove2.me/theorems/114a2eca-0648-474d-8454-d8a3767c2199

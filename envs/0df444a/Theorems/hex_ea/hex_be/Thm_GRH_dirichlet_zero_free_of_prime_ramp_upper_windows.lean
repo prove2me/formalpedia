@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_be.Thm_GRH_dirichlet_zero_free_of_prime_ramp_upper_windows
 -- name    : GRH.dirichlet_zero_free_of_prime_ramp_upper_windows
--- status  : Open
+-- status  : Proved
 -- author  : @GeorgeCoote
 -- created : 2026-11-21T21:21:34.058185+00:00
 -- url     : https://prove2.me/theorems/eabeaaa2-3c8c-4f76-a62b-d3512cab57b7

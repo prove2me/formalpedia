@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_49.Thm_TomamichelThesis_Smooth_lemma_A_3
 -- name    : TomamichelThesis.Smooth.lemma_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T15:24:49.239638+00:00
 -- url     : https://prove2.me/theorems/d2493f29-d349-5f5b-b1cc-eaf4f25cfd3f

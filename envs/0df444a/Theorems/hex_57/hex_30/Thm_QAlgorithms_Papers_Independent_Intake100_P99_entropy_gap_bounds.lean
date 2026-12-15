@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_30.Thm_QAlgorithms_Papers_Independent_Intake100_P99_entropy_gap_bounds
 -- name    : QAlgorithms.Papers.Independent.Intake100.P99.entropy_gap_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T16:13:40.968823+00:00
 -- url     : https://prove2.me/theorems/5730fd2c-1a65-4f3a-8e97-40b5fca26fe8

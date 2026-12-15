@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_7a.Thm_GaussToomCook_proposition_9_4
 -- name    : GaussToomCook.proposition_9_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T21:46:59.333999+00:00
 -- url     : https://prove2.me/theorems/5b7a6c62-a3d8-48b9-b137-6142966c9f05

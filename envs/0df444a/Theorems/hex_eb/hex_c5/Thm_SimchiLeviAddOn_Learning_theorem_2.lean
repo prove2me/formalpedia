@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c5.Thm_SimchiLeviAddOn_Learning_theorem_2
 -- name    : SimchiLeviAddOn.Learning.theorem_2
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T01:59:59.138881+00:00
 -- url     : https://prove2.me/theorems/ebc586a5-ae73-4240-9979-83115499a5dd

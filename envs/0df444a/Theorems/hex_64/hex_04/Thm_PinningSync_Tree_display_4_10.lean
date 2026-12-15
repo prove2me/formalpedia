@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_04.Thm_PinningSync_Tree_display_4_10
 -- name    : PinningSync.Tree.display_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T08:19:36.827125+00:00
 -- url     : https://prove2.me/theorems/6404e146-1eb4-4a39-94d4-33bf0917edf4

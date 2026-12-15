@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_4a.Thm_Lyu2026GHZDepth_thm1_threshold
 -- name    : Lyu2026GHZDepth.thm1_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:00:24.923878+00:00
 -- url     : https://prove2.me/theorems/c14a3b3f-6f8a-5225-aede-4e3778cb0d60

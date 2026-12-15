@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_4c.Thm_SymBreakQGT_lemma_J_22
 -- name    : SymBreakQGT.lemma_J_22
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:00:50.709612+00:00
 -- url     : https://prove2.me/theorems/1b4c015b-d59a-5a34-89a9-1f3ddddd90d5

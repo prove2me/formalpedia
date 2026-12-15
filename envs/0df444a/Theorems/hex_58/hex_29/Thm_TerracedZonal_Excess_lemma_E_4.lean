@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_29.Thm_TerracedZonal_Excess_lemma_E_4
 -- name    : TerracedZonal.Excess.lemma_E_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:05:07.886795+00:00
 -- url     : https://prove2.me/theorems/582953b4-040b-4001-9160-aedab3b42d97

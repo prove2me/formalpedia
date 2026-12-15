@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_87.Thm_QAlgorithms_Papers_Independent_Extend50_P24_consecutive_column_annihilation
 -- name    : QAlgorithms.Papers.Independent.Extend50.P24.consecutive_column_annihilation
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:48:14.825706+00:00
 -- url     : https://prove2.me/theorems/688784c5-43e6-464f-a961-ddadcec2b947

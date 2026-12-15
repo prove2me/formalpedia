@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_0a.Thm_MinorFreeOracle_LinearSpace_lemma_40
 -- name    : MinorFreeOracle.LinearSpace.lemma_40
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T15:43:15.24529+00:00
 -- url     : https://prove2.me/theorems/ff0aee7f-0ffa-458c-b922-2d13c6d45dd9

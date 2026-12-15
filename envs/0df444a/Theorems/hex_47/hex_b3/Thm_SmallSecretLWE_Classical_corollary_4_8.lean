@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b3.Thm_SmallSecretLWE_Classical_corollary_4_8
 -- name    : SmallSecretLWE.Classical.corollary_4_8
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:28:28.254623+00:00
 -- url     : https://prove2.me/theorems/47b3a7bf-8ad9-40bd-9f28-14e9415179a8

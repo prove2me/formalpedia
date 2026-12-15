@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b7.Thm_QAlgorithms_Papers_Independent_Bridge50_P34_dimensionDependence
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P34.dimensionDependence
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T16:09:56.377444+00:00
 -- url     : https://prove2.me/theorems/f6b7c657-2076-448d-84ae-ac3529e0fb3a

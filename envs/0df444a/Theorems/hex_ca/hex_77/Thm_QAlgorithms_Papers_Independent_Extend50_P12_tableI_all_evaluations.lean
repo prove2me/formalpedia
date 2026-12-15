@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_77.Thm_QAlgorithms_Papers_Independent_Extend50_P12_tableI_all_evaluations
 -- name    : QAlgorithms.Papers.Independent.Extend50.P12.tableI_all_evaluations
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T19:53:52.312307+00:00
 -- url     : https://prove2.me/theorems/ca77bb61-0e62-4d14-9e58-b00d8b357cc8

@@ -8487,30 +8487,30 @@
 {"parent": "LightTailBandit.eq_26", "child": "LightTailBandit_pseudoRegret", "via": ["statement"]}
 {"parent": "LightTailBandit.eq_26", "child": "LightTailBandit_rad", "via": ["statement"]}
 {"parent": "LightTailBandit.eq_26", "child": "LightTailBandit_reward", "via": ["statement"]}
-{"parent": "LightTailBandit.lemma_1", "child": "FoundationsRL_Bandits_pullCount", "via": ["statement"]}
-{"parent": "LightTailBandit.lemma_1", "child": "LightTailBandit_IsNoiseModel", "via": ["statement"]}
-{"parent": "LightTailBandit.lemma_1", "child": "LightTailBandit_IsSERun", "via": ["statement"]}
-{"parent": "LightTailBandit.lemma_1", "child": "LightTailBandit_IsUCBRun", "via": ["statement"]}
-{"parent": "LightTailBandit.lemma_1", "child": "LightTailBandit_goodEvent", "via": ["statement"]}
-{"parent": "LightTailBandit.lemma_1", "child": "LightTailBandit_pseudoRegret", "via": ["statement"]}
-{"parent": "LightTailBandit.lemma_1", "child": "LightTailBandit_rad", "via": ["statement"]}
-{"parent": "LightTailBandit.lemma_1", "child": "LightTailBandit_reward", "via": ["statement"]}
-{"parent": "LightTailBandit.prob_not_good_event", "child": "FoundationsRL_Bandits_pullCount", "via": ["statement"]}
-{"parent": "LightTailBandit.prob_not_good_event", "child": "LightTailBandit_IsNoiseModel", "via": ["statement"]}
-{"parent": "LightTailBandit.prob_not_good_event", "child": "LightTailBandit_IsSERun", "via": ["statement"]}
-{"parent": "LightTailBandit.prob_not_good_event", "child": "LightTailBandit_IsUCBRun", "via": ["statement"]}
-{"parent": "LightTailBandit.prob_not_good_event", "child": "LightTailBandit_goodEvent", "via": ["statement"]}
-{"parent": "LightTailBandit.prob_not_good_event", "child": "LightTailBandit_pseudoRegret", "via": ["statement"]}
-{"parent": "LightTailBandit.prob_not_good_event", "child": "LightTailBandit_rad", "via": ["statement"]}
-{"parent": "LightTailBandit.prob_not_good_event", "child": "LightTailBandit_reward", "via": ["statement"]}
-{"parent": "LightTailBandit.pull_count_concentration", "child": "FoundationsRL_Bandits_pullCount", "via": ["statement"]}
-{"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_IsNoiseModel", "via": ["statement"]}
-{"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_IsSERun", "via": ["statement"]}
-{"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_IsUCBRun", "via": ["statement"]}
-{"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_goodEvent", "via": ["statement"]}
-{"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_pseudoRegret", "via": ["statement"]}
-{"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_rad", "via": ["statement"]}
-{"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_reward", "via": ["statement"]}
+{"parent": "LightTailBandit.lemma_1", "child": "FoundationsRL_Bandits_pullCount", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.lemma_1", "child": "LightTailBandit_IsNoiseModel", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.lemma_1", "child": "LightTailBandit_IsSERun", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.lemma_1", "child": "LightTailBandit_IsUCBRun", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.lemma_1", "child": "LightTailBandit_goodEvent", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.lemma_1", "child": "LightTailBandit_pseudoRegret", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.lemma_1", "child": "LightTailBandit_rad", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.lemma_1", "child": "LightTailBandit_reward", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.prob_not_good_event", "child": "FoundationsRL_Bandits_pullCount", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.prob_not_good_event", "child": "LightTailBandit_IsNoiseModel", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.prob_not_good_event", "child": "LightTailBandit_IsSERun", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.prob_not_good_event", "child": "LightTailBandit_IsUCBRun", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.prob_not_good_event", "child": "LightTailBandit_goodEvent", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.prob_not_good_event", "child": "LightTailBandit_pseudoRegret", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.prob_not_good_event", "child": "LightTailBandit_rad", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.prob_not_good_event", "child": "LightTailBandit_reward", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.pull_count_concentration", "child": "FoundationsRL_Bandits_pullCount", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_IsNoiseModel", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_IsSERun", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_IsUCBRun", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_goodEvent", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_pseudoRegret", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_rad", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_reward", "via": ["solution", "statement"]}
 {"parent": "LightTailBandit.se_regret_on_good_event", "child": "FoundationsRL_Bandits_pullCount", "via": ["solution", "statement"]}
 {"parent": "LightTailBandit.se_regret_on_good_event", "child": "LightTailBandit_IsNoiseModel", "via": ["solution", "statement"]}
 {"parent": "LightTailBandit.se_regret_on_good_event", "child": "LightTailBandit_IsSERun", "via": ["solution", "statement"]}
@@ -9096,15 +9096,15 @@
 {"parent": "LindbladQueryOptimal.Simulation.corollary_4", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_10", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_11", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
-{"parent": "LindbladQueryOptimal.Simulation.lemma_13", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["statement"]}
+{"parent": "LindbladQueryOptimal.Simulation.lemma_13", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_14", "child": "LindbladQueryOptimal_Simulation_Histories", "via": ["statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_15", "child": "LindbladQueryOptimal_Simulation_Histories", "via": ["solution", "statement"]}
-{"parent": "LindbladQueryOptimal.Simulation.lemma_16", "child": "LindbladQueryOptimal_Simulation_Histories", "via": ["statement"]}
+{"parent": "LindbladQueryOptimal.Simulation.lemma_16", "child": "LindbladQueryOptimal_Simulation_Histories", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_18", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_20", "child": "LindbladQueryOptimal_Simulation_Combined", "via": ["statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_3", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_8", "child": "LindbladQueryOptimal_Simulation_Reuse", "via": ["statement"]}
-{"parent": "LindbladQueryOptimal.Simulation.proposition_12", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["statement"]}
+{"parent": "LindbladQueryOptimal.Simulation.proposition_12", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.proposition_17", "child": "LindbladQueryOptimal_Simulation_Histories", "via": ["statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.theorem_19", "child": "LindbladQueryOptimal_Simulation_Circuits", "via": ["statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.theorem_19", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["statement"]}
@@ -17667,10 +17667,10 @@
 {"parent": "LoPopescuCC.Dilution.tensorPow_eq_singlets_residual_add_small", "child": "LoPopescuCC_Dilution_tensorPowCut", "via": ["statement"]}
 {"parent": "LoPopescuCC.Dilution.tensorPow_eq_singlets_residual_add_small", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
 {"parent": "LoPopescuCC.Dilution.tensorPow_eq_singlets_residual_add_small", "child": "WildeQIT_EntManip_entEntropy", "via": ["statement"]}
-{"parent": "LoPopescuCC.Dilution.tensorPow_schmidt_products", "child": "LoPopescuCC_Dilution_productVec", "via": ["statement"]}
-{"parent": "LoPopescuCC.Dilution.tensorPow_schmidt_products", "child": "LoPopescuCC_Dilution_tensorPowCut", "via": ["statement"]}
-{"parent": "LoPopescuCC.Dilution.tensorPow_schmidt_products", "child": "LoPopescuCC_Dilution_typeCount", "via": ["statement"]}
-{"parent": "LoPopescuCC.Dilution.tensorPow_schmidt_products", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
+{"parent": "LoPopescuCC.Dilution.tensorPow_schmidt_products", "child": "LoPopescuCC_Dilution_productVec", "via": ["solution", "statement"]}
+{"parent": "LoPopescuCC.Dilution.tensorPow_schmidt_products", "child": "LoPopescuCC_Dilution_tensorPowCut", "via": ["solution", "statement"]}
+{"parent": "LoPopescuCC.Dilution.tensorPow_schmidt_products", "child": "LoPopescuCC_Dilution_typeCount", "via": ["solution", "statement"]}
+{"parent": "LoPopescuCC.Dilution.tensorPow_schmidt_products", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
 {"parent": "LoPopescuCC_Dilution_IsSchmidtDegenerate", "child": "LoPopescuCC_Dilution_coeffMatrix", "via": ["statement"]}
 {"parent": "LoPopescuCC_Dilution_schmidtRank", "child": "LoPopescuCC_Dilution_coeffMatrix", "via": ["statement"]}
 {"parent": "LoPopescuCC_Dilution_singletPow", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
@@ -23962,21 +23962,21 @@
 {"parent": "LocalConjugacy_Proof_SupersolvableStructure", "child": "LocalConjugacy_Targets", "via": ["statement"]}
 {"parent": "LocalConjugacy_Targets", "child": "LocalConjugacy_Examples", "via": ["statement"]}
 {"parent": "LocalDOvS.SUS.case_I", "child": "LocalDOvS_SUS_DiscConvex", "via": ["solution", "statement"]}
-{"parent": "LocalDOvS.SUS.case_II", "child": "LocalDOvS_SUS_DiscConvex", "via": ["statement"]}
+{"parent": "LocalDOvS.SUS.case_II", "child": "LocalDOvS_SUS_DiscConvex", "via": ["solution", "statement"]}
 {"parent": "LocalDOvS.SUS.eq_2", "child": "LocalDOvS_SUS_DiscConvex", "via": ["solution", "statement"]}
 {"parent": "LocalDOvS.SUS.eq_2", "child": "LocalDOvS_SUS_interp", "via": ["solution", "statement"]}
-{"parent": "LocalDOvS.SUS.eq_EC_16", "child": "LocalDOvS_SUS_DiscConvex", "via": ["statement"]}
-{"parent": "LocalDOvS.SUS.eq_EC_16", "child": "LocalDOvS_SUS_GoodEvent", "via": ["statement"]}
-{"parent": "LocalDOvS.SUS.eq_EC_16", "child": "LocalDOvS_SUS_histAt", "via": ["statement"]}
-{"parent": "LocalDOvS.SUS.eq_EC_16", "child": "LocalDOvS_SUS_sus", "via": ["statement"]}
-{"parent": "LocalDOvS.SUS.eq_EC_16", "child": "LocalDOvS_SUS_susState", "via": ["statement"]}
-{"parent": "LocalDOvS.SUS.good_event", "child": "LocalDOvS_SUS_GoodEvent", "via": ["statement"]}
-{"parent": "LocalDOvS.SUS.good_event", "child": "LocalDOvS_SUS_InMC", "via": ["statement"]}
-{"parent": "LocalDOvS.SUS.good_event", "child": "LocalDOvS_SUS_tapeMeasure", "via": ["statement"]}
+{"parent": "LocalDOvS.SUS.eq_EC_16", "child": "LocalDOvS_SUS_DiscConvex", "via": ["solution", "statement"]}
+{"parent": "LocalDOvS.SUS.eq_EC_16", "child": "LocalDOvS_SUS_GoodEvent", "via": ["solution", "statement"]}
+{"parent": "LocalDOvS.SUS.eq_EC_16", "child": "LocalDOvS_SUS_histAt", "via": ["solution", "statement"]}
+{"parent": "LocalDOvS.SUS.eq_EC_16", "child": "LocalDOvS_SUS_sus", "via": ["solution", "statement"]}
+{"parent": "LocalDOvS.SUS.eq_EC_16", "child": "LocalDOvS_SUS_susState", "via": ["solution", "statement"]}
+{"parent": "LocalDOvS.SUS.good_event", "child": "LocalDOvS_SUS_GoodEvent", "via": ["solution", "statement"]}
+{"parent": "LocalDOvS.SUS.good_event", "child": "LocalDOvS_SUS_InMC", "via": ["solution", "statement"]}
+{"parent": "LocalDOvS.SUS.good_event", "child": "LocalDOvS_SUS_tapeMeasure", "via": ["solution", "statement"]}
 {"parent": "LocalDOvS.SUS.lemma_EC_6", "child": "LocalDOvS_SUS_stopTime", "via": ["statement"]}
 {"parent": "LocalDOvS.SUS.lemma_EC_6", "child": "LocalDOvS_SUS_sus", "via": ["statement"]}
-{"parent": "LocalDOvS.SUS.lemma_EC_7", "child": "LocalDOvS_SUS_DiscConvex", "via": ["statement"]}
-{"parent": "LocalDOvS.SUS.lemma_EC_8", "child": "LocalDOvS_SUS_susState", "via": ["statement"]}
+{"parent": "LocalDOvS.SUS.lemma_EC_7", "child": "LocalDOvS_SUS_DiscConvex", "via": ["solution", "statement"]}
+{"parent": "LocalDOvS.SUS.lemma_EC_8", "child": "LocalDOvS_SUS_susState", "via": ["solution", "statement"]}
 {"parent": "LocalDOvS.SUS.theorem_2", "child": "LocalDOvS_SUS_InMC", "via": ["statement"]}
 {"parent": "LocalDOvS.SUS.theorem_2", "child": "LocalDOvS_SUS_IsPGS", "via": ["statement"]}
 {"parent": "LocalDOvS.SUS.theorem_2", "child": "LocalDOvS_SUS_simCost", "via": ["statement"]}
@@ -26867,7 +26867,7 @@
 {"parent": "LosslessCond_domainFamily", "child": "LosslessCond_domain", "via": ["statement"]}
 {"parent": "LosslessQLTC.claim_3_6", "child": "LosslessQLTC_Paths", "via": ["statement"]}
 {"parent": "LosslessQLTC.corollary_3_4", "child": "LosslessQLTC_Paths", "via": ["solution", "statement"]}
-{"parent": "LosslessQLTC.corollary_4_5", "child": "LosslessQLTC_Heavy", "via": ["statement"]}
+{"parent": "LosslessQLTC.corollary_4_5", "child": "LosslessQLTC_Heavy", "via": ["solution", "statement"]}
 {"parent": "LosslessQLTC.corollary_4_9", "child": "LosslessQLTC_Heavy", "via": ["statement"]}
 {"parent": "LosslessQLTC.corollary_4_9", "child": "LosslessQLTC_IsLossless", "via": ["statement"]}
 {"parent": "LosslessQLTC.eq_2_2", "child": "LosslessQLTC_normC", "via": ["solution", "statement"]}
@@ -26876,15 +26876,15 @@
 {"parent": "LosslessQLTC.lemma_2_19", "child": "LosslessQLTC_Bigraph", "via": ["solution", "statement"]}
 {"parent": "LosslessQLTC.lemma_3_3", "child": "LosslessQLTC_Paths", "via": ["solution", "statement"]}
 {"parent": "LosslessQLTC.lemma_3_7", "child": "LosslessQLTC_Paths", "via": ["statement"]}
-{"parent": "LosslessQLTC.lemma_4_3", "child": "LosslessQLTC_Heavy", "via": ["statement"]}
+{"parent": "LosslessQLTC.lemma_4_3", "child": "LosslessQLTC_Heavy", "via": ["solution", "statement"]}
 {"parent": "LosslessQLTC.lemma_4_6", "child": "LosslessQLTC_Heavy", "via": ["statement"]}
 {"parent": "LosslessQLTC.lemma_4_6", "child": "LosslessQLTC_IsLossless", "via": ["statement"]}
 {"parent": "LosslessQLTC.lemma_4_7", "child": "LosslessQLTC_Heavy", "via": ["statement"]}
 {"parent": "LosslessQLTC.lemma_4_7", "child": "LosslessQLTC_IsLossless", "via": ["statement"]}
 {"parent": "LosslessQLTC.lemma_4_8", "child": "LosslessQLTC_Heavy", "via": ["statement"]}
 {"parent": "LosslessQLTC.lemma_4_8", "child": "LosslessQLTC_IsLossless", "via": ["statement"]}
-{"parent": "LosslessQLTC.lemma_5_4", "child": "LosslessQLTC_Greedy", "via": ["statement"]}
-{"parent": "LosslessQLTC.proposition_4_2", "child": "LosslessQLTC_Heavy", "via": ["statement"]}
+{"parent": "LosslessQLTC.lemma_5_4", "child": "LosslessQLTC_Greedy", "via": ["solution", "statement"]}
+{"parent": "LosslessQLTC.proposition_4_2", "child": "LosslessQLTC_Heavy", "via": ["solution", "statement"]}
 {"parent": "LosslessQLTC.theorem_3_1", "child": "LosslessQLTC_Multipartite", "via": ["statement"]}
 {"parent": "LosslessQLTC.theorem_3_1", "child": "LosslessQLTC_mConst", "via": ["statement"]}
 {"parent": "LosslessQLTC.theorem_3_2", "child": "LosslessQLTC_IsLossless", "via": ["statement"]}
@@ -26895,7 +26895,7 @@
 {"parent": "LosslessQLTC.theorem_4_10", "child": "LosslessQLTC_IsLossless", "via": ["statement"]}
 {"parent": "LosslessQLTC.theorem_4_10", "child": "LosslessQLTC_Link", "via": ["statement"]}
 {"parent": "LosslessQLTC.theorem_4_10", "child": "LosslessQLTC_mConst", "via": ["statement"]}
-{"parent": "LosslessQLTC.theorem_4_4", "child": "LosslessQLTC_Heavy", "via": ["statement"]}
+{"parent": "LosslessQLTC.theorem_4_4", "child": "LosslessQLTC_Heavy", "via": ["solution", "statement"]}
 {"parent": "LosslessQLTC.theorem_5_5", "child": "LosslessQLTC_IsLossless", "via": ["statement"]}
 {"parent": "LosslessQLTC.theorem_5_5", "child": "LosslessQLTC_betaConst", "via": ["statement"]}
 {"parent": "LosslessQLTC.theorem_5_5", "child": "LosslessQLTC_codeDim", "via": ["statement"]}
@@ -27926,8 +27926,8 @@
 {"parent": "LowRankMisspec.RankOne.eq_10", "child": "LowRankMisspec_RankOne_Divergences", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.eq_10", "child": "LowRankMisspec_RankOne_Laws", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.eq_4", "child": "LowRankMisspec_RankOne_Laws", "via": ["solution", "statement"]}
-{"parent": "LowRankMisspec.RankOne.eq_5", "child": "LowRankMisspec_RankOne_Divergences", "via": ["statement"]}
-{"parent": "LowRankMisspec.RankOne.eq_5", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}
+{"parent": "LowRankMisspec.RankOne.eq_5", "child": "LowRankMisspec_RankOne_Divergences", "via": ["solution", "statement"]}
+{"parent": "LowRankMisspec.RankOne.eq_5", "child": "LowRankMisspec_RankOne_Laws", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.lemma_5_2", "child": "LowRankMisspec_RankOne_Frozen", "via": ["statement"]}
 {"parent": "LowRankMisspec.RankOne.lemma_5_2", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}
 {"parent": "LowRankMisspec.RankOne.lemma_D_1", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}

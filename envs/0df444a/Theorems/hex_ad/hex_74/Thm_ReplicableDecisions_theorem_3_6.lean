@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_74.Thm_ReplicableDecisions_theorem_3_6
 -- name    : ReplicableDecisions.theorem_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T02:08:22.481204+00:00
 -- url     : https://prove2.me/theorems/ad741ac3-11ea-41a3-8ef4-716f5cd1b1a7

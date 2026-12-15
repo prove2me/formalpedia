@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b1.Thm_TTIDecodePTAS_lemma_6
 -- name    : TTIDecodePTAS.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:20:37.96222+00:00
 -- url     : https://prove2.me/theorems/47b10b70-73ee-56c7-9266-687b5605ad05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c7.Thm_QAlgorithms_Papers_Independent_Intakethird100_P33_monitoringInterference
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P33.monitoringInterference
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:49:20.686201+00:00
 -- url     : https://prove2.me/theorems/32c79566-e4c6-454f-86cf-8e983c56f2d4

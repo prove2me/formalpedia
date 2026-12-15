@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_03.Thm_QAlgorithms_Papers_Independent_Bridge50_P28_thermalNoiseDependentBoundGap
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P28.thermalNoiseDependentBoundGap
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T18:29:33.651114+00:00
 -- url     : https://prove2.me/theorems/400384a1-6ce7-4c84-afb2-56ea8c2450e4

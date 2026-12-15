@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_dd.Thm_LoPopescuCC_Dilution_tensorPow_schmidt_products
 -- name    : LoPopescuCC.Dilution.tensorPow_schmidt_products
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:42:03.98745+00:00
 -- url     : https://prove2.me/theorems/2fddf732-7527-49e9-a41d-c0debabe9e3c

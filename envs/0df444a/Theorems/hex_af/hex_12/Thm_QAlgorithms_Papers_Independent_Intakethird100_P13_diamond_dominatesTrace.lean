@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_12.Thm_QAlgorithms_Papers_Independent_Intakethird100_P13_diamond_dominatesTrace
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P13.diamond_dominatesTrace
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:01:42.693711+00:00
 -- url     : https://prove2.me/theorems/af1233dc-903a-43b4-8f21-31ed2f7017d6

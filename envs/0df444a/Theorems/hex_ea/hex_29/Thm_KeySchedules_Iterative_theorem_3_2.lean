@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_29.Thm_KeySchedules_Iterative_theorem_3_2
 -- name    : KeySchedules.Iterative.theorem_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:52:33.1552+00:00
 -- url     : https://prove2.me/theorems/ea294af7-fc1c-4e9e-875f-2e3e6055ce70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_dd.Thm_SLQSolv_OpenNotClosed_eq_7_6
 -- name    : SLQSolv.OpenNotClosed.eq_7_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T09:21:26.754442+00:00
 -- url     : https://prove2.me/theorems/a7dda75b-8a57-4fd0-9734-2119497f968d

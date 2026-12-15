@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_b8.Thm_QAlgorithms_Papers_Independent_Intakethird100_P84_classicalEqualityIffMarkov
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P84.classicalEqualityIffMarkov
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:12:34.957481+00:00
 -- url     : https://prove2.me/theorems/d9b8ba8d-382c-421c-be10-8f1237838e3b

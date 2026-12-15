@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_99.Thm_CertDRO_Conc_hoeffding_fixed
 -- name    : CertDRO.Conc.hoeffding_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:09:54.348843+00:00
 -- url     : https://prove2.me/theorems/2c990877-86ce-4aed-89db-01fee186ad75

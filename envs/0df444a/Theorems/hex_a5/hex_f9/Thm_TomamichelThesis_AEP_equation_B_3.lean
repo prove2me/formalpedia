@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f9.Thm_TomamichelThesis_AEP_equation_B_3
 -- name    : TomamichelThesis.AEP.equation_B_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T14:34:35.435296+00:00
 -- url     : https://prove2.me/theorems/a5f9a85b-e6be-5f98-a9d6-c5a64ad81989

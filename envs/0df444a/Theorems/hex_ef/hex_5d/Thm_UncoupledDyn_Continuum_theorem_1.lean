@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_5d.Thm_UncoupledDyn_Continuum_theorem_1
 -- name    : UncoupledDyn.Continuum.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:09:33.158101+00:00
 -- url     : https://prove2.me/theorems/ef5d7540-aa8e-43ef-9787-87d93704b963

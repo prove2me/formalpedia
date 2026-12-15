@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_0e.Thm_QAlgorithms_Papers_Independent_Intakethird100_P12_extremal_rank_bound
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P12.extremal_rank_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:49:22.636205+00:00
 -- url     : https://prove2.me/theorems/f10e726c-e1f0-45d5-a3fb-475aabd6d01c

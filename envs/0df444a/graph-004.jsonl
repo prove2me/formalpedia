@@ -17272,14 +17272,14 @@
 {"parent": "CommissionsSubscriptions_obj7", "child": "CommissionsSubscriptions_hS", "via": ["statement"]}
 {"parent": "CommissionsSubscriptions_revenue", "child": "CommissionsSubscriptions_Fees", "via": ["statement"]}
 {"parent": "CommissionsSubscriptions_revenue", "child": "CommissionsSubscriptions_Market", "via": ["statement"]}
-{"parent": "CommitFrontRun.equilibrium_exists", "child": "CommitFrontRun_Model_IsEquilibrium", "via": ["statement"]}
+{"parent": "CommitFrontRun.equilibrium_exists", "child": "CommitFrontRun_Model_IsEquilibrium", "via": ["solution", "statement"]}
 {"parent": "CommitFrontRun.guess_value", "child": "CommitFrontRun_Model_payoffB", "via": ["solution", "statement"]}
 {"parent": "CommitFrontRun.guess_value", "child": "CommitFrontRun_Model_piValue", "via": ["solution", "statement"]}
 {"parent": "CommitFrontRun.lemma_1", "child": "CommitFrontRun_Model_IsEquilibrium", "via": ["solution", "statement"]}
-{"parent": "CommitFrontRun.proposition_2", "child": "CommitFrontRun_Model_IsEquilibrium", "via": ["statement"]}
-{"parent": "CommitFrontRun.proposition_2", "child": "CommitFrontRun_Model_frontRunOnPath", "via": ["statement"]}
-{"parent": "CommitFrontRun.proposition_2", "child": "CommitFrontRun_Model_piValue", "via": ["statement"]}
-{"parent": "CommitFrontRun.proposition_2", "child": "CommitFrontRun_Model_threatTotal", "via": ["statement"]}
+{"parent": "CommitFrontRun.proposition_2", "child": "CommitFrontRun_Model_IsEquilibrium", "via": ["solution", "statement"]}
+{"parent": "CommitFrontRun.proposition_2", "child": "CommitFrontRun_Model_frontRunOnPath", "via": ["solution", "statement"]}
+{"parent": "CommitFrontRun.proposition_2", "child": "CommitFrontRun_Model_piValue", "via": ["solution", "statement"]}
+{"parent": "CommitFrontRun.proposition_2", "child": "CommitFrontRun_Model_threatTotal", "via": ["solution", "statement"]}
 {"parent": "CommitFrontRun.reveal_rule", "child": "CommitFrontRun_Model_IsEquilibrium", "via": ["solution", "statement"]}
 {"parent": "CommitFrontRun.unthreatened_reply", "child": "CommitFrontRun_Model_IsEquilibrium", "via": ["solution", "statement"]}
 {"parent": "CommitFrontRun.unthreatened_reply", "child": "CommitFrontRun_Model_sends", "via": ["solution", "statement"]}
@@ -20514,8 +20514,8 @@
 {"parent": "CompactRouting.Labeled.lemma_3", "child": "CompactRouting_Labeled_Scheme", "via": ["solution", "statement"]}
 {"parent": "CompactRouting.Labeled.lemma_5", "child": "CompactRouting_Labeled_Clusters", "via": ["solution", "statement"]}
 {"parent": "CompactRouting.Labeled.lemma_5", "child": "CompactRouting_Labeled_Scheme", "via": ["solution", "statement"]}
-{"parent": "CompactRouting.Labeled.lemma_7", "child": "CompactRouting_Labeled_Scheme", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.lemma_7", "child": "CompactRouting_Labeled_Tables", "via": ["statement"]}
+{"parent": "CompactRouting.Labeled.lemma_7", "child": "CompactRouting_Labeled_Scheme", "via": ["solution", "statement"]}
+{"parent": "CompactRouting.Labeled.lemma_7", "child": "CompactRouting_Labeled_Tables", "via": ["solution", "statement"]}
 {"parent": "CompactRouting.Labeled.lemma_8", "child": "CompactRouting_Labeled_Scheme", "via": ["solution", "statement"]}
 {"parent": "CompactRouting.Labeled.lemma_8", "child": "CompactRouting_Labeled_Tables", "via": ["solution", "statement"]}
 {"parent": "CompactRouting.Labeled.lemma_9", "child": "CompactRouting_Labeled_LevelLP", "via": ["solution", "statement"]}
@@ -30790,8 +30790,8 @@
 {"parent": "CondEntanglement.dualIncrement_nonneg", "child": "CondEntanglement_dualIncrement", "via": ["statement"]}
 {"parent": "CondEntanglement.dualIncrement_nonneg", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
 {"parent": "CondEntanglement.dualIncrement_nonneg", "child": "QAlgorithms_Papers_Independent_Claimed50_P33", "via": ["statement"]}
-{"parent": "CondEntanglement.dual_partyProduct", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "CondEntanglement.dual_partyProduct", "child": "QAlgorithms_Papers_Independent_Claimed50_P33", "via": ["statement"]}
+{"parent": "CondEntanglement.dual_partyProduct", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "CondEntanglement.dual_partyProduct", "child": "QAlgorithms_Papers_Independent_Claimed50_P33", "via": ["solution", "statement"]}
 {"parent": "CondEntanglement_cs", "child": "CondEntanglement_csValues", "via": ["statement"]}
 {"parent": "CondEntanglement_cs", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
 {"parent": "CondEntanglement_cs", "child": "QAlgorithms_Papers_Independent_Claimed50_P33", "via": ["statement"]}
@@ -35369,9 +35369,9 @@
 {"parent": "ContAssortLogit_Process", "child": "ContAssortLogit_Policy", "via": ["statement"]}
 {"parent": "ContDiff.exists_forall_norm_iteratedDeriv_slice_le_of_isCompact", "child": "P2M_Util", "via": ["solution"]}
 {"parent": "ContDiff.ordered_directional_mul", "child": "ContDiff.iterate_directional_mul", "via": ["solution"]}
-{"parent": "ContPatrol.lemma_1", "child": "ContPatrol_MetricGraph_IsNetwork", "via": ["statement"]}
-{"parent": "ContPatrol.lemma_1", "child": "ContPatrol_MetricGraph_lowerValue", "via": ["statement"]}
-{"parent": "ContPatrol.lemma_1", "child": "ContPatrol_MetricGraph_uniformAttack", "via": ["statement"]}
+{"parent": "ContPatrol.lemma_1", "child": "ContPatrol_MetricGraph_IsNetwork", "via": ["solution", "statement"]}
+{"parent": "ContPatrol.lemma_1", "child": "ContPatrol_MetricGraph_lowerValue", "via": ["solution", "statement"]}
+{"parent": "ContPatrol.lemma_1", "child": "ContPatrol_MetricGraph_uniformAttack", "via": ["solution", "statement"]}
 {"parent": "ContPatrol.lemma_3", "child": "ContPatrol_Multigraph_IsPairAvoidingEulerTour", "via": ["statement"]}
 {"parent": "ContPatrol.lemma_4", "child": "ContPatrol_MetricGraph_AlphaLeGirth", "via": ["statement"]}
 {"parent": "ContPatrol.lemma_4", "child": "ContPatrol_MetricGraph_IsNetwork", "via": ["statement"]}
@@ -36348,27 +36348,27 @@
 {"parent": "ControlledWorldModels.identifiability_state_transition", "child": "ControlledWorldModels_Basic", "via": ["solution", "statement"]}
 {"parent": "ControlledWorldModels.optimal_predictor_predictable_energy", "child": "ControlledWorldModels_Basic", "via": ["solution", "statement"]}
 {"parent": "ControlledWorldModels.quantitative_identifiability", "child": "ControlledWorldModels_Basic", "via": ["solution", "statement"]}
-{"parent": "ConvBoundsQA.eq_13", "child": "ConvBoundsQA_R", "via": ["statement"]}
-{"parent": "ConvBoundsQA.eq_13", "child": "ConvBoundsQA_qPlus", "via": ["statement"]}
-{"parent": "ConvBoundsQA.eq_13", "child": "ConvBoundsQA_tailDist", "via": ["statement"]}
-{"parent": "ConvBoundsQA.eq_7", "child": "ConvBoundsQA_R", "via": ["statement"]}
-{"parent": "ConvBoundsQA.eq_7", "child": "ConvBoundsQA_qPlus", "via": ["statement"]}
-{"parent": "ConvBoundsQA.eq_EC_6", "child": "ConvBoundsQA_Lam", "via": ["statement"]}
-{"parent": "ConvBoundsQA.eq_EC_6", "child": "ConvBoundsQA_qPlus", "via": ["statement"]}
+{"parent": "ConvBoundsQA.eq_13", "child": "ConvBoundsQA_R", "via": ["solution", "statement"]}
+{"parent": "ConvBoundsQA.eq_13", "child": "ConvBoundsQA_qPlus", "via": ["solution", "statement"]}
+{"parent": "ConvBoundsQA.eq_13", "child": "ConvBoundsQA_tailDist", "via": ["solution", "statement"]}
+{"parent": "ConvBoundsQA.eq_7", "child": "ConvBoundsQA_R", "via": ["solution", "statement"]}
+{"parent": "ConvBoundsQA.eq_7", "child": "ConvBoundsQA_qPlus", "via": ["solution", "statement"]}
+{"parent": "ConvBoundsQA.eq_EC_6", "child": "ConvBoundsQA_Lam", "via": ["solution", "statement"]}
+{"parent": "ConvBoundsQA.eq_EC_6", "child": "ConvBoundsQA_qPlus", "via": ["solution", "statement"]}
 {"parent": "ConvBoundsQA.lemma_EC_1", "child": "ConvBoundsQA_Lam", "via": ["statement"]}
 {"parent": "ConvBoundsQA.lemma_EC_1", "child": "ConvBoundsQA_R", "via": ["statement"]}
 {"parent": "ConvBoundsQA.lemma_EC_2", "child": "ConvBoundsQA_Lam", "via": ["statement"]}
 {"parent": "ConvBoundsQA.lemma_EC_2", "child": "ConvBoundsQA_LowerME", "via": ["statement"]}
 {"parent": "ConvBoundsQA.lemma_EC_2", "child": "ConvBoundsQA_R", "via": ["statement"]}
 {"parent": "ConvBoundsQA.lemma_EC_2", "child": "ConvBoundsQA_qPlus", "via": ["statement"]}
-{"parent": "ConvBoundsQA.lower_me_exists", "child": "ConvBoundsQA_Lam", "via": ["statement"]}
-{"parent": "ConvBoundsQA.lower_me_exists", "child": "ConvBoundsQA_LowerME", "via": ["statement"]}
-{"parent": "ConvBoundsQA.lower_me_exists", "child": "ConvBoundsQA_qPlus", "via": ["statement"]}
+{"parent": "ConvBoundsQA.lower_me_exists", "child": "ConvBoundsQA_Lam", "via": ["solution", "statement"]}
+{"parent": "ConvBoundsQA.lower_me_exists", "child": "ConvBoundsQA_LowerME", "via": ["solution", "statement"]}
+{"parent": "ConvBoundsQA.lower_me_exists", "child": "ConvBoundsQA_qPlus", "via": ["solution", "statement"]}
 {"parent": "ConvBoundsQA.proposition_1", "child": "ConvBoundsQA_Lam", "via": ["statement"]}
 {"parent": "ConvBoundsQA.proposition_1", "child": "ConvBoundsQA_R", "via": ["statement"]}
 {"parent": "ConvBoundsQA.proposition_1", "child": "ConvBoundsQA_qPlus", "via": ["statement"]}
 {"parent": "ConvBoundsQA.proposition_1", "child": "ConvBoundsQA_tailDist", "via": ["statement"]}
-{"parent": "ConvBoundsQA.rvar_monotone", "child": "ConvBoundsQA_R", "via": ["statement"]}
+{"parent": "ConvBoundsQA.rvar_monotone", "child": "ConvBoundsQA_R", "via": ["solution", "statement"]}
 {"parent": "ConvBoundsQA.theorem_1", "child": "ConvBoundsQA_AdmitsDecDensity", "via": ["statement"]}
 {"parent": "ConvBoundsQA.theorem_1", "child": "ConvBoundsQA_Delta", "via": ["statement"]}
 {"parent": "ConvBoundsQA.theorem_1", "child": "ConvBoundsQA_Lam", "via": ["statement"]}
@@ -36383,9 +36383,9 @@
 {"parent": "ConvBoundsQA.theorem_2", "child": "ConvBoundsQA_convBound", "via": ["statement"]}
 {"parent": "ConvBoundsQA.theorem_2", "child": "ConvBoundsQA_qPlus", "via": ["statement"]}
 {"parent": "ConvBoundsQA.theorem_2", "child": "ConvBoundsQA_tailDist", "via": ["statement"]}
-{"parent": "ConvBoundsQA.upper_me", "child": "ConvBoundsQA_Lam", "via": ["statement"]}
-{"parent": "ConvBoundsQA.upper_me", "child": "ConvBoundsQA_LowerME", "via": ["statement"]}
-{"parent": "ConvBoundsQA.upper_me", "child": "ConvBoundsQA_qPlus", "via": ["statement"]}
+{"parent": "ConvBoundsQA.upper_me", "child": "ConvBoundsQA_Lam", "via": ["solution", "statement"]}
+{"parent": "ConvBoundsQA.upper_me", "child": "ConvBoundsQA_LowerME", "via": ["solution", "statement"]}
+{"parent": "ConvBoundsQA.upper_me", "child": "ConvBoundsQA_qPlus", "via": ["solution", "statement"]}
 {"parent": "ConvBoundsQA_LowerME", "child": "ConvBoundsQA_qPlus", "via": ["statement"]}
 {"parent": "ConvBoundsQA_R", "child": "ConvBoundsQA_qPlus", "via": ["statement"]}
 {"parent": "ConvBoundsQA_convBound", "child": "ConvBoundsQA_R", "via": ["statement"]}
@@ -78414,15 +78414,15 @@
 {"parent": "CourierDispatch.Exogenous.unique_root", "child": "CourierDispatch_Exogenous_Setting", "via": ["solution", "statement"]}
 {"parent": "CourierDispatch.Exogenous.wait_difference_eq", "child": "CourierDispatch_Exogenous_Setting", "via": ["solution", "statement"]}
 {"parent": "CourierDispatch_Endogenous_Setting", "child": "CourierDispatch_Exogenous_Setting", "via": ["statement"]}
-{"parent": "CovariateSAA.lemma_1", "child": "CovariateSAA_Assumptions", "via": ["statement"]}
-{"parent": "CovariateSAA.lemma_1", "child": "ResidualsDRO_Wass_Setting", "via": ["statement"]}
+{"parent": "CovariateSAA.lemma_1", "child": "CovariateSAA_Assumptions", "via": ["solution", "statement"]}
+{"parent": "CovariateSAA.lemma_1", "child": "ResidualsDRO_Wass_Setting", "via": ["solution", "statement"]}
 {"parent": "CovariateSAA.lemma_10", "child": "CovariateSAA_Optim", "via": ["solution", "statement"]}
-{"parent": "CovariateSAA.lemma_2_heteroscedastic", "child": "CovariateSAA_Setting", "via": ["statement"]}
+{"parent": "CovariateSAA.lemma_2_heteroscedastic", "child": "CovariateSAA_Setting", "via": ["solution", "statement"]}
 {"parent": "CovariateSAA.lemma_3", "child": "CovariateSAA_Setting", "via": ["solution", "statement"]}
-{"parent": "CovariateSAA.proposition_4", "child": "CovariateSAA_Assumptions", "via": ["statement"]}
-{"parent": "CovariateSAA.proposition_4", "child": "ResidualsDRO_Wass_Setting", "via": ["statement"]}
-{"parent": "CovariateSAA.theorem_5_er_saa_consistency", "child": "CovariateSAA_Assumptions", "via": ["statement"]}
-{"parent": "CovariateSAA.theorem_5_er_saa_consistency", "child": "ResidualsDRO_Wass_Setting", "via": ["statement"]}
+{"parent": "CovariateSAA.proposition_4", "child": "CovariateSAA_Assumptions", "via": ["solution", "statement"]}
+{"parent": "CovariateSAA.proposition_4", "child": "ResidualsDRO_Wass_Setting", "via": ["solution", "statement"]}
+{"parent": "CovariateSAA.theorem_5_er_saa_consistency", "child": "CovariateSAA_Assumptions", "via": ["solution", "statement"]}
+{"parent": "CovariateSAA.theorem_5_er_saa_consistency", "child": "ResidualsDRO_Wass_Setting", "via": ["solution", "statement"]}
 {"parent": "CovariateSAA_Assumptions", "child": "CovariateSAA_Setting", "via": ["statement"]}
 {"parent": "CovariateSAA_Setting", "child": "CovariateSAA_Optim", "via": ["statement"]}
 {"parent": "CovecW.Hpk_eq", "child": "CovecW.sig_val", "via": ["solution"]}
@@ -83033,9 +83033,9 @@
 {"parent": "CubicProductLB.lemma_16", "child": "CubicProductLB_IsTwoSimple", "via": ["solution", "statement"]}
 {"parent": "CubicProductLB.lemma_17", "child": "CubicProductLB_IsMultilinearRep", "via": ["solution", "statement"]}
 {"parent": "CubicProductLB.lemma_17", "child": "CubicProductLB_targetBit", "via": ["solution", "statement"]}
-{"parent": "CubicProductLB.lemma_19", "child": "CubicProductLB_HasObsRep", "via": ["statement"]}
-{"parent": "CubicProductLB.lemma_19", "child": "CubicProductLB_IsTwoSimple", "via": ["statement"]}
-{"parent": "CubicProductLB.lemma_19", "child": "CubicProductLB_TriplePartition", "via": ["statement"]}
+{"parent": "CubicProductLB.lemma_19", "child": "CubicProductLB_HasObsRep", "via": ["solution", "statement"]}
+{"parent": "CubicProductLB.lemma_19", "child": "CubicProductLB_IsTwoSimple", "via": ["solution", "statement"]}
+{"parent": "CubicProductLB.lemma_19", "child": "CubicProductLB_TriplePartition", "via": ["solution", "statement"]}
 {"parent": "CubicProductLB.lemma_8", "child": "CubicProductLB_cubeAvg", "via": ["solution", "statement"]}
 {"parent": "CubicProductLB.lemma_9", "child": "CubicProductLB_AffineForm", "via": ["solution", "statement"]}
 {"parent": "CubicProductLB.lemma_9", "child": "CubicProductLB_offDiag", "via": ["solution", "statement"]}

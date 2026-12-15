@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_03.Thm_QAlgorithms_Papers_Independent_Intakethird100_P47_hardy_no_mixed_state
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P47.hardy_no_mixed_state
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:38:44.332445+00:00
 -- url     : https://prove2.me/theorems/8203dd3a-6323-4812-bd90-329cdad3111f

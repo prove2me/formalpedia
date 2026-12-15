@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_bc.Thm_QiFixedDesign_Concentration_lemma_6
 -- name    : QiFixedDesign.Concentration.lemma_6
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T15:00:52.712649+00:00
 -- url     : https://prove2.me/theorems/86bcd206-6e47-491b-89f8-16658891f4f3

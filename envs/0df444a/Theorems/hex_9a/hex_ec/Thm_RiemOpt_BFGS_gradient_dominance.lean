@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ec.Thm_RiemOpt_BFGS_gradient_dominance
 -- name    : RiemOpt.BFGS.gradient_dominance
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T13:24:30.622899+00:00
 -- url     : https://prove2.me/theorems/9aecb41b-83b3-4506-b9d6-3a10cbb484ec

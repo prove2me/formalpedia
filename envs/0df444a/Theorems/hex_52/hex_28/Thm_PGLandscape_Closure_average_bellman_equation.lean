@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_28.Thm_PGLandscape_Closure_average_bellman_equation
 -- name    : PGLandscape.Closure.average_bellman_equation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T05:27:22.130978+00:00
 -- url     : https://prove2.me/theorems/522881f1-d7c6-4aa8-bed5-5c58b707035d

@@ -70501,8 +70501,8 @@
 {"parent": "BERicci.Energy.theorem_3_14_mass", "child": "BERicci_Gamma_Setting", "via": ["statement"]}
 {"parent": "BERicci.Energy.theorem_3_9", "child": "BERicci_Energy_Conditions", "via": ["statement"]}
 {"parent": "BERicci.Energy.theorem_3_9", "child": "BERicci_Gamma_Setting", "via": ["statement"]}
-{"parent": "BERicci.Energy.theorem_3_9_converse", "child": "BERicci_Energy_Conditions", "via": ["statement"]}
-{"parent": "BERicci.Energy.theorem_3_9_converse", "child": "BERicci_Gamma_Setting", "via": ["statement"]}
+{"parent": "BERicci.Energy.theorem_3_9_converse", "child": "BERicci_Energy_Conditions", "via": ["solution", "statement"]}
+{"parent": "BERicci.Energy.theorem_3_9_converse", "child": "BERicci_Gamma_Setting", "via": ["solution", "statement"]}
 {"parent": "BERicci.Gamma.corollary_2_3", "child": "BERicci_Gamma_Calculus", "via": ["statement"]}
 {"parent": "BERicci.Gamma.corollary_2_3", "child": "BERicci_Gamma_Setting", "via": ["statement"]}
 {"parent": "BERicci.Gamma.eq_2_30", "child": "BERicci_Gamma_Calculus", "via": ["statement"]}
@@ -87200,10 +87200,10 @@
 {"parent": "BSSN.extrinsic_curvature_reconstruction", "child": "BSSN", "via": ["solution", "statement"]}
 {"parent": "BSSN.gtrace_conformal_rescale", "child": "BSSN", "via": ["solution", "statement"]}
 {"parent": "BSSN.hamiltonian_constraint_auxiliary_variables", "child": "BSSN", "via": ["solution", "statement"]}
-{"parent": "BSSSampleRobust.Asymptotic.lemma_EC1", "child": "BSSSampleRobust_Asymptotic_Sampling", "via": ["statement"]}
-{"parent": "BSSSampleRobust.Asymptotic.lemma_EC2", "child": "BSSSampleRobust_Asymptotic_Sampling", "via": ["statement"]}
+{"parent": "BSSSampleRobust.Asymptotic.lemma_EC1", "child": "BSSSampleRobust_Asymptotic_Sampling", "via": ["solution", "statement"]}
+{"parent": "BSSSampleRobust.Asymptotic.lemma_EC2", "child": "BSSSampleRobust_Asymptotic_Sampling", "via": ["solution", "statement"]}
 {"parent": "BSSSampleRobust.Asymptotic.lemma_EC3", "child": "BSSSampleRobust_Asymptotic_Sampling", "via": ["statement"]}
-{"parent": "BSSSampleRobust.Asymptotic.lemma_EC4", "child": "BSSSampleRobust_Asymptotic_Sampling", "via": ["statement"]}
+{"parent": "BSSSampleRobust.Asymptotic.lemma_EC4", "child": "BSSSampleRobust_Asymptotic_Sampling", "via": ["solution", "statement"]}
 {"parent": "BSSSampleRobust.Asymptotic.theorem_1", "child": "BSSSampleRobust_Asymptotic_Values", "via": ["statement"]}
 {"parent": "BSSSampleRobust.Asymptotic.theorem_1a", "child": "BSSSampleRobust_Asymptotic_Values", "via": ["statement"]}
 {"parent": "BSSSampleRobust.Asymptotic.theorem_1b", "child": "BSSSampleRobust_Asymptotic_Values", "via": ["statement"]}
@@ -87663,7 +87663,7 @@
 {"parent": "BaconThesis_WeakUniv_lieAlg", "child": "BaconThesis_WeakUniv_gens", "via": ["statement"]}
 {"parent": "BadLocalMin.Smooth.constant_output_eq_20_21", "child": "BadLocalMin_Smooth_Model", "via": ["solution", "statement"]}
 {"parent": "BadLocalMin.Smooth.lemma_2", "child": "BadLocalMin_Smooth_Model", "via": ["statement"]}
-{"parent": "BadLocalMin.Smooth.local_min_eq_34_42", "child": "BadLocalMin_Smooth_Model", "via": ["statement"]}
+{"parent": "BadLocalMin.Smooth.local_min_eq_34_42", "child": "BadLocalMin_Smooth_Model", "via": ["solution", "statement"]}
 {"parent": "BadLocalMin.Smooth.output_data_eq_28", "child": "BadLocalMin_Smooth_Model", "via": ["solution", "statement"]}
 {"parent": "BadLocalMin.Smooth.suboptimal_eq_43_50", "child": "BadLocalMin_Smooth_Model", "via": ["solution", "statement"]}
 {"parent": "BadLocalMin.Smooth.theorem_1", "child": "BadLocalMin_Smooth_Model", "via": ["statement"]}
@@ -96808,9 +96808,9 @@
 {"parent": "BasisWeightLearning.Exact.lemma_1", "child": "BasisWeightLearning_Exact_PolynomialWeights", "via": ["solution", "statement"]}
 {"parent": "BasisWeightLearning.Exact.lemma_3", "child": "BasisWeightLearning_Exact_Basis", "via": ["solution", "statement"]}
 {"parent": "BasisWeightLearning.Exact.lemma_3", "child": "BasisWeightLearning_Exact_VectorFrontier", "via": ["solution", "statement"]}
-{"parent": "BasisWeightLearning.Exact.theorem_1", "child": "BasisWeightLearning_Exact_FunctionRecursion", "via": ["statement"]}
-{"parent": "BasisWeightLearning.Exact.theorem_1", "child": "BasisWeightLearning_Exact_Policy", "via": ["statement"]}
-{"parent": "BasisWeightLearning.Exact.theorem_1", "child": "BasisWeightLearning_Exact_WeightRecursion", "via": ["statement"]}
+{"parent": "BasisWeightLearning.Exact.theorem_1", "child": "BasisWeightLearning_Exact_FunctionRecursion", "via": ["solution", "statement"]}
+{"parent": "BasisWeightLearning.Exact.theorem_1", "child": "BasisWeightLearning_Exact_Policy", "via": ["solution", "statement"]}
+{"parent": "BasisWeightLearning.Exact.theorem_1", "child": "BasisWeightLearning_Exact_WeightRecursion", "via": ["solution", "statement"]}
 {"parent": "BasisWeightLearning_Exact_Basis", "child": "BasisWeightLearning_Exact_FunctionFrontier", "via": ["statement"]}
 {"parent": "BasisWeightLearning_Exact_ExpectedReward", "child": "BasisWeightLearning_Exact_HiddenModel", "via": ["statement"]}
 {"parent": "BasisWeightLearning_Exact_FunctionFrontier", "child": "BasisWeightLearning_Exact_Domain", "via": ["statement"]}
@@ -99920,40 +99920,40 @@
 {"parent": "BergerSchwichtenberg1991V2.theorem_1", "child": "BergerSchwichtenberg1991V2_Models", "via": ["solution", "statement"]}
 {"parent": "BergerSchwichtenberg1991V2_Models", "child": "BergerSchwichtenberg1991V2_Syntax", "via": ["statement"]}
 {"parent": "BergerSchwichtenberg1991_Models", "child": "BergerSchwichtenberg1991_Syntax", "via": ["statement"]}
-{"parent": "BernoulliPoA.case_1", "child": "BernoulliPoA_InClassQ", "via": ["statement"]}
-{"parent": "BernoulliPoA.case_1", "child": "BernoulliPoA_IsCostClass", "via": ["statement"]}
-{"parent": "BernoulliPoA.case_1", "child": "BernoulliPoA_PPoA", "via": ["statement"]}
-{"parent": "BernoulliPoA.case_1", "child": "CongestionPoA_AsymSum_Model", "via": ["statement"]}
-{"parent": "BernoulliPoA.corollary_1", "child": "BernoulliPoA_binomGame", "via": ["statement"]}
-{"parent": "BernoulliPoA.corollary_1", "child": "BernoulliPoA_expCost", "via": ["statement"]}
-{"parent": "BernoulliPoA.corollary_1", "child": "BernoulliPoA_expSocialCost", "via": ["statement"]}
-{"parent": "BernoulliPoA.corollary_1", "child": "CongestionPoA_AsymSum_Model", "via": ["statement"]}
-{"parent": "BernoulliPoA.eq_EC_4", "child": "BernoulliPoA_InClassQ", "via": ["statement"]}
-{"parent": "BernoulliPoA.eq_EC_4", "child": "BernoulliPoA_IsCostClass", "via": ["statement"]}
-{"parent": "BernoulliPoA.eq_EC_4", "child": "BernoulliPoA_expCost", "via": ["statement"]}
-{"parent": "BernoulliPoA.eq_EC_4", "child": "BernoulliPoA_expSocialCost", "via": ["statement"]}
-{"parent": "BernoulliPoA.eq_EC_4", "child": "BernoulliPoA_prophetSmoothParams", "via": ["statement"]}
-{"parent": "BernoulliPoA.eq_EC_4", "child": "BernoulliPoA_restrict", "via": ["statement"]}
-{"parent": "BernoulliPoA.eq_EC_4", "child": "BernoulliPoA_weight", "via": ["statement"]}
-{"parent": "BernoulliPoA.eq_EC_4", "child": "CongestionPoA_AsymSum_Model", "via": ["statement"]}
-{"parent": "BernoulliPoA.eq_EC_7", "child": "BernoulliPoA_IsCostClass", "via": ["statement"]}
-{"parent": "BernoulliPoA.eq_EC_7", "child": "BernoulliPoA_PsiF", "via": ["statement"]}
-{"parent": "BernoulliPoA.eq_EC_7", "child": "BernoulliPoA_gammaPr", "via": ["statement"]}
-{"parent": "BernoulliPoA.eq_EC_7", "child": "BernoulliPoA_triples", "via": ["statement"]}
+{"parent": "BernoulliPoA.case_1", "child": "BernoulliPoA_InClassQ", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.case_1", "child": "BernoulliPoA_IsCostClass", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.case_1", "child": "BernoulliPoA_PPoA", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.case_1", "child": "CongestionPoA_AsymSum_Model", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.corollary_1", "child": "BernoulliPoA_binomGame", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.corollary_1", "child": "BernoulliPoA_expCost", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.corollary_1", "child": "BernoulliPoA_expSocialCost", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.corollary_1", "child": "CongestionPoA_AsymSum_Model", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.eq_EC_4", "child": "BernoulliPoA_InClassQ", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.eq_EC_4", "child": "BernoulliPoA_IsCostClass", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.eq_EC_4", "child": "BernoulliPoA_expCost", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.eq_EC_4", "child": "BernoulliPoA_expSocialCost", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.eq_EC_4", "child": "BernoulliPoA_prophetSmoothParams", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.eq_EC_4", "child": "BernoulliPoA_restrict", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.eq_EC_4", "child": "BernoulliPoA_weight", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.eq_EC_4", "child": "CongestionPoA_AsymSum_Model", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.eq_EC_7", "child": "BernoulliPoA_IsCostClass", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.eq_EC_7", "child": "BernoulliPoA_PsiF", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.eq_EC_7", "child": "BernoulliPoA_gammaPr", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.eq_EC_7", "child": "BernoulliPoA_triples", "via": ["solution", "statement"]}
 {"parent": "BernoulliPoA.lemma_1", "child": "BernoulliPoA_binomExp", "via": ["statement"]}
-{"parent": "BernoulliPoA.lemma_EC_1", "child": "BernoulliPoA_IsCostClass", "via": ["statement"]}
-{"parent": "BernoulliPoA.lemma_EC_1", "child": "BernoulliPoA_Psi", "via": ["statement"]}
-{"parent": "BernoulliPoA.lemma_EC_1", "child": "BernoulliPoA_gammaPr", "via": ["statement"]}
-{"parent": "BernoulliPoA.lemma_EC_1", "child": "BernoulliPoA_prophetSmoothParams", "via": ["statement"]}
-{"parent": "BernoulliPoA.proposition_1", "child": "BernoulliPoA_IsBNE", "via": ["statement"]}
-{"parent": "BernoulliPoA.proposition_1", "child": "BernoulliPoA_expCost", "via": ["statement"]}
-{"parent": "BernoulliPoA.proposition_1", "child": "BernoulliPoA_expPotential", "via": ["statement"]}
-{"parent": "BernoulliPoA.proposition_1", "child": "CongestionPoA_AsymSum_Model", "via": ["statement"]}
-{"parent": "BernoulliPoA.proposition_2", "child": "BernoulliPoA_InClassQ", "via": ["statement"]}
-{"parent": "BernoulliPoA.proposition_2", "child": "BernoulliPoA_IsCostClass", "via": ["statement"]}
-{"parent": "BernoulliPoA.proposition_2", "child": "BernoulliPoA_PPoA", "via": ["statement"]}
-{"parent": "BernoulliPoA.proposition_2", "child": "BernoulliPoA_gammaPr", "via": ["statement"]}
-{"parent": "BernoulliPoA.proposition_2", "child": "CongestionPoA_AsymSum_Model", "via": ["statement"]}
+{"parent": "BernoulliPoA.lemma_EC_1", "child": "BernoulliPoA_IsCostClass", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.lemma_EC_1", "child": "BernoulliPoA_Psi", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.lemma_EC_1", "child": "BernoulliPoA_gammaPr", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.lemma_EC_1", "child": "BernoulliPoA_prophetSmoothParams", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.proposition_1", "child": "BernoulliPoA_IsBNE", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.proposition_1", "child": "BernoulliPoA_expCost", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.proposition_1", "child": "BernoulliPoA_expPotential", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.proposition_1", "child": "CongestionPoA_AsymSum_Model", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.proposition_2", "child": "BernoulliPoA_InClassQ", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.proposition_2", "child": "BernoulliPoA_IsCostClass", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.proposition_2", "child": "BernoulliPoA_PPoA", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.proposition_2", "child": "BernoulliPoA_gammaPr", "via": ["solution", "statement"]}
+{"parent": "BernoulliPoA.proposition_2", "child": "CongestionPoA_AsymSum_Model", "via": ["solution", "statement"]}
 {"parent": "BernoulliPoA.subcase_2_1", "child": "BernoulliPoA_InClassQ", "via": ["statement"]}
 {"parent": "BernoulliPoA.subcase_2_1", "child": "BernoulliPoA_IsCostClass", "via": ["statement"]}
 {"parent": "BernoulliPoA.subcase_2_1", "child": "BernoulliPoA_PPoA", "via": ["statement"]}

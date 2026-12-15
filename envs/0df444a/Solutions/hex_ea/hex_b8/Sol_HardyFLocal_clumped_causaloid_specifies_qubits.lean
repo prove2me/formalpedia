@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HardyFLocal.clumped_causaloid_specifies_qubits
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @kmehltretter82
 -- created : 2026-11-22T00:54:27.842311+00:00
 -- url     : https://prove2.me/submissions/a81cec5c-b6be-4bc2-9bbb-9c99a2e53328
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_a3.hex_8e.Def_HardyCausaloid_Conditional

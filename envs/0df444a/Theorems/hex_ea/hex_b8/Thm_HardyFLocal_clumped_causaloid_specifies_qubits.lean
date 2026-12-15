@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b8.Thm_HardyFLocal_clumped_causaloid_specifies_qubits
 -- name    : HardyFLocal.clumped_causaloid_specifies_qubits
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:41:20.004688+00:00
 -- url     : https://prove2.me/theorems/eab8a5d0-998d-402e-a6da-4583fffbdf35

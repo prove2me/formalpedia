@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_42.Thm_UncoupledDyn_Continuum_lemma_2_near
 -- name    : UncoupledDyn.Continuum.lemma_2_near
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:09:39.117778+00:00
 -- url     : https://prove2.me/theorems/18429ce3-0647-4959-ac0b-b065d33f0383

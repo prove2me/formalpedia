@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c5.Thm_ReferencePricing_LossAversion_lemma4_convex_combination
 -- name    : ReferencePricing.LossAversion.lemma4_convex_combination
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T08:52:13.813666+00:00
 -- url     : https://prove2.me/theorems/09c5d6c1-522d-4403-92d7-cfeafc437bc5

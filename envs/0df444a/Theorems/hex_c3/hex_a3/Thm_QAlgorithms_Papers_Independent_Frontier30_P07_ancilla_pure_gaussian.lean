@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a3.Thm_QAlgorithms_Papers_Independent_Frontier30_P07_ancilla_pure_gaussian
 -- name    : QAlgorithms.Papers.Independent.Frontier30.P07.ancilla_pure_gaussian
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T08:36:42.718966+00:00
 -- url     : https://prove2.me/theorems/c3a3fa8c-8106-466a-a03d-6c62f5fbcb35

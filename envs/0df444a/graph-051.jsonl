@@ -553,14 +553,14 @@
 {"parent": "UncoupledDyn.Continuum.U0_not_nashConvergent", "child": "UncoupledDyn_Continuum_Setting", "via": ["solution", "statement"]}
 {"parent": "UncoupledDyn.Continuum.U0_unique_nash", "child": "UncoupledDyn_Continuum_Setting", "via": ["solution", "statement"]}
 {"parent": "UncoupledDyn.Continuum.jacobian_block_form", "child": "UncoupledDyn_Continuum_Setting", "via": ["solution", "statement"]}
-{"parent": "UncoupledDyn.Continuum.lemma_2", "child": "UncoupledDyn_Continuum_Setting", "via": ["statement"]}
-{"parent": "UncoupledDyn.Continuum.lemma_2_near", "child": "UncoupledDyn_Continuum_Setting", "via": ["statement"]}
+{"parent": "UncoupledDyn.Continuum.lemma_2", "child": "UncoupledDyn_Continuum_Setting", "via": ["solution", "statement"]}
+{"parent": "UncoupledDyn.Continuum.lemma_2_near", "child": "UncoupledDyn_Continuum_Setting", "via": ["solution", "statement"]}
 {"parent": "UncoupledDyn.Continuum.lemma_3", "child": "UncoupledDyn_Continuum_Setting", "via": ["solution", "statement"]}
 {"parent": "UncoupledDyn.Continuum.lemma_3_a3", "child": "UncoupledDyn_Continuum_Setting", "via": ["solution", "statement"]}
 {"parent": "UncoupledDyn.Continuum.phi_angle", "child": "UncoupledDyn_Continuum_Setting", "via": ["solution", "statement"]}
 {"parent": "UncoupledDyn.Continuum.phi_spec", "child": "UncoupledDyn_Continuum_Setting", "via": ["solution", "statement"]}
-{"parent": "UncoupledDyn.Continuum.psi_conditions", "child": "UncoupledDyn_Continuum_Setting", "via": ["statement"]}
-{"parent": "UncoupledDyn.Continuum.theorem_1", "child": "UncoupledDyn_Continuum_Setting", "via": ["statement"]}
+{"parent": "UncoupledDyn.Continuum.psi_conditions", "child": "UncoupledDyn_Continuum_Setting", "via": ["solution", "statement"]}
+{"parent": "UncoupledDyn.Continuum.theorem_1", "child": "UncoupledDyn_Continuum_Setting", "via": ["solution", "statement"]}
 {"parent": "UncoupledDyn.Finite.jacobian_diag_zero", "child": "FatkhullinPolyak_Discrete_Matrix", "via": ["solution", "statement"]}
 {"parent": "UncoupledDyn.Finite.jacobian_diag_zero", "child": "UncoupledDyn_Finite_Setting", "via": ["solution", "statement"]}
 {"parent": "UncoupledDyn.Finite.jordan_unique_nash", "child": "FatkhullinPolyak_Discrete_Matrix", "via": ["solution", "statement"]}
@@ -574,10 +574,10 @@
 {"parent": "UncrowdedColoring.Supplement.theorem_7_1", "child": "UncrowdedColoring_Supplement_sampledListProb", "via": ["statement"]}
 {"parent": "UncrowdedColoring.Supplement.theorem_7_1", "child": "UncrowdedColoring_degree", "via": ["statement"]}
 {"parent": "UncrowdedColoring.Supplement.theorem_7_1", "child": "UncrowdedColoring_listChromaticNumber", "via": ["statement"]}
-{"parent": "UncrowdedColoring.lemma_4_1", "child": "UncrowdedColoring_paramState", "via": ["statement"]}
-{"parent": "UncrowdedColoring.lemma_4_10", "child": "UncrowdedColoring_IsCompatible", "via": ["statement"]}
-{"parent": "UncrowdedColoring.lemma_4_10", "child": "UncrowdedColoring_SatisfiesP", "via": ["statement"]}
-{"parent": "UncrowdedColoring.lemma_4_10", "child": "UncrowdedColoring_nibblePsi", "via": ["statement"]}
+{"parent": "UncrowdedColoring.lemma_4_1", "child": "UncrowdedColoring_paramState", "via": ["solution", "statement"]}
+{"parent": "UncrowdedColoring.lemma_4_10", "child": "UncrowdedColoring_IsCompatible", "via": ["solution", "statement"]}
+{"parent": "UncrowdedColoring.lemma_4_10", "child": "UncrowdedColoring_SatisfiesP", "via": ["solution", "statement"]}
+{"parent": "UncrowdedColoring.lemma_4_10", "child": "UncrowdedColoring_nibblePsi", "via": ["solution", "statement"]}
 {"parent": "UncrowdedColoring.lemma_4_12", "child": "UncrowdedColoring_SatisfiesP", "via": ["statement"]}
 {"parent": "UncrowdedColoring.lemma_4_12", "child": "UncrowdedColoring_nibblePsi", "via": ["statement"]}
 {"parent": "UncrowdedColoring.lemma_4_13", "child": "UncrowdedColoring_SatisfiesP", "via": ["statement"]}
@@ -586,16 +586,16 @@
 {"parent": "UncrowdedColoring.lemma_4_7", "child": "UncrowdedColoring_SatisfiesP", "via": ["statement"]}
 {"parent": "UncrowdedColoring.lemma_4_8", "child": "UncrowdedColoring_IsCompatible", "via": ["statement"]}
 {"parent": "UncrowdedColoring.lemma_4_8", "child": "UncrowdedColoring_SatisfiesP", "via": ["statement"]}
-{"parent": "UncrowdedColoring.lemma_4_9", "child": "UncrowdedColoring_SatisfiesP", "via": ["statement"]}
-{"parent": "UncrowdedColoring.lemma_4_9", "child": "UncrowdedColoring_trialLaw", "via": ["statement"]}
+{"parent": "UncrowdedColoring.lemma_4_9", "child": "UncrowdedColoring_SatisfiesP", "via": ["solution", "statement"]}
+{"parent": "UncrowdedColoring.lemma_4_9", "child": "UncrowdedColoring_trialLaw", "via": ["solution", "statement"]}
 {"parent": "UncrowdedColoring.lemma_5_1", "child": "UncrowdedColoring_SatisfiesP", "via": ["statement"]}
 {"parent": "UncrowdedColoring.lemma_5_1", "child": "UncrowdedColoring_XVar", "via": ["statement"]}
 {"parent": "UncrowdedColoring.lemma_5_2", "child": "UncrowdedColoring_SatisfiesP", "via": ["statement"]}
 {"parent": "UncrowdedColoring.lemma_5_2", "child": "UncrowdedColoring_XVar", "via": ["statement"]}
-{"parent": "UncrowdedColoring.proposition_4_6", "child": "UncrowdedColoring_IsUncrowded", "via": ["statement"]}
-{"parent": "UncrowdedColoring.proposition_4_6", "child": "UncrowdedColoring_IsUniform", "via": ["statement"]}
-{"parent": "UncrowdedColoring.proposition_4_6", "child": "UncrowdedColoring_SatisfiesP", "via": ["statement"]}
-{"parent": "UncrowdedColoring.proposition_4_6", "child": "UncrowdedColoring_fOne", "via": ["statement"]}
+{"parent": "UncrowdedColoring.proposition_4_6", "child": "UncrowdedColoring_IsUncrowded", "via": ["solution", "statement"]}
+{"parent": "UncrowdedColoring.proposition_4_6", "child": "UncrowdedColoring_IsUniform", "via": ["solution", "statement"]}
+{"parent": "UncrowdedColoring.proposition_4_6", "child": "UncrowdedColoring_SatisfiesP", "via": ["solution", "statement"]}
+{"parent": "UncrowdedColoring.proposition_4_6", "child": "UncrowdedColoring_fOne", "via": ["solution", "statement"]}
 {"parent": "UncrowdedColoring.theorem_1_5", "child": "UncrowdedColoring_IsUncrowded", "via": ["statement"]}
 {"parent": "UncrowdedColoring.theorem_1_5", "child": "UncrowdedColoring_IsUniform", "via": ["statement"]}
 {"parent": "UncrowdedColoring.theorem_1_5", "child": "UncrowdedColoring_degree", "via": ["statement"]}
@@ -40759,9 +40759,9 @@
 {"parent": "WassTwoStage_LP1_Supplement_PNorm", "child": "WassersteinDRO_Duality_erealExpectation", "via": ["statement"]}
 {"parent": "WassVarReg.Boundary.assumption3_bound", "child": "WassVarReg_Boundary_Setting", "via": ["solution", "statement"]}
 {"parent": "WassVarReg.Boundary.boundaryGap_le", "child": "WassVarReg_Boundary_Setting", "via": ["solution", "statement"]}
-{"parent": "WassVarReg.Boundary.lemma_EC_11", "child": "WassVarReg_Boundary_Setting", "via": ["statement"]}
-{"parent": "WassVarReg.Boundary.lemma_EC_5", "child": "WassVarReg_Boundary_Setting", "via": ["statement"]}
-{"parent": "WassVarReg.Boundary.theorem_1_III", "child": "WassVarReg_Boundary_Setting", "via": ["statement"]}
+{"parent": "WassVarReg.Boundary.lemma_EC_11", "child": "WassVarReg_Boundary_Setting", "via": ["solution", "statement"]}
+{"parent": "WassVarReg.Boundary.lemma_EC_5", "child": "WassVarReg_Boundary_Setting", "via": ["solution", "statement"]}
+{"parent": "WassVarReg.Boundary.theorem_1_III", "child": "WassVarReg_Boundary_Setting", "via": ["solution", "statement"]}
 {"parent": "WassVarReg.PInf.exists_optimal_coupling", "child": "WassVarReg_PInf_Setting", "via": ["statement"]}
 {"parent": "WassVarReg.PInf.lemma_EC_2", "child": "WassVarReg_PInf_Setting", "via": ["statement"]}
 {"parent": "WassVarReg.PInf.lemma_EC_2_le", "child": "WassVarReg_PInf_Setting", "via": ["statement"]}

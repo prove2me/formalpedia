@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d4.Thm_PrivInfoHier_Main_eq_B_3_B_4
 -- name    : PrivInfoHier.Main.eq_B_3_B_4
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T02:14:55.962129+00:00
 -- url     : https://prove2.me/theorems/62d4e1c3-1eb1-4bfa-bf9e-73e9bcdfae18

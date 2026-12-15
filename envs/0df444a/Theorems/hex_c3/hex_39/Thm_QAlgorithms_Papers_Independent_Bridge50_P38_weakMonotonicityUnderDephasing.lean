@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_39.Thm_QAlgorithms_Papers_Independent_Bridge50_P38_weakMonotonicityUnderDephasing
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P38.weakMonotonicityUnderDephasing
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T18:39:11.718442+00:00
 -- url     : https://prove2.me/theorems/c339f482-d78f-41e8-a320-46347ab1254a

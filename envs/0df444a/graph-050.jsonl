@@ -44645,10 +44645,10 @@
 {"parent": "TightQLB.Supplement.theorem_7_9", "child": "TightQLB_Supplement_Haar", "via": ["statement"]}
 {"parent": "TightQLB.Supplement.theorem_8_1", "child": "TightQLB_Supplement_Hadamard", "via": ["statement"]}
 {"parent": "TightQLB.eq_25", "child": "TightQLB_RecordingState", "via": ["statement"]}
-{"parent": "TightQLB.eq_26", "child": "TightQLB_RecordingState", "via": ["statement"]}
+{"parent": "TightQLB.eq_26", "child": "TightQLB_RecordingState", "via": ["solution", "statement"]}
 {"parent": "TightQLB.lemma_3_2", "child": "TightQLB_Experiment", "via": ["statement"]}
 {"parent": "TightQLB.lemma_3_2", "child": "TightQLB_NormalForm", "via": ["statement"]}
-{"parent": "TightQLB.lemma_4_1", "child": "TightQLB_Recording", "via": ["statement"]}
+{"parent": "TightQLB.lemma_4_1", "child": "TightQLB_Recording", "via": ["solution", "statement"]}
 {"parent": "TightQLB.lemma_4_2", "child": "TightQLB_Recording", "via": ["solution", "statement"]}
 {"parent": "TightQLB.lemma_4_3", "child": "TightQLB_RecordingState", "via": ["statement"]}
 {"parent": "TightQLB.lemma_4_4", "child": "TightQLB_RecordingState", "via": ["statement"]}
@@ -47405,9 +47405,9 @@
 {"parent": "Tower_Toy_Meets", "child": "Tower_Toy_Spec", "via": ["statement"]}
 {"parent": "Tower_Toy_Spec", "child": "Tower_Toy_Defs", "via": ["statement"]}
 {"parent": "TrDegJac.Supplement.theorem_3_41", "child": "TrDegJac_Supplement_IsNonRigid", "via": ["solution", "statement"]}
-{"parent": "TrDegJac.basis_vector_mem_jacobian_span", "child": "TrDegJac_RatFn", "via": ["statement"]}
-{"parent": "TrDegJac.basis_vector_mem_jacobian_span", "child": "TrDegJac_adjoinFamily", "via": ["statement"]}
-{"parent": "TrDegJac.basis_vector_mem_jacobian_span", "child": "TrDegJac_jacobian", "via": ["statement"]}
+{"parent": "TrDegJac.basis_vector_mem_jacobian_span", "child": "TrDegJac_RatFn", "via": ["solution", "statement"]}
+{"parent": "TrDegJac.basis_vector_mem_jacobian_span", "child": "TrDegJac_adjoinFamily", "via": ["solution", "statement"]}
+{"parent": "TrDegJac.basis_vector_mem_jacobian_span", "child": "TrDegJac_jacobian", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.claim_3_21", "child": "TrDegJac_RatFn", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.claim_3_21", "child": "TrDegJac_adjoinFamily", "via": ["solution", "statement"]}
 {"parent": "TrDegJac.lemma_2_7", "child": "TrDegJac_IsMaxAlgIndep", "via": ["solution", "statement"]}

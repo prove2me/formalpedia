@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7a.Thm_Prove2MePlanarSubtraction_exact_slice
 -- name    : Prove2MePlanarSubtraction.exact_slice
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:52:36.601294+00:00
 -- url     : https://prove2.me/theorems/f37ace71-cd1e-599d-8110-f37bfae217a9

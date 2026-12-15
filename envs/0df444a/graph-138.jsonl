@@ -53743,7 +53743,7 @@
 {"parent": "UpperTheory.Gal.TP.Loc.pullGood", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_SatakeLifts_PullGoodPf", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.TP.Loc.pullGood", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.TP.Loc.pullGood", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_SatakeLifts_CompUnit", "via": ["solution", "statement"]}
-{"parent": "GalazkaWdowicka2026.forest", "child": "GalazkaWdowicka2026_Defs", "via": ["statement"]}
+{"parent": "GalazkaWdowicka2026.forest", "child": "GalazkaWdowicka2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaIntegralWeights.familyHypothesesI4_recPJ_of_supBound_thInt", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_GamAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaIntegralWeights.familyHypothesesI4_recPJ_of_supBound_thInt", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsIntegralAuxiliaryCuspFormsSupBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaIntegralWeights.familyHypothesesI4_recPJ_of_supBound_thInt", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_SWEqSOf", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a2.Thm_QAlgorithms_Papers_Independent_Intakethird100_P84_nonprojectiveMeasurementExample
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P84.nonprojectiveMeasurementExample
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:06:49.636315+00:00
 -- url     : https://prove2.me/theorems/28a2e962-4e0d-4c50-afe1-89cc2a30d0d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_44.Thm_RiemOpt_BFGS_step_length_lower_bound
 -- name    : RiemOpt.BFGS.step_length_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T13:24:45.514317+00:00
 -- url     : https://prove2.me/theorems/4a44a1bc-fa51-4e7f-a99a-330c865b2b06

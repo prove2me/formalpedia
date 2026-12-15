@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e5.Thm_QAlgorithms_Papers_Independent_Intakethird100_P05_pinching_direct_sum
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P05.pinching_direct_sum
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T03:59:46.140125+00:00
 -- url     : https://prove2.me/theorems/62e5aede-b061-4927-8b71-11ce64ac1d64

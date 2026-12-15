@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_99.Thm_UncoupledDyn_Continuum_psi_conditions
 -- name    : UncoupledDyn.Continuum.psi_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:09:26.689973+00:00
 -- url     : https://prove2.me/theorems/4599b7d4-7b06-4d9a-915f-9728e457b38c

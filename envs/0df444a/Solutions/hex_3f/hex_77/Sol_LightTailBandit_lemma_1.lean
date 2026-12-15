@@ -1,0 +1,318 @@
+-- Prove2me | solution 1 for LightTailBandit.lemma_1
+-- status  : ACCEPTED   (prove)
+-- author  : @mrfancypants
+-- created : 2026-12-15T02:56:51.012692+00:00
+-- url     : https://prove2.me/submissions/33148366-4b61-4471-9312-09fcc865aa70
+
+import Mathlib
+import Definitions.hex_19.hex_c3.Def_FoundationsRL_Bandits_pullCount
+import Definitions.hex_97.hex_77.Def_LightTailBandit_IsNoiseModel
+import Definitions.hex_51.hex_e3.Def_LightTailBandit_reward
+import Definitions.hex_f2.hex_2c.Def_LightTailBandit_pseudoRegret
+import Definitions.hex_56.hex_01.Def_LightTailBandit_rad
+import Definitions.hex_ac.hex_77.Def_LightTailBandit_IsUCBRun
+import Definitions.hex_94.hex_1d.Def_LightTailBandit_IsSERun
+import Definitions.hex_56.hex_6f.Def_LightTailBandit_goodEvent
+
+open MeasureTheory ProbabilityTheory FoundationsRL.Bandits LightTailBandit
+open scoped ENNReal
+
+namespace M449
+
+lemma meas_eval {Ω : Type*} {K : ℕ} {m : MeasurableSpace Ω} (f : Fin K → Ω → ℝ) (c : Ω → Fin K)
+    (hf : ∀ k, Measurable[m] (f k)) (hc : Measurable[m] c) :
+    Measurable[m] (fun ω => f (c ω) ω) := by
+  have : (fun ω => f (c ω) ω) = fun ω => ∑ k, (c ⁻¹' {k}).indicator (f k) ω := by
+    funext ω
+    rw [Finset.sum_eq_single (c ω)]
+    · simp
+    · intro b _ hb; simp [Set.indicator, Ne.symm hb]
+    · simp
+  rw [this]
+  exact Finset.measurable_sum _ (fun k _ => (hf k).indicator (hc (measurableSet_singleton k)))
+
+lemma step {Ω : Type*} [mΩ : MeasurableSpace Ω] (μ : Measure Ω) [IsProbabilityMeasure μ]
+    (ℱ : Filtration ℕ mΩ) {K T : ℕ} {σ : ℝ}
+    (ε : ℕ → Fin K → Ω → ℝ) (hε : IsNoiseModel μ ℱ T σ ε) (m : ℕ) (hm : m < T)
+    (f : Ω → ℝ≥0∞) (hf : Measurable[ℱ m] f) (c : Ω → Fin K) (hc : Measurable[ℱ m] c) (l : ℝ) :
+    ∫⁻ ω, f ω * ENNReal.ofReal (Real.exp (l * ε m (c ω) ω)) ∂μ ≤
+      ENNReal.ofReal (Real.exp (σ ^ 2 * l ^ 2 / 2)) * ∫⁻ ω, f ω ∂μ := by
+  have h1 : ∀ ω, f ω * ENNReal.ofReal (Real.exp (l * ε m (c ω) ω)) =
+      ∑ k, (c ⁻¹' {k}).indicator f ω * ENNReal.ofReal (Real.exp (l * ε m k ω)) := by
+    intro ω
+    rw [Finset.sum_eq_single (c ω)]
+    · simp
+    · intro b _ hb; simp [Set.indicator, Ne.symm hb]
+    · simp
+  have hfi : ∀ k, Measurable[ℱ m] ((c ⁻¹' {k}).indicator f) :=
+    fun k => hf.indicator (hc (measurableSet_singleton k))
+  have hεm : ∀ k, Measurable (ε m k) := fun k => (hε.measurable m hm k).mono (ℱ.le _) le_rfl
+  have hg : ∀ k, Measurable[MeasurableSpace.comap (ε m k) inferInstance]
+      (fun ω => ENNReal.ofReal (Real.exp (l * ε m k ω))) := by
+    intro k
+    have : Measurable (fun x : ℝ => ENNReal.ofReal (Real.exp (l * x))) := by fun_prop
+    exact this.comp (Measurable.of_comap_le le_rfl)
+  have hM : ∀ k, ∫⁻ ω, ENNReal.ofReal (Real.exp (l * ε m k ω)) ∂μ ≤
+      ENNReal.ofReal (Real.exp (σ ^ 2 * l ^ 2 / 2)) := by
+    intro k
+    have hs := hε.subgaussian m hm k
+    rw [← ofReal_integral_eq_lintegral_ofReal (hs.integrable_exp_mul l)
+      (Filter.Eventually.of_forall (fun _ => (Real.exp_pos _).le))]
+    apply ENNReal.ofReal_le_ofReal
+    have := hs.mgf_le l
+    rw [Real.coe_toNNReal _ (sq_nonneg σ)] at this
+    exact this
+  calc ∫⁻ ω, f ω * ENNReal.ofReal (Real.exp (l * ε m (c ω) ω)) ∂μ
+      = ∑ k, ∫⁻ ω, (c ⁻¹' {k}).indicator f ω * ENNReal.ofReal (Real.exp (l * ε m k ω)) ∂μ := by
+        simp_rw [h1]
+        rw [lintegral_finsetSum]
+        intro k _
+        exact ((hfi k).mono (ℱ.le _) le_rfl).mul ((hg k).mono (hεm k).comap_le le_rfl)
+    _ = ∑ k, (∫⁻ ω, (c ⁻¹' {k}).indicator f ω ∂μ) *
+          ∫⁻ ω, ENNReal.ofReal (Real.exp (l * ε m k ω)) ∂μ := by
+        refine Finset.sum_congr rfl (fun k _ => ?_)
+        exact lintegral_mul_eq_lintegral_mul_lintegral_of_independent_measurableSpace
+          (ℱ.le m) (hεm k).comap_le (hε.indep m hm k).symm (hfi k) (hg k)
+    _ ≤ ∑ k, (∫⁻ ω, (c ⁻¹' {k}).indicator f ω ∂μ) *
+          ENNReal.ofReal (Real.exp (σ ^ 2 * l ^ 2 / 2)) := by
+        gcongr with k; exact hM k
+    _ = ENNReal.ofReal (Real.exp (σ ^ 2 * l ^ 2 / 2)) * ∫⁻ ω, f ω ∂μ := by
+        rw [← Finset.sum_mul, mul_comm, ← lintegral_finsetSum]
+        · congr 1
+          apply lintegral_congr; intro ω
+          rw [Finset.sum_eq_single (c ω)]
+          · simp
+          · intro b _ hb; simp [Set.indicator, Ne.symm hb]
+          · simp
+        · intro k _; exact (hfi k).mono (ℱ.le _) le_rfl
+
+
+open Classical in
+lemma super {Ω : Type*} [mΩ : MeasurableSpace Ω] (μ : Measure Ω) [IsProbabilityMeasure μ]
+    (ℱ : Filtration ℕ mΩ) {K T : ℕ} {σ : ℝ}
+    (ε : ℕ → Fin K → Ω → ℝ) (hε : IsNoiseModel μ ℱ T σ ε)
+    (c : ℕ → Ω → Fin K) (hc : ∀ t < T, Measurable[ℱ t] (c t))
+    (B : ℕ → Set Ω) (hB : ∀ t < T, MeasurableSet[ℱ t] (B t)) (l : ℝ) :
+    ∀ m ≤ T, Measurable[ℱ m] (fun ω => ENNReal.ofReal (Real.exp (∑ t ∈ Finset.range m,
+        (if ω ∈ B t then l * ε t (c t ω) ω - σ ^ 2 * l ^ 2 / 2 else 0)))) ∧
+      ∫⁻ ω, ENNReal.ofReal (Real.exp (∑ t ∈ Finset.range m,
+        (if ω ∈ B t then l * ε t (c t ω) ω - σ ^ 2 * l ^ 2 / 2 else 0))) ∂μ ≤ 1 := by
+  intro m
+  induction m with
+  | zero => intro _; simp
+  | succ m ih =>
+    intro hm
+    have hmT : m < T := hm
+    obtain ⟨hmeas, hint⟩ := ih hmT.le
+    set f := fun ω => ENNReal.ofReal (Real.exp (∑ t ∈ Finset.range m,
+        (if ω ∈ B t then l * ε t (c t ω) ω - σ ^ 2 * l ^ 2 / 2 else 0))) with hfdef
+    set q := σ ^ 2 * l ^ 2 / 2 with hq
+    have hdec : ∀ ω, ENNReal.ofReal (Real.exp (∑ t ∈ Finset.range (m+1),
+        (if ω ∈ B t then l * ε t (c t ω) ω - q else 0))) =
+        (B m)ᶜ.indicator f ω + ((B m).indicator f ω * ENNReal.ofReal (Real.exp (-q))) *
+          ENNReal.ofReal (Real.exp (l * ε m (c m ω) ω)) := by
+      intro ω
+      rw [Finset.sum_range_succ, Real.exp_add, ENNReal.ofReal_mul (Real.exp_pos _).le]
+      by_cases hω : ω ∈ B m
+      · simp only [hω, if_true, Set.indicator_of_mem hω, Set.indicator_of_notMem
+          (Set.notMem_compl_iff.mpr hω), zero_add, hfdef]
+        rw [sub_eq_add_neg, Real.exp_add, ENNReal.ofReal_mul (Real.exp_pos _).le]
+        ring
+      · simp [hω, hfdef]
+    have hBm : MeasurableSet[ℱ m] (B m) := hB m hmT
+    refine ⟨?_, ?_⟩
+    · have hfm : Measurable[ℱ (m+1)] f := hmeas.mono (ℱ.mono (Nat.le_succ m)) le_rfl
+      have hBm' : MeasurableSet[ℱ (m+1)] (B m) := ℱ.mono (Nat.le_succ m) _ hBm
+      have : (fun ω => ENNReal.ofReal (Real.exp (∑ t ∈ Finset.range (m+1),
+        (if ω ∈ B t then l * ε t (c t ω) ω - q else 0)))) = fun ω =>
+        (B m)ᶜ.indicator f ω + ((B m).indicator f ω * ENNReal.ofReal (Real.exp (-q))) *
+          ENNReal.ofReal (Real.exp (l * ε m (c m ω) ω)) := funext hdec
+      rw [this]
+      have h2 : Measurable[ℱ (m+1)] (fun ω => l * ε m (c m ω) ω) := by
+        have := meas_eval (m := ℱ (m+1)) (ε m) (c m) (fun k => hε.measurable m hmT k)
+          ((hc m hmT).mono (ℱ.mono (Nat.le_succ m)) le_rfl)
+        exact this.const_mul l
+      refine ((hfm.indicator hBm'.compl)).add ?_
+      refine ((hfm.indicator hBm').mul measurable_const).mul ?_
+      exact ENNReal.measurable_ofReal.comp (Real.measurable_exp.comp h2)
+    · simp_rw [hdec]
+      have hfm0 : Measurable f := hmeas.mono (ℱ.le m) le_rfl
+      rw [lintegral_add_left (hfm0.indicator (ℱ.le m _ hBm).compl)]
+      have hst := step μ ℱ ε hε m hmT (fun ω => (B m).indicator f ω * ENNReal.ofReal (Real.exp (-q)))
+        ((hmeas.indicator hBm).mul measurable_const) (c m) (hc m hmT) l
+      calc ∫⁻ ω, (B m)ᶜ.indicator f ω ∂μ + ∫⁻ ω, (B m).indicator f ω *
+            ENNReal.ofReal (Real.exp (-q)) * ENNReal.ofReal (Real.exp (l * ε m (c m ω) ω)) ∂μ
+          ≤ ∫⁻ ω, (B m)ᶜ.indicator f ω ∂μ + ENNReal.ofReal (Real.exp (σ ^ 2 * l ^ 2 / 2)) *
+            ∫⁻ ω, (B m).indicator f ω * ENNReal.ofReal (Real.exp (-q)) ∂μ := by gcongr
+        _ = ∫⁻ ω, (B m)ᶜ.indicator f ω ∂μ + ∫⁻ ω, (B m).indicator f ω ∂μ := by
+          rw [lintegral_mul_const _ (hfm0.indicator (ℱ.le m _ hBm)), ← mul_assoc, mul_comm _ (∫⁻ _, _ ∂μ), mul_assoc,
+            ← ENNReal.ofReal_mul (Real.exp_pos _).le, ← Real.exp_add, ← hq]
+          simp
+        _ = ∫⁻ ω, f ω ∂μ := by
+          rw [lintegral_indicator (ℱ.le m _ hBm).compl, lintegral_indicator (ℱ.le m _ hBm),
+            add_comm, lintegral_add_compl _ (ℱ.le m _ hBm)]
+        _ ≤ 1 := hint
+
+
+open Classical in
+lemma chern {Ω : Type*} [mΩ : MeasurableSpace Ω] (μ : Measure Ω) [IsProbabilityMeasure μ]
+    (ℱ : Filtration ℕ mΩ) {K T : ℕ} {σ : ℝ}
+    (ε : ℕ → Fin K → Ω → ℝ) (hε : IsNoiseModel μ ℱ T σ ε)
+    (c : ℕ → Ω → Fin K) (hc : ∀ t < T, Measurable[ℱ t] (c t))
+    (B : ℕ → Set Ω) (hB : ∀ t < T, MeasurableSet[ℱ t] (B t)) (l v : ℝ) (E : Set Ω)
+    (hE : ∀ ω ∈ E, v ≤ l * (∑ t ∈ Finset.range T, if ω ∈ B t then ε t (c t ω) ω else 0) -
+      σ ^ 2 * l ^ 2 / 2 * (∑ t ∈ Finset.range T, if ω ∈ B t then (1:ℝ) else 0)) :
+    μ.real E ≤ Real.exp (-v) := by
+  obtain ⟨hmeas, hint⟩ := super μ ℱ ε hε c hc B hB l T le_rfl
+  set G := fun ω => ENNReal.ofReal (Real.exp (∑ t ∈ Finset.range T,
+        (if ω ∈ B t then l * ε t (c t ω) ω - σ ^ 2 * l ^ 2 / 2 else 0))) with hG
+  have hsum : ∀ ω, (∑ t ∈ Finset.range T,
+        (if ω ∈ B t then l * ε t (c t ω) ω - σ ^ 2 * l ^ 2 / 2 else 0)) =
+      l * (∑ t ∈ Finset.range T, if ω ∈ B t then ε t (c t ω) ω else 0) -
+      σ ^ 2 * l ^ 2 / 2 * (∑ t ∈ Finset.range T, if ω ∈ B t then (1:ℝ) else 0) := by
+    intro ω
+    rw [Finset.mul_sum, Finset.mul_sum, ← Finset.sum_sub_distrib]
+    refine Finset.sum_congr rfl (fun t _ => ?_)
+    split_ifs <;> ring
+  have hsub : E ⊆ {ω | ENNReal.ofReal (Real.exp v) ≤ G ω} := by
+    intro ω hω
+    simp only [Set.mem_setOf_eq, hG]
+    apply ENNReal.ofReal_le_ofReal
+    apply Real.exp_le_exp.mpr
+    rw [hsum]; exact hE ω hω
+  have h1 : ENNReal.ofReal (Real.exp v) * μ E ≤ 1 :=
+    calc ENNReal.ofReal (Real.exp v) * μ E
+        ≤ ENNReal.ofReal (Real.exp v) * μ {ω | ENNReal.ofReal (Real.exp v) ≤ G ω} := by
+          gcongr
+      _ ≤ ∫⁻ ω, G ω ∂μ :=
+          mul_meas_ge_le_lintegral₀ (hmeas.mono (ℱ.le T) le_rfl).aemeasurable _
+      _ ≤ 1 := hint
+  have h2 : μ E ≤ ENNReal.ofReal (Real.exp (-v)) := by
+    have hpos : ENNReal.ofReal (Real.exp v) ≠ 0 := by simp [Real.exp_pos]
+    have hfin : ENNReal.ofReal (Real.exp v) ≠ ⊤ := ENNReal.ofReal_ne_top
+    rw [mul_comm] at h1
+    have := (ENNReal.le_div_iff_mul_le (Or.inl hpos) (Or.inl hfin)).mpr h1
+    calc μ E ≤ 1 / ENNReal.ofReal (Real.exp v) := this
+      _ = ENNReal.ofReal (Real.exp (-v)) := by
+        rw [Real.exp_neg, ENNReal.ofReal_inv_of_pos (Real.exp_pos _), one_div]
+  unfold Measure.real
+  calc (μ E).toReal ≤ (ENNReal.ofReal (Real.exp (-v))).toReal :=
+        ENNReal.toReal_mono ENNReal.ofReal_ne_top h2
+    _ = Real.exp (-v) := ENNReal.toReal_ofReal (Real.exp_pos _).le
+
+open Classical in
+lemma tails {Ω : Type*} [mΩ : MeasurableSpace Ω] (μ : Measure Ω) [IsProbabilityMeasure μ]
+    (ℱ : Filtration ℕ mΩ) {K T : ℕ} {σ : ℝ} (hσ : 0 < σ)
+    (ε : ℕ → Fin K → Ω → ℝ) (hε : IsNoiseModel μ ℱ T σ ε)
+    (c : ℕ → Ω → Fin K) (hc : ∀ t < T, Measurable[ℱ t] (c t))
+    (B : ℕ → Set Ω) (hB : ∀ t < T, MeasurableSet[ℱ t] (B t)) (N : ℝ) (hN : 0 < N)
+    (hC : ∀ ω, (∑ t ∈ Finset.range T, if ω ∈ B t then (1:ℝ) else 0) ≤ N) (x : ℝ) (hx : 0 ≤ x) :
+    μ.real {ω | x ≤ ∑ t ∈ Finset.range T, if ω ∈ B t then ε t (c t ω) ω else 0} ≤
+        Real.exp (-x ^ 2 / (2 * σ ^ 2 * N)) ∧
+    μ.real {ω | (∑ t ∈ Finset.range T, if ω ∈ B t then ε t (c t ω) ω else 0) ≤ -x} ≤
+        Real.exp (-x ^ 2 / (2 * σ ^ 2 * N)) := by
+  have hs : 0 < σ ^ 2 := by positivity
+  have hv : -x ^ 2 / (2 * σ ^ 2 * N) = -(x / (σ^2 * N) * x - σ ^ 2 * (x / (σ^2*N)) ^ 2 / 2 * N) := by
+    field_simp; ring
+  have hq : 0 ≤ σ ^ 2 * (x / (σ^2*N)) ^ 2 / 2 := by positivity
+  have hl : 0 ≤ x / (σ^2*N) := by positivity
+  constructor
+  · rw [hv]
+    apply chern μ ℱ ε hε c hc B hB (x / (σ^2*N)) _ _
+    intro ω hω
+    simp only [Set.mem_setOf_eq] at hω
+    have := hC ω
+    have h1 := mul_le_mul_of_nonneg_left hω hl
+    have h2 := mul_le_mul_of_nonneg_left this hq
+    linarith
+  · have hv' : -x ^ 2 / (2 * σ ^ 2 * N) = -((-(x / (σ^2 * N))) * (-x) - σ ^ 2 * (-(x / (σ^2*N))) ^ 2 / 2 * N) := by
+      rw [hv]; ring
+    rw [hv']
+    apply chern μ ℱ ε hε c hc B hB (-(x / (σ^2*N))) _ _
+    intro ω hω
+    simp only [Set.mem_setOf_eq] at hω
+    have := hC ω
+    have h1 := mul_le_mul_of_nonneg_left hω hl
+    have h2 := mul_le_mul_of_nonneg_left this hq
+    have e : σ ^ 2 * (-(x / (σ^2*N))) ^ 2 / 2 = σ ^ 2 * (x / (σ^2*N)) ^ 2 / 2 := by ring
+    rw [e]
+    nlinarith
+
+
+
+open scoped NNReal
+
+lemma sg_mean_zero {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω} [IsProbabilityMeasure μ]
+    {X : Ω → ℝ} {c : ℝ≥0} (hX : HasSubgaussianMGF X c μ) : ∫ ω, X ω ∂μ = 0 := by
+  have h0 : (0:ℝ) ∈ interior (integrableExpSet X μ) := by
+    rw [hX.integrableExpSet_eq_univ]; simp
+  have hd := hasDerivAt_mgf h0
+  simp only [zero_mul, Real.exp_zero, mul_one] at hd
+  have hg : HasDerivAt (fun t : ℝ => Real.exp (c * t ^ 2 / 2)) 0 0 := by
+    have := ((hasDerivAt_pow 2 (0:ℝ)).const_mul (c:ℝ)).div_const 2 |>.exp
+    simpa using this
+  have hf := hd.sub hg
+  have hmax : IsLocalMax (fun t => mgf X μ t - Real.exp (c * t ^ 2 / 2)) 0 := by
+    apply Filter.Eventually.of_forall
+    intro t
+    simp only [mgf_zero, sub_nonpos]
+    simp [hX.mgf_le t]
+  have := hmax.hasDerivAt_eq_zero hf
+  simpa using this
+
+end M449
+
+open M449
+
+theorem solution {Ω : Type*} [mΩ : MeasurableSpace Ω] (μ : Measure Ω) [IsProbabilityMeasure μ]
+    (ℱ : Filtration ℕ mΩ) {K T : ℕ} (hK : 2 ≤ K) (hT : 3 ≤ T) (hKT : K ≤ T)
+    {σ : ℝ} (hσ : 0 < σ)
+    (ε : ℕ → Fin K → Ω → ℝ) (a : ℕ → Ω → Fin K)
+    (hε : IsNoiseModel μ ℱ T σ ε) (ha : IsAdaptedActions ℱ T a) :
+    Integrable (fun ω => genuineNoise T (ε · · ω) (a · ω)) μ ∧
+    (∫ ω, genuineNoise T (ε · · ω) (a · ω) ∂μ = 0) ∧
+      ∀ x : ℝ, 0 ≤ x →
+        μ.real {ω | x ≤ genuineNoise T (ε · · ω) (a · ω)} ≤ Real.exp (-x ^ 2 / (2 * σ ^ 2 * T)) ∧
+        μ.real {ω | genuineNoise T (ε · · ω) (a · ω) ≤ -x} ≤ Real.exp (-x ^ 2 / (2 * σ ^ 2 * T)) := by
+  have hrep : (fun ω => genuineNoise T (ε · · ω) (a · ω)) =
+      fun ω => ∑ t ∈ Finset.range T, ∑ k, (a t ⁻¹' {k}).indicator (ε t k) ω := by
+    funext ω
+    unfold genuineNoise
+    refine Finset.sum_congr rfl (fun t _ => ?_)
+    rw [Finset.sum_eq_single (a t ω)]
+    · simp
+    · intro b _ hb; simp [Set.indicator, Ne.symm hb]
+    · simp
+  have hA : ∀ t ∈ Finset.range T, ∀ k, MeasurableSet (a t ⁻¹' {k}) := by
+    intro t ht k
+    exact ℱ.le t _ (ha t (Finset.mem_range.mp ht) (measurableSet_singleton k))
+  have hint : ∀ t ∈ Finset.range T, ∀ k, Integrable ((a t ⁻¹' {k}).indicator (ε t k)) μ := by
+    intro t ht k
+    exact ((hε.subgaussian t (Finset.mem_range.mp ht) k).integrable).indicator (hA t ht k)
+  refine ⟨?_, ?_, ?_⟩
+  · rw [hrep]
+    exact integrable_finset_sum _ (fun t ht => integrable_finset_sum _ (fun k _ => hint t ht k))
+  · rw [hrep]
+    rw [integral_finset_sum _ (fun t ht => integrable_finset_sum _ (fun k _ => hint t ht k))]
+    refine Finset.sum_eq_zero (fun t ht => ?_)
+    rw [integral_finset_sum _ (fun k _ => hint t ht k)]
+    refine Finset.sum_eq_zero (fun k _ => ?_)
+    have htT := Finset.mem_range.mp ht
+    have he : (a t ⁻¹' {k}).indicator (ε t k) =
+        fun ω => (a t ⁻¹' {k}).indicator (fun _ => (1:ℝ)) ω * ε t k ω := by
+      funext ω; by_cases h : a t ω = k <;> simp [Set.indicator, h]
+    rw [he]
+    have hXm : Measurable[ℱ t] ((a t ⁻¹' {k}).indicator (fun _ => (1:ℝ))) :=
+      measurable_const.indicator (ha t htT (measurableSet_singleton k))
+    have hind : IndepFun ((a t ⁻¹' {k}).indicator (fun _ => (1:ℝ))) (ε t k) μ := by
+      rw [IndepFun_iff_Indep]
+      exact indep_of_indep_of_le_left (hε.indep t htT k).symm hXm.comap_le
+    rw [hind.integral_fun_mul_eq_mul_integral
+      ((hXm.mono (ℱ.le t) le_rfl).aestronglyMeasurable)
+      (hε.subgaussian t htT k).aestronglyMeasurable,
+      sg_mean_zero (hε.subgaussian t htT k), mul_zero]
+  · intro x hx
+    have hTpos : (0:ℝ) < T := by exact_mod_cast (by omega : 0 < T)
+    have key := tails μ ℱ hσ ε hε a ha (fun _ => Set.univ) (fun _ _ => MeasurableSet.univ)
+      (T : ℝ) hTpos (fun ω => by simp) x hx
+    simpa [genuineNoise] using key

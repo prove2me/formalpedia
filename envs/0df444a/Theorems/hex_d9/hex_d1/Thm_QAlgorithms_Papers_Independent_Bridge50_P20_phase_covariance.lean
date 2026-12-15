@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d1.Thm_QAlgorithms_Papers_Independent_Bridge50_P20_phase_covariance
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P20.phase_covariance
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T15:05:24.994767+00:00
 -- url     : https://prove2.me/theorems/d9d15062-bb51-4390-80fd-7ffb7a155e99

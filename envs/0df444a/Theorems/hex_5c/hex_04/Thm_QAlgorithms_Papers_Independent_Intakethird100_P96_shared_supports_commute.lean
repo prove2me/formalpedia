@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_04.Thm_QAlgorithms_Papers_Independent_Intakethird100_P96_shared_supports_commute
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P96.shared_supports_commute
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T09:31:28.310735+00:00
 -- url     : https://prove2.me/theorems/5c04a19f-5d12-4096-be6a-b4331c560284

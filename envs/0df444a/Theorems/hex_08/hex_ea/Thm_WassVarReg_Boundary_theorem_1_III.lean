@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ea.Thm_WassVarReg_Boundary_theorem_1_III
 -- name    : WassVarReg.Boundary.theorem_1_III
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T16:06:02.740984+00:00
 -- url     : https://prove2.me/theorems/08ea25a3-1c12-40a5-adee-29ef919bb4be

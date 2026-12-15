@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_74.Thm_MindUpload_MontageCoding_exactMontageCorrectionByCuts
 -- name    : MindUpload.MontageCoding.exactMontageCorrectionByCuts
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-15T00:53:21.499026+00:00
 -- url     : https://prove2.me/theorems/1f748812-aefa-5b5e-a443-a8f8c4672808

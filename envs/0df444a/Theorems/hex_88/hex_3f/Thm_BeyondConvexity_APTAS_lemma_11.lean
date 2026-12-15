@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_3f.Thm_BeyondConvexity_APTAS_lemma_11
 -- name    : BeyondConvexity.APTAS.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:13:00.101228+00:00
 -- url     : https://prove2.me/theorems/883f5153-fc27-49f0-9c2e-3f75c3a6cc8b

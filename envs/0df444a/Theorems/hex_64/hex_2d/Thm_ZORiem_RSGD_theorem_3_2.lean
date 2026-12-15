@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2d.Thm_ZORiem_RSGD_theorem_3_2
 -- name    : ZORiem.RSGD.theorem_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T11:03:35.598976+00:00
 -- url     : https://prove2.me/theorems/642de29f-8874-4606-9b1b-035e8a3ae615

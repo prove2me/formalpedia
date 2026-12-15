@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_20.Thm_PGLandscape_Closure_policy_gradient_theorem
 -- name    : PGLandscape.Closure.policy_gradient_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T05:28:33.672096+00:00
 -- url     : https://prove2.me/theorems/df2025f1-d1bb-488f-8cca-da6cf78faf23

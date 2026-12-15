@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_5a.Thm_QAlgorithms_Papers_Independent_Intakethird100_P35_connectivity_lp_identity
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P35.connectivity_lp_identity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T08:20:46.609983+00:00
 -- url     : https://prove2.me/theorems/cb5a8427-fafb-4264-a7c7-582249ec9738

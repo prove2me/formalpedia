@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_94.Thm_ExponomialAssortment_FPTAS_revenue_identity
 -- name    : ExponomialAssortment.FPTAS.revenue_identity
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T21:14:02.908785+00:00
 -- url     : https://prove2.me/theorems/2e940e91-6342-498e-8183-f0e240766d59

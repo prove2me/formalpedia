@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_50.Thm_KeySchedules_Iterative_step_3_cond_moment
 -- name    : KeySchedules.Iterative.step_3_cond_moment
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:51:25.987235+00:00
 -- url     : https://prove2.me/theorems/ae502987-242d-4c30-98fa-af9dc2e99ba8

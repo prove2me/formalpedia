@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_89.Thm_PrivInfoHier_Main_eq_B_2
 -- name    : PrivInfoHier.Main.eq_B_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T02:14:40.990047+00:00
 -- url     : https://prove2.me/theorems/cf8958ae-441d-4e95-b10d-1f2136de3026

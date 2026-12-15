@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_50.Thm_Prove2MePlambeckSiegel03312_infinite_quotient
 -- name    : Prove2MePlambeckSiegel03312.infinite_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:52:18.104689+00:00
 -- url     : https://prove2.me/theorems/e250e8f9-5581-5925-83a0-0cd2288c0376

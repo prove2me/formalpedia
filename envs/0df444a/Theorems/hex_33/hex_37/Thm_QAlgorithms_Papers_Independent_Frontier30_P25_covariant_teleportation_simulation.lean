@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_37.Thm_QAlgorithms_Papers_Independent_Frontier30_P25_covariant_teleportation_simulation
 -- name    : QAlgorithms.Papers.Independent.Frontier30.P25.covariant_teleportation_simulation
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T18:39:09.507977+00:00
 -- url     : https://prove2.me/theorems/3337a3eb-d67f-4f2f-a7f9-bc80896bcfb5

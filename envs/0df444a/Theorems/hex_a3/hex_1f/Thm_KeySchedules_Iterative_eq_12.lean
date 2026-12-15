@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_1f.Thm_KeySchedules_Iterative_eq_12
 -- name    : KeySchedules.Iterative.eq_12
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:51:05.226866+00:00
 -- url     : https://prove2.me/theorems/a31fdb60-a559-4263-b6e5-2562dc28e80b

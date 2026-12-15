@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a3.Thm_UncrowdedColoring_lemma_4_10
 -- name    : UncrowdedColoring.lemma_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T02:17:17.738146+00:00
 -- url     : https://prove2.me/theorems/a0a39462-0723-453b-9db1-ee7342da785c

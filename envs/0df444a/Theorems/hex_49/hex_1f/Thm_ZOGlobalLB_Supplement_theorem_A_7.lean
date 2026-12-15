@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1f.Thm_ZOGlobalLB_Supplement_theorem_A_7
 -- name    : ZOGlobalLB.Supplement.theorem_A_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-17T01:53:26.474104+00:00
 -- url     : https://prove2.me/theorems/491feae8-414b-4c0c-aea3-5dd41a77ecb2

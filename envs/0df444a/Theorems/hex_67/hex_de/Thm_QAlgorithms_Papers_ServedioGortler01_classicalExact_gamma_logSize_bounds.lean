@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_de.Thm_QAlgorithms_Papers_ServedioGortler01_classicalExact_gamma_logSize_bounds
 -- name    : QAlgorithms.Papers.ServedioGortler01.classicalExact_gamma_logSize_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-18T19:05:18.219119+00:00
 -- url     : https://prove2.me/theorems/67de8110-6680-451c-aba8-fe4b3bcd0604

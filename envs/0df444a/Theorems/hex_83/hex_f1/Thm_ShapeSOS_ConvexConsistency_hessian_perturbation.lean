@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f1.Thm_ShapeSOS_ConvexConsistency_hessian_perturbation
 -- name    : ShapeSOS.ConvexConsistency.hessian_perturbation
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T23:22:54.353375+00:00
 -- url     : https://prove2.me/theorems/83f1f05f-56d7-4294-9a5c-d32fc095b554

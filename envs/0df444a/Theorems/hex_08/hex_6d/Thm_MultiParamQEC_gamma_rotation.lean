@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_6d.Thm_MultiParamQEC_gamma_rotation
 -- name    : MultiParamQEC.gamma_rotation
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:39:57.296392+00:00
 -- url     : https://prove2.me/theorems/086df48c-ae23-4fe7-9bd9-2318e7ab3d4c

@@ -5283,12 +5283,12 @@
 {"parent": "NicaiseDelayWave.BoundaryInstab.eq5_1_5_2_separated_solution", "child": "NicaiseDelayWave_Shared_MixedDomain", "via": ["statement"]}
 {"parent": "NicaiseDelayWave.BoundaryInstab.theorem1_2_destabilizing_delays", "child": "NicaiseDelayWave_BoundaryInstab_DelayProblem", "via": ["statement"]}
 {"parent": "NicaiseDelayWave.BoundaryInstab.theorem1_2_destabilizing_delays", "child": "NicaiseDelayWave_Shared_MixedDomain", "via": ["statement"]}
-{"parent": "NicaiseDelayWave.BoundaryStab.eq3_22_integrated_dissipation", "child": "NicaiseDelayWave_BoundaryStab_DelayProblem", "via": ["statement"]}
-{"parent": "NicaiseDelayWave.BoundaryStab.eq3_22_integrated_dissipation", "child": "NicaiseDelayWave_Shared_MixedDomain", "via": ["statement"]}
-{"parent": "NicaiseDelayWave.BoundaryStab.eq3_6_energy_identity", "child": "NicaiseDelayWave_BoundaryStab_DelayProblem", "via": ["statement"]}
-{"parent": "NicaiseDelayWave.BoundaryStab.eq3_6_energy_identity", "child": "NicaiseDelayWave_Shared_MixedDomain", "via": ["statement"]}
-{"parent": "NicaiseDelayWave.BoundaryStab.proposition3_1_energy_decreasing", "child": "NicaiseDelayWave_BoundaryStab_DelayProblem", "via": ["statement"]}
-{"parent": "NicaiseDelayWave.BoundaryStab.proposition3_1_energy_decreasing", "child": "NicaiseDelayWave_Shared_MixedDomain", "via": ["statement"]}
+{"parent": "NicaiseDelayWave.BoundaryStab.eq3_22_integrated_dissipation", "child": "NicaiseDelayWave_BoundaryStab_DelayProblem", "via": ["solution", "statement"]}
+{"parent": "NicaiseDelayWave.BoundaryStab.eq3_22_integrated_dissipation", "child": "NicaiseDelayWave_Shared_MixedDomain", "via": ["solution", "statement"]}
+{"parent": "NicaiseDelayWave.BoundaryStab.eq3_6_energy_identity", "child": "NicaiseDelayWave_BoundaryStab_DelayProblem", "via": ["solution", "statement"]}
+{"parent": "NicaiseDelayWave.BoundaryStab.eq3_6_energy_identity", "child": "NicaiseDelayWave_Shared_MixedDomain", "via": ["solution", "statement"]}
+{"parent": "NicaiseDelayWave.BoundaryStab.proposition3_1_energy_decreasing", "child": "NicaiseDelayWave_BoundaryStab_DelayProblem", "via": ["solution", "statement"]}
+{"parent": "NicaiseDelayWave.BoundaryStab.proposition3_1_energy_decreasing", "child": "NicaiseDelayWave_Shared_MixedDomain", "via": ["solution", "statement"]}
 {"parent": "NicaiseDelayWave.BoundaryStab.proposition3_2_observability", "child": "NicaiseDelayWave_BoundaryStab_ConvexMultiplier", "via": ["statement"]}
 {"parent": "NicaiseDelayWave.BoundaryStab.proposition3_2_observability", "child": "NicaiseDelayWave_BoundaryStab_DelayProblem", "via": ["statement"]}
 {"parent": "NicaiseDelayWave.BoundaryStab.proposition3_2_observability", "child": "NicaiseDelayWave_Shared_MixedDomain", "via": ["statement"]}

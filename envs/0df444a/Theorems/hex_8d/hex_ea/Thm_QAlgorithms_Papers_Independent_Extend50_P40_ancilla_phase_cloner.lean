@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ea.Thm_QAlgorithms_Papers_Independent_Extend50_P40_ancilla_phase_cloner
 -- name    : QAlgorithms.Papers.Independent.Extend50.P40.ancilla_phase_cloner
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T18:12:03.055683+00:00
 -- url     : https://prove2.me/theorems/8dea51b7-ae64-42e5-8119-6812d7bd6ba3

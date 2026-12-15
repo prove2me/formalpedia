@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_7e.Thm_QAlgorithms_Papers_Independent_Extend50_P12_multipartite_positivity_iff
 -- name    : QAlgorithms.Papers.Independent.Extend50.P12.multipartite_positivity_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T19:50:38.683497+00:00
 -- url     : https://prove2.me/theorems/4f7ee056-dac2-4bcc-bb30-5bbcdbd03fa7

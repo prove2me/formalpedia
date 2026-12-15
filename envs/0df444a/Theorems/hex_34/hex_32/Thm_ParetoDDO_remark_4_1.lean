@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_32.Thm_ParetoDDO_remark_4_1
 -- name    : ParetoDDO.remark_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T13:35:26.341191+00:00
 -- url     : https://prove2.me/theorems/34321b1a-f2c2-4657-af0c-5e19606f1504

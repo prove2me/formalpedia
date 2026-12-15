@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_94.Thm_QAlgorithms_Papers_Independent_Extend50_P16_proposition11_nonconvex
 -- name    : QAlgorithms.Papers.Independent.Extend50.P16.proposition11_nonconvex
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:05:27.814249+00:00
 -- url     : https://prove2.me/theorems/b9947db9-af95-4485-9a44-265bdbdb685a

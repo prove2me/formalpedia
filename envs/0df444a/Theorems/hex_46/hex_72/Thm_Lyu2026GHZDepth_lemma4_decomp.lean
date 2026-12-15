@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_72.Thm_Lyu2026GHZDepth_lemma4_decomp
 -- name    : Lyu2026GHZDepth.lemma4_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:05:26.076192+00:00
 -- url     : https://prove2.me/theorems/46726461-e52f-5870-9efa-28f4b509c82c

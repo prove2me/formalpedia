@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ca.Thm_ReLUSynth_Boolean_lemma_4_7
 -- name    : ReLUSynth.Boolean.lemma_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:11:27.415197+00:00
 -- url     : https://prove2.me/theorems/b2ca95c9-750a-47be-a73b-f214515e7ad6

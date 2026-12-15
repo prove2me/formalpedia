@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_80.Thm_LindbladQueryOptimal_Simulation_proposition_12
 -- name    : LindbladQueryOptimal.Simulation.proposition_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:02:55.15612+00:00
 -- url     : https://prove2.me/theorems/9a80cf00-b297-4581-ac08-0ab44b8030e7

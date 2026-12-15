@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_0d.Thm_ShapeSOS_ConvexConsistency_quadratic_minimizers
 -- name    : ShapeSOS.ConvexConsistency.quadratic_minimizers
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T23:22:05.941205+00:00
 -- url     : https://prove2.me/theorems/c50d5bc2-c31a-491e-8edc-26ed52838b27

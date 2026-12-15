@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_40.Thm_RepGQML_commutant_structure
 -- name    : RepGQML.commutant_structure
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:46:34.471657+00:00
 -- url     : https://prove2.me/theorems/55406a85-4c90-4507-af2b-0480100bf8cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_3f.Thm_PinningSync_Tree_theorem_4_5
 -- name    : PinningSync.Tree.theorem_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T08:19:37.62514+00:00
 -- url     : https://prove2.me/theorems/ca3f0869-776d-452a-95fb-d07511212b57

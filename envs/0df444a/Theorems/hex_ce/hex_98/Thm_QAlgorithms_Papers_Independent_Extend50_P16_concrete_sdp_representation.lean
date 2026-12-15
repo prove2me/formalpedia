@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_98.Thm_QAlgorithms_Papers_Independent_Extend50_P16_concrete_sdp_representation
 -- name    : QAlgorithms.Papers.Independent.Extend50.P16.concrete_sdp_representation
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:04:33.316495+00:00
 -- url     : https://prove2.me/theorems/ce98ee7e-c5bc-4425-9cee-6409f998c30b

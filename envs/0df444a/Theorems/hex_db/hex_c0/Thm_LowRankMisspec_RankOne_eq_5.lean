@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c0.Thm_LowRankMisspec_RankOne_eq_5
 -- name    : LowRankMisspec.RankOne.eq_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T23:18:07.745506+00:00
 -- url     : https://prove2.me/theorems/dbc0339d-2467-4fbe-adc0-60aed3980928

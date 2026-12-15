@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_57.Thm_QAlgorithms_Papers_Independent_Intakethird100_P35_path_rounding
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P35.path_rounding
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T08:19:03.028356+00:00
 -- url     : https://prove2.me/theorems/dd575f4f-5cb6-4c41-a1ae-99300ca4f3d1

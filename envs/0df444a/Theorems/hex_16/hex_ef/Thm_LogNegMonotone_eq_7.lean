@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ef.Thm_LogNegMonotone_eq_7
 -- name    : LogNegMonotone.eq_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:37:54.120601+00:00
 -- url     : https://prove2.me/theorems/16eff15d-1401-5c60-92c6-0c616213cd93

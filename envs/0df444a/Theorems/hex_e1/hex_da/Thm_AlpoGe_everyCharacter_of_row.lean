@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_da.Thm_AlpoGe_everyCharacter_of_row
 -- name    : AlpoGe.everyCharacter_of_row
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-21T16:43:21.044728+00:00
 -- url     : https://prove2.me/theorems/e1da288d-e43c-4aad-9426-dbbba4ff8418

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f2.Thm_AdvFTQC_Gadgets_lemma_3_28
 -- name    : AdvFTQC.Gadgets.lemma_3_28
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T06:40:40.6816+00:00
 -- url     : https://prove2.me/theorems/dff20ee3-c946-5953-97f9-45a7c023e544

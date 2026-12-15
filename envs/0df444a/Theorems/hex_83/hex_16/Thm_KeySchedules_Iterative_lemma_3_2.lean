@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_16.Thm_KeySchedules_Iterative_lemma_3_2
 -- name    : KeySchedules.Iterative.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:51:27.893204+00:00
 -- url     : https://prove2.me/theorems/831615a3-1065-494b-b3d0-24d964239b15

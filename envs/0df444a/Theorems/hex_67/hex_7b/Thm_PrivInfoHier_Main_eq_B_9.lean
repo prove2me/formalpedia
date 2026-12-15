@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_7b.Thm_PrivInfoHier_Main_eq_B_9
 -- name    : PrivInfoHier.Main.eq_B_9
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T02:14:46.077553+00:00
 -- url     : https://prove2.me/theorems/677be72a-6481-4ab1-82ea-5a3b2ac75c55

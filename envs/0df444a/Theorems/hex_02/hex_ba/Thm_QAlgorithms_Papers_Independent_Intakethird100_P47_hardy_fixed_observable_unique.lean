@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ba.Thm_QAlgorithms_Papers_Independent_Intakethird100_P47_hardy_fixed_observable_unique
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P47.hardy_fixed_observable_unique
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:31:20.1565+00:00
 -- url     : https://prove2.me/theorems/02ba91d1-9e1c-46fc-a905-5352c3de8a07

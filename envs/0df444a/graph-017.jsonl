@@ -11164,7 +11164,7 @@
 {"parent": "HDXNbhdPCP.Main.lemma_6_12", "child": "HDXNbhdPCP_Main_Complex", "via": ["statement"]}
 {"parent": "HDXNbhdPCP.Main.lemma_6_9", "child": "HDXNbhdPCP_Main_Building", "via": ["statement"]}
 {"parent": "HDXNbhdPCP.Main.lemma_6_9", "child": "HDXNbhdPCP_Main_Complex", "via": ["statement"]}
-{"parent": "HDXNbhdPCP.Main.lemma_7_3", "child": "HDXNbhdPCP_Main_Complex", "via": ["statement"]}
+{"parent": "HDXNbhdPCP.Main.lemma_7_3", "child": "HDXNbhdPCP_Main_Complex", "via": ["solution", "statement"]}
 {"parent": "HDXNbhdPCP.Main.theorem_1_1", "child": "FourToOneGames_LabelCover", "via": ["statement"]}
 {"parent": "HDXNbhdPCP.Main.theorem_1_1", "child": "HDXNbhdPCP_Main_Encoding", "via": ["statement"]}
 {"parent": "HDXNbhdPCP.Main.theorem_3_2", "child": "HDXNbhdPCP_Main_Agreement", "via": ["statement"]}
@@ -12093,8 +12093,8 @@
 {"parent": "HZFixp.Main.lemma_3_11", "child": "FixpReciprocal_RealSearch", "via": ["statement"]}
 {"parent": "HZFixp.Main.lemma_3_11", "child": "HZFixp_Main_Market", "via": ["statement"]}
 {"parent": "HZFixp.Main.lemma_3_11", "child": "HZFixp_Main_ReciprocalVI", "via": ["statement"]}
-{"parent": "HZFixp.Main.lemma_3_7", "child": "HZFixp_Main_Gates", "via": ["statement"]}
-{"parent": "HZFixp.Main.lemma_3_7", "child": "HZFixp_Main_ReciprocalVI", "via": ["statement"]}
+{"parent": "HZFixp.Main.lemma_3_7", "child": "HZFixp_Main_Gates", "via": ["solution", "statement"]}
+{"parent": "HZFixp.Main.lemma_3_7", "child": "HZFixp_Main_ReciprocalVI", "via": ["solution", "statement"]}
 {"parent": "HZFixp.Main.lemma_3_8", "child": "HZFixp_Main_Gates", "via": ["solution", "statement"]}
 {"parent": "HZFixp.Main.lemma_B_1", "child": "HZFixp_Main_Gates", "via": ["solution", "statement"]}
 {"parent": "HZFixp.Main.lemma_B_2", "child": "HZFixp_Main_Gates", "via": ["solution", "statement"]}
@@ -14602,19 +14602,19 @@
 {"parent": "HalfIndMatch.Supplement.theorem_2_7", "child": "HalfIndMatch_Supplement_roundM", "via": ["statement"]}
 {"parent": "HalfIndMatch.card_at_tau", "child": "HalfIndMatch_OnlineAlg", "via": ["solution", "statement"]}
 {"parent": "HalfIndMatch.card_at_tau", "child": "HalfIndMatch_tauR", "via": ["solution", "statement"]}
-{"parent": "HalfIndMatch.eq_3", "child": "HalfIndMatch_IsInducedMatching", "via": ["statement"]}
-{"parent": "HalfIndMatch.eq_3", "child": "HalfIndMatch_Rset", "via": ["statement"]}
-{"parent": "HalfIndMatch.eq_3", "child": "LPCommunity_SBMRecovery_Setting", "via": ["statement"]}
-{"parent": "HalfIndMatch.eq_4", "child": "HalfIndMatch_Rset", "via": ["statement"]}
-{"parent": "HalfIndMatch.eq_4", "child": "LPCommunity_SBMRecovery_Setting", "via": ["statement"]}
-{"parent": "HalfIndMatch.eq_5", "child": "HalfIndMatch_Rset", "via": ["statement"]}
-{"parent": "HalfIndMatch.eq_5", "child": "LPCommunity_SBMRecovery_Setting", "via": ["statement"]}
+{"parent": "HalfIndMatch.eq_3", "child": "HalfIndMatch_IsInducedMatching", "via": ["solution", "statement"]}
+{"parent": "HalfIndMatch.eq_3", "child": "HalfIndMatch_Rset", "via": ["solution", "statement"]}
+{"parent": "HalfIndMatch.eq_3", "child": "LPCommunity_SBMRecovery_Setting", "via": ["solution", "statement"]}
+{"parent": "HalfIndMatch.eq_4", "child": "HalfIndMatch_Rset", "via": ["solution", "statement"]}
+{"parent": "HalfIndMatch.eq_4", "child": "LPCommunity_SBMRecovery_Setting", "via": ["solution", "statement"]}
+{"parent": "HalfIndMatch.eq_5", "child": "HalfIndMatch_Rset", "via": ["solution", "statement"]}
+{"parent": "HalfIndMatch.eq_5", "child": "LPCommunity_SBMRecovery_Setting", "via": ["solution", "statement"]}
 {"parent": "HalfIndMatch.eq_8", "child": "HalfIndMatch_OnlineAlg", "via": ["statement"]}
 {"parent": "HalfIndMatch.eq_8", "child": "HalfIndMatch_tauR", "via": ["statement"]}
 {"parent": "HalfIndMatch.eq_8", "child": "LPCommunity_SBMRecovery_Setting", "via": ["statement"]}
 {"parent": "HalfIndMatch.eq_9", "child": "HalfIndMatch_Lval", "via": ["solution", "statement"]}
-{"parent": "HalfIndMatch.greedy_maximal", "child": "HalfIndMatch_IsInducedMatching", "via": ["statement"]}
-{"parent": "HalfIndMatch.greedy_maximal", "child": "HalfIndMatch_greedyOut", "via": ["statement"]}
+{"parent": "HalfIndMatch.greedy_maximal", "child": "HalfIndMatch_IsInducedMatching", "via": ["solution", "statement"]}
+{"parent": "HalfIndMatch.greedy_maximal", "child": "HalfIndMatch_greedyOut", "via": ["solution", "statement"]}
 {"parent": "HalfIndMatch.lemma_3_2", "child": "HalfIndMatch_OnlineAlg", "via": ["statement"]}
 {"parent": "HalfIndMatch.lemma_3_2", "child": "HalfIndMatch_tauR", "via": ["statement"]}
 {"parent": "HalfIndMatch.lemma_3_2", "child": "LPCommunity_SBMRecovery_Setting", "via": ["statement"]}
@@ -22677,7 +22677,7 @@
 {"parent": "HardyFLocal.clump_labels_fiducial_interior", "child": "HardyCausaloid_Fiducial", "via": ["statement"]}
 {"parent": "HardyFLocal.clump_labels_fiducial_interior", "child": "HardyCausaloid_Model", "via": ["statement"]}
 {"parent": "HardyFLocal.clump_labels_fiducial_interior", "child": "HardyCausaloid_Region", "via": ["statement"]}
-{"parent": "HardyFLocal.clump_labels_fiducial_interior", "child": "HardyFLocal_ClumpCausaloid", "via": ["statement"]}
+{"parent": "HardyFLocal.clump_labels_fiducial_interior", "child": "HardyFLocal_ClumpCausaloid", "via": ["solution", "statement"]}
 {"parent": "HardyFLocal.clump_labels_fiducial_interior", "child": "HardyFLocal_FiducialFamily", "via": ["statement"]}
 {"parent": "HardyFLocal.clump_labels_fiducial_interior", "child": "HardyFLocal_Instrument", "via": ["statement"]}
 {"parent": "HardyFLocal.clump_labels_fiducial_interior", "child": "HardyFLocal_Lattice", "via": ["statement"]}
@@ -22701,7 +22701,7 @@
 {"parent": "HardyFLocal.clumping_computes_probabilities", "child": "HardyCausaloid_Fiducial", "via": ["statement"]}
 {"parent": "HardyFLocal.clumping_computes_probabilities", "child": "HardyCausaloid_Model", "via": ["statement"]}
 {"parent": "HardyFLocal.clumping_computes_probabilities", "child": "HardyCausaloid_Region", "via": ["statement"]}
-{"parent": "HardyFLocal.clumping_computes_probabilities", "child": "HardyFLocal_ClumpCausaloid", "via": ["statement"]}
+{"parent": "HardyFLocal.clumping_computes_probabilities", "child": "HardyFLocal_ClumpCausaloid", "via": ["solution", "statement"]}
 {"parent": "HardyFLocal.clumping_computes_probabilities", "child": "HardyFLocal_FiducialFamily", "via": ["statement"]}
 {"parent": "HardyFLocal.clumping_computes_probabilities", "child": "HardyFLocal_Instrument", "via": ["statement"]}
 {"parent": "HardyFLocal.clumping_computes_probabilities", "child": "HardyFLocal_Lattice", "via": ["statement"]}

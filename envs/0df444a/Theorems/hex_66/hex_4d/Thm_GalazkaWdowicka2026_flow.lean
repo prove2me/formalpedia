@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_4d.Thm_GalazkaWdowicka2026_flow
 -- name    : GalazkaWdowicka2026.flow
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T12:52:08.800481+00:00
 -- url     : https://prove2.me/theorems/664d7a50-a1f8-597d-9ddb-776b0fa45ae0

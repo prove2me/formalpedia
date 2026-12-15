@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_33.Thm_GlobalTheory_T_uniformiser_zpow_mul_unit_exponent_unique
 -- name    : GlobalTheory.T.uniformiser_zpow_mul_unit_exponent_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:04:59.392174+00:00
 -- url     : https://prove2.me/theorems/2a33ead3-f612-506a-bbb0-6409f2a1a723

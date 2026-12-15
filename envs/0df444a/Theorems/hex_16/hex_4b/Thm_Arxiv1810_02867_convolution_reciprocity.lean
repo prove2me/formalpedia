@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_4b.Thm_Arxiv1810_02867_convolution_reciprocity
 -- name    : Arxiv1810_02867.convolution_reciprocity
--- status  : Open
+-- status  : Disproved
 -- author  : @Xeroth
 -- created : 2026-11-25T05:21:50.7728+00:00
 -- url     : https://prove2.me/theorems/164beab8-acf3-53ec-a40a-524366f6edad

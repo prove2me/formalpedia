@@ -99636,7 +99636,7 @@
 {"parent": "FreeOrderEPTAS_typeList", "child": "FreeOrderEPTAS_SCInstance", "via": ["statement"]}
 {"parent": "FreePlayPremium.OptimalPolicies.lemma_1", "child": "FreePlayPremium_OptimalPolicies_Players", "via": ["solution", "statement"]}
 {"parent": "FreePlayPremium.OptimalPolicies.lemma_2", "child": "FreePlayPremium_OptimalPolicies_Players", "via": ["solution", "statement"]}
-{"parent": "FreePlayPremium.OptimalPolicies.proposition_3", "child": "FreePlayPremium_OptimalPolicies_Problem", "via": ["statement"]}
+{"parent": "FreePlayPremium.OptimalPolicies.proposition_3", "child": "FreePlayPremium_OptimalPolicies_Problem", "via": ["solution", "statement"]}
 {"parent": "FreePlayPremium_OptimalPolicies_Problem", "child": "FreePlayPremium_OptimalPolicies_AdvertisingCost", "via": ["statement"]}
 {"parent": "FreePlayPremium_OptimalPolicies_Problem", "child": "FreePlayPremium_OptimalPolicies_Players", "via": ["statement"]}
 {"parent": "FreePlayPremium_OptimalPolicies_Problem", "child": "FreePlayPremium_OptimalPolicies_ScalarControl", "via": ["statement"]}

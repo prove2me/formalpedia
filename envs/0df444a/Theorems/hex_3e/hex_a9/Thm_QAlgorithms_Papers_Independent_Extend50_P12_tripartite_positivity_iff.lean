@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a9.Thm_QAlgorithms_Papers_Independent_Extend50_P12_tripartite_positivity_iff
 -- name    : QAlgorithms.Papers.Independent.Extend50.P12.tripartite_positivity_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T19:49:46.673629+00:00
 -- url     : https://prove2.me/theorems/3ea91856-9199-4fff-b89f-b5e64d5e6a36

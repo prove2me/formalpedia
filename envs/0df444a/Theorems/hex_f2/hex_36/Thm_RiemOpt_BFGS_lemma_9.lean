@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_36.Thm_RiemOpt_BFGS_lemma_9
 -- name    : RiemOpt.BFGS.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T13:25:49.983981+00:00
 -- url     : https://prove2.me/theorems/f2362c79-5dd8-4e13-836b-e54b40a47be6

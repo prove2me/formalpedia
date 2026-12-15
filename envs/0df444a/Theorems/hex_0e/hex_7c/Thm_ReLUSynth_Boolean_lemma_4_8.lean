@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_7c.Thm_ReLUSynth_Boolean_lemma_4_8
 -- name    : ReLUSynth.Boolean.lemma_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:11:48.584203+00:00
 -- url     : https://prove2.me/theorems/0e7cc20e-1d06-429c-a9dd-658c89ae05a6

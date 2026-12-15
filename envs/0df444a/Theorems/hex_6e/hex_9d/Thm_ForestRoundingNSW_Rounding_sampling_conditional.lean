@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_9d.Thm_ForestRoundingNSW_Rounding_sampling_conditional
 -- name    : ForestRoundingNSW.Rounding.sampling_conditional
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T02:51:08.269948+00:00
 -- url     : https://prove2.me/theorems/6e9d0cfc-d787-4949-b341-21f5dd3cc8da

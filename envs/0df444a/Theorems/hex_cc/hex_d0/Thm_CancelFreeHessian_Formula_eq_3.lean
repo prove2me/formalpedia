@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d0.Thm_CancelFreeHessian_Formula_eq_3
 -- name    : CancelFreeHessian.Formula.eq_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:57:55.518621+00:00
 -- url     : https://prove2.me/theorems/ccd0c1a1-2fc9-498b-9faf-0f6bebd082ae

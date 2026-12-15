@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_70.Thm_CertDRO_Conc_lemma_5
 -- name    : CertDRO.Conc.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:09:46.976302+00:00
 -- url     : https://prove2.me/theorems/9570ce61-3445-45bb-9a1c-a969971fa81f

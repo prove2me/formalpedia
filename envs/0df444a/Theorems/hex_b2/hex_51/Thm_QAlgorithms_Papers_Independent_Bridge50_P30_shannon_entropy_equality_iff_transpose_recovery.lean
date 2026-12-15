@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_51.Thm_QAlgorithms_Papers_Independent_Bridge50_P30_shannon_entropy_equality_iff_transpose_recovery
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P30.shannon_entropy_equality_iff_transpose_recovery
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T18:35:03.635451+00:00
 -- url     : https://prove2.me/theorems/b2517255-f69a-4d16-a94c-4b0ae37e16ea

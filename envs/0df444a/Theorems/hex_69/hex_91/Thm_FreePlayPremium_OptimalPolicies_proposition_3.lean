@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_91.Thm_FreePlayPremium_OptimalPolicies_proposition_3
 -- name    : FreePlayPremium.OptimalPolicies.proposition_3
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T23:28:54.794134+00:00
 -- url     : https://prove2.me/theorems/699177dd-f398-4ea8-89d7-a1875f93b070

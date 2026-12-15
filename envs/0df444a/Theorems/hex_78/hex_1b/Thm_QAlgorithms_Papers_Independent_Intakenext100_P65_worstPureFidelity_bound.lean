@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_1b.Thm_QAlgorithms_Papers_Independent_Intakenext100_P65_worstPureFidelity_bound
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P65.worstPureFidelity_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:38:11.767644+00:00
 -- url     : https://prove2.me/theorems/781b86b8-c31a-4a4b-bd53-c3ef873ef68a

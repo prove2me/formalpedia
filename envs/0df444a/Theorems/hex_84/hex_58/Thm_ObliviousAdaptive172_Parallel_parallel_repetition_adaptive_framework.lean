@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_58.Thm_ObliviousAdaptive172_Parallel_parallel_repetition_adaptive_framework
 -- name    : ObliviousAdaptive172.Parallel.parallel_repetition_adaptive_framework
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:57:36.600928+00:00
 -- url     : https://prove2.me/theorems/845873f1-6792-4246-abb4-c15224e65c94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_17.Thm_QAlgorithms_Papers_Independent_Intakethird100_P35_worst_concurrent_rounding
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P35.worst_concurrent_rounding
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T08:19:32.947316+00:00
 -- url     : https://prove2.me/theorems/0817b9ec-3c09-406c-9f37-dd4f00d58fd0

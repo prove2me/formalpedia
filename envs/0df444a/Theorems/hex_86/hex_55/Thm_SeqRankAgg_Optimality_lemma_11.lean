@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_55.Thm_SeqRankAgg_Optimality_lemma_11
 -- name    : SeqRankAgg.Optimality.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:37:31.522868+00:00
 -- url     : https://prove2.me/theorems/8655f38b-bf98-4c05-90f9-fea2c5e915d4

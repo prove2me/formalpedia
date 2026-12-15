@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_18.Thm_QAlgorithms_Papers_Independent_Intakenext100_P25_remark2_familyInfinitesimal
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P25.remark2_familyInfinitesimal
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T23:27:42.289405+00:00
 -- url     : https://prove2.me/theorems/8e18eb09-1bec-4c72-b7fe-1525474de201

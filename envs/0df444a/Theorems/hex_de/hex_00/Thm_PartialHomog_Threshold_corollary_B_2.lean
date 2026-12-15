@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_00.Thm_PartialHomog_Threshold_corollary_B_2
 -- name    : PartialHomog.Threshold.corollary_B_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:27:29.773574+00:00
 -- url     : https://prove2.me/theorems/de0034f9-4ecd-4fa2-bd15-35cbbc17405a

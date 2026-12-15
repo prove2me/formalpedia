@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_38.Thm_QAlgorithms_Papers_Independent_Intakethird100_P43_transpose_not_cp
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P43.transpose_not_cp
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:19:26.753252+00:00
 -- url     : https://prove2.me/theorems/0e38e366-e981-4f43-bbf0-17a74a344971

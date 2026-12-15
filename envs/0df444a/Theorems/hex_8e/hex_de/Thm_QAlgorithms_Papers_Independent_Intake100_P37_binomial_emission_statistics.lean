@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_de.Thm_QAlgorithms_Papers_Independent_Intake100_P37_binomial_emission_statistics
 -- name    : QAlgorithms.Papers.Independent.Intake100.P37.binomial_emission_statistics
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T12:12:10.019778+00:00
 -- url     : https://prove2.me/theorems/8ede6c0a-a86d-4d1c-975f-e8db80332062

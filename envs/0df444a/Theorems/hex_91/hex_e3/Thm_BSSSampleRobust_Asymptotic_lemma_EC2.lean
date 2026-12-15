@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e3.Thm_BSSSampleRobust_Asymptotic_lemma_EC2
 -- name    : BSSSampleRobust.Asymptotic.lemma_EC2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T22:27:52.056885+00:00
 -- url     : https://prove2.me/theorems/91e36427-4933-4699-991a-29c43e7e33f3

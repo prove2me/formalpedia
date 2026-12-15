@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_0f.Thm_SubspaceEvasion312_Explicit_Supplement_evasive_subcode
 -- name    : SubspaceEvasion312.Explicit.Supplement.evasive_subcode
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:48:43.925944+00:00
 -- url     : https://prove2.me/theorems/a50ff310-e36c-4d05-ab7d-b3e957f7b094

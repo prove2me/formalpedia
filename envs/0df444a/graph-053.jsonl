@@ -14094,23 +14094,23 @@
 {"parent": "Wolf.hirsch_tfae", "child": "MilnorWolf_Growth", "via": ["solution"]}
 {"parent": "Wolf.isPolycyclic_tfae", "child": "MilnorWolf_Growth", "via": ["solution", "statement"]}
 {"parent": "Wolf.isPolycyclic_tfae", "child": "Wolf.hirsch_tfae", "via": ["solution"]}
-{"parent": "WolfAreaLaw.entropy_kronecker", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "WolfAreaLaw.entropy_kronecker", "child": "WolfAreaLaw_entropy", "via": ["statement"]}
-{"parent": "WolfAreaLaw.freeEnergy_le_product_marginals", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "WolfAreaLaw.freeEnergy_le_product_marginals", "child": "QAlgorithms_Defs_Measurement", "via": ["statement"]}
-{"parent": "WolfAreaLaw.freeEnergy_le_product_marginals", "child": "WolfAreaLaw_freeEnergy", "via": ["statement"]}
-{"parent": "WolfAreaLaw.freeEnergy_le_product_marginals", "child": "WolfAreaLaw_thermalState", "via": ["statement"]}
+{"parent": "WolfAreaLaw.entropy_kronecker", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "WolfAreaLaw.entropy_kronecker", "child": "WolfAreaLaw_entropy", "via": ["solution", "statement"]}
+{"parent": "WolfAreaLaw.freeEnergy_le_product_marginals", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "WolfAreaLaw.freeEnergy_le_product_marginals", "child": "QAlgorithms_Defs_Measurement", "via": ["solution", "statement"]}
+{"parent": "WolfAreaLaw.freeEnergy_le_product_marginals", "child": "WolfAreaLaw_freeEnergy", "via": ["solution", "statement"]}
+{"parent": "WolfAreaLaw.freeEnergy_le_product_marginals", "child": "WolfAreaLaw_thermalState", "via": ["solution", "statement"]}
 {"parent": "WolfAreaLaw.local_expectations_eq", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
 {"parent": "WolfAreaLaw.local_expectations_eq", "child": "QAlgorithms_Defs_Measurement", "via": ["solution", "statement"]}
 {"parent": "WolfAreaLaw.thermalState_isDensityMatrix", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
 {"parent": "WolfAreaLaw.thermalState_isDensityMatrix", "child": "WolfAreaLaw_thermalState", "via": ["solution", "statement"]}
-{"parent": "WolfAreaLaw.thermalState_minimizes_freeEnergy", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "WolfAreaLaw.thermalState_minimizes_freeEnergy", "child": "WolfAreaLaw_freeEnergy", "via": ["statement"]}
-{"parent": "WolfAreaLaw.thermalState_minimizes_freeEnergy", "child": "WolfAreaLaw_thermalState", "via": ["statement"]}
-{"parent": "WolfAreaLaw.thermal_area_law", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "WolfAreaLaw.thermal_area_law", "child": "QAlgorithms_Defs_Measurement", "via": ["statement"]}
-{"parent": "WolfAreaLaw.thermal_area_law", "child": "WolfAreaLaw_mutualInfo", "via": ["statement"]}
-{"parent": "WolfAreaLaw.thermal_area_law", "child": "WolfAreaLaw_thermalState", "via": ["statement"]}
+{"parent": "WolfAreaLaw.thermalState_minimizes_freeEnergy", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "WolfAreaLaw.thermalState_minimizes_freeEnergy", "child": "WolfAreaLaw_freeEnergy", "via": ["solution", "statement"]}
+{"parent": "WolfAreaLaw.thermalState_minimizes_freeEnergy", "child": "WolfAreaLaw_thermalState", "via": ["solution", "statement"]}
+{"parent": "WolfAreaLaw.thermal_area_law", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "WolfAreaLaw.thermal_area_law", "child": "QAlgorithms_Defs_Measurement", "via": ["solution", "statement"]}
+{"parent": "WolfAreaLaw.thermal_area_law", "child": "WolfAreaLaw_mutualInfo", "via": ["solution", "statement"]}
+{"parent": "WolfAreaLaw.thermal_area_law", "child": "WolfAreaLaw_thermalState", "via": ["solution", "statement"]}
 {"parent": "WolfAreaLaw_freeEnergy", "child": "WolfAreaLaw_entropy", "via": ["statement"]}
 {"parent": "WolfAreaLaw_mutualInfo", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
 {"parent": "WolfAreaLaw_mutualInfo", "child": "QAlgorithms_Defs_Measurement", "via": ["statement"]}
@@ -19584,9 +19584,9 @@
 {"parent": "ZOGlobalLB.Supplement.theorem_2_7", "child": "ZOGlobalLB_ZOAlg", "via": ["statement"]}
 {"parent": "ZOGlobalLB.Supplement.theorem_A_1", "child": "HighDimProb_Chaining_CoveringNumber", "via": ["statement"]}
 {"parent": "ZOGlobalLB.Supplement.theorem_A_1", "child": "HighDimProb_RandomProcesses_CanonicalMetric", "via": ["statement"]}
-{"parent": "ZOGlobalLB.Supplement.theorem_A_4", "child": "ZOGlobalLB_Supplement_adaptiveScore", "via": ["statement"]}
-{"parent": "ZOGlobalLB.Supplement.theorem_A_7", "child": "RegretBandits_Stochastic_klBernoulli", "via": ["statement"]}
-{"parent": "ZOGlobalLB.Supplement.theorem_A_7", "child": "ThompsonTutorial_InfoRatio_mutualInfo", "via": ["statement"]}
+{"parent": "ZOGlobalLB.Supplement.theorem_A_4", "child": "ZOGlobalLB_Supplement_adaptiveScore", "via": ["solution", "statement"]}
+{"parent": "ZOGlobalLB.Supplement.theorem_A_7", "child": "RegretBandits_Stochastic_klBernoulli", "via": ["solution", "statement"]}
+{"parent": "ZOGlobalLB.Supplement.theorem_A_7", "child": "ThompsonTutorial_InfoRatio_mutualInfo", "via": ["solution", "statement"]}
 {"parent": "ZOGlobalLB.lemma_B_1", "child": "ZOGlobalLB_Profiles", "via": ["statement"]}
 {"parent": "ZOGlobalLB.lemma_B_2", "child": "ZOGlobalLB_Fnew", "via": ["statement"]}
 {"parent": "ZOGlobalLB.lemma_B_3", "child": "ZOGlobalLB_Fnew", "via": ["statement"]}
@@ -19607,8 +19607,8 @@
 {"parent": "ZOGlobalLB.lemma_E_4", "child": "ZOGlobalLB_IsHaarFrame", "via": ["statement"]}
 {"parent": "ZOGlobalLB.lemma_E_4", "child": "ZOGlobalLB_Population", "via": ["statement"]}
 {"parent": "ZOGlobalLB.lemma_E_4", "child": "ZOGlobalLB_ZOAlg", "via": ["statement"]}
-{"parent": "ZOGlobalLB.lemma_E_5", "child": "ZOGlobalLB_Admissible", "via": ["statement"]}
-{"parent": "ZOGlobalLB.lemma_E_5", "child": "ZOGlobalLB_ZOAlg", "via": ["statement"]}
+{"parent": "ZOGlobalLB.lemma_E_5", "child": "ZOGlobalLB_Admissible", "via": ["solution", "statement"]}
+{"parent": "ZOGlobalLB.lemma_E_5", "child": "ZOGlobalLB_ZOAlg", "via": ["solution", "statement"]}
 {"parent": "ZOGlobalLB.lemma_F_1", "child": "ZOGlobalLB_Params", "via": ["statement"]}
 {"parent": "ZOGlobalLB.lemma_F_1", "child": "ZOGlobalLB_ZOAlg", "via": ["statement"]}
 {"parent": "ZOGlobalLB.theorem_2_1", "child": "ZOGlobalLB_Admissible", "via": ["statement"]}
@@ -19655,21 +19655,21 @@
 {"parent": "ZORiem.RGD.theorem_3_1", "child": "ZORiem_RGD_Algorithm", "via": ["solution", "statement"]}
 {"parent": "ZORiem.RGD.theorem_3_1", "child": "ZORiem_RGD_IsRetraction", "via": ["solution", "statement"]}
 {"parent": "ZORiem.RGD.theorem_3_1", "child": "ZORiem_RGD_rgrad", "via": ["solution", "statement"]}
-{"parent": "ZORiem.RSGD.lemma_3_1", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["statement"]}
-{"parent": "ZORiem.RSGD.lemma_3_1", "child": "ProjLikeRetr_Retractor_tangentBundle", "via": ["statement"]}
-{"parent": "ZORiem.RSGD.lemma_3_1", "child": "ZORiem_RGD_IsRetraction", "via": ["statement"]}
-{"parent": "ZORiem.RSGD.lemma_3_1", "child": "ZORiem_RGD_rgrad", "via": ["statement"]}
-{"parent": "ZORiem.RSGD.lemma_3_1", "child": "ZORiem_RSGD_zoGradBatch", "via": ["statement"]}
+{"parent": "ZORiem.RSGD.lemma_3_1", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RSGD.lemma_3_1", "child": "ProjLikeRetr_Retractor_tangentBundle", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RSGD.lemma_3_1", "child": "ZORiem_RGD_IsRetraction", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RSGD.lemma_3_1", "child": "ZORiem_RGD_rgrad", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RSGD.lemma_3_1", "child": "ZORiem_RSGD_zoGradBatch", "via": ["solution", "statement"]}
 {"parent": "ZORiem.RSGD.proposition_2_1_a", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["solution", "statement"]}
 {"parent": "ZORiem.RSGD.proposition_2_1_a", "child": "ProjLikeRetr_Retractor_tangentBundle", "via": ["solution", "statement"]}
 {"parent": "ZORiem.RSGD.proposition_2_1_a", "child": "ZORiem_RGD_IsRetraction", "via": ["solution", "statement"]}
 {"parent": "ZORiem.RSGD.proposition_2_1_a", "child": "ZORiem_RGD_rgrad", "via": ["solution", "statement"]}
 {"parent": "ZORiem.RSGD.proposition_2_1_a", "child": "ZORiem_RGD_zoGrad", "via": ["solution", "statement"]}
-{"parent": "ZORiem.RSGD.theorem_3_2", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["statement"]}
-{"parent": "ZORiem.RSGD.theorem_3_2", "child": "ProjLikeRetr_Retractor_tangentBundle", "via": ["statement"]}
-{"parent": "ZORiem.RSGD.theorem_3_2", "child": "ZORiem_RGD_IsRetraction", "via": ["statement"]}
-{"parent": "ZORiem.RSGD.theorem_3_2", "child": "ZORiem_RGD_rgrad", "via": ["statement"]}
-{"parent": "ZORiem.RSGD.theorem_3_2", "child": "ZORiem_RSGD_iterate", "via": ["statement"]}
+{"parent": "ZORiem.RSGD.theorem_3_2", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RSGD.theorem_3_2", "child": "ProjLikeRetr_Retractor_tangentBundle", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RSGD.theorem_3_2", "child": "ZORiem_RGD_IsRetraction", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RSGD.theorem_3_2", "child": "ZORiem_RGD_rgrad", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RSGD.theorem_3_2", "child": "ZORiem_RSGD_iterate", "via": ["solution", "statement"]}
 {"parent": "ZORiem_RGD_Algorithm", "child": "ZORiem_RGD_zoGrad", "via": ["statement"]}
 {"parent": "ZORiem_RGD_IsRetraction", "child": "ProjLikeRetr_Retractor_tangentBundle", "via": ["statement"]}
 {"parent": "ZORiem_RGD_rgrad", "child": "ProjLikeRetr_Retractor_tangentBundle", "via": ["statement"]}

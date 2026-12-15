@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_85.Thm_BeyondGomoryHu_Units_theorem_2_4
 -- name    : BeyondGomoryHu.Units.theorem_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T06:49:36.354596+00:00
 -- url     : https://prove2.me/theorems/7b8594fb-49b6-4470-b2c3-6d3c0f5f1bd7

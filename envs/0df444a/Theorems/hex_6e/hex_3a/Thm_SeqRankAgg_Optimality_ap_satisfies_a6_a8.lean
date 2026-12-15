@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_3a.Thm_SeqRankAgg_Optimality_ap_satisfies_a6_a8
 -- name    : SeqRankAgg.Optimality.ap_satisfies_a6_a8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:37:37.549285+00:00
 -- url     : https://prove2.me/theorems/6e3a2d2d-db52-47f6-abde-4f06302c48ca

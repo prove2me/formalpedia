@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_78.Thm_QAlgorithms_Papers_Independent_Claimed50_P06_integralFidelityUnderDomination
 -- name    : QAlgorithms.Papers.Independent.Claimed50.P06.integralFidelityUnderDomination
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T09:07:02.07652+00:00
 -- url     : https://prove2.me/theorems/1d78a86c-d908-4a77-aee0-f52c44893e53

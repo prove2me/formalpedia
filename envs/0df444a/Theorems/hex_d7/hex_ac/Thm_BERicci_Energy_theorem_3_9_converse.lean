@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ac.Thm_BERicci_Energy_theorem_3_9_converse
 -- name    : BERicci.Energy.theorem_3_9_converse
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T03:33:52.721286+00:00
 -- url     : https://prove2.me/theorems/d7ac7a76-3e88-4d6e-b06b-69da1376489c

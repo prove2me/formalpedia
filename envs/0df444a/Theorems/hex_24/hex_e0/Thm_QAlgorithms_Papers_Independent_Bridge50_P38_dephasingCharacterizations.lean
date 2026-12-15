@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e0.Thm_QAlgorithms_Papers_Independent_Bridge50_P38_dephasingCharacterizations
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P38.dephasingCharacterizations
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T18:38:21.065991+00:00
 -- url     : https://prove2.me/theorems/24e08cde-a223-4190-a878-821855dc7f0d

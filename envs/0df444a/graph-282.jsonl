@@ -80497,10 +80497,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k3793", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k0852", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k3906", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.zhangLemma2_O3_perron_inversion", "child": "BoundedPrimeGap_definitions_v2", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangLemma2_O3_perron_inversion", "child": "ZhangMainTerms", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangLemma2_O3_perron_inversion", "child": "ZhangSieve", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangLemma2_O3_perron_inversion", "child": "ZhangLemma2Contour", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k0724", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k0884", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k0857", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -80949,10 +80945,6 @@
 {"parent": "WSubmissionThreeSumLightSourceBucketScatter", "child": "WSubmissionThreeSumSourceBuckets", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k2347", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k1841", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.zhangLemma2_O4_shift_quantitative", "child": "BoundedPrimeGap_definitions_v2", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangLemma2_O4_shift_quantitative", "child": "ZhangMainTerms", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangLemma2_O4_shift_quantitative", "child": "ZhangSieve", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangLemma2_O4_shift_quantitative", "child": "ZhangLemma2Contour", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k1765", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k1880", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k0979", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -89357,10 +89349,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2203", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k2504", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2541", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_TypeIII", "child": "ZhangMainTerms", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_TypeIII", "child": "ZhangTheorem2Interface", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_TypeIII", "child": "BoundedPrimeGap_definitions_v2", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_TypeIII", "child": "ZhangSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k3328", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k1954", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k1928", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -89563,10 +89551,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2131", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k3702", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k2741", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_BV_combination", "child": "ZhangMainTerms", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_BV_combination", "child": "ZhangTheorem2Interface", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_BV_combination", "child": "BoundedPrimeGap_definitions_v2", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_BV_combination", "child": "ZhangSieve", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k3311", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k3826", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k2442", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -89819,10 +89803,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k1579", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k1437", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k2836", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_TypeI_II", "child": "ZhangMainTerms", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_TypeI_II", "child": "ZhangTheorem2Interface", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_TypeI_II", "child": "BoundedPrimeGap_definitions_v2", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_TypeI_II", "child": "ZhangSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3190", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k2709", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3215", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -92158,9 +92138,9 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2501", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k3260", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2378", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_smooth_modulus_distribution", "child": "ZhangMainTerms", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_smooth_modulus_distribution", "child": "BoundedPrimeGap_definitions_v2", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_smooth_modulus_distribution", "child": "ZhangSieve", "via": ["solution", "statement"]}
+{"parent": "BoundedPrimeGap.zhangTheorem2_smooth_modulus_distribution", "child": "ZhangMainTerms", "via": ["statement"]}
+{"parent": "BoundedPrimeGap.zhangTheorem2_smooth_modulus_distribution", "child": "BoundedPrimeGap_definitions_v2", "via": ["statement"]}
+{"parent": "BoundedPrimeGap.zhangTheorem2_smooth_modulus_distribution", "child": "ZhangSieve", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k3250", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2432", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3290", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -93139,9 +93119,6 @@
 {"parent": "DSubmissionCubeEdgeRows", "child": "DSubmissionMultiscaleComposite2", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2585", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3158", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ZhangTheorem2Interface", "child": "ZhangMainTerms", "via": ["statement"]}
-{"parent": "ZhangTheorem2Interface", "child": "BoundedPrimeGap_definitions_v2", "via": ["statement"]}
-{"parent": "ZhangTheorem2Interface", "child": "ZhangSieve", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3328", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k2061", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k2112", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -96634,8 +96611,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_s47", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2301", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_s47", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2303", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_s47", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2316", "via": ["solution"]}
-{"parent": "BoundedPrimeGap.zhang_S1_deviation_estimate", "child": "BoundedPrimeGap.zhangLemma2_O3_perron_inversion", "via": ["solution"]}
-{"parent": "BoundedPrimeGap.zhang_S1_deviation_estimate", "child": "BoundedPrimeGap.zhangLemma2_O4_shift_quantitative", "via": ["solution"]}
 {"parent": "BoundedPrimeGap.zhang_S1_deviation_estimate", "child": "ZhangLemma2Contour", "via": ["solution"]}
 {"parent": "BoundedPrimeGap.zhang_S1_deviation_estimate", "child": "BoundedPrimeGap.zhangLemma2_O2_dirichlet_identity", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_s44", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k2157", "via": ["solution"]}
@@ -97339,10 +97314,6 @@
 {"parent": "CatalyticNC2.uniform_near_nc2_in_catalytic_logspace", "child": "CatalyticNC2.l1_uniform_program", "via": ["solution"]}
 {"parent": "CatalyticNC2.uniform_near_nc2_in_catalytic_logspace", "child": "CatalyticNC2.wide_compile", "via": ["solution"]}
 {"parent": "SimpleOmega94.address_group_fixed_point", "child": "SimpleOmega94.squared_midpoint_consequences", "via": ["solution"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_smooth_modulus_distribution", "child": "BoundedPrimeGap.zhangTheorem2_BV_combination", "via": ["solution"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_smooth_modulus_distribution", "child": "BoundedPrimeGap.zhangTheorem2_TypeI_II", "via": ["solution"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_smooth_modulus_distribution", "child": "BoundedPrimeGap.zhangTheorem2_TypeIII", "via": ["solution"]}
-{"parent": "BoundedPrimeGap.zhangTheorem2_smooth_modulus_distribution", "child": "ZhangTheorem2Interface", "via": ["solution"]}
 {"parent": "TernaryGoldbach.MinorArcs.typeII_b_clean3", "child": "Helfgott.div_totient_lt_book", "via": ["solution"]}
 {"parent": "TernaryGoldbach.MinorArcs.typeII_b_clean3", "child": "WeakGoldbach.platt_grh_verification", "via": ["solution"]}
 {"parent": "TernaryGoldbach.MinorArcs.typeII_b_clean3", "child": "Helfgott.ramare_moebius_book", "via": ["solution"]}
@@ -98200,11 +98171,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k2909", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3967", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3522", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.zhangTypeIII_core", "child": "ZhangSieve", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangTypeIII_core", "child": "ZhangMainTerms", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangTypeIII_core", "child": "ZhangTheorem2Interface", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangTypeIII_core", "child": "BoundedPrimeGap_definitions_v2", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangTypeIII_core", "child": "ZhangTypeIIIInterface", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k3059", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k3054", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k2410", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -98616,11 +98582,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3898", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k3956", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k2447", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.zhangLemma12_birch_bombieri", "child": "ZhangSieve", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangLemma12_birch_bombieri", "child": "ZhangMainTerms", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangLemma12_birch_bombieri", "child": "ZhangTheorem2Interface", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangLemma12_birch_bombieri", "child": "BoundedPrimeGap_definitions_v2", "via": ["statement"]}
-{"parent": "BoundedPrimeGap.zhangLemma12_birch_bombieri", "child": "ZhangTypeIIIInterface", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3562", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3846", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k3496", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -99327,8 +99288,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3550", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3844", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k3623", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ZhangTypeIIIInterface", "child": "ZhangSieve", "via": ["statement"]}
-{"parent": "ZhangTypeIIIInterface", "child": "ZhangTheorem2Interface", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k3943", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Helfgott.a1_numeric_helf", "child": "HelfNumericBase4", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k3384", "child": "GoldbachSieve", "via": ["solution", "statement"]}

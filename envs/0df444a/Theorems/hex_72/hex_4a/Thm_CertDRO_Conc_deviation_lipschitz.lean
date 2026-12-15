@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_4a.Thm_CertDRO_Conc_deviation_lipschitz
 -- name    : CertDRO.Conc.deviation_lipschitz
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:09:43.595613+00:00
 -- url     : https://prove2.me/theorems/724a41d0-90a9-4e61-802e-27ef25f4fc4c

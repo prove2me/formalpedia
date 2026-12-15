@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_76.Thm_ImprovedSteinerForest_Main_lemma_5_1
 -- name    : ImprovedSteinerForest.Main.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T01:27:22.789974+00:00
 -- url     : https://prove2.me/theorems/0976265c-189c-4e3c-bf4d-1007a4e1f861

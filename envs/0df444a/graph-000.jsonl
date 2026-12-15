@@ -12495,8 +12495,8 @@
 {"parent": "AccessibleMaps.eq_23", "child": "AccessibleMaps_inhomogeneousPart", "via": ["solution", "statement"]}
 {"parent": "AccessibleMaps.eq_25", "child": "AccessibleMaps_inhomogeneousPart", "via": ["statement"]}
 {"parent": "AccessibleMaps.inhomogeneous_traceless", "child": "AccessibleMaps_inhomogeneousPart", "via": ["statement"]}
-{"parent": "AccessibleMaps.omega_isDensity", "child": "AccessibleMaps_trA", "via": ["statement"]}
-{"parent": "AccessibleMaps.omega_isDensity", "child": "HayashiHoeffding_IsDensityOp", "via": ["statement"]}
+{"parent": "AccessibleMaps.omega_isDensity", "child": "AccessibleMaps_trA", "via": ["solution", "statement"]}
+{"parent": "AccessibleMaps.omega_isDensity", "child": "HayashiHoeffding_IsDensityOp", "via": ["solution", "statement"]}
 {"parent": "AccessibleMaps.proposition_1", "child": "AccessibleMaps_accessibleMap", "via": ["statement"]}
 {"parent": "AccessibleMaps.proposition_1", "child": "AccessibleMaps_dilationMap", "via": ["statement"]}
 {"parent": "AccessibleMaps.proposition_1", "child": "AccessibleMaps_inhomogeneousPart", "via": ["statement"]}
@@ -19081,7 +19081,7 @@
 {"parent": "AdaOGD_IsMAAdaOGDRun", "child": "AdaOGD_ContinuousGame", "via": ["statement"]}
 {"parent": "AdaOGD_IsMAAdaOGDRun", "child": "AdaOGD_eta", "via": ["statement"]}
 {"parent": "AdamDyn.ConstStep.eq_8_4", "child": "AdamDyn_ConstStep_StochasticModel", "via": ["statement"]}
-{"parent": "AdamDyn.ConstStep.lemma_8_1", "child": "AdamDyn_ConstStep_StochasticModel", "via": ["statement"]}
+{"parent": "AdamDyn.ConstStep.lemma_8_1", "child": "AdamDyn_ConstStep_StochasticModel", "via": ["solution", "statement"]}
 {"parent": "AdamDyn.ConstStep.lemma_8_2", "child": "AdamDyn_ConstStep_StochasticModel", "via": ["statement"]}
 {"parent": "AdamDyn.ConstStep.lemma_8_3", "child": "AdamDyn_ConstStep_StochasticModel", "via": ["statement"]}
 {"parent": "AdamDyn.ConstStep.lemma_8_4", "child": "AdamDyn_ConstStep_StochasticModel", "via": ["statement"]}
@@ -21598,7 +21598,7 @@
 {"parent": "AffinePSD.InfDiv.theorem_2_9", "child": "AffinePSD_Necessity_Process", "via": ["statement"]}
 {"parent": "AffinePSD.Necessity.lemma_3_1", "child": "AffinePSD_Necessity_Cone", "via": ["solution", "statement"]}
 {"parent": "AffinePSD.Necessity.lemma_3_2", "child": "AffinePSD_Necessity_Process", "via": ["statement"]}
-{"parent": "AffinePSD.Necessity.lemma_3_3", "child": "AffinePSD_Necessity_Cone", "via": ["statement"]}
+{"parent": "AffinePSD.Necessity.lemma_3_3", "child": "AffinePSD_Necessity_Cone", "via": ["solution", "statement"]}
 {"parent": "AffinePSD.Necessity.lemma_4_1", "child": "AffinePSD_Necessity_Cone", "via": ["solution", "statement"]}
 {"parent": "AffinePSD.Necessity.lemma_4_17", "child": "AffinePSD_Necessity_Cone", "via": ["solution", "statement"]}
 {"parent": "AffinePSD.Necessity.lemma_4_4", "child": "AffinePSD_Necessity_Cone", "via": ["solution", "statement"]}
@@ -64944,7 +64944,7 @@
 {"parent": "AlpoGe.cyclic_character_logDeriv_locally_bounded_below_record_of_row", "child": "AlpoGeB008", "via": ["solution", "statement"]}
 {"parent": "AlpoGe.cyclic_character_logDeriv_real_bounded_frequently_from_right_of_row", "child": "AlpoGeB008", "via": ["statement"]}
 {"parent": "AlpoGe.everyCharacter_of_row", "child": "AlpoGe.primitive_nonvanishing_below_record_of_row", "via": ["solution"]}
-{"parent": "AlpoGe.everyCharacter_of_row", "child": "AlpoGeB008", "via": ["statement"]}
+{"parent": "AlpoGe.everyCharacter_of_row", "child": "AlpoGeB008", "via": ["solution", "statement"]}
 {"parent": "AlpoGe.everyCharacter_of_row", "child": "TowardsGRH_LW56e2_b83dbbd.dirichlet_zero_free_bound", "via": ["solution"]}
 {"parent": "AlpoGe.galoisLocalGlobalStrong_recParameter", "child": "AlpoGe.galoisLocalGlobal_geometry_witnesses", "via": ["solution"]}
 {"parent": "AlpoGe.galoisLocalGlobalStrong_recParameter", "child": "AlpoGeB008", "via": ["solution", "statement"]}
@@ -67925,7 +67925,7 @@
 {"parent": "ApproxCountRwPHP.Unprovability.lemma_6_5", "child": "ApproxCountRwPHP_Unprovability_Priorities", "via": ["statement"]}
 {"parent": "ApproxCountRwPHP.Unprovability.observation_6_4", "child": "ApproxCountRwPHP_Unprovability_Priorities", "via": ["statement"]}
 {"parent": "ApproxCountRwPHP.Unprovability.theorem_1_5", "child": "ApproxCountRwPHP_Unprovability_APX", "via": ["statement"]}
-{"parent": "ApproxCountRwPHP.Unprovability.theorem_2_1", "child": "ApproxCountRwPHP_Unprovability_HerbrandSyntax", "via": ["statement"]}
+{"parent": "ApproxCountRwPHP.Unprovability.theorem_2_1", "child": "ApproxCountRwPHP_Unprovability_HerbrandSyntax", "via": ["solution", "statement"]}
 {"parent": "ApproxCountRwPHP.Unprovability.theorem_6_3", "child": "ApproxCountRwPHP_Unprovability_Game", "via": ["statement"]}
 {"parent": "ApproxCountRwPHP_Unprovability_APX", "child": "ApproxCountRwPHP_Unprovability_Languages", "via": ["statement"]}
 {"parent": "ApproxCountRwPHP_Unprovability_Circuits", "child": "ApproxCountRwPHP_Unprovability_Cobham", "via": ["statement"]}
@@ -68146,19 +68146,19 @@
 {"parent": "ApproxMWM_Scaling_Algorithm", "child": "ApproxMWM_Scaling_Params", "via": ["statement"]}
 {"parent": "ApproxMWM_Scaling_Property31", "child": "ApproxMWM_Scaling_Algorithm", "via": ["statement"]}
 {"parent": "ApproxNashSet.epsArgMin_iff", "child": "ApproxNashSet_Model", "via": ["solution", "statement"]}
-{"parent": "ApproxNashSet.exists_minimal_on_fibre", "child": "ApproxNashSet_Model", "via": ["statement"]}
-{"parent": "ApproxNashSet.lemma_4_10", "child": "ApproxNashSet_Algorithm", "via": ["statement"]}
-{"parent": "ApproxNashSet.lemma_4_10", "child": "ApproxNashSet_Model", "via": ["statement"]}
-{"parent": "ApproxNashSet.lemma_4_11", "child": "ApproxNashSet_Algorithm", "via": ["statement"]}
-{"parent": "ApproxNashSet.lemma_4_11", "child": "ApproxNashSet_Model", "via": ["statement"]}
+{"parent": "ApproxNashSet.exists_minimal_on_fibre", "child": "ApproxNashSet_Model", "via": ["solution", "statement"]}
+{"parent": "ApproxNashSet.lemma_4_10", "child": "ApproxNashSet_Algorithm", "via": ["solution", "statement"]}
+{"parent": "ApproxNashSet.lemma_4_10", "child": "ApproxNashSet_Model", "via": ["solution", "statement"]}
+{"parent": "ApproxNashSet.lemma_4_11", "child": "ApproxNashSet_Algorithm", "via": ["solution", "statement"]}
+{"parent": "ApproxNashSet.lemma_4_11", "child": "ApproxNashSet_Model", "via": ["solution", "statement"]}
 {"parent": "ApproxNashSet.minimal_mem_convexHull", "child": "ApproxNashSet_Model", "via": ["solution", "statement"]}
 {"parent": "ApproxNashSet.remark_4_5", "child": "ApproxNashSet_Model", "via": ["solution", "statement"]}
 {"parent": "ApproxNashSet.theorem_3_1", "child": "ApproxNashSet_Model", "via": ["solution", "statement"]}
 {"parent": "ApproxNashSet.theorem_3_1", "child": "NashVecOpt_SharedConstraint_Game", "via": ["solution", "statement"]}
 {"parent": "ApproxNashSet.theorem_3_2", "child": "ApproxNashSet_Model", "via": ["solution", "statement"]}
-{"parent": "ApproxNashSet.theorem_4_9", "child": "ApproxNashSet_Algorithm", "via": ["statement"]}
-{"parent": "ApproxNashSet.theorem_4_9", "child": "ApproxNashSet_Model", "via": ["statement"]}
-{"parent": "ApproxNashSet.theorem_4_9", "child": "NashVecOpt_SharedConstraint_Game", "via": ["statement"]}
+{"parent": "ApproxNashSet.theorem_4_9", "child": "ApproxNashSet_Algorithm", "via": ["solution", "statement"]}
+{"parent": "ApproxNashSet.theorem_4_9", "child": "ApproxNashSet_Model", "via": ["solution", "statement"]}
+{"parent": "ApproxNashSet.theorem_4_9", "child": "NashVecOpt_SharedConstraint_Game", "via": ["solution", "statement"]}
 {"parent": "ApproxNashSet_Algorithm", "child": "ApproxNashSet_Model", "via": ["statement"]}
 {"parent": "ApproxOLO.FullInfo.lemma_1", "child": "ApproxOLO_FullInfo_Model", "via": ["solution", "statement"]}
 {"parent": "ApproxOLO.FullInfo.lemma_2", "child": "ApproxOLO_FullInfo_Model", "via": ["solution", "statement"]}
@@ -68326,9 +68326,9 @@
 {"parent": "ApproxVI.lemma_3", "child": "ApproxVI_Yc", "via": ["solution", "statement"]}
 {"parent": "ApproxVI.lemma_7", "child": "ApproxVI_euclNorm", "via": ["solution", "statement"]}
 {"parent": "ApproxVI.lemma_7", "child": "ApproxVI_tSeq", "via": ["solution", "statement"]}
-{"parent": "ApproxVI.theorem_2", "child": "ApproxVI_IsAVI", "via": ["statement"]}
-{"parent": "ApproxVI.theorem_2", "child": "ApproxVI_euclNorm", "via": ["statement"]}
-{"parent": "ApproxVI.theorem_2", "child": "ApproxVI_wNorm", "via": ["statement"]}
+{"parent": "ApproxVI.theorem_2", "child": "ApproxVI_IsAVI", "via": ["solution", "statement"]}
+{"parent": "ApproxVI.theorem_2", "child": "ApproxVI_euclNorm", "via": ["solution", "statement"]}
+{"parent": "ApproxVI.theorem_2", "child": "ApproxVI_wNorm", "via": ["solution", "statement"]}
 {"parent": "ApproxVI_Gc", "child": "ApproxVI_segIdx", "via": ["statement"]}
 {"parent": "ApproxVI_IsMarchaud", "child": "ApproxVI_IsUSC", "via": ["statement"]}
 {"parent": "ApproxVI_IsMarchaud", "child": "ApproxVI_euclNorm", "via": ["statement"]}
@@ -77339,7 +77339,7 @@
 {"parent": "Arxiv1408_1879.second_term_truncation", "child": "Arxiv1408_1879_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1408_1879.surface_integral_equation", "child": "Arxiv1408_1879_Basic", "via": ["statement"]}
 {"parent": "Arxiv1408_1879.two_way_reduces_to_one_way", "child": "Arxiv1408_1879_Basic", "via": ["solution", "statement"]}
-{"parent": "Arxiv1503_02159.one_point_derivative_phase_recovery", "child": "Arxiv1503_02159_Basic", "via": ["statement"]}
+{"parent": "Arxiv1503_02159.one_point_derivative_phase_recovery", "child": "Arxiv1503_02159_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1503_02159.phaseless_global_uniqueness", "child": "Arxiv1503_02159_Basic", "via": ["statement"]}
 {"parent": "Arxiv1503_02159.reflection_coefficient_from_psi", "child": "Arxiv1503_02159_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1503_02159.three_point_phase_recovery", "child": "Arxiv1503_02159_Basic", "via": ["solution", "statement"]}
@@ -77491,8 +77491,8 @@
 {"parent": "Arxiv1810_02867.acoustic_constitutive_reorganisation", "child": "Arxiv1810_02867_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1810_02867.complementary_convolution_reciprocity", "child": "Arxiv1810_02867_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1810_02867.composition_operator_symmetries", "child": "Arxiv1810_02867_Basic", "via": ["solution", "statement"]}
-{"parent": "Arxiv1810_02867.convolution_reciprocity", "child": "Arxiv1810_02867_Basic", "via": ["statement"]}
-{"parent": "Arxiv1810_02867.correlation_reciprocity", "child": "Arxiv1810_02867_Basic", "via": ["statement"]}
+{"parent": "Arxiv1810_02867.convolution_reciprocity", "child": "Arxiv1810_02867_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1810_02867.correlation_reciprocity", "child": "Arxiv1810_02867_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1810_02867.em_constitutive_reorganisation", "child": "Arxiv1810_02867_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1810_02867.matrix_vector_wave_equation", "child": "Arxiv1810_02867_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1810_02867.one_dimensional_solutions", "child": "Arxiv1810_02867_Basic", "via": ["solution", "statement"]}
@@ -77530,7 +77530,7 @@
 {"parent": "Arxiv1906_02008.born_strip_uniqueness", "child": "Arxiv1906_02008_Basic", "via": ["statement"]}
 {"parent": "Arxiv1906_02008.generalized_bojarski_identity", "child": "Arxiv1906_02008_Basic", "via": ["statement"]}
 {"parent": "Arxiv1906_02008.indicators_constant_on_hyperplanes", "child": "Arxiv1906_02008_Basic", "via": ["solution", "statement"]}
-{"parent": "Arxiv1906_02008.kirchhoff_strip_uniqueness", "child": "Arxiv1906_02008_Basic", "via": ["statement"]}
+{"parent": "Arxiv1906_02008.kirchhoff_strip_uniqueness", "child": "Arxiv1906_02008_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1906_02008.point_scatterer_hyperplanes_unique", "child": "Arxiv1906_02008_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1906_02603.amplitude_histogram", "child": "Arxiv1906_02603_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1906_02603.appendix_envelope_histogram", "child": "Arxiv1906_02603_Basic", "via": ["solution", "statement"]}
@@ -77732,7 +77732,7 @@
 {"parent": "Arxiv2608_05214.glm_equation", "child": "Arxiv2608_05214_Basic", "via": ["statement"]}
 {"parent": "Arxiv2608_05214.liouville_schrodinger", "child": "Arxiv2608_05214_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv2608_05214.one_way_decomposition", "child": "Arxiv2608_05214_Basic", "via": ["solution", "statement"]}
-{"parent": "Arxiv2608_05214.ray_expansion_front_amplitude", "child": "Arxiv2608_05214_Basic", "via": ["statement"]}
+{"parent": "Arxiv2608_05214.ray_expansion_front_amplitude", "child": "Arxiv2608_05214_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv2608_05214.single_interface_reflection", "child": "Arxiv2608_05214_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv2608_05214.surface_decomposition_angle", "child": "Arxiv2608_05214_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv2608_05214.traveltime_webster_horn", "child": "Arxiv2608_05214_Basic", "via": ["solution", "statement"]}

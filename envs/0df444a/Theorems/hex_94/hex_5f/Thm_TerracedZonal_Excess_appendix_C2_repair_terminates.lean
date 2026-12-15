@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_5f.Thm_TerracedZonal_Excess_appendix_C2_repair_terminates
 -- name    : TerracedZonal.Excess.appendix_C2_repair_terminates
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:06:30.288675+00:00
 -- url     : https://prove2.me/theorems/945f6c81-d565-48b7-b5fa-27440dc65cff

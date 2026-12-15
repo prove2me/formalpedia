@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_10.Thm_CompactRouting_Labeled_lemma_7
 -- name    : CompactRouting.Labeled.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:07:22.802176+00:00
 -- url     : https://prove2.me/theorems/871071c1-492e-46bf-94db-4e545a7b31aa

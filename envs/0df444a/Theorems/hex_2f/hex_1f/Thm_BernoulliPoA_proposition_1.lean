@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_1f.Thm_BernoulliPoA_proposition_1
 -- name    : BernoulliPoA.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T12:44:52.223876+00:00
 -- url     : https://prove2.me/theorems/2f1f8549-967f-4f19-90e3-7d9c1f813e33

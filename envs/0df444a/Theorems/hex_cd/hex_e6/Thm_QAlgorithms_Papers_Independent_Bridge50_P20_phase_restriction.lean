@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_e6.Thm_QAlgorithms_Papers_Independent_Bridge50_P20_phase_restriction
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P20.phase_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T15:07:19.048196+00:00
 -- url     : https://prove2.me/theorems/cde6613b-cbd2-4ed7-a423-ed518c481e70

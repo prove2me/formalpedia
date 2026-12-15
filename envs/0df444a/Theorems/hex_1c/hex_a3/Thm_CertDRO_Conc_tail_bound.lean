@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a3.Thm_CertDRO_Conc_tail_bound
 -- name    : CertDRO.Conc.tail_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:09:20.709933+00:00
 -- url     : https://prove2.me/theorems/1ca32d4f-c067-4dc4-9de1-2136d3b03ff5

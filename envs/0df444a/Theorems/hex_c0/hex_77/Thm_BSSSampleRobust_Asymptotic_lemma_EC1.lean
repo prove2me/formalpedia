@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_77.Thm_BSSSampleRobust_Asymptotic_lemma_EC1
 -- name    : BSSSampleRobust.Asymptotic.lemma_EC1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T22:27:44.641979+00:00
 -- url     : https://prove2.me/theorems/c0774702-d7a4-4da0-b6e9-d84625ebbb80

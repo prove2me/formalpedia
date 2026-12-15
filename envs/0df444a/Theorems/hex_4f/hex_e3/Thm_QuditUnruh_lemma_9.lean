@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e3.Thm_QuditUnruh_lemma_9
 -- name    : QuditUnruh.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:09:12.273602+00:00
 -- url     : https://prove2.me/theorems/4fe339cc-d51f-5bdf-9621-56ee7c8641c2

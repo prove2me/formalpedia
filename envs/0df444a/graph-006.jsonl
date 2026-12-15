@@ -48269,7 +48269,7 @@
 {"parent": "DirectFidelity.RandomState.eq_38", "child": "DirectFidelity_RandomState_Setting", "via": ["statement"]}
 {"parent": "DirectFidelity.RandomState.lemma_1", "child": "DirectFidelity_RandomState_Setting", "via": ["statement"]}
 {"parent": "DirectFidelity.RandomState.mean_inner_eq_zero", "child": "DirectFidelity_RandomState_Setting", "via": ["solution", "statement"]}
-{"parent": "DirectFidelity.RandomState.mean_pauli_eq_zero", "child": "DirectFidelity_RandomState_Setting", "via": ["statement"]}
+{"parent": "DirectFidelity.RandomState.mean_pauli_eq_zero", "child": "DirectFidelity_RandomState_Setting", "via": ["solution", "statement"]}
 {"parent": "DirectFidelity.State.dfe_guarantee", "child": "DirectFidelity.State.eq_5", "via": ["solution"]}
 {"parent": "DirectFidelity.State.dfe_guarantee", "child": "DirectFidelity.State.eq_8", "via": ["solution"]}
 {"parent": "DirectFidelity.State.dfe_guarantee", "child": "DirectFidelity.State.prob_normalized", "via": ["solution"]}
@@ -69882,7 +69882,7 @@
 {"parent": "EdgeTransBiCayley.BiAbelian.proposition_4_1_b", "child": "EdgeTransBiCayley_BiAbelian_Setting", "via": ["solution", "statement"]}
 {"parent": "EdgeTransBiCayley.BiAbelian.proposition_4_2", "child": "EdgeTransBiCayley_BiAbelian_Setting", "via": ["statement"]}
 {"parent": "EdgeTransBiCayley.BiAbelian.semisymmetric_R_L_empty", "child": "EdgeTransBiCayley_BiAbelian_Setting", "via": ["solution", "statement"]}
-{"parent": "EdgeTransBiCayley.BiDihedrant.example_6_2", "child": "EdgeTransBiCayley_BiDihedrant_Gamma", "via": ["statement"]}
+{"parent": "EdgeTransBiCayley.BiDihedrant.example_6_2", "child": "EdgeTransBiCayley_BiDihedrant_Gamma", "via": ["solution", "statement"]}
 {"parent": "EdgeTransBiCayley.BiDihedrant.proposition_2_1_b", "child": "EdgeTransBiCayley_BiDihedrant_Setting", "via": ["solution", "statement"]}
 {"parent": "EdgeTransBiCayley.BiDihedrant.proposition_2_2", "child": "EdgeTransBiCayley_BiDihedrant_Setting", "via": ["solution", "statement"]}
 {"parent": "EdgeTransBiCayley.BiDihedrant.proposition_6_4", "child": "EdgeTransBiCayley_BiDihedrant_Gamma", "via": ["statement"]}
@@ -70879,8 +70879,8 @@
 {"parent": "EffResSparsify.ResistanceSketch.lemma_9", "child": "HarmonicGames_Decomposition_Pinv", "via": ["solution", "statement"]}
 {"parent": "EffResSparsify.ResistanceSketch.proposition_10", "child": "EffResSparsify_ResistanceSketch_Graph", "via": ["statement"]}
 {"parent": "EffResSparsify.ResistanceSketch.proposition_10", "child": "HarmonicGames_Decomposition_Pinv", "via": ["statement"]}
-{"parent": "EffResSparsify.ResistanceSketch.sum_weight_resistance", "child": "EffResSparsify_ResistanceSketch_Graph", "via": ["statement"]}
-{"parent": "EffResSparsify.ResistanceSketch.sum_weight_resistance", "child": "HarmonicGames_Decomposition_Pinv", "via": ["statement"]}
+{"parent": "EffResSparsify.ResistanceSketch.sum_weight_resistance", "child": "EffResSparsify_ResistanceSketch_Graph", "via": ["solution", "statement"]}
+{"parent": "EffResSparsify.ResistanceSketch.sum_weight_resistance", "child": "HarmonicGames_Decomposition_Pinv", "via": ["solution", "statement"]}
 {"parent": "EffResSparsify.Sampling.lemma_3_i", "child": "EffResSparsify_Sampling_Defs", "via": ["solution", "statement"]}
 {"parent": "EffResSparsify.Sampling.lemma_3_ii", "child": "EffResSparsify_Sampling_Defs", "via": ["solution", "statement"]}
 {"parent": "EffResSparsify.Sampling.lemma_3_iii", "child": "EffResSparsify_Sampling_Defs", "via": ["statement"]}
@@ -86788,7 +86788,7 @@
 {"parent": "EqualSubsetSum.Faster.lemma_7_1", "child": "SubsetSumPartialMatch_SubsetSum_RAM", "via": ["statement"]}
 {"parent": "EqualSubsetSum.Faster.lemma_A_1", "child": "EqualSubsetSum_Faster_Problem", "via": ["statement"]}
 {"parent": "EqualSubsetSum.Faster.lemma_A_1", "child": "SubsetSumPartialMatch_SubsetSum_RAM", "via": ["statement"]}
-{"parent": "EqualSubsetSum.Faster.lemma_B_1", "child": "EqualSubsetSum_Faster_Exponents", "via": ["statement"]}
+{"parent": "EqualSubsetSum.Faster.lemma_B_1", "child": "EqualSubsetSum_Faster_Exponents", "via": ["solution", "statement"]}
 {"parent": "EqualSubsetSum.Faster.theorem_1_1", "child": "EqualSubsetSum_Faster_Problem", "via": ["statement"]}
 {"parent": "EqualSubsetSum.Faster.theorem_1_1", "child": "SubsetSumPartialMatch_SubsetSum_RAM", "via": ["statement"]}
 {"parent": "EqualSubsetSum.Faster.theorem_4_1", "child": "EqualSubsetSum_Faster_Exponents", "via": ["statement"]}
@@ -91242,7 +91242,7 @@
 {"parent": "Erdos624.core_compression_surplus", "child": "Erdos624_defs", "via": ["solution", "statement"]}
 {"parent": "Erdos624.counting_bound", "child": "Erdos624_defs", "via": ["solution", "statement"]}
 {"parent": "Erdos624.dense_pool_intersection", "child": "Erdos624.dense_pool_intersection_cleared", "via": ["solution"]}
-{"parent": "Erdos624.erdos_624", "child": "Erdos624_defs", "via": ["statement"]}
+{"parent": "Erdos624.erdos_624", "child": "Erdos624_defs", "via": ["solution", "statement"]}
 {"parent": "Erdos624.erdos_624_of_bounded_track_resilience", "child": "Erdos624_defs", "via": ["solution", "statement"]}
 {"parent": "Erdos624.five_moment_certificate", "child": "Erdos624_defs", "via": ["solution", "statement"]}
 {"parent": "Erdos624.lt_H_mono", "child": "Erdos624_defs", "via": ["solution", "statement"]}
@@ -95813,13 +95813,13 @@
 {"parent": "EuclidSPAgg.corollary_8_3", "child": "EuclidSPAgg_IsNormalized", "via": ["statement"]}
 {"parent": "EuclidSPAgg.corollary_8_3", "child": "EuclidSPAgg_Q", "via": ["statement"]}
 {"parent": "EuclidSPAgg.eq_8_2", "child": "EuclidSPAgg_medianRatio", "via": ["statement"]}
-{"parent": "EuclidSPAgg.lemma_8_2", "child": "EuclidSPAgg_AR", "via": ["statement"]}
-{"parent": "EuclidSPAgg.lemma_8_2", "child": "EuclidSPAgg_IsStrategyproof", "via": ["statement"]}
-{"parent": "EuclidSPAgg.lemma_8_2", "child": "EuclidSPAgg_menu", "via": ["statement"]}
+{"parent": "EuclidSPAgg.lemma_8_2", "child": "EuclidSPAgg_AR", "via": ["solution", "statement"]}
+{"parent": "EuclidSPAgg.lemma_8_2", "child": "EuclidSPAgg_IsStrategyproof", "via": ["solution", "statement"]}
+{"parent": "EuclidSPAgg.lemma_8_2", "child": "EuclidSPAgg_menu", "via": ["solution", "statement"]}
 {"parent": "EuclidSPAgg.lemma_8_4", "child": "EuclidSPAgg_Q", "via": ["statement"]}
 {"parent": "EuclidSPAgg.lemma_8_4", "child": "EuclidSPAgg_medianRatio", "via": ["statement"]}
-{"parent": "EuclidSPAgg.proposition_2_2", "child": "RBMSensitivity_E", "via": ["statement"]}
-{"parent": "EuclidSPAgg.proposition_2_2", "child": "SuperPolyak_solutionSet", "via": ["statement"]}
+{"parent": "EuclidSPAgg.proposition_2_2", "child": "RBMSensitivity_E", "via": ["solution", "statement"]}
+{"parent": "EuclidSPAgg.proposition_2_2", "child": "SuperPolyak_solutionSet", "via": ["solution", "statement"]}
 {"parent": "EuclidSPAgg.proposition_3_2", "child": "EuclidSPAgg_Absorbs", "via": ["statement"]}
 {"parent": "EuclidSPAgg.proposition_3_2", "child": "EuclidSPAgg_IsAnonymous", "via": ["statement"]}
 {"parent": "EuclidSPAgg.proposition_3_2", "child": "EuclidSPAgg_IsNormalized", "via": ["statement"]}

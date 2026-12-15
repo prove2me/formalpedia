@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_58.Thm_IncInfoDebt_FallenAngel_d25_intensity_eq_deriv
 -- name    : IncInfoDebt.FallenAngel.d25_intensity_eq_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T16:18:32.322863+00:00
 -- url     : https://prove2.me/theorems/4558b3be-15ba-4d8b-9efc-5220083ff134

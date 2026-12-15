@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b3.Thm_QAlgorithms_Papers_Independent_Intake100_P56_entanglementReversal
 -- name    : QAlgorithms.Papers.Independent.Intake100.P56.entanglementReversal
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T13:54:10.446077+00:00
 -- url     : https://prove2.me/theorems/dab33b37-0a26-4b15-ae82-fa592457d6bb

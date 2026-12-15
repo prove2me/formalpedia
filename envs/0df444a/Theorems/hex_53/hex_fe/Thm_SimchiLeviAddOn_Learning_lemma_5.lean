@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_fe.Thm_SimchiLeviAddOn_Learning_lemma_5
 -- name    : SimchiLeviAddOn.Learning.lemma_5
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T01:59:59.210956+00:00
 -- url     : https://prove2.me/theorems/53feba35-f98e-45bb-b604-7b687066db73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_dc.Thm_SimchiLeviAddOn_Learning_lemma_3
 -- name    : SimchiLeviAddOn.Learning.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T01:59:06.923656+00:00
 -- url     : https://prove2.me/theorems/82dc8654-4e73-4b7b-8a33-5565fb132b3f

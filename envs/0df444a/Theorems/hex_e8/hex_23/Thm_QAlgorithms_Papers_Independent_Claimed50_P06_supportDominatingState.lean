@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_23.Thm_QAlgorithms_Papers_Independent_Claimed50_P06_supportDominatingState
 -- name    : QAlgorithms.Papers.Independent.Claimed50.P06.supportDominatingState
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T09:06:22.072245+00:00
 -- url     : https://prove2.me/theorems/e823ab59-fcd3-4c27-9939-8c0332a9fd2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_41.Thm_Prove2MeNumericalSemigroupLeafType_infinite_counterfamily
 -- name    : Prove2MeNumericalSemigroupLeafType.infinite_counterfamily
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:15:14.555506+00:00
 -- url     : https://prove2.me/theorems/ea41a132-ac10-5918-ab23-50c68b91bf64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f9.Thm_LogNegMonotone_logneg_locc
 -- name    : LogNegMonotone.logneg_locc
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:38:07.985354+00:00
 -- url     : https://prove2.me/theorems/11f9446c-3769-5838-b8e3-b8d393f31430

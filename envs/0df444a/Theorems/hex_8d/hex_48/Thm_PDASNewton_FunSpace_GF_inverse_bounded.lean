@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_48.Thm_PDASNewton_FunSpace_GF_inverse_bounded
 -- name    : PDASNewton.FunSpace.GF_inverse_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T02:13:14.642264+00:00
 -- url     : https://prove2.me/theorems/8d485c97-f794-48c5-ba0a-26d86201c6af

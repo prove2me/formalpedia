@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_c4.Thm_SqrtAgreement_SRA_expE_concentration
 -- name    : SqrtAgreement.SRA.expE_concentration
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:43:42.594375+00:00
 -- url     : https://prove2.me/theorems/a8c46450-e462-450f-bdcb-e9dad8bd7e34

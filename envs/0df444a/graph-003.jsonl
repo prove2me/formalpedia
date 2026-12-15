@@ -23211,10 +23211,10 @@
 {"parent": "CancelFreeHessian.Formula.cost", "child": "CongruencyTU_Machine", "via": ["statement"]}
 {"parent": "CancelFreeHessian.Formula.eq_1", "child": "CancelFreeHessian_Formula_Graph", "via": ["statement"]}
 {"parent": "CancelFreeHessian.Formula.eq_1", "child": "CancelFreeHessian_Formula_Tree", "via": ["statement"]}
-{"parent": "CancelFreeHessian.Formula.eq_2", "child": "CancelFreeHessian_Formula_Graph", "via": ["statement"]}
-{"parent": "CancelFreeHessian.Formula.eq_2", "child": "CancelFreeHessian_Formula_Tree", "via": ["statement"]}
-{"parent": "CancelFreeHessian.Formula.eq_3", "child": "CancelFreeHessian_Formula_Graph", "via": ["statement"]}
-{"parent": "CancelFreeHessian.Formula.eq_3", "child": "CancelFreeHessian_Formula_Tree", "via": ["statement"]}
+{"parent": "CancelFreeHessian.Formula.eq_2", "child": "CancelFreeHessian_Formula_Graph", "via": ["solution", "statement"]}
+{"parent": "CancelFreeHessian.Formula.eq_2", "child": "CancelFreeHessian_Formula_Tree", "via": ["solution", "statement"]}
+{"parent": "CancelFreeHessian.Formula.eq_3", "child": "CancelFreeHessian_Formula_Graph", "via": ["solution", "statement"]}
+{"parent": "CancelFreeHessian.Formula.eq_3", "child": "CancelFreeHessian_Formula_Tree", "via": ["solution", "statement"]}
 {"parent": "CancelFreeHessian.Formula.eq_4", "child": "CancelFreeHessian_Formula_Graph", "via": ["statement"]}
 {"parent": "CancelFreeHessian.Formula.eq_4", "child": "CancelFreeHessian_Formula_Tree", "via": ["statement"]}
 {"parent": "CancelFreeHessian.Formula.eq_5", "child": "CancelFreeHessian_Formula_Graph", "via": ["statement"]}
@@ -24162,8 +24162,8 @@
 {"parent": "CascadeCC.arrival_deviation_bound", "child": "CascadeCC_Analysis", "via": ["solution", "statement"]}
 {"parent": "CascadeCC.claim_EC2_permutation", "child": "CascadeCC_Analysis", "via": ["solution", "statement"]}
 {"parent": "CascadeCC.eq_17_rate_expansion", "child": "CascadeCC_Analysis", "via": ["statement"]}
-{"parent": "CascadeCC.lemma_4_domination", "child": "CascadeCC_Analysis", "via": ["statement"]}
-{"parent": "CascadeCC.lemma_4_stationary_optimum", "child": "CascadeCC_Analysis", "via": ["statement"]}
+{"parent": "CascadeCC.lemma_4_domination", "child": "CascadeCC_Analysis", "via": ["solution", "statement"]}
+{"parent": "CascadeCC.lemma_4_stationary_optimum", "child": "CascadeCC_Analysis", "via": ["solution", "statement"]}
 {"parent": "CascadeCC.lemma_5_rate_below_u", "child": "CascadeCC_Analysis", "via": ["solution", "statement"]}
 {"parent": "CascadeCC.lemma_EC1_joint_concavity", "child": "CascadeCC_Analysis", "via": ["statement"]}
 {"parent": "CascadeCC.lemma_EC2", "child": "CascadeCC_Analysis", "via": ["statement"]}
@@ -49397,12 +49397,12 @@
 {"parent": "CerfCloning_Isotropic_Model", "child": "WildeQIT_partialTrace", "via": ["statement"]}
 {"parent": "CertDRO.Conc.cost_bound", "child": "CertDRO_Conc_model", "via": ["solution", "statement"]}
 {"parent": "CertDRO.Conc.cover_implication", "child": "CertDRO_Conc_model", "via": ["solution", "statement"]}
-{"parent": "CertDRO.Conc.deviation_lipschitz", "child": "CertDRO_Conc_model", "via": ["statement"]}
+{"parent": "CertDRO.Conc.deviation_lipschitz", "child": "CertDRO_Conc_model", "via": ["solution", "statement"]}
 {"parent": "CertDRO.Conc.eq_16_transport_lipschitz", "child": "CertDRO_Conc_model", "via": ["solution", "statement"]}
 {"parent": "CertDRO.Conc.eq_4_strong_concavity", "child": "CertDRO_Conc_model", "via": ["solution", "statement"]}
-{"parent": "CertDRO.Conc.hoeffding_fixed", "child": "CertDRO_Conc_model", "via": ["statement"]}
-{"parent": "CertDRO.Conc.lemma_5", "child": "CertDRO_Conc_model", "via": ["statement"]}
-{"parent": "CertDRO.Conc.tail_bound", "child": "CertDRO_Conc_model", "via": ["statement"]}
+{"parent": "CertDRO.Conc.hoeffding_fixed", "child": "CertDRO_Conc_model", "via": ["solution", "statement"]}
+{"parent": "CertDRO.Conc.lemma_5", "child": "CertDRO_Conc_model", "via": ["solution", "statement"]}
+{"parent": "CertDRO.Conc.tail_bound", "child": "CertDRO_Conc_model", "via": ["solution", "statement"]}
 {"parent": "CertDRO.NNSmooth.alpha_beta_recursion", "child": "CertDRO_NNSmooth_Network", "via": ["solution", "statement"]}
 {"parent": "CertDRO.NNSmooth.corollary_4", "child": "CertDRO_NNSmooth_Network", "via": ["solution", "statement"]}
 {"parent": "CertDRO.NNSmooth.corollary_4", "child": "CertDRO_NNSmooth_Softmax", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_89.Thm_PDASNewton_FunSpace_reduced_map_slant_differentiable
 -- name    : PDASNewton.FunSpace.reduced_map_slant_differentiable
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T02:13:14.900485+00:00
 -- url     : https://prove2.me/theorems/6489dd9e-80ce-4f8b-a997-47657f77f068

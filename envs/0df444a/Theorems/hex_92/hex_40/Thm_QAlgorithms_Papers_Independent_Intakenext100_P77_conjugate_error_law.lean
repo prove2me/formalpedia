@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_40.Thm_QAlgorithms_Papers_Independent_Intakenext100_P77_conjugate_error_law
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P77.conjugate_error_law
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:57:37.033651+00:00
 -- url     : https://prove2.me/theorems/92402209-948e-4b88-912a-c322fa0db130

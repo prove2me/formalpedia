@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ce.Thm_TerracedZonal_Excess_eq_E4_beta_integral
 -- name    : TerracedZonal.Excess.eq_E4_beta_integral
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:05:18.40486+00:00
 -- url     : https://prove2.me/theorems/0dceae36-9d87-4a3e-82de-012ddfcced14

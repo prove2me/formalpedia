@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_62.Thm_WolfAreaLaw_thermalState_minimizes_freeEnergy
 -- name    : WolfAreaLaw.thermalState_minimizes_freeEnergy
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:51:14.657194+00:00
 -- url     : https://prove2.me/theorems/896273f5-5812-48c8-896e-9482801ae77c

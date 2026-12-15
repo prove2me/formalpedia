@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_9f.Thm_QAlgorithms_Papers_Independent_Bridge50_P30_kraus_matrix_diagonal_action_and_converse
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P30.kraus_matrix_diagonal_action_and_converse
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T18:34:15.639776+00:00
 -- url     : https://prove2.me/theorems/cb9fc2a2-b5ec-49db-a079-e0f3c280639c

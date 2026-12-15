@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_5e.Thm_FinalStateConjecture_final_state_conjecture
 -- name    : FinalStateConjecture.final_state_conjecture
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-14T17:08:19.619986+00:00
 -- url     : https://prove2.me/theorems/985e8808-b0c7-5c47-9843-32285900cfff

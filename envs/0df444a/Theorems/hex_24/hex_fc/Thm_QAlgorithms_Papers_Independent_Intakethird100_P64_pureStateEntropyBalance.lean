@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_fc.Thm_QAlgorithms_Papers_Independent_Intakethird100_P64_pureStateEntropyBalance
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P64.pureStateEntropyBalance
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T08:34:26.772364+00:00
 -- url     : https://prove2.me/theorems/24fc94f3-7e3b-4ff9-a63c-892423e0f821

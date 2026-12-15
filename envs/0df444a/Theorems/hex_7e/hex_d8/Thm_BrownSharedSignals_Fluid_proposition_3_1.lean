@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d8.Thm_BrownSharedSignals_Fluid_proposition_3_1
 -- name    : BrownSharedSignals.Fluid.proposition_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T01:53:49.93754+00:00
 -- url     : https://prove2.me/theorems/7ed805fe-9af2-4450-836f-3f53cd57fec9

@@ -71474,8 +71474,8 @@
 {"parent": "MultiParamQEC.eq_21_fixed_code", "child": "MultiParamQEC_JNTQEC", "via": ["statement"]}
 {"parent": "MultiParamQEC.eq_25_code_iff", "child": "MultiParamQEC_SDP", "via": ["statement"]}
 {"parent": "MultiParamQEC.eq_26_pre_sdp", "child": "MultiParamQEC_SDP", "via": ["statement"]}
-{"parent": "MultiParamQEC.gamma_rotation", "child": "MultiParamQEC_SDP", "via": ["statement"]}
-{"parent": "MultiParamQEC.jnt_derivative", "child": "MultiParamQEC_JNTQEC", "via": ["statement"]}
+{"parent": "MultiParamQEC.gamma_rotation", "child": "MultiParamQEC_SDP", "via": ["solution", "statement"]}
+{"parent": "MultiParamQEC.jnt_derivative", "child": "MultiParamQEC_JNTQEC", "via": ["solution", "statement"]}
 {"parent": "MultiParamQEC.theorem_2_optimal_jnt_qec", "child": "MultiParamQEC_SDP", "via": ["statement"]}
 {"parent": "MultiParamQEC_Estimation", "child": "ObliviousRSP_IsPOVM", "via": ["statement"]}
 {"parent": "MultiParamQEC_JNTQEC", "child": "MultiParamQEC_Estimation", "via": ["statement"]}
@@ -94524,9 +94524,9 @@
 {"parent": "NMAffExt.LBP.lemma_A_1", "child": "NMAffExt_LBP_Markers", "via": ["statement"]}
 {"parent": "NMAffExt.LBP.lemma_A_1", "child": "NMAffExt_LBP_Program", "via": ["statement"]}
 {"parent": "NMAffExt.LBP.lemma_A_1", "child": "QuadExt_Main_Sources", "via": ["statement"]}
-{"parent": "NMAffExt.LBP.lemma_A_3", "child": "NMAffExt_LBP_Basic", "via": ["statement"]}
-{"parent": "NMAffExt.LBP.lemma_A_3", "child": "NMAffExt_LBP_NonMalleable", "via": ["statement"]}
-{"parent": "NMAffExt.LBP.lemma_A_3", "child": "QuadExt_Main_Sources", "via": ["statement"]}
+{"parent": "NMAffExt.LBP.lemma_A_3", "child": "NMAffExt_LBP_Basic", "via": ["solution", "statement"]}
+{"parent": "NMAffExt.LBP.lemma_A_3", "child": "NMAffExt_LBP_NonMalleable", "via": ["solution", "statement"]}
+{"parent": "NMAffExt.LBP.lemma_A_3", "child": "QuadExt_Main_Sources", "via": ["solution", "statement"]}
 {"parent": "NMAffExt.LBP.theorem_1_6", "child": "NMAffExt_LBP_Basic", "via": ["statement"]}
 {"parent": "NMAffExt.LBP.theorem_1_6", "child": "NMAffExt_LBP_NonMalleable", "via": ["statement"]}
 {"parent": "NMAffExt.LBP.theorem_1_6", "child": "NMAffExt_LBP_Program", "via": ["statement"]}
@@ -99819,8 +99819,8 @@
 {"parent": "NeedPersuasion.FirstBest.lemma_2_lex", "child": "NeedPersuasion_FirstBest_Model", "via": ["statement"]}
 {"parent": "NeedPersuasion.FirstBest.lemma_2_lex", "child": "NeedPersuasion_FirstBest_Objects", "via": ["statement"]}
 {"parent": "NeedPersuasion.FirstBest.lemma_3", "child": "NeedPersuasion_FirstBest_Model", "via": ["solution", "statement"]}
-{"parent": "NeedPersuasion.FirstBest.lemma_4", "child": "NeedPersuasion_FirstBest_Model", "via": ["statement"]}
-{"parent": "NeedPersuasion.FirstBest.lemma_4", "child": "NeedPersuasion_FirstBest_Objects", "via": ["statement"]}
+{"parent": "NeedPersuasion.FirstBest.lemma_4", "child": "NeedPersuasion_FirstBest_Model", "via": ["solution", "statement"]}
+{"parent": "NeedPersuasion.FirstBest.lemma_4", "child": "NeedPersuasion_FirstBest_Objects", "via": ["solution", "statement"]}
 {"parent": "NeedPersuasion.FirstBest.lemma_5_1", "child": "NeedPersuasion_FirstBest_Model", "via": ["solution", "statement"]}
 {"parent": "NeedPersuasion.FirstBest.lemma_5_1", "child": "NeedPersuasion_FirstBest_Objects", "via": ["solution", "statement"]}
 {"parent": "NeedPersuasion.FirstBest.lemma_6", "child": "NeedPersuasion_FirstBest_Model", "via": ["solution", "statement"]}

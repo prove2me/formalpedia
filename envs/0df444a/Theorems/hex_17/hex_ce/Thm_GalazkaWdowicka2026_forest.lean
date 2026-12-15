@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ce.Thm_GalazkaWdowicka2026_forest
 -- name    : GalazkaWdowicka2026.forest
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T13:00:46.240082+00:00
 -- url     : https://prove2.me/theorems/17ce0af4-3d2d-5966-9381-35c1dbe4b12c

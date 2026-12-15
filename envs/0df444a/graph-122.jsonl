@@ -20152,8 +20152,8 @@
 {"parent": "GlobalTheory.NewRecip.ine_le_of_normal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CocycleUnramifiedOutsideVanishOnKernel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NewRecip.ine_le_of_normal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TwistedRepresentationKillsSmallSubgroupStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NewRecip.ine_le_of_normal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_VecPairApply", "via": ["solution", "statement"]}
-{"parent": "MatchIndiff.PublicSM.lemma_D_17_nonempty", "child": "MatchIndiff_PublicSM_Model", "via": ["statement"]}
-{"parent": "MatchIndiff.PublicSM.lemma_D_17_nonempty", "child": "MatchIndiff_PublicSM_Tape", "via": ["statement"]}
+{"parent": "MatchIndiff.PublicSM.lemma_D_17_nonempty", "child": "MatchIndiff_PublicSM_Model", "via": ["solution", "statement"]}
+{"parent": "MatchIndiff.PublicSM.lemma_D_17_nonempty", "child": "MatchIndiff_PublicSM_Tape", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IrrepAveragesFinDimSmoothOfKTypesAndPolyAverages", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_MeasurePreservingMulRight", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IrrepAveragesFinDimSmoothOfKTypesAndPolyAverages", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_VdmSplit", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IrrepAveragesFinDimSmoothOfKTypesAndPolyAverages", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolyAveragesFiniteWeightStableSubspace", "via": ["statement"]}

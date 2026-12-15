@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_02.Thm_QAlgorithms_Papers_Independent_Extend50_P16_proposition12_nonmonogamous
 -- name    : QAlgorithms.Papers.Independent.Extend50.P16.proposition12_nonmonogamous
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:06:21.579991+00:00
 -- url     : https://prove2.me/theorems/e602afe9-a95b-479f-aab8-d45f380b8331

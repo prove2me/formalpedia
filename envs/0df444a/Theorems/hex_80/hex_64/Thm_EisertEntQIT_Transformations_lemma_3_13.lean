@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_64.Thm_EisertEntQIT_Transformations_lemma_3_13
 -- name    : EisertEntQIT.Transformations.lemma_3_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:11:08.316762+00:00
 -- url     : https://prove2.me/theorems/8064c831-5e89-56ed-903b-3898565b6d12

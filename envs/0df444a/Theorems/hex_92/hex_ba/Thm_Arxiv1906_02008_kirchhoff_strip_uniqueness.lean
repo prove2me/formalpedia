@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ba.Thm_Arxiv1906_02008_kirchhoff_strip_uniqueness
 -- name    : Arxiv1906_02008.kirchhoff_strip_uniqueness
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T15:10:38.49983+00:00
 -- url     : https://prove2.me/theorems/92ba7501-83dc-4861-94c1-ecc32f52a09a

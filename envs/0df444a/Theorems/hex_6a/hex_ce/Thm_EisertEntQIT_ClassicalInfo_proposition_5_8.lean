@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ce.Thm_EisertEntQIT_ClassicalInfo_proposition_5_8
 -- name    : EisertEntQIT.ClassicalInfo.proposition_5_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T14:24:38.569631+00:00
 -- url     : https://prove2.me/theorems/6ace03b9-1021-56b6-87e9-c977e7d563ea

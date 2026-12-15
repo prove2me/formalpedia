@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_44.Thm_RiemOpt_BFGS_rate_display
 -- name    : RiemOpt.BFGS.rate_display
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T13:25:05.232149+00:00
 -- url     : https://prove2.me/theorems/a4448478-4e7d-457b-9b8d-edcb5f5f134c

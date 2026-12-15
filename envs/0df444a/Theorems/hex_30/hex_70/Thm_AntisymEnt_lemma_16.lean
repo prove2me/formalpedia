@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_70.Thm_AntisymEnt_lemma_16
 -- name    : AntisymEnt.lemma_16
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:04:13.655479+00:00
 -- url     : https://prove2.me/theorems/3070f3c7-7e42-5aaf-a867-0f616497284f

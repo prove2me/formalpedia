@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_1a.Thm_QAlgorithms_Papers_Independent_Intakethird100_P12_common_rank_block
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P12.common_rank_block
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:48:15.245991+00:00
 -- url     : https://prove2.me/theorems/3c1a2517-a55a-4d44-8a45-780b96e33c74

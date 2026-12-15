@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_65.Thm_BasisWeightLearning_Exact_theorem_1
 -- name    : BasisWeightLearning.Exact.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T01:23:43.308935+00:00
 -- url     : https://prove2.me/theorems/e865480e-bbc6-477e-a8ef-3b47d885215f

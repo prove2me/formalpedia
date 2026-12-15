@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4a.Thm_QAlgorithms_Papers_Independent_Intakethird100_P96_representation_block_divisibility
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P96.representation_block_divisibility
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T09:34:09.313285+00:00
 -- url     : https://prove2.me/theorems/7d4aed29-6e2a-4e86-985c-3290514ed050

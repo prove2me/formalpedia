@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f6.Thm_QAlgorithms_Papers_Independent_Next46_P15_remark_I_3_9
 -- name    : QAlgorithms.Papers.Independent.Next46.P15.remark_I_3_9
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:17:22.975961+00:00
 -- url     : https://prove2.me/theorems/79f6b54f-a5f8-45d3-a8b9-4ba5d5796e1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_59.Thm_EquivMapsEnt_Detect_theorem_5_1
 -- name    : EquivMapsEnt.Detect.theorem_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:24:13.449344+00:00
 -- url     : https://prove2.me/theorems/71594e25-d439-4304-a84a-2e691783b74d

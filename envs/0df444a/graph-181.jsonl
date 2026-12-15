@@ -76957,7 +76957,7 @@
 {"parent": "GlobalTheory.ratFibre.isProjCurve", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IsProjOverIffIsProperAndExistsIsAmpleLB", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ratFibre.isProjCurve", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DimensionOfDominantFlatCover", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_coprime_to_six_4802478080_to_4815060992", "child": "syracuseStep", "via": ["solution", "statement"]}
-{"parent": "TTIDecodePTAS.lemma_6", "child": "TTIDecodePTAS_Dissection", "via": ["statement"]}
+{"parent": "TTIDecodePTAS.lemma_6", "child": "TTIDecodePTAS_Dissection", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k2276", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.kInInf_of", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_PlaceFacts", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.kInInf_of", "child": "GlobalTheory.UnitarySplit.mat_ext", "via": ["solution", "statement"]}

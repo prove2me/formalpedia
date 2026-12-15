@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_54.Thm_SpedalieriQHT_eq_17
 -- name    : SpedalieriQHT.eq_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-04T06:47:58.823192+00:00
 -- url     : https://prove2.me/theorems/6a549767-ff6b-4723-b73c-a006130c6ec1

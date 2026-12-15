@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_17.Thm_ExponomialAssortment_FPTAS_lemma_ec_5
 -- name    : ExponomialAssortment.FPTAS.lemma_ec_5
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T21:13:53.069656+00:00
 -- url     : https://prove2.me/theorems/b917819b-6d07-4e5c-9494-97bcb1d393ce

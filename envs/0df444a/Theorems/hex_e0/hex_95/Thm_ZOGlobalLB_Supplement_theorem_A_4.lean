@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_95.Thm_ZOGlobalLB_Supplement_theorem_A_4
 -- name    : ZOGlobalLB.Supplement.theorem_A_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-17T01:53:02.009989+00:00
 -- url     : https://prove2.me/theorems/e0952d74-42b8-486c-ac48-4009f12d3ae2

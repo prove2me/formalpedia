@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_89.Thm_QAlgorithms_Papers_Independent_Information100_P49_epsilon_affineEnvelope_convex
 -- name    : QAlgorithms.Papers.Independent.Information100.P49.epsilon_affineEnvelope_convex
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T11:48:41.772535+00:00
 -- url     : https://prove2.me/theorems/9489e2f4-4dc8-4419-928c-8b6dc7cbd8e2

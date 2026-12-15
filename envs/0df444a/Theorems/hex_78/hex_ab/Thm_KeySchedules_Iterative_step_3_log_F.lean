@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ab.Thm_KeySchedules_Iterative_step_3_log_F
 -- name    : KeySchedules.Iterative.step_3_log_F
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:51:24.607195+00:00
 -- url     : https://prove2.me/theorems/78ab4ca4-8ebd-4fe5-a0c8-e5e0ac70c38b

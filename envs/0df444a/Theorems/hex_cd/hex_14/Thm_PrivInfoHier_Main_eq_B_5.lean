@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_14.Thm_PrivInfoHier_Main_eq_B_5
 -- name    : PrivInfoHier.Main.eq_B_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T02:14:48.135703+00:00
 -- url     : https://prove2.me/theorems/cd142014-c138-4f8c-8f78-b8f5bcdd60eb

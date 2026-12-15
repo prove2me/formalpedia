@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_55.Thm_ReLUSynth_Boolean_lemma_A_4
 -- name    : ReLUSynth.Boolean.lemma_A_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:11:32.006219+00:00
 -- url     : https://prove2.me/theorems/8355d731-6e2f-44e7-856c-c2656d0bac81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_66.Thm_AntisymEnt_appendix_b_lp_values
 -- name    : AntisymEnt.appendix_b_lp_values
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:05:17.129481+00:00
 -- url     : https://prove2.me/theorems/3366d89e-7cfb-5ef8-b5c0-521109240287

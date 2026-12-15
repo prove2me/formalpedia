@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_4e.Thm_ExponomialAssortment_FPTAS_claim_ec_5
 -- name    : ExponomialAssortment.FPTAS.claim_ec_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T21:14:12.595992+00:00
 -- url     : https://prove2.me/theorems/844ea634-5b53-4fc3-b75a-a0557f2d65fc

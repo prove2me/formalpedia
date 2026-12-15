@@ -1,0 +1,569 @@
+-- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Intakethird100.P12.common_rank_block
+-- status  : ACCEPTED   (prove)
+-- author  : @mrfancypants
+-- created : 2026-12-15T03:52:39.287418+00:00
+-- url     : https://prove2.me/submissions/b191756f-d8bd-48ef-9307-6960fd1e5000
+
+import Definitions.hex_db.hex_1c.Def_QAlgorithms_Papers_Independent_Intakethird100_P12
+open scoped ComplexConjugate ComplexOrder Matrix
+open QAlgorithms QAlgorithms.Papers.Independent.Intakethird100.P12
+
+namespace P12Aux
+
+lemma herm_bound {n : Type*} [Fintype n] [DecidableEq n] (H : Matrix n n ℂ) (hH : H.IsHermitian) :
+    ∃ c : ℝ, 0 < c ∧ ((c : ℂ) • (1 : Matrix n n ℂ) + H).PosSemidef ∧
+      ((c : ℂ) • (1 : Matrix n n ℂ) - H).PosSemidef := by
+  set U := (hH.eigenvectorUnitary : Matrix n n ℂ) with hU
+  have hUU : U * star U = 1 := by
+    have := (Unitary.mem_iff.mp hH.eigenvectorUnitary.2).2
+    simpa [hU] using this
+  have hspec := hH.spectral_theorem
+  rw [Unitary.conjStarAlgAut_apply] at hspec
+  rw [← hU] at hspec
+  set c : ℝ := 1 + ∑ i, |hH.eigenvalues i| with hc
+  have hcpos : 0 < c := by
+    have : 0 ≤ ∑ i, |hH.eigenvalues i| := Finset.sum_nonneg (fun _ _ => abs_nonneg _)
+    linarith
+  have hbd : ∀ i, |hH.eigenvalues i| ≤ c := by
+    intro i
+    have : |hH.eigenvalues i| ≤ ∑ j, |hH.eigenvalues j| :=
+      Finset.single_le_sum (f := fun j => |hH.eigenvalues j|) (fun _ _ => abs_nonneg _) (Finset.mem_univ i)
+    linarith
+  refine ⟨c, hcpos, ?_, ?_⟩
+  · have : (c : ℂ) • (1 : Matrix n n ℂ) + H =
+        U * Matrix.diagonal (fun i => ((c + hH.eigenvalues i : ℝ) : ℂ)) * star U := by
+      conv_lhs => rw [hspec]
+      have h1 : (c : ℂ) • (1 : Matrix n n ℂ) = U * ((c : ℂ) • (1 : Matrix n n ℂ)) * star U := by
+        rw [Matrix.mul_smul, Matrix.mul_one, Matrix.smul_mul, hUU]
+      rw [h1, ← Matrix.add_mul, ← Matrix.mul_add]
+      congr 2
+      ext i j
+      by_cases hij : i = j
+      · subst hij; simp [Matrix.diagonal]
+      · simp [Matrix.diagonal, hij]
+    rw [this]
+    have hd : (Matrix.diagonal (fun i => ((c + hH.eigenvalues i : ℝ) : ℂ))).PosSemidef := by
+      rw [Matrix.posSemidef_diagonal_iff]
+      intro i
+      have := hbd i
+      have := neg_abs_le (hH.eigenvalues i)
+      exact_mod_cast (by linarith : (0:ℝ) ≤ c + hH.eigenvalues i)
+    have := hd.mul_mul_conjTranspose_same U
+    simpa [Matrix.star_eq_conjTranspose] using this
+  · have : (c : ℂ) • (1 : Matrix n n ℂ) - H =
+        U * Matrix.diagonal (fun i => ((c - hH.eigenvalues i : ℝ) : ℂ)) * star U := by
+      conv_lhs => rw [hspec]
+      have h1 : (c : ℂ) • (1 : Matrix n n ℂ) = U * ((c : ℂ) • (1 : Matrix n n ℂ)) * star U := by
+        rw [Matrix.mul_smul, Matrix.mul_one, Matrix.smul_mul, hUU]
+      rw [h1, ← Matrix.sub_mul, ← Matrix.mul_sub]
+      congr 2
+      ext i j
+      by_cases hij : i = j
+      · subst hij; simp [Matrix.diagonal]
+      · simp [Matrix.diagonal, hij]
+    rw [this]
+    have hd : (Matrix.diagonal (fun i => ((c - hH.eigenvalues i : ℝ) : ℂ))).PosSemidef := by
+      rw [Matrix.posSemidef_diagonal_iff]
+      intro i
+      have := hbd i
+      have := le_abs_self (hH.eigenvalues i)
+      exact_mod_cast (by linarith : (0:ℝ) ≤ c - hH.eigenvalues i)
+    have := hd.mul_mul_conjTranspose_same U
+    simpa [Matrix.star_eq_conjTranspose] using this
+
+
+lemma exists_whiten {n : Type*} [Fintype n] [DecidableEq n] (K : Matrix n n ℂ) (hK : K.PosDef) :
+    ∃ W : Matrix n n ℂ, IsUnit W ∧ Wᴴ * K * W = 1 := by
+  set U := (hK.1.eigenvectorUnitary : Matrix n n ℂ) with hU
+  have hUU : U * star U = 1 := by
+    have := (Unitary.mem_iff.mp hK.1.eigenvectorUnitary.2).2
+    simpa [hU] using this
+  have hUU' : star U * U = 1 := by
+    have := (Unitary.mem_iff.mp hK.1.eigenvectorUnitary.2).1
+    simpa [hU] using this
+  have hspec := hK.1.spectral_theorem
+  rw [Unitary.conjStarAlgAut_apply] at hspec
+  rw [← hU] at hspec
+  have hpos := hK.eigenvalues_pos
+  set d : n → ℂ := fun i => (((Real.sqrt (hK.1.eigenvalues i))⁻¹ : ℝ) : ℂ) with hd
+  refine ⟨U * Matrix.diagonal d, ?_, ?_⟩
+  · have h1 : IsUnit U := by
+      refine ⟨⟨U, star U, hUU, hUU'⟩, rfl⟩
+    have h2 : IsUnit (Matrix.diagonal d) := by
+      rw [Matrix.isUnit_diagonal, Pi.isUnit_iff]
+      intro i
+      simp only [hd]
+      have := Real.sqrt_pos.mpr (hpos i)
+      exact isUnit_iff_ne_zero.mpr (by exact_mod_cast (inv_pos.mpr this).ne')
+    exact h1.mul h2
+  · have hKe : K = U * Matrix.diagonal (fun i => ((hK.1.eigenvalues i : ℝ) : ℂ)) * star U := by
+      conv_lhs => rw [hspec]
+      rfl
+    have hc : Uᴴ = star U := rfl
+    rw [Matrix.conjTranspose_mul, Matrix.diagonal_conjTranspose, hc]
+    have e1 : star U * K * U = Matrix.diagonal (fun i => ((hK.1.eigenvalues i : ℝ) : ℂ)) := by
+      have hh := congrArg (fun M => star U * M * U) hKe
+      refine hh.trans ?_
+      calc star U * (U * Matrix.diagonal (fun i => ((hK.1.eigenvalues i : ℝ) : ℂ)) * star U) * U
+          = (star U * U) * Matrix.diagonal (fun i => ((hK.1.eigenvalues i : ℝ) : ℂ)) * (star U * U) := by
+            simp only [Matrix.mul_assoc]
+        _ = _ := by rw [hUU']; simp
+    calc Matrix.diagonal (star d) * star U * K * (U * Matrix.diagonal d)
+        = Matrix.diagonal (star d) * (star U * K * U) * Matrix.diagonal d := by
+          simp only [Matrix.mul_assoc]
+      _ = 1 := by
+          rw [e1, Matrix.diagonal_mul_diagonal, Matrix.diagonal_mul_diagonal, ← Matrix.diagonal_one]
+          congr 1
+          ext i
+          have := Real.sqrt_pos.mpr (hpos i)
+          have h3 := Real.mul_self_sqrt (hpos i).le
+          simp only [hd, Pi.star_apply, Complex.star_def, Complex.conj_ofReal]
+          have : ((Real.sqrt (hK.1.eigenvalues i))⁻¹ : ℝ) * (hK.1.eigenvalues i) * (Real.sqrt (hK.1.eigenvalues i))⁻¹ = 1 := by
+            field_simp
+            nlinarith [h3]
+          exact_mod_cast this
+
+lemma exists_pert {n : Type*} [Fintype n] [DecidableEq n] (K L : Matrix n n ℂ) (hK : K.PosDef)
+    (hL : L.IsHermitian) :
+    ∃ t : ℝ, 0 < t ∧ (K + (t : ℂ) • L).PosSemidef ∧ (K - (t : ℂ) • L).PosSemidef := by
+  obtain ⟨W, hW, hWK⟩ := exists_whiten K hK
+  have hH : (Wᴴ * L * W).IsHermitian := by
+    unfold Matrix.IsHermitian
+    rw [Matrix.conjTranspose_mul, Matrix.conjTranspose_mul, hL.eq, Matrix.conjTranspose_conjTranspose,
+      Matrix.mul_assoc]
+  obtain ⟨c, hc, hp, hm⟩ := herm_bound _ hH
+  refine ⟨c⁻¹, inv_pos.mpr hc, ?_, ?_⟩
+  · have hu : (Wᴴ * (K + ((c⁻¹ : ℝ) : ℂ) • L) * W).PosSemidef := by
+      have : Wᴴ * (K + ((c⁻¹ : ℝ) : ℂ) • L) * W = ((c⁻¹ : ℝ) : ℂ) • ((c : ℂ) • (1 : Matrix n n ℂ) + Wᴴ * L * W) := by
+        rw [Matrix.mul_add, Matrix.add_mul, hWK, Matrix.mul_smul, Matrix.smul_mul, smul_add, smul_smul]
+        have : ((c⁻¹ : ℝ) : ℂ) * (c : ℂ) = 1 := by
+          have : (c : ℂ) ≠ 0 := by exact_mod_cast hc.ne'
+          push_cast; field_simp
+        rw [this, one_smul]
+      rw [this]
+      exact hp.smul (by exact_mod_cast (inv_pos.mpr hc).le)
+    exact (Matrix.IsUnit.posSemidef_star_left_conjugate_iff hW).mp (by simpa [Matrix.star_eq_conjTranspose] using hu)
+  · have hu : (Wᴴ * (K - ((c⁻¹ : ℝ) : ℂ) • L) * W).PosSemidef := by
+      have : Wᴴ * (K - ((c⁻¹ : ℝ) : ℂ) • L) * W = ((c⁻¹ : ℝ) : ℂ) • ((c : ℂ) • (1 : Matrix n n ℂ) - Wᴴ * L * W) := by
+        rw [Matrix.mul_sub, Matrix.sub_mul, hWK, Matrix.mul_smul, Matrix.smul_mul, smul_sub, smul_smul]
+        have : ((c⁻¹ : ℝ) : ℂ) * (c : ℂ) = 1 := by
+          have : (c : ℂ) ≠ 0 := by exact_mod_cast hc.ne'
+          push_cast; field_simp
+        rw [this, one_smul]
+      rw [this]
+      exact hm.smul (by exact_mod_cast (inv_pos.mpr hc).le)
+    exact (Matrix.IsUnit.posSemidef_star_left_conjugate_iff hW).mp (by simpa [Matrix.star_eq_conjTranspose] using hu)
+
+
+lemma rankRow_eq {n k : ℕ} (h : k ≤ n) (A : Matrix (Fin k) (Fin (n-k)) ℂ) :
+    rankRow h A = (Matrix.fromCols (1 : Matrix (Fin k) (Fin k) ℂ) A).submatrix id (rankSplitEquiv h).symm := by
+  ext i j
+  simp only [rankRow, Matrix.submatrix_apply, id]
+  rcases hj : (rankSplitEquiv h).symm j with l | l
+  · simp [Matrix.fromCols, Matrix.one_apply, eq_comm]
+  · simp [Matrix.fromCols]
+
+lemma blk_eq {n k : ℕ} (h : k ≤ n) (K : Matrix (Fin k) (Fin k) ℂ) (A : Matrix (Fin k) (Fin (n-k)) ℂ) :
+    rankBlockMatrix h K A = (rankRow h A)ᴴ * K * rankRow h A := by
+  rw [rankRow_eq, Matrix.conjTranspose_submatrix]
+  have e1 : ((Matrix.fromCols (1 : Matrix (Fin k) (Fin k) ℂ) A)ᴴ * K * (Matrix.fromCols (1 : Matrix (Fin k) (Fin k) ℂ) A)).submatrix
+      (rankSplitEquiv h).symm (rankSplitEquiv h).symm =
+      (Matrix.fromCols (1 : Matrix (Fin k) (Fin k) ℂ) A)ᴴ.submatrix (rankSplitEquiv h).symm id * K *
+      (Matrix.fromCols (1 : Matrix (Fin k) (Fin k) ℂ) A).submatrix id (rankSplitEquiv h).symm := by
+    rw [Matrix.submatrix_mul _ _ _ id _ Function.bijective_id, Matrix.submatrix_mul _ _ _ id _ Function.bijective_id]
+    simp
+  rw [← e1]
+  unfold rankBlockMatrix
+  congr 1
+  rw [Matrix.conjTranspose_fromCols_eq_fromRows_conjTranspose]
+  rw [Matrix.fromRows_mul, Matrix.mul_fromCols, ← Matrix.fromRows_fromCols_eq_fromBlocks]
+  simp [Matrix.fromRows_mul, Matrix.mul_fromCols, Matrix.fromRows_mul_fromCols]
+
+
+lemma blk_add {n k : ℕ} (h : k ≤ n) (K L : Matrix (Fin k) (Fin k) ℂ) (t : ℂ)
+    (A : Matrix (Fin k) (Fin (n-k)) ℂ) :
+    rankBlockMatrix h (K + t • L) A = rankBlockMatrix h K A + t • rankBlockMatrix h L A := by
+  rw [blk_eq, blk_eq, blk_eq, Matrix.mul_add, Matrix.add_mul, Matrix.mul_smul, Matrix.smul_mul]
+
+lemma blk_sub {n k : ℕ} (h : k ≤ n) (K L : Matrix (Fin k) (Fin k) ℂ)
+    (A : Matrix (Fin k) (Fin (n-k)) ℂ) :
+    rankBlockMatrix h (K - L) A = rankBlockMatrix h K A - rankBlockMatrix h L A := by
+  rw [blk_eq, blk_eq, blk_eq, Matrix.mul_sub, Matrix.sub_mul]
+
+lemma blk_smul {n k : ℕ} (h : k ≤ n) (K : Matrix (Fin k) (Fin k) ℂ) (t : ℂ)
+    (A : Matrix (Fin k) (Fin (n-k)) ℂ) :
+    rankBlockMatrix h (t • K) A = t • rankBlockMatrix h K A := by
+  rw [blk_eq, blk_eq, Matrix.mul_smul, Matrix.smul_mul]
+
+lemma blk_psd {n k : ℕ} (h : k ≤ n) (K : Matrix (Fin k) (Fin k) ℂ) (hK : K.PosSemidef)
+    (A : Matrix (Fin k) (Fin (n-k)) ℂ) : (rankBlockMatrix h K A).PosSemidef := by
+  rw [blk_eq]
+  exact hK.conjTranspose_mul_mul_same _
+
+lemma blk_apply_ll {n k : ℕ} (h : k ≤ n) (K : Matrix (Fin k) (Fin k) ℂ)
+    (A : Matrix (Fin k) (Fin (n-k)) ℂ) (i j : Fin k) :
+    rankBlockMatrix h K A (rankSplitEquiv h (Sum.inl i)) (rankSplitEquiv h (Sum.inl j)) = K i j := by
+  simp [rankBlockMatrix, Matrix.submatrix]
+
+lemma blk_eq_zero {n k : ℕ} (h : k ≤ n) (K : Matrix (Fin k) (Fin k) ℂ)
+    (A : Matrix (Fin k) (Fin (n-k)) ℂ) (h0 : rankBlockMatrix h K A = 0) : K = 0 := by
+  ext i j
+  have := blk_apply_ll h K A i j
+  rw [h0] at this
+  simpa using this.symm
+
+lemma blk_inj {n k : ℕ} (h : k ≤ n) (K L : Matrix (Fin k) (Fin k) ℂ)
+    (A : Matrix (Fin k) (Fin (n-k)) ℂ) (h0 : rankBlockMatrix h K A = rankBlockMatrix h L A) : K = L := by
+  ext i j
+  have := blk_apply_ll h K A i j
+  rw [h0, blk_apply_ll] at this
+  exact this.symm
+
+/-- the coordinate change -/
+def Phi {d1 d2 : ℕ} (p : Equiv.Perm (Fin (d1*d2)))
+    (M : Matrix (Fin d1 × Fin d2) (Fin d1 × Fin d2) ℂ) : Matrix (Fin (d1*d2)) (Fin (d1*d2)) ℂ :=
+  permuteMatrix p (flatMatrix M)
+
+lemma Phi_apply {d1 d2 : ℕ} (p : Equiv.Perm (Fin (d1*d2)))
+    (M : Matrix (Fin d1 × Fin d2) (Fin d1 × Fin d2) ℂ) :
+    Phi p M = M.submatrix (fun i => finProdFinEquiv.symm (p i)) (fun i => finProdFinEquiv.symm (p i)) := rfl
+
+lemma Phi_add {d1 d2 : ℕ} (p : Equiv.Perm (Fin (d1*d2)))
+    (M N : Matrix (Fin d1 × Fin d2) (Fin d1 × Fin d2) ℂ) (t : ℂ) :
+    Phi p (M + t • N) = Phi p M + t • Phi p N := by
+  ext i j; simp [Phi_apply]
+
+lemma Phi_sub {d1 d2 : ℕ} (p : Equiv.Perm (Fin (d1*d2)))
+    (M N : Matrix (Fin d1 × Fin d2) (Fin d1 × Fin d2) ℂ) :
+    Phi p (M - N) = Phi p M - Phi p N := by
+  ext i j; simp [Phi_apply]
+
+lemma Phi_psd_iff {d1 d2 : ℕ} (p : Equiv.Perm (Fin (d1*d2)))
+    (M : Matrix (Fin d1 × Fin d2) (Fin d1 × Fin d2) ℂ) : (Phi p M).PosSemidef ↔ M.PosSemidef := by
+  rw [Phi_apply]
+  exact Matrix.posSemidef_submatrix_equiv (p.trans finProdFinEquiv.symm) 
+
+lemma Phi_inj {d1 d2 : ℕ} (p : Equiv.Perm (Fin (d1*d2)))
+    (M N : Matrix (Fin d1 × Fin d2) (Fin d1 × Fin d2) ℂ) (h : Phi p M = Phi p N) : M = N := by
+  ext a b
+  have := congrFun (congrFun h (p.symm (finProdFinEquiv a))) (p.symm (finProdFinEquiv b))
+  simpa only [Phi_apply, Matrix.submatrix_apply, Equiv.apply_symm_apply, Equiv.symm_apply_apply] using this
+
+lemma Phi_phys {d1 d2 k : ℕ} (h : k ≤ d1*d2) (p : Equiv.Perm (Fin (d1*d2)))
+    (A : Matrix (Fin k) (Fin (d1*d2-k)) ℂ) (L : Matrix (Fin k) (Fin k) ℂ) :
+    Phi p (physicalPerturbation h p A L) = rankBlockMatrix h L A := by
+  ext i j
+  simp only [Phi_apply, physicalPerturbation, permuteMatrix, Matrix.submatrix_apply, Equiv.apply_symm_apply, Equiv.symm_apply_apply]
+
+lemma traceRight_add {d1 d2 : ℕ} (M N : Matrix (Fin d1 × Fin d2) (Fin d1 × Fin d2) ℂ) (t : ℂ) :
+    traceRight (M + t • N) = traceRight M + t • traceRight N := by
+  ext i j; simp [traceRight, Finset.sum_add_distrib, Finset.mul_sum]
+
+lemma traceLeft_add {d1 d2 : ℕ} (M N : Matrix (Fin d1 × Fin d2) (Fin d1 × Fin d2) ℂ) (t : ℂ) :
+    traceLeft (M + t • N) = traceLeft M + t • traceLeft N := by
+  ext i j; simp [traceLeft, Finset.sum_add_distrib, Finset.mul_sum]
+
+lemma traceRight_sub {d1 d2 : ℕ} (M N : Matrix (Fin d1 × Fin d2) (Fin d1 × Fin d2) ℂ) :
+    traceRight (M - N) = traceRight M - traceRight N := by
+  ext i j; simp [traceRight, Finset.sum_sub_distrib]
+
+lemma traceLeft_sub {d1 d2 : ℕ} (M N : Matrix (Fin d1 × Fin d2) (Fin d1 × Fin d2) ℂ) :
+    traceLeft (M - N) = traceLeft M - traceLeft N := by
+  ext i j; simp [traceLeft, Finset.sum_sub_distrib]
+
+lemma trace_traceRight {d1 d2 : ℕ} (M : Matrix (Fin d1 × Fin d2) (Fin d1 × Fin d2) ℂ) :
+    (traceRight M).trace = M.trace := by
+  simp [Matrix.trace, traceRight, Fintype.sum_prod_type]
+
+lemma trace_traceLeft {d1 d2 : ℕ} (M : Matrix (Fin d1 × Fin d2) (Fin d1 × Fin d2) ℂ) :
+    (traceLeft M).trace = M.trace := by
+  simp only [Matrix.trace, traceLeft, Fintype.sum_prod_type, Matrix.diag_apply, Matrix.of_apply]
+  exact Finset.sum_comm
+
+end P12Aux
+
+namespace P12Aux
+
+lemma blk_apply {n k : ℕ} (h : k ≤ n) (K : Matrix (Fin k) (Fin k) ℂ)
+    (A : Matrix (Fin k) (Fin (n-k)) ℂ) (s s' : Fin k ⊕ Fin (n-k)) :
+    rankBlockMatrix h K A (rankSplitEquiv h s) (rankSplitEquiv h s') =
+      (Matrix.fromBlocks K (K*A) (A.conjTranspose*K) (A.conjTranspose*K*A)) s s' := by
+  simp [rankBlockMatrix]
+
+/-- kernel vector -/
+def kvec {n k : ℕ} (h : k ≤ n) (A : Matrix (Fin k) (Fin (n-k)) ℂ) (y : Fin (n-k) → ℂ) : Fin n → ℂ :=
+  fun j => Sum.elim (fun l => -(A.mulVec y) l) y ((rankSplitEquiv h).symm j)
+
+lemma rankRow_kvec {n k : ℕ} (h : k ≤ n) (A : Matrix (Fin k) (Fin (n-k)) ℂ) (y : Fin (n-k) → ℂ) :
+    (rankRow h A).mulVec (kvec h A y) = 0 := by
+  ext i
+  simp only [Matrix.mulVec, dotProduct, Pi.zero_apply]
+  rw [← (rankSplitEquiv h).sum_comp, Fintype.sum_sum_type]
+  simp [rankRow, kvec, Matrix.mulVec, dotProduct]
+
+lemma sum_rank {n k : ℕ} (h : k ≤ n) (f : Fin n → ℂ) :
+    ∑ j, f j = ∑ l : Fin k, f (rankSplitEquiv h (Sum.inl l)) + ∑ m : Fin (n-k), f (rankSplitEquiv h (Sum.inr m)) := by
+  rw [← (rankSplitEquiv h).sum_comp, Fintype.sum_sum_type]
+
+lemma block_le {n k : ℕ} (h : k ≤ n) (K : Matrix (Fin k) (Fin k) ℂ) (A : Matrix (Fin k) (Fin (n-k)) ℂ)
+    (N' : Matrix (Fin n) (Fin n) ℂ) (a : ℝ) (ha : 0 < a) (hN' : N'.PosSemidef)
+    (hle : (rankBlockMatrix h K A - (a : ℂ) • N').PosSemidef) :
+    ∃ P : Matrix (Fin k) (Fin k) ℂ, P.IsHermitian ∧ N' = rankBlockMatrix h P A := by
+  set e := rankSplitEquiv h with he
+  have hker : ∀ y, N'.mulVec (kvec h A y) = 0 := by
+    intro y
+    set v := kvec h A y with hv
+    have hNv : (rankBlockMatrix h K A).mulVec v = 0 := by
+      rw [blk_eq, ← Matrix.mulVec_mulVec, ← Matrix.mulVec_mulVec, rankRow_kvec]; simp
+    have h1 : 0 ≤ star v ⬝ᵥ (rankBlockMatrix h K A - (a : ℂ) • N').mulVec v := hle.dotProduct_mulVec_nonneg v
+    have h2 : 0 ≤ star v ⬝ᵥ N'.mulVec v := hN'.dotProduct_mulVec_nonneg v
+    rw [Matrix.sub_mulVec, hNv, Matrix.smul_mulVec, dotProduct_sub, dotProduct_smul] at h1
+    simp only [dotProduct_zero, zero_sub, smul_eq_mul] at h1
+    set q := star v ⬝ᵥ N'.mulVec v with hq
+    have hq0 : q = 0 := by
+      have hr := (Complex.nonneg_iff.mp h2)
+      have hr1 := (Complex.nonneg_iff.mp h1)
+      have : (-((a : ℂ) * q)).re = -a * q.re := by simp
+      rw [this] at hr1
+      have : q.re = 0 := by nlinarith [hr.1, hr1.1]
+      apply Complex.ext
+      · simpa using this
+      · simpa using hr.2.symm
+    exact (hN'.dotProduct_mulVec_zero_iff v).mp hq0
+  have hcol : ∀ (r : Fin n) (m : Fin (n-k)),
+      N' r (e (Sum.inr m)) = ∑ l : Fin k, N' r (e (Sum.inl l)) * A l m := by
+    intro r m
+    have := congrFun (hker (Pi.single m 1)) r
+    simp only [Matrix.mulVec, dotProduct, Pi.zero_apply] at this
+    rw [sum_rank h] at this
+    simp [kvec, Matrix.mulVec, dotProduct, he] at this
+    simp only [Pi.single_apply, mul_ite, mul_one, mul_zero, Finset.sum_ite_eq', Finset.mem_univ, if_true] at this
+    simp only [Finset.mul_sum, ← Finset.sum_neg_distrib] at this
+    rw [Finset.sum_neg_distrib] at this
+    show N' r (e (Sum.inr m)) = _
+    linear_combination this
+  set P : Matrix (Fin k) (Fin k) ℂ := fun i j => N' (e (Sum.inl i)) (e (Sum.inl j)) with hP
+  have hH : N'.IsHermitian := hN'.1
+  have hconj : ∀ r s, N' s r = star (N' r s) := by
+    intro r s
+    have := congrFun (congrFun hH s) r
+    simp only [Matrix.conjTranspose_apply] at this
+    exact this.symm
+  have hPd : ∀ i j, P i j = N' (e (Sum.inl i)) (e (Sum.inl j)) := fun _ _ => rfl
+  have hPH' : ∀ i j, P j i = star (P i j) := fun i j => by rw [hPd, hPd]; exact hconj _ _
+  have hPH : P.IsHermitian := by
+    ext i j
+    simp only [Matrix.conjTranspose_apply]
+    exact (hPH' j i).symm
+  refine ⟨P, hPH, ?_⟩
+  have hlr : ∀ i m, N' (e (Sum.inl i)) (e (Sum.inr m)) = (P * A) i m := by
+    intro i m
+    rw [hcol, Matrix.mul_apply]
+  have hrl : ∀ m j, N' (e (Sum.inr m)) (e (Sum.inl j)) = (A.conjTranspose * P) m j := by
+    intro m j
+    rw [hconj, hlr, Matrix.mul_apply, Matrix.mul_apply, star_sum]
+    refine Finset.sum_congr rfl fun l _ => ?_
+    rw [star_mul, Matrix.conjTranspose_apply, hPH' j l]
+  have hrr : ∀ m m', N' (e (Sum.inr m)) (e (Sum.inr m')) = (A.conjTranspose * P * A) m m' := by
+    intro m m'
+    rw [hcol, Matrix.mul_apply]
+    refine Finset.sum_congr rfl fun l _ => ?_
+    rw [hrl]
+  ext a b
+  obtain ⟨s, rfl⟩ := e.surjective a
+  obtain ⟨s', rfl⟩ := e.surjective b
+  rw [blk_apply]
+  rcases s with i | m <;> rcases s' with j | m'
+  · simp [hPd]
+  · simpa using hlr i m'
+  · simpa using hrl m j
+  · simpa using hrr m m'
+
+end P12Aux
+
+namespace P12Aux
+
+lemma exists_perm_ext {n k : ℕ} (h : k ≤ n) (a : Fin k → Fin n) (ha : Function.Injective a) :
+    ∃ p : Equiv.Perm (Fin n), ∀ i : Fin k, p (rankSplitEquiv h (Sum.inl i)) = a i := by
+  classical
+  let f1 : {x : Fin n // x.val < k} ≃ Fin k :=
+    { toFun := fun x => ⟨x.1.val, x.2⟩
+      invFun := fun i => ⟨⟨i.val, by omega⟩, i.2⟩
+      left_inv := fun x => rfl
+      right_inv := fun i => rfl }
+  let f : {x : Fin n // x.val < k} ≃ {x : Fin n // x ∈ Set.range a} :=
+    f1.trans (Equiv.ofInjective a ha)
+  refine ⟨Equiv.extendSubtype f, fun i => ?_⟩
+  have hx : (rankSplitEquiv h (Sum.inl i)).val < k := by
+    simp [rankSplitEquiv, finSumFinEquiv]
+  rw [Equiv.extendSubtype_apply_of_mem f _ hx]
+  have : (⟨rankSplitEquiv h (Sum.inl i), hx⟩ : {x : Fin n // x.val < k}) =
+      ⟨⟨i.val, by omega⟩, i.2⟩ := by
+    apply Subtype.ext
+    apply Fin.ext
+    simp [rankSplitEquiv, finSumFinEquiv]
+  rw [this]
+  rfl
+
+end P12Aux
+
+namespace P12Aux
+
+lemma exists_struct {n k : ℕ} (rho : Matrix (Fin n) (Fin n) ℂ) (hpsd : rho.PosSemidef)
+    (hrank : rho.rank = k) (h : k ≤ n) :
+    ∃ (p : Equiv.Perm (Fin n)) (A : Matrix (Fin k) (Fin (n-k)) ℂ) (K : Matrix (Fin k) (Fin k) ℂ),
+      K.PosDef ∧ permuteMatrix p rho = rankBlockMatrix h K A := by
+  classical
+  obtain ⟨κ, a, hinj, hspan, hli⟩ := exists_linearIndependent' ℂ (fun c : Fin n => rho.col c)
+  haveI : Fintype κ := Fintype.ofInjective a hinj
+  have hcard : Fintype.card κ = k := by
+    rw [← finrank_span_eq_card hli, hspan, ← Matrix.rank_eq_finrank_span_cols, hrank]
+  let eq : κ ≃ Fin k := Fintype.equivFinOfCardEq hcard
+  let a' : Fin k → Fin n := a ∘ eq.symm
+  have ha' : Function.Injective a' := hinj.comp eq.symm.injective
+  have hli' : LinearIndependent ℂ (fun i : Fin k => rho.col (a' i)) := hli.comp _ eq.symm.injective
+  have hspan' : Submodule.span ℂ (Set.range (fun i : Fin k => rho.col (a' i))) =
+      Submodule.span ℂ (Set.range (fun c : Fin n => rho.col c)) := by
+    rw [← hspan]
+    congr 1
+    ext x
+    simp only [Set.mem_range, Function.comp]
+    constructor
+    · rintro ⟨i, rfl⟩; exact ⟨eq.symm i, rfl⟩
+    · rintro ⟨i, rfl⟩; exact ⟨eq i, by simp [a']⟩
+  have hcol : ∀ c : Fin n, ∃ α : Fin k → ℂ, ∑ i, α i • rho.col (a' i) = rho.col c := by
+    intro c
+    have : rho.col c ∈ Submodule.span ℂ (Set.range (fun i : Fin k => rho.col (a' i))) := by
+      rw [hspan']; exact Submodule.subset_span ⟨c, rfl⟩
+    exact (Submodule.mem_span_range_iff_exists_fun ℂ).mp this
+  choose α hα using hcol
+  obtain ⟨C, hC⟩ : ∃ C : Matrix (Fin k) (Fin n) ℂ, ∀ i c, C i c = α c i := ⟨fun i c => α c i, fun _ _ => rfl⟩
+  have hrC : ∀ r c, rho r c = ∑ i, rho r (a' i) * C i c := by
+    intro r c
+    have := congrFun (hα c) r
+    simp only [Finset.sum_apply, Pi.smul_apply, Matrix.col_apply, smul_eq_mul] at this
+    rw [← this]
+    refine Finset.sum_congr rfl fun i _ => ?_
+    simp [hC, mul_comm]
+  have hid : ∀ i j, C i (a' j) = if i = j then 1 else 0 := by
+    intro i j
+    have h1 := (Fintype.linearIndependent_iff.mp hli') (fun i => α (a' j) i - if i = j then 1 else 0) (by
+      simp only [sub_smul, Finset.sum_sub_distrib, hα]
+      simp [Finset.sum_ite_eq'])
+    have := h1 i
+    rw [hC]
+    exact sub_eq_zero.mp this
+  set K : Matrix (Fin k) (Fin k) ℂ := rho.submatrix a' a' with hK
+  have hH : rho.IsHermitian := hpsd.1
+  have hKC1 : rho.submatrix a' id = K * C := by
+    ext i c
+    simp only [Matrix.submatrix_apply, id, Matrix.mul_apply, hK]
+    exact hrC _ _
+  have hKC : rho = Cᴴ * K * C := by
+    rw [Matrix.mul_assoc, ← hKC1]
+    ext r c
+    have e1 := hrC c r
+    have e2 := congrFun (congrFun hH r) c
+    simp only [Matrix.conjTranspose_apply] at e2
+    rw [Matrix.mul_apply]
+    simp only [Matrix.conjTranspose_apply, Matrix.submatrix_apply, id]
+    rw [← e2, e1, star_sum]
+    refine Finset.sum_congr rfl fun j _ => ?_
+    have e3 := congrFun (congrFun hH (a' j)) c
+    simp only [Matrix.conjTranspose_apply] at e3
+    rw [star_mul, e3]
+  have hKpd : K.PosDef := by
+    let S : Matrix (Fin n) (Fin k) ℂ := Matrix.of fun c j => if a' j = c then 1 else 0
+    have hRS : rho * S = rho.submatrix id a' := by
+      ext r j; simp [Matrix.mul_apply, S]
+    have hSRS : Sᴴ * (rho * S) = K := by
+      rw [hRS]; ext i j
+      simp [Matrix.mul_apply, Matrix.conjTranspose_apply, S, hK]
+    refine Matrix.PosDef.of_dotProduct_mulVec_pos (hpsd.submatrix a').1 ?_
+    intro x hx
+    have hq : star x ⬝ᵥ K.mulVec x = star (S.mulVec x) ⬝ᵥ rho.mulVec (S.mulVec x) := by
+      rw [← hSRS, ← Matrix.mulVec_mulVec, ← Matrix.mulVec_mulVec, Matrix.star_mulVec,
+        Matrix.dotProduct_mulVec, Matrix.dotProduct_mulVec]
+    have hnn : 0 ≤ star x ⬝ᵥ K.mulVec x := by
+      rw [hq]; exact hpsd.dotProduct_mulVec_nonneg _
+    refine lt_of_le_of_ne hnn (fun h0 => hx ?_)
+    have h1 : rho.mulVec (S.mulVec x) = 0 := by
+      rw [hq] at h0
+      exact (hpsd.dotProduct_mulVec_zero_iff _).mp h0.symm
+    rw [Matrix.mulVec_mulVec, hRS] at h1
+    have h2 : ∑ j, x j • rho.col (a' j) = 0 := by
+      ext r
+      have := congrFun h1 r
+      simp only [Matrix.mulVec, dotProduct, Matrix.submatrix_apply, id, Pi.zero_apply] at this
+      simp only [Finset.sum_apply, Pi.smul_apply, Matrix.col_apply, smul_eq_mul, Pi.zero_apply]
+      rw [← this]
+      exact Finset.sum_congr rfl fun j _ => mul_comm _ _
+    exact funext fun j => (Fintype.linearIndependent_iff.mp hli' x h2) j
+  obtain ⟨p, hp⟩ := exists_perm_ext h a' ha'
+  obtain ⟨A, hA⟩ : ∃ A : Matrix (Fin k) (Fin (n-k)) ℂ, ∀ i m, A i m = C i (p (rankSplitEquiv h (Sum.inr m))) :=
+    ⟨fun i m => C i (p (rankSplitEquiv h (Sum.inr m))), fun _ _ => rfl⟩
+  refine ⟨p, A, K, hKpd, ?_⟩
+  have hR : rankRow h A = C.submatrix id p := by
+    ext i j
+    obtain ⟨s, rfl⟩ := (rankSplitEquiv h).surjective j
+    rcases s with l | m
+    · simp [rankRow, hp, hid]
+    · simp [rankRow, hA]
+  rw [blk_eq, hR]
+  unfold permuteMatrix
+  conv_lhs => rw [hKC]
+  rw [Matrix.conjTranspose_submatrix]
+  rw [Matrix.submatrix_mul _ _ _ id _ Function.bijective_id, Matrix.submatrix_mul _ _ _ id _ Function.bijective_id]
+  simp
+
+end P12Aux
+
+namespace P12Aux
+
+lemma half_block {n k : ℕ} (h : k ≤ n) (rho s t : Matrix (Fin n) (Fin n) ℂ) (p : Equiv.Perm (Fin n))
+    (A : Matrix (Fin k) (Fin (n-k)) ℂ) (K : Matrix (Fin k) (Fin k) ℂ)
+    (hb : permuteMatrix p rho = rankBlockMatrix h K A)
+    (hs : s.PosSemidef) (ht : t.PosSemidef) (hr : rho = (1 / 2 : ℂ) • (s + t)) :
+    ∃ P : Matrix (Fin k) (Fin k) ℂ, P.PosSemidef ∧ permuteMatrix p s = rankBlockMatrix h P A := by
+  have hN' : (permuteMatrix p s).PosSemidef := Matrix.posSemidef_submatrix_equiv p |>.mpr hs
+  have hle : (rankBlockMatrix h K A - ((1/2 : ℝ) : ℂ) • permuteMatrix p s).PosSemidef := by
+    rw [← hb]
+    have : permuteMatrix p rho - ((1/2 : ℝ) : ℂ) • permuteMatrix p s = permuteMatrix p (((1/2 : ℝ) : ℂ) • t) := by
+      ext i j
+      simp only [permuteMatrix, hr, Matrix.submatrix_apply, Matrix.sub_apply, Matrix.smul_apply,
+        Matrix.add_apply, smul_eq_mul]
+      push_cast
+      ring
+    rw [this]
+    exact (Matrix.posSemidef_submatrix_equiv p).mpr (ht.smul (by exact_mod_cast (by norm_num : (0:ℝ) ≤ 1/2)))
+  obtain ⟨P, hPH, hPe⟩ := block_le h K A _ (1/2) (by norm_num) hN' hle
+  refine ⟨P, ?_, hPe⟩
+  have : P = (permuteMatrix p s).submatrix (fun i => rankSplitEquiv h (Sum.inl i))
+      (fun i => rankSplitEquiv h (Sum.inl i)) := by
+    ext i j
+    rw [hPe, Matrix.submatrix_apply, blk_apply_ll]
+  rw [this]
+  exact hN'.submatrix _
+
+end P12Aux
+
+open P12Aux
+
+theorem solution {n k : ℕ} (rho : Matrix (Fin n) (Fin n) ℂ)
+    (hpsd : rho.PosSemidef) (hrank : rho.rank = k) (hkn : k < n) :
+    ∃ (p : Equiv.Perm (Fin n)) (A : Matrix (Fin k) (Fin (n-k)) ℂ)
+      (K : Matrix (Fin k) (Fin k) ℂ),
+      K.PosDef ∧ permuteMatrix p rho = rankBlockMatrix hkn.le K A ∧
+      ∀ (rhoFirst rhoSecond : Matrix (Fin n) (Fin n) ℂ),
+        rhoFirst.PosSemidef → rhoSecond.PosSemidef →
+        rho = (1 / 2 : ℂ) • (rhoFirst + rhoSecond) →
+        ∃ (KFirst KSecond : Matrix (Fin k) (Fin k) ℂ),
+          KFirst.PosSemidef ∧ KSecond.PosSemidef ∧
+          permuteMatrix p rhoFirst = rankBlockMatrix hkn.le KFirst A ∧
+          permuteMatrix p rhoSecond = rankBlockMatrix hkn.le KSecond A := by
+  obtain ⟨p, A, K, hK, hb⟩ := exists_struct rho hpsd hrank hkn.le
+  refine ⟨p, A, K, hK, hb, ?_⟩
+  intro s t hs ht hr
+  obtain ⟨P1, hP1, he1⟩ := half_block hkn.le rho s t p A K hb hs ht hr
+  obtain ⟨P2, hP2, he2⟩ := half_block hkn.le rho t s p A K hb ht hs (by rw [hr, add_comm])
+  exact ⟨P1, P2, hP1, hP2, he1, he2⟩

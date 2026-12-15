@@ -1899,7 +1899,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_HeightProofs_MeasurableDerFamComp", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasTypeAllAddOfEquiv", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_HeightProofs_MeasurableDerFamComp", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CoefBoundOfCasselmanWallach", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_HeightProofs_MeasurableDerFamComp", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["statement"]}
-{"parent": "GalazkaWdowicka2026.flow", "child": "GalazkaWdowicka2026_Defs", "via": ["statement"]}
+{"parent": "GalazkaWdowicka2026.flow", "child": "GalazkaWdowicka2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.ordinary_curve_statement_holds", "child": "Development_AutomorphicSpectrum_Statements_TowerExistence_GoodTowerExistsX", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.ordinary_curve_statement_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.ordinary_curve_statement_holds", "child": "Development_AutomorphicSpectrum_Statements_AlgebraStatements_OrdinaryCurveStatement", "via": ["solution", "statement"]}

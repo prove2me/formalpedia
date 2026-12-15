@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_94.Thm_Prove2MeLSolitaireLimitShapes_fixed_scale_counterexample
 -- name    : Prove2MeLSolitaireLimitShapes.fixed_scale_counterexample
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:47:13.552883+00:00
 -- url     : https://prove2.me/theorems/9f9445b6-b7e2-59cd-ab97-cc92ca660e81

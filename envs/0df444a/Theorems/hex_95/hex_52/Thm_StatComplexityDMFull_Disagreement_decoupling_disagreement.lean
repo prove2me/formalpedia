@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_52.Thm_StatComplexityDMFull_Disagreement_decoupling_disagreement
 -- name    : StatComplexityDMFull.Disagreement.decoupling_disagreement
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T14:55:29.989078+00:00
 -- url     : https://prove2.me/theorems/955289a7-ffe5-45d9-ae3f-78df06e589a7

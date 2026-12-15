@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_3e.Thm_ExponomialAssortment_FPTAS_theorem_4
 -- name    : ExponomialAssortment.FPTAS.theorem_4
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T21:13:49.639898+00:00
 -- url     : https://prove2.me/theorems/aa3e471e-d9a6-4830-9052-e29865f371a9

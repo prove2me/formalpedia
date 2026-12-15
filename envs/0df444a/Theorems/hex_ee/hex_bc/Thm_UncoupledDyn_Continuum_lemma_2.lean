@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_bc.Thm_UncoupledDyn_Continuum_lemma_2
 -- name    : UncoupledDyn.Continuum.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:09:20.162676+00:00
 -- url     : https://prove2.me/theorems/eebcbeb6-4414-4312-b3ba-8ff176797c22

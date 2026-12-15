@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c2.Thm_NMAffExt_LBP_lemma_A_3
 -- name    : NMAffExt.LBP.lemma_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:29:06.3778+00:00
 -- url     : https://prove2.me/theorems/cdc24229-62d1-457d-be5b-5994944b9391

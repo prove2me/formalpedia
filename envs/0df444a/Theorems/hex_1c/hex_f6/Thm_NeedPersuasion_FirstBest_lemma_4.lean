@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f6.Thm_NeedPersuasion_FirstBest_lemma_4
 -- name    : NeedPersuasion.FirstBest.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-16T01:05:49.502982+00:00
 -- url     : https://prove2.me/theorems/1cf65124-89d4-481f-b8c1-a3f184595631

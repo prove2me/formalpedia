@@ -50297,19 +50297,19 @@
 {"parent": "ExponentialJuliaSetMisiurewicz.two_pi_le_abs_im_sub_of_exp_eq", "child": "ExpChaotic_StripGeometry", "via": ["solution", "statement"]}
 {"parent": "ExponentialJuliaSetMisiurewicz.two_pi_le_abs_im_sub_of_exp_eq", "child": "ExponentialJuliaSetMisiurewicz.expIterate_succ", "via": ["solution"]}
 {"parent": "ExponentialJuliaSetMisiurewicz.two_pi_le_abs_im_sub_of_exp_eq", "child": "ExponentialJuliaSetMisiurewicz.expIterate_zero", "via": ["solution"]}
-{"parent": "ExponomialAssortment.FPTAS.cardinality_fptas", "child": "ExponomialAssortment_FPTAS_Computation", "via": ["statement"]}
-{"parent": "ExponomialAssortment.FPTAS.claim_ec_3", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["statement"]}
-{"parent": "ExponomialAssortment.FPTAS.claim_ec_4", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["statement"]}
-{"parent": "ExponomialAssortment.FPTAS.claim_ec_5", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["statement"]}
+{"parent": "ExponomialAssortment.FPTAS.cardinality_fptas", "child": "ExponomialAssortment_FPTAS_Computation", "via": ["solution", "statement"]}
+{"parent": "ExponomialAssortment.FPTAS.claim_ec_3", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["solution", "statement"]}
+{"parent": "ExponomialAssortment.FPTAS.claim_ec_4", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["solution", "statement"]}
+{"parent": "ExponomialAssortment.FPTAS.claim_ec_5", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["solution", "statement"]}
 {"parent": "ExponomialAssortment.FPTAS.lemma_1", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["solution", "statement"]}
 {"parent": "ExponomialAssortment.FPTAS.lemma_2", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["solution", "statement"]}
 {"parent": "ExponomialAssortment.FPTAS.lemma_3", "child": "ExponomialAssortment_FPTAS_DP", "via": ["solution", "statement"]}
 {"parent": "ExponomialAssortment.FPTAS.lemma_4", "child": "ExponomialAssortment_FPTAS_DP", "via": ["solution", "statement"]}
-{"parent": "ExponomialAssortment.FPTAS.lemma_ec_5", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["statement"]}
-{"parent": "ExponomialAssortment.FPTAS.revenue_identity", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["statement"]}
-{"parent": "ExponomialAssortment.FPTAS.theorem_3", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["statement"]}
-{"parent": "ExponomialAssortment.FPTAS.theorem_4", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["statement"]}
-{"parent": "ExponomialAssortment.FPTAS.theorem_5", "child": "ExponomialAssortment_FPTAS_Computation", "via": ["statement"]}
+{"parent": "ExponomialAssortment.FPTAS.lemma_ec_5", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["solution", "statement"]}
+{"parent": "ExponomialAssortment.FPTAS.revenue_identity", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["solution", "statement"]}
+{"parent": "ExponomialAssortment.FPTAS.theorem_3", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["solution", "statement"]}
+{"parent": "ExponomialAssortment.FPTAS.theorem_4", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["solution", "statement"]}
+{"parent": "ExponomialAssortment.FPTAS.theorem_5", "child": "ExponomialAssortment_FPTAS_Computation", "via": ["solution", "statement"]}
 {"parent": "ExponomialAssortment_FPTAS_Computation", "child": "ExponomialAssortment_FPTAS_DP", "via": ["statement"]}
 {"parent": "ExponomialAssortment_FPTAS_Computation", "child": "ExponomialAssortment_FPTAS_Machine", "via": ["statement"]}
 {"parent": "ExponomialAssortment_FPTAS_DP", "child": "ExponomialAssortment_FPTAS_Rounding", "via": ["statement"]}
@@ -63142,9 +63142,9 @@
 {"parent": "FermionModewise.main_result", "child": "FermionModewise_IsCanonicalFamily", "via": ["statement"]}
 {"parent": "FermionModewise.main_result", "child": "FermionModewise_IsPureGaussian", "via": ["statement"]}
 {"parent": "FermionModewise.main_result", "child": "FermionModewise_squeezeFactor", "via": ["statement"]}
-{"parent": "FermionModewise.orthogonal_preserves_clifford", "child": "FermionModewise_IsCanonicalFamily", "via": ["statement"]}
-{"parent": "FermionModewise.orthogonal_preserves_clifford", "child": "FermionModewise_fcm", "via": ["statement"]}
-{"parent": "FermionModewise.orthogonal_preserves_clifford", "child": "FermionModewise_majorana", "via": ["statement"]}
+{"parent": "FermionModewise.orthogonal_preserves_clifford", "child": "FermionModewise_IsCanonicalFamily", "via": ["solution", "statement"]}
+{"parent": "FermionModewise.orthogonal_preserves_clifford", "child": "FermionModewise_fcm", "via": ["solution", "statement"]}
+{"parent": "FermionModewise.orthogonal_preserves_clifford", "child": "FermionModewise_majorana", "via": ["solution", "statement"]}
 {"parent": "FermionModewise.pure_fcm_sq", "child": "FermionModewise_IsPureGaussian", "via": ["solution", "statement"]}
 {"parent": "FermionModewise.pure_fcm_sq", "child": "FermionModewise_fcm", "via": ["solution", "statement"]}
 {"parent": "FermionModewise.pure_fcm_sq", "child": "FermionModewise_majorana", "via": ["solution", "statement"]}
@@ -82407,10 +82407,10 @@
 {"parent": "FlexibleNRM.lemma_5_3", "child": "FlexibleNRM_Feasible", "via": ["solution", "statement"]}
 {"parent": "FlexibleNRM.lemma_5_3", "child": "FlexibleNRM_vfa", "via": ["solution", "statement"]}
 {"parent": "FlexibleNRM.lp_feasible_bounded", "child": "FlexibleNRM_zLP", "via": ["solution", "statement"]}
-{"parent": "FlexibleNRM.proposition_5_1", "child": "FlexibleNRM_IsCalibration", "via": ["statement"]}
-{"parent": "FlexibleNRM.proposition_5_1", "child": "FlexibleNRM_Substitutable", "via": ["statement"]}
-{"parent": "FlexibleNRM.proposition_5_1", "child": "FlexibleNRM_maxResources", "via": ["statement"]}
-{"parent": "FlexibleNRM.proposition_5_1", "child": "FlexibleNRM_zLP", "via": ["statement"]}
+{"parent": "FlexibleNRM.proposition_5_1", "child": "FlexibleNRM_IsCalibration", "via": ["solution", "statement"]}
+{"parent": "FlexibleNRM.proposition_5_1", "child": "FlexibleNRM_Substitutable", "via": ["solution", "statement"]}
+{"parent": "FlexibleNRM.proposition_5_1", "child": "FlexibleNRM_maxResources", "via": ["solution", "statement"]}
+{"parent": "FlexibleNRM.proposition_5_1", "child": "FlexibleNRM_zLP", "via": ["solution", "statement"]}
 {"parent": "FlexibleNRM.proposition_5_4", "child": "FlexibleNRM_IsApproxPolicy", "via": ["solution", "statement"]}
 {"parent": "FlexibleNRM.proposition_5_4", "child": "FlexibleNRM_IsCalibration", "via": ["solution", "statement"]}
 {"parent": "FlexibleNRM.proposition_5_4", "child": "FlexibleNRM_Substitutable", "via": ["solution", "statement"]}
@@ -84693,8 +84693,8 @@
 {"parent": "ForestRoundingNSW.Rounding.proposition_3_4", "child": "ForestRoundingNSW_Rounding_Machine", "via": ["statement"]}
 {"parent": "ForestRoundingNSW.Rounding.proposition_3_4", "child": "ForestRoundingNSW_Rounding_SetFunctions", "via": ["statement"]}
 {"parent": "ForestRoundingNSW.Rounding.proposition_3_4", "child": "NonmonotoneSubmod_Shared_F", "via": ["statement"]}
-{"parent": "ForestRoundingNSW.Rounding.sampling_conditional", "child": "ForestRoundingNSW_Rounding_BalancedRounding", "via": ["statement"]}
-{"parent": "ForestRoundingNSW.Rounding.sampling_conditional", "child": "ForestRoundingNSW_Rounding_SetFunctions", "via": ["statement"]}
+{"parent": "ForestRoundingNSW.Rounding.sampling_conditional", "child": "ForestRoundingNSW_Rounding_BalancedRounding", "via": ["solution", "statement"]}
+{"parent": "ForestRoundingNSW.Rounding.sampling_conditional", "child": "ForestRoundingNSW_Rounding_SetFunctions", "via": ["solution", "statement"]}
 {"parent": "ForestRoundingNSW_Rounding_BalancedRounding", "child": "ForestRoundingNSW_Rounding_SetFunctions", "via": ["statement"]}
 {"parent": "ForestRoundingNSW_Rounding_BalancedRounding", "child": "NonmonotoneSubmod_Shared_F", "via": ["statement"]}
 {"parent": "ForestRoundingNSW_Rounding_ForestCoupling", "child": "ForestRoundingNSW_Rounding_BalancedRounding", "via": ["statement"]}

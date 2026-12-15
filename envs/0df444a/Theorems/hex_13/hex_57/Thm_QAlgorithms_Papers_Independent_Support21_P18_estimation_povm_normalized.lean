@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_57.Thm_QAlgorithms_Papers_Independent_Support21_P18_estimation_povm_normalized
 -- name    : QAlgorithms.Papers.Independent.Support21.P18.estimation_povm_normalized
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T04:48:14.310707+00:00
 -- url     : https://prove2.me/theorems/13574c44-c69f-4455-a31e-a2e7b6739501

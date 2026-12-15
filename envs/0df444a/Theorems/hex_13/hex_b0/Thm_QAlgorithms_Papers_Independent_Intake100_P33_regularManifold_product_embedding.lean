@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b0.Thm_QAlgorithms_Papers_Independent_Intake100_P33_regularManifold_product_embedding
 -- name    : QAlgorithms.Papers.Independent.Intake100.P33.regularManifold_product_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T17:57:24.055294+00:00
 -- url     : https://prove2.me/theorems/13b03789-0a6a-4b15-8e3b-e0043c0d9998

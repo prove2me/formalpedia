@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_56.Thm_QAlgorithms_Papers_Independent_Intakethird100_P35_total_concurrent_rounding
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P35.total_concurrent_rounding
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T08:20:10.946076+00:00
 -- url     : https://prove2.me/theorems/7656805f-a681-44b0-8e52-84b0eb8af856

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_97.Thm_QAlgorithms_Papers_Independent_Extend50_P12_example6_threeToTwo
 -- name    : QAlgorithms.Papers.Independent.Extend50.P12.example6_threeToTwo
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T19:51:22.510985+00:00
 -- url     : https://prove2.me/theorems/fc97d7d0-934c-4d4c-b74c-9b980aa7acaf

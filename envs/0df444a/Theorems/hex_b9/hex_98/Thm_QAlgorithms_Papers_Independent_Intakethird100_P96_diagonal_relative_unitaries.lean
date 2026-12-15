@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_98.Thm_QAlgorithms_Papers_Independent_Intakethird100_P96_diagonal_relative_unitaries
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P96.diagonal_relative_unitaries
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T09:32:03.20414+00:00
 -- url     : https://prove2.me/theorems/b998a850-8f10-4c48-a806-1240e79c5dc8

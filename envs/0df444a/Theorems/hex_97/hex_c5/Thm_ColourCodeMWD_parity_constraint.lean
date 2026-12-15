@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c5.Thm_ColourCodeMWD_parity_constraint
 -- name    : ColourCodeMWD.parity_constraint
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:16:28.371543+00:00
 -- url     : https://prove2.me/theorems/97c5f44e-5885-506e-97fb-0646397fb309

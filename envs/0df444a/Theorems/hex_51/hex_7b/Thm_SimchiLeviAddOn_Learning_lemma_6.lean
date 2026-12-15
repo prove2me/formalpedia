@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_7b.Thm_SimchiLeviAddOn_Learning_lemma_6
 -- name    : SimchiLeviAddOn.Learning.lemma_6
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T01:59:52.864288+00:00
 -- url     : https://prove2.me/theorems/517b6c04-0098-4257-b542-bba374f61894

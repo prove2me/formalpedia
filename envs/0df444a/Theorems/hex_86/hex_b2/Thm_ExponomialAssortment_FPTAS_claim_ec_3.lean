@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b2.Thm_ExponomialAssortment_FPTAS_claim_ec_3
 -- name    : ExponomialAssortment.FPTAS.claim_ec_3
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T21:13:50.872866+00:00
 -- url     : https://prove2.me/theorems/86b2bda0-0f8e-4d55-9c53-b1160cbb063b

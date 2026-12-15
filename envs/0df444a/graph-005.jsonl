@@ -57947,11 +57947,11 @@
 {"parent": "DecodablePOMDP.lemma_5", "child": "DecodablePOMDP_Bayes", "via": ["statement"]}
 {"parent": "DecodablePOMDP.lemma_5", "child": "DecodablePOMDP_Killed", "via": ["statement"]}
 {"parent": "DecodablePOMDP.lemma_5", "child": "DecodablePOMDP_Update", "via": ["statement"]}
-{"parent": "DecodablePOMDP.lemma_6", "child": "CalibratedCE_Forecast_IsDist", "via": ["statement"]}
-{"parent": "DecodablePOMDP.lemma_6", "child": "DecodablePOMDP_Grid", "via": ["statement"]}
+{"parent": "DecodablePOMDP.lemma_6", "child": "CalibratedCE_Forecast_IsDist", "via": ["solution", "statement"]}
+{"parent": "DecodablePOMDP.lemma_6", "child": "DecodablePOMDP_Grid", "via": ["solution", "statement"]}
 {"parent": "DecodablePOMDP.lemma_7", "child": "DecodablePOMDP_Admissible", "via": ["solution", "statement"]}
-{"parent": "DecodablePOMDP.lemma_8", "child": "DecodablePOMDP_Killed", "via": ["statement"]}
-{"parent": "DecodablePOMDP.section_2_deterministic_suffices", "child": "DecodablePOMDP_Value", "via": ["statement"]}
+{"parent": "DecodablePOMDP.lemma_8", "child": "DecodablePOMDP_Killed", "via": ["solution", "statement"]}
+{"parent": "DecodablePOMDP.section_2_deterministic_suffices", "child": "DecodablePOMDP_Value", "via": ["solution", "statement"]}
 {"parent": "DecodablePOMDP.section_4_2_planner_error", "child": "DecodablePOMDP_Planner", "via": ["statement"]}
 {"parent": "DecodablePOMDP.section_4_3_parameters", "child": "DecodablePOMDP_Params", "via": ["statement"]}
 {"parent": "DecodablePOMDP.section_4_3_parameters", "child": "DecodablePOMDP_Planner", "via": ["statement"]}

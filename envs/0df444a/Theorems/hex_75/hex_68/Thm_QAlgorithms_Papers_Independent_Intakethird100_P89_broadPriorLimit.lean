@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_68.Thm_QAlgorithms_Papers_Independent_Intakethird100_P89_broadPriorLimit
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P89.broadPriorLimit
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:22:53.56053+00:00
 -- url     : https://prove2.me/theorems/75681188-2a9b-4d3c-826f-1f115af62b7f

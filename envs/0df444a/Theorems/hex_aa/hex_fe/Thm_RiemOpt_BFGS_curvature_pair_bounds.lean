@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_fe.Thm_RiemOpt_BFGS_curvature_pair_bounds
 -- name    : RiemOpt.BFGS.curvature_pair_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T13:24:42.407499+00:00
 -- url     : https://prove2.me/theorems/aafeb035-3bf2-4ab7-a367-b7b5cfdcc080

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_92.Thm_KeySchedules_Iterative_step_2
 -- name    : KeySchedules.Iterative.step_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:51:05.482776+00:00
 -- url     : https://prove2.me/theorems/5f92c04b-86bf-4f72-848c-d1b812ae678f

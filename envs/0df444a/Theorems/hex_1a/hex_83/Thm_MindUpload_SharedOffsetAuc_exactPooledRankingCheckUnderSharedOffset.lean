@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_83.Thm_MindUpload_SharedOffsetAuc_exactPooledRankingCheckUnderSharedOffset
 -- name    : MindUpload.SharedOffsetAuc.exactPooledRankingCheckUnderSharedOffset
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-14T22:30:07.761571+00:00
 -- url     : https://prove2.me/theorems/1a83d57b-f3d9-5752-a868-e18f9b391e49

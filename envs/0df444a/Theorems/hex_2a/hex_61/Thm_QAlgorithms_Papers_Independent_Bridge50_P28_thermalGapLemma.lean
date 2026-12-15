@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_61.Thm_QAlgorithms_Papers_Independent_Bridge50_P28_thermalGapLemma
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P28.thermalGapLemma
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T18:30:18.093018+00:00
 -- url     : https://prove2.me/theorems/2a61889a-3323-4e18-9404-eb712fbd3290

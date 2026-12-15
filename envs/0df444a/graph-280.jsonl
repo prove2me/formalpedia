@@ -49015,13 +49015,13 @@
 {"parent": "FourCubes.Minimum.fractionRing_finite_of_trdeg_le", "child": "FourCubesMinimum_FourCubes_MinimumQuadraticDescent", "via": ["solution", "statement"]}
 {"parent": "FourCubes.Minimum.fractionRing_finite_of_trdeg_le", "child": "FourCubesMinimum_FourCubes_MinimumTestFamily", "via": ["solution", "statement"]}
 {"parent": "FourCubes.Minimum.fractionRing_finite_of_trdeg_le", "child": "FourCubesMinimum_FourCubes_MinimumArithmetic", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.uniformiser_zpow_mul_unit_exponent_unique", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformiserZpowMulUnitExponentUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.T.uniformiser_zpow_mul_unit_exponent_unique", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.T.uniformiser_zpow_mul_unit_exponent_unique", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformiserZpowMulUnitExponentUniqueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.uniformiser_zpow_mul_unit_exponent_unique", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsSiegPull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.uniformiser_zpow_mul_unit_exponent_unique", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_NotOrdGeOfNotMem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.uniformiser_zpow_mul_unit_exponent_unique", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.T.uniformiser_zpow_mul_unit_exponent_unique", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsUnimodMod", "via": ["statement"]}
+{"parent": "GlobalTheory.T.uniformiser_zpow_mul_unit_exponent_unique", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformiserZpowMulUnitExponentUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.uniformiser_zpow_mul_unit_exponent_unique", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.uniformiser_zpow_mul_unit_exponent_unique", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformiserZpowMulUnitExponentUniqueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.uniformiser_zpow_mul_unit_exponent_unique", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsSiegPull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.uniformiser_zpow_mul_unit_exponent_unique", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_NotOrdGeOfNotMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.uniformiser_zpow_mul_unit_exponent_unique", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.uniformiser_zpow_mul_unit_exponent_unique", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsUnimodMod", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3541", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3835", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k3403", "child": "GoldbachSieve", "via": ["solution", "statement"]}

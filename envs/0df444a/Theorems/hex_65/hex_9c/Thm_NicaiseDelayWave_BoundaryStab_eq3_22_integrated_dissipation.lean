@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_9c.Thm_NicaiseDelayWave_BoundaryStab_eq3_22_integrated_dissipation
 -- name    : NicaiseDelayWave.BoundaryStab.eq3_22_integrated_dissipation
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-09-28T17:45:19.901989+00:00
 -- url     : https://prove2.me/theorems/659c6917-2640-4662-9db9-6f4e5928d117

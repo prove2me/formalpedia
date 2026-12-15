@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d2.Thm_BlottoFPTAS_Main_comparison_inequality
 -- name    : BlottoFPTAS.Main.comparison_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:40:51.037232+00:00
 -- url     : https://prove2.me/theorems/dfd22b7a-75c5-4739-a738-bdf506ec6a70

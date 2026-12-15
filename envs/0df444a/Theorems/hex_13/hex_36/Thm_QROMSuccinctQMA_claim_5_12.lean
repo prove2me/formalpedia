@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_36.Thm_QROMSuccinctQMA_claim_5_12
 -- name    : QROMSuccinctQMA.claim_5_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:02:08.681331+00:00
 -- url     : https://prove2.me/theorems/13360656-0f62-591c-afe2-8886d120249b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_44.Thm_QAlgorithms_Papers_Independent_Intakethird100_P93_local_data
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P93.local_data
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:39:06.976701+00:00
 -- url     : https://prove2.me/theorems/e3442e00-2319-4487-88a8-1a2a96576135

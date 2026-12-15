@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f1.Thm_QAlgorithms_Papers_Independent_Intakenext100_P77_posttest_symmetry
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P77.posttest_symmetry
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:55:08.509497+00:00
 -- url     : https://prove2.me/theorems/67f12a86-3dde-4e84-9ccd-246fa88e03cd

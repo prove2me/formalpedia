@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_80.Thm_QAlgorithms_Papers_Independent_Intakenext100_P77_joint_sampling_deviation
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P77.joint_sampling_deviation
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T08:01:02.307123+00:00
 -- url     : https://prove2.me/theorems/8f80d5f5-d8f4-47b4-b804-ca411219baf6

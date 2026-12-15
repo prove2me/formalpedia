@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_42.Thm_Prove2MeBursteinFerrersRefutation_all_suffixes
 -- name    : Prove2MeBursteinFerrersRefutation.all_suffixes
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:13:01.910244+00:00
 -- url     : https://prove2.me/theorems/ae42fcc3-9f31-58a8-94f8-ebf31474f312

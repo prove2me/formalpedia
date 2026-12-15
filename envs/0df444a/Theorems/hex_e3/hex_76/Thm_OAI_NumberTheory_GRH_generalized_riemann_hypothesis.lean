@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_76.Thm_OAI_NumberTheory_GRH_generalized_riemann_hypothesis
 -- name    : OAI.NumberTheory.GRH.generalized_riemann_hypothesis
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T21:59:15.390278+00:00
 -- url     : https://prove2.me/theorems/e376f509-c7ae-58c8-b9b5-88aa9e03b53d

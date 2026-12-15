@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_da.Thm_PDASNewton_FunSpace_theorem_4_1
 -- name    : PDASNewton.FunSpace.theorem_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T02:13:29.965687+00:00
 -- url     : https://prove2.me/theorems/7ada12e4-aea1-49af-862e-a17997e084da

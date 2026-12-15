@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_64.Thm_EisertEntQIT_ModifiedREE_proposition_2_7
 -- name    : EisertEntQIT.ModifiedREE.proposition_2_7
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:08:59.55244+00:00
 -- url     : https://prove2.me/theorems/8564f500-d057-52bc-88a8-b37d22e2d703

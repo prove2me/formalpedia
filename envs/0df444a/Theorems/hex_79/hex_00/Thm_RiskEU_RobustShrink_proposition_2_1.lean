@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_00.Thm_RiskEU_RobustShrink_proposition_2_1
 -- name    : RiskEU.RobustShrink.proposition_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-16T08:06:00.154178+00:00
 -- url     : https://prove2.me/theorems/79006d2b-0966-4cdb-88ac-032b52ed1960

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_79.Thm_QAlgorithms_Papers_Independent_Intakethird100_P96_support_factorization
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P96.support_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T09:30:29.750207+00:00
 -- url     : https://prove2.me/theorems/0f79e745-7dc8-4cb9-9f88-f158fe26fcf4

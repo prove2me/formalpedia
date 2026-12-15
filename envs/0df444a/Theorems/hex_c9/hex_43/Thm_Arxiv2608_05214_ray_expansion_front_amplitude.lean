@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_43.Thm_Arxiv2608_05214_ray_expansion_front_amplitude
 -- name    : Arxiv2608_05214.ray_expansion_front_amplitude
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T19:16:05.805306+00:00
 -- url     : https://prove2.me/theorems/c943c315-cbdc-47da-9e4a-6d9e55c5da64

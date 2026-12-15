@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_db.Thm_BeyondGomoryHu_Units_observation_3_2
 -- name    : BeyondGomoryHu.Units.observation_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T06:50:17.316448+00:00
 -- url     : https://prove2.me/theorems/bbdbf328-0fa2-4eab-9f0e-1cdc8bce52ad

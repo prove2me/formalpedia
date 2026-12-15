@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_cc.Thm_StatComplexityDM_Disagreement_decoupling_unit_scale
 -- name    : StatComplexityDM.Disagreement.decoupling_unit_scale
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:23:30.759729+00:00
 -- url     : https://prove2.me/theorems/5fccce2d-59b5-4a2d-bd59-1525f0c7e458

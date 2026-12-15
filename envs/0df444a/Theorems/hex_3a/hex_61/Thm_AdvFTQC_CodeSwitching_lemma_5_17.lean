@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_61.Thm_AdvFTQC_CodeSwitching_lemma_5_17
 -- name    : AdvFTQC.CodeSwitching.lemma_5_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T06:41:09.406157+00:00
 -- url     : https://prove2.me/theorems/3a61d1f4-ee9e-5eb1-a17d-5e275d5d2fe1

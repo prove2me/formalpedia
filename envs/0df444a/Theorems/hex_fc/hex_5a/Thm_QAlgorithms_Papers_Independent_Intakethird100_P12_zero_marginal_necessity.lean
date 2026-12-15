@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5a.Thm_QAlgorithms_Papers_Independent_Intakethird100_P12_zero_marginal_necessity
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P12.zero_marginal_necessity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:48:47.070429+00:00
 -- url     : https://prove2.me/theorems/fc5a000f-16db-4cf4-8997-76081f117587

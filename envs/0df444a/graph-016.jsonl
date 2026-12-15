@@ -32562,8 +32562,8 @@
 {"parent": "Grodin2026_Giralf", "child": "Grodin2026_Banker", "via": ["statement"]}
 {"parent": "GrossmanInevitable.Intersection.corollary_1_7", "child": "GrossmanInevitable_Intersection_DotProduct", "via": ["statement"]}
 {"parent": "GrossmanInevitable.Intersection.corollary_1_7", "child": "GrossmanInevitable_Intersection_Inevitable", "via": ["statement"]}
-{"parent": "GrossmanInevitable.Intersection.lemma_1_4", "child": "GrossmanInevitable_Intersection_Inevitable", "via": ["statement"]}
-{"parent": "GrossmanInevitable.Intersection.lemma_1_4", "child": "GrossmanInevitable_Intersection_Relation", "via": ["statement"]}
+{"parent": "GrossmanInevitable.Intersection.lemma_1_4", "child": "GrossmanInevitable_Intersection_Inevitable", "via": ["solution", "statement"]}
+{"parent": "GrossmanInevitable.Intersection.lemma_1_4", "child": "GrossmanInevitable_Intersection_Relation", "via": ["solution", "statement"]}
 {"parent": "GrossmanInevitable.Intersection.rectangle_property", "child": "GrossmanInevitable_Intersection_Transcript", "via": ["solution", "statement"]}
 {"parent": "GrossmanInevitable.Intersection.rectangle_property", "child": "OneOfManyCC_Protocol", "via": ["solution", "statement"]}
 {"parent": "GrossmanInevitable.Intersection.theorem_1_5", "child": "GrossmanInevitable_Intersection_DotProduct", "via": ["statement"]}

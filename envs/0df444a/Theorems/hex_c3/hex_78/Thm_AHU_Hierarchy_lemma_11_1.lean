@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_78.Thm_AHU_Hierarchy_lemma_11_1
 -- name    : AHU.Hierarchy.lemma_11_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T14:23:18.021743+00:00
 -- url     : https://prove2.me/theorems/c378fbe6-f8ff-5658-99f4-53fa44181286

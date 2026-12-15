@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_da.Thm_Arxiv1503_02159_one_point_derivative_phase_recovery
 -- name    : Arxiv1503_02159.one_point_derivative_phase_recovery
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T13:26:12.309066+00:00
 -- url     : https://prove2.me/theorems/99dabc04-3287-4302-aba7-22c0ff468b3f

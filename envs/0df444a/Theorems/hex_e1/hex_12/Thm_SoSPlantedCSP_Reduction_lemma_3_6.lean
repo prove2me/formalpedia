@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_12.Thm_SoSPlantedCSP_Reduction_lemma_3_6
 -- name    : SoSPlantedCSP.Reduction.lemma_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:40:52.247857+00:00
 -- url     : https://prove2.me/theorems/e112784c-3a91-4233-abc3-9cc6eea6f55d

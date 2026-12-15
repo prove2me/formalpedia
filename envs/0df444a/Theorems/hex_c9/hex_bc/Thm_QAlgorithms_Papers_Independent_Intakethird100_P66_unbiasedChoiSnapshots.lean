@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_bc.Thm_QAlgorithms_Papers_Independent_Intakethird100_P66_unbiasedChoiSnapshots
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P66.unbiasedChoiSnapshots
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T08:48:47.260058+00:00
 -- url     : https://prove2.me/theorems/c9bc0861-650b-4930-9029-0c0676c6708b

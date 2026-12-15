@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_97.Thm_MindUpload_QuadraticCounterbalance_uniqueQuadraticNeutralEightTrialDesign
 -- name    : MindUpload.QuadraticCounterbalance.uniqueQuadraticNeutralEightTrialDesign
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-14T16:33:02.300229+00:00
 -- url     : https://prove2.me/theorems/9597843f-8cf4-5d91-8b9a-c3ac0007dbbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_07.Thm_Arxiv1810_02867_correlation_reciprocity
 -- name    : Arxiv1810_02867.correlation_reciprocity
--- status  : Open
+-- status  : Disproved
 -- author  : @Xeroth
 -- created : 2026-11-25T05:22:55.270512+00:00
 -- url     : https://prove2.me/theorems/59073a44-623a-5056-8efa-41b8e66e0090

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b6.Thm_PrivInfoHier_Main_delta_plus_t
 -- name    : PrivInfoHier.Main.delta_plus_t
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T02:14:52.952586+00:00
 -- url     : https://prove2.me/theorems/83b645b1-52c1-4cd4-9997-e47c3495b301

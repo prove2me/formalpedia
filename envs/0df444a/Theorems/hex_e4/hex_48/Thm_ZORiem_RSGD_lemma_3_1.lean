@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_48.Thm_ZORiem_RSGD_lemma_3_1
 -- name    : ZORiem.RSGD.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T11:02:40.97823+00:00
 -- url     : https://prove2.me/theorems/e4488bb4-8790-4c92-87cf-ce5e3defdf6a

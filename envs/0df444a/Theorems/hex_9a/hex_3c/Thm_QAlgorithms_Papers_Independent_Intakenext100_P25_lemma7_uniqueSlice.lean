@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_3c.Thm_QAlgorithms_Papers_Independent_Intakenext100_P25_lemma7_uniqueSlice
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P25.lemma7_uniqueSlice
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T23:28:20.508181+00:00
 -- url     : https://prove2.me/theorems/9a3ce242-7eae-405a-8846-6925bac050cc

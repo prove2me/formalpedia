@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_61.Thm_HarrowThesis_UnitaryGates_fact_2_12
 -- name    : HarrowThesis.UnitaryGates.fact_2_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T14:39:28.835587+00:00
 -- url     : https://prove2.me/theorems/6261e260-70e2-532b-b464-1893cbecfa45

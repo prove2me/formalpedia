@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b3.Thm_PGLandscape_Closure_stationary_iff_optimal
 -- name    : PGLandscape.Closure.stationary_iff_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T05:29:15.53836+00:00
 -- url     : https://prove2.me/theorems/97b33cca-9d34-4e3b-8aef-d895514716c0

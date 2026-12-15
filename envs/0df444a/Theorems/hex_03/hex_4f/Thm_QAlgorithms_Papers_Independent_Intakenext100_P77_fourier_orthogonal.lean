@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_4f.Thm_QAlgorithms_Papers_Independent_Intakenext100_P77_fourier_orthogonal
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P77.fourier_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:56:45.121414+00:00
 -- url     : https://prove2.me/theorems/034f8d02-1f5d-458d-93c5-e9f450ab2a9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_28.Thm_QAlgorithms_Papers_Independent_Extend50_P24_inducedFourier_blockDiagonalizes
 -- name    : QAlgorithms.Papers.Independent.Extend50.P24.inducedFourier_blockDiagonalizes
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:46:46.213546+00:00
 -- url     : https://prove2.me/theorems/8828b013-bc74-4a93-9089-42ee2b5b10df
