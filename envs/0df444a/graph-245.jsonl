@@ -60707,9 +60707,9 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1731", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0417", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0506", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Helfgott.etaTwo_first_case_core_book_v2_gamma", "child": "Helfgott_MinorTotalNumericsGamma", "via": ["statement"]}
-{"parent": "Helfgott.etaTwo_first_case_core_book_v2_gamma", "child": "Helfgott_Smoothings", "via": ["statement"]}
-{"parent": "Helfgott.etaTwo_first_case_core_book_v2_gamma", "child": "Helfgott_ArcCounting", "via": ["statement"]}
+{"parent": "Helfgott.etaTwo_first_case_core_book_v2_gamma", "child": "Helfgott_MinorTotalNumericsGamma", "via": ["solution", "statement"]}
+{"parent": "Helfgott.etaTwo_first_case_core_book_v2_gamma", "child": "Helfgott_Smoothings", "via": ["solution", "statement"]}
+{"parent": "Helfgott.etaTwo_first_case_core_book_v2_gamma", "child": "Helfgott_ArcCounting", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k2173", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k2108", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0625", "child": "GoldbachSieve", "via": ["solution", "statement"]}

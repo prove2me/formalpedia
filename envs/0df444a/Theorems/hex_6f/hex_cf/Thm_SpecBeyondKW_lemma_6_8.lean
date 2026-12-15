@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_cf.Thm_SpecBeyondKW_lemma_6_8
 -- name    : SpecBeyondKW.lemma_6_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:32:05.085633+00:00
 -- url     : https://prove2.me/theorems/6fcf39aa-1bdf-5f40-aed2-e997faadb552

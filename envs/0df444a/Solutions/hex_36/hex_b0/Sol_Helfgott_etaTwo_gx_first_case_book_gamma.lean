@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.etaTwo_gx_first_case_book_gamma
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-10T01:54:53.540916+00:00
 -- url     : https://prove2.me/submissions/faeffdd2-db66-475a-a83f-5620fbf30db0
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_d8.hex_f2.Def_Helfgott_ArcCounting

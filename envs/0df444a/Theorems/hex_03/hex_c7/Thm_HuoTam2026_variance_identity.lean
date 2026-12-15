@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c7.Thm_HuoTam2026_variance_identity
 -- name    : HuoTam2026.variance_identity
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T16:43:57.365701+00:00
 -- url     : https://prove2.me/theorems/03c79191-5eda-53c8-8e89-73810dd5d551

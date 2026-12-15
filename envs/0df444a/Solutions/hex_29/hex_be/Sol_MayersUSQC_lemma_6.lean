@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for MayersUSQC.lemma_6
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-15T06:01:53.523003+00:00
 -- url     : https://prove2.me/submissions/770e81ac-4b2b-4eae-95dd-b4f0468de198
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_95.hex_b9.Def_MayersUSQC_Modified

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ChachaPolyCt.ml2_allocMetaOk_v3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-15T13:05:31.927814+00:00
 -- url     : https://prove2.me/submissions/45a488b1-e28b-47eb-970f-7d39f6277d4b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_d8.hex_a1.Thm_ChachaPolyCt_ml2_allocMetaOk_v4
 

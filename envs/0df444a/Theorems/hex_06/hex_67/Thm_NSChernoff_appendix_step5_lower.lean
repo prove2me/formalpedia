@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_67.Thm_NSChernoff_appendix_step5_lower
 -- name    : NSChernoff.appendix_step5_lower
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:20:24.381258+00:00
 -- url     : https://prove2.me/theorems/06672882-4a78-5dd9-ac46-8ae0ed707c20

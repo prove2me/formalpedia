@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_0e.Thm_ChachaPolyCt_ml2_allocMetaOk_v3
 -- name    : ChachaPolyCt.ml2_allocMetaOk_v3
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-15T02:28:06.473567+00:00
 -- url     : https://prove2.me/theorems/d60ebc00-5195-54ce-9179-0be868f96b70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_61.Thm_PhotonicLXEB_eq_E48_E50
 -- name    : PhotonicLXEB.eq_E48_E50
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:10:59.070468+00:00
 -- url     : https://prove2.me/theorems/1461a813-9f7f-5f1b-a259-0e7d1f0583e5

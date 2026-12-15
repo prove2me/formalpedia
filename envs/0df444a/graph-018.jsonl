@@ -14724,14 +14724,14 @@
 {"parent": "HodgeComputer.CycleQ2.normalChart_degree_at_least_two_witness", "child": "HodgeComputerCycleQ2", "via": ["solution", "statement"]}
 {"parent": "HodgeComputer.CycleQ2.normalChart_degree_at_least_two_witness", "child": "HodgeComputerCycleQ2ExplicitSource", "via": ["solution"]}
 {"parent": "HodgeComputer.CycleQ2.normalChart_degree_at_least_two_witness", "child": "HodgeComputerNormalChart", "via": ["solution", "statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerCycleQ2", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerCycleQ2Character", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerCycleQ2ChartDivergence", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerCycleQ2DenomX2Cubed", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerCycleQ2GradedLinear", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerCycleQ2NumeratorCharacter", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerCycleQ2SparseSource", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerNormalChart", "via": ["statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerCycleQ2", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerCycleQ2Character", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerCycleQ2ChartDivergence", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerCycleQ2DenomX2Cubed", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerCycleQ2GradedLinear", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerCycleQ2NumeratorCharacter", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerCycleQ2SparseSource", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerNormalChart", "via": ["solution", "statement"]}
 {"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2", "via": ["statement"]}
 {"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2Character", "via": ["statement"]}
 {"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2ChartDivergence", "via": ["statement"]}
@@ -15615,49 +15615,49 @@
 {"parent": "HolderFromJets", "child": "PHigherOrder_TaylorPolyDeriv", "via": ["solution", "statement"]}
 {"parent": "HolderFromJets", "child": "PolyInverseEstimate", "via": ["solution", "statement"]}
 {"parent": "HolderFromJets", "child": "TaylorPolyDeriv", "via": ["solution", "statement"]}
-{"parent": "HolevoCQ.appendix_additivity", "child": "HolevoCQ_holevoChi", "via": ["statement"]}
-{"parent": "HolevoCQ.appendix_additivity", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "HolevoCQ.capacity_le_entropy_bound", "child": "HolevoCQ_blockCap", "via": ["statement"]}
-{"parent": "HolevoCQ.capacity_le_entropy_bound", "child": "HolevoCQ_holevoChi", "via": ["statement"]}
-{"parent": "HolevoCQ.capacity_le_entropy_bound", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "HolevoCQ.decoder_subPOVM", "child": "HolevoCQ_IsSubPOVM", "via": ["statement"]}
-{"parent": "HolevoCQ.decoder_subPOVM", "child": "HolevoCQ_sqrtMeas", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_10", "child": "HolevoCQ_condTypProj", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_10", "child": "HolevoCQ_wordProb", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_10", "child": "HolevoCQ_wordState", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_10", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_17", "child": "HolevoCQ_avgError", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_17", "child": "HolevoCQ_sqrtMeas", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_17", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_18", "child": "HolevoCQ_avgState", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_18", "child": "HolevoCQ_randomCodeError", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_18", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_18", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_19", "child": "HolevoCQ_holevoChi", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_19", "child": "HolevoCQ_minError", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_19", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_4", "child": "HolevoCQ_capacity", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_4", "child": "HolevoCQ_minError", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_4", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_7", "child": "HolevoCQ_avgState", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_7", "child": "HolevoCQ_tensorPowMat", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_7", "child": "HolevoCQ_typProj", "via": ["statement"]}
-{"parent": "HolevoCQ.eq_7", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "HolevoCQ.sec6_bounds", "child": "HolevoCQ_avgState", "via": ["statement"]}
-{"parent": "HolevoCQ.sec6_bounds", "child": "HolevoCQ_condTypProj", "via": ["statement"]}
-{"parent": "HolevoCQ.sec6_bounds", "child": "HolevoCQ_tensorPowMat", "via": ["statement"]}
-{"parent": "HolevoCQ.sec6_bounds", "child": "HolevoCQ_typProj", "via": ["statement"]}
-{"parent": "HolevoCQ.sec6_bounds", "child": "HolevoCQ_wordProb", "via": ["statement"]}
-{"parent": "HolevoCQ.sec6_bounds", "child": "HolevoCQ_wordState", "via": ["statement"]}
-{"parent": "HolevoCQ.sec6_bounds", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
-{"parent": "HolevoCQ.sec6_bounds", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "HolevoCQ.superadditive_limit", "child": "HolevoCQ_blockCap", "via": ["statement"]}
-{"parent": "HolevoCQ.superadditive_limit", "child": "HolevoCQ_capacity", "via": ["statement"]}
-{"parent": "HolevoCQ.superadditive_limit", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "HolevoCQ.theorem_capacity", "child": "HolevoCQ_blockCap", "via": ["statement"]}
-{"parent": "HolevoCQ.theorem_capacity", "child": "HolevoCQ_capacity", "via": ["statement"]}
-{"parent": "HolevoCQ.theorem_capacity", "child": "HolevoCQ_holevoChi", "via": ["statement"]}
-{"parent": "HolevoCQ.theorem_capacity", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
+{"parent": "HolevoCQ.appendix_additivity", "child": "HolevoCQ_holevoChi", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.appendix_additivity", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.capacity_le_entropy_bound", "child": "HolevoCQ_blockCap", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.capacity_le_entropy_bound", "child": "HolevoCQ_holevoChi", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.capacity_le_entropy_bound", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.decoder_subPOVM", "child": "HolevoCQ_IsSubPOVM", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.decoder_subPOVM", "child": "HolevoCQ_sqrtMeas", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_10", "child": "HolevoCQ_condTypProj", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_10", "child": "HolevoCQ_wordProb", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_10", "child": "HolevoCQ_wordState", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_10", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_17", "child": "HolevoCQ_avgError", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_17", "child": "HolevoCQ_sqrtMeas", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_17", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_18", "child": "HolevoCQ_avgState", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_18", "child": "HolevoCQ_randomCodeError", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_18", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_18", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_19", "child": "HolevoCQ_holevoChi", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_19", "child": "HolevoCQ_minError", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_19", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_4", "child": "HolevoCQ_capacity", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_4", "child": "HolevoCQ_minError", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_4", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_7", "child": "HolevoCQ_avgState", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_7", "child": "HolevoCQ_tensorPowMat", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_7", "child": "HolevoCQ_typProj", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.eq_7", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.sec6_bounds", "child": "HolevoCQ_avgState", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.sec6_bounds", "child": "HolevoCQ_condTypProj", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.sec6_bounds", "child": "HolevoCQ_tensorPowMat", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.sec6_bounds", "child": "HolevoCQ_typProj", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.sec6_bounds", "child": "HolevoCQ_wordProb", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.sec6_bounds", "child": "HolevoCQ_wordState", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.sec6_bounds", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.sec6_bounds", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.superadditive_limit", "child": "HolevoCQ_blockCap", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.superadditive_limit", "child": "HolevoCQ_capacity", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.superadditive_limit", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.theorem_capacity", "child": "HolevoCQ_blockCap", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.theorem_capacity", "child": "HolevoCQ_capacity", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.theorem_capacity", "child": "HolevoCQ_holevoChi", "via": ["solution", "statement"]}
+{"parent": "HolevoCQ.theorem_capacity", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
 {"parent": "HolevoCQ_avgError", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
 {"parent": "HolevoCQ_blockCap", "child": "HolevoCQ_shannonInfo", "via": ["statement"]}
 {"parent": "HolevoCQ_blockCap", "child": "HolevoCQ_wordState", "via": ["statement"]}

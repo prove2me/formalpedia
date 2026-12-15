@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_1d.Thm_PhotonicLXEB_proposition_9
 -- name    : PhotonicLXEB.proposition_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:15:05.177259+00:00
 -- url     : https://prove2.me/theorems/9f1da4fe-9dad-504e-8495-177c16858943

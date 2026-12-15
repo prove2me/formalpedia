@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_81.Thm_SpecBeyondKW_theorem_4_12
 -- name    : SpecBeyondKW.theorem_4_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:31:28.536508+00:00
 -- url     : https://prove2.me/theorems/ed81f4dd-21f0-5e07-b0bf-ccbf58bc0414

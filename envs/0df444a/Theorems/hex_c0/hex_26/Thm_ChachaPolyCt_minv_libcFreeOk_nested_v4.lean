@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_26.Thm_ChachaPolyCt_minv_libcFreeOk_nested_v4
 -- name    : ChachaPolyCt.minv_libcFreeOk_nested_v4
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-15T02:28:06.515999+00:00
 -- url     : https://prove2.me/theorems/c0261c9d-a402-564d-b245-2df63c9988e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_47.Thm_HodgeComputer_CycleQ2_normalChart_denomX2Cubed_carrier_character_lift
 -- name    : HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-24T22:51:36.476355+00:00
 -- url     : https://prove2.me/theorems/f14712ee-4304-4369-9550-3dc8d529afa1

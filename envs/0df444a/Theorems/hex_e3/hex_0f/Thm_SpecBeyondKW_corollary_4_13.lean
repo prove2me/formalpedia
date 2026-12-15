@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_0f.Thm_SpecBeyondKW_corollary_4_13
 -- name    : SpecBeyondKW.corollary_4_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:31:13.189246+00:00
 -- url     : https://prove2.me/theorems/e30f89df-05b3-5d67-b173-77632f425f39

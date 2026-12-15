@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_00.Thm_HuoTam2026_mean_contraction
 -- name    : HuoTam2026.mean_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T16:44:09.858144+00:00
 -- url     : https://prove2.me/theorems/7200f768-0f1f-5120-b223-2d2c25c16d55

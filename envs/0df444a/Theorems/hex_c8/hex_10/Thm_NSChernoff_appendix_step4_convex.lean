@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_10.Thm_NSChernoff_appendix_step4_convex
 -- name    : NSChernoff.appendix_step4_convex
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:20:29.677484+00:00
 -- url     : https://prove2.me/theorems/c810591d-8784-542a-bb46-7871575ae6f6

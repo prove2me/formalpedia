@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_75.Thm_NSChernoff_ns_trace_identity
 -- name    : NSChernoff.ns_trace_identity
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:22:14.393113+00:00
 -- url     : https://prove2.me/theorems/a4755767-79be-5414-b9ab-5e0174159948

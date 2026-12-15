@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_9a.Thm_NSChernoff_theorem_2_1
 -- name    : NSChernoff.theorem_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:20:50.890157+00:00
 -- url     : https://prove2.me/theorems/b99ab048-7869-54e5-9f23-85b66892a48d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_4f.Thm_OddPerfectNumber_k_one_four_support_q2_seven_absurd_v1
 -- name    : OddPerfectNumber.k_one_four_support_q2_seven_absurd_v1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-09-15T23:48:09.94926+00:00
 -- url     : https://prove2.me/theorems/634fe542-f24b-4050-8d72-d3a83a4e4820

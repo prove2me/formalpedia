@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_d7.Thm_NSChernoff_theorem_2_2
 -- name    : NSChernoff.theorem_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:22:24.91249+00:00
 -- url     : https://prove2.me/theorems/02d79123-6986-5810-a4e7-6bf02f348139

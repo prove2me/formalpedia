@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e2.Thm_MayersUSQC_pf_single_view_bound
 -- name    : MayersUSQC.pf_single_view_bound
--- status  : Open
+-- status  : Disproved
 -- author  : @amenyxia
 -- created : 2026-12-15T14:53:29.268419+00:00
 -- url     : https://prove2.me/theorems/1ae2a639-e592-5375-883f-a19c6c92cb78

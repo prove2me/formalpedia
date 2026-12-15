@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_de.Thm_NSChernoff_appendix_step3_upper
 -- name    : NSChernoff.appendix_step3_upper
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:20:28.751832+00:00
 -- url     : https://prove2.me/theorems/40de5cfe-0318-54b4-b39b-1030161587b4

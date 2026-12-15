@@ -56437,7 +56437,7 @@
 {"parent": "Formalism.L2.Col.ctl_red_symm", "child": "Formalism_LocalToGlobal_Columns_ColumnsProofs_SymLevEnt", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.ctl_red_symm", "child": "Formalism_LocalToGlobal_Columns_ChainTopLaw", "via": ["solution", "statement"]}
 {"parent": "Prove2MeThreeDifferences.exact_density", "child": "Prove2MeThreeDifferences", "via": ["statement"]}
-{"parent": "GMProbEnc.theorem_2", "child": "GMProbEnc_QR", "via": ["statement"]}
+{"parent": "GMProbEnc.theorem_2", "child": "GMProbEnc_QR", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3742", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ShadowIncapacity.lemma_S6", "child": "ShadowIncapacity_Orders", "via": ["statement"]}
 {"parent": "TCS500.Atlas.TCS7455", "child": "TCS500_B_Interactive", "via": ["statement"]}
@@ -60775,7 +60775,7 @@
 {"parent": "SteeringCondExp.lemma_17", "child": "SteeringCondExp_Operators", "via": ["statement"]}
 {"parent": "WSSRobust.proposition_37", "child": "WSSRobust_Estimation", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PosDefFactor", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdjOne", "via": ["statement"]}
-{"parent": "GMProbEnc.lemma_B", "child": "GMProbEnc_Basic", "via": ["statement"]}
+{"parent": "GMProbEnc.lemma_B", "child": "GMProbEnc_Basic", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GSD.Ev.sharp_mem", "child": "Formalism_LocalToGlobal_Columns_TiedValFi", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GSD.Ev.sharp_mem", "child": "Formalism_LocalToGlobal_Columns_TiedPer", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GSD.Ev.sharp_mem", "child": "Formalism_LocalToGlobal_Columns_RecordInst", "via": ["solution", "statement"]}
@@ -74564,7 +74564,7 @@
 {"parent": "GlobalTheory.TopFlip.LinGlob.smul_gen_mem", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TopFlip.LinGlob.smul_gen_mem", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TopFlip.LinGlob.smul_gen_mem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NegWLocalFunctionsThetaPureTensor", "via": ["solution", "statement"]}
-{"parent": "GMProbEnc.ppkc_semantically_secure", "child": "GMProbEnc_Security", "via": ["statement"]}
+{"parent": "GMProbEnc.ppkc_semantically_secure", "child": "GMProbEnc_Security", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.LiftSum.isTr_trF", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TailRd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.LiftSum.isTr_trF", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaLiftsAllChartsEqClassSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.LiftSum.isTr_trF", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FiniteElementsActFockVectorsThroughDatumStatement", "via": ["solution", "statement"]}

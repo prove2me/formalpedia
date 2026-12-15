@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_41.Thm_QAlgorithms_Papers_Independent_Intake100_P99_balanced_attack_phase_bit_gap_high
 -- name    : QAlgorithms.Papers.Independent.Intake100.P99.balanced_attack_phase_bit_gap_high
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-15T05:30:38.2184+00:00
 -- url     : https://prove2.me/theorems/7441ed18-bdf5-588e-b28b-79b5a7409537

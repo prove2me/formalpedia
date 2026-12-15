@@ -76145,8 +76145,8 @@
 {"parent": "RainsStrongConverse.eq_38", "child": "RainsStrongConverse_Codes", "via": ["statement"]}
 {"parent": "TeleMetrology.eq_10", "child": "TeleMetrology_Gaussian", "via": ["statement"]}
 {"parent": "ChainMapHierarchy.main_result_2d_toric_clifford", "child": "ChainMapHierarchy_ToricCodes", "via": ["statement"]}
-{"parent": "SpecBeyondKW.lemma_6_6", "child": "SpecBeyondKW_Bures", "via": ["statement"]}
-{"parent": "SpecBeyondKW.lemma_6_6", "child": "SpecBeyondKW_RelErr", "via": ["statement"]}
+{"parent": "SpecBeyondKW.lemma_6_6", "child": "SpecBeyondKW_Bures", "via": ["solution", "statement"]}
+{"parent": "SpecBeyondKW.lemma_6_6", "child": "SpecBeyondKW_RelErr", "via": ["solution", "statement"]}
 {"parent": "XiaoAffineDiag.proposition_5", "child": "XiaoAffineDiag_PauliString", "via": ["solution", "statement"]}
 {"parent": "XiaoAffineDiag.proposition_5", "child": "XiaoAffineDiag_adGroup", "via": ["solution", "statement"]}
 {"parent": "XiaoAffineDiag.proposition_5", "child": "XiaoAffineDiag_cliffordLevel", "via": ["solution", "statement"]}
@@ -76178,7 +76178,7 @@
 {"parent": "DCPSim.theorem_5", "child": "DCPSim_Groups", "via": ["statement"]}
 {"parent": "DCPSim.theorem_5", "child": "DCPSim_Basic", "via": ["statement"]}
 {"parent": "DCPSim.theorem_5", "child": "DCPSim_State3PP", "via": ["statement"]}
-{"parent": "NSChernoff.appendix_step3_upper", "child": "NSChernoff_Classical", "via": ["statement"]}
+{"parent": "NSChernoff.appendix_step3_upper", "child": "NSChernoff_Classical", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4369", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "EPRPhase.claim_1", "child": "SingleInteraction_Supplement_Classes", "via": ["statement"]}
 {"parent": "EPRPhase.claim_1", "child": "SingleInteraction_onCodes", "via": ["statement"]}
@@ -76257,7 +76257,7 @@
 {"parent": "FueterPolyaConjecture_Arithmetic_Roth_Subspace_kappa26", "child": "FueterPolyaConjecture_Arithmetic_Roth_Subspace_kappa20", "via": ["statement"]}
 {"parent": "FueterPolyaConjecture_Arithmetic_Roth_Subspace_kappa26", "child": "FueterPolyaConjecture_Arithmetic_Roth_Subspace_kappa15", "via": ["statement"]}
 {"parent": "FueterPolyaConjecture_Arithmetic_Roth_Subspace_kappa26", "child": "FueterPolyaConjecture_Arithmetic_Roth_Subspace_kappa3", "via": ["statement"]}
-{"parent": "SpecBeyondKW.lemma_5_4", "child": "SpecBeyondKW_RelErr", "via": ["statement"]}
+{"parent": "SpecBeyondKW.lemma_5_4", "child": "SpecBeyondKW_RelErr", "via": ["solution", "statement"]}
 {"parent": "PhotonicLXEB_sbs", "child": "PhotonicLXEB_lxeRef", "via": ["statement"]}
 {"parent": "FermionicQC.eq_29_measurement_gate", "child": "FermionicQC_Gates", "via": ["statement"]}
 {"parent": "FermionicQC.eq_29_measurement_gate", "child": "FermionicQC_Fock", "via": ["statement"]}
@@ -76582,7 +76582,7 @@
 {"parent": "RenyiCMI.lemma_38", "child": "WildeQIT_partialTrace", "via": ["statement"]}
 {"parent": "RenyiCMI.lemma_38", "child": "RenyiCMI_Optimized", "via": ["statement"]}
 {"parent": "RenyiCMI.lemma_38", "child": "MomentPolytopes_QuantumFunctionals_RelativeEntropy", "via": ["statement"]}
-{"parent": "NSChernoff.theorem_2_2", "child": "NSChernoff_Quantum", "via": ["statement"]}
+{"parent": "NSChernoff.theorem_2_2", "child": "NSChernoff_Quantum", "via": ["solution", "statement"]}
 {"parent": "BrandaoWitnessEnt.eq_32", "child": "BrandaoWitnessEnt_Bipartite", "via": ["statement"]}
 {"parent": "BrandaoWitnessEnt.eq_32", "child": "BrandaoWitnessEnt_Teleportation", "via": ["statement"]}
 {"parent": "SerreUniformityQuestion_SerreUniformity_v2", "child": "SerreUniformityQuestion_GaloisImages_WithoutComplexMultiplication_v2", "via": ["statement"]}
@@ -76856,10 +76856,10 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4031", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4204", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "BrandaoWitnessEnt.proposition_8", "child": "BrandaoWitnessEnt_Bipartite", "via": ["statement"]}
-{"parent": "PhotonicLXEB.eq_E48_E50", "child": "ArgmaxDeFinetti_Supplement_marginal", "via": ["statement"]}
-{"parent": "PhotonicLXEB.eq_E48_E50", "child": "PhotonicLXEB_renyi2", "via": ["statement"]}
-{"parent": "PhotonicLXEB.eq_E48_E50", "child": "PhotonicLXEB_fockVec", "via": ["statement"]}
-{"parent": "PhotonicLXEB.eq_E48_E50", "child": "PhotonicLXEB_poch", "via": ["statement"]}
+{"parent": "PhotonicLXEB.eq_E48_E50", "child": "ArgmaxDeFinetti_Supplement_marginal", "via": ["solution", "statement"]}
+{"parent": "PhotonicLXEB.eq_E48_E50", "child": "PhotonicLXEB_renyi2", "via": ["solution", "statement"]}
+{"parent": "PhotonicLXEB.eq_E48_E50", "child": "PhotonicLXEB_fockVec", "via": ["solution", "statement"]}
+{"parent": "PhotonicLXEB.eq_E48_E50", "child": "PhotonicLXEB_poch", "via": ["solution", "statement"]}
 {"parent": "RainsStrongConverse.lemma_5", "child": "RainsStrongConverse_Entropies", "via": ["statement"]}
 {"parent": "RainsStrongConverse.lemma_5", "child": "RainsStrongConverse_Codes", "via": ["statement"]}
 {"parent": "SharpQCap.eq_14", "child": "SharpQCap_Channels", "via": ["statement"]}
@@ -77317,7 +77317,7 @@
 {"parent": "CollectivityEntanglement.proposition_6", "child": "CollectivityEntanglement_Deviation", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3984", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4315", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "NSChernoff.appendix_step5_lower", "child": "NSChernoff_Classical", "via": ["statement"]}
+{"parent": "NSChernoff.appendix_step5_lower", "child": "NSChernoff_Classical", "via": ["solution", "statement"]}
 {"parent": "CumulantFermion.lemma_4_3", "child": "CumulantFermion_Grassmann", "via": ["statement"]}
 {"parent": "SkolemPositivity_Arithmetic_Roth_Positivity_positivitySimple", "child": "Common_Arithmetic_Roth_Subspace_IsSimpleList", "via": ["statement"]}
 {"parent": "SkolemPositivity_Arithmetic_Roth_Positivity_positivitySimple", "child": "Common_Arithmetic_Roth_Subspace_listRecurrence", "via": ["statement"]}
@@ -77722,7 +77722,7 @@
 {"parent": "SymBreakQGT.lemma_I_3", "child": "SymBreakQGT_SDP", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3945", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "AutLimits_Constructions", "child": "AutLimits_Unitary", "via": ["statement"]}
-{"parent": "SpecBeyondKW.lemma_4_5", "child": "SpecBeyondKW_Basic", "via": ["statement"]}
+{"parent": "SpecBeyondKW.lemma_4_5", "child": "SpecBeyondKW_Basic", "via": ["solution", "statement"]}
 {"parent": "EffectiveMordellSharp_Statement", "child": "EffectiveMordellSharp_AllDegrees", "via": ["statement"]}
 {"parent": "EffectiveMordellSharp_Statement", "child": "EffectiveMordellSharp_Special", "via": ["statement"]}
 {"parent": "MayersUSQC.lemma_4", "child": "MayersUSQC_Codes", "via": ["solution", "statement"]}
@@ -78050,7 +78050,7 @@
 {"parent": "BogomolovMiyaokaYau_Arithmetic_Parshin_SchemeSetting_detDegree", "child": "BogomolovMiyaokaYau_Arithmetic_Parshin_SchemeSetting_wedgeIndex", "via": ["statement"]}
 {"parent": "BogomolovMiyaokaYau_Arithmetic_Parshin_SchemeSetting_detDegree", "child": "BogomolovMiyaokaYau_Arithmetic_Parshin_SchemeSetting_wedgeNorm", "via": ["statement"]}
 {"parent": "BogomolovMiyaokaYau_Arithmetic_Parshin_SchemeSetting_detDegree", "child": "BogomolovMiyaokaYau_Arithmetic_Parshin_SchemeSetting_GlobalSections", "via": ["statement"]}
-{"parent": "SpecBeyondKW.lemma_6_9", "child": "SpecBeyondKW_RelErr", "via": ["statement"]}
+{"parent": "SpecBeyondKW.lemma_6_9", "child": "SpecBeyondKW_RelErr", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4033", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "OracleDistill.lemma_16", "child": "OracleDistill_Channels", "via": ["statement"]}
 {"parent": "OracleDistill.lemma_16", "child": "OracleDistill_Stage2", "via": ["statement"]}
@@ -78854,7 +78854,7 @@
 {"parent": "NestedCollisionTS.lemma_8_6", "child": "NestedCollisionTS_Basic", "via": ["statement"]}
 {"parent": "NestedCollisionTS.lemma_8_6", "child": "NestedCollisionTS_Models", "via": ["statement"]}
 {"parent": "CatalyticQEC.theorem_8_1", "child": "CatalyticQEC_Symplectic", "via": ["statement"]}
-{"parent": "PhotonicLXEB.lemma_5", "child": "PhotonicLXEB_acClosedBS", "via": ["statement"]}
+{"parent": "PhotonicLXEB.lemma_5", "child": "PhotonicLXEB_acClosedBS", "via": ["solution", "statement"]}
 {"parent": "SkolemPositivity_Arithmetic_Roth_Positivity_UltimatePositivityDecisionOn", "child": "SkolemPositivity_Arithmetic_Roth_Positivity_ClassesSatisfy", "via": ["statement"]}
 {"parent": "SkolemPositivity_Arithmetic_Roth_Positivity_UltimatePositivityDecisionOn", "child": "SkolemPositivity_Arithmetic_Roth_Positivity_IsRecList", "via": ["statement"]}
 {"parent": "SkolemPositivity_Arithmetic_Roth_Positivity_UltimatePositivityDecisionOn", "child": "Common_Arithmetic_Roth_Subspace_listRecurrence", "via": ["statement"]}
@@ -79105,7 +79105,7 @@
 {"parent": "DCPSim.proposition_B_1", "child": "DCPSim_Basic", "via": ["statement"]}
 {"parent": "DCPSim.proposition_B_1", "child": "DCPSim_State3PP", "via": ["statement"]}
 {"parent": "PauliPureTomo.lemma_20", "child": "PauliPureTomo_levelOf", "via": ["solution", "statement"]}
-{"parent": "MayersUSQC.lemma_7", "child": "MayersUSQC_Modified", "via": ["statement"]}
+{"parent": "MayersUSQC.lemma_7", "child": "MayersUSQC_Modified", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4200", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ApproxHolevo.lemma_A_1", "child": "ApproxHolevo_Covariance", "via": ["statement"]}
 {"parent": "ApproxHolevo.lemma_A_1", "child": "ApproxHolevo_Channels", "via": ["statement"]}
@@ -80395,7 +80395,7 @@
 {"parent": "BPQMLDPC.lemma_33", "child": "QaryBPQM_Basic", "via": ["statement"]}
 {"parent": "BPQMLDPC.lemma_33", "child": "BPQMLDPC_Decoder", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3908", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "NSChernoff.ns_trace_identity", "child": "NSChernoff_Quantum", "via": ["statement"]}
+{"parent": "NSChernoff.ns_trace_identity", "child": "NSChernoff_Quantum", "via": ["solution", "statement"]}
 {"parent": "OracleDistill.corollary_36_1", "child": "OracleDistill_Entropy", "via": ["solution", "statement"]}
 {"parent": "OracleDistill.corollary_36_1", "child": "OracleDistill_Protocol", "via": ["solution", "statement"]}
 {"parent": "OracleDistill.corollary_36_1", "child": "OracleDistill_Channels", "via": ["solution", "statement"]}
@@ -81277,7 +81277,7 @@
 {"parent": "CovariantLearning_Appendix", "child": "CovariantLearning_Rep", "via": ["statement"]}
 {"parent": "CovariantLearning_Appendix", "child": "CovariantLearning_Wreath", "via": ["statement"]}
 {"parent": "CovariantLearning_Appendix", "child": "CovariantLearning_Circuits", "via": ["statement"]}
-{"parent": "NSChernoff.eq_12_13", "child": "NSChernoff_Quantum", "via": ["statement"]}
+{"parent": "NSChernoff.eq_12_13", "child": "NSChernoff_Quantum", "via": ["solution", "statement"]}
 {"parent": "JencovaRuskai.proposition_1", "child": "JencovaRuskai_Jp", "via": ["statement"]}
 {"parent": "CumulantFermion_Series", "child": "CumulantFermion_Tree", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4225", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -81608,7 +81608,7 @@
 {"parent": "EffectiveFaltingsCosets_AbelianSetting_AbelianVariety_Charts_IsCutOut", "child": "EffectiveFaltingsCosets_AbelianSetting_AbelianVariety_Charts_Coordinates", "via": ["statement"]}
 {"parent": "EffectiveMordellSharp_Arithmetic_D_hU", "child": "Common_AbcStatement_absoluteLogHeight", "via": ["statement"]}
 {"parent": "SharpMordellConjecture_Arithmetic_SmoothCurve_IsFrame", "child": "SharpMordellConjecture_Arithmetic_SmoothCurve_IsUnitAt", "via": ["statement"]}
-{"parent": "NSChernoff.theorem_2_1", "child": "NSChernoff_Classical", "via": ["statement"]}
+{"parent": "NSChernoff.theorem_2_1", "child": "NSChernoff_Classical", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2429", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "HeightConjecture_Arithmetic_AbelianHeights_Neron_SmoothModel_localRing", "child": "HeightConjecture_Arithmetic_AbelianHeights_AbelianVariety_functionField", "via": ["statement"]}
 {"parent": "HeightConjecture_Arithmetic_AbelianHeights_Neron_SmoothModel_localRing", "child": "HeightConjecture_Arithmetic_AbelianHeights_Neron_SmoothModel", "via": ["statement"]}
@@ -82648,8 +82648,8 @@
 {"parent": "MFInterchange.theorem_1_1", "child": "MFInterchange_FreeEnergy", "via": ["statement"]}
 {"parent": "OptLindbladSim.proposition_2_2", "child": "OptLindbladSim_RationalStep", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4448", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "PhotonicLXEB.proposition_9", "child": "PhotonicLXEB_Dmn", "via": ["statement"]}
-{"parent": "PhotonicLXEB.proposition_9", "child": "PhotonicLXEB_poch", "via": ["statement"]}
+{"parent": "PhotonicLXEB.proposition_9", "child": "PhotonicLXEB_Dmn", "via": ["solution", "statement"]}
+{"parent": "PhotonicLXEB.proposition_9", "child": "PhotonicLXEB_poch", "via": ["solution", "statement"]}
 {"parent": "OracleDistill.lemma_2", "child": "OracleDistill_Channels", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4416", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SutterCapApprox.claim_F_1", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["solution", "statement"]}
@@ -82709,7 +82709,7 @@
 {"parent": "EffectiveMordell_Arithmetic_SmoothCurve_instAlgebraField", "child": "Common_Arithmetic_SmoothCurve_constants", "via": ["statement"]}
 {"parent": "EffectiveMordell_Arithmetic_SmoothCurve_instAlgebraField", "child": "EffectiveMordell_Arithmetic_SmoothCurve_field", "via": ["statement"]}
 {"parent": "VojtaConjecture_Arithmetic_CompleteVarieties_Variety_Point", "child": "VojtaConjecture_Arithmetic_CompleteVarieties_Variety_K", "via": ["statement"]}
-{"parent": "NSChernoff.eq_7", "child": "NSChernoff_Classical", "via": ["statement"]}
+{"parent": "NSChernoff.eq_7", "child": "NSChernoff_Classical", "via": ["solution", "statement"]}
 {"parent": "ExplicitSuperadd.corollary_1", "child": "ExplicitSuperadd_TwoCopy", "via": ["statement"]}
 {"parent": "ExplicitSuperadd.corollary_1", "child": "QFairEx_kronMap", "via": ["statement"]}
 {"parent": "ExplicitSuperadd.corollary_1", "child": "ExplicitSuperadd_MeasuredChannel", "via": ["statement"]}
@@ -82809,7 +82809,7 @@
 {"parent": "QDriftConc.proposition_3_8", "child": "QDriftConc_Basic", "via": ["statement"]}
 {"parent": "QDriftConc.proposition_3_8", "child": "QDriftConc_QDrift", "via": ["statement"]}
 {"parent": "QDriftConc.proposition_3_8", "child": "QDriftConc_Models", "via": ["statement"]}
-{"parent": "PhotonicLXEB.lemma_3", "child": "PhotonicLXEB_AC", "via": ["statement"]}
+{"parent": "PhotonicLXEB.lemma_3", "child": "PhotonicLXEB_AC", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4205", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "HarrowNielsenRobust.eq_72", "child": "HarrowNielsenRobust_Gates", "via": ["statement"]}
 {"parent": "HarrowNielsenRobust.eq_72", "child": "HarrowNielsenRobust_Robustness", "via": ["statement"]}
@@ -82845,7 +82845,7 @@
 {"parent": "JencovaRuskai.theorem_15", "child": "JencovaRuskai_MatrixCalculus", "via": ["statement"]}
 {"parent": "JencovaRuskai.theorem_15", "child": "JencovaRuskai_Jp", "via": ["statement"]}
 {"parent": "JencovaRuskai.theorem_15", "child": "JencovaRuskai_CarlenLieb", "via": ["statement"]}
-{"parent": "SpecBeyondKW.lemma_6_8", "child": "SpecBeyondKW_Bures", "via": ["statement"]}
+{"parent": "SpecBeyondKW.lemma_6_8", "child": "SpecBeyondKW_Bures", "via": ["solution", "statement"]}
 {"parent": "QChernoffMetric.eq_16", "child": "QChernoffMetric_Basic", "via": ["statement"]}
 {"parent": "QMAQCMASpecForr.corollary_13_4", "child": "QMAQCMASpecForr_Section13", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4231", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -83447,8 +83447,8 @@
 {"parent": "BombieriLangHeights_Arithmetic_LogarithmicHeights_HyperbolicWith", "child": "BombieriLangHeights_Arithmetic_Brody_boundary", "via": ["statement"]}
 {"parent": "OracleDistill.lemma_30", "child": "OracleDistill_Entropy", "via": ["statement"]}
 {"parent": "OracleDistill.lemma_30", "child": "OracleDistill_Constructions", "via": ["statement"]}
-{"parent": "SpecBeyondKW.corollary_4_13", "child": "SpecBeyondKW_RelErr", "via": ["statement"]}
-{"parent": "SpecBeyondKW.corollary_4_13", "child": "SpecBeyondKW_Tomography", "via": ["statement"]}
+{"parent": "SpecBeyondKW.corollary_4_13", "child": "SpecBeyondKW_RelErr", "via": ["solution", "statement"]}
+{"parent": "SpecBeyondKW.corollary_4_13", "child": "SpecBeyondKW_Tomography", "via": ["solution", "statement"]}
 {"parent": "BombieriLangHeights_Arithmetic_Brody_boundary", "child": "BombieriLangHeights_Arithmetic_Brody_value", "via": ["statement"]}
 {"parent": "BombieriLangHeights_Arithmetic_Brody_boundary", "child": "BombieriLangHeights_AbcStatement_Pair_truncCount", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4306", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -84096,7 +84096,7 @@
 {"parent": "EPRPhase.claim_9_lemma_9", "child": "EPRPhase_TokenGraph", "via": ["statement"]}
 {"parent": "EffectiveMordell_Arithmetic_SmoothCurve_PlaneGenus", "child": "EffectiveMordell_Arithmetic_SmoothCurve_genus", "via": ["statement"]}
 {"parent": "EffectiveMordell_Arithmetic_SmoothCurve_PlaneGenus", "child": "Common_Arithmetic_PlaneModel_HasLargeHeight", "via": ["statement"]}
-{"parent": "NSChernoff.appendix_step4_convex", "child": "NSChernoff_Classical", "via": ["statement"]}
+{"parent": "NSChernoff.appendix_step4_convex", "child": "NSChernoff_Classical", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3922", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "AdvFaultPCP_Blocks", "child": "AdvFaultPCP_Gadgets", "via": ["statement"]}
 {"parent": "QCloneFan.eq_119", "child": "QCloneFan_Machines", "via": ["statement"]}
@@ -84755,8 +84755,8 @@
 {"parent": "LocalInfoDeficit.dsep_le_deficit", "child": "LocalInfoDeficit_Deficit", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3843", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4016", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "SpecBeyondKW.theorem_4_12", "child": "SpecBeyondKW_RelErr", "via": ["statement"]}
-{"parent": "SpecBeyondKW.theorem_4_12", "child": "SpecBeyondKW_Tomography", "via": ["statement"]}
+{"parent": "SpecBeyondKW.theorem_4_12", "child": "SpecBeyondKW_RelErr", "via": ["solution", "statement"]}
+{"parent": "SpecBeyondKW.theorem_4_12", "child": "SpecBeyondKW_Tomography", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4477", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4527", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4113", "child": "GoldbachSieve", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_76.Thm_PhotonicLXEB_proposition_8
 -- name    : PhotonicLXEB.proposition_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:10:12.06379+00:00
 -- url     : https://prove2.me/theorems/497651df-4fca-56f3-9cac-96afccc3d4ca

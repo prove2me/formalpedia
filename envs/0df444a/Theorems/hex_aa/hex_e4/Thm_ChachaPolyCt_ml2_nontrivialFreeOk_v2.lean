@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e4.Thm_ChachaPolyCt_ml2_nontrivialFreeOk_v2
 -- name    : ChachaPolyCt.ml2_nontrivialFreeOk_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-15T02:28:09.312064+00:00
 -- url     : https://prove2.me/theorems/aae480b3-2b97-5748-8e92-a27a9097d59f

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ChachaPolyCt.minv_libcFreeOk_nested_v4
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-15T02:52:20.401648+00:00
 -- url     : https://prove2.me/submissions/26d47f02-f1ce-4e11-9752-efc40389cc10
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_c0.hex_5b.Def_ChachaPolyCt_MInv_v2
 import Definitions.hex_55.hex_5d.Def_ChachaPolyCt_ML2

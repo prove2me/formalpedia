@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_51.Thm_NSChernoff_eq_7
 -- name    : NSChernoff.eq_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:20:43.693564+00:00
 -- url     : https://prove2.me/theorems/6f51ea38-bbbd-5ae3-96a6-5674c3628df2

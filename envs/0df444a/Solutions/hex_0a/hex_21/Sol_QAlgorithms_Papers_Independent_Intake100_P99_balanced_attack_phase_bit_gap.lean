@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Intake100.P99.balanced_attack_phase_bit_gap
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-15T05:30:41.974997+00:00
 -- url     : https://prove2.me/submissions/e0c7db5f-236f-4266-9d31-f89ce538dc50
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_21.hex_78.Def_QAlgorithms_Papers_Independent_Intake100_P99
 import Theorems.hex_1b.hex_91.Thm_QAlgorithms_Papers_Independent_Intake100_P99_balanced_attack_phase_bit_gap_low

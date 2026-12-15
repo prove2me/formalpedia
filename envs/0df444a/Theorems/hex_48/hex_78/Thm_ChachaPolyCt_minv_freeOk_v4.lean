@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_78.Thm_ChachaPolyCt_minv_freeOk_v4
 -- name    : ChachaPolyCt.minv_freeOk_v4
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-15T02:28:06.525673+00:00
 -- url     : https://prove2.me/theorems/48788e51-a248-5318-b3f7-df87b07c0076

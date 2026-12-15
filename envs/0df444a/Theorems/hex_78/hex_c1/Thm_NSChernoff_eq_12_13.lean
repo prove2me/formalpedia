@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c1.Thm_NSChernoff_eq_12_13
 -- name    : NSChernoff.eq_12_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:22:10.966383+00:00
 -- url     : https://prove2.me/theorems/78c1ac7d-1ece-51d3-9333-173fc2efbb50

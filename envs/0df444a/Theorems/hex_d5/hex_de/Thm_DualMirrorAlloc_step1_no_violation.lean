@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_de.Thm_DualMirrorAlloc_step1_no_violation
 -- name    : DualMirrorAlloc.step1_no_violation
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T14:03:21.736113+00:00
 -- url     : https://prove2.me/theorems/d5de9a42-1658-4299-a7fc-354789f526cc

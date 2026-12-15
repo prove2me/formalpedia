@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_33.Thm_MayersUSQC_projected_fictive_bound
 -- name    : MayersUSQC.projected_fictive_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-15T06:01:39.692848+00:00
 -- url     : https://prove2.me/theorems/d533b2e9-2f76-587f-bb07-a33d7a8cb30b

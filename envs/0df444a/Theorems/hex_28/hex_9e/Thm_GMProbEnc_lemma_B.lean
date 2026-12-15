@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_9e.Thm_GMProbEnc_lemma_B
 -- name    : GMProbEnc.lemma_B
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:14:45.138622+00:00
 -- url     : https://prove2.me/theorems/289e4d68-af47-5b03-85c8-547f51ad5cda
