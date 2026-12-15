@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_74.Thm_QAlgorithms_Papers_Independent_Bridge50_P01_lemma7_testing_properties
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P01.lemma7_testing_properties
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T11:33:08.498611+00:00
 -- url     : https://prove2.me/theorems/3974633a-609c-4489-bdce-107e6a1fa191

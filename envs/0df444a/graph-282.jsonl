@@ -97924,8 +97924,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp22_k2784", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "OAI.NumberTheory.Transcendence.MixedTate.Hoffman.hoffman_basis_alg", "child": "HoffmanBasis", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp22_k3290", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "UniversalVanishing.ExplicitFormula.external_explicit_formula", "child": "UniversalVanishing_ExplicitFormula_Defs", "via": ["statement"]}
-{"parent": "UniversalVanishing.ExplicitFormula.external_explicit_formula", "child": "UniversalVanishing_ExplicitWindowFinset_Defs", "via": ["statement"]}
+{"parent": "UniversalVanishing.ExplicitFormula.external_explicit_formula", "child": "UniversalVanishing_ExplicitFormula_Defs", "via": ["solution", "statement"]}
+{"parent": "UniversalVanishing.ExplicitFormula.external_explicit_formula", "child": "UniversalVanishing_ExplicitWindowFinset_Defs", "via": ["solution", "statement"]}
 {"parent": "DSubmissionMultiscalePlanStageTreesMath", "child": "DSubmissionMultiscaleChartDigits", "via": ["statement"]}
 {"parent": "DSubmissionMultiscalePlanStageTreesMath", "child": "DSubmissionMultiscalePlannerSpec", "via": ["statement"]}
 {"parent": "DSubmissionMultiscalePlanStageTreesMath", "child": "DSubmissionMultiscalePlanTreeFacts2", "via": ["statement"]}

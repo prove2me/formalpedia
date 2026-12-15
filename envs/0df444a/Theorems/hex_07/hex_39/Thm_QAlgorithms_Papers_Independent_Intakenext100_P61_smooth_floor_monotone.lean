@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_39.Thm_QAlgorithms_Papers_Independent_Intakenext100_P61_smooth_floor_monotone
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P61.smooth_floor_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:09:01.422997+00:00
 -- url     : https://prove2.me/theorems/07393b40-24fd-4e84-90c2-4acb051517ae

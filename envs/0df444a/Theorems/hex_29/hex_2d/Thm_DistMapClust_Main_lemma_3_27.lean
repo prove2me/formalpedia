@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_2d.Thm_DistMapClust_Main_lemma_3_27
 -- name    : DistMapClust.Main.lemma_3_27
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T03:04:57.564208+00:00
 -- url     : https://prove2.me/theorems/292d5f60-094e-49be-90ea-352b11301be2

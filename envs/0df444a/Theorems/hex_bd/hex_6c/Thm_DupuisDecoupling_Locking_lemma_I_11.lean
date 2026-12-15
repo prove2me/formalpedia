@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_6c.Thm_DupuisDecoupling_Locking_lemma_I_11
 -- name    : DupuisDecoupling.Locking.lemma_I_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T12:52:04.237556+00:00
 -- url     : https://prove2.me/theorems/bd6cca1f-7d62-5783-bc93-1e253c4a25ec

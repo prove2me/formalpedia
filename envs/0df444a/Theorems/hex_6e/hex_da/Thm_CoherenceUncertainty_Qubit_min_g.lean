@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_da.Thm_CoherenceUncertainty_Qubit_min_g
 -- name    : CoherenceUncertainty.Qubit.min_g
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-19T04:23:26.406701+00:00
 -- url     : https://prove2.me/theorems/6eda96d1-aecf-4539-b2bc-07329485724e

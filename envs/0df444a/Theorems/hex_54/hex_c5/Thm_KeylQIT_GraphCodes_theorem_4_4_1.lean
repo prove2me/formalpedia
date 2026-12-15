@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c5.Thm_KeylQIT_GraphCodes_theorem_4_4_1
 -- name    : KeylQIT.GraphCodes.theorem_4_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:20:37.492711+00:00
 -- url     : https://prove2.me/theorems/54c5d9c8-a5dc-563a-8748-513e3e970583

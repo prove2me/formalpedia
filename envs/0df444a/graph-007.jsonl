@@ -81136,7 +81136,7 @@
 {"parent": "FixedPoints.isDiscreteValuationRing_subring", "child": "Mathlib_RingTheory_Invariant_FixedSubringLocal", "via": ["solution"]}
 {"parent": "FixedPoints.isDiscreteValuationRing_subring", "child": "P2M_Util", "via": ["solution"]}
 {"parent": "FixedPolyominoSquare.SquareCounting.boundary_amplification", "child": "FixedPolyominoSquare_SquareCounting_Amplifier", "via": ["statement"]}
-{"parent": "FixedPolyominoSquare.SquareCounting.carrier_rigidity", "child": "FixedPolyominoSquare_SquareCounting_Carriers", "via": ["statement"]}
+{"parent": "FixedPolyominoSquare.SquareCounting.carrier_rigidity", "child": "FixedPolyominoSquare_SquareCounting_Carriers", "via": ["solution", "statement"]}
 {"parent": "FixedPolyominoSquare.SquareCounting.fixed_family_in_sharp_e", "child": "FixedPolyominoSquare_SquareCounting_FiniteMachine", "via": ["statement"]}
 {"parent": "FixedPolyominoSquare.SquareCounting.fixed_family_in_sharp_e", "child": "FixedPolyominoSquare_SquareCounting_PolyominoModel", "via": ["statement"]}
 {"parent": "FixedPolyominoSquare.SquareCounting.main_theorem", "child": "FixedPolyominoSquare_SquareCounting_FiniteMachine", "via": ["statement"]}

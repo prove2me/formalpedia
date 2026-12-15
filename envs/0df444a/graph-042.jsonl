@@ -20035,12 +20035,12 @@
 {"parent": "QRH_sums", "child": "QRH_arith", "via": ["statement"]}
 {"parent": "QRepeaterBench.Dephasing.choi_display", "child": "QRepeaterBench_Dephasing_Model", "via": ["solution", "statement"]}
 {"parent": "QRepeaterBench.Dephasing.eq_45", "child": "QRepeaterBench_Dephasing_Model", "via": ["solution", "statement"]}
-{"parent": "QRepeaterBench.Dephasing.eq_68", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
-{"parent": "QRepeaterBench.Dephasing.eq_91", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
+{"parent": "QRepeaterBench.Dephasing.eq_68", "child": "QRepeaterBench_Dephasing_Model", "via": ["solution", "statement"]}
+{"parent": "QRepeaterBench.Dephasing.eq_91", "child": "QRepeaterBench_Dephasing_Model", "via": ["solution", "statement"]}
 {"parent": "QRepeaterBench.Dephasing.eq_92", "child": "QRepeaterBench_Dephasing_Model", "via": ["solution", "statement"]}
 {"parent": "QRepeaterBench.Dephasing.eq_93", "child": "QRepeaterBench_Dephasing_Model", "via": ["solution", "statement"]}
-{"parent": "QRepeaterBench.Dephasing.eq_94", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
-{"parent": "QRepeaterBench.Dephasing.eq_95_flux_meets_coherent_information", "child": "QRepeaterBench_Dephasing_Model", "via": ["statement"]}
+{"parent": "QRepeaterBench.Dephasing.eq_94", "child": "QRepeaterBench_Dephasing_Model", "via": ["solution", "statement"]}
+{"parent": "QRepeaterBench.Dephasing.eq_95_flux_meets_coherent_information", "child": "QRepeaterBench_Dephasing_Model", "via": ["solution", "statement"]}
 {"parent": "QRepeaterBench_Dephasing_Model", "child": "QAlgorithms_Papers_Independent_Information100_P54", "via": ["statement"]}
 {"parent": "QRetrieval.Adaptive.Supplement.theorem_2", "child": "QRetrieval_Adaptive_Supplement_NonAdaptiveCompressionScheme", "via": ["statement"]}
 {"parent": "QRetrieval.Adaptive.Supplement.theorem_8", "child": "QRetrieval_Adaptive_Supplement_NonAdaptiveCompressionScheme", "via": ["statement"]}
@@ -20781,11 +20781,11 @@
 {"parent": "QWildMatch_pathCost", "child": "QWildMatch_CostModel", "via": ["statement"]}
 {"parent": "QWildMatch_textOracle", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
 {"parent": "QZeroSum19.GK.eps_optimal_of_gap", "child": "QZeroSum19_GK_Setting", "via": ["solution", "statement"]}
-{"parent": "QZeroSum19.GK.eq_3", "child": "QZeroSum19_GK_Setting", "via": ["statement"]}
-{"parent": "QZeroSum19.GK.expected_potential_le", "child": "QZeroSum19_GK_Setting", "via": ["statement"]}
+{"parent": "QZeroSum19.GK.eq_3", "child": "QZeroSum19_GK_Setting", "via": ["solution", "statement"]}
+{"parent": "QZeroSum19.GK.expected_potential_le", "child": "QZeroSum19_GK_Setting", "via": ["solution", "statement"]}
 {"parent": "QZeroSum19.GK.expected_potential_step", "child": "QZeroSum19_GK_Setting", "via": ["solution", "statement"]}
-{"parent": "QZeroSum19.GK.lemma_1", "child": "QZeroSum19_GK_Setting", "via": ["statement"]}
-{"parent": "QZeroSum19.GK.lemma_1_anytime", "child": "QZeroSum19_GK_Setting", "via": ["statement"]}
+{"parent": "QZeroSum19.GK.lemma_1", "child": "QZeroSum19_GK_Setting", "via": ["solution", "statement"]}
+{"parent": "QZeroSum19.GK.lemma_1_anytime", "child": "QZeroSum19_GK_Setting", "via": ["solution", "statement"]}
 {"parent": "QZeroSum19.GK.potential_update", "child": "QZeroSum19_GK_Setting", "via": ["solution", "statement"]}
 {"parent": "QZeroSum19.LPReduce.certificate", "child": "QZeroSum19_LPReduce_Setting", "via": ["solution", "statement"]}
 {"parent": "QZeroSum19.LPReduce.eq_7_8", "child": "QZeroSum19_LPReduce_Setting", "via": ["solution", "statement"]}

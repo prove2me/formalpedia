@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_39.Thm_GPHigherGauge_Flatness_tau_secondOrder
 -- name    : GPHigherGauge.Flatness.tau_secondOrder
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T17:56:46.39006+00:00
 -- url     : https://prove2.me/theorems/473909fa-0547-4bc8-b084-bf95ce072765

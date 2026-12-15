@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b9.Thm_Gratzer2026_eq42_N0_lt_N1
 -- name    : Gratzer2026.eq42_N0_lt_N1
--- status  : Open
+-- status  : Disproved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:24:40.182763+00:00
 -- url     : https://prove2.me/theorems/a3b9a288-691c-5645-afa0-1dff0b01d83d

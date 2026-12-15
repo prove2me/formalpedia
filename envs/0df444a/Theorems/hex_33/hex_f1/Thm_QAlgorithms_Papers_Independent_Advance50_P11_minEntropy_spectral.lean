@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f1.Thm_QAlgorithms_Papers_Independent_Advance50_P11_minEntropy_spectral
 -- name    : QAlgorithms.Papers.Independent.Advance50.P11.minEntropy_spectral
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T17:25:44.998892+00:00
 -- url     : https://prove2.me/theorems/33f134d3-9650-4481-a576-7314991001ea

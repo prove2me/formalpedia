@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e8.Thm_BoundInfo_lemma_I_1
 -- name    : BoundInfo.lemma_I_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:20:10.608784+00:00
 -- url     : https://prove2.me/theorems/3de89de7-7862-5267-80a2-ea98f72d8b33

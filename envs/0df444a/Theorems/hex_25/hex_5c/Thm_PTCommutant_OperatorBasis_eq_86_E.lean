@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_5c.Thm_PTCommutant_OperatorBasis_eq_86_E
 -- name    : PTCommutant.OperatorBasis.eq_86_E
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T09:29:25.986272+00:00
 -- url     : https://prove2.me/theorems/255c2a31-5b79-43aa-8da4-fbe775bc270f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_5c.Thm_ZORiem_RGD_theorem_3_1
 -- name    : ZORiem.RGD.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T09:06:09.53062+00:00
 -- url     : https://prove2.me/theorems/d35c186e-5367-4ebb-9afd-85544826adba

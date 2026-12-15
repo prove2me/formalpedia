@@ -59731,7 +59731,7 @@
 {"parent": "Helfgott.ramare_const_bounds_book_v2", "child": "Helfgott_BookConstants", "via": ["statement"]}
 {"parent": "Helfgott.ramare_const_bounds_book_v2", "child": "Helfgott_LargeSieveWeights", "via": ["statement"]}
 {"parent": "CardinCollinsNagatsu2026.disjoint_blocks_eq_H", "child": "CardinCollinsNagatsu2026_Defs", "via": ["solution", "statement"]}
-{"parent": "BassanSimonSkermanSpiro2026.balanced_partition_conductance_le", "child": "BassanSimonSkermanSpiro2026_Defs", "via": ["statement"]}
+{"parent": "BassanSimonSkermanSpiro2026.balanced_partition_conductance_le", "child": "BassanSimonSkermanSpiro2026_Defs", "via": ["solution", "statement"]}
 {"parent": "YMGWWPhase.cert_wind_n2_l4", "child": "GWWPhaseCerts_8CMRGR", "via": ["solution", "statement"]}
 {"parent": "BassanSimonSkermanSpiro2026.nice_h_arith", "child": "BassanSimonSkermanSpiro2026_Defs", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0839", "child": "GoldbachSieve", "via": ["solution", "statement"]}

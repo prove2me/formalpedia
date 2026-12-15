@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_38.Thm_RTStringIndex_Main_lemma_9
 -- name    : RTStringIndex.Main.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T06:48:45.760564+00:00
 -- url     : https://prove2.me/theorems/de385891-3b01-48fc-b137-cbe5f2801a5a

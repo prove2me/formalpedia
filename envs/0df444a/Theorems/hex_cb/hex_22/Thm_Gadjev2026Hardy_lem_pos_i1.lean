@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_22.Thm_Gadjev2026Hardy_lem_pos_i1
 -- name    : Gadjev2026Hardy.lem_pos_i1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:06:14.556991+00:00
 -- url     : https://prove2.me/theorems/cb228aad-2606-56b0-af90-4c102a8493ae

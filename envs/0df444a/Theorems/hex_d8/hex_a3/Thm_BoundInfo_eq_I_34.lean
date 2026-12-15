@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a3.Thm_BoundInfo_eq_I_34
 -- name    : BoundInfo.eq_I_34
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:24:08.83001+00:00
 -- url     : https://prove2.me/theorems/d8a37f08-5a90-5f6b-a4ea-937ade6774b9

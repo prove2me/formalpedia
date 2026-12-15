@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7d.Thm_ImpactInvesting_OmittedFactor_expected_induced
 -- name    : ImpactInvesting.OmittedFactor.expected_induced
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T09:05:13.055679+00:00
 -- url     : https://prove2.me/theorems/167d70d0-a3c4-4929-99a7-8a23d38191b7

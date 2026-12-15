@@ -75127,8 +75127,8 @@
 {"parent": "SustainedComplexity_Circuits", "child": "QuantumInfo_Channels_MatrixMap", "via": ["statement"]}
 {"parent": "SustainedComplexity_Circuits", "child": "QuantumInfo_Channels_Unbundled", "via": ["statement"]}
 {"parent": "SustainedComplexity_Circuits", "child": "SustainedComplexity_Qubits", "via": ["statement"]}
-{"parent": "InfoCausalityTLM.eq_A11", "child": "InfoCausalityTLM_Box", "via": ["statement"]}
-{"parent": "InfoCausalityTLM.eq_A11", "child": "InfoCausalityTLM_Protocol", "via": ["statement"]}
+{"parent": "InfoCausalityTLM.eq_A11", "child": "InfoCausalityTLM_Box", "via": ["solution", "statement"]}
+{"parent": "InfoCausalityTLM.eq_A11", "child": "InfoCausalityTLM_Protocol", "via": ["solution", "statement"]}
 {"parent": "AgainstProb.lemma_B_4", "child": "AgainstProb_Haar", "via": ["statement"]}
 {"parent": "FullNonlocality.result_3", "child": "FullNonlocality_QuantumBehaviour", "via": ["statement"]}
 {"parent": "FullNonlocality.result_3", "child": "FullNonlocality_Schmidt", "via": ["statement"]}
@@ -87375,8 +87375,8 @@
 {"parent": "GlobalTheory.TorRef.lin_of_isPull", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorRef.lin_of_isPull", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorRef.lin_of_isPull", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LinOfIsPull", "via": ["solution", "statement"]}
-{"parent": "InfoCausalityTLM.eq_A23", "child": "InfoCausalityTLM_Box", "via": ["statement"]}
-{"parent": "InfoCausalityTLM.eq_A23", "child": "InfoCausalityTLM_Protocol", "via": ["statement"]}
+{"parent": "InfoCausalityTLM.eq_A23", "child": "InfoCausalityTLM_Box", "via": ["solution", "statement"]}
+{"parent": "InfoCausalityTLM.eq_A23", "child": "InfoCausalityTLM_Protocol", "via": ["solution", "statement"]}
 {"parent": "LeungSmithContinuity_InfDim", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "LeungSmithContinuity_InfDim", "child": "WildeQIT_traceNorm", "via": ["statement"]}
 {"parent": "Prove2MePrimitiveNearTightStructures.structure_6", "child": "Prove2MePrimitiveNearTightStructures", "via": ["statement"]}
@@ -92521,9 +92521,9 @@
 {"parent": "GlobalTheory.MiTop.TailColumnRecursion.pos_core", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__DiscreteSeriesClassificationIff_9075060b63dba916", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MiTop.TailColumnRecursion.pos_core", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "CloningCopy.lemma_S9", "child": "CloningCopy_Weyl", "via": ["statement"]}
-{"parent": "InfoCausalityTLM.theorem_2", "child": "InfoCausalityTLM_Box", "via": ["statement"]}
-{"parent": "InfoCausalityTLM.theorem_2", "child": "InfoCausalityTLM_Protocol", "via": ["statement"]}
-{"parent": "InfoCausalityTLM.theorem_2", "child": "InfoCausalityTLM_MacroLocal", "via": ["statement"]}
+{"parent": "InfoCausalityTLM.theorem_2", "child": "InfoCausalityTLM_Box", "via": ["solution", "statement"]}
+{"parent": "InfoCausalityTLM.theorem_2", "child": "InfoCausalityTLM_Protocol", "via": ["solution", "statement"]}
+{"parent": "InfoCausalityTLM.theorem_2", "child": "InfoCausalityTLM_MacroLocal", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS6605", "child": "TCS500_C_Machines", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3789", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2186", "child": "GoldbachSieve", "via": ["solution", "statement"]}

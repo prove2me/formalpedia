@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_9d.Thm_Prove2MeGyarfasPlanarDegree_exact_spectrum_and_multiplicity
 -- name    : Prove2MeGyarfasPlanarDegree.exact_spectrum_and_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:38:32.951399+00:00
 -- url     : https://prove2.me/theorems/cc9d290f-bd53-5897-a6bf-dee6dca8ef40

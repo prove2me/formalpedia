@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_74.Thm_QZeroSum19_GK_expected_potential_le
 -- name    : QZeroSum19.GK.expected_potential_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T08:59:16.707644+00:00
 -- url     : https://prove2.me/theorems/3174dfd0-6f3c-4e1d-8837-4d72f7f5046e

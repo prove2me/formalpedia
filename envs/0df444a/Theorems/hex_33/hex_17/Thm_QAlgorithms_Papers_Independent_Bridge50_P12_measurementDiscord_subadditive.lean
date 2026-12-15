@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_17.Thm_QAlgorithms_Papers_Independent_Bridge50_P12_measurementDiscord_subadditive
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P12.measurementDiscord_subadditive
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T12:30:33.892377+00:00
 -- url     : https://prove2.me/theorems/33178fd3-6d63-4afc-8337-a7b9e4e1b357

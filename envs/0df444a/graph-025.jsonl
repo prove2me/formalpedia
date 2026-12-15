@@ -2269,8 +2269,8 @@
 {"parent": "NetworkControl.CapacityRegion.lemma_stability_conditions_under_admissibility_v2", "child": "NetworkControl_CapacityRegion_StronglyStable", "via": ["solution", "statement"]}
 {"parent": "NetworkControl.UtilityFairness.lemma_lyapunov_drift_v2", "child": "NetworkControl_UtilityFairness_drift", "via": ["solution", "statement"]}
 {"parent": "NetworkControl.UtilityFairness.theorem_lyapunov_optimization_v2", "child": "NetworkControl_UtilityFairness_drift", "via": ["solution", "statement"]}
-{"parent": "NetworkDuopoly.Asymmetry.lemma_ec1", "child": "NetworkDuopoly_Asymmetry_bestResponse", "via": ["statement"]}
-{"parent": "NetworkDuopoly.Asymmetry.lemma_ec1", "child": "NetworkDuopoly_Asymmetry_stationaryCurve", "via": ["statement"]}
+{"parent": "NetworkDuopoly.Asymmetry.lemma_ec1", "child": "NetworkDuopoly_Asymmetry_bestResponse", "via": ["solution", "statement"]}
+{"parent": "NetworkDuopoly.Asymmetry.lemma_ec1", "child": "NetworkDuopoly_Asymmetry_stationaryCurve", "via": ["solution", "statement"]}
 {"parent": "NetworkDuopoly.Asymmetry.proposition_4", "child": "NetworkDuopoly_Asymmetry_bestResponse", "via": ["statement"]}
 {"parent": "NetworkDuopoly_Asymmetry_bestResponse", "child": "NetworkDuopoly_Asymmetry_revenue", "via": ["statement"]}
 {"parent": "NetworkDuopoly_Asymmetry_stationaryCurve", "child": "AdvanceSales_Pricing_Setting", "via": ["statement"]}
@@ -10872,7 +10872,7 @@
 {"parent": "NonuniformKuramoto.PhaseSync.rotating_frame_consensus", "child": "NonuniformKuramoto_CondI_Model", "via": ["solution", "statement"]}
 {"parent": "NonuniformKuramoto.PhaseSync.theorem_V_10", "child": "NonuniformKuramoto_CondI_Model", "via": ["statement"]}
 {"parent": "NonuniformKuramoto.PhaseSync.theorem_V_10", "child": "NonuniformKuramoto_PhaseSync_Rate", "via": ["statement"]}
-{"parent": "NonuniformKuramoto.PhaseSync.theorem_V_10_part1", "child": "NonuniformKuramoto_CondI_Model", "via": ["statement"]}
+{"parent": "NonuniformKuramoto.PhaseSync.theorem_V_10_part1", "child": "NonuniformKuramoto_CondI_Model", "via": ["solution", "statement"]}
 {"parent": "NonuniformKuramoto.PhaseSync.weighted_mean_conserved", "child": "AlonMilman_PropertyT_lambda1", "via": ["solution"]}
 {"parent": "NonuniformKuramoto.PhaseSync.weighted_mean_conserved", "child": "NonuniformKuramoto_CondII_Constants", "via": ["solution"]}
 {"parent": "NonuniformKuramoto.PhaseSync.weighted_mean_conserved", "child": "NonuniformKuramoto_CondII_Graph", "via": ["solution"]}

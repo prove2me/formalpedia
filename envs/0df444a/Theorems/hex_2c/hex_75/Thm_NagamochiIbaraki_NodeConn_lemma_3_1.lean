@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_75.Thm_NagamochiIbaraki_NodeConn_lemma_3_1
 -- name    : NagamochiIbaraki.NodeConn.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-27T17:09:48.944518+00:00
 -- url     : https://prove2.me/theorems/2c7536f0-b2fd-407f-90bc-cf087cf49bd5

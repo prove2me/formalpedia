@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_64.Thm_ListHashFurstenberg_Main_lemma_2_19
 -- name    : ListHashFurstenberg.Main.lemma_2_19
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:09:38.801142+00:00
 -- url     : https://prove2.me/theorems/9e64f504-c797-4df9-86bd-a463b36ffa4f

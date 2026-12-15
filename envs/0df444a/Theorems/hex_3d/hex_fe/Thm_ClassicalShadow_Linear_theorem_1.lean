@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_fe.Thm_ClassicalShadow_Linear_theorem_1
 -- name    : ClassicalShadow.Linear.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T20:11:57.635975+00:00
 -- url     : https://prove2.me/theorems/3dfefafd-a710-4e45-8f88-3b5784196caf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_df.Thm_QRepeaterBench_Dephasing_eq_91
 -- name    : QRepeaterBench.Dephasing.eq_91
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:33:39.868767+00:00
 -- url     : https://prove2.me/theorems/bcdfc37a-8348-4bca-9d1c-5c7f48f3a82b

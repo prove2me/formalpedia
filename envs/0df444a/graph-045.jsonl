@@ -9245,15 +9245,15 @@
 {"parent": "RSVProductQLTC_ProductExpansion_projectiveRS", "child": "GoodQLTC_dualCode", "via": ["statement"]}
 {"parent": "RSVProductQLTC_ProductExpansion_projectiveRS", "child": "RSVProductQLTC_ProductExpansion_projectiveLine", "via": ["statement"]}
 {"parent": "RSVProductQLTC_ProductExpansion_subtuplePE", "child": "GoodQLTC_IsProductExpanding", "via": ["statement"]}
-{"parent": "RTStringIndex.Main.lemma_1", "child": "RTStringIndex_Main_Machine", "via": ["statement"]}
-{"parent": "RTStringIndex.Main.lemma_1", "child": "RTStringIndex_Main_PST", "via": ["statement"]}
-{"parent": "RTStringIndex.Main.lemma_10", "child": "RTStringIndex_Main_PST", "via": ["statement"]}
+{"parent": "RTStringIndex.Main.lemma_1", "child": "RTStringIndex_Main_Machine", "via": ["solution", "statement"]}
+{"parent": "RTStringIndex.Main.lemma_1", "child": "RTStringIndex_Main_PST", "via": ["solution", "statement"]}
+{"parent": "RTStringIndex.Main.lemma_10", "child": "RTStringIndex_Main_PST", "via": ["solution", "statement"]}
 {"parent": "RTStringIndex.Main.lemma_2", "child": "RTStringIndex_Main_PST", "via": ["statement"]}
 {"parent": "RTStringIndex.Main.lemma_3", "child": "RTStringIndex_Main_SuffixTree", "via": ["solution", "statement"]}
 {"parent": "RTStringIndex.Main.lemma_4", "child": "RTStringIndex_Main_Leaves", "via": ["statement"]}
 {"parent": "RTStringIndex.Main.lemma_6", "child": "RTStringIndex_Main_Leaves", "via": ["statement"]}
-{"parent": "RTStringIndex.Main.lemma_8", "child": "RTStringIndex_Main_SuffixTree", "via": ["statement"]}
-{"parent": "RTStringIndex.Main.lemma_9", "child": "RTStringIndex_Main_PST", "via": ["statement"]}
+{"parent": "RTStringIndex.Main.lemma_8", "child": "RTStringIndex_Main_SuffixTree", "via": ["solution", "statement"]}
+{"parent": "RTStringIndex.Main.lemma_9", "child": "RTStringIndex_Main_PST", "via": ["solution", "statement"]}
 {"parent": "RTStringIndex.Main.theorem_1", "child": "RTStringIndex_Main_Machine", "via": ["statement"]}
 {"parent": "RTStringIndex_Main_Leaves", "child": "RTStringIndex_Main_PST", "via": ["statement"]}
 {"parent": "RTStringIndex_Main_Machine", "child": "DynConnWC_Program", "via": ["statement"]}

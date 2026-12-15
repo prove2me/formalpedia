@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f7.Thm_ChachaPolyCt_ml2_groupCount
 -- name    : ChachaPolyCt.ml2_groupCount
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T22:09:13.444996+00:00
 -- url     : https://prove2.me/theorems/93f7da97-6a99-5bb6-97fb-47cad339e4e7

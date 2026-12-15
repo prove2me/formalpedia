@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_4e.Thm_LRClustering_Main_lemma_1
 -- name    : LRClustering.Main.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T03:25:23.526484+00:00
 -- url     : https://prove2.me/theorems/ef4e9a78-11db-5106-a835-529027a8a83e

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for InfoCausalityTLM.eq_A26_A27
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-14T22:45:21.66414+00:00
 -- url     : https://prove2.me/submissions/f1904393-0b53-4354-89e1-4d398a37d193
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_69.hex_5c.Def_InfoCausalityTLM_Box

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_02.Thm_UniversalVanishing_ExplicitFormula_external_explicit_formula
 -- name    : UniversalVanishing.ExplicitFormula.external_explicit_formula
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T16:33:40.266118+00:00
 -- url     : https://prove2.me/theorems/540252a9-d2c3-5d2e-b772-3cce9ebc7b6c

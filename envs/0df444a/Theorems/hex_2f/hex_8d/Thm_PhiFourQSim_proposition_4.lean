@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8d.Thm_PhiFourQSim_proposition_4
 -- name    : PhiFourQSim.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:10:09.155665+00:00
 -- url     : https://prove2.me/theorems/2f8d9109-897e-5f81-beef-7b209697a37c

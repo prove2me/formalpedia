@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_35.Thm_QAlgorithms_Papers_Independent_Intakenext100_P08_symplecticDual_generator
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P08.symplecticDual_generator
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T03:58:27.940802+00:00
 -- url     : https://prove2.me/theorems/4a356d9f-778d-4a61-bf70-525bdac30757

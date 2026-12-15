@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_32.Thm_QAlgorithms_Papers_Independent_Intakethird100_P30_postselectionState
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P30.postselectionState
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:35:45.193419+00:00
 -- url     : https://prove2.me/theorems/92326181-db31-46e1-980a-dd8112eaf229

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_4a.Thm_MultiLayerCake_LongKnives_lemma_4
 -- name    : MultiLayerCake.LongKnives.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T23:08:00.456849+00:00
 -- url     : https://prove2.me/theorems/454ab7ed-1b3c-4cf7-96b5-30030d6f6fda

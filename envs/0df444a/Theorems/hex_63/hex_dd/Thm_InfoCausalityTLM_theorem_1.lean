@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_dd.Thm_InfoCausalityTLM_theorem_1
 -- name    : InfoCausalityTLM.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:17:09.129278+00:00
 -- url     : https://prove2.me/theorems/63dd2b89-1f26-5e1f-a9cd-42b69fcba97b

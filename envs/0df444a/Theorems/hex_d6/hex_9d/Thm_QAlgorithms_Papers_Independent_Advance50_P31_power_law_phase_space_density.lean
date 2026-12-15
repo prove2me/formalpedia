@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_9d.Thm_QAlgorithms_Papers_Independent_Advance50_P31_power_law_phase_space_density
 -- name    : QAlgorithms.Papers.Independent.Advance50.P31.power_law_phase_space_density
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T13:13:31.213992+00:00
 -- url     : https://prove2.me/theorems/d69dc241-bfee-4991-891c-d5246003ba5d

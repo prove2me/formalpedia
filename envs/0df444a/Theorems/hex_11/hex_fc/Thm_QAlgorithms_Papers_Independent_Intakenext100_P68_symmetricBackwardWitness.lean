@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_fc.Thm_QAlgorithms_Papers_Independent_Intakenext100_P68_symmetricBackwardWitness
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P68.symmetricBackwardWitness
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:29:46.395324+00:00
 -- url     : https://prove2.me/theorems/11fc195f-c9ac-45bd-90d7-718d608d890b

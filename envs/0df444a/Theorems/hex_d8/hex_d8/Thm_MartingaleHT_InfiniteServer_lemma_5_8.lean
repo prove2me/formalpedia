@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d8.Thm_MartingaleHT_InfiniteServer_lemma_5_8
 -- name    : MartingaleHT.InfiniteServer.lemma_5_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T10:31:43.598422+00:00
 -- url     : https://prove2.me/theorems/d8d81cf2-85fe-4165-999c-e2ee0b29c333

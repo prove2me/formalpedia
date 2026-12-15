@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_df.Thm_QAlgorithms_Papers_Independent_Intakenext100_P63_classical_branches_minEntropy
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P63.classical_branches_minEntropy
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:17:34.929189+00:00
 -- url     : https://prove2.me/theorems/40dfccb2-729d-428b-9316-c71e3c57b6c8

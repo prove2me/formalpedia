@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_42.Thm_QAlgorithms_Papers_Independent_Intakenext100_P68_witnessReconstruction
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P68.witnessReconstruction
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:31:13.642108+00:00
 -- url     : https://prove2.me/theorems/d6423ee1-c742-4f99-899d-41da00d27bf3

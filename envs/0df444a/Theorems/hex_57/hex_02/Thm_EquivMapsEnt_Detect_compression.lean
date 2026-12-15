@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_02.Thm_EquivMapsEnt_Detect_compression
 -- name    : EquivMapsEnt.Detect.compression
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:25:35.908982+00:00
 -- url     : https://prove2.me/theorems/5702834f-1eb0-4ee1-976b-f92aadf640f7

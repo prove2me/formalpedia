@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_dd.Thm_ProjectOutsourcing_SingleTask_subcontractor_best_response
 -- name    : ProjectOutsourcing.SingleTask.subcontractor_best_response
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T23:08:10.712982+00:00
 -- url     : https://prove2.me/theorems/acddba8a-4aa3-48a7-984b-ed4404ea1829

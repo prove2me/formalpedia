@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_32.Thm_RiemProxGrad_Rate_eq_3_18
 -- name    : RiemProxGrad.Rate.eq_3_18
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:21:50.461136+00:00
 -- url     : https://prove2.me/theorems/0632877d-b118-4665-9caf-f229f98b0d59

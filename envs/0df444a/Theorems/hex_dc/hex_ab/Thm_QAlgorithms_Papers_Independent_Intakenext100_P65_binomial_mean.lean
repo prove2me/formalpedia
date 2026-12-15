@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ab.Thm_QAlgorithms_Papers_Independent_Intakenext100_P65_binomial_mean
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P65.binomial_mean
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:30:06.844823+00:00
 -- url     : https://prove2.me/theorems/dcabbfb3-bd36-4640-b985-786c9e688965

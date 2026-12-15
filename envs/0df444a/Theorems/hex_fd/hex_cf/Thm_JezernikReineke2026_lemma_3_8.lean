@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_cf.Thm_JezernikReineke2026_lemma_3_8
 -- name    : JezernikReineke2026.lemma_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:01:12.572638+00:00
 -- url     : https://prove2.me/theorems/fdcf2a8a-ce84-5831-94b5-850cd51d616f

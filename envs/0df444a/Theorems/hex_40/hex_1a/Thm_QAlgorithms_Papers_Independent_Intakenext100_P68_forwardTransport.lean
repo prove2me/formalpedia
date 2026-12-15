@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1a.Thm_QAlgorithms_Papers_Independent_Intakenext100_P68_forwardTransport
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P68.forwardTransport
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:28:19.787754+00:00
 -- url     : https://prove2.me/theorems/401aff44-193d-4e86-bc77-2a7bbf69eee0

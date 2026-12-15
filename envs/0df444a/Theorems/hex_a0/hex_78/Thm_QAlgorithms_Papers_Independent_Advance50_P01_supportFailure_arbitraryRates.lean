@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_78.Thm_QAlgorithms_Papers_Independent_Advance50_P01_supportFailure_arbitraryRates
 -- name    : QAlgorithms.Papers.Independent.Advance50.P01.supportFailure_arbitraryRates
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T15:08:57.643431+00:00
 -- url     : https://prove2.me/theorems/a078d0f8-618a-478c-bb45-7ce09ccba989

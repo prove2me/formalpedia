@@ -19639,32 +19639,32 @@
 {"parent": "ZOGlobalLB_Supplement_goldsteinGauge", "child": "GradSampling_Conv_Setting", "via": ["statement"]}
 {"parent": "ZOGlobalLB_Supplement_goldsteinGauge", "child": "ZOGlobalLB_Admissible", "via": ["statement"]}
 {"parent": "ZOGlobalLB_ZOAlg", "child": "ZOGlobalLB_Admissible", "via": ["statement"]}
-{"parent": "ZORiem.RGD.proposition_2_1_a", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["statement"]}
-{"parent": "ZORiem.RGD.proposition_2_1_a", "child": "ZORiem_RGD_IsRetraction", "via": ["statement"]}
-{"parent": "ZORiem.RGD.proposition_2_1_a", "child": "ZORiem_RGD_rgrad", "via": ["statement"]}
-{"parent": "ZORiem.RGD.proposition_2_1_a", "child": "ZORiem_RGD_zoGrad", "via": ["statement"]}
-{"parent": "ZORiem.RGD.proposition_2_1_b", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["statement"]}
-{"parent": "ZORiem.RGD.proposition_2_1_b", "child": "ZORiem_RGD_IsRetraction", "via": ["statement"]}
-{"parent": "ZORiem.RGD.proposition_2_1_b", "child": "ZORiem_RGD_rgrad", "via": ["statement"]}
-{"parent": "ZORiem.RGD.proposition_2_1_b", "child": "ZORiem_RGD_zoGrad", "via": ["statement"]}
-{"parent": "ZORiem.RGD.proposition_2_1_c", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["statement"]}
-{"parent": "ZORiem.RGD.proposition_2_1_c", "child": "ZORiem_RGD_IsRetraction", "via": ["statement"]}
-{"parent": "ZORiem.RGD.proposition_2_1_c", "child": "ZORiem_RGD_rgrad", "via": ["statement"]}
-{"parent": "ZORiem.RGD.proposition_2_1_c", "child": "ZORiem_RGD_zoGrad", "via": ["statement"]}
-{"parent": "ZORiem.RGD.theorem_3_1", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["statement"]}
-{"parent": "ZORiem.RGD.theorem_3_1", "child": "ZORiem_RGD_Algorithm", "via": ["statement"]}
-{"parent": "ZORiem.RGD.theorem_3_1", "child": "ZORiem_RGD_IsRetraction", "via": ["statement"]}
-{"parent": "ZORiem.RGD.theorem_3_1", "child": "ZORiem_RGD_rgrad", "via": ["statement"]}
+{"parent": "ZORiem.RGD.proposition_2_1_a", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RGD.proposition_2_1_a", "child": "ZORiem_RGD_IsRetraction", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RGD.proposition_2_1_a", "child": "ZORiem_RGD_rgrad", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RGD.proposition_2_1_a", "child": "ZORiem_RGD_zoGrad", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RGD.proposition_2_1_b", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RGD.proposition_2_1_b", "child": "ZORiem_RGD_IsRetraction", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RGD.proposition_2_1_b", "child": "ZORiem_RGD_rgrad", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RGD.proposition_2_1_b", "child": "ZORiem_RGD_zoGrad", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RGD.proposition_2_1_c", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RGD.proposition_2_1_c", "child": "ZORiem_RGD_IsRetraction", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RGD.proposition_2_1_c", "child": "ZORiem_RGD_rgrad", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RGD.proposition_2_1_c", "child": "ZORiem_RGD_zoGrad", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RGD.theorem_3_1", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RGD.theorem_3_1", "child": "ZORiem_RGD_Algorithm", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RGD.theorem_3_1", "child": "ZORiem_RGD_IsRetraction", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RGD.theorem_3_1", "child": "ZORiem_RGD_rgrad", "via": ["solution", "statement"]}
 {"parent": "ZORiem.RSGD.lemma_3_1", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["statement"]}
 {"parent": "ZORiem.RSGD.lemma_3_1", "child": "ProjLikeRetr_Retractor_tangentBundle", "via": ["statement"]}
 {"parent": "ZORiem.RSGD.lemma_3_1", "child": "ZORiem_RGD_IsRetraction", "via": ["statement"]}
 {"parent": "ZORiem.RSGD.lemma_3_1", "child": "ZORiem_RGD_rgrad", "via": ["statement"]}
 {"parent": "ZORiem.RSGD.lemma_3_1", "child": "ZORiem_RSGD_zoGradBatch", "via": ["statement"]}
-{"parent": "ZORiem.RSGD.proposition_2_1_a", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["statement"]}
-{"parent": "ZORiem.RSGD.proposition_2_1_a", "child": "ProjLikeRetr_Retractor_tangentBundle", "via": ["statement"]}
-{"parent": "ZORiem.RSGD.proposition_2_1_a", "child": "ZORiem_RGD_IsRetraction", "via": ["statement"]}
-{"parent": "ZORiem.RSGD.proposition_2_1_a", "child": "ZORiem_RGD_rgrad", "via": ["statement"]}
-{"parent": "ZORiem.RSGD.proposition_2_1_a", "child": "ZORiem_RGD_zoGrad", "via": ["statement"]}
+{"parent": "ZORiem.RSGD.proposition_2_1_a", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RSGD.proposition_2_1_a", "child": "ProjLikeRetr_Retractor_tangentBundle", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RSGD.proposition_2_1_a", "child": "ZORiem_RGD_IsRetraction", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RSGD.proposition_2_1_a", "child": "ZORiem_RGD_rgrad", "via": ["solution", "statement"]}
+{"parent": "ZORiem.RSGD.proposition_2_1_a", "child": "ZORiem_RGD_zoGrad", "via": ["solution", "statement"]}
 {"parent": "ZORiem.RSGD.theorem_3_2", "child": "ProjLikeRetr_Retractor_IsSubmanifold", "via": ["statement"]}
 {"parent": "ZORiem.RSGD.theorem_3_2", "child": "ProjLikeRetr_Retractor_tangentBundle", "via": ["statement"]}
 {"parent": "ZORiem.RSGD.theorem_3_2", "child": "ZORiem_RGD_IsRetraction", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_df.Thm_BassanSimonSkermanSpiro2026_balanced_partition_conductance_le
 -- name    : BassanSimonSkermanSpiro2026.balanced_partition_conductance_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:39:25.209567+00:00
 -- url     : https://prove2.me/theorems/11dfecce-99ed-5ff6-b560-fa6e795c61d9

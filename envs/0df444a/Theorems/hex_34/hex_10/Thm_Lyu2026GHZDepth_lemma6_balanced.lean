@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_10.Thm_Lyu2026GHZDepth_lemma6_balanced
 -- name    : Lyu2026GHZDepth.lemma6_balanced
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:07:58.957473+00:00
 -- url     : https://prove2.me/theorems/34108013-6ad0-5e93-b413-1a8072543da5

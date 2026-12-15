@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_5d.Thm_GenEllipPot_Potential_quadratic_bound
 -- name    : GenEllipPot.Potential.quadratic_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T00:27:52.637487+00:00
 -- url     : https://prove2.me/theorems/df5d2219-7f9a-4d43-a56d-138a00d92395

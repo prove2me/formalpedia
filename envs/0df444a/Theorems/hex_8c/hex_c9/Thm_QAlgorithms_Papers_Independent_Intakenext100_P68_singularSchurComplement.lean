@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c9.Thm_QAlgorithms_Papers_Independent_Intakenext100_P68_singularSchurComplement
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P68.singularSchurComplement
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:35:19.675977+00:00
 -- url     : https://prove2.me/theorems/8cc969f2-7d40-48b4-bc02-544fe36c5548

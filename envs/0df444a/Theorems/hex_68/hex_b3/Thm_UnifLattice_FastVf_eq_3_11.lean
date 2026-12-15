@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b3.Thm_UnifLattice_FastVf_eq_3_11
 -- name    : UnifLattice.FastVf.eq_3_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T07:21:03.077207+00:00
 -- url     : https://prove2.me/theorems/68b3b052-7a06-4877-a47a-0acd1c582985

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_80.Thm_Gadjev2026Hardy_lem22
 -- name    : Gadjev2026Hardy.lem22
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:03:57.847457+00:00
 -- url     : https://prove2.me/theorems/9480f953-d501-55b9-b137-8eaac1bff1ac

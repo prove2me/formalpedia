@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d3.Thm_AdaptiveDynMIS_Main_lemma_3_1
 -- name    : AdaptiveDynMIS.Main.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:55:34.7792+00:00
 -- url     : https://prove2.me/theorems/92d324af-14c6-4c8e-9df4-83eb6e9ce872

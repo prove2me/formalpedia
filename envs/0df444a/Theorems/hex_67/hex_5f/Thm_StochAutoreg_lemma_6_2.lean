@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_5f.Thm_StochAutoreg_lemma_6_2
 -- name    : StochAutoreg.lemma_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T02:12:45.538423+00:00
 -- url     : https://prove2.me/theorems/675fe722-1d04-499d-86fb-4b0af2673374

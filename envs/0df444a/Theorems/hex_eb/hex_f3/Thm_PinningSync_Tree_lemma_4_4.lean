@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f3.Thm_PinningSync_Tree_lemma_4_4
 -- name    : PinningSync.Tree.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T08:19:29.772146+00:00
 -- url     : https://prove2.me/theorems/ebf33653-5045-4f1b-972c-7bed9911caf7

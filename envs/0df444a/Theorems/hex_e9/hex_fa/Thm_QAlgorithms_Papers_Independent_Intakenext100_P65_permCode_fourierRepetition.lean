@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_fa.Thm_QAlgorithms_Papers_Independent_Intakenext100_P65_permCode_fourierRepetition
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P65.permCode_fourierRepetition
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:39:04.284078+00:00
 -- url     : https://prove2.me/theorems/e9fad72b-e2e0-4c2a-ad7f-be3a1c0bbeaf

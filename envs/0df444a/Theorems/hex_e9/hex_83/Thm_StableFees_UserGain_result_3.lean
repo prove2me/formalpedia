@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_83.Thm_StableFees_UserGain_result_3
 -- name    : StableFees.UserGain.result_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:35:24.85804+00:00
 -- url     : https://prove2.me/theorems/e983dda5-f59b-4281-ae6c-314619e1bf2e

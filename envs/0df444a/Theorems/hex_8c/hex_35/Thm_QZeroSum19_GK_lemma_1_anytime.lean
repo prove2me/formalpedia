@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_35.Thm_QZeroSum19_GK_lemma_1_anytime
 -- name    : QZeroSum19.GK.lemma_1_anytime
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T08:59:11.836724+00:00
 -- url     : https://prove2.me/theorems/8c3572e7-e90f-4c10-a217-bca95e250c97

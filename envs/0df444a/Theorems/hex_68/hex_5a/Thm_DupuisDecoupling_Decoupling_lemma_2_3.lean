@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_5a.Thm_DupuisDecoupling_Decoupling_lemma_2_3
 -- name    : DupuisDecoupling.Decoupling.lemma_2_3
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-09T12:05:12.358244+00:00
 -- url     : https://prove2.me/theorems/685af9a0-6247-55d3-9698-1ee6a938f2d5

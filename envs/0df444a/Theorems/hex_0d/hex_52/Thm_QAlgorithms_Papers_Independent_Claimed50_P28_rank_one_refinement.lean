@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_52.Thm_QAlgorithms_Papers_Independent_Claimed50_P28_rank_one_refinement
 -- name    : QAlgorithms.Papers.Independent.Claimed50.P28.rank_one_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T12:19:34.062485+00:00
 -- url     : https://prove2.me/theorems/0d5214c8-c16e-4096-a4a8-250c8740866e

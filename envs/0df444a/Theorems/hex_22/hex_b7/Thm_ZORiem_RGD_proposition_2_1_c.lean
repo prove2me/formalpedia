@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b7.Thm_ZORiem_RGD_proposition_2_1_c
 -- name    : ZORiem.RGD.proposition_2_1_c
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T09:05:29.123116+00:00
 -- url     : https://prove2.me/theorems/22b7f88a-23ab-478c-87c5-0f606fdb50c0

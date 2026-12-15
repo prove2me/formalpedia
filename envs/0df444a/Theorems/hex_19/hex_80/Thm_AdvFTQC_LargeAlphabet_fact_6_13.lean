@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_80.Thm_AdvFTQC_LargeAlphabet_fact_6_13
 -- name    : AdvFTQC.LargeAlphabet.fact_6_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T09:03:39.207943+00:00
 -- url     : https://prove2.me/theorems/198018cc-a2f9-549a-9a8a-4c43217da40b

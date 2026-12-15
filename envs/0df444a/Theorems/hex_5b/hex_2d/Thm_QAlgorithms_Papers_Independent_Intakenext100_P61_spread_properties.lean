@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2d.Thm_QAlgorithms_Papers_Independent_Intakenext100_P61_spread_properties
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P61.spread_properties
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:04:56.933387+00:00
 -- url     : https://prove2.me/theorems/5b2d3069-d3ba-4074-97d5-48f2033a486a

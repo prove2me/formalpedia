@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_7c.Thm_FinalStateConjecture_finalState_blackHoles_finite
 -- name    : FinalStateConjecture.finalState_blackHoles_finite
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-14T17:07:55.357271+00:00
 -- url     : https://prove2.me/theorems/fd7cd4af-a9e4-5425-954f-2f866f68bdad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_01.Thm_RTStringIndex_Main_lemma_10
 -- name    : RTStringIndex.Main.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T06:48:56.352144+00:00
 -- url     : https://prove2.me/theorems/6d01cf45-32c3-4db2-ab23-666507b689f2

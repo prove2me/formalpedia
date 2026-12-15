@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e5.Thm_DecrNearAddAPSP_W2_lemma_5_3
 -- name    : DecrNearAddAPSP.W2.lemma_5_3
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T06:11:11.289306+00:00
 -- url     : https://prove2.me/theorems/24e50d5d-efce-4b45-be29-7dbe79e9cc9b

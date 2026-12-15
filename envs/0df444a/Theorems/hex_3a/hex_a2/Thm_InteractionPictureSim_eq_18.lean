@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a2.Thm_InteractionPictureSim_eq_18
 -- name    : InteractionPictureSim.eq_18
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:15:31.68115+00:00
 -- url     : https://prove2.me/theorems/3aa2e8bd-42d2-58f4-9627-56c3943ee7da

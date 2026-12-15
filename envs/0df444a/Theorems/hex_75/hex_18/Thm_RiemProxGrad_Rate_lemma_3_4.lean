@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_18.Thm_RiemProxGrad_Rate_lemma_3_4
 -- name    : RiemProxGrad.Rate.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:22:10.412653+00:00
 -- url     : https://prove2.me/theorems/75184c71-8b62-4760-95a7-eb0a04fa747b

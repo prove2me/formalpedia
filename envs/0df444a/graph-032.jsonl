@@ -67746,7 +67746,7 @@
 {"parent": "OblivEllipsoid.Infeas.theorem_7_1", "child": "OblivEllipsoid.Infeas.remark_1_1", "via": ["solution"]}
 {"parent": "OblivEllipsoid.Infeas.theorem_7_1", "child": "OblivEllipsoid.Infeas.theorem_6_1", "via": ["solution"]}
 {"parent": "OblivEllipsoid.Infeas.theorem_7_1", "child": "OblivEllipsoid_Infeas_Model", "via": ["solution", "statement"]}
-{"parent": "ObliviousAdaptive172.Parallel.fixed_output_adaptive_transfer", "child": "ObliviousAdaptive172_Parallel_PrivateTapeExecution", "via": ["statement"]}
+{"parent": "ObliviousAdaptive172.Parallel.fixed_output_adaptive_transfer", "child": "ObliviousAdaptive172_Parallel_PrivateTapeExecution", "via": ["solution", "statement"]}
 {"parent": "ObliviousAdaptive172.Parallel.parallel_repetition_adaptive_framework", "child": "ObliviousAdaptive172_Parallel_parallelWrapper", "via": ["statement"]}
 {"parent": "ObliviousAdaptive172_Parallel_PrivateTapeExecution", "child": "ObliviousAdaptive172_Parallel_HistoryModel", "via": ["statement"]}
 {"parent": "ObliviousAdaptive172_Parallel_WeakStableCertifying", "child": "ObliviousAdaptive172_Parallel_PrivateTapeExecution", "via": ["statement"]}

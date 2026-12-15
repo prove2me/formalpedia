@@ -16402,12 +16402,12 @@
 {"parent": "MartingaleHT.InfiniteServer.lemma_5_5", "child": "MartingaleHT.InfiniteServer.lemma_4_1", "via": ["solution"]}
 {"parent": "MartingaleHT.InfiniteServer.lemma_5_5", "child": "MartingaleHT_InfiniteServer_Model", "via": ["solution", "statement"]}
 {"parent": "MartingaleHT.InfiniteServer.lemma_5_5", "child": "MartingaleHT_InfiniteServer_Toolkit", "via": ["solution", "statement"]}
-{"parent": "MartingaleHT.InfiniteServer.lemma_5_8", "child": "BellWilliams2001_ThresholdPolicy_Paths", "via": ["statement"]}
-{"parent": "MartingaleHT.InfiniteServer.lemma_5_8", "child": "ErlangA_Diffusion_Queue", "via": ["statement"]}
-{"parent": "MartingaleHT.InfiniteServer.lemma_5_8", "child": "ErlangA_Diffusion_SDE", "via": ["statement"]}
-{"parent": "MartingaleHT.InfiniteServer.lemma_5_8", "child": "ManyServerQED_Scheduling_Model", "via": ["statement"]}
-{"parent": "MartingaleHT.InfiniteServer.lemma_5_8", "child": "MartingaleHT_InfiniteServer_Model", "via": ["statement"]}
-{"parent": "MartingaleHT.InfiniteServer.lemma_5_8", "child": "MartingaleHT_InfiniteServer_Toolkit", "via": ["statement"]}
+{"parent": "MartingaleHT.InfiniteServer.lemma_5_8", "child": "BellWilliams2001_ThresholdPolicy_Paths", "via": ["solution", "statement"]}
+{"parent": "MartingaleHT.InfiniteServer.lemma_5_8", "child": "ErlangA_Diffusion_Queue", "via": ["solution", "statement"]}
+{"parent": "MartingaleHT.InfiniteServer.lemma_5_8", "child": "ErlangA_Diffusion_SDE", "via": ["solution", "statement"]}
+{"parent": "MartingaleHT.InfiniteServer.lemma_5_8", "child": "ManyServerQED_Scheduling_Model", "via": ["solution", "statement"]}
+{"parent": "MartingaleHT.InfiniteServer.lemma_5_8", "child": "MartingaleHT_InfiniteServer_Model", "via": ["solution", "statement"]}
+{"parent": "MartingaleHT.InfiniteServer.lemma_5_8", "child": "MartingaleHT_InfiniteServer_Toolkit", "via": ["solution", "statement"]}
 {"parent": "MartingaleHT.InfiniteServer.lemma_5_9", "child": "BellWilliams2001_ThresholdPolicy_Paths", "via": ["solution", "statement"]}
 {"parent": "MartingaleHT.InfiniteServer.lemma_5_9", "child": "ErlangA_Diffusion_Queue", "via": ["solution", "statement"]}
 {"parent": "MartingaleHT.InfiniteServer.lemma_5_9", "child": "ErlangA_Diffusion_SDE", "via": ["solution", "statement"]}
@@ -57169,26 +57169,26 @@
 {"parent": "MinrankTW.Supplement.theorem_7", "child": "MinrankTW_Supplement_IdentifiableRows", "via": ["statement"]}
 {"parent": "MinrankTW.Supplement.theorem_7", "child": "MinrankTW_Supplement_thm7Input", "via": ["statement"]}
 {"parent": "MinrankTW.Supplement.theorem_7", "child": "SoftmaxAttnFD_Machine", "via": ["statement"]}
-{"parent": "MinrankTW.eq_14", "child": "MinrankTW_NiceTree", "via": ["statement"]}
-{"parent": "MinrankTW.eq_14", "child": "MinrankTW_dpTable", "via": ["statement"]}
-{"parent": "MinrankTW.eq_14", "child": "MinrankTW_interiorRank", "via": ["statement"]}
-{"parent": "MinrankTW.eq_14", "child": "MinrankTW_rankEnum", "via": ["statement"]}
-{"parent": "MinrankTW.eq_14", "child": "MinrankTW_relOfPartial", "via": ["statement"]}
+{"parent": "MinrankTW.eq_14", "child": "MinrankTW_NiceTree", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.eq_14", "child": "MinrankTW_dpTable", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.eq_14", "child": "MinrankTW_interiorRank", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.eq_14", "child": "MinrankTW_rankEnum", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.eq_14", "child": "MinrankTW_relOfPartial", "via": ["solution", "statement"]}
 {"parent": "MinrankTW.eq_15", "child": "MinrankTW_Nq", "via": ["statement"]}
 {"parent": "MinrankTW.eq_15", "child": "MinrankTW_gaussCount", "via": ["statement"]}
-{"parent": "MinrankTW.eq_16_18", "child": "MinrankTW_RelTriple", "via": ["statement"]}
-{"parent": "MinrankTW.eq_16_18", "child": "MinrankTW_relJoin", "via": ["statement"]}
+{"parent": "MinrankTW.eq_16_18", "child": "MinrankTW_RelTriple", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.eq_16_18", "child": "MinrankTW_relJoin", "via": ["solution", "statement"]}
 {"parent": "MinrankTW.eq_22_23", "child": "MinrankTW_relTransforms", "via": ["statement"]}
 {"parent": "MinrankTW.eq_22_23", "child": "MinrankTW_tableMap", "via": ["statement"]}
 {"parent": "MinrankTW.eq_22_23", "child": "MinrankTW_zetaKer", "via": ["statement"]}
 {"parent": "MinrankTW.eq_24_25", "child": "MinrankTW_Nq", "via": ["statement"]}
 {"parent": "MinrankTW.eq_24_25", "child": "MinrankTW_gaussCount", "via": ["statement"]}
-{"parent": "MinrankTW.join_step", "child": "MinrankTW_interiorRank", "via": ["statement"]}
-{"parent": "MinrankTW.join_step", "child": "MinrankTW_relJoin", "via": ["statement"]}
-{"parent": "MinrankTW.join_step", "child": "MinrankTW_relOfPartial", "via": ["statement"]}
-{"parent": "MinrankTW.lemma_1", "child": "MinrankTW_LinRel", "via": ["statement"]}
-{"parent": "MinrankTW.lemma_1", "child": "MinrankTW_relJoin", "via": ["statement"]}
-{"parent": "MinrankTW.lemma_1", "child": "MinrankTW_relOfBlocks", "via": ["statement"]}
+{"parent": "MinrankTW.join_step", "child": "MinrankTW_interiorRank", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.join_step", "child": "MinrankTW_relJoin", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.join_step", "child": "MinrankTW_relOfPartial", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.lemma_1", "child": "MinrankTW_LinRel", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.lemma_1", "child": "MinrankTW_relJoin", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.lemma_1", "child": "MinrankTW_relOfBlocks", "via": ["solution", "statement"]}
 {"parent": "MinrankTW.lemma_2", "child": "MinrankTW_RelTriple", "via": ["statement"]}
 {"parent": "MinrankTW.lemma_2", "child": "MinrankTW_joinConv", "via": ["statement"]}
 {"parent": "MinrankTW.lemma_2", "child": "MinrankTW_relTransforms", "via": ["statement"]}
@@ -57198,18 +57198,18 @@
 {"parent": "MinrankTW.proposition_1", "child": "MinrankTW_SLP", "via": ["statement"]}
 {"parent": "MinrankTW.proposition_1", "child": "MinrankTW_joinConv", "via": ["statement"]}
 {"parent": "MinrankTW.proposition_1", "child": "MinrankTW_joinTableLayout", "via": ["statement"]}
-{"parent": "MinrankTW.rank_increment_table", "child": "MinrankTW_LinRel", "via": ["statement"]}
-{"parent": "MinrankTW.rank_increment_table", "child": "MinrankTW_interiorRank", "via": ["statement"]}
-{"parent": "MinrankTW.rank_increment_table", "child": "MinrankTW_relOfPartial", "via": ["statement"]}
-{"parent": "MinrankTW.relation_update_table", "child": "MinrankTW_relOfPartial", "via": ["statement"]}
-{"parent": "MinrankTW.support_doubling", "child": "MinrankTW_Fits", "via": ["statement"]}
-{"parent": "MinrankTW.support_doubling", "child": "MinrankTW_IsCompletion", "via": ["statement"]}
-{"parent": "MinrankTW.support_doubling", "child": "MinrankTW_IsNormalizedFit", "via": ["statement"]}
-{"parent": "MinrankTW.support_doubling", "child": "MinrankTW_completionCount", "via": ["statement"]}
-{"parent": "MinrankTW.support_doubling", "child": "MinrankTW_fitCount", "via": ["statement"]}
-{"parent": "MinrankTW.support_doubling", "child": "MinrankTW_graphConstraints", "via": ["statement"]}
-{"parent": "MinrankTW.support_doubling", "child": "MinrankTW_supportGraph", "via": ["statement"]}
-{"parent": "MinrankTW.support_doubling", "child": "RobertsonSeymour1986_GM5_IsTreeDecomposition", "via": ["statement"]}
+{"parent": "MinrankTW.rank_increment_table", "child": "MinrankTW_LinRel", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.rank_increment_table", "child": "MinrankTW_interiorRank", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.rank_increment_table", "child": "MinrankTW_relOfPartial", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.relation_update_table", "child": "MinrankTW_relOfPartial", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.support_doubling", "child": "MinrankTW_Fits", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.support_doubling", "child": "MinrankTW_IsCompletion", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.support_doubling", "child": "MinrankTW_IsNormalizedFit", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.support_doubling", "child": "MinrankTW_completionCount", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.support_doubling", "child": "MinrankTW_fitCount", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.support_doubling", "child": "MinrankTW_graphConstraints", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.support_doubling", "child": "MinrankTW_supportGraph", "via": ["solution", "statement"]}
+{"parent": "MinrankTW.support_doubling", "child": "RobertsonSeymour1986_GM5_IsTreeDecomposition", "via": ["solution", "statement"]}
 {"parent": "MinrankTW.theorem_1", "child": "MinrankTW_IsNormalizedFit", "via": ["statement"]}
 {"parent": "MinrankTW.theorem_1", "child": "MinrankTW_RAM", "via": ["statement"]}
 {"parent": "MinrankTW.theorem_1", "child": "MinrankTW_fitCount", "via": ["statement"]}

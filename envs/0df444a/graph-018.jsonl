@@ -23174,14 +23174,14 @@
 {"parent": "ImpactCopula_mpddTilde", "child": "ImpactCopula_cdfX", "via": ["statement"]}
 {"parent": "ImpactCopula_mpddTilde", "child": "ImpactCopula_mpdd", "via": ["statement"]}
 {"parent": "ImpactCopula_rbarTheta", "child": "ImpactCopula_cdfTheta", "via": ["statement"]}
-{"parent": "ImpactInvesting.OmittedFactor.expected_induced", "child": "ImpactInvesting_OmittedFactor_Setting", "via": ["statement"]}
-{"parent": "ImpactInvesting.OmittedFactor.expected_induced", "child": "ImpactInvesting_Portfolio_OrderStat", "via": ["statement"]}
-{"parent": "ImpactInvesting.OmittedFactor.proposition_5", "child": "ImpactInvesting_OmittedFactor_Setting", "via": ["statement"]}
-{"parent": "ImpactInvesting.OmittedFactor.proposition_5", "child": "ImpactInvesting_Portfolio_OrderStat", "via": ["statement"]}
-{"parent": "ImpactInvesting.OmittedFactor.residual_indep", "child": "ImpactInvesting_OmittedFactor_Setting", "via": ["statement"]}
-{"parent": "ImpactInvesting.OmittedFactor.residual_indep", "child": "ImpactInvesting_Portfolio_OrderStat", "via": ["statement"]}
-{"parent": "ImpactInvesting.OmittedFactor.variance_induced", "child": "ImpactInvesting_OmittedFactor_Setting", "via": ["statement"]}
-{"parent": "ImpactInvesting.OmittedFactor.variance_induced", "child": "ImpactInvesting_Portfolio_OrderStat", "via": ["statement"]}
+{"parent": "ImpactInvesting.OmittedFactor.expected_induced", "child": "ImpactInvesting_OmittedFactor_Setting", "via": ["solution", "statement"]}
+{"parent": "ImpactInvesting.OmittedFactor.expected_induced", "child": "ImpactInvesting_Portfolio_OrderStat", "via": ["solution", "statement"]}
+{"parent": "ImpactInvesting.OmittedFactor.proposition_5", "child": "ImpactInvesting_OmittedFactor_Setting", "via": ["solution", "statement"]}
+{"parent": "ImpactInvesting.OmittedFactor.proposition_5", "child": "ImpactInvesting_Portfolio_OrderStat", "via": ["solution", "statement"]}
+{"parent": "ImpactInvesting.OmittedFactor.residual_indep", "child": "ImpactInvesting_OmittedFactor_Setting", "via": ["solution", "statement"]}
+{"parent": "ImpactInvesting.OmittedFactor.residual_indep", "child": "ImpactInvesting_Portfolio_OrderStat", "via": ["solution", "statement"]}
+{"parent": "ImpactInvesting.OmittedFactor.variance_induced", "child": "ImpactInvesting_OmittedFactor_Setting", "via": ["solution", "statement"]}
+{"parent": "ImpactInvesting.OmittedFactor.variance_induced", "child": "ImpactInvesting_Portfolio_OrderStat", "via": ["solution", "statement"]}
 {"parent": "ImpactInvesting.Portfolio.induced_residual_indep", "child": "ImpactInvesting_Portfolio_OrderStat", "via": ["statement"]}
 {"parent": "ImpactInvesting.Portfolio.induced_residual_indep", "child": "ImpactInvesting_Portfolio_Setting", "via": ["statement"]}
 {"parent": "ImpactInvesting.Portfolio.proposition_2_cov", "child": "ImpactInvesting_Portfolio_OrderStat", "via": ["statement"]}
@@ -23679,7 +23679,7 @@
 {"parent": "IncInfoDebt.FallenAngel.d25_intensity_eq_deriv", "child": "IncInfoDebt_FallenAngel_Model", "via": ["statement"]}
 {"parent": "IncInfoDebt.FallenAngel.deriv_closed_form", "child": "IncInfoDebt_FallenAngel_Model", "via": ["solution", "statement"]}
 {"parent": "IncInfoDebt.FallenAngel.killedKernel_zero", "child": "IncInfoDebt_FallenAngel_Model", "via": ["solution", "statement"]}
-{"parent": "IncInfoDebt.FallenAngel.lemma_1", "child": "IncInfoDebt_FallenAngel_Model", "via": ["statement"]}
+{"parent": "IncInfoDebt.FallenAngel.lemma_1", "child": "IncInfoDebt_FallenAngel_Model", "via": ["solution", "statement"]}
 {"parent": "IncInfoDebt_FallenAngel_Model", "child": "BlackScholesModel_Core", "via": ["statement"]}
 {"parent": "IncProx.Cyclic.eq30", "child": "IncProx_Cyclic_Basic", "via": ["solution", "statement"]}
 {"parent": "IncProx.Cyclic.eq37", "child": "IncProx_Cyclic_Basic", "via": ["solution", "statement"]}

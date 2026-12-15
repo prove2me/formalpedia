@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ae.Thm_PolarizedLearning_consumptionRate_converges
 -- name    : PolarizedLearning.consumptionRate_converges
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-05T20:18:46.405208+00:00
 -- url     : https://prove2.me/theorems/9baee80a-1732-4df3-8715-8aeb1621afba

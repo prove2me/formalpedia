@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_b8.Thm_CoherenceUncertainty_Qubit_theorem_2
 -- name    : CoherenceUncertainty.Qubit.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-19T04:23:20.592564+00:00
 -- url     : https://prove2.me/theorems/32b89111-2a17-4962-84b7-ef2df2ed2fda

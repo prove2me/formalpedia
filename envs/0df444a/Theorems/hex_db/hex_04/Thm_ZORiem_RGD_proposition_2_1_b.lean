@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_04.Thm_ZORiem_RGD_proposition_2_1_b
 -- name    : ZORiem.RGD.proposition_2_1_b
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T09:05:22.724442+00:00
 -- url     : https://prove2.me/theorems/db041a67-277f-4f1f-a201-a535701a4ff2

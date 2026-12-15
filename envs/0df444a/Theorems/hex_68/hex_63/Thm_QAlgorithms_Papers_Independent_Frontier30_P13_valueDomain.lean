@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_63.Thm_QAlgorithms_Papers_Independent_Frontier30_P13_valueDomain
 -- name    : QAlgorithms.Papers.Independent.Frontier30.P13.valueDomain
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T09:16:59.603517+00:00
 -- url     : https://prove2.me/theorems/6863c2c7-2ead-43b6-8ceb-8d3f513ea274

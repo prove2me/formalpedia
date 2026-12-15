@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_04.Thm_BoundInfo_sec_I_6
 -- name    : BoundInfo.sec_I_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:23:48.756913+00:00
 -- url     : https://prove2.me/theorems/63047731-8c21-5a64-a73c-c3ca07fbc528

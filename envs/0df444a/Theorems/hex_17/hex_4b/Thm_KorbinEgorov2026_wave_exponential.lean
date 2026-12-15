@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_4b.Thm_KorbinEgorov2026_wave_exponential
 -- name    : KorbinEgorov2026.wave_exponential
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T00:02:12.663165+00:00
 -- url     : https://prove2.me/theorems/174b8f4b-e071-5ff3-a4fc-97c1c1c3c412

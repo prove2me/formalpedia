@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f2.Thm_UnifLattice_FastVf_eq_3_14
 -- name    : UnifLattice.FastVf.eq_3_14
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T07:21:03.505526+00:00
 -- url     : https://prove2.me/theorems/d7f25ac2-5da3-427d-9c79-090bbf1898d2

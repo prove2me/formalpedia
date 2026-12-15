@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c9.Thm_ErrBoundQG_General_theorem_8_4
 -- name    : ErrBoundQG.General.theorem_8_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T01:24:09.092211+00:00
 -- url     : https://prove2.me/theorems/cbc95aa2-4bb6-454a-ac55-7f0a26095d0a

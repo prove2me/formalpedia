@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ff.Thm_RiemProxGrad_Rate_theorem_3_2
 -- name    : RiemProxGrad.Rate.theorem_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:22:19.895001+00:00
 -- url     : https://prove2.me/theorems/abff062b-e693-457d-a9c5-8be218d5517b

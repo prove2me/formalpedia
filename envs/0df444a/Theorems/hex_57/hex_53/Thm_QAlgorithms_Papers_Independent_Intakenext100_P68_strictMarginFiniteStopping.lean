@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_53.Thm_QAlgorithms_Papers_Independent_Intakenext100_P68_strictMarginFiniteStopping
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P68.strictMarginFiniteStopping
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:32:35.981223+00:00
 -- url     : https://prove2.me/theorems/5753137f-b9f2-4c9b-9c54-3d9db5ecc4c9

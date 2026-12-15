@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_8c.Thm_QAlgorithms_Papers_Independent_Intakenext100_P61_reverse_quasi_additivity
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P61.reverse_quasi_additivity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:11:57.117722+00:00
 -- url     : https://prove2.me/theorems/dc8cf88d-c6c4-4bfe-9e63-ffb22745022d

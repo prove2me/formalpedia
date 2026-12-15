@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_aa.Thm_IncInfoDebt_FallenAngel_lemma_1
 -- name    : IncInfoDebt.FallenAngel.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T16:18:15.10842+00:00
 -- url     : https://prove2.me/theorems/78aa1cc1-752a-4b13-944a-430468390bbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_39.Thm_L1ResistanceCount_Counting_lemma_3_8
 -- name    : L1ResistanceCount.Counting.lemma_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:11:21.722772+00:00
 -- url     : https://prove2.me/theorems/db3942dd-711e-4b65-8c7e-16497bda6365

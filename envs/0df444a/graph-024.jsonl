@@ -71309,7 +71309,7 @@
 {"parent": "MultiItemRev_TwoIID_Model", "child": "MultiItemRev_Decomp_Model", "via": ["statement"]}
 {"parent": "MultiLayerCake.LongKnives.lemma_1", "child": "MultiLayerCake_LongKnives_Model", "via": ["statement"]}
 {"parent": "MultiLayerCake.LongKnives.lemma_2", "child": "MultiLayerCake_LongKnives_Model", "via": ["solution", "statement"]}
-{"parent": "MultiLayerCake.LongKnives.lemma_3", "child": "MultiLayerCake_LongKnives_Model", "via": ["statement"]}
+{"parent": "MultiLayerCake.LongKnives.lemma_3", "child": "MultiLayerCake_LongKnives_Model", "via": ["solution", "statement"]}
 {"parent": "MultiLayerCake.LongKnives.theorem_1", "child": "MultiLayerCake_LongKnives_Model", "via": ["statement"]}
 {"parent": "MultiNashRepair.controls_5_7", "child": "MultiNashRepair_Knobs", "via": ["solution", "statement"]}
 {"parent": "MultiNashRepair.lemma_2_1", "child": "CFLOutliers_OutputsWithin", "via": ["solution"]}
@@ -72020,13 +72020,13 @@
 {"parent": "MultiSelectPandora.claim_3_1", "child": "MultiSelectPandora_OPT", "via": ["statement"]}
 {"parent": "MultiSelectPandora.claim_3_1", "child": "MultiSelectPandora_Policy", "via": ["statement"]}
 {"parent": "MultiSelectPandora.claim_3_1", "child": "MultiSelectPandora_utility", "via": ["statement"]}
-{"parent": "MultiSelectPandora.claim_3_30", "child": "MultiSelectPandora_DPData_u", "via": ["statement"]}
-{"parent": "MultiSelectPandora.claim_3_30", "child": "MultiSelectPandora_DPPolicy", "via": ["statement"]}
-{"parent": "MultiSelectPandora.claim_3_30", "child": "MultiSelectPandora_ISL", "via": ["statement"]}
-{"parent": "MultiSelectPandora.claim_3_30", "child": "MultiSelectPandora_Inst", "via": ["statement"]}
-{"parent": "MultiSelectPandora.claim_3_30", "child": "MultiSelectPandora_Inst_Valid", "via": ["statement"]}
-{"parent": "MultiSelectPandora.claim_3_30", "child": "MultiSelectPandora_Inst_dp", "via": ["statement"]}
-{"parent": "MultiSelectPandora.claim_3_30", "child": "MultiSelectPandora_OPT", "via": ["statement"]}
+{"parent": "MultiSelectPandora.claim_3_30", "child": "MultiSelectPandora_DPData_u", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.claim_3_30", "child": "MultiSelectPandora_DPPolicy", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.claim_3_30", "child": "MultiSelectPandora_ISL", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.claim_3_30", "child": "MultiSelectPandora_Inst", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.claim_3_30", "child": "MultiSelectPandora_Inst_Valid", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.claim_3_30", "child": "MultiSelectPandora_Inst_dp", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.claim_3_30", "child": "MultiSelectPandora_OPT", "via": ["solution", "statement"]}
 {"parent": "MultiSelectPandora.claim_A_3", "child": "MultiSelectPandora_A3Output", "via": ["statement"]}
 {"parent": "MultiSelectPandora.claim_A_3", "child": "MultiSelectPandora_DL", "via": ["statement"]}
 {"parent": "MultiSelectPandora.claim_A_3", "child": "MultiSelectPandora_IsISLtable", "via": ["statement"]}
@@ -72097,16 +72097,16 @@
 {"parent": "MultiSelectPandora.lemma_3_25", "child": "MultiSelectPandora_IsSDiscretized", "via": ["statement"]}
 {"parent": "MultiSelectPandora.lemma_3_25", "child": "MultiSelectPandora_OPT", "via": ["statement"]}
 {"parent": "MultiSelectPandora.lemma_3_25", "child": "MultiSelectPandora_theta", "via": ["statement"]}
-{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_DL", "via": ["statement"]}
-{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_DPAct", "via": ["statement"]}
-{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_DPData_runTrace", "via": ["statement"]}
-{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_IS", "via": ["statement"]}
-{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_ISL", "via": ["statement"]}
-{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_Inst", "via": ["statement"]}
-{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_Inst_Valid", "via": ["statement"]}
-{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_OPT", "via": ["statement"]}
-{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_stFloor", "via": ["statement"]}
-{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_theta", "via": ["statement"]}
+{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_DL", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_DPAct", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_DPData_runTrace", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_IS", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_ISL", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_Inst", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_Inst_Valid", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_OPT", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_stFloor", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.lemma_3_26", "child": "MultiSelectPandora_theta", "via": ["solution", "statement"]}
 {"parent": "MultiSelectPandora.lemma_3_28", "child": "MultiSelectPandora_DPData_value", "via": ["statement"]}
 {"parent": "MultiSelectPandora.lemma_3_28", "child": "MultiSelectPandora_IS", "via": ["statement"]}
 {"parent": "MultiSelectPandora.lemma_3_28", "child": "MultiSelectPandora_ISL", "via": ["statement"]}
@@ -95199,8 +95199,8 @@
 {"parent": "NagamochiIbaraki.NodeConn.lemma_2_2", "child": "NagamochiIbaraki_NodeConn_Multigraph", "via": ["solution", "statement"]}
 {"parent": "NagamochiIbaraki.NodeConn.lemma_2_4_b", "child": "NagamochiIbaraki_NodeConn_Forest", "via": ["solution", "statement"]}
 {"parent": "NagamochiIbaraki.NodeConn.lemma_2_4_b", "child": "NagamochiIbaraki_NodeConn_Multigraph", "via": ["solution", "statement"]}
-{"parent": "NagamochiIbaraki.NodeConn.lemma_3_1", "child": "NagamochiIbaraki_NodeConn_Forest", "via": ["statement"]}
-{"parent": "NagamochiIbaraki.NodeConn.lemma_3_1", "child": "NagamochiIbaraki_NodeConn_Multigraph", "via": ["statement"]}
+{"parent": "NagamochiIbaraki.NodeConn.lemma_3_1", "child": "NagamochiIbaraki_NodeConn_Forest", "via": ["solution", "statement"]}
+{"parent": "NagamochiIbaraki.NodeConn.lemma_3_1", "child": "NagamochiIbaraki_NodeConn_Multigraph", "via": ["solution", "statement"]}
 {"parent": "NagamochiIbaraki.NodeConn.lemma_3_2", "child": "NagamochiIbaraki_NodeConn_Forest", "via": ["statement"]}
 {"parent": "NagamochiIbaraki.NodeConn.lemma_3_2", "child": "NagamochiIbaraki_NodeConn_Multigraph", "via": ["statement"]}
 {"parent": "NagamochiIbaraki.NodeConn.lemma_3_2", "child": "NagamochiIbaraki_NodeConn_localNodeConn", "via": ["statement"]}

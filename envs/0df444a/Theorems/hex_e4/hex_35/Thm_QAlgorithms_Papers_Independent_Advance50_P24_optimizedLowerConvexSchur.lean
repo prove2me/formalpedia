@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_35.Thm_QAlgorithms_Papers_Independent_Advance50_P24_optimizedLowerConvexSchur
 -- name    : QAlgorithms.Papers.Independent.Advance50.P24.optimizedLowerConvexSchur
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T13:04:11.831331+00:00
 -- url     : https://prove2.me/theorems/e435c8e6-24d1-4bc6-a85b-bea82de319ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ff.Thm_P103_cited_h_DT33
 -- name    : P103.cited_h_DT33
--- status  : Open
+-- status  : Proved
 -- author  : @TruthEngine
 -- created : 2026-12-11T00:38:18.480982+00:00
 -- url     : https://prove2.me/theorems/32ff0408-0cdc-5190-bef5-95b20c0df99c

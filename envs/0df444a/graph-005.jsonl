@@ -57936,8 +57936,8 @@
 {"parent": "DecodablePOMDP.appendix_a10_derandomization", "child": "DecodablePOMDP_Augmented", "via": ["statement"]}
 {"parent": "DecodablePOMDP.appendix_a10_derandomization", "child": "DecodablePOMDP_DecodingTable", "via": ["statement"]}
 {"parent": "DecodablePOMDP.appendix_a10_derandomization", "child": "DecodablePOMDP_Value", "via": ["statement"]}
-{"parent": "DecodablePOMDP.appendix_a9_decoder_lp", "child": "DecodablePOMDP_IsDecodable", "via": ["statement"]}
-{"parent": "DecodablePOMDP.appendix_a9_decoder_lp", "child": "DecodablePOMDP_OptDecodability", "via": ["statement"]}
+{"parent": "DecodablePOMDP.appendix_a9_decoder_lp", "child": "DecodablePOMDP_IsDecodable", "via": ["solution", "statement"]}
+{"parent": "DecodablePOMDP.appendix_a9_decoder_lp", "child": "DecodablePOMDP_OptDecodability", "via": ["solution", "statement"]}
 {"parent": "DecodablePOMDP.lemma_1", "child": "DecodablePOMDP_Augmented", "via": ["statement"]}
 {"parent": "DecodablePOMDP.lemma_1", "child": "DecodablePOMDP_Value", "via": ["statement"]}
 {"parent": "DecodablePOMDP.lemma_2", "child": "DecodablePOMDP_RevealResidual", "via": ["solution", "statement"]}
@@ -58727,20 +58727,20 @@
 {"parent": "DecrNbhdCover_Supplement_ShortCycle", "child": "DecrNbhdCover_Supplement_FullyDynamic", "via": ["statement"]}
 {"parent": "DecrNbhdCover_Supplement_TerminalCore", "child": "DecrNbhdCover_Supplement_Common", "via": ["statement"]}
 {"parent": "DecrNbhdCover_Supplement_TreeCover", "child": "DecrNbhdCover_Supplement_Common", "via": ["statement"]}
-{"parent": "DecrNearAddAPSP.W2.corollary_5_4", "child": "DecrNearAddAPSP_W2_Dynamic", "via": ["statement"]}
-{"parent": "DecrNearAddAPSP.W2.corollary_5_4", "child": "DecrNearAddAPSP_W2_Graphs", "via": ["statement"]}
-{"parent": "DecrNearAddAPSP.W2.corollary_5_4", "child": "DecrNearAddAPSP_W2_Sampling", "via": ["statement"]}
-{"parent": "DecrNearAddAPSP.W2.lemma_2_4", "child": "DecrNearAddAPSP_W2_Graphs", "via": ["statement"]}
-{"parent": "DecrNearAddAPSP.W2.lemma_2_4", "child": "DecrNearAddAPSP_W2_MonoES", "via": ["statement"]}
+{"parent": "DecrNearAddAPSP.W2.corollary_5_4", "child": "DecrNearAddAPSP_W2_Dynamic", "via": ["solution", "statement"]}
+{"parent": "DecrNearAddAPSP.W2.corollary_5_4", "child": "DecrNearAddAPSP_W2_Graphs", "via": ["solution", "statement"]}
+{"parent": "DecrNearAddAPSP.W2.corollary_5_4", "child": "DecrNearAddAPSP_W2_Sampling", "via": ["solution", "statement"]}
+{"parent": "DecrNearAddAPSP.W2.lemma_2_4", "child": "DecrNearAddAPSP_W2_Graphs", "via": ["solution", "statement"]}
+{"parent": "DecrNearAddAPSP.W2.lemma_2_4", "child": "DecrNearAddAPSP_W2_MonoES", "via": ["solution", "statement"]}
 {"parent": "DecrNearAddAPSP.W2.lemma_2_5", "child": "DecrNearAddAPSP_W2_Dynamic", "via": ["statement"]}
 {"parent": "DecrNearAddAPSP.W2.lemma_2_5", "child": "DecrNearAddAPSP_W2_Graphs", "via": ["statement"]}
 {"parent": "DecrNearAddAPSP.W2.lemma_2_5", "child": "DecrNearAddAPSP_W2_MonoES", "via": ["statement"]}
 {"parent": "DecrNearAddAPSP.W2.lemma_2_5", "child": "DecrNearAddAPSP_W2_Run", "via": ["statement"]}
 {"parent": "DecrNearAddAPSP.W2.lemma_2_5", "child": "DynBrooks_Machine", "via": ["statement"]}
 {"parent": "DecrNearAddAPSP.W2.lemma_5_1", "child": "DecrNearAddAPSP_W2_Graphs", "via": ["solution", "statement"]}
-{"parent": "DecrNearAddAPSP.W2.lemma_5_3", "child": "DecrNearAddAPSP_W2_Dynamic", "via": ["statement"]}
-{"parent": "DecrNearAddAPSP.W2.lemma_5_3", "child": "DecrNearAddAPSP_W2_Graphs", "via": ["statement"]}
-{"parent": "DecrNearAddAPSP.W2.lemma_5_3", "child": "DecrNearAddAPSP_W2_Sampling", "via": ["statement"]}
+{"parent": "DecrNearAddAPSP.W2.lemma_5_3", "child": "DecrNearAddAPSP_W2_Dynamic", "via": ["solution", "statement"]}
+{"parent": "DecrNearAddAPSP.W2.lemma_5_3", "child": "DecrNearAddAPSP_W2_Graphs", "via": ["solution", "statement"]}
+{"parent": "DecrNearAddAPSP.W2.lemma_5_3", "child": "DecrNearAddAPSP_W2_Sampling", "via": ["solution", "statement"]}
 {"parent": "DecrNearAddAPSP.W2.lemma_5_7", "child": "DecrNearAddAPSP_W2_Alg3", "via": ["statement"]}
 {"parent": "DecrNearAddAPSP.W2.lemma_5_7", "child": "DecrNearAddAPSP_W2_Dynamic", "via": ["statement"]}
 {"parent": "DecrNearAddAPSP.W2.lemma_5_7", "child": "DecrNearAddAPSP_W2_Graphs", "via": ["statement"]}
@@ -58749,7 +58749,7 @@
 {"parent": "DecrNearAddAPSP.W2.lemma_5_8", "child": "DecrNearAddAPSP_W2_Dynamic", "via": ["statement"]}
 {"parent": "DecrNearAddAPSP.W2.lemma_5_8", "child": "DecrNearAddAPSP_W2_Graphs", "via": ["statement"]}
 {"parent": "DecrNearAddAPSP.W2.lemma_5_8", "child": "DecrNearAddAPSP_W2_MonoES", "via": ["statement"]}
-{"parent": "DecrNearAddAPSP.W2.lemma_6_4", "child": "DecrNearAddAPSP_W2_Graphs", "via": ["statement"]}
+{"parent": "DecrNearAddAPSP.W2.lemma_6_4", "child": "DecrNearAddAPSP_W2_Graphs", "via": ["solution", "statement"]}
 {"parent": "DecrNearAddAPSP.W2.section_6_1_rounding", "child": "DecrNearAddAPSP_W2_Graphs", "via": ["solution", "statement"]}
 {"parent": "DecrNearAddAPSP.W2.theorem_3", "child": "DecrNearAddAPSP_W2_Dynamic", "via": ["statement"]}
 {"parent": "DecrNearAddAPSP.W2.theorem_3", "child": "DecrNearAddAPSP_W2_Graphs", "via": ["statement"]}

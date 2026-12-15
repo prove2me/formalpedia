@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_95.Thm_PTCommutant_OperatorBasis_eq_21
 -- name    : PTCommutant.OperatorBasis.eq_21
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T09:29:37.152457+00:00
 -- url     : https://prove2.me/theorems/41951671-7990-4305-8fdf-149200aadcc1

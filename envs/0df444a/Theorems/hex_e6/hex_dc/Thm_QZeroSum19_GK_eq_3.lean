@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_dc.Thm_QZeroSum19_GK_eq_3
 -- name    : QZeroSum19.GK.eq_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T08:59:15.83937+00:00
 -- url     : https://prove2.me/theorems/e6dcff67-73d8-4583-8ab2-ac5c433cfea2

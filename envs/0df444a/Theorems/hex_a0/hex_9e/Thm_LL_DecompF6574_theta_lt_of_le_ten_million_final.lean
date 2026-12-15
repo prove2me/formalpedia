@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_9e.Thm_LL_DecompF6574_theta_lt_of_le_ten_million_final
 -- name    : LL_DecompF6574.theta_lt_of_le_ten_million_final
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-12T20:57:08.511459+00:00
 -- url     : https://prove2.me/theorems/a09ef120-37ad-5e35-a19c-34e75915cb5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_47.Thm_QAlgorithms_Papers_Independent_Intakenext100_P61_joint_separate_smoothing
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P61.joint_separate_smoothing
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:08:08.913114+00:00
 -- url     : https://prove2.me/theorems/8547b906-5f56-41ff-bc24-d28d4b945c0b

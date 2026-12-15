@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a2.Thm_Lyu2026GHZDepth_lp_duality
 -- name    : Lyu2026GHZDepth.lp_duality
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:05:38.864418+00:00
 -- url     : https://prove2.me/theorems/49a2f79c-6f5b-5504-8685-cd51df316f19

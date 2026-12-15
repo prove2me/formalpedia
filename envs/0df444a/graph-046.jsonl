@@ -26397,9 +26397,9 @@
 {"parent": "ReferencePricing.Myopic.myopic_underprices_along_paths", "child": "ReferencePricing_Myopic_Assumptions", "via": ["solution", "statement"]}
 {"parent": "ReferencePricing.Myopic.myopic_underprices_along_paths", "child": "ReferencePricing_Myopic_myopicPrice", "via": ["solution", "statement"]}
 {"parent": "ReferencePricing.Myopic.myopic_underprices_along_paths", "child": "ReferencePricing_Myopic_optPrice", "via": ["solution", "statement"]}
-{"parent": "ReferencePricing.Myopic.proposition1_myopic_vs_strategic", "child": "ReferencePricing_Myopic_Assumptions", "via": ["statement"]}
-{"parent": "ReferencePricing.Myopic.proposition1_myopic_vs_strategic", "child": "ReferencePricing_Myopic_myopicPrice", "via": ["statement"]}
-{"parent": "ReferencePricing.Myopic.proposition1_myopic_vs_strategic", "child": "ReferencePricing_Myopic_optPrice", "via": ["statement"]}
+{"parent": "ReferencePricing.Myopic.proposition1_myopic_vs_strategic", "child": "ReferencePricing_Myopic_Assumptions", "via": ["solution", "statement"]}
+{"parent": "ReferencePricing.Myopic.proposition1_myopic_vs_strategic", "child": "ReferencePricing_Myopic_myopicPrice", "via": ["solution", "statement"]}
+{"parent": "ReferencePricing.Myopic.proposition1_myopic_vs_strategic", "child": "ReferencePricing_Myopic_optPrice", "via": ["solution", "statement"]}
 {"parent": "ReferencePricing.Myopic.remark2_value_monotone", "child": "ReferencePricing_Myopic_Assumptions", "via": ["solution", "statement"]}
 {"parent": "ReferencePricing.Myopic.remark2_value_monotone", "child": "ReferencePricing_Myopic_value", "via": ["solution", "statement"]}
 {"parent": "ReferencePricing.PriceMonotone.lemma2_optRef_monotone", "child": "RobustBooking_Shared_Assumptions", "via": ["solution", "statement"]}
@@ -38503,30 +38503,30 @@
 {"parent": "RiemProxGrad.Global.theorem_3_1", "child": "RiemOpt_BFGS_Setting", "via": ["statement"]}
 {"parent": "RiemProxGrad.Global.theorem_3_1", "child": "RiemOpt_FR_Setting", "via": ["statement"]}
 {"parent": "RiemProxGrad.Global.theorem_3_1", "child": "RiemProxGrad_Global_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.eq_3_17", "child": "RiemOpt_BFGS_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.eq_3_17", "child": "RiemOpt_FR_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.eq_3_17", "child": "RiemProxGrad_Global_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.eq_3_17", "child": "RiemProxGrad_Rate_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.eq_3_18", "child": "RiemOpt_BFGS_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.eq_3_18", "child": "RiemOpt_FR_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.eq_3_18", "child": "RiemProxGrad_Global_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.eq_3_18", "child": "RiemProxGrad_Rate_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.eq_3_19", "child": "RiemOpt_BFGS_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.eq_3_19", "child": "RiemOpt_FR_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.eq_3_19", "child": "RiemProxGrad_Global_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.eq_3_19", "child": "RiemProxGrad_Rate_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.lemma_3_1", "child": "RiemOpt_BFGS_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.lemma_3_1", "child": "RiemOpt_FR_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.lemma_3_1", "child": "RiemProxGrad_Global_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.lemma_3_1", "child": "RiemProxGrad_Rate_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.lemma_3_4", "child": "RiemOpt_BFGS_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.lemma_3_4", "child": "RiemOpt_FR_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.lemma_3_4", "child": "RiemProxGrad_Global_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.lemma_3_4", "child": "RiemProxGrad_Rate_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.theorem_3_2", "child": "RiemOpt_BFGS_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.theorem_3_2", "child": "RiemOpt_FR_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.theorem_3_2", "child": "RiemProxGrad_Global_Setting", "via": ["statement"]}
-{"parent": "RiemProxGrad.Rate.theorem_3_2", "child": "RiemProxGrad_Rate_Setting", "via": ["statement"]}
+{"parent": "RiemProxGrad.Rate.eq_3_17", "child": "RiemOpt_BFGS_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.eq_3_17", "child": "RiemOpt_FR_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.eq_3_17", "child": "RiemProxGrad_Global_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.eq_3_17", "child": "RiemProxGrad_Rate_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.eq_3_18", "child": "RiemOpt_BFGS_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.eq_3_18", "child": "RiemOpt_FR_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.eq_3_18", "child": "RiemProxGrad_Global_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.eq_3_18", "child": "RiemProxGrad_Rate_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.eq_3_19", "child": "RiemOpt_BFGS_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.eq_3_19", "child": "RiemOpt_FR_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.eq_3_19", "child": "RiemProxGrad_Global_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.eq_3_19", "child": "RiemProxGrad_Rate_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.lemma_3_1", "child": "RiemOpt_BFGS_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.lemma_3_1", "child": "RiemOpt_FR_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.lemma_3_1", "child": "RiemProxGrad_Global_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.lemma_3_1", "child": "RiemProxGrad_Rate_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.lemma_3_4", "child": "RiemOpt_BFGS_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.lemma_3_4", "child": "RiemOpt_FR_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.lemma_3_4", "child": "RiemProxGrad_Global_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.lemma_3_4", "child": "RiemProxGrad_Rate_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.theorem_3_2", "child": "RiemOpt_BFGS_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.theorem_3_2", "child": "RiemOpt_FR_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.theorem_3_2", "child": "RiemProxGrad_Global_Setting", "via": ["solution", "statement"]}
+{"parent": "RiemProxGrad.Rate.theorem_3_2", "child": "RiemProxGrad_Rate_Setting", "via": ["solution", "statement"]}
 {"parent": "RiemProxGrad_Global_Setting", "child": "RiemOpt_BFGS_Setting", "via": ["statement"]}
 {"parent": "RiemProxGrad_Global_Setting", "child": "RiemOpt_FR_Setting", "via": ["statement"]}
 {"parent": "RiemProxGrad_Rate_Setting", "child": "RiemOpt_BFGS_Setting", "via": ["statement"]}
@@ -40882,7 +40882,7 @@
 {"parent": "RobustGeneralization.GaussLower.eq3_posterior_predictive", "child": "RobustGeneralization_GaussLower_Model", "via": ["solution", "statement"]}
 {"parent": "RobustGeneralization.GaussLower.max_gaussian_bound", "child": "RobustGeneralization_GaussLower_Model", "via": ["solution", "statement"]}
 {"parent": "RobustGeneralization.GaussLower.psi_lower_bound", "child": "RobustGeneralization_GaussLower_Model", "via": ["solution", "statement"]}
-{"parent": "RobustGeneralization.GaussLower.theorem11_robust_error_lower_bound", "child": "RobustGeneralization_GaussLower_Model", "via": ["statement"]}
+{"parent": "RobustGeneralization.GaussLower.theorem11_robust_error_lower_bound", "child": "RobustGeneralization_GaussLower_Model", "via": ["solution", "statement"]}
 {"parent": "RobustGeneralization.GaussLower.zbar_marginal", "child": "RobustGeneralization_GaussLower_Model", "via": ["solution", "statement"]}
 {"parent": "RobustGeneralization.GaussUpper.corollary22_robust_upper_bound", "child": "RobustGeneralization_GaussUpper_Model", "via": ["solution", "statement"]}
 {"parent": "RobustGeneralization.GaussUpper.fact12_gaussian_norm_tail", "child": "RobustGeneralization_GaussUpper_Model", "via": ["solution", "statement"]}
@@ -49830,12 +49830,12 @@
 {"parent": "SSLWithoutPairs.predictor_fixed_point_symmetric", "child": "SSLWithoutPairs_Basic", "via": ["solution", "statement"]}
 {"parent": "SSLWithoutPairs.stop_gradient_essential", "child": "SSLWithoutPairs_Basic", "via": ["solution", "statement"]}
 {"parent": "SSLWithoutPairs.weight_decay_balancing", "child": "SSLWithoutPairs_Basic", "via": ["solution", "statement"]}
-{"parent": "SSNonExt.Supplement.theorem_4_1", "child": "SSNonExt_IsPrivate", "via": ["statement"]}
-{"parent": "SSNonExt.Supplement.theorem_4_1", "child": "SSNonExt_Supplement_shrN", "via": ["statement"]}
-{"parent": "SSNonExt.Supplement.theorem_4_1", "child": "SSNonExt_TV", "via": ["statement"]}
-{"parent": "SSNonExt.Supplement.theorem_5_1", "child": "SSNonExt_IsPrivate", "via": ["statement"]}
-{"parent": "SSNonExt.Supplement.theorem_5_1", "child": "SSNonExt_Supplement_shrR", "via": ["statement"]}
-{"parent": "SSNonExt.Supplement.theorem_5_1", "child": "SSNonExt_TV", "via": ["statement"]}
+{"parent": "SSNonExt.Supplement.theorem_4_1", "child": "SSNonExt_IsPrivate", "via": ["solution", "statement"]}
+{"parent": "SSNonExt.Supplement.theorem_4_1", "child": "SSNonExt_Supplement_shrN", "via": ["solution", "statement"]}
+{"parent": "SSNonExt.Supplement.theorem_4_1", "child": "SSNonExt_TV", "via": ["solution", "statement"]}
+{"parent": "SSNonExt.Supplement.theorem_5_1", "child": "SSNonExt_IsPrivate", "via": ["solution", "statement"]}
+{"parent": "SSNonExt.Supplement.theorem_5_1", "child": "SSNonExt_Supplement_shrR", "via": ["solution", "statement"]}
+{"parent": "SSNonExt.Supplement.theorem_5_1", "child": "SSNonExt_TV", "via": ["solution", "statement"]}
 {"parent": "SSNonExt.display_2", "child": "SSNonExt_TV", "via": ["solution", "statement"]}
 {"parent": "SSNonExt.display_2", "child": "SSNonExt_sourceClass", "via": ["solution", "statement"]}
 {"parent": "SSNonExt.display_4", "child": "SSNonExt_Hsum", "via": ["solution", "statement"]}
@@ -49849,9 +49849,9 @@
 {"parent": "SSNonExt.lemma_3_3_error_identity", "child": "SSNonExt_Hsum", "via": ["solution", "statement"]}
 {"parent": "SSNonExt.lemma_3_3_error_identity", "child": "SSNonExt_TV", "via": ["solution", "statement"]}
 {"parent": "SSNonExt.remark_def_2_2", "child": "SSNonExt_TV", "via": ["solution", "statement"]}
-{"parent": "SSNonExt.theorem_1_1", "child": "SSNonExt_IsPrivate", "via": ["statement"]}
-{"parent": "SSNonExt.theorem_1_1", "child": "SSNonExt_TV", "via": ["statement"]}
-{"parent": "SSNonExt.theorem_1_1", "child": "SSNonExt_bitScheme", "via": ["statement"]}
+{"parent": "SSNonExt.theorem_1_1", "child": "SSNonExt_IsPrivate", "via": ["solution", "statement"]}
+{"parent": "SSNonExt.theorem_1_1", "child": "SSNonExt_TV", "via": ["solution", "statement"]}
+{"parent": "SSNonExt.theorem_1_1", "child": "SSNonExt_bitScheme", "via": ["solution", "statement"]}
 {"parent": "SSNonExt_Hsum", "child": "SSNonExt_sourceClass", "via": ["statement"]}
 {"parent": "SSNonExt_IsPrivate", "child": "SSNonExt_TV", "via": ["statement"]}
 {"parent": "SSNonExt_Supplement_shrN", "child": "SSNonExt_scheme", "via": ["statement"]}
@@ -61938,15 +61938,15 @@
 {"parent": "SelectiveDPT_rate", "child": "SelectiveDPT_oracleOn", "via": ["statement"]}
 {"parent": "SelectiveDPT_selRel", "child": "SelectiveDPT_copy", "via": ["statement"]}
 {"parent": "SelfAdaptingFNR.corollary_1", "child": "SelfAdaptingFNR_slackNetwork", "via": ["solution", "statement"]}
-{"parent": "SelfAdaptingFNR.dlp_feasible_to_fnr", "child": "SelfAdaptingFNR_DLP", "via": ["statement"]}
-{"parent": "SelfAdaptingFNR.dlp_feasible_to_fnr", "child": "SelfAdaptingFNR_FNR", "via": ["statement"]}
-{"parent": "SelfAdaptingFNR.dlp_optimal_value", "child": "SelfAdaptingFNR_DLP", "via": ["statement"]}
-{"parent": "SelfAdaptingFNR.dlp_optimal_value", "child": "SelfAdaptingFNR_valueFunction", "via": ["statement"]}
-{"parent": "SelfAdaptingFNR.fnr_feasible_dlag_feasible", "child": "SelfAdaptingFNR_FNR", "via": ["statement"]}
-{"parent": "SelfAdaptingFNR.lemma_EC_2", "child": "SelfAdaptingFNR_FNR", "via": ["statement"]}
+{"parent": "SelfAdaptingFNR.dlp_feasible_to_fnr", "child": "SelfAdaptingFNR_DLP", "via": ["solution", "statement"]}
+{"parent": "SelfAdaptingFNR.dlp_feasible_to_fnr", "child": "SelfAdaptingFNR_FNR", "via": ["solution", "statement"]}
+{"parent": "SelfAdaptingFNR.dlp_optimal_value", "child": "SelfAdaptingFNR_DLP", "via": ["solution", "statement"]}
+{"parent": "SelfAdaptingFNR.dlp_optimal_value", "child": "SelfAdaptingFNR_valueFunction", "via": ["solution", "statement"]}
+{"parent": "SelfAdaptingFNR.fnr_feasible_dlag_feasible", "child": "SelfAdaptingFNR_FNR", "via": ["solution", "statement"]}
+{"parent": "SelfAdaptingFNR.lemma_EC_2", "child": "SelfAdaptingFNR_FNR", "via": ["solution", "statement"]}
 {"parent": "SelfAdaptingFNR.proposition_1", "child": "SelfAdaptingFNR_slackNetwork", "via": ["solution", "statement"]}
-{"parent": "SelfAdaptingFNR.proposition_4", "child": "SelfAdaptingFNR_FNR", "via": ["statement"]}
-{"parent": "SelfAdaptingFNR.proposition_4", "child": "SelfAdaptingFNR_valueFunction", "via": ["statement"]}
+{"parent": "SelfAdaptingFNR.proposition_4", "child": "SelfAdaptingFNR_FNR", "via": ["solution", "statement"]}
+{"parent": "SelfAdaptingFNR.proposition_4", "child": "SelfAdaptingFNR_valueFunction", "via": ["solution", "statement"]}
 {"parent": "SelfAdaptingFNR_DLAG", "child": "SelfAdaptingFNR_WDP", "via": ["statement"]}
 {"parent": "SelfAdaptingFNR_DLP", "child": "SelfAdaptingFNR_WDP", "via": ["statement"]}
 {"parent": "SelfAdaptingFNR_FNR", "child": "SelfAdaptingFNR_DLAG", "via": ["statement"]}

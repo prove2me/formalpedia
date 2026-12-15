@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_cb.Thm_QAlgorithms_Papers_Independent_Bridge50_P22_eMax_state_cone
 -- name    : QAlgorithms.Papers.Independent.Bridge50.P22.eMax_state_cone
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T15:14:51.581303+00:00
 -- url     : https://prove2.me/theorems/60cb90f3-3911-4c6f-b277-235af28b7aa5

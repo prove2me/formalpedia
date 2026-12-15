@@ -5296,7 +5296,7 @@
 {"parent": "LPCA_Solutions_LPCA_CoordinateExtendedComplementAction_SixTwo20261211_Defs", "child": "LPCA_Solutions_LPCA_LocalCohomologyKoszulComparison_Defs", "via": ["statement"]}
 {"parent": "LPCA_Solutions_LPCA_CoordinateExtendedComplementAction_SixTwo20261211_Defs", "child": "LPCA_Solutions_LPCA_KoszulGrading_Defs", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp18_k2905", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "KorbinEgorov2026.wave_exponential", "child": "KorbinEgorov2026_Defs", "via": ["statement"]}
+{"parent": "KorbinEgorov2026.wave_exponential", "child": "KorbinEgorov2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp18_k2003", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k0963", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp18_k2349", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -12094,7 +12094,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k1144", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp14_k3910", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k1375", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BuenoPerez2026.beta_dandelion", "child": "BuenoPerez2026_Defs", "via": ["statement"]}
+{"parent": "BuenoPerez2026.beta_dandelion", "child": "BuenoPerez2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k0154", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k1320", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_s70", "via": ["solution"]}

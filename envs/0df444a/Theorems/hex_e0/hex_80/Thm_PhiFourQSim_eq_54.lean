@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_80.Thm_PhiFourQSim_eq_54
 -- name    : PhiFourQSim.eq_54
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:08:59.46369+00:00
 -- url     : https://prove2.me/theorems/e0802186-23ed-5893-8b7a-2fe844da210b

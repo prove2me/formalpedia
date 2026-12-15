@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_42.Thm_Gratzer2026_eq42
 -- name    : Gratzer2026.eq42
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:24:28.766064+00:00
 -- url     : https://prove2.me/theorems/8342d743-8ed6-5f30-b50b-027095191741

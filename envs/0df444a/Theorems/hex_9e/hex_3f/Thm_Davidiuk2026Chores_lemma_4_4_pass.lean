@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_3f.Thm_Davidiuk2026Chores_lemma_4_4_pass
 -- name    : Davidiuk2026Chores.lemma_4_4_pass
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T18:04:21.877637+00:00
 -- url     : https://prove2.me/theorems/9e3febba-667c-5002-8e5e-be4c09bd8c52

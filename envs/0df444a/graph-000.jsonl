@@ -19259,8 +19259,8 @@
 {"parent": "AdaptiveCubic_Cauchy_IsARCRun", "child": "AdaptiveCubic_Cauchy_model", "via": ["statement"]}
 {"parent": "AdaptiveCubic_FirstOrder_IsARCSRun", "child": "AdaptiveCubic_Cauchy_IsARCRun", "via": ["statement"]}
 {"parent": "AdaptiveCubic_SecondOrder_IsARCSRun", "child": "AdaptiveCubic_Cauchy_IsARCRun", "via": ["statement"]}
-{"parent": "AdaptiveDynMIS.Main.lemma_3_1", "child": "AdaptiveDynMIS_Main_BernoulliSample", "via": ["statement"]}
-{"parent": "AdaptiveDynMIS.Main.lemma_3_1", "child": "SpectralSparsify_Sampling_BernoulliSubset", "via": ["statement"]}
+{"parent": "AdaptiveDynMIS.Main.lemma_3_1", "child": "AdaptiveDynMIS_Main_BernoulliSample", "via": ["solution", "statement"]}
+{"parent": "AdaptiveDynMIS.Main.lemma_3_1", "child": "SpectralSparsify_Sampling_BernoulliSubset", "via": ["solution", "statement"]}
 {"parent": "AdaptiveDynMIS.Main.lemma_3_2", "child": "AdaptiveDynMIS_Main_Games", "via": ["statement"]}
 {"parent": "AdaptiveDynMIS.Main.lemma_3_5", "child": "AdaptiveDynMIS_Main_Games", "via": ["statement"]}
 {"parent": "AdaptiveDynMIS.Main.theorem_1_1", "child": "AdaptiveDynMIS_Main_Model", "via": ["statement"]}
@@ -68324,8 +68324,8 @@
 {"parent": "ApproxVI.lemma_3", "child": "ApproxVI_Wl", "via": ["solution", "statement"]}
 {"parent": "ApproxVI.lemma_3", "child": "ApproxVI_Xl", "via": ["solution", "statement"]}
 {"parent": "ApproxVI.lemma_3", "child": "ApproxVI_Yc", "via": ["solution", "statement"]}
-{"parent": "ApproxVI.lemma_7", "child": "ApproxVI_euclNorm", "via": ["statement"]}
-{"parent": "ApproxVI.lemma_7", "child": "ApproxVI_tSeq", "via": ["statement"]}
+{"parent": "ApproxVI.lemma_7", "child": "ApproxVI_euclNorm", "via": ["solution", "statement"]}
+{"parent": "ApproxVI.lemma_7", "child": "ApproxVI_tSeq", "via": ["solution", "statement"]}
 {"parent": "ApproxVI.theorem_2", "child": "ApproxVI_IsAVI", "via": ["statement"]}
 {"parent": "ApproxVI.theorem_2", "child": "ApproxVI_euclNorm", "via": ["statement"]}
 {"parent": "ApproxVI.theorem_2", "child": "ApproxVI_wNorm", "via": ["statement"]}

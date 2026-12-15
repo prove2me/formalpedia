@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_56.Thm_Zhang2026SptLpt_thm6
 -- name    : Zhang2026SptLpt.thm6
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T14:59:37.266318+00:00
 -- url     : https://prove2.me/theorems/775639b8-f331-5750-b758-c6c26a805a04

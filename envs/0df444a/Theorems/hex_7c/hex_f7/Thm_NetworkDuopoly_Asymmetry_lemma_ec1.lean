@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f7.Thm_NetworkDuopoly_Asymmetry_lemma_ec1
 -- name    : NetworkDuopoly.Asymmetry.lemma_ec1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T02:20:11.884667+00:00
 -- url     : https://prove2.me/theorems/7cf75fb3-22fe-42d7-8d70-77994f429ed3

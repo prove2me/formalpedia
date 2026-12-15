@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_bc.Thm_InfoCausalityTLM_eq_A26_A27
 -- name    : InfoCausalityTLM.eq_A26_A27
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:15:00.635722+00:00
 -- url     : https://prove2.me/theorems/36bce17a-f798-5efe-8e6f-4d39a7a4c2f5

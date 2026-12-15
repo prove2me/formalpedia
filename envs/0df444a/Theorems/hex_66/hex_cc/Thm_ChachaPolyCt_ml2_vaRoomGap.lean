@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_cc.Thm_ChachaPolyCt_ml2_vaRoomGap
 -- name    : ChachaPolyCt.ml2_vaRoomGap
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T22:09:13.397886+00:00
 -- url     : https://prove2.me/theorems/66cc082b-baf3-5c6e-b8c2-7675d18856e4

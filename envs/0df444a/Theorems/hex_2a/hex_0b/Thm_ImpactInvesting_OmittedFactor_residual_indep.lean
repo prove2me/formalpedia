@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0b.Thm_ImpactInvesting_OmittedFactor_residual_indep
 -- name    : ImpactInvesting.OmittedFactor.residual_indep
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T09:05:19.881417+00:00
 -- url     : https://prove2.me/theorems/2a0b2b55-c05f-451e-b320-f79e826a8f9d

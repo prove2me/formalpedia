@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_8e.Thm_EquivMapsEnt_Detect_lemma_5_3
 -- name    : EquivMapsEnt.Detect.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:25:31.866904+00:00
 -- url     : https://prove2.me/theorems/6b8eda00-3529-4252-8a42-6125e993936f

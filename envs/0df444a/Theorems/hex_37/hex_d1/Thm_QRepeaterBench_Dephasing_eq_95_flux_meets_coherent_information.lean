@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d1.Thm_QRepeaterBench_Dephasing_eq_95_flux_meets_coherent_information
 -- name    : QRepeaterBench.Dephasing.eq_95_flux_meets_coherent_information
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:33:34.789658+00:00
 -- url     : https://prove2.me/theorems/37d1aef2-9824-4826-a6ef-da5fb9f2675c

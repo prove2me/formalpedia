@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d3.Thm_QAlgorithms_Papers_Independent_Extend50_P29_polar_normalization_covariant
 -- name    : QAlgorithms.Papers.Independent.Extend50.P29.polar_normalization_covariant
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T08:13:44.191993+00:00
 -- url     : https://prove2.me/theorems/84d34b91-2637-449a-b56e-75d9265c1d40

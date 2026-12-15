@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0f.Thm_Davidiuk2026Chores_lemma_4_4_efx
 -- name    : Davidiuk2026Chores.lemma_4_4_efx
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T18:03:57.526678+00:00
 -- url     : https://prove2.me/theorems/090f0f76-c831-5b24-bf1a-f974e1ee8717

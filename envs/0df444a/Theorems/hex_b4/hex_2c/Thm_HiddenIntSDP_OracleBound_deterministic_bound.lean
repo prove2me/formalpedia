@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_2c.Thm_HiddenIntSDP_OracleBound_deterministic_bound
 -- name    : HiddenIntSDP.OracleBound.deterministic_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:05:47.078995+00:00
 -- url     : https://prove2.me/theorems/b42c3cae-222d-49da-9a94-3af5efc55ceb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_66.Thm_QAlgorithms_Papers_Independent_Advance50_P01_lemma3_spectralMoments
 -- name    : QAlgorithms.Papers.Independent.Advance50.P01.lemma3_spectralMoments
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T15:01:34.562016+00:00
 -- url     : https://prove2.me/theorems/0166a62c-3ef3-4321-93b8-401109c475f1

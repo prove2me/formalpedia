@@ -17469,7 +17469,7 @@
 {"parent": "ListHashFurstenberg.Main.corollary_3_4", "child": "LinMaxLoad_probLin", "via": ["solution", "statement"]}
 {"parent": "ListHashFurstenberg.Main.corollary_3_4", "child": "ListHashFurstenberg.Main.corollary_2_17", "via": ["solution"]}
 {"parent": "ListHashFurstenberg.Main.lemma_2_16", "child": "ListHashFurstenberg_Main_Furstenberg", "via": ["solution", "statement"]}
-{"parent": "ListHashFurstenberg.Main.lemma_2_19", "child": "ListHashFurstenberg_Main_SurjLaw", "via": ["statement"]}
+{"parent": "ListHashFurstenberg.Main.lemma_2_19", "child": "ListHashFurstenberg_Main_SurjLaw", "via": ["solution", "statement"]}
 {"parent": "ListHashFurstenberg.Main.theorem_2_20", "child": "ListHashFurstenberg_Main_Furstenberg", "via": ["statement"]}
 {"parent": "ListHashFurstenberg.Main.theorem_2_8", "child": "ListHashFurstenberg_Main_Furstenberg", "via": ["solution", "statement"]}
 {"parent": "ListHashFurstenberg.Main.theorem_3_2", "child": "LinMaxLoad_maxLoad", "via": ["statement"]}
@@ -30562,20 +30562,20 @@
 {"parent": "MCPoise.lemma_2_1", "child": "MCPoise_JLPOut", "via": ["statement"]}
 {"parent": "MCPoise.lemma_2_1", "child": "MCPoise_JunctionLPFeasible", "via": ["statement"]}
 {"parent": "MCPoise.lemma_2_1", "child": "MCPoise_WitnessFor", "via": ["statement"]}
-{"parent": "MCPoise.lemma_2_10", "child": "MCPoise_IsStage1", "via": ["statement"]}
-{"parent": "MCPoise.lemma_2_10", "child": "MCPoise_MultirootLP", "via": ["statement"]}
+{"parent": "MCPoise.lemma_2_10", "child": "MCPoise_IsStage1", "via": ["solution", "statement"]}
+{"parent": "MCPoise.lemma_2_10", "child": "MCPoise_MultirootLP", "via": ["solution", "statement"]}
 {"parent": "MCPoise.lemma_2_11", "child": "MCPoise_RoundIn", "via": ["statement"]}
 {"parent": "MCPoise.lemma_2_11", "child": "MCPoise_maxDeg", "via": ["statement"]}
-{"parent": "MCPoise.lemma_2_12", "child": "MCPoise_IsPathIn", "via": ["statement"]}
+{"parent": "MCPoise.lemma_2_12", "child": "MCPoise_IsPathIn", "via": ["solution", "statement"]}
 {"parent": "MCPoise.lemma_2_2", "child": "MCPoise_JunctionLPFeasible", "via": ["solution", "statement"]}
 {"parent": "MCPoise.lemma_2_2", "child": "MCPoise_auxGraph", "via": ["solution", "statement"]}
 {"parent": "MCPoise.lemma_2_3", "child": "MCPoise_AssignRun", "via": ["statement"]}
 {"parent": "MCPoise.lemma_2_3", "child": "MCPoise_IsGroupFlow", "via": ["statement"]}
 {"parent": "MCPoise.lemma_2_3", "child": "MCPoise_JunctionLPFeasible", "via": ["statement"]}
 {"parent": "MCPoise.lemma_2_3", "child": "MCPoise_auxGraph", "via": ["statement"]}
-{"parent": "MCPoise.lemma_2_4", "child": "MCPoise_IsSparseCut", "via": ["statement"]}
-{"parent": "MCPoise.lemma_2_4", "child": "MCPoise_RouteState", "via": ["statement"]}
-{"parent": "MCPoise.lemma_2_4", "child": "MCPoise_auxGraph", "via": ["statement"]}
+{"parent": "MCPoise.lemma_2_4", "child": "MCPoise_IsSparseCut", "via": ["solution", "statement"]}
+{"parent": "MCPoise.lemma_2_4", "child": "MCPoise_RouteState", "via": ["solution", "statement"]}
+{"parent": "MCPoise.lemma_2_4", "child": "MCPoise_auxGraph", "via": ["solution", "statement"]}
 {"parent": "MCPoise.lemma_2_5", "child": "MCPoise_AssignRun", "via": ["statement"]}
 {"parent": "MCPoise.lemma_2_5", "child": "MCPoise_JunctionLPFeasible", "via": ["statement"]}
 {"parent": "MCPoise.lemma_2_5", "child": "MCPoise_auxGraph", "via": ["statement"]}
@@ -30586,8 +30586,8 @@
 {"parent": "MCPoise.lemma_2_7", "child": "LCPlanarSteiner_sgOf", "via": ["statement"]}
 {"parent": "MCPoise.lemma_2_7", "child": "MCPoise_MRIn", "via": ["statement"]}
 {"parent": "MCPoise.lemma_2_7", "child": "MCPoise_maxDeg", "via": ["statement"]}
-{"parent": "MCPoise.lemma_2_9", "child": "MCPoise_IsStage1", "via": ["statement"]}
-{"parent": "MCPoise.lemma_2_9", "child": "MCPoise_MultirootLP", "via": ["statement"]}
+{"parent": "MCPoise.lemma_2_9", "child": "MCPoise_IsStage1", "via": ["solution", "statement"]}
+{"parent": "MCPoise.lemma_2_9", "child": "MCPoise_MultirootLP", "via": ["solution", "statement"]}
 {"parent": "MCPoise.theorem_1_1", "child": "LCPlanarSteiner_sgOf", "via": ["statement"]}
 {"parent": "MCPoise.theorem_1_1", "child": "MCPoise_Connects", "via": ["statement"]}
 {"parent": "MCPoise.theorem_1_1", "child": "MCPoise_encIn", "via": ["statement"]}

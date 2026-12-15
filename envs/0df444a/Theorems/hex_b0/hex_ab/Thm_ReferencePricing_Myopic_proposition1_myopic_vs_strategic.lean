@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ab.Thm_ReferencePricing_Myopic_proposition1_myopic_vs_strategic
 -- name    : ReferencePricing.Myopic.proposition1_myopic_vs_strategic
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T09:47:49.483732+00:00
 -- url     : https://prove2.me/theorems/b0abdec7-d321-406d-9e29-066568852e75

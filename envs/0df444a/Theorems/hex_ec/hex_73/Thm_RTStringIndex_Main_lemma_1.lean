@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_73.Thm_RTStringIndex_Main_lemma_1
 -- name    : RTStringIndex.Main.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T06:48:31.114337+00:00
 -- url     : https://prove2.me/theorems/ec735e43-1b59-4cac-982b-b51ada7e1667

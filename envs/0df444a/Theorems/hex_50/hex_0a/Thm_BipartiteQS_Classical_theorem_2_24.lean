@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_0a.Thm_BipartiteQS_Classical_theorem_2_24
 -- name    : BipartiteQS.Classical.theorem_2_24
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:02:36.733101+00:00
 -- url     : https://prove2.me/theorems/500aa2d4-9440-5430-853c-35d946875f13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ac.Thm_ErrBoundQG_General_corollary_8_5
 -- name    : ErrBoundQG.General.corollary_8_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T01:23:40.29851+00:00
 -- url     : https://prove2.me/theorems/0cacae4c-dfb4-4fd0-879c-9e975264637a

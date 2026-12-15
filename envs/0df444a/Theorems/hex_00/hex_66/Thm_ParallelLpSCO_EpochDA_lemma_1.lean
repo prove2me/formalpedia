@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_66.Thm_ParallelLpSCO_EpochDA_lemma_1
 -- name    : ParallelLpSCO.EpochDA.lemma_1
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T07:04:33.551092+00:00
 -- url     : https://prove2.me/theorems/0066957a-dfa8-40d9-a1da-d459b2a5adfe

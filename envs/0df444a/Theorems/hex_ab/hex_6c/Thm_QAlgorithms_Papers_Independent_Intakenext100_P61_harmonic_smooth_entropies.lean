@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_6c.Thm_QAlgorithms_Papers_Independent_Intakenext100_P61_harmonic_smooth_entropies
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P61.harmonic_smooth_entropies
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:18:11.986061+00:00
 -- url     : https://prove2.me/theorems/ab6ce422-e671-44ef-8079-21bba7985a9f

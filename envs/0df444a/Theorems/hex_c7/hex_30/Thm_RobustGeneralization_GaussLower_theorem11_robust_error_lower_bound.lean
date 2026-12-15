@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_30.Thm_RobustGeneralization_GaussLower_theorem11_robust_error_lower_bound
 -- name    : RobustGeneralization.GaussLower.theorem11_robust_error_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-27T16:17:28.673492+00:00
 -- url     : https://prove2.me/theorems/c730cccd-81a4-41f5-8af2-33a054cfa676

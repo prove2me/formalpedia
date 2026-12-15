@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_77.Thm_PricingRM_DetHeuristic_optValue_le_detValue
 -- name    : PricingRM.DetHeuristic.optValue_le_detValue
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-27T19:35:20.070046+00:00
 -- url     : https://prove2.me/theorems/58774259-bafb-4971-81ca-d6fad74d3e0b

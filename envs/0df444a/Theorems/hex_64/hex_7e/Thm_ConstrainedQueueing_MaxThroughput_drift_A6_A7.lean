@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_7e.Thm_ConstrainedQueueing_MaxThroughput_drift_A6_A7
 -- name    : ConstrainedQueueing.MaxThroughput.drift_A6_A7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:49:04.664239+00:00
 -- url     : https://prove2.me/theorems/647e3415-6f05-422e-b941-fbfef69c64ef

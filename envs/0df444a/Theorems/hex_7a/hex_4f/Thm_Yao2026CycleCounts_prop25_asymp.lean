@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_4f.Thm_Yao2026CycleCounts_prop25_asymp
 -- name    : Yao2026CycleCounts.prop25_asymp
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:06:39.683579+00:00
 -- url     : https://prove2.me/theorems/7a4f8893-8774-5621-9809-f3089d0d9118

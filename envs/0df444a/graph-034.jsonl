@@ -92577,15 +92577,15 @@
 {"parent": "PTAlgebra.Structure.theorem_19_rule4", "child": "PTAlgebra_Structure_Defs", "via": ["solution", "statement"]}
 {"parent": "PTAlgebra.Structure.theorem_30", "child": "PTAlgebra_Structure_Defs", "via": ["statement"]}
 {"parent": "PTAlgebra_Structure_Defs", "child": "PTCommutant_OperatorBasis_Model", "via": ["statement"]}
-{"parent": "PTCommutant.OperatorBasis.eq_139", "child": "PTCommutant_OperatorBasis_Model", "via": ["statement"]}
-{"parent": "PTCommutant.OperatorBasis.eq_21", "child": "PTCommutant_OperatorBasis_Model", "via": ["statement"]}
-{"parent": "PTCommutant.OperatorBasis.eq_86_E", "child": "PTCommutant_OperatorBasis_Model", "via": ["statement"]}
+{"parent": "PTCommutant.OperatorBasis.eq_139", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}
+{"parent": "PTCommutant.OperatorBasis.eq_21", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}
+{"parent": "PTCommutant.OperatorBasis.eq_86_E", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}
 {"parent": "PTCommutant.OperatorBasis.eq_86_V", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}
 {"parent": "PTCommutant.OperatorBasis.eq_9", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}
 {"parent": "PTCommutant.OperatorBasis.lemma_26", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}
 {"parent": "PTCommutant.OperatorBasis.ptLast_invariance", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}
 {"parent": "PTCommutant.OperatorBasis.ptLast_swapLast", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}
-{"parent": "PTCommutant.OperatorBasis.theorem_9", "child": "PTCommutant_OperatorBasis_Model", "via": ["statement"]}
+{"parent": "PTCommutant.OperatorBasis.theorem_9", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}
 {"parent": "PTCommutant_OperatorBasis_Model", "child": "QAlgorithms_Defs_TensorPermutationRepresentations", "via": ["statement"]}
 {"parent": "PVM.Represents.proj_eq_on_measurable", "child": "PVM.Represents.unboundedIntegral_eq", "via": ["solution"]}
 {"parent": "PVM.Represents.proj_eq_on_measurable", "child": "Spectral_Spectral_Intrinsic", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_fe.Thm_ChachaPolyCt_ml2_vaRoom
 -- name    : ChachaPolyCt.ml2_vaRoom
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T22:09:13.474257+00:00
 -- url     : https://prove2.me/theorems/f2feb586-8ce8-5314-9111-f82b8411169b

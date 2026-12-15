@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ff.Thm_QAlgorithms_GottesmanIntro_gv1592_isotropic_witness_v2
 -- name    : QAlgorithms.GottesmanIntro.gv1592_isotropic_witness_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Max Petersen
 -- created : 2026-12-10T18:13:39.415349+00:00
 -- url     : https://prove2.me/theorems/f7ffa3a0-2ebd-55df-986c-13b9ccbda411

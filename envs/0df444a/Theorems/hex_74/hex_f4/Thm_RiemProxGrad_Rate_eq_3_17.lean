@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f4.Thm_RiemProxGrad_Rate_eq_3_17
 -- name    : RiemProxGrad.Rate.eq_3_17
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:21:56.928037+00:00
 -- url     : https://prove2.me/theorems/74f45205-c3f0-427b-9125-6f7d749e8e88

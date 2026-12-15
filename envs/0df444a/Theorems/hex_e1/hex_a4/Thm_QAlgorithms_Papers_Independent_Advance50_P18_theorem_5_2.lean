@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a4.Thm_QAlgorithms_Papers_Independent_Advance50_P18_theorem_5_2
 -- name    : QAlgorithms.Papers.Independent.Advance50.P18.theorem_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T11:48:36.493828+00:00
 -- url     : https://prove2.me/theorems/e1a473ae-fe38-4c9d-8b40-80ab2c7104c0

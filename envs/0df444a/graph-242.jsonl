@@ -6847,7 +6847,7 @@
 {"parent": "GlobalTheory.MBLow.AbKey.exists_bKey", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAbelianKeyValueNormOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.AbKey.exists_bKey", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["solution", "statement"]}
 {"parent": "Abuhlail2026.lemma_2_13_2", "child": "Abuhlail2026_Defs", "via": ["solution", "statement"]}
-{"parent": "FeldmanNissan2026.thm_5_1", "child": "FeldmanNissan2026_Defs", "via": ["statement"]}
+{"parent": "FeldmanNissan2026.thm_5_1", "child": "FeldmanNissan2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjMemStandardLeviWittFrame", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_LabesseWaldspurger", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjMemStandardLeviWittFrame", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_CentralizerTensorForms", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjMemStandardLeviWittFrame", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ConstantTermVanishing", "via": ["statement"]}

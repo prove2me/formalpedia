@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c8.Thm_Davidiuk2026Chores_lemma_4_3
 -- name    : Davidiuk2026Chores.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T18:03:43.686723+00:00
 -- url     : https://prove2.me/theorems/45c88078-2a76-5304-8f37-4ada6c0b4a1b

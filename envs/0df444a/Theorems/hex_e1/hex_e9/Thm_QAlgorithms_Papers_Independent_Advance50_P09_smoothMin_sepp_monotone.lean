@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e9.Thm_QAlgorithms_Papers_Independent_Advance50_P09_smoothMin_sepp_monotone
 -- name    : QAlgorithms.Papers.Independent.Advance50.P09.smoothMin_sepp_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T08:33:32.384728+00:00
 -- url     : https://prove2.me/theorems/e1e9b38e-a14f-4831-a27e-c90b6a78d6dd

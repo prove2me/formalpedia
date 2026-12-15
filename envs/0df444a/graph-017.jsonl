@@ -11747,8 +11747,8 @@
 {"parent": "HOTrap.Supplement.theorem_5_2", "child": "HOTrap_projGrad", "via": ["solution", "statement"]}
 {"parent": "HOTrap.Supplement.theorem_6_1", "child": "HOTrap_Supplement_RandomFOAlg", "via": ["solution", "statement"]}
 {"parent": "HOTrap.Supplement.theorem_6_1", "child": "HOTrap_Supplement_effectiveCurvature", "via": ["solution", "statement"]}
-{"parent": "HOTrap.Supplement.theorem_6_5", "child": "HOTrap_Supplement_RandomFOAlg", "via": ["statement"]}
-{"parent": "HOTrap.Supplement.theorem_6_5", "child": "HOTrap_Supplement_effectiveCurvature", "via": ["statement"]}
+{"parent": "HOTrap.Supplement.theorem_6_5", "child": "HOTrap_Supplement_RandomFOAlg", "via": ["solution", "statement"]}
+{"parent": "HOTrap.Supplement.theorem_6_5", "child": "HOTrap_Supplement_effectiveCurvature", "via": ["solution", "statement"]}
 {"parent": "HOTrap.Supplement.theorem_A_10", "child": "HOTrap_HolderNear", "via": ["solution", "statement"]}
 {"parent": "HOTrap.Supplement.theorem_A_10", "child": "HOTrap_Supplement_hyperrectangle", "via": ["solution", "statement"]}
 {"parent": "HOTrap.corollary_A_8", "child": "HOTrap_GradModelBounds", "via": ["solution", "statement"]}
@@ -23178,7 +23178,7 @@
 {"parent": "HarmonicRanking.Main.Supplement.lemma_B_4", "child": "HarmonicRanking_Main_Supplement_PriceLP", "via": ["solution", "statement"]}
 {"parent": "HarmonicRanking.Main.Supplement.lemma_B_5", "child": "HarmonicRanking.Main.Supplement.lemma_B_4", "via": ["solution"]}
 {"parent": "HarmonicRanking.Main.Supplement.lemma_B_5", "child": "HarmonicRanking_Main_Supplement_PriceLP", "via": ["solution", "statement"]}
-{"parent": "HarmonicRanking.Main.Supplement.theorem_2_1", "child": "HarmonicRanking_Main_Supplement_Proposals", "via": ["statement"]}
+{"parent": "HarmonicRanking.Main.Supplement.theorem_2_1", "child": "HarmonicRanking_Main_Supplement_Proposals", "via": ["solution", "statement"]}
 {"parent": "HarmonicRanking.Main.Supplement.theorem_7_1", "child": "HarmonicRanking.Main.Supplement.lemma_A_1", "via": ["solution"]}
 {"parent": "HarmonicRanking.Main.Supplement.theorem_7_1", "child": "HarmonicRanking.Main.Supplement.lemma_A_2", "via": ["solution"]}
 {"parent": "HarmonicRanking.Main.Supplement.theorem_7_1", "child": "HarmonicRanking.Main.Supplement.theorem_B_3", "via": ["solution"]}
@@ -29312,7 +29312,7 @@
 {"parent": "HiddenHardCoreColoring_Mixing_Hidden", "child": "HiddenHardCoreColoring_Mixing_Coloring", "via": ["statement"]}
 {"parent": "HiddenHardCoreColoring_Mixing_Hidden", "child": "HiddenHardCoreColoring_Mixing_HardCore", "via": ["statement"]}
 {"parent": "HiddenIntSDP.OracleBound.basic_inequality_16", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["solution", "statement"]}
-{"parent": "HiddenIntSDP.OracleBound.deterministic_bound", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["statement"]}
+{"parent": "HiddenIntSDP.OracleBound.deterministic_bound", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["solution", "statement"]}
 {"parent": "HiddenIntSDP.OracleBound.fact_2", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["solution", "statement"]}
 {"parent": "HiddenIntSDP.OracleBound.lemma_1", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["solution", "statement"]}
 {"parent": "HiddenIntSDP.OracleBound.lemma_2", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["solution", "statement"]}

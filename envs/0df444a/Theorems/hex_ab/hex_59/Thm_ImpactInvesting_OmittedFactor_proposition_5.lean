@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_59.Thm_ImpactInvesting_OmittedFactor_proposition_5
 -- name    : ImpactInvesting.OmittedFactor.proposition_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T09:05:16.783622+00:00
 -- url     : https://prove2.me/theorems/ab59dbac-763d-47c8-b0d1-25ad03e9c57b

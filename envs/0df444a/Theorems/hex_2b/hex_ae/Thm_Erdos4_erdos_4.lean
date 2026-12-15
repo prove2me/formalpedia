@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ae.Thm_Erdos4_erdos_4
 -- name    : Erdos4.erdos_4
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T21:31:25.028763+00:00
 -- url     : https://prove2.me/theorems/2baee832-7821-5d47-97dd-a70c0b55ee75

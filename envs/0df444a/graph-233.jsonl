@@ -16878,7 +16878,7 @@
 {"parent": "Development_AutomorphicArithmetic_DivisorFrames_ThetaOperatorIntertwinesHeisenberg", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_DivisorFrames_ThetaOperatorIntertwinesHeisenberg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsWeilDatumTransportAdelicSchwartzThetaTrans", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_DivisorFrames_ThetaOperatorIntertwinesHeisenberg", "child": "Development_AutomorphicArithmetic_LocalEmbeddings_FinMatchDefs", "via": ["statement"]}
-{"parent": "LRClustering.Main.lemma_1", "child": "LRClustering_Main_GaussCauchy", "via": ["statement"]}
+{"parent": "LRClustering.Main.lemma_1", "child": "LRClustering_Main_GaussCauchy", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_homeomorph_wittFlagCoordinates", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsHomeomorphWittFlagCoordinatesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_homeomorph_wittFlagCoordinates", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_WittSmallGroupEmbeddingMemPointwiseStabilizerIso", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_homeomorph_wittFlagCoordinates", "child": "Formalism_LocalToGlobal_IndefiniteReal_LevelTypeEquivalence_GinfCSecondCountable", "via": ["solution", "statement"]}

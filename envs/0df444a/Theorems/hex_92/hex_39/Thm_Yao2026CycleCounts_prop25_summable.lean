@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_39.Thm_Yao2026CycleCounts_prop25_summable
 -- name    : Yao2026CycleCounts.prop25_summable
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:06:52.820631+00:00
 -- url     : https://prove2.me/theorems/9239fabc-323e-5073-8b68-e1cf4e7b19ab

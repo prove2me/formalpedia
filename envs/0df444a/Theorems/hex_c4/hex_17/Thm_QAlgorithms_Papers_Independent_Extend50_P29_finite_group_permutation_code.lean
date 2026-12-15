@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_17.Thm_QAlgorithms_Papers_Independent_Extend50_P29_finite_group_permutation_code
 -- name    : QAlgorithms.Papers.Independent.Extend50.P29.finite_group_permutation_code
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T08:11:08.055662+00:00
 -- url     : https://prove2.me/theorems/c417022b-c8d8-4519-8466-e6c0c2ba39cd

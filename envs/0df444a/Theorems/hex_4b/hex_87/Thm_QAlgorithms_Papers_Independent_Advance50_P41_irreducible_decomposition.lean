@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_87.Thm_QAlgorithms_Papers_Independent_Advance50_P41_irreducible_decomposition
 -- name    : QAlgorithms.Papers.Independent.Advance50.P41.irreducible_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T09:06:10.039278+00:00
 -- url     : https://prove2.me/theorems/4b87ea8e-bd68-4090-acf7-fe695242bfac

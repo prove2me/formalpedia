@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_5b.Thm_DistMapClust_Main_lemma_4_7
 -- name    : DistMapClust.Main.lemma_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T03:05:49.911924+00:00
 -- url     : https://prove2.me/theorems/775b57da-1666-41be-b4c4-58fe921f9394

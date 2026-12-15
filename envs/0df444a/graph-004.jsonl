@@ -8086,15 +8086,15 @@
 {"parent": "CoherenceUncertainty.Qubit.lemma_1_eq_18", "child": "CoherenceUncertainty_Qubit_Model", "via": ["statement"]}
 {"parent": "CoherenceUncertainty.Qubit.lemma_1_eq_18", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["statement"]}
 {"parent": "CoherenceUncertainty.Qubit.lemma_1_eq_18", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
-{"parent": "CoherenceUncertainty.Qubit.min_g", "child": "CoherenceUncertainty_Qubit_Model", "via": ["statement"]}
-{"parent": "CoherenceUncertainty.Qubit.min_g", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["statement"]}
-{"parent": "CoherenceUncertainty.Qubit.min_g", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
+{"parent": "CoherenceUncertainty.Qubit.min_g", "child": "CoherenceUncertainty_Qubit_Model", "via": ["solution", "statement"]}
+{"parent": "CoherenceUncertainty.Qubit.min_g", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["solution", "statement"]}
+{"parent": "CoherenceUncertainty.Qubit.min_g", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
 {"parent": "CoherenceUncertainty.Qubit.relEntCoh_eq_shannon_sub", "child": "CoherenceUncertainty_Qubit_Model", "via": ["solution", "statement"]}
 {"parent": "CoherenceUncertainty.Qubit.relEntCoh_eq_shannon_sub", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["solution", "statement"]}
 {"parent": "CoherenceUncertainty.Qubit.relEntCoh_eq_shannon_sub", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
-{"parent": "CoherenceUncertainty.Qubit.theorem_2", "child": "CoherenceUncertainty_Qubit_Model", "via": ["statement"]}
-{"parent": "CoherenceUncertainty.Qubit.theorem_2", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["statement"]}
-{"parent": "CoherenceUncertainty.Qubit.theorem_2", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
+{"parent": "CoherenceUncertainty.Qubit.theorem_2", "child": "CoherenceUncertainty_Qubit_Model", "via": ["solution", "statement"]}
+{"parent": "CoherenceUncertainty.Qubit.theorem_2", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["solution", "statement"]}
+{"parent": "CoherenceUncertainty.Qubit.theorem_2", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
 {"parent": "CoherenceUncertainty_Qubit_Model", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["statement"]}
 {"parent": "CoherenceUncertainty_Qubit_Model", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
 {"parent": "CoherentBaseChange.FibreH0Family.isClosed_setOf_le_h0", "child": "AlgebraicGeometry_CoherentBaseChangeFamily", "via": ["solution", "statement"]}
@@ -35154,8 +35154,8 @@
 {"parent": "ConstrainedDirSep_STSep_OrderedRep", "child": "ConstrainedDirSep_STSep_ChainCSP", "via": ["statement"]}
 {"parent": "ConstrainedDirSep_STSep_OrderedRep", "child": "ConstrainedDirSep_STSep_Encoding", "via": ["statement"]}
 {"parent": "ConstrainedDirSep_STSep_Splicing", "child": "ConstrainedDirSep_STSep_Multigraph", "via": ["statement"]}
-{"parent": "ConstrainedQueueing.MaxThroughput.drift_A6_A7", "child": "ConstrainedQueueing_MaxThroughput_MarkovChain", "via": ["statement"]}
-{"parent": "ConstrainedQueueing.MaxThroughput.drift_A6_A7", "child": "ConstrainedQueueing_MaxThroughput_Model", "via": ["statement"]}
+{"parent": "ConstrainedQueueing.MaxThroughput.drift_A6_A7", "child": "ConstrainedQueueing_MaxThroughput_MarkovChain", "via": ["solution", "statement"]}
+{"parent": "ConstrainedQueueing.MaxThroughput.drift_A6_A7", "child": "ConstrainedQueueing_MaxThroughput_Model", "via": ["solution", "statement"]}
 {"parent": "ConstrainedQueueing.MaxThroughput.lemma_3_1", "child": "ConstrainedQueueing_MaxThroughput_MarkovChain", "via": ["solution", "statement"]}
 {"parent": "ConstrainedQueueing.MaxThroughput.lemma_3_1", "child": "ConstrainedQueueing_MaxThroughput_Model", "via": ["solution", "statement"]}
 {"parent": "ConstrainedQueueing.MaxThroughput.lemma_3_2", "child": "ConstrainedQueueing.MaxThroughput.drift_A6_A7", "via": ["solution"]}

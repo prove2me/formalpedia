@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_17.Thm_ZORiem_RSGD_proposition_2_1_a
 -- name    : ZORiem.RSGD.proposition_2_1_a
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T11:01:42.791904+00:00
 -- url     : https://prove2.me/theorems/f117d7c4-037b-464b-a92d-3ea66adc39dc

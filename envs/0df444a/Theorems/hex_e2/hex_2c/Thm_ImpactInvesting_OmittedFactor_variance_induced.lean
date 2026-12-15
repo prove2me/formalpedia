@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_2c.Thm_ImpactInvesting_OmittedFactor_variance_induced
 -- name    : ImpactInvesting.OmittedFactor.variance_induced
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T09:05:17.723428+00:00
 -- url     : https://prove2.me/theorems/e22c28a6-af2a-4906-b987-1e5ea03aa44a

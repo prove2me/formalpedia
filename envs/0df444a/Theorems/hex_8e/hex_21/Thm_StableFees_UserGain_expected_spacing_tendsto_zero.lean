@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_21.Thm_StableFees_UserGain_expected_spacing_tendsto_zero
 -- name    : StableFees.UserGain.expected_spacing_tendsto_zero
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:35:35.759342+00:00
 -- url     : https://prove2.me/theorems/8e21d1c3-e62c-4939-bac1-d7e9263aeae4

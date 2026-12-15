@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_26.Thm_QAlgorithms_Papers_Independent_Advance50_P24_eigenbasisTightest
 -- name    : QAlgorithms.Papers.Independent.Advance50.P24.eigenbasisTightest
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T13:05:40.967824+00:00
 -- url     : https://prove2.me/theorems/03261bdc-a389-44c0-8806-88e3ddca1b2f

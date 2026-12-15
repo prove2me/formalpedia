@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_eb.Thm_PricingRM_DetHeuristic_time_homogeneous_ratio_bound
 -- name    : PricingRM.DetHeuristic.time_homogeneous_ratio_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-27T19:36:46.950052+00:00
 -- url     : https://prove2.me/theorems/78eb3ffd-3699-46a3-ab45-1dbb5cdac541

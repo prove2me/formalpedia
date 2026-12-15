@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_d7.Thm_MultiLayerCake_LongKnives_lemma_3
 -- name    : MultiLayerCake.LongKnives.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T23:08:40.604078+00:00
 -- url     : https://prove2.me/theorems/c9d7aedd-d98e-479d-83b3-bf86afbf4851

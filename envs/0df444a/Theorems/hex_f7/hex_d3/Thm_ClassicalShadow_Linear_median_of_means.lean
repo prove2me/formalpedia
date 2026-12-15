@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d3.Thm_ClassicalShadow_Linear_median_of_means
 -- name    : ClassicalShadow.Linear.median_of_means
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T20:11:50.997888+00:00
 -- url     : https://prove2.me/theorems/f7d3687b-1cf2-47e0-8f9d-f2f5684dc81b

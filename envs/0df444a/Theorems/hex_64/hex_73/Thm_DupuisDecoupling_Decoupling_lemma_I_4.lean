@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_73.Thm_DupuisDecoupling_Decoupling_lemma_I_4
 -- name    : DupuisDecoupling.Decoupling.lemma_I_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T12:05:15.38941+00:00
 -- url     : https://prove2.me/theorems/6473ee78-c6b1-55df-865c-b0bfe1862eba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_27.Thm_QAlgorithms_Papers_Independent_Intakenext100_P61_tensor_factor_lower
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P61.tensor_factor_lower
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:11:19.921266+00:00
 -- url     : https://prove2.me/theorems/e527b86c-640c-45eb-bcdb-6ccf8b64cf58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_eb.Thm_QAlgorithms_Papers_Independent_Intakenext100_P65_pureLoss_jumpTimes
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P65.pureLoss_jumpTimes
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:37:26.674486+00:00
 -- url     : https://prove2.me/theorems/99eb8f23-5d77-439e-bdaf-f85a9570bcf7

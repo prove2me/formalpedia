@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_5b.Thm_Lyu2026GHZDepth_pghz_test
 -- name    : Lyu2026GHZDepth.pghz_test
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:01:33.982136+00:00
 -- url     : https://prove2.me/theorems/615bed1e-77b1-5108-995c-f8e53eface42

@@ -71988,10 +71988,10 @@
 {"parent": "ClassicalShadow.Linear.lemma_1", "child": "ClassicalShadow_Linear_Setting", "via": ["solution", "statement"]}
 {"parent": "ClassicalShadow.Linear.measChannelInv_selfAdjoint", "child": "ClassicalShadow_Linear_Setting", "via": ["solution", "statement"]}
 {"parent": "ClassicalShadow.Linear.measChannel_isUnit", "child": "ClassicalShadow_Linear_Setting", "via": ["solution", "statement"]}
-{"parent": "ClassicalShadow.Linear.median_of_means", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}
-{"parent": "ClassicalShadow.Linear.per_feature_bound", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}
+{"parent": "ClassicalShadow.Linear.median_of_means", "child": "ClassicalShadow_Linear_Setting", "via": ["solution", "statement"]}
+{"parent": "ClassicalShadow.Linear.per_feature_bound", "child": "ClassicalShadow_Linear_Setting", "via": ["solution", "statement"]}
 {"parent": "ClassicalShadow.Linear.shadow_trace_unbiased", "child": "ClassicalShadow_Linear_Setting", "via": ["solution", "statement"]}
-{"parent": "ClassicalShadow.Linear.theorem_1", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}
+{"parent": "ClassicalShadow.Linear.theorem_1", "child": "ClassicalShadow_Linear_Setting", "via": ["solution", "statement"]}
 {"parent": "ClassicalShadow_Linear_Setting", "child": "WildeQIT_FinDist", "via": ["statement"]}
 {"parent": "ClassicalShadow_Linear_Setting", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "ClassifAgg.Aggregation.lemma_1", "child": "ClassifAgg_Aggregation_Setup", "via": ["statement"]}

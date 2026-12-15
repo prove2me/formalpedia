@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_02.Thm_PTCommutant_OperatorBasis_theorem_9
 -- name    : PTCommutant.OperatorBasis.theorem_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T09:29:26.384364+00:00
 -- url     : https://prove2.me/theorems/26027e53-5dc9-426a-a38d-7e645944dd53

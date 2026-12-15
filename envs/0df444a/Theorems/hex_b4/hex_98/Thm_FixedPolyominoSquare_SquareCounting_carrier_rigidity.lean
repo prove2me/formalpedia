@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_98.Thm_FixedPolyominoSquare_SquareCounting_carrier_rigidity
 -- name    : FixedPolyominoSquare.SquareCounting.carrier_rigidity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:34:48.761482+00:00
 -- url     : https://prove2.me/theorems/b4984a47-9e5b-474e-82fb-c145288ff211

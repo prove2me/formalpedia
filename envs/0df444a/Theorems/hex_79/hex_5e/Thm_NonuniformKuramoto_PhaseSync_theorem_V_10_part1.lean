@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5e.Thm_NonuniformKuramoto_PhaseSync_theorem_V_10_part1
 -- name    : NonuniformKuramoto.PhaseSync.theorem_V_10_part1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T13:21:45.036134+00:00
 -- url     : https://prove2.me/theorems/795e6482-6bcd-4225-b6b3-a57a00710974

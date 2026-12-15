@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_eb.Thm_PhiFourQSim_proposition_3
 -- name    : PhiFourQSim.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:09:48.804624+00:00
 -- url     : https://prove2.me/theorems/cbeb8a2b-9453-58a5-964a-7bfc763f2206

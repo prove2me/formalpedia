@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_52.Thm_JezernikReineke2026_remark_3_5_density
 -- name    : JezernikReineke2026.remark_3_5_density
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T14:58:56.227668+00:00
 -- url     : https://prove2.me/theorems/d9527eec-959a-5684-bc41-c347990d6850

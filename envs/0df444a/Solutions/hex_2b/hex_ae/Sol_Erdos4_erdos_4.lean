@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Erdos4.erdos_4
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T21:31:41.103668+00:00
 -- url     : https://prove2.me/submissions/9ffebb41-349e-4c77-b77a-d6900bf97e51
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_d6.hex_7b.Def_Erdos4Core
 import Theorems.hex_b7.hex_f3.Thm_Erdos4Analytic_indexed_pnt

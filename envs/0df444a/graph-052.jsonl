@@ -94483,7 +94483,7 @@
 {"parent": "WildeQIT.Hashing.property_14_3_1", "child": "WildeQIT_typicalSet", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Hashing.property_14_3_2", "child": "WildeQIT_typicalSet", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Hashing.property_14_3_3", "child": "WildeQIT_typicalSet", "via": ["solution", "statement"]}
-{"parent": "WildeQIT.Hashing.theorem_24_6_1", "child": "QAlgorithms_Defs_QECC", "via": ["statement"]}
+{"parent": "WildeQIT.Hashing.theorem_24_6_1", "child": "QAlgorithms_Defs_QECC", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Packing.corollary_16_5_1", "child": "WildeQIT_FinDist", "via": ["statement"]}
 {"parent": "WildeQIT.Packing.corollary_16_5_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "WildeQIT.Packing.corollary_16_5_1", "child": "WildeQIT_Packing_IsPOVM", "via": ["statement"]}

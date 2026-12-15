@@ -1,0 +1,721 @@
+-- Prove2me | solution 1 for Lyu2026GHZDepth.lemma6_balanced
+-- status  : ACCEPTED   (prove)
+-- author  : @mrfancypants
+-- created : 2026-12-15T00:30:33.383428+00:00
+-- url     : https://prove2.me/submissions/e1c2b97b-34aa-4413-b03e-0246d9cc81cb
+
+import Definitions.hex_76.hex_ac.Def_Lyu2026GHZDepth_Defs
+import Mathlib
+
+set_option linter.unusedSectionVars false
+set_option linter.unusedSimpArgs false
+
+namespace LyuLP
+
+open Finset
+
+section ConeClosed
+
+variable {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ F] [FiniteDimensional ℝ F]
+  {κ : Type*}
+
+def hwcCone (u : κ → F) (t : Finset κ) : Set F :=
+  {x | ∃ l : κ → ℝ, (∀ k ∈ t, 0 ≤ l k) ∧ x = ∑ k ∈ t, l k • u k}
+
+lemma hwc_carath [DecidableEq κ] (u : κ → F) : ∀ t : Finset κ, ∀ x ∈ hwcCone u t,
+    ∃ t' ⊆ t, LinearIndependent ℝ (fun k : t' => u k) ∧ x ∈ hwcCone u t' := by
+  intro t
+  induction t using Finset.strongInduction with
+  | H t ih =>
+  rintro x ⟨l, hl0, hx⟩
+  by_cases hli : LinearIndependent ℝ (fun k : t => u k)
+  · exact ⟨t, subset_rfl, hli, l, hl0, hx⟩
+  rw [Fintype.not_linearIndependent_iff] at hli
+  obtain ⟨g, hg, i0, hi0⟩ := hli
+  obtain ⟨μ, hμ, k1, hk1t, hk1⟩ : ∃ μ : κ → ℝ, ∑ k ∈ t, μ k • u k = 0 ∧
+      ∃ k ∈ t, 0 < μ k := by
+    set μ0 : κ → ℝ := fun k => if h : k ∈ t then g ⟨k, h⟩ else 0
+    have hs : ∑ k ∈ t, μ0 k • u k = 0 := by
+      rw [← hg, ← Finset.sum_coe_sort t]
+      refine Finset.sum_congr rfl fun i _ => ?_
+      simp [μ0, i.2]
+    have hμi : μ0 i0 ≠ 0 := by simp [μ0, i0.2, hi0]
+    rcases hμi.lt_or_gt with h | h
+    · refine ⟨fun k => -μ0 k, ?_, i0, i0.2, by linarith⟩
+      simp only [neg_smul, Finset.sum_neg_distrib, hs, neg_zero]
+    · exact ⟨μ0, hs, i0, i0.2, h⟩
+  set P := t.filter (fun k => 0 < μ k)
+  have hP : P.Nonempty := ⟨k1, Finset.mem_filter.2 ⟨hk1t, hk1⟩⟩
+  obtain ⟨k0, hk0P, hθ⟩ := Finset.exists_mem_eq_inf' hP (fun k => l k / μ k)
+  set θ := P.inf' hP (fun k => l k / μ k)
+  have hk0 := Finset.mem_filter.1 hk0P
+  have hθ0 : 0 ≤ θ := by rw [hθ]; exact div_nonneg (hl0 k0 hk0.1) hk0.2.le
+  set l' : κ → ℝ := fun k => l k - θ * μ k
+  have hl'0 : ∀ k ∈ t, 0 ≤ l' k := by
+    intro k hk
+    simp only [l']
+    rcases le_or_gt (μ k) 0 with h | h
+    · nlinarith [hl0 k hk]
+    · have : θ ≤ l k / μ k := Finset.inf'_le _ (Finset.mem_filter.2 ⟨hk, h⟩)
+      rw [le_div_iff₀ h] at this; linarith
+  have hl'k0 : l' k0 = 0 := by
+    simp only [l']; rw [hθ]; field_simp [hk0.2.ne']; ring
+  have hx' : x = ∑ k ∈ t.erase k0, l' k • u k := by
+    rw [Finset.sum_erase _ (by rw [hl'k0, zero_smul])]
+    simp only [l', sub_smul, Finset.sum_sub_distrib, mul_smul, ← Finset.smul_sum, hμ,
+      smul_zero, sub_zero]
+    exact hx
+  obtain ⟨t', ht', hli, hmem⟩ := ih (t.erase k0) (Finset.erase_ssubset hk0.1) x
+    ⟨l', fun k hk => hl'0 k (Finset.mem_of_mem_erase hk), hx'⟩
+  exact ⟨t', ht'.trans (Finset.erase_subset _ _), hli, hmem⟩
+
+lemma hwc_cone_closed_li (u : κ → F) (t : Finset κ)
+    (hli : LinearIndependent ℝ (fun k : t => u k)) : IsClosed (hwcCone u t) := by
+  classical
+  let L : (t → ℝ) →ₗ[ℝ] F := ∑ i : t, (LinearMap.proj i : (t → ℝ) →ₗ[ℝ] ℝ).smulRight (u i)
+  have hL : ∀ g, L g = ∑ i : t, g i • u i := fun g => by simp [L]
+  have hker : LinearMap.ker L = ⊥ := by
+    rw [LinearMap.ker_eq_bot']
+    intro g hg
+    rw [hL] at hg
+    funext i
+    exact Fintype.linearIndependent_iff.1 hli g hg i
+  have hemb := LinearMap.isClosedEmbedding_of_injective hker
+  have heq : hwcCone u t = L '' {g | ∀ i, 0 ≤ g i} := by
+    ext x
+    constructor
+    · rintro ⟨l, hl0, rfl⟩
+      refine ⟨fun i => l i, fun i => hl0 i i.2, ?_⟩
+      rw [hL, ← Finset.sum_coe_sort t]
+    · rintro ⟨g, hg, rfl⟩
+      refine ⟨fun k => if h : k ∈ t then g ⟨k, h⟩ else 0, fun k hk => by dsimp only; rw [dif_pos hk]; exact hg _, ?_⟩
+      rw [hL, ← Finset.sum_coe_sort t]
+      refine Finset.sum_congr rfl fun i _ => ?_
+      simp [i.2]
+  rw [heq]
+  apply hemb.isClosedMap
+  have : {g : t → ℝ | ∀ i, 0 ≤ g i} = ⋂ i, {g | 0 ≤ g i} := by ext; simp
+  rw [this]
+  exact isClosed_iInter fun i => isClosed_le continuous_const (continuous_apply i)
+
+lemma hwc_cone_closed [Fintype κ] (u : κ → F) : IsClosed (hwcCone u Finset.univ) := by
+  classical
+  have heq : hwcCone u Finset.univ =
+      ⋃ t : {t : Finset κ // LinearIndependent ℝ (fun k : t => u k)}, hwcCone u t.1 := by
+    ext x
+    constructor
+    · intro hx
+      obtain ⟨t', _, hli, hmem⟩ := hwc_carath u Finset.univ x hx
+      exact Set.mem_iUnion.2 ⟨⟨t', hli⟩, hmem⟩
+    · intro hx
+      obtain ⟨⟨t', _⟩, l, hl0, rfl⟩ := Set.mem_iUnion.1 hx
+      refine ⟨fun k => if k ∈ t' then l k else 0, fun k _ => by
+        dsimp only
+        split_ifs with h
+        · exact hl0 k h
+        · exact le_rfl, ?_⟩
+      simp only [ite_smul, zero_smul]
+      rw [Finset.sum_ite_mem, Finset.univ_inter]
+  rw [heq]
+  exact isClosed_iUnion_of_finite fun t => hwc_cone_closed_li u t.1 t.2
+
+/-- Farkas: a point outside the closed cone generated by `u` is separated. -/
+lemma cone_sep [Fintype κ] (u : κ → F) (b : F) (hb : b ∉ hwcCone u Finset.univ) :
+    ∃ f : F →L[ℝ] ℝ, (∀ k, 0 ≤ f (u k)) ∧ f b < 0 := by
+  classical
+  set C := hwcCone u Finset.univ
+  have hCc : IsClosed C := hwc_cone_closed u
+  have hCconv : Convex ℝ C := by
+    rintro x ⟨l, hl, rfl⟩ y ⟨l', hl', rfl⟩ a a' ha ha' _
+    refine ⟨fun k => a * l k + a' * l' k, fun k _ => by
+      have := hl k (Finset.mem_univ k); have := hl' k (Finset.mem_univ k); positivity, ?_⟩
+    simp only [Finset.smul_sum, add_smul, mul_smul, Finset.sum_add_distrib]
+  have hdisj : Disjoint ({b} : Set F) C := Set.disjoint_singleton_left.2 hb
+  obtain ⟨f, u0, u1, hfq, hu, hfC⟩ := geometric_hahn_banach_compact_closed (convex_singleton _)
+    isCompact_singleton hCconv hCc hdisj
+  have h0C : (0 : F) ∈ C := ⟨0, fun _ _ => le_rfl, by simp⟩
+  have hu1 : u1 < 0 := by have := hfC 0 h0C; rwa [map_zero] at this
+  have hsmul : ∀ x ∈ C, ∀ s : ℝ, 0 ≤ s → s • x ∈ C := by
+    rintro x ⟨l, hl, rfl⟩ s hs
+    exact ⟨fun k => s * l k, fun k hk => mul_nonneg hs (hl k hk), by
+      simp only [Finset.smul_sum, mul_smul]⟩
+  have hfnn : ∀ x ∈ C, 0 ≤ f x := by
+    intro x hx
+    by_contra hneg; push Not at hneg
+    have := hfC _ (hsmul x hx (u1 / f x) (div_nonneg_of_nonpos hu1.le hneg.le))
+    rw [map_smul, smul_eq_mul, div_mul_cancel₀ _ hneg.ne] at this
+    exact lt_irrefl _ this
+  have huk : ∀ k, u k ∈ C := by
+    intro k
+    refine ⟨Pi.single k 1, fun j _ => by
+      rcases eq_or_ne j k with rfl | hj
+      · simp
+      · simp [Pi.single_apply, hj], ?_⟩
+    rw [Finset.sum_eq_single k]
+    · simp
+    · intro j _ hj; simp [Pi.single_apply, hj]
+    · simp
+  refine ⟨f, fun k => hfnn _ (huk k), ?_⟩
+  have := hfq b rfl
+  linarith
+
+end ConeClosed
+
+section LP
+
+variable {ι κ : Type*} [Fintype ι] [Fintype κ] [DecidableEq ι]
+  (P : κ → Prop) [DecidablePred P] (M : κ → ι → ℝ) (c : ι → ℝ)
+
+def Cov (y : ι → ℝ) : Prop := (∀ i, 0 ≤ y i) ∧ ∀ p, P p → 1 ≤ ∑ i, M p i * y i
+
+def Pack (β : κ → ℝ) : Prop :=
+  (∀ p, 0 ≤ β p) ∧ ∀ i, ∑ p ∈ univ.filter P, β p * M p i ≤ c i
+
+lemma weak {y : ι → ℝ} {β : κ → ℝ} (hy : Cov P M y) (hβ : Pack P M c β) :
+    ∑ p ∈ univ.filter P, β p ≤ ∑ i, c i * y i := by
+  calc ∑ p ∈ univ.filter P, β p ≤ ∑ p ∈ univ.filter P, β p * ∑ i, M p i * y i := by
+        refine Finset.sum_le_sum fun p hp => ?_
+        have := hy.2 p (Finset.mem_filter.1 hp).2
+        nlinarith [hβ.1 p]
+    _ = ∑ i, (∑ p ∈ univ.filter P, β p * M p i) * y i := by
+        simp only [Finset.mul_sum, Finset.sum_mul]
+        rw [Finset.sum_comm]
+        refine Finset.sum_congr rfl fun _ _ => Finset.sum_congr rfl fun _ _ => by ring
+    _ ≤ ∑ i, c i * y i := by
+        refine Finset.sum_le_sum fun i _ => ?_
+        exact mul_le_mul_of_nonneg_right (hβ.2 i) (hy.1 i)
+
+lemma strong (hc : ∀ i, 0 ≤ c i) {y0 : ι → ℝ} (hy0 : Cov P M y0)
+    (hmin : ∀ y, Cov P M y → ∑ i, c i * y0 i ≤ ∑ i, c i * y i) :
+    ∃ β, Pack P M c β ∧ ∑ i, c i * y0 i ≤ ∑ p ∈ univ.filter P, β p := by
+  classical
+  set D := ∑ i, c i * y0 i
+  let u : κ ⊕ (ι ⊕ Unit) → (ι → ℝ) × ℝ := fun k =>
+    match k with
+    | Sum.inl p => if P p then (M p, -1) else 0
+    | Sum.inr (Sum.inl i) => (Pi.single i 1, 0)
+    | Sum.inr (Sum.inr _) => (0, 1)
+  let b : (ι → ℝ) × ℝ := (c, -D)
+  by_cases hb : b ∈ hwcCone u Finset.univ
+  · obtain ⟨l, hl0, hbl⟩ := hb
+    rw [Fintype.sum_sum_type, Fintype.sum_sum_type] at hbl
+    have h1 := congrArg Prod.fst hbl
+    have h2 := congrArg Prod.snd hbl
+    simp only [b, u, Prod.fst_add, Prod.snd_add, Prod.fst_sum, Prod.snd_sum, Prod.smul_fst,
+      Prod.smul_snd, smul_ite, smul_zero, apply_ite Prod.fst, apply_ite Prod.snd, Prod.fst_zero,
+      Prod.snd_zero, smul_eq_mul, mul_neg, mul_one, mul_zero, Finset.sum_const_zero,
+      add_zero, Fintype.univ_unit, Finset.sum_singleton, zero_add] at h1 h2
+    refine ⟨fun p => l (Sum.inl p), ⟨fun p => hl0 _ (Finset.mem_univ _), fun i => ?_⟩, ?_⟩
+    · have := congrFun h1 i
+      simp only [Finset.sum_apply, Pi.add_apply, Pi.smul_apply, smul_eq_mul, Pi.zero_apply,
+        apply_ite (fun f : ι → ℝ => f i), Pi.single_apply, mul_ite, mul_one, mul_zero,
+        Finset.sum_ite_eq', Finset.sum_ite_eq, Finset.mem_univ, if_true, Finset.sum_const_zero,
+        add_zero] at this
+      have hli := hl0 (Sum.inr (Sum.inl i)) (Finset.mem_univ _)
+      simp only [Finset.sum_filter] at this ⊢
+      linarith
+    · have hlu := hl0 (Sum.inr (Sum.inr ())) (Finset.mem_univ _)
+      simp only [Finset.sum_ite, Finset.sum_const_zero, add_zero, Finset.sum_neg_distrib] at h2
+      linarith
+  · exfalso
+    obtain ⟨f, hfu, hfb⟩ := cone_sep u b hb
+    set y : ι → ℝ := fun i => f (Pi.single i 1, 0)
+    set r : ℝ := f (0, 1)
+    have hf : ∀ x s, f (x, s) = ∑ i, x i * y i + s * r := by
+      intro x s
+      have : ((x, s) : (ι → ℝ) × ℝ) = ∑ i, x i • ((Pi.single i 1 : ι → ℝ), (0:ℝ)) + s • ((0 : ι → ℝ), (1:ℝ)) := by
+        ext j
+        · simp [Prod.fst_sum, Finset.sum_apply, Pi.single_apply]
+        · simp [Prod.snd_sum]
+      rw [this, map_add, map_sum, map_smul]
+      simp only [map_smul, smul_eq_mul, y, r]
+    have hy0' : ∀ i, 0 ≤ y i := fun i => hfu (Sum.inr (Sum.inl i))
+    have hr : 0 ≤ r := hfu (Sum.inr (Sum.inr ()))
+    have hrow : ∀ p, P p → r ≤ ∑ i, M p i * y i := by
+      intro p hp
+      have := hfu (Sum.inl p)
+      simp only [u, hp, if_true] at this
+      rw [hf] at this; linarith
+    have hfb' : ∑ i, c i * y i - D * r < 0 := by
+      simp only [b] at hfb; rw [hf] at hfb; linarith
+    rcases hr.lt_or_eq with hr | hr
+    · have hcov : Cov P M (fun i => y i / r) := by
+        refine ⟨fun i => div_nonneg (hy0' i) hr.le, fun p hp => ?_⟩
+        have : ∑ i, M p i * (y i / r) = (∑ i, M p i * y i) / r := by
+          rw [Finset.sum_div]; exact Finset.sum_congr rfl fun _ _ => by ring
+        rw [this, le_div_iff₀ hr]; linarith [hrow p hp]
+      have := hmin _ hcov
+      have e : ∑ i, c i * (y i / r) = (∑ i, c i * y i) / r := by
+        rw [Finset.sum_div]; exact Finset.sum_congr rfl fun _ _ => by ring
+      rw [e, le_div_iff₀ hr] at this
+      linarith
+    · rw [← hr] at hfb'
+      have : 0 ≤ ∑ i, c i * y i := Finset.sum_nonneg fun i _ => mul_nonneg (hc i) (hy0' i)
+      linarith
+
+end LP
+
+end LyuLP
+
+namespace LyuSpec
+
+open Finset Lyu2026GHZDepth Classical
+
+lemma exists_cut {N k : ℕ} (π : QPartition N) (hπ : IsKPartition k π) :
+    ∃ A ∈ cutReps N, CutIn π A := by
+  have hcard := hπ.1
+  have hN : 0 < N := by
+    rcases Nat.eq_zero_or_pos N with h | h
+    · subst h
+      exfalso
+      obtain ⟨B, hB⟩ : π.parts.Nonempty := Finset.card_pos.1 (by omega)
+      obtain ⟨x, _⟩ := π.nonempty_of_mem_parts hB
+      exact Fin.elim0 x
+    · exact h
+  set i0 : Fin N := ⟨0, hN⟩
+  set B0 := π.part i0
+  have hB0 : B0 ∈ π.parts := π.part_mem.2 (Finset.mem_univ _)
+  have hi0 : i0 ∈ B0 := π.mem_part_self.2 (Finset.mem_univ _)
+  obtain ⟨B, hB, hBne⟩ := Finset.exists_mem_ne (by omega : 1 < π.parts.card) B0
+  have hdisj : Disjoint B B0 := π.disjoint hB hB0 hBne
+  refine ⟨univ \ B0, ?_, ?_⟩
+  · simp only [cutReps, Finset.mem_filter, Finset.mem_univ, true_and]
+    refine ⟨?_, ?_⟩
+    · obtain ⟨x, hx⟩ := π.nonempty_of_mem_parts hB
+      exact ⟨x, Finset.mem_sdiff.2 ⟨Finset.mem_univ _, Finset.disjoint_left.1 hdisj hx⟩⟩
+    · intro i hi hiA
+      have : i = i0 := Fin.ext hi
+      subst this
+      exact (Finset.mem_sdiff.1 hiA).2 hi0
+  · intro C hC
+    by_cases h : C = B0
+    · subst h; right; exact Finset.disjoint_sdiff
+    · left
+      have hd : Disjoint C B0 := π.disjoint hC hB0 h
+      intro x hx
+      exact Finset.mem_sdiff.2 ⟨Finset.mem_univ _, Finset.disjoint_left.1 hd hx⟩
+
+noncomputable def Mm (N : ℕ) (π : QPartition N) (A : Finset (Fin N)) : ℝ :=
+  if A ∈ cutReps N ∧ CutIn π A then 1 else 0
+
+noncomputable def cc (N : ℕ) (A : Finset (Fin N)) : ℝ := if A ∈ cutReps N then 1 else 0
+
+lemma sum_Mm {N : ℕ} (π : QPartition N) (y : Finset (Fin N) → ℝ) :
+    ∑ A, Mm N π A * y A = ∑ A ∈ (cutReps N).filter (fun A => CutIn π A), y A := by
+  simp only [Mm, ite_mul, one_mul, zero_mul]
+  rw [← Finset.sum_filter]
+  congr 1
+  ext A; simp [Finset.mem_filter]
+
+lemma sum_cc {N : ℕ} (y : Finset (Fin N) → ℝ) : ∑ A, cc N A * y A = covVal N y := by
+  simp only [cc, ite_mul, one_mul, zero_mul, covVal]
+  rw [← Finset.sum_filter]
+  congr 1
+  ext A; simp
+
+lemma cov_iff {N k : ℕ} (y : Finset (Fin N) → ℝ) :
+    LyuLP.Cov (fun π : QPartition N => IsKPartition k π) (Mm N) y ↔ IsCovering N k y := by
+  simp only [LyuLP.Cov, IsCovering, sum_Mm]
+
+lemma truncate {N k : ℕ} {y : Finset (Fin N) → ℝ} (hy : IsCovering N k y) :
+    IsCovering N k (fun A => min (y A) 1) := by
+  refine ⟨fun A => le_min (hy.1 A) zero_le_one, fun π hπ => ?_⟩
+  by_cases h : ∃ A ∈ (cutReps N).filter (fun A => CutIn π A), 1 ≤ y A
+  · obtain ⟨A, hA, h1⟩ := h
+    calc (1:ℝ) = min (y A) 1 := by rw [min_eq_right h1]
+      _ ≤ _ := Finset.single_le_sum (f := fun A => min (y A) 1)
+          (fun B _ => le_min (hy.1 B) zero_le_one) hA
+  · push Not at h
+    calc (1:ℝ) ≤ _ := hy.2 π hπ
+      _ = _ := Finset.sum_congr rfl fun A hA => (min_eq_left (h A hA).le).symm
+
+lemma covVal_mono {N : ℕ} {y y' : Finset (Fin N) → ℝ} (h : ∀ A, y A ≤ y' A) :
+    covVal N y ≤ covVal N y' := Finset.sum_le_sum fun A _ => h A
+
+lemma exists_opt (N k : ℕ) :
+    ∃ y0, IsCovering N k y0 ∧ ∀ y, IsCovering N k y → covVal N y0 ≤ covVal N y := by
+  set T : Set (Finset (Fin N) → ℝ) := {y | ∀ π : QPartition N, IsKPartition k π →
+    1 ≤ ∑ A ∈ (cutReps N).filter (fun A => CutIn π A), y A}
+  have hT : IsClosed T := by
+    have : T = ⋂ π : QPartition N, ⋂ (_ : IsKPartition k π),
+        {y | 1 ≤ ∑ A ∈ (cutReps N).filter (fun A => CutIn π A), y A} := by
+      ext y; simp [T]
+    rw [this]
+    exact isClosed_iInter fun π => isClosed_iInter fun _ =>
+      isClosed_le continuous_const (continuous_finset_sum _ fun A _ => continuous_apply A)
+  set S := Set.Icc (0 : Finset (Fin N) → ℝ) 1 ∩ T
+  have hS : IsCompact S := isCompact_Icc.inter_right hT
+  have hone : (fun _ => (1:ℝ)) ∈ S := by
+    refine ⟨⟨fun _ => zero_le_one, le_rfl⟩, fun π hπ => ?_⟩
+    obtain ⟨A, hA, hc⟩ := exists_cut π hπ
+    have hmem : A ∈ (cutReps N).filter (fun A => CutIn π A) := Finset.mem_filter.2 ⟨hA, hc⟩
+    exact Finset.single_le_sum (f := fun _ => (1:ℝ)) (fun _ _ => zero_le_one) hmem
+  obtain ⟨y0, hy0S, hmin⟩ := hS.exists_isMinOn ⟨_, hone⟩
+    (continuous_finset_sum _ fun A _ => continuous_apply A).continuousOn (f := covVal N)
+  have hcovS : ∀ y ∈ S, IsCovering N k y := fun y hy => ⟨fun A => hy.1.1 A, hy.2⟩
+  refine ⟨y0, hcovS y0 hy0S, fun y hy => ?_⟩
+  have ht := truncate hy
+  have htS : (fun A => min (y A) 1) ∈ S :=
+    ⟨⟨fun A => le_min (hy.1 A) zero_le_one, fun A => min_le_right _ _⟩, ht.2⟩
+  exact (hmin htS).trans (covVal_mono fun A => min_le_left _ _)
+
+theorem main (N k : ℕ) :
+    (∃ y, IsCovering N k y ∧ covVal N y = Ystar N k) ∧
+      ∃ β, IsPacking N k β ∧ packVal N k β = Ystar N k := by
+  obtain ⟨y0, hy0, hmin⟩ := exists_opt N k
+  have hY : Ystar N k = covVal N y0 := by
+    unfold Ystar
+    apply IsLeast.csInf_eq
+    exact ⟨⟨y0, hy0, rfl⟩, by rintro _ ⟨y, hy, rfl⟩; exact hmin y hy⟩
+  refine ⟨⟨y0, hy0, hY.symm⟩, ?_⟩
+  have hc : ∀ A, 0 ≤ cc N A := fun A => by unfold cc; split_ifs <;> norm_num
+  obtain ⟨β, hβ, hβv⟩ := LyuLP.strong (fun π : QPartition N => IsKPartition k π) (Mm N) (cc N)
+    hc ((cov_iff y0).2 hy0) (by
+      intro y hy; rw [sum_cc, sum_cc]; exact hmin y ((cov_iff y).1 hy))
+  have hw := LyuLP.weak (fun π : QPartition N => IsKPartition k π) (Mm N) (cc N)
+    ((cov_iff y0).2 hy0) hβ
+  rw [sum_cc] at hβv hw
+  refine ⟨β, ⟨hβ.1, fun A hA => ?_⟩, ?_⟩
+  · have := hβ.2 A
+    simp only [Mm, cc, hA, true_and, if_true, mul_ite, mul_one, mul_zero] at this
+    rw [Finset.sum_ite, Finset.sum_const_zero, add_zero, Finset.filter_filter] at this
+    exact this
+  · rw [hY]; unfold packVal; exact le_antisymm hw hβv
+
+end LyuSpec
+
+namespace LyuL6
+
+open Finset Lyu2026GHZDepth Classical Equiv MulAction
+open scoped Pointwise
+
+lemma perm_count {N : ℕ} (A T : Finset (Fin N)) :
+    (univ.filter (fun g : Perm (Fin N) => g • A = T)).card * N.choose A.card ≤ N.factorial := by
+  rcases (univ.filter (fun g : Perm (Fin N) => g • A = T)).eq_empty_or_nonempty with h | ⟨g0, hg0⟩
+  · rw [h]; simp
+  have hg0' : g0 • A = T := (Finset.mem_filter.1 hg0).2
+  have h1 : (univ.filter (fun g : Perm (Fin N) => g • A = T)).card ≤
+      (univ.filter (fun g : Perm (Fin N) => g • A = A)).card := by
+    apply Finset.card_le_card_of_injOn (fun g => g0⁻¹ * g)
+    · intro g hg
+      have hg' : g • A = T := (Finset.mem_filter.1 hg).2
+      simp only [Finset.coe_filter, Finset.mem_univ, true_and, Set.mem_ofPred_eq]
+      rw [mul_smul, hg', ← hg0', inv_smul_smul]
+    · intro g _ g' _ h
+      exact mul_left_cancel h
+  set A' : Set.powersetCard (Fin N) A.card := ⟨A, rfl⟩
+  have : IsPretransitive (Perm (Fin N)) (Set.powersetCard (Fin N) A.card) :=
+    Set.powersetCard.isPretransitive
+  have h2 : (univ.filter (fun g : Perm (Fin N) => g • A = A)).card =
+      Nat.card (stabilizer (Perm (Fin N)) A') := by
+    rw [Nat.card_eq_fintype_card, Fintype.card_subtype]
+    congr 1; ext g
+    simp only [Finset.mem_filter, Finset.mem_univ, true_and, mem_stabilizer_iff]
+    rw [← Subtype.coe_inj, Set.powersetCard.coe_smul]
+  have h3 := Subgroup.card_mul_index (stabilizer (Perm (Fin N)) A')
+  rw [index_stabilizer_of_transitive, Set.powersetCard.card, Nat.card_fin, Nat.card_perm,
+    Nat.card_fin] at h3
+  calc _ ≤ (univ.filter (fun g : Perm (Fin N) => g • A = A)).card * N.choose A.card :=
+        Nat.mul_le_mul_right _ h1
+    _ = _ := by rw [h2, h3]
+
+lemma choose_mono_half {N r t : ℕ} (hrt : r ≤ t) (ht : t ≤ N / 2) : N.choose r ≤ N.choose t := by
+  induction t, hrt using Nat.le_induction with
+  | base => exact le_rfl
+  | succ t hrt ih =>
+    exact (ih (by omega)).trans (Nat.choose_le_succ_of_lt_half_left (by omega))
+
+lemma choose_le_mid {N s a : ℕ} (hs : s ≤ a) (ha : a ≤ N - s) : N.choose s ≤ N.choose a := by
+  rcases le_or_gt a (N / 2) with h | h
+  · exact choose_mono_half hs h
+  · have haN : a ≤ N := by omega
+    rw [← Nat.choose_symm haN]
+    exact choose_mono_half (by omega) (by omega)
+
+section Setup
+
+variable {N m k : ℕ}
+
+/-- labelling `i ↦ i mod m` -/
+def f0 (hm : 0 < m) (i : Fin N) : Fin m := ⟨i.val % m, Nat.mod_lt _ hm⟩
+
+def fib (hm : 0 < m) (j : Fin m) : Finset (Fin N) := univ.filter (fun i => f0 (N := N) hm i = j)
+
+lemma fib_card_le (hm : 0 < m) (hNk : N ≤ m * k) (j : Fin m) : (fib (N := N) hm j).card ≤ k := by
+  have : (fib (N := N) hm j).card ≤ (range k).card := by
+    apply Finset.card_le_card_of_injOn (fun i : Fin N => i.val / m)
+    · intro i _
+      simp only [Finset.coe_range, Set.mem_Iio]
+      rw [Nat.div_lt_iff_lt_mul hm]
+      have := i.2; rw [mul_comm] at hNk; omega
+    · intro i hi i' hi' h
+      have hi2 : f0 (N := N) hm i = j := by simpa [fib] using hi
+      have hi2' : f0 (N := N) hm i' = j := by simpa [fib] using hi'
+      have e1 := Nat.div_add_mod i.val m
+      have e2 := Nat.div_add_mod i'.val m
+      have hv : i.val % m = i'.val % m := by
+        have := congrArg Fin.val hi2; have := congrArg Fin.val hi2'; simp only [f0] at *; omega
+      apply Fin.ext
+      simp only at h
+      rw [← e1, ← e2, h, hv]
+  simpa using this
+
+lemma fib_card_ge (hm : 0 < m) (j : Fin m) : N / m ≤ (fib (N := N) hm j).card := by
+  rcases Nat.eq_zero_or_pos N with h0 | h0
+  · simp [h0]
+  have : (range (N / m)).card ≤ (fib (N := N) hm j).card := by
+    have hb : ∀ t ∈ range (N / m), j.val + t * m < N := by
+      intro t ht
+      rw [Finset.mem_range] at ht
+      have h1 : (t + 1) * m ≤ N / m * m := Nat.mul_le_mul_right _ ht
+      have h2 := Nat.div_mul_le_self N m
+      have := j.2
+      nlinarith
+    apply Finset.card_le_card_of_injOn
+      (fun t => if h : j.val + t * m < N then (⟨j.val + t * m, h⟩ : Fin N) else ⟨0, h0⟩)
+    · intro t ht
+      simp only [fib, Finset.coe_filter, Finset.mem_univ, true_and, Set.mem_ofPred_eq]
+      rw [dif_pos (hb t ht)]
+      apply Fin.ext
+      simp [f0, Nat.add_mul_mod_self_right, Nat.mod_eq_of_lt j.2]
+    · intro t ht t' ht' h
+      simp only at h
+      rw [dif_pos (hb t ht), dif_pos (hb t' ht')] at h
+      have := congrArg Fin.val h
+      simp only at this
+      have : t * m = t' * m := by omega
+      exact Nat.eq_of_mul_eq_mul_right hm this
+  simpa using this
+
+/-- the labelled partition `π_g` -/
+noncomputable def Φ (hm : 0 < m) (g : Perm (Fin N)) : QPartition N :=
+  Finpartition.ofSetoid (Setoid.ker (fun i => f0 (N := N) hm (g i)))
+
+lemma mem_part_Φ (hm : 0 < m) (g : Perm (Fin N)) (a b : Fin N) :
+    b ∈ (Φ hm g).part a ↔ f0 hm (g a) = f0 hm (g b) := by
+  unfold Φ
+  rw [Finpartition.mem_part_ofSetoid_iff_rel, Setoid.ker_def]
+
+lemma part_mem_Φ (hm : 0 < m) (g : Perm (Fin N)) (a : Fin N) : (Φ hm g).part a ∈ (Φ hm g).parts :=
+  (Φ hm g).part_mem.2 (Finset.mem_univ _)
+
+lemma parts_Φ (hm : 0 < m) (g : Perm (Fin N)) {B : Finset (Fin N)} (hB : B ∈ (Φ hm g).parts) :
+    ∃ a, B = (Φ hm g).part a := by
+  obtain ⟨a, ha⟩ := (Φ hm g).nonempty_of_mem_parts hB
+  exact ⟨a, (Finpartition.part_eq_of_mem _ hB ha).symm⟩
+
+lemma isK_Φ (hm : 2 ≤ m) (hmN : m ≤ N) (hNk : N ≤ m * k) (g : Perm (Fin N)) :
+    IsKPartition k (Φ (by omega : 0 < m) g) := by
+  have hm0 : 0 < m := by omega
+  refine ⟨?_, ?_⟩
+  · set a : Fin N := g⁻¹ ⟨0, by omega⟩
+    set b : Fin N := g⁻¹ ⟨1, by omega⟩
+    rw [Nat.succ_le_iff, Finset.one_lt_card]
+    refine ⟨_, part_mem_Φ hm0 g a, _, part_mem_Φ hm0 g b, fun h => ?_⟩
+    have hb : b ∈ (Φ hm0 g).part b := (mem_part_Φ hm0 g b b).2 rfl
+    rw [← h, mem_part_Φ] at hb
+    simp [a, b, f0, Nat.mod_eq_of_lt (by omega : 1 < m)] at hb
+  · intro B hB
+    obtain ⟨a, rfl⟩ := parts_Φ hm0 g hB
+    refine le_trans ?_ (fib_card_le hm0 hNk (f0 hm0 (g a)))
+    apply Finset.card_le_card_of_injOn (fun i => g i)
+    · intro i hi
+      simp only [Finset.mem_coe, mem_part_Φ] at hi
+      simp [fib, hi]
+    · intro i _ i' _ h; exact g.injective h
+
+lemma cutIn_Φ (hm : 0 < m) (g : Perm (Fin N)) (A : Finset (Fin N)) (h : CutIn (Φ hm g) A) :
+    g • A = univ.filter (fun i => f0 hm i ∈ A.image (fun a => f0 hm (g a))) := by
+  ext x
+  simp only [Finset.smul_finset_def, Perm.smul_def, Finset.mem_image, Finset.mem_filter,
+    Finset.mem_univ, true_and]
+  constructor
+  · rintro ⟨a, ha, rfl⟩; exact ⟨a, ha, rfl⟩
+  · rintro ⟨a, ha, hx⟩
+    refine ⟨g⁻¹ x, ?_, by simp⟩
+    have hi : g⁻¹ x ∈ (Φ hm g).part a := by
+      rw [mem_part_Φ]; simpa using hx
+    rcases h _ (part_mem_Φ hm g a) with h1 | h1
+    · exact h1 hi
+    · exact absurd ha (Finset.disjoint_left.1 h1 ((mem_part_Φ hm g a a).2 rfl))
+
+end Setup
+
+end LyuL6
+
+namespace LyuL6
+
+open Finset Lyu2026GHZDepth Classical Equiv MulAction
+open scoped Pointwise
+
+variable {N m k : ℕ}
+
+def TJ (hm : 0 < m) (J : Finset (Fin m)) : Finset (Fin N) := univ.filter (fun i => f0 hm i ∈ J)
+
+lemma TJ_card (hm : 0 < m) (J : Finset (Fin m)) (hJ : J.Nonempty) (hJ' : J ≠ univ) :
+    N / m ≤ (TJ (N := N) hm J).card ∧ (TJ (N := N) hm J).card ≤ N - N / m := by
+  obtain ⟨j, hj⟩ := hJ
+  obtain ⟨j', hj'⟩ : ∃ j', j' ∉ J := by
+    by_contra h; push Not at h; exact hJ' (Finset.eq_univ_iff_forall.2 h)
+  refine ⟨(fib_card_ge hm j).trans (Finset.card_le_card ?_), ?_⟩
+  · intro i hi; simp only [fib, TJ, Finset.mem_filter, Finset.mem_univ, true_and] at hi ⊢
+    rw [hi]; exact hj
+  · have hsub : TJ (N := N) hm J ⊆ univ \ fib hm j' := by
+      intro i hi
+      simp only [fib, TJ, Finset.mem_filter, Finset.mem_univ, true_and, Finset.mem_sdiff] at hi ⊢
+      intro h; rw [h] at hi; exact hj' hi
+    have := Finset.card_le_card hsub
+    rw [Finset.card_univ_sdiff, Fintype.card_fin] at this
+    have := fib_card_ge (N := N) hm j'
+    omega
+
+lemma count_cut (hm2 : 2 ≤ m) (hmN : m ≤ N) (A : Finset (Fin N)) (hA : A ∈ cutReps N) :
+    (univ.filter (fun g : Perm (Fin N) => CutIn (Φ (by omega : 0 < m) g) A)).card *
+      N.choose (N / m) ≤ 2 ^ m * N.factorial := by
+  have hm : 0 < m := by omega
+  have hsub : univ.filter (fun g : Perm (Fin N) => CutIn (Φ hm g) A) ⊆
+      (univ : Finset (Finset (Fin m))).biUnion
+        (fun J => univ.filter (fun g : Perm (Fin N) => g • A = TJ hm J)) := by
+    intro g hg
+    simp only [Finset.mem_filter, Finset.mem_univ, true_and] at hg
+    simp only [Finset.mem_biUnion, Finset.mem_univ, true_and, Finset.mem_filter]
+    exact ⟨_, cutIn_Φ hm g A hg⟩
+  have h1 := (Finset.card_le_card hsub).trans Finset.card_biUnion_le
+  simp only [cutReps, Finset.mem_filter, Finset.mem_univ, true_and] at hA
+  obtain ⟨hAne, hA0⟩ := hA
+  have hN : 0 < N := by omega
+  have hAcard : 0 < A.card ∧ A.card < N := by
+    refine ⟨Finset.card_pos.2 hAne, ?_⟩
+    have : A ⊂ univ := by
+      refine Finset.ssubset_iff_subset_ne.2 ⟨Finset.subset_univ _, fun h => ?_⟩
+      exact hA0 ⟨0, hN⟩ rfl (h ▸ Finset.mem_univ _)
+    simpa using Finset.card_lt_card this
+  calc _ ≤ (∑ J : Finset (Fin m), (univ.filter (fun g : Perm (Fin N) => g • A = TJ hm J)).card) *
+        N.choose (N / m) := Nat.mul_le_mul_right _ h1
+    _ = ∑ J : Finset (Fin m), (univ.filter (fun g : Perm (Fin N) => g • A = TJ hm J)).card *
+        N.choose (N / m) := Finset.sum_mul _ _ _
+    _ ≤ ∑ J : Finset (Fin m), N.factorial := by
+        refine Finset.sum_le_sum fun J _ => ?_
+        rcases (univ.filter (fun g : Perm (Fin N) => g • A = TJ hm J)).eq_empty_or_nonempty
+          with h | ⟨g, hg⟩
+        · rw [h]; simp
+        have hgA : g • A = TJ hm J := (Finset.mem_filter.1 hg).2
+        have hcard : A.card = (TJ (N := N) hm J).card := by
+          rw [← hgA, Finset.card_smul_finset]
+        have hJne : J.Nonempty := by
+          rw [Finset.nonempty_iff_ne_empty]; rintro rfl
+          have : (TJ (N := N) hm (∅ : Finset (Fin m))).card = 0 := by simp [TJ]
+          omega
+        have hJu : J ≠ univ := by
+          rintro rfl
+          have : (TJ (N := N) hm (univ : Finset (Fin m))).card = N := by simp [TJ]
+          omega
+        obtain ⟨c1, c2⟩ := TJ_card (N := N) hm J hJne hJu
+        refine le_trans (Nat.mul_le_mul_left _ (choose_le_mid (by omega) (by omega)))
+          (perm_count A (TJ hm J))
+    _ = 2 ^ m * N.factorial := by
+        rw [Finset.sum_const, Finset.card_univ, Fintype.card_finset, Fintype.card_fin, smul_eq_mul]
+
+lemma fiberwise (hm : 0 < m) (Q : QPartition N → Prop) [DecidablePred Q] :
+    ∑ π ∈ univ.filter Q, ((univ.filter (fun g : Perm (Fin N) => Φ hm g = π)).card : ℝ) =
+      (univ.filter (fun g : Perm (Fin N) => Q (Φ hm g))).card := by
+  rw [Finset.card_eq_sum_card_fiberwise (f := Φ hm) (t := univ.filter Q)
+    (fun g hg => by simpa using hg)]
+  push_cast
+  refine Finset.sum_congr rfl fun π hπ => ?_
+  have hπ' : Q π := by simpa using hπ
+  rw [Finset.filter_filter]
+  congr 2
+  ext g
+  simp only [Finset.mem_filter, Finset.mem_univ, true_and]
+  constructor <;> intro h <;> simp_all
+
+end LyuL6
+
+namespace LyuL6
+
+open Finset Lyu2026GHZDepth Classical Equiv MulAction
+open scoped Pointwise
+
+theorem main6 {N k : ℕ} (hk1 : 1 ≤ k) (hm : 2 ≤ minBlocks N k) :
+    (Nat.choose N (N / minBlocks N k) : ℝ) / 2 ^ minBlocks N k ≤ Ystar N k := by
+  set m := minBlocks N k with hmdef
+  have hN : 1 ≤ N := by
+    by_contra h
+    have : N = 0 := by omega
+    rw [hmdef, minBlocks, this] at hm
+    have : (0 + k - 1) / k = 0 := Nat.div_eq_of_lt (by omega)
+    omega
+  have hmN : m ≤ N := by
+    rw [hmdef, minBlocks]
+    have : N ≤ N * k := Nat.le_mul_of_pos_right N (by omega)
+    have h2 : (N + k - 1) / k < N + 1 := by
+      rw [Nat.div_lt_iff_lt_mul (by omega)]
+      rw [add_mul, one_mul]; omega
+    omega
+  have hNk : N ≤ m * k := by
+    have h1 := Nat.div_add_mod (N + k - 1) k
+    have h2 := Nat.mod_lt (N + k - 1) (by omega : 0 < k)
+    rw [hmdef, minBlocks, mul_comm]
+    generalize k * ((N + k - 1) / k) = q at h1 ⊢
+    omega
+  have hm0 : 0 < m := by omega
+  set c : ℝ := (N.choose (N / m) : ℝ) / (2 ^ m * N.factorial) with hc
+  have hc0 : 0 ≤ c := by positivity
+  set β : QPartition N → ℝ :=
+    fun π => c * ((univ.filter (fun g : Perm (Fin N) => Φ hm0 g = π)).card : ℝ)
+  have hβ : IsPacking N k β := by
+    refine ⟨fun π => mul_nonneg hc0 (Nat.cast_nonneg _), fun A hA => ?_⟩
+    simp only [β]
+    rw [← Finset.mul_sum, fiberwise hm0 (fun π => IsKPartition k π ∧ CutIn π A)]
+    have hle : (univ.filter (fun g : Perm (Fin N) => IsKPartition k (Φ hm0 g) ∧ CutIn (Φ hm0 g) A)).card
+        ≤ (univ.filter (fun g : Perm (Fin N) => CutIn (Φ hm0 g) A)).card := by
+      apply Finset.card_le_card
+      intro g hg; simp only [Finset.mem_filter, Finset.mem_univ, true_and] at hg ⊢; exact hg.2
+    have hcc := count_cut hm hmN A hA
+    have hpos : (0:ℝ) < 2 ^ m * N.factorial := by positivity
+    have hcc' : ((univ.filter (fun g : Perm (Fin N) => CutIn (Φ hm0 g) A)).card : ℝ) *
+        N.choose (N / m) ≤ 2 ^ m * N.factorial := by exact_mod_cast hcc
+    have hle' : ((univ.filter (fun g : Perm (Fin N) => IsKPartition k (Φ hm0 g) ∧ CutIn (Φ hm0 g) A)).card : ℝ)
+        ≤ (univ.filter (fun g : Perm (Fin N) => CutIn (Φ hm0 g) A)).card := by exact_mod_cast hle
+    rw [hc, div_mul_eq_mul_div, div_le_one hpos]
+    have hch : (0:ℝ) ≤ N.choose (N / m) := Nat.cast_nonneg _
+    nlinarith
+  have hval : packVal N k β = (N.choose (N / m) : ℝ) / 2 ^ m := by
+    unfold packVal
+    simp only [β]
+    rw [← Finset.mul_sum, fiberwise hm0 (fun π => IsKPartition k π)]
+    rw [Finset.filter_true_of_mem (fun g _ => isK_Φ hm hmN hNk g), Finset.card_univ,
+      Fintype.card_perm, Fintype.card_fin, hc]
+    have : (0:ℝ) < N.factorial := by positivity
+    field_simp
+  have hne : (covVal N '' {y | IsCovering N k y}).Nonempty := by
+    refine ⟨_, fun _ => (1:ℝ), ⟨fun _ => zero_le_one, fun π hπ => ?_⟩, rfl⟩
+    obtain ⟨A, hA, hcA⟩ := LyuSpec.exists_cut π hπ
+    have hmem : A ∈ (cutReps N).filter (fun A => CutIn π A) := Finset.mem_filter.2 ⟨hA, hcA⟩
+    exact Finset.single_le_sum (f := fun _ => (1:ℝ)) (fun _ _ => zero_le_one) hmem
+  unfold Ystar
+  rw [← hval]
+  apply le_csInf hne
+  rintro _ ⟨y, hy, rfl⟩
+  have hpack : LyuLP.Pack (fun π : QPartition N => IsKPartition k π) (LyuSpec.Mm N)
+      (LyuSpec.cc N) β := by
+    refine ⟨hβ.1, fun A => ?_⟩
+    by_cases hA : A ∈ cutReps N
+    · have := hβ.2 A hA
+      simp only [LyuSpec.Mm, LyuSpec.cc, hA, true_and, if_true, mul_ite, mul_one, mul_zero]
+      rw [Finset.sum_ite, Finset.sum_const_zero, add_zero, Finset.filter_filter]
+      exact this
+    · simp [LyuSpec.Mm, LyuSpec.cc, hA]
+  have := LyuLP.weak (fun π : QPartition N => IsKPartition k π) (LyuSpec.Mm N) (LyuSpec.cc N)
+    ((LyuSpec.cov_iff y).2 hy) hpack
+  rw [LyuSpec.sum_cc] at this
+  exact this
+
+end LyuL6
+
+open Lyu2026GHZDepth Finset
+
+theorem solution {N k : ℕ} (hk1 : 1 ≤ k) (hm : 2 ≤ minBlocks N k) :
+    (Nat.choose N (N / minBlocks N k) : ℝ) / 2 ^ minBlocks N k ≤ Ystar N k :=
+  LyuL6.main6 hk1 hm

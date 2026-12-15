@@ -38101,7 +38101,7 @@
 {"parent": "GPHigherGauge.Flatness.levelOne_flatness", "child": "GPHigherGauge_Flatness_curvature", "via": ["statement"]}
 {"parent": "GPHigherGauge.Flatness.levelOne_flatness", "child": "GPHigherGauge_Flatness_tau", "via": ["statement"]}
 {"parent": "GPHigherGauge.Flatness.levelOne_flatness", "child": "QAlgorithms_Papers_Independent_Intake100_P15", "via": ["statement"]}
-{"parent": "GPHigherGauge.Flatness.tau_secondOrder", "child": "GPHigherGauge_Flatness_tau", "via": ["statement"]}
+{"parent": "GPHigherGauge.Flatness.tau_secondOrder", "child": "GPHigherGauge_Flatness_tau", "via": ["solution", "statement"]}
 {"parent": "GPHigherGauge_Flatness_curvature", "child": "GPHigherGauge_Flatness_connectionOneForm", "via": ["statement"]}
 {"parent": "GPHigherGauge_Flatness_fakeCurvature", "child": "GPHigherGauge_Flatness_connectionTwoForm", "via": ["statement"]}
 {"parent": "GPHigherGauge_Flatness_fakeCurvature", "child": "GPHigherGauge_Flatness_curvature", "via": ["statement"]}
@@ -42340,11 +42340,11 @@
 {"parent": "GarberOLO.Alg3.alg3_regret_and_oracle_complexity", "child": "GarberOLO_Alg3_alg3Input", "via": ["statement"]}
 {"parent": "GarberOLO.Alg3.alg3_regret_and_oracle_complexity", "child": "GarberOLO_Alg3_avgCalls", "via": ["statement"]}
 {"parent": "GarberOLO.Alg3.alg3_regret_and_oracle_complexity", "child": "GarberOLO_Alg3_expectedRegret", "via": ["statement"]}
-{"parent": "GarberOLO.Alg3.dist_recursion", "child": "GarberOLO_Alg3_IsApproxOracle", "via": ["statement"]}
-{"parent": "GarberOLO.Alg3.dist_recursion", "child": "GarberOLO_Alg3_IsOptimalSelector", "via": ["statement"]}
-{"parent": "GarberOLO.Alg3.dist_recursion", "child": "GarberOLO_Alg3_Setting", "via": ["statement"]}
-{"parent": "GarberOLO.Alg3.dist_recursion", "child": "GarberOLO_Alg3_alg3Call", "via": ["statement"]}
-{"parent": "GarberOLO.Alg3.dist_recursion", "child": "GarberOLO_Alg3_alg3Y", "via": ["statement"]}
+{"parent": "GarberOLO.Alg3.dist_recursion", "child": "GarberOLO_Alg3_IsApproxOracle", "via": ["solution", "statement"]}
+{"parent": "GarberOLO.Alg3.dist_recursion", "child": "GarberOLO_Alg3_IsOptimalSelector", "via": ["solution", "statement"]}
+{"parent": "GarberOLO.Alg3.dist_recursion", "child": "GarberOLO_Alg3_Setting", "via": ["solution", "statement"]}
+{"parent": "GarberOLO.Alg3.dist_recursion", "child": "GarberOLO_Alg3_alg3Call", "via": ["solution", "statement"]}
+{"parent": "GarberOLO.Alg3.dist_recursion", "child": "GarberOLO_Alg3_alg3Y", "via": ["solution", "statement"]}
 {"parent": "GarberOLO.Alg3.lemma5", "child": "GarberOLO_Alg3_IsApproxOracle", "via": ["statement"]}
 {"parent": "GarberOLO.Alg3.lemma5", "child": "GarberOLO_Alg3_IsOptimal5", "via": ["statement"]}
 {"parent": "GarberOLO.Alg3.lemma5", "child": "GarberOLO_Alg3_Setting", "via": ["statement"]}
@@ -45033,7 +45033,7 @@
 {"parent": "GenEllipPot.Potential.lemma_2_1", "child": "GenEllipPot_Potential_Model", "via": ["statement"]}
 {"parent": "GenEllipPot.Potential.lemma_2_2_concave", "child": "GenEllipPot_Potential_Model", "via": ["solution", "statement"]}
 {"parent": "GenEllipPot.Potential.lemma_2_2_potential", "child": "GenEllipPot_Potential_Model", "via": ["solution", "statement"]}
-{"parent": "GenEllipPot.Potential.quadratic_bound", "child": "GenEllipPot_Potential_Model", "via": ["statement"]}
+{"parent": "GenEllipPot.Potential.quadratic_bound", "child": "GenEllipPot_Potential_Model", "via": ["solution", "statement"]}
 {"parent": "GenEllipPot.Potential.theorem_2_1", "child": "GenEllipPot_Potential_Model", "via": ["statement"]}
 {"parent": "GenEmpLik.Consistency.corollary_1", "child": "GenEmpLik.Consistency.example_5", "via": ["solution"]}
 {"parent": "GenEmpLik.Consistency.corollary_1", "child": "GenEmpLik.Consistency.theorem_7", "via": ["solution"]}

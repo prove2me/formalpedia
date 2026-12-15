@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_59.Thm_BoundInfo_eq_J_6_J_7
 -- name    : BoundInfo.eq_J_6_J_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:24:24.266429+00:00
 -- url     : https://prove2.me/theorems/fe59df86-e127-57b7-b2e7-b7dfbc8bd907

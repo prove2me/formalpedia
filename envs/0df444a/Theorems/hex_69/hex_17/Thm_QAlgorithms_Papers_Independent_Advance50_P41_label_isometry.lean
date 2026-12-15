@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_17.Thm_QAlgorithms_Papers_Independent_Advance50_P41_label_isometry
 -- name    : QAlgorithms.Papers.Independent.Advance50.P41.label_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T09:07:28.290226+00:00
 -- url     : https://prove2.me/theorems/691782f5-cbb0-4d8e-8cc6-33f930a3c3ee

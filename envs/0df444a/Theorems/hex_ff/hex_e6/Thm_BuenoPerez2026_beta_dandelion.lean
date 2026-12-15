@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e6.Thm_BuenoPerez2026_beta_dandelion
 -- name    : BuenoPerez2026.beta_dandelion
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:25:10.101318+00:00
 -- url     : https://prove2.me/theorems/ffe6dd70-88c2-59c6-aaa5-677123e9f18d

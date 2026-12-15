@@ -80369,7 +80369,7 @@
 {"parent": "GlobalTheory.SeeSawLastValue.integral_sum_sum", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSawLastValue.integral_sum_sum", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_HzUnit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSawLastValue.integral_sum_sum", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeisenbergCombinationDisjointPlacesCommuteVacua", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.GottesmanIntro.gv1592_isotropic_witness_v2", "child": "QAlgorithms_Defs_FTCircuit", "via": ["statement"]}
+{"parent": "QAlgorithms.GottesmanIntro.gv1592_isotropic_witness_v2", "child": "QAlgorithms_Defs_FTCircuit", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0825", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Airr_9SNABH.GaussianSteeringMultimode.sparse_projector_diagonal_bounds_and_balance", "child": "GaussianSteeringMultimode_9SNABH", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0453", "child": "GoldbachSieve", "via": ["solution", "statement"]}

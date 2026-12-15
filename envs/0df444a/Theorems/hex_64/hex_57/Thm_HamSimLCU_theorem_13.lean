@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_57.Thm_HamSimLCU_theorem_13
 -- name    : HamSimLCU.theorem_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:03:52.789859+00:00
 -- url     : https://prove2.me/theorems/645706c4-5bc6-56f7-9ed4-1e52151d9da4

@@ -27860,14 +27860,14 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k1616", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k0055", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp05_k1562", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "P103.cited_h_DT33", "child": "P1_03_IsRegularHom", "via": ["statement"]}
-{"parent": "P103.cited_h_DT33", "child": "P1_03_DAlpha", "via": ["statement"]}
-{"parent": "P103.cited_h_DT33", "child": "P1_03_IsRightEigenvector", "via": ["statement"]}
-{"parent": "P103.cited_h_DT33", "child": "P1_03_homPoly", "via": ["statement"]}
-{"parent": "P103.cited_h_DT33", "child": "P1_03_DBeta", "via": ["statement"]}
-{"parent": "P103.cited_h_DT33", "child": "P1_03_IsEigenvalue", "via": ["statement"]}
-{"parent": "P103.cited_h_DT33", "child": "P1_03_IsLeftEigenvector", "via": ["statement"]}
-{"parent": "P103.cited_h_DT33", "child": "P1_03_IsSimpleEigenvalue", "via": ["statement"]}
+{"parent": "P103.cited_h_DT33", "child": "P1_03_IsRegularHom", "via": ["solution", "statement"]}
+{"parent": "P103.cited_h_DT33", "child": "P1_03_DAlpha", "via": ["solution", "statement"]}
+{"parent": "P103.cited_h_DT33", "child": "P1_03_IsRightEigenvector", "via": ["solution", "statement"]}
+{"parent": "P103.cited_h_DT33", "child": "P1_03_homPoly", "via": ["solution", "statement"]}
+{"parent": "P103.cited_h_DT33", "child": "P1_03_DBeta", "via": ["solution", "statement"]}
+{"parent": "P103.cited_h_DT33", "child": "P1_03_IsEigenvalue", "via": ["solution", "statement"]}
+{"parent": "P103.cited_h_DT33", "child": "P1_03_IsLeftEigenvector", "via": ["solution", "statement"]}
+{"parent": "P103.cited_h_DT33", "child": "P1_03_IsSimpleEigenvalue", "via": ["solution", "statement"]}
 {"parent": "PolynomialPSM.garbling_from_psm", "child": "PolynomialPSM_Model", "via": ["solution", "statement"]}
 {"parent": "SingularityLab_C2Context_Geometry_C2TwoChartDefs", "child": "SingularityLab_C2Context_Geometry_C2ExampleDefs", "via": ["statement"]}
 {"parent": "SingularityLab_C2Context_Geometry_C2TwoChartDefs", "child": "SingularityLab_C2Context_Geometry_C2SpacetimeDefs", "via": ["statement"]}

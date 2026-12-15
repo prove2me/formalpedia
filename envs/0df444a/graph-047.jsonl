@@ -47515,10 +47515,10 @@
 {"parent": "StableFA_Discounted_Supplement_QBackup", "child": "BertsekasSSPModel", "via": ["statement"]}
 {"parent": "StableFees.UserGain.deviation_profitable", "child": "StableFees_UserGain_Model", "via": ["solution", "statement"]}
 {"parent": "StableFees.UserGain.expected_gain_le", "child": "StableFees_UserGain_Model", "via": ["solution", "statement"]}
-{"parent": "StableFees.UserGain.expected_spacing_tendsto_zero", "child": "StableFees_UserGain_Model", "via": ["statement"]}
+{"parent": "StableFees.UserGain.expected_spacing_tendsto_zero", "child": "StableFees_UserGain_Model", "via": ["solution", "statement"]}
 {"parent": "StableFees.UserGain.gain_le_spacing", "child": "StableFees_UserGain_Model", "via": ["solution", "statement"]}
 {"parent": "StableFees.UserGain.no_gain_below", "child": "StableFees_UserGain_Model", "via": ["solution", "statement"]}
-{"parent": "StableFees.UserGain.result_3", "child": "StableFees_UserGain_Model", "via": ["statement"]}
+{"parent": "StableFees.UserGain.result_3", "child": "StableFees_UserGain_Model", "via": ["solution", "statement"]}
 {"parent": "StableFees.UserGain.slot_price", "child": "StableFees_UserGain_Model", "via": ["solution", "statement"]}
 {"parent": "StableMSR.Recovery.BallCoverCatalog.cheapest_cover_recovers", "child": "StableMSR.Recovery.validLabels_feasible", "via": ["solution"]}
 {"parent": "StableMSR.Recovery.BallCoverCatalog.cheapest_cover_recovers", "child": "StableMSR_BallCoverCatalog", "via": ["solution", "statement"]}
@@ -51920,9 +51920,9 @@
 {"parent": "StochAutoreg.classG_sample_complexity", "child": "StochAutoreg_majF", "via": ["statement"]}
 {"parent": "StochAutoreg.classG_sample_complexity", "child": "StochAutoreg_qE2E", "via": ["statement"]}
 {"parent": "StochAutoreg.classG_sample_complexity", "child": "StochAutoreg_root", "via": ["statement"]}
-{"parent": "StochAutoreg.eq_7_1", "child": "StochAutoreg_AmpData", "via": ["statement"]}
-{"parent": "StochAutoreg.eq_7_1", "child": "StochAutoreg_klBernE", "via": ["statement"]}
-{"parent": "StochAutoreg.eq_7_1", "child": "StochAutoreg_majF", "via": ["statement"]}
+{"parent": "StochAutoreg.eq_7_1", "child": "StochAutoreg_AmpData", "via": ["solution", "statement"]}
+{"parent": "StochAutoreg.eq_7_1", "child": "StochAutoreg_klBernE", "via": ["solution", "statement"]}
+{"parent": "StochAutoreg.eq_7_1", "child": "StochAutoreg_majF", "via": ["solution", "statement"]}
 {"parent": "StochAutoreg.eq_7_7", "child": "StochAutoreg_AmpData", "via": ["statement"]}
 {"parent": "StochAutoreg.eq_7_7", "child": "StochAutoreg_IsPlacement", "via": ["statement"]}
 {"parent": "StochAutoreg.eq_7_7", "child": "StochAutoreg_classF", "via": ["statement"]}
@@ -51938,10 +51938,10 @@
 {"parent": "StochAutoreg.lemma_4_1", "child": "StochAutoreg_labelLaw", "via": ["statement"]}
 {"parent": "StochAutoreg.lemma_4_1", "child": "StochAutoreg_promptMeasurableSpace", "via": ["statement"]}
 {"parent": "StochAutoreg.lemma_4_1", "child": "StochAutoreg_risk", "via": ["statement"]}
-{"parent": "StochAutoreg.lemma_6_1", "child": "StochAutoreg_IsPlacement", "via": ["statement"]}
-{"parent": "StochAutoreg.lemma_6_1", "child": "StochAutoreg_isolate", "via": ["statement"]}
-{"parent": "StochAutoreg.lemma_6_1", "child": "StochAutoreg_qE2E", "via": ["statement"]}
-{"parent": "StochAutoreg.lemma_6_1", "child": "StochAutoreg_root", "via": ["statement"]}
+{"parent": "StochAutoreg.lemma_6_1", "child": "StochAutoreg_IsPlacement", "via": ["solution", "statement"]}
+{"parent": "StochAutoreg.lemma_6_1", "child": "StochAutoreg_isolate", "via": ["solution", "statement"]}
+{"parent": "StochAutoreg.lemma_6_1", "child": "StochAutoreg_qE2E", "via": ["solution", "statement"]}
+{"parent": "StochAutoreg.lemma_6_1", "child": "StochAutoreg_root", "via": ["solution", "statement"]}
 {"parent": "StochAutoreg.lemma_7_2", "child": "StochAutoreg_AmpData", "via": ["statement"]}
 {"parent": "StochAutoreg.lemma_7_2", "child": "StochAutoreg_IsPlacement", "via": ["statement"]}
 {"parent": "StochAutoreg.lemma_7_2", "child": "StochAutoreg_classH", "via": ["statement"]}

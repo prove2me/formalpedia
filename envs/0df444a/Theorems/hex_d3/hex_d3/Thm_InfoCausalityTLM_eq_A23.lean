@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d3.Thm_InfoCausalityTLM_eq_A23
 -- name    : InfoCausalityTLM.eq_A23
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:14:37.397652+00:00
 -- url     : https://prove2.me/theorems/d3d33ec7-722d-51ec-afab-be2004b496ee

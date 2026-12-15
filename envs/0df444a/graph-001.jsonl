@@ -16210,9 +16210,9 @@
 {"parent": "AvgPHETH.theorem_4_8", "child": "AvgPHETH_Kt", "via": ["statement"]}
 {"parent": "AvgPHETH.theorem_4_8", "child": "AvgPHETH_TimesUT", "via": ["statement"]}
 {"parent": "AvgPHETH.theorem_4_8", "child": "AvgPHETH_binTuple", "via": ["statement"]}
-{"parent": "AvgPHETH.uniform_tally_samplable", "child": "AvgPHETH_IsSampler", "via": ["statement"]}
-{"parent": "AvgPHETH.uniform_tally_samplable", "child": "AvgPHETH_tallyDist", "via": ["statement"]}
-{"parent": "AvgPHETH.uniform_tally_samplable", "child": "AvgPHETH_uniformDist", "via": ["statement"]}
+{"parent": "AvgPHETH.uniform_tally_samplable", "child": "AvgPHETH_IsSampler", "via": ["solution", "statement"]}
+{"parent": "AvgPHETH.uniform_tally_samplable", "child": "AvgPHETH_tallyDist", "via": ["solution", "statement"]}
+{"parent": "AvgPHETH.uniform_tally_samplable", "child": "AvgPHETH_uniformDist", "via": ["solution", "statement"]}
 {"parent": "AvgPHETH.zpp_eq_p", "child": "AvgPHETH_IsSigmaComplete", "via": ["statement"]}
 {"parent": "AvgPHETH.zpp_eq_p", "child": "AvgPHETH_PO", "via": ["statement"]}
 {"parent": "AvgPHETH.zpp_eq_p", "child": "AvgPHETH_SigmaPO", "via": ["statement"]}

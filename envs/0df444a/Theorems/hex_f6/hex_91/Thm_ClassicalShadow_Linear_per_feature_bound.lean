@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_91.Thm_ClassicalShadow_Linear_per_feature_bound
 -- name    : ClassicalShadow.Linear.per_feature_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T20:11:44.639899+00:00
 -- url     : https://prove2.me/theorems/f69184ee-4d27-4903-92bf-b93b3d3357f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_18.Thm_PTCommutant_OperatorBasis_eq_139
 -- name    : PTCommutant.OperatorBasis.eq_139
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T09:29:24.945836+00:00
 -- url     : https://prove2.me/theorems/f71873aa-886c-4db7-8145-640032681a21

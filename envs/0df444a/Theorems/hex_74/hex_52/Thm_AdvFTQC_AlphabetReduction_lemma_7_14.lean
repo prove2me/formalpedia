@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_52.Thm_AdvFTQC_AlphabetReduction_lemma_7_14
 -- name    : AdvFTQC.AlphabetReduction.lemma_7_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T09:03:25.388975+00:00
 -- url     : https://prove2.me/theorems/74524c40-1736-5d41-ac1b-4c8328342ad0

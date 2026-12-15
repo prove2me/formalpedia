@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ac.Thm_BoundInfo_eq_J_4_J_9
 -- name    : BoundInfo.eq_J_4_J_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T04:21:42.264495+00:00
 -- url     : https://prove2.me/theorems/3aac65f1-d618-5915-b1a3-5d7fa7da72d0

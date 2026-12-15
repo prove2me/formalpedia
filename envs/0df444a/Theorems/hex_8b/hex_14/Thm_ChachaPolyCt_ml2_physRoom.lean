@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_14.Thm_ChachaPolyCt_ml2_physRoom
 -- name    : ChachaPolyCt.ml2_physRoom
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T22:09:13.546652+00:00
 -- url     : https://prove2.me/theorems/8b14da79-480e-5fa9-83db-bf270312619a

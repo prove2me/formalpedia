@@ -1000,15 +1000,15 @@
 {"parent": "UnifErgHW_Diffusion_Lyapunov", "child": "GPhNGIDiffusion_EMError_Diffusion", "via": ["statement"]}
 {"parent": "UnifErgHW_Diffusion_Lyapunov", "child": "GPhNGIDiffusion_EMError_Lyapunov", "via": ["statement"]}
 {"parent": "UnifErgHW_Diffusion_Lyapunov", "child": "ManyServerQED_Scheduling_Diffusion", "via": ["statement"]}
-{"parent": "UnifLattice.FastVf.eq_3_11", "child": "UnifLattice_FastVf_Notation", "via": ["statement"]}
-{"parent": "UnifLattice.FastVf.eq_3_11", "child": "UnifLattice_FastVf_ProofMatrices", "via": ["statement"]}
-{"parent": "UnifLattice.FastVf.eq_3_11", "child": "UnifLattice_FastVf_ROBP", "via": ["statement"]}
-{"parent": "UnifLattice.FastVf.eq_3_11", "child": "UnifLattice_FastVf_VectorCommitment", "via": ["statement"]}
-{"parent": "UnifLattice.FastVf.eq_3_14", "child": "UnifLattice_FastVf_Notation", "via": ["statement"]}
-{"parent": "UnifLattice.FastVf.eq_3_14", "child": "UnifLattice_FastVf_ProofMatrices", "via": ["statement"]}
-{"parent": "UnifLattice.FastVf.eq_3_14", "child": "UnifLattice_FastVf_QuadraticCommitment", "via": ["statement"]}
-{"parent": "UnifLattice.FastVf.eq_3_14", "child": "UnifLattice_FastVf_ROBP", "via": ["statement"]}
-{"parent": "UnifLattice.FastVf.eq_3_14", "child": "UnifLattice_FastVf_VectorCommitment", "via": ["statement"]}
+{"parent": "UnifLattice.FastVf.eq_3_11", "child": "UnifLattice_FastVf_Notation", "via": ["solution", "statement"]}
+{"parent": "UnifLattice.FastVf.eq_3_11", "child": "UnifLattice_FastVf_ProofMatrices", "via": ["solution", "statement"]}
+{"parent": "UnifLattice.FastVf.eq_3_11", "child": "UnifLattice_FastVf_ROBP", "via": ["solution", "statement"]}
+{"parent": "UnifLattice.FastVf.eq_3_11", "child": "UnifLattice_FastVf_VectorCommitment", "via": ["solution", "statement"]}
+{"parent": "UnifLattice.FastVf.eq_3_14", "child": "UnifLattice_FastVf_Notation", "via": ["solution", "statement"]}
+{"parent": "UnifLattice.FastVf.eq_3_14", "child": "UnifLattice_FastVf_ProofMatrices", "via": ["solution", "statement"]}
+{"parent": "UnifLattice.FastVf.eq_3_14", "child": "UnifLattice_FastVf_QuadraticCommitment", "via": ["solution", "statement"]}
+{"parent": "UnifLattice.FastVf.eq_3_14", "child": "UnifLattice_FastVf_ROBP", "via": ["solution", "statement"]}
+{"parent": "UnifLattice.FastVf.eq_3_14", "child": "UnifLattice_FastVf_VectorCommitment", "via": ["solution", "statement"]}
 {"parent": "UnifLattice.FastVf.lemma_3_10", "child": "QAlgorithms_ClassicalStringComputability", "via": ["statement"]}
 {"parent": "UnifLattice.FastVf.lemma_3_10", "child": "UnifLattice_FastVf_Encoding", "via": ["statement"]}
 {"parent": "UnifLattice.FastVf.lemma_3_10", "child": "UnifLattice_FastVf_Notation", "via": ["statement"]}

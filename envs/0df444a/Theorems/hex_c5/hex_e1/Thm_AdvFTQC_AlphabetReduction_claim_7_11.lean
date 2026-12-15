@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e1.Thm_AdvFTQC_AlphabetReduction_claim_7_11
 -- name    : AdvFTQC.AlphabetReduction.claim_7_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T09:04:32.284655+00:00
 -- url     : https://prove2.me/theorems/c5e1dbb4-dcc4-5770-b5db-02ebff0b880c

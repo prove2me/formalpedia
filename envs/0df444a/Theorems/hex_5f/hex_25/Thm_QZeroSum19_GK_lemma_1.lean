@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_25.Thm_QZeroSum19_GK_lemma_1
 -- name    : QZeroSum19.GK.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T08:59:13.312316+00:00
 -- url     : https://prove2.me/theorems/5f250d1f-bf8b-4bce-96a3-71702d779d49

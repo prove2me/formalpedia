@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f5.Thm_ObliviousAdaptive172_Parallel_fixed_output_adaptive_transfer
 -- name    : ObliviousAdaptive172.Parallel.fixed_output_adaptive_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:55:48.490207+00:00
 -- url     : https://prove2.me/theorems/0af53712-9b8a-4947-b241-813c006f178a

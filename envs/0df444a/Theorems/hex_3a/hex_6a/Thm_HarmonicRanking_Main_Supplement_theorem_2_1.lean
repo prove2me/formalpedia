@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_6a.Thm_HarmonicRanking_Main_Supplement_theorem_2_1
 -- name    : HarmonicRanking.Main.Supplement.theorem_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T14:46:51.163193+00:00
 -- url     : https://prove2.me/theorems/3a6ae142-b614-4c3b-9640-ab55ddb9bbd3

@@ -1,0 +1,53 @@
+-- Prove2me | solution 1 for sudoku16_xor_weight55_within_panel_occupied_pairs_determine_catalogue
+-- status  : ACCEPTED   (prove)
+-- author  : @Brian Carpenter
+-- created : 2026-12-15T01:10:32.711468+00:00
+-- url     : https://prove2.me/submissions/997ce89e-76f8-4294-b135-44d8ea52c11f
+
+import Theorems.hex_66.hex_92.Thm_sudoku16_xor_weight55_exterior_catalogue_realized
+import Theorems.hex_33.hex_f9.Thm_sudoku16_xor_weight55_exterior_cell_exclusions_characterize_catalogue
+import Definitions.hex_36.hex_a6.Def_sudoku16_xor_weight55_exterior_cell_exclusions
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 16384
+set_option Elab.async false
+set_option exponentiation.threshold 2048
+open ExteriorCellExclusions Weight55Exterior
+open ExteriorPairJoin Weight55Exterior Weight55Switch
+private def ix (p : Fin 14) (j : Fin 16) := Weight55Panels.index (panel p) j.val
+private def blockerLit (t : Fin 397) (i : Nat) := 2*i + if layout t i then 1 else 0
+private theorem exteriorSigns : ∀ (t : Fin 397) (p : Fin 14) (j : Fin 16),
+    (block t.val).testBit (blockerLit t (ix p j)) = true := by decide +kernel
+private theorem atCell {a t} (ag : Agrees a t) (p : Fin 14) (j : Fin 16) :
+    a (ix p j) = layout t (ix p j) := by
+  by_contra ne
+  apply ag
+  refine ⟨blockerLit t (ix p j),exteriorSigns t p j,?_⟩
+  cases hb : layout t (ix p j) <;> cases ha : a (ix p j) <;>
+    simp_all [blockerLit,FastRUP.holds,Nat.add_div]
+private def owner (k : Nat) : Nat :=
+  (if k < 128 then (if k < 64 then (if k < 32 then (if k < 16 then (if k < 8 then (if k < 4 then (if k < 2 then (if k < 1 then 0xb else 0xb) else (if k < 3 then 0xb else 0x1)) else (if k < 6 then (if k < 5 then 0x1 else 0x1) else (if k < 7 then 0x1 else 0x5))) else (if k < 12 then (if k < 10 then (if k < 9 then 0xb else 0xb) else (if k < 11 then 0xb else 0xb)) else (if k < 14 then (if k < 13 then 0xb else 0xb) else (if k < 15 then 0xb else 0xc)))) else (if k < 24 then (if k < 20 then (if k < 18 then (if k < 17 then 0x4 else 0x5) else (if k < 19 then 0x5 else 0x2)) else (if k < 22 then (if k < 21 then 0x2 else 0x4) else (if k < 23 then 0x5 else 0x5))) else (if k < 28 then (if k < 26 then (if k < 25 then 0x5 else 0x5) else (if k < 27 then 0x5 else 0x5)) else (if k < 30 then (if k < 29 then 0x5 else 0x0) else (if k < 31 then 0x0 else 0x0))))) else (if k < 48 then (if k < 40 then (if k < 36 then (if k < 34 then (if k < 33 then 0x0 else 0x0) else (if k < 35 then 0x0 else 0x0)) else (if k < 38 then (if k < 37 then 0x0 else 0x0) else (if k < 39 then 0x0 else 0x0))) else (if k < 44 then (if k < 42 then (if k < 41 then 0x0 else 0x0) else (if k < 43 then 0x0 else 0x0)) else (if k < 46 then (if k < 45 then 0x0 else 0x0) else (if k < 47 then 0x1 else 0x1)))) else (if k < 56 then (if k < 52 then (if k < 50 then (if k < 49 then 0x1 else 0x1) else (if k < 51 then 0x1 else 0x1)) else (if k < 54 then (if k < 53 then 0x1 else 0x1) else (if k < 55 then 0x1 else 0x1))) else (if k < 60 then (if k < 58 then (if k < 57 then 0x1 else 0x1) else (if k < 59 then 0x1 else 0x1)) else (if k < 62 then (if k < 61 then 0x1 else 0x1) else (if k < 63 then 0x1 else 0x1)))))) else (if k < 96 then (if k < 80 then (if k < 72 then (if k < 68 then (if k < 66 then (if k < 65 then 0x1 else 0x1) else (if k < 67 then 0x1 else 0x2)) else (if k < 70 then (if k < 69 then 0x2 else 0x2) else (if k < 71 then 0x2 else 0x2))) else (if k < 76 then (if k < 74 then (if k < 73 then 0x2 else 0x2) else (if k < 75 then 0x2 else 0x2)) else (if k < 78 then (if k < 77 then 0x2 else 0x2) else (if k < 79 then 0x2 else 0x2)))) else (if k < 88 then (if k < 84 then (if k < 82 then (if k < 81 then 0x2 else 0x2) else (if k < 83 then 0x3 else 0x3)) else (if k < 86 then (if k < 85 then 0x3 else 0x3) else (if k < 87 then 0x3 else 0x3))) else (if k < 92 then (if k < 90 then (if k < 89 then 0x3 else 0x3) else (if k < 91 then 0x3 else 0x3)) else (if k < 94 then (if k < 93 then 0x3 else 0x3) else (if k < 95 then 0x3 else 0x3))))) else (if k < 112 then (if k < 104 then (if k < 100 then (if k < 98 then (if k < 97 then 0x3 else 0x3) else (if k < 99 then 0x3 else 0x3)) else (if k < 102 then (if k < 101 then 0x4 else 0x4) else (if k < 103 then 0x4 else 0x4))) else (if k < 108 then (if k < 106 then (if k < 105 then 0x4 else 0x4) else (if k < 107 then 0x4 else 0x4)) else (if k < 110 then (if k < 109 then 0x4 else 0x4) else (if k < 111 then 0x4 else 0x4)))) else (if k < 120 then (if k < 116 then (if k < 114 then (if k < 113 then 0x4 else 0x4) else (if k < 115 then 0x4 else 0x4)) else (if k < 118 then (if k < 117 then 0x4 else 0x4) else (if k < 119 then 0x4 else 0x4))) else (if k < 124 then (if k < 122 then (if k < 121 then 0x4 else 0x4) else (if k < 123 then 0x4 else 0x5)) else (if k < 126 then (if k < 125 then 0x5 else 0x5) else (if k < 127 then 0x5 else 0x5))))))) else (if k < 192 then (if k < 160 then (if k < 144 then (if k < 136 then (if k < 132 then (if k < 130 then (if k < 129 then 0x5 else 0x5) else (if k < 131 then 0x6 else 0x6)) else (if k < 134 then (if k < 133 then 0x6 else 0x6) else (if k < 135 then 0x6 else 0x6))) else (if k < 140 then (if k < 138 then (if k < 137 then 0x6 else 0x6) else (if k < 139 then 0x6 else 0x6)) else (if k < 142 then (if k < 141 then 0x6 else 0x6) else (if k < 143 then 0x6 else 0x6)))) else (if k < 152 then (if k < 148 then (if k < 146 then (if k < 145 then 0x6 else 0x6) else (if k < 147 then 0x6 else 0x7)) else (if k < 150 then (if k < 149 then 0x7 else 0x7) else (if k < 151 then 0x7 else 0x7))) else (if k < 156 then (if k < 154 then (if k < 153 then 0x7 else 0x7) else (if k < 155 then 0x7 else 0x7)) else (if k < 158 then (if k < 157 then 0x7 else 0x7) else (if k < 159 then 0x7 else 0x7))))) else (if k < 176 then (if k < 168 then (if k < 164 then (if k < 162 then (if k < 161 then 0x7 else 0x7) else (if k < 163 then 0x7 else 0x7)) else (if k < 166 then (if k < 165 then 0x7 else 0x8) else (if k < 167 then 0x8 else 0x8))) else (if k < 172 then (if k < 170 then (if k < 169 then 0x8 else 0x8) else (if k < 171 then 0x8 else 0x8)) else (if k < 174 then (if k < 173 then 0x8 else 0x8) else (if k < 175 then 0x8 else 0x8)))) else (if k < 184 then (if k < 180 then (if k < 178 then (if k < 177 then 0x8 else 0x8) else (if k < 179 then 0x8 else 0x8)) else (if k < 182 then (if k < 181 then 0x8 else 0x8) else (if k < 183 then 0x8 else 0x8))) else (if k < 188 then (if k < 186 then (if k < 185 then 0x8 else 0x9) else (if k < 187 then 0x9 else 0x9)) else (if k < 190 then (if k < 189 then 0x9 else 0x9) else (if k < 191 then 0x9 else 0x9)))))) else (if k < 224 then (if k < 208 then (if k < 200 then (if k < 196 then (if k < 194 then (if k < 193 then 0x9 else 0x9) else (if k < 195 then 0x9 else 0x9)) else (if k < 198 then (if k < 197 then 0x9 else 0x9) else (if k < 199 then 0x9 else 0x9))) else (if k < 204 then (if k < 202 then (if k < 201 then 0x9 else 0xa) else (if k < 203 then 0xa else 0xa)) else (if k < 206 then (if k < 205 then 0xa else 0xa) else (if k < 207 then 0xa else 0xa)))) else (if k < 216 then (if k < 212 then (if k < 210 then (if k < 209 then 0xa else 0xa) else (if k < 211 then 0xa else 0xa)) else (if k < 214 then (if k < 213 then 0xa else 0xa) else (if k < 215 then 0xa else 0xa))) else (if k < 220 then (if k < 218 then (if k < 217 then 0xb else 0xb) else (if k < 219 then 0xb else 0xb)) else (if k < 222 then (if k < 221 then 0xb else 0xb) else (if k < 223 then 0xb else 0xc))))) else (if k < 240 then (if k < 232 then (if k < 228 then (if k < 226 then (if k < 225 then 0xc else 0xc) else (if k < 227 then 0xc else 0xc)) else (if k < 230 then (if k < 229 then 0xc else 0xc) else (if k < 231 then 0xc else 0xc))) else (if k < 236 then (if k < 234 then (if k < 233 then 0xc else 0xc) else (if k < 235 then 0xc else 0xc)) else (if k < 238 then (if k < 237 then 0xd else 0xd) else (if k < 239 then 0xd else 0xd)))) else (if k < 248 then (if k < 244 then (if k < 242 then (if k < 241 then 0xd else 0xd) else (if k < 243 then 0xd else 0xd)) else (if k < 246 then (if k < 245 then 0xd else 0xd) else (if k < 247 then 0xd else 0xd))) else (if k < 252 then (if k < 250 then (if k < 249 then 0xd else 0xd) else (if k < 251 then 0xd else 0xd)) else (if k < 254 then (if k < 253 then 0xd else 0xd) else (if k < 255 then 0xd else 0xd))))))))
+
+private def ownerIx (i : Nat) : Fin 14 := ⟨owner i % 14,Nat.mod_lt _ (by decide)⟩
+private def slot (u : Nat) : Fin 16 := ⟨(u/4)%16,Nat.mod_lt _ (by decide)⟩
+private theorem indices : ∀ i : Fin 256,
+    left i.val < 256 ∧ right i.val < 256 ∧
+    ix (ownerIx i.val) (slot (left i.val)) = left i.val ∧
+    ix (ownerIx i.val) (slot (right i.val)) = right i.val := by decide +kernel
+private theorem recognition (characterize : ∀ a : Nat → Bool, Weight55Exterior.Model a → (ExteriorCellExclusions.Remaining a ↔ ∃ t : Fin 397, Weight55Exterior.Agrees a t)) (realized : ∀ t : Fin 397, ∃ a : Nat → Bool, Weight55Exterior.Model a ∧ Weight55Exterior.Agrees a t ∧ (∀ i : Fin 256, a i.val = Weight55Exterior.layout t i.val)) : ∀ a : Nat → Bool, Weight55Exterior.Model a → ((∀ (p : Fin 14) (j k : Fin 16), a (Weight55Panels.index (ExteriorPairJoin.panel p) j.val) = true → a (Weight55Panels.index (ExteriorPairJoin.panel p) k.val) = true → ∃ t : Fin 397, Weight55Exterior.layout t (Weight55Panels.index (ExteriorPairJoin.panel p) j.val) = true ∧ Weight55Exterior.layout t (Weight55Panels.index (ExteriorPairJoin.panel p) k.val) = true) ↔ ∃ t : Fin 397, Weight55Exterior.Agrees a t) := by
+  intro a model
+  constructor
+  · intro supports
+    apply (characterize a model).1
+    rintro i ⟨x,y⟩
+    let q : Fin 256 := ⟨29+i.val,by omega⟩
+    obtain ⟨ul,vl,hu,hv⟩ := indices q
+    have obs := supports (ownerIx q.val) (slot (left q.val)) (slot (right q.val))
+    change (a (ix _ _) = true → a (ix _ _) = true → ∃ t : Fin 397, layout t (ix _ _) = true ∧ layout t (ix _ _) = true) at obs
+    rw [hu,hv] at obs
+    obtain ⟨t,xt,yt⟩ := obs x y
+    obtain ⟨b,bmodel,ag,agree⟩ := realized t
+    exact (characterize b bmodel).2 ⟨t,ag⟩ i ⟨(agree ⟨_,ul⟩).trans xt,(agree ⟨_,vl⟩).trans yt⟩
+  · rintro ⟨t,ag⟩ p j k x y
+    exact ⟨t,(atCell ag p j).symm.trans x,(atCell ag p k).symm.trans y⟩
+theorem solution : ∀ a : Nat → Bool, Weight55Exterior.Model a → ((∀ (p : Fin 14) (j k : Fin 16), a (Weight55Panels.index (ExteriorPairJoin.panel p) j.val) = true → a (Weight55Panels.index (ExteriorPairJoin.panel p) k.val) = true → ∃ t : Fin 397, Weight55Exterior.layout t (Weight55Panels.index (ExteriorPairJoin.panel p) j.val) = true ∧ Weight55Exterior.layout t (Weight55Panels.index (ExteriorPairJoin.panel p) k.val) = true) ↔ ∃ t : Fin 397, Weight55Exterior.Agrees a t) := recognition sudoku16_xor_weight55_exterior_cell_exclusions_characterize_catalogue sudoku16_xor_weight55_exterior_catalogue_realized

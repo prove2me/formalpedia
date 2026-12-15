@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_04.Thm_Erdos4Analytic_maynard_limsup
 -- name    : Erdos4Analytic.maynard_limsup
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T21:31:27.887619+00:00
 -- url     : https://prove2.me/theorems/0c041472-c3ec-5b7c-8374-097e540ce831

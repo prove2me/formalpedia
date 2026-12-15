@@ -53200,10 +53200,10 @@
 {"parent": "DistLTLSynth_Char_SynthesisEngine", "child": "DistLTLSynth_Char_LTL", "via": ["statement"]}
 {"parent": "DistLTLSynth_Char_SynthesisEngine", "child": "DistLTLSynth_Char_Model", "via": ["statement"]}
 {"parent": "DistMapClust.Main.lemma_3_2", "child": "DistMapClust_Main_IO", "via": ["statement"]}
-{"parent": "DistMapClust.Main.lemma_3_27", "child": "DistMapClust_Main_Norms", "via": ["statement"]}
+{"parent": "DistMapClust.Main.lemma_3_27", "child": "DistMapClust_Main_Norms", "via": ["solution", "statement"]}
 {"parent": "DistMapClust.Main.lemma_4_2", "child": "DistMapClust_Main_IO", "via": ["statement"]}
 {"parent": "DistMapClust.Main.lemma_4_5", "child": "DistMapClust_Main_Selection", "via": ["statement"]}
-{"parent": "DistMapClust.Main.lemma_4_7", "child": "DistMapClust_Main_Selection", "via": ["statement"]}
+{"parent": "DistMapClust.Main.lemma_4_7", "child": "DistMapClust_Main_Selection", "via": ["solution", "statement"]}
 {"parent": "DistMapClust.Main.theorem_1_2", "child": "DistMapClust_Main_IO", "via": ["statement"]}
 {"parent": "DistMapClust.Main.theorem_1_4", "child": "DistMapClust_Main_IO", "via": ["statement"]}
 {"parent": "DistMapClust.Main.theorem_1_5", "child": "DistMapClust_Main_IO", "via": ["statement"]}
@@ -86838,11 +86838,11 @@
 {"parent": "EquilibriumExperiment_Gradient_Supplement_Learning", "child": "EquilibriumExperiment_Gradient_Model", "via": ["statement"]}
 {"parent": "EquilibriumExperiment_Gradient_Supplement_PerturbedUtility", "child": "EquilibriumExperiment_Gradient_Model", "via": ["statement"]}
 {"parent": "Equiv.Perm.exists_comp_succAbove_eq_succAbove_comp_and_sign_eq", "child": "P2M_Util", "via": ["solution"]}
-{"parent": "EquivMapsEnt.Detect.compression", "child": "EquivMapsEnt_Detect_Lift", "via": ["statement"]}
-{"parent": "EquivMapsEnt.Detect.lemma_5_3", "child": "EquivMapsEnt_Detect_Lift", "via": ["statement"]}
+{"parent": "EquivMapsEnt.Detect.compression", "child": "EquivMapsEnt_Detect_Lift", "via": ["solution", "statement"]}
+{"parent": "EquivMapsEnt.Detect.lemma_5_3", "child": "EquivMapsEnt_Detect_Lift", "via": ["solution", "statement"]}
 {"parent": "EquivMapsEnt.Detect.peter_weyl_truncation", "child": "EquivMapsEnt_Detect_Lift", "via": ["solution", "statement"]}
 {"parent": "EquivMapsEnt.Detect.theorem_5_1", "child": "EquivMapsEnt_Detect_Basic", "via": ["statement"]}
-{"parent": "EquivMapsEnt.Detect.theorem_5_2", "child": "EquivMapsEnt_Detect_Lift", "via": ["statement"]}
+{"parent": "EquivMapsEnt.Detect.theorem_5_2", "child": "EquivMapsEnt_Detect_Lift", "via": ["solution", "statement"]}
 {"parent": "EquivMapsEnt_Detect_Basic", "child": "QAlgorithms_Defs_MatrixMapPositivity", "via": ["statement"]}
 {"parent": "EquivMapsEnt_Detect_Lift", "child": "EquivMapsEnt_Detect_Basic", "via": ["statement"]}
 {"parent": "EquivPosMaps.TwoPositive.lemma_2_1", "child": "EquivPosMaps_TwoPositive_Basic", "via": ["solution", "statement"]}
@@ -93570,10 +93570,10 @@
 {"parent": "ErrBoundCplx_ISTA_DescentSeq", "child": "MoreauProx_Characterization_GammaZero", "via": ["statement"]}
 {"parent": "ErrBoundCplx_ISTA_Lasso", "child": "BoydADMM_Prox_Basic", "via": ["statement"]}
 {"parent": "ErrBoundCplx_KLEB_Setting", "child": "MoreauProx_Characterization_GammaZero", "via": ["statement"]}
-{"parent": "ErrBoundQG.General.corollary_8_5", "child": "ErrBoundQG_General_Setting", "via": ["statement"]}
+{"parent": "ErrBoundQG.General.corollary_8_5", "child": "ErrBoundQG_General_Setting", "via": ["solution", "statement"]}
 {"parent": "ErrBoundQG.General.proposition_8_8", "child": "ErrBoundQG_General_Setting", "via": ["statement"]}
 {"parent": "ErrBoundQG.General.theorem_8_11", "child": "ErrBoundQG_General_Setting", "via": ["statement"]}
-{"parent": "ErrBoundQG.General.theorem_8_4", "child": "ErrBoundQG_General_Setting", "via": ["statement"]}
+{"parent": "ErrBoundQG.General.theorem_8_4", "child": "ErrBoundQG_General_Setting", "via": ["solution", "statement"]}
 {"parent": "ErrBoundQG.General.theorem_8_6", "child": "ErrBoundQG_General_Setting", "via": ["statement"]}
 {"parent": "ErrBoundQG.General.theorem_8_9", "child": "ErrBoundQG_General_Setting", "via": ["statement"]}
 {"parent": "ErrBoundQG.ProxGrad.corollary_3_6", "child": "ErrBoundQG_ProxGrad_Setting", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_f1.Thm_RTStringIndex_Main_lemma_8
 -- name    : RTStringIndex.Main.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T06:44:36.549454+00:00
 -- url     : https://prove2.me/theorems/94f1ce3c-4aa9-4c02-8588-433b4828b784

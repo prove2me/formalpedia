@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_77.Thm_Davidiuk2026Chores_theorem_5_1
 -- name    : Davidiuk2026Chores.theorem_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T17:59:52.264222+00:00
 -- url     : https://prove2.me/theorems/f877b81b-f8c6-5cd5-98c2-bbbcb7da527e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_58.Thm_GarberOLO_Alg3_dist_recursion
 -- name    : GarberOLO.Alg3.dist_recursion
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:04:00.799396+00:00
 -- url     : https://prove2.me/theorems/a958776c-4364-4b46-aa53-ea1505e0fc81

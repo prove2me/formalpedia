@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c3.Thm_BipartiteQS_Classical_theorem_2_23
 -- name    : BipartiteQS.Classical.theorem_2_23
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:02:30.643038+00:00
 -- url     : https://prove2.me/theorems/74c3a85b-d84e-5a06-979f-bda0add83ea7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a0.Thm_DecrNearAddAPSP_W2_corollary_5_4
 -- name    : DecrNearAddAPSP.W2.corollary_5_4
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T06:11:24.049254+00:00
 -- url     : https://prove2.me/theorems/b0a0b1f1-5f51-493a-b4c3-ca8ffc462d34

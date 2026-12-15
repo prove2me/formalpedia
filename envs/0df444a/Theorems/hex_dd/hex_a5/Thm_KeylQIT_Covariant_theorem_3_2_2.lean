@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a5.Thm_KeylQIT_Covariant_theorem_3_2_2
 -- name    : KeylQIT.Covariant.theorem_3_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T14:31:37.872129+00:00
 -- url     : https://prove2.me/theorems/dda591e7-5461-526e-8464-e82e76c980c0
